@@ -1,0 +1,18 @@
+\begin{table*}[!htbp]
+    \centering
+    \caption{Evaluation results of the applicable AVR tools' patch validation outcomes}
+    \label{tab: Evaluation results of passing rate during patch validation}
+    \footnotesize
+    \begin{tabular}{|l|c|c|c|}
+        \hline
+        {\bf Tool}   &  {\bf Patch restoration rate}  & {\bf Patch compilation rate}  & {\bf Test pass rate}  \\ \hline            
+        VulnFix \cite{zhang2022vulnfix}                 & 100.0\% (25/25)               & 100.0\% (25/25)               & 96.0\% (24/25)        \\ \cline{1-4}
+        ExtractFix \cite{gao2021extractfix}             & 100.0\% (16/16)               & 50.0\% (8/16)                 & 18.8\% (3/16))          \\ \cline{1-4}
+        Senx \cite{huang2019senx}                       & 100.0\% (19/19)               & 52.6\% (10/19)                & 15.8\% (3/19)         \\ \cline{1-4}
+        VRepair \cite{chen2023vrepair}                  & 31.3\% (1269/4050)            & 2.6\% (106/4050)              & 0.2\% (10/4050)       \\ \cline{1-4}
+        VulRepair \cite{fu2022vulrepair}                & 66.5\% (2695/4050)            & 12.5\% (507/4050)             & 4.3\% (175/4050)      \\ \cline{1-4}
+        VQM \cite{fu2024vqm}                            & 69.9\% (2829/4050)            & 11.8\% (479/4050)             & 0.8\% (31/4050)        \\ \cline{1-4}
+        VulMaster \cite{zhou2024vulmaster}              & 78.9\% (3197/4050)            & 13.9\% (564/4050)             & 1.6\% (66/4050)       \\ \hline
+    \end{tabular}
+   % }
+\end{table*}

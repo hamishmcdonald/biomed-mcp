@@ -1,0 +1,204 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage{amsmath}
+
+\usepackage{xspace}
+
+\usepackage{epsfig}
+
+\usepackage{rotating}
+
+\usepackage{dcolumn}
+
+\usepackage{url}
+\usepackage{changepage}
+
+
+\usepackage{ifthen} % for conditional statements
+\usepackage{subfigure} 
+\usepackage{rotating}
+
+\usepackage{graphicx}  % to include figures (can also use other packages)
+
+\usepackage{xspace}  % smart blank management 
+\usepackage{color}
+\usepackage{colortbl}
+
+% %%%%%%% CHOOSE --------
+\newboolean{pdflatex}
+%\setboolean{pdflatex}{false} % use this if using eps figures
+\setboolean{pdflatex}{true} % use this if using non-eps figures
+%
+%   depending on your choice may also have to edit Makefile if using make
+% %%%%%%%%%%%%% ---------
+
+% %%%%%%%%%%%%%%%%%%%%
+%  for LHCb aliases
+% %%%%%%%%%%%%%%%%%%%%
+\newboolean{articletitles}
+\setboolean{articletitles}{true} % False removes titles in references
+
+\newboolean{uprightparticles}
+\setboolean{uprightparticles}{false} %Set to true to get roman particle symbols
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{upgreek}
+\usepackage{rotating}
+\usepackage{multirow}
+\usepackage{xspace}
+\usepackage{color}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{bm}
+\usepackage{framed}
+\usepackage{comment}
+\usepackage{ctable}
+\usepackage{placeins}
+\usepackage{graphicx}
+\usepackage{color}
+\usepackage{colortbl}
+\usepackage{lineno}
+\usepackage{cuted}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{hyperref}
+
+\hypersetup{%
+  colorlinks=false, linktocpage=false, pdfborder={0 0 0}, pdfstartpage=1, 
+ pdfstartview=FitV,% 
+}
+
+\renewcommand{\textfraction}{0.01}
+\renewcommand{\floatpagefraction}{0.99}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.9}
+\newcommand{\citenumfont}{}
+
+\usepackage[superscript,nomove]{cite}
+\usepackage{mciteplus}
+%\linenumbers*[1]
+
+\textheight=230mm
+\textwidth=160mm
+\oddsidemargin=7mm
+\evensidemargin=-10mm
+\topmargin=-10mm
+\headsep=20mm
+\columnsep=5mm
+
+% \headsep=20mm
+% \columnsep=5mm
+% %\setlength{\hoffset}{-2cm}
+% %\setlength{\voffset}{-2cm}
+% \topmargin=-25mm
+% \evensidemargin=-10mm
+% \oddsidemargin=-10mm
+% \textwidth=175mm
+% \textheight=235mm
+
+\raggedbottom
+
+\sloppy
+%   
+\input{lhcb-symbols-def}
+\input{our-symbols-def}
+\input{numbers}
+
+\newcommand{\hl}[1]{\colorbox{yellow}{#1}}
+\newcommand{\instruction}[1]{\begin{framed}\footnotesize \textbf{Instructions} \\ #1 \end{framed}}
+%
+% --------------------
+%
+
+\renewcommand{\thefootnote}{\fnsymbol{footnote}}
+\setcounter{footnote}{1}
+
+%\graphicspath{{./figs/}}
+
+
+
+\floatstyle{plain}
+\newfloat{extended}{thp}{lop}
+\DeclareCaptionLabelSeparator*{pipe}{ \boldmath$\vert$ }
+\floatname{extended}{\textbf{Extended Data Figure}}
+\captionsetup[extended]{labelsep=pipe,font=small,labelfont=bf}
+\captionsetup[figure]  {labelsep=pipe,font=small,labelfont=bf}
+
+% width of the figures
+\newlength{\OneColumnWidth}
+\newlength{\TwoColumnWidth}
+\newlength{\HalfColumnWidth}
+\setlength{\OneColumnWidth}{89mm}
+\setlength{\TwoColumnWidth}{183mm}
+\setlength{\HalfColumnWidth}{42mm}
+
+%\usepackage[colorgrid,texcoord]{eso-pic}
+
+
+\begin{document}
+
+\begin{titlepage}
+
+\belowpdfbookmark{Title page}{title}
+
+\includecomment{toProduceBBL}
+%\excludecoment{toProduceBBL}
+
+\pagenumbering{roman}
+
+\vspace*{-1.5cm}
+
+\centerline{\large EUROPEAN ORGANIZATION FOR NUCLEAR RESEARCH (CERN)}
+
+\vspace*{1.5cm}
+
+\hspace*{-5mm}\begin{tabular*}{16cm}{lc@{\extracolsep{\fill}}r}
+&& CMS-BPH-13-007 \\
+&& LHCb-PAPER-2014-049 \\
+&& CERN-PH-EP-2014-220 \\
+&& May 13,2015 \\
+\end{tabular*}
+
+\vspace*{5cm}
+
+\noindent{\bf\Large\boldmath{% title should be maximum 90 characters including blank space
+Observation of the rare $\phantom{\Big(}\!\!\Bsmm$  decay from the combined analysis of CMS and LHCb data}}
+
+\vspace*{5cm}
+
+\begin{center}
+
+\normalsize{The CMS and LHCb Collaborations\footnote{Lists of the participants and their affiliations appear at the end of the Letter.}}
+
+\end{center}
+
+\vspace{\fill}
+
+%\centerline{\bf To be submitted to Nature}
+
+%\input{abstract_Paper}
+
+
+\vspace*{1.cm}
+
+\vspace{\fill}
+
+\end{titlepage}
+
+% doesn't seem to want to cleardoublepage?
+\cleardoublepage
+
+\renewcommand{\thefootnote}{\arabic{footnote}}
+\setcounter{footnote}{0}
+
+\pagestyle{plain} % restore page numbers for the main text
+\setcounter{page}{1}
+\pagenumbering{arabic}
+
+
+
+\input{content_Paper}
+
+\end{document}
+
+

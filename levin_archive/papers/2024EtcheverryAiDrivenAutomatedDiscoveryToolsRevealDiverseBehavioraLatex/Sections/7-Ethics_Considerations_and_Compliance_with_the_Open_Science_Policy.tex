@@ -1,0 +1,30 @@
+\section*{Acknowledgements}
+We thank the anonymous reviewers for their comments,
+which guided us in improving the paper. The authors affiliated with Huazhong University
+of Science and Technology were supported by the National Natural Science Foundation
+of China under Grant No. 62272187. Shouhuai Xu's research was not sponsored /
+supported by any funding agency. Any opinions, findings, conclusions, or
+recommendations expressed in this work are those of the authors and do not
+reflect the views of the funding agencies in any sense.
+
+\section*{Ethics Considerations}
+
+We have read the ethics considerations discussions in the conference call for papers, the detailed submission instructions, and the guidelines for ethics documentation.
+
+
+We thank the anonymous reviewers for their insightful comments. Our experience is that leveraging domain experts to evaluate technical matters does not require IRB approval because human subjects are not the target of studies. 
+This is also shown in prior studies that leverage domain experts to verify the effectiveness of APR or AVR, such as \cite{yin2024thinkrepair, yang2023tsbport, zhang2022vulnfix}.
+Nevertheless, we always stick to ethical practice when conducting this and other studies. Inspired by the comments, we now
+clarify the scope of human involvement in two aspects.
+
+First, in the course of constructing the benchmark, we (i.e., co-authors of this paper) strictly followed the public fuzzing reports to reproduce the experiments associated with the collected vulnerable software and their exploits. Note that for verifying their sanitizer outputs, it is necessary to leverage the reports because semantics-based AVR requires the information provided by the sanitizer for localization purposes.
+
+Second, 
+we (i.e., co-authors) manually evaluate the success rate because automated patch validation cannot guarantee correctness.
+Moreover, simply comparing plausible patches against the ground-truth patches 
+(crafted by developers) may overlook semantically equivalent patches. Therefore, we also introduce the success rate metric to quantify the degree at which plausible patches are aligned with the ground-truth ones. When semantic equivalence is involved (see Appendix \ref{Appendix: Explanation for Semantic Equivalence} for examples), it is a common practice to evaluate plausible patches of APR and AVR with human involvement, which is why we (i.e., co-authors) examine manually. 
+Again, this practice does not need IRB approval based on our experience and the literature (see, e.g., \cite{yin2024thinkrepair, yang2023tsbport, zhang2022vulnfix}).
+
+\section*{Open Science}
+
+We have released our benchmark dataset, experimental code, and results at \url{https://doi.org/10.5281/zenodo.15609776}.

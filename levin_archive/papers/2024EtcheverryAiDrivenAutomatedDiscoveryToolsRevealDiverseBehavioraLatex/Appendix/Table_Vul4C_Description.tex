@@ -1,0 +1,77 @@
+\begin{table}[!htbp]
+    \centering
+%    \footnotesize
+    \caption{The 19 vulnerability types contained in \textsc{Vul4C}.}
+    \label{tab: CWE Types Description for Vul4C}
+    \resizebox{.47\textwidth}{!}{
+    \begin{threeparttable}
+    \begin{tabular}{|c|c|c|}
+        \hline
+        {\bf CWE}         & {\bf Description}                                                            & {\bf \#CVE} \\ \hline
+        % CWE-119           &Improper Restriction of Operations within the Bounds of a Memory Buffer       \\ \hline
+        CWE-119           &Buffer Overflow                                                               & 35 \\ \hline
+        CWE-120           &Buffer Copy without Checking Size of Input                                    & 1  \\ \hline 
+        CWE-125           &Out-of-bounds Read                                                            & 29 \\ \hline 
+        CWE-189           &Numeric Errors                                                                & 2  \\ \hline 
+        CWE-190           &Integer Overflow or Wraparound                                                & 9  \\ \hline 
+        CWE-191           &Integer Underflow                                                             & 1  \\ \hline 
+        CWE-20            &Improper Input Validation                                                     & 6  \\ \hline 
+        CWE-369           &Divide By Zero                                                                & 11 \\ \hline 
+        CWE-415           &Double Free                                                                   & 1  \\ \hline 
+        CWE-416           &Use After Free                                                                & 4  \\ \hline 
+        CWE-476           &NULL Pointer Dereference                                                      & 16 \\ \hline 
+        CWE-617           &Reachable Assertion                                                           & 2  \\ \hline 
+        CWE-682           &Incorrect Calculation                                                         & 1  \\ \hline 
+        CWE-704           &Incorrect Type Conversion or Cast                                             & 1  \\ \hline 
+        CWE-770           &Allocation of Resources Without Limits or Throttling                          & 1  \\ \hline 
+        CWE-787           &Out-of-bounds Write                                                           & 14 \\ \hline 
+        CWE-835           &Loop with Unreachable Exit Condition                                          & 4  \\ \hline 
+        CWE-843           &Access of Resource Using Incompatible Type                                    & 1  \\ \hline 
+        NVD-CWE-Other 
+        %Other
+        \tnote{1}  & Vulnerability Types Not Covered in NVD                                                                 & 5  \\ \hline
+    \end{tabular}
+    \begin{tablenotes}
+        %\footnotesize
+        \item[1] 
+        Note that NVD-CWE-Other is an entry in the NVD CWE Slice Categories \cite{NVDCategories}, meaning that this vulnerability type is not covered in the NVD database.
+    \end{tablenotes}
+    \end{threeparttable}
+    }
+\end{table}
+
+Table \ref{tab: Software and corresponding software for Vul4C} lists all the 23 software products and their corresponding repository links, where ``\ding{52}'' denotes that a test case runs successfully and ``\ding{56}'' otherwise. Among the 23 products, 12 are client software, nine are libraries, and two are utilities. Moreover, the libtiff library contains the most vulnerabilities (i.e., 24), followed by the binutils utility software (18) and the jasper client software (17). 
+
+\begin{table*}[!htbp]
+    \centering
+%    \footnotesize
+    \caption{The 23 software products with vulnerabilities contained in \textsc{Vul4C}}
+    \label{tab: Software and corresponding software for Vul4C}   
+    \begin{tabular}{|c|c|c|c|c|}
+        \hline
+        {\bf Type} & {\bf Software}    & {\bf Repository Links}                                                & {\bf \#CVE} & {\bf Test Suites} \\ \hline
+        \multirow{2}{*}{Utilities} &binutils          &\url{https://sourceware.org/git/binutils-gdb}             & 18     &  \ding{56} \\ \cline{2-5} 
+                                   &elfutils          &\url{https://sourceware.org/pub/elfutils}                 & 5      &  \ding{52} \\ \hline 
+        \multirow{12}{*}{Clients}  &audiofile         &\url{https://github.com/mpruett/audiofile}                & 12     &  \ding{52} \\ \cline{2-5} 
+                                   &bento4            &\url{https://github.com/axiomatic-systems/Bento4}         & 6      &  \ding{56} \\ \cline{2-5} 
+                                   &gilcc             &\url{https://github.com/trgil/gilcc}                      & 1      &  \ding{56} \\ \cline{2-5}
+                                   &graphicsmagick    &\url{http://hg.code.sf.net/p/graphicsmagick/code/}        & 3      &  \ding{52} \\ \cline{2-5} 
+                                   &imagemagick       &\url{https://github.com/ImageMagick/ImageMagick}          & 4      &  \ding{56} \\ \cline{2-5} 
+                                   &imageworsener     &\url{https://github.com/jsummers/imageworsener}           & 8      &  \ding{52} \\ \cline{2-5} 
+                                   &jasper            &\url{https://github.com/jasper-software/jasper}           & 17     &  \ding{56} \\ \cline{2-5} 
+                                   &jhead             &\url{https://github.com/Matthias-Wandel/jhead}            & 2      &  \ding{56} \\ \cline{2-5}
+                                   &ngiflib           &\url{https://github.com/miniupnp/ngiflib}                 & 4      &  \ding{52} \\ \cline{2-5}
+                                   &openjpeg          &\url{https://github.com/uclouvain/openjpeg}               & 5      &  \ding{56} \\ \cline{2-5} 
+                                   &qpdf              &\url{https://github.com/qpdf/qpdf}                        & 3      &  \ding{52} \\ \cline{2-5} 
+                                   &zziplib           &\url{https://github.com/gdraheim/zziplib}                 & 3      &  \ding{56} \\ \hline 
+        \multirow{9}{*}{Libraries} &libarchive        &\url{https://github.com/libarchive/libarchive}            & 3      &  \ding{52} \\ \cline{2-5} 
+                                    &libcroco          &\url{https://gitlab.gnome.org/Archive/libcroco}          & 1      & \ding{56} \\ \cline{2-5} 
+                                    &libdwarf          &\url{https://github.com/davea42/libdwarf-code}           & 3      & \ding{56} \\ \cline{2-5} 
+                                    &libjpeg           &\url{https://github.com/libjpeg-turbo/libjpeg-turbo}     & 4      & \ding{56} \\ \cline{2-5} 
+                                    &libming           &\url{https://github.com/libming/libming}                 & 9      & \ding{56} \\ \cline{2-5} 
+                                    &libsndfile        &\url{https://github.com/libsndfile/libsndfile}           & 3      & \ding{52} \\ \cline{2-5} 
+                                    &libtiff           &\url{https://github.com/vadz/libtiff}                    & 24     & \ding{52} \\ \cline{2-5} 
+                                    &libxml2           &\url{https://gitlab.gnome.org/GNOME/libxml2}             & 4      & \ding{52} \\ \cline{2-5} 
+                                    &libzip            &\url{https://github.com/nih-at/libzip}                   & 2      & \ding{52} \\ \hline 
+    \end{tabular}
+\end{table*}

@@ -1,0 +1,264 @@
+\begin{thebibliography}{38}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Autumn et~al.(2000)Autumn, Liang, Hsieh, Zesch, Chan, Kenny, Fearing,
+  and Full]{autumn2000adhesive}
+Kellar Autumn, Yiching~A Liang, S~Tonia Hsieh, Wolfgang Zesch, Wai~Pang Chan,
+  Thomas~W Kenny, Ronald Fearing, and Robert~J Full.
+\newblock Adhesive force of a single gecko foot-hair.
+\newblock \emph{Nature}, 405\penalty0 (6787):\penalty0 681--685, 2000.
+
+\bibitem[Blackiston et~al.(2021)Blackiston, Lederer, Kriegman, Garnier,
+  Bongard, and Levin]{blackiston2021new}
+Douglas Blackiston, Emma Lederer, Sam Kriegman, Simon Garnier, Josh Bongard,
+  and Michael Levin.
+\newblock A new cellular platform for the development of synthetic living
+  machines.
+\newblock \emph{Science Robotics}, 6\penalty0 (52):\penalty0 eabf1571, 2021.
+
+\bibitem[Bongard and Pfeifer(2001)]{bongard2001repeated}
+Josh~C Bongard and Rolf Pfeifer.
+\newblock Repeated structure and dissociation of genotypic and phenotypic
+  complexity in artificial ontogeny.
+\newblock In \emph{Proceedings of the 3rd Annual Conference on Genetic and
+  Evolutionary Computation (GECCO)}, page 829–836, 2001.
+
+\bibitem[Cheney et~al.(2013)Cheney, MacCurdy, Clune, and
+  Lipson]{cheney2013unshackling}
+Nick Cheney, Robert MacCurdy, Jeff Clune, and Hod Lipson.
+\newblock Unshackling evolution: evolving soft robots with multiple materials
+  and a powerful generative encoding.
+\newblock In \emph{Proceedings of the Genetic and Evolutionary Computation
+  Conference (GECCO)}, pages 167--174. ACM, 2013.
+
+\bibitem[Clune et~al.(2010)Clune, Beckmann, McKinley, and
+  Ofria]{clune2010investigating}
+Jeff Clune, Benjamin~E Beckmann, Philip~K McKinley, and Charles Ofria.
+\newblock Investigating whether {HyperNEAT} produces modular neural networks.
+\newblock In \emph{Proceedings of the Genetic and Evolutionary Computation
+  Conference (GECCO)}, pages 635--642, 2010.
+
+\bibitem[Fan et~al.(2014)Fan, Yeo, Su, Hattori, Lee, Jung, Zhang, Liu, Cheng,
+  Falgout, et~al.]{fan2014fractal}
+Jonathan~A Fan, Woon-Hong Yeo, Yewang Su, Yoshiaki Hattori, Woosik Lee,
+  Sung-Young Jung, Yihui Zhang, Zhuangjian Liu, Huanyu Cheng, Leo Falgout,
+  et~al.
+\newblock Fractal design concepts for stretchable electronics.
+\newblock \emph{Nature communications}, 5\penalty0 (1):\penalty0 1--8, 2014.
+
+\bibitem[Hiller and Lipson(2012)]{hiller2012automatic}
+Jonathan Hiller and Hod Lipson.
+\newblock Automatic design and manufacture of soft robots.
+\newblock \emph{IEEE Transactions on Robotics}, 28\penalty0 (2):\penalty0
+  457--466, 2012.
+
+\bibitem[Hiller and Lipson(2014)]{hiller2014dynamic}
+Jonathan Hiller and Hod Lipson.
+\newblock Dynamic simulation of soft multimaterial 3d-printed objects.
+\newblock \emph{Soft Robotics}, 1\penalty0 (1):\penalty0 88--101, 2014.
+
+\bibitem[Hornby and Pollack(2001)]{hornby2001evolving}
+Gregory~S Hornby and Jordan~B Pollack.
+\newblock Evolving {L}-systems to generate virtual creatures.
+\newblock \emph{Computers \& Graphics}, 25\penalty0 (6):\penalty0 1041--1048,
+  2001.
+
+\bibitem[Hornby et~al.(2003)Hornby, Lipson, and Pollack]{hornby2003generative}
+Gregory~S Hornby, Hod Lipson, and Jordan~B Pollack.
+\newblock Generative representations for the automated design of modular
+  physical robots.
+\newblock \emph{IEEE Transactions on Robotics and Automation}, 19\penalty0
+  (4):\penalty0 703--719, 2003.
+
+\bibitem[Jing et~al.(2016)Jing, Tosun, Yim, and Kress-Gazit]{jing2016end}
+Gangyuan Jing, Tarik Tosun, Mark Yim, and Hadas Kress-Gazit.
+\newblock An end-to-end system for accomplishing tasks with modular robots.
+\newblock In \emph{Proceedings of Robotics: Science and Systems (RSS)}, 2016.
+
+\bibitem[Karras(2012)]{karras2012maximizing}
+Tero Karras.
+\newblock Maximizing parallelism in the construction of {BVH}s, octrees, and
+  k-d trees.
+\newblock In \emph{Proceedings of the Fourth ACM SIGGRAPH/Eurographics
+  Conference on High-Performance Graphics}, pages 33--37, 2012.
+
+\bibitem[Khaluf et~al.(2017)Khaluf, Ferrante, Simoens, and
+  Huepe]{khaluf2017scale}
+Yara Khaluf, Eliseo Ferrante, Pieter Simoens, and Cristi{\'a}n Huepe.
+\newblock Scale invariance in natural and artificial collective systems: a
+  review.
+\newblock \emph{Journal of the royal society interface}, 14\penalty0
+  (136):\penalty0 20170662, 2017.
+
+\bibitem[Kiselev et~al.(2003)Kiselev, Hahn, and Auer]{kiselev2003brain}
+Valerij~G Kiselev, Klaus~R Hahn, and Dorothee~P Auer.
+\newblock Is the brain cortex a fractal?
+\newblock \emph{Neuroimage}, 20\penalty0 (3):\penalty0 1765--1774, 2003.
+
+\bibitem[Kriegman et~al.(2019)Kriegman, Walker, Shah, Levin, Kramer-Bottiglio,
+  and Bongard]{kriegman2019automated}
+Sam Kriegman, Stephanie Walker, Dylan Shah, Michael Levin, Rebecca
+  Kramer-Bottiglio, and Josh Bongard.
+\newblock Automated shapeshifting for function recovery in damaged robots.
+\newblock In \emph{Proceedings of Robotics: Science and Systems (RSS)}, 2019.
+
+\bibitem[Kriegman et~al.(2020{\natexlab{a}})Kriegman, Blackiston, Levin, and
+  Bongard]{kriegman2020xenobots}
+Sam Kriegman, Douglas Blackiston, Michael Levin, and Josh Bongard.
+\newblock A scalable pipeline for designing reconfigurable organisms.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 117\penalty0
+  (4):\penalty0 1853--1859, 2020{\natexlab{a}}.
+
+\bibitem[Kriegman et~al.(2020{\natexlab{b}})Kriegman, Nasab, Shah, Steele,
+  Branin, Levin, Bongard, and Kramer-Bottiglio]{kriegman2020sim2real4designs}
+Sam Kriegman, Amir~Mohammadi Nasab, Dylan Shah, Hannah Steele, Gabrielle
+  Branin, Michael Levin, Josh Bongard, and Rebecca Kramer-Bottiglio.
+\newblock Scalable sim-to-real transfer of soft robot designs.
+\newblock In \emph{Proceedings of the 3rd IEEE International Conference on Soft
+  Robotics (RoboSoft)}, 2020{\natexlab{b}}.
+
+\bibitem[Li et~al.(2019)Li, Batra, Brown, Chang, Ranganathan, Hoberman, Rus,
+  and Lipson]{li2019particle}
+Shuguang Li, Richa Batra, David Brown, Hyun-Dong Chang, Nikhil Ranganathan,
+  Chuck Hoberman, Daniela Rus, and Hod Lipson.
+\newblock Particle robotics based on statistical mechanics of loosely coupled
+  components.
+\newblock \emph{Nature}, 567\penalty0 (7748):\penalty0 361--365, 2019.
+
+\bibitem[Liang et~al.(2020)Liang, Luo, Li, Qian, and Lam]{liang2020freebot}
+Guanqi Liang, Haobo Luo, Ming Li, Huihuan Qian, and Tin~Lun Lam.
+\newblock Freebot: A freeform modular self-reconfigurable robot with arbitrary
+  connection point-design and implementation.
+\newblock In \emph{IEEE/RSJ Int. Conf. Intell. Robots Syst. (IROS)}, 2020.
+
+\bibitem[Lieberman-Aiden et~al.(2009)Lieberman-Aiden, Van~Berkum, Williams,
+  Imakaev, Ragoczy, Telling, Amit, Lajoie, Sabo, Dorschner,
+  et~al.]{lieberman2009comprehensive}
+Erez Lieberman-Aiden, Nynke~L Van~Berkum, Louise Williams, Maxim Imakaev,
+  Tobias Ragoczy, Agnes Telling, Ido Amit, Bryan~R Lajoie, Peter~J Sabo,
+  Michael~O Dorschner, et~al.
+\newblock Comprehensive mapping of long-range interactions reveals folding
+  principles of the human genome.
+\newblock \emph{Science}, 326\penalty0 (5950):\penalty0 289--293, 2009.
+
+\bibitem[Lindenmayer(1968)]{lindenmayer1968mathematical}
+Aristid Lindenmayer.
+\newblock Mathematical models for cellular interactions in development.
+\newblock \emph{Journal of Theoretical Biology}, 18\penalty0 (3):\penalty0
+  300--315, 1968.
+
+\bibitem[Liu et~al.(2020)Liu, Matthews, Kriegman, and
+  Bongard]{liu_voxcraft_2020}
+Sida Liu, David Matthews, Sam Kriegman, and Josh Bongard.
+\newblock Voxcraft-sim, a {GPU}-accelerated voxel-based physics engine, 2020.
+\newblock URL \url{https://github.com/voxcraft/voxcraft-sim}.
+
+\bibitem[Majidi et~al.(2013)Majidi, Shepherd, Kramer, Whitesides, and
+  Wood]{majidi2013influence}
+Carmel Majidi, Robert~F Shepherd, Rebecca~K Kramer, George~M Whitesides, and
+  Robert~J Wood.
+\newblock Influence of surface traction on soft robot undulation.
+\newblock \emph{The International Journal of Robotics Research}, 32\penalty0
+  (13):\penalty0 1577--1584, 2013.
+
+\bibitem[Mandelbrot(1982)]{mandelbrot1982fractal}
+Benoit~B Mandelbrot.
+\newblock \emph{The Fractal Geometry of Nature}.
+\newblock Freeman, New York, 1982.
+
+\bibitem[Moravec and Easudes(1999)]{moravec1999fractal}
+Hans Moravec and Jesse Easudes.
+\newblock Fractal branching ultra-dexterous robots.
+\newblock \emph{NASA Advanced Concepts Research Projects}, 1999.
+
+\bibitem[Pathak et~al.(2019)Pathak, Lu, Darrell, Isola, and
+  Efros]{pathak2019learning}
+Deepak Pathak, Chris Lu, Trevor Darrell, Phillip Isola, and Alexei~A Efros.
+\newblock Learning to control self-assembling morphologies: A study of
+  generalization via modularity.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, 2019.
+
+\bibitem[Puente et~al.(1996)Puente, Romeu, Pous, Garcia, and
+  Benitez]{puente1996fractal}
+C~Puente, J~Romeu, R~Pous, X~Garcia, and F~Benitez.
+\newblock Fractal multiband antenna based on the {S}ierpinski gasket.
+\newblock \emph{Electronics Letters}, 32\penalty0 (1):\penalty0 1--2, 1996.
+
+\bibitem[Romanishin et~al.(2015)Romanishin, Gilpin, Claici, and
+  Rus]{romanishin20153d}
+John~W Romanishin, Kyle Gilpin, Sebastian Claici, and Daniela Rus.
+\newblock 3{D} {M-Blocks}: Self-reconfiguring robots capable of locomotion via
+  pivoting in three dimensions.
+\newblock In \emph{Proceedings of the IEEE International Conference on Robotics
+  and Automation (ICRA)}, pages 1925--1932. IEEE, 2015.
+
+\bibitem[Rubenstein et~al.(2014)Rubenstein, Cornejo, and
+  Nagpal]{rubenstein2014programmable}
+Michael Rubenstein, Alejandro Cornejo, and Radhika Nagpal.
+\newblock Programmable self-assembly in a thousand-robot swarm.
+\newblock \emph{Science}, 345\penalty0 (6198):\penalty0 795--799, 2014.
+
+\bibitem[Savoie et~al.(2019)Savoie, Berrueta, Jackson, Pervan, Warkentin, Li,
+  Murphey, Wiesenfeld, and Goldman]{savoie2019robot}
+William Savoie, Thomas~A Berrueta, Zachary Jackson, Ana Pervan, Ross Warkentin,
+  Shengkai Li, Todd~D Murphey, Kurt Wiesenfeld, and Daniel~I Goldman.
+\newblock A robot made of robots: Emergent transport and control of a smarticle
+  ensemble.
+\newblock \emph{Science Robotics}, 4\penalty0 (34):\penalty0 eaax4316, 2019.
+
+\bibitem[Schmidt and Lipson(2011)]{schmidt2011age}
+Michael Schmidt and Hod Lipson.
+\newblock Age-fitness pareto optimization.
+\newblock In \emph{Genetic Programming Theory and Practice VIII}, pages
+  129--146. Springer, 2011.
+
+\bibitem[Sims(1994)]{sims1994evolving}
+Karl Sims.
+\newblock Evolving {3D} morphology and behavior by competition.
+\newblock \emph{Artificial life}, 1\penalty0 (4):\penalty0 353--372, 1994.
+
+\bibitem[Stanley(2007)]{stanley2007compositional}
+Kenneth~O Stanley.
+\newblock Compositional pattern producing networks: A novel abstraction of
+  development.
+\newblock \emph{Genetic Programming and Evolvable Machines}, 8\penalty0
+  (2):\penalty0 131--162, 2007.
+
+\bibitem[Swissler and Rubenstein(2020)]{swissler2020fireant}
+Petras Swissler and Michael Rubenstein.
+\newblock Fireant3d: a 3d self-climbing robot towards non-latticed robotic
+  self-assembly.
+\newblock In \emph{IEEE/RSJ Int. Conf. Intell. Robots Syst. (IROS)}, 2020.
+
+\bibitem[Van~Diepen and Shea(2019)]{van2019spatial}
+Merel Van~Diepen and Kristina Shea.
+\newblock A spatial grammar method for the computational design synthesis of
+  virtual soft locomotion robots.
+\newblock \emph{Journal of Mechanical Design}, 141\penalty0 (10), 2019.
+
+\bibitem[Wu et~al.(1999)Wu, Lahav, and Rees]{wu1999large}
+Kelvin~KS Wu, Ofer Lahav, and Martin~J Rees.
+\newblock The large-scale smoothness of the universe.
+\newblock \emph{Nature}, 397\penalty0 (6716):\penalty0 225--230, 1999.
+
+\bibitem[Yu et~al.(2018)Yu, Shi, Xie, Yang, and Dai]{yu2018design}
+Zhiwei Yu, Ye~Shi, Jiaxing Xie, Simon~X Yang, and Zhendong Dai.
+\newblock Design and analysis of a bionic adhesive foot for gecko robot
+  climbing the ceiling.
+\newblock \emph{International Journal of Robotics and Automation}, 33\penalty0
+  (4), 2018.
+
+\bibitem[Zhao et~al.(2020)Zhao, Xu, Konakovi{\'c}-Lukovi{\'c}, Hughes,
+  Spielberg, Rus, and Matusik]{zhao2020robogrammar}
+Allan Zhao, Jie Xu, Mina Konakovi{\'c}-Lukovi{\'c}, Josephine Hughes, Andrew
+  Spielberg, Daniela Rus, and Wojciech Matusik.
+\newblock Robogrammar: graph grammar for terrain-optimized robot design.
+\newblock \emph{ACM Transactions on Graphics (TOG)}, 39\penalty0 (6):\penalty0
+  1--16, 2020.
+
+\end{thebibliography}

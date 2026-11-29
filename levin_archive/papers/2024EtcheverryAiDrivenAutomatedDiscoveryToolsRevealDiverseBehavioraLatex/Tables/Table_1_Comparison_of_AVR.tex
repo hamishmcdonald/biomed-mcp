@@ -1,0 +1,805 @@
+\begin{table*}[!htb]
+    \centering
+    \caption{Comparison of the 64 AVR tools}
+   % \vspace{0.2cm}
+    \begin{threeparttable}
+    \resizebox{\textwidth}{!}{
+    \begin{tabular}{|l|l|c|c|c|c c c c|c c c c|c c|c:c|c:c:c:c|c:c|} 
+        \hline
+        \multicolumn{1}{|c}{\textbf{Method}} 
+        & \multicolumn{1}{|c}{\textbf{Venue}}
+        & \multicolumn{1}{|c}{\textbf{Fix level}}
+        & \multicolumn{1}{|c|}{\textbf{Language}} 
+        & ~ 
+        
+        & \multicolumn{4}{c}{\textbf{Analysis}}             
+        & \multicolumn{4}{|c}{\textbf{Generation}} 
+        & \multicolumn{2}{|c}{\textbf{Validation}}
+
+        & \multicolumn{2}{|c}{\textbf{Analysis attributes}}
+        & \multicolumn{3}{|c}{\textbf{Generation attributes}}
+        & \multicolumn{2}{|c|}{\textbf{Validation attributes}}
+        \\
+        
+        ~  &  ~  & ~ & ~ & \rotatebox{90}{Accessibility\tnote{1}} 
+        
+        & \rotatebox{90}{Value-Flow Analysis}  
+        & \rotatebox{90}{Formal Analysis}
+        & \rotatebox{90}{Symbolic Execution}
+        & \rotatebox{90}{Statistical Analysis}
+
+        & \rotatebox{90}{Search-based}
+        & \rotatebox{90}{Template-based} 
+        & \rotatebox{90}{Semantics-based}
+        & \rotatebox{90}{Learning-based}
+        
+        & \rotatebox{90}{Static Analysis-based}
+        & \rotatebox{90}{Dynamic Analysis-based}
+        
+        & \rotatebox{90}{Applicability\tnote{2}} 
+        & \rotatebox{90}{Input features\tnote{3}}
+        
+        & \rotatebox{90}{Applicability\tnote{2}}
+        & \rotatebox{90}{Input features\tnote{3}}
+        & \rotatebox{90}{Granularity\tnote{4}}
+        & \rotatebox{90}{Edit type\tnote{5}}
+
+        & \rotatebox{90}{Input features\tnote{3}}  
+        & \rotatebox{90}{Rank algorithm\tnote{6}}
+        
+        \\ \hline
+
+      Coker et al.\cite{Coker2013cint} & ICSE'13  & Source & C & \ding{56}                    
+      &           &             &       &
+      &           & \ding{52}   &       &            
+      &           &
+      & --
+      & --    
+      & IE        & P
+      & Stat.     & --
+      & --        
+      & --
+      \\ \hline
+      
+      BovInspector\cite{gao2016bovinspector} & ASE'16 & Source & C & \ding{52}   
+      &           &             & \ding{52} &
+      &           & \ding{52}   &           &               
+      &\ding{52}  &
+      & BO      
+      & P        
+      & BO        & P 
+      & Stat.     & MH 
+      & PP  
+      & --
+      \\ \hline
+      
+      VuRLE\cite{ma2017vurle} & ESORICS'17  & Source & Java    & \ding{56}                  
+      &           &             &       &
+      &           & \ding{52}   &       &  
+      &           &  
+      & --        
+      & --     
+      & GP        & P
+      & Prog.     & MH  
+      & --        
+      & -- 
+      \\ \hline
+
+      Seader\cite{zhang2022Seader} & ICPC'22 &  Source & Java  & \ding{52}            
+      &           &             &       &
+      &           & \ding{52}   &       &
+      &           &   
+      & --         
+      & --          
+      & CM        & P 
+      & Prog.     & MH 
+      & --        
+      & -- 
+      \\ \hline
+
+      CONCH\cite{xing2024conch} & USENIX SEC'24 & Source & C/Java & \ding{56}    
+      &           & \ding{52}   &       & 
+      &           & \ding{52}   &       &
+      &           & 
+      & NPD          
+      & P              
+      & NPD       & P
+      & Prog.     &  MH   
+      & --           
+      & -- \\  \hline
+    
+      IntPTI\cite{cheng2017intpti}      & ASE'17  & Source & C    & \ding{52}        
+      & \ding{52} &           &       &
+      &           &           & \ding{52}   &     
+      &           & \ding{52}
+      & IE         
+      & P             
+      & IE        & P
+      & Prog.     & SH
+      & PP \& T     
+      & --
+      \\ \hline
+
+      IntPatch\cite{zhang2010intpatch} &  ESORICS'10 & Source &  C/C++ &  \ding{56} 
+      & \ding{52} &           &             &    
+      &           &           & \ding{52}   &
+      &           & 
+      & IO, BO        
+      & P             
+      & IO, BO    & P
+      & Stat.     & MH  
+      & -- 
+      & -- 
+      \\ \hline
+
+      FootPatch\cite{van2018footpatch} & ICSE'18 & Source &  C/Java  &  \ding{52}   
+      &           & \ding{52} &             &  
+      &           &           & \ding{52}   & 
+      & \ding{52} &
+      & Heap-Related          
+      & P                  
+      & NPD, ML, RL & P
+      & Stat.     & MH
+      & PP \& T         
+      & --   
+      \\ \hline
+
+      SAVER\cite{hong2020saver} &  ICSE'20 & Source &  C  & \ding{52}  
+      & \ding{52} &           &             &  
+      &           &           & \ding{52}   &
+      &           & 
+      & Memory Errors             
+      & P    
+      & ML, DF, UAF & P
+      & Prog.     & MH
+      & --         
+      & --
+      \\ \hline
+
+      MemFix\cite{lee2018memfix} & ESEC/FSE'18 & Source &  C  & \ding{52}  
+      & \ding{52} &           &             & 
+      &           &           & \ding{52}   &
+      &           & 
+      & ML, DF, UAF         
+      & P               
+      & ML, DF, UAF & P
+      & Prog.     & MH
+      & --          
+      & \ding{52}
+      \\ \hline
+
+      LeakFix\cite{gao2015leakfix}  & ICSE'15 & Source & C &\ding{56}            
+      & \ding{52} &           &             & 
+      &           &           & \ding{52}   &         
+      &           & 
+      & ML
+      & P    
+      & ML        & P
+      & Prog.     & MH
+      & --        & -- \\ \hline
+
+      LeakPair\cite{shahoor2023leakpair} & ASE'23 & Source & JavaScript & \ding{52}                
+      &           &           &             &    
+      &           & \ding{52} &             &
+      &           & \ding{52}
+      & --          
+      & --          
+      & ML        & P
+      & Prog.     &  MH    
+      & PP \& T      
+      & --
+      \\ \hline  
+
+      RLFixer\cite{Utture2023RLFixer} & ESEC/FSE'23  & Source  & Java & \ding{56}              
+      & \ding{52} &           &             & 
+      &           & \ding{52} &             &
+      &\ding{52}  & 
+      & RL        
+      & P         
+      & RL        & P 
+      & Prog.     & -- 
+      & PP
+      & -- 
+      \\ \hline
+
+      Remedy\cite{chida2022remedy} & S\&P'22 & Source & -- & \ding{52}              
+      &           & \ding{52} &             & 
+      &           &           & \ding{52}    &
+      &           &    
+      & DoS
+      & P            
+      & DoS       & P 
+      & Stat.     & -- 
+      & --           
+      & --
+      \\ \hline  
+
+      AutoPaG \cite{lin2007autopag} & AsiaCCS'07 & Source & C/C++ & \ding{56}                 
+      & \ding{52} &           &             &       
+      &           & \ding{52}          &             &
+      &           & \ding{52}     
+      & OOB          
+      & P \& E    
+      & OOB       & P \& E
+      & Stat.     & MH   
+      & PP \& E          
+      & --
+      \\ \hline
+
+       NPEX\cite{lee2022NPEX} & ICSE'22 & Source & Java  & \ding{52}                
+      &           &           &             & 
+      &           & \ding{52} &             &
+      & \ding{52} & 
+      & --        
+      & --            
+      & NPE       & P \& E
+      & Stat.     & --   
+      & PP             
+      & --  
+      \\ \hline 
+      
+      VFix\cite{xu2019vfix} & ICSE'19 & Source & C/C++/Java &  \ding{56}   
+      &           &           &             & \ding{52}      
+      &           & \ding{52} &             &
+      &           & \ding{52}  
+      & NPE    
+      & P \& E
+      & NPE       & P \& E
+      & Prog.     & MH 
+      & PP \& T 
+      & --
+      \\ \hline  
+
+
+      Yu et al.\cite{fang2016web}   & ISSTA'16 & Source  & PHP    &  \ding{56}         
+      &           & \ding{52} &             & 
+      &           &           & \ding{52}   &  
+      &           & 
+      & String Vulnerability          
+      & P         
+      & String Vulnerability    & P
+      & Prog.     & MH 
+      & --        
+      & -- 
+      \\ \hline
+
+      Senx\cite{huang2019senx} &  S\&P'19 & Source &  C/C++ &  \ding{56}  
+      &          &            & \ding{52}   & 
+      &          &            & \ding{52}   &
+      &          & \ding{52}      
+      & BO, BC, IO          
+      & P \& E  
+      & BO, BC, IO  & P \& E
+      & Prog.    & MH  
+      & PP \& E         
+      & --
+      \\ \hline  
+
+       ExtractFix\cite{gao2021extractfix} & TOSEM'20 & Source & C/C++ & \ding{52}                 
+      &           &           & \ding{52}   & 
+      &           &           & \ding{52}   &
+      & \ding{52} & 
+      & MRV        
+      & P \& E       
+      & MRV       & P \& E
+      & Prog.     & MH   
+      & --          
+      & -- 
+      \\ \hline
+
+      CPR\cite{shariffdeen2021cpr} & PLDI'21 & Source & C/C++  & \ding{52}                 
+      &           &           &             & 
+      &           &           & \ding{52}   &
+      &           & \ding{52} 
+      & --    
+      & --             
+      & GP        & P \& T
+      & Prog.     &  SH    
+      & PP \& E           
+      & \ding{52} 
+      \\ \hline
+
+      VulnFix\cite{zhang2022vulnfix} & ISSTA'22 & Source & C/C++    & \ding{52}        
+      &           &           &             &        
+      &           &           & \ding{52}   &
+      &           &    
+      & --
+      & --          
+      & GP        & P
+      & Prog.     & MH 
+      & --        
+      & -- 
+      \\ \hline
+
+      CrashRepair\cite{shariffdeen2024crashrepair} & TOSEM'24 & Source & C/C++ & \ding{52}         
+      &           &           & \ding{52}   & 
+      &           &           & \ding{52}   &
+      &           & \ding{52} 
+      & MRV       
+      & P \& E
+      & MRV       & P \& E
+      & Prog.     & SH    
+      & PP \& E          
+      & \ding{52}
+      \\ \hline  
+      
+      Harer et al.\cite{harer2018learning}  & NeurIPS'18 & Source & C/C++ & \ding{56}             
+      &           &           &             & 
+      &           &           &             & \ding{52}
+      &           & 
+      & --        & --   
+      & GP        & P
+      & Func.     & --
+      & --        
+      & -- 
+      \\ \hline
+
+      SPVF\cite{zhou2022spvf} & ESE'22 & Source & C/C++/Python    & \ding{56}                
+      &           &           &             & 
+      &           &           &             & \ding{52}
+      &           &            
+      & --
+      & --  
+      & GP        & P
+      & Func.  
+      & --
+      & --
+      & --
+      \\ \hline
+
+      VulRepair\cite{fu2022vulrepair}  & ESEC/FSE'22 & Source & C/C++   & \ding{52}         
+      &           &           &             & 
+      &           &           &             & \ding{52}
+      &           &    
+      & --        & --   
+      & GP        & P
+      & Func.     & MH 
+      & --        & -- \\ \hline
+
+      VRepair\cite{chen2023vrepair}  & TSE'23 & Source & C/C++  & \ding{52}        
+      &           &           &             & 
+      &           &           &             & \ding{52}   
+      &           & 
+      & --        & --  
+      & GP        & P
+      & Func.     & MH
+      & --        & -- \\ \hline
+
+
+      SeqTrans\cite{chi2023seqtrans}  & TSE'23 & Source & Java  & \ding{52}            
+      &           &          &             & 
+      &           &          &              & \ding{52}
+      &           & 
+      & --        & -- 
+      & GP        & P
+      & Func.     & SH 
+      & --        & -- \\ \hline
+
+      VQM\cite{fu2024vqm}  & TOSEM'24 & Source & C/C++ & \ding{52}
+      &           &          &             & 
+      &           &          &              & \ding{52}
+      &           & 
+      & --        & -- 
+      & GP        & P
+      & Func.     & MH
+      & --        & -- \\ \hline
+
+      VulMaster\cite{zhou2024vulmaster}  & ICSE'24 & Source & C/C++/Java & \ding{52}
+      &           &          &             & 
+      &           &          &              & \ding{52}
+      &           & 
+      & --        & -- 
+      & GP        & P
+      & Func.     & MH
+      & --        & -- \\ \hline
+
+
+% ---------- Patch Transplantation -------------
+
+      PatchWeave\cite{shariffdeen2020patchweave} & TOSEM'20 & Source & C/C++ & \ding{52}
+      &           &           & \ding{52}   & 
+      &           & \ding{52} &             & 
+      &           & \ding{52}
+      & GP        & P \& HP
+      & GP        & P \& HP
+      & Prog.     & MH
+      & PP \& T   & --
+      \\ \hline
+
+      FixMorph\cite{shariffdeen2021fixmorph} & ISSTA'21 & Source & C & \ding{52}
+      &           &           &             & 
+      &           & \ding{52} &             & 
+      &           &
+      & --        & --
+      & GP        & P \& HP
+      & File.     & MH
+      & --   & --
+      \\ \hline
+
+      SKYPORT\cite{shi2022skyport} & USENIX SEC'22 & Source & PHP & \ding{56}
+      & \ding{52} &           &             & 
+      &           & \ding{52} &             & 
+      &           &
+      & Injection Vulnerabilities  & P \& HP
+      & Injection Vulnerabilities  & P \& HP
+      & Prog.     & MH
+      & --        & --
+      \\ \hline
+
+      TSBPORT\cite{yang2023tsbport} & CCS'23 & Source & C & \ding{52}
+      &           &           &             & 
+      &           & \ding{52} &             & 
+      &           &
+      & --        & --
+      & GP        & P \& HP
+      & File.     & MH
+      & --        & \ding{52}
+      \\ \hline
+
+      PPatHF\cite{pan2024ppathf} &  ISSTA'24 & Source & C/C++ & \ding{52}
+      &           &          &             & 
+      &           &          &              & \ding{52}
+      &           &
+      & --        & --
+      & GP        & P \& HP
+      & Func.     & MH
+      & --        & --
+      \\ \hline
+
+% ---------- HotPatch -------------
+      KARMA\cite{chen2017karma} & USENIX SEC'17 & Binary & C/C++ & \ding{56}
+      &           &          & \ding{52}    & 
+      &           &          & \ding{52}    &
+      &           &
+      & GP        & P
+      & GP        & P
+      & Func.     & --
+      & --          & --
+      \\ \hline
+
+      VULMET\cite{xu2020vulmet} & USENIX SEC'20 & Binary & C/C++ & \ding{56}
+      &           & \ding{52}&             & 
+      &           &          & \ding{52}     &
+      &           & \ding{52}
+      & GP        & P \& HP
+      & GP        & P \& HP
+      & Func.     & --
+      & PP \& E   & --
+      \\ \hline
+
+% ---------- Binary -------------
+     
+     SafeStack\cite{chen2013safestack} & TDSC'13 & Binary & C/C++ & \ding{56}
+      &           &           &             & 
+      &           & \ding{52} &             &
+      &           & \ding{52}
+      & --        & --
+      & BO        & P \& E
+      & Prog.     & --
+      & PP \& T   & --
+      \\ \hline
+      % 
+     OSSPatcher\cite{duan2019osspatcher} & NDSS'19 & Binary & C/C++ & \ding{56}
+      &           &          & \ding{52}    & 
+      &           &          & \ding{52}    &
+      &           & \ding{52}
+      & GP        & P \& HP
+      & GP        & P \& HP
+      & Func.     & --
+      & PP \& E   & --
+      \\ \hline
+
+     E9Patch\cite{duck2020e9patch} & PLDI'20 & Binary & C/C++/Fortran & \ding{52}
+      &           &           &             & 
+      &           & \ding{52} &             &
+      &           &
+      & --          & --
+      & GP        & P
+      & Prog.     & --
+      &           & --
+      \\ \hline
+      
+% ---------- WebApplication -------------
+     FixMeUp\cite{son2013fix} & NDSS'13 & Source & PHP & \ding{56}
+      & \ding{52} &           &             & 
+      &           & \ding{52} &            &
+      & \ding{52} &
+      & AC        & P
+      & AC        & P
+      & Stat.     & SH
+      & PP \& E   & --
+      \\ \hline
+
+      RegexScalpel\cite{li2022regexscalpel} & USENIX SEC'22 & Source & - & \ding{56}
+      &           & \ding{52} &             & 
+      &           & \ding{52} &             &
+      &           & \ding{52}
+      & DoS       & P
+      & DoS       & P
+      & Stat.     & --
+      & PP \& T   & --
+      \\ \hline
+% ---------- Rust -------------
+      Rupair\cite{hua2021rupair} & ACSAC'21 & Source & Rust & \ding{56}
+      & \ding{52} &           &             & 
+      &           & \ding{52} &             &
+      &           & \ding{52}
+      & BO        & P
+      & BO        & P
+      & Prog.     & --
+      & PP \& T   & --
+      \\ \hline
+% --------- ??? --------
+      TAPFixer\cite{yu2024tapfixer} & USENIX SEC'24 & -- & --  & \ding{52}
+      &           & \ding{52}&             & 
+      & \ding{52} &          &              &
+      &           &
+      & Trigger Action Programming          & --
+      & Trigger Action Programming          & --
+      & --          & --
+      & --          & --
+      \\ \hline
+
+      GenProg\cite{le2012genprog} & TSE'12 & Source & C/C++  & \ding{52}
+      &           &          &             & 
+      & \ding{52} &          &              & 
+      &           & \ding{52}
+      & --        & --
+      & GP        & P \& T
+      & Stat.     & MH
+      & PP \& T   & --
+      \\ \hline
+
+
+      Errdoc\cite{tian2017errdoc} & ESEC/FSE'17 & Source & C/C++ & \ding{52}
+      &           &          & \ding{52}    & 
+      &           &          & \ding{52}    &
+      &           &
+      & Error Handling       & P
+      & Error Handling       & P
+      & Func.     & MH
+      & --        & --
+      \\ \hline
+
+      HyperGI\cite{mesecan2021hypergi} & ASE'21 & Source & C/C++ & \ding{56}
+      &           &          &             & \ding{52}
+      & \ding{52} &          &              & 
+      &           &
+      & Information Flow Leakage            & P \& T
+      & Information Flow Leakage            & P \& T
+      & Prog.     & --
+      & --        & --
+      \\ \hline
+
+      Fix2Fit\cite{gao2019fix2fit} & ISSTA'19 & Source & C/C++ & \ding{52}
+      &           &          &             & 
+      & \ding{52} &          &              & 
+      &           & \ding{52}
+      & --        & --
+      & GP        & P \& T
+      & Prog.     & MH
+      & PP \& T   & --
+      \\ \hline
+
+      Shaw et al.\cite{shaw2014automatically} & DSN'14 & Source & C/C++ & \ding{56}
+      & \ding{52} &           &             & 
+      &           & \ding{52} &             &
+      &           &
+      & BO        & P
+      & BO        & P
+      & Stat.     & SH
+      & --        & --
+      \\ \hline
+
+      Exterminator\cite{novark2007exterminator} & PLDI'07 & Binary & C/C++ & \ding{56}
+      &           &           &             & \ding{52}
+      &           & \ding{52} &             &
+      &           &
+      & BO, Dangling Pointer  & P \& E
+      & BO, Dangling Pointer  & P \& E
+      & Prog.     & --
+      & --        & --
+      \\ \hline
+      Angelix\cite{mechtaev2016angelix} & ICSE'16 & Source & C/C++ & \ding{52}
+      &           &          & \ding{52}    & 
+      &           &          & \ding{52}    &
+      &           &
+      & --        & P
+      & --        & P
+      & Prog.     & MH
+      & --        & --
+      \\ \hline
+
+      CIntFix\cite{cheng2019cintfix} & TC'19  & Source & C & \ding{52}
+      & \ding{52} &           &             & 
+      &           & \ding{52} &             &
+      &           & \ding{52}
+      & IE        & P
+      & IE        & P
+      & Prog.     & MH
+      & PP \& T   & --
+      \\ \hline
+
+      CDRep\cite{ma2016cdrep} & AsiaCCS'16  & Source & Java & \ding{56}
+      &           &           &             & 
+      &           & \ding{52} &             &
+      &           &
+      & --        & --
+      & CM        & P
+      & File.     & MH
+      & --        & --
+      \\ \hline
+
+      NPEFix\cite{durieux2017npefix} & SANER'17  & Source & Java & \ding{52}
+      &           &           &             & 
+      &           & \ding{52} &             &
+      &           & \ding{52}
+      & --        & --
+      & NPE       & P \& T
+      & Prog.     & MH
+      & PP \& T   & -
+      \\ \hline
+
+      Weimer et al.\cite{weimer2009automatically} & ICSE'09 & Source & C & \ding{56}
+      &           &          &             & \ding{52}
+      & \ding{52} &          &              & 
+      &           & \ding{52}
+      & GP        & P \& T
+      & GP        & P \& T
+      & Stat.     & MH
+      & PP \& T   & --
+      \\ \hline
+
+      PAR\cite{kim2013par} & ICSE'13 & Source & Java & \ding{56}
+      &           &           &             & \ding{52}
+      &           & \ding{52} &             &
+      &           & \ding{52}
+      & GP        & P
+      & GP        & P
+      & Stat.     & SH
+      & PP \& T   & --
+      \\ \hline
+
+      SymlogRepair\cite{liu2023symlogrepair} & ESEC/FSE'23 & Source & -- & \ding{52}
+      &           &          & \ding{52}    & 
+      &           &          & \ding{52}    &
+      &           &
+      & NPD, Data Leakage    & P
+      & NPD, Data Leakage    & P
+      & Prog.     & MH
+      & --        & --
+      \\ \hline
+
+% ---------- Smart Contract -------------
+      \multirow{3}*{SMARTSHIELD\cite{zhang2020smartshield}} & \multirow{3}*{SANER'20} & \multirow{3}*{Bytecode} & \multirow{3}*{Solidity} & \multirow{3}*{\ding{56}}
+      & \multirow{3}*{\ding{52}}          &                         &             & 
+      &           & \multirow{3}*{\ding{52}} &  &
+      & \multirow{3}*{\ding{52}}          & 
+      & OOB,         & \multirow{3}*{P}
+      & OOB,         & \multirow{3}*{P}
+      & \multirow{3}*{Func.}     & \multirow{3}*{--}
+      & \multirow{3}*{PP \& E}   & \multirow{3}*{--}\\
+      
+
+         &   &   &   &
+      &     &   &   & 
+      &     &   &   &
+      &     &  
+      & Unchecked External Call,   &     
+      & Unchecked External Call,   & 
+      &     &
+      &     &\\
+
+         &   &   &   &
+      &     &   &   &
+      &     &   &   &
+      &     &  
+      & Post-Call State Change   &
+      & Post-Call State Change   &
+      &     &
+      &     &
+      \\ \hline
+    
+      \multirow{2}*{SGUARD\cite{nguyen2021sguard}} & \multirow{2}*{S\&P'21} & \multirow{2}*{Source} & \multirow{2}*{Solidity} & \multirow{2}*{\ding{52}}
+      &           &             & \multirow{2}*{\ding{52}}            & 
+      &           &  \multirow{2}*{\ding{52}}  &  &
+      &           &
+      & RE, AR,  & \multirow{2}*{P}
+      & RE, AR,  & \multirow{2}*{P}
+      & \multirow{2}*{Func}      & \multirow{2}*{MH}
+      & \multirow{2}*{--}         & \multirow{2}*{--} \\
+
+      &   &   &   &
+      &     &   &   &
+      &     &   &   &
+      &     &  
+      & Dangerous tx.origin   &     
+      & Dangerous tx.origin   &
+      &     &
+      &     &
+      \\ \hline
+
+      EVMPatch\cite{rodler2021evmpatch} & USENIX SEC'21 & Bytecode & Solidity & \ding{52}
+      &           &           &             & 
+      &           & \ding{52} &             &
+      &           & \ding{52} 
+      & --          & --
+      & AC, IO          & P
+      & Func.     & --
+      & PP \& T   & --
+      \\ \hline
+
+      \multirow{2}*{Elysium\cite{ferreira2022elysium}} & \multirow{2}*{RAID'22} & \multirow{2}*{Bytecode} & \multirow{2}*{Solidity} & \multirow{2}*{\ding{52}}
+      & \multirow{2}*{\ding{52}}          &           &             & 
+      &           & \multirow{2}*{\ding{52}} &  &
+      & \multirow{2}*{\ding{52}}           & 
+      & RE, AC, AR,        & \multirow{2}*{P}
+      & RE, AC, AR,        & \multirow{2}*{P}
+      & \multirow{2}*{Func.}               & \multirow{2}*{--}
+      & \multirow{2}*{PP \& T}             & \multirow{2}*{--} \\
+
+
+      &   &   &   &
+      &     &   &   &
+      &     &   &   &
+      &     &  
+      & Unchecked Calls, DoS  &
+      & Unchecked Calls, DoS  &
+      &     &
+      &     &
+    \\ \hline
+
+      DeFinery\cite{tolmach2022definery} & ASE'22 & Source & Solidity & \ding{52}
+      &           &         & \ding{52}            & 
+      & \ding{52} &        &                & 
+      & \ding{52}          &
+      & GP        & P
+      & GP        & P
+      & Prog.     & MH
+      & PP \& T   & --
+      \\ \hline
+
+      \multirow{2}*{SmartFix\cite{so2023smartfix}} & \multirow{2}*{ESEC/FSE'23} & \multirow{2}*{Source} & \multirow{2}*{Solidity} & \multirow{2}*{\ding{52}}
+      &           & \multirow{2}*{\ding{52}}        &             & 
+      &           & \multirow{2}*{\ding{52}} &  &
+      & \ding{52} &
+      & IO, Ether-Leak, RE,   & \multirow{2}*{P}
+      & IO, Ether-Leak, RE,   & \multirow{2}*{P}
+      & \multirow{2}*{Prog.}          & \multirow{2}*{MH}
+      & \multirow{2}*{PP}             & \multirow{2}*{--}\\
+
+      &   &   &   &
+      &     &   &   &
+      &     &   &   &
+      &     &  
+      & Suicidal, Dangerous tx.origin   &
+      & Suicidal, Dangerous tx.origin   &
+      &     &
+      &     &
+      \\ \hline
+    
+      ContractTinker\cite{wang2024contracttinker} & ASE'24 & Source & Solidity & \ding{52}
+      & \ding{52} &         &             & 
+      &           &          &              & \ding{52}
+      & \ding{52} &
+      & GP        & P
+      & GP        & P
+      & Func.     & --
+      & PP        & \ding{52}
+      \\ \hline
+    % 
+      
+    \end{tabular}
+}
+\begin{tablenotes}
+\scriptsize
+\item[1] {\bf Accessibility}: \ding{56} = the code is not open-sourced or the open-source link is not accessible; \ding{52} = the code is open-sourced and accessible.
+\item[2] {\bf Applicability}: IO = Integer Overflow; IE = Integer Errors; BO = Buffer Overflow; NPD = Null Pointer Dereference; NPE = Null Pointer Exception; ML = Memory Leak; \\ DF = Double Free; UAF = Use After Free; RL = Resource Leak;  BC = Bad Cast; OOB = Out-of-bound; AC = Access Control; MRV = Memory-related Vulnerability; \\ CM = Cryptographic Misuses; DoS = Denial of Service; RE = Reentrancy; AR = Arithmetic; GP = General Purpose; -- = not available or unknown.
+\item[3] {\bf Input features}: P = Program; E = Exploit; HP = Human Patch; PP = Patched Program; T = Test Case; -- = not available or unknown.
+\item[4] {\bf Granularity}: the granularity of AVR-generated patches, where Prog. = Program; File. = File; Stat. = Statement.
+\item[5] {\bf Edit type}: SH = Single-Hunk; MH = Multi-Hunks; -- = not available or unknown.
+\item[6] {\bf Rank algorithm}: \ding{52} = a method uses a rank algorithm to sort the generated patches; -- = a method does not use any rank algorithm to sort the generated patches.
+\end{tablenotes}
+\end{threeparttable}
+\label{tab: AVR-Comparison}
+\end{table*}

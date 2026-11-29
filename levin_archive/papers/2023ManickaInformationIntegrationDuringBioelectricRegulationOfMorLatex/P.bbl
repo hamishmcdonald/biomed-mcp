@@ -1,0 +1,511 @@
+\begin{thebibliography}{83}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+
+\bibitem[{{Af{\c{s}}ar} {et~al.}(2018{\natexlab{a}}){Af{\c{s}}ar}, {Bozkurt},
+  {B{\"o}cek Topcu}, {Casetti-Dinescu}, {Sneden}, \&
+  {{\c{S}}ehitog̅lu}}]{Afsar:2018a}
+{Af{\c{s}}ar}, M., {Bozkurt}, Z., {B{\"o}cek Topcu}, G., {et~al.}
+  2018{\natexlab{a}}, \aj, 155, 240
+
+\bibitem[{{Af{\c{s}}ar} {et~al.}(2018{\natexlab{b}}){Af{\c{s}}ar}, {Sneden},
+  {Wood}, {Lawler}, {Bozkurt}, {B{\"o}cek Topcu}, {Mace}, {Kim}, \&
+  {Jaffe}}]{Afsar:2018}
+{Af{\c{s}}ar}, M., {Sneden}, C., {Wood}, M.~P., {et~al.} 2018{\natexlab{b}},
+  \apj, 865, 44
+
+\bibitem[{{Arnett}(1996)}]{arnett:96}
+{Arnett}, D. 1996, {Supernovae and Nucleosynthesis: An Investigation of the
+  History of Matter from the Big Bang to the Present}
+
+\bibitem[{{Asplund} {et~al.}(2009){Asplund}, {Grevesse}, {Sauval}, \&
+  {Scott}}]{Asplund:2009}
+{Asplund}, M., {Grevesse}, N., {Sauval}, A.~J., \& {Scott}, P. 2009, \araa, 47,
+  481
+
+\bibitem[{{Astropy Collaboration} {et~al.}(2022){Astropy Collaboration},
+  {Price-Whelan}, {Lim}, {Earl}, {Starkman}, {Bradley}, {Shupe}, {Patil},
+  {Corrales}, {Brasseur}, {N{\"o}the}, {Donath}, {Tollerud}, {Morris},
+  {Ginsburg}, {Vaher}, {Weaver}, {Tocknell}, {Jamieson}, {van Kerkwijk},
+  {Robitaille}, {Merry}, {Bachetti}, {G{\"u}nther}, {Aldcroft},
+  {Alvarado-Montes}, {Archibald}, {B{\'o}di}, {Bapat}, {Barentsen},
+  {Baz{\'a}n}, {Biswas}, {Boquien}, {Burke}, {Cara}, {Cara}, {Conroy},
+  {Conseil}, {Craig}, {Cross}, {Cruz}, {D'Eugenio}, {Dencheva}, {Devillepoix},
+  {Dietrich}, {Eigenbrot}, {Erben}, {Ferreira}, {Foreman-Mackey}, {Fox},
+  {Freij}, {Garg}, {Geda}, {Glattly}, {Gondhalekar}, {Gordon}, {Grant},
+  {Greenfield}, {Groener}, {Guest}, {Gurovich}, {Handberg}, {Hart},
+  {Hatfield-Dodds}, {Homeier}, {Hosseinzadeh}, {Jenness}, {Jones}, {Joseph},
+  {Kalmbach}, {Karamehmetoglu}, {Ka{\l}uszy{\'n}ski}, {Kelley}, {Kern},
+  {Kerzendorf}, {Koch}, {Kulumani}, {Lee}, {Ly}, {Ma}, {MacBride}, {Maljaars},
+  {Muna}, {Murphy}, {Norman}, {O'Steen}, {Oman}, {Pacifici}, {Pascual},
+  {Pascual-Granado}, {Patil}, {Perren}, {Pickering}, {Rastogi}, {Roulston},
+  {Ryan}, {Rykoff}, {Sabater}, {Sakurikar}, {Salgado}, {Sanghi}, {Saunders},
+  {Savchenko}, {Schwardt}, {Seifert-Eckert}, {Shih}, {Jain}, {Shukla}, {Sick},
+  {Simpson}, {Singanamalla}, {Singer}, {Singhal}, {Sinha}, {Sip{\H{o}}cz},
+  {Spitler}, {Stansby}, {Streicher}, {{\v{S}}umak}, {Swinbank}, {Taranu},
+  {Tewary}, {Tremblay}, {Val-Borro}, {Van Kooten}, {Vasovi{\'c}}, {Verma}, {de
+  Miranda Cardoso}, {Williams}, {Wilson}, {Winkel}, {Wood-Vasey}, {Xue},
+  {Yoachim}, {Zhang}, {Zonca}, \& {Astropy Project Contributors}}]{astropy}
+{Astropy Collaboration}, {Price-Whelan}, A.~M., {Lim}, P.~L., {et~al.} 2022,
+  \apj, 935, 167
+
+\bibitem[{{Biemont} {et~al.}(1994){Biemont}, {Martin}, {Quinet}, \&
+  {Zeippen}}]{Biemont:1994}
+{Biemont}, E., {Martin}, F., {Quinet}, P., \& {Zeippen}, C.~J. 1994, \aap, 283,
+  339
+
+\bibitem[{{B{\"o}cek Topcu} {et~al.}(2019){B{\"o}cek Topcu}, {Af{\c{s}}ar},
+  {Sneden}, {Pilachowski}, {Denissenkov}, {VandenBerg}, {Strickland},
+  {{\"O}zdemir}, {Mace}, {Kim}, \& {Jaffe}}]{Topcu:2019}
+{B{\"o}cek Topcu}, G., {Af{\c{s}}ar}, M., {Sneden}, C., {et~al.} 2019, \mnras,
+  485, 4625
+
+\bibitem[{{B{\"o}cek Topcu} {et~al.}(2020){B{\"o}cek Topcu}, {Af{\c{s}}ar},
+  {Sneden}, {Pilachowski}, {Denissenkov}, {VandenBerg}, {Wright}, {Mace},
+  {Jaffe}, {Strickland}, {Kim}, \& {Sokal}}]{Topcu:2020}
+{B{\"o}cek Topcu}, G., {Af{\c{s}}ar}, M., {Sneden}, C., {et~al.} 2020, \mnras,
+  491, 544
+
+\bibitem[{{Brooke} {et~al.}(2016){Brooke}, {Bernath}, {Western}, {Sneden},
+  {Af{\c{s}}ar}, {Li}, \& {Gordon}}]{brooke:2016}
+{Brooke}, J. S.~A., {Bernath}, P.~F., {Western}, C.~M., {et~al.} 2016, \jqsrt,
+  168, 142
+
+\bibitem[{{Burbidge} {et~al.}(1957){Burbidge}, {Burbidge}, {Fowler}, \&
+  {Hoyle}}]{Burbidge:1957}
+{Burbidge}, E.~M., {Burbidge}, G.~R., {Fowler}, W.~A., \& {Hoyle}, F. 1957,
+  Reviews of Modern Physics, 29, 547
+
+\bibitem[{{Caffau} {et~al.}(2016){Caffau}, {Andrievsky}, {Korotin}, {Origlia},
+  {Oliva}, {Sanna}, {Ludwig}, \& {Bonifacio}}]{Caffau:2016}
+{Caffau}, E., {Andrievsky}, S., {Korotin}, S., {et~al.} 2016, \aap, 585, A16
+
+\bibitem[{{Caffau} {et~al.}(2011){Caffau}, {Bonifacio}, {Faraggiana}, \&
+  {Steffen}}]{Caffau:2011}
+{Caffau}, E., {Bonifacio}, P., {Faraggiana}, R., \& {Steffen}, M. 2011, \aap,
+  532, A98
+
+\bibitem[{{Caffau} {et~al.}(2019){Caffau}, {Bonifacio}, {Oliva}, {Korotin},
+  {Capitanio}, {Andrievsky}, {Collet}, {Sbordone}, {Duffau}, {Sanna}, {Tozzi},
+  {Origlia}, {Ryde}, \& {Ludwig}}]{Caffau:2019}
+{Caffau}, E., {Bonifacio}, P., {Oliva}, E., {et~al.} 2019, \aap, 622, A68
+
+\bibitem[{{Cescutti} {et~al.}(2012){Cescutti}, {Matteucci}, {Caffau}, \&
+  {Fran{\c{c}}ois}}]{cescutti:2012}
+{Cescutti}, G., {Matteucci}, F., {Caffau}, E., \& {Fran{\c{c}}ois}, P. 2012,
+  \aap, 540, A33
+
+\bibitem[{{Chieffi} \& {Limongi}(2004)}]{Chieffi:2004}
+{Chieffi}, A. \& {Limongi}, M. 2004, \apj, 608, 405
+
+\bibitem[{{Clayton}(2003)}]{clayton:2003}
+{Clayton}, D. 2003, {Handbook of Isotopes in the Cosmos}
+
+\bibitem[{{Fanelli} {et~al.}(2021){Fanelli}, {Origlia}, {Oliva}, {Mucciarelli},
+  {Sanna}, {Dalessandro}, \& {Romano}}]{Fanelli:2021}
+{Fanelli}, C., {Origlia}, L., {Oliva}, E., {et~al.} 2021, \aap, 645, A19
+
+\bibitem[{{Forsberg} {et~al.}(2019){Forsberg}, {J{\"o}nsson}, {Ryde}, \&
+  {Matteucci}}]{forsberg:19}
+{Forsberg}, R., {J{\"o}nsson}, H., {Ryde}, N., \& {Matteucci}, F. 2019, \aap,
+  631, A113
+
+\bibitem[{{Grevesse} {et~al.}(2007){Grevesse}, {Asplund}, \&
+  {Sauval}}]{solar:sme}
+{Grevesse}, N., {Asplund}, M., \& {Sauval}, A.~J. 2007, \ssr, 130, 105
+
+\bibitem[{{Gully-Santiago} {et~al.}(2012){Gully-Santiago}, {Wang}, {Deen}, \&
+  {Jaffe}}]{Gully:2012}
+{Gully-Santiago}, M., {Wang}, W., {Deen}, C., \& {Jaffe}, D. 2012, in Society
+  of Photo-Optical Instrumentation Engineers (SPIE) Conference Series, Vol.
+  8450, Modern Technologies in Space- and Ground-based Telescopes and
+  Instrumentation II, ed. R.~{Navarro}, C.~R. {Cunningham}, \& E.~{Prieto},
+  84502S
+
+\bibitem[{{Gustafsson} {et~al.}(2008){Gustafsson}, {Edvardsson}, {Eriksson},
+  {et~al.}}]{marcs:08}
+{Gustafsson}, B., {Edvardsson}, B., {Eriksson}, K., {et~al.} 2008, \aap, 486,
+  951
+
+\bibitem[{{Han} {et~al.}(2012){Han}, {Yuk}, {Ko}, {Oh}, {Nah}, {Oh}, {Park},
+  {Lee}, {Kim}, {Chun}, {Jaffe}, {Pak}, \& {Gully-Santiago}}]{Han:2012}
+{Han}, J.-Y., {Yuk}, I.-S., {Ko}, K., {et~al.} 2012, in Society of
+  Photo-Optical Instrumentation Engineers (SPIE) Conference Series, Vol. 8550,
+  Optical Systems Design 2012, ed. D.~G. {Smith}, J.-L.~M. {Tissot},
+  L.~{Mazuray}, T.~E. {Kidger}, F.~{Wyrowski}, J.~M. {Raynor}, R.~{Wartmann},
+  S.~{David}, A.~{Erdmann}, A.~P. {Wood}, P.~{Ben{\'\i}tez}, \& M.~C. {de la
+  Fuente}, 85501B
+
+\bibitem[{{Hawkins} {et~al.}(2016){Hawkins}, {Masseron}, {Jofr{\'e}},
+  {Gilmore}, {Elsworth}, \& {Hekker}}]{Hawkins:2016}
+{Hawkins}, K., {Masseron}, T., {Jofr{\'e}}, P., {et~al.} 2016, \aap, 594, A43
+
+\bibitem[{{Hayes} {et~al.}(2022){Hayes}, {Masseron}, {Sobeck},
+  {Garcia-Hernandez}, {Allende Prieto}, {Beaton}, {Cunha}, {Hasselquist},
+  {Holtzman}, {Jonsson}, {Majewski}, {Shetrone}, {Smith}, \&
+  {Almeida}}]{Hayes:2022}
+{Hayes}, C.~R., {Masseron}, T., {Sobeck}, J., {et~al.} 2022, arXiv e-prints,
+  arXiv:2208.00071
+
+\bibitem[{{Hinkel} {et~al.}(2020){Hinkel}, {Hartnett}, \&
+  {Young}}]{Hinkel:2020}
+{Hinkel}, N.~R., {Hartnett}, H.~E., \& {Young}, P.~A. 2020, \apjl, 900, L38
+
+\bibitem[{{Hinkle} {et~al.}(1995){Hinkle}, {Wallace}, \&
+  {Livingston}}]{Hinkle:1995}
+{Hinkle}, K., {Wallace}, L., \& {Livingston}, W. 1995, \pasp, 107, 1042
+
+\bibitem[{{Hinkle} {et~al.}(1998){Hinkle}, {Cuberly}, {Gaughan}, {Heynssens},
+  {Joyce}, {Ridgway}, {Schmitt}, \& {Simmons}}]{Hinkle:1998}
+{Hinkle}, K.~H., {Cuberly}, R.~W., {Gaughan}, N.~A., {et~al.} 1998, in Society
+  of Photo-Optical Instrumentation Engineers (SPIE) Conference Series, Vol.
+  3354, Infrared Astronomical Instrumentation, ed. A.~M. {Fowler}, 810--821
+
+\bibitem[{{Holtzman} {et~al.}(2015){Holtzman}, {Shetrone}, {Johnson}, {Allende
+  Prieto}, {Anders}, {Andrews}, {Beers}, {Bizyaev}, {Blanton}, {Bovy},
+  {Carrera}, {Chojnowski}, {Cunha}, {Eisenstein}, {Feuillet}, {Frinchaboy},
+  {Galbraith-Frew}, {Garc{\'\i}a P{\'e}rez}, {Garc{\'\i}a-Hern{\'a}ndez},
+  {Hasselquist}, {Hayden}, {Hearty}, {Ivans}, {Majewski}, {Martell},
+  {Meszaros}, {Muna}, {Nidever}, {Nguyen}, {O'Connell}, {Pan}, {Pinsonneault},
+  {Robin}, {Schiavon}, {Shane}, {Sobeck}, {Smith}, {Troup}, {Weinberg},
+  {Wilson}, {Wood-Vasey}, {Zamora}, \& {Zasowski}}]{Holtzman:2015}
+{Holtzman}, J.~A., {Shetrone}, M., {Johnson}, J.~A., {et~al.} 2015, \aj, 150,
+  148
+
+\bibitem[{{Hunter}(2007)}]{matplotlib}
+{Hunter}, J.~D. 2007, Computing in Science and Engineering, 9, 90
+
+\bibitem[{{Iwamoto} {et~al.}(1999){Iwamoto}, {Brachwitz}, {Nomoto},
+  {Kishimoto}, {Umeda}, {Hix}, \& {Thielemann}}]{iwamoto:99}
+{Iwamoto}, K., {Brachwitz}, F., {Nomoto}, K., {et~al.} 1999, \apjs, 125, 439
+
+\bibitem[{{Jacobson} {et~al.}(2014){Jacobson}, {Thanathibodee}, {Frebel},
+  {Roederer}, {Cescutti}, \& {Matteucci}}]{Jacobson:2014}
+{Jacobson}, H.~R., {Thanathibodee}, T., {Frebel}, A., {et~al.} 2014, \apjl,
+  796, L24
+
+\bibitem[{{Jeong} {et~al.}(2014){Jeong}, {Chun}, {Oh}, {Park}, {Yuk}, {Oh},
+  {Kim}, {Ko}, {Pavel}, {Yu}, \& {Jaffe}}]{Jeong:2014}
+{Jeong}, U., {Chun}, M.-Y., {Oh}, J.~S., {et~al.} 2014, in Society of
+  Photo-Optical Instrumentation Engineers (SPIE) Conference Series, Vol. 9154,
+  High Energy, Optical, and Infrared Detectors for Astronomy VI, ed. A.~D.
+  {Holland} \& J.~{Beletic}, 91541X
+
+\bibitem[{{J{\"o}nsson} {et~al.}(2018){J{\"o}nsson}, {Allende Prieto},
+  {Holtzman}, {Feuillet}, {Hawkins}, {Cunha}, {M{\'e}sz{\'a}ros},
+  {Hasselquist}, {Fern{\'a}ndez-Trincado}, {Garc{\'\i}a-Hern{\'a}ndez},
+  {Bizyaev}, {Carrera}, {Majewski}, {Pinsonneault}, {Shetrone}, {Smith},
+  {Sobeck}, {Souto}, {Stringfellow}, {Teske}, \& {Zamora}}]{jonsson:2018}
+{J{\"o}nsson}, H., {Allende Prieto}, C., {Holtzman}, J.~A., {et~al.} 2018, \aj,
+  156, 126
+
+\bibitem[{{J{\"o}nsson} {et~al.}(2017){J{\"o}nsson}, {Ryde}, {Nordlander},
+  {Pehlivan Rhodin}, {Hartman}, {J{\"o}nsson}, \& {Eriksson}}]{jonsson:17}
+{J{\"o}nsson}, H., {Ryde}, N., {Nordlander}, T., {et~al.} 2017, \aap, 598, A100
+
+\bibitem[{{Karakas}(2010)}]{Karakas:2010}
+{Karakas}, A.~I. 2010, \mnras, 403, 1413
+
+\bibitem[{{Kausch} {et~al.}(2015){Kausch}, {Noll}, {Smette}, {Kimeswenger},
+  {Barden}, {Szyszka}, {Jones}, {Sana}, {Horst}, \& {Kerber}}]{Kausch:2015}
+{Kausch}, W., {Noll}, S., {Smette}, A., {et~al.} 2015, \aap, 576, A78
+
+\bibitem[{{Kimble} {et~al.}(1998){Kimble}, {Woodgate}, {Bowers}, {Kraemer},
+  {Kaiser}, {Gull}, {Heap}, {Danks}, {Boggess}, {Green}, {Hutchings},
+  {Jenkins}, {Joseph}, {Linsky}, {Maran}, {Moos}, {Roesler}, {Timothy},
+  {Weistrop}, {Grady}, {Loiacono}, {Brown}, {Brumfield}, {Content}, {Feinberg},
+  {Isaacs}, {Krebs}, {Krueger}, {Melcher}, {Rebar}, {Vitagliano}, {Yagelowich},
+  {Meyer}, {Hood}, {Argabright}, {Becker}, {Bottema}, {Breyer}, {Bybee},
+  {Christon}, {Delamere}, {Dorn}, {Downey}, {Driggers}, {Ebbets}, {Gallegos},
+  {Garner}, {Hetlinger}, {Lettieri}, {Ludtke}, {Michika}, {Nyquist}, {Rose},
+  {Stocker}, {Sullivan}, {Van Houten}, {Woodruff}, {Baum}, {Hartig}, {Balzano},
+  {Biagetti}, {Blades}, {Bohlin}, {Clampin}, {Doxsey}, {Ferguson},
+  {Goudfrooij}, {Hulbert}, {Kutina}, {McGrath}, {Lindler}, {Beck}, {Feggans},
+  {Plait}, {Sandoval}, {Hill}, {Collins}, {Cornett}, {Fowler}, {Hill},
+  {Landsman}, {Malumuth}, {Standley}, {Blouke}, {Grusczak}, {Reed}, {Robinson},
+  {Valenti}, \& {Wolfe}}]{Kimble:1998}
+{Kimble}, R.~A., {Woodgate}, B.~E., {Bowers}, C.~W., {et~al.} 1998, \apjl, 492,
+  L83
+
+\bibitem[{{Kobayashi} {et~al.}(2006){Kobayashi}, {Umeda}, {Nomoto}, {Tominaga},
+  \& {Ohkubo}}]{Kobayashi:2006}
+{Kobayashi}, C., {Umeda}, H., {Nomoto}, K., {Tominaga}, N., \& {Ohkubo}, T.
+  2006, \apj, 653, 1145
+
+\bibitem[{{Lee} {et~al.}(2017){Lee}, {Gullikson}, \& {Kaplan}}]{Lee:2017}
+{Lee}, J.-J., {Gullikson}, K., \& {Kaplan}, K. 2017, {Igrins/Plp 2.2.0}, Zenodo
+
+\bibitem[{{Li} {et~al.}(2015){Li}, {Gordon}, {Rothman}, {Tan}, {Hu}, {Kassi},
+  {Campargue}, \& {Medvedev}}]{li:2015}
+{Li}, G., {Gordon}, I.~E., {Rothman}, L.~S., {et~al.} 2015, \apjs, 216, 15
+
+\bibitem[{{Lomaeva} {et~al.}(2019){Lomaeva}, {J{\"o}nsson}, {Ryde},
+  {Schultheis}, \& {Thorsbro}}]{lomaeva:19}
+{Lomaeva}, M., {J{\"o}nsson}, H., {Ryde}, N., {Schultheis}, M., \& {Thorsbro},
+  B. 2019, \aap, 625, A141
+
+\bibitem[{{Maas} {et~al.}(2019){Maas}, {Cescutti}, \&
+  {Pilachowski}}]{Maas:2019}
+{Maas}, Z.~G., {Cescutti}, G., \& {Pilachowski}, C.~A. 2019, \aj, 158, 219
+
+\bibitem[{{Maas} {et~al.}(2022){Maas}, {Hawkins}, {Hinkel}, {Cargile},
+  {Janowiecki}, \& {Nelson}}]{Maas:2022}
+{Maas}, Z.~G., {Hawkins}, K., {Hinkel}, N.~R., {et~al.} 2022, arXiv e-prints,
+  arXiv:2206.03528
+
+\bibitem[{{Maas} {et~al.}(2017){Maas}, {Pilachowski}, \&
+  {Cescutti}}]{Maas:2017}
+{Maas}, Z.~G., {Pilachowski}, C.~A., \& {Cescutti}, G. 2017, \apj, 841, 108
+
+\bibitem[{{Mace} {et~al.}(2016){Mace}, {Kim}, {Jaffe}, {Park}, {Lee}, {Kaplan},
+  {Yu}, {Yuk}, {Chun}, {Pak}, {Kim}, {Lee}, {Sneden}, {Afsar}, {Pavel}, {Lee},
+  {Oh}, {Jeong}, {Park}, {Kidder}, {Lee}, {Nguyen Le}, {McLane},
+  {Gully-Santiago}, {Oh}, {Lee}, {Hwang}, \& {Park}}]{Mace:2016}
+{Mace}, G., {Kim}, H., {Jaffe}, D.~T., {et~al.} 2016, in Society of
+  Photo-Optical Instrumentation Engineers (SPIE) Conference Series, Vol. 9908,
+  Ground-based and Airborne Instrumentation for Astronomy VI, ed. C.~J.
+  {Evans}, L.~{Simard}, \& H.~{Takami}, 99080C
+
+\bibitem[{{Mace} {et~al.}(2018){Mace}, {Sokal}, {Lee}, {Oh}, {Park}, {Lee},
+  {Good}, {MacQueen}, {Oh}, {Kaplan}, {Kidder}, {Chun}, {Yuk}, {Jeong}, {Pak},
+  {Kim}, {Nah}, {Lee}, {Yu}, {Hwang}, {Park}, {Kim}, {Chinn}, {Peck}, {Diaz},
+  {Rutten}, {Prato}, {Jacoby}, {Cornelius}, {Hardesty}, {DeGroff}, {Dunham},
+  {Levine}, {Nofi}, {Lopez-Valdivia}, {Weinberger}, \& {Jaffe}}]{Mace:2018}
+{Mace}, G., {Sokal}, K., {Lee}, J.-J., {et~al.} 2018, in Society of
+  Photo-Optical Instrumentation Engineers (SPIE) Conference Series, Vol. 10702,
+  Ground-based and Airborne Instrumentation for Astronomy VII, ed. C.~J.
+  {Evans}, L.~{Simard}, \& H.~{Takami}, 107020Q
+
+\bibitem[{{Mahadevan} {et~al.}(2012){Mahadevan}, {Ramsey}, {Bender}, {Terrien},
+  {Wright}, {Halverson}, {Hearty}, {Nelson}, {Burton}, {Redman}, {Osterman},
+  {Diddams}, {Kasting}, {Endl}, \& {Deshpande}}]{Mahadevan:2012}
+{Mahadevan}, S., {Ramsey}, L., {Bender}, C., {et~al.} 2012, in Society of
+  Photo-Optical Instrumentation Engineers (SPIE) Conference Series, Vol. 8446,
+  Ground-based and Airborne Instrumentation for Astronomy IV, ed. I.~S.
+  {McLean}, S.~K. {Ramsay}, \& H.~{Takami}, 84461S
+
+\bibitem[{{Mahadevan} {et~al.}(2014){Mahadevan}, {Ramsey}, {Terrien},
+  {Halverson}, {Roy}, {Hearty}, {Levi}, {Stefansson}, {Robertson}, {Bender},
+  {Schwab}, \& {Nelson}}]{Mahadevan:2014}
+{Mahadevan}, S., {Ramsey}, L.~W., {Terrien}, R., {et~al.} 2014, in Society of
+  Photo-Optical Instrumentation Engineers (SPIE) Conference Series, Vol. 9147,
+  Ground-based and Airborne Instrumentation for Astronomy V, ed. S.~K.
+  {Ramsay}, I.~S. {McLean}, \& H.~{Takami}, 91471G
+
+\bibitem[{{Majewski} {et~al.}(2017){Majewski}, {Schiavon}, {Frinchaboy},
+  {Allende Prieto}, {Barkhouser}, {Bizyaev}, {Blank}, {Brunner}, {Burton},
+  {Carrera}, {Chojnowski}, {Cunha}, {Epstein}, {Fitzgerald}, {Garc{\'\i}a
+  P{\'e}rez}, {Hearty}, {Henderson}, {Holtzman}, {Johnson}, {Lam}, {Lawler},
+  {Maseman}, {M{\'e}sz{\'a}ros}, {Nelson}, {Nguyen}, {Nidever}, {Pinsonneault},
+  {Shetrone}, {Smee}, {Smith}, {Stolberg}, {Skrutskie}, {Walker}, {Wilson},
+  {Zasowski}, {Anders}, {Basu}, {Beland}, {Blanton}, {Bovy}, {Brownstein},
+  {Carlberg}, {Chaplin}, {Chiappini}, {Eisenstein}, {Elsworth}, {Feuillet},
+  {Fleming}, {Galbraith-Frew}, {Garc{\'\i}a}, {Garc{\'\i}a-Hern{\'a}ndez},
+  {Gillespie}, {Girardi}, {Gunn}, {Hasselquist}, {Hayden}, {Hekker}, {Ivans},
+  {Kinemuchi}, {Klaene}, {Mahadevan}, {Mathur}, {Mosser}, {Muna}, {Munn},
+  {Nichol}, {O'Connell}, {Parejko}, {Robin}, {Rocha-Pinto}, {Schultheis},
+  {Serenelli}, {Shane}, {Silva Aguirre}, {Sobeck}, {Thompson}, {Troup},
+  {Weinberg}, \& {Zamora}}]{Majewski:2017}
+{Majewski}, S.~R., {Schiavon}, R.~P., {Frinchaboy}, P.~M., {et~al.} 2017, \aj,
+  154, 94
+
+\bibitem[{{Masseron} {et~al.}(2020{\natexlab{a}}){Masseron},
+  {Garc{\'\i}a-Hern{\'a}ndez}, {Santove{\~n}a}, {Manchado}, {Zamora},
+  {Manteiga}, \& {Dafonte}}]{Masseron:2020}
+{Masseron}, T., {Garc{\'\i}a-Hern{\'a}ndez}, D.~A., {Santove{\~n}a}, R.,
+  {et~al.} 2020{\natexlab{a}}, Nature Communications, 11, 3759
+
+\bibitem[{{Masseron} {et~al.}(2020{\natexlab{b}}){Masseron},
+  {Garc{\'\i}a-Hern{\'a}ndez}, {Zamora}, \& {Manchado}}]{Masseron:2020b}
+{Masseron}, T., {Garc{\'\i}a-Hern{\'a}ndez}, D.~A., {Zamora}, O., \&
+  {Manchado}, A. 2020{\natexlab{b}}, \apjl, 904, L1
+
+\bibitem[{{Masseron} {et~al.}(2016){Masseron}, {Merle}, \&
+  {Hawkins}}]{Masseron:2016}
+{Masseron}, T., {Merle}, T., \& {Hawkins}, K. 2016, {BACCHUS: Brussels
+  Automatic Code for Characterizing High accUracy Spectra}, Astrophysics Source
+  Code Library, record ascl:1605.004
+
+\bibitem[{{Matteucci}(2021)}]{Matteucci:2021}
+{Matteucci}, F. 2021, \aapr, 29, 5
+
+\bibitem[{{Montelius} {et~al.}(2022){Montelius}, {Forsberg}, {Ryde},
+  {J{\"o}nsson}, {Af{\c{s}}ar}, {Johanssen}, {Kaplan}, {Kim}, {Mace}, {Sneden},
+  \& {Thorsbro}}]{montelius:22}
+{Montelius}, M., {Forsberg}, R., {Ryde}, N., {et~al.} 2022, arXiv e-prints,
+  arXiv:2202.00691
+
+\bibitem[{{Moon} {et~al.}(2012){Moon}, {Wang}, {Park}, {Yuk}, {Chun}, \&
+  {Jaffe}}]{Moon:2012}
+{Moon}, B., {Wang}, W., {Park}, C., {et~al.} 2012, in Society of Photo-Optical
+  Instrumentation Engineers (SPIE) Conference Series, Vol. 8450, Modern
+  Technologies in Space- and Ground-based Telescopes and Instrumentation II,
+  ed. R.~{Navarro}, C.~R. {Cunningham}, \& E.~{Prieto}, 845048
+
+\bibitem[{{Nomoto} {et~al.}(2013){Nomoto}, {Kobayashi}, \&
+  {Tominaga}}]{Nomoto:2013}
+{Nomoto}, K., {Kobayashi}, C., \& {Tominaga}, N. 2013, \araa, 51, 457
+
+\bibitem[{{Oh} {et~al.}(2014){Oh}, {Park}, {Cha}, {Yuk}, {Kim}, {Chun}, {Ko},
+  {Oh}, {Jeong}, {Nah}, {Lee}, {Pavel}, \& {Jaffe}}]{Oh:2014}
+{Oh}, J.~S., {Park}, C., {Cha}, S.-M., {et~al.} 2014, in Society of
+  Photo-Optical Instrumentation Engineers (SPIE) Conference Series, Vol. 9147,
+  Ground-based and Airborne Instrumentation for Astronomy V, ed. S.~K.
+  {Ramsay}, I.~S. {McLean}, \& H.~{Takami}, 914739
+
+\bibitem[{{Origlia} {et~al.}(2014){Origlia}, {Oliva}, {Baffa}, {Falcini},
+  {Giani}, {Massi}, {Montegriffo}, {Sanna}, {Scuderi}, {Sozzi}, {Tozzi},
+  {Carleo}, {Gratton}, {Ghinassi}, \& {Lodi}}]{Origlia:2014}
+{Origlia}, L., {Oliva}, E., {Baffa}, C., {et~al.} 2014, in Society of
+  Photo-Optical Instrumentation Engineers (SPIE) Conference Series, Vol. 9147,
+  Ground-based and Airborne Instrumentation for Astronomy V, ed. S.~K.
+  {Ramsay}, I.~S. {McLean}, \& H.~{Takami}, 91471E
+
+\bibitem[{{Park} {et~al.}(2014){Park}, {Jaffe}, {Yuk}, {Chun}, {Pak}, {Kim},
+  {Pavel}, {Lee}, {Oh}, {Jeong}, {Sim}, {Lee}, {Nguyen Le}, {Strubhar},
+  {Gully-Santiago}, {Oh}, {Cha}, {Moon}, {Park}, {Brooks}, {Ko}, {Han}, {Nah},
+  {Hill}, {Lee}, {Barnes}, {Yu}, {Kaplan}, {Mace}, {Kim}, {Lee}, {Hwang}, \&
+  {Park}}]{Park:2014}
+{Park}, C., {Jaffe}, D.~T., {Yuk}, I.-S., {et~al.} 2014, in Society of
+  Photo-Optical Instrumentation Engineers (SPIE) Conference Series, Vol. 9147,
+  Ground-based and Airborne Instrumentation for Astronomy V, ed. S.~K.
+  {Ramsay}, I.~S. {McLean}, \& H.~{Takami}, 91471D
+
+\bibitem[{Pendlebury \& Smith(1964)}]{Pendlebury:1964}
+Pendlebury, J.~M. \& Smith, K.~F. 1964, Proceedings of the Physical Society,
+  84, 849
+
+\bibitem[{{Prantzos} {et~al.}(2018){Prantzos}, {Abia}, {Limongi}, {Chieffi}, \&
+  {Cristallo}}]{prantzos:18}
+{Prantzos}, N., {Abia}, C., {Limongi}, M., {Chieffi}, A., \& {Cristallo}, S.
+  2018, \mnras, 476, 3432
+
+\bibitem[{{Roederer} {et~al.}(2014){Roederer}, {Jacobson}, {Thanathibodee},
+  {Frebel}, \& {Toller}}]{Roederer:2014}
+{Roederer}, I.~U., {Jacobson}, H.~R., {Thanathibodee}, T., {Frebel}, A., \&
+  {Toller}, E. 2014, \apj, 797, 69
+
+\bibitem[{{Ryde} {et~al.}(2020){Ryde}, {J{\"o}nsson}, {Mace}, {Cunha},
+  {Spitoni}, {Af{\c{s}}ar}, {Jaffe}, {Forsberg}, {Kaplan}, {Kidder}, {Lee},
+  {Oh}, {Smith}, {Sneden}, {Sokal}, {Strickland}, \& {Thorsbro}}]{Ryde:2020}
+{Ryde}, N., {J{\"o}nsson}, H., {Mace}, G., {et~al.} 2020, \apj, 893, 37
+
+\bibitem[{{Santos-Peral} {et~al.}(2020){Santos-Peral}, {Recio-Blanco}, {de
+  Laverny}, {Fern{\'a}ndez-Alvar}, \& {Ordenovic}}]{pablo:20}
+{Santos-Peral}, P., {Recio-Blanco}, A., {de Laverny}, P.,
+  {Fern{\'a}ndez-Alvar}, E., \& {Ordenovic}, C. 2020, \aap, 639, A140
+
+\bibitem[{{Shetrone} {et~al.}(2015){Shetrone}, {Bizyaev}, {Lawler}, {Allende
+  Prieto}, {Johnson}, {Smith}, {Cunha}, {Holtzman}, {Garc{\'\i}a P{\'e}rez},
+  {M{\'e}sz{\'a}ros}, {Sobeck}, {Zamora}, {Garc{\'\i}a-Hern{\'a}ndez}, {Souto},
+  {Chojnowski}, {Koesterke}, {Majewski}, \& {Zasowski}}]{Shetrone:2015}
+{Shetrone}, M., {Bizyaev}, D., {Lawler}, J.~E., {et~al.} 2015, \apjs, 221, 24
+
+\bibitem[{{Smette} {et~al.}(2015){Smette}, {Kausch}, {Sana}, {Noll}, {Horst},
+  {Kimeswenger}, {Barden}, {Szyszka}, {Jones}, {Gallene}, {Vinther},
+  {Ballester}, \& {Kerber}}]{Smette:2015}
+{Smette}, A., {Kausch}, W., {Sana}, H., {et~al.} 2015, {Molecfit: Telluric
+  absorption correction tool}, Astrophysics Source Code Library, record
+  ascl:1501.013
+
+\bibitem[{{Sneden} {et~al.}(2021){Sneden}, {Af{\c{s}}ar}, {Bozkurt}, {Topcu},
+  {{\"O}zdemir}, {Zeimann}, {Froning}, {Mahadevan}, {Ninan}, {Bender},
+  {Terrien}, {Ramsey}, {Lind}, {Mace}, {Kaplan}, {Kim}, {Hawkins}, \&
+  {Bowler}}]{Sneden:2021}
+{Sneden}, C., {Af{\c{s}}ar}, M., {Bozkurt}, Z., {et~al.} 2021, \aj, 161, 128
+
+\bibitem[{{Sneden} {et~al.}(2014){Sneden}, {Lucatello}, {Ram}, {Brooke}, \&
+  {Bernath}}]{sneden:2014}
+{Sneden}, C., {Lucatello}, S., {Ram}, R.~S., {Brooke}, J. S.~A., \& {Bernath},
+  P. 2014, \apjs, 214, 26
+
+\bibitem[{{Struve}(1930)}]{Struve:1930}
+{Struve}, O. 1930, \apj, 71, 150
+
+\bibitem[{{Taylor}(2005)}]{topcat}
+{Taylor}, M.~B. 2005, in Astronomical Society of the Pacific Conference Series,
+  Vol. 347, Astronomical Data Analysis Software and Systems XIV, ed.
+  P.~{Shopbell}, M.~{Britton}, \& R.~{Ebert}, 29
+
+\bibitem[{{Telting} {et~al.}(2014){Telting}, {Avila}, {Buchhave}, {Frandsen},
+  {Gandolfi}, {Lindberg}, {Stempels}, {Prins}, \& {NOT staff}}]{Telting:2014}
+{Telting}, J.~H., {Avila}, G., {Buchhave}, L., {et~al.} 2014, Astronomische
+  Nachrichten, 335, 41
+
+\bibitem[{{Tody}(1993)}]{IRAF}
+{Tody}, D. 1993, in ASP Conf. Ser. 52: Astronomical Data Analysis Software and
+  Systems II, ed. R.~J. {Hanisch}, R.~J.~V. {Brissenden}, \& J.~{Barnes}, 173
+
+\bibitem[{{Valenti} \& {Piskunov}(1996)}]{sme}
+{Valenti}, J.~A. \& {Piskunov}, N. 1996, \aaps, 118, 595
+
+\bibitem[{{Valenti} \& {Piskunov}(2012)}]{sme_code}
+{Valenti}, J.~A. \& {Piskunov}, N. 2012, {SME: Spectroscopy Made Easy},
+  astrophysics Source Code Library
+
+\bibitem[{van~der Walt {et~al.}(2011)van~der Walt, Colbert, \&
+  Varoquaux}]{numpy}
+van~der Walt, S., Colbert, S.~C., \& Varoquaux, G. 2011, Computing in Science
+  and Engineering, 13, 22
+
+\bibitem[{{Virtanen} {et~al.}(2020){Virtanen}, {Gommers}, {Oliphant},
+  {Haberland}, {Reddy}, {Cournapeau}, {Burovski}, {Peterson}, {Weckesser},
+  {Bright}, {van der Walt}, {Brett}, {Wilson}, {Millman}, {Mayorov}, {Nelson},
+  {Jones}, {Kern}, {Larson}, {Carey}, {Polat}, {Feng}, {Moore}, {VanderPlas},
+  {Laxalde}, {Perktold}, {Cimrman}, {Henriksen}, {Quintero}, {Harris},
+  {Archibald}, {Ribeiro}, {Pedregosa}, {van Mulbregt}, \& {SciPy 1. 0
+  Contributors}}]{scipy}
+{Virtanen}, P., {Gommers}, R., {Oliphant}, T.~E., {et~al.} 2020, Nature
+  Methods, 17, 261
+
+\bibitem[{{Wallace} \& {Livingston}(2003)}]{Wallace:2003}
+{Wallace}, L. \& {Livingston}, W. 2003, {An atlas of the solar spectrum in the
+  infrared from 1850 to 9000 cm-1 (1.1 to 5.4 micrometer)}
+
+\bibitem[{{Wang} {et~al.}(2010){Wang}, {Gully-Santiago}, {Deen}, {Mar}, \&
+  {Jaffe}}]{Wang:2010}
+{Wang}, W., {Gully-Santiago}, M., {Deen}, C., {Mar}, D.~J., \& {Jaffe}, D.~T.
+  2010, in Society of Photo-Optical Instrumentation Engineers (SPIE) Conference
+  Series, Vol. 7739, Modern Technologies in Space- and Ground-based Telescopes
+  and Instrumentation, ed. E.~{Atad-Ettedgui} \& D.~{Lemke}, 77394L
+
+\bibitem[{{Weinberg} {et~al.}(2019){Weinberg}, {Holtzman}, {Hasselquist},
+  {Bird}, {Johnson}, {Shetrone}, {Sobeck}, {Allende Prieto}, {Bizyaev},
+  {Carrera}, {Cohen}, {Cunha}, {Ebelke}, {Fernandez-Trincado},
+  {Garc{\'\i}a-Hern{\'a}ndez}, {Hayes}, {J{\"o}nsson}, {Lane}, {Majewski},
+  {Malanushenko}, {M{\'e}sz{\'a}ros}, {Nidever}, {Nitschelm}, {Pan}, {Rix},
+  {Rybizki}, {Schiavon}, {Schneider}, {Wilson}, \& {Zamora}}]{weinberg:19}
+{Weinberg}, D.~H., {Holtzman}, J.~A., {Hasselquist}, S., {et~al.} 2019, \apj,
+  874, 102
+
+\bibitem[{{Weinberg} {et~al.}(2022){Weinberg}, {Holtzman}, {Johnson}, {Hayes},
+  {Hasselquist}, {Shetrone}, {Ting}, {Beaton}, {Beers}, {Bird}, {Bizyaev},
+  {Blanton}, {Cunha}, {Fern{\'a}ndez-Trincado}, {Frinchaboy},
+  {Garc{\'\i}a-Hern{\'a}ndez}, {Griffith}, {Johnson}, {J{\"o}nsson}, {Lane},
+  {Leung}, {Mackereth}, {Majewski}, {M{\'e}sz{\'a}ros}, {Nitschelm}, {Pan},
+  {Schiavon}, {Schneider}, {Schultheis}, {Smith}, {Sobeck}, {Stassun},
+  {Stringfellow}, {Vincenzo}, {Wilson}, \& {Zasowski}}]{Weinberg:2022}
+{Weinberg}, D.~H., {Holtzman}, J.~A., {Johnson}, J.~A., {et~al.} 2022, \apjs,
+  260, 32
+
+\bibitem[{{Woodgate} {et~al.}(1998){Woodgate}, {Kimble}, {Bowers}, {Kraemer},
+  {Kaiser}, {Danks}, {Grady}, {Loiacono}, {Brumfield}, {Feinberg}, {Gull},
+  {Heap}, {Maran}, {Lindler}, {Hood}, {Meyer}, {Vanhouten}, {Argabright},
+  {Franka}, {Bybee}, {Dorn}, {Bottema}, {Woodruff}, {Michika}, {Sullivan},
+  {Hetlinger}, {Ludtke}, {Stocker}, {Delamere}, {Rose}, {Becker}, {Garner},
+  {Timothy}, {Blouke}, {Joseph}, {Hartig}, {Green}, {Jenkins}, {Linsky},
+  {Hutchings}, {Moos}, {Boggess}, {Roesler}, \& {Weistrop}}]{Woodgate:1998}
+{Woodgate}, B.~E., {Kimble}, R.~A., {Bowers}, C.~W., {et~al.} 1998, \pasp, 110,
+  1183
+
+\bibitem[{{Woosley} \& {Weaver}(1995)}]{Woosley:1995}
+{Woosley}, S.~E. \& {Weaver}, T.~A. 1995, \apjs, 101, 181
+
+\bibitem[{{Yuk} {et~al.}(2010){Yuk}, {Jaffe}, {Barnes}, {Chun}, {Park}, {Lee},
+  {Lee}, {Wang}, {Park}, {Pak}, {Strubhar}, {Deen}, {Oh}, {Seo}, {Pyo}, {Park},
+  {Lacy}, {Goertz}, {Rand}, \& {Gully-Santiago}}]{Yuk:2010}
+{Yuk}, I.-S., {Jaffe}, D.~T., {Barnes}, S., {et~al.} 2010, in Society of
+  Photo-Optical Instrumentation Engineers (SPIE) Conference Series, Vol. 7735,
+  Ground-based and Airborne Instrumentation for Astronomy III, ed. I.~S.
+  {McLean}, S.~K. {Ramsay}, \& H.~{Takami}, 77351M
+
+\end{thebibliography}

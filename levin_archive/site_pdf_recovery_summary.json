@@ -1,0 +1,527 @@
+{
+  "matched": 65,
+  "recovered": 3,
+  "failed": 62,
+  "results": [
+    {
+      "title": ", Diffusion Models are Evolutionary Algorithms , ICLR 2025 conference paper (peer-reviewed)",
+      "year": "2025",
+      "url": "https://openreview.net/forum?id=xVefsBbG2O",
+      "ok": false,
+      "path": null,
+      "score": 10
+    },
+    {
+      "title": ", Aging as a loss of morphostatic information: a developmental bioelectricity perspective , Ageing Research Reviews , 97:102310",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38636560/",
+      "ok": false,
+      "path": null,
+      "score": 11
+    },
+    {
+      "title": ", Principled Limitations on Self-Representation for Generic Physical Systems , Entropy , 26(3): 194",
+      "year": "2024",
+      "url": "https://www.mdpi.com/1099-4300/26/3/194",
+      "ok": false,
+      "path": null,
+      "score": 9
+    },
+    {
+      "title": ", AI-driven Automated Discovery Tools Reveal Diverse Behavioral Competencies of Biological Networks , eLife , 13: RP92683",
+      "year": "2024",
+      "url": "https://elifesciences.org/articles/92683",
+      "ok": false,
+      "path": null,
+      "score": 12
+    },
+    {
+      "title": ", Optimization of Oligomer Stamping Technique for Normally Closed Elastomeric Valves on Glass Substrate , Micromachines , 14(9): 1659",
+      "year": "2023",
+      "url": "https://www.mdpi.com/2072-666X/14/9/1659",
+      "ok": false,
+      "path": null,
+      "score": 12
+    },
+    {
+      "title": ", The Yin and Yang of Breast Cancer: Ion Channels as Determinants of Left-Right Functional Differences , International Journal of Molecular Sciences , 24(13): 11121",
+      "year": "2023",
+      "url": "https://www.mdpi.com/1422-0067/24/13/11121",
+      "ok": false,
+      "path": null,
+      "score": 16
+    },
+    {
+      "title": ", Towards an Ethics of Autopoietic Technology: Stress, Care, and Intelligence , Biosystems , 231: 104964",
+      "year": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37394111/",
+      "ok": false,
+      "path": null,
+      "score": 10
+    },
+    {
+      "title": ", Morphoceuticals: Perspectives for discovery of drugs targeting anatomical control mechanisms in regenerative medicine, cancer and aging , Drug Discovery Today , 28(6): 103585",
+      "year": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37059328/",
+      "ok": false,
+      "path": null,
+      "score": 15
+    },
+    {
+      "title": ", There’s Plenty of Room Right Here: Biological Systems as Evolved, Overloaded, Multi-Scale Machines , Biomimetics , 8(1): 110",
+      "year": "2023",
+      "url": "https://www.mdpi.com/2313-7673/8/1/110/htm",
+      "ok": false,
+      "path": null,
+      "score": 14
+    },
+    {
+      "title": ", Cellular Competency during Development Alters Evolutionary Dynamics in an Artificial Embryogeny Model , Entropy , 25(1): 131",
+      "year": "2023",
+      "url": "https://www.mdpi.com/1099-4300/25/1/131",
+      "ok": false,
+      "path": null,
+      "score": 12
+    },
+    {
+      "title": ", Learning in Transcriptional Network Models: Computational Discovery of Pathway-level Memory and Effective Interventions , International Journal of Molecular Sciences , 24(1): 285",
+      "year": "2023",
+      "url": "https://www.mdpi.com/1422-0067/24/1/285",
+      "ok": false,
+      "path": null,
+      "score": 16
+    },
+    {
+      "title": ", Information Theory as an experimental tool for integrating disparate biophysical signaling modules , International Journal of Molecular Sciences , 23(17): 9580",
+      "year": "2022",
+      "url": "https://www.mdpi.com/1422-0067/23/17/9580",
+      "ok": false,
+      "path": null,
+      "score": 14
+    },
+    {
+      "title": ", Biology, Buddhism, and AI: Care as the Driver of Intelligence , Entropy , 24(5): e24050710",
+      "year": "2022",
+      "url": "https://www.mdpi.com/1099-4300/24/5/710",
+      "ok": false,
+      "path": null,
+      "score": 7
+    },
+    {
+      "title": ", Competency in Navigating Arbitrary Spaces as an Invariant for Analyzing Cognition in Diverse Embodiments , Entropy , 24(6): 819",
+      "year": "2022",
+      "url": "https://www.mdpi.com/1099-4300/24/6/819",
+      "ok": false,
+      "path": null,
+      "score": 11
+    },
+    {
+      "title": "Metacognition as a Consequence of Competing Evolutionary Time Scales , Entropy , 24(5): 601",
+      "year": "2022",
+      "url": "https://www.mdpi.com/1099-4300/24/5/601",
+      "ok": false,
+      "path": null,
+      "score": 8
+    },
+    {
+      "title": ", Impact of Membrane Voltage on Formation and Stability of Human Renal Tubules in Vitro , ACS Biomaterials Science & Engineering , 8(3): 1239-1246",
+      "year": "2022",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/35157435",
+      "ok": false,
+      "path": null,
+      "score": 15
+    },
+    {
+      "title": ", Minimal developmental computation: a causal network approach to understand morphogenetic pattern formation , Entropy , 24: 107",
+      "year": "2022",
+      "url": "https://www.mdpi.com/1099-4300/24/1/107",
+      "ok": false,
+      "path": null,
+      "score": 12
+    },
+    {
+      "title": ", A Comprehensive Conceptual and Computational Dynamics Framework for Autonomous Regeneration Systems , Artificial Life , 27(2): 80-104",
+      "year": "2021",
+      "url": "https://www.biorxiv.org/content/10.1101/820613v1",
+      "ok": false,
+      "path": null,
+      "score": 8
+    },
+    {
+      "title": ", Cell Systems Bioelectricity: How Different Intercellular Gap Junctions Could Regionalize a Multicellular Aggregate , Cancers , 13(21): 5300",
+      "year": "2021",
+      "url": "https://www.mdpi.com/2072-6694/13/21/5300/htm",
+      "ok": false,
+      "path": null,
+      "score": 14
+    },
+    {
+      "title": ", Metabolic limits on classical information processing by biological cells , BioSystems , 209: 104513",
+      "year": "2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34450208/",
+      "ok": false,
+      "path": null,
+      "score": 10
+    },
+    {
+      "title": ", Bioelectric Signaling: Reprogrammable Circuits Underlying Embryogenesis, Regeneration, and Cancer , Cell , 184(8): 1971-1989",
+      "year": "2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33826908",
+      "ok": false,
+      "path": null,
+      "score": 12
+    },
+    {
+      "title": ", Rewiring Endogenous Bioelectric Circuits in the Xenopus laevis Embryo Model , in M",
+      "year": "2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33340356",
+      "ok": false,
+      "path": null,
+      "score": 8
+    },
+    {
+      "title": ", Epigenetic control of myeloid cells behavior by Histone Deacetylase Activity (HDAC) during tissue and organ regeneration in Xenopus laevis , Developmental and Comparative Immunology , 114: 103840",
+      "year": "2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32858087",
+      "ok": false,
+      "path": null,
+      "score": 20
+    },
+    {
+      "title": ", How Do Living Systems Create Meaning? , Philosophies , 5(4): 36",
+      "year": "2020",
+      "url": "https://www.mdpi.com/2409-9287/5/4/36",
+      "ok": false,
+      "path": null,
+      "score": 6
+    },
+    {
+      "title": ", Nervous System and Tissue Polarity Dynamically Adapt to New Morphologies in Planaria , Developmental Biology , 467 (1-2): 51-65 [cover]",
+      "year": "2020",
+      "url": "https://www.biorxiv.org/content/10.1101/815688v1",
+      "ok": false,
+      "path": null,
+      "score": 9
+    },
+    {
+      "title": ", A 3D tissue model of traumatic brain injury with excitotoxicity that is inhibited by chronic exposure to gabapentinoids , Biomolecules , 10(8): 1196",
+      "year": "2020",
+      "url": "https://www.mdpi.com/2218-273X/10/8/1196",
+      "ok": false,
+      "path": null,
+      "score": 13
+    },
+    {
+      "title": ", Bioelectrical Coupling of Single-Cell States in Multicellular Systems , Journal of Physical Chemistry Letters , 11(9): 3234-3241",
+      "year": "2020",
+      "url": "https://drmichaellevin.org/pubs.acs.org/doi/10.1021/acs.jpcb.9b01717",
+      "ok": false,
+      "path": null,
+      "score": 9
+    },
+    {
+      "title": ", Eya2 promotes cell cycle progression by regulating DNA damage response during vertebrate limb regeneration , eLIFE , 9: e51217",
+      "year": "2020",
+      "url": "https://elifesciences.org/articles/51217",
+      "ok": false,
+      "path": null,
+      "score": 15
+    },
+    {
+      "title": ", Scalable sim-to-real transfer of soft robot designs , Proceedings of the 3rd IEEE International Conference on Soft Robotics (RoboSoft 2020) , p. 359-366",
+      "year": "2020",
+      "url": "https://arxiv.org/pdf/1911.10290.pdf",
+      "ok": true,
+      "path": "levin_archive\\papers\\2020_Kriegman_Scalable_sim_to_real_transfer_of_soft_robot.pdf",
+      "score": 8
+    },
+    {
+      "title": ", Defined extracellular ionic solutions to study and manipulate the cellular resting membrane potential , Biology Open , 9(1): bio048553",
+      "year": "2020",
+      "url": "https://www.biorxiv.org/content/10.1101/785444v1",
+      "ok": false,
+      "path": null,
+      "score": 10
+    },
+    {
+      "title": ", Synchronization of Bioelectric Oscillations in Networks of Nonexcitable Cells: From Single-Cell to Multicellular States , Journal of Physical Chemistry B , 123(18): 3924-3934 [cover]",
+      "year": "2019",
+      "url": "https://drmichaellevin.org/pubs.acs.org/doi/10.1021/acs.jpcb.9b01717",
+      "ok": false,
+      "path": null,
+      "score": 19
+    },
+    {
+      "title": ", Ion channel and neurotransmitter modulators as electroceutical approaches to the control of cancer , Current Pharmaceutical Design , 23(32): 4827-4841",
+      "year": "2017",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6340161/pdf/CPD-23-4827.pdf",
+      "ok": false,
+      "path": null,
+      "score": 13
+    },
+    {
+      "title": ", Introduction to provocative questions in Left-Right asymmetry , Philosophical Transactions of the Royal Society B , 371(1710): 20150399",
+      "year": "2016",
+      "url": "http://rstb.royalsocietypublishing.org/content/371/1710/20150399",
+      "ok": false,
+      "path": null,
+      "score": 13
+    },
+    {
+      "title": ", From cytoskeletal dynamics to organ asymmetry: a nonlinear, regulative pathway underlies left-right patterning , Philosophical Transactions of the Royal Society B , 371(1710): 20150409 [cover]",
+      "year": "2016",
+      "url": "http://rstb.royalsocietypublishing.org/content/371/1710/20150409",
+      "ok": false,
+      "path": null,
+      "score": 19
+    },
+    {
+      "title": ", Top-down models in biology: explanation and control of complex living systems above the molecular level , Journal of the Royal Society Interface , 13(124): 20160555",
+      "year": "2016",
+      "url": "http://rsif.royalsocietypublishing.org/content/13/124/20160555.abstract",
+      "ok": false,
+      "path": null,
+      "score": 18
+    },
+    {
+      "title": ", Computational discovery and in vivo validation of hnf4 as a regulatory gene in planarian re-generation , Bioinformatics , 32(17): 2681-2685",
+      "year": "2016",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/27166245",
+      "ok": false,
+      "path": null,
+      "score": 12
+    },
+    {
+      "title": ", Knowing one's place: a free energy approach to pattern regulation , Journal of the Royal Society Interface , 12(105): 20141383",
+      "year": "2015",
+      "url": "http://rsif.royalsocietypublishing.org/cgi/content/full/rsif.2014.1383?ijkey=bBY4bsKkozjqPW4&keytype=ref",
+      "ok": false,
+      "path": null,
+      "score": 14
+    },
+    {
+      "title": ", Design of a flexible component gathering algorithm forconverting cell-based models to graph representations for use inevolutionary search , BMC Bioinformatics , 15(1): 178",
+      "year": "2014",
+      "url": "http://www.biomedcentral.com/1471-2105/15/178",
+      "ok": false,
+      "path": null,
+      "score": 17
+    },
+    {
+      "title": ", Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range , Oncotarget , 5(10): 3287-3306 [cover]",
+      "year": "2014",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/24830454",
+      "ok": false,
+      "path": null,
+      "score": 15
+    },
+    {
+      "title": ", A linear-encoding model explains the variability of the target morphology in regeneration , Journal of the Royal Society Interface , 11(92): 20130918",
+      "year": "2014",
+      "url": "http://rsif.royalsocietypublishing.org/cgi/reprint/rsif.2013.0918?ijkey=r6H7rxetYCz9r9k&keytype=ref",
+      "ok": false,
+      "path": null,
+      "score": 13
+    },
+    {
+      "title": ", Endogenous bioelectric cues as morphogenetic signals in vivo , Chapter 15 in D",
+      "year": "2014",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4267524",
+      "ok": false,
+      "path": null,
+      "score": 3
+    },
+    {
+      "title": ", V-ATPase maintains neural stem cells in the developing mouse cortex , in S",
+      "year": "2014",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/21126173?dopt=Abstract",
+      "ok": false,
+      "path": null,
+      "score": 8
+    },
+    {
+      "title": "Bioelectric modulation of wound healing in a 3D in vitro model of tissue-engineered bone , Biomaterials , 34(28): 6695-705",
+      "year": "2013",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/23764116",
+      "ok": false,
+      "path": null,
+      "score": 12
+    },
+    {
+      "title": ", Depolarization Alters Phenotype, Maintains Plasticity of Predifferentiated Mesenchymal Stem Cells , Tissue Engineering Part A , 19(17-18): 1889-1908",
+      "year": "2013",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/23738690",
+      "ok": false,
+      "path": null,
+      "score": 14
+    },
+    {
+      "title": ", Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis , Development , 139(2): 313-323",
+      "year": "2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22159581",
+      "ok": false,
+      "path": null,
+      "score": 13
+    },
+    {
+      "title": ", The H(+) vacuolar ATPase maintains neural stem cells in the developing mouse cortex , Stem Cells and Development , 20(5): 843-850",
+      "year": "2011",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/21126173?dopt=Abstract",
+      "ok": false,
+      "path": null,
+      "score": 12
+    },
+    {
+      "title": ", Histone deacetylase activity is necessary for left-right patterning during vertebrate development , BMC Developmental Biology , 11: 29 PubMed |",
+      "year": "2011",
+      "url": "http://www.biomedcentral.com/1471-213X/11/29/abstract",
+      "ok": false,
+      "path": null,
+      "score": 14
+    },
+    {
+      "title": ", The ATP-sensitive K+-channel (KATP) controls early left-right patterning in Xenopus and chick embryos , Developmental Biology , 346(1): 39-53",
+      "year": "2010",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/20643119",
+      "ok": false,
+      "path": null,
+      "score": 15
+    },
+    {
+      "title": ", BioDome regenerative sleeve for biochemical and biophysical stimulation of tissue regeneration , Medical Engineering and Physics , 32(9): 1065-1073",
+      "year": "2010",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/20708956",
+      "ok": false,
+      "path": null,
+      "score": 13
+    },
+    {
+      "title": ", Far from solved: a perspective on what we know about early mechanisms of left-right asymmetry , Developmental Dynamics , 239(12): 3131-3146 [cover]",
+      "year": "2010",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2597074",
+      "ok": false,
+      "path": null,
+      "score": 5
+    },
+    {
+      "title": ", Molecular mechanisms establishing consistent left-right asymmetry during vertebrate embryogenesis , in I",
+      "year": "2009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18160269/",
+      "ok": false,
+      "path": null,
+      "score": 5
+    },
+    {
+      "title": ", KCNQ1 and KCNE1 K+ channel components are involved in early left-right patterning in Xenopus embryos , Cellular Physiology and Biochemistry , 21(5-6): 357-372",
+      "year": "2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18453744/",
+      "ok": false,
+      "path": null,
+      "score": 16
+    },
+    {
+      "title": ", Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells , PLoS One , 3(11): e3737",
+      "year": "2008",
+      "url": "http://www.plosone.org/article/fetchObjectAttachment.action?uri=info%3Adoi%2F10.1371%2Fjournal.pone.0003737&representation=PDF",
+      "ok": false,
+      "path": null,
+      "score": 12
+    },
+    {
+      "title": ", H,K-ATPase protein localization and Kir4.1 function reveal concordance of three axes during early determination of left-right asymmetry , Mechanisms of Development , 125(3-4): 353-372",
+      "year": "2007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18160269/",
+      "ok": false,
+      "path": null,
+      "score": 20
+    },
+    {
+      "title": ", Left-right patterning from the inside out: widespread evidence for intracellular control , BioEssays , 29(3): 271-287",
+      "year": "2007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17295291/",
+      "ok": false,
+      "path": null,
+      "score": 12
+    },
+    {
+      "title": ", Gap junctional communication in morphogenesis , Progress in Biophysics and Molecular Biology , 94(1-2): 186-206",
+      "year": "2007",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/17481700",
+      "ok": false,
+      "path": null,
+      "score": 10
+    },
+    {
+      "title": ", Gap junctions provide new links in left-right patterning , Cell , 129(4): 645-647",
+      "year": "2007",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/17512395",
+      "ok": false,
+      "path": null,
+      "score": 12
+    },
+    {
+      "title": ", Evidence for the regulation of left-right asymmetry in Ciona intestinalis by ion flux , Developmental Dynamics , 235(6): 1543-1553",
+      "year": "2006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16586445/",
+      "ok": false,
+      "path": null,
+      "score": 14
+    },
+    {
+      "title": ", Automated Analysis of Behavior: A Computer-Controlled System for Drug Screening and the Investigation of Learning , Journal of Neurobiology , 66(9): 977-990",
+      "year": "2006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16779826/",
+      "ok": false,
+      "path": null,
+      "score": 14
+    },
+    {
+      "title": ", Mathematical Model of Morphogen Electrophoresis through Gap Junctions , Developmental Dynamics , 235(8): 2144-2159",
+      "year": "2006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16786594/",
+      "ok": false,
+      "path": null,
+      "score": 12
+    },
+    {
+      "title": ", Inverse Drug Screens: a rapid and inexpensive method for implicating molecular targets , Genesis , 44(11): 530-540",
+      "year": "2006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17078061/",
+      "ok": false,
+      "path": null,
+      "score": 12
+    },
+    {
+      "title": ", Asymmetric expression of Syndecan-2 in early chick embryogenesis , Gene Expression Patterns , 5(4): 525-528",
+      "year": "2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15749081/",
+      "ok": false,
+      "path": null,
+      "score": 10
+    },
+    {
+      "title": ", Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos , Current Biology , 15(9): 794-803",
+      "year": "2005",
+      "url": "https://drmichaellevin.org/publications/documents/2005DevNeurosci.pdf",
+      "ok": true,
+      "path": "levin_archive\\papers\\2005_Fukumoto_Serotonin_signaling_is_a_very_early_step_in.pdf",
+      "score": 11
+    },
+    {
+      "title": ", Left-Right asymmetry and the chick embryo , Seminars in Cell & Developmental Biology , 9(1): 67-76",
+      "year": "1998",
+      "url": "https://drmichaellevin.org/publications/documents/2001AnnualReviewsCDB.pdf",
+      "ok": true,
+      "path": "levin_archive\\papers\\1998_Levin_Left_Right_asymmetry_and_the_chick_embryo_Seminars.pdf",
+      "score": 8
+    },
+    {
+      "title": ", Creating graphics with mathematical functions , The Dec Professional , 4(6): 32-39",
+      "year": "1985",
+      "url": "https://thoughtforms.life/wp-content/uploads/2025/12/Dec-Professional-functions-paper.pdf",
+      "ok": false,
+      "path": null,
+      "score": 6
+    }
+  ]
+}

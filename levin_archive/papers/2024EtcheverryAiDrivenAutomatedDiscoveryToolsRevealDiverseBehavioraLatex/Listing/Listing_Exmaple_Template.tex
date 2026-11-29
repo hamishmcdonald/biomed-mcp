@@ -1,0 +1,76 @@
+
+
+\begin{lstlisting}[float=ht, language=diff, label=template_1, frame=lrtb, linewidth=.46\textwidth, 
+xleftmargin=.02\textwidth,
+caption={An abstract template used by Seader\cite{zhang2022Seader}}, captionpos=b,]
+\\ Abstract Template
+MessageDigest.getInstance($sl); 
+\\ Operation Set for $sl
+insecureset={MD2, MD5, SHA-1}; 
+secureset={SHA-256};
+\end{lstlisting}
+
+Second, abstract templates are, in general, not applicable even to the same type of vulnerabilities. 
+Listing \ref{template_2} presents an abstract template for fixing the NULL Pointer Dereference (NPD) vulnerability by adding a NULL check, where \texttt{obj} should be replaced with the variable causing NPD. Listing \ref{CVE-2017-13710} presents a developer-crafted patch to CVE-2017-13710 (NPD vulnerability), where the fix includes a resource release operation (Line 16). When applying this abstract template to fix CVE-2017-13710, the fix only adds a \texttt{return} statement under the if-condition, causing the missing resource release operation to execute prior to the execution of the \texttt{return} statement and thus a failure in fixing the vulnerability.
+
+
+\begin{lstlisting}[float=ht, language=diff, linewidth=.46\textwidth, 
+xleftmargin=.02\textwidth,
+label=template_2, frame=lrtb, caption={An abstract template used by VFix\cite{xu2019vfix}}, captionpos=b, linebackgroundcolor={%
+                        \ifnum\value{lstnumber}>1
+                            \ifnum\value{lstnumber}<5
+                                \color{green!20}
+                            \fi
+                        \fi}
+                        ,]
+\\ Add NULL pointer check to avoid NPD 
++ if (obj == null){
++     return ;
++ }
+\end{lstlisting}
+
+
+\begin{lstlisting}[float=ht, language=diff, linewidth=.46\textwidth, 
+xleftmargin=.02\textwidth,
+label=CVE-2017-13710, frame=lrtb, caption={A patch for CVE-2017-13710}, captionpos=b, numbers=left,
+linebackgroundcolor={%
+                        \ifnum\value{lstnumber}>4
+                            \ifnum\value{lstnumber}<6
+                                \color{red!20}
+                            \fi
+                        \fi
+                        \ifnum\value{lstnumber}>5
+                            \ifnum\value{lstnumber}<7
+                                \color{green!20}
+                            \fi
+                        \fi
+                        \ifnum\value{lstnumber}>9
+                            \ifnum\value{lstnumber}<20
+                                \color{green!20}
+                            \fi
+                        \fi}
+]
+@@ -742,12 +742,22 @@ setup_group (bfd *abfd, Elf_Internal_Shdr *hdr, asection *newsect)
+    {
+      Elf_Internal_Shdr *shdr = elf_tdata (abfd)->group_sect_ptr[i];
+      Elf_Internal_Group *idx;
+-     unsigned int n_elt;
++     bfd_size_type n_elt;
+      if (shdr == NULL)
+        continue;
+      idx = (Elf_Internal_Group *) shdr->contents;
++     if (idx == NULL || shdr->sh_size < 4)
++       {
++         /* See PR 21957 for a reproducer.  */
++         /* xgettext:c-format */
++         _bfd_error_handler (_("%B: group section '%A' has no contents"),
++                 abfd, shdr->bfd_section);
++         elf_tdata (abfd)->group_sect_ptr[i] = NULL;
++         bfd_set_error (bfd_error_bad_value);
++         return FALSE;
++       }
+      n_elt = shdr->sh_size / 4;
+      /* Look through this group's sections to see if current
+\end{lstlisting}
+
+

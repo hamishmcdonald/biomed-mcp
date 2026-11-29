@@ -1,0 +1,121 @@
+\begin{table*}[!htbp]
+    \centering
+    \caption{Comparison between \textsc{Vul4C}, our benchmark dataset, and existing C/C++ vulnerability datasets}
+    \label{tab: Comparison of our evaluation dataset with existing vulnerability datasets}
+    \footnotesize
+    \begin{threeparttable}
+    \resizebox{\textwidth}{!}{
+    \begin{tabular}{|l|c c c : c : c|c|c|c c|c|c|c|}
+    \hline
+       {\bf{Dataset\tnote{1}}} & \#Software & \#Vulnerabilities & \#CWE types & \#Exploits & \#Patch & Fidelity & Granularity & VTIIC\tnote{2} & VTORC\tnote{3} & Ground truth\tnote{4} & Testability\tnote{5} \\ \hline
+       
+        SATE IV\cite{okun2013report} 
+        & --                & 41,171            & 116               
+        & 0                 & 0
+        & Synthesized       & Function           
+        & 0$\%$             & 0$\%$             & 0$\%$ (0/41,171)
+        & 0$\%$ (0/41,171)         
+        \\ \hline
+  
+        CVEfixes\cite{bhandari2021cvefixes} 
+        & 563               & 3,543            & 133   
+        & 0                 & 3,574  
+        & Real-world        & File        
+        & 0$\%$             & 0$\%$             & 0$\%$ (0/3,543)
+        & 0$\%$ (0/3,543)          
+        \\ \hline
+        
+        Big-Vul\cite{fan2020ac} 
+        & 348               & 3,754             & 91
+        & 0                 & 4,432 
+        & Real-world        & File        
+        & 0$\%$             & 0$\%$             & 0$\%$ (0/3,754) 
+        & 0$\%$ (0/3,754)         
+        \\ \hline
+
+
+        CrossVul\cite{nikitopoulos21crossvul} 
+        & 388               & 2,167              & 100              
+        & 0                 & 2,379
+        & Real-world        & File           
+        & 0$\%$             & 0$\%$             & 0$\%$ (0/2,167)
+        & 0$\%$ (0/2,167)         
+        \\ \hline
+
+        DiverseVul\cite{chen23diversevul} 
+        & 1,179              & 2,957              & 128  
+        & 0                 & 7,514  
+        & Real-world        & Function        
+        & 0$\%$             & 0$\%$             & 0$\%$ (0/2,957)
+        & 0$\%$ (0/2,957)     
+        \\ \hline
+
+        MegaVul\cite{ni24megavul}   
+        & 1,062              & 8,476             & 176               
+        & 0                 & 9,288
+        & Real-world        & Function           
+        & 0$\%$             & 0$\%$             & 0$\%$ (0/8,476)
+        & 0$\%$ (0/8,476)         
+        \\ \hline
+       
+        ReposVul\cite{wang24reposvul} 
+        & 601               & 4,196            & 151
+        & 0                 & 4,699 
+        & Real-world        & Repository       
+        & 0$\%$           & 0$\%$             & 0$\%$ (0/4,196)     
+        & 0$\%$ (0/4,196)            
+        \\ \hline 
+        
+        CB-REPAIR\cite{pinconschi2021comparative} \tnote{6} 
+        & 55                & 55                & 36
+        & 55                & 0 
+        & Synthesized       & Program       
+        & 100$\%$           & 0$\%$             & 0$\%$ (0/55)     
+        & 100$\%$ (55/55)            
+        \\ \hline 
+        
+        ExtractFix\cite{gao2021extractfix}   
+        & 6                 & 23                & 9  
+        & 20                & 23  
+        & Real-world        & Program        
+        & 100$\%$           & 100$\%$           & 87$\%$ (20/23)
+        & 0$\%$ (0/23)            
+        \\ \hline
+        
+        VulnLoc \cite{shen2021vulnloc} 
+        & 10                & 36               & 10   
+        & 36                & 36 
+        & Real-world        & Program          
+        & 100$\%$           & 100$\%$          & 100$\%$ (36/36)
+        & 0$\%$ (0/36)             
+        \\ \hline
+
+        LinuxFlaw \cite{mu2018linuxflaw} 
+        & 124               & 291             & 17   
+        & 332               & 105
+        & Real-world        & Program          
+        & 62.5$\%$          & 62.5$\%$        & 34$\%$ (100/291)
+        & 0$\%$ (0/291)             
+        \\ \hline
+
+
+        {\bf{\textsc{Vul4C}}} 
+        & \textbf{23}       & \textbf{144}     & \textbf{19}   
+        & \bf{144}          & \bf{144}
+        & Real-world        & Program         
+        & 100$\%$           & 100$\%$          & 100$\%$ (144/144) 
+        & 47$\%$ (68/144)         
+        \\ \hline
+    \end{tabular}
+    }
+    \begin{tablenotes}
+        \scriptsize
+        \item[1] For vulnerability datasets containing examples of multiples languages, we only report the statistics associated with C/C++ vulnerabilities.
+        \item[2] VTIIC: Vulnerability-Triggering Input Information Coverage, namely the \% of vulnerabilities in the dataset that come with information on how to trigger a vulnerability.
+        \item[3] VTORC: Vulnerability-Triggering Output Results Coverage, namely the \% of vulnerabilities in the dataset that come with post-exploitation output information.
+        \item[4] Ground truth is the \% of vulnerabilities in the vulnerability dataset with exploit, patch, vulnerability-triggering input information, and vulnerability-triggering output results.
+        \item[5] Testability means the \% of vulnerabilities in the vulnerability dataset that come with test cases. % or test modules.
+        \item[6] CB-REPAIR only provides vulnerable programs but not the number of vulnerabilities in each program, forcing us to count \#Vulnerabilities and \#Exploits as \#Software.
+     \end{tablenotes}
+    \end{threeparttable}
+\end{table*}

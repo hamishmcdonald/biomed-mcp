@@ -1,0 +1,57 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%                                                                       %%%
+%%% PROJECT STRUCTURE:                                                    %%%
+%%%                                                                       %%%
+%%%  - `manuscript.tex`:     MAIN FILE & CONTENT                          %%%
+%%%  - `preamble.tex`:       TITLE & AUTHOR NAMES/AFFILIATIONS            %%%
+%%%  - `references.bib`:     LITERATURE DATABASE in BibTex format         %%%
+%%%  - `supporting.tex`:     (Optional) SUPPORTING INFORMATION (SI) FILE  %%%
+%%%  - `media` directory:    IMAGE/MEDIA FOLDER                           %%%
+%%%  - `journal` directory:  Folder for JOURNAL COMMUNICATION             %%%
+%%%  - `latexmkrc`:          script required for cross-referencing of SI  %%%
+%%%  - `cleanup.sh`:         shell-script to cleanup latex files          %%%
+%%%  - `.gitignore`:         FILE IDENTIER WHICH ARE IGNORED FROM GIT     %%%
+%%%                                                                       %%%
+%%%  ---                                                                  %%%
+%%%                                                                       %%%
+%%%  COMPILE WITH                                                         %%%
+%%%  > latexmk manuscript.tex                                             %%%
+%%%                                                                       %%%
+%%%  CLEANUP WITH                                                         %%%
+%%%  > bash cleanup.sh [all]                                              %%%
+%%%                                                                       %%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% DOCUMENT TITLE   %%%%%%%%%%%%%%%%%%%    
+\newcommand{\mytitle}{Neuroevolution of Decentralized Decision-Making in N-Bead Swimmers Leads to Scalable and Robust Collective Locomotion}
+%\newcommand{\mytitle}{Emergent Navigation Policies through Decentralized Decision-Making in Microswimmers}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% First AUTHOR   %%%%%%%%%%%%%%%%%%%%%
+\author{Benedikt Hartl}
+\affiliation{Institute for Theoretical Physics, TU Wien, Austria}
+\affiliation{Allen Discovery Center at Tufts University, Medford, MA, 02155, USA}
+\email{hartl.bene.research@gmail.com}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% AUTHOR #2   %%%%%%%%%%%%%%%%%%%%%%%%
+\author{Michael Levin}
+\affiliation{Allen Discovery Center at Tufts University, Medford, MA, 02155, USA}
+\affiliation{Wyss Institute for Biologically Inspired Engineering at Harvard University, Boston, MA, 02115, USA}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% LAST AUTHOR   %%%%%%%%%%%%%%%%%%%%%%    
+\author{Andreas Zöttl}
+\affiliation{Faculty of Physics, University of Vienna, Austria}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% DATE   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\date{\today}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

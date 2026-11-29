@@ -1,0 +1,20 @@
+\begin{table*}[!htbp]
+    \centering
+    \footnotesize
+    \caption{Evaluation results of APR tools for generating vulnerability patches}
+    \label{tab: Evaluation results of APR tools for generating vulnerability patches}
+    \begin{tabular}{{|l|c|c|c|c|}}
+        \hline
+        \multirow{2}{*}{\bf Tool}    & \multicolumn{2}{c|}{\bf C/C++}             &\multicolumn{2}{c|}{\bf Java}     \\ \cline{2-5}
+        ~                            & CquenceR \cite{zhang2022Seader} & NTR \cite{chi2023seqtrans}  & ThinkRepair\cite{yin2024thinkrepair}       &SRepair\cite{xiang2024srepair}             \\ \hline
+        {\bf Patch restoration rate} & 100.0\% (2600/2600)                   & 100.0\% (2550/2550)                  & 100\% (1619/1619)        & 100\% (2963/2963)  \\ \hline
+         {\bf Patch compilation rate} & 28.1\% (731/2600)                     & 71.5\% (1822/2550)                   & 53.1\% (859/1619)
+        & 62.6\% (1855/2963)  \\ \hline
+        {\bf Test pass rate}         & 4.2\% (110/2600)                     & 8.2\% (208/2550)                       & 4.9\%(79/1619)
+        & 9.2\% (273/2963)   \\ \hline
+        {\bf Consistency rate}       & 1.9\% (1/52)                    & 11.8\% (6/51)                      & 6.1\%(2/33)
+        & 6.3\% (4/63)        \\ \hline
+        {\bf Success rate}           & 1.9\% (1/52)                    & 15.7\% (8/51)                      & 18.2\% (6/33)
+        &14.3\% (9/63)        \\ \hline
+    \end{tabular}
+\end{table*}

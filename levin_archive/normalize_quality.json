@@ -1,0 +1,232 @@
+{
+  "count": 468,
+  "by_quality": {
+    "ok": 439,
+    "warn": 2,
+    "fail": 27
+  },
+  "fail_count": 23,
+  "fail": [
+    {
+      "title": "A pro-reparative bioelectronic device for controlled delivery of ions and biomolecules , Wound Rep Reg , 1-11",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2024",
+      "doi": "10.1111/wrr.13191",
+      "file": "2024_Asefifeyzabadi_A_pro_reparative_bioelectronic_device_for_controlled_delivery_markdown_11wrr13191.md",
+      "bytes": 477
+    },
+    {
+      "title": "Adversarial Reprogramming of Neural Cellular Automata: a robustness investigation",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2021",
+      "doi": "10.23915/distill.00027.004",
+      "file": "2021_Randazzo_Adversarial_Reprogramming_of_Neural_Cellular_Automata_a_robustness_markdown_ll00027004.md",
+      "bytes": 424
+    },
+    {
+      "title": "Artificial Intelligences: A Bridge Toward Diverse Intelligence and Humanity's Future , Advanced Intelligent Systems",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2025",
+      "doi": "10.1002/aisy.202401034",
+      "file": "2025_Levin_Artificial_Intelligences_A_Bridge_Toward_Diverse_Intelligence_and_markdown_y202401034.md",
+      "bytes": 485
+    },
+    {
+      "title": "Asymmetry of Body and Brain: Embryological and Twin Studies",
+      "reason": "Extracted text does not match expected title (wrong/bad file)",
+      "format": "pdf",
+      "year": "2001",
+      "doi": "",
+      "file": "2001_Levin_Asymmetry_of_Body_and_Brain_Embryological_and_Twin_pdf_and_Twin.md",
+      "bytes": 34698
+    },
+    {
+      "title": "Automated Shapeshifting for Function Recovery in Damaged Robots",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "latex",
+      "year": "2019",
+      "doi": "",
+      "file": "2019_Kriegman_Automated_Shapeshifting_for_Function_Recovery_in_Damaged_Robots_latex_ob_latex.md",
+      "bytes": 375
+    },
+    {
+      "title": "Bioelectrical Interfaces Beyond Excitable Cells: Cancer, Aging, and Gene Expression Modulation",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2026",
+      "doi": "10.1002/admi.202500999",
+      "file": "2026_Cadinu_Bioelectrical_Interfaces_Beyond_Excitable_Cells_Cancer_Aging_and_markdown_i202500999.md",
+      "bytes": 444
+    },
+    {
+      "title": "Biological underpinnings for lifelong learning machines",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2022",
+      "doi": "",
+      "file": "2022_Kudithipudi_Biological_underpinnings_for_lifelong_learning_machines_Nature_Machine_markdown_nes_Natu.md",
+      "bytes": 1401
+    },
+    {
+      "title": "Cognition all the way down 2.0: neuroscience beyond neurons in the diverse intelligence era",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2025",
+      "doi": "10.1007/s11229-025-05319-6",
+      "file": "2025_Chis-Ciure_Cognition_all_the_way_down_2_0_neuroscience_markdown_9025053196.md",
+      "bytes": 429
+    },
+    {
+      "title": "Dynamic structure discovery and repair for 3D cell assemblages",
+      "reason": "Extracted text does not match expected title (wrong/bad file)",
+      "format": "pdf",
+      "year": "2016",
+      "doi": "",
+      "file": "2016_Ferreira_Dynamic_structure_discovery_and_repair_for_3D_cell_pdf__3D_cell.md",
+      "bytes": 33695
+    },
+    {
+      "title": "How Groups of Cells Cooperate to Build Organs and Organisms",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2020",
+      "doi": "",
+      "file": "2020_Levin_How_Groups_of_Cells_Cooperate_to_Build_Organs_markdown_d_Organs.md",
+      "bytes": 336
+    },
+    {
+      "title": "How to understand cells, tissues and organisms as agents with agendas",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2020",
+      "doi": "",
+      "file": "2020_Levin_How_to_understand_cells_tissues_and_organisms_as_markdown_nisms_as.md",
+      "bytes": 359
+    },
+    {
+      "title": "Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2026",
+      "doi": "10.3390/philosophies11050161",
+      "file": "2026_Levin_Ingressing_Minds_Causal_Non_Physical_Patterns_In_Form_markdown_es11050161.md",
+      "bytes": 450
+    },
+    {
+      "title": "Microfluidic Platform to Study Intercellular Connectivity Through on-Chip Electrical Impedance Measurement",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2017",
+      "doi": "",
+      "file": "2017_Dungan_Microfluidic_Platform_to_Study_Intercellular_Connectivity_Through_on_markdown_ivity_Th.md",
+      "bytes": 446
+    },
+    {
+      "title": "Modular cognition",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2022",
+      "doi": "",
+      "file": "2022_Levin_Modular_cognition_markdown_ys_cover.md",
+      "bytes": 242
+    },
+    {
+      "title": "Nested Selves: Self-Organization and Shared Markov Blankets in Prenatal Development in Humans , Topics in Cognitive Scie",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2023",
+      "doi": "10.1111/tops.12717",
+      "file": "2023_Ciaunica_Nested_Selves_Self_Organization_and_Shared_Markov_Blankets_markdown_1tops12717.md",
+      "bytes": 498
+    },
+    {
+      "title": "Reservoir Computing for Pattern Recognition and Time-Series Prediction Based on Nanofluidic Negative Differential Resist",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2026",
+      "doi": "10.1155/int/4602147",
+      "file": "2026_Portillo_Reservoir_Computing_for_Pattern_Recognition_and_Time_Series_markdown_int4602147.md",
+      "bytes": 502
+    },
+    {
+      "title": "Scalable sim-to-real transfer of soft robot designs",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "latex",
+      "year": "2020",
+      "doi": "",
+      "file": "2020KriegmanScalableSimToRealTransferOfSoftRobotLatex_ot_latex.md",
+      "bytes": 334
+    },
+    {
+      "title": "Scale invariant robot behavior with fractals",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "latex",
+      "year": "2021",
+      "doi": "10.15607/RSS.2021.XVII.059",
+      "file": "2021_Kriegman_Scale_invariant_robot_behavior_with_fractals_Robotics_Science_latex_021xvii059.md",
+      "bytes": 505
+    },
+    {
+      "title": "Self-classifying MNIST Digits Achieving Distributed Coordination with Neural Cellular Automata",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2020",
+      "doi": "10.23915/distill.00027.002",
+      "file": "2020_Randazzo_Self_classifying_MNIST_Digits_Achieving_Distributed_Coordination_with_markdown_ll00027002.md",
+      "bytes": 450
+    },
+    {
+      "title": "Self-organising Textures: Neural Cellular Automata Model of Pattern Formation",
+      "reason": "Extracted text does not match expected title (wrong/bad file)",
+      "format": "pdf",
+      "year": "2021",
+      "doi": "10.23915/distill.00027.003",
+      "file": "2021_Niklasson_Self_organising_Textures_Neural_Cellular_Automata_Model_of_pdf_ll00027003.md",
+      "bytes": 57509
+    },
+    {
+      "title": "Synthetic morphology with agential materials",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2023",
+      "doi": "",
+      "file": "2023_Davies_Synthetic_morphology_with_agential_materials_Nature_Reviews_Bioengineering_markdown__Reviews.md",
+      "bytes": 2935
+    },
+    {
+      "title": "What Lives? A meta-analysis of diverse opinions on the definition of life",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2026",
+      "doi": "10.1007/s13752-026-00544-9",
+      "file": "2026_Bender_What_Lives_A_meta_analysis_of_diverse_opinions_markdown_2026005449.md",
+      "bytes": 392
+    },
+    {
+      "title": "von Willebrand Factor D and EGF Domains is an evolutionarily conserved and required feature of blastemas capable of mult",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2020",
+      "doi": "10.1111/ede.12332",
+      "file": "2020_Leigh_von_Willebrand_factor_D_and_EGF_domains_is_markdown_11ede12332.md",
+      "bytes": 3650
+    }
+  ],
+  "warn": [
+    {
+      "title": "Left-right asymmetry in vertebrate embryogenesis",
+      "reason": "Few section headings for file size",
+      "format": "pdf",
+      "file": "1997_Levin_Left_right_asymmetry_in_vertebrate_embryogenesis_BioEssays_19_pdf_Essays_1.md"
+    },
+    {
+      "title": "Twinning and embryonic left-right asymmetry",
+      "reason": "Few section headings for file size",
+      "format": "pdf",
+      "file": "1999_Levin_Twinning_and_embryonic_left_right_asymmetry_Laterality_4_pdf_rality_4.md"
+    }
+  ]
+}

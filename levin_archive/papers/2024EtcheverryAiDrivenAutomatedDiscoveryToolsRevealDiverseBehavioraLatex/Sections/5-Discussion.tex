@@ -1,0 +1,41 @@
+%-------------------------------------------------------------------------------
+\section{Future Research Directions}
+\label{section: discussion}
+%-------------------------------------------------------------------------------
+
+
+\noindent{\bf Direction 1: Developing effective vulnerability analysis techniques for patch generation}.
+Table \ref{tab: AVR-Comparison} shows that many AVR tools lack the support of competent vulnerability analysis.
+Many learning-based patch generation methods \cite{chen2023vrepair, fu2022vulrepair, fu2024vqm, zhou2024vulmaster, chi2023seqtrans} attempt to avoid vulnerability analysis and will inevitably fail;
+in contrast, semantics-based patch generation methods intend to leverage vulnerability analysis and often result in high-quality patches (e.g., a higher patch compilation rate and a higher test pass rate as shown in Table \ref{tab: Evaluation results of passing rate during patch validation}).
+%representing the right research direction.
+Thus, future research should strive to design better
+automated vulnerability analysis techniques.
+Notably, some vulnerability detection and analysis methods, such as root cause analysis \cite{park2024benzene, xu2024racing} and learning-based detection \cite{li2021vuldeelocator, mirsky2023vulchecker},
+have made significant progress in identifying fix locations.
+
+
+\noindent{\bf Direction 2: Integrating multiple AVR methods}.
+Since different AVR methods have their own strengths and weaknesses, it is possible to take advantage of their strengths, such as: (i) search-based methods can generate patches with a high test pass rate when guided by objectives (e.g., test pass rate); (ii) template-based patch generation methods can use matching or similarity techniques to deal with simple vulnerabilities, such as integer overflow, buffer overflow, and NULL pointer dereference because they are usually patched via type conversion or if-else checks; (iii) semantics-based patch generation methods are more suitable for memory-related vulnerabilities because they can leverage the constraints that are violated by overflows to generate if-else checks, thereby enhancing memory security; and (iv)
+learning-based patch generation methods can be applied to uncommon and complex scenarios, thus incorporating templates into learning-based methods \cite{xia2022less, lin2024one} might overcome the limited generalization capability of template-based methods while mitigating the weakness of random generation used by learning-based methods. 
+
+
+\noindent{\bf Direction 3: Leveraging LLMs to improve the effectiveness of AVR}.
+LLMs with extensive parameters, such as GPT-4, have showed significant value in software security \cite{hou2024survey}, including vulnerability detection \cite{sun2024gptscan}, penetration testing \cite{deng2024pentestgpt}, and fuzzing \cite{meng2024large}. There are also empirical studies \cite{liu2024exploring, pearce2023examining} in AVR that prove their effectiveness in assisting software security.
+LLMs excel in analyzing vulnerability code, such as identifying critical variables and key code snippets to help understand vulnerabilities, and parsing and interpreting documents to learn secure coding practices to support AVR. LLMs can help generate repair suggestions \cite{zhang2024vuladvisor}, which can be used as input to learning-based AVR methods.
+LLMs can interact with external tools in automated analysis and thus vulnerability repair \cite{wu2023autogen}.
+To enhance LLMs in AVR, it is necessary to build a comprehensive vulnerability knowledge base or knowledge graph, which would include essential information such as vulnerability types, historical repair cases, and developer guidelines. Moreover, LLMs can leverage the {\em Retrieval-Augmented Generation} (RAG) technology \cite{lewis2020retrieval} to access and integrate relevant information from the knowledge base and deliver targeted and context-aware solutions. 
+
+
+\noindent{\bf Direction 4: Balancing security and functionality in search-based, semantics-based, and template-based patch generation methods}.
+Most patch generation methods prioritize rapid treatment of known vulnerabilities, often at the expense of preserving a program's functionality. Search-based methods try to balance security and functionality via testing, but may lead to functional impairments because test cases can hardly cover all possible scenarios.
+Semantics-based methods %\cite{shariffdeen2024crashrepair, gao2021extractfix,xu2019vfix} 
+might fix vulnerabilities by adding simple conditional statements, but can cause functionality issues; moreover, developers often prefer nuanced repair strategies, such as refining loop conditions to eliminate vulnerabilities while maintaining a program's functionality. 
+Template-based methods may suffer from the same problem because predefined templates may lack the flexibility in addressing complex logic, diverse coding styles, or novel attack vectors, resulting in ineffective patches or even new security risks. Furthermore, applying templates often requires significant contextual adjustments to avoid the disruption of the other parts of a program, adding complexity to the repair process.
+Future research should emphasize minimizing the impact of repairs on program logic.
+
+\noindent{\bf Direction 5: Designing effective automated vulnerability validation methods}.
+Designing effective automated vulnerability validation methods is a challenge. Although AVR tools have made progress in generating candidate patches, the lack of a robust and efficient validation mechanism remains a significant limitation. As a result, these tools often produce a large number of candidate patches that overwhelm developers in identifying the competent one.
+Moreover, unverified patches may introduce new issues or fail to completely resolve a vulnerability, undermining users' trust in AVR tools \cite{noller2022trust}. Future research should develop advanced and efficient vulnerability validation methods.
+
+

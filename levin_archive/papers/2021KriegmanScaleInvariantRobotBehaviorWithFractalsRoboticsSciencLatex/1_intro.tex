@@ -1,0 +1,89 @@
+\section{Introduction}
+\label{sec:intro}
+
+
+Fractals are ubiquitous in nature 
+% \cite{mandelbrot1982fractal} 
+and increasingly prevalent in artificial structures \cite{puente1996fractal,fan2014fractal}.
+% \cite{jacquin1992image,puente1996fractal,fan2014fractal}.
+Coastlines, rivers, and trees all exhibit self-similar structures---accurate replicas of themselves within themselves.
+Fractals are also prevalent across length scales in animals and cellular structures:
+respiratory and vascular systems, brains \cite{kiselev2003brain}, and DNA \cite{lieberman2009comprehensive}
+all exploit 
+space filling fractal networks.
+% At molecular-size scales, the surfaces of most materials are fractals \cite{avnir1984molecular}.
+% Our bones are fractal all the way to the nanoscale \cite{reznikov2018fractal}. 
+% Fractals abound in the structural organization and modular control of life---from subcellular organelles to cells, tissues, organs, organisms and swarms \cite{von1999modularity,fields2020scale}.
+At the largest known length scale, the universe itself consists of a fractal clustering of spiraling galaxies \cite{wu1999large}.
+However, the ways in which fractals may be useful in robotics is mostly unexplored.
+
+One desirable property of fractals derives from their ability to represent infinite complexity within a compact representation: a simple rule applied to itself, recursively.
+% \cite{mandelbrot1982fractal}.
+\citet{hornby2001evolving} exploited this phenomenon in robotics by evolving branching kinematic chains in simulation and then building physical instances of the most promising designs \cite{hornby2003generative}.
+The resulting robots yielded an order of magnitude more physical elements than any other simulated robots at that time:
+Whereas \citet{sims1994evolving} and \citet{bongard2001repeated}
+evolved simulated robots composed of no more than 14 and 50 parts,
+respectively,
+\citet{hornby2001evolving} utilized Lindenmayer-systems \cite{lindenmayer1968mathematical} to produce branching structures of up to 350 parts.
+
+The ubiquity of self-similar forms in living systems suggests that fractals may confer adaptive benefits
+in addition to reduced descriptive complexity, which could be useful in artificial systems such as robots. 
+One such potential use of fractals in robotics is that self similar structure can, in some cases, result in self similar behavior \cite{khaluf2017scale}. Branching arteries and capillaries maximize efficient blood flow at the macro and micro scales, respectively \cite{mandelbrot1982fractal}. 
+In the gecko, 
+nanoscale spatulae branch from microscale setae, which in turn branch from toes, which in turn branch from feet, and together maximize the probability of adhesion 
+of spatulae, setae, toes, and ultimately the animal itself to vertical surfaces \cite{autumn2000adhesive}.
+However, with the exception of artificial gecko feet \cite{yu2018design} and Moravec and Easudes' hypothetical trillion-fingered Bush Robot \cite{moravec1999fractal}, this particular property of fractals remains unexplored in robotics. Here, we explore whether self similar structure can confer self similar behavior in modular robots.
+
+Conventional robots contain numerous smaller components (legs, wheels, end effectors, servomotors, sensors, battery packs) but these parts are highly specialized, interdependent, and incapable of independent or self-similar behavior. 
+% in contrast to the multi-scale competency of biological architectures \cite{levin2019computational,strassmann2010social}
+Modular robots differ in that they consist of repeated robotic elements that are to some degree self-sufficient, able to behave and survive on their own.
+They often autonomously detach, move about each other, and reattach to reconfigure the robot's overall geometry
+\cite{romanishin20153d,jing2016end,pathak2019learning}.
+% \cite{romanishin20153d}. 
+But robot modules tend to be 
+% indivisible 
+cubes or other simple geometries that do not reprise the shape of the whole robot, unless the robot's overall structure is 
+also a simple geometry (e.g.~a cube of cubes).
+In all cases, the target behavior of a module is, by design, different from that of the whole robot.
+
+\input{0_fig_sponge}
+
+Swarms of hundreds or thousands of individual robots have loosely coupled to form amorphous phototatic aggregates \cite{li2019particle} 
+or moved within a shared shell \cite{savoie2019robot}, 
+however these robots have largely been restricted to cylindrical geometries and 2D interaction in-plane \cite{rubenstein2014programmable}.
+Most robot swarms comprise rigid-bodied electromechanical robots which, in order to be produced in large quantities, are designed to be as simple as possible.
+A consequence of this is that each robot may be more or less behaviorally static (functionless)
+% , or Brownian, 
+in isolation
+\cite{li2019particle,savoie2019robot}.
+
+
+Here, we test whether self-similar forms can facilitate the evolution of 
+% robust 
+scale invariant behavior as follows.
+Shapes of basal robots (e.g.~Fig \ref{fig:teaser}a) are evolved in a voxel-based simulation; each design can be composed with copies of itself, using the same pattern,  indefinitely to realize self-similar form at a range of size scales.
+However, if the desired behavior is lost and needs to be relearned \textit{de novo} at each level of recursion, then training such a system to operate on more than one size scale becomes computationally infeasible.
+Thus, an evolutionary algorithm is here employed to find behaviorally scale-invariant fractal robots:
+% ---
+they must demonstrate similar behavior, normalized for scale, at three different size scales.
+% ---which were then tested for their robustness.
+The results demonstrate that robots with this property can be automatically designed and 
+%, depending on their fractal dimension, are more or less robust to structural errors.
+in some cases, manufactured in reality.
+
+In the first attempts to transfer simulated scale invariant behavior to a physical system,
+computer-generated
+mold designs were 3D printed and then used to rapidly fabricate identical, 
+hollow elastomeric modules that can be  de/pressurized to induce volumetric actuation~\cite{kriegman2020sim2real4designs}.
+Modules behaved in isolation and together when attached to form a fractal soft robot.
+
+Scale invariant fractal design principles could also provide novel solutions to challenges facing \textit{in vitro} bioengineering.
+% and synthetic biology systems.
+One such challenge is the size limit of biobots without vascular systems in which diffusion does not bring sufficient oxygen and other key metabolites beyond approximately 1~mm.
+As proof of principle, we show that ``xenobots'' 
+(motile biological machines built from amphibian stem cells \cite{kriegman2020xenobots,blackiston2021new})
+can be mechanically joined forming permanent multi-individual subunits that do not need vacular systems because they always keep their cells close to an interface with a nutrient medium.
+These subunits can then be stacked and multiplexed to form increasingly large fractal biobots.
+
+
+

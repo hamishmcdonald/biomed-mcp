@@ -1,0 +1,2168 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="advs3717" xml:lang="en" article-type="research-article" dtd-version="1.4"><?da-xref-anchor-style superscripted?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Adv Sci (Weinh)</journal-id><journal-id journal-id-type="iso-abbrev">Adv Sci (Weinh)</journal-id><journal-id journal-id-type="pmc-domain-id">2933</journal-id><journal-id journal-id-type="pmc-domain">advsci</journal-id><journal-id journal-id-type="nlm-id">101664569</journal-id><journal-id journal-id-type="publisher-id">ADVS</journal-id><journal-title-group><journal-title>Advanced Science</journal-title></journal-title-group><issn pub-type="epub">2198-3844</issn><?publisher_abbrev blackwell?><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9475558</article-id><article-id pub-id-type="pmcid-ver">PMC9475558.1</article-id><article-id pub-id-type="pmcaid">9475558</article-id><article-id pub-id-type="pmcaiid">9475558</article-id><article-id pub-id-type="pmid">35706367</article-id><article-id pub-id-type="doi">10.1002/advs.202200222</article-id><article-id pub-id-type="publisher-id">ADVS3717</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Enhancers of Host Immune Tolerance to Bacterial Infection Discovered Using Linked Computational and Experimental Approaches</article-title></title-group><contrib-group><contrib id="advs3717-cr-0001" contrib-type="author"><name name-style="western"><surname>Sperry</surname><given-names initials="MM">Megan M.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8310-5358</contrib-id><xref rid="advs3717-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="advs3717-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="advs3717-cr-0002" contrib-type="author"><name name-style="western"><surname>Novak</surname><given-names initials="R">Richard</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0485-4284</contrib-id><xref rid="advs3717-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="advs3717-aff-0009" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="advs3717-cr-0003" contrib-type="author"><name name-style="western"><surname>Keshari</surname><given-names initials="V">Vishal</given-names></name><xref rid="advs3717-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="advs3717-cr-0004" contrib-type="author"><name name-style="western"><surname>Dinis</surname><given-names initials="ALM">Alexandre L. M.</given-names></name><xref rid="advs3717-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="advs3717-aff-0006" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="advs3717-cr-0005" contrib-type="author"><name name-style="western"><surname>Cartwright</surname><given-names initials="MJ">Mark J.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5908-390X</contrib-id><xref rid="advs3717-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="advs3717-cr-0006" contrib-type="author"><name name-style="western"><surname>Camacho</surname><given-names initials="DM">Diogo M.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1971-3524</contrib-id><xref rid="advs3717-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="advs3717-aff-0007" ref-type="aff">
+<sup>8</sup>
+</xref></contrib><contrib id="advs3717-cr-0007" contrib-type="author"><name name-style="western"><surname>Paré</surname><given-names initials="JF">Jean‐François</given-names></name><xref rid="advs3717-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="advs3717-aff-0008" ref-type="aff">
+<sup>9</sup>
+</xref></contrib><contrib id="advs3717-cr-0008" contrib-type="author"><name name-style="western"><surname>Super</surname><given-names initials="M">Michael</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7410-537X</contrib-id><address><email>michael.super@wyss.harvard.edu</email></address><xref rid="advs3717-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="advs3717-cr-0009" contrib-type="author"><name name-style="western"><surname>Levin</surname><given-names initials="M">Michael</given-names></name><xref rid="advs3717-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="advs3717-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="advs3717-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="advs3717-cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Ingber</surname><given-names initials="DE">Donald E.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-4319-6520</contrib-id><xref rid="advs3717-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="advs3717-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><xref rid="advs3717-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><address><email>don.ingber@wyss.harvard.edu</email></address></contrib></contrib-group><aff id="advs3717-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Wyss Institute for Biologically Inspired Engineering at Harvard University</institution>
+<city>Boston</city>
+<named-content content-type="country-part">MA</named-content>
+<postal-code>02115</postal-code>
+<country country="US">USA</country>
+</aff><aff id="advs3717-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Biology</named-content>
+<institution>Tufts University</institution>
+<city>Medford</city>
+<named-content content-type="country-part">MA</named-content>
+<postal-code>02155</postal-code>
+<country country="US">USA</country>
+</aff><aff id="advs3717-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Allen Discovery Center at Tufts University</institution>
+<city>Medford</city>
+<named-content content-type="country-part">MA</named-content>
+<postal-code>02155</postal-code>
+<country country="US">USA</country>
+</aff><aff id="advs3717-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Vascular Biology Program and Department of Surgery</named-content>
+<institution>Boston Children's Hospital and Harvard Medical School</institution>
+<city>Boston</city>
+<named-content content-type="country-part">MA</named-content>
+<postal-code>02115</postal-code>
+<country country="US">USA</country>
+</aff><aff id="advs3717-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<institution>Harvard John A. Paulson School of Engineering and Applied Sciences</institution>
+<city>Cambridge</city>
+<named-content content-type="country-part">MA</named-content>
+<postal-code>02138</postal-code>
+<country country="US">USA</country>
+</aff><aff id="advs3717-aff-0009"><label>
+<sup>6</sup>
+</label>Present address:
+<institution>Unravel Biosciences, Inc.</institution>
+<city>Boston</city>
+<named-content content-type="country-part">MA</named-content>
+<postal-code>02125</postal-code>
+<country country="US">USA</country>
+</aff><aff id="advs3717-aff-0006"><label>
+<sup>7</sup>
+</label>Present address:
+<institution>University of Massachusetts Medical School</institution>
+<city>Worcester</city>
+<named-content content-type="country-part">MA</named-content>
+<postal-code>01655</postal-code>
+<country country="US">USA</country>
+</aff><aff id="advs3717-aff-0007"><label>
+<sup>8</sup>
+</label>Present address:
+<institution>Rheos Medicines</institution>
+<city>Cambridge</city>
+<named-content content-type="country-part">MA</named-content>
+<postal-code>02142</postal-code>
+<country country="US">USA</country>
+</aff><aff id="advs3717-aff-0008"><label>
+<sup>9</sup>
+</label>Present address:
+<institution>Queen's University</institution>
+<city>Kingston</city>
+<postal-code>ON K7L 3N6</postal-code>
+<country country="CA">Canada</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>E‐mail: <email>don.ingber@wyss.harvard.edu</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>15</day><month>6</month><year>2022</year></pub-date><pub-date pub-type="collection"><month>9</month><year>2022</year></pub-date><volume>9</volume><issue seq="170">26</issue><issue-id pub-id-type="pmc-issue-id">417152</issue-id><issue-id pub-id-type="doi">10.1002/advs.v9.26</issue-id><elocation-id>2200222</elocation-id><history>
+<date date-type="rev-recd"><day>10</day><month>2</month><year>2022</year></date>
+<date date-type="received"><day>12</day><month>1</month><year>2022</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>15</day><month>06</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>28</day><month>09</month><year>2022</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2023-09-17 13:25:10.080"><day>17</day><month>09</month><year>2023</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2022 The Authors. Advanced Science published by Wiley‐VCH GmbH</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ADVS-9-2200222.pdf"><?pdf-name ADVS-9-2200222.pdf?><?pdf-size 4249294?><?pdf-md5 37325ff144e15a6be1f92b1271eeeda6?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:3036/9475558/37325ff144e1/ADVS-9-2200222.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:ADVS-9-2200222.pdf"/><abstract><title>Abstract</title><p>Current therapeutic strategies against bacterial infections focus on reduction of pathogen load using antibiotics; however, stimulation of host tolerance to infection in the presence of pathogens might offer an alternative approach. Computational transcriptomics and <italic toggle="yes">Xenopus laevis</italic> embryos are used to discover infection response pathways, identify potential tolerance inducer drugs, and validate their ability to induce broad tolerance. <italic toggle="yes">Xenopus</italic> exhibits natural tolerance to <italic toggle="yes">Acinetobacter baumanii</italic>, <italic toggle="yes">Klebsiella pneumoniae</italic>, <italic toggle="yes">Staphylococcus aureus</italic>, and <italic toggle="yes">Streptococcus pneumoniae</italic> bacteria, whereas <italic toggle="yes">Aeromonas hydrophila</italic> and <italic toggle="yes">Pseudomonas aeruginosa</italic> produce lethal infections. Transcriptional profiling leads to definition of a 20‐gene signature that discriminates between tolerant and susceptible states, as well as identification of a more active tolerance response to gram negative compared to gram positive bacteria. Gene pathways associated with active tolerance in <italic toggle="yes">Xenopus</italic>, including some involved in metal ion binding and hypoxia, are found to be conserved across species, including mammals, and administration of a metal chelator (deferoxamine) or a HIF‐1<italic toggle="yes">α</italic> agonist (1,4‐DPCA) in embryos infected with lethal <italic toggle="yes">A. hydrophila</italic> increased survival despite high pathogen load. These data demonstrate the value of combining the <italic toggle="yes">Xenopus</italic> embryo infection model with computational multiomics analyses for mechanistic discovery and drug repurposing to induce host tolerance to bacterial infections.</p></abstract><abstract id="advs3717-abs-0001" abstract-type="graphical"><p>An integrated experimental‐bioinformatics screening approach in <italic toggle="yes">Xenopus</italic> embryos is described and used to discover broad‐spectrum tolerance‐inducing drugs. Drawing inspiration from natural infection tolerance observed in <italic toggle="yes">Xenopus</italic>, mice, and primates, tolerance inducing pathways are identified and it is shown that metal ion chelators and a prolyl‐4 hydroxylase inhibitor can artificially promote tolerance to bacterial infection.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="ADVS-9-2200222-g002.jpg"><?image-name ADVS-9-2200222-g002.jpg?><?image-size 12429?><?image-md5 3b02374c387ca358421d16eca7f62714?><?image-image-server-status NEVER_LOAD?><?image-original-height 135?><?image-original-width 180?><?image-scaled-height 135?><?image-scaled-width 180?><?image-cloudpmc-urn urn:cdn:blobs/3036/9475558/3b02374c387c/ADVS-9-2200222-g002.jpg?></graphic></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="advs3717-kwd-0001">drug repurposing</kwd><kwd id="advs3717-kwd-0002">host response</kwd><kwd id="advs3717-kwd-0003">infection</kwd><kwd id="advs3717-kwd-0004">sepsis</kwd><kwd id="advs3717-kwd-0005">tolerance</kwd></kwd-group><counts><fig-count count="7"/><table-count count="2"/><page-count count="15"/><word-count count="9843"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 15, 2022</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.1.8 mode:remove_FC converted:15.09.2022</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="advs3717-cit-0054">
+<string-name name-style="western">
+<given-names>Megan M.</given-names>
+<surname>Sperry</surname>
+</string-name>
+<string-name name-style="western">
+<given-names>Richard</given-names>
+<surname>Novak</surname>
+</string-name>
+<string-name name-style="western">
+<given-names>Vishal</given-names>
+<surname>Keshari</surname>
+</string-name>
+<string-name name-style="western">
+<given-names>Alexandre L. M.</given-names>
+<surname>Dinis</surname>
+</string-name>
+<string-name name-style="western">
+<given-names>Mark J.</given-names>
+<surname>Cartwright</surname>
+</string-name>
+<string-name name-style="western">
+<given-names>Diogo M.</given-names>
+<surname>Camacho</surname>
+</string-name>
+<string-name name-style="western">
+<given-names>Jean‐François</given-names>
+<surname>Paré</surname>
+</string-name>
+<string-name name-style="western">
+<given-names>Michael</given-names>
+<surname>Super</surname>
+</string-name>
+<string-name name-style="western">
+<given-names>Michael</given-names>
+<surname>Levin</surname>
+</string-name>
+<string-name name-style="western">
+<given-names>Donald E.</given-names>
+<surname>Ingber</surname>
+</string-name>, <article-title>Enhancers of Host Immune Tolerance to Bacterial Infection Discovered Using Linked Computational and Experimental Approaches</article-title>. <source>Adv. Sci.</source>
+<year>2022</year>, <volume>9</volume>, <elocation-id>2200222</elocation-id>. <pub-id pub-id-type="doi">10.1002/advs.202200222</pub-id>
+<pub-id pub-id-type="pmcid">PMC9475558</pub-id><pub-id pub-id-type="pmid">35706367</pub-id></mixed-citation>
+</p></notes></front><body><sec id="advs3717-sec-0010"><label>1</label><title>Introduction</title><p>Current therapeutic strategies against bacterial infection focus on direct killing of bacteria with antibiotics or induction of immunological resistance through use of vaccines, each of which works by reducing pathogen load.<sup>[</sup>
+<xref rid="advs3717-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="advs3717-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+<sup>]</sup> These strategies have proven highly effective in the past, but they also have substantial disadvantages and face major challenges as development of bacterial resistance to antibiotics is becoming rampant and people must be willing to be vaccinated prior to infection to confer any defense against disease. An alternative approach is to develop therapeutics that act by augmenting host tolerance to infection in the continued presence of pathogens, rather than killing or inactivating the microbes.<sup>[</sup>
+<xref rid="advs3717-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="advs3717-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+<sup>]</sup> This possibility is supported by the observation that different species exhibit a wide range of tolerance to infection with the same pathogen.<sup>[</sup>
+<xref rid="advs3717-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="advs3717-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="advs3717-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+<sup>]</sup> For example, mice achieve tolerance in their nasopharynx relative to other anatomical sites during pneumococcal infection.<sup>[</sup>
+<xref rid="advs3717-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+<sup>]</sup> Tolerance is also seen in higher order mammals with African and Asian monkeys exhibiting greater natural tolerance compared to humans and baboons when exposed to immune stimulation with bacterial lipopolysaccharide endotoxin (LPS).<sup>[</sup>
+<xref rid="advs3717-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+<sup>]</sup> Thus, it may be possible to develop therapeutics that similarly induce a state of host tolerance to minimize infection‐related organ injury and systemic disease, which could be used as a preventative measure when entering a highly infection‐prone environment or even to prolong the survival of the patient until a more specific targeted therapy is available.</p><p>The mechanisms underlying disease tolerance seem to revolve around a sophisticated network of evolutionarily conserved stress responses that promote tissue damage control in the infected host.<sup>[</sup>
+<xref rid="advs3717-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>]</sup> Initiation of stress responses depends on the activation of sensors that monitor environmental conditions and homeostasis in the host, including oxygen levels, pH, glucose, and ATP.<sup>[</sup>
+<xref rid="advs3717-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="advs3717-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+<sup>]</sup> Experimental models suggest that host tolerance is associated with cellular hypoxia and upregulation of hypoxia inducible factors (HIFs), which reprogram leukocyte metabolism and control the balance of T<sub>H17</sub>/T<sub>reg</sub> cells, thereby limiting T cell‐induced pathology.<sup>[</sup>
+<xref rid="advs3717-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>
+<sup>]</sup> Oxygen levels also regulate iron uptake and copper efflux,<sup>[</sup>
+<xref rid="advs3717-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>]</sup> which in turn control macrophage function.<sup>[</sup>
+<xref rid="advs3717-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+<sup>]</sup> In addition, metabolic reprogramming in host cells and tissues deprives infectious pathogens of essential nutrients, such as transition metals required for the function of metalloproteinases and other enzymes. Because tight regulation of iron, zinc, manganese, and copper uptake is required for pathogenic bacteria to thrive, shifts in host metabolism can produce metal starvation by sequestration or induce bacterial toxicity by releasing high concentrations of metals.<sup>[</sup>
+<xref rid="advs3717-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+<sup>]</sup>
+</p><p>Despite increasing knowledge about the complex network of mechanisms driving tolerance in experimental models of infection, the development of therapeutics to target these mechanisms has been limited. We and others have demonstrated the usefulness of drug repurposing approaches using in vitro models, such as human organs‐on‐chips, to rapidly identify drug candidates that can be advanced into further preclinical testing and human clinical trials.<sup>[</sup>
+<xref rid="advs3717-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="advs3717-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="advs3717-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+<sup>]</sup> In this study, we set out to explore if we can use integrated and iterative bioinformatics and experimental approaches to discover immune tolerance induction pathways, repurpose existing FDA approved drugs, and carry out efficacy and toxicity screening assays to identify compounds that induce tolerance to bacterial infection. The study leverages <italic toggle="yes">Xenopus laevis</italic> embryos that have not yet developed an adaptive immune system, enabling focused investigation of innate immunity without an overlapping adaptive response, which cannot be done in mammals. Importantly, we evaluated host tolerance in the context of six clinically relevant bacterial infections to maximize translatability and performed infection and drug screening studies in <italic toggle="yes">Xenopus</italic> frog embryos, which have close homology with the human genome.<sup>[</sup>
+<xref rid="advs3717-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+<sup>]</sup> In infection‐tolerant embryos, we identified the activation of genes involved in metal ion binding, membrane transport, and oxygen transport pathways. Based on these findings, we identified existing metal ion scavengers and a HIF agonist that artificially induce tolerance to infection, prevent transcriptional changes associated with infection, and increase <italic toggle="yes">Xenopus</italic> embryo survival, which may potentially be repurposed as tolerance inducer therapeutics in the future.</p></sec><sec id="advs3717-sec-0020"><label>2</label><title>Results</title><sec id="advs3717-sec-0030"><label>2.1</label><title>Xenopus Embryos Demonstrate Natural Tolerance to Multiple Bacterial Infections</title><p>Similar to humans and other organisms,<sup>[</sup>
+<xref rid="advs3717-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+<sup>]</sup>
+<italic toggle="yes">Xenopus</italic> frog embryos demonstrate natural tolerance to high bacterial loads of some microorganisms.<sup>[</sup>
+<xref rid="advs3717-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>]</sup> We confirmed this by testing the <italic toggle="yes">Xenopus</italic> response to infection with six clinically isolated bacterial pathogens, including gram negative (<italic toggle="yes">Acinetobacter baumanii</italic>, <italic toggle="yes">Klebsiella pneumoniae</italic>, <italic toggle="yes">Aeromonas hydrophila</italic>, and <italic toggle="yes">Pseudomonas aeruginosa</italic>) and gram positive (<italic toggle="yes">Staphylococcus aureus</italic> and <italic toggle="yes">Streptococcus pneumoniae</italic>) organisms, using topical application or direct microinjection and found that the embryos tolerate infections caused by <italic toggle="yes">A. baumanii</italic>, <italic toggle="yes">K. pneumoniae</italic>, <italic toggle="yes">S. aureus</italic>, and <italic toggle="yes">S. pneumoniae</italic> bacteria without outward adverse effects (<bold>Figure</bold> <xref rid="advs3717-fig-0001" ref-type="fig">
+<bold>1</bold>
+</xref> and Figure <xref rid="advs3717-supitem-0001" ref-type="supplementary-material">S1</xref>, Supporting Information). More than 80% of embryos survived infection with these microorganisms for up to 52 h (Figure <xref rid="advs3717-fig-0001" ref-type="fig">1A</xref>), while carrying median bacterial loads of 4.1–8.5 × 10<sup>4</sup> CFU (Figure <xref rid="advs3717-fig-0001" ref-type="fig">1B</xref>). In contrast, infection with <italic toggle="yes">A. hydrophila</italic> and <italic toggle="yes">P. aeruginosa</italic> at a similar pathogen burden led to death of <italic toggle="yes">Xenopus</italic> embryos (Figure <xref rid="advs3717-fig-0001" ref-type="fig">1A</xref>), suggesting that embryos exposed to these bacterial species are unable to shift to a tolerant state. The outward appearance of infection‐tolerant embryos was indistinguishable from uninfected embryos, whereas development was arrested in susceptible embryos, which did not survive longer than 52 h postinfection (Figure <xref rid="advs3717-fig-0001" ref-type="fig">1C</xref>).</p><fig position="float" fig-type="Figure" id="advs3717-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>
+<italic toggle="yes">Xenopus</italic> embryos demonstrate natural tolerance to high bacterial loads of some pathogens. A) Embryos survive after microinjection of high bacterial loads of <italic toggle="yes">A. baumanii</italic>, <italic toggle="yes">K. pneumoniae</italic>, <italic toggle="yes">S. aureus</italic>, and <italic toggle="yes">S. pneumoniae</italic> without outward adverse effects. B) Pathogen levels are elevated over control levels in both tolerant and sensitive embryos. C) At 52 h postinfection, the morphology of infection‐tolerant embryos (<italic toggle="yes">A. baumannii</italic>‐infected shown) is indistinguishable from uninfected embryos, whereas development is arrested in susceptible embryos (<italic toggle="yes">A. hydrophila</italic>‐infected shown). D) The host pathogen response index combines survival and bacterial load data, thus permitting differentiation of resistant, tolerant, and susceptible states in <italic toggle="yes">Xenopus</italic> embryos (<italic toggle="yes">n</italic> = 10 embryos per group).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="ADVS-9-2200222-g005.jpg"><?image-name ADVS-9-2200222-g005.jpg?><?image-size 71347?><?image-md5 a36db8801a07043c40d979869d431027?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 801?><?image-original-width 820?><?image-scaled-height 533?><?image-scaled-width 546?><?image-cloudpmc-urn urn:cdn:blobs/3036/9475558/a36db8801a07/ADVS-9-2200222-g005.jpg?><?thumb-name ADVS-9-2200222-g005.gif?><?thumb-size 4990?><?thumb-md5 e1b041d1cb9aa4098eb2cf3ea96d4c7b?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 98?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/3036/9475558/e1b041d1cb9a/ADVS-9-2200222-g005.gif?></graphic></fig><p>Although the evaluation of morphology and survival metrics suggest that infection‐tolerant embryos are ostensibly similar to their uninfected counterparts, we found that evaluation of both survival and infection burden provided the clearest measurement of an embryo's biological state, as previously observed by others.<sup>[</sup>
+<xref rid="advs3717-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>]</sup> To better quantify the host's infection tolerance state, we therefore developed a host‐pathogen response index (HPRI) that captures both the host response and the pathogen load in a single score by normalizing the percent embryo survival by the pathogen burden (Figure <xref rid="advs3717-fig-0001" ref-type="fig">1D</xref>). Calculation of the HPRI metric revealed that infection‐tolerant embryos exhibit a host‐pathogen response trajectory distinct from both the uninfected and susceptible groups. Additionally, the differences in HPRI between <italic toggle="yes">S. pneumoniae</italic> (HPRI = 36) and other host‐tolerant infections (HPRI = 17–19) as early as 24 h postinfection suggests that multiple states of host tolerance might exist, similar to the classes of tolerance outlined by Ayres and Schneider.<sup>[</sup>
+<xref rid="advs3717-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+<sup>]</sup> Since embryos infected with <italic toggle="yes">S. pneumoniae</italic> have a lower pathogen load compared to other host‐tolerant infections, it is also possible that <italic toggle="yes">Xenopus</italic> exhibit some degree of resistance to <italic toggle="yes">S. pneumoniae</italic>.</p></sec><sec id="advs3717-sec-0040"><label>2.2</label><title>Gene Expression Analysis Stratifies Active and Passive Tolerance States</title><p>To define the gene circuits and pathways involved in the infection‐tolerant state, we measured the gene expression of embryos infected with each of the six types of bacteria both early after exposure (4 h) and 1 d later (28 h) when the first impacts of infection on embryo health are observed (Figure <xref rid="advs3717-fig-0001" ref-type="fig">1</xref>). At 4 h, minimal changes in gene expression were observed compared to the uninfected control state (<bold>Figure</bold> <xref rid="advs3717-fig-0002" ref-type="fig">
+<bold>2</bold>A</xref>). As expected from the survival curves, by 28 h postinfection we detected widespread changes in gene expression in embryos exposed to <italic toggle="yes">A. hydrophila</italic> and <italic toggle="yes">P. aeruginosa</italic> that are sensitive to infection. Notably, hierarchical clustering of gene expression stratified the infection‐tolerant groups into an “active” tolerance group that induced a large shift in gene expression in response to the gram negative bacteria (<italic toggle="yes">A. baumanii</italic> and <italic toggle="yes">K. pneumoniae</italic>) and a more “passive” tolerance group that produced more subtle gene changes in embryos infected with the gram positive pathogens (<italic toggle="yes">S. aureus</italic> and <italic toggle="yes">S. pneumoniae</italic>) similar to those observed at the 4‐h time point (Figure <xref rid="advs3717-fig-0002" ref-type="fig">2A</xref>).</p><fig position="float" fig-type="Figure" id="advs3717-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Gene expression analysis stratifies active tolerance to gram negative bacteria and passive tolerance to gram positive organisms. A) Heatmap comparing the expression of 33 genes that undergo significant changes in gene expression relative to uninfected controls at matching time points (<italic toggle="yes">p</italic>
+<sub>adj</sub> &lt; 10<sup>−4</sup>), with the color scale representing fold change between the infected and uninfected state. Hierarchical clustering analysis reveals that infection begins as a generic infection response at 4 h postinfection and at 28 h transitions to a state of active tolerance against the gram negative bacteria, with <italic toggle="yes">A. baumanii</italic> and <italic toggle="yes">K. pneumoniae</italic> stimulating substantial gene upregulation with fold change greater than 2 (gram negative tolerance). In contrast, <italic toggle="yes">S. aureus</italic> and <italic toggle="yes">S. pneumoniae</italic> infection resulted in only minor changes in gene expression (gram positive tolerance). B) Gram negative tolerance and susceptible states are characterized by the activation of gene–gene subnetworks, whereas no subnetwork activation was observed in the gram positive tolerance states. Genes within these networks undergo significant changes in gene expression (<italic toggle="yes">p</italic>
+<sub>adj</sub> &lt; 0.05) and edges are defined by known interactions as defined by the TRRUST and KEGG databases. Gene node size corresponds to that gene's degree of interconnectedness with other genes in the network. Gene node color designates the fold change in gene expression.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="ADVS-9-2200222-g006.jpg"><?image-name ADVS-9-2200222-g006.jpg?><?image-size 106230?><?image-md5 23cebb9bae2597a83face906ab0ea60d?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 872?><?image-original-width 600?><?image-scaled-height 872?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/3036/9475558/23cebb9bae25/ADVS-9-2200222-g006.jpg?><?thumb-name ADVS-9-2200222-g006.gif?><?thumb-size 5372?><?thumb-md5 4bbf7df2f82afac5c77bfb49e913a96f?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 145?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/3036/9475558/4bbf7df2f82a/ADVS-9-2200222-g006.gif?></graphic></fig><p>To understand if and how gene subnetworks and circuits may be reorganized in the tolerant state compared to sensitive, we mapped <italic toggle="yes">Xenopus</italic> genes to their human orthologs and identified interconnected networks of significantly changed genes based on known interactions from the Kyoto Encyclopedia of Genes and Genomes (KEGG) and Transcriptional Regulatory Relationships Unraveled by Sentence‐based Text mining (TRRUST) databases.<sup>[</sup>
+<xref rid="advs3717-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="advs3717-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="advs3717-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+<sup>]</sup> Inspection of these interconnected networks of differentially expressed genes revealed a shift in gene subnetworks in the sensitive compared to active tolerance state to gram negative bacteria, with the latter being characterized by the upregulation of HNF4A as a major network hub gene in embryos exposed to <italic toggle="yes">A. baumanii</italic> and <italic toggle="yes">K. pneumoniae</italic> (Figure <xref rid="advs3717-fig-0002" ref-type="fig">2B</xref>). A common motif comprised of the genes IKBKE, C1QBP, and EHHADH was found to be directly connected to the HNF4A hub in the infection tolerant state associated with <italic toggle="yes">A. baumanii</italic> and <italic toggle="yes">K. pneumoniae</italic> infection. IKBKE and C1QBP are known to regulate inflammatory and infection processes, with hematopoietic IKBKE limiting inflammasome priming and metaflammation.<sup>[</sup>
+<xref rid="advs3717-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+<sup>]</sup> EHHADH regulates fatty acid oxidation, a metabolic pathway with reduced activity during infection due to remodeling of molecular components, impacting innate immunity and host tolerance.<sup>[</sup>
+<xref rid="advs3717-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="advs3717-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+<sup>]</sup> In addition, the primary hub gene HNF4A represses CLOCK‐ARNTL/BMAL1 transcriptional activity and is essential for circadian rhythm maintenance and period regulation in liver and colon cells,<sup>[</sup>
+<xref rid="advs3717-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>
+<sup>]</sup> which is reminiscent of the importance of endogenous rhythms for survival during influenza infection.<sup>[</sup>
+<xref rid="advs3717-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+<sup>]</sup>
+</p><p>In contrast, the sensitive state was characterized by much more expansive gene subnetworks, with the transcription factors STAT1, EGR1, and IRF1 being upregulated and acting as highly connected transcriptional network hubs in embryos exposed to <italic toggle="yes">A. hydrophila</italic> and <italic toggle="yes">P. aeruginosa</italic> (Figure <xref rid="advs3717-fig-0002" ref-type="fig">2B</xref>). No subnetworks were identified for embryos treated with <italic toggle="yes">S. aureus</italic> and <italic toggle="yes">S. pneumoniae</italic>, suggesting that gram positive tolerance is minimally different from the uninfected state or, in other words, that these bacteria fail to interact biologically with the host in a significant way (Figure <xref rid="advs3717-fig-0001" ref-type="fig">1D</xref>), rather than inducing a tolerance gene program.</p></sec><sec id="advs3717-sec-0050"><label>2.3</label><title>The Gram Negative Tolerance Gene Signature Is Associated with Metal Ion Binding and Transport</title><p>Our transcriptional analyses allowed us to identify a novel signature for infection tolerance to gram negative bacteria that is comprised of 20 unique genes. Briefly, we compared the expression profiles between controls and the active tolerant or sensitive samples. This allowed us to define an active tolerance signature defined by the set of genes that were differentially expressed in the tolerant cases but did not change in the sensitive cases (<bold>Figure</bold> <xref rid="advs3717-fig-0003" ref-type="fig">
+<bold>3</bold>A</xref>). We then mapped the tolerant‐specific <italic toggle="yes">Xenopus</italic> genes to human orthologs and used PANTHER<sup>[</sup>
+<xref rid="advs3717-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+<sup>]</sup> to perform functional classification analysis of genes using gene ontology (GO) and Reactome pathway databases.<sup>[</sup>
+<xref rid="advs3717-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="advs3717-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="advs3717-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+<sup>]</sup> GO analysis showed that these genes are involved in pathways related to ion binding, particularly the binding of cyclic compounds, cations, transition metal ions, and zinc (Figure <xref rid="advs3717-fig-0003" ref-type="fig">3B</xref>). Evaluation of Reactome pathways similarly identified pathways involved in small molecule transport, G(q) signaling, and solute carrier (SLC)‐mediated transport. In addition to genes with ion binding and membrane transport functions, the 20‐gene tolerance signature also includes the gene NGB, which is upregulated in infection‐tolerant embryos and is involved in increasing oxygen availability, which provides protection under hypoxic and ischemic conditions.<sup>[</sup>
+<xref rid="advs3717-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>]</sup> The gene HNF4A, which was identified as a major gene network hub in tolerance networks, is also the most upregulated component of the gene signature.</p><fig position="float" fig-type="Figure" id="advs3717-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Genes involved in metal ion binding, transport and signaling, and ECM organization define the active gram negative tolerance state. A) A heatmap of the 20‐gene signature that defines the host susceptible versus active and passive tolerance states in <italic toggle="yes">Xenopus</italic> embryos. These genes are up or down regulated in the tolerance states (<italic toggle="yes">p</italic>
+<sub>adj</sub> &lt; 0.05) and are unchanged in the susceptible state. The heatmap color scale represents fold change between the infected and uninfected control state. B) Genes within the active gram negative tolerance signature are involved in multiple gene ontology (GO) and Reactome pathways. Ion binding pathways, including metal, cyclic compound, and cations, are strongly represented within the tolerance signature. In addition, biological transport and signaling pathways are prominently represented, including intracellular oxygen transport.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="ADVS-9-2200222-g004.jpg"><?image-name ADVS-9-2200222-g004.jpg?><?image-size 119471?><?image-md5 3fd2d8ace82118c928fe8f4f21ded3c8?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 915?><?image-original-width 668?><?image-scaled-height 915?><?image-scaled-width 668?><?image-cloudpmc-urn urn:cdn:blobs/3036/9475558/3fd2d8ace821/ADVS-9-2200222-g004.jpg?><?thumb-name ADVS-9-2200222-g004.gif?><?thumb-size 5601?><?thumb-md5 2564b8724bc8ea330a9f202c736c76b7?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 136?><?thumb-scaled-width 99?><?thumb-cloudpmc-urn urn:cdn:blobs/3036/9475558/2564b8724bc8/ADVS-9-2200222-g004.gif?></graphic></fig></sec><sec id="advs3717-sec-0060"><label>2.4</label><title>Gene Network Reorganization Is Detected in Both Xenopus and Mammalian Infection</title><p>To assess if our findings in the <italic toggle="yes">Xenopus</italic> infection model are more broadly generalizable to mammals, we compared <italic toggle="yes">Xenopus</italic> gene expression associated with active tolerance to gram negative bacteria during infection to that previously observed in mice and primates infected with gram positive pathogens and exposed to gram negative‐derived LPS. First, we identified genes that are differentially expressed across tolerance states in <italic toggle="yes">Xenopus</italic>, the nasopharynx of mice infected with <italic toggle="yes">S. pneumoniae</italic>,<sup>[</sup>
+<xref rid="advs3717-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+<sup>]</sup> and primates exposed to LPS<sup>[</sup>
+<xref rid="advs3717-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+<sup>]</sup> and then we evaluated differentially expressed gene networks to identify global activity patterns and common motifs. Comparison of infection tolerance transcriptomic signatures in mice and primates relative to <italic toggle="yes">Xenopus</italic> reveals overlapping features, as well as unique aspects of tolerance in different species and tissues (<bold>Figure</bold> <xref rid="advs3717-fig-0004" ref-type="fig">
+<bold>4</bold>
+</xref>). We identified 12 genes that are differentially expressed in at least one tolerant condition for each of the species studied (Figure <xref rid="advs3717-fig-0004" ref-type="fig">4A</xref>), amongst which there are multiple genes involved in nuclear factor kappa B (NF‐<italic toggle="yes">κ</italic>B) signaling, metal ion transport, and cellular stress responses. Similar to <italic toggle="yes">Xenopus</italic>, tolerance in the mouse nasopharynx and primates exposed to LPS is characterized by upregulation of the genes IKBKE, NFKBIA, and BCL3, which are involved in the NF‐<italic toggle="yes">κ</italic>B signaling pathway. Both IKBKE and NFKBIA encode for inhibitors of NF‐<italic toggle="yes">κ</italic>B and are involved in regulating inflammatory responses to infection. IKBKE specifically plays an important role in energy balance regulation, including limiting chronic inflammation during metabolic disease and atherosclerosis.<sup>[</sup>
+<xref rid="advs3717-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+<sup>]</sup> BCL3 is a pro‐survival and antiapoptotic gene.<sup>[</sup>
+<xref rid="advs3717-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+<sup>]</sup> LCP2, which encodes for lymphocyte cytosolic protein 2, is also upregulated across <italic toggle="yes">Xenopus</italic> and mammals studied.</p><fig position="float" fig-type="Figure" id="advs3717-fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Cross‐species analysis of infection tolerance. A) Differentially expressed genes (<italic toggle="yes">p</italic>
+<sub>adj</sub> &lt; 0.05) common to <italic toggle="yes">Xenopus</italic>, mouse, and primate tolerance states. Shaded squares represent significantly differentially expressed genes and blank squares indicate that the gene is not differentially expressed for a given condition. Gene–gene networks comprised of differentially expressed genes for tolerant and sensitive states in B) mice exposed to <italic toggle="yes">S. pneumoniae</italic> and C) primates exposed to LPS from <italic toggle="yes">E. coli</italic>. In mice, the nasopharynx is an anatomical site of tolerance compared to the more sensitive environment in the blood in response to <italic toggle="yes">S. pneumoniae</italic>. Baboons and macaques exposed to LPS exhibit greater tolerance compared to humans and chimps, especially at the 4 h time point.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="ADVS-9-2200222-g007.jpg"><?image-name ADVS-9-2200222-g007.jpg?><?image-size 110435?><?image-md5 76440088c8ead3d3cbfbd1ce0e10334a?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1103?><?image-original-width 820?><?image-scaled-height 734?><?image-scaled-width 546?><?image-cloudpmc-urn urn:cdn:blobs/3036/9475558/76440088c8ea/ADVS-9-2200222-g007.jpg?><?thumb-name ADVS-9-2200222-g007.gif?><?thumb-size 6542?><?thumb-md5 f3d3cdca6122f842165a4f4816e1df02?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 135?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/3036/9475558/f3d3cdca6122/ADVS-9-2200222-g007.gif?></graphic></fig><p>Genes involved in metal ion transport, including FLNA, SLC11A1, ATP11A, and CCND1 are also differentially expressed in active tolerance states across species (Figure <xref rid="advs3717-fig-0004" ref-type="fig">4A</xref>). FLNA is upregulated in all species assessed, however, SLC11A1 and CCND1 exhibit different expression levels across species. SLC11A1, a divalent transition metal (iron and manganese) transporter, and ATP11A, a membrane ATPase, are upregulated in tolerant <italic toggle="yes">Xenopus</italic> and mice but are downregulated in primate disease tolerance. CCND1, a known core effector gene involved in repressing transcriptional stress and damage responses,<sup>[</sup>
+<xref rid="advs3717-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+<sup>]</sup> is upregulated in mammals and is downregulated in <italic toggle="yes">Xenopus</italic>, possibly due to differences in tissue types and species‐specific responses.</p><p>In the mouse nasopharynx, gene networks of differentially expressed genes are less widespread compared to networks observed in blood samples (Figure <xref rid="advs3717-fig-0004" ref-type="fig">4B</xref>). Notably, however, the genes IKBKE and CCND1 are involved in mouse as well as <italic toggle="yes">Xenopus</italic> active tolerance gene networks. However, these <italic toggle="yes">Xenopus</italic> and mouse nasopharynx networks exhibit distinct features as well, such as PPARA, which acts as a hub node in tolerance networks of the mouse nasopharynx across pathogen strains and is not implicated in <italic toggle="yes">Xenopus</italic> tolerance networks. Interestingly, PPARA deficiency in mice is lethal in cases of infection with LPS‐producing bacteria.<sup>[</sup>
+<xref rid="advs3717-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+<sup>]</sup>
+</p><p>In contrast to the smaller gene networks activated in tolerant <italic toggle="yes">Xenopus and</italic> mouse, primates exposed to LPS exhibit much more widespread network activation (Figure <xref rid="advs3717-fig-0004" ref-type="fig">4C</xref>). Activation of gene networks occurs rapidly in both tolerant and sensitive primates, following only 4 h of exposure to LPS. At this same time point, infected <italic toggle="yes">Xenopus</italic> exhibited only subtle differences in gene expression and no gene subnetwork activation (Figure <xref rid="advs3717-fig-0002" ref-type="fig">2</xref>). Widespread differential gene networks are also present in primates after 24 h of LPS exposure. In tolerant primates, a greater number of strong hub genes are observed in gene networks at 24 h compared to those for sensitive primates, suggesting high interconnectivity in tolerance networks (Figure <xref rid="advs3717-fig-0004" ref-type="fig">4C</xref>). Assessment of differentially expressed genes that are shared among tolerant primates but not among sensitive primates revealed network modules comprised of genes involved in interferon alpha (5/198 genes) and gamma (7/198 genes) signaling, matching a past analysis.<sup>[</sup>
+<xref rid="advs3717-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+<sup>]</sup> Substantial portions of the gene network are involved in T cell activities, including activation (11/198 genes), migration (6/198 genes), and differentiation (10/198 genes) (Figure <xref rid="advs3717-supitem-0001" ref-type="supplementary-material">S2</xref>, Supporting Information), which were not widely identified in <italic toggle="yes">Xenopus</italic> analyses of tolerance likely due to the relative immaturity of their immune system.<sup>[</sup>
+<xref rid="advs3717-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>]</sup> However, similar to the <italic toggle="yes">Xenopus</italic> response, a substantial portion of genes in the primate tolerance network are involved in responses to metal ions (12/198 genes), oxygen (8/198 genes), and hypoxia (12/198 genes). Together, the overlaps in active gene subnetworks with mice and primates support the possibility that many of the findings we obtained in the <italic toggle="yes">Xenopus</italic> infection model may translate to mammalian models and humans.</p></sec><sec id="advs3717-sec-0070"><label>2.5</label><title>Metal Ion Scavenging and Hypoxia‐Promoting Drugs Improve Infection Tolerance</title><p>Based on our characterization of the active gram negative tolerance state (Figures <xref rid="advs3717-fig-0003" ref-type="fig">3</xref> and <xref rid="advs3717-fig-0004" ref-type="fig">4</xref>), we screened drugs that modulate metal ion transport or hypoxia (key compounds outlined in <bold>Table</bold> <xref rid="advs3717-tbl-0001" ref-type="table">
+<bold>1</bold>
+</xref>) in the susceptible <italic toggle="yes">A. hydrophila</italic> infection model that normally induces death in <italic toggle="yes">Xenopus</italic> embryos to explore if they could shift the embryos to a state of infection tolerance (Figure <xref rid="advs3717-supitem-0001" ref-type="supplementary-material">S1</xref>, Supporting Information). First, we tested the iron and aluminum ion chelator drug deferoxamine (DFOA), which is approved by the FDA for treatment of hemochromatosis. Importantly, DFOA increased embryo survival over 120 h of infection in a dose‐dependent manner (<bold>Figure</bold> <xref rid="advs3717-fig-0005" ref-type="fig">
+<bold>5</bold>A</xref>). While there was a small decrease in pathogen load with the highest concentration of DFOA (2 × 10<sup>−3</sup>
+<sc>m</sc>), the lower 0.2 × 10<sup>−3</sup>
+<sc>m</sc> dose was able to significantly increase survival in the presence of a sustained high pathogen load that was similar to that seen in the infected controls. Similar results were achieved with the iron and zinc scavenger, L‐mimosine (Figure <xref rid="advs3717-supitem-0001" ref-type="supplementary-material">S3</xref>, Supporting Information), which substantially increased embryo survival, but minimally impacted pathogen load. The vasodilator hydralazine, which also complexes with metal ions, likewise improved embryo survival, but over a smaller range of concentrations (Figure <xref rid="advs3717-supitem-0001" ref-type="supplementary-material">S3</xref>, Supporting Information).</p><table-wrap position="float" id="advs3717-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Key Compounds &amp; Concentrations Tested</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Compound</th><th align="center" rowspan="1" colspan="1">Concentrations [× 10<sup>−6</sup>
+<sc>m</sc>]</th><th align="center" rowspan="1" colspan="1">Supplier</th><th align="center" rowspan="1" colspan="1">Product number</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">deferoxamine</td><td align="center" rowspan="1" colspan="1">20, 200, 2000</td><td align="left" rowspan="1" colspan="1">Sigma‐Aldrich</td><td align="left" rowspan="1" colspan="1">D9533</td></tr><tr><td align="left" rowspan="1" colspan="1">hydralazine</td><td align="center" rowspan="1" colspan="1">10, 100, 1000</td><td align="left" rowspan="1" colspan="1">Sigma‐Aldrich</td><td align="left" rowspan="1" colspan="1">H1753</td></tr><tr><td align="left" rowspan="1" colspan="1">L‐mimosine</td><td align="center" rowspan="1" colspan="1">10, 100, 1000</td><td align="left" rowspan="1" colspan="1">Sigma‐Aldrich</td><td align="left" rowspan="1" colspan="1">M0253</td></tr><tr><td align="left" rowspan="1" colspan="1">1,4‐DPCA</td><td align="center" rowspan="1" colspan="1">0.1, 1, 10, 40</td><td align="left" rowspan="1" colspan="1">Santa Cruz Biotechnology</td><td align="left" rowspan="1" colspan="1">sc‐200758</td></tr><tr><td align="left" rowspan="1" colspan="1">HIF‐1<italic toggle="yes">α</italic> inhibitor</td><td align="center" rowspan="1" colspan="1">0.1, 1, 10</td><td align="left" rowspan="1" colspan="1">Santa Cruz Biotechnology</td><td align="left" rowspan="1" colspan="1">sc‐205346</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="Figure" id="advs3717-fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>Metal ion transport and hypoxia‐modulating drugs improve infection tolerance. A) The iron and aluminum scavenger deferoxamine (DFOA) improves survival in <italic toggle="yes">Xenopus</italic> embryos in a dose‐dependent fashion, with greater than 75% survival after 2 × 10<sup>−3</sup>
+<sc>m</sc> DFOA treatment (<italic toggle="yes">n</italic> = 3 replicates per group per time point with <italic toggle="yes">n</italic> = 10 embryos each). 2 × 10<sup>−3</sup>
+<sc>m</sc> DFOA also reduces pathogen burden; however, CFU levels remain higher than uninfected embryos at 120 h postinfection (**<italic toggle="yes">p</italic> = 0.009; ****<italic toggle="yes">p</italic> &lt; 0.0001). Statistical analysis was performed using a one‐way ANOVA of the log‐transformed data and a Tukey's multiple comparisons test. B) The HIF‐1<italic toggle="yes">α</italic> agonist 1,4‐DPCA also increases embryo survival when dosed at 10 × 10<sup>−6</sup>
+<sc>m</sc> (<italic toggle="yes">n</italic> = 3 replicates per group per time point with <italic toggle="yes">n</italic> = 10 embryos each). Similar to DFOA treatment, 10 × 10<sup>−6</sup>
+<sc>m</sc> 1,4‐DPCA reduces pathogen load, but not to uninfected levels (***<italic toggle="yes">p</italic> &lt; 0.001; ****<italic toggle="yes">p</italic> &lt; 0.0001). Statistical analysis was performed using a one‐way ANOVA of the log‐transformed data and a Tukey's multiple comparisons test. C) Embryos are reversed to a susceptible state by HIF‐1<italic toggle="yes">α</italic> inhibition during treatment with 1,4‐DPCA and no survival is observed in the inhibition groups (****<italic toggle="yes">p</italic> &lt; 0.0001; <italic toggle="yes">n</italic> = 3 replicates per group per time point with <italic toggle="yes">n</italic> = 10 embryos each). Statistical analysis was performed using a one‐way ANOVA and post‐hoc comparison of each condition to the infected‐untreated group. D) Pathway model linking HIF and metal ion transport mechanisms.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="ADVS-9-2200222-g001.jpg"><?image-name ADVS-9-2200222-g001.jpg?><?image-size 73774?><?image-md5 79ca9e2c4e56fa13fcd49b61067555a2?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 809?><?image-original-width 820?><?image-scaled-height 539?><?image-scaled-width 546?><?image-cloudpmc-urn urn:cdn:blobs/3036/9475558/79ca9e2c4e56/ADVS-9-2200222-g001.jpg?><?thumb-name ADVS-9-2200222-g001.gif?><?thumb-size 4546?><?thumb-md5 ea468b9075234d636035304123c1192c?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 99?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/3036/9475558/ea468b907523/ADVS-9-2200222-g001.gif?></graphic></fig><p>We hypothesized that metal ion binding may be inducing a hypoxia response via HIF‐1<italic toggle="yes">α</italic>. When we tested the HIF‐1<italic toggle="yes">α</italic> agonist, 1,4‐DPCA, which inhibits prolyl‐4 hydroxylase by competing with its <italic toggle="yes">α</italic>‐ketoglutarate substrate, we found that at a dose of 10 × 10<sup>−6</sup>
+<sc>m</sc> it increased embryo survival while maintaining a high pathogen load (Figure <xref rid="advs3717-fig-0005" ref-type="fig">5B</xref>). Similar to the effects of the highest dose of DFOA, pathogen load decreased slightly after 1,4‐DPCA treatment relative to the infected control embryos, but not to uninfected levels (Figure <xref rid="advs3717-fig-0005" ref-type="fig">5A,B</xref>). To confirm the role of hypoxia pathways in infection tolerance, we explored whether we could shift infected embryos to a susceptible state during 1,4‐DPCA treatment using the research‐grade HIF‐1<italic toggle="yes">α</italic> inhibitor, sc‐205346. Indeed, inhibition of HIF‐1<italic toggle="yes">α</italic> activity reversed the embryo rescue observed during 1,4‐DPCA treatment alone, even when the HIF‐1<italic toggle="yes">α</italic> inhibitors were dosed at low concentrations (Figure <xref rid="advs3717-fig-0005" ref-type="fig">5C</xref>). In contrast, HIF‐1<italic toggle="yes">α</italic> inhibitors did not substantially affect survival or development in naïve embryos (Figure <xref rid="advs3717-supitem-0001" ref-type="supplementary-material">S4</xref>, Supporting Information). Together, these compound screens suggest that infection tolerance may be achieved by targeting proly‐4 hydroxylase to induce the hypoxia pathway (Figure <xref rid="advs3717-fig-0005" ref-type="fig">5D</xref>).<sup>[</sup>
+<xref rid="advs3717-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>]</sup>
+</p><p>Based on the upregulation of circadian transcription factor HNF4A and its role as a gene network hub in the tolerance state (Figures <xref rid="advs3717-fig-0002" ref-type="fig">2</xref> and <xref rid="advs3717-fig-0003" ref-type="fig">3</xref>) as well as prior work linking hypoxia to circadian rhythm,<sup>[</sup>
+<xref rid="advs3717-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>
+<sup>]</sup> we also explored the link between circadian rhythm and tolerance. We first tested if 1,4‐DPCA is capable of inducing tolerance across the circadian cycle and observed that the drug worked equally well regardless of light cycle (Figure <xref rid="advs3717-supitem-0001" ref-type="supplementary-material">S5A</xref>, Supporting Information). Unexpectedly, the flipping of light cycle <italic toggle="yes">alone</italic> induced <italic toggle="yes">Xenopus</italic> tolerance to <italic toggle="yes">A. hydrophila</italic> infection (Figure <xref rid="advs3717-supitem-0001" ref-type="supplementary-material">S5B</xref>, Supporting Information). This unanticipated finding suggests that infection tolerance is controlled by multiple intersecting pathways, including the three explored in this study: hypoxia, metal ion transport, and circadian rhythm.</p></sec><sec id="advs3717-sec-0080"><label>2.6</label><title>1,4‐DPCA Treatment Mimics Active Infection Tolerance</title><p>Given our finding that drug exposure impacts both the host and pathogen, we set out to distinguish the effects of 1,4‐DPCA on the pathogen versus the host. Using embryos infected with <italic toggle="yes">A. hydrophila</italic> that are susceptible to infection, we assessed the survival and pathogen burden of embryos treated prophylactically or after infection (<bold>Figure</bold> <xref rid="advs3717-fig-0006" ref-type="fig">
+<bold>6</bold>
+</xref> and Figure <xref rid="advs3717-supitem-0001" ref-type="supplementary-material">S1</xref>, Supporting Information). In the prophylactic treatment groups, we explored the effects of pretreating the pathogen or the <italic toggle="yes">Xenopus</italic> embryos separately to assess the differential role of the drug on the overall tolerance response. Prophylactic treatment of either the pathogenic microbes or both the embryo and the pathogens simultaneously resulted in an increase in embryo survival to levels similar to that of uninfected controls (Figure <xref rid="advs3717-fig-0006" ref-type="fig">6A</xref>). Prophylactic treatment of embryos alone was less effective, but survival levels improved relative to untreated infection. Pathogen load decreased across all prophylactic groups except in the case of prophylactic treatment of embryos alone. However, bacterial CFUs were detectable in all prophylactically treated embryos whereas they were not in uninfected controls. The HPRI score, which combines these metrics, revealed that regardless of the prophylactic administration regimen utilized, all treated embryos improve over untreated infection but maintain a lower HPRI relative to uninfected controls. This result suggests that prophylaxis with 1,4‐DPCA induces some level of tolerance, but not resistance, in embryos infected with <italic toggle="yes">A. hydrophila</italic>. Importantly, treatment after the initiation of infection also substantially improved embryo survival with &gt; 80% of embryos surviving infection (Figure <xref rid="advs3717-fig-0006" ref-type="fig">6B</xref>). Pathogen load decreased across all postinfection treatment embryos and the HPRI score also improved for these groups, with the best results observed in embryos exposed to a combination of prophylactic and postinfection treatments.</p><fig position="float" fig-type="Figure" id="advs3717-fig-0006" orientation="portrait"><label>Figure 6</label><caption><p>1,4‐DPCA treatment mimics the active infection tolerance in the host. A) In groups that received prophylactic treatment, only those in which the pathogens are pretreated (P+) survive at similar rates to controls at 24 h postinfection. Embryos treated with prophylactic 1,4‐DPCA (U ‐P/+E) exhibit greater survival than untreated infection (U ‐P/‐E), but lower survival than uninfected controls. Pathogen load decreases with prophylactic treatment of pathogens (**<italic toggle="yes">p</italic> = 0.002), but the load remains higher than that for uninfected controls. The HPRI score is higher for all treatment conditions than untreated infection, including the prophylactic treatment of embryos (*<italic toggle="yes">p</italic> = 0.02), but remains lower than the uninfected controls (***<italic toggle="yes">p</italic> &lt; 0.001; ****<italic toggle="yes">p</italic> &lt; 0.0001; each data point represents <italic toggle="yes">n</italic> = 10 embryos). Statistical analysis was performed using separate one‐way ANOVAs for each metric, with Šídák's multiple comparison test comparing the uninfected controls and untreated infection to each treatment group. B) For groups treated with 1,4‐DPCA after the onset of infection (T), survival rates do not differ from uninfected controls at 24 h postinfection. Pathogen load decreases in all postinfection treatment groups relative to untreated infection, however, the prophylactically treated and postinfection treated embryos maintain pathogen burdens higher than the uninfected controls. The HPRI score is higher for all treatment conditions than untreated infection, but remains lower than the uninfected controls (**<italic toggle="yes">p</italic> = 0.002; ***<italic toggle="yes">p</italic> &lt; 0.001; ****<italic toggle="yes">p</italic> &lt; 0.0001; each data point represents <italic toggle="yes">n</italic> = 10 embryos). Statistical analysis was performed using separate one‐way ANOVAs for each metric, with Šídák's multiple comparison test comparing the uninfected controls and untreated infection to each treatment group. C) Heatmap comparing the expression of 42 genes that undergo significant changes in gene expression relative to uninfected controls at 24 h postinfection (<italic toggle="yes">p</italic>
+<sub>adj</sub> &lt; 0.001). The prophylactically and postinfection treated group (T +P/+E) clusters with the uninfected control group. Prophylactic treatment of pathogens (+P) and the post‐treatment (T) paradigms produce host responses that closely cluster. Embryo prophylaxis alone (U ‐P/+E) produces a host response that is similar to lack of treatment (U ‐P/‐E). D) Differentially expressed genes are involved in GO pathways related to metal ion binding, hydrolase activity, RNA polymerase binding, and transcription factor activities.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="ADVS-9-2200222-g003.jpg"><?image-name ADVS-9-2200222-g003.jpg?><?image-size 160380?><?image-md5 8d29d16644a72c97376b13c914406794?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1020?><?image-original-width 738?><?image-scaled-height 1020?><?image-scaled-width 738?><?image-cloudpmc-urn urn:cdn:blobs/3036/9475558/8d29d16644a7/ADVS-9-2200222-g003.jpg?><?thumb-name ADVS-9-2200222-g003.gif?><?thumb-size 6597?><?thumb-md5 85b3deda2cd35af57b8cb7326e3caab7?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 137?><?thumb-scaled-width 99?><?thumb-cloudpmc-urn urn:cdn:blobs/3036/9475558/85b3deda2cd3/ADVS-9-2200222-g003.gif?></graphic></fig><p>We further investigated how induction of HIF pathways by 1,4‐DPCA induces a tolerant state. Transcriptional analysis was carried out in embryos exposed to the prophylaxis and/or postinfection treatment regimens. Hierarchical clustering of differentially expressed genes for each group compared to uninfected controls revealed that prophylactically treating <italic toggle="yes">only</italic> the embryos produces a state similar to that of infected embryos that are not treated with 1,4‐DPCA (Figure <xref rid="advs3717-fig-0006" ref-type="fig">6D</xref>), which is consistent with our finding that this treatment regimen was less effective at inducing tolerance. Similar to earlier assessment of embryos sensitive to infection (Figure <xref rid="advs3717-fig-0002" ref-type="fig">2A</xref>), prophylactic treatment of embryos only and untreated infection produce marked upregulation of the inflammatory markers CXCL8, TLR5, CEBPD, TNFAIP3, and IRF1 as well as MMPs 1 and 8. Treatment of embryos with 1,4‐DPCA after infection produced similar transcriptomic responses that cluster together whether or not the embryos were also exposed to the drug prior to infection (Figure <xref rid="advs3717-fig-0006" ref-type="fig">6D</xref>). The level of inflammatory markers and matrix metalloproteinases (MMPs) decreased in both these treatment conditions relative to untreated or prophylactically treated embryos. Prophylactic treatment of the pathogen or both the pathogen and the embryo further decreased expression of the inflammatory and MMP genes, and these genes were restored to uninfected control levels by both treating the embryo and pathogen prophylactically and then continuing treatment after initiation of infection (Figure <xref rid="advs3717-fig-0006" ref-type="fig">6D</xref>). Importantly, the genes that undergo the greatest changes with 1,4‐DPCA treatment were involved in cation and metal ion binding (Figure <xref rid="advs3717-fig-0006" ref-type="fig">6E</xref>), and they are genes that we found within the 20‐gene signature for the active tolerance state (Figure <xref rid="advs3717-fig-0003" ref-type="fig">3B</xref>). Other notable findings involved changes in expression of genes in the zinc ion binding pathway, including the zinc‐dependent endopeptidases MMP1 and MMP8, as well as the zinc finger protein TNFAIP3. Overall, we show that treatment with 1,4‐DPCA induces a host response that closely mimics the active gram negative tolerance response when faced with an otherwise lethal pathogen.</p></sec></sec><sec id="advs3717-sec-0090"><label>3</label><title>Discussion</title><p>In this study, we demonstrated that clinically obtained bacterial pathogens are able to colonize and infect <italic toggle="yes">Xenopus</italic> embryos and stimulate a range of disease responses from passive tolerance to active tolerance or high susceptibility. In infection tolerant <italic toggle="yes">Xenopus</italic> embryos, survival was greater than 90% compared to 0% for susceptible <italic toggle="yes">Xenopus</italic> at 52 h postinoculation. Importantly although embryos survived exposure to infection, their pathogen burden remained elevated confirming the induction of a tolerant state rather than an increase in pathogen killing or clearance. To capture this complex host‐pathogen state associated with tolerance, we developed the HPRI score, which simultaneously accounts for host survival and pathogen levels in a single score and delineates susceptible, tolerant, and resistant host organisms.</p><p>Assessment of gene expression using computational network analysis revealed additional infection tolerance substates, with tolerant <italic toggle="yes">Xenopus</italic> embryos clustering into three separate groups at 28 h postinoculation: susceptible, actively tolerant to two different gram negative bacteria, and passively tolerant to two gram positive organisms. The latter state was termed passive because minimal changes in gene expression were observed compared to the many genes that became activated within widespread networks in susceptible <italic toggle="yes">Xenopus</italic> embryos. In contrast, we observed more confined gene changes and smaller subnetworks in the active tolerance state, with similar gene expression motifs being observed in tolerant embryos infected with two different gram negative pathogens. Of note, the larger changes in <italic toggle="yes">Xenopus</italic> gene expression that were seen with infection by gram negative compared to gram positive bacteria could result from release of LPS or other virulence factors produced by this class of bacteria, given that large differential gene networks were also observed in primates exposed to LPS.<sup>[</sup>
+<xref rid="advs3717-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+<sup>]</sup> Importantly, the small gene network we identified in association with active tolerance to gram negative bacteria is similar to the subnetwork observed in the mouse nasopharynx which is tolerant to infection with gram positive <italic toggle="yes">S. pneumoniae</italic> compared to blood cells in the same animals.<sup>[</sup>
+<xref rid="advs3717-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+<sup>]</sup> The gene expression profiles we found to be associated with the active tolerance state are also similar to the tightly controlled gene expression pattern observed in mice tolerant to Ebola virus (i.e., another pathogen class).<sup>[</sup>
+<xref rid="advs3717-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>
+<sup>]</sup> Thus, key features of this active tolerance gene network appear to be relevant for tolerance induction in mammals, in addition to being highly conserved across species and pathogen types.</p><p>Assessment of active gram negative tolerance‐specific genes and pathways in <italic toggle="yes">Xenopus</italic> identified changes in ion binding and transport, especially cations and metals, as well as MMPs involved in extracellular matrix remodeling. We also found that the NGB gene that encodes neuroglobin, which is involved in increasing oxygen availability and providing protection under hypoxic and ischemic conditions, <sup>[</sup>
+<xref rid="advs3717-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>]</sup> is contained within the tolerance signature. Prior characterization of the transcriptional stress and damage response network associated with systemic infection has similarly implicated iron/heme redox reactions and the hypoxia transcription factor HIF‐1<italic toggle="yes">α</italic>,<sup>[</sup>
+<xref rid="advs3717-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+<sup>]</sup> suggesting their importance in conferring tissue damage control and establishing tolerance to infection.</p><p>Broadening our transcriptomic analysis to examine mouse and primate infection models identified overlaps and divergence between mature mammalian responses and those in developing <italic toggle="yes">Xenopus</italic>. Notable overlaps between the mouse nasopharynx and <italic toggle="yes">Xenopus</italic> were observed in their respective tolerance networks with respect to activation of inhibitors within the NF‐<italic toggle="yes">κ</italic>B pathway, including IKBKE, which encodes the inhibitor of NF‐<italic toggle="yes">κ</italic>B kinase subunit epsilon that regulates inflammatory responses to infection.<sup>[</sup>
+<xref rid="advs3717-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="advs3717-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>
+<sup>]</sup> IKBKE also plays an important role in energy balance regulation by sustaining a state of chronic, low‐grade inflammation in obesity, which leads to a negative impact on insulin sensitivity.<sup>[</sup>
+<xref rid="advs3717-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+<sup>]</sup> In addition, genes involved in metal ion transport were modulated in tolerance states across <italic toggle="yes">Xenopus</italic>, mice, and primates. These genes included CCND1, a core node previously identified in transcriptional stress and damage responses network<sup>[</sup>
+<xref rid="advs3717-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+<sup>]</sup> and SLC11A1, which can deplete iron and manganese by pumping these metals away from bacteria trapped in the phagosome within macrophages.<sup>[</sup>
+<xref rid="advs3717-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>]</sup>
+</p><p>The overlaps in infection tolerance states across <italic toggle="yes">Xenopus</italic> and mammals combined with the close homology between the human and <italic toggle="yes">Xenopus</italic> genomes<sup>[</sup>
+<xref rid="advs3717-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="advs3717-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="advs3717-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>
+<sup>]</sup> suggests that <italic toggle="yes">Xenopus</italic> could be useful for discovery of therapeutics that induce infection tolerance based on modulation of innate immunity. <italic toggle="yes">Xenopus</italic> embryos have been previously shown to be a useful model for drug screening<sup>[</sup>
+<xref rid="advs3717-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="advs3717-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>, <xref rid="advs3717-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>
+<sup>]</sup> as they enable rapid evaluation of drug efficacy due to their small size, extrauterine development, skin permeability to small molecules, and relative high‐throughput with thousands of eggs from a single female.</p><p>Based on the pathways that we found define the tolerance state in <italic toggle="yes">Xenopus</italic> and analysis of known mechanisms of tolerance, we screened drugs in <italic toggle="yes">Xenopus</italic> embryos infected with <italic toggle="yes">A. hydrophila</italic> bacteria, which induce high mortality levels in the absence of treatment. Both the metal ion chelator, DFOA, and the HIF agonist, 1,4‐DPCA, were found to shift <italic toggle="yes">Xenopus</italic> to a tolerant state as indicated by an increase in survival despite not clearing the bacterial pathogen. Although prophylaxis with 1,4‐DPCA prior to bacterial infection suggested there is some effect on bacteria, prophylactic treatment of embryos alone improves survival and postinfection treatment is the most effective, clarifying the critical role of the host response to these drugs.</p><p>Hypoxia and metal ion binding pathways are interconnected<sup>[</sup>
+<xref rid="advs3717-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>]</sup> and therefore targeting of either can induce tolerance to infection. Both metal ions and functional prolyl 4‐hydrolase enzymes are required to inhibit the production of HIF, and metal ion chelators and scavengers compete with collagen prolyl hydroxylase (CPH) for free metals. Thus, these treatments result in inhibition of CPH‐mediated hydroxylation of HIF‐1<italic toggle="yes">α</italic>, which prevents HIF‐1<italic toggle="yes">α</italic> degradation (Figure <xref rid="advs3717-supitem-0001" ref-type="supplementary-material">S6</xref>, Supporting Information). Preventing this HIF degradation may reduce tissue damage and increase disease tolerance to infection by metabolic adaptation in glucose, metabolites, and metals like iron that modulate macrophage polarization.<sup>[</sup>
+<xref rid="advs3717-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="advs3717-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>
+<sup>]</sup>
+</p><p>In addition to its role in HIF pathways, scavenging metal ions can lead to nutritional immunity by starving pathogens of essential nutrients for biological processes.<sup>[</sup>
+<xref rid="advs3717-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="advs3717-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>]</sup> Bacteria require metal ions as cofactors or structural elements for enzymes, metabolic function, and virulence factor expression,<sup>[</sup>
+<xref rid="advs3717-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>]</sup> which may explain the success of metal scavenging approaches for inducing a tolerance state (Figure <xref rid="advs3717-supitem-0001" ref-type="supplementary-material">S6</xref>, Supporting Information). Furthermore, connections exist between circadian, metal, and hypoxia pathways that may account for their shared ability to produce a tolerant state. We observed some evidence of these connections in <italic toggle="yes">Xenopus</italic>, with metal ion binding, an oxygen transporter, and the circadian gene HNF4A all being included within the tolerance gene signature.</p><p>HNF4A represses CLOCK‐ARNTL/BMAL1 transcriptional activity and is essential for circadian rhythm maintenance and period regulation in liver and colon cells.<sup>[</sup>
+<xref rid="advs3717-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>
+<sup>]</sup> The connections between circadian rhythm and metal ion levels, such as iron, can be explained by the central role of heme, an iron‐containing porphyrin that reversibly binds to nuclear receptor Rev‐erb<italic toggle="yes">α</italic>, a critical negative component of the circadian core clock.<sup>[</sup>
+<xref rid="advs3717-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>, <xref rid="advs3717-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>
+<sup>]</sup> Heme also acts as prosthetic group for enzymes involved in oxidative metabolism and transcription factors that regulate circadian rhythmicity.<sup>[</sup>
+<xref rid="advs3717-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+<sup>]</sup> In addition, hypoxia directly impacts circadian gene expression through the production of acid that suppresses the circadian clock through diminished translation of clock components.<sup>[</sup>
+<xref rid="advs3717-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>
+<sup>]</sup> The coordination between circadian cycles and the immune system may be especially important for promoting rhythms in immunity that anticipate exogenous microbial exposure through oscillations in epithelial cell STAT3 expression, as demonstrated in the rodent in response to intestinal microbiota.<sup>[</sup>
+<xref rid="advs3717-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>
+<sup>]</sup> Because we demonstrate that host tolerance can be induced through at least three pathways, there might be an opportunity for development a new class of tolerance‐inducing drugs that could minimize tissue damage in the host during infection in the future.</p><p>We anticipate that host tolerance will be a valuable strategy to reduce the morbidity and even mortality associated with acute infection, such as bacterial septicemia, when it is not possible to achieve sterile immunity. For example, recent work has shown that immunity to severe life‐threatening infection with malaria is underpinned by acquired mechanisms of disease tolerance,<sup>[</sup>
+<xref rid="advs3717-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>, <xref rid="advs3717-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>
+<sup>]</sup> and this new understanding suggests that a future focus on tolerance‐inducing treatments is warranted. The use of a broad‐spectrum host tolerance‐inducing drug may be especially useful before a vaccine is available for a novel infectious pathogen or when bacteria develop resistance to existing antibiotics or antivirals. Although the present study focused on a single treatment of tolerance‐inducing compounds, we anticipate that these drugs might synergize with antibiotic and antiviral therapies when used in combination by both inducing tolerance and reducing the burden of pathogens, which would decrease the likelihood of spreading to others while also further reducing tissue damage. However, infection tolerance could result in organisms never fully clearing the pathogen and persistence of low‐grade infection. From a public health perspective, a tolerant individual could also continue to spread the infection and endanger nontolerant individuals around them.<sup>[</sup>
+<xref rid="advs3717-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>
+<sup>]</sup> Therefore, careful consideration of public health outcomes must be considered before translation of tolerance drugs into human patients.</p><p>A unique aspect of Xenopus embryos is the lack of adaptive immunity development, enabling the study of innate immune responses in the presence of a complex organ system interaction without the overlapping adaptive response. This experimental platform enables natural isolation of the innate immune system without having to engineer an organism that could result in unpredictable effects. Although immature <italic toggle="yes">Xenopus</italic> elicit strong immune responses,<sup>[</sup>
+<xref rid="advs3717-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>]</sup> their responses are different and therefore any insights from the <italic toggle="yes">Xenopus</italic> embryo model will need to be validated in more adult‐like infection models. Nevertheless, the success of this integrated experimental‐bioinformatics screening approach used here demonstrates the value of the <italic toggle="yes">Xenopus</italic> infection model for gaining insight into mechanisms of host tolerance to infection and for discovery of broad‐spectrum tolerance‐inducing drugs. Using transcriptomic signatures and the <italic toggle="yes">Xenopus</italic> embryo infection screen, we identified that the hypoxia pathway involving prolyl‐4 hydroxylase and HIF‐1<italic toggle="yes">α</italic> play key roles in modulating infection tolerance and showed that metal ion chelators and a prolyl‐4 hydroxylase inhibitor can act as potential inducers of an active tolerance response to infection. Thus, this combined experimental and computational platform may help to accelerate the development of a new class of tolerance‐inducing therapeutics that could complement antibiotic therapies in the fight against life‐threatening infectious diseases, such as bacterial septicemia.</p></sec><sec id="advs3717-sec-0100"><label>4</label><title>Experimental Section</title><sec id="advs3717-sec-0130"><title>Xenopus Husbandry</title><p>All experimental procedures involving <italic toggle="yes">Xenopus</italic> embryos were approved by the Institutional Animal Care and Use Committees (IACUC) and Tufts University Department of Laboratory Animal Medicine under protocol M2014‐79 and by the Office of the IACUC at Harvard Medical School under protocol IS00000658‐3. <italic toggle="yes">Xenopus laevis</italic> embryos were fertilized in vitro according to standard protocols in 0.1X Marc's Modified Ringer's solution (MMR; 10 × 10<sup>−3</sup>
+<sc>m</sc> Na<sup>+</sup>, 0.2 × 10<sup>−3</sup>
+<sc>m</sc> K<sup>+</sup>, 10.5 × 10<sup>−3</sup>
+<sc>m</sc> Cl<sup>–</sup>, 0.2 × 10<sup>−3</sup>
+<sc>m</sc> Ca<sup>2+</sup>, pH 7.8) and housed at 18 °C. Since exclusively sterile filtered solutions, including MMR culture medium, were used to avoid confounding effects of seasonally varying environmental bacteria, we dosed embryos overnight with 2.64 <italic toggle="yes">μ</italic>L KoiZyme probiotic solution (Koi Care Kennel, Las Vegas, NV) per 1 L of 0.1% MMR to avoid dysbiosis (Figure <xref rid="advs3717-supitem-0001" ref-type="supplementary-material">S7</xref>, Supporting Information). Sterile solutions were used for all studies. Embryos were staged according to Nieuwkoop and Faber.<sup>[</sup>
+<xref rid="advs3717-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref>
+<sup>]</sup>
+</p></sec><sec id="advs3717-sec-0140"><title>Microinjection of Clinically Obtained Pathogen Strains</title><p>Bacteria (<bold>Table</bold> <xref rid="advs3717-tbl-0002" ref-type="table">
+<bold>2</bold>
+</xref>) were streaked out from frozen glycerol stock of target bacterial strain on sheep blood agar media plates overnight at 37 °C. A single colony was selected from the streak and grown in LB medium at 37 °C. Exponentially growing bacteria were pelleted and resuspended in sterile saline/dextrose with 15% glycerol at a concentration of 1X10<sup>9</sup> CFU mL<sup>−1</sup>. Faber‐Nieuwkoop stage 13/14 embryos were injected with fresh bacterial suspensions using borosilicate glass needles calibrated for a bubble pressure of 25–30 kDa and 0.4 sec pulses to deliver 10<sup>3</sup>–10<sup>4</sup> CFU of bacteria to each embryo (Figure <xref rid="advs3717-supitem-0001" ref-type="supplementary-material">S1</xref>, Supporting Information). Bacterial injections were performed with embryos submerged in 3% Ficoll prepared in 0.1X MMR. Even though bacteria were grown and concentrated following a constant methodology and embryos were collected and grown under the same conditions, variation in survival rates was observed between experiments. This was likely due to differences in bacterial growth in situ, which could be affected by differences in the genetic background of each individual from different egg clutches. For these reasons, every individual comparison within an experiment was conducted using eggs from a single fertilization and a single suspension of bacteria and replicate studies were conducted with completely independent batches of embryos.</p><table-wrap position="float" id="advs3717-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Pathogen Sources</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Pathogen</th><th align="center" rowspan="1" colspan="1">Source</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">S. aureus 3518</italic>
+</td><td align="center" rowspan="1" colspan="1">Crimson</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">P. aeruginosa 41504</italic>
+</td><td align="center" rowspan="1" colspan="1">Crimson</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">A. baumannii</italic>
+</td><td align="center" rowspan="1" colspan="1">Crimson</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">A. hydrophila</italic>
+</td><td align="center" rowspan="1" colspan="1">Crimson</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">S. pneumoniae</italic>
+</td><td align="center" rowspan="1" colspan="1">Crimson</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">K. pneumoniae</italic>
+</td><td align="center" rowspan="1" colspan="1">Boston Children's Hospital</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="advs3717-sec-0150"><title>Quantification of Host Infection Tolerance</title><p>Infection tolerance state was determined by a combination of the survival rate and pathogen burden in a group of embryos. At selected time points after infection, embryo survival was assessed by microscopic evaluation. At the same time points, embryo lysate was spiral plated onto selective media plates by the Eddy Jet 2 Spiral Plater, cultured, and counted using the Flash &amp; Go Automated Colony Counter to determine the concentration of viable pathogen. The survival and amount of viable pathogen could then be combined into a single score that reflected the host infection tolerance state, the Host Pathogen Response Index
+<disp-formula id="advs3717-disp-0001">
+<label>(1)</label>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="block"><mml:mrow><mml:mrow><mml:mi>HPRI</mml:mi><mml:mspace/><mml:mo linebreak="badbreak">=</mml:mo><mml:mspace/><mml:mfrac><mml:mrow><mml:mo>%</mml:mo><mml:mspace/><mml:mi>embryo</mml:mi><mml:mspace/><mml:mi>survival</mml:mi></mml:mrow><mml:mrow><mml:mi>log</mml:mi><mml:mfenced separators="" open="(" close=")"><mml:mrow><mml:mi>CFU</mml:mi><mml:mo>+</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:mfenced><mml:mo>+</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:mfrac></mml:mrow></mml:mrow></mml:math>
+</disp-formula>
+</p></sec><sec id="advs3717-sec-0160"><title>Drug Screening</title><p>Embryos were exposed to ion scavenging and hypoxia‐inducing compounds from Faber‐Nieuwkoop stage 13/14, including DFOA (Sigma‐Aldrich; St. Louis, MO), hydralazine (Sigma‐Aldrich), L‐mimosine (Sigma‐Aldrich), and 1,4‐DPCA (Santa Cruz Biotechnology; Dallas, TX) (Figure <xref rid="advs3717-supitem-0001" ref-type="supplementary-material">S1</xref>, Supporting Information). Compounds were dissolved in DMSO and further diluted in 0.1X MMR to a range of micromolar concentrations (Table <xref rid="advs3717-tbl-0001" ref-type="table">1</xref>). Embryos infected with <italic toggle="yes">A. hydrophila</italic> were dosed with drugs in 12‐well plates (<italic toggle="yes">n</italic> = 10 embryos per well) to assess therapeutic potential. Embryo survival, levels of viable pathogen, and HPRI were assessed for each treatment at 24, 48, and 120 h postinfection. To test the primary mechanism of action for 1,4‐DPCA, embryos were co‐treated with 1,4‐DPCA and a HIF‐1<italic toggle="yes">α</italic> inhibitor (Santa Cruz Biotechnology). 1,4‐DPCA treatment was also tested across the circadian cycle by flipping light cycles from the normal 12/12 light/dark cycle to a 12/12 dark/light cycle using isolated light boxes within the culture incubators. Following initial drug screening and mechanism studies, prophylactic and postinfection treatment was compared for 40 × 10<sup>−6</sup>
+<sc>m</sc> 1,4‐DPCA treatment at 24 h postinfection.</p></sec><sec id="advs3717-sec-0170"><title>Transcriptomics</title><p>To determine the effects of bacterial infection and treatments on expression profiles in embryos, microarray analysis was performed at the conclusion of two experiments (Figure <xref rid="advs3717-supitem-0001" ref-type="supplementary-material">S1</xref>, Supporting Information). Separate microarray analyses were used to assess: 1) The effect of clinically obtained pathogen strains (Table <xref rid="advs3717-tbl-0002" ref-type="table">2</xref>) on embryos at 4 h and 28 h postinfection and 2) The therapeutic effect of prophylactic and postinfection treatment with 1,4‐DPCA on embryos infected with <italic toggle="yes">A. hydrophila</italic> at 24 h postinfection. For each experiment, RNA from <italic toggle="yes">Xenopus</italic> embryos (<italic toggle="yes">n</italic> = 2–3 replicates per condition) was separately extracted and purified using the RNeasy Micro Kit (Qiagen; Venlo, Netherlands) and microarray measurements were performed using the GeneChip <italic toggle="yes">Xenopus laevis</italic> Genome 2.0 Array (Affymetrix; Santa Clara, CA) at the Advanced Biomedical Laboratories (Cinnaminson, NJ). Microarray data were extracted from CEL files, Robust Multi‐array Average (RMA)<sup>[</sup>
+<xref rid="advs3717-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>, <xref rid="advs3717-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>
+<sup>]</sup> normalized in Matlab (Mathworks; Natick, MA), and expression data was log<sub>2</sub>‐transformed. The limma package<sup>[</sup>
+<xref rid="advs3717-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>
+<sup>]</sup> in R was used to determine differentially expressed genes after infection and treatment relative to uninfected controls using the Benjamini–Hochberg false discovery rate (FDR).<sup>[</sup>
+<xref rid="advs3717-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref>
+<sup>]</sup> Heatmaps displaying genes that undergo the greatest differential expression were produced using the gplots package.<sup>[</sup>
+<xref rid="advs3717-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref>
+<sup>]</sup> To identify tolerant‐specific genes, we filtered for genes that were differentially expressed (FDR&lt;0.05) in the active gram negative tolerance state (<italic toggle="yes">K. pneumoniae</italic> and <italic toggle="yes">A. baumannii</italic> infections) and removed any genes that were differentially expressed in the gram negative sensitive state (<italic toggle="yes">P. aeruginosa</italic> and <italic toggle="yes">A. hydrophila</italic> infections).</p></sec><sec id="advs3717-sec-0180"><title>Pathway Analyses</title><p>The infection tolerance expression signature was assessed using gene ontology (GO) enrichment tools to highlight pathways relevant to infection tolerance. Tolerance‐specific <italic toggle="yes">Xenopus</italic> gene names were first converted to human orthologs based on the HGNC Comparison of Orthology Predictions (HUGO Gene Nomenclature Committee at the European Bioinformatics Institute; <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.genenames.org/" ext-link-type="uri">https://www.genenames.org/</ext-link>). The PANTHER Classification System<sup>[</sup>
+<xref rid="advs3717-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+<sup>]</sup> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pantherdb.org/" ext-link-type="uri">http://pantherdb.org/</ext-link>) was used to perform a functional classification analysis based on GO<sup>[</sup>
+<xref rid="advs3717-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="advs3717-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>
+<sup>]</sup> biological processes, molecular function, and Reactome<sup>[</sup>
+<xref rid="advs3717-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+<sup>]</sup> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://reactome.org/" ext-link-type="uri">https://reactome.org/</ext-link>) pathways amongst genes of the tolerance signature for <italic toggle="yes">Homo sapiens</italic>. Pathways were identified using the PANTHER Overrepresentation Test and sorted based on the number of genes identified along each pathway.</p></sec><sec id="advs3717-sec-0190"><title>Gene Network Analyses</title><p>Gene networks for each bacterial infection were analyzed and visualized in Matlab (Mathworks; Natick, MA) to identify subnetworks and motifs of interacting genes that were activated in infection tolerance and sensitive states. The overall gene network was built using known molecular interactions from the KEGG (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.genome.jp/kegg/" ext-link-type="uri">https://www.genome.jp/kegg/</ext-link>) and TRRUST databases (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.grnpedia.org/trrust/" ext-link-type="uri">https://www.grnpedia.org/trrust/</ext-link>).<sup>[</sup>
+<xref rid="advs3717-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="advs3717-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="advs3717-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+<sup>]</sup> The active subnetworks and motifs for each infection and treatment condition were identified by searching the overall network for genes found to be significantly differentially expressed by limma analyses. Activated subnetworks and motifs include genes that were interconnected with at least one other gene and disconnected gene nodes were removed from each network. For each network, the importance of each node was determined by calculating its degree centrality, which counts the number of edges connecting to each node. The same methods were applied to previously published and processed gene expression data from <italic toggle="yes">S. pneumoniae</italic>‐infected mice<sup>[</sup>
+<xref rid="advs3717-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+<sup>]</sup> and LPS‐exposed primates.<sup>[</sup>
+<xref rid="advs3717-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+<sup>]</sup>
+</p></sec><sec id="advs3717-sec-0200"><title>Statistical Analyses</title><p>Statistical analyses of survival and pathogen load were performed using one‐way ANOVAs and Tukey's or Šídák's multiple comparisons test. These experiments used <italic toggle="yes">n</italic> = 3–6 replicates per group per time point with <italic toggle="yes">n</italic> = 10 embryos/replicate and data are presented as mean ± standard deviation. Statistics were calculated using Prism Version 9.1.2 (GraphPad; San Diego, CA). For microarray experiments, expression data were normalized by RMA in Matlab, log<sub>2</sub>‐transformed, and groups (<italic toggle="yes">n</italic> = 2–3 replicates per group) were compared with the R package limma using a linear model and the Benjamini–Hochberg false discovery rate (FDR) adjustment method. Across experiments, differences were considered significant for <italic toggle="yes">p</italic> &lt; 0.05.</p></sec></sec><sec sec-type="COI-statement" id="advs3717-sec-0220"><title>Conflict of Interest</title><p>The authors declare no conflict of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="advs3717-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting information</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ADVS-9-2200222-s001.pdf" position="float" orientation="portrait"><?suppdata-name ADVS-9-2200222-s001.pdf?><?suppdata-size 2966569?><?suppdata-md5 d9db99f3e21818bc7180eb6572b5e3c8?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type pdf?><?suppdata-cloudpmc-urn urn:app:3036/9475558/d9db99f3e218/ADVS-9-2200222-s001.pdf?><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="advs3717-sec-0210"><title>Acknowledgements</title><p>Research was sponsored by the Army Research Office/DARPA and was accomplished under Cooperative Agreement Number W911NF‐19‐2‐0027 and Contract W911NF‐16‐C‐0050. The views and conclusions contained in this document are those of the authors and should not be interpreted as representing the official policies, either expressed or implied, of the Army Research Office/DARPA or the U.S. Government. The U.S. Government is authorized to reproduce and distribute reprints for Government purposes notwithstanding any copyright notation herein. The authors wish to thank E. Switzer and E. Lederer for help with Xenopus embryo fertilization and husbandry and B. Melakeberhan for assay protocol support. Biorender (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://biorender.com/" ext-link-type="uri">https://biorender.com/</ext-link>) was used for the making of all schematic figures.</p></ack><sec sec-type="data-availability" id="advs3717-sec-0240"><title>Data Availability Statement</title><p>The microarray data reported in this paper have been deposited in the Gene Expression Omnibus (GEO) database, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/geo" ext-link-type="uri" specific-use="software is-supplemented-by">https://www.ncbi.nlm.nih.gov/geo</ext-link> (accession no. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-geo" xlink:href="GSE196425">GSE196425</ext-link>)</p></sec><ref-list id="advs3717-bibl-0001"><ref id="advs3717-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="advs3717-cit-0001">
+<string-name name-style="western">
+<given-names>M. P.</given-names>
+<surname>Soares</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Teixeira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. F.</given-names>
+<surname>Moita</surname>
+</string-name>, <source>Nat. Rev. Immunol.</source>
+<year>2017</year>, <volume>17</volume>, <fpage>83</fpage>.<pub-id pub-id-type="pmid">28044057</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nri.2016.136</pub-id></mixed-citation></ref><ref id="advs3717-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="advs3717-cit-0002">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Ayres</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Schneider</surname>
+</string-name>, <source>Annu. Rev. Immunol.</source>
+<year>2012</year>, <volume>30</volume>, <fpage>271</fpage>.<pub-id pub-id-type="pmid">22224770</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev-immunol-020711-075030</pub-id></mixed-citation></ref><ref id="advs3717-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="advs3717-cit-0003">
+<string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Warren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Fitting</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Hoff</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Adib‐Conquy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Beasley‐Topliffe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Tesini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Valentine</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hellman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Hayden</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Cavaillon</surname>
+</string-name>, <source>J. Infect. Dis.</source>
+<year>2010</year>, <volume>201</volume>, <fpage>223</fpage>.<pub-id pub-id-type="pmid">20001600</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1086/649557</pub-id><pub-id pub-id-type="pmcid">PMC2798011</pub-id></mixed-citation></ref><ref id="advs3717-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="advs3717-cit-0004">
+<string-name name-style="western">
+<given-names>M. P.</given-names>
+<surname>Fink</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Warren</surname>
+</string-name>, <source>Nat. Rev. Drug Discovery</source>
+<year>2014</year>, <volume>13</volume>, <fpage>741</fpage>.<pub-id pub-id-type="pmid">25190187</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrd4368</pub-id></mixed-citation></ref><ref id="advs3717-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="advs3717-cit-0005">
+<string-name name-style="western">
+<given-names>J</given-names>
+<surname>Seok</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Warren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. C.</given-names>
+<surname>Alex</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. M.</given-names>
+<surname>Michael</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. B.</given-names>
+<surname>Henry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Richards</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. P.</given-names>
+<surname>McDonald‐Smith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Hennessy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. C.</given-names>
+<surname>Finnerty</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>López</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Honari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. E.</given-names>
+<surname>Moore</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Minei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cuschieri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. E.</given-names>
+<surname>Bankey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Johnson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sperry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>Nathens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. R.</given-names>
+<surname>Billiar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>West</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Jeschke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. B.</given-names>
+<surname>Klein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>Gamelli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. S.</given-names>
+<surname>Gibran</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. H.</given-names>
+<surname>Brownstein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Miller‐Graziano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Calvano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. H.</given-names>
+<surname>Mason</surname>
+</string-name>, et al., <source>Proc. Natl. Acad. Sci. USA</source>
+<year>2013</year>, <volume>110</volume>, <fpage>3507</fpage>.23401516</mixed-citation></ref><ref id="advs3717-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="advs3717-cit-0006">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>D'Mello</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Riegler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Martínez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Beno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. D.</given-names>
+<surname>Ricketts</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. F.</given-names>
+<surname>Foxman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>Orihuela</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Tettelin</surname>
+</string-name>, <source>Proc. Natl. Acad. Sci. USA</source>
+<year>2020</year>, <volume>117</volume>, <elocation-id>33507</elocation-id>.<pub-id pub-id-type="pmid">33318198</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.2010428117</pub-id><pub-id pub-id-type="pmcid">PMC7777036</pub-id></mixed-citation></ref><ref id="advs3717-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="advs3717-cit-0007">
+<string-name name-style="western">
+<given-names>M. B. F.</given-names>
+<surname>Hawash</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sanz‐Remón</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Grenier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kohn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Yotova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Johnson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Lanford</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Brinkworth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. B.</given-names>
+<surname>Barreiro</surname>
+</string-name>, <source>Proc. Natl. Acad. Sci. USA</source>
+<year>2021</year>, <volume>118</volume>, <elocation-id>e2015855118</elocation-id>.<pub-id pub-id-type="pmid">33771921</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.2015855118</pub-id><pub-id pub-id-type="pmcid">PMC8020666</pub-id></mixed-citation></ref><ref id="advs3717-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="advs3717-cit-0008">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Porcheron</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Garénaux</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Proulx</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Sabri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Dozois</surname>
+</string-name>, <source>Front. Cell. Infect. Microbiol.</source>
+<year>2013</year>, <volume>3</volume>, <fpage>90</fpage>.<pub-id pub-id-type="pmid">24367764</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fcimb.2013.00090</pub-id><pub-id pub-id-type="pmcid">PMC3852070</pub-id></mixed-citation></ref><ref id="advs3717-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="advs3717-cit-0009">
+<string-name name-style="western">
+<given-names>B. A.</given-names>
+<surname>Napier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Andres‐Terre</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. M.</given-names>
+<surname>Massis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Hryckowian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. K.</given-names>
+<surname>Higginbottom</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Cumnock</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Casey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Haileselassie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Lugo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Schneider</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Sonnenburg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Monack</surname>
+</string-name>, <source>Proc. Natl. Acad. Sci. USA</source>
+<year>2019</year>, <volume>116</volume>, <fpage>3688</fpage>.<pub-id pub-id-type="pmid">30808756</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1814273116</pub-id><pub-id pub-id-type="pmcid">PMC6397595</pub-id></mixed-citation></ref><ref id="advs3717-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="advs3717-cit-0010">
+<string-name name-style="western">
+<given-names>E. V.</given-names>
+<surname>Dang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Barbi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. Y.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Jinasena</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Bordman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. R.</given-names>
+<surname>Yen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Zeller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Shimoda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Topalian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. L.</given-names>
+<surname>Semenza</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. V.</given-names>
+<surname>Dang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Pardoll</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Pan</surname>
+</string-name>, <source>Cell</source>
+<year>2011</year>, <volume>146</volume>, <fpage>772</fpage>.<pub-id pub-id-type="pmid">21871655</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2011.07.033</pub-id><pub-id pub-id-type="pmcid">PMC3387678</pub-id></mixed-citation></ref><ref id="advs3717-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="advs3717-cit-0011">
+<string-name name-style="western">
+<given-names>M. P.</given-names>
+<surname>Soares</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Hamza</surname>
+</string-name>, <source>Immunity</source>
+<year>2016</year>, <volume>44</volume>, <fpage>492</fpage>.<pub-id pub-id-type="pmid">26982356</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.immuni.2016.02.016</pub-id><pub-id pub-id-type="pmcid">PMC4794998</pub-id></mixed-citation></ref><ref id="advs3717-bib-0012"><label>12</label><mixed-citation publication-type="book" id="advs3717-cit-0012">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Rehder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Black</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Bornhorst</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. R.</given-names>
+<surname>Dietert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. J.</given-names>
+<surname>DiRita</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Navarro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. D.</given-names>
+<surname>Perry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Rink</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. P.</given-names>
+<surname>Skaar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C. P.</given-names>
+<surname>Soares</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Thiele</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Weiss</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Wessels</surname>
+</string-name>, <source>Metals in Host‐Microbe Interaction: The Host Perspective</source>, <publisher-name>The MIT Press</publisher-name>, <publisher-loc>Cambridge, MA</publisher-loc>
+<year>2015</year>.<pub-id pub-id-type="pmid">33886183</pub-id></mixed-citation></ref><ref id="advs3717-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="advs3717-cit-0013">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Si</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Bai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rodas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Cao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. Y.</given-names>
+<surname>Oh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Jiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Moller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Hoagland</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Oishi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Horiuchi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Uhl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Blanco‐Melo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Albrecht</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.‐C.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Jordan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Nilsson‐Payant</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Golynker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Frere</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Logue</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Haupt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>McGrath</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Weston</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Plebani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Soong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Nurani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Benam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Goyal</surname>
+</string-name>, et al., <source>Nat. Biomed. Eng.</source>
+<year>2021</year>, <volume>5</volume>, <fpage>815</fpage>.<pub-id pub-id-type="pmid">33941899</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41551-021-00718-9</pub-id><pub-id pub-id-type="pmcid">PMC8387338</pub-id></mixed-citation></ref><ref id="advs3717-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="advs3717-cit-0014">
+<string-name name-style="western">
+<given-names>A. I.</given-names>
+<surname>Campos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zampieri</surname>
+</string-name>, <source>Mol. Cell</source>
+<year>2019</year>, <volume>74</volume>, <fpage>1291</fpage>.<pub-id pub-id-type="pmid">31047795</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.molcel.2019.04.001</pub-id><pub-id pub-id-type="pmcid">PMC6591011</pub-id></mixed-citation></ref><ref id="advs3717-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="advs3717-cit-0015">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Cheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Desai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. E.</given-names>
+<surname>Handy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Schneeweiss</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Barabási</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Loscalzo</surname>
+</string-name>, <source>Nat. Commun.</source>
+<year>2018</year>, <volume>9</volume>, <fpage>2691</fpage>.<pub-id pub-id-type="pmid">30002366</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-018-05116-5</pub-id><pub-id pub-id-type="pmcid">PMC6043492</pub-id></mixed-citation></ref><ref id="advs3717-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="advs3717-cit-0016">
+<string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Nenni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Fisher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>James‐Zorn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Pells</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Ponferrada</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Chu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Fortriede</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Burns</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. S.</given-names>
+<surname>Lotay</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. Z.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Segerdell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Chaturvedi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Karimi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Vize</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Zorn</surname>
+</string-name>, <source>Front. Physiol.</source>
+<year>2019</year>, <volume>10</volume>, <fpage>154</fpage>.<pub-id pub-id-type="pmid">30863320</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fphys.2019.00154</pub-id><pub-id pub-id-type="pmcid">PMC6399412</pub-id></mixed-citation></ref><ref id="advs3717-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="advs3717-cit-0017">
+<string-name name-style="western">
+<given-names>K. H.</given-names>
+<surname>Rhoo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.‐S.</given-names>
+<surname>Edholm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Forzán</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Khan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. W.</given-names>
+<surname>Waddle</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Pavelka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Robert</surname>
+</string-name>, <source>J. Immunol.</source>
+<year>2019</year>, <volume>203</volume>, <fpage>2679</fpage>.<pub-id pub-id-type="pmid">31591148</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.4049/jimmunol.1900459</pub-id><pub-id pub-id-type="pmcid">PMC6832864</pub-id></mixed-citation></ref><ref id="advs3717-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="advs3717-cit-0018">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kanehisa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Goto</surname>
+</string-name>, <source>Nucleic Acids Res.</source>
+<year>2000</year>, <volume>28</volume>, <fpage>27</fpage>.<pub-id pub-id-type="pmid">10592173</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/28.1.27</pub-id><pub-id pub-id-type="pmcid">PMC102409</pub-id></mixed-citation></ref><ref id="advs3717-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="advs3717-cit-0019">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Shim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Shin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Shim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Shin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bae</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Yun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. Y.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Cho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Shin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Lee</surname>
+</string-name>, <source>Sci. Rep.</source>
+<year>2015</year>, <volume>5</volume>, 11432.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/srep11432</pub-id><pub-id pub-id-type="pmcid">PMC4464350</pub-id><pub-id pub-id-type="pmid">26066708</pub-id></mixed-citation></ref><ref id="advs3717-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="advs3717-cit-0020">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Cho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Yun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bae</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. Y.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Jeong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. N.</given-names>
+<surname>Jeon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Jung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Nam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Chung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Lee</surname>
+</string-name>, <source>Nucleic Acids Res.</source>
+<year>2018</year>, <volume>46</volume>, <fpage>D380</fpage>.<pub-id pub-id-type="pmid">29087512</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkx1013</pub-id><pub-id pub-id-type="pmcid">PMC5753191</pub-id></mixed-citation></ref><ref id="advs3717-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="advs3717-cit-0021">
+<string-name name-style="western">
+<given-names>M. N.</given-names>
+<surname>Patel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. G.</given-names>
+<surname>Bernard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. B.</given-names>
+<surname>Milev</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. P.</given-names>
+<surname>Cawthorn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Figg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Hart</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Prieur</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Virtue</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hegyi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bonnafous</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Bailly‐Maitre</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Chuf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Griffinf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Mallat</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. V.</given-names>
+<surname>Considineh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tranc</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Gual</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Takeuchi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Akira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Vidal‐Pui</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Bennett</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Sethi</surname>
+</string-name>, <source>Proc. Natl. Acad. Sci. USA</source>
+<year>2015</year>, <volume>112</volume>, <fpage>506</fpage>.<pub-id pub-id-type="pmid">25540417</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1414536112</pub-id><pub-id pub-id-type="pmcid">PMC4299251</pub-id></mixed-citation></ref><ref id="advs3717-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="advs3717-cit-0022">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bosch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Sánchez‐Álvarez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Fajardo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Kapetanovic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Steiner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Dutra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Moreira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>López</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Campo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Marí</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Morales‐Paytuví</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Tort</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Gubern</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Templin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E. B.</given-names>
+<surname>Curson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Martel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Català</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Lozano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Tebar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Enrich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Vázquez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Del Pozo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Sweet</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. T.</given-names>
+<surname>Bozza</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>Gross</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. G.</given-names>
+<surname>Parton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Pol</surname>
+</string-name>, <source>Science</source>
+<year>2020</year>, <volume>370</volume>, <elocation-id>eaay8085</elocation-id>.<pub-id pub-id-type="pmid">33060333</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.aay8085</pub-id></mixed-citation></ref><ref id="advs3717-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="advs3717-cit-0023">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. C.</given-names>
+<surname>Huen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. H.</given-names>
+<surname>Luan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Gallezot</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>Booth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Medzhitov</surname>
+</string-name>, <source>Cell</source>
+<year>2016</year>, <volume>166</volume>, <fpage>1512</fpage>.<pub-id pub-id-type="pmid">27610573</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2016.07.026</pub-id><pub-id pub-id-type="pmcid">PMC5555589</pub-id></mixed-citation></ref><ref id="advs3717-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="advs3717-cit-0024">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Qu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Duffy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hirota</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Kay</surname>
+</string-name>, <source>Proc. Natl. Acad. Sci. USA</source>
+<year>2018</year>, <volume>115</volume>, <elocation-id>E12305</elocation-id>.<pub-id pub-id-type="pmid">30530698</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1816411115</pub-id><pub-id pub-id-type="pmcid">PMC6310821</pub-id></mixed-citation></ref><ref id="advs3717-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="advs3717-cit-0025">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sengupta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Devine</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. T.</given-names>
+<surname>Anderson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Nayak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Valenzuela</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. G.</given-names>
+<surname>Fisher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. R.</given-names>
+<surname>Grant</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. B.</given-names>
+<surname>López</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. A.</given-names>
+<surname>FitzGerald</surname>
+</string-name>, <source>Nat. Commun.</source>
+<year>2019</year>, <volume>10</volume>, <fpage>4107</fpage>.<pub-id pub-id-type="pmid">31511530</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-019-11400-9</pub-id><pub-id pub-id-type="pmcid">PMC6739310</pub-id></mixed-citation></ref><ref id="advs3717-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="advs3717-cit-0026">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Mi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Muruganujan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. T.</given-names>
+<surname>Casagrande</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Thomas</surname>
+</string-name>, <source>Nat. Protoc.</source>
+<year>2013</year>, <volume>8</volume>, <fpage>1551</fpage>.<pub-id pub-id-type="pmid">23868073</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nprot.2013.092</pub-id><pub-id pub-id-type="pmcid">PMC6519453</pub-id></mixed-citation></ref><ref id="advs3717-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="advs3717-cit-0027">
+<collab collab-type="authors">The Gene Ontology Consortium</collab>
+, <source>Nat. Genet.</source>
+<year>2000</year>, <volume>25</volume>, <fpage>25</fpage>.<pub-id pub-id-type="pmid">10802651</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/75556</pub-id><pub-id pub-id-type="pmcid">PMC3037419</pub-id></mixed-citation></ref><ref id="advs3717-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="advs3717-cit-0028">
+<collab collab-type="authors">The Gene Ontology Consortium</collab>
+, <source>Nucleic Acids Res.</source>
+<year>2021</year>, <volume>49</volume>, <fpage>D325</fpage>.<pub-id pub-id-type="pmid">33290552</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkaa1113</pub-id><pub-id pub-id-type="pmcid">PMC7779012</pub-id></mixed-citation></ref><ref id="advs3717-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="advs3717-cit-0029">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Fabregat</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Sidiropoulos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Viteri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Forner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Marin‐Garcia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Arnau</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>D'Eustachio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Stein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hermjakob</surname>
+</string-name>, <source>BMC Bioinf.</source>
+<year>2017</year>, <volume>18</volume>, <fpage>142</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12859-017-1559-2</pub-id><pub-id pub-id-type="pmcid">PMC5333408</pub-id><pub-id pub-id-type="pmid">28249561</pub-id></mixed-citation></ref><ref id="advs3717-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="advs3717-cit-0030">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Avivi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Gerlach</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Joel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Reuss</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Burmester</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Nevo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hankeln</surname>
+</string-name>, <source>Proc. Natl. Acad. Sci. USA</source>
+<year>2010</year>, <volume>107</volume>, <elocation-id>21570</elocation-id>.<pub-id pub-id-type="pmid">21115824</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1015379107</pub-id><pub-id pub-id-type="pmcid">PMC3003035</pub-id></mixed-citation></ref><ref id="advs3717-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="advs3717-cit-0031">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ohno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Takimoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. W.</given-names>
+<surname>McKeithan</surname>
+</string-name>, <source>Cell</source>
+<year>1990</year>, <volume>60</volume>, <fpage>991</fpage>.<pub-id pub-id-type="pmid">2180580</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0092-8674(90)90347-h</pub-id></mixed-citation></ref><ref id="advs3717-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="advs3717-cit-0032">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Martins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Carlos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Braza</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Thompson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Bastos‐Amador</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ramos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. P.</given-names>
+<surname>Soares</surname>
+</string-name>, <source>Annu. Rev. Immunol.</source>
+<year>2019</year>, <volume>37</volume>, <fpage>405</fpage>.<pub-id pub-id-type="pmid">30673535</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev-immunol-042718-041739</pub-id></mixed-citation></ref><ref id="advs3717-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="advs3717-cit-0033">
+<string-name name-style="western">
+<given-names>Z. E.</given-names>
+<surname>Walton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Patel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. C.</given-names>
+<surname>Brooks</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ibrahim‐Hashim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Riddle</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Porcu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Jiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. L.</given-names>
+<surname>Ecker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Tameire</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Koumenis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Weeraratna</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. K.</given-names>
+<surname>Welsh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Gillies</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Alwine</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Powell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. V.</given-names>
+<surname>Dang</surname>
+</string-name>, <source>Cell</source>
+<year>2018</year>, <volume>174</volume>, <fpage>72</fpage>.<pub-id pub-id-type="pmid">29861175</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2018.05.009</pub-id><pub-id pub-id-type="pmcid">PMC6398937</pub-id></mixed-citation></ref><ref id="advs3717-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="advs3717-cit-0034">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Price</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Okumura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Haddock</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Feldmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Meade‐White</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Sharma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Artami</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. I.</given-names>
+<surname>Lipkin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. W.</given-names>
+<surname>Threadgill</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Feldmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Rasmussen</surname>
+</string-name>, <source>Cell Rep.</source>
+<year>2020</year>, <volume>30</volume>, <fpage>1702</fpage>.<pub-id pub-id-type="pmid">32049004</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.celrep.2020.01.026</pub-id><pub-id pub-id-type="pmcid">PMC11062563</pub-id></mixed-citation></ref><ref id="advs3717-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="advs3717-cit-0035">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sharma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. R.</given-names>
+<surname>TenOever</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Grandvaux</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. P.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Lin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hiscott</surname>
+</string-name>, <source>Science</source>
+<year>2003</year>, <volume>300</volume>, <fpage>1148</fpage>.<pub-id pub-id-type="pmid">12702806</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1081315</pub-id></mixed-citation></ref><ref id="advs3717-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="advs3717-cit-0036">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>McNab</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Mayer‐Barber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Wack</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>O'Garra</surname>
+</string-name>, <source>Nat. Rev. Immunol.</source>
+<year>2015</year>, <volume>15</volume>, <fpage>87</fpage>.<pub-id pub-id-type="pmid">25614319</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nri3787</pub-id><pub-id pub-id-type="pmcid">PMC7162685</pub-id></mixed-citation></ref><ref id="advs3717-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="advs3717-cit-0037">
+<string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Session</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Uno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kwon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Chapman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Toyoda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Takahashi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Fukui</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hikosaka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Suzuki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kondo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Van Heeringen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Quigley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Heinz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ogino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ochi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Hellsten</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Lyons</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Simakov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Putnam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Stites</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Kuroki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Tanaka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Michiue</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Watanabe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Bogdanovic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Lister</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Georgiou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. S.</given-names>
+<surname>Paranjpe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Van Kruijsbergen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Shu</surname>
+</string-name>, et al., <source>Nature</source>
+<year>2016</year>, <volume>538</volume>, <fpage>336</fpage>.<pub-id pub-id-type="pmid">27762356</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature19840</pub-id><pub-id pub-id-type="pmcid">PMC5313049</pub-id></mixed-citation></ref><ref id="advs3717-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="advs3717-cit-0038">
+<string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Hellsten</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Harland</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gilchrist</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Hendrix</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jurka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Ovcharenko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Putnam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Shu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Taher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Blitz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Blumberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Dichmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Dubchak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Amaya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Detter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Fletcher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gerhard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Goodstein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Graves</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Grigoriev</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Grimwood</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kawashima</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Lindquist</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Mead</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Mitros</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ogino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ohta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Poliakov</surname>
+</string-name>, et al., <source>Science</source>
+<year>2010</year>, <volume>328</volume>, <fpage>633</fpage>.<pub-id pub-id-type="pmid">20431018</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1183670</pub-id><pub-id pub-id-type="pmcid">PMC2994648</pub-id></mixed-citation></ref><ref id="advs3717-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="advs3717-cit-0039">
+<string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Schmitt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gull</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. W.</given-names>
+<surname>Brändli</surname>
+</string-name>, <source>Adv. Drug Delivery Rev.</source>
+<year>2014</year>, <volume>69–70</volume>, <fpage>225</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.addr.2014.02.004</pub-id><pub-id pub-id-type="pmid">24576445</pub-id></mixed-citation></ref><ref id="advs3717-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="advs3717-cit-0040">
+<string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Sullivan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Levin</surname>
+</string-name>, <source>Cold Spring Harbor Protoc.</source>
+<year>2018</year>, <volume>2018</volume>, <elocation-id>pdb.prot099937</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1101/pdb.prot099937</pub-id><pub-id pub-id-type="pmid">29437995</pub-id></mixed-citation></ref><ref id="advs3717-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="advs3717-cit-0041">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Dehne</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Brüne</surname>
+</string-name>, <source>Exp. Cell Res.</source>
+<year>2009</year>, <volume>315</volume>, <fpage>1791</fpage>.<pub-id pub-id-type="pmid">19332053</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.yexcr.2009.03.019</pub-id></mixed-citation></ref><ref id="advs3717-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="advs3717-cit-0042">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Curtin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Qatanani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. R.</given-names>
+<surname>Szwergold</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Reid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. M.</given-names>
+<surname>Waitt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Parks</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. H.</given-names>
+<surname>Pearce</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. B.</given-names>
+<surname>Wisely</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Lazar</surname>
+</string-name>, <source>Science</source>
+<year>2007</year>, <volume>318</volume>, <fpage>1786</fpage>.<pub-id pub-id-type="pmid">18006707</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1150179</pub-id></mixed-citation></ref><ref id="advs3717-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="advs3717-cit-0043">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Reinke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Asher</surname>
+</string-name>, <source>Nat. Rev. Mol. Cell Biol.</source>
+<year>2019</year>, <volume>20</volume>, <fpage>227</fpage>.<pub-id pub-id-type="pmid">30635659</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41580-018-0096-9</pub-id></mixed-citation></ref><ref id="advs3717-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="advs3717-cit-0044">
+<string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Brooks</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Behrendt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Ruhn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Raj</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Takahashi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. V.</given-names>
+<surname>Hooper</surname>
+</string-name>, <source>Cell</source>
+<year>2021</year>, <volume>184</volume>, <fpage>4154</fpage>.<pub-id pub-id-type="pmid">34324837</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2021.07.001</pub-id><pub-id pub-id-type="pmcid">PMC8967342</pub-id></mixed-citation></ref><ref id="advs3717-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="advs3717-cit-0045">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Nahrendorf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ivens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Spence</surname>
+</string-name>, <source>Elife</source>
+<year>2021</year>, <volume>10</volume>, <elocation-id>e63838</elocation-id>.<pub-id pub-id-type="pmid">33752799</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.7554/eLife.63838</pub-id><pub-id pub-id-type="pmcid">PMC7987336</pub-id></mixed-citation></ref><ref id="advs3717-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="advs3717-cit-0046">
+<string-name name-style="western">
+<given-names>L. G.</given-names>
+<surname>Gardinassi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Arévalo‐Herrera</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Herrera</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Cordy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. L.</given-names>
+<surname>Tran</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Smith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Johnson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Chacko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. H.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. M.</given-names>
+<surname>Darley‐Usmar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. M.</given-names>
+<surname>Go</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. P.</given-names>
+<surname>Jones</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Galinski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Li</surname>
+</string-name>, <source>Redox Biol..</source>
+<year>2018</year>, <volume>17</volume>, <fpage>158</fpage>.<pub-id pub-id-type="pmid">29698924</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.redox.2018.04.011</pub-id><pub-id pub-id-type="pmcid">PMC6007173</pub-id></mixed-citation></ref><ref id="advs3717-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="advs3717-cit-0047">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gopinath</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lichtman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Bouley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Elias</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Monack</surname>
+</string-name>, <source>Proc. Natl. Acad. Sci. USA</source>
+<year>2014</year>, <volume>111</volume>, <elocation-id>15780</elocation-id>.<pub-id pub-id-type="pmid">25331868</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1409968111</pub-id><pub-id pub-id-type="pmcid">PMC4226084</pub-id></mixed-citation></ref><ref id="advs3717-bib-0048"><label>48</label><mixed-citation publication-type="book" id="advs3717-cit-0048">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Faber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Nieuwkoop</surname>
+</string-name>, <source>Normal Table of Xenopus Laevis (Daudin): A Systematical &amp; Chronological Survey of the Development from the Fertilized Egg till the End of Metamorphosis</source>, <publisher-name>Garland Science</publisher-name>, <publisher-loc>New York</publisher-loc>
+<year>1994</year>.</mixed-citation></ref><ref id="advs3717-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="advs3717-cit-0049">
+<string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Irizarry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Hobbs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Collin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. D.</given-names>
+<surname>Beazer‐Barclay</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Antonellis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Scherf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. P.</given-names>
+<surname>Speed</surname>
+</string-name>, <source>Biostatistics</source>
+<year>2003</year>, <volume>4</volume>, <fpage>249</fpage>.<pub-id pub-id-type="pmid">12925520</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/biostatistics/4.2.249</pub-id></mixed-citation></ref><ref id="advs3717-bib-0050"><label>50</label><mixed-citation publication-type="miscellaneous" id="advs3717-cit-0050">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Bolstad</surname>
+</string-name>, “affy: Built‐in processing methods,” can be found under, <year>2017</year>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.bioconductor.org/packages/release/bioc/vignettes/affy/inst/doc/builtinMethods.pdf" ext-link-type="uri">https://www.bioconductor.org/packages/release/bioc/vignettes/affy/inst/doc/builtinMethods.pdf</ext-link> (accessed: January 2021).</mixed-citation></ref><ref id="advs3717-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="advs3717-cit-0051">
+<string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Ritchie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Phipson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. W.</given-names>
+<surname>Law</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. K.</given-names>
+<surname>Smyth</surname>
+</string-name>, <source>Nucleic Acids Res..</source>
+<year>2015</year>, <volume>43</volume>, <elocation-id>e47</elocation-id>.<pub-id pub-id-type="pmid">25605792</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkv007</pub-id><pub-id pub-id-type="pmcid">PMC4402510</pub-id></mixed-citation></ref><ref id="advs3717-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="advs3717-cit-0052">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Benjamini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Yekutieli</surname>
+</string-name>, <source>Ann. Stat.</source>
+<year>2001</year>, <volume>29</volume>, <fpage>1165</fpage>.</mixed-citation></ref><ref id="advs3717-bib-0053"><label>53</label><mixed-citation publication-type="miscellaneous" id="advs3717-cit-0053">
+<string-name name-style="western">
+<given-names>G. R.</given-names>
+<surname>Warnes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Bolker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Bonebakker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Gentleman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. H. A.</given-names>
+<surname>Liaw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Lumley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Maechler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Magnusson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Moeller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Schwartz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Venables</surname>
+</string-name>, <year>2019</year>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.CRAN.R-project.org/package=gplots" ext-link-type="uri">https://www.CRAN.R‐project.org/package=gplots</ext-link> (accessed: January 2021).</mixed-citation></ref></ref-list></back></article>

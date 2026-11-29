@@ -1,0 +1,35 @@
+
+\begin{figure*}[t]
+    \centering
+    \begin{minipage}{0.485\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figs/bestOfGen.pdf} 
+        \vspace{-2em}
+        \caption{\textbf{Evolving scale-invariant behavior at three fractal scales.} 
+        The mean fitness of the best design (in body lengths per minute) is plotted for ten independent evolutionary trials (95\% confidence intervals).
+        Fitness was taken to be the worst performance out of the three size scales: 
+        a single robot (3 cm), 
+        a fractal aggregation of robots (9 cm),
+        and a fractal aggregation of fractal aggregations of robots (27 cm).
+        The null hypothesis is that of no evolutionary improvement in fitness (scale-invariant locomotion).
+        On the basis of two samples (randomly-generated designs (generation 0) versus evolved designs (generation 325))---and a distribution-free rank sum test (Wilcoxon)---we reject the null hypothesis of no evolutionary effect ($p<0.001$).
+        \label{fig:fitness_curves}
+        }
+    \end{minipage}\hfill
+    \begin{minipage}{0.485\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figs/bestOfGenControl625.pdf}
+        \vspace{-2em}
+        \caption{\textbf{Evolving scale-invariant behavior without the fractal assumption.} 
+        The mean fitness of the best design (in body lengths per minute) is plotted for 15 independent evolutionary trials (95\% CIs).
+        Fitness is the worst performance out of the three fractal size scales (3 cm, 9 cm, 27 cm).
+        The null hypothesis of interest is that there is no difference in fitness (scale-invariant locomotion) whether or not fractals are imposed.
+        Thus, we have two samples: one that assumes fractals 
+        (the performance curves in Fig.~\ref{fig:fitness_curves})
+        and another that does not explicitly utilize fractals (the curves here in Fig.~\ref{fig:control}) (\href{https://youtu.be/oJsRpRkQ9F0}{video}).
+        Using a distribution-free rank sum test (Wilcoxon), we reject the null hypothesis that there is no evolutionary effect of fractals ($p<0.001$).
+        \label{fig:control}
+        }
+    \end{minipage}
+    \vspace{-1em}
+\end{figure*}

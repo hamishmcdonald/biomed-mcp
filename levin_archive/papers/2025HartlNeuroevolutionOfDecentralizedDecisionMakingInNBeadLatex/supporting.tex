@@ -1,0 +1,177 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%                                                                       %%%
+%%% PROJECT STRUCTURE:                                                    %%%
+%%%                                                                       %%%
+%%%  - `manuscript.tex`:     MAIN FILE & CONTENT                          %%%
+%%%  - `preamble.tex`:       TITLE & AUTHOR NAMES/AFFILIATIONS            %%%
+%%%  - `references.bib`:     LITERATURE DATABASE in BibTex format         %%%
+%%%  - `supporting.tex`:     (Optional) SUPPORTING INFORMATION (SI) FILE  %%%
+%%%  - `media` directory:    IMAGE/MEDIA FOLDER                           %%%
+%%%  - `journal` directory:  Folder for JOURNAL COMMUNICATION             %%%
+%%%  - `latexmkrc`:          script required for cross-referencing of SI  %%%
+%%%  - `cleanup.sh`:         shell-script to cleanup latex files          %%%
+%%%  - `.gitignore`:         FILE IDENTIER WHICH ARE IGNORED FROM GIT     %%%
+%%%                                                                       %%%
+%%%  ---                                                                  %%%
+%%%                                                                       %%%
+%%%  COMPILE WITH                                                         %%%
+%%%  > latexmk supporting.tex                                             %%%
+%%%                                                                       %%%
+%%%  CLEANUP WITH                                                         %%%
+%%%  > bash cleanup.sh [all]                                              %%%
+%%%                                                                       %%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%   HEADER   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[aip, reprint, amsmath, amssymb, onecolumn]{revtex4-1}
+%\documentclass[aip, reprint, amsmath, amssymb, twocolumn]{revtex4-1}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% CROSS REFERENCING TO S.I. %%%%%%%%%%
+%%% see https://www.overleaf.com/learn/how-to/Cross_referencing_with_the_xr_package_in_Overleaf
+\usepackage{xr}
+\makeatletter
+
+\newcommand*{\addFileDependency}[1]{% argument=file name and extension
+\typeout{(#1)}% latexmk will find this if $recorder=0
+% however, in that case, it will ignore #1 if it is a .aux or 
+% .pdf file etc and it exists! If it doesn't exist, it will appear 
+% in the list of dependents regardless)
+%
+% Write the following if you want it to appear in \listfiles 
+% --- although not really necessary and latexmk doesn't use this
+%
+\@addtofilelist{#1}
+%
+% latexmk will find this message if #1 doesn't exist (yet)
+\IfFileExists{#1}{}{\typeout{No file #1.}}
+}\makeatother
+
+\newcommand*{\myexternaldocument}[1]{%
+\externaldocument{#1}%
+\addFileDependency{#1.tex}%
+\addFileDependency{#1.aux}%
+}
+%------------End of helper code--------------
+
+% put all the external documents here!
+\myexternaldocument{manuscript}
+%%% CROSS REFERENCING TO S.I. %%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Apr 2021: AIP requests that the corresponding 
+%% email to be moved after the affiliations
+\makeatletter
+\def\@email#1#2{%
+ \endgroup
+ \patchcmd{\titleblock@produce}
+  {\frontmatter@RRAPformat}
+  {\frontmatter@RRAPformat{\produce@RRAP{*#1\href{mailto:#2}{#2}}}\frontmatter@RRAPformat}
+  {}{}
+}%
+\makeatother
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% PACKAGES %%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{graphics, graphicx, placeins}
+\graphicspath{ {./media/} }
+\usepackage{dcolumn}  % Align table columns on decimal point
+\usepackage[T1]{fontenc}
+\usepackage[font={footnotesize,stretch=1}, labelfont=bf, justification=Justified]{caption}
+\usepackage{color} 
+\usepackage{bm} 
+\usepackage[dvipsnames]{xcolor,colortbl}
+\usepackage{amsmath, amssymb, amsfonts, etoolbox}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% ALIASES   %%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{xspace}
+\newcommand{\ie}{\textit{i.e.}\xspace}
+\newcommand{\eg}{\textit{e.g.}\xspace}
+\newcommand{\etal}{\textit{et al.}\xspace}
+\newcommand{\insilico}{\textit{in silico}\xspace}
+\newcommand{\invivo}{\textit{in vivo}\xspace}
+\newcommand{\Mt}{Main-text\xspace}
+\newcommand{\mt}{main-text\xspace}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% FOR TOC   %%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{epstopdf}
+\epstopdfDeclareGraphicsRule{.tiff}{png}{.png}{convert #1 \OutputFile}
+\AppendGraphicsExtensions{.tiff}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% DEVELOP   %%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage[normalem]{ulem}       % for sout command
+% \usepackage[inline]{showlabels}   % show ref labels
+%\usepackage{lineno}               % add line numbers
+%\linenumbers
+%\linespread{2.0}
+%\usepackage{blindtext}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% ANNOTATIONS   %%%%%%%%%%%%%%%%%%%%%%
+\setcounter{secnumdepth}{5}
+\newcommand{\anot}[1]{\textcolor{red}{#1}}
+\newcommand{\bh}[1]{\textcolor{teal}{#1}}   % edit Ben Hartl
+\newcommand{\ml}[1]{\textcolor{blue}{#1}}   % edit Michael Levin
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Custom names for figures as movies
+\usepackage{cleveref}
+% Custom names for figures as movies
+\crefname{movie}{Movie}{Movies}
+\Crefname{movie}{Movie}{Movies}
+
+% Define a new environment called "movie"
+\newenvironment{movie}[1][]{%
+    \refstepcounter{figure}%
+    \par\noindent\textbf{Movie~S\thefigure: #1}\par%
+}{}
+
+%%%%%%%%%%%%%%%%%%%%   HEADER   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%   DOCUMENT   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document} 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%   FRONT MATTER   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\input{preamble}
+\title{Supporting Information for ``\mytitle''}
+\maketitle
+%%%   FRONT MATTER   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Movie S1
+\begin{movie}
+    Swimming gaits obtained for ($N=3$)-bead-microswimmer for type A and type B swimmers. Colors indicate the forces applied on a bead, from $F=-2F_0$ (blue) to $F=+2F_0$ (red). The gray cross indicates the initial center of mass position, and the black cross the instantaneous center of mass position.
+\end{movie}
+\label{si:movie:1}
+
+\movie{Swimming gaits obtained for ($N=13$)-bead-microswimmer for type A and type B swimmers. Colors indicate the forces applied on a bead, from $F=-2F_0$ (blue) to $F=+2F_0$ (red). The gray cross indicates the initial center of mass position, and the black cross the instantaneous center of mass position.}
+\label{si:movie:2}
+
+\movie{Swimming gaits obtained for ($N=100$)-bead-microswimmer for type A and type B swimmers. Colors indicate the forces applied on a bead, from $F=-2F_0$ (blue) to $F=+2F_0$ (red). The gray cross indicates the initial center of mass position, and the black cross the instantaneous center of mass position.}
+\label{si:movie:3}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%   BIBLIOGRAPHY %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% \section*{References}
+\bibliography{references, RL-swim}
+%%%   BIBLIOGRAPHY %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\end{document}
+%%%%%%%%%%%%%%%%%%%%   DOCUMENT   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

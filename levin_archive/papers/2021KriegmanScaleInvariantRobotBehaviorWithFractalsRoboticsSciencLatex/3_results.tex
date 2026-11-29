@@ -1,0 +1,124 @@
+
+\section{Results}
+\label{sec:results}
+
+
+\subsection{Simulated fractal robots.}
+
+
+Ten independent evolutionary trials were conducted, each starting from a different set of random initial conditions.
+Basal robots were evolved inside a
+3-by-3-by-3 voxel workspace ($m=3$) using up to $c=27$ voxels, which are each 1 cm in length.
+Basal robots were recursed twice to yield 
+9-by-9-by-9 (up to 729 voxels) 
+and
+27-by-27-by-27 (up to 19,683 voxels) fractal robots.
+% \footnote{Source code:
+% % \href{github.com}{github.com/OmittedForReview/2021-RSS}.
+% \href{https://github.com/skriegman/2021-RSS}{github.com/skriegman/2021-RSS}.
+% }
+
+
+Each trial used 8 NVIDIA Tesla V100s.
+No trial took less than 40 hours or more than 43 hours to complete 325 generations of evolution.
+Each generation consisted of 48 simulations (16 designs in the current population, each evaluated at three size scales), for a total of $325*48=15{,}600$ design evaluations per trial.
+% Across 10 evolutionary trials with fractals and 15 trials without fractals, a total of
+% $25*15600=390{,}000$ evaluations in simulation.
+
+
+\textit{Scale invariant behavior.} Fig.~\ref{fig:fitness_curves} shows evolutionary improvement occurring on all three size scales.
+Usually (but not always) the largest fractals (27 cm) generated less forward movement than the middle (9 cm) and basal (3 cm) scales, as evidenced by the low orange and blue curves in Fig,~\ref{fig:fitness_curves}.
+There was not a significant difference in performance between the middle (9 cm) and largest (27 cm) size scales.
+Because fitness is driven by the size scale with the worst performance (Eq.~\ref{eq:fitness}), after $\sim$50 generations of evolution, there seems to be, on average, little to no selection pressure on the performance of the basal and middle fractal scales.
+This can be seen to some extent in the aggregate curves of Fig.~\ref{fig:fitness_curves}.
+Whenever a one of the curves drops in performance over successive generations, the average improvement in scale invariant behavior was driven by another size scale.
+The largest fractal scale more consistently trends upward in performance, relative to the middle and basal fractal scales.
+This is likely due to the increased mass, but fixed elastic modulus and actuation amplitude, of the robot at larger fractal scales.
+
+
+\textit{Evolved fractals.} 
+The confidence bands visible in Fig.~\ref{fig:fitness_curves} indicate that
+evolution did not converge to a single fractal design across the ten trials.
+The diversity of form can be seen in the
+four evolved robots drawn in 
+Fig.~\ref{fig:evolved_designs} at the three fractal scales.
+These four robots have interesting roughness:
+fractal geometries that fill much more than a 2D plane but less than a full 3D cube.
+Their roughness is formally measured by their Hausdorff dimension (Eq.~\ref{eq:hausdorff}), which is plotted over evolutionary time in
+Fig.~\ref{fig:hausdorff}.
+Early in evolution there were some full cubes $(H=3)$.
+At the end of evolution there were five full planes $(H=2)$ and five designs with more roughness $(2.5<H<2.7)$.
+As the basal shape changes in each column of Fig.~\ref{fig:evolved_designs}, so too does the distribution of performance at each size scale.
+For some shapes, performance was highest at the smallest fractal scale (Fig.~\ref{fig:evolved_designs}a,c).
+For others, performance was highest at the middle fractal scale (Fig.~\ref{fig:evolved_designs}b,d).
+Some have more uniform performance across size scales (Fig.~\ref{fig:evolved_designs}b,c).
+Others have one size scale in which performance is two or three times as high as their next best (Fig.~\ref{fig:evolved_designs}a,d).
+
+
+\textit{Comparison to non-fractals.}
+To determine how much (if at all) fractals aid the evolution of scale invariant behavior,
+we compared against an otherwise equivalent algorithm that freely combines 3~cm basal robots into any aggregate structure within a 9~cm$^2$ bounding box, without imposing self-similarity.
+At the third fractal size scale, aggregates are freely combined within a 27~cm$^2$ bounding box to form an aggregate of aggregates of basal robots.
+Because we removed the assumption of self-similarity, some rule must be introduced to orchestrate aggregation at every size scale.
+Because additional selection pressures are necessary to induce modularity in separate outputs of the same CPPN \cite{clune2010investigating},
+we here use three independent CPPNs to dictate the shape at the three size scales.
+
+Note that if modularity was not artificially induced, 
+then the aggregation strategies produced by a single CPPN would by default be strongly correlated, yielding fractals, and thus defeating the purpose of this control experiment.
+However, fractals can emerge spontaneously under these conditions if the independent CPPNs converge to identical aggregation functions that mirror the basal robot's internal voxel structure.
+
+% Evolving three CPPNs instead of one increases the effective dimensionality of the search space.
+% This can smooth local optima to saddle points in high dimensional spaces providing an ``extra dimensional bypass'' \cite{conrad1990geometry}.
+
+
+The behavior of a random nonfractal robot (before evolution) can be seen \href{https://youtu.be/oJsRpRkQ9F0}{here}.
+The results after evolution indicate that searching for multiple aggregation policies, even just a two size scales, can significantly slow the evolution of scale invariant behavior compared to assuming fractality (Fig.~\ref{fig:control}).
+
+
+\textit{Transferal to reality.}
+Two additional evolutionary trials were conducted.
+In the first, we used phase shifted actuation:
+Instead of using cyan and red voxels that actuate in anti-phase, 
+a wave of phase shifted actuation propagates through the body, from anterior to posterior, repeating every 0.2 seconds.
+This experiment was conducted a few weeks before the experiments using anti-phase materials (Fig.~\ref{fig:evolved_designs}).
+Thus, the robot with the most scale invariant behavior that evolved under these conditions (Fig.~\ref{fig:instructions_phase_offset}) was the first to be manufactured in reality (Fig.~\ref{fig:teaser}).
+
+
+After observing the transferal of a phase shifted actuation,
+a single bladder design was evolved in which all basal robots synchronized their actuation in time (zero phase-offsets across the body).
+The evolved single actuator fractal robot with the most scale invariant behavior was then fabricated.
+The winning design is shown in simulation and reality in Figs.~\ref{fig:design2} and \ref{fig:instructions_single_actuator}, respectively.
+
+
+
+\subsection{Physical fractal robots.}
+
+
+The best evolved fractal robot utilizing a phase shifted actuation (Fig.~\ref{fig:teaser}) was fabricated first (Fig.~\ref{fig:manufacture}). 
+At the basal fractal scale, the robot was actuated with $\simeq$~6 kPa at a frequency of 3~Hz and a locomotion behavior was observed similar to the prediction from simulation. 
+At the middle fractal scale, the robot was first actuated using a cam system which was powered by a DC motor (Pololu 131:1) with maximum rotational speed of 72 RPM and designed to operate two piston-cylinder assemblies (Clippard Inc.) for pressurizing/depressurizing the robot. 
+This design led to a controlled actuation of the robot with maximum $\simeq$~4 kPa pressure at a maximum frequency of 1.2 Hz. This combination of the pressure and frequency did not lead to locomotion for the robot. 
+Due to this limitation of the cam system, a secondary testing method was also employed in which the pressure inlet was manually switched between an airline with 20~kPa pressure and a vacuum pump for 50 cycles resulting in an average actuation frequency of 0.55 Hz. 
+The robot was then able to locomote at the middle fractal scale, but at a much lower speed compared to the basal scale, due to hardware constraints in applying similar combination of input pressure and actuation frequency. 
+
+
+The best evolved single actuator fractal robot was the second design to be fabricated (Fig.~\ref{fig:design2}).
+In the single actuator case, scale invariant behavior successfully transferred: the physical robot behaved similarly at the basal and middle fractal scales.
+However, the direction of the robot's movement did not match the prediction from simulation.
+We suspect that this is due to an overly simplistic (Coulomb) friction model. 
+Given that the direction of locomotion for soft robots can be reversed by tuning the tribological properties of the surface plane \cite{majidi2013influence},
+future work should either modify the simulator, 
+or the physical surface on which the robot operates, or both.
+
+
+\subsection{Living fractal biobots.}
+
+
+In Fig.~\ref{fig:biobots} living xenobots \cite{kriegman2020xenobots} were formed from amphibian stem cells harvested from embryos of the African clawed frog \textit{Xenopus laevis}.  
+The apical surface of individual spheroids are not naturally adherent to neighbors, however, following mechanical laceration with microsurgery forceps individuals can be attached to one another during the healing process.  
+This attachment is stable (connected members can be pushed with forceps or moved via pipetting without detaching) and permanent, although members can be manually decoupled through bisection with forceps or a scalpel.
+
+If the pigmented outer epidermal layer is removed during construction, the resultant biobot is naturally adherent to neighbors through contact---allowing for the rapid connection of many individuals.  
+Long term stability is less using this construction method as the increased adherence can result in neighbors fusing into one large spheroid.  
+Future work would allow these connected systems to be stacked vertically, creating three dimensional fractalized designs.
+

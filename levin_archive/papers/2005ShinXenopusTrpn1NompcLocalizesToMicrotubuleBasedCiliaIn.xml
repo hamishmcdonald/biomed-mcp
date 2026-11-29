@@ -1,0 +1,2511 @@
+
+<!DOCTYPE html>
+<html lang="en" >
+    <head >
+
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="HandheldFriendly" content="True" />
+        <meta name="MobileOptimized" content="320" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        
+        
+
+        
+        
+  <link  rel="stylesheet" href="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/assets/base_style-BxRs1iOp.css" />
+<script type="module" crossorigin="" src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/assets/base_style-D-jH62-1.js"></script>
+
+  <link  rel="stylesheet" href="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/assets/article_style-B67IZFds.css" />
+<link  rel="stylesheet" href="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/assets/style-D77LS1kY.css" />
+<script type="module" crossorigin="" src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/assets/article_style-CTAd1LmM.js"></script>
+
+  
+  
+    <style>
+  
+  
+  @media screen and (min-width: 64em) {
+    div.pmc-wm {
+      background: repeat-y;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='350' xmlns:xlink='http://www.w3.org/1999/xlink'%3E%3Cdefs%3E%3Cfilter x='-.02' y='0' width='1.05' height='1' id='c'%3E%3CfeFlood flood-color='%23FFF'/%3E%3CfeComposite in='SourceGraphic'/%3E%3C/filter%3E%3Ctext id='b' font-family='Helvetica' font-size='11pt' style='opacity:1;fill:%23005ea2;stroke:none;text-anchor:middle' x='175' y='14'%3E%3C/text%3E%3Cpath id='a' style='fill:%23005ea2' d='M0 8h350v3H0z'/%3E%3C/defs%3E%3Cuse xlink:href='%23a' transform='rotate(90 10 10)'/%3E%3Cuse xlink:href='%23b' transform='rotate(90 10 10)' filter='url(%23c)'/%3E%3C/svg%3E");
+      padding-left: 3rem;
+    }
+  }
+</style>
+
+  
+
+
+
+        
+            <link rel="apple-touch-icon"
+                  sizes="180x180"
+                  href="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/favicons/apple-touch-icon.png" />
+            <link rel="icon"
+                  type="image/png"
+                  sizes="48x48"
+                  href="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/favicons/favicon-48x48.png" />
+            <link rel="icon"
+                  type="image/png"
+                  sizes="32x32"
+                  href="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/favicons/favicon-32x32.png" />
+            <link rel="icon"
+                  type="image/png"
+                  sizes="16x16"
+                  href="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/favicons/favicon-16x16.png" />
+            <link rel="manifest" href="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/favicons/site.webmanifest" />
+            <link rel="mask-icon"
+                  href="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/favicons/safari-pinned-tab.svg"
+                  color="#0071bc" />
+            <meta name="msapplication-config"
+                  content="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/favicons/browserconfig.xml" />
+            <meta name="theme-color" content="#ffffff" />
+        
+
+        <title>
+            Xenopus TRPN1 (NOMPC) localizes to microtubule-based cilia in epithelial cells, including inner-ear hair cells - PMC
+        </title>
+
+        
+        
+  
+  <!-- Logging params: Pinger defaults -->
+<meta name="ncbi_app" content="cloudpmc-viewer" />
+<meta name="ncbi_db" content="pmc" />
+<meta name="ncbi_phid" content="96393411B01048F3193411003DB8B31A.m_1" />
+<meta name="ncbi_pinger_stat_url" content="https://pmc.ncbi.nlm.nih.gov/stat" />
+<!-- Logging params: Pinger custom -->
+<meta name="ncbi_pdid" content="article" />
+  
+    <link rel="preconnect" href="https://www.google-analytics.com" />
+
+    
+        <link rel="preconnect" href="https://cdn.ncbi.nlm.nih.gov" />
+    
+
+    <!-- Include USWDS Init Script -->
+    <script src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/assets/uswds-init.js"></script>
+
+
+    <meta name="ncbi_domain" content="pnas">
+<meta name="ncbi_type" content="fulltext">
+<meta name="ncbi_pcid" content="journal">
+<meta name="ncbi_feature" content="associated_data">
+<link rel="canonical" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1194908/">
+<meta name="robots" content="INDEX,NOFOLLOW,NOARCHIVE">
+<meta name="citation_journal_title" content="Proceedings of the National Academy of Sciences of the United States of America">
+<meta name="citation_title" content="Xenopus TRPN1 (NOMPC) localizes to microtubule-based cilia in epithelial cells, including inner-ear hair cells">
+<meta name="citation_author" content="Jung-Bum Shin">
+<meta name="citation_author_institution" content="Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany">
+<meta name="citation_author" content="Dany Adams">
+<meta name="citation_author_institution" content="Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany">
+<meta name="citation_author" content="Martin Paukert">
+<meta name="citation_author_institution" content="Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany">
+<meta name="citation_author" content="Maria Siba">
+<meta name="citation_author_institution" content="Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany">
+<meta name="citation_author" content="Samuel Sidi">
+<meta name="citation_author_institution" content="Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany">
+<meta name="citation_author" content="Michael Levin">
+<meta name="citation_author_institution" content="Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany">
+<meta name="citation_author" content="Peter G Gillespie">
+<meta name="citation_author_institution" content="Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany">
+<meta name="citation_author" content="Stefan Gründer">
+<meta name="citation_author_institution" content="Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany">
+<meta name="citation_publication_date" content="2005 Aug 22">
+<meta name="citation_volume" content="102">
+<meta name="citation_issue" content="35">
+<meta name="citation_firstpage" content="12572">
+<meta name="citation_doi" content="10.1073/pnas.0502403102">
+<meta name="citation_pmid" content="16116094">
+<meta name="citation_abstract_html_url" content="https://pmc.ncbi.nlm.nih.gov/articles/PMC1194908/">
+<meta name="citation_fulltext_html_url" content="https://pmc.ncbi.nlm.nih.gov/articles/PMC1194908/">
+<meta name="citation_pdf_url" content="https://pmc.ncbi.nlm.nih.gov/articles/PMC1194908/pdf/pnas-0502403102.pdf">
+<meta name="description" content="In vertebrates, the senses of hearing and balance depend on hair cells, which transduce sounds with their hair bundles, containing actin-based stereocilia and microtubule-based kinocilia. A longstanding question in auditory science is the identity ...">
+<meta name="og:title" content="Xenopus TRPN1 (NOMPC) localizes to microtubule-based cilia in epithelial cells, including inner-ear hair cells">
+<meta name="og:type" content="article">
+<meta name="og:site_name" content="PubMed Central (PMC)">
+<meta name="og:description" content="In vertebrates, the senses of hearing and balance depend on hair cells, which transduce sounds with their hair bundles, containing actin-based stereocilia and microtubule-based kinocilia. A longstanding question in auditory science is the identity ...">
+<meta name="og:url" content="https://pmc.ncbi.nlm.nih.gov/articles/PMC1194908/">
+<meta name="og:image" content="https://cdn.ncbi.nlm.nih.gov/pmc/cms/images/pmc-card-share.jpg?_=0">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@ncbi">
+    
+    
+
+    </head>
+    <body >
+        
+    <a class="usa-skipnav " href="#main-content">
+      Skip to main content
+    </a>
+
+
+        
+            
+
+<section class="usa-banner " aria-label="Official website of the United States government" >
+    <div class="usa-accordion">
+        <header class="usa-banner__header">
+            <div class="usa-banner__inner">
+                <div class="grid-col-auto">
+                    <img aria-hidden="true"
+                         class="usa-banner__header-flag"
+                         src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/us_flag.svg"
+                         alt="" />
+                </div>
+
+                <div class="grid-col-fill tablet:grid-col-auto" aria-hidden="true">
+                    <p class="usa-banner__header-text">
+                        An official website of the United States government
+                    </p>
+                    <span class="usa-banner__header-action">Here's how you know</span>
+                </div>
+
+                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+        <button
+            type="button"
+        
+    
+    class="usa-accordion__button usa-banner__button
+           
+
+           
+               
+               
+               
+               
+            
+
+           
+           
+           
+           "
+    aria-expanded="false"
+    aria-controls="gov-banner-default"
+    
+    data-testid="storybook-django-banner"
+    
+    >
+    
+        
+
+        
+                    <span class="usa-banner__button-text">Here's how you know</span>
+                
+
+        
+    
+        
+            </button>
+        
+
+
+            </div>
+        </header>
+
+        <div class="usa-banner__content usa-accordion__content"
+             id="gov-banner-default"
+             hidden>
+            <div class="grid-row grid-gap-lg">
+                <div class="usa-banner__guidance tablet:grid-col-6">
+                    <img class="usa-banner__icon usa-media-block__img"
+                         src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/icon-dot-gov.svg"
+                         alt=""
+                         aria-hidden="true" />
+                    <div class="usa-media-block__body">
+                        <p>
+                            <strong>Official websites use .gov</strong>
+                            <br />
+                            A
+                            <strong>.gov</strong> website belongs to an official
+                            government organization in the United States.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="usa-banner__guidance tablet:grid-col-6">
+                    <img class="usa-banner__icon usa-media-block__img"
+                         src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/icon-https.svg"
+                         alt=""
+                         aria-hidden="true" />
+
+                    <div class="usa-media-block__body">
+                        <p>
+                            <strong>Secure .gov websites use HTTPS</strong>
+                            <br />
+                            A <strong>lock</strong> (
+                            <span class="icon-lock">
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                     width="52"
+                                     height="64"
+                                     viewBox="0 0 52 64"
+                                     class="usa-banner__lock-image"
+                                     role="graphics-symbol"
+                                     aria-labelledby="banner-lock-description"
+                                     focusable="false">
+                                    <title id="banner-lock-title">Lock</title>
+                                    <desc id="banner-lock-description">
+                                    Locked padlock icon
+                                    </desc>
+                                    <path fill="#000000"
+                                          fill-rule="evenodd"
+                                          d="M26 0c10.493 0 19 8.507 19 19v9h3a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V32a4 4 0 0 1 4-4h3v-9C7 8.507 15.507 0 26 0zm0 8c-5.979 0-10.843 4.77-10.996 10.712L15 19v9h22v-9c0-6.075-4.925-11-11-11z" />
+                                </svg>
+</span>) or <strong>https://</strong> means you've safely
+                                connected to the .gov website. Share sensitive
+                                information only on official, secure websites.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        
+
+        
+    
+    
+    
+
+<div class="usa-overlay">
+</div>
+
+
+
+<header class="usa-header usa-header--extended usa-header--wide" data-header data-testid="header"    >
+    <div class="ncbi-header">
+        <div class="ncbi-header__container">
+            <a class="ncbi-header__logo-container"
+               href="https://www.ncbi.nlm.nih.gov/">
+                <img alt="NCBI home page"
+                     class="ncbi-header__logo-image"
+                     src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/ncbi-logos/nih-nlm-ncbi--white.svg"
+                     width="410"
+                     height="100" />
+            </a>
+
+            <!-- Mobile menu hamburger button -->
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+        <button
+            type="button"
+        
+    
+    class="usa-menu-btn ncbi-header__hamburger-button
+           
+
+           
+               
+               
+               
+               
+            
+
+           
+           
+           
+           "
+    
+    
+    aria-label="Show menu"
+    data-testid="navMenuButton"
+    
+    >
+    
+        
+
+        
+                <svg aria-hidden="true"
+                     class="ncbi-hamburger-icon"
+                     fill="none"
+                     focusable="false"
+                     height="21"
+                     viewBox="0 0 31 21"
+                     width="31"
+                     xmlns="http://www.w3.org/2000/svg">
+                    <path clip-rule="evenodd"
+                          d="M0.125 20.75H30.875V17.3333H0.125V20.75ZM0.125 12.2083H30.875V8.79167H0.125V12.2083ZM0.125 0.25V3.66667H30.875V0.25H0.125Z"
+                          fill="#F1F1F1"
+                          fill-rule="evenodd" />
+                </svg>
+            
+
+        
+    
+        
+            </button>
+        
+
+
+
+            
+                <!-- Desktop buttons-->
+                <div class="ncbi-header__desktop-buttons">
+                    
+                        <!-- Desktop search button -->
+                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+        <button
+            type="button"
+        
+    
+    class="usa-button
+           
+
+           
+               
+               
+               
+               
+            
+
+           
+           
+           usa-button--unstyled ncbi-header__desktop-button
+           "
+    aria-expanded="false"
+    aria-controls="search-field-desktop-navigation"
+    aria-label="Show search overlay"
+    data-testid="toggleSearchPanelButton"
+    data-toggle-search-panel-button
+    >
+    
+        
+
+        
+                            
+
+
+
+    <img
+        src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/search.svg"
+        class="usa-icon "
+        aria-hidden="true"
+        
+        
+    />
+
+
+                            Search
+                        
+
+        
+    
+        
+            </button>
+        
+
+
+                    
+
+                    <!-- Desktop login dropdown -->
+                    
+                        <div class="ncbi-header__login-dropdown">
+                            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+        <button
+            type="button"
+        
+    
+    class="usa-button
+           
+
+           
+               
+               
+               
+               
+            
+
+           
+           
+           usa-button--unstyled ncbi-header__desktop-button ncbi-header__login-dropdown-button
+           "
+    aria-expanded="false"
+    aria-controls="login-dropdown-menu"
+    aria-label="Show login menu"
+    data-testid="toggleLoginMenuDropdown"
+    data-desktop-login-button
+    >
+    
+        
+
+        
+                                
+
+
+
+    <img
+        src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/person.svg"
+        class="usa-icon "
+        aria-hidden="true"
+        
+        
+    />
+
+
+
+                                <span data-login-dropdown-text>Log in</span>
+
+                                <!-- Dropdown icon pointing up -->
+                                
+
+
+
+    <img
+        src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/expand_less.svg"
+        class="usa-icon ncbi-header__login-dropdown-icon ncbi-header__login-dropdown-icon--expand-less ncbi-header__login-dropdown-icon--hidden"
+        aria-hidden="true"
+        data-login-dropdown-up-arrow
+        
+    />
+
+
+
+                                <!-- Dropdown icon pointing down -->
+                                
+
+
+
+    <img
+        src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/expand_more.svg"
+        class="usa-icon ncbi-header__login-dropdown-icon ncbi-header__login-dropdown-icon--expand-more ncbi-header__login-dropdown-icon--hidden"
+        aria-hidden="true"
+        data-login-dropdown-down-arrow
+        
+    />
+
+
+                            
+
+        
+    
+        
+            </button>
+        
+
+
+
+                            <!-- Login dropdown menu -->
+                            <ul class="usa-nav__submenu ncbi-header__login-dropdown-menu"
+                                id="login-dropdown-menu"
+                                data-desktop-login-menu-dropdown
+                                hidden>
+                                
+                                    <li class="usa-nav__submenu-item">
+                                        <!-- Uses custom style overrides to render external and document links. -->
+                                        
+
+
+
+
+
+
+
+
+
+    <a href="https://www.ncbi.nlm.nih.gov/myncbi/" class="usa-link  "  >
+        
+
+        
+            Dashboard
+        
+
+        
+    </a>
+
+
+                                    </li>
+                                
+                                    <li class="usa-nav__submenu-item">
+                                        <!-- Uses custom style overrides to render external and document links. -->
+                                        
+
+
+
+
+
+
+
+
+
+    <a href="https://www.ncbi.nlm.nih.gov/myncbi/collections/bibliography/" class="usa-link  "  >
+        
+
+        
+            Publications
+        
+
+        
+    </a>
+
+
+                                    </li>
+                                
+                                    <li class="usa-nav__submenu-item">
+                                        <!-- Uses custom style overrides to render external and document links. -->
+                                        
+
+
+
+
+
+
+
+
+
+    <a href="https://www.ncbi.nlm.nih.gov/account/settings/" class="usa-link  "  >
+        
+
+        
+            Account settings
+        
+
+        
+    </a>
+
+
+                                    </li>
+                                
+                                <li class="usa-nav__submenu-item">
+                                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+        <button
+            type="button"
+        
+    
+    class="usa-button
+           
+
+           
+               
+               
+               
+               
+            
+
+           
+           
+           usa-button--outline ncbi-header__login-dropdown-logout-button
+           "
+    
+    
+    
+    data-testid="desktopLogoutButton"
+    data-desktop-logout-button
+    >
+    
+        
+
+        Log out
+
+        
+    
+        
+            </button>
+        
+
+
+                                </li>
+                            </ul>
+                        </div>
+                    
+                </div>
+            
+        </div>
+    </div>
+
+    <!-- Search panel -->
+    
+        <div class="ncbi-search-panel ncbi--show-only-at-desktop"
+             data-header-search-panel
+             hidden>
+            <div class="ncbi-search-panel__container">
+                <form action="https://www.ncbi.nlm.nih.gov/search/all/"
+                      
+                      autocomplete="off"
+                      class="usa-search usa-search--big ncbi-search-panel__form"
+                      data-testid="desktop-navigation-search-form"
+                      method="GET"
+                      role="search">
+                    <label class="usa-sr-only" for="search-field-desktop-navigation">
+                        Search…
+                    </label>
+                    <input class="usa-input"
+                           id="search-field-desktop-navigation"
+                           name="term"
+                           
+                               placeholder="Search NCBI"
+                           
+                           type="search"
+                           value="" />
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+        <button
+            type="submit"
+        
+    
+    class="usa-button
+           
+
+           
+               
+               
+               
+               
+            
+
+           
+           
+           
+           "
+    
+    
+    
+    
+    
+    >
+    
+        
+
+        
+                        <span class="usa-search__submit-text">
+                            Search NCBI
+                        </span>
+                    
+
+        
+    
+        
+            </button>
+        
+
+
+                </form>
+
+                
+            </div>
+        </div>
+    
+
+    <nav aria-label="Primary navigation" class="usa-nav">
+        <p class="usa-sr-only" id="primary-navigation-sr-only-title">
+            Primary site navigation
+        </p>
+
+        <!-- Mobile menu close button -->
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+        <button
+            type="button"
+        
+    
+    class="usa-nav__close ncbi-nav__close-button
+           
+
+           
+               
+               
+               
+               
+            
+
+           
+           
+           
+           "
+    
+    
+    aria-label="Close navigation menu"
+    data-testid="navCloseButton"
+    
+    >
+    
+        
+
+        
+            <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/close.svg" alt="Close" />
+        
+
+        
+    
+        
+            </button>
+        
+
+
+
+        
+            <!-- Mobile search component -->
+            <form class="usa-search usa-search--small ncbi--hide-at-desktop"
+                  action="https://www.ncbi.nlm.nih.gov/search/all/"
+                  
+                  autocomplete="off"
+                  data-testid="mobile-navigation-search-form"
+                  method="GET"
+                  role="search">
+                <label class="usa-sr-only" for="search-field-mobile-navigation">
+                    Search
+                </label>
+
+                <input class="usa-input"
+                       id="search-field-mobile-navigation"
+                       type="search"
+                       
+                           placeholder="Search NCBI"
+                       
+                       name="term" />
+
+                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+        <button
+            type="submit"
+        
+    
+    class="usa-button
+           
+
+           
+               
+               
+               
+               
+            
+
+           
+           
+           
+           "
+    
+    
+    
+    
+    
+    >
+    
+        
+
+        
+                    <!-- This SVG should be kept inline and not replaced with a link to the icon as otherwise it will render in the wrong color -->
+                    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0Ij48cGF0aCBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTE1LjUgMTRoLS43OWwtLjI4LS4yN0E2LjQ3MSA2LjQ3MSAwIDAgMCAxNiA5LjUgNi41IDYuNSAwIDEgMCA5LjUgMTZjMS42MSAwIDMuMDktLjU5IDQuMjMtMS41N2wuMjcuMjh2Ljc5bDUgNC45OUwyMC40OSAxOWwtNC45OS01em0tNiAwQzcuMDEgMTQgNSAxMS45OSA1IDkuNVM3LjAxIDUgOS41IDUgMTQgNy4wMSAxNCA5LjUgMTEuOTkgMTQgOS41IDE0eiIvPjwvc3ZnPg=="
+                         class="usa-search__submit-icon"
+                         alt="Search" />
+                
+
+        
+    
+        
+            </button>
+        
+
+
+            </form>
+
+            
+        
+
+        <!-- Primary navigation menu items -->
+        <!-- This usa-nav__inner wrapper is required to correctly style the navigation items on Desktop -->
+        
+
+        
+            <div class="ncbi-nav__mobile-login-menu ncbi--hide-at-desktop"
+                 data-mobile-login-menu
+                 hidden>
+                <p class="ncbi-nav__mobile-login-menu-status">
+                    Logged in as:
+                    <strong class="ncbi-nav__mobile-login-menu-email"
+                            data-mobile-login-email-text></strong>
+                </p>
+                <ul class="usa-nav__primary usa-accordion">
+                    
+                        <li class="usa-nav__primary-item">
+                            
+
+
+
+
+
+
+
+
+
+    <a href="https://www.ncbi.nlm.nih.gov/myncbi/" class="usa-link  "  >
+        
+
+        
+            Dashboard
+        
+
+        
+    </a>
+
+
+                        </li>
+                    
+                        <li class="usa-nav__primary-item">
+                            
+
+
+
+
+
+
+
+
+
+    <a href="https://www.ncbi.nlm.nih.gov/myncbi/collections/bibliography/" class="usa-link  "  >
+        
+
+        
+            Publications
+        
+
+        
+    </a>
+
+
+                        </li>
+                    
+                        <li class="usa-nav__primary-item">
+                            
+
+
+
+
+
+
+
+
+
+    <a href="https://www.ncbi.nlm.nih.gov/account/settings/" class="usa-link  "  >
+        
+
+        
+            Account settings
+        
+
+        
+    </a>
+
+
+                        </li>
+                    
+                </ul>
+            </div>
+        
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+        <button
+            type="button"
+        
+    
+    class="usa-button
+           
+
+           
+               
+               
+               
+               
+            
+
+           
+           
+           ncbi-nav__mobile-login-button ncbi--hide-at-desktop
+           "
+    
+    
+    
+    data-testid="mobileLoginButton"
+    data-mobile-login-button
+    >
+    
+        
+
+        Log in
+
+        
+    
+        
+            </button>
+        
+
+
+    </nav>
+</header>
+
+    
+    
+        
+
+<section class="pmc-header pmc-header--basic" aria-label="PMC Header with search box">
+    <div class="pmc-nav-container">
+        <div class="pmc-header__bar">
+           <div class="pmc-header__logo">
+               <a href="/" title="Home" aria-label="PMC Home"></a>
+           </div>
+            <button
+                    type="button"
+                    class="usa-button usa-button--unstyled pmc-header__search__button"
+                    aria-label="Open search"
+                    data-ga-category="search"
+                    data-ga-action="PMC"
+                    data-ga-label="pmc_search_panel_mobile"
+            >
+                <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/search.svg" alt="PMC search open icon" aria-hidden="true" class="usa-icon usa-icon--size-4 pmc-icon__open" />
+                <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/close.svg" alt="PMC search close ison" aria-hidden="true" class="usa-icon usa-icon--size-4 pmc-icon__close" />
+            </button>
+        </div>
+        <div class="pmc-header__search">
+            
+
+
+<form class="usa-search usa-search--extra usa-search--article-right-column  pmc-header__search__form" id="pmc-search-form" autocomplete="off" role="search">
+<label class="usa-sr-only" for="pmc-search">Search PMC Full-Text Archive</label>
+<span class="autoComplete_wrapper flex-1">
+<input class="usa-input width-full maxw-none" required="required" placeholder="Search PMC Full-Text Archive" id="pmc-search"  type="search" name="term" data-autocomplete-url="https://pmc.ncbi.nlm.nih.gov/autocomp/search/autocomp/"/>
+</span>
+<button
+class="usa-button"
+type="submit"
+formaction="https://pmc.ncbi.nlm.nih.gov/search/"
+data-ga-category="search"
+data-ga-action="PMC"
+data-ga-label="PMC_search_button"
+>
+<span class="usa-search__submit-text">Search in PMC</span>
+<img
+src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons-bg/search--white.svg"
+class="usa-search__submit-icon"
+alt="Search"
+/>
+</button>
+</form>
+            <div class="display-flex flex-column tablet:flex-row tablet:flex-justify flex-justify-center flex-align-center width-full desktop:maxw-44">
+                <ul class="pmc-header__search__menu">
+                    <li>
+                        
+                            <a class="usa-link" href="/journals/" data-ga-action="featured_link" data-ga-label="journal list">
+                                Journal List
+                            </a>
+                        
+                    </li>
+                    <li>
+                        
+                            <a class="usa-link" href="/about/userguide/" data-ga-action="featured_link"
+                            data-ga-label="user guide">
+                                User Guide
+                            </a>
+                        
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+    
+
+
+        
+        
+
+       
+  <div class="usa-section padding-top-0 desktop:padding-top-6 pmc-article-section" data-article-db="pmc" data-article-id="1194908">
+
+    
+
+   
+
+
+
+<div class="grid-container pmc-actions-bar" aria-label="Actions bar" role="complementary">
+    <div class="grid-row">
+        <div class="grid-col-fill display-flex">
+             <div class="display-flex">
+                <ul class="usa-list usa-list--unstyled usa-list--horizontal">
+                    <li class="margin-right-2 mobile-lg:margin-right-4 display-flex mob">
+                        <button
+                                type="button"
+                                class="usa-button pmc-sidenav__container__open usa-button--unstyled width-auto display-flex"
+                                aria-label="Open resources"
+                                data-extra-class="is-visible-resources"
+                                data-ga-category="resources_accordion"
+                                data-ga-action="click"
+                                data-ga-label="mobile_icon"
+                        >
+                            <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/more_vert.svg" alt="Open resources icon" class="usa-icon usa-icon--size-4 usa-icon--link" />
+                        </button>
+                    </li>
+                    
+                    <li class="margin-right-2 mobile-lg:margin-right-4 display-flex mob">
+                        <a
+                                href="https://doi.org/10.1073/pnas.0502403102"
+                                class="usa-link display-flex usa-tooltip"
+                                role="button"
+                                target="_blank"
+                                rel="noreferrer noopener"
+                                title="View on publisher site"
+                                data-position="bottom"
+                                aria-label="View on publisher site"
+                                data-ga-category="actions"
+                                data-ga-action="click"
+                                data-ga-label="publisher_link_mobile"
+                        >
+                                <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/launch.svg" alt="View on publisher site icon" class="usa-icon usa-icon--size-4 usa-icon--link" />
+                        </a>
+                    </li>
+                    
+                    
+                        <li class="margin-right-2 mobile-lg:margin-right-4 display-flex">
+                             <a
+                                     href="pdf/pnas-0502403102.pdf"
+                                     class="usa-link display-flex usa-tooltip"
+                                     role="button"
+                                     title="Download PDF"
+                                     data-position="bottom"
+                                     aria-label="Download PDF"
+                                     data-ga-category="actions"
+                                     data-ga-action="click"
+                                     data-ga-label="pdf_download_mobile"
+                             >
+
+                                 <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/file_download.svg" alt="Download PDF icon" aria-hidden="true" class="usa-icon usa-icon--size-4 usa-icon--link" />
+                            </a>
+                        </li>
+                    
+                    <li class="margin-right-2 mobile-lg:margin-right-4 display-flex">
+                        <button
+                            class="usa-button usa-button--unstyled  usa-tooltip collections-dialog-trigger collections-button display-flex collections-button-empty"
+                            title="Add to Collections"
+                            data-position="bottom"
+                            aria-label="Save article in MyNCBI collections."
+                            data-ga-category="actions"
+                            data-ga-action="click"
+                            data-ga-label="collections_button_mobile"
+                            data-collections-open-dialog-enabled="false"
+                            data-collections-open-dialog-url="https://account.ncbi.nlm.nih.gov/?back_url=https%3A%2F%2Fpmc.ncbi.nlm.nih.gov%2Farticles%2FPMC1194908%2F%3Freport%3Dxml%26format%3Dxml%23open-collections-dialog"
+                            data-in-collections="false"
+                        >
+                            <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/action-bookmark-full.svg" alt="Collections icon" aria-hidden="true" class="usa-icon usa-icon--size-4 usa-icon--link usa-icon--bookmark-full" />
+                            <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/action-bookmark-empty.svg" alt="Collections icon" aria-hidden="true" class="usa-icon usa-icon--size-4 usa-icon--link usa-icon--bookmark-empty" />
+                        </button>
+                    </li>
+                    
+                    <li class="margin-right-2 mobile-lg:margin-right-4 display-flex">
+                        <button role="button" class="usa-button usa-button--unstyled usa-tooltip citation-dialog-trigger display-flex"
+                            aria-label="Open dialog with citation text in different styles"
+                            title="Cite"
+                            data-position="bottom"
+                            data-ga-category="actions"
+                            data-ga-action="open"
+                            data-ga-label="cite_mobile"
+                            data-all-citations-url="/resources/citations/1194908/"
+                            data-citation-style="nlm"
+                            data-download-format-link="/resources/citations/1194908/export/"
+                        >
+                            <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/format_quote.svg" alt="Cite icon" aria-hidden="true" class="usa-icon usa-icon--size-4 usa-icon--link" />
+                        </button>
+                    </li>
+                    
+                    <li class="pmc-permalink display-flex" >
+                         <button
+                                 type="button"
+                                 title="Permalink"
+                                 data-position="bottom"
+                                 class="usa-button usa-button--unstyled display-flex usa-tooltip"
+                                 aria-label="Show article permalink"
+                                 aria-expanded="false"
+                                 aria-haspopup="true"
+                                 data-ga-category="actions"
+                                 data-ga-action="open"
+                                 data-ga-label="permalink_mobile"
+                         >
+                            <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/share.svg" alt="Show article permalink icon" aria-hidden="true" class="usa-icon usa-icon--size-4 usa-icon--link" />
+                        </button>
+                        
+
+<div class="pmc-permalink__dropdown" hidden>
+    <div class="pmc-permalink__dropdown__container">
+          <h2 class="usa-modal__heading margin-top-0 margin-bottom-2 text-uppercase font-sans-xs">PERMALINK</h2>
+          <div class="pmc-permalink__dropdown__content">
+              <input type="text" class="usa-input" value="https://pmc.ncbi.nlm.nih.gov/articles/PMC1194908/" aria-label="Article permalink">
+              <button class="usa-button display-inline-flex pmc-permalink__dropdown__copy__btn margin-right-0" title="Copy article permalink" data-ga-category="save_share" data-ga-action="link" data-ga-label="copy_link">
+                  <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/content_copy.svg" alt="Copy icon" aria-hidden="true" class="usa-icon usa-icon--white" />
+                  <span class="margin-left-1">Copy</span>
+              </button>
+          </div>
+    </div>
+</div>
+                    </li>
+                </ul>
+            </div>
+            <button
+                    type="button"
+                    class="usa-button pmc-sidenav__container__open usa-button--unstyled width-auto display-flex"
+                    aria-label="Open article navigation"
+                    data-extra-class="is-visible-in-page"
+                    data-ga-category="actions"
+                    data-ga-action="open"
+                    data-ga-label="article_nav_mobile"
+            >
+                <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/list.svg" alt="Open article navigation icon" aria-hidden="true" class="usa-icon usa-icon--size-4 usa-icon--link" />
+            </button>
+        </div>
+    </div>
+</div>
+    <div class="grid-container desktop:padding-left-6">
+      <div id="article-container" class="grid-row grid-gap">
+        <div class="grid-col-12 desktop:grid-col-8 order-2 pmc-layout__content">
+            <div class="grid-container padding-left-0 padding-right-0">
+                <div class="grid-row desktop:margin-left-neg-6">
+                    <div class="grid-col-12">
+                        <div class="pmc-layout__disclaimer" role="complementary" aria-label="Disclaimer note">
+    As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+    the contents by NLM or the National Institutes of Health.<br/>
+    Learn more:
+    <a class="usa-link" data-ga-category="Link click" data-ga-action="Disclaimer" data-ga-label="New disclaimer box" href="/about/disclaimer/">PMC Disclaimer</a>
+    |
+    <a class="usa-link" data-ga-category="Link click" data-ga-action="PMC Copyright Notice" data-ga-label="New disclaimer box" href="/about/copyright/">
+        PMC Copyright Notice
+    </a>
+</div>
+                    </div>
+                </div>
+                <div class="grid-row pmc-wm desktop:margin-left-neg-6">
+                    <!-- Main content -->
+                    <main
+                      id="main-content"
+                      class="usa-layout-docs__main usa-layout-docs grid-col-12 pmc-layout pmc-prose padding-0"
+                    >
+
+                      
+                        <section class="pmc-journal-banner text-center line-height-none" aria-label="Journal banner"><img src="https://cdn.ncbi.nlm.nih.gov/pmc/banners/logo-pnas.png" alt="Proceedings of the National Academy of Sciences of the United States of America logo" usemap="#pmc-banner-imagemap" width="500" height="75"><map name="pmc-banner-imagemap"><area alt="Link to Proceedings of the National Academy of Sciences of the United States of America" title="Link to Proceedings of the National Academy of Sciences of the United States of America" shape="default" href="https://doi.org/10.1073/pnas.0502403102" target="_blank" rel="noopener noreferrer"></map></section><article lang="en"><section aria-label="Article citation and metadata"><section class="pmc-layout__citation font-secondary font-xs"><div>
+<div class="display-inline-block"><button type="button" class="cursor-pointer text-no-underline bg-transparent border-0 padding-0 text-left margin-0 text-normal text-primary" aria-controls="journal_context_menu">Proc Natl Acad Sci U S A</button></div>. 2005 Aug 22;102(35):12572–12577. doi: <a href="https://doi.org/10.1073/pnas.0502403102" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">10.1073/pnas.0502403102</a>
+</div>
+<nav id="journal_context_menu" hidden="hidden"><ul class="menu-list font-family-ui" role="menu">
+<li role="presentation"><a href='https://pmc.ncbi.nlm.nih.gov/search/?term="Proc%20Natl%20Acad%20Sci%20U%20S%20A"[jour]' class="usa-link" role="menuitem">Search in PMC</a></li>
+<li role="presentation"><a href='https://pubmed.ncbi.nlm.nih.gov/?term="Proc%20Natl%20Acad%20Sci%20U%20S%20A"[jour]' lang="en" class="usa-link" role="menuitem">Search in PubMed</a></li>
+<li role="presentation"><a href='https://www.ncbi.nlm.nih.gov/nlmcatalog?term="Proc%20Natl%20Acad%20Sci%20U%20S%20A"[Title%20Abbreviation]' class="usa-link" role="menuitem">View in NLM Catalog</a></li>
+<li role="presentation"><a href='?term="Proc%20Natl%20Acad%20Sci%20U%20S%20A"[jour]' class="usa-link" role="menuitem" data-add-to-search="true">Add to search</a></li>
+</ul></nav></section><section class="front-matter"><div class="ameta p font-secondary font-xs">
+<hgroup><h1>
+<em>Xenopus</em> TRPN1 (NOMPC) localizes to microtubule-based cilia in epithelial cells, including inner-ear hair cells</h1></hgroup><div class="cg p">
+<a href='https://pubmed.ncbi.nlm.nih.gov/?term="Shin%20JB"[Author]' class="usa-link" aria-describedby="id1"><span class="name western">Jung-Bum Shin</span></a><div hidden="hidden" id="id1">
+<h3><span class="name western">Jung-Bum Shin</span></h3>
+<div class="p">
+<sup>*</sup>Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; <sup>‡</sup>Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; <sup>§</sup>Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; <sup>¶</sup>Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; <sup>††</sup>Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and <sup>**</sup>Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany</div>
+<div class="p">Find articles by <a href='https://pubmed.ncbi.nlm.nih.gov/?term="Shin%20JB"[Author]' class="usa-link"><span class="name western">Jung-Bum Shin</span></a>
+</div>
+</div>
+<sup>*,</sup><sup>†</sup>, <a href='https://pubmed.ncbi.nlm.nih.gov/?term="Adams%20D"[Author]' class="usa-link" aria-describedby="id2"><span class="name western">Dany Adams</span></a><div hidden="hidden" id="id2">
+<h3><span class="name western">Dany Adams</span></h3>
+<div class="p">
+<sup>*</sup>Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; <sup>‡</sup>Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; <sup>§</sup>Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; <sup>¶</sup>Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; <sup>††</sup>Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and <sup>**</sup>Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany</div>
+<div class="p">Find articles by <a href='https://pubmed.ncbi.nlm.nih.gov/?term="Adams%20D"[Author]' class="usa-link"><span class="name western">Dany Adams</span></a>
+</div>
+</div>
+<sup>‡,</sup><sup>†</sup>, <a href='https://pubmed.ncbi.nlm.nih.gov/?term="Paukert%20M"[Author]' class="usa-link" aria-describedby="id3"><span class="name western">Martin Paukert</span></a><div hidden="hidden" id="id3">
+<h3><span class="name western">Martin Paukert</span></h3>
+<div class="p">
+<sup>*</sup>Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; <sup>‡</sup>Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; <sup>§</sup>Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; <sup>¶</sup>Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; <sup>††</sup>Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and <sup>**</sup>Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany</div>
+<div class="p">Find articles by <a href='https://pubmed.ncbi.nlm.nih.gov/?term="Paukert%20M"[Author]' class="usa-link"><span class="name western">Martin Paukert</span></a>
+</div>
+</div>
+<sup>§,¶,</sup><sup>†,</sup><sup>∥</sup>, <a href='https://pubmed.ncbi.nlm.nih.gov/?term="Siba%20M"[Author]' class="usa-link" aria-describedby="id4"><span class="name western">Maria Siba</span></a><div hidden="hidden" id="id4">
+<h3><span class="name western">Maria Siba</span></h3>
+<div class="p">
+<sup>*</sup>Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; <sup>‡</sup>Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; <sup>§</sup>Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; <sup>¶</sup>Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; <sup>††</sup>Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and <sup>**</sup>Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany</div>
+<div class="p">Find articles by <a href='https://pubmed.ncbi.nlm.nih.gov/?term="Siba%20M"[Author]' class="usa-link"><span class="name western">Maria Siba</span></a>
+</div>
+</div>
+<sup>§,¶,**</sup>, <a href='https://pubmed.ncbi.nlm.nih.gov/?term="Sidi%20S"[Author]' class="usa-link" aria-describedby="id5"><span class="name western">Samuel Sidi</span></a><div hidden="hidden" id="id5">
+<h3><span class="name western">Samuel Sidi</span></h3>
+<div class="p">
+<sup>*</sup>Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; <sup>‡</sup>Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; <sup>§</sup>Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; <sup>¶</sup>Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; <sup>††</sup>Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and <sup>**</sup>Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany</div>
+<div class="p">Find articles by <a href='https://pubmed.ncbi.nlm.nih.gov/?term="Sidi%20S"[Author]' class="usa-link"><span class="name western">Samuel Sidi</span></a>
+</div>
+</div>
+<sup>††,</sup><sup>‡‡</sup>, <a href='https://pubmed.ncbi.nlm.nih.gov/?term="Levin%20M"[Author]' class="usa-link" aria-describedby="id6"><span class="name western">Michael Levin</span></a><div hidden="hidden" id="id6">
+<h3><span class="name western">Michael Levin</span></h3>
+<div class="p">
+<sup>*</sup>Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; <sup>‡</sup>Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; <sup>§</sup>Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; <sup>¶</sup>Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; <sup>††</sup>Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and <sup>**</sup>Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany</div>
+<div class="p">Find articles by <a href='https://pubmed.ncbi.nlm.nih.gov/?term="Levin%20M"[Author]' class="usa-link"><span class="name western">Michael Levin</span></a>
+</div>
+</div>
+<sup>‡</sup>, <a href='https://pubmed.ncbi.nlm.nih.gov/?term="Gillespie%20PG"[Author]' class="usa-link" aria-describedby="id7"><span class="name western">Peter G Gillespie</span></a><div hidden="hidden" id="id7">
+<h3><span class="name western">Peter G Gillespie</span></h3>
+<div class="p">
+<sup>*</sup>Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; <sup>‡</sup>Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; <sup>§</sup>Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; <sup>¶</sup>Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; <sup>††</sup>Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and <sup>**</sup>Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany</div>
+<div class="p">Find articles by <a href='https://pubmed.ncbi.nlm.nih.gov/?term="Gillespie%20PG"[Author]' class="usa-link"><span class="name western">Peter G Gillespie</span></a>
+</div>
+</div>
+<sup>*,</sup><sup>§§</sup>, <a href='https://pubmed.ncbi.nlm.nih.gov/?term="Gr%C3%BCnder%20S"[Author]' class="usa-link" aria-describedby="id8"><span class="name western">Stefan Gründer</span></a><div hidden="hidden" id="id8">
+<h3><span class="name western">Stefan Gründer</span></h3>
+<div class="p">
+<sup>*</sup>Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; <sup>‡</sup>Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; <sup>§</sup>Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; <sup>¶</sup>Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; <sup>††</sup>Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and <sup>**</sup>Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany</div>
+<div class="p">Find articles by <a href='https://pubmed.ncbi.nlm.nih.gov/?term="Gr%C3%BCnder%20S"[Author]' class="usa-link"><span class="name western">Stefan Gründer</span></a>
+</div>
+</div>
+<sup>§,¶,**,</sup><sup>§§</sup>
+</div>
+<ul class="d-buttons inline-list">
+<li><button class="d-button" aria-controls="aip_a" aria-expanded="false">Author information</button></li>
+<li><button class="d-button" aria-controls="anp_a" aria-expanded="false">Article notes</button></li>
+<li><button class="d-button" aria-controls="clp_a" aria-expanded="false">Copyright and License information</button></li>
+</ul>
+<div class="d-panels font-secondary-light">
+<div id="aip_a" class="d-panel p" style="display: none">
+<div class="p" id="N0x9d2a0b8.0x9f048b8">
+<sup>*</sup>Oregon Hearing Research Center and Vollum Institute, Portland, OR 97239; <sup>‡</sup>Department of Cytokine Biology, The Forsyth Institute, and Department of Developmental and Craniofacial Biology, Harvard Medical School, Boston, MA 02115; <sup>§</sup>Department of Otolaryngology, University of Tübingen, Elfriede-Aulhorn-Strasse 5, 72076 Tübingen, Germany; <sup>¶</sup>Department of Physiology II, University of Tübingen, Gmelinstrasse 5, 72076 Tübingen, Germany; <sup>††</sup>Max-Planck Institut für Entwicklungsbiologie, Spemannstrasse 35, 72076 Tübingen, Germany; and <sup>**</sup>Department of Physiology II, University of Würzburg, Röntgenring 9, 97070 Würzburg, Germany</div>
+<div class="author-notes p">
+<div class="fn" id="cor1">
+<sup>§§</sup><p class="display-inline"> To whom correspondence may be addressed. E-mail: <span>gillespp@ohsu.edu</span> or <span>stefan.gruender@mail.uni-wuerzburg.de</span>. </p>
+</div>
+<div class="fn" id="fn1">
+<sup>†</sup><p class="display-inline">J.-B.S., D.A., and M.P. contributed equally to this work.</p>
+</div>
+<div class="fn" id="fn2">
+<sup>∥</sup><p class="display-inline">Present address: Department of Neuroscience, The Johns Hopkins University School of Medicine, Baltimore, MD 21205.</p>
+</div>
+<div class="fn" id="fn3">
+<sup>‡‡</sup><p class="display-inline">Present address: Department of Pediatric Oncology, Dana-Farber Cancer Institute, Harvard Medical School, Boston, MA 02115.</p>
+</div>
+<div class="fn" id="fn5"><p>Edited by Jeremy Nathans, The Johns Hopkins University School of Medicine, Baltimore, MD, and approved July 19, 2005</p></div>
+</div>
+</div>
+<div id="anp_a" class="d-panel p" style="display: none"><div class="notes p"><section id="historyarticle-meta1" class="history"><p>Received 2005 Mar 23; Issue date 2005 Aug 30.</p></section></div></div>
+<div id="clp_a" class="d-panel p" style="display: none">
+<div>Copyright © 2005, The National Academy of Sciences</div>
+<div class="p"><a href="/about/copyright/" class="usa-link">PMC Copyright notice</a></div>
+</div>
+</div>
+<div>PMCID: PMC1194908  PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/16116094/" class="usa-link">16116094</a>
+</div>
+</div></section></section><section aria-label="Article content"><section class="body main-article-body"><section class="abstract" id="abstract1"><h2>Abstract</h2>
+<p>In vertebrates, the senses of hearing and balance depend on hair cells, which transduce sounds with their hair bundles, containing actin-based stereocilia and microtubule-based kinocilia. A longstanding question in auditory science is the identity of the mechanically sensitive transduction channel of hair cells, thought to be localized at the tips of their stereocilia. Experiments in zebrafish implicated the transient receptor potential (TRP) channel NOMPC (drTRPN1) in this role; TRPN1 is absent from the genomes of higher vertebrates, however, and has not been localized in hair cells. Another candidate for the transduction channel, TRPA1, apparently is required for transduction in mammalian and nonmammalian vertebrates. This discrepancy raises the question of the relative contribution of TRPN1 and TRPA1 to transduction in nonmammalian vertebrates. To address this question, we cloned the TRPN1 ortholog from the amphibian <em>Xenopus laevis</em>, generated an antibody against the protein, and determined the protein's cellular and subcellular localization. We found that TRPN1 is prominently located in lateral-line hair cells, auditory hair cells, and ciliated epidermal cells of developing <em>Xenopus</em> embryos. In ciliated epidermal cells TRPN1 staining was enriched at the tips and bases of the cilia. In saccular hair cells, TRPN1 was located prominently in the kinocilial bulb, a component of the mechanosensory hair bundles. Moreover, we observed redistribution of TRPN1 upon treatment of hair cells with calcium chelators, which disrupts the transduction apparatus. This result suggests that although TRPN1 is unlikely to be the transduction channel of stereocilia, it plays an essential role, functionally related to transduction, in the kinocilium.</p>
+<section id="kwd-group1" class="kwd-group"><p><strong>Keywords:</strong> ciliary, mechanosensory, transduction, transient receptor potential channel</p></section></section><hr class="headless">
+<p><strong>T</strong>he senses of hearing and balance depend on the operation of hair cells in the inner ear and, in aquatic vertebrates, the lateral line (for review see ref. <a href="#ref1" class="usa-link" aria-describedby="ref1">1</a>). Hair cells bear microscopically fine projections, the stereocilia, on their apical surfaces; these stereocilia contain actin filaments and are grouped in hair bundles. Individual stereocilia within a bundle are connected by different types of links, most notably the tip links, which interconnect the tips of the stereocilia. Most hair cells, with the exception of those from the hearing organs of mammals and birds, contain on their apical surface in addition to the stereocilia one kinocilium, which is coupled to the hair bundle by kinocilial links. The kinocilium is a true cilium containing a (9 + 2) arrangement of microtubules, similar to motile cilia. The displacement of the hair bundle by mechanical forces increases tension in the tip links, opening the mechanotransduction channels and depolarizing the hair cell. In frog hair cells, the mechanical forces are delivered through the kinocilium to the stereocilia (<a href="#ref2" class="usa-link" aria-describedby="ref2">2</a>).</p>
+<p>The transduction channels of vertebrate hair cells are nonselective cation channels with a high permeability to Ca<sup>2+</sup> (<a href="#ref3" class="usa-link" aria-describedby="ref3">3</a>-<a href="#ref5" class="usa-link" aria-describedby="ref5">5</a>). They are blocked by micromolar concentrations of ruthenium red (<a href="#ref6" class="usa-link" aria-describedby="ref6">6</a>) and allow the passage of the small fluorescent dye FM 1-43 (<a href="#ref7" class="usa-link" aria-describedby="ref7">7</a>, <a href="#ref8" class="usa-link" aria-describedby="ref8">8</a>). These characteristics make ion channels of the transient receptor potential (TRP) family good candidates for the transduction channel (<a href="#ref9" class="usa-link" aria-describedby="ref9">9</a>, <a href="#ref10" class="usa-link" aria-describedby="ref10">10</a>). Recently, functional evidence has accumulated that implicates TRP channels in transduction. Analysis of mutant flies in which the sensory bristles had mechanoreceptor potentials of diminished amplitude revealed that some of these flies had a defect in a gene called <em>nompC</em> (<a href="#ref11" class="usa-link" aria-describedby="ref11">11</a>). The protein encoded by <em>nompC</em> is a TRP channel, now called TRPN1, characterized by 29 ankyrin repeats at its intracellular N terminus (<a href="#ref11" class="usa-link" aria-describedby="ref11">11</a>). A TRPN1 ortholog is present in zebrafish; morpholino-mediated removal of TRPN1 function eliminated electrical responses in zebrafish hair cells, resulting in larval deafness and imbalance (<a href="#ref12" class="usa-link" aria-describedby="ref12">12</a>). Although the analysis of TRPN1-deficient flies and zebrafish indicated that TRPN1 is essential for mechanotransduction in these organisms, evidence for its cellular and subcellular location in mechanosensitive organs was lacking.</p>
+<p>One puzzle with TRPN1 is that it is apparently absent from the completely sequenced genomes of higher vertebrates such as humans and mice (<a href="#ref12" class="usa-link" aria-describedby="ref12">12</a>). Very recently, another TRP channel, TRPA1 (formerly known as ANKTM1), was proposed as a transduction channel of both lower and higher vertebrates (<a href="#ref13" class="usa-link" aria-describedby="ref13">13</a>). This finding questioned the relative importance of TRPA1 and TRPN1 for transduction in lower vertebrates. To address this question, we cloned the TRPN1 ortholog from the amphibian <em>Xenopus laevis</em> and investigated its cellular and subcellular location. Our results show that TRPN1 is prominently expressed at the tip of the kinocilium, consistent with an essential role in hair-cell function (<a href="#ref12" class="usa-link" aria-describedby="ref12">12</a>), but in kinocilia instead of stereocilia.</p>
+<section id="sec1"><h2 class="pmc_sec_title">Materials and Methods</h2>
+<p><strong>Cloning of xlTRPN1.</strong> We compared the coding sequences of <em>Danio, Drosophila</em>, and <em>Caenorhabditis</em> TRPN1 and used conserved regions to design PCR primers nompC-H1644-u (5′-CAYCAYYTRTTCGGVCCITGGGC-3′) and nompC-R1785-l (5′-CGCTGRTAKGTRTCRCTCATCAT-3′). Poly(A)<sup>+</sup> RNA was isolated from stage V-VI oocytes of <em>X. laevis</em> and reverse-transcribed (SuperScript reverse transcriptase; Invitrogen). Using this cDNA as a template, a 390-bp PCR product showing homology with other TRPN1 genes was obtained. This PCR product was extended in four consecutive rounds of 5′-RACE and one round of 3′-RACE. RACE was performed by using the Smart RACE cDNA amplification kit (Clontech) with RNA from oocytes or spleen of an adult <em>Xenopus</em> female. PCR products were subcloned with the TOPO-TA cloning kit (Invitrogen) and sequenced. Full-length xlTRPN1 (GenBank accession no. <a href="https://www.ncbi.nlm.nih.gov/nuccore/AJ576027" class="usa-link" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">AJ576027</a>) was assembled from the different RACE products. The presence of a stop codon upstream of the methionine was confirmed in independent RACE reactions with different sets of primers.</p>
+<p><strong>Generation of xlTRPN1 Antiserum.</strong> A synthetic peptide (CIPVN-VKGKFST) corresponding to the C terminus of xlTRPN1 was coupled by its cysteine to keyhole limpet hemocyanin and used to raise a polyclonal antiserum in rabbits (Charles River Laboratories). Interestingly, the C-terminal sequence was not present in bullfrog TRPN1 (J.-B.S. and P.G.G., unpublished data). The antiserum was purified by affinity chromatography with the synthetic peptide.</p>
+<p><strong>Immunostaining of <em>Xenopus</em> Embryos.</strong> Embryos were raised in 0.1× Marc's modified Ringer's (MMR) solution (10 mM NaCl/0.2 mM KCl/0.2 mM CaCl<sub>2</sub>/0.5 mM Hepes/0.1 mM MgCl<sub>2</sub>/0.01 mM EDTA, pH 7.8) without the standard gentamicin supplementation. Embryo batches, in which the lateral-line cells were to be selectively killed, were exposed to 1 mM neomycin in 0.1× MMR from stage 31 to stage 48. For immunohistochemistry, embryos were fixed with MEMFA (3.7% formaldehyde in 1× MEM salts) at stage 48 and stored in 1× PBS with 0.1% sodium azide. Before immunohistochemistry, embryos were incubated in PBS plus 1% Triton X-100 for 20 min. Embryos were then blocked with PBT-BSA (PBS containing 0.1% Tween 20 and 1% BSA) plus 10% goat serum. The TRPN1 primary antibody was used at 4 μg/ml, followed by PBS-BSA washes (six times, 1 h each). An alkaline phosphatase-conjugated anti-rabbit secondary antibody was applied at a dilution of 7.5 μg/ml, followed by washes (six times, 1 h each), and detected by using the standard 5-bromo-4-chloro-3-indolyl phosphate/nitroblue tetrazolium substrate. The negative controls were performed in exactly the same protocol, except that the primary antibody was preadsorbed with excess (1 mg/ml) TRPN1 peptide, rocking at 4°C overnight before addition to the embryos.</p>
+<p><strong>Immunostaining of <em>Xenopus</em> Sacculi.</strong> <em>Xenopus</em> sacculi were dissected in a saline solution (containing 110 mM NaCl, 2 mM KCl, 2 mM MgCl<sub>2</sub>, 3 mM <span class="font-variant-small-caps">d</span>-glucose, and 10 mM Hepes, pH 7.25) with 4 mM CaCl<sub>2</sub>. Sacculi were incubated in 75 μg/ml protease XXIV (Sigma) for 10 min to allow removal of the otolithic membrane with fine forceps. For EGTA treatment, tissues were incubated for 30 min in 5 mM EGTA in saline. All samples were washed three times in PBS and fixed for 25 min with 3% formaldehyde in PBS. After blocking for 1 h with 1% BSA, 3% normal donkey serum, and 0.2% saponin in PBS, samples were incubated with primary antibodies overnight at room temperature in blocking buffer. Rabbit anti-xlTRPN1 was used at 2 μg/ml, and monoclonal anti-α-tubulin (Sigma) was used at 1:500. The blocking peptide was used in a concentration of 1 μM. After washing 3 × 5 min with PBS, samples were incubated with secondary antibodies (7.5 μg/ml Cy3-conjugated donkey anti-rabbit IgG and Cy5-conjugated donkey anti-mouse IgG; Jackson ImmunoResearch Laboratories) and 0.25 μM FITC-phalloidin (Sigma) in the blocking solution for 1-3 h. Finally, organs were washed five times in PBS and mounted in Vectashield (Vector Laboratories). To obtain profile views from hair bundles, sacculi were mechanically disrupted by using a fine forceps while tissues were in Vectashield. Samples were viewed with Plan Apochromat ×60 (numerical aperture, 1.40) oil lenses on a Nikon TE 300 inverted microscope with a Bio-Rad MRC 1024 confocal imaging system.</p>
+<p><strong>Amplification Protocol.</strong> A modified version of the Vectastain ABC kit protocol for rabbit IgG was used (Vector Laboratories). Primary steps of the protocol were identical to the staining protocol described above. After overnight incubation with the primary antibody (antibody concentration 0.67 μg/ml) at room temperature, sacculi were washed three times in PBS and incubated in a solution containing biotinylated anti-rabbit IgG (prepared according to the ABC kit) for 1 h. Then the tissue was washed three times in PBS, incubated for 30 min in the ABC reagent made up according to the ABC kit, washed again, and incubated again in diluted biotinylated tyramine for 10 min. After three more PBS washes, the samples were incubated in PBS containing streptavidin-Cy5 (7.5 μg/ml) and 0.25 μM FITC-Phalloidin for 1 h. Finally, samples were washed five times in PBS and mounted in Vectashield (Vector Laboratories).</p></section><section id="sec2"><h2 class="pmc_sec_title">Results</h2>
+<p><strong>Cloning of TRPN1 from <em>X. laevis</em>.</strong> We isolated a cDNA for the TRPN1 (or NOMPC) ortholog from <em>X. laevis</em> by homology cloning (see <em>Materials and Methods</em>). The TRPN1 cDNA clone encodes a 1,521-aa protein with a predicted molecular mass of 168 kDa. <em>Xenopus</em> and zebrafish TRPN1 are 63% identical at the amino acid level, whereas <em>Xenopus</em> and <em>Drosophila</em> TRPN1 are 43% identical (Fig. 4, which is published as <a href="http://www.pnas.org/cgi/content/full/0502403102/DC1" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">supporting information</a> on the PNAS web site). xlTRPN1 has a long N terminus with 28 ankyrin repeats. By contrast, TRPN1 from zebrafish and <em>Drosophila</em> contain 29 ankyrin repeats; the most N-terminal ankyrin repeat is missing from xlTRPN1 (Fig. 4). The ankyrin repeats of xlTRPN1 are followed by six predicted transmembrane domains (S1-S6) and a short C terminus.</p>
+<p>Phylogenetic analysis (Fig. 5, which is published as <a href="http://www.pnas.org/cgi/content/full/0502403102/DC1" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">supporting information</a> on the PNAS web site) indicates that TRPN1 is only distantly related to other TRP channels; the closest relatives are the TRPC and TRPM channels. Moreover, there is no evidence for a second TRPN1 channel from <em>Xenopus</em> and zebrafish EST and genomic databases or from the complete <em>Drosophila</em> genome, suggesting that there is only one member of the TRPN1 family in each of these organisms. Because formation of heteromeric channels is usually confined to subunits within a subfamily (<a href="#ref14" class="usa-link" aria-describedby="ref14">14</a>, <a href="#ref15" class="usa-link" aria-describedby="ref15">15</a>), it is likely that TRPN1 forms a homomultimeric channel.</p>
+<p>We raised an antibody against the C terminus of xlTRPN1 and purified the antiserum against the peptide that was used for immunization. Immunoblot analysis of xlTRPN1 heterologously expressed in <em>Xenopus</em> oocytes revealed a single crossreactive protein with an apparent molecular mass of ≈170 kDa (Fig. 6, which is published as <a href="http://www.pnas.org/cgi/content/full/0502403102/DC1" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">supporting information</a> on the PNAS web site).</p>
+<p><strong>Localization of TRPN1 in <em>Xenopus</em> Embryos.</strong> We investigated the distribution of xlTRPN1 in different tissues by immunohistochemistry. First, we examined the lateral line, part of the sense of equilibrium of tadpoles. We used the dye FM1-43, which passes through open transduction channels (<a href="#ref7" class="usa-link" aria-describedby="ref7">7</a>, <a href="#ref8" class="usa-link" aria-describedby="ref8">8</a>), to detect lateral-line hair cells (<a href="#ref16" class="usa-link" aria-describedby="ref16">16</a>) in the head of stage-45 (corresponding to ≈4.5 days postfertilization) <em>Xenopus</em> embryos (<a href="#fig1" class="usa-link">Fig. 1 <em>A</em> and <em>C</em></a>). Staining with the anti-TRPN1 antibody revealed specific localization of TRPN1 to the arc of lateral-line stitches surrounding the eye, as well as the neurons surrounding the nostrils (<a href="#fig1" class="usa-link">Fig. 1 <em>E</em> and <em>G</em></a>). We determined whether stained cells in the lateral line corresponded to sensory hair cells by treating the embryos with the aminoglycoside antibiotic neomycin, which specifically destroys hair cells (<a href="#ref17" class="usa-link" aria-describedby="ref17">17</a>). FM1-43 staining revealed that the lateral-line hair cells were indeed absent from neomycin-treated embryos (<a href="#fig1" class="usa-link">Fig. 1 <em>B</em> and <em>D</em></a>). In these embryos, the TRPN1 staining in the arc of stitches surrounding the eye was also absent (although nostril staining remained, as an internal positive control; <a href="#fig1" class="usa-link">Fig. 1<em>F</em></a>), indicating that TRPN1 is expressed in the lateral-line hair cells. The staining was specific for TRPN1, because it could be prevented by preincubating the antibody with the epitope peptide (<a href="#fig1" class="usa-link">Fig. 1<em>H</em></a>).</p>
+<figure class="fig xbox font-sm" id="fig1"><h3 class="obj_head">Fig. 1.</h3>
+<p class="img-box line-height-none margin-x-neg-2 tablet:margin-x-0 text-center"><a class="tileshop" target="_blank" href="https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&amp;p=PMC3&amp;id=1194908_zpq0350593500001.jpg"><img class="graphic zoom-in" src="https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9dfa/1194908/efef5d70972e/zpq0350593500001.jpg" loading="lazy" height="1204" width="450" alt="Fig. 1."></a></p>
+<div class="p text-right font-secondary"><a href="figure/fig1/" class="usa-link" target="_blank" rel="noopener noreferrer">Open in a new tab</a></div>
+<figcaption><p>Localization of TRPN1 in lateral-line hair cells of stage-45 <em>Xenopus</em> embryos. (<em>A</em> and <em>B</em>) Dissecting microscope dorsal view of embryos that had been stained with FM1-43 to label lateral-line hair cells. In <em>A</em>, red arrows point to lateral-line hair cells around the eye; in <em>B</em>, white arrows highlight the absence of FM1-43 staining around the eyes of neomycin-treated embryos. (<em>C</em> and <em>D</em>) Shown are <em>A</em> and <em>B</em> merged with their respective transmitted light images to better show the localization of FM1-43 staining. (<em>E</em>) Staining with the anti-TRPN1 antibody. Dorsal view of an embryo that had been bleached to distinguish alkaline phosphatase staining from pigment. Red arrows point to staining of the lateral-line stitches around the eye. Blue arrows point to staining of the nostrils. (<em>F</em>) Anti-TRPN1 staining of unbleached, neomycin-treated embryo. Nostrils are positive for TRPN1, but staining around the eyes is absent, showing that the neomycin effect is specific to lateral-line hair cells. (<em>G</em>) Close-up of the lateral-line staining surrounding the eye shown in <em>E</em>. Red arrows point to signal in lateral-line stitches. (<em>H</em>) Dorsal view of bleached embryo. Preadsorption of the TRPN1 antibody with the epitope peptide prevented TRPN1 staining of both the lateral line and the nostril (white arrows).</p></figcaption></figure><p>In addition to lateral-line hair cells, a population of cells that are evenly distributed over the whole surface of the embryo was strongly stained by the anti-TRPN1 antibody (<a href="#fig2" class="usa-link">Fig. 2<em>B</em></a>), whereas another population of epidermal cells was more weakly stained (<a href="#fig2" class="usa-link">Fig. 2<em>B</em></a>). Sectioning confirmed the predicted cell-membrane localization of TRPN1 in these cells (<a href="#fig2" class="usa-link">Fig. 2<em>C</em></a>). Preincubating the antibody with the immunogenic peptide completely prevented this staining (<a href="#fig2" class="usa-link">Fig. 2 <em>A</em></a>). The distribution of TRPN1-positive cells resembled the distribution of ciliated epidermal cells, which contain motile cilia characterized by a (9 + 2) arrangement of microtubules (<a href="#ref18" class="usa-link" aria-describedby="ref18">18</a>, <a href="#ref19" class="usa-link" aria-describedby="ref19">19</a>). We investigated whether the stained cells in the epidermis correspond to ciliated cells by staining the embryos with an antibody against α-tubulin, a principal component of cilia. Overlaying the images obtained with the anti-TRPN1 antibody (<a href="#fig2" class="usa-link">Fig. 2<em>D</em></a>) and the anti-α-tubulin antibody (<a href="#fig2" class="usa-link">Fig. 2<em>E</em></a>) revealed that both antibodies stained the same cells in 100% of the embryos examined (<a href="#fig2" class="usa-link">Fig. 2<em>F</em></a>). We then examined each cell at high magnification. Transmitted light photography revealed the tuft of cilia on the surface of a ciliated cell (<a href="#fig2" class="usa-link">Fig. 2<em>G</em></a>). These cilia were stained by TRPN1 (<a href="#fig2" class="usa-link">Fig. 2<em>H</em></a>) and confirmed as cilia by α-tubulin staining (<a href="#fig2" class="usa-link">Fig. 2<em>I</em></a>). Merging the views revealed 100% overlap (<a href="#fig2" class="usa-link">Fig. 2 <em>J</em></a>), showing that TRPN1 is present specifically on cilia. High magnification revealed that whereas TRPN1 protein was present throughout the surface of the cilia, there were specific nodes on each cilium, especially at its bottom (<a href="#fig2" class="usa-link">Fig. 2<em>K</em></a>), close to the basal body, and at its tip (<a href="#fig2" class="usa-link">Fig. 2 <em>L</em> and <em>M</em></a>), where TRPN1 was highly enriched.</p>
+<figure class="fig xbox font-sm" id="fig2"><h3 class="obj_head">Fig. 2.</h3>
+<p class="img-box line-height-none margin-x-neg-2 tablet:margin-x-0 text-center"><a class="tileshop" target="_blank" href="https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&amp;p=PMC3&amp;id=1194908_zpq0350593500002.jpg"><img class="graphic zoom-in" src="https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9dfa/1194908/11373c4354f7/zpq0350593500002.jpg" loading="lazy" height="425" width="432" alt="Fig. 2."></a></p>
+<div class="p text-right font-secondary"><a href="figure/fig2/" class="usa-link" target="_blank" rel="noopener noreferrer">Open in a new tab</a></div>
+<figcaption><p>Localization of TRPN1 in cilia of epidermal cells. (<em>A</em>) Bleached tail from a control tadpole. Preadsorption of the anti-TRPN1 antibody with the epitope peptide prevented TRPN1 staining in the epidermis of embryos. (<em>B</em>) Staining of epidermal cells by the anti-TRPN1 antibody (dark blue spots). Full panel width is ≈600 μm. (<em>C</em>) Planar sections through epidermal tissue showing TRPN1 staining in open circles, consistent with the predicted cell-membrane localization of TRPN1. Full panel width is ≈600 μm. (<em>D</em>-<em>F</em>) Fluorescence of doubly labeled tadpole tails. Maximal projections of z-series. (<em>D</em>) TRPN1 (FITC). (<em>E</em>) α-Tubulin (TRITC). (<em>F</em>) Merged images. TRPN1 stain is seen in bright spots (e.g., green arrow); green hue in muscle in <em>D</em> is autofluorescence. α-Tubulin is brightest in neurons and ciliated cells (e.g., red arrow). The merged image shows that the TRPN1 and α-tubulin are colocalized in the ciliated cells (yellow arrow). (<em>G</em>-<em>J</em>) Higher-magnification images of the cilia of epidermal cells. (<em>G</em>) Transmitted light image, single section from confocal z-series showing the cilia. (<em>H</em>) TRPN1. (<em>I</em>) α-Tubulin in the cilia shown in <em>G</em>, maximum projection of z-series. (<em>J</em>) <em>H</em> and <em>I</em> merged, showing colocalization of TRPN1 and tubulin in cilia. Blue box indicates approximate boundaries of high magnification shown in <em>M</em>. (<em>K</em>) Projection of three proximal sections from <em>J</em>. (<em>L</em>) Projection of three sections from <em>J</em> showing the distal ends of cilia. Blue arrows point to some of the visible cilia tips; both the proximal and the distal ends of cilia stain more heavily for TRPN1. (<em>M</em>) Very high magnification of some cilia distal tips, corresponding to the box in <em>J</em>. The z-series used to create <em>J</em> was restored by using Wiener deconvolution, a process that removes artifactual light from images collected at this high magnification. <span class="font-variant-small-caps">photoshop</span> (Adobe Systems, San Jose, CA) was then used to increase the resolution (bicubic) and increase contrast. Blue arrows point to the tips where TRPN1 is concentrated. Punctate TRPN1 staining is also visible along the cilia. (Scale bars: 200 μm, <em>D</em>-<em>F</em>; 8 μm, <em>G</em>-<em>J</em>.) (Full width: 70 μm, <em>K</em>-<em>L</em>; 20 μm, <em>M</em>.)</p></figcaption></figure><p><strong>Localization of TRPN1 in <em>Xenopus</em> Sacculi.</strong> Finally, we addressed whether TRPN1 is expressed in the inner ear of <em>Xenopus</em>. The frog inner ear consists of the sacculus, the utriculus, the semicircular canals, and the lagena. The most prominent of these organs is the sacculus, which detects vertical linear acceleration with its ≈2,500 mechanosensitive hair cells (<a href="#ref20" class="usa-link" aria-describedby="ref20">20</a>). Because hair cells residing in the frog sacculus are significantly larger than those in many other organisms, they provide an excellent model to study the localization of TRPN1 protein in hair cells at high resolution. Whole mounts of <em>Xenopus</em> sacculi were labeled with the anti-TRPN1 antibody. The strongest signal was seen in the tip of the kinocilium, at the bulb that marks the end of this process (<a href="#fig3" class="usa-link">Fig. 3<em>A</em></a>). Sparse punctate staining was also observed in cell bodies of hair cells and supporting cells. The specificity of the staining was confirmed by preincubating the antibody with the epitope peptide (<a href="#fig3" class="usa-link">Fig. 3<em>B</em></a>); kinocilial bulb immunoreactivity was fully prevented, but cell body labeling was only slightly diminished. We found similar TRPN1 immunolocalization in the utricle and the lagena (data not shown). To examine low-level TRPN1 expression, we used an amplification protocol that used biotinylated tyramine, peroxidase, and fluorescent streptavidin (<a href="#ref21" class="usa-link" aria-describedby="ref21">21</a>). Using this method, we were unable to detect TRPN1 at stereocilia tips (data not shown). We conclude from these experiments that TRPN1 is abundant in the kinocilial bulb but is probably not present at stereocilia tips at significant levels.</p>
+<figure class="fig xbox font-sm" id="fig3"><h3 class="obj_head">Fig. 3.</h3>
+<p class="img-box line-height-none margin-x-neg-2 tablet:margin-x-0 text-center"><a class="tileshop" target="_blank" href="https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&amp;p=PMC3&amp;id=1194908_zpq0350593500003.jpg"><img class="graphic zoom-in" src="https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9dfa/1194908/f293e7c4da87/zpq0350593500003.jpg" loading="lazy" height="323" width="432" alt="Fig. 3."></a></p>
+<div class="p text-right font-secondary"><a href="figure/fig3/" class="usa-link" target="_blank" rel="noopener noreferrer">Open in a new tab</a></div>
+<figcaption><p>Localization of TRPN1 in <em>Xenopus</em> vestibular hair cells. (<em>A</em>) Saccular hair cells in profile. Triple staining for TRPN1 (green), actin (red), and tubulin (blue); pseudocolor code also applies to <em>B</em>, <em>E</em>, <em>F</em>, <em>K</em>, and <em>O</em>. Arrows indicate TRPN1 at the kinocilial bulb. (<em>B</em>) Preincubation of the TRPN1 antibody with the epitope peptide prevents TRPN1 staining at the kinocilia tip. (<em>C</em> and <em>D</em>) Cdh23 (green), actin (red), and tubulin (blue) in hair cell under control conditions. Cdh23 is present in the two to six tallest stereocilia in a stripe adjacent to the kinocilial bulb. (<em>E</em>) TRPN1 and actin in hair cell under control conditions. Note TRPN1 in kinocilia bulb (arrow). (<em>F</em>) After EGTA treatment (5 mM, 30 min), the TRPN1 signal appears at the base of the kinocilium (arrow). (<em>G</em>) Graphic illustration of the optical section in the confocal sections of <em>H</em>-<em>O</em>. (<em>H</em>-<em>O</em>) Whole-mount view of hair bundles, in a slightly angular optical section as illustrated in <em>G</em>. (<em>H</em>-<em>K</em>) Control conditions. (<em>H</em>) Actin. (<em>I</em>) TRPN1. (<em>J</em>) Tubulin. (<em>K</em>) Merged signals. (<em>L</em>-<em>O</em>) After EGTA treatment. (<em>L</em>) Actin. (<em>M</em>) TRPN1. (<em>N</em>) Tubulin. (<em>O</em>) Merged signals. Full panel widths: 24 μm, <em>A</em> and <em>B</em>; 8 μm, <em>C</em>; 25 μm, <em>D</em>; 13 μm, <em>E</em> and <em>F</em>; 45 μm, <em>H</em>-<em>O</em>.</p></figcaption></figure><p>If TRPN1 is essential for transduction in frog hair cells but present in kinocilia, it may couple mechanically with kinocilial links, recently identified as cadherin 23 (Cdh23) (<a href="#ref22" class="usa-link" aria-describedby="ref22">22</a>, <a href="#ref23" class="usa-link" aria-describedby="ref23">23</a>). In frog hair cells, kinocilial links connect the kinocilium to the two to six tallest stereocilia at the kinocilial bulb (<a href="#ref24" class="usa-link" aria-describedby="ref24">24</a>). TRPN1 labeling was adjacent to strong labeling for Cdh23 in kinocilial links, although Cdh23 was clearly present in stereocilia and TRPN1 in kinocilia (<a href="#fig3" class="usa-link">Fig. 3 <em>C</em> and <em>D</em></a>). Kinocilial link cleavage may release the channel from its mechanical restraints and could result in its relocalization within hair cells. Calcium chelators like EGTA and 1,2-bis(2-aminophenoxy)ethane-<em>N,N,N</em>′,<em>N</em>′-tetraacetate (BAPTA) cleave not only tip links, but kinocilial links as well (<a href="#ref25" class="usa-link" aria-describedby="ref25">25</a>). Indeed, after EGTA treatment (5 mM, 30 min), TRPN1 immunoreactivity at the kinocilial bulb was reduced in intensity; simultaneously, immunoreactivity appeared at the base of the kinocilium (<a href="#fig3" class="usa-link">Fig. 3 <em>E</em>-<em>O</em></a>), resembling the relocalization of Cdh23 signal in the bullfrog (<a href="#ref22" class="usa-link" aria-describedby="ref22">22</a>). We confirmed that EGTA treatment relocalizes Cdh23 labeling in <em>Xenopus</em> hair cells (data not shown), comparable to the findings described for bullfrog hair cells (<a href="#ref22" class="usa-link" aria-describedby="ref22">22</a>).</p></section><section id="sec3"><h2 class="pmc_sec_title">Discussion</h2>
+<p>We demonstrate here that TRPN1 (or NOMPC) is present in the mechanoreceptive organs of <em>Xenopus</em>, the lateral-line and vestibular hair cells, further supporting the idea that it is essential for mechanotransduction in hair cells of some vertebrates. Within hair cells, TRPN1 is highly abundant in the terminal bulbs of the microtubule-based kinocilia. Moreover, the relocalization of TRPN1 staining after EGTA treatment is consistent with it sharing properties with the transduction apparatus. Our data do not support the hypothesis that TRPN1 is expressed at the tips of the actin-based stereocilia. Because another TRP channel, TRPA1, localizes to the tips of the stereocilia in the bullfrog (<a href="#ref13" class="usa-link" aria-describedby="ref13">13</a>), it is reasonable to conclude that TRPA1 but not TRPN1 is the main transduction channel of frog stereocilia. This conclusion contrasts with the complete deafness induced in zebrafish injected with morpholino oligonucleotides that suppress TRPN1 expression (<a href="#ref12" class="usa-link" aria-describedby="ref12">12</a>). Although it is possible that TRPN1 also plays a role in stereocilia in zebrafish or that transduction there occurs in kinocilia, it seems more likely that the essential role for TRPN1 is in the kinocilium. However, when microdissected from the rest of the bundle, kinocilia do not transduce; moreover, the receptor potential of hair cells lacking a kinocilium is not noticeably less than one with a kinocilium (<a href="#ref26" class="usa-link" aria-describedby="ref26">26</a>). Although functional data are lacking, it is nevertheless plausible that when attached to stereocilia, kinocilia carry a small TRPN1-mediated transduction current. Alternatively, a role for TRPN1 might not even require channel function; perhaps TRPN1 is the receptor in the kinocilium for the Cdh23 filaments that make up the kinocilial links, which are essential for propagation of forces to the stereocilia.</p>
+<p>Expression of TRPN1 in the beating cilia of the ciliated cells of the larval epidermis was unexpected. Ciliated cells originate from the inner sensorial layer of the bilayered epidermis and become visible on the surface of the embryos early in development (≈18 h after fertilization), disappearing during metamorphosis (<a href="#ref27" class="usa-link" aria-describedby="ref27">27</a>). The function of ciliated cells is enigmatic but it has been proposed that by beating in the same direction they could generate directed fluid flow in the intravitelline medium (<a href="#ref28" class="usa-link" aria-describedby="ref28">28</a>). The expression of TRPN1 in these cilia is reminiscent of the expression of another TRP channel, TRPP2 (also known as polycystin-2 or PKD2), in primary cilia of kidney cells (<a href="#ref29" class="usa-link" aria-describedby="ref29">29</a>, <a href="#ref30" class="usa-link" aria-describedby="ref30">30</a>). It has been proposed that the kidney primary cilium is a sensory organelle, monitoring the rate of fluid flow through the kidney tubules (<a href="#ref31" class="usa-link" aria-describedby="ref31">31</a>). TRPP2 may mediate Ca<sup>2+</sup> influx into the cilium upon mechanical bending of the cilium (<a href="#ref32" class="usa-link" aria-describedby="ref32">32</a>). We speculate that TRPN1 serves a similar role in the cilia of epidermal ciliated cells. The presence of TRPN1 in motile cilia of the frog larval epidermis and in the kinocilium of frog hair cells, its apparent absence from stereocilia of frog hair cells, and its required role in transduction carried out by microtubule-based mechanosensory neurons of fly bristles (<a href="#ref11" class="usa-link" aria-describedby="ref11">11</a>) together suggest that TRPN1 is restricted to true cilia.</p>
+<p>Interestingly, we found TRPN1 not only concentrated at the tips of the epidermal cilia, consistent with a sensory function, but also at their base. Cilia depend for their assembly and maintenance on a specialized transport system, known as intraflagellar transport (IFT) (<a href="#ref31" class="usa-link" aria-describedby="ref31">31</a>). In <em>Chlamydomonas</em>, IFT particles are localized primarily to the base of the cilium, whereas only a few particles, probably representing those in transit, are in the cilium (<a href="#ref33" class="usa-link" aria-describedby="ref33">33</a>). We speculate that the strong TRPN1 staining at the base of the cilium reflects its association with IFT particles, whereas the punctate staining along the length of the cilium may reflect IFT particles containing TRPN1 in transit. This hypothesis would predict that there is intense transport of TRPN1 to the tip of the cilium, indicating a high turnover of this protein. Likewise, the strong immunoreactivity at the base of the kinocilium after hair cells are treated with calcium chelators may reflect IFT particles destined for the distal end of the kinocilium, bearing TRPN1 molecules for repair of the damaged linkage.</p>
+<p>From analysis of presently available sequence databases, TRPN1 is not present in the genomes of birds and mammals. In contrast, TRPA1 is present in the genomes of birds and mammals as well as fishes and amphibians (<a href="#ref13" class="usa-link" aria-describedby="ref13">13</a>). Thus, TRPN1 and TRPA1 coexist in lower vertebrate species, suggesting that lower vertebrates have two channels that could mediate transduction. Higher vertebrates preserved only one of them, TRPA1, whereas TRPN1 vanished during evolution. Therefore, it seems that TRPN1 served a function in lower vertebrates that became dispensable in higher vertebrates. At present, we can only speculate about this function of TRPN1 but its strong expression in true cilia argues for a specialized function of TRPN1 there. Nevertheless, our results both support the idea that TRPN1 plays an essential role in hair-cell transduction and increase our understanding of the molecular evolution of transduction mechanisms in vertebrate hair cells.</p></section><section id="sec4"><h2 class="pmc_sec_title">Supplementary Material</h2>
+<section class="sm xbox font-sm" id="PMC_1"><div class="caption p"><span>Supporting Figures</span></div>
+<div class="media p"><div class="caption">
+<a href="/articles/instance/1194908/bin/pnas_0502403102_index.html" data-ga-action="click_feat_suppl" class="usa-link">pnas_0502403102_index.html</a><sup> (4.4KB, html) </sup>
+</div></div></section></section><section id="ack1" class="ack"><h2 class="pmc_sec_title">Acknowledgments</h2>
+<p>We thank Teresa Nicolson for sharing the zebrafish TRPN1 sequence before publication, urging us to advance with this project, and participating in many helpful discussions; Ulrich Müller (The Scripps Research Institute, La Jolla, CA) for providing the Cdh23 antibody; Shing-Ming Cheng for assistance with immunohistochemistry; and Debra Sorocco, Punita Koustubhan, and Adam Crook for <em>Xenopus</em> husbandry. This work was supported by National Institutes of Health Grants R01 DC002368 (to P.G.G.), P30 DC005983 (to P.G.G.), R01 GM06227 (to M.L.), and T32-DE-07327 (to D.A.) and American Cancer Society Grant RSG-02-046-01-DDC (to M.L.).</p></section><section id="notes1"><section id="fn-group1" class="fn-group"><div class="fn-group p font-secondary-light font-sm">
+<div class="fn p" id="fn6"><p>Author contributions: M.L., P.G.G., and S.G. designed research; J.-B.S., D.A., M.P., M.S., M.L., and P.G.G. performed research; S.S. and S.G. contributed new reagents/analytic tools; M.L., P.G.G., and S.G. analyzed data; and P.G.G. and S.G. wrote the paper.</p></div>
+<div class="fn p" id="fn7"><p>This paper was submitted directly (Track II) to the PNAS office.</p></div>
+<div class="fn p" id="fn8"><p>Abbreviations: TRP, transient receptor potential; Cdh23, cadherin 23; IFT, intraflagellar transport.</p></div>
+<div class="fn p" id="fn9"><p>Data deposition: The sequence reported in this paper has been deposited in the GenBank database (accession no. AJ576027).</p></div>
+</div></section></section><section id="ref-list1" class="ref-list"><h2 class="pmc_sec_title">References</h2>
+<section id="ref-list1_sec2"><ul class="ref-list font-sm" style="list-style-type:none">
+<li id="ref1">
+<span class="label">1.</span><cite>Gillespie, P. G. &amp; Walker, R. G. (2001) Nature 413<strong>,</strong> 194-202.</cite> [<a href="https://doi.org/10.1038/35093011" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/11557988/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Nature&amp;volume=413&amp;publication_year=2001&amp;pages=194&amp;pmid=11557988&amp;doi=10.1038/35093011&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref2">
+<span class="label">2.</span><cite>Jacobs, R. A. &amp; Hudspeth, A. J. (1990) Cold Spring Harbor Symp. Quant. Biol. 55<strong>,</strong> 547-561.</cite> [<a href="https://doi.org/10.1101/sqb.1990.055.01.053" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/1983446/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Cold%20Spring%20Harbor%20Symp.%20Quant.%20Biol.&amp;volume=55&amp;publication_year=1990&amp;pages=547&amp;pmid=1983446&amp;doi=10.1101/sqb.1990.055.01.053&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref3">
+<span class="label">3.</span><cite>Corey, D. P. &amp; Hudspeth, A. J. (1979) Nature 281<strong>,</strong> 675-677.</cite> [<a href="https://doi.org/10.1038/281675a0" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/45121/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Nature&amp;volume=281&amp;publication_year=1979&amp;pages=675&amp;pmid=45121&amp;doi=10.1038/281675a0&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="N0x9d2a0b8.0x9a62610">
+<span class="label">4.</span><cite>Ohmori, H. (1985) J. Physiol. (London) 359<strong>,</strong> 189-217.</cite> [<a href="https://doi.org/10.1113/jphysiol.1985.sp015581" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="/articles/PMC1193371/" class="usa-link">PMC free article</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/2582113/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=J.%20Physiol.%20(London)&amp;volume=359&amp;publication_year=1985&amp;pages=189&amp;pmid=2582113&amp;doi=10.1113/jphysiol.1985.sp015581&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref5">
+<span class="label">5.</span><cite>Lumpkin, E. A., Marquis, R. E. &amp; Hudspeth, A. J. (1997) Proc. Natl. Acad. Sci. USA 94<strong>,</strong> 10997-11002.</cite> [<a href="https://doi.org/10.1073/pnas.94.20.10997" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="/articles/PMC23561/" class="usa-link">PMC free article</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/9380748/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Proc.%20Natl.%20Acad.%20Sci.%20USA&amp;volume=94&amp;publication_year=1997&amp;pages=10997&amp;pmid=9380748&amp;doi=10.1073/pnas.94.20.10997&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref6">
+<span class="label">6.</span><cite>Farris, H. E., LeBlanc, C. L., Goswami, J. &amp; Ricci, A. J. (2004) J. Physiol. (London) 558<strong>,</strong> 769-792.</cite> [<a href="https://doi.org/10.1113/jphysiol.2004.061267" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="/articles/PMC1665030/" class="usa-link">PMC free article</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/15181168/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=J.%20Physiol.%20(London)&amp;volume=558&amp;publication_year=2004&amp;pages=769&amp;pmid=15181168&amp;doi=10.1113/jphysiol.2004.061267&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref7">
+<span class="label">7.</span><cite>Gale, J. E., Marcotti, W., Kennedy, H. J., Kros, C. J. &amp; Richardson, G. P. (2001) J. Neurosci. 21<strong>,</strong> 7013-7025.</cite> [<a href="https://doi.org/10.1523/JNEUROSCI.21-18-07013.2001" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="/articles/PMC6762973/" class="usa-link">PMC free article</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/11549711/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=J.%20Neurosci.&amp;volume=21&amp;publication_year=2001&amp;pages=7013&amp;pmid=11549711&amp;doi=10.1523/JNEUROSCI.21-18-07013.2001&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref8">
+<span class="label">8.</span><cite>Meyers, J. R., MacDonald, R. B., Duggan, A., Lenzi, D., Standaert, D. G., Corwin, J. T. &amp; Corey, D. P. (2003) J. Neurosci. 23<strong>,</strong> 4054-4065.</cite> [<a href="https://doi.org/10.1523/JNEUROSCI.23-10-04054.2003" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="/articles/PMC6741082/" class="usa-link">PMC free article</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/12764092/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=J.%20Neurosci.&amp;volume=23&amp;publication_year=2003&amp;pages=4054&amp;pmid=12764092&amp;doi=10.1523/JNEUROSCI.23-10-04054.2003&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref9">
+<span class="label">9.</span><cite>Strassmaier, M. &amp; Gillespie, P. G. (2002) Curr. Opin. Neurobiol. 12<strong>,</strong> 380-386.</cite> [<a href="https://doi.org/10.1016/s0959-4388(02)00344-6" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/12139984/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Curr.%20Opin.%20Neurobiol.&amp;volume=12&amp;publication_year=2002&amp;pages=380&amp;pmid=12139984&amp;doi=10.1016/s0959-4388(02)00344-6&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref10">
+<span class="label">10.</span><cite>Corey, D. P. (2003) Neuron 39<strong>,</strong> 585-588.</cite> [<a href="https://doi.org/10.1016/s0896-6273(03)00505-1" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/12925273/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Neuron&amp;volume=39&amp;publication_year=2003&amp;pages=585&amp;pmid=12925273&amp;doi=10.1016/s0896-6273(03)00505-1&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref11">
+<span class="label">11.</span><cite>Walker, R. G., Willingham, A. T. &amp; Zuker, C. S. (2000) Science 287<strong>,</strong> 2229-2234.</cite> [<a href="https://doi.org/10.1126/science.287.5461.2229" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/10744543/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Science&amp;volume=287&amp;publication_year=2000&amp;pages=2229&amp;pmid=10744543&amp;doi=10.1126/science.287.5461.2229&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref12">
+<span class="label">12.</span><cite>Sidi, S., Friedrich, R. W. &amp; Nicolson, T. (2003) Science 301<strong>,</strong> 96-99.</cite> [<a href="https://doi.org/10.1126/science.1084370" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/12805553/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Science&amp;volume=301&amp;publication_year=2003&amp;pages=96&amp;pmid=12805553&amp;doi=10.1126/science.1084370&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref13">
+<span class="label">13.</span><cite>Corey, D. P., Garcia-Añoveros, J., Holt, J. R., Kwan, K. Y., Lin, S. Y., Vollrath, M. A., Amalfitano, A., Cheung, E. L., Derfler, B. H., Duggan, A., <em>et al.</em> (2004) Nature 432<strong>,</strong> 723-730.</cite> [<a href="https://doi.org/10.1038/nature03066" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/15483558/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Nature&amp;volume=432&amp;publication_year=2004&amp;pages=723&amp;pmid=15483558&amp;doi=10.1038/nature03066&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref14">
+<span class="label">14.</span><cite>Shen, N. V. &amp; Pfaffinger, P. J. (1995) Neuron 14<strong>,</strong> 625-633.</cite> [<a href="https://doi.org/10.1016/0896-6273(95)90319-4" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/7695909/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Neuron&amp;volume=14&amp;publication_year=1995&amp;pages=625&amp;pmid=7695909&amp;doi=10.1016/0896-6273(95)90319-4&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref15">
+<span class="label">15.</span><cite>Xu, J., Yu, W., Jan, Y. N., Jan, L. Y. &amp; Li, M. (1995) J. Biol. Chem. 270<strong>,</strong> 24761-24768.</cite> [<a href="https://doi.org/10.1074/jbc.270.42.24761" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/7559593/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=J.%20Biol.%20Chem.&amp;volume=270&amp;publication_year=1995&amp;pages=24761&amp;pmid=7559593&amp;doi=10.1074/jbc.270.42.24761&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref16">
+<span class="label">16.</span><cite>Winklbauer, R. (1989) Prog. Neurobiol. 32<strong>,</strong> 181-206.</cite> [<a href="https://doi.org/10.1016/0301-0082(89)90016-6" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/2652193/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Prog.%20Neurobiol.&amp;volume=32&amp;publication_year=1989&amp;pages=181&amp;pmid=2652193&amp;doi=10.1016/0301-0082(89)90016-6&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref17">
+<span class="label">17.</span><cite>Harris, J. A., Cheng, A. G., Cunningham, L. L., MacDonald, G., Raible, D. W. &amp; Rubel, E. W. (2003) J. Assoc. Res. Otolaryngol. 4<strong>,</strong> 219-234.</cite> [<a href="https://doi.org/10.1007/s10162-002-3022-x" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="/articles/PMC3202713/" class="usa-link">PMC free article</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/12943374/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=J.%20Assoc.%20Res.%20Otolaryngol.&amp;volume=4&amp;publication_year=2003&amp;pages=219&amp;pmid=12943374&amp;doi=10.1007/s10162-002-3022-x&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref18">
+<span class="label">18.</span><cite>Chu, D. T. &amp; Klymkowsky, M. W. (1989) Dev. Biol. 136<strong>,</strong> 104-117.</cite> [<a href="https://doi.org/10.1016/0012-1606(89)90134-6" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/2680681/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Dev.%20Biol.&amp;volume=136&amp;publication_year=1989&amp;pages=104&amp;pmid=2680681&amp;doi=10.1016/0012-1606(89)90134-6&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref19">
+<span class="label">19.</span><cite>Deblandre, G. A., Wettstein, D. A., Koyano-Nakagawa, N. &amp; Kintner, C. (1999) Development (Cambridge, U.K.) 126<strong>,</strong> 4715-4728.</cite> [<a href="https://doi.org/10.1242/dev.126.21.4715" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/10518489/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Development%20(Cambridge,%20U.K.)&amp;volume=126&amp;publication_year=1999&amp;pages=4715&amp;pmid=10518489&amp;doi=10.1242/dev.126.21.4715&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref20">
+<span class="label">20.</span><cite>Diaz, M. E., Varela-Ramirez, A. &amp; Serrano, E. E. (1995) Hear. Res. 91<strong>,</strong> 33-42.</cite> [<a href="https://doi.org/10.1016/0378-5955(95)00159-x" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/8647723/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Hear.%20Res.&amp;volume=91&amp;publication_year=1995&amp;pages=33&amp;pmid=8647723&amp;doi=10.1016/0378-5955(95)00159-x&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref21">
+<span class="label">21.</span><cite>Adams, J. C. (1992) J. Histochem. Cytochem. 40<strong>,</strong> 1457-1463.</cite> [<a href="https://doi.org/10.1177/40.10.1527370" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/1527370/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=J.%20Histochem.%20Cytochem.&amp;volume=40&amp;publication_year=1992&amp;pages=1457&amp;pmid=1527370&amp;doi=10.1177/40.10.1527370&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref22">
+<span class="label">22.</span><cite>Siemens, J., Lillo, C., Dumont, R. A., Reynolds, A., Williams, D. S., Gillespie, P. G. &amp; Müller, U. (2004) Nature 428<strong>,</strong> 950-955.</cite> [<a href="https://doi.org/10.1038/nature02483" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/15057245/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Nature&amp;volume=428&amp;publication_year=2004&amp;pages=950&amp;pmid=15057245&amp;doi=10.1038/nature02483&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref23">
+<span class="label">23.</span><cite>Söllner, C., Rauch, G. J., Siemens, J., Geisler, R., Schuster, S. C., Müller, U. &amp; Nicolson, T. (2004) Nature 428<strong>,</strong> 955-959.</cite> [<a href="https://doi.org/10.1038/nature02484" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/15057246/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Nature&amp;volume=428&amp;publication_year=2004&amp;pages=955&amp;pmid=15057246&amp;doi=10.1038/nature02484&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref24">
+<span class="label">24.</span><cite>Eatock, R. A., Corey, D. P. &amp; Hudspeth, A. J. (1987) J. Neurosci. 7<strong>,</strong> 2821-2836.</cite> [<a href="https://doi.org/10.1523/JNEUROSCI.07-09-02821.1987" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="/articles/PMC6569155/" class="usa-link">PMC free article</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/3498016/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=J.%20Neurosci.&amp;volume=7&amp;publication_year=1987&amp;pages=2821&amp;pmid=3498016&amp;doi=10.1523/JNEUROSCI.07-09-02821.1987&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref25">
+<span class="label">25.</span><cite>Goodyear, R. J. &amp; Richardson, G. P. (2003) J. Neurosci. 23<strong>,</strong> 4878-4887.</cite> [<a href="https://doi.org/10.1523/JNEUROSCI.23-12-04878.2003" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="/articles/PMC6741187/" class="usa-link">PMC free article</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/12832510/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=J.%20Neurosci.&amp;volume=23&amp;publication_year=2003&amp;pages=4878&amp;pmid=12832510&amp;doi=10.1523/JNEUROSCI.23-12-04878.2003&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref26">
+<span class="label">26.</span><cite>Hudspeth, A. J. &amp; Jacobs, R. (1979) Proc. Natl. Acad. Sci. USA 76<strong>,</strong> 1506-1509.</cite> [<a href="https://doi.org/10.1073/pnas.76.3.1506" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="/articles/PMC383283/" class="usa-link">PMC free article</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/312502/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Proc.%20Natl.%20Acad.%20Sci.%20USA&amp;volume=76&amp;publication_year=1979&amp;pages=1506&amp;pmid=312502&amp;doi=10.1073/pnas.76.3.1506&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref27">
+<span class="label">27.</span><cite>Nishikawa, S., Hirata, J. &amp; Sasaki, F. (1992) Histochemistry 98<strong>,</strong> 355-358.</cite> [<a href="https://doi.org/10.1007/BF00271070" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/1293075/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Histochemistry&amp;volume=98&amp;publication_year=1992&amp;pages=355&amp;pmid=1293075&amp;doi=10.1007/BF00271070&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref28">
+<span class="label">28.</span><cite>König, G. &amp; Hausen, P. (1993) Dev. Biol. 160<strong>,</strong> 355-368.</cite> [<a href="https://doi.org/10.1006/dbio.1993.1312" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/8253269/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Dev.%20Biol.&amp;volume=160&amp;publication_year=1993&amp;pages=355&amp;pmid=8253269&amp;doi=10.1006/dbio.1993.1312&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref29">
+<span class="label">29.</span><cite>Pazour, G. J., San Agustin, J. T., Follit, J. A., Rosenbaum, J. L. &amp; Witman, G. B. (2002) Curr. Biol. 12<strong>,</strong> R378-R380.</cite> [<a href="https://doi.org/10.1016/s0960-9822(02)00877-1" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/12062067/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Curr.%20Biol.&amp;volume=12&amp;publication_year=2002&amp;pages=R378&amp;pmid=12062067&amp;doi=10.1016/s0960-9822(02)00877-1&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref30">
+<span class="label">30.</span><cite>Yoder, B. K., Hou, X. &amp; Guay-Woodford, L. M. (2002) J. Am. Soc. Nephrol. 13<strong>,</strong> 2508-2516.</cite> [<a href="https://doi.org/10.1097/01.asn.0000029587.47950.25" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/12239239/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=J.%20Am.%20Soc.%20Nephrol.&amp;volume=13&amp;publication_year=2002&amp;pages=2508&amp;pmid=12239239&amp;doi=10.1097/01.asn.0000029587.47950.25&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref31">
+<span class="label">31.</span><cite>Rosenbaum, J. L. &amp; Witman, G. B. (2002) Nat. Rev. Mol. Cell. Biol. 3<strong>,</strong> 813-825.</cite> [<a href="https://doi.org/10.1038/nrm952" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/12415299/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Nat.%20Rev.%20Mol.%20Cell.%20Biol.&amp;volume=3&amp;publication_year=2002&amp;pages=813&amp;pmid=12415299&amp;doi=10.1038/nrm952&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref32">
+<span class="label">32.</span><cite>Nauli, S. M., Alenghat, F. J., Luo, Y., Williams, E., Vassilev, P., Li, X., Elia, A. E., Lu, W., Brown, E. M., Quinn, S. J., <em>et al.</em> (2003) Nat. Genet. 33<strong>,</strong> 129-137.</cite> [<a href="https://doi.org/10.1038/ng1076" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/12514735/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Nat.%20Genet.&amp;volume=33&amp;publication_year=2003&amp;pages=129&amp;pmid=12514735&amp;doi=10.1038/ng1076&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+<li id="ref33">
+<span class="label">33.</span><cite>Deane, J. A., Cole, D. G., Seeley, E. S., Diener, D. R. &amp; Rosenbaum, J. L. (2001) Curr. Biol. 11<strong>,</strong> 1586-1590.</cite> [<a href="https://doi.org/10.1016/s0960-9822(01)00484-5" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">DOI</a>] [<a href="https://pubmed.ncbi.nlm.nih.gov/11676918/" class="usa-link">PubMed</a>] [<a href="https://scholar.google.com/scholar_lookup?journal=Curr.%20Biol.&amp;volume=11&amp;publication_year=2001&amp;pages=1586&amp;pmid=11676918&amp;doi=10.1016/s0960-9822(01)00484-5&amp;" class="usa-link usa-link--external" data-ga-action="click_feat_suppl" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</li>
+</ul></section></section><section id="_ad93_" lang="en" class="associated-data"><h2 class="pmc_sec_title">Associated Data</h2>
+<p class="font-secondary"><em>This section collects any data citations, data availability statements, or supplementary materials included in this article.</em></p>
+<section id="_adsm93_" lang="en" class="supplementary-materials"><h3 class="pmc_sec_title">Supplementary Materials</h3>
+<section class="sm xbox font-sm" id="db_ds_supplementary-material1_reqid_"><div class="caption p"><span>Supporting Figures</span></div>
+<div class="media p"><div class="caption">
+<a href="/articles/instance/1194908/bin/pnas_0502403102_index.html" data-ga-action="click_feat_suppl" class="usa-link">pnas_0502403102_index.html</a><sup> (4.4KB, html) </sup>
+</div></div>
+<div class="media p"><div class="caption">
+<a href="/articles/instance/1194908/bin/pnas_0502403102_02403Fig4.jpg" data-ga-action="click_feat_suppl" class="usa-link">pnas_0502403102_02403Fig4.jpg</a><sup> (411.6KB, jpg) </sup>
+</div></div>
+<div class="media p"><div class="caption">
+<a href="/articles/instance/1194908/bin/pnas_0502403102_02403Fig5.jpg" data-ga-action="click_feat_suppl" class="usa-link">pnas_0502403102_02403Fig5.jpg</a><sup> (44.5KB, jpg) </sup>
+</div></div>
+<div class="media p"><div class="caption">
+<a href="/articles/instance/1194908/bin/pnas_0502403102_02403Fig6.jpg" data-ga-action="click_feat_suppl" class="usa-link">pnas_0502403102_02403Fig6.jpg</a><sup> (48.6KB, jpg) </sup>
+</div></div></section></section></section></section><footer class="p courtesy-note font-secondary font-sm text-center"><hr class="headless">
+<p>Articles from Proceedings of the National Academy of Sciences of the United States of America are provided here courtesy of <strong>National Academy of Sciences</strong></p></footer></section></article>
+
+                      
+
+                    </main>
+                </div>
+            </div>
+        </div>
+
+        
+
+
+
+<!-- Secondary navigation placeholder -->
+<div class="pmc-sidenav desktop:grid-col-4 display-flex">
+    <section class="pmc-sidenav__container" aria-label="Article resources and navigation">
+        <button type="button" class="pmc-sidenav__container__close">
+            <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/close.svg" role="img" alt="Close" />
+        </button>
+    <div class="display-none desktop:display-block">
+       <section class="margin-top-4 desktop:margin-top-0">
+              <h2 class="margin-top-0">ACTIONS</h2>
+           <ul class="usa-list usa-list--unstyled usa-list--actions">
+               
+               <li>
+                     <a
+                             href="https://doi.org/10.1073/pnas.0502403102"
+                             class="usa-button usa-button--outline width-24 font-xs display-inline-flex flex-align-center flex-justify-start padding-left-1"
+                             target="_blank"
+                             rel="noreferrer noopener"
+                             data-ga-category="actions"
+                             data-ga-action="click"
+                             data-ga-label="publisher_link_desktop"
+                     >
+                         <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/launch.svg" alt="View on publisher site icon" class="usa-icon usa-icon--size-3 usa-icon--link"/>
+                         <span class="display-inline-flex flex-justify-center flex-1 padding-right-2">View on publisher site</span>
+                     </a>
+               </li>
+               
+               
+               <li>
+                    <a
+                            href="pdf/pnas-0502403102.pdf"
+                            class="usa-button usa-button--outline width-24 display-inline-flex flex-align-center flex-justify-start padding-left-1"
+                            data-ga-category="actions"
+                            data-ga-action="click"
+                            data-ga-label="pdf_download_desktop"
+                    >
+                         <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/file_download.svg" alt="Download PDF icon" class="usa-icon usa-icon--size-3 usa-icon--link"/>
+                        <span class="display-inline-flex flex-justify-center flex-1">PDF (772.0 KB)</span>
+                    </a>
+               </li>
+               
+                
+               <li>
+                   <button role="button" class="usa-button width-24 citation-dialog-trigger display-inline-flex flex-align-center flex-justify-start padding-left-1"
+                        aria-label="Open dialog with citation text in different styles"
+                        data-ga-category="actions"
+                        data-ga-action="open"
+                        data-ga-label="cite_desktop"
+                        data-all-citations-url="/resources/citations/1194908/"
+                        data-citation-style="nlm"
+                        data-download-format-link="/resources/citations/1194908/export/"
+                    >
+                       <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/format_quote.svg" alt="Cite icon" class="usa-icon usa-icon--size-3 usa-icon--white"/>
+                       <span class="display-inline-flex flex-justify-center flex-1 button-label">Cite</span>
+                    </button>
+               </li>
+                
+               <li>
+
+                        <button class="usa-button width-24 collections-dialog-trigger collections-button display-inline-flex flex-align-center flex-justify-start padding-left-1 collections-button-empty"
+                              aria-label="Save article in MyNCBI collections."
+                              data-ga-category="actions"
+                              data-ga-action="click"
+                              data-ga-label="collections_button_desktop"
+                              data-collections-open-dialog-enabled="false"
+                              data-collections-open-dialog-url="https://account.ncbi.nlm.nih.gov/?back_url=https%3A%2F%2Fpmc.ncbi.nlm.nih.gov%2Farticles%2FPMC1194908%2F%3Freport%3Dxml%26format%3Dxml%23open-collections-dialog"
+                              data-in-collections="false">
+                            <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/action-bookmark-full.svg" alt="Collections icon" class="usa-icon usa-icon--size-3 usa-icon--white usa-icon--bookmark-full" hidden />
+                            <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/action-bookmark-empty.svg" alt="Collections icon" class="usa-icon usa-icon--size-3 usa-icon--white usa-icon--bookmark-empty" hidden />
+                            <span class="display-inline-flex flex-justify-center flex-1">Collections</span>
+                       </button>
+               </li>
+               <li class="pmc-permalink">
+                    <button
+                            type="button"
+                            class="usa-button width-24 display-inline-flex flex-align-center flex-justify padding-left-1 shadow-none"
+                            aria-label="Show article permalink"
+                            aria-expanded="false"
+                            aria-haspopup="true"
+                            data-ga-category="actions"
+                            data-ga-action="open"
+                            data-ga-label="permalink_desktop"
+                    >
+                        <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/share.svg" alt="Permalink icon" class="usa-icon usa-icon--size-3 usa-icon--white"/>
+                        <span class="display-inline-flex flex-justify-center flex-1 button-label">Permalink</span>
+                    </button>
+                   
+
+<div class="pmc-permalink__dropdown" hidden>
+    <div class="pmc-permalink__dropdown__container">
+          <h2 class="usa-modal__heading margin-top-0 margin-bottom-2 text-uppercase font-sans-xs">PERMALINK</h2>
+          <div class="pmc-permalink__dropdown__content">
+              <input type="text" class="usa-input" value="https://pmc.ncbi.nlm.nih.gov/articles/PMC1194908/" aria-label="Article permalink">
+              <button class="usa-button display-inline-flex pmc-permalink__dropdown__copy__btn margin-right-0" title="Copy article permalink" data-ga-category="save_share" data-ga-action="link" data-ga-label="copy_link">
+                  <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/content_copy.svg" alt="Copy icon" aria-hidden="true" class="usa-icon usa-icon--white" />
+                  <span class="margin-left-1">Copy</span>
+              </button>
+          </div>
+    </div>
+</div>
+               </li>
+           </ul>
+       </section>
+     </div>
+
+        <section class="pmc-resources margin-top-6 desktop:margin-top-4" data-page-path="/articles/PMC1194908/">
+            <h2 class="margin-top-0">RESOURCES</h2>
+            
+                <div class="usa-accordion usa-accordion--multiselectable" data-allow-multiple>
+                    <h3 class="usa-accordion__heading">
+                        <button
+                        type="button"
+                        class="usa-accordion__button"
+                        aria-expanded="false"
+                        aria-controls="resources-similar-articles"
+                        data-ga-category="resources_accordion"
+                        data-ga-action="open_similar_articles"
+                        data-ga-label="/articles/PMC1194908/"
+                        data-action-open="open_similar_articles"
+                        data-action-close="close_similar_articles"
+                        >
+                            Similar articles
+                        </button>
+                    </h3>
+                    <div
+                            id="resources-similar-articles"
+                            class="usa-accordion__content usa-prose"
+                            
+                                data-source-url="/resources/similar-article-links/16116094/"
+                            
+                    >
+                        
+                    </div>
+                    <h3 class="usa-accordion__heading">
+                        <button
+                        type="button"
+                        class="usa-accordion__button"
+                        aria-expanded="false"
+                        aria-controls="resources-cited-by-other-articles"
+                        data-ga-category="resources_accordion"
+                        data-ga-action="open_cited_by"
+                        data-ga-label="/articles/PMC1194908/"
+                        data-action-open="open_cited_by"
+                        data-action-close="close_cited_by"
+                        >
+                             Cited by other articles
+                        </button>
+                    </h3>
+                    <div
+                            id="resources-cited-by-other-articles"
+                            class="usa-accordion__content usa-prose"
+                            
+                                data-source-url="/resources/cited-by-links/16116094/"
+                            
+                    >
+                          
+                    </div>
+                    
+                        <h3 class="usa-accordion__heading">
+                            <button
+                            type="button"
+                            class="usa-accordion__button"
+                            aria-expanded="false"
+                            aria-controls="resources-links-to-ncbi-databases"
+                            data-ga-category="resources_accordion"
+                            data-ga-action="open_NCBI_links"
+                            data-ga-label="/articles/PMC1194908/"
+                            data-action-open="open_NCBI_links"
+                            data-action-close="close_NCBI_link"
+                            >
+                                 Links to NCBI Databases
+                            </button>
+                        </h3>
+                        <div
+                                id="resources-links-to-ncbi-databases"
+                                class="usa-accordion__content usa-prose"
+                                data-source-url="/resources/db-links/1194908/"
+                        >
+                        </div>
+                    
+                    
+                </div>
+            
+        </section>
+
+
+        <section
+        class="usa-in-page-nav usa-in-page-nav--wide margin-top-6 desktop:margin-top-4"
+        data-title-text="On this page"
+        data-title-heading-level="h2"
+        data-scroll-offset="0"
+        data-root-margin="-10% 0px -80% 0px"
+        data-main-content-selector="main"
+        data-threshold="1"
+        hidden
+        ></section>
+    </section>
+</div>
+
+        
+
+<div class="overlay" role="dialog" aria-label="Citation Dialog" hidden>
+    <div class="dialog citation-dialog" aria-hidden="true">
+        <div class="display-inline-flex flex-align-center flex-justify width-full margin-bottom-2">
+            <h2 class="usa-modal__heading margin-0">Cite</h2>
+             <button type="button" class="usa-button usa-button--unstyled close-overlay text-black width-auto"  tabindex="1">
+                 <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/close.svg" alt="Close icon" class="usa-icon usa-icon--size-3 usa-icon--button" />
+             </button>
+        </div>
+
+        
+
+<div class="citation-text-block">
+  <div class="citation-text margin-bottom-2"></div>
+  <ul class="usa-list usa-list--unstyled display-inline-flex flex-justify width-full flex-align-center">
+      <li>
+        <button
+          class="usa-button usa-button--unstyled text-no-underline display-flex flex-align-center copy-button dialog-focus"
+          data-ga-category="save_share"
+          data-ga-action="cite"
+          data-ga-label="copy"
+          tabindex="2">
+            <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/content_copy.svg" alt="Copy icon" class="usa-icon usa-icon--size-3 usa-icon--link" />
+            <span>Copy</span>
+        </button>
+      </li>
+      <li>
+          <a
+              href="#"
+              role="button"
+              class="usa-button usa-button--unstyled text-no-underline display-flex flex-align-center export-button"
+              data-ga-category="save_share"
+              data-ga-action="cite"
+              data-ga-label="download"
+              title="Download a file for external citation management software"
+              tabindex="3">
+                <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/file_download.svg" alt="Download icon" aria-hidden="true" class="usa-icon usa-icon--size-3 usa-icon--link" />
+                <span class="display-none mobile-lg:display-inline">Download .nbib</span>
+                <span class="display-inline mobile-lg:display-none">.nbib</span>
+            </a>
+      </li>
+      <li>
+          
+
+<div class="display-inline-flex flex-align-center">
+  <label class="usa-label margin-top-0">Format:</label>
+  <select aria-label="Format" class="usa-select citation-style-selector padding-1 margin-top-0 border-0 padding-right-4" tabindex="4" >
+    
+      <option data-style-url-name="ama"
+              value="AMA"
+              >
+        AMA
+      </option>
+    
+      <option data-style-url-name="apa"
+              value="APA"
+              >
+        APA
+      </option>
+    
+      <option data-style-url-name="mla"
+              value="MLA"
+              >
+        MLA
+      </option>
+    
+      <option data-style-url-name="nlm"
+              value="NLM"
+              selected="selected">
+        NLM
+      </option>
+    
+  </select>
+</div>
+      </li>
+  </ul>
+</div>
+    </div>
+</div>
+
+        <div class="overlay" role="dialog" hidden>
+  <div id="collections-action-dialog" class="dialog collections-dialog" aria-hidden="true">
+   <div class="display-inline-flex flex-align-center flex-justify width-full margin-bottom-2">
+        <h2 class="usa-modal__heading margin-0">Add to Collections</h2>
+    </div>
+    <div class="collections-action-panel action-panel">
+      
+
+
+<form id="collections-action-dialog-form"
+      class="usa-form maxw-full collections-action-panel-form action-panel-content action-form action-panel-smaller-selectors"
+      data-existing-collections-url="/list-existing-collections/"
+      data-add-to-existing-collection-url="/add-to-existing-collection/"
+      data-create-and-add-to-new-collection-url="/create-and-add-to-new-collection/"
+      data-myncbi-max-collection-name-length="100"
+      data-collections-root-url="https://www.ncbi.nlm.nih.gov/myncbi/collections/">
+
+    <input type="hidden" name="csrfmiddlewaretoken" value="ne3caQVOdqqfEiS3aGwGvNfAHTfj04B4qtl6L1BUZdO54ocVTgcOs8cDJxfqYq0w">
+
+    <fieldset class="usa-fieldset margin-bottom-2">
+        <div class="usa-radio">
+            <input type="radio"
+            id="collections-action-dialog-new"
+            class="usa-radio__input usa-radio__input--tile collections-new  margin-top-0"
+            name="collections"
+            value="new"
+            data-ga-category="collections_button"
+            data-ga-action="click"
+            data-ga-label="collections_radio_new" />
+            <label class="usa-radio__label" for="collections-action-dialog-new">Create a new collection</label>
+        </div>
+        <div class="usa-radio">
+            <input type="radio"
+            id="collections-action-dialog-existing"
+            class="usa-radio__input usa-radio__input--tile collections-existing"
+            name="collections"
+            value="existing"
+            checked="true"
+            data-ga-category="collections_button"
+            data-ga-action="click"
+            data-ga-label="collections_radio_existing" />
+            <label class="usa-radio__label" for="collections-action-dialog-existing">Add to an existing collection</label>
+        </div>
+    </fieldset>
+
+    <fieldset class="usa-fieldset margin-bottom-2">
+        <div class="action-panel-control-wrap new-collections-controls">
+           <label for="collections-action-dialog-add-to-new" class="usa-label margin-top-0">
+                Name your collection
+               <abbr title="required" class="usa-hint usa-hint--required text-no-underline">*</abbr>
+          </label>
+          <input
+            type="text"
+            name="add-to-new-collection"
+            id="collections-action-dialog-add-to-new"
+            class="usa-input collections-action-add-to-new"
+            pattern="[^&quot;&amp;=&lt;&gt;/]*" title="The following characters are not allowed in the Name field: &quot;&amp;=&lt;&gt;/"
+            maxlength=""
+            data-ga-category="collections_button"
+            data-ga-action="create_collection"
+            data-ga-label="non_favorties_collection"
+            required
+          />
+        </div>
+        <div class="action-panel-control-wrap existing-collections-controls">
+             <label for="collections-action-dialog-add-to-existing" class="usa-label margin-top-0">
+                Choose a collection
+              </label>
+              <select id="collections-action-dialog-add-to-existing"
+                      class="usa-select collections-action-add-to-existing"
+                      data-ga-category="collections_button"
+                      data-ga-action="select_collection"
+                      data-ga-label="($('.collections-action-add-to-existing').val() === 'Favorites') ? 'Favorites' : 'non_favorites_collection'">
+              </select>
+              <div class="collections-retry-load-on-error usa-input-error-message selection-validation-message">
+                Unable to load your collection due to an error<br>
+                <a href="#">Please try again</a>
+              </div>
+        </div>
+    </fieldset>
+
+    <div class="display-inline-flex">
+        <button class="usa-button margin-top-0 action-panel-submit"
+            type="submit"
+            data-loading-label="Adding..."
+            data-pinger-ignore
+            data-ga-category="collections_button"
+            data-ga-action="click"
+            data-ga-label="add">
+          Add
+        </button>
+        <button class="usa-button usa-button--outline margin-top-0 action-panel-cancel"
+                aria-label="Close 'Add to Collections' panel"
+                ref="linksrc=close_collections_panel"
+                data-ga-category="collections_button"
+                data-ga-action="click"
+                data-ga-label="cancel">
+          Cancel
+        </button>
+    </div>
+</form>
+    </div>
+  </div>
+</div>
+
+        
+
+      </div>
+    </div>
+  </div>
+
+
+
+        
+    
+    
+
+<footer class="ncbi-footer ncbi-dark-background " >
+    
+        <div class="ncbi-footer__icon-section">
+            <div class="ncbi-footer__social-header">
+                Follow NCBI
+            </div>
+
+            <div class="grid-container ncbi-footer__ncbi-social-icons-container">
+                
+                    <a href="https://twitter.com/ncbi"
+                       class="ncbi-footer__social-icon ncbi-footer__social-icon--gray"
+                       target="_blank"
+                       rel="noreferrer noopener">
+                        <svg width="40"
+                             height="40"
+                             viewBox="0 0 40 40"
+                             fill="none"
+                             xmlns="http://www.w3.org/2000/svg"
+                             focusable="false"
+                             aria-hidden="true">
+                            <path d="m6.067 8 10.81 13.9L6 33.2h4.2l8.4-9.1 7.068 9.1H34L22.8 18.5 31.9 8h-3.5l-7.7 8.4L14.401 8H6.067Zm3.6 1.734h3.266l16.8 21.732H26.57L9.668 9.734Z">
+                            </path>
+                        </svg>
+                        <span class="usa-sr-only">NCBI on X (formerly known as Twitter)</span>
+                    </a>
+                
+
+                
+                    <a href="https://www.facebook.com/ncbi.nlm"
+                       class="ncbi-footer__social-icon ncbi-footer__social-icon--gray"
+                       target="_blank"
+                       rel="noreferrer noopener">
+                        <svg width="16"
+                             height="29"
+                             focusable="false"
+                             aria-hidden="true"
+                             viewBox="0 0 16 29"
+                             fill="none"
+                             xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3.8809 21.4002C3.8809 19.0932 3.8809 16.7876 3.8809 14.478C3.8809 14.2117 3.80103 14.1452 3.54278 14.1492C2.53372 14.1638 1.52334 14.1492 0.514288 14.1598C0.302626 14.1598 0.248047 14.0972 0.248047 13.8936C0.256034 12.4585 0.256034 11.0239 0.248047 9.58978C0.248047 9.37013 0.302626 9.30224 0.528931 9.3049C1.53798 9.31688 2.54837 9.3049 3.55742 9.31555C3.80103 9.31555 3.8809 9.26097 3.87957 9.00272C3.87158 8.00565 3.85428 7.00592 3.90753 6.00884C3.97142 4.83339 4.31487 3.73115 5.04437 2.78467C5.93095 1.63318 7.15699 1.09005 8.56141 0.967577C10.5582 0.79319 12.555 0.982221 14.5518 0.927641C14.7102 0.927641 14.7462 0.99287 14.7449 1.13664C14.7449 2.581 14.7449 4.02668 14.7449 5.47104C14.7449 5.67604 14.6517 5.68669 14.4946 5.68669C13.4523 5.68669 12.4113 5.68669 11.3703 5.68669C10.3506 5.68669 9.92057 6.10868 9.90593 7.13904C9.89661 7.7647 9.91525 8.39303 9.89794 9.01869C9.88995 9.26364 9.96583 9.31822 10.2015 9.31688C11.7204 9.30623 13.2393 9.31688 14.7595 9.3049C15.0257 9.3049 15.0723 9.3728 15.0444 9.62439C14.89 10.9849 14.7515 12.3467 14.6144 13.7085C14.5691 14.1571 14.5785 14.1585 14.1458 14.1585C12.8386 14.1585 11.5313 14.1665 10.2254 14.1518C9.95119 14.1518 9.89794 14.2317 9.89794 14.4899C9.90593 19.0799 9.89794 23.6752 9.91125 28.2612C9.91125 28.5674 9.8407 28.646 9.53186 28.6433C7.77866 28.6273 6.02414 28.6366 4.27094 28.634C3.82499 28.634 3.87158 28.6992 3.87158 28.22C3.87602 25.9472 3.87913 23.6739 3.8809 21.4002Z">
+                            </path>
+                        </svg>
+                        <span class="usa-sr-only">NCBI on Facebook</span>
+                    </a>
+                
+
+                
+                    <a href="https://www.linkedin.com/company/ncbinlm"
+                       class="ncbi-footer__social-icon ncbi-footer__social-icon--gray"
+                       target="_blank"
+                       rel="noreferrer noopener">
+                        <svg width="25"
+                             height="23"
+                             viewBox="0 0 26 24"
+                             fill="none"
+                             xmlns="http://www.w3.org/2000/svg"
+                             focusable="false"
+                             aria-hidden="true">
+                            <path d="M14.6983 9.98423C15.6302 9.24808 16.5926 8.74754 17.6762 8.51991C19.673 8.09126 21.554 8.30824 23.1262 9.7526C24.2351 10.7723 24.7529 12.1115 25.0165 13.5612C25.1486 14.3363 25.2105 15.1218 25.2015 15.9081C25.2015 18.3043 25.2015 20.6898 25.2082 23.0806C25.2082 23.3468 25.1549 23.444 24.8621 23.4414C23.1297 23.4272 21.3992 23.4272 19.6704 23.4414C19.4041 23.4414 19.3429 23.3588 19.3442 23.1019C19.3535 20.5194 19.3442 17.9368 19.3442 15.3543C19.3442 14.0005 18.3258 12.9448 17.0266 12.9488C15.7273 12.9528 14.6983 14.0071 14.6983 15.361C14.6983 17.9328 14.6917 20.5047 14.6983 23.0753C14.6983 23.3708 14.6198 23.444 14.3296 23.4427C12.6185 23.4294 10.9079 23.4294 9.19779 23.4427C8.93155 23.4427 8.86099 23.3735 8.86232 23.1086C8.8783 19.7619 8.88628 16.4144 8.88628 13.066C8.88628 11.5688 8.87874 10.0708 8.86365 8.57182C8.86365 8.3575 8.90758 8.27896 9.14054 8.28029C10.9048 8.29094 12.6687 8.29094 14.4321 8.28029C14.6464 8.28029 14.6983 8.34818 14.6983 8.54653C14.6903 9.00047 14.6983 9.45441 14.6983 9.98423Z">
+                            </path>
+                            <path d="M6.55316 15.8443C6.55316 18.2564 6.55316 20.6699 6.55316 23.082C6.55316 23.3629 6.48127 23.4388 6.19906 23.4374C4.47737 23.4241 2.75568 23.4241 1.03399 23.4374C0.767751 23.4374 0.69986 23.3629 0.701191 23.1006C0.709178 18.2648 0.709178 13.4281 0.701191 8.59053C0.701191 8.34026 0.765089 8.27237 1.01669 8.2737C2.74991 8.28435 4.48048 8.28435 6.20838 8.2737C6.47462 8.2737 6.5465 8.33627 6.54517 8.6065C6.54783 11.0186 6.55316 13.4308 6.55316 15.8443Z">
+                            </path>
+                            <path d="M3.65878 0.243898C5.36804 0.243898 6.58743 1.45529 6.58743 3.1406C6.58743 4.75801 5.32145 5.95742 3.60819 5.96807C3.22177 5.97614 2.83768 5.90639 2.47877 5.76299C2.11985 5.61959 1.79344 5.40546 1.51897 5.13334C1.24449 4.86123 1.02755 4.53668 0.881058 4.17902C0.734563 3.82136 0.661505 3.43788 0.666231 3.05141C0.67555 1.42601 1.9362 0.242566 3.65878 0.243898Z">
+                            </path>
+                        </svg>
+                        <span class="usa-sr-only">NCBI on LinkedIn</span>
+                    </a>
+                
+
+                
+                    <a href="https://github.com/ncbi"
+                       class="ncbi-footer__social-icon ncbi-footer__social-icon--gray"
+                       target="_blank"
+                       rel="noreferrer noopener">
+                        <svg width="28"
+                             height="27"
+                             viewBox="0 0 28 28"
+                             fill="none"
+                             xmlns="http://www.w3.org/2000/svg"
+                             focusable="false"
+                             aria-hidden="true">
+                            <path d="M16.7228 20.6334C17.5057 20.5527 18.2786 20.3944 19.0301 20.1608C21.3108 19.4193 22.5822 17.8259 22.963 15.4909C23.1228 14.5112 23.1814 13.5287 22.9883 12.5437C22.8106 11.6423 22.4013 10.8028 21.8007 10.1076C21.7526 10.0605 21.7197 10 21.7064 9.934C21.6931 9.86799 21.7 9.79952 21.7262 9.73748C22.0856 8.6206 21.9711 7.51969 21.601 6.42677C21.582 6.3497 21.5345 6.2827 21.468 6.23923C21.4016 6.19577 21.3211 6.17906 21.2429 6.19248C20.7329 6.21649 20.2313 6.33051 19.7611 6.52928C19.1103 6.7908 18.4899 7.12198 17.9104 7.51703C17.84 7.56996 17.7581 7.60551 17.6713 7.62078C17.5846 7.63605 17.4954 7.6306 17.4112 7.60489C15.2596 7.05882 13.0054 7.06203 10.8554 7.61421C10.7806 7.63586 10.7018 7.63967 10.6253 7.62534C10.5487 7.611 10.4766 7.57892 10.4148 7.53167C9.64788 7.03247 8.85171 6.58918 7.96368 6.33359C7.65781 6.24338 7.34123 6.19458 7.02239 6.18849C6.94879 6.17986 6.87462 6.19893 6.81432 6.242C6.75402 6.28507 6.71191 6.34904 6.69621 6.42145C6.32342 7.51437 6.2209 8.61527 6.56307 9.73348C6.59635 9.84264 6.64694 9.93316 6.54177 10.0516C5.47666 11.2604 5.09988 12.6834 5.19574 14.2676C5.2663 15.4244 5.46201 16.5466 6.01454 17.5769C6.84399 19.1171 8.21664 19.9119 9.85158 20.3352C10.3938 20.4706 10.9444 20.5698 11.4998 20.632C11.5384 20.7492 11.4506 20.7798 11.408 20.8291C11.1734 21.1179 10.9894 21.4441 10.8634 21.7942C10.7622 22.0458 10.8315 22.4039 10.6065 22.5516C10.263 22.7766 9.83827 22.8485 9.42421 22.8871C8.17936 23.0056 7.26471 22.4877 6.6283 21.4348C6.25552 20.8184 5.76956 20.3325 5.08523 20.0663C4.76981 19.9325 4.42139 19.8967 4.08537 19.9638C3.7898 20.029 3.73788 20.1901 3.93891 20.4111C4.03639 20.5234 4.14989 20.6207 4.27575 20.6999C4.9796 21.1318 5.51717 21.7884 5.80152 22.5636C6.37002 23.9973 7.48039 24.5697 8.93825 24.6323C9.43741 24.6575 9.93768 24.615 10.4254 24.5058C10.5892 24.4672 10.6531 24.4872 10.6517 24.6762C10.6451 25.4936 10.6637 26.3123 10.6517 27.131C10.6517 27.6635 10.1684 27.9297 9.58663 27.7393C8.17396 27.2671 6.84977 26.5631 5.66838 25.656C2.59555 23.2891 0.720966 20.1861 0.217704 16.3376C-0.357453 11.9127 0.911353 8.00824 3.98551 4.73881C6.11909 2.42656 8.99932 0.939975 12.1203 0.540191C16.5351 -0.0601815 20.4347 1.14323 23.7232 4.16373C26.2449 6.47869 27.724 9.37672 28.1048 12.7726C28.5828 17.0325 27.3686 20.7945 24.4768 23.9827C22.9762 25.6323 21.0956 26.8908 18.9982 27.6488C18.8783 27.6927 18.7585 27.738 18.636 27.7726C18.0356 27.9404 17.6189 27.6395 17.6189 27.0098C17.6189 25.7452 17.6308 24.4806 17.6295 23.2159C17.6329 22.9506 17.6128 22.6856 17.5696 22.4238C17.4325 21.6664 17.3419 21.484 16.7228 20.6334Z">
+                            </path>
+                        </svg>
+                        <span class="usa-sr-only">NCBI on GitHub</span>
+                    </a>
+                
+
+                
+                    <a href="https://ncbiinsights.ncbi.nlm.nih.gov/"
+                       class="ncbi-footer__social-icon ncbi-footer__social-icon--gray"
+                       target="_blank"
+                       rel="noreferrer noopener">
+                        <svg width="26"
+                             height="26"
+                             viewBox="0 0 27 27"
+                             fill="none"
+                             xmlns="http://www.w3.org/2000/svg"
+                             focusable="false"
+                             aria-hidden="true">
+                            <path d="M23.7778 26.4574C23.1354 26.3913 22.0856 26.8024 21.636 26.3087C21.212 25.8444 21.4359 24.8111 21.324 24.0347C19.9933 14.8323 14.8727 8.80132 6.09057 5.85008C4.37689 5.28406 2.58381 4.99533 0.779072 4.99481C0.202773 4.99481 -0.0229751 4.83146 0.00455514 4.21479C0.0660406 3.08627 0.0660406 1.95525 0.00455514 0.826734C-0.0413285 0.0815827 0.259669 -0.0193618 0.896534 0.00266238C6.96236 0.222904 12.3693 2.24179 16.9889 6.16209C22.9794 11.2478 26.1271 17.7688 26.4372 25.648C26.4629 26.294 26.3179 26.5271 25.6609 26.4684C25.0827 26.417 24.4991 26.4574 23.7778 26.4574Z">
+                            </path>
+                            <path d="M14.8265 26.441C14.0924 26.441 13.2371 26.6795 12.6626 26.3786C12.0092 26.0372 12.3781 25.0644 12.246 24.378C11.1154 18.5324 6.6849 14.5497 0.74755 14.1001C0.217135 14.0615 -0.0104482 13.9422 0.0134113 13.3659C0.0519536 12.1454 0.0482829 10.9213 0.0134113 9.69524C-0.00127145 9.14464 0.196946 9.03268 0.703502 9.04736C9.21217 9.27128 16.5994 16.2511 17.2804 24.7231C17.418 26.4446 17.418 26.4446 15.6579 26.4446H14.832L14.8265 26.441Z">
+                            </path>
+                            <path d="M3.58928 26.4555C2.64447 26.4618 1.73584 26.0925 1.06329 25.4289C0.39073 24.7653 0.00933763 23.8617 0.0030097 22.9169C-0.00331824 21.9721 0.365937 21.0635 1.02954 20.3909C1.69315 19.7184 2.59675 19.337 3.54156 19.3306C4.48637 19.3243 5.39499 19.6936 6.06755 20.3572C6.7401 21.0208 7.1215 21.9244 7.12782 22.8692C7.13415 23.814 6.7649 24.7226 6.10129 25.3952C5.43768 26.0677 4.53409 26.4491 3.58928 26.4555Z">
+                            </path>
+                        </svg>
+                        <span class="usa-sr-only">NCBI RSS feed</span>
+                    </a>
+                
+            </div>
+        </div>
+    
+
+    <div data-testid="gridContainer"
+         class="grid-container ncbi-footer__container">
+        <div class="grid-row ncbi-footer__main-content-container"
+             data-testid="grid">
+            
+                <div class="ncbi-footer__column">
+                    
+                        <p class="ncbi-footer__circled-icons-heading">
+                            Connect with NLM
+                        </p>
+                    
+
+                    <div class="ncbi-footer__circled-icons-list">
+                        
+                            <a href=https://twitter.com/nlm_nih class="ncbi-footer__social-icon ncbi-footer__social-icon--circled" target="_blank" rel="noreferrer noopener">
+                                <svg width="32"
+                                     height="32"
+                                     viewBox="0 0 40 40"
+                                     fill="none"
+                                     xmlns="http://www.w3.org/2000/svg"
+                                     focusable="false"
+                                     aria-hidden="true">
+                                    <path d="m6.067 8 10.81 13.9L6 33.2h4.2l8.4-9.1 7.068 9.1H34L22.8 18.5 31.9 8h-3.5l-7.7 8.4L14.401 8H6.067Zm3.6 1.734h3.266l16.8 21.732H26.57L9.668 9.734Z">
+                                    </path>
+                                </svg>
+                                <span class="usa-sr-only">NLM on X (formerly known as Twitter)</span>
+                            </a>
+                        
+
+                        
+                            <a href=https://www.facebook.com/nationallibraryofmedicine class="ncbi-footer__social-icon ncbi-footer__social-icon--circled" target="_blank" rel="noreferrer noopener">
+                                <svg width="13"
+                                     height="24"
+                                     viewBox="0 0 13 24"
+                                     fill="none"
+                                     xmlns="http://www.w3.org/2000/svg"
+                                     focusable="false"
+                                     aria-hidden="true">
+                                    <path d="M4.11371 23.1369C4.11371 23.082 4.11371 23.0294 4.11371 22.9745V12.9411H0.817305C0.6709 12.9411 0.670898 12.9411 0.670898 12.8016C0.670898 11.564 0.670898 10.3287 0.670898 9.09341C0.670898 8.97903 0.705213 8.95158 0.815017 8.95158C1.8673 8.95158 2.91959 8.95158 3.97417 8.95158H4.12057V8.83263C4.12057 7.8055 4.12057 6.7738 4.12057 5.74897C4.1264 4.92595 4.31387 4.11437 4.66959 3.37217C5.12916 2.38246 5.94651 1.60353 6.95717 1.1921C7.64827 0.905008 8.3913 0.764035 9.13953 0.778051C10.0019 0.791777 10.8644 0.830666 11.7268 0.860404C11.8869 0.860404 12.047 0.894717 12.2072 0.90158C12.2964 0.90158 12.3261 0.940469 12.3261 1.02968C12.3261 1.5421 12.3261 2.05452 12.3261 2.56465C12.3261 3.16857 12.3261 3.7725 12.3261 4.37642C12.3261 4.48165 12.2964 4.51367 12.1912 4.51138C11.5369 4.51138 10.8804 4.51138 10.2261 4.51138C9.92772 4.51814 9.63058 4.5526 9.33855 4.61433C9.08125 4.6617 8.84537 4.78881 8.66431 4.97766C8.48326 5.16652 8.3662 5.40755 8.32972 5.66661C8.28476 5.89271 8.26027 6.1224 8.25652 6.35289C8.25652 7.19014 8.25652 8.02969 8.25652 8.86923C8.25652 8.89439 8.25652 8.91955 8.25652 8.95615H12.0219C12.1797 8.95615 12.182 8.95616 12.1614 9.10714C12.0768 9.76596 11.9876 10.4248 11.9029 11.0813C11.8312 11.6319 11.7626 12.1824 11.697 12.733C11.6719 12.9434 11.6787 12.9434 11.4683 12.9434H8.26338V22.899C8.26338 22.979 8.26338 23.0591 8.26338 23.1392L4.11371 23.1369Z">
+                                    </path>
+                                </svg>
+                                <span class="usa-sr-only">NLM on Facebook</span>
+                            </a>
+                        
+
+                        
+                            <a href=https://www.youtube.com/user/NLMNIH class="ncbi-footer__social-icon ncbi-footer__social-icon--circled" target="_blank" rel="noreferrer noopener">
+                                <svg width="21"
+                                     height="15"
+                                     viewBox="0 0 21 15"
+                                     fill="none"
+                                     xmlns="http://www.w3.org/2000/svg"
+                                     focusable="false"
+                                     aria-hidden="true">
+                                    <path d="M19.2561 1.47914C18.9016 1.15888 18.5699 0.957569 17.2271 0.834039C15.5503 0.678484 13.2787 0.655608 11.563 0.65332H9.43556C7.71987 0.65332 5.4483 0.678484 3.77151 0.834039C2.43098 0.957569 2.097 1.15888 1.74242 1.47914C0.813665 2.32097 0.619221 4.62685 0.598633 6.89384C0.598633 7.31781 0.598633 7.74101 0.598633 8.16345C0.626084 10.4121 0.827391 12.686 1.74242 13.521C2.097 13.8412 2.4287 14.0425 3.77151 14.1661C5.4483 14.3216 7.71987 14.3445 9.43556 14.3468H11.563C13.2787 14.3468 15.5503 14.3216 17.2271 14.1661C18.5676 14.0425 18.9016 13.8412 19.2561 13.521C20.1712 12.6929 20.3725 10.451 20.3999 8.22064C20.3999 7.74025 20.3999 7.25986 20.3999 6.77946C20.3725 4.54907 20.1689 2.30724 19.2561 1.47914ZM8.55942 10.5311V4.65201L13.5601 7.50005L8.55942 10.5311Z"
+                                          fill="white" />
+                                </svg>
+                                <span class="usa-sr-only">NLM on YouTube</span>
+                            </a>
+                        
+                    </div>
+                </div>
+            
+
+            
+                <address class="ncbi-footer__address ncbi-footer__column">
+                    
+        <p>
+            <a class="usa-link usa-link--external"
+            href="https://www.google.com/maps/place/8600+Rockville+Pike,+Bethesda,+MD+20894/%4038.9959508,
+            -77.101021,17z/data%3D!3m1!4b1!4m5!3m4!1s0x89b7c95e25765ddb%3A0x19156f88b27635b8!8m2!3d38.9959508!
+            4d-77.0988323"
+            rel="noopener noreferrer" target="_blank">National Library of Medicine
+            <br/> 8600 Rockville Pike<br/> Bethesda, MD 20894</a>
+        </p>
+    
+                </address>
+            
+
+            
+                <ul class="usa-list usa-list--unstyled ncbi-footer__vertical-list ncbi-footer__column">
+                    
+                        <li class="ncbi-footer__vertical-list-item">
+                            
+
+
+
+
+
+
+
+
+
+    <a href="https://www.nlm.nih.gov/web_policies.html" class="usa-link  usa-link--alt ncbi-footer__link"  >
+        
+
+        
+            Web Policies
+        
+
+        
+    </a>
+
+
+                        </li>
+                    
+                        <li class="ncbi-footer__vertical-list-item">
+                            
+
+
+
+
+
+
+
+
+
+    <a href="https://www.nih.gov/institutes-nih/nih-office-director/office-communications-public-liaison/freedom-information-act-office" class="usa-link  usa-link--alt ncbi-footer__link"  >
+        
+
+        
+            FOIA
+        
+
+        
+    </a>
+
+
+                        </li>
+                    
+                        <li class="ncbi-footer__vertical-list-item">
+                            
+
+
+
+
+
+
+
+
+
+    <a href="https://www.hhs.gov/vulnerability-disclosure-policy/index.html" class="usa-link usa-link--external usa-link--alt ncbi-footer__link" rel="noreferrer noopener" target='_blank' >
+        
+
+        
+            HHS Vulnerability Disclosure
+        
+
+        
+    </a>
+
+
+                        </li>
+                    
+                </ul>
+            
+
+            
+                <ul class="usa-list usa-list--unstyled ncbi-footer__vertical-list ncbi-footer__column">
+                    
+                        <li class="ncbi-footer__vertical-list-item">
+                            
+
+
+
+
+
+
+
+
+
+    <a href="https://support.nlm.nih.gov/" class="usa-link  usa-link--alt ncbi-footer__link"  >
+        
+
+        
+            Help
+        
+
+        
+    </a>
+
+
+                        </li>
+                    
+                        <li class="ncbi-footer__vertical-list-item">
+                            
+
+
+
+
+
+
+
+
+
+    <a href="https://www.nlm.nih.gov/accessibility.html" class="usa-link  usa-link--alt ncbi-footer__link"  >
+        
+
+        
+            Accessibility
+        
+
+        
+    </a>
+
+
+                        </li>
+                    
+                        <li class="ncbi-footer__vertical-list-item">
+                            
+
+
+
+
+
+
+
+
+
+    <a href="https://www.nlm.nih.gov/careers/careers.html" class="usa-link  usa-link--alt ncbi-footer__link"  >
+        
+
+        
+            Careers
+        
+
+        
+    </a>
+
+
+                        </li>
+                    
+                </ul>
+            
+        </div>
+
+        
+            <div class="grid-row grid-col-12" data-testid="grid">
+                <ul class="ncbi-footer__bottom-links-list">
+                    
+                        <li class="ncbi-footer__bottom-list-item">
+                            
+
+
+
+
+
+
+
+
+
+    <a href="https://www.nlm.nih.gov/" class="usa-link  usa-link--alt ncbi-footer__link"  >
+        
+
+        
+            NLM
+        
+
+        
+    </a>
+
+
+                        </li>
+                    
+                        <li class="ncbi-footer__bottom-list-item">
+                            
+
+
+
+
+
+
+
+
+
+    <a href="https://www.nih.gov/" class="usa-link  usa-link--alt ncbi-footer__link"  >
+        
+
+        
+            NIH
+        
+
+        
+    </a>
+
+
+                        </li>
+                    
+                        <li class="ncbi-footer__bottom-list-item">
+                            
+
+
+
+
+
+
+
+
+
+    <a href="https://www.hhs.gov/" class="usa-link usa-link--external usa-link--alt ncbi-footer__link" rel="noreferrer noopener" target='_blank' >
+        
+
+        
+            HHS
+        
+
+        
+    </a>
+
+
+                        </li>
+                    
+                        <li class="ncbi-footer__bottom-list-item">
+                            
+
+
+
+
+
+
+
+
+
+    <a href="https://www.usa.gov/" class="usa-link usa-link--external usa-link--alt ncbi-footer__link" rel="noreferrer noopener" target='_blank' >
+        
+
+        
+            USA.gov
+        
+
+        
+    </a>
+
+
+                        </li>
+                    
+                </ul>
+            </div>
+        
+    </div>
+</footer>
+
+    
+
+
+        
+        
+    
+  <script  type="text/javascript" src="https://cdn.ncbi.nlm.nih.gov/core/pinger/pinger.js"> </script>
+
+
+    
+        
+
+<button class="back-to-top" data-ga-category="pagination" data-ga-action="back_to_top">
+    <label>Back to Top</label>
+    <img src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/usa-icons/arrow_upward.svg" alt="back to top icon" class="usa-icon usa-icon--size-3 order-0 usa-icon--white" />
+</button>
+    
+
+
+        
+    
+    <div id="icon-container" style="display: none;"></div>
+    
+    
+        
+    <script type="application/javascript">
+    window.ncbi = window.ncbi || {};
+    window.ncbi.pmc = window.ncbi.pmc || {};
+    window.ncbi.pmc.options = {
+        logLevel: 'INFO',
+        
+        staticEndpoint: 'https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/',
+        
+        citeCookieName: 'pmc-cf',
+    };
+</script>
+    <script type="module" crossorigin="" src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/assets/base-Cp_Il6gk.js"></script>
+<link href="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/assets/vendor-Co8Vdmw2.js" type="text/javascript" crossorigin="anonymous" rel="modulepreload" as="script" />
+    
+    <script type="text/javascript" src="https://cdn.ncbi.nlm.nih.gov/core/jquery/jquery-3.6.0.min.js">&#xA0;</script>
+    <script type="text/javascript">
+        jQuery.getScript("https://cdn.ncbi.nlm.nih.gov/core/alerts/alerts.js", function () {
+            galert(['div.nav_and_browser', 'div.header', '#universal_header', '.usa-banner', 'body > *:nth-child(1)'])
+        });
+    </script>
+
+
+    <script type="text/javascript">var exports = {};</script>
+     <script src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/CACHE/js/output.4e25b6297b38.js"></script>
+
+    <script type="module" crossorigin="" src="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/assets/article-D47MIn9n.js"></script>
+<link href="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/assets/vendor-Co8Vdmw2.js" type="text/javascript" crossorigin="anonymous" rel="modulepreload" as="script" />
+<link href="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/assets/index-DXSA0fsx.js" type="text/javascript" crossorigin="anonymous" rel="modulepreload" as="script" />
+<link href="https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/assets/secure-cookie-Br6x5jtB.js" type="text/javascript" crossorigin="anonymous" rel="modulepreload" as="script" />
+    
+    
+
+    </body>
+</html>

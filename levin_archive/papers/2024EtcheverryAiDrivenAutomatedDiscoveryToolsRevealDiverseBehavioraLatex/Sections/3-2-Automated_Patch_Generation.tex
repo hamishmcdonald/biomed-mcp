@@ -1,0 +1,165 @@
+%-------------------------------------------------------------------------------
+\section{Automated Patch Generation}
+\label{section: patch-generation}
+%-------------------------------------------------------------------------------
+
+\subsection{Search-based Patch Generation}
+
+This approach formulates patch generation as a search problem so that code snippets are iteratively modified and recombined to produce candidate patches. It often uses search algorithms (e.g., genetic programming \cite{koza1992genetic}) to identify 
+repairs 
+from typically a vast patch space. 
+Existing methods in this approach can be divided into two categories:
+\begin{itemize}
+[leftmargin=.32cm,noitemsep,topsep=0pt]
+\item {\bf Random search}.
+These methods 
+explore the patch space through
+random perturbations/mutations, meaning they
+lack explicit objective functions for optimization. For instance, GenProg \cite{le2012genprog} iteratively generates
+program variants via mutation and crossover, evaluates them via test cases, and selects the best-performing variants that 
+pass all tests.
+
+\item {\bf Optimization-driven search}.
+These methods
+use objective functions (e.g., test pass rate \cite{gao2019fix2fit} and code quality metrics \cite{mesecan2021hypergi}) to steer the exploration while leveraging heuristic rules or optimization techniques to narrow down the search
+space.
+Five methods belong to this category. 
+(i) Fix2Fit\cite{gao2019fix2fit} uses fuzzing and the test pass rate to refine the partitioning of the patch space. (ii) HyperGI\cite{mesecan2021hypergi} uses a fitness function to balance security
+and functionality preservation to guide genetic algorithms in generating 
+patches.
+(iii) Definery \cite{tolmach2022definery} uses valid and invalid execution traces to direct the search. 
+(iv) \cite{weimer2009automatically} prunes the search space by discarding the variants that fail all test cases and applying weighted sampling. (v) TapFixer \cite{yu2024tapfixer} uses negated-property reasoning to perform abstraction-refinement and identify patches.
+\end{itemize}
+
+This approach is largely agnostic to vulnerability types because it mutates code.
+However, the {\em random search} methods suffer from a low efficiency incurred by the vast search space with a high likelihood of timeout \cite{bui24apr4vul}. 
+The {\em optimization-driven search} methods encounter two challenges: (i) the search space explosion incurred by the combinatorial complexity of program mutations,
+%results in high computational overhead; 
+and (ii) the patch overfitting that the generated patches can pass the test cases but cannot fix the vulnerability in question.
+
+% ========== Type 1: Template-based ==============
+\subsection{Template-based Patch Generation}
+
+This approach uses abstract patch
+templates to synthesize candidate patches, where templates are defined manually or derived from (e.g.) historical vulnerability fixes \cite{ma2017vurle}.
+Existing methods in this approach can be divided into three categories:
+
+\begin{itemize}
+[leftmargin=.32cm,noitemsep,topsep=0pt]
+\item {\bf Leveraging patterns}.
+These methods 
+use pre-defined patterns to generate candidate patches.
+Nine methods belong to this category. 
+(i) BovInspector \cite{gao2016bovinspector} uses mapping between vulnerable APIs and their secure counterparts to address buffer overflow vulnerabilities. 
+(ii) Rupair \cite{hua2021rupair} fixes buffer overflows via argument lifting and inserting guards composed of specific statement sequences.
+(iii) RegexScalpel\cite{li2022regexscalpel} identifies vulnerable regex patterns to fix ReDoS vulnerabilities. 
+(iv) \cite{shaw2014automatically} uses mapping between unsafe library functions and %alternative 
+safe functions to prevent buffer overflow vulnerabilities.
+(v) FixMeUp \cite{son2013fix} takes explicit mapping between sensitive operations and correct access-control checks as input.
+(vi) CONCH \cite{xing2024conch} leverages three abstract patch templates to conduct NULL pointer checks.
+
+(vii) Binary-level repair methods \cite{novark2007exterminator, chen2013safestack, duck2020e9patch} employ predefined byte-level patch templates.
+(viii) Smart contract repair methods\cite{so2023smartfix, zhang2020smartshield, nguyen2021sguard, rodler2021evmpatch, ferreira2022elysium} use predefined patch templates specific to vulnerability types.
+(ix) Other methods use their own abstract patch templates, which may be derived from secure coding practices \cite{Coker2013cint, zhang2022Seader, Utture2023RLFixer} or historical vulnerability patches \cite{lin2007autopag, ma2017vurle, muntean2019intrepair, lee2022NPEX,shahoor2023leakpair, yang2023tsbport, shariffdeen2020patchweave, shariffdeen2021fixmorph, shi2022skyport}.
+\item {\bf Leveraging rules}.
+These methods
+use pre-defined rules to generate candidate patches, where pre-defined rules are transformation rules or logic rules that 
+typically involve grammatical analysis or check the presence of a statement before applying an abstract patch template. Four methods belong to this category. 
+(i) CIntFix\cite{Coker2013cint} 
+fixes C integer errors by elevating the precision of arithmetic operations according to a set of code transformation rules.
+(ii) NPEFix \cite{durieux2017npefix} uses
+nine strategies to repair null pointer exceptions.
+(iii) CDRep \cite{ma2016cdrep} defines seven rules to fix cryptographic misuse vulnerabilities.
+(iv) VFix \cite{xu2019vfix} defines two sets of rules 
+to determine how to add NULL pointer checks and initialization operations under different conditions. 
+\item {\bf Leveraging template mutations}.
+These methods
+adapt patch templates to contexts via template mutations. Two methods belong to this category. 
+(i) PAR \cite{kim2013par} extracts 10 common fix templates from developer patches, and then 
+mutates these templates to identify high-fitness variants and iteratively generate plausible patches. 
+(ii) SmartFix\cite{so2023smartfix} defines six atomic repair templates 
+for five distinct vulnerability types
+to produce various combinations of the six atomic repair templates (guided by the number of alarms that are reduced in the validation process).
+\end{itemize}
+
+This approach can generate quality candidate patches for specific types of vulnerabilities. 
+Its effectiveness depends on the quality of the abstract patch templates, and the approach may fail due to its poor adaptability in dealing with 
+abstract patch templates 
+(Appendix \ref{Appendix: Explain for Template} presents two examples to illustrate this adaptability issue).
+One mitigation to this problem is to
+design post-processing rules  
+\cite{xing2024conch}.
+
+% ========== Type 2: Semantics-based ==============
+\subsection{Semantics-based Patch Generation}
+
+This approach leverages the security constraint(s) violated by a vulnerability to generate a candidate patch that satisfies the constraint(s).
+Existing methods in this approach rely on either static analysis or dynamic execution of test cases or exploits to identify the security constraint(s) that are violated by a vulnerability. These methods fall under two categories:
+\begin{itemize}
+[leftmargin=.32cm,noitemsep,topsep=0pt]
+\item {\bf Static analysis}.
+These methods \cite{hong2020saver, van2018footpatch, cheng2017intpti, lee2018memfix, gao2015leakfix, zhang2010intpatch, fang2016web, chida2022remedy}
+use static analysis and repair techniques to generate candidate patches.
+Methods in this category include: 
+(i) SAVER \cite{hong2020saver} uses object flow graphs and variable states to construct and solve constraints and generate candidate patches.
+(ii) FootPatch \cite{van2018footpatch} uses Separation Logic \cite{reynolds2002sl} to infer specifications and address memory-related vulnerabilities.
+(iii) \cite{fang2016web} solves constraints inferred from DFA to generate patches for string vulnerabilities in PHP.
+
+
+\item {\bf Dynamic analysis}.
+These methods \cite{huang2019senx, gao2021extractfix, zhang2022vulnfix, shariffdeen2024crashrepair, shariffdeen2021cpr, chen2017karma, xu2020vulmet, duan2019osspatcher, liu2023symlogrepair, mechtaev2016angelix} often execute test cases or exploits to detect crashes or unstable behaviors. 
+Methods in this category include: 
+ExtractFix \cite{gao2021extractfix} uses sanitizer-defined rules to derive crash-free constraints and transform them to candidate patches 
+\cite{mechtaev2018symbolic}. 
+(ii) Senx \cite{huang2019senx} uses expert-defined security properties and concolic execution \cite{sen2007concolic} to identify the security properties that are violated by vulnerabilities, and then generates predicates to synthesize candidate patches. 
+(iii) VulnFix \cite{zhang2022vulnfix} mutates program states to infer patch invariants 
+at potential fix locations, and then uses these invariants to guide the generation of candidate patches.
+\end{itemize}
+
+This approach encounters three challenges: 
+(i) program analysis methods (e.g., symbolic execution) are time-consuming and thus not scalable;
+(ii) the resulting accuracy depends on the precision of program analysis methods/tools;
+and 
+(iii) the patch overfitting problem, namely that the resulting patches are only applicable to specific vulnerability types. 
+Note that (iii) may be alleviated via the constraint space partition technique \cite{shariffdeen2021cpr} or using more test cases \cite{zhang2022vulnfix}.
+
+
+% ========== Type 3: Semantics-based ==============
+\subsection{Learning-based Patch Generation}
+
+This approach typically uses deep learning or {\em Large Language Models} (LLMs) to transform vulnerable code into non-vulnerable code.
+Existing methods in this approach can be divided into three categories: 
+
+\begin{itemize}
+[leftmargin=.32cm,noitemsep,topsep=0pt]
+\item {\bf Training}.
+These methods \cite{harer2018learning, zhou2022spvf, fu2024vqm} often use the {\em Neural Machine Translation} (NMT) technique \cite{stahlberg2020neural} and demand a sufficient amount of training data, which may not be available in practice. This demand of data may be alleviated by leveraging Generative Adversarial Networks (GANs)\cite{goodfellow2020generative}, as shown in
+\cite{harer2018learning}, 
+or by 
+encoding vulnerabilities security properties, as shown in
+\cite{zhou2022spvf}.
+
+% ===============================================
+\item{\bf Fine-tuning}.
+These methods
+involve additional training on top of a pre-trained model, typically by leveraging a smaller, domain-specific vulnerability dataset. Four methods fall under this category.
+(i) VRepair \cite{chen2023vrepair} and SeqTrans \cite{chi2023seqtrans}use a specialized vulnerability repair dataset to fine-tune a Transformer model \cite{ashish2017transformer} trained with a bug fix corpus.
+(ii) VQM\cite{fu2024vqm} fine-tunes a Vision Transformer model \cite{carion2020end} to learn code changes. 
+(iii) VulRepair \cite{fu2022vulrepair} incorporates pre-trained CodeT5 \cite{wang2021codet5} into AVR to achieve a high repair capability.
+(iv) VulMaster\cite{zhou2024vulmaster} augments its fine-tuning dataset with CWE knowledge to improve repair accuracy.
+
+
+\item{\bf Prompt engineering}.
+These methods
+use carefully crafted prompts to guide LLMs in patch generation.
+Four methods belong to this category.
+(i) \cite{pearce2023examining} uses reports from \cite{CodeQL} to construct prompts and evaluate LLMs' patch generation capability in zero-shot settings.
+(ii) PPatHF \cite{pan2024ppathf} incorporates human-crafted patches into prompts to guide LLMs in patch generation, in a zero-shot setting.
+(iii) \cite{liu2024exploring} incorporates historical patches into prompts to assess LLMs in few-shot settings, showing marginal improvement over the results obtained in the zero-shot setting.
+(iv) ContractTinker \cite{wang2024contracttinker} uses {\em Chain-of-Thought} (CoT) to guide LLMs in patch generation.
+\end{itemize}
+
+This approach initially adopts APR techniques for AVR purposes without accounting for unique characteristics of vulnerabilities. It is known that accounting for vulnerability-specific characteristics can enhance the quality of the resulting candidate patches \cite{zhou2024vulmaster}. 
+This approach typically addresses vulnerabilities at the function level, which may not be adequate due to the prevalence of cross-function vulnerabilities \cite{li24crossfunction}.
+Moreover, most learning-based patch generation methods (e.g., \cite{chen2023vrepair,fu2022vulrepair, fu2024vqm}) use special tokens to highlight vulnerable statements in the data pre-processing step, allowing the resulting models to generate patches for these specific statements. However, the evaluation of these methods is conducted on the same pre-processed data (e.g., \cite{chen2023vrepair,fu2022vulrepair, fu2024vqm}), rendering their usefulness questionable. 
+

@@ -1,0 +1,839 @@
+%merlin.mbs apsrev4-1.bst 2010-07-25 4.21a (PWD, AO, DPC) hacked
+%Control: key (0)
+%Control: author (8) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (-1) disabled
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{80}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{http://dx.doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Lauga}\ and\ \citenamefont
+  {Powers}(2009)}]{Lauga2009a}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Lauga}}\ and\ \bibinfo {author} {\bibfnamefont {T.~R.}\ \bibnamefont
+  {Powers}},\ }\href {\doibase 10.1088/0034-4885/72/9/096601} {\bibfield
+  {journal} {\bibinfo  {journal} {Rep. Prog. Phys.}\ }\textbf {\bibinfo
+  {volume} {72}},\ \bibinfo {pages} {096601} (\bibinfo {year}
+  {2009})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Elgeti}\ \emph {et~al.}(2015)\citenamefont {Elgeti},
+  \citenamefont {Winkler},\ and\ \citenamefont {Gompper}}]{Elgeti2015}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Elgeti}}, \bibinfo {author} {\bibfnamefont {R.~G.}\ \bibnamefont {Winkler}},
+  \ and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Gompper}},\ }\href
+  {\doibase 10.1088/0034-4885/78/5/056601} {\bibfield  {journal} {\bibinfo
+  {journal} {Rep. Prog. Phys.}\ }\textbf {\bibinfo {volume} {78}},\ \bibinfo
+  {pages} {56601} (\bibinfo {year} {2015})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bechinger}\ \emph {et~al.}(2016)\citenamefont
+  {Bechinger}, \citenamefont {Di~Leonardo}, \citenamefont {L{\"{o}}wen},
+  \citenamefont {Reichhardt}, \citenamefont {Volpe},\ and\ \citenamefont
+  {Volpe}}]{Bechinger2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Bechinger}}, \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Di~Leonardo}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {L{\"{o}}wen}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Reichhardt}}, \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Volpe}}, \
+  and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Volpe}},\ }\href
+  {\doibase 10.1103/RevModPhys.88.045006} {\bibfield  {journal} {\bibinfo
+  {journal} {Rev. Mod. Phys.}\ }\textbf {\bibinfo {volume} {88}},\ \bibinfo
+  {pages} {045006} (\bibinfo {year} {2016})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Z{\"{o}}ttl}\ and\ \citenamefont
+  {Stark}(2016)}]{Zottl2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Z{\"{o}}ttl}}\ and\ \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Stark}},\ }\href {\doibase doi:10.1088/0953-8984/28/25/253001} {\bibfield
+  {journal} {\bibinfo  {journal} {J. Phys. Condens. Matter}\ }\textbf {\bibinfo
+  {volume} {28}},\ \bibinfo {pages} {253001} (\bibinfo {year}
+  {2016})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bray}(2000)}]{Bray2000}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Bray}},\ }\href@noop {} {\emph {\bibinfo {title} {{Cell movements: from
+  molecules to motility}}}}\ (\bibinfo  {publisher} {Garland Science},\
+  \bibinfo {year} {2000})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Wan}(2023)}]{Wan2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.~Y.}\ \bibnamefont
+  {Wan}},\ }\href {\doibase 10.1007/s10071-023-01819-5} {\bibfield  {journal}
+  {\bibinfo  {journal} {Animal Cognition}\ } (\bibinfo {year} {2023}),\
+  10.1007/s10071-023-01819-5}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Jang}\ \emph {et~al.}(2019)\citenamefont {Jang},
+  \citenamefont {Jeong}, \citenamefont {Song},\ and\ \citenamefont
+  {Chung}}]{Jang2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Jang}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Jeong}},
+  \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Song}}, \ and\ \bibinfo
+  {author} {\bibfnamefont {S.~K.}\ \bibnamefont {Chung}},\ }\href {\doibase
+  10.1088/1361-6439/ab087d} {\bibfield  {journal} {\bibinfo  {journal} {Journal
+  of Micromechanics and Microengineering}\ }\textbf {\bibinfo {volume} {29}}
+  (\bibinfo {year} {2019}),\ 10.1088/1361-6439/ab087d}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ajay Vikram~Singh}\ and\ \citenamefont
+  {Luch}(2019)}]{Singh2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.~L.}\ \bibnamefont
+  {Ajay Vikram~Singh}, \bibfnamefont {Mohammad Hasan Dad~Ansari}}\ and\
+  \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Luch}},\ }\href {\doibase
+  10.1080/17425247.2019.1676228} {\bibfield  {journal} {\bibinfo  {journal}
+  {Expert Opinion on Drug Delivery}\ }\textbf {\bibinfo {volume} {16}},\
+  \bibinfo {pages} {1259} (\bibinfo {year} {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Patra}\ \emph {et~al.}(2013)\citenamefont {Patra},
+  \citenamefont {Sengupta}, \citenamefont {Duan}, \citenamefont {Zhang},
+  \citenamefont {Pavlick},\ and\ \citenamefont {Sen}}]{Patra2013}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Patra}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Sengupta}},
+  \bibinfo {author} {\bibfnamefont {W.}~\bibnamefont {Duan}}, \bibinfo {author}
+  {\bibfnamefont {H.}~\bibnamefont {Zhang}}, \bibinfo {author} {\bibfnamefont
+  {R.}~\bibnamefont {Pavlick}}, \ and\ \bibinfo {author} {\bibfnamefont
+  {A.}~\bibnamefont {Sen}},\ }\href {\doibase 10.1039/c2nr32600k} {\bibfield
+  {journal} {\bibinfo  {journal} {Nanoscale}\ }\textbf {\bibinfo {volume}
+  {5}},\ \bibinfo {pages} {1273–1283} (\bibinfo {year} {2013})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Kievit}\ and\ \citenamefont
+  {Zhang}(2011)}]{Kievit2011}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.~M.}\ \bibnamefont
+  {Kievit}}\ and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Zhang}},\
+  }\href {\doibase https://doi.org/10.1002/adma.201102313} {\bibfield
+  {journal} {\bibinfo  {journal} {Advanced Materials}\ }\textbf {\bibinfo
+  {volume} {23}},\ \bibinfo {pages} {H217} (\bibinfo {year}
+  {2011})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Brennen}\ and\ \citenamefont
+  {Winet}(1977)}]{Brennen1977}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Brennen}}\ and\ \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Winet}},\ }\href {\doibase 10.1146/annurev.fl.09.010177.002011} {\bibfield
+  {journal} {\bibinfo  {journal} {Ann. Rev. Fluid Mech.}\ }\textbf {\bibinfo
+  {volume} {9}},\ \bibinfo {pages} {339} (\bibinfo {year} {1977})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Barry}\ and\ \citenamefont
+  {Bretscher}(2010)}]{Barry2010a}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.~P.}\ \bibnamefont
+  {Barry}}\ and\ \bibinfo {author} {\bibfnamefont {M.~S.}\ \bibnamefont
+  {Bretscher}},\ }\href {\doibase 10.1073/pnas.1006327107} {\bibfield
+  {journal} {\bibinfo  {journal} {Proc. Natl. Acad. Sci. U. S. A.}\ }\textbf
+  {\bibinfo {volume} {107}},\ \bibinfo {pages} {11376} (\bibinfo {year}
+  {2010})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Noselli}\ \emph {et~al.}(2019)\citenamefont
+  {Noselli}, \citenamefont {Beran}, \citenamefont {Arroyo},\ and\ \citenamefont
+  {DeSimone}}]{Noselli2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Noselli}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Beran}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Arroyo}}, \ and\ \bibinfo
+  {author} {\bibfnamefont {A.}~\bibnamefont {DeSimone}},\ }\href {\doibase
+  10.1038/s41567-019-0425-8} {\bibfield  {journal} {\bibinfo  {journal} {Nat.
+  Phys.}\ }\textbf {\bibinfo {volume} {15}},\ \bibinfo {pages} {496} (\bibinfo
+  {year} {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Sutton}\ and\ \citenamefont
+  {Barto}(2018)}]{Sutton1998}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~S.}\ \bibnamefont
+  {Sutton}}\ and\ \bibinfo {author} {\bibfnamefont {A.~G.}\ \bibnamefont
+  {Barto}},\ }\href {http://incompleteideas.net/book/the-book-2nd.html} {\emph
+  {\bibinfo {title} {{Reinforcement Learning: An Introduction}}}}\ (\bibinfo
+  {publisher} {The MIT Press},\ \bibinfo {year} {2018})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Nasiri}\ \emph {et~al.}(2023)\citenamefont {Nasiri},
+  \citenamefont {L{\"{o}}wen},\ and\ \citenamefont {Liebchen}}]{Nasiri2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Nasiri}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {L{\"{o}}wen}},
+  \ and\ \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont {Liebchen}},\
+  }\href {\doibase 10.1209/0295-5075/acc270} {\bibfield  {journal} {\bibinfo
+  {journal} {EPL (Europhysics Lett.}\ }\textbf {\bibinfo {volume} {142}}
+  (\bibinfo {year} {2023}),\ 10.1209/0295-5075/acc270}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Z{\"{o}}ttl}\ and\ \citenamefont
+  {Stark}(2023)}]{Zottl2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Z{\"{o}}ttl}}\ and\ \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Stark}},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {Annu.
+  Rev. Condens. Matter Phys.}\ }\textbf {\bibinfo {volume} {14}},\ \bibinfo
+  {pages} {109} (\bibinfo {year} {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Colabrese}\ \emph {et~al.}(2017)\citenamefont
+  {Colabrese}, \citenamefont {Gustavsson}, \citenamefont {Celani},\ and\
+  \citenamefont {Biferale}}]{Colabrese2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Colabrese}}, \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Gustavsson}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Celani}},
+  \ and\ \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {Biferale}},\
+  }\href {\doibase 10.1103/PhysRevLett.118.158004} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {118}},\
+  \bibinfo {pages} {1} (\bibinfo {year} {2017})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Schneider}\ and\ \citenamefont
+  {Stark}(2019)}]{Schneider2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Schneider}}\ and\ \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Stark}},\ }\href {\doibase 10.1209/0295-5075/127/64003} {\bibfield
+  {journal} {\bibinfo  {journal} {Epl}\ }\textbf {\bibinfo {volume} {127}}
+  (\bibinfo {year} {2019}),\ 10.1209/0295-5075/127/64003}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hartl}\ \emph {et~al.}(2021)\citenamefont {Hartl},
+  \citenamefont {Hübl}, \citenamefont {Kahl},\ and\ \citenamefont
+  {Zöttl}}]{Hartl2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Hartl}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Hübl}},
+  \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Kahl}}, \ and\ \bibinfo
+  {author} {\bibfnamefont {A.}~\bibnamefont {Zöttl}},\ }\href {\doibase
+  10.1073/pnas.2019683118} {\bibfield  {journal} {\bibinfo  {journal}
+  {Proceedings of the National Academy of Sciences}\ }\textbf {\bibinfo
+  {volume} {118}},\ \bibinfo {pages} {e2019683118} (\bibinfo {year}
+  {2021})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Paz}\ \emph {et~al.}(2023)\citenamefont {Paz},
+  \citenamefont {Ausas}, \citenamefont {Carbajal},\ and\ \citenamefont
+  {Buscaglia}}]{Paz2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Paz}}, \bibinfo {author} {\bibfnamefont {R.~F.}\ \bibnamefont {Ausas}},
+  \bibinfo {author} {\bibfnamefont {J.~P.}\ \bibnamefont {Carbajal}}, \ and\
+  \bibinfo {author} {\bibfnamefont {G.~C.}\ \bibnamefont {Buscaglia}},\ }\href
+  {\doibase 10.1016/j.cnsns.2022.106909} {\bibfield  {journal} {\bibinfo
+  {journal} {Communications in Nonlinear Science and Numerical Simulation}\
+  }\textbf {\bibinfo {volume} {117}},\ \bibinfo {pages} {106909} (\bibinfo
+  {year} {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Rode}\ \emph {et~al.}(2024)\citenamefont {Rode},
+  \citenamefont {Novak},\ and\ \citenamefont {Friedrich}}]{Rode2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Rode}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Novak}}, \ and\
+  \bibinfo {author} {\bibfnamefont {B.~M.}\ \bibnamefont {Friedrich}},\ }\href
+  {\doibase 10.1103/PRXLife.2.023012} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. X Life}\ }\textbf {\bibinfo {volume} {2}},\ \bibinfo
+  {pages} {023012} (\bibinfo {year} {2024})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Alonso}\ and\ \citenamefont
+  {Kirkegaard}(2024)}]{Alonso2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Alonso}}\ and\ \bibinfo {author} {\bibfnamefont {J.~B.}\ \bibnamefont
+  {Kirkegaard}},\ }\href {\doibase 10.1093/pnasnexus/pgae235} {\bibfield
+  {journal} {\bibinfo  {journal} {PNAS Nexus}\ }\textbf {\bibinfo {volume}
+  {3}},\ \bibinfo {pages} {1} (\bibinfo {year} {2024})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Nasiri}\ \emph {et~al.}(2024)\citenamefont {Nasiri},
+  \citenamefont {Loran},\ and\ \citenamefont {Liebchen}}]{Nasiri2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Nasiri}}, \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Loran}}, \
+  and\ \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont {Liebchen}},\ }\href
+  {\doibase 10.1073/pnas.2317618121} {\bibfield  {journal} {\bibinfo  {journal}
+  {Proceedings of the National Academy of Sciences of the United States of
+  America}\ }\textbf {\bibinfo {volume} {121}},\ \bibinfo {pages} {1} (\bibinfo
+  {year} {2024})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Tsang}\ \emph {et~al.}(2020)\citenamefont {Tsang},
+  \citenamefont {Tong}, \citenamefont {Nallan},\ and\ \citenamefont
+  {Pak}}]{Tsang2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~C.~H.}\
+  \bibnamefont {Tsang}}, \bibinfo {author} {\bibfnamefont {P.~W.}\ \bibnamefont
+  {Tong}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Nallan}}, \ and\
+  \bibinfo {author} {\bibfnamefont {O.~S.}\ \bibnamefont {Pak}},\ }\href
+  {\doibase 10.1103/PhysRevFluids.5.074101} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. Fluids}\ }\textbf {\bibinfo {volume} {5}},\ \bibinfo
+  {pages} {074101} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Zou}\ \emph {et~al.}(2022)\citenamefont {Zou},
+  \citenamefont {Liu}, \citenamefont {Young}, \citenamefont {Pak},\ and\
+  \citenamefont {Tsang}}]{Zou2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Zou}}, \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Liu}}, \bibinfo
+  {author} {\bibfnamefont {Y.~N.}\ \bibnamefont {Young}}, \bibinfo {author}
+  {\bibfnamefont {O.~S.}\ \bibnamefont {Pak}}, \ and\ \bibinfo {author}
+  {\bibfnamefont {A.~C.}\ \bibnamefont {Tsang}},\ }\href {\doibase
+  10.1038/s42005-022-00935-x} {\bibfield  {journal} {\bibinfo  {journal}
+  {Communications Physics}\ }\textbf {\bibinfo {volume} {5}},\ \bibinfo {pages}
+  {1} (\bibinfo {year} {2022})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Qin}\ \emph {et~al.}(2023)\citenamefont {Qin},
+  \citenamefont {Zou}, \citenamefont {Zhu},\ and\ \citenamefont
+  {Pak}}]{Qin2023d}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Qin}}, \bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont {Zou}}, \bibinfo
+  {author} {\bibfnamefont {L.}~\bibnamefont {Zhu}}, \ and\ \bibinfo {author}
+  {\bibfnamefont {O.~S.}\ \bibnamefont {Pak}},\ }\href {\doibase
+  10.1063/5.0140662} {\bibfield  {journal} {\bibinfo  {journal} {Physics of
+  Fluids}\ }\textbf {\bibinfo {volume} {35}} (\bibinfo {year} {2023}),\
+  10.1063/5.0140662}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Zou}\ \emph {et~al.}(2024)\citenamefont {Zou},
+  \citenamefont {Liu}, \citenamefont {Tsang}, \citenamefont {Young},\ and\
+  \citenamefont {Pak}}]{Zou2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Zou}}, \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Liu}}, \bibinfo
+  {author} {\bibfnamefont {A.~C.}\ \bibnamefont {Tsang}}, \bibinfo {author}
+  {\bibfnamefont {Y.~N.}\ \bibnamefont {Young}}, \ and\ \bibinfo {author}
+  {\bibfnamefont {O.~S.}\ \bibnamefont {Pak}},\ }\href {\doibase
+  10.1016/j.cnsns.2023.107666} {\bibfield  {journal} {\bibinfo  {journal}
+  {Communications in Nonlinear Science and Numerical Simulation}\ }\textbf
+  {\bibinfo {volume} {128}},\ \bibinfo {pages} {107666} (\bibinfo {year}
+  {2024})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Jebellat}\ \emph {et~al.}(2024)\citenamefont
+  {Jebellat}, \citenamefont {Jebellat}, \citenamefont {Amiri-Margavi},
+  \citenamefont {Vahidi-Moghaddam},\ and\ \citenamefont
+  {Nejat~Pishkenari}}]{Jebellat2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {I.}~\bibnamefont
+  {Jebellat}}, \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Jebellat}},
+  \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Amiri-Margavi}}, \bibinfo
+  {author} {\bibfnamefont {A.}~\bibnamefont {Vahidi-Moghaddam}}, \ and\
+  \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Nejat~Pishkenari}},\
+  }\href {\doibase 10.1016/j.robot.2024.104659} {\bibfield  {journal} {\bibinfo
+   {journal} {Robotics and Autonomous Systems}\ }\textbf {\bibinfo {volume}
+  {175}},\ \bibinfo {pages} {104659} (\bibinfo {year} {2024})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Lin}\ \emph {et~al.}(2024)\citenamefont {Lin},
+  \citenamefont {Yasuda}, \citenamefont {Ishimoto},\ and\ \citenamefont
+  {Komura}}]{Lin2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.-S.}\ \bibnamefont
+  {Lin}}, \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont {Yasuda}},
+  \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont {Ishimoto}}, \ and\
+  \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Komura}},\ }\href
+  {\doibase 10.1103/PhysRevResearch.6.033016} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. Research}\ }\textbf {\bibinfo {volume} {6}},\ \bibinfo
+  {pages} {033016} (\bibinfo {year} {2024})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Chiel}\ and\ \citenamefont {Beer}(1997)}]{Chiel1997}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.~J.}\ \bibnamefont
+  {Chiel}}\ and\ \bibinfo {author} {\bibfnamefont {R.~D.}\ \bibnamefont
+  {Beer}},\ }\href {\doibase 10.1016/S0166-2236(97)01149-1} {\bibfield
+  {journal} {\bibinfo  {journal} {Trends in Neurosciences}\ }\textbf {\bibinfo
+  {volume} {20}},\ \bibinfo {pages} {553} (\bibinfo {year} {1997})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Cohen}\ and\ \citenamefont
+  {Sanders}(2014)}]{Cohen2014a}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Cohen}}\ and\ \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont
+  {Sanders}},\ }\href {\doibase 10.1016/j.conb.2013.12.003} {\bibfield
+  {journal} {\bibinfo  {journal} {Curr. Opin. Neurobiol.}\ }\textbf {\bibinfo
+  {volume} {25}},\ \bibinfo {pages} {99} (\bibinfo {year} {2014})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Najafi}\ and\ \citenamefont
+  {Golestanian}(2004)}]{Najafi2004}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Najafi}}\ and\ \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Golestanian}},\ }\href {\doibase 10.1103/PhysRevE.69.062901} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. E}\ }\textbf {\bibinfo {volume}
+  {69}},\ \bibinfo {pages} {062901} (\bibinfo {year} {2004})},\ \Eprint
+  {http://arxiv.org/abs/0402070} {arXiv:0402070 [cond-mat]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Earl}\ \emph {et~al.}(2007)\citenamefont {Earl},
+  \citenamefont {Pooley}, \citenamefont {Ryder}, \citenamefont {Bredberg},\
+  and\ \citenamefont {Yeomans}}]{Earl2007}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.~J.}\ \bibnamefont
+  {Earl}}, \bibinfo {author} {\bibfnamefont {C.~M.}\ \bibnamefont {Pooley}},
+  \bibinfo {author} {\bibfnamefont {J.~F.}\ \bibnamefont {Ryder}}, \bibinfo
+  {author} {\bibfnamefont {I.}~\bibnamefont {Bredberg}}, \ and\ \bibinfo
+  {author} {\bibfnamefont {J.~M.}\ \bibnamefont {Yeomans}},\ }\href {\doibase
+  10.1063/1.2434160} {\bibfield  {journal} {\bibinfo  {journal} {J. Chem.
+  Phys.}\ }\textbf {\bibinfo {volume} {126}},\ \bibinfo {pages} {064703}
+  (\bibinfo {year} {2007})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Golestanian}\ and\ \citenamefont
+  {Ajdari}(2008)}]{Golestanian2008}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Golestanian}}\ and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Ajdari}},\ }\href {\doibase 10.1103/PhysRevE.77.036308} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. E}\ }\textbf {\bibinfo {volume}
+  {77}},\ \bibinfo {pages} {036308} (\bibinfo {year} {2008})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Walczak}\ and\ \citenamefont
+  {Nelson}(1994)}]{Walczak1994}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.~E.}\ \bibnamefont
+  {Walczak}}\ and\ \bibinfo {author} {\bibfnamefont {D.~L.}\ \bibnamefont
+  {Nelson}},\ }\href {\doibase 10.1002/cm.970270202} {\bibfield  {journal}
+  {\bibinfo  {journal} {Cell Motility and the Cytoskeleton}\ }\textbf {\bibinfo
+  {volume} {27}},\ \bibinfo {pages} {101} (\bibinfo {year} {1994})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Renkawitz}\ \emph {et~al.}(2019)\citenamefont
+  {Renkawitz}, \citenamefont {Kopf}, \citenamefont {Stopp}, \citenamefont
+  {de~Vries}, \citenamefont {Driscoll}, \citenamefont {Merrin}, \citenamefont
+  {Hauschild}, \citenamefont {Welf}, \citenamefont {Danuser}, \citenamefont
+  {Fiolka},\ and\ \citenamefont {Sixt}}]{Renkawitz2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Renkawitz}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Kopf}},
+  \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Stopp}}, \bibinfo
+  {author} {\bibfnamefont {I.}~\bibnamefont {de~Vries}}, \bibinfo {author}
+  {\bibfnamefont {M.~K.}\ \bibnamefont {Driscoll}}, \bibinfo {author}
+  {\bibfnamefont {J.}~\bibnamefont {Merrin}}, \bibinfo {author} {\bibfnamefont
+  {R.}~\bibnamefont {Hauschild}}, \bibinfo {author} {\bibfnamefont {E.~S.}\
+  \bibnamefont {Welf}}, \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Danuser}}, \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Fiolka}}, \
+  and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Sixt}},\ }\href
+  {\doibase 10.1038/s41586-019-1087-5} {\bibfield  {journal} {\bibinfo
+  {journal} {Nature}\ }\textbf {\bibinfo {volume} {568}},\ \bibinfo {pages}
+  {546–550} (\bibinfo {year} {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Reid}\ \emph {et~al.}(2012)\citenamefont {Reid},
+  \citenamefont {Latty}, \citenamefont {Dussutour},\ and\ \citenamefont
+  {Beekman}}]{Reid2012a}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.~R.}\ \bibnamefont
+  {Reid}}, \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Latty}},
+  \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Dussutour}}, \ and\
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Beekman}},\ }\href
+  {\doibase 10.1073/pnas.1215037109} {\bibfield  {journal} {\bibinfo  {journal}
+  {Proceedings of the National Academy of Sciences of the United States of
+  America}\ }\textbf {\bibinfo {volume} {109}},\ \bibinfo {pages} {17490}
+  (\bibinfo {year} {2012})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bonabeau}\ \emph {et~al.}(1999)\citenamefont
+  {Bonabeau}, \citenamefont {Dorigo},\ and\ \citenamefont
+  {Theraulaz}}]{Bonabeau1999}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Bonabeau}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Dorigo}}, \
+  and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Theraulaz}},\
+  }\href@noop {} {\emph {\bibinfo {title} {Swarm Intelligence from Natural to
+  Artificial Systems}}},\ Santa Fe Institute Studies in the Sciences of
+  Complexity\ (\bibinfo  {publisher} {Oxford University Press},\ \bibinfo
+  {year} {1999})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kennedy}(2006)}]{Kennedy2006}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Kennedy}},\ }\enquote {\bibinfo {title} {Swarm intelligence},}\ in\ \href
+  {\doibase 10.1007/0-387-27705-6_6} {\emph {\bibinfo {booktitle} {Handbook of
+  Nature-Inspired and Innovative Computing: Integrating Classical Models with
+  Emerging Technologies}}},\ \bibinfo {editor} {edited by\ \bibinfo {editor}
+  {\bibfnamefont {A.~Y.}\ \bibnamefont {Zomaya}}}\ (\bibinfo  {publisher}
+  {Springer US},\ \bibinfo {address} {Boston, MA},\ \bibinfo {year} {2006})\
+  pp.\ \bibinfo {pages} {187--219}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {McMillen}\ and\ \citenamefont
+  {Levin}(2024)}]{McMillen2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {McMillen}}\ and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Levin}},\ }\href {\doibase 10.1038/s42003-024-06037-4} {\bibfield  {journal}
+  {\bibinfo  {journal} {Communications Biology}\ }\textbf {\bibinfo {volume}
+  {7}} (\bibinfo {year} {2024}),\ 10.1038/s42003-024-06037-4}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Stoy}\ \emph {et~al.}(2002)\citenamefont {Stoy},
+  \citenamefont {Shen},\ and\ \citenamefont {Will}}]{Stoy2002}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Stoy}}, \bibinfo {author} {\bibfnamefont {W.-M.}\ \bibnamefont {Shen}}, \
+  and\ \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Will}},\ }\href
+  {\doibase 10.1109/TMECH.2002.806223} {\bibfield  {journal} {\bibinfo
+  {journal} {IEEE/ASME Transactions on Mechatronics}\ }\textbf {\bibinfo
+  {volume} {7}},\ \bibinfo {pages} {410} (\bibinfo {year} {2002})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Kurokawa}\ \emph {et~al.}(2006)\citenamefont
+  {Kurokawa}, \citenamefont {Yoshida}, \citenamefont {Tomita}, \citenamefont
+  {Kamimura}, \citenamefont {Murata},\ and\ \citenamefont
+  {Kokaji}}]{Kurokawa2006}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Kurokawa}}, \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Yoshida}},
+  \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont {Tomita}}, \bibinfo
+  {author} {\bibfnamefont {A.}~\bibnamefont {Kamimura}}, \bibinfo {author}
+  {\bibfnamefont {S.}~\bibnamefont {Murata}}, \ and\ \bibinfo {author}
+  {\bibfnamefont {S.}~\bibnamefont {Kokaji}},\ }\href {\doibase
+  10.1016/j.robot.2005.09.023} {\bibfield  {journal} {\bibinfo  {journal}
+  {Robotics and Autonomous Systems}\ }\textbf {\bibinfo {volume} {54}},\
+  \bibinfo {pages} {142–149} (\bibinfo {year} {2006})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bongard}(2011)}]{Bongard2011}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Bongard}},\ }\href {\doibase 10.1073/pnas.1015390108} {\bibfield  {journal}
+  {\bibinfo  {journal} {Proceedings of the National Academy of Sciences of the
+  United States of America}\ }\textbf {\bibinfo {volume} {108}},\ \bibinfo
+  {pages} {1234} (\bibinfo {year} {2011})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Pathak}\ \emph {et~al.}(2019)\citenamefont {Pathak},
+  \citenamefont {Lu}, \citenamefont {Darrell}, \citenamefont {Isola},\ and\
+  \citenamefont {Efros}}]{Pathak2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Pathak}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Lu}}, \bibinfo
+  {author} {\bibfnamefont {T.}~\bibnamefont {Darrell}}, \bibinfo {author}
+  {\bibfnamefont {P.}~\bibnamefont {Isola}}, \ and\ \bibinfo {author}
+  {\bibfnamefont {A.~A.}\ \bibnamefont {Efros}},\ }in\ \href
+  {https://proceedings.neurips.cc/paper_files/paper/2019/file/c26820b8a4c1b3c2aa868d6d57e14a79-Paper.pdf}
+  {\emph {\bibinfo {booktitle} {Advances in Neural Information Processing
+  Systems}}},\ Vol.~\bibinfo {volume} {32}\ (\bibinfo {year}
+  {2019})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kriegman}\ \emph {et~al.}(2020)\citenamefont
+  {Kriegman}, \citenamefont {Blackiston}, \citenamefont {Levin},\ and\
+  \citenamefont {Bongard}}]{Kriegman2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Kriegman}}, \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Blackiston}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Levin}}, \
+  and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Bongard}},\ }\href
+  {\doibase 10.1073/pnas.1910837117} {\bibfield  {journal} {\bibinfo  {journal}
+  {Proceedings of the National Academy of Sciences}\ }\textbf {\bibinfo
+  {volume} {117}},\ \bibinfo {pages} {1853} (\bibinfo {year}
+  {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bing}\ \emph {et~al.}(2020)\citenamefont {Bing},
+  \citenamefont {Lemke}, \citenamefont {Cheng}, \citenamefont {Huang},\ and\
+  \citenamefont {Knoll}}]{Bing2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bing}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Lemke}},
+  \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {Cheng}}, \bibinfo
+  {author} {\bibfnamefont {K.}~\bibnamefont {Huang}}, \ and\ \bibinfo {author}
+  {\bibfnamefont {A.}~\bibnamefont {Knoll}},\ }\href {\doibase
+  10.1016/j.neunet.2020.05.029} {\bibfield  {journal} {\bibinfo  {journal}
+  {Neural Networks}\ }\textbf {\bibinfo {volume} {129}},\ \bibinfo {pages}
+  {323–333} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bongard}(2009)}]{Bongard2009}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Bongard}},\ }\href {\doibase 10.1109/MC.2009.104} {\bibfield  {journal}
+  {\bibinfo  {journal} {Computer}\ }\textbf {\bibinfo {volume} {42}},\ \bibinfo
+  {pages} {95} (\bibinfo {year} {2009})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Zhu}\ \emph {et~al.}(2018)\citenamefont {Zhu},
+  \citenamefont {Kim}, \citenamefont {Hara},\ and\ \citenamefont
+  {Aono}}]{Zhu2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {Zhu}}, \bibinfo {author} {\bibfnamefont {S.-J.}\ \bibnamefont {Kim}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Hara}}, \ and\ \bibinfo
+  {author} {\bibfnamefont {M.}~\bibnamefont {Aono}},\ }\href {\doibase
+  10.1098/rsos.180396} {\bibfield  {journal} {\bibinfo  {journal} {Royal
+  Society Open Science}\ }\textbf {\bibinfo {volume} {5}},\ \bibinfo {pages}
+  {180396} (\bibinfo {year} {2018})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Parsa}\ \emph {et~al.}(2023)\citenamefont {Parsa},
+  \citenamefont {Witthaus}, \citenamefont {Pashine}, \citenamefont {O'Hern},
+  \citenamefont {Kramer-Bottiglio},\ and\ \citenamefont {Bongard}}]{Parsa2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Parsa}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Witthaus}},
+  \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Pashine}}, \bibinfo
+  {author} {\bibfnamefont {C.}~\bibnamefont {O'Hern}}, \bibinfo {author}
+  {\bibfnamefont {R.}~\bibnamefont {Kramer-Bottiglio}}, \ and\ \bibinfo
+  {author} {\bibfnamefont {J.}~\bibnamefont {Bongard}},\ }in\ \href {\doibase
+  10.1145/3583131.3590520} {\emph {\bibinfo {booktitle} {Proceedings of the
+  Genetic and Evolutionary Computation Conference}}},\ \bibinfo {series and
+  number} {GECCO '23}\ (\bibinfo  {publisher} {Association for Computing
+  Machinery},\ \bibinfo {address} {New York, NY, USA},\ \bibinfo {year}
+  {2023})\ p.\ \bibinfo {pages} {193–201}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kim}\ and\ \citenamefont {Karila}(2005)}]{KimKarila}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Kim}}\ and\ \bibinfo {author} {\bibfnamefont {S.~J.}\ \bibnamefont
+  {Karila}},\ }\href@noop {} {\emph {\bibinfo {title} {{Microhydrodynamics:
+  Principles and Selected Applications}}}}\ (\bibinfo  {publisher} {Dover
+  Publications Inc.},\ \bibinfo {address} {Mineaola, New York},\ \bibinfo
+  {year} {2005})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Mui{\~{n}}os-Landin}\ \emph
+  {et~al.}(2021)\citenamefont {Mui{\~{n}}os-Landin}, \citenamefont {Fischer},
+  \citenamefont {Holubec},\ and\ \citenamefont {Cichos}}]{Muinos-Landin2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Mui{\~{n}}os-Landin}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Fischer}}, \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont {Holubec}}, \
+  and\ \bibinfo {author} {\bibfnamefont {F.}~\bibnamefont {Cichos}},\ }\href
+  {\doibase 10.1126/scirobotics.abd9285} {\bibfield  {journal} {\bibinfo
+  {journal} {Sci. Robotics}\ }\textbf {\bibinfo {volume} {6}},\ \bibinfo
+  {pages} {eabd9285} (\bibinfo {year} {2021})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hornik}\ \emph {et~al.}(1989)\citenamefont {Hornik},
+  \citenamefont {Stinchcombe},\ and\ \citenamefont {White}}]{Hornik1989}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Hornik}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Stinchcombe}},
+  \ and\ \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {White}},\
+  }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {Neural networks}\
+  }\textbf {\bibinfo {volume} {2}},\ \bibinfo {pages} {359} (\bibinfo {year}
+  {1989})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Mordvintsev}\ \emph {et~al.}(2020)\citenamefont
+  {Mordvintsev}, \citenamefont {Randazzo}, \citenamefont {Niklasson},\ and\
+  \citenamefont {Levin}}]{Mordvintsev2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Mordvintsev}}, \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Randazzo}}, \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Niklasson}},
+  \ and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Levin}},\ }\href
+  {\doibase 10.23915/distill.00023} {\bibfield  {journal} {\bibinfo  {journal}
+  {Distill}\ }\textbf {\bibinfo {volume} {5}} (\bibinfo {year} {2020}),\
+  10.23915/distill.00023}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Pontes-Filho}\ \emph {et~al.}(2022)\citenamefont
+  {Pontes-Filho}, \citenamefont {Walker}, \citenamefont {Najarro},
+  \citenamefont {Nichele},\ and\ \citenamefont {Risi}}]{Risi2022a}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Pontes-Filho}}, \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Walker}}, \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Najarro}},
+  \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Nichele}}, \ and\
+  \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Risi}},\ }in\ \href
+  {https://openreview.net/forum?id=BcgXSzk6b5} {\emph {\bibinfo {booktitle}
+  {From Cells to Societies: Collective Learning across Scales}}}\ (\bibinfo
+  {year} {2022})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hartl}\ \emph {et~al.}(2024)\citenamefont {Hartl},
+  \citenamefont {Risi},\ and\ \citenamefont {Levin}}]{Hartl2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Hartl}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Risi}}, \ and\
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Levin}},\ }\href
+  {\doibase 10.3390/e26070532} {\bibfield  {journal} {\bibinfo  {journal}
+  {Entropy}\ }\textbf {\bibinfo {volume} {26}} (\bibinfo {year} {2024}),\
+  10.3390/e26070532}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Tang}\ and\ \citenamefont {Ha}(2021)}]{Tang2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Tang}}\ and\ \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Ha}},\ }in\
+  \href {https://openreview.net/forum?id=wtLW-Amuds} {\emph {\bibinfo
+  {booktitle} {Advances in Neural Information Processing Systems}}},\ \bibinfo
+  {editor} {edited by\ \bibinfo {editor} {\bibfnamefont {A.}~\bibnamefont
+  {Beygelzimer}}, \bibinfo {editor} {\bibfnamefont {Y.}~\bibnamefont
+  {Dauphin}}, \bibinfo {editor} {\bibfnamefont {P.}~\bibnamefont {Liang}}, \
+  and\ \bibinfo {editor} {\bibfnamefont {J.~W.}\ \bibnamefont {Vaughan}}}\
+  (\bibinfo {year} {2021})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Katoch}\ \emph {et~al.}(2020)\citenamefont {Katoch},
+  \citenamefont {Chauhan},\ and\ \citenamefont {Kumar}}]{Katoch2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Katoch}}, \bibinfo {author} {\bibfnamefont {S.~S.}\ \bibnamefont {Chauhan}},
+  \ and\ \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont {Kumar}},\ }\href
+  {\doibase 10.1007/s11042-020-10139-6} {\bibfield  {journal} {\bibinfo
+  {journal} {Multimedia Tools and Applications}\ }\textbf {\bibinfo {volume}
+  {80}},\ \bibinfo {pages} {8091–8126} (\bibinfo {year} {2020})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Ha}(2017)}]{Ha2017blog}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Ha}},\ }\href {http://blog.otoro.net/2017/11/12/evolving-stable-strategies/}
+  {\bibfield  {journal} {\bibinfo  {journal} {blog.otoro.net}\ } (\bibinfo
+  {year} {2017})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Anderson}(1972)}]{Anderson1972}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.~W.}\ \bibnamefont
+  {Anderson}},\ }\href {\doibase 10.1126/science.177.4047.393} {\bibfield
+  {journal} {\bibinfo  {journal} {Science}\ }\textbf {\bibinfo {volume}
+  {177}},\ \bibinfo {pages} {393} (\bibinfo {year} {1972})},\ \Eprint
+  {http://arxiv.org/abs/https://www.science.org/doi/pdf/10.1126/science.177.4047.393}
+  {https://www.science.org/doi/pdf/10.1126/science.177.4047.393} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Levin}(2019)}]{Levin2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Levin}},\ }\href {\doibase 10.3389/fpsyg.2019.02688} {\bibfield  {journal}
+  {\bibinfo  {journal} {Frontiers in Psychology}\ }\textbf {\bibinfo {volume}
+  {10}} (\bibinfo {year} {2019}),\ 10.3389/fpsyg.2019.02688}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {van Griethuijsen}\ and\ \citenamefont
+  {Trimmer}(2014)}]{VanGriethuijsen2014}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.~I.}\ \bibnamefont
+  {van Griethuijsen}}\ and\ \bibinfo {author} {\bibfnamefont {B.~A.}\
+  \bibnamefont {Trimmer}},\ }\href {\doibase 10.1111/brv.12073} {\bibfield
+  {journal} {\bibinfo  {journal} {Biological Reviews}\ }\textbf {\bibinfo
+  {volume} {89}},\ \bibinfo {pages} {656} (\bibinfo {year} {2014})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Mishra}\ \emph {et~al.}(2020)\citenamefont {Mishra},
+  \citenamefont {Van~Rees},\ and\ \citenamefont {Mahadevan}}]{Mishra2020a}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Mishra}}, \bibinfo {author} {\bibfnamefont {W.~M.}\ \bibnamefont
+  {Van~Rees}}, \ and\ \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {Mahadevan}},\ }\href {\doibase 10.1098/rsif.2020.0198} {\bibfield  {journal}
+  {\bibinfo  {journal} {Journal of the Royal Society Interface}\ }\textbf
+  {\bibinfo {volume} {17}} (\bibinfo {year} {2020}),\
+  10.1098/rsif.2020.0198}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ehlers}\ \emph {et~al.}(1996)\citenamefont {Ehlers},
+  \citenamefont {Samuel}, \citenamefont {Berg},\ and\ \citenamefont
+  {Montgomery}}]{Ehlers1996a}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.~M.}\ \bibnamefont
+  {Ehlers}}, \bibinfo {author} {\bibfnamefont {A.~D.}\ \bibnamefont {Samuel}},
+  \bibinfo {author} {\bibfnamefont {H.~C.}\ \bibnamefont {Berg}}, \ and\
+  \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Montgomery}},\ }\href
+  {\doibase 10.1073/pnas.93.16.8340} {\bibfield  {journal} {\bibinfo  {journal}
+  {Proceedings of the National Academy of Sciences of the United States of
+  America}\ }\textbf {\bibinfo {volume} {93}},\ \bibinfo {pages} {8340}
+  (\bibinfo {year} {1996})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Najafi}\ and\ \citenamefont
+  {Golestanian}(2005)}]{Najafi2005}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Najafi}}\ and\ \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Golestanian}},\ }\href {\doibase 10.1088/0953-8984/17/14/009} {\bibfield
+  {journal} {\bibinfo  {journal} {J. Phys. Condens. Matter}\ }\textbf {\bibinfo
+  {volume} {17}},\ \bibinfo {pages} {S1203} (\bibinfo {year}
+  {2005})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Manicka}\ and\ \citenamefont
+  {Levin}(2022)}]{Manicka2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Manicka}}\ and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Levin}},\ }\href {\doibase 10.3390/e24010107} {\bibfield  {journal}
+  {\bibinfo  {journal} {Entropy}\ }\textbf {\bibinfo {volume} {24}} (\bibinfo
+  {year} {2022}),\ 10.3390/e24010107}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Nasouri}\ \emph {et~al.}(2019)\citenamefont
+  {Nasouri}, \citenamefont {Vilfan},\ and\ \citenamefont
+  {Golestanian}}]{Nasouri2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Nasouri}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Vilfan}}, \
+  and\ \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Golestanian}},\
+  }\href {\doibase 10.1103/PhysRevFluids.4.073101} {\bibfield  {journal}
+  {\bibinfo  {journal} {Physical Review Fluids}\ }\textbf {\bibinfo {volume}
+  {4}},\ \bibinfo {pages} {1} (\bibinfo {year} {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Wang}(2019)}]{Wang2019c}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont
+  {Wang}},\ }\href {\doibase 10.3390/app9194023} {\bibfield  {journal}
+  {\bibinfo  {journal} {Applied Sciences (Switzerland)}\ }\textbf {\bibinfo
+  {volume} {9}} (\bibinfo {year} {2019}),\ 10.3390/app9194023}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Meyer-Vernet}\ and\ \citenamefont
+  {Rospars}(2015)}]{Meyer-Vernet2015}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Meyer-Vernet}}\ and\ \bibinfo {author} {\bibfnamefont {J.-P.}\ \bibnamefont
+  {Rospars}},\ }\href {\doibase 10.1119/1.4917310} {\bibfield  {journal}
+  {\bibinfo  {journal} {American Journal of Physics}\ }\textbf {\bibinfo
+  {volume} {83}},\ \bibinfo {pages} {719} (\bibinfo {year} {2015})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Daddi-Moussa-Ider}\ \emph {et~al.}(2020)\citenamefont
+  {Daddi-Moussa-Ider}, \citenamefont {Lisicki},\ and\ \citenamefont
+  {Mathijssen}}]{Abdallah2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Daddi-Moussa-Ider}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Lisicki}}, \ and\ \bibinfo {author} {\bibfnamefont {A.~J.}\ \bibnamefont
+  {Mathijssen}},\ }\href {\doibase 10.1103/PhysRevApplied.14.024071} {\bibfield
+   {journal} {\bibinfo  {journal} {Phys. Rev. Appl.}\ }\textbf {\bibinfo
+  {volume} {14}},\ \bibinfo {pages} {024071} (\bibinfo {year}
+  {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Langton}(1997)}]{Langton1997}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.~G.}\ \bibnamefont
+  {Langton}},\ }\href@noop {} {\emph {\bibinfo {title} {Artificial life: An
+  overview}}}\ (\bibinfo  {publisher} {Mit Press},\ \bibinfo {year}
+  {1997})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Cooke}(1981)}]{Cooke1981}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Cooke}},\ }\href {\doibase 10.1038/290775a0} {\bibfield  {journal} {\bibinfo
+   {journal} {Nature}\ }\textbf {\bibinfo {volume} {290}},\ \bibinfo {pages}
+  {775} (\bibinfo {year} {1981})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Fields}\ and\ \citenamefont
+  {Levin}(2023)}]{FieldsLevin2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Fields}}\ and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Levin}},\
+  }\href {\doibase https://doi.org/10.1016/j.biosystems.2023.104927} {\bibfield
+   {journal} {\bibinfo  {journal} {Biosystems}\ }\textbf {\bibinfo {volume}
+  {229}},\ \bibinfo {pages} {104927} (\bibinfo {year} {2023})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Watson}\ \emph {et~al.}(2022)\citenamefont {Watson},
+  \citenamefont {Levin},\ and\ \citenamefont {Buckley}}]{Watson2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~A.}\ \bibnamefont
+  {Watson}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Levin}}, \
+  and\ \bibinfo {author} {\bibfnamefont {C.~L.}\ \bibnamefont {Buckley}},\
+  }\href {\doibase 10.3389/fevo.2022.823588} {\bibfield  {journal} {\bibinfo
+  {journal} {Frontiers in Ecology and Evolution}\ }\textbf {\bibinfo {volume}
+  {10}} (\bibinfo {year} {2022}),\ 10.3389/fevo.2022.823588}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Levin}(2023)}]{Levin2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Levin}},\ }\href {\doibase 10.1007/s00018-023-04790-z} {\bibfield  {journal}
+  {\bibinfo  {journal} {Cellular and Molecular Life Sciences}\ }\textbf
+  {\bibinfo {volume} {80}} (\bibinfo {year} {2023}),\
+  10.1007/s00018-023-04790-z}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Levin}(2022)}]{Levin2022TAME}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Levin}},\ }\href {\doibase 10.3389/fnsys.2022.768201} {\bibfield  {journal}
+  {\bibinfo  {journal} {Frontiers in Systems Neuroscience}\ }\textbf {\bibinfo
+  {volume} {16}} (\bibinfo {year} {2022}),\
+  10.3389/fnsys.2022.768201}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Goodfellow}\ \emph {et~al.}(2016)\citenamefont
+  {Goodfellow}, \citenamefont {Bengio},\ and\ \citenamefont
+  {Courville}}]{Goodfellow2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {I.}~\bibnamefont
+  {Goodfellow}}, \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Bengio}},
+  \ and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Courville}},\
+  }\href@noop {} {\emph {\bibinfo {title} {Deep Learning}}}\ (\bibinfo
+  {publisher} {MIT Press},\ \bibinfo {year} {2016})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Minsky}\ and\ \citenamefont
+  {Papert}(1969)}]{Minsky1969}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Minsky}}\ and\ \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Papert}},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {The
+  MIT Press, Cambridge, expanded edition}\ }\textbf {\bibinfo {volume} {19}},\
+  \bibinfo {pages} {2} (\bibinfo {year} {1969})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Rumelhart}\ \emph {et~al.}(1986)\citenamefont
+  {Rumelhart}, \citenamefont {Hinton},\ and\ \citenamefont
+  {Williams}}]{Rumelhart1986}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.~E.}\ \bibnamefont
+  {Rumelhart}}, \bibinfo {author} {\bibfnamefont {G.~E.}\ \bibnamefont
+  {Hinton}}, \ and\ \bibinfo {author} {\bibfnamefont {R.~J.}\ \bibnamefont
+  {Williams}},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal}
+  {nature}\ }\textbf {\bibinfo {volume} {323}},\ \bibinfo {pages} {533}
+  (\bibinfo {year} {1986})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {LeCun}\ \emph {et~al.}(2015)\citenamefont {LeCun},
+  \citenamefont {Bengio},\ and\ \citenamefont {Hinton}}]{LeCun2015}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {LeCun}}, \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Bengio}}, \
+  and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Hinton}},\ }\href
+  {\doibase 10.1038/nature14539} {\bibfield  {journal} {\bibinfo  {journal}
+  {Nature}\ }\textbf {\bibinfo {volume} {521}},\ \bibinfo {pages} {436–444}
+  (\bibinfo {year} {2015})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Von~Neumann}\ \emph {et~al.}(1966)\citenamefont
+  {Von~Neumann}, \citenamefont {Burks} \emph {et~al.}}]{vonNeumann1966}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Von~Neumann}}, \bibinfo {author} {\bibfnamefont {A.~W.}\ \bibnamefont
+  {Burks}},  \emph {et~al.},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {IEEE Transactions on Neural Networks}\ }\textbf {\bibinfo {volume}
+  {5}},\ \bibinfo {pages} {3} (\bibinfo {year} {1966})}\BibitemShut {NoStop}%
+\end{thebibliography}%

@@ -1,0 +1,1482 @@
+\begin{thebibliography}{197}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+\providecommand{\bibinfo}[2]{#2}
+\ifx\xfnm\relax \def\xfnm[#1]{\unskip,\space#1}\fi
+%Type = Article
+\bibitem[{de~Waal(1999)}]{waal}
+\bibinfo{author}{F.~de~Waal},
+\newblock \bibinfo{title}{Anthropomorphism and anthropodenial: Consistency in
+  our thinking about humans and other animals},
+\newblock \bibinfo{journal}{Philosophical Topics} \bibinfo{volume}{27}
+  (\bibinfo{year}{1999}) \bibinfo{pages}{255--280}.
+%Type = Book
+\bibitem[{Atran(2004)}]{gods}
+\bibinfo{author}{S.~Atran}, \bibinfo{title}{In Gods We Trust: The Evolutionary
+  Landscape of Religion (Evolution and Cognition)}, Evolution and Cognition,
+  \bibinfo{publisher}{Oxford University Press}, \bibinfo{year}{2004}.
+%Type = Inproceedings
+\bibitem[{M{\"u}ller et~al.(2001)M{\"u}ller, di~Primio, and
+  Lengeler}]{muller2001contributions}
+\bibinfo{author}{B.~S. M{\"u}ller}, \bibinfo{author}{F.~di~Primio},
+  \bibinfo{author}{J.~W. Lengeler},
+\newblock \bibinfo{title}{Contributions of minimal cognition to flexibility},
+\newblock in: \bibinfo{booktitle}{SCI 2001 Proceedings of the5th World
+  Multi-Conference on Systemics, Cybernetics and Informatics},
+  volume~\bibinfo{volume}{15}, pp. \bibinfo{pages}{93--98}.
+%Type = Article
+\bibitem[{Dussutour et~al.(2010)Dussutour, Latty, Beekman, and
+  Simpson}]{dussutour2010amoeboid}
+\bibinfo{author}{A.~Dussutour}, \bibinfo{author}{T.~Latty},
+  \bibinfo{author}{M.~Beekman}, \bibinfo{author}{S.~J. Simpson},
+\newblock \bibinfo{title}{Amoeboid organism solves complex nutritional
+  challenges},
+\newblock \bibinfo{journal}{Proceedings of the National Academy of Sciences}
+  \bibinfo{volume}{107} (\bibinfo{year}{2010}) \bibinfo{pages}{4607--4611}.
+%Type = Article
+\bibitem[{Shirakawa et~al.(2011)Shirakawa, Gunji, and
+  Miyake}]{shirakawa2011associative}
+\bibinfo{author}{T.~Shirakawa}, \bibinfo{author}{Y.-P. Gunji},
+  \bibinfo{author}{Y.~Miyake},
+\newblock \bibinfo{title}{An associative learning experiment using the
+  plasmodium of physarum polycephalum},
+\newblock \bibinfo{journal}{Nano Communication Networks} \bibinfo{volume}{2}
+  (\bibinfo{year}{2011}) \bibinfo{pages}{99--105}.
+%Type = Article
+\bibitem[{Mori and Koaze(2013)}]{mori2013cognition}
+\bibinfo{author}{Y.~Mori}, \bibinfo{author}{A.~Koaze},
+\newblock \bibinfo{title}{Cognition of different length by physarum
+  polycephalum: Weber's law in an amoeboid organism},
+\newblock \bibinfo{journal}{mycoscience} \bibinfo{volume}{54}
+  (\bibinfo{year}{2013}) \bibinfo{pages}{426--428}.
+%Type = Article
+\bibitem[{van Duijn et~al.(2006)van Duijn, Keijzer, and Franken}]{minimal}
+\bibinfo{author}{M.~van Duijn}, \bibinfo{author}{F.~Keijzer},
+  \bibinfo{author}{D.~Franken},
+\newblock \bibinfo{title}{Principles of minimal cognition: Casting cognition as
+  sensorimotor coordination},
+\newblock \bibinfo{journal}{Adaptive Behavior} \bibinfo{volume}{14}
+  (\bibinfo{year}{2006}) \bibinfo{pages}{157--170}.
+%Type = Article
+\bibitem[{Garz\'on(2007)}]{calvo}
+\bibinfo{author}{F.~C. Garz\'on},
+\newblock \bibinfo{title}{The quest for cognition in plant neurobiology.},
+\newblock \bibinfo{journal}{Plant signaling \& behavior} \bibinfo{volume}{2}
+  (\bibinfo{year}{2007}) \bibinfo{pages}{208--11}.
+%Type = Article
+\bibitem[{Hanczyc and Ikegami(2010)}]{chemical}
+\bibinfo{author}{M.~M. Hanczyc}, \bibinfo{author}{T.~Ikegami},
+\newblock \bibinfo{title}{Chemical basis for minimal cognition.},
+\newblock \bibinfo{journal}{Artificial life} \bibinfo{volume}{16}
+  (\bibinfo{year}{2010}) \bibinfo{pages}{233--43}.
+%Type = Article
+\bibitem[{Wolpert(2016)}]{free}
+\bibinfo{author}{D.~H. Wolpert},
+\newblock \bibinfo{title}{The free energy requirements of biological
+  organisms.},
+\newblock \bibinfo{journal}{Entropy} \bibinfo{volume}{18}
+  (\bibinfo{year}{2016}) \bibinfo{pages}{219--49}.
+%Type = Article
+\bibitem[{Koseska and Bastiaens(2017)}]{koseska}
+\bibinfo{author}{A.~Koseska}, \bibinfo{author}{P.~I. Bastiaens},
+\newblock \bibinfo{title}{Cell signaling as a cognitive process},
+\newblock \bibinfo{journal}{The EMBO Journal}  (\bibinfo{year}{2017})
+  \bibinfo{pages}{e201695383}.
+%Type = Article
+\bibitem[{Jacob et~al.(2004)Jacob, Becker, Shapira, and Levine}]{jacob}
+\bibinfo{author}{E.~B. Jacob}, \bibinfo{author}{I.~Becker},
+  \bibinfo{author}{Y.~Shapira}, \bibinfo{author}{H.~Levine},
+\newblock \bibinfo{title}{Bacterial linguistic communication and social
+  intelligence},
+\newblock \bibinfo{journal}{TRENDS in Microbiology} \bibinfo{volume}{12}
+  (\bibinfo{year}{2004}) \bibinfo{pages}{366--372}.
+%Type = Article
+\bibitem[{Shapiro(2007)}]{shapiro}
+\bibinfo{author}{J.~A. Shapiro},
+\newblock \bibinfo{title}{Bacteria are small but not stupid: cognition, natural
+  genetic engineering and socio-bacteriology},
+\newblock \bibinfo{journal}{Studies in History and Philosophy of Science Part
+  C: Studies in History and Philosophy of Biological and Biomedical Sciences}
+  \bibinfo{volume}{38} (\bibinfo{year}{2007}) \bibinfo{pages}{807--819}.
+%Type = Article
+\bibitem[{Jacob et~al.(2006)Jacob, Shapira, and Tauber}]{jacob2}
+\bibinfo{author}{E.~B. Jacob}, \bibinfo{author}{Y.~Shapira},
+  \bibinfo{author}{A.~I. Tauber},
+\newblock \bibinfo{title}{Seeking the foundations of cognition in bacteria:
+  From schr{\"o}dinger's negative entropy to latent information},
+\newblock \bibinfo{journal}{Physica A: Statistical Mechanics and its
+  Applications} \bibinfo{volume}{359} (\bibinfo{year}{2006})
+  \bibinfo{pages}{495--524}.
+%Type = Article
+\bibitem[{Barandiaran and Moreno(2006)}]{barandiaran}
+\bibinfo{author}{X.~Barandiaran}, \bibinfo{author}{A.~Moreno},
+\newblock \bibinfo{title}{On what makes certain dynamical systems cognitive: A
+  minimally cognitive organization program},
+\newblock \bibinfo{journal}{Adaptive Behavior} \bibinfo{volume}{14}
+  (\bibinfo{year}{2006}) \bibinfo{pages}{171--185}.
+%Type = Article
+\bibitem[{Moreno(2015)}]{moreno}
+\bibinfo{author}{L.~B.~A. Moreno},
+\newblock \bibinfo{title}{The role of regulation in the origin and synthetic},
+\newblock \bibinfo{journal}{Journal of the Royal Society Interface}
+  \bibinfo{volume}{1} (\bibinfo{year}{2015}) \bibinfo{pages}{99--107}.
+%Type = Article
+\bibitem[{Cabanac et~al.(2009)Cabanac, Cabanac, and Parent}]{cabanac}
+\bibinfo{author}{M.~Cabanac}, \bibinfo{author}{A.~J. Cabanac},
+  \bibinfo{author}{A.~Parent},
+\newblock \bibinfo{title}{The emergence of consciousness in phylogeny},
+\newblock \bibinfo{journal}{Behavioural brain research} \bibinfo{volume}{198}
+  (\bibinfo{year}{2009}) \bibinfo{pages}{267--272}.
+%Type = Article
+\bibitem[{Vallverd{\'u} and Talanov(2017)}]{vallverdu2017}
+\bibinfo{author}{J.~Vallverd{\'u}}, \bibinfo{author}{M.~Talanov},
+\newblock \bibinfo{title}{Naturalizing consciousness emergence for ai
+  implementation purposes: A guide to multilayered management systems},
+\newblock \bibinfo{journal}{Advanced Research on Biologically Inspired
+  Cognitive Architectures}  (\bibinfo{year}{2017}) \bibinfo{pages}{24}.
+%Type = Article
+\bibitem[{Adamatzky and Schubert(2014)}]{slime1}
+\bibinfo{author}{A.~Adamatzky}, \bibinfo{author}{T.~Schubert},
+\newblock \bibinfo{title}{Slime mold microfluidic logical gates},
+\newblock \bibinfo{journal}{Materials Today} \bibinfo{volume}{17}
+  (\bibinfo{year}{2014}) \bibinfo{pages}{86--91}.
+%Type = Article
+\bibitem[{Adamatzky et~al.(2013)Adamatzky, Armstrong, Jones, and
+  Gunji}]{creativity}
+\bibinfo{author}{A.~Adamatzky}, \bibinfo{author}{R.~Armstrong},
+  \bibinfo{author}{J.~Jones}, \bibinfo{author}{Y.-P. Gunji},
+\newblock \bibinfo{title}{On creativity of slime mould},
+\newblock \bibinfo{journal}{International Journal of General Systems}
+  \bibinfo{volume}{42} (\bibinfo{year}{2013}) \bibinfo{pages}{441--457}.
+%Type = Article
+\bibitem[{Ben-Jacob(1998)}]{bacterial}
+\bibinfo{author}{E.~Ben-Jacob},
+\newblock \bibinfo{title}{Bacterial wisdom, g{\"o}del's theorem and creative
+  genomic webs},
+\newblock \bibinfo{journal}{Physica A: Statistical Mechanics and its
+  Applications} \bibinfo{volume}{248} (\bibinfo{year}{1998})
+  \bibinfo{pages}{57--76}.
+%Type = Inbook
+\bibitem[{Adamatzky et~al.(2016)Adamatzky, Armstrong, Jones, and
+  Gunji}]{slimebook}
+\bibinfo{author}{A.~Adamatzky}, \bibinfo{author}{R.~Armstrong},
+  \bibinfo{author}{J.~Jones}, \bibinfo{author}{Y.~Gunji}, \bibinfo{title}{On
+  Creativity of Slime Mould}, \bibinfo{publisher}{Springer International
+  Publishing}, \bibinfo{address}{Cham}, pp. \bibinfo{pages}{813--830}.
+%Type = Article
+\bibitem[{Kolmogorov(1953)}]{kolmogorov1953concept}
+\bibinfo{author}{A.~N. Kolmogorov},
+\newblock \bibinfo{title}{On the concept of algorithm},
+\newblock \bibinfo{journal}{Uspekhi Mat. Nauk} \bibinfo{volume}{8}
+  (\bibinfo{year}{1953}) \bibinfo{pages}{175--176}.
+%Type = Article
+\bibitem[{Uspensky(1992)}]{uspensky1992kolmogorov}
+\bibinfo{author}{V.~A. Uspensky},
+\newblock \bibinfo{title}{Kolmogorov and mathematical logic},
+\newblock \bibinfo{journal}{The Journal of Symbolic Logic} \bibinfo{volume}{57}
+  (\bibinfo{year}{1992}) \bibinfo{pages}{385--412}.
+%Type = Article
+\bibitem[{Gurevich(1988)}]{gurevich_1988}
+\bibinfo{author}{Y.~Gurevich},
+\newblock \bibinfo{title}{On kolmogorov machines and related issues.},
+\newblock \bibinfo{journal}{Bull. EATCS} \bibinfo{volume}{35}
+  (\bibinfo{year}{1988}) \bibinfo{pages}{71--82}.
+%Type = Article
+\bibitem[{Blass and Gurevich(2003)}]{blass2003abstract}
+\bibinfo{author}{A.~Blass}, \bibinfo{author}{Y.~Gurevich},
+\newblock \bibinfo{title}{Abstract state machines capture parallel algorithms},
+\newblock \bibinfo{journal}{ACM Transactions on Computational Logic (TOCL)}
+  \bibinfo{volume}{4} (\bibinfo{year}{2003}) \bibinfo{pages}{578--651}.
+%Type = Book
+\bibitem[{Stephenson and Stempen(1994)}]{Stephenson1994}
+\bibinfo{author}{S.~Stephenson}, \bibinfo{author}{H.~Stempen},
+  \bibinfo{title}{{Myxomycetes: handbook of slime moulds}},
+  \bibinfo{publisher}{Timber Press}, \bibinfo{year}{1994}.
+%Type = Article
+\bibitem[{Bich and Moreno(2016)}]{bich}
+\bibinfo{author}{L.~Bich}, \bibinfo{author}{A.~Moreno},
+\newblock \bibinfo{title}{The role of regulation in the origin and synthetic
+  modelling of minimal cognition},
+\newblock \bibinfo{journal}{BioSystems} \bibinfo{volume}{148}
+  (\bibinfo{year}{2016}) \bibinfo{pages}{12--21}.
+%Type = Book
+\bibitem[{Stephenson et~al.(1994)Stephenson, Stempen, and
+  Hall}]{stephenson1994myxomycetes}
+\bibinfo{author}{S.~L. Stephenson}, \bibinfo{author}{H.~Stempen},
+  \bibinfo{author}{I.~Hall}, \bibinfo{title}{Myxomycetes: a handbook of slime
+  molds}, \bibinfo{publisher}{Timber Press Portland, Oregon},
+  \bibinfo{year}{1994}.
+%Type = Incollection
+\bibitem[{Mayne(2016)}]{Mayne2016biology}
+\bibinfo{author}{R.~Mayne},
+\newblock \bibinfo{title}{{Biology of the Physarum polycephalum plasmodium:
+  preliminaries for unconventional computing}},
+\newblock in: \bibinfo{editor}{A.~Adamatzky} (Ed.),
+  \bibinfo{booktitle}{Advances in Physarum Machines},
+  volume~\bibinfo{volume}{21}, \bibinfo{publisher}{Springer},
+  \bibinfo{year}{2016}, pp. \bibinfo{pages}{3--22}.
+%Type = Article
+\bibitem[{Nakagaki et~al.(2001)Nakagaki, Yamada, and Toth}]{nakagaki2001path}
+\bibinfo{author}{T.~Nakagaki}, \bibinfo{author}{H.~Yamada},
+  \bibinfo{author}{A.~Toth},
+\newblock \bibinfo{title}{Path finding by tube morphogenesis in an amoeboid
+  organism},
+\newblock \bibinfo{journal}{Biophysical chemistry} \bibinfo{volume}{92}
+  (\bibinfo{year}{2001}) \bibinfo{pages}{47--52}.
+%Type = Book
+\bibitem[{Adamatzky(2010)}]{adamatzky2010physarum}
+\bibinfo{author}{A.~Adamatzky}, \bibinfo{title}{Physarum machines: computers
+  from slime mould}, volume~\bibinfo{volume}{74}, \bibinfo{publisher}{World
+  Scientific}, \bibinfo{year}{2010}.
+%Type = Article
+\bibitem[{Durham and Ridgway(1976)}]{durham1976control}
+\bibinfo{author}{A.~Durham}, \bibinfo{author}{E.~Ridgway},
+\newblock \bibinfo{title}{Control of chemotaxis in physarum polycephalum.},
+\newblock \bibinfo{journal}{The Journal of Cell Biology} \bibinfo{volume}{69}
+  (\bibinfo{year}{1976}) \bibinfo{pages}{218--223}.
+%Type = Article
+\bibitem[{Ueda et~al.(1976)Ueda, Muratsugu, Kurihara, and
+  Kobatake}]{ueda1976chemotaxis}
+\bibinfo{author}{T.~Ueda}, \bibinfo{author}{M.~Muratsugu},
+  \bibinfo{author}{K.~Kurihara}, \bibinfo{author}{Y.~Kobatake},
+\newblock \bibinfo{title}{Chemotaxis in physarum polycephalum: Effects of
+  chemicals on isometric tension of the plasmodial strand in relation to
+  chemotactic movement},
+\newblock \bibinfo{journal}{Experimental cell research} \bibinfo{volume}{100}
+  (\bibinfo{year}{1976}) \bibinfo{pages}{337--344}.
+%Type = Article
+\bibitem[{Rakoczy(1963)}]{rakoczy2015application}
+\bibinfo{author}{L.~Rakoczy},
+\newblock \bibinfo{title}{Application of crossed light and humidity gradients
+  for the investigation of slime-molds},
+\newblock \bibinfo{journal}{Acta Societatis Botanicorum Poloniae}
+  \bibinfo{volume}{32} (\bibinfo{year}{1963}) \bibinfo{pages}{393--403}.
+%Type = Article
+\bibitem[{Ridgway and Durham(1976)}]{ridgway1976oscillations}
+\bibinfo{author}{E.~Ridgway}, \bibinfo{author}{A.~Durham},
+\newblock \bibinfo{title}{Oscillations of calcium ion concentrations in
+  physarum polycephalum.},
+\newblock \bibinfo{journal}{The Journal of cell biology} \bibinfo{volume}{69}
+  (\bibinfo{year}{1976}) \bibinfo{pages}{223--226}.
+%Type = Article
+\bibitem[{Kishimoto(1958)}]{kishimoto1958rhythmicity}
+\bibinfo{author}{U.~Kishimoto},
+\newblock \bibinfo{title}{Rhythmicity in the protoplasmic streaming of a slime
+  mold, physarum polycephalum. ii. theoretical treatment of the electric
+  potential rhythm.},
+\newblock \bibinfo{journal}{The Journal of general physiology}
+  \bibinfo{volume}{41} (\bibinfo{year}{1958}) \bibinfo{pages}{1223--1244}.
+%Type = Article
+\bibitem[{Wohlfarth-Bottermann(1979)}]{wohlfarth1979oscillatory}
+\bibinfo{author}{K.~Wohlfarth-Bottermann},
+\newblock \bibinfo{title}{Oscillatory contraction activity in physarum},
+\newblock \bibinfo{journal}{The Journal of experimental biology}
+  \bibinfo{volume}{81} (\bibinfo{year}{1979}) \bibinfo{pages}{15--32}.
+%Type = Article
+\bibitem[{Teplov et~al.(1991)Teplov, Romanovsky, and
+  Latushkin}]{teplov1991continuum}
+\bibinfo{author}{V.~Teplov}, \bibinfo{author}{Y.~M. Romanovsky},
+  \bibinfo{author}{O.~Latushkin},
+\newblock \bibinfo{title}{A continuum model of contraction waves and protoplasm
+  streaming in strands of physarum plasmodium},
+\newblock \bibinfo{journal}{Biosystems} \bibinfo{volume}{24}
+  (\bibinfo{year}{1991}) \bibinfo{pages}{269--289}.
+%Type = Article
+\bibitem[{Dietrich(2015)}]{dietrich2015explaining}
+\bibinfo{author}{M.~R. Dietrich},
+\newblock \bibinfo{title}{Explaining the �pulse of protoplasm�: The search
+  for molecular mechanisms of protoplasmic streaming},
+\newblock \bibinfo{journal}{Journal of integrative plant biology}
+  \bibinfo{volume}{57} (\bibinfo{year}{2015}) \bibinfo{pages}{14--22}.
+%Type = Article
+\bibitem[{Kauffman and Wille(1975)}]{kauffman1975mitotic}
+\bibinfo{author}{S.~Kauffman}, \bibinfo{author}{J.~J. Wille},
+\newblock \bibinfo{title}{The mitotic oscillator in physarum polycephalum},
+\newblock \bibinfo{journal}{Journal of theoretical biology}
+  \bibinfo{volume}{55} (\bibinfo{year}{1975}) \bibinfo{pages}{47--93}.
+%Type = Article
+\bibitem[{Mayne et~al.(2016)Mayne, Jones, Gale, and
+  Adamatzky}]{Mayne2016oscillators}
+\bibinfo{author}{R.~Mayne}, \bibinfo{author}{J.~Jones},
+  \bibinfo{author}{E.~Gale}, \bibinfo{author}{A.~Adamatzky},
+\newblock \bibinfo{title}{{On coupled oscillator dynamics and incident
+  behaviour patterns in slime mould Physarum polycephalum: emergence of wave
+  packets, global streaming clock frequencies and anticipation of periodic
+  stimuli}},
+\newblock \bibinfo{journal}{International Journal of Parallel, Emergent and
+  Distributed Systems} \bibinfo{volume}{32} (\bibinfo{year}{2016})
+  \bibinfo{pages}{85----118}.
+%Type = Article
+\bibitem[{Grebecki and Cie{\'s}lawska(1978)}]{grebecki1978plasmodium}
+\bibinfo{author}{A.~Grebecki}, \bibinfo{author}{M.~Cie{\'s}lawska},
+\newblock \bibinfo{title}{Plasmodium of physarum polycephalum as a synchronous
+  contractile system.},
+\newblock \bibinfo{journal}{Cytobiologie} \bibinfo{volume}{17}
+  (\bibinfo{year}{1978}) \bibinfo{pages}{335--342}.
+%Type = Article
+\bibitem[{Adamatzky(2007)}]{adamatzky2007physarum}
+\bibinfo{author}{A.~Adamatzky},
+\newblock \bibinfo{title}{Physarum machine: implementation of a
+  kolmogorov-uspensky machine on a biological substrate},
+\newblock \bibinfo{journal}{Parallel Processing Letters} \bibinfo{volume}{17}
+  (\bibinfo{year}{2007}) \bibinfo{pages}{455--467}.
+%Type = Book
+\bibitem[{Terzis and Arp(2011)}]{terzis2011information}
+\bibinfo{author}{G.~Terzis}, \bibinfo{author}{R.~Arp},
+  \bibinfo{title}{Information and living systems: Philosophical and scientific
+  perspectives}, \bibinfo{publisher}{MIT Press}, \bibinfo{year}{2011}.
+%Type = Article
+\bibitem[{Adamatzky(2010)}]{adamatzky2010routing}
+\bibinfo{author}{A.~Adamatzky},
+\newblock \bibinfo{title}{Routing physarum with repellents},
+\newblock \bibinfo{journal}{The European Physical Journal E: Soft Matter and
+  Biological Physics} \bibinfo{volume}{31} (\bibinfo{year}{2010})
+  \bibinfo{pages}{403--410}.
+%Type = Book
+\bibitem[{Rosen(1991)}]{rosen1991life}
+\bibinfo{author}{R.~Rosen}, \bibinfo{title}{Life itself: a comprehensive
+  inquiry into the nature, origin, and fabrication of life},
+  \bibinfo{publisher}{Columbia University Press}, \bibinfo{year}{1991}.
+%Type = Book
+\bibitem[{Rosen(2013)}]{rosen2013optimality}
+\bibinfo{author}{R.~Rosen}, \bibinfo{title}{Optimality principles in biology},
+  \bibinfo{publisher}{Springer}, \bibinfo{year}{2013}.
+%Type = Book
+\bibitem[{Maturana and Varela(1991)}]{maturela}
+\bibinfo{author}{H.~R. Maturana}, \bibinfo{author}{F.~J. Varela},
+  \bibinfo{title}{Autopoiesis and cognition: The realization of the living},
+  volume~\bibinfo{volume}{42}, \bibinfo{publisher}{Springer Science \& Business
+  Media}, \bibinfo{year}{1991}.
+%Type = Phdthesis
+\bibitem[{Castro(2016)}]{castrofilosofia}
+\bibinfo{author}{{\`O}.~Castro}, \bibinfo{title}{Filosof{\'\i}a de la
+  Biolog{\'\i}a Cognitiva. Enfoque biosemi{\'o}tico de la cognici{\'o}n en
+  organismos sin sistema nervioso: El caso de los Mixomicetos}, Ph.D. thesis,
+  \bibinfo{year}{2016}.
+%Type = Misc
+\bibitem[{Piaget(1967)}]{piaget}
+\bibinfo{author}{J.~Piaget}, \bibinfo{title}{Biologie et connaissance: Essai
+  sur les relations entre les r{\'e}gulations organiques et les processus
+  cognitifs. gallimard: Paris—biology and knowledge}, \bibinfo{year}{1967}.
+%Type = Masterthesis
+\bibitem[{Castro(2009)}]{castro2009jakob}
+\bibinfo{author}{{\`O}.~Castro}, \bibinfo{title}{Jakob von Uexk{\"u}ll: El
+  concepto de Umwelt y el origen de la biosemi{\'o}tica}, Master's thesis,
+  \bibinfo{year}{2009}.
+%Type = Article
+\bibitem[{Stock et~al.(2000)Stock, Robinson, and Goudreau}]{stock2000two}
+\bibinfo{author}{A.~M. Stock}, \bibinfo{author}{V.~L. Robinson},
+  \bibinfo{author}{P.~N. Goudreau},
+\newblock \bibinfo{title}{Two-component signal transduction},
+\newblock \bibinfo{journal}{Annual review of biochemistry} \bibinfo{volume}{69}
+  (\bibinfo{year}{2000}) \bibinfo{pages}{183--215}.
+%Type = Article
+\bibitem[{Griesemer and Szathm{\'a}ry(2009)}]{griesemer}
+\bibinfo{author}{J.~Griesemer}, \bibinfo{author}{E.~Szathm{\'a}ry},
+\newblock \bibinfo{title}{G{\'a}nti’s chemoton model and life criteria},
+\newblock \bibinfo{journal}{Protocells: Bridging nonliving and living matter}
+  (\bibinfo{year}{2009}) \bibinfo{pages}{481--512}.
+%Type = Inproceedings
+\bibitem[{Takagi et~al.(2007)Takagi, Nishiura, Nakagaki, Ueda, and
+  Ueda}]{takagi}
+\bibinfo{author}{S.~Takagi}, \bibinfo{author}{Y.~Nishiura},
+  \bibinfo{author}{T.~Nakagaki}, \bibinfo{author}{T.~Ueda},
+  \bibinfo{author}{K.-i. Ueda},
+\newblock \bibinfo{title}{Indecisive behavior of amoeba crossing an
+  environmental barrier},
+\newblock in: \bibinfo{booktitle}{Proceedings of Int. Symp. on Topological
+  Aspects of Critical Systems and Networks}, pp. \bibinfo{pages}{86--93}.
+%Type = Article
+\bibitem[{Seifriz et~al.(1936)}]{seifriz}
+\bibinfo{author}{W.~Seifriz}, et~al.,
+\newblock \bibinfo{title}{Protoplasm.},
+\newblock \bibinfo{journal}{Protoplasm.}  (\bibinfo{year}{1936}).
+%Type = Article
+\bibitem[{Seifriz(1939)}]{seifriz2}
+\bibinfo{author}{W.~Seifriz},
+\newblock \bibinfo{title}{A materialistic interpretation of life},
+\newblock \bibinfo{journal}{Philosophy of Science} \bibinfo{volume}{6}
+  (\bibinfo{year}{1939}) \bibinfo{pages}{266--284}.
+%Type = Article
+\bibitem[{Gehenio(1944)}]{gehenio}
+\bibinfo{author}{P.~Gehenio},
+\newblock \bibinfo{title}{Longevity of the sclerotia of myxomycetes},
+\newblock \bibinfo{journal}{Biodynamica} \bibinfo{volume}{4}
+  (\bibinfo{year}{1944}) \bibinfo{pages}{359--368}.
+%Type = Article
+\bibitem[{Jump(1954)}]{jump}
+\bibinfo{author}{J.~A. Jump},
+\newblock \bibinfo{title}{Studies on sclerotization in physarum polycephalum},
+\newblock \bibinfo{journal}{American journal of botany}  (\bibinfo{year}{1954})
+  \bibinfo{pages}{561--567}.
+%Type = Article
+\bibitem[{Von~Uexk{\"u}ll and Mackinnon(1926)}]{von}
+\bibinfo{author}{J.~Von~Uexk{\"u}ll}, \bibinfo{author}{D.~L. Mackinnon},
+\newblock \bibinfo{title}{Theoretical biology}  (\bibinfo{year}{1926}).
+%Type = Article
+\bibitem[{Castro(2011)}]{castro2011principles}
+\bibinfo{author}{{\`O}.~Castro},
+\newblock \bibinfo{title}{Principles of minimal cognition in smart slime molds
+  and social bacteria},
+\newblock \bibinfo{journal}{Pensamiento} \bibinfo{volume}{67}
+  (\bibinfo{year}{2011}) \bibinfo{pages}{787--797}.
+%Type = Article
+\bibitem[{Nakamura and Kohama(1999)}]{nakamura}
+\bibinfo{author}{A.~Nakamura}, \bibinfo{author}{K.~Kohama},
+\newblock \bibinfo{title}{Calcium regulation of the actin-myosin interaction of
+  physarum polycephalum},
+\newblock \bibinfo{journal}{International review of cytology}
+  \bibinfo{volume}{191} (\bibinfo{year}{1999}) \bibinfo{pages}{53--98}.
+%Type = Article
+\bibitem[{Smith and Saldana(1992)}]{smith}
+\bibinfo{author}{D.~Smith}, \bibinfo{author}{R.~Saldana},
+\newblock \bibinfo{title}{Model of the ca2+ oscillator for shuttle streaming in
+  physarum polycephalum},
+\newblock \bibinfo{journal}{Biophysical journal} \bibinfo{volume}{61}
+  (\bibinfo{year}{1992}) \bibinfo{pages}{368--380}.
+%Type = Article
+\bibitem[{Adamatzky and Jones(2011)}]{adamatzky2011electrical}
+\bibinfo{author}{A.~Adamatzky}, \bibinfo{author}{J.~Jones},
+\newblock \bibinfo{title}{On electrical correlates of physarum polycephalum
+  spatial activity: can we see physarum machine in the dark?},
+\newblock \bibinfo{journal}{Biophysical Reviews and Letters}
+  \bibinfo{volume}{6} (\bibinfo{year}{2011}) \bibinfo{pages}{29--57}.
+%Type = Article
+\bibitem[{Halvorsrud et~al.(1995)Halvorsrud, Giaever, and
+  Laane}]{halvorsrud1995patterns}
+\bibinfo{author}{R.~Halvorsrud}, \bibinfo{author}{I.~Giaever},
+  \bibinfo{author}{M.~Laane},
+\newblock \bibinfo{title}{Patterns of oscillation during mitosis in plasmodia
+  of physarum polycephalum},
+\newblock \bibinfo{journal}{Protoplasma} \bibinfo{volume}{188}
+  (\bibinfo{year}{1995}) \bibinfo{pages}{12--21}.
+%Type = Article
+\bibitem[{Achenbach and Weisenseel(1981)}]{achenbach1981ionic}
+\bibinfo{author}{F.~Achenbach}, \bibinfo{author}{M.~Weisenseel},
+\newblock \bibinfo{title}{Ionic currents traverse the slime mould physarum},
+\newblock \bibinfo{journal}{Cell biology international reports}
+  \bibinfo{volume}{5} (\bibinfo{year}{1981}) \bibinfo{pages}{375--379}.
+%Type = Article
+\bibitem[{Levin et~al.(2006)Levin, Buznikov, and Lauder}]{levin2006minds}
+\bibinfo{author}{M.~Levin}, \bibinfo{author}{G.~A. Buznikov},
+  \bibinfo{author}{J.~M. Lauder},
+\newblock \bibinfo{title}{Of minds and embryos: left-right asymmetry and the
+  serotonergic controls of pre-neural morphogenesis},
+\newblock \bibinfo{journal}{Developmental neuroscience} \bibinfo{volume}{28}
+  (\bibinfo{year}{2006}) \bibinfo{pages}{171--185}.
+%Type = Article
+\bibitem[{Keijzer et~al.(2013)Keijzer, Van~Duijn, and
+  Lyon}]{keijzer2013nervous}
+\bibinfo{author}{F.~Keijzer}, \bibinfo{author}{M.~Van~Duijn},
+  \bibinfo{author}{P.~Lyon},
+\newblock \bibinfo{title}{What nervous systems do: early evolution,
+  input--output, and the skin brain thesis},
+\newblock \bibinfo{journal}{Adaptive Behavior} \bibinfo{volume}{21}
+  (\bibinfo{year}{2013}) \bibinfo{pages}{67--85}.
+%Type = Article
+\bibitem[{Moran et~al.(2015)Moran, Barzilai, Liebeskind, and
+  Zakon}]{moran2015evolution}
+\bibinfo{author}{Y.~Moran}, \bibinfo{author}{M.~G. Barzilai},
+  \bibinfo{author}{B.~J. Liebeskind}, \bibinfo{author}{H.~H. Zakon},
+\newblock \bibinfo{title}{Evolution of voltage-gated ion channels at the
+  emergence of metazoa},
+\newblock \bibinfo{journal}{Journal of Experimental Biology}
+  \bibinfo{volume}{218} (\bibinfo{year}{2015}) \bibinfo{pages}{515--525}.
+%Type = Article
+\bibitem[{Liebeskind et~al.(2011)Liebeskind, Hillis, and
+  Zakon}]{liebeskind2011evolution}
+\bibinfo{author}{B.~J. Liebeskind}, \bibinfo{author}{D.~M. Hillis},
+  \bibinfo{author}{H.~H. Zakon},
+\newblock \bibinfo{title}{Evolution of sodium channels predates the origin of
+  nervous systems in animals},
+\newblock \bibinfo{journal}{Proceedings of the National Academy of Sciences}
+  \bibinfo{volume}{108} (\bibinfo{year}{2011}) \bibinfo{pages}{9154--9159}.
+%Type = Article
+\bibitem[{Balu{\v{s}}ka and Levin(2016)}]{baluvska2016having}
+\bibinfo{author}{F.~Balu{\v{s}}ka}, \bibinfo{author}{M.~Levin},
+\newblock \bibinfo{title}{On having no head: cognition throughout biological
+  systems},
+\newblock \bibinfo{journal}{Frontiers in psychology} \bibinfo{volume}{7}
+  (\bibinfo{year}{2016}).
+%Type = Article
+\bibitem[{Pezzulo and Levin(2015)}]{pezzulo2015re}
+\bibinfo{author}{G.~Pezzulo}, \bibinfo{author}{M.~Levin},
+\newblock \bibinfo{title}{Re-membering the body: applications of computational
+  neuroscience to the top-down control of regeneration of limbs and other
+  complex organs},
+\newblock \bibinfo{journal}{Integrative Biology} \bibinfo{volume}{7}
+  (\bibinfo{year}{2015}) \bibinfo{pages}{1487--1517}.
+%Type = Article
+\bibitem[{Mathews and Levin(2017)}]{mathews2017gap}
+\bibinfo{author}{J.~Mathews}, \bibinfo{author}{M.~Levin},
+\newblock \bibinfo{title}{Gap junctional signaling in pattern regulation:
+  physiological network connectivity instructs growth and form},
+\newblock \bibinfo{journal}{Developmental neurobiology} \bibinfo{volume}{77}
+  (\bibinfo{year}{2017}) \bibinfo{pages}{643--673}.
+%Type = Article
+\bibitem[{Bonner and Savage(1947)}]{bonner}
+\bibinfo{author}{J.~T. Bonner}, \bibinfo{author}{L.~Savage},
+\newblock \bibinfo{title}{Evidence for the formation of cell aggregates by
+  chemotaxis in the development of the slime mold dictyostelium discoideum},
+\newblock \bibinfo{journal}{Journal of Experimental Zoology Part A: Ecological
+  Genetics and Physiology} \bibinfo{volume}{106} (\bibinfo{year}{1947})
+  \bibinfo{pages}{1--26}.
+%Type = Article
+\bibitem[{Mar{\'\i}-Beffa(2005)}]{mari}
+\bibinfo{author}{M.~Mar{\'\i}-Beffa},
+\newblock \bibinfo{title}{Mar{\'\i}-beffa, m. y knight, j.(eds.)(2005). key
+  experiments in practical developmental biology. cambridge university press.
+  new york: desarrollo de una investigaci{\'o}n docente},
+\newblock \bibinfo{journal}{Ense{\~n}anza de las Ciencias}
+  (\bibinfo{year}{2005}) \bibinfo{pages}{1--4}.
+%Type = Article
+\bibitem[{Song et~al.(2006)Song, Nadkarni, B{\"o}deker, Beta, Bae, Franck,
+  Rappel, Loomis, and Bodenschatz}]{song}
+\bibinfo{author}{L.~Song}, \bibinfo{author}{S.~M. Nadkarni},
+  \bibinfo{author}{H.~U. B{\"o}deker}, \bibinfo{author}{C.~Beta},
+  \bibinfo{author}{A.~Bae}, \bibinfo{author}{C.~Franck}, \bibinfo{author}{W.-J.
+  Rappel}, \bibinfo{author}{W.~F. Loomis}, \bibinfo{author}{E.~Bodenschatz},
+\newblock \bibinfo{title}{Dictyostelium discoideum chemotaxis: threshold for
+  directed motion},
+\newblock \bibinfo{journal}{European journal of cell biology}
+  \bibinfo{volume}{85} (\bibinfo{year}{2006}) \bibinfo{pages}{981--989}.
+%Type = Article
+\bibitem[{Keller and Segel(1971)}]{keller2}
+\bibinfo{author}{E.~F. Keller}, \bibinfo{author}{L.~A. Segel},
+\newblock \bibinfo{title}{Model for chemotaxis},
+\newblock \bibinfo{journal}{Journal of theoretical biology}
+  \bibinfo{volume}{30} (\bibinfo{year}{1971}) \bibinfo{pages}{225--234}.
+%Type = Article
+\bibitem[{Knowles and Carlile(1978)}]{knowles}
+\bibinfo{author}{D.~J. Knowles}, \bibinfo{author}{M.~J. Carlile},
+\newblock \bibinfo{title}{The chemotactic response of plasmodia of the
+  myxomycete physarum polycephalum to sugars and related compounds},
+\newblock \bibinfo{journal}{Microbiology} \bibinfo{volume}{108}
+  (\bibinfo{year}{1978}) \bibinfo{pages}{17--25}.
+%Type = Article
+\bibitem[{Keller and Segel(1970)}]{keller}
+\bibinfo{author}{E.~F. Keller}, \bibinfo{author}{L.~A. Segel},
+\newblock \bibinfo{title}{Initiation of slime mold aggregation viewed as an
+  instability},
+\newblock \bibinfo{journal}{Journal of Theoretical Biology}
+  \bibinfo{volume}{26} (\bibinfo{year}{1970}) \bibinfo{pages}{399--415}.
+%Type = Article
+\bibitem[{Mayne et~al.(2015)Mayne, Adamatzky, and Jones}]{mayne}
+\bibinfo{author}{R.~Mayne}, \bibinfo{author}{A.~Adamatzky},
+  \bibinfo{author}{J.~Jones},
+\newblock \bibinfo{title}{On the role of the plasmodial cytoskeleton in
+  facilitating intelligent behavior in slime mold physarum polycephalum},
+\newblock \bibinfo{journal}{Communicative \& integrative biology}
+  \bibinfo{volume}{8} (\bibinfo{year}{2015}) \bibinfo{pages}{e1059007}.
+%Type = Book
+\bibitem[{Maturana(1970)}]{maturana}
+\bibinfo{author}{H.~R. Maturana}, \bibinfo{title}{Biology of cognition},
+  \bibinfo{publisher}{Published}, \bibinfo{year}{1970}.
+%Type = Article
+\bibitem[{Bateson(1979)}]{bateson}
+\bibinfo{author}{G.~Bateson},
+\newblock \bibinfo{title}{Mind and nature: A necessary unity. new york:
+  Dutton},
+\newblock \bibinfo{journal}{I979}  (\bibinfo{year}{1979}).
+%Type = Inproceedings
+\bibitem[{M{\"u}ller et~al.(2001)M{\"u}ller, di~Primio, and Lengeler}]{muller}
+\bibinfo{author}{B.~S. M{\"u}ller}, \bibinfo{author}{F.~di~Primio},
+  \bibinfo{author}{J.~W. Lengeler},
+\newblock \bibinfo{title}{Contributions of minimal cognition to flexibility},
+\newblock in: \bibinfo{booktitle}{SCI 2001 Proceedings of the5th World
+  Multi-Conference on Systemics, Cybernetics and Informatics},
+  volume~\bibinfo{volume}{15}, pp. \bibinfo{pages}{93--98}.
+%Type = Book
+\bibitem[{Lyon(2006{\natexlab{a}})}]{lyon}
+\bibinfo{author}{P.~Lyon}, \bibinfo{title}{The Agent in the Organism: Towards a
+  Biogenic Theory of Cognition}, \bibinfo{publisher}{Australian National
+  University}, \bibinfo{year}{2006}{\natexlab{a}}.
+%Type = Article
+\bibitem[{Lyon(2006{\natexlab{b}})}]{lyon2}
+\bibinfo{author}{P.~Lyon},
+\newblock \bibinfo{title}{The biogenic approach to cognition},
+\newblock \bibinfo{journal}{Cognitive Processing} \bibinfo{volume}{7}
+  (\bibinfo{year}{2006}{\natexlab{b}}) \bibinfo{pages}{11--29}.
+%Type = Article
+\bibitem[{Spetch and Friedman(2006)}]{spetch2006comparative}
+\bibinfo{author}{M.~L. Spetch}, \bibinfo{author}{A.~Friedman},
+\newblock \bibinfo{title}{Comparative cognition of object recognition},
+\newblock \bibinfo{journal}{Comparative Cognition \& Behavior Reviews}
+  \bibinfo{volume}{1} (\bibinfo{year}{2006}) \bibinfo{pages}{12--35}.
+%Type = Article
+\bibitem[{Balu{\v{s}}ka and Mancuso(2009)}]{baluvska2009deep}
+\bibinfo{author}{F.~Balu{\v{s}}ka}, \bibinfo{author}{S.~Mancuso},
+\newblock \bibinfo{title}{Deep evolutionary origins of neurobiology: turning
+  the essence of'neural'upside-down},
+\newblock \bibinfo{journal}{Communicative \& integrative biology}
+  \bibinfo{volume}{2} (\bibinfo{year}{2009}) \bibinfo{pages}{60--65}.
+%Type = Article
+\bibitem[{Lyon(2015)}]{lyon2015cognitive}
+\bibinfo{author}{P.~Lyon},
+\newblock \bibinfo{title}{The cognitive cell: bacterial behavior reconsidered},
+\newblock \bibinfo{journal}{Frontiers in microbiology} \bibinfo{volume}{6}
+  (\bibinfo{year}{2015}).
+%Type = Article
+\bibitem[{Goodwin(1978)}]{goodwin1978cognitive}
+\bibinfo{author}{B.~C. Goodwin},
+\newblock \bibinfo{title}{A cognitive view of biological process},
+\newblock \bibinfo{journal}{Journal of social and biological structures}
+  \bibinfo{volume}{1} (\bibinfo{year}{1978}) \bibinfo{pages}{117--125}.
+%Type = Article
+\bibitem[{Kov{\'a}{\v{c}}(2000)}]{kovavc2000fundamental}
+\bibinfo{author}{L.~Kov{\'a}{\v{c}}},
+\newblock \bibinfo{title}{Fundamental principles of cognitive biology},
+\newblock \bibinfo{journal}{Evolution and cognition} \bibinfo{volume}{6}
+  (\bibinfo{year}{2000}) \bibinfo{pages}{51--69}.
+%Type = Article
+\bibitem[{Kull et~al.(2009)Kull, Deacon, Emmeche, Hoffmeyer, and
+  Stjernfelt}]{kull2009theses}
+\bibinfo{author}{K.~Kull}, \bibinfo{author}{T.~Deacon},
+  \bibinfo{author}{C.~Emmeche}, \bibinfo{author}{J.~Hoffmeyer},
+  \bibinfo{author}{F.~Stjernfelt},
+\newblock \bibinfo{title}{Theses on biosemiotics: Prolegomena to a theoretical
+  biology},
+\newblock \bibinfo{journal}{Biological Theory} \bibinfo{volume}{4}
+  (\bibinfo{year}{2009}) \bibinfo{pages}{167--173}.
+%Type = Book
+\bibitem[{van Duijn(2012)}]{van2012biocognitive}
+\bibinfo{author}{M.~van Duijn}, \bibinfo{title}{The biocognitive spectrum:
+  biological cognition as variations on sensorimotor coordination},
+  \bibinfo{publisher}{University of Groningen}, \bibinfo{year}{2012}.
+%Type = Article
+\bibitem[{Clayton et~al.(1980)Clayton, Quinlan, Roobol, Pogson, and
+  Gull}]{clayton1980comparison}
+\bibinfo{author}{L.~Clayton}, \bibinfo{author}{R.~A. Quinlan},
+  \bibinfo{author}{A.~Roobol}, \bibinfo{author}{C.~I. Pogson},
+  \bibinfo{author}{K.~Gull},
+\newblock \bibinfo{title}{A comparison of tubulins from mammalian brain and
+  physarumpolycephalum using sds—polyacrylamide gel electrophoresis and
+  peptide mapping},
+\newblock \bibinfo{journal}{FEBS letters} \bibinfo{volume}{115}
+  (\bibinfo{year}{1980}) \bibinfo{pages}{301--305}.
+%Type = Article
+\bibitem[{Yamada et~al.(2007)Yamada, Nakagaki, Baker, and
+  Maini}]{yamada2007dispersion}
+\bibinfo{author}{H.~Yamada}, \bibinfo{author}{T.~Nakagaki},
+  \bibinfo{author}{R.~E. Baker}, \bibinfo{author}{P.~K. Maini},
+\newblock \bibinfo{title}{Dispersion relation in oscillatory reaction-diffusion
+  systems with self-consistent flow in true slime mold},
+\newblock \bibinfo{journal}{Journal of mathematical biology}
+  \bibinfo{volume}{54} (\bibinfo{year}{2007}) \bibinfo{pages}{745--760}.
+%Type = Article
+\bibitem[{Takagi et~al.(2007)Takagi, Nishiura, Nakagaki, Ueda, and
+  Ueda}]{takagi2007indecisive}
+\bibinfo{author}{S.~Takagi}, \bibinfo{author}{Y.~Nishiura},
+  \bibinfo{author}{T.~Nakagaki}, \bibinfo{author}{T.~Ueda},
+  \bibinfo{author}{K.-i. Ueda},
+\newblock \bibinfo{title}{Indecisive behavior of amoeba crossing an
+  environmental barrier},
+\newblock \bibinfo{journal}{Topological Aspects of Critical Systems and
+  Networks}  (\bibinfo{year}{2007}) \bibinfo{pages}{86--93}.
+%Type = Article
+\bibitem[{Ueda et~al.(2000)Ueda, Kuroiwa, Matsunaga, and
+  Ogihara}]{ueda2000microtubule}
+\bibinfo{author}{M.~Ueda}, \bibinfo{author}{T.~Kuroiwa},
+  \bibinfo{author}{S.~Matsunaga}, \bibinfo{author}{S.~Ogihara},
+\newblock \bibinfo{title}{Microtubule-dependent migration of the cell nucleus
+  toward a future leading edge in amoebae ofphysarum polycephalum},
+\newblock \bibinfo{journal}{Protoplasma} \bibinfo{volume}{211}
+  (\bibinfo{year}{2000}) \bibinfo{pages}{172--182}.
+%Type = Article
+\bibitem[{Saigusa et~al.(2008)Saigusa, Tero, Nakagaki, and
+  Kuramoto}]{saigusa2008amoebae}
+\bibinfo{author}{T.~Saigusa}, \bibinfo{author}{A.~Tero},
+  \bibinfo{author}{T.~Nakagaki}, \bibinfo{author}{Y.~Kuramoto},
+\newblock \bibinfo{title}{Amoebae anticipate periodic events},
+\newblock \bibinfo{journal}{Physical Review Letters} \bibinfo{volume}{100}
+  (\bibinfo{year}{2008}) \bibinfo{pages}{018101}.
+%Type = Article
+\bibitem[{Reid et~al.(2012)Reid, Latty, Dussutour, and Beekman}]{reid2012slime}
+\bibinfo{author}{C.~R. Reid}, \bibinfo{author}{T.~Latty},
+  \bibinfo{author}{A.~Dussutour}, \bibinfo{author}{M.~Beekman},
+\newblock \bibinfo{title}{Slime mold uses an externalized spatial “memory”
+  to navigate in complex environments},
+\newblock \bibinfo{journal}{Proceedings of the National Academy of Sciences}
+  \bibinfo{volume}{109} (\bibinfo{year}{2012}) \bibinfo{pages}{17490--17494}.
+%Type = Article
+\bibitem[{Alim et~al.(2013)Alim, Amselem, Peaudecerf, Brenner, and
+  Pringle}]{alim2013random}
+\bibinfo{author}{K.~Alim}, \bibinfo{author}{G.~Amselem},
+  \bibinfo{author}{F.~Peaudecerf}, \bibinfo{author}{M.~P. Brenner},
+  \bibinfo{author}{A.~Pringle},
+\newblock \bibinfo{title}{Random network peristalsis in physarum polycephalum
+  organizes fluid flows across an individual},
+\newblock \bibinfo{journal}{Proceedings of the National Academy of Sciences}
+  \bibinfo{volume}{110} (\bibinfo{year}{2013}) \bibinfo{pages}{13306--13311}.
+%Type = Article
+\bibitem[{Keller and Segel(1970)}]{keller1970initiation}
+\bibinfo{author}{E.~F. Keller}, \bibinfo{author}{L.~A. Segel},
+\newblock \bibinfo{title}{Initiation of slime mold aggregation viewed as an
+  instability},
+\newblock \bibinfo{journal}{Journal of Theoretical Biology}
+  \bibinfo{volume}{26} (\bibinfo{year}{1970}) \bibinfo{pages}{399--415}.
+%Type = Article
+\bibitem[{Keller and Segel(1971)}]{keller1971model}
+\bibinfo{author}{E.~F. Keller}, \bibinfo{author}{L.~A. Segel},
+\newblock \bibinfo{title}{Model for chemotaxis},
+\newblock \bibinfo{journal}{Journal of theoretical biology}
+  \bibinfo{volume}{30} (\bibinfo{year}{1971}) \bibinfo{pages}{225--234}.
+%Type = Article
+\bibitem[{Ueda and Ogihara(1994)}]{ueda1994microtubules}
+\bibinfo{author}{M.~Ueda}, \bibinfo{author}{S.~Ogihara},
+\newblock \bibinfo{title}{Microtubules are required in amoeba chemotaxis for
+  preferential stabilization of appropriate pseudopods},
+\newblock \bibinfo{journal}{Journal of cell science} \bibinfo{volume}{107}
+  (\bibinfo{year}{1994}) \bibinfo{pages}{2071--2079}.
+%Type = Article
+\bibitem[{Ueda(2005)}]{ueda2005intelligent}
+\bibinfo{author}{T.~Ueda},
+\newblock \bibinfo{title}{An intelligent slime mold: A self-organizing system
+  of cell shape and information},
+\newblock \bibinfo{journal}{Networks Of Interacting Machines. Production
+  Organization In Complex Industrial Systems And Biological Cells: World
+  Scientific Publishing}  (\bibinfo{year}{2005}) \bibinfo{pages}{221--267}.
+%Type = Article
+\bibitem[{Latty and Beekman(2011)}]{latty2011irrational}
+\bibinfo{author}{T.~Latty}, \bibinfo{author}{M.~Beekman},
+\newblock \bibinfo{title}{Irrational decision-making in an amoeboid organism:
+  transitivity and context-dependent preferences},
+\newblock \bibinfo{journal}{Proceedings of the Royal Society of London B:
+  Biological Sciences} \bibinfo{volume}{278} (\bibinfo{year}{2011})
+  \bibinfo{pages}{307--312}.
+%Type = Inproceedings
+\bibitem[{Vogel et~al.(2015)Vogel, Nicolis, Perez-Escudero, Nanjundiah,
+  Sumpter, and Dussutour}]{vogel2015phenotypic}
+\bibinfo{author}{D.~Vogel}, \bibinfo{author}{S.~C. Nicolis},
+  \bibinfo{author}{A.~Perez-Escudero}, \bibinfo{author}{V.~Nanjundiah},
+  \bibinfo{author}{D.~J. Sumpter}, \bibinfo{author}{A.~Dussutour},
+\newblock \bibinfo{title}{Phenotypic variability in unicellular organisms: from
+  calcium signalling to social behaviour},
+\newblock in: \bibinfo{booktitle}{Proc. R. Soc. B}, volume
+  \bibinfo{volume}{282}, \bibinfo{organization}{The Royal Society}, p.
+  \bibinfo{pages}{20152322}.
+%Type = Article
+\bibitem[{Fessel et~al.(2012)Fessel, Oettmeier, Bernitt, Gauthier, and
+  D{\"o}bereiner}]{fessel2012physarum}
+\bibinfo{author}{A.~Fessel}, \bibinfo{author}{C.~Oettmeier},
+  \bibinfo{author}{E.~Bernitt}, \bibinfo{author}{N.~C. Gauthier},
+  \bibinfo{author}{H.-G. D{\"o}bereiner},
+\newblock \bibinfo{title}{Physarum polycephalum percolation as a paradigm for
+  topological phase transitions in transportation networks},
+\newblock \bibinfo{journal}{Physical review letters} \bibinfo{volume}{109}
+  (\bibinfo{year}{2012}) \bibinfo{pages}{078103}.
+%Type = Article
+\bibitem[{Tero et~al.(2010)Tero, Takagi, Saigusa, Ito, Bebber, Fricker, Yumiki,
+  Kobayashi, and Nakagaki}]{tero2010rules}
+\bibinfo{author}{A.~Tero}, \bibinfo{author}{S.~Takagi},
+  \bibinfo{author}{T.~Saigusa}, \bibinfo{author}{K.~Ito},
+  \bibinfo{author}{D.~P. Bebber}, \bibinfo{author}{M.~D. Fricker},
+  \bibinfo{author}{K.~Yumiki}, \bibinfo{author}{R.~Kobayashi},
+  \bibinfo{author}{T.~Nakagaki},
+\newblock \bibinfo{title}{Rules for biologically inspired adaptive network
+  design},
+\newblock \bibinfo{journal}{Science} \bibinfo{volume}{327}
+  (\bibinfo{year}{2010}) \bibinfo{pages}{439--442}.
+%Type = Article
+\bibitem[{Latty et~al.(2011)Latty, Ramsch, Ito, Nakagaki, Sumpter, Middendorf,
+  and Beekman}]{latty2011structure}
+\bibinfo{author}{T.~Latty}, \bibinfo{author}{K.~Ramsch},
+  \bibinfo{author}{K.~Ito}, \bibinfo{author}{T.~Nakagaki},
+  \bibinfo{author}{D.~J. Sumpter}, \bibinfo{author}{M.~Middendorf},
+  \bibinfo{author}{M.~Beekman},
+\newblock \bibinfo{title}{Structure and formation of ant transportation
+  networks},
+\newblock \bibinfo{journal}{Journal of The Royal Society Interface}
+  (\bibinfo{year}{2011}) \bibinfo{pages}{rsif20100612}.
+%Type = Article
+\bibitem[{Mayne et~al.(2015)Mayne, Adamatzky, and Jones}]{mayne2015role}
+\bibinfo{author}{R.~Mayne}, \bibinfo{author}{A.~Adamatzky},
+  \bibinfo{author}{J.~Jones},
+\newblock \bibinfo{title}{On the role of the plasmodial cytoskeleton in
+  facilitating intelligent behavior in slime mold physarum polycephalum},
+\newblock \bibinfo{journal}{Communicative \& integrative biology}
+  \bibinfo{volume}{8} (\bibinfo{year}{2015}) \bibinfo{pages}{e1059007}.
+%Type = Article
+\bibitem[{Nakagaki et~al.(2004)Nakagaki, Kobayashi, Nishiura, and
+  Ueda}]{nakagaki2004obtaining}
+\bibinfo{author}{T.~Nakagaki}, \bibinfo{author}{R.~Kobayashi},
+  \bibinfo{author}{Y.~Nishiura}, \bibinfo{author}{T.~Ueda},
+\newblock \bibinfo{title}{Obtaining multiple separate food sources: behavioural
+  intelligence in the physarum plasmodium},
+\newblock \bibinfo{journal}{Proceedings of the Royal Society of London B:
+  Biological Sciences} \bibinfo{volume}{271} (\bibinfo{year}{2004})
+  \bibinfo{pages}{2305--2310}.
+%Type = Article
+\bibitem[{Seifriz(1939)}]{seifriz1939materialistic}
+\bibinfo{author}{W.~Seifriz},
+\newblock \bibinfo{title}{A materialistic interpretation of life},
+\newblock \bibinfo{journal}{Philosophy of Science} \bibinfo{volume}{6}
+  (\bibinfo{year}{1939}) \bibinfo{pages}{266--284}.
+%Type = Article
+\bibitem[{Jump(1954)}]{jump1954studies}
+\bibinfo{author}{J.~A. Jump},
+\newblock \bibinfo{title}{Studies on sclerotization in physarum polycephalum},
+\newblock \bibinfo{journal}{American journal of botany}  (\bibinfo{year}{1954})
+  \bibinfo{pages}{561--567}.
+%Type = Article
+\bibitem[{Ingber(1997)}]{ingber1997tensegrity}
+\bibinfo{author}{D.~E. Ingber},
+\newblock \bibinfo{title}{Tensegrity: the architectural basis of cellular
+  mechanotransduction},
+\newblock \bibinfo{journal}{Annual review of physiology} \bibinfo{volume}{59}
+  (\bibinfo{year}{1997}) \bibinfo{pages}{575--599}.
+%Type = Article
+\bibitem[{Ingber et~al.(2014)Ingber, Wang, and
+  Stamenovi{\'c}}]{ingber2014tensegrity}
+\bibinfo{author}{D.~E. Ingber}, \bibinfo{author}{N.~Wang},
+  \bibinfo{author}{D.~Stamenovi{\'c}},
+\newblock \bibinfo{title}{Tensegrity, cellular biophysics, and the mechanics of
+  living systems},
+\newblock \bibinfo{journal}{Reports on Progress in Physics}
+  \bibinfo{volume}{77} (\bibinfo{year}{2014}) \bibinfo{pages}{046603}.
+%Type = Article
+\bibitem[{Nakagaki et~al.(2000)Nakagaki, Yamada, and
+  T{\'o}th}]{nakagaki2000intelligence}
+\bibinfo{author}{T.~Nakagaki}, \bibinfo{author}{H.~Yamada},
+  \bibinfo{author}{{\'A}.~T{\'o}th},
+\newblock \bibinfo{title}{Intelligence: Maze-solving by an amoeboid organism},
+\newblock \bibinfo{journal}{Nature} \bibinfo{volume}{407}
+  (\bibinfo{year}{2000}) \bibinfo{pages}{470--470}.
+%Type = Article
+\bibitem[{Latty and Beekman(2011)}]{latty2011speed}
+\bibinfo{author}{T.~Latty}, \bibinfo{author}{M.~Beekman},
+\newblock \bibinfo{title}{Speed--accuracy trade-offs during foraging decisions
+  in the acellular slime mould physarum polycephalum},
+\newblock \bibinfo{journal}{Proceedings of the Royal Society of London B:
+  Biological Sciences} \bibinfo{volume}{278} (\bibinfo{year}{2011})
+  \bibinfo{pages}{539--545}.
+%Type = Article
+\bibitem[{Reid et~al.(2013)Reid, Beekman, Latty, and
+  Dussutour}]{reid2013amoeboid}
+\bibinfo{author}{C.~R. Reid}, \bibinfo{author}{M.~Beekman},
+  \bibinfo{author}{T.~Latty}, \bibinfo{author}{A.~Dussutour},
+\newblock \bibinfo{title}{Amoeboid organism uses extracellular secretions to
+  make smart foraging decisions},
+\newblock \bibinfo{journal}{Behavioral Ecology} \bibinfo{volume}{24}
+  (\bibinfo{year}{2013}) \bibinfo{pages}{812--818}.
+%Type = Article
+\bibitem[{Reid et~al.(2016)Reid, MacDonald, Mann, Marshall, Latty, and
+  Garnier}]{reid2016decision}
+\bibinfo{author}{C.~R. Reid}, \bibinfo{author}{H.~MacDonald},
+  \bibinfo{author}{R.~P. Mann}, \bibinfo{author}{J.~A. Marshall},
+  \bibinfo{author}{T.~Latty}, \bibinfo{author}{S.~Garnier},
+\newblock \bibinfo{title}{Decision-making without a brain: how an amoeboid
+  organism solves the two-armed bandit},
+\newblock \bibinfo{journal}{Journal of The Royal Society Interface}
+  \bibinfo{volume}{13} (\bibinfo{year}{2016}) \bibinfo{pages}{20160030}.
+%Type = Article
+\bibitem[{Takamatsu et~al.(2009)Takamatsu, Takaba, and
+  Takizawa}]{takamatsu2009environment}
+\bibinfo{author}{A.~Takamatsu}, \bibinfo{author}{E.~Takaba},
+  \bibinfo{author}{G.~Takizawa},
+\newblock \bibinfo{title}{Environment-dependent morphology in plasmodium of
+  true slime mold physarum polycephalum and a network growth model},
+\newblock \bibinfo{journal}{Journal of theoretical biology}
+  \bibinfo{volume}{256} (\bibinfo{year}{2009}) \bibinfo{pages}{29--44}.
+%Type = Article
+\bibitem[{Alim et~al.(2017)Alim, Andrew, Pringle, and
+  Brenner}]{alim2017mechanism}
+\bibinfo{author}{K.~Alim}, \bibinfo{author}{N.~Andrew},
+  \bibinfo{author}{A.~Pringle}, \bibinfo{author}{M.~P. Brenner},
+\newblock \bibinfo{title}{Mechanism of signal propagation in physarum
+  polycephalum},
+\newblock \bibinfo{journal}{Proceedings of the National Academy of Sciences}
+  \bibinfo{volume}{114} (\bibinfo{year}{2017}) \bibinfo{pages}{5136--5141}.
+%Type = Inproceedings
+\bibitem[{Boisseau et~al.(2016)Boisseau, Vogel, and
+  Dussutour}]{boisseau2016habituation}
+\bibinfo{author}{R.~P. Boisseau}, \bibinfo{author}{D.~Vogel},
+  \bibinfo{author}{A.~Dussutour},
+\newblock \bibinfo{title}{Habituation in non-neural organisms: evidence from
+  slime moulds},
+\newblock in: \bibinfo{booktitle}{Proc. R. Soc. B}, volume
+  \bibinfo{volume}{283}, \bibinfo{organization}{The Royal Society}, p.
+  \bibinfo{pages}{20160446}.
+%Type = Inproceedings
+\bibitem[{Vogel and Dussutour(2016)}]{vogel2016direct}
+\bibinfo{author}{D.~Vogel}, \bibinfo{author}{A.~Dussutour},
+\newblock \bibinfo{title}{Direct transfer of learned behaviour via cell fusion
+  in non-neural organisms},
+\newblock in: \bibinfo{booktitle}{Proc. R. Soc. B}, volume
+  \bibinfo{volume}{283}, \bibinfo{organization}{The Royal Society}, p.
+  \bibinfo{pages}{20162382}.
+%Type = Article
+\bibitem[{Seifriz(1931)}]{seifriz1931structure}
+\bibinfo{author}{W.~Seifriz},
+\newblock \bibinfo{title}{The structure of protoplasm.},
+\newblock \bibinfo{journal}{Science (New York, NY)} \bibinfo{volume}{73}
+  (\bibinfo{year}{1931}) \bibinfo{pages}{648--649}.
+%Type = Article
+\bibitem[{Seifriz et~al.(1936)}]{seifriz1936protoplasm}
+\bibinfo{author}{W.~Seifriz}, et~al.,
+\newblock \bibinfo{title}{Protoplasm.},
+\newblock \bibinfo{journal}{Protoplasm.}  (\bibinfo{year}{1936}).
+%Type = Article
+\bibitem[{Seifriz(1938)}]{seifriz1938recent}
+\bibinfo{author}{W.~Seifriz},
+\newblock \bibinfo{title}{Recent contributions to the theory of protoplasmic
+  structure},
+\newblock \bibinfo{journal}{Science} \bibinfo{volume}{88}
+  (\bibinfo{year}{1938}) \bibinfo{pages}{21--25}.
+%Type = Article
+\bibitem[{Mayne and Adamatzky(2015)}]{mayne2015toward}
+\bibinfo{author}{R.~Mayne}, \bibinfo{author}{A.~Adamatzky},
+\newblock \bibinfo{title}{Toward hybrid nanostructure-slime mould devices},
+\newblock \bibinfo{journal}{Nano LIFE} \bibinfo{volume}{5}
+  (\bibinfo{year}{2015}) \bibinfo{pages}{1450007}.
+%Type = Article
+\bibitem[{Dell(1985)}]{dell1985understanding}
+\bibinfo{author}{P.~F. Dell},
+\newblock \bibinfo{title}{Understanding bateson and maturana: Toward a
+  biological foundation for the social sciences},
+\newblock \bibinfo{journal}{Journal of marital and family therapy}
+  \bibinfo{volume}{11} (\bibinfo{year}{1985}) \bibinfo{pages}{1--20}.
+%Type = Article
+\bibitem[{Brier(2001)}]{brier2001cybersemiotics}
+\bibinfo{author}{S.~Brier},
+\newblock \bibinfo{title}{Cybersemiotics and umweltlehre},
+\newblock \bibinfo{journal}{SEMIOTICA-LA HAYE THEN BERLIN-}
+  \bibinfo{volume}{134} (\bibinfo{year}{2001}) \bibinfo{pages}{779--814}.
+%Type = Incollection
+\bibitem[{Brier(2008)}]{brier2008bateson}
+\bibinfo{author}{S.~Brier},
+\newblock \bibinfo{title}{Bateson and peirce on the pattern that connects and
+  the sacred},
+\newblock in: \bibinfo{booktitle}{A Legacy for Living Systems},
+  \bibinfo{publisher}{Springer}, \bibinfo{year}{2008}, pp.
+  \bibinfo{pages}{229--255}.
+%Type = Book
+\bibitem[{Von~Uexk{\"u}ll(1940)}]{von1940bedeutungslehre}
+\bibinfo{author}{J.~Von~Uexk{\"u}ll}, \bibinfo{title}{Bedeutungslehre},
+  \bibinfo{publisher}{Barth}, \bibinfo{year}{1940}.
+%Type = Article
+\bibitem[{Adamatzky(2009{\natexlab{a}})}]{adamatzky2009reaction}
+\bibinfo{author}{A.~Adamatzky},
+\newblock \bibinfo{title}{From reaction-diffusion to physarum computing},
+\newblock \bibinfo{journal}{Natural Computing} \bibinfo{volume}{8}
+  (\bibinfo{year}{2009}{\natexlab{a}}) \bibinfo{pages}{431--447}.
+%Type = Article
+\bibitem[{Adamatzky(2009{\natexlab{b}})}]{adamatzky2009if}
+\bibinfo{author}{A.~Adamatzky},
+\newblock \bibinfo{title}{If bz medium did spanning trees these would be the
+  same trees as physarum built},
+\newblock \bibinfo{journal}{Physics Letters A} \bibinfo{volume}{373}
+  (\bibinfo{year}{2009}{\natexlab{b}}) \bibinfo{pages}{952--956}.
+%Type = Article
+\bibitem[{Mashour and Alkire(2013)}]{mashour2013evolution}
+\bibinfo{author}{G.~A. Mashour}, \bibinfo{author}{M.~T. Alkire},
+\newblock \bibinfo{title}{Evolution of consciousness: Phylogeny, ontogeny, and
+  emergence from general anesthesia},
+\newblock \bibinfo{journal}{Proceedings of the National Academy of Sciences}
+  \bibinfo{volume}{110} (\bibinfo{year}{2013}) \bibinfo{pages}{10357--10364}.
+%Type = Article
+\bibitem[{Barron and Klein(2016)}]{barron2016insects}
+\bibinfo{author}{A.~B. Barron}, \bibinfo{author}{C.~Klein},
+\newblock \bibinfo{title}{What insects can tell us about the origins of
+  consciousness},
+\newblock \bibinfo{journal}{Proceedings of the National Academy of Sciences}
+  \bibinfo{volume}{113} (\bibinfo{year}{2016}) \bibinfo{pages}{4900--4908}.
+%Type = Article
+\bibitem[{Balu{\v{s}}ka et~al.(2016)Balu{\v{s}}ka, Yokawa, Mancuso, and
+  Baverstock}]{baluvska2016understanding}
+\bibinfo{author}{F.~Balu{\v{s}}ka}, \bibinfo{author}{K.~Yokawa},
+  \bibinfo{author}{S.~Mancuso}, \bibinfo{author}{K.~Baverstock},
+\newblock \bibinfo{title}{Understanding of anesthesia--why consciousness is
+  essential for life and not based on genes},
+\newblock \bibinfo{journal}{Communicative \& integrative biology}
+  \bibinfo{volume}{9} (\bibinfo{year}{2016}) \bibinfo{pages}{e1238118}.
+%Type = Article
+\bibitem[{Calvo et~al.(2017)Calvo, Sahi, and Trewavas}]{calvo2017plants}
+\bibinfo{author}{P.~Calvo}, \bibinfo{author}{V.~P. Sahi},
+  \bibinfo{author}{A.~Trewavas},
+\newblock \bibinfo{title}{Are plants sentient?},
+\newblock \bibinfo{journal}{Plant, Cell \& Environment}
+  (\bibinfo{year}{2017}).
+%Type = Article
+\bibitem[{Tsuchiya(2017)}]{tsuchiya2017anesthetic}
+\bibinfo{author}{H.~Tsuchiya},
+\newblock \bibinfo{title}{Anesthetic agents of plant origin: A review of
+  phytochemicals with anesthetic activity},
+\newblock \bibinfo{journal}{Molecules} \bibinfo{volume}{22}
+  (\bibinfo{year}{2017}) \bibinfo{pages}{1369}.
+%Type = Article
+\bibitem[{Griffin and Speck(2004)}]{griffin2004new}
+\bibinfo{author}{D.~R. Griffin}, \bibinfo{author}{G.~B. Speck},
+\newblock \bibinfo{title}{New evidence of animal consciousness},
+\newblock \bibinfo{journal}{Animal cognition} \bibinfo{volume}{7}
+  (\bibinfo{year}{2004}) \bibinfo{pages}{5--18}.
+%Type = Article
+\bibitem[{Trewavas and Balu{\v{s}}ka(2011)}]{trewavas2011ubiquity}
+\bibinfo{author}{A.~J. Trewavas}, \bibinfo{author}{F.~Balu{\v{s}}ka},
+\newblock \bibinfo{title}{The ubiquity of consciousness},
+\newblock \bibinfo{journal}{EMBO reports} \bibinfo{volume}{12}
+  (\bibinfo{year}{2011}) \bibinfo{pages}{1221--1225}.
+%Type = Article
+\bibitem[{Gardiner(2012)}]{gardiner2012insights}
+\bibinfo{author}{J.~Gardiner},
+\newblock \bibinfo{title}{Insights into plant consciousness from neuroscience,
+  physics and mathematics: A role for quasicrystals?},
+\newblock \bibinfo{journal}{Plant signaling \& behavior} \bibinfo{volume}{7}
+  (\bibinfo{year}{2012}) \bibinfo{pages}{1049--1055}.
+%Type = Article
+\bibitem[{Gardiner(2015)}]{gardiner2015subcellular}
+\bibinfo{author}{J.~Gardiner},
+\newblock \bibinfo{title}{Subcellular neuronal quasicrystals: Implications for
+  consciousness},
+\newblock \bibinfo{journal}{Communicative \& integrative biology}
+  \bibinfo{volume}{8} (\bibinfo{year}{2015}) \bibinfo{pages}{e983760}.
+%Type = Article
+\bibitem[{Barlow(2015)}]{barlow2015natural}
+\bibinfo{author}{P.~W. Barlow},
+\newblock \bibinfo{title}{The natural history of consciousness, and the
+  question of whether plants are conscious, in relation to the hameroff-penrose
+  quantum-physical ‘orch or’theory of universal consciousness},
+\newblock \bibinfo{journal}{Communicative \& integrative biology}
+  \bibinfo{volume}{8} (\bibinfo{year}{2015}) \bibinfo{pages}{e1041696}.
+%Type = Article
+\bibitem[{Margulis(2000)}]{margulis2000microbial}
+\bibinfo{author}{L.~Margulis},
+\newblock \bibinfo{title}{Microbial minds},
+\newblock \bibinfo{journal}{Forces of Change. D. Botkin et al., Eds}
+  (\bibinfo{year}{2000}) \bibinfo{pages}{128--129}.
+%Type = Article
+\bibitem[{Margulis(2001)}]{margulis2001conscious}
+\bibinfo{author}{L.~Margulis},
+\newblock \bibinfo{title}{The conscious cell},
+\newblock \bibinfo{journal}{Annals of the New York Academy of Sciences}
+  \bibinfo{volume}{929} (\bibinfo{year}{2001}) \bibinfo{pages}{55--70}.
+%Type = Article
+\bibitem[{Perouansky(2012)}]{perouansky2012quest}
+\bibinfo{author}{M.~Perouansky},
+\newblock \bibinfo{title}{The quest for a unified model of anesthetic actiona
+  century in claude bernard's shadow},
+\newblock \bibinfo{journal}{The Journal of the American Society of
+  Anesthesiologists} \bibinfo{volume}{117} (\bibinfo{year}{2012})
+  \bibinfo{pages}{465--474}.
+%Type = Article
+\bibitem[{Gr{\'e}miaux et~al.(2014)Gr{\'e}miaux, Yokawa, Mancuso, and
+  Balu{\v{s}}ka}]{gremiaux2014plant}
+\bibinfo{author}{A.~Gr{\'e}miaux}, \bibinfo{author}{K.~Yokawa},
+  \bibinfo{author}{S.~Mancuso}, \bibinfo{author}{F.~Balu{\v{s}}ka},
+\newblock \bibinfo{title}{Plant anesthesia supports similarities between
+  animals and plants: Claude bernard’s forgotten studies},
+\newblock \bibinfo{journal}{Plant signaling \& behavior} \bibinfo{volume}{9}
+  (\bibinfo{year}{2014}) \bibinfo{pages}{e27886}.
+%Type = Article
+\bibitem[{Wayne(1994)}]{wayne1994excitability}
+\bibinfo{author}{R.~Wayne},
+\newblock \bibinfo{title}{The excitability of plant cells: with a special
+  emphasis on characean internodal cells},
+\newblock \bibinfo{journal}{The Botanical Review} \bibinfo{volume}{60}
+  (\bibinfo{year}{1994}) \bibinfo{pages}{265--367}.
+%Type = Article
+\bibitem[{Johnson et~al.(2002)Johnson, Wyttenbach, Wayne, and
+  Hoy}]{johnson2002action}
+\bibinfo{author}{B.~R. Johnson}, \bibinfo{author}{R.~A. Wyttenbach},
+  \bibinfo{author}{R.~Wayne}, \bibinfo{author}{R.~R. Hoy},
+\newblock \bibinfo{title}{Action potentials in a giant algal cell: a
+  comparative approach to mechanisms and evolution of excitability},
+\newblock \bibinfo{journal}{Journal of Undergraduate Neuroscience Education}
+  \bibinfo{volume}{1} (\bibinfo{year}{2002}) \bibinfo{pages}{A23}.
+%Type = Article
+\bibitem[{Eckenhoff(2008)}]{eckenhoff2008can}
+\bibinfo{author}{R.~G. Eckenhoff},
+\newblock \bibinfo{title}{Why can all of biology be anesthetized?},
+\newblock \bibinfo{journal}{Anesthesia \& Analgesia} \bibinfo{volume}{107}
+  (\bibinfo{year}{2008}) \bibinfo{pages}{859--861}.
+%Type = Article
+\bibitem[{La~Monaca and Fodale(2012)}]{la2012effects}
+\bibinfo{author}{E.~La~Monaca}, \bibinfo{author}{V.~Fodale},
+\newblock \bibinfo{title}{Effects of anesthetics on mitochondrial signaling and
+  function},
+\newblock \bibinfo{journal}{Current drug safety} \bibinfo{volume}{7}
+  (\bibinfo{year}{2012}) \bibinfo{pages}{126--139}.
+%Type = Article
+\bibitem[{Cook et~al.(2014)Cook, Carvalho, and Damasio}]{cook2014membrane}
+\bibinfo{author}{N.~D. Cook}, \bibinfo{author}{G.~B. Carvalho},
+  \bibinfo{author}{A.~Damasio},
+\newblock \bibinfo{title}{From membrane excitability to metazoan psychology},
+\newblock \bibinfo{journal}{Trends in neurosciences} \bibinfo{volume}{37}
+  (\bibinfo{year}{2014}) \bibinfo{pages}{698--705}.
+%Type = Article
+\bibitem[{Brunet and Arendt(2016)}]{brunet2016damage}
+\bibinfo{author}{T.~Brunet}, \bibinfo{author}{D.~Arendt},
+\newblock \bibinfo{title}{From damage response to action potentials: early
+  evolution of neural and contractile modules in stem eukaryotes},
+\newblock \bibinfo{journal}{Phil. Trans. R. Soc. B} \bibinfo{volume}{371}
+  (\bibinfo{year}{2016}) \bibinfo{pages}{20150043}.
+%Type = Article
+\bibitem[{Masi et~al.(2015)Masi, Ciszak, Santopolo, Frascella, Giovannetti,
+  Marchi, Viti, and Mancuso}]{masi2015electrical}
+\bibinfo{author}{E.~Masi}, \bibinfo{author}{M.~Ciszak},
+  \bibinfo{author}{L.~Santopolo}, \bibinfo{author}{A.~Frascella},
+  \bibinfo{author}{L.~Giovannetti}, \bibinfo{author}{E.~Marchi},
+  \bibinfo{author}{C.~Viti}, \bibinfo{author}{S.~Mancuso},
+\newblock \bibinfo{title}{Electrical spiking in bacterial biofilms},
+\newblock \bibinfo{journal}{Journal of The Royal Society Interface}
+  \bibinfo{volume}{12} (\bibinfo{year}{2015}) \bibinfo{pages}{20141036}.
+%Type = Article
+\bibitem[{Prindle et~al.(2015)Prindle, Liu, Asally, Ly, Garcia-Ojalvo, and
+  S{\"u}el}]{prindle2015ion}
+\bibinfo{author}{A.~Prindle}, \bibinfo{author}{J.~Liu},
+  \bibinfo{author}{M.~Asally}, \bibinfo{author}{S.~Ly},
+  \bibinfo{author}{J.~Garcia-Ojalvo}, \bibinfo{author}{G.~M. S{\"u}el},
+\newblock \bibinfo{title}{Ion channels enable electrical communication in
+  bacterial communities},
+\newblock \bibinfo{journal}{Nature} \bibinfo{volume}{527}
+  (\bibinfo{year}{2015}) \bibinfo{pages}{59--63}.
+%Type = Article
+\bibitem[{Catterall and Zheng(2015)}]{catterall2015deciphering}
+\bibinfo{author}{W.~A. Catterall}, \bibinfo{author}{N.~Zheng},
+\newblock \bibinfo{title}{Deciphering voltage-gated na+ and ca 2+ channels by
+  studying prokaryotic ancestors},
+\newblock \bibinfo{journal}{Trends in biochemical sciences}
+  \bibinfo{volume}{40} (\bibinfo{year}{2015}) \bibinfo{pages}{526--534}.
+%Type = Article
+\bibitem[{Yokawa et~al.(2017)Yokawa, Kagenishi, Pavlovic, Gall, Weiland,
+  Mancuso, and Baluska}]{yokawa2017}
+\bibinfo{author}{K.~Yokawa}, \bibinfo{author}{T.~Kagenishi},
+  \bibinfo{author}{A.~Pavlovic}, \bibinfo{author}{S.~Gall},
+  \bibinfo{author}{M.~Weiland}, \bibinfo{author}{S.~Mancuso},
+  \bibinfo{author}{F.~Baluska},
+\newblock \bibinfo{title}{Anesthetics stop diverse plant organ movements,
+  affect endocytic vesicle recycling, {ROS} homeostasis, and block action
+  potentials in venus flytraps},
+\newblock \bibinfo{journal}{Annals of Botany}  (\bibinfo{year}{2017})
+  \bibinfo{pages}{In press}.
+%Type = Article
+\bibitem[{Hameroff et~al.(2002)Hameroff, Nip, Porter, and
+  Tuszynski}]{hameroff2002conduction}
+\bibinfo{author}{S.~Hameroff}, \bibinfo{author}{A.~Nip},
+  \bibinfo{author}{M.~Porter}, \bibinfo{author}{J.~Tuszynski},
+\newblock \bibinfo{title}{Conduction pathways in microtubules, biological
+  quantum computation, and consciousness},
+\newblock \bibinfo{journal}{Biosystems} \bibinfo{volume}{64}
+  (\bibinfo{year}{2002}) \bibinfo{pages}{149--168}.
+%Type = Article
+\bibitem[{JA~Craddock et~al.(2015)JA~Craddock, R~Hameroff, T~Ayoub,
+  Klobukowski, and A~Tuszynski}]{ja2015anesthetics}
+\bibinfo{author}{T.~JA~Craddock}, \bibinfo{author}{S.~R~Hameroff},
+  \bibinfo{author}{A.~T~Ayoub}, \bibinfo{author}{M.~Klobukowski},
+  \bibinfo{author}{J.~A~Tuszynski},
+\newblock \bibinfo{title}{Anesthetics act in quantum channels in brain
+  microtubules to prevent consciousness},
+\newblock \bibinfo{journal}{Current topics in medicinal chemistry}
+  \bibinfo{volume}{15} (\bibinfo{year}{2015}) \bibinfo{pages}{523--533}.
+%Type = Article
+\bibitem[{Tonello et~al.(2015)Tonello, Cocchi, Gabrielli, and
+  Tuszynski}]{tonello2015possible}
+\bibinfo{author}{L.~Tonello}, \bibinfo{author}{M.~Cocchi},
+  \bibinfo{author}{F.~Gabrielli}, \bibinfo{author}{J.~A. Tuszynski},
+\newblock \bibinfo{title}{On the possible quantum role of serotonin in
+  consciousness},
+\newblock \bibinfo{journal}{Journal of integrative neuroscience}
+  \bibinfo{volume}{14} (\bibinfo{year}{2015}) \bibinfo{pages}{295--308}.
+%Type = Article
+\bibitem[{Craddock et~al.(2017)Craddock, Kurian, Preto, Sahu, Hameroff,
+  Klobukowski, and Tuszynski}]{craddock2017anesthetic}
+\bibinfo{author}{T.~J. Craddock}, \bibinfo{author}{P.~Kurian},
+  \bibinfo{author}{J.~Preto}, \bibinfo{author}{K.~Sahu}, \bibinfo{author}{S.~R.
+  Hameroff}, \bibinfo{author}{M.~Klobukowski}, \bibinfo{author}{J.~A.
+  Tuszynski},
+\newblock \bibinfo{title}{Anesthetic alterations of collective terahertz
+  oscillations in tubulin correlate with clinical potency: Implications for
+  anesthetic action and post-operative cognitive dysfunction},
+\newblock \bibinfo{journal}{Scientific Reports} \bibinfo{volume}{7}
+  (\bibinfo{year}{2017}) \bibinfo{pages}{9877}.
+%Type = Article
+\bibitem[{Tuszy{\'n}ski et~al.(2004)Tuszy{\'n}ski, Portet, Dixon, Luxford, and
+  Cantiello}]{tuszynski2004ionic}
+\bibinfo{author}{J.~Tuszy{\'n}ski}, \bibinfo{author}{S.~Portet},
+  \bibinfo{author}{J.~Dixon}, \bibinfo{author}{C.~Luxford},
+  \bibinfo{author}{H.~Cantiello},
+\newblock \bibinfo{title}{Ionic wave propagation along actin filaments},
+\newblock \bibinfo{journal}{Biophysical journal} \bibinfo{volume}{86}
+  (\bibinfo{year}{2004}) \bibinfo{pages}{1890--1903}.
+%Type = Article
+\bibitem[{Iglesias and Devreotes(2012)}]{iglesias2012biased}
+\bibinfo{author}{P.~A. Iglesias}, \bibinfo{author}{P.~N. Devreotes},
+\newblock \bibinfo{title}{Biased excitable networks: how cells direct motion in
+  response to gradients},
+\newblock \bibinfo{journal}{Current opinion in cell biology}
+  \bibinfo{volume}{24} (\bibinfo{year}{2012}) \bibinfo{pages}{245--253}.
+%Type = Article
+\bibitem[{Tang et~al.(2014)Tang, Wang, Shi, Iglesias, Devreotes, and
+  Huang}]{tang2014evolutionarily}
+\bibinfo{author}{M.~Tang}, \bibinfo{author}{M.~Wang}, \bibinfo{author}{C.~Shi},
+  \bibinfo{author}{P.~A. Iglesias}, \bibinfo{author}{P.~N. Devreotes},
+  \bibinfo{author}{C.-H. Huang},
+\newblock \bibinfo{title}{Evolutionarily conserved coupling of adaptive and
+  excitable networks mediates eukaryotic chemotaxis},
+\newblock \bibinfo{journal}{Nature communications} \bibinfo{volume}{5}
+  (\bibinfo{year}{2014}) \bibinfo{pages}{5175}.
+%Type = Article
+\bibitem[{van Haastert et~al.(2017)van Haastert, Keizer-Gunnink, and
+  Kortholt}]{van2017coupled}
+\bibinfo{author}{P.~J. van Haastert}, \bibinfo{author}{I.~Keizer-Gunnink},
+  \bibinfo{author}{A.~Kortholt},
+\newblock \bibinfo{title}{Coupled excitable ras and f-actin activation mediates
+  spontaneous pseudopod formation and directed cell movement},
+\newblock \bibinfo{journal}{Molecular Biology of the Cell} \bibinfo{volume}{28}
+  (\bibinfo{year}{2017}) \bibinfo{pages}{922--934}.
+%Type = Article
+\bibitem[{Morrow and Parton(2005)}]{morrow2005flotillins}
+\bibinfo{author}{I.~C. Morrow}, \bibinfo{author}{R.~G. Parton},
+\newblock \bibinfo{title}{Flotillins and the phb domain protein family: rafts,
+  worms and anaesthetics},
+\newblock \bibinfo{journal}{Traffic} \bibinfo{volume}{6} (\bibinfo{year}{2005})
+  \bibinfo{pages}{725--740}.
+%Type = Article
+\bibitem[{Tsuchiya et~al.(2010)Tsuchiya, Ueno, Mizogami, and
+  Takakura}]{tsuchiya2010local}
+\bibinfo{author}{H.~Tsuchiya}, \bibinfo{author}{T.~Ueno},
+  \bibinfo{author}{M.~Mizogami}, \bibinfo{author}{K.~Takakura},
+\newblock \bibinfo{title}{Do local anesthetics interact preferentially with
+  membrane lipid rafts? comparative interactivities with raft-like membranes},
+\newblock \bibinfo{journal}{Journal of anesthesia} \bibinfo{volume}{24}
+  (\bibinfo{year}{2010}) \bibinfo{pages}{639--642}.
+%Type = Article
+\bibitem[{Bandeiras et~al.(2013)Bandeiras, Serro, Luzyanin, Fernandes, and
+  Saramago}]{bandeiras2013anesthetics}
+\bibinfo{author}{C.~Bandeiras}, \bibinfo{author}{A.~P. Serro},
+  \bibinfo{author}{K.~Luzyanin}, \bibinfo{author}{A.~Fernandes},
+  \bibinfo{author}{B.~Saramago},
+\newblock \bibinfo{title}{Anesthetics interacting with lipid rafts},
+\newblock \bibinfo{journal}{European Journal of Pharmaceutical Sciences}
+  \bibinfo{volume}{48} (\bibinfo{year}{2013}) \bibinfo{pages}{153--165}.
+%Type = Article
+\bibitem[{Weinrich and Worcester(2013)}]{weinrich2013xenon}
+\bibinfo{author}{M.~Weinrich}, \bibinfo{author}{D.~L. Worcester},
+\newblock \bibinfo{title}{Xenon and other volatile anesthetics change domain
+  structure in model lipid raft membranes},
+\newblock \bibinfo{journal}{The Journal of Physical Chemistry B}
+  \bibinfo{volume}{117} (\bibinfo{year}{2013}) \bibinfo{pages}{16141--16147}.
+%Type = Inbook
+\bibitem[{Vallverd{\'u} and Talanov(2017)}]{vallverdu}
+\bibinfo{author}{J.~Vallverd{\'u}}, \bibinfo{author}{M.~Talanov},
+  \bibinfo{title}{Naturalizing Consciousness Emergence for AI Implementation
+  Purposes: A Guide to Multilayered Management Systems},
+  \bibinfo{publisher}{IGI Global}, pp. \bibinfo{pages}{24--40}.
+%Type = Book
+\bibitem[{Llin{\'a}s(2001)}]{llinas2001vortex}
+\bibinfo{author}{R.~R. Llin{\'a}s}, \bibinfo{title}{I of the vortex: From
+  neurons to self}, \bibinfo{publisher}{MIT press Cambridge, MA},
+  \bibinfo{year}{2001}.
+%Type = Article
+\bibitem[{Llin{\'a}s(1990)}]{llinas1990intrinsic}
+\bibinfo{author}{R.~R. Llin{\'a}s},
+\newblock \bibinfo{title}{Intrinsic electrical properties of mammalian neurons
+  and cns function},
+\newblock \bibinfo{journal}{Fidia Research Foundation Neuroscience Award
+  Lectures} \bibinfo{volume}{4} (\bibinfo{year}{1990}) \bibinfo{pages}{1--10}.
+%Type = Article
+\bibitem[{Llin{\'a}s(2014)}]{llinas2014intrinsic}
+\bibinfo{author}{R.~R. Llin{\'a}s},
+\newblock \bibinfo{title}{Intrinsic electrical properties of mammalian neurons
+  and cns function: a historical perspective},
+\newblock \bibinfo{journal}{Frontiers in cellular neuroscience}
+  \bibinfo{volume}{8} (\bibinfo{year}{2014}).
+%Type = Article
+\bibitem[{Tononi(2016)}]{tononi2016}
+\bibinfo{author}{G.~Tononi},
+\newblock \bibinfo{title}{Consciousness as integrated information: a
+  provisional manifesto},
+\newblock \bibinfo{journal}{The Biological Bulletin}  (\bibinfo{year}{2016}).
+%Type = Article
+\bibitem[{Thagard and Stewart(2014)}]{thagard2014}
+\bibinfo{author}{P.~Thagard}, \bibinfo{author}{T.~C. Stewart},
+\newblock \bibinfo{title}{Two theories of consciousness: Semantic pointer
+  competition vs. information integration},
+\newblock \bibinfo{journal}{Consciousness and Cognition} \bibinfo{volume}{30}
+  (\bibinfo{year}{2014}) \bibinfo{pages}{73--90}.
+%Type = Book
+\bibitem[{Vallverd{\'u}(2015)}]{vallverdu2015bayesians}
+\bibinfo{author}{J.~Vallverd{\'u}}, \bibinfo{title}{Bayesians Versus
+  Frequentists: A Philosophical Debate on Statistical Reasoning},
+  \bibinfo{publisher}{Springer}, \bibinfo{year}{2015}.
+%Type = Article
+\bibitem[{Gunji et~al.(2017)Gunji, Minoura, Kojima, and Horry}]{gunji2017}
+\bibinfo{author}{Y.-P. Gunji}, \bibinfo{author}{M.~Minoura},
+  \bibinfo{author}{K.~Kojima}, \bibinfo{author}{Y.~Horry},
+\newblock \bibinfo{title}{Free will in bayesian and inverse bayesian
+  inference-driven endo-consciousness},
+\newblock \bibinfo{journal}{Simeonov, PL, Gare, A., Matsuno, K., Igamberdiev,
+  A., Hankey, A.(Eds.)}  (\bibinfo{year}{2017}).
+%Type = Article
+\bibitem[{Kolmogorov(1968)}]{kolmogorov1968logical}
+\bibinfo{author}{A.~Kolmogorov},
+\newblock \bibinfo{title}{Logical basis for information theory and probability
+  theory},
+\newblock \bibinfo{journal}{IEEE Transactions on Information Theory}
+  \bibinfo{volume}{14} (\bibinfo{year}{1968}) \bibinfo{pages}{662--664}.
+%Type = Article
+\bibitem[{Sch{\"o}n et~al.(2014)Sch{\"o}n, Stetter, Tom{\'e}, Puntonet, and
+  Lang}]{schon2014physarum}
+\bibinfo{author}{T.~Sch{\"o}n}, \bibinfo{author}{M.~Stetter},
+  \bibinfo{author}{A.~M. Tom{\'e}}, \bibinfo{author}{C.~G. Puntonet},
+  \bibinfo{author}{E.~W. Lang},
+\newblock \bibinfo{title}{Physarum learner: A bio-inspired way of learning
+  structure from data},
+\newblock \bibinfo{journal}{Expert Systems with Applications}
+  \bibinfo{volume}{41} (\bibinfo{year}{2014}) \bibinfo{pages}{5353--5370}.
+%Type = Article
+\bibitem[{Miyaji and Ohnishi(2008)}]{miyaji2008physarum}
+\bibinfo{author}{T.~Miyaji}, \bibinfo{author}{I.~Ohnishi},
+\newblock \bibinfo{title}{Physarum can solve the shortest path problem on
+  riemannian surface mathematically rigourously},
+\newblock \bibinfo{journal}{International Journal of Pure and Applied
+  Mathematics} \bibinfo{volume}{47} (\bibinfo{year}{2008})
+  \bibinfo{pages}{353--369}.
+%Type = Book
+\bibitem[{Morgan(1903)}]{morgan1903introduction}
+\bibinfo{author}{C.~L. Morgan}, \bibinfo{title}{An introduction to comparative
+  psychology}, \bibinfo{publisher}{W. Scott, limited}, \bibinfo{year}{1903}.
+%Type = Article
+\bibitem[{Kolmogorov and Uspenskii(1958)}]{kolmogorov1958definition}
+\bibinfo{author}{A.~N. Kolmogorov}, \bibinfo{author}{V.~A. Uspenskii},
+\newblock \bibinfo{title}{On the definition of an algorithm},
+\newblock \bibinfo{journal}{Uspekhi Matematicheskikh Nauk} \bibinfo{volume}{13}
+  (\bibinfo{year}{1958}) \bibinfo{pages}{3--28}.
+%Type = Article
+\bibitem[{Oizumi et~al.(2014)Oizumi, Albantakis, and
+  Tononi}]{oizumi2014phenomenology}
+\bibinfo{author}{M.~Oizumi}, \bibinfo{author}{L.~Albantakis},
+  \bibinfo{author}{G.~Tononi},
+\newblock \bibinfo{title}{From the phenomenology to the mechanisms of
+  consciousness: integrated information theory 3.0},
+\newblock \bibinfo{journal}{PLoS computational biology} \bibinfo{volume}{10}
+  (\bibinfo{year}{2014}) \bibinfo{pages}{e1003588}.
+%Type = Article
+\bibitem[{Maguire et~al.(2016)Maguire, Moser, and R.}]{maguire}
+\bibinfo{author}{P.~Maguire}, \bibinfo{author}{P.~Moser},
+  \bibinfo{author}{M.~R.},
+\newblock \bibinfo{title}{Understanding consciousness as data compression},
+\newblock \bibinfo{journal}{Journal of Cognitive Science} \bibinfo{volume}{17}
+  (\bibinfo{year}{2016}) \bibinfo{pages}{63--94}.
+%Type = Incollection
+\bibitem[{Gauvrit et~al.(2017)Gauvrit, Zenil, and Tegn\'er}]{gauvritzenil}
+\bibinfo{author}{N.~Gauvrit}, \bibinfo{author}{H.~Zenil},
+  \bibinfo{author}{J.~Tegn\'er},
+\newblock \bibinfo{title}{The information-theoretic and algorithmic approach to
+  human, animal and artificial cognition},
+\newblock in: \bibinfo{editor}{G.~Dodig-Crnkovic},
+  \bibinfo{editor}{R.~Giovagnoli} (Eds.), \bibinfo{booktitle}{Representation
+  and reality : Humans, animals and machines}, \bibinfo{publisher}{Springer},
+  \bibinfo{year}{2017}, pp. \bibinfo{pages}{117--139}.
+%Type = Article
+\bibitem[{Zenil and Marshall(2016)}]{zenilmarshall}
+\bibinfo{author}{H.~Zenil}, \bibinfo{author}{J.~Marshall},
+\newblock \bibinfo{title}{Some aspects of computation essential to evolution
+  and life},
+\newblock \bibinfo{journal}{Ubiquity} \bibinfo{volume}{2013}
+  (\bibinfo{year}{2016}) \bibinfo{pages}{1--16}.
+%Type = Article
+\bibitem[{Hernández-Orozco et~al.(2017)Hernández-Orozco, Zenil, and
+  Kiani}]{algoevo}
+\bibinfo{author}{S.~Hernández-Orozco}, \bibinfo{author}{H.~Zenil},
+  \bibinfo{author}{N.~Kiani},
+\newblock \bibinfo{title}{Algorithmically probable mutations reproduce aspects
+  of evolution such as convergence rate, genetic memory, modularity, diversity
+  explosions, and mass extinction},
+\newblock \bibinfo{journal}{arXiv:1709.00268} \bibinfo{volume}{[cs.NE]}
+  (\bibinfo{year}{2017}).
+%Type = Article
+\bibitem[{Zenil et~al.(2015)Zenil, Marshall, and
+  Tegn\'er}]{zenilmarshalltegner}
+\bibinfo{author}{H.~Zenil}, \bibinfo{author}{J.~Marshall},
+  \bibinfo{author}{J.~Tegn\'er},
+\newblock \bibinfo{title}{Approximations of algorithmic and structural
+  complexity validate cognitive-behavioural experimental results},
+\newblock \bibinfo{journal}{arXiv:1509.06338} \bibinfo{volume}{[q-bio.QM]}
+  (\bibinfo{year}{2015}).
+%Type = Inproceedings
+\bibitem[{Chekaf et~al.(2015)Chekaf, Gauvrit, Guida, and
+  Mathy}]{Chekaf2015ChunkingIW}
+\bibinfo{author}{M.~Chekaf}, \bibinfo{author}{N.~Gauvrit},
+  \bibinfo{author}{A.~Guida}, \bibinfo{author}{F.~Mathy},
+\newblock \bibinfo{title}{Chunking in working memory and its relationship to
+  intelligence},
+\newblock in: \bibinfo{booktitle}{CogSci}.
+%Type = Article
+\bibitem[{Gauvrit and Mathy(2017)}]{chunking2}
+\bibinfo{author}{N.~Gauvrit}, \bibinfo{author}{F.~Mathy},
+\newblock \bibinfo{title}{Mathematical transcription of the ‘time-based
+  resource sharing’ theory of working memory},
+\newblock \bibinfo{journal}{British Journal of Mathematical and Statistical
+  Psycology} \bibinfo{volume}{online} (\bibinfo{year}{2017}).
+%Type = Article
+\bibitem[{Gauvrit et~al.(2014)Gauvrit, Zenil, Delahaye, and
+  Soler-Toscano}]{gauvritprimer}
+\bibinfo{author}{N.~Gauvrit}, \bibinfo{author}{H.~Zenil},
+  \bibinfo{author}{J.-P. Delahaye}, \bibinfo{author}{F.~Soler-Toscano},
+\newblock \bibinfo{title}{Algorithmic complexity for short binary strings
+  applied to psychology: a primer},
+\newblock \bibinfo{journal}{Behavior Research Methods} \bibinfo{volume}{46}
+  (\bibinfo{year}{2014}) \bibinfo{pages}{732--744}.
+%Type = Article
+\bibitem[{Gauvrit et~al.(2016)Gauvrit, Singmann, Soler-Toscano, and
+  Zenil}]{gauvritfriendly}
+\bibinfo{author}{N.~Gauvrit}, \bibinfo{author}{H.~Singmann},
+  \bibinfo{author}{F.~Soler-Toscano}, \bibinfo{author}{H.~Zenil},
+\newblock \bibinfo{title}{Algorithmic complexity for psychology: a
+  user-friendly implementation of the coding theorem method},
+\newblock \bibinfo{journal}{Behavior Research Methods} \bibinfo{volume}{48}
+  (\bibinfo{year}{2016}) \bibinfo{pages}{314--329}.
+%Type = Article
+\bibitem[{Gauvrit et~al.(2014)Gauvrit, Soler-Toscano, and
+  Zenil}]{gauvritcognition}
+\bibinfo{author}{N.~Gauvrit}, \bibinfo{author}{F.~Soler-Toscano},
+  \bibinfo{author}{H.~Zenil},
+\newblock \bibinfo{title}{Natural scene statistics mediate the perception of
+  image complexity},
+\newblock \bibinfo{journal}{Behavior Research Methods} \bibinfo{volume}{22}
+  (\bibinfo{year}{2014}) \bibinfo{pages}{1084--1091}.
+%Type = Article
+\bibitem[{Zenil et~al.(2012)Zenil, Gershenson, Marshall, and
+  Rosenblueth}]{zenilentropy}
+\bibinfo{author}{H.~Zenil}, \bibinfo{author}{C.~Gershenson},
+  \bibinfo{author}{J.~Marshall}, \bibinfo{author}{D.~Rosenblueth},
+\newblock \bibinfo{title}{Life as thermodynamic evidence of algorithmic
+  structure in natural environments},
+\newblock \bibinfo{journal}{Entropy} \bibinfo{volume}{14}
+  (\bibinfo{year}{2012}) \bibinfo{pages}{2173--2191}.
+%Type = Article
+\bibitem[{Casali et~al.(2013)Casali, Gosseries, Rosanova, Boly, S.~Sarasso,
+  Casarotto, M.-A.~Bruno, Tononi, and Massimini}]{casali}
+\bibinfo{author}{A.~Casali}, \bibinfo{author}{O.~Gosseries},
+  \bibinfo{author}{M.~Rosanova}, \bibinfo{author}{M.~Boly},
+  \bibinfo{author}{K.~C. S.~Sarasso}, \bibinfo{author}{S.~Casarotto},
+  \bibinfo{author}{S.~L. M.-A.~Bruno}, \bibinfo{author}{G.~Tononi},
+  \bibinfo{author}{M.~Massimini},
+\newblock \bibinfo{title}{A theoretically based index of consciousness
+  independent of sensory processing and behavior},
+\newblock \bibinfo{journal}{Science Translational Medicine} \bibinfo{volume}{5}
+  (\bibinfo{year}{2013}) \bibinfo{pages}{198ra105}.
+%Type = Article
+\bibitem[{Zenil et~al.(2017)Zenil, Kiani, and Tegn\'er}]{zenilphysrev}
+\bibinfo{author}{H.~Zenil}, \bibinfo{author}{N.~Kiani},
+  \bibinfo{author}{J.~Tegn\'er},
+\newblock \bibinfo{title}{Low algorithmic complexity entropy-deceiving graphs},
+\newblock \bibinfo{journal}{Physics Reviews E} \bibinfo{volume}{96}
+  (\bibinfo{year}{2017}).
+%Type = Incollection
+\bibitem[{Zenil(2017)}]{zenil}
+\bibinfo{author}{H.~Zenil},
+\newblock \bibinfo{title}{Cognition and the algorithmic nature of the mind},
+\newblock in: \bibinfo{editor}{R.~A. Meyers} (Ed.), \bibinfo{booktitle}{2nd.
+  Edition of the Springer Encyclopedia of Complexity and Systems Science},
+  \bibinfo{publisher}{Springer}, \bibinfo{year}{2017}.
+%Type = Article
+\bibitem[{Seifriz(1941)}]{seifriz1941theory}
+\bibinfo{author}{W.~Seifriz},
+\newblock \bibinfo{title}{A theory of anesthesia based on protoplasmic
+  behavior},
+\newblock \bibinfo{journal}{Anesthesiology: The Journal of the American Society
+  of Anesthesiologists} \bibinfo{volume}{2} (\bibinfo{year}{1941})
+  \bibinfo{pages}{300--309}.
+
+\end{thebibliography}

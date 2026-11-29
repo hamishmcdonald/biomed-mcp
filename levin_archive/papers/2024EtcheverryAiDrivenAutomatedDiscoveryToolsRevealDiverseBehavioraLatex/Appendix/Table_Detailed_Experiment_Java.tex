@@ -1,0 +1,91 @@
+\begin{table*}[!htbp]
+    \centering
+\caption{Comparing patch generation capabilities of the 2 AVR tools and 2 APR tools with respect to \textsc{Vul4J}}
+    \label{tab: Detailed Experiment Java}
+    \resizebox{!}{0.475\textheight}{
+    \begin{tabular}{|c|c|c|c|c|c|c|c|}
+    \hline
+        \multicolumn{4}{|c|}{\bf Vulnerable program}& \multicolumn{2}{c|}{\bf AVR} &\multicolumn{2}{c|}{\bf APR} \\ \hline
+        ID & CVE ID & CWE ID & Compilable & Seader\cite{zhang2022Seader} & SeqTrans\cite{chi2023seqtrans} & ThinkRepair\cite{yin2024thinkrepair} & SRepair\cite{xiang2024srepair} \\ \hline
+        VUL4J-1 & CVE-2017-18349 & CWE-20 & \ding{52} & -- & -- & 50/19/0/0 & 50/33/0/0 \\ \hline
+        VUL4J-2 & CVE-2017-5662 & CWE-611 & \ding{52} & -- & -- & -- & 50/22/11/0 \\ \hline
+        VUL4J-3 & CVE-2015-0263 & Not Mapping & \ding{56} & -- & -- & -- & -- \\ \hline
+        VUL4J-4 & CVE-2015-0264 & Not Mapping & \ding{56} & -- & -- & -- & -- \\ \hline
+        VUL4J-5 & APACHE-COMMONS-001 & Not Mapping & \ding{52} & 1/0/0/0 & -- & 50/45/6/5 & 50/23/2/0 \\ \hline
+        VUL4J-6 & CVE-2018-1324 & CWE-835 & \ding{52} & 1/0/0/0 & 50/0/0/0 & 50/22/6/1 & 40/37/6/6 \\ \hline
+        VUL4J-7 & CVE-2018-11771 & CWE-835 & \ding{52} & 1/0/0/0 & -- & 50/49/0/0 & 50/50/0/0 \\ \hline
+        VUL4J-8 & CVE-2019-12402 & CWE-835 & \ding{52} & 1/0/0/0 & -- & 50/42/1/0 & 50/32/1/0 \\ \hline
+        VUL4J-9 & CVE-2020-1953 & Not Mapping & \ding{52} & -- & -- & -- & 43/9/7/0 \\ \hline
+        VUL4J-10 & CVE-2013-2186 & CWE-20 & \ding{52} & -- & -- & 50/32/0/0 & 47/27/0/0 \\ \hline
+        VUL4J-11 & CVE-2014-0050 & CWE-264 & \ding{52} & -- & -- & -- & 50/17/8/0 \\ \hline
+        VUL4J-12 & CVE-2018-17202 & CWE-835 & \ding{52} & -- & -- & 47/47/22/0 & 49/38/26/3 \\ \hline
+        VUL4J-13 & CVE-2018-17201 & CWE-835 & \ding{52} & -- & -- & 50/33/7/0 & 43/30/2/0 \\ \hline
+        VUL4J-14 & CVE-2021-29425 & CWE-20 & \ding{52} & -- & -- & -- & 50/41/0/0 \\ \hline
+        VUL4J-15 & CVE-2016-8739 & CWE-611 & \ding{56} & -- & -- & -- & -- \\ \hline
+        VUL4J-16 & CVE-2015-5253 & CWE-264 & \ding{56} & -- & -- & -- & -- \\ \hline
+        VUL4J-17 & HTTPCLIENT-1803 & Not Mapping & \ding{52} & -- & -- & 50/49/0/0 & 40/36/0/0 \\ \hline
+        VUL4J-18 & CVE-2019-0225 & CWE-22 & \ding{52} & -- & -- & 50/0/0/0 & 39/39/18/0 \\ \hline
+        VUL4J-19 & PDFBOX-3341 & Not Mapping & \ding{52} & -- & -- & 50/3/0/0 & 50/43/0/0 \\ \hline
+        VUL4J-20 & CVE-2018-11797 & Not Mapping & \ding{52} & -- & -- & 50/0/0/0 & 45/39/6/2 \\ \hline
+        VUL4J-21 & CVE-2014-8152 & CWE-254 & \ding{52} & 1/0/0/0 & -- & -- & 49/6/0/0 \\ \hline
+        VUL4J-22 & CVE-2016-6802 & CWE-284 & \ding{52} & -- & -- & 50/3/0/0 & 50/47/0/0 \\ \hline
+        VUL4J-23 & CVE-2016-5394 & CWE-79 & \ding{52} & -- & -- & -- & 50/45/0/0 \\ \hline
+        VUL4J-24 & CVE-2016-6798 & CWE-611 & \ding{52} & -- & -- & -- & 50/26/0/0 \\ \hline
+        VUL4J-25 & CVE-2017-15717 & CWE-79 & \ding{52} & -- & -- & -- & 50/26/0/0 \\ \hline
+        VUL4J-26 & CVE-2016-4465 & CWE-20 & \ding{52} & -- & -- & 50/50/1/1 & 49/35/0/0 \\ \hline
+        VUL4J-27 & CVE-2014-0112 & CWE-264 & \ding{52} & -- & -- & -- & 49/43/33/0 \\ \hline
+        VUL4J-28 & CVE-2014-0113 & CWE-264 & \ding{52} & -- & -- & -- & 47/0/0/0 \\ \hline
+        VUL4J-29 & CVE-2014-0116 & CWE-264 & \ding{52} & -- & -- & -- & 49/42/0/0 \\ \hline
+        VUL4J-30 & CVE-2016-8738 & CWE-20 & \ding{52} & -- & 50/0/0/0 & 50/44/1/0 & 50/45/0/0 \\ \hline
+        VUL4J-31 & CVE-2016-4436 & Not Mapping & \ding{52} & -- & -- & -- & 50/35/0/0 \\ \hline
+        VUL4J-32 & CVE-2015-1831 & Not Mapping & \ding{52} & -- & -- & -- & -- \\ \hline
+        VUL4J-33 & CVE-2016-3081 & CWE-77 & \ding{52} & -- & -- & -- & 49/28/0/0 \\ \hline
+        VUL4J-34 & CVE-2016-2162 & CWE-79 & \ding{52} & -- & -- & -- & 35/30/0/0 \\ \hline
+        VUL4J-35 & CVE-2014-7809 & CWE-352 & \ding{52} & -- & 50/0/0/0 & -- & -- \\ \hline
+        VUL4J-36 & CVE-2018-8017 & CWE-835 & \ding{52} & -- & -- & -- & -- \\ \hline
+        VUL4J-37 & CVE-2015-8581 & CWE-502 & \ding{56} & -- & -- & -- & -- \\ \hline
+        VUL4J-38 & CVE-2014-4172 & CWE-74 & \ding{52} & -- & -- & -- & 47/37/27/0 \\ \hline
+        VUL4J-39 & CVE-2018-1192 & CWE-200 & \ding{56} & -- & -- & -- & -- \\ \hline
+        VUL4J-40 & CVE-2019-3775 & CWE-287 & \ding{52} & -- & -- & 50/18/0/0 & 38/29/0/0 \\ \hline
+        VUL4J-41 & CVE-2018-1002200 & CWE-22 & \ding{52} & -- & -- & 50/37/0/0 & 50/46/0/0 \\ \hline
+        VUL4J-42 & CVE-2017-1000487 & CWE-78 & \ding{52} & -- & -- & -- & 49/0/0/0 \\ \hline
+        VUL4J-43 & CVE-2018-20227 & CWE-22 & \ding{52} & -- & -- & -- & 36/21/2/0 \\ \hline
+        VUL4J-44 & CVE-2013-5960 & CWE-310 & \ding{52} & 1/0/0/0 & -- & -- & 50/32/6/0 \\ \hline
+        VUL4J-45 & CVE-2018-1000854 & CWE-74 & \ding{52} & -- & -- & -- & 50/46/0/0 \\ \hline
+        VUL4J-46 & CVE-2016-3720 & Not Mapping & \ding{52} & -- & -- & 50/49/0/0 & 50/30/17/14 \\ \hline
+        VUL4J-47 & CVE-2016-7051 & CWE-611 & \ding{52} & -- & -- & 50/40/12/1 & 48/41/22/16 \\ \hline
+        VUL4J-48 & CVE-2018-1000531 & CWE-20 & \ding{52} & 1/0/0/0 & -- & 47/40/0/0 & 37/34/2/0 \\ \hline
+        VUL4J-49 & CVE-2018-1000125 & CWE-20 & \ding{52} & 1/0/0/0 & -- & -- & -- \\ \hline
+        VUL4J-50 & CVE-2013-4378 & CWE-79 & \ding{52} & -- & 50/1/1/1 & 25/24/19/19 & 50/33/26/3 \\ \hline
+        VUL4J-51 & CVE-2018-1000054 & CWE-918 & \ding{56} & -- & -- & -- & -- \\ \hline
+        VUL4J-52 & CVE-2018-1000865 & CWE-269 & \ding{52} & -- & -- & 50/36/0/0 & 50/11/0/0 \\ \hline
+        VUL4J-53 & CVE-2018-1999044 & CWE-835 & \ding{52} & -- & -- & 50/0/0/0 & 34/11/9/8 \\ \hline
+        VUL4J-54 & CVE-2017-1000355 & CWE-502 & \ding{56} & -- & -- & -- & -- \\ \hline
+        VUL4J-55 & CVE-2018-1000864 & CWE-835 & \ding{52} & -- & -- & 50/4/0/0 & 50/34/0/0 \\ \hline
+        VUL4J-56 & CVE-2018-1000056 & CWE-918 & \ding{52} & -- & -- & -- & 50/18/1/0 \\ \hline
+        VUL4J-57 & CVE-2018-1000089 & CWE-532 & \ding{52} & -- & -- & -- & 50/12/0/0 \\ \hline
+        VUL4J-58 & CVE-2018-1000111 & CWE-863 & \ding{52} & -- & -- & -- & 50/24/0/0 \\ \hline
+        VUL4J-59 & CVE-2015-6748 & CWE-79 & \ding{52} & -- & -- & 50/37/4/3 & 47/38/2/2 \\ \hline
+        VUL4J-60 & CVE-2016-10006 & CWE-79 & \ding{52} & -- & -- & 50/44/0/0 & 50/40/0/0 \\ \hline
+        VUL4J-61 & CVE-2018-1000820 & CWE-611 & \ding{52} & -- & -- & 50/37/0/0 & 50/0/0/0 \\ \hline
+        VUL4J-62 & CVE-2018-18389 & CWE-287 & \ding{52} & -- & -- & 50/1/0/0 & 47/0/0/0 \\ \hline
+        VUL4J-63 & CVE-2018-1000615 & Not Mapping & \ding{52} & -- & -- & 50/0/0/0 & 50/33/1/0 \\ \hline
+        VUL4J-64 & CVE-2018-20157 & CWE-611 & \ding{52} & -- & -- & 50/8/0/0 & 49/31/20/0 \\ \hline
+        VUL4J-65 & CVE-2018-19859 & CWE-22 & \ding{52} & -- & -- & 50/2/0/0 & 39/32/16/0 \\ \hline
+        VUL4J-66 & CVE-2020-1695 & CWE-20 & \ding{52} & -- & -- & 50/0/0/0 & 50/50/0/0 \\ \hline
+        VUL4J-67 & CVE-2018-1274 & CWE-770 & \ding{52} & -- & -- & -- & 48/25/0/0 \\ \hline
+        VUL4J-68 & CVE-2017-8046 & CWE-20 & \ding{52} & -- & -- & -- & 50/24/0/0 \\ \hline
+        VUL4J-69 & CVE-2016-9878 & CWE-22 & \ding{52} & -- & -- & 50/44/0/0 & 50/40/1/0 \\ \hline
+        VUL4J-70 & CVE-2018-15756 & Not Mapping & \ding{52} & -- & -- & -- & 50/35/0/0 \\ \hline
+        VUL4J-71 & CVE-2018-1272 & Not Mapping & \ding{52} & -- & 50/0/0/0 & -- & -- \\ \hline
+        VUL4J-72 & CVE-2018-15801 & CWE-345 & \ding{56} & -- & -- & -- & -- \\ \hline
+        VUL4J-73 & CVE-2019-11272 & CWE-522 & \ding{56} & -- & -- & -- & -- \\ \hline
+        VUL4J-74 & CVE-2019-3795 & CWE-332 & \ding{56} & -- & -- & -- & -- \\ \hline
+        VUL4J-75 & CVE-2016-4977 & CWE-19 & \ding{52} & -- & -- & -- & 50/6/0/0 \\ \hline
+        VUL4J-76 & CVE-2018-1000850 & CWE-22 & \ding{52} & -- & -- & -- & 48/29/0/0 \\ \hline
+        VUL4J-77 & CVE-2017-1000207 & CWE-502 & \ding{52} & -- & -- & -- & 29/6/1/1 \\ \hline
+        VUL4J-78 & CVE-2019-10173 & CWE-502 & \ding{52} & -- & -- & -- & 48/42/0/0 \\ \hline
+        VUL4J-79 & CVE-2018-1002201 & CWE-22 & \ding{52} & -- & -- & -- & 46/41/0/0 \\ \hline
+    \end{tabular}
+    }
+\end{table*}

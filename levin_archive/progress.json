@@ -1,0 +1,342 @@
+{
+  "updated": "2026-11-20T17:34:47",
+  "total_entries": 540,
+  "status_counts": {
+    "paywalled": 19,
+    "markdown": 10,
+    "latex": 8,
+    "pdf": 12,
+    "xml": 12,
+    "pending": 479
+  },
+  "obtained_count": 42,
+  "obtained_by_format": {
+    "markdown": 10,
+    "latex": 8,
+    "pdf": 12,
+    "xml": 12
+  },
+  "by_year": {
+    "unknown": {
+      "pending": 2
+    },
+    "2026": {
+      "paywalled": 8,
+      "markdown": 2,
+      "latex": 6,
+      "pdf": 6,
+      "xml": 3,
+      "pending": 3
+    },
+    "2025": {
+      "pdf": 6,
+      "paywalled": 11,
+      "markdown": 8,
+      "xml": 9,
+      "latex": 2,
+      "pending": 2
+    },
+    "2024": {
+      "pending": 32
+    },
+    "2023": {
+      "pending": 36
+    },
+    "2022": {
+      "pending": 33
+    },
+    "2021": {
+      "pending": 36
+    },
+    "2020": {
+      "pending": 50
+    },
+    "2019": {
+      "pending": 33
+    },
+    "2018": {
+      "pending": 27
+    },
+    "2017": {
+      "pending": 24
+    },
+    "2016": {
+      "pending": 25
+    },
+    "2015": {
+      "pending": 19
+    },
+    "2014": {
+      "pending": 16
+    },
+    "2013": {
+      "pending": 23
+    },
+    "2012": {
+      "pending": 17
+    },
+    "2011": {
+      "pending": 9
+    },
+    "2010": {
+      "pending": 8
+    },
+    "2009": {
+      "pending": 10
+    },
+    "2008": {
+      "pending": 10
+    },
+    "2007": {
+      "pending": 10
+    },
+    "2006": {
+      "pending": 8
+    },
+    "2005": {
+      "pending": 9
+    },
+    "2004": {
+      "pending": 3
+    },
+    "2003": {
+      "pending": 3
+    },
+    "2002": {
+      "pending": 4
+    },
+    "2001": {
+      "pending": 2
+    },
+    "2000": {
+      "pending": 1
+    },
+    "1999": {
+      "pending": 4
+    },
+    "1998": {
+      "pending": 6
+    },
+    "1997": {
+      "pending": 4
+    },
+    "1996": {
+      "pending": 1
+    },
+    "1995": {
+      "pending": 5
+    },
+    "1994": {
+      "pending": 2
+    },
+    "1993": {
+      "pending": 1
+    },
+    "1985": {
+      "pending": 1
+    }
+  },
+  "first_pending": {
+    "year": "2025",
+    "title": "Bioelectricity is a universal multifaced signaling cue in living organisms , Molecular Biology of the Cell, 36(2)",
+    "doi": "10.1016/j.plrev.2025.01.008"
+  },
+  "recent_obtained": [
+    {
+      "status": "xml",
+      "format": "xml",
+      "year": "2025",
+      "title": "Universal multilayer network embedding reveals a causal link between GABA neurotransmitter and cancer , BMC Bioinformatics , 26(149)",
+      "local_path": "levin_archive\\papers\\2025PioLopezUniversalMultilayerNetworkEmbeddingRevealsACausalLink.xml",
+      "doi": "10.1186/s12859-025-06158-5"
+    },
+    {
+      "status": "markdown",
+      "format": "markdown",
+      "year": "2025",
+      "title": "Harnessing the analog computing power of regulatory networks with the Regulatory Network Machine , iScience , 28(6)",
+      "local_path": "levin_archive\\papers\\2025PietakHarnessingTheAnalogComputingPowerOfRegulatoryNetworks.md",
+      "doi": "10.1016/j.isci.2025.112536"
+    },
+    {
+      "status": "pdf",
+      "format": "pdf",
+      "year": "2025",
+      "title": "What does evolution make? Learning in living lineages and machines , Trends in Genetics , 41(6)",
+      "local_path": "levin_archive\\papers\\2025HartlWhatDoesEvolutionMakeLearningInLivingLineages.pdf",
+      "doi": "10.1016/j.tig.2025.04.002"
+    },
+    {
+      "status": "xml",
+      "format": "xml",
+      "year": "2025",
+      "title": "AI-enabled drug prediction and gene network analysis reveal therapeutic use of vorinostat for Rett Syndrome in preclinical models , Communications Medicine , 5(1)",
+      "local_path": "levin_archive\\papers\\2025NovakAiEnabledDrugPredictionAndGeneNetworkAnalysis.xml",
+      "doi": "10.1038/s43856-025-00975-8"
+    },
+    {
+      "status": "xml",
+      "format": "xml",
+      "year": "2025",
+      "title": "The Morphological, Behavioral, and Transcriptomic LifeCycle of Anthrobots , Advanced Science",
+      "local_path": "levin_archive\\papers\\2025GumuskayaTheMorphologicalBehavioralAndTranscriptomicLifecycleOf.xml",
+      "doi": "10.1002/advs.202409330"
+    },
+    {
+      "status": "latex",
+      "format": "latex",
+      "year": "2025",
+      "title": "Neuroevolution of decentralized decision-making in N-bead swimmers leads to scalable and robust collective locomotion , Communications Physics , 8(194)",
+      "local_path": "levin_archive\\papers\\2025HartlNeuroevolutionOfDecentralizedDecisionMakingInNBeadLatex",
+      "doi": "10.1038/s42005-025-02101-5"
+    },
+    {
+      "status": "xml",
+      "format": "xml",
+      "year": "2025",
+      "title": "Life, its origin, and its distribution: a perspective from the Conway-Kochen Theorem and the Free Energy Principle, Communicative & Integrative Biology , Communicative & Integrative Biology , 18(1)",
+      "local_path": "levin_archive\\papers\\2025FieldsLifeItsOriginAndItsDistributionAPerspective.xml",
+      "doi": "10.1080/19420889.2025.2466017"
+    },
+    {
+      "status": "xml",
+      "format": "xml",
+      "year": "2025",
+      "title": "Basal Xenobot transcriptomics reveals changes and novel control modality in cells freed from organismal influence , Communications Biology, 8(646)",
+      "local_path": "levin_archive\\papers\\2025PaiBasalXenobotTranscriptomicsRevealsChangesAndNovelCont.xml",
+      "doi": "10.1038/s42003-025-08086-9"
+    },
+    {
+      "status": "xml",
+      "format": "xml",
+      "year": "2025",
+      "title": "Revealing non-trivial information structures in aneural biological tissues via functional connectivity , PLoS Computational Biology, 21(4): e1012149",
+      "local_path": "levin_archive\\papers\\2025BlackistonRevealingNonTrivialInformationStructuresInAneuralBiol.xml",
+      "doi": "10.1371/journal.pcbi.1012149"
+    },
+    {
+      "status": "markdown",
+      "format": "markdown",
+      "year": "2025",
+      "title": "Uncertainty minimization and pattern recognition in Volvox carteri and V. aureus , Journal of the Royal Society Interface, 22(223)",
+      "local_path": "levin_archive\\papers\\2025KuchlingUncertaintyMinimizationAndPatternRecognitionInVolvoxC.md",
+      "doi": "10.1098/rsif.2024.0645"
+    }
+  ],
+  "paywalled": [
+    {
+      "year": "2026",
+      "title": "Reservoir Computing for Pattern Recognition and Time-Series Prediction Based on Nanofluidic Negative Differential Resistance",
+      "doi": "10.1155/int/4602147",
+      "site_url": "https://onlinelibrary.wiley.com/doi/10.1155/int/4602147"
+    },
+    {
+      "year": "2026",
+      "title": "Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments",
+      "doi": "10.3390/philosophies11050161",
+      "site_url": "https://www.mdpi.com/2409-9287/11/5/161"
+    },
+    {
+      "year": "2026",
+      "title": "The Informationally Integrated Alignment Hypothesis: Integrated Information Aligns with and Predicts Final Reward in Reinforcement Learning Agents",
+      "doi": "10.1162/ISAL.a.1048",
+      "site_url": "https://direct.mit.edu/isal/proceedings/isal2026/38/122/138214"
+    },
+    {
+      "year": "2026",
+      "title": "Lifetime imaging reveals long-distance non-neural bioelectric patterns on timescales from seconds to hours",
+      "doi": "10.1016/j.ydbio.2026.08.001",
+      "site_url": "https://www.sciencedirect.com/science/article/pii/S0012160626001661"
+    },
+    {
+      "year": "2026",
+      "title": "Bioelectrical regionalization of multicellular aggregates by microRNAs",
+      "doi": "10.1063/5.0345058",
+      "site_url": "https://pubs.aip.org/aip/jcp/article/165/5/055102/3400410/Bioelectrical-regionalization-of-multicellular"
+    },
+    {
+      "year": "2026",
+      "title": "\"Diverse Intelligences—The Space of Possible Minds: Commentary\" in Embodied Intelligence: Multidisciplinary Perspectives on Natural, Artificial, and Hybrid Systems , S",
+      "doi": "10.7551/mitpress/15999.001.0001",
+      "site_url": "https://direct.mit.edu/books/oa-edited-volume/6163/chapter/6172065/Diverse-Intelligences-The-Space-of-Possible-Minds"
+    },
+    {
+      "year": "2026",
+      "title": "MEB: “From Development to Cognitive Glue: My Journey in Bioelectricity”",
+      "doi": "10.1177/25763113261454327",
+      "site_url": "https://journals.sagepub.com/doi/10.1177/25763113261454327"
+    },
+    {
+      "year": "2026",
+      "title": "Machines all the way up and cognition all the way down: Updating the machine metaphor in biology",
+      "doi": "10.1016/j.semcdb.2026.103668",
+      "site_url": "https://www.sciencedirect.com/science/article/pii/S1084952126000029"
+    },
+    {
+      "year": "2025",
+      "title": "Bidirectional Communication Between Xenobot Cultures? Toward Collective Intelligence Across Diverse Biological Systems",
+      "doi": "10.1162/ISAL.a.911",
+      "site_url": "https://direct.mit.edu/isal/proceedings/isal2025/37/83/134059"
+    },
+    {
+      "year": "2025",
+      "title": "Free Lunch? Low-Cost Intelligence Through Pattern-Guided Exploration . 2025 IEEE International Conference on Development and Learning (ICDL) , Prague, Czech Republic",
+      "doi": "10.1109/ICDL63968.2025.11204411",
+      "site_url": "https://ieeexplore.ieee.org/document/11204411/"
+    },
+    {
+      "year": "2025",
+      "title": "Cognition all the way down 2.0: neuroscience beyond neurons in the diverse intelligence era",
+      "doi": "10.1007/s11229-025-05319-6",
+      "site_url": "https://link.springer.com/article/10.1007/s11229-025-05319-6"
+    },
+    {
+      "year": "2025",
+      "title": "New insights in the gut–brain axis: the role of bioelectrical microbiome",
+      "doi": "10.1016/j.cofs.2025.101353",
+      "site_url": "https://www.sciencedirect.com/science/article/pii/S2214799325000839?via%3Dihub"
+    },
+    {
+      "year": "2025",
+      "title": "Cases of Unconventional Information Flow Across the Mind-Body Interface , Mind and Matter , 23(1)",
+      "doi": "10.53765/mm2025.13",
+      "site_url": "https://www.ingentaconnect.com/content/imp/mm/2025/00000023/00000001/art00003"
+    },
+    {
+      "year": "2025",
+      "title": "Extending Iterated, Spatialized Prisoner’s Dilemma to Understand Multicellularity: Game Theory With Self-Scaling Players , IEEE Transactions on Molecular, Biological, and Multi-Scale Communications , 11(2)",
+      "doi": "10.1109/TMBMC.2025.3562358",
+      "site_url": "https://ieeexplore.ieee.org/document/10970107"
+    },
+    {
+      "year": "2025",
+      "title": "Artificial Intelligences: A Bridge Toward Diverse Intelligence and Humanity's Future , Advanced Intelligent Systems",
+      "doi": "10.1002/aisy.202401034",
+      "site_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202401034"
+    },
+    {
+      "year": "2025",
+      "title": "Reversals of bodies, brains, and behavior: quantitative analysis of laterality and its disturbance in model species, in L",
+      "doi": "10.1007/978-1-0716-4240-5_20",
+      "site_url": "https://link.springer.com/protocol/10.1007/978-1-0716-4240-5_20#citeas"
+    },
+    {
+      "year": "2025",
+      "title": "Electrical Impedance Correlated to Flow Rate in Elastomeric Valves:An Analog Material Memory , ASC Applied Materials & Interfaces",
+      "doi": "10.1021/acsami.5c03769",
+      "site_url": "https://pubs.acs.org/doi/epdf/10.1021/acsami.5c03769"
+    },
+    {
+      "year": "2025",
+      "title": "A microfluidic sucrose gap device for electrical measurement of gap junction connectivity , Review of Scientific Instruments , 96(2): 025002",
+      "doi": "10.1063/5.0224298",
+      "site_url": "https://pubs.aip.org/aip/rsi/article/96/2/025002/3333984/A-microfluidic-sucrose-gap-device-for-electrical"
+    },
+    {
+      "year": "2025",
+      "title": ", Diffusion Models are Evolutionary Algorithms , ICLR 2025 conference paper (peer-reviewed)",
+      "doi": "",
+      "site_url": "https://openreview.net/forum?id=xVefsBbG2O"
+    }
+  ]
+}

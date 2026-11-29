@@ -1,0 +1,28 @@
+\begin{table}[!htbp]
+    \centering
+    \footnotesize
+    \caption{The number of vulnerabilities for testing AVR tools}
+    \vspace{0.2cm}
+    \label{tab: Number of Evaluable Vulnerabilities for AVR Tools}
+    \resizebox{0.48\textwidth}{!}{
+    \begin{tabular}{|c|c|c|c|}
+        \hline
+        {\bf Benchmark}   &{\bf Tool}                                        & {\bf Applicable reasons}                                 & {\bf \# Tests}       \\ \hline
+         \multirow{8}{*}{
+         \textsc{Vul4C}}  &{VulRepair} \cite{fu2022vulrepair}                &  \multirow{4}{*}{\makecell[c]{Only apply to single-file
+                                                                                    \\vulnerabilities they can process}}                & \multirow{4}{*}{81}  \\ \cline{2-2}
+        ~                 & {VRepair} \cite{chen2023vrepair}                 & ~                                                        &  ~                   \\ \cline{2-2}
+        ~                 & {VQM} \cite{fu2024vqm}                           & ~                                                        &  ~                   \\ \cline{2-2}
+        ~                 & {VulMaster} \cite{zhou2024vulmaster}             & ~                                                        &  ~                   \\ \cline{2-4}
+        ~                 & \multirow{2}{*}{VulnFix \cite{zhang2022vulnfix}} & \multirow{2}{*}{\makecell[c]{Only apply to vulnerabilities
+                                                                                    \\crashed by UBSAN or ASAN}}                        & \multirow{2}{*}{135} \\ 
+        ~                 & ~                                                & ~                                                        & ~                    \\ \cline{2-4}
+        ~                 & {ExtractFix} \cite{gao2021extractfix}            & \multirow{2}{*}{\makecell[c]{Only apply to vulnerabilities with their applicable 
+                                                                                    \\types and compiled on their special compiler}}    & 69                   \\ \cline{2-2} \cline{4-4}
+        ~                 & {Senx} \cite{huang2019senx}                      & ~                                                        & 85                   \\ \hline
+        \multirow{2}{*}{
+        \textsc{Vul4J}}   & {Seader}\cite{zhang2022Seader}                   & Only apply to compilable vulnerabilities                 & 68                   \\ \cline{2-4}
+        ~                 & {SeqTrans}\cite{chi2023seqtrans}                 & Only apply to single-line and compilable vulnerabilities & 15                   \\ \hline
+    \end{tabular}
+    }
+\end{table}

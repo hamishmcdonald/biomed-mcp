@@ -1,0 +1,362 @@
+\begin{thebibliography}{46}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Alexander(2003)]{alexander2003principles}
+R~McNeill Alexander.
+\newblock \emph{Principles of animal locomotion}.
+\newblock Princeton University Press, 2003.
+\newblock ISBN 9780691126340.
+
+\bibitem[Bharadhwaj et~al.(2018)Bharadhwaj, Wang, Bengio, and
+  Paull]{bharadhwaj2018data}
+Homanga Bharadhwaj, Zihan Wang, Yoshua Bengio, and Liam Paull.
+\newblock A data-efficient framework for training and sim-to-real transfer of
+  navigation policies.
+\newblock \emph{arXiv preprint arXiv:1810.04871}, 2018.
+\newblock URL \url{https://arxiv.org/abs/1810.04871}.
+
+\bibitem[Blackiston et~al.(2008)Blackiston, Casey, and
+  Weiss]{blackiston2008retention}
+Douglas~J Blackiston, Elena~Silva Casey, and Martha~R Weiss.
+\newblock Retention of memory through metamorphosis: can a moth remember what
+  it learned as a caterpillar?
+\newblock \emph{PLoS One}, 3\penalty0 (3):\penalty0 e1736, 2008.
+\newblock URL \url{https://doi.org/10.1371/journal.pone.0001736}.
+
+\bibitem[Blackiston et~al.(2015)Blackiston, Shomrat, and
+  Levin]{blackiston2015stability}
+Douglas~J Blackiston, Tal Shomrat, and Michael Levin.
+\newblock The stability of memories during brain remodeling: a perspective.
+\newblock \emph{Communicative \& integrative biology}, 8\penalty0 (5):\penalty0
+  e1073424, 2015.
+\newblock URL \url{https://doi.org/10.1080/19420889.2015.1073424}.
+
+\bibitem[Bongard(2011)]{bongard2011morphological}
+Josh Bongard.
+\newblock Morphological change in machines accelerates the evolution of robust
+  behavior.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 108\penalty0
+  (4):\penalty0 1234--1239, 2011.
+\newblock URL \url{https://doi.org/10.1073/pnas.1015390108}.
+
+\bibitem[Bongard et~al.(2006)Bongard, Zykov, and Lipson]{bongard2006resilient}
+Josh Bongard, Victor Zykov, and Hod Lipson.
+\newblock Resilient machines through continuous self-modeling.
+\newblock \emph{Science}, 314\penalty0 (5802):\penalty0 1118--1121, 2006.
+\newblock URL \url{https://doi.org/10.1126/science.1133687}.
+
+\bibitem[Booth et~al.(2018)Booth, Case, White, Shah, and
+  Kramer-Bottiglio]{booth_addressable_2018}
+Joran~W Booth, Jennifer~C Case, Edward~L White, Dylan~S Shah, and Rebecca
+  Kramer-Bottiglio.
+\newblock An addressable pneumatic regulator for distributed control of soft
+  robots.
+\newblock In \emph{2018 IEEE International Conference on Soft Robotics
+  (RoboSoft)}, pages 25--30. IEEE, 2018.
+\newblock URL \url{https://doi.org/10.1109/ROBOSOFT.2018.8404892}.
+
+\bibitem[Brockes(1997)]{brockes1997amphibian}
+Jeremy~P Brockes.
+\newblock Amphibian limb regeneration: rebuilding a complex structure.
+\newblock \emph{Science}, 276\penalty0 (5309):\penalty0 81--87, 1997.
+\newblock URL \url{https://doi.org/10.1126/science.276.5309.81}.
+
+\bibitem[Brown et~al.(2010)Brown, Rodenberg, Amend, Mozeika, Steltz, Zakin,
+  Lipson, and Jaeger]{brown2010universal}
+Eric Brown, Nicholas Rodenberg, John Amend, Annan Mozeika, Erik Steltz,
+  Mitchell~R Zakin, Hod Lipson, and Heinrich~M Jaeger.
+\newblock Universal robotic gripper based on the jamming of granular material.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 107\penalty0
+  (44):\penalty0 18809--18814, 2010.
+\newblock URL \url{https://doi.org/10.1073/pnas.1003250107}.
+
+\bibitem[Chatzilygeroudis et~al.(2018)Chatzilygeroudis, Vassiliades, and
+  Mouret]{chatzilygeroudis2018reset}
+Konstantinos Chatzilygeroudis, Vassilis Vassiliades, and Jean-Baptiste Mouret.
+\newblock Reset-free trial-and-error learning for robot damage recovery.
+\newblock \emph{Robotics and Autonomous Systems}, 100:\penalty0 236--250, 2018.
+\newblock URL \url{https://doi.org/10.1016/j.robot.2017.11.010}.
+
+\bibitem[Cheney et~al.(2013)Cheney, MacCurdy, Clune, and
+  Lipson]{cheney2013unshackling}
+Nick Cheney, Robert MacCurdy, Jeff Clune, and Hod Lipson.
+\newblock Unshackling evolution: evolving soft robots with multiple materials
+  and a powerful generative encoding.
+\newblock In \emph{Proceedings of the Genetic and Evolutionary Computation
+  Conference}, pages 167--174. ACM, 2013.
+\newblock URL \url{https://doi.org/10.1145/2463372.2463404}.
+
+\bibitem[Corning(1967)]{corning1967regeneration}
+William~C Corning.
+\newblock Regeneration and retention of acquired information.
+\newblock In \emph{Chemistry of Learning}, pages 281--294. Springer, 1967.
+\newblock URL \url{https://doi.org/10.1007/978-1-4899-6565-3_18}.
+
+\bibitem[Cully et~al.(2015)Cully, Clune, Tarapore, and Mouret]{cully2015robots}
+Antoine Cully, Jeff Clune, Danesh Tarapore, and Jean-Baptiste Mouret.
+\newblock Robots that can adapt like animals.
+\newblock \emph{Nature}, 521:\penalty0 503--507, 2015.
+\newblock URL \url{https://doi.org/10.1038/nature14422}.
+
+\bibitem[Eggenberger(1997)]{eggenberger1997evolving}
+Peter Eggenberger.
+\newblock Evolving morphologies of simulated 3{D} organisms based on
+  differential gene expression.
+\newblock In \emph{Proceedings of the European Conference on Artificial Life},
+  pages 205--213, 1997.
+\newblock URL \url{https://books.google.com/books?id=ccp8fzlyorAC}.
+
+\bibitem[Goulding(2009)]{goulding2009circuits}
+Martyn Goulding.
+\newblock Circuits controlling vertebrate locomotion: moving in a new
+  direction.
+\newblock \emph{Nature Reviews Neuroscience}, 10\penalty0 (7):\penalty0 507,
+  2009.
+\newblock URL \url{https://doi.org/10.1038/nrn2608}.
+
+\bibitem[Hiller and Lipson(2014)]{hiller2014dynamic}
+Jonathan Hiller and Hod Lipson.
+\newblock Dynamic simulation of soft multimaterial 3{D}-printed objects.
+\newblock \emph{Soft Robotics}, 1\penalty0 (1):\penalty0 88--101, 2014.
+\newblock URL \url{https://doi.org/10.1089/soro.2013.0010}.
+
+\bibitem[Hwangbo et~al.(2019)Hwangbo, Lee, Dosovitskiy, Bellicoso, Tsounis,
+  Koltun, and Hutter]{hwangbo2019learning}
+Jemin Hwangbo, Joonho Lee, Alexey Dosovitskiy, Dario Bellicoso, Vassilios
+  Tsounis, Vladlen Koltun, and Marco Hutter.
+\newblock Learning agile and dynamic motor skills for legged robots.
+\newblock \emph{Science Robotics}, 4\penalty0 (26), 2019.
+\newblock URL \url{https://doi.org/10.1126/scirobotics.aau5872}.
+
+\bibitem[Illingworth(1974)]{illingworth1974trapped}
+Cynthia~M Illingworth.
+\newblock Trapped fingers and amputated finger tips in children.
+\newblock \emph{Journal of pediatric surgery}, 9\penalty0 (6):\penalty0
+  853--858, 1974.
+\newblock URL \url{https://doi.org/10.1016/S0022-3468(74)80220-4}.
+
+\bibitem[Kamm et~al.(2018)]{kamm2018perspective}
+Roger~D. Kamm et~al.
+\newblock Perspective: The promise of multi-cellular engineered living systems.
+\newblock \emph{APL Bioengineering}, 2\penalty0 (4):\penalty0 040901, 2018.
+\newblock URL \url{https://doi.org/10.1063/1.5038337}.
+
+\bibitem[Kano et~al.(2017)Kano, Sato, Ono, Aonuma, Matsuzaka, and
+  Ishiguro]{kano2017brittle}
+Takeshi Kano, Eiki Sato, Tatsuya Ono, Hitoshi Aonuma, Yoshiya Matsuzaka, and
+  Akio Ishiguro.
+\newblock A brittle star-like robot capable of immediately adapting to
+  unexpected physical damage.
+\newblock \emph{Royal Society open science}, 4\penalty0 (12):\penalty0 171200,
+  2017.
+\newblock URL \url{https://doi.org/10.1098/rsos.171200}.
+
+\bibitem[Kriegman et~al.(2017)Kriegman, Cheney, Corucci, and
+  Bongard]{kriegman2017minimal}
+Sam Kriegman, Nick Cheney, Francesco Corucci, and Josh~C. Bongard.
+\newblock A minimal developmental model can increase evolvability in soft
+  robots.
+\newblock In \emph{Proceedings of the Genetic and Evolutionary Computation
+  Conference}, pages 131--138. ACM, 2017.
+\newblock \doi{10.1145/3071178.3071296}.
+\newblock URL \url{https://arxiv.org/abs/1706.07296}.
+
+\bibitem[Kriegman et~al.(2018{\natexlab{a}})Kriegman, Cheney, and
+  Bongard]{kriegman2018morphological}
+Sam Kriegman, Nick Cheney, and Josh Bongard.
+\newblock How morphological development can guide evolution.
+\newblock \emph{Scientific reports}, 8\penalty0 (1):\penalty0 13934,
+  2018{\natexlab{a}}.
+\newblock URL \url{https://doi.org/10.1038/s41598-018-31868-7}.
+
+\bibitem[Kriegman et~al.(2018{\natexlab{b}})Kriegman, Cheney, Corucci, and
+  Bongard]{kriegman2018interoceptive}
+Sam Kriegman, Nick Cheney, Francesco Corucci, and Josh~C. Bongard.
+\newblock Interoceptive robustness through environment-mediated morphological
+  development.
+\newblock In \emph{Proceedings of the Genetic and Evolutionary Computation
+  Conference}, pages 109--116. ACM, 2018{\natexlab{b}}.
+\newblock \doi{10.1145/3205455.3205529}.
+\newblock URL \url{https://arxiv.org/abs/1804.02257}.
+
+\bibitem[Kwiatkowski and Lipson(2019)]{kwiatkowski2019task}
+Robert Kwiatkowski and Hod Lipson.
+\newblock Task-agnostic self-modeling machines.
+\newblock \emph{Science Robotics}, 4\penalty0 (26), 2019.
+\newblock URL \url{http://doi.org/10.1126/scirobotics.aau9354}.
+
+\bibitem[Lobo et~al.(2012)Lobo, Beane, and Levin]{lobo2012modeling}
+Daniel Lobo, Wendy~S Beane, and Michael Levin.
+\newblock Modeling planarian regeneration: a primer for reverse-engineering the
+  worm.
+\newblock \emph{PLoS computational biology}, 8\penalty0 (4):\penalty0 e1002481,
+  2012.
+\newblock URL \url{https://doi.org/10.1371/journal.pcbi.1002481}.
+
+\bibitem[Mahdavi and Bentley(2003)]{mahdavi2003evolutionary}
+Siavash~Haroun Mahdavi and Peter~J Bentley.
+\newblock An evolutionary approach to damage recovery of robot motion with
+  muscles.
+\newblock In \emph{European Conference on Artificial Life}, pages 248--255.
+  Springer, 2003.
+\newblock URL \url{https://doi.org/10.1007/978-3-540-39432-7_27}.
+
+\bibitem[Matas et~al.(2018)Matas, James, and Davison]{matas2018sim}
+Jan Matas, Stephen James, and Andrew~J Davison.
+\newblock Sim-to-real reinforcement learning for deformable object
+  manipulation.
+\newblock In \emph{Proceedings of The 2nd Conference on Robot Learning},
+  volume~87 of \emph{Proceedings of Machine Learning Research}, pages 734--743.
+  PMLR, 2018.
+\newblock URL \url{http://proceedings.mlr.press/v87/matas18a.html}.
+
+\bibitem[McCusker and Gardiner(2011)]{mccusker2011axolotl}
+Catherine McCusker and David~M Gardiner.
+\newblock The axolotl model for regeneration and aging research: a mini-review.
+\newblock \emph{Gerontology}, 57\penalty0 (6):\penalty0 565--571, 2011.
+\newblock URL \url{https://doi.org/10.1159/000323761}.
+
+\bibitem[Miller(2004)]{miller2004evolving}
+Julian~Francis Miller.
+\newblock Evolving a self-repairing, self-regulating, french flag organism.
+\newblock In \emph{Proceedings of the Genetic and Evolutionary Computation
+  Conference}, pages 129--139. Springer, 2004.
+\newblock URL \url{https://doi.org/10.1007/978-3-540-24854-5_12}.
+
+\bibitem[Montgomery and Coward(1974)]{montgomery1974minimal}
+JR~Montgomery and SJ~Coward.
+\newblock On the minimal size of a planarian capable of regeneration.
+\newblock \emph{Transactions of the American Microscopical Society},
+  93\penalty0 (3):\penalty0 386, 1974.
+\newblock URL \url{https://doi.org/10.2307/3225439}.
+
+\bibitem[Morin et~al.(2014)Morin, Kwok, Lessing, Ting, Shepherd, Stokes, and
+  Whitesides]{morin_elastomeric_2014}
+Stephen~A. Morin, Sen~Wai Kwok, Joshua Lessing, Jason Ting, Robert~F. Shepherd,
+  Adam~A. Stokes, and George~M. Whitesides.
+\newblock Elastomeric tiles for the fabrication of inflatable structures.
+\newblock \emph{Advanced Functional Materials}, 24\penalty0 (35):\penalty0
+  5541--5549, 2014.
+\newblock URL \url{https://doi.org/10.1002/adfm.201401339}.
+
+\bibitem[Pezzulo and Levin(2015)]{pezzulo2015re}
+Giovanni Pezzulo and Michael Levin.
+\newblock Re-membering the body: applications of computational neuroscience to
+  the top-down control of regeneration of limbs and other complex organs.
+\newblock \emph{Integrative Biology}, 7\penalty0 (12):\penalty0 1487--1517,
+  2015.
+\newblock URL \url{https://doi.org/10.1039/c5ib00221d}.
+
+\bibitem[Pezzulo and Levin(2016)]{pezzulo2016top}
+Giovanni Pezzulo and Michael Levin.
+\newblock Top-down models in biology: explanation and control of complex living
+  systems above the molecular level.
+\newblock \emph{Journal of The Royal Society Interface}, 13\penalty0
+  (124):\penalty0 20160555, 2016.
+\newblock URL \url{http://doi.org/10.1098/rsif.2016.0555}.
+
+\bibitem[Ren et~al.(2015)Ren, Chen, Dasgupta, Kolodziejski, W{\"o}rg{\"o}tter,
+  and Manoonpong]{ren2015multiple}
+Guanjiao Ren, Weihai Chen, Sakyasingha Dasgupta, Christoph Kolodziejski,
+  Florentin W{\"o}rg{\"o}tter, and Poramate Manoonpong.
+\newblock Multiple chaotic central pattern generators with learning for legged
+  locomotion and malfunction compensation.
+\newblock \emph{Information Sciences}, 294:\penalty0 666--682, 2015.
+\newblock URL \url{https://doi.org/10.1016/j.ins.2014.05.001}.
+
+\bibitem[Schmidt and Lipson(2011)]{schmidt2011age}
+Michael Schmidt and Hod Lipson.
+\newblock Age-fitness pareto optimization.
+\newblock In \emph{Genetic Programming Theory and Practice VIII}, pages
+  129--146. Springer, 2011.
+\newblock URL \url{https://doi.org/10.1007/978-1-4419-7747-2_8}.
+
+\bibitem[Shomrat and Levin(2013)]{shomrat2013automated}
+Tal Shomrat and Michael Levin.
+\newblock An automated training paradigm reveals long-term memory in planaria
+  and its persistence through head regeneration.
+\newblock \emph{Journal of Experimental Biology}, pages jeb--087809, 2013.
+\newblock URL \url{http://doi.org/10.1242/jeb.087809}.
+
+\bibitem[Slijper(1942)]{slijper1942biologic}
+EJ~Slijper.
+\newblock Biologic anatomical investigations on the bipedal gait and upright
+  posture in mammals, with special reference to a little goat, born without
+  forelegs.
+\newblock In \emph{Proceedings of the Koninklijke Nederlandse Akademie Van
+  Wetenschappen}, volume~45, pages 288--295, 407--415, 1942.
+
+\bibitem[Stanley(2007)]{stanley2007compositional}
+Kenneth~O Stanley.
+\newblock Compositional pattern producing networks: A novel abstraction of
+  development.
+\newblock \emph{Genetic programming and evolvable machines}, 8\penalty0
+  (2):\penalty0 131--162, 2007.
+\newblock URL \url{https://doi.org/10.1007/s10710-007-9028-8}.
+
+\bibitem[Sullivan et~al.(2016)Sullivan, Emmons-Bell, and
+  Levin]{sullivan2016physiological}
+Kelly~G Sullivan, Maya Emmons-Bell, and Michael Levin.
+\newblock Physiological inputs regulate species-specific anatomy during
+  embryogenesis and regeneration.
+\newblock \emph{Communicative \& integrative biology}, 9\penalty0 (4):\penalty0
+  e1192733, 2016.
+\newblock URL \url{http://doi.org/10.1080/19420889.2016.1192733}.
+
+\bibitem[Tan et~al.(2018)Tan, Zhang, Coumans, Iscen, Bai, Hafner, Bohez, and
+  Vanhoucke]{tan2018sim}
+Jie Tan, Tingnan Zhang, Erwin Coumans, Atil Iscen, Yunfei Bai, Danijar Hafner,
+  Steven Bohez, and Vincent Vanhoucke.
+\newblock Sim-to-real: Learning agile locomotion for quadruped robots.
+\newblock In \emph{Proceedings of Robotics: Science and Systems}, 2018.
+\newblock URL \url{https://doi.org/10.15607/RSS.2018.XIV.010}.
+
+\bibitem[Vandenberg et~al.(2012)Vandenberg, Adams, and
+  Levin]{vandenberg2012normalized}
+Laura~N Vandenberg, Dany~S Adams, and Michael Levin.
+\newblock Normalized shape and location of perturbed craniofacial structures in
+  the xenopus tadpole reveal an innate ability to achieve correct morphology.
+\newblock \emph{Developmental Dynamics}, 241\penalty0 (5):\penalty0 863--878,
+  2012.
+\newblock URL \url{http://doi.org/10.1002/dvdy.23770}.
+
+\bibitem[West-Eberhard(2005)]{west2005developmental}
+Mary~Jane West-Eberhard.
+\newblock Developmental plasticity and the origin of species differences.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 102:\penalty0
+  6543--6549, 2005.
+\newblock URL \url{https://doi.org/10.1073/pnas.0501844102}.
+
+\bibitem[White et~al.(2017)White, Yuen, Case, and Kramer]{white_low-cost_2017}
+Edward~L. White, Michelle~C. Yuen, Jennifer~C. Case, and Rebecca~K. Kramer.
+\newblock Low-cost, facile, and scalable manufacturing of capacitive sensors
+  for soft systems.
+\newblock \emph{Advanced Materials Technologies}, 2\penalty0 (9):\penalty0
+  1700072, 2017.
+\newblock URL \url{https://doi.org/10.1002/admt.201700072}.
+
+\bibitem[White et~al.(2005)White, Zykov, Bongard, and Lipson]{white2005three}
+Paul White, Victor Zykov, Josh Bongard, and Hod Lipson.
+\newblock Three dimensional stochastic reconfiguration of modular robots.
+\newblock In \emph{Proceedings of Robotics: Science and Systems}, 2005.
+\newblock URL \url{http://doi.org/10.15607/RSS.2005.I.022}.
+
+\bibitem[Zhao et~al.(2015)Zhao, Li, Elsamadisi, and
+  Shepherd]{zhao_scalable_2015}
+Huichan Zhao, Yan Li, Ahmed Elsamadisi, and Robert Shepherd.
+\newblock Scalable manufacturing of high force wearable soft actuators.
+\newblock \emph{Extreme Mechanics Letters}, 3:\penalty0 89--104, 2015.
+\newblock URL \url{https://doi.org/10.1016/j.eml.2015.02.006}.
+
+\bibitem[Zykov et~al.(2005)Zykov, Mytilinaios, Adams, and
+  Lipson]{zykov2005robotics}
+Victor Zykov, Efstathios Mytilinaios, Bryant Adams, and Hod Lipson.
+\newblock Self-reproducing machines.
+\newblock \emph{Nature}, 435\penalty0 (7039):\penalty0 163, 2005.
+\newblock URL \url{https://doi.org/10.1038/435163a}.
+
+\end{thebibliography}

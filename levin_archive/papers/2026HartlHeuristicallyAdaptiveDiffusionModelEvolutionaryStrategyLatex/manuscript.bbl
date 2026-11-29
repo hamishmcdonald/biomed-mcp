@@ -1,0 +1,757 @@
+\begin{thebibliography}{120}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Alon({\natexlab{a}})]{alon_introduction_2006}
+Uri Alon.
+\newblock \emph{An Introduction to Systems Biology: Design Principles of Biological Circuits}.
+\newblock Chapman and Hall/{CRC}, 0 edition, {\natexlab{a}}.
+\newblock ISBN 978-0-429-09279-4.
+\newblock \doi{10.1201/9781420011432}.
+\newblock URL \url{https://www.taylorfrancis.com/books/9781420011432}.
+
+\bibitem[Alon({\natexlab{b}})]{alon_network_2007}
+Uri Alon.
+\newblock Network motifs: theory and experimental approaches.
+\newblock 8\penalty0 (6):\penalty0 450--461, {\natexlab{b}}.
+\newblock ISSN 1471-0056.
+\newblock \doi{10.1038/nrg2102}.
+
+\bibitem[Alonso et~al.(2024)Alonso, Jelley, Micheli, Kanervisto, Storkey, Pearce, and Fleuret]{alonso2024diffusionworldmodelingvisual}
+Eloi Alonso, Adam Jelley, Vincent Micheli, Anssi Kanervisto, Amos Storkey, Tim Pearce, and François Fleuret.
+\newblock Diffusion for world modeling: Visual details matter in atari, 2024.
+\newblock URL \url{https://arxiv.org/abs/2405.12399}.
+
+\bibitem[Ambrogioni(2023)]{Ambrogioni2023}
+Luca Ambrogioni.
+\newblock In search of dispersed memories: Generative diffusion models are associative memory networks, 2023.
+
+\bibitem[Baldwin(2018)]{baldwin2018new}
+James~Mark Baldwin.
+\newblock A new factor in evolution.
+\newblock \emph{Diacronia}, pages 1--13, 2018.
+
+\bibitem[Barto et~al.(1983)Barto, Sutton, and Anderson]{barto1983neuronlike}
+Andrew~G Barto, Richard~S Sutton, and Charles~W Anderson.
+\newblock Neuronlike adaptive elements that can solve difficult learning control problems.
+\newblock \emph{IEEE transactions on systems, man, and cybernetics}, pages 834--846, 1983.
+
+\bibitem[Bengio et~al.(2009)Bengio, Louradour, Collobert, and Weston]{Bengio2009CurriculumLearning}
+Yoshua Bengio, J\'{e}r\^{o}me Louradour, Ronan Collobert, and Jason Weston.
+\newblock Curriculum learning.
+\newblock In \emph{Proceedings of the 26th Annual International Conference on Machine Learning}, ICML '09, page 41–48, New York, NY, USA, 2009. Association for Computing Machinery.
+\newblock ISBN 9781605585161.
+\newblock \doi{10.1145/1553374.1553380}.
+\newblock URL \url{https://doi.org/10.1145/1553374.1553380}.
+
+\bibitem[Bentley et~al.(2022)Bentley, Lim, Gaier, and Tran]{bentley2022evolving}
+Peter~J Bentley, Soo~Ling Lim, Adam Gaier, and Linh Tran.
+\newblock Evolving through the looking glass: Learning improved search spaces with variational autoencoders.
+\newblock In \emph{International Conference on Parallel Problem Solving from Nature}, pages 371--384. Springer, 2022.
+
+\bibitem[Bostrom(2013)]{Bostrom2013}
+Nick Bostrom.
+\newblock Existential risk prevention as global priority.
+\newblock \emph{Global Policy}, 4\penalty0 (1):\penalty0 15--31, 2013.
+\newblock \doi{https://doi.org/10.1111/1758-5899.12002}.
+\newblock URL \url{https://onlinelibrary.wiley.com/doi/abs/10.1111/1758-5899.12002}.
+
+\bibitem[Brooks et~al.(2024)Brooks, Peebles, Holmes, DePue, Guo, Jing, Schnurr, Taylor, Luhman, Luhman, et~al.]{brooks2024video}
+Tim Brooks, Bill Peebles, Connor Holmes, Will DePue, Yufei Guo, Li~Jing, David Schnurr, Joe Taylor, Troy Luhman, Eric Luhman, et~al.
+\newblock Video generation models as world simulators, 2024.
+
+\bibitem[Buckley et~al.(2024)Buckley, Lewens, Levin, Millidge, Tschantz, and Watson]{Buckley2024NaturalInduction}
+Christopher~L. Buckley, Tim Lewens, Michael Levin, Beren Millidge, Alexander Tschantz, and Richard~A. Watson.
+\newblock Natural induction: Spontaneous adaptive organisation without natural selection.
+\newblock \emph{Entropy}, 26\penalty0 (9), 2024.
+\newblock ISSN 1099-4300.
+\newblock \doi{10.3390/e26090765}.
+\newblock URL \url{https://www.mdpi.com/1099-4300/26/9/765}.
+
+\bibitem[Calabretta et~al.(2003)Calabretta, Ferdinando, Wagner, and Parisi]{Calabretta2003}
+Raffaele Calabretta, Andrea~Di Ferdinando, Günter~P Wagner, and Domenico Parisi.
+\newblock What does it take to evolve behaviorally complex organisms?
+\newblock \emph{Biosystems}, 69\penalty0 (2):\penalty0 245--262, 2003.
+\newblock ISSN 0303-2647.
+\newblock \doi{https://doi.org/10.1016/S0303-2647(02)00140-5}.
+\newblock URL \url{https://www.sciencedirect.com/science/article/pii/S0303264702001405}.
+
+\bibitem[Caldwell et~al.(2022)Caldwell, Knowles, Thies, Kubacki, and Watson]{Caldwell2022DeepOpt}
+Jamie Caldwell, Joshua Knowles, Christoph Thies, Filip Kubacki, and Richard Watson.
+\newblock Deep optimisation: Transitioning the scale of evolutionary search by inducing and searching in deep representations.
+\newblock \emph{SN Computer Science}, 3\penalty0 (3), April 2022.
+\newblock ISSN 2661-8907.
+\newblock \doi{10.1007/s42979-022-01109-w}.
+\newblock URL \url{http://dx.doi.org/10.1007/s42979-022-01109-w}.
+
+\bibitem[Callen and Welton(1951)]{Callen1951}
+Herbert~B. Callen and Theodore~A. Welton.
+\newblock Irreversibility and generalized noise.
+\newblock \emph{Phys. Rev.}, 83:\penalty0 34--40, Jul 1951.
+\newblock \doi{10.1103/PhysRev.83.34}.
+\newblock URL \url{https://link.aps.org/doi/10.1103/PhysRev.83.34}.
+
+\bibitem[Chang and Lipson(2018)]{chang2018neural}
+Oscar Chang and Hod Lipson.
+\newblock Neural network quine.
+\newblock In \emph{Artificial life conference proceedings}, pages 234--241. MIT Press One Rogers Street, Cambridge, MA 02142-1209, USA journals-info~…, 2018.
+
+\bibitem[Courville et~al.(2006)Courville, Daw, and Touretzky]{courville2006bayesian}
+Aaron~C Courville, Nathaniel~D Daw, and David~S Touretzky.
+\newblock Bayesian theories of conditioning in a changing world.
+\newblock \emph{Trends in cognitive sciences}, 10\penalty0 (7):\penalty0 294--300, 2006.
+
+\bibitem[Darwin(1959)]{darwin1959origin}
+Charles Darwin.
+\newblock The origin of species, 1859-1959.
+\newblock \emph{Bios}, 30\penalty0 (2):\penalty0 67--72, 1959.
+
+\bibitem[Davidson and Erwin()]{davidson_gene_2006}
+Eric~H. Davidson and Douglas~H. Erwin.
+\newblock Gene regulatory networks and the evolution of animal body plans.
+\newblock 311\penalty0 (5762):\penalty0 796--800.
+\newblock ISSN 1095-9203.
+\newblock \doi{10.1126/science.1113832}.
+
+\bibitem[Dawkins(2016)]{dawkins2016selfish}
+Richard Dawkins.
+\newblock \emph{The selfish gene}.
+\newblock Oxford university press, 2016.
+
+\bibitem[Dayan and Abbott(2001)]{dayan_theoretical_2001}
+Peter Dayan and L.~F. Abbott.
+\newblock \emph{Theoretical neuroscience: computational and mathematical modeling of neural systems}.
+\newblock Computational neuroscience. Massachusetts Institute of Technology Press, 2001.
+\newblock ISBN 978-0-262-04199-7.
+
+\bibitem[Dhariwal and Nichol(2021)]{Dhariwal2021DMBeatGANs}
+Prafulla Dhariwal and Alexander Nichol.
+\newblock Diffusion models beat gans on image synthesis.
+\newblock In M.~Ranzato, A.~Beygelzimer, Y.~Dauphin, P.S. Liang, and J.~Wortman Vaughan, editors, \emph{Advances in Neural Information Processing Systems}, volume~34, pages 8780--8794. Curran Associates, Inc., 2021.
+\newblock URL \url{https://proceedings.neurips.cc/paper_files/paper/2021/file/49ad23d1ec9fa4bd8d77d02681df5cfa-Paper.pdf}.
+
+\bibitem[Fields and Levin(2023)]{Fields2023Regulative}
+Chris Fields and Michael Levin.
+\newblock Regulative development as a model for origin of life and artificial life studies.
+\newblock \emph{Biosystems}, 229:\penalty0 104927, 2023.
+\newblock ISSN 0303-2647.
+\newblock \doi{https://doi.org/10.1016/j.biosystems.2023.104927}.
+\newblock URL \url{https://www.sciencedirect.com/science/article/pii/S0303264723001028}.
+
+\bibitem[Fisher(1930)]{Fisher1930}
+Ronald~Aylmer Fisher.
+\newblock \emph{The genetical theory of natural selection}.
+\newblock Clarendon Press, 1930.
+\newblock \doi{10.5962/bhl.title.27468}.
+\newblock URL \url{http://dx.doi.org/10.5962/bhl.title.27468}.
+
+\bibitem[Frank(2009)]{Frank2009a}
+S.~A. Frank.
+\newblock {The common patterns of nature}.
+\newblock \emph{Journal of Evolutionary Biology}, 22\penalty0 (8):\penalty0 1563--1585, 08 2009.
+\newblock ISSN 1010-061X.
+\newblock \doi{10.1111/j.1420-9101.2009.01775.x}.
+\newblock URL \url{https://doi.org/10.1111/j.1420-9101.2009.01775.x}.
+
+\bibitem[Frank(2007)]{Frank2007}
+Steven~A. Frank.
+\newblock Maladaptation and the paradox of robustness in evolution.
+\newblock \emph{PLoS ONE}, 2\penalty0 (10):\penalty0 e1021, October 2007.
+\newblock ISSN 1932-6203.
+\newblock \doi{10.1371/journal.pone.0001021}.
+\newblock URL \url{http://dx.doi.org/10.1371/journal.pone.0001021}.
+
+\bibitem[Frank(2013)]{Frank2013}
+Steven~A. Frank.
+\newblock Evolution of robustness and cellular stochasticity of gene expression.
+\newblock \emph{PLoS Biology}, 11\penalty0 (6):\penalty0 e1001578, June 2013.
+\newblock ISSN 1545-7885.
+\newblock \doi{10.1371/journal.pbio.1001578}.
+\newblock URL \url{http://dx.doi.org/10.1371/journal.pbio.1001578}.
+
+\bibitem[Frank(2018)]{Frank2018}
+Steven~A. Frank.
+\newblock Measurement invariance explains the universal law of generalization for psychological perception.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 115\penalty0 (39):\penalty0 9803--9806, 2018.
+\newblock \doi{10.1073/pnas.1809787115}.
+\newblock URL \url{https://www.pnas.org/doi/abs/10.1073/pnas.1809787115}.
+
+\bibitem[Frank(2019)]{Frank2019}
+Steven~A. Frank.
+\newblock Evolutionary design of regulatory control. ii. robust error-correcting feedback increases genetic and phenotypic variability.
+\newblock \emph{Journal of Theoretical Biology}, 468:\penalty0 72–81, May 2019.
+\newblock ISSN 0022-5193.
+\newblock \doi{10.1016/j.jtbi.2019.02.012}.
+\newblock URL \url{http://dx.doi.org/10.1016/j.jtbi.2019.02.012}.
+
+\bibitem[Friston et~al.(2023)Friston, Friedman, Constant, Knight, Fields, Parr, and Campbell]{Friston2023Variational}
+Karl Friston, Daniel~A. Friedman, Axel Constant, V.~Bleu Knight, Chris Fields, Thomas Parr, and John~O. Campbell.
+\newblock A variational synthesis of evolutionary and developmental dynamics.
+\newblock \emph{Entropy}, 25\penalty0 (7), 2023.
+\newblock ISSN 1099-4300.
+\newblock \doi{10.3390/e25070964}.
+\newblock URL \url{https://www.mdpi.com/1099-4300/25/7/964}.
+
+\bibitem[Gaier et~al.(2020)Gaier, Asteroth, and Mouret]{gaier2020discovering}
+Adam Gaier, Alexander Asteroth, and Jean-Baptiste Mouret.
+\newblock Discovering representations for black-box optimization.
+\newblock In \emph{Proceedings of the 2020 Genetic and Evolutionary Computation Conference}, pages 103--111, 2020.
+
+\bibitem[Garcia~Castillo et~al.(2024)Garcia~Castillo, Barton, Faria, Larsson, Stankowski, Butlin, Johannesson, and Westram]{GarciaCastillo2024}
+Diego Garcia~Castillo, Nick Barton, Rui Faria, Jenny Larsson, Sean Stankowski, Roger Butlin, Kerstin Johannesson, and Anja~M. Westram.
+\newblock Predicting rapid adaptation in time from adaptation in space: A 30-year field experiment in marine snails.
+\newblock \emph{Science Advances}, 10\penalty0 (41), October 2024.
+\newblock ISSN 2375-2548.
+\newblock \doi{10.1126/sciadv.adp2102}.
+\newblock URL \url{http://dx.doi.org/10.1126/sciadv.adp2102}.
+
+\bibitem[Golberg(1989)]{goldberg1989genetic}
+David~E Golberg.
+\newblock Genetic algorithms in search, optimization, and machine learning.
+\newblock \emph{Addion wesley}, 1989\penalty0 (102):\penalty0 36, 1989.
+
+\bibitem[Gordon et~al.(2021)Gordon, Maselli, Lancia, Thiery, Cisek, and Pezzulo]{GORDON_The_road_towards_understanding}
+Jeremy Gordon, Antonella Maselli, Gian~Luca Lancia, Thomas Thiery, Paul Cisek, and Giovanni Pezzulo.
+\newblock The road towards understanding embodied decisions.
+\newblock \emph{Neuroscience \& Biobehavioral Reviews}, 131:\penalty0 722--736, 2021.
+\newblock ISSN 0149-7634.
+\newblock \doi{https://doi.org/10.1016/j.neubiorev.2021.09.034}.
+\newblock URL \url{https://www.sciencedirect.com/science/article/pii/S0149763421004164}.
+
+\bibitem[Grefenstette(1993)]{grefenstette1993genetic}
+John~J Grefenstette.
+\newblock Genetic algorithms and machine learning.
+\newblock In \emph{Proceedings of the sixth annual conference on Computational learning theory}, pages 3--4, 1993.
+
+\bibitem[Ha(2017)]{Ha2017blog}
+David Ha.
+\newblock Evolving stable strategies.
+\newblock \emph{blog.otoro.net}, 2017.
+\newblock URL \url{http://blog.otoro.net/2017/11/12/evolving-stable-strategies/}.
+
+\bibitem[Hansen and Ostermeier(2001)]{hansen2001completely}
+Nikolaus Hansen and Andreas Ostermeier.
+\newblock Completely derandomized self-adaptation in evolution strategies.
+\newblock \emph{Evolutionary computation}, 9\penalty0 (2):\penalty0 159--195, 2001.
+
+\bibitem[Hartl et~al.(2021)Hartl, H\"{u}bl, Kahl, and Z\"{o}ttl]{Hartl2021}
+Benedikt Hartl, Maximilian H\"{u}bl, Gerhard Kahl, and Andreas Z\"{o}ttl.
+\newblock Microswimmers learning chemotaxis with genetic algorithms.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 118\penalty0 (19), May 2021.
+\newblock ISSN 1091-6490.
+\newblock \doi{10.1073/pnas.2019683118}.
+\newblock URL \url{http://dx.doi.org/10.1073/pnas.2019683118}.
+
+\bibitem[Hartl et~al.(2024{\natexlab{a}})Hartl, Levin, and Zöttl]{hartl2024neuroevolutiondecentralizeddecisionmakingnbead}
+Benedikt Hartl, Michael Levin, and Andreas Zöttl.
+\newblock Neuroevolution of decentralized decision-making in n-bead swimmers leads to scalable and robust collective locomotion, 2024{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2407.09438}.
+
+\bibitem[Hartl et~al.(2024{\natexlab{b}})Hartl, Risi, and Levin]{hartl2024evolutionary}
+Benedikt Hartl, Sebastian Risi, and Michael Levin.
+\newblock Evolutionary implications of self-assembling cybernetic materials with collective problem-solving intelligence at multiple scales.
+\newblock \emph{Entropy}, 26\penalty0 (7):\penalty0 532, 2024{\natexlab{b}}.
+
+\bibitem[Hazan and Levin(2022)]{HazanLevin}
+Hananel Hazan and Michael Levin.
+\newblock Exploring the behavior of bioelectric circuits using evolution heuristic search.
+\newblock \emph{Bioelectricity}, 4\penalty0 (4):\penalty0 207--227, 2022.
+\newblock \doi{10.1089/bioe.2022.0033}.
+\newblock URL \url{https://doi.org/10.1089/bioe.2022.0033}.
+
+\bibitem[Hebb(1949)]{hebb1949organization}
+D.O. Hebb.
+\newblock \emph{The Organization of Behavior}.
+\newblock Wiley \& Sons, New York, 1949.
+
+\bibitem[Higham et~al.(2023)Higham, Higham, and Grindrod]{Higham2023}
+Catherine~F. Higham, Desmond~J. Higham, and Peter Grindrod.
+\newblock Diffusion models for generative artificial intelligence: An introduction for applied mathematicians, 2023.
+\newblock URL \url{https://arxiv.org/abs/2312.14977}.
+
+\bibitem[Hinton et~al.(1987)Hinton, Nowlan, et~al.]{hinton1987learning}
+Geoffrey~E Hinton, Steven~J Nowlan, et~al.
+\newblock How learning can guide evolution.
+\newblock \emph{Complex systems}, 1\penalty0 (3):\penalty0 495--502, 1987.
+
+\bibitem[Ho and Salimans(2022)]{ho2022classifier}
+Jonathan Ho and Tim Salimans.
+\newblock Classifier-free diffusion guidance.
+\newblock \emph{arXiv preprint arXiv:2207.12598}, 2022.
+
+\bibitem[Ho et~al.(2020)Ho, Jain, and Abbeel]{ho2020denoising}
+Jonathan Ho, Ajay Jain, and Pieter Abbeel.
+\newblock Denoising diffusion probabilistic models.
+\newblock \emph{Advances in neural information processing systems}, 33:\penalty0 6840--6851, 2020.
+
+\bibitem[Holland(1992)]{holland1992adaptation}
+John~H Holland.
+\newblock \emph{Adaptation in natural and artificial systems: an introductory analysis with applications to biology, control, and artificial intelligence}.
+\newblock MIT press, 1992.
+
+\bibitem[Holland(2000)]{holland2000emergence}
+John~H Holland.
+\newblock \emph{Emergence: From chaos to order}.
+\newblock OUP Oxford, 2000.
+
+\bibitem[Hopfield(1982)]{Hopfield1982}
+John~J. Hopfield.
+\newblock Neural networks and physical systems with emergent collective computational abilities.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 79\penalty0 (8):\penalty0 2554--2558, 1982.
+\newblock \doi{10.1073/pnas.79.8.2554}.
+\newblock URL \url{https://www.pnas.org/doi/abs/10.1073/pnas.79.8.2554}.
+
+\bibitem[Hornik et~al.(1989)Hornik, Stinchcombe, and White]{Hornik1989}
+Kurt Hornik, Maxwell Stinchcombe, and Halbert White.
+\newblock Multilayer feedforward networks are universal approximators.
+\newblock \emph{Neural networks}, 2\penalty0 (5):\penalty0 359--366, 1989.
+
+\bibitem[Jablonka(2017)]{jablonka_2017_the}
+Eva Jablonka.
+\newblock The evolutionary implications of epigenetic inheritance.
+\newblock \emph{Interface Focus}, 7:\penalty0 20160135, 08 2017.
+\newblock \doi{10.1098/rsfs.2016.0135}.
+
+\bibitem[Jablonka and Raz(2009)]{jablonka_2009_transgenerational}
+Eva Jablonka and Gal Raz.
+\newblock Transgenerational epigenetic inheritance: Prevalence, mechanisms, and implications for the study of heredity and evolution.
+\newblock \emph{The Quarterly Review of Biology}, 84:\penalty0 131--176, 06 2009.
+\newblock \doi{10.1086/598822}.
+\newblock URL \url{http://www.blc.arizona.edu/courses/schaffer/449/Epigenetics/Transgen%20Effects/Jablonka%20Raz%20Transgen%20Epigen.pdf}.
+
+\bibitem[Jaeger and Monk()]{jaeger_bioattractors_2014}
+Johannes Jaeger and Nick Monk.
+\newblock Bioattractors: dynamical systems theory and the evolution of regulatory processes.
+\newblock 592\penalty0 (11):\penalty0 2267--2281.
+\newblock ISSN 1469-7793.
+\newblock \doi{10.1113/jphysiol.2014.272385}.
+
+\bibitem[Jumper et~al.(2021)Jumper, Evans, Pritzel, Green, Figurnov, Ronneberger, Tunyasuvunakool, Bates, Žídek, Potapenko, Bridgland, Meyer, Kohl, Ballard, Cowie, Romera-Paredes, Nikolov, Jain, Adler, Back, Petersen, Reiman, Clancy, Zielinski, Steinegger, Pacholska, Berghammer, Bodenstein, Silver, Vinyals, Senior, Kavukcuoglu, Kohli, and Hassabis]{Jumper2021}
+John Jumper, Richard Evans, Alexander Pritzel, Tim Green, Michael Figurnov, Olaf Ronneberger, Kathryn Tunyasuvunakool, Russ Bates, Augustin Žídek, Anna Potapenko, Alex Bridgland, Clemens Meyer, Simon A.~A. Kohl, Andrew~J. Ballard, Andrew Cowie, Bernardino Romera-Paredes, Stanislav Nikolov, Rishub Jain, Jonas Adler, Trevor Back, Stig Petersen, David Reiman, Ellen Clancy, Michal Zielinski, Martin Steinegger, Michalina Pacholska, Tamas Berghammer, Sebastian Bodenstein, David Silver, Oriol Vinyals, Andrew~W. Senior, Koray Kavukcuoglu, Pushmeet Kohli, and Demis Hassabis.
+\newblock Highly accurate protein structure prediction with alphafold.
+\newblock \emph{Nature}, 596\penalty0 (7873):\penalty0 583–589, July 2021.
+\newblock ISSN 1476-4687.
+\newblock \doi{10.1038/s41586-021-03819-2}.
+\newblock URL \url{http://dx.doi.org/10.1038/s41586-021-03819-2}.
+
+\bibitem[Kandel(2013)]{kandel_principles_2013}
+Eric~R. Kandel.
+\newblock \emph{Principles of Neural Science, Fifth Edition}.
+\newblock {McGraw} Hill Professional, 2013.
+\newblock ISBN 978-0-07-139011-8.
+
+\bibitem[Katoch et~al.(2020)Katoch, Chauhan, and Kumar]{Katoch2020}
+Sourabh Katoch, Sumit~Singh Chauhan, and Vijay Kumar.
+\newblock A review on genetic algorithm: past, present, and future.
+\newblock \emph{Multimedia Tools and Applications}, 80\penalty0 (5):\penalty0 8091–8126, October 2020.
+\newblock ISSN 1573-7721.
+\newblock \doi{10.1007/s11042-020-10139-6}.
+\newblock URL \url{http://dx.doi.org/10.1007/s11042-020-10139-6}.
+
+\bibitem[Kauffman()]{kauffman_metabolic_1969}
+S.~A. Kauffman.
+\newblock Metabolic stability and epigenesis in randomly constructed genetic nets.
+\newblock 22\penalty0 (3):\penalty0 437--467.
+\newblock ISSN 0022-5193.
+\newblock \doi{10.1016/0022-5193(69)90015-0}.
+\newblock URL \url{https://www.sciencedirect.com/science/article/pii/0022519369900150}.
+
+\bibitem[Kingma(2013)]{kingma2013auto}
+Diederik~P Kingma.
+\newblock Auto-encoding variational bayes.
+\newblock \emph{arXiv preprint arXiv:1312.6114}, 2013.
+
+\bibitem[Kouvaris et~al.(2017)Kouvaris, Clune, Kounios, Brede, and Watson]{kouvaris2017evolution}
+Kostas Kouvaris, Jeff Clune, Loizos Kounios, Markus Brede, and Richard~A Watson.
+\newblock How evolution learns to generalise: Using the principles of learning theory to understand the evolution of developmental organisation.
+\newblock \emph{PLoS computational biology}, 13\penalty0 (4):\penalty0 e1005358, 2017.
+
+\bibitem[Krishnamoorthy et~al.(2023)Krishnamoorthy, Mashkaria, and Grover]{krishnamoorthy2023diffusionmodelsblackboxoptimization}
+Siddarth Krishnamoorthy, Satvik~Mehul Mashkaria, and Aditya Grover.
+\newblock Diffusion models for black-box optimization.
+\newblock In Andreas Krause, Emma Brunskill, Kyunghyun Cho, Barbara Engelhardt, Sivan Sabato, and Jonathan Scarlett, editors, \emph{Proceedings of the 40th International Conference on Machine Learning}, volume 202 of \emph{Proceedings of Machine Learning Research}, pages 17842--17857. PMLR, 23--29 Jul 2023.
+\newblock URL \url{https://proceedings.mlr.press/v202/krishnamoorthy23a.html}.
+
+\bibitem[Langton(1997)]{Langton1997}
+Christopher~G Langton.
+\newblock \emph{Artificial life: An overview}.
+\newblock Mit Press, 1997.
+
+\bibitem[Lehman and Stanley(2011)]{lehman2011abandoning}
+Joel Lehman and Kenneth~O Stanley.
+\newblock Abandoning objectives: Evolution through the search for novelty alone.
+\newblock \emph{Evolutionary computation}, 19\penalty0 (2):\penalty0 189--223, 2011.
+
+\bibitem[Levin()]{levin_technological_2022}
+Michael Levin.
+\newblock Technological approach to mind everywhere: An experimentally-grounded framework for understanding diverse bodies and minds.
+\newblock 16.
+\newblock ISSN 1662-5137.
+\newblock \doi{10.3389/fnsys.2022.768201}.
+\newblock URL \url{https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/fnsys.2022.768201/full}.
+\newblock Publisher: Frontiers.
+
+\bibitem[Levin(2022)]{levin2022technological}
+Michael Levin.
+\newblock Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds.
+\newblock \emph{Frontiers in systems neuroscience}, 16:\penalty0 768201, 2022.
+
+\bibitem[Levin(2023{\natexlab{a}})]{LevinCollectiveIntelligence}
+Michael Levin.
+\newblock {Collective Intelligence of Morphogenesis as a Teleonomic Process}.
+\newblock In \emph{{Evolution 'On Purpose': Teleonomy in Living Systems}}. The MIT Press, 08 2023{\natexlab{a}}.
+\newblock ISBN 9780262376013.
+\newblock \doi{10.7551/mitpress/14642.003.0013}.
+\newblock URL \url{https://doi.org/10.7551/mitpress/14642.003.0013}.
+
+\bibitem[Levin(2023{\natexlab{b}})]{levin2023darwin}
+Michael Levin.
+\newblock Darwin’s agential materials: evolutionary implications of multiscale competency in developmental biology.
+\newblock \emph{Cellular and Molecular Life Sciences}, 80\penalty0 (6):\penalty0 142, 2023{\natexlab{b}}.
+
+\bibitem[Levin(2024)]{Levin2024SelfImprovisingMemory}
+Michael Levin.
+\newblock Self-improvising memory: A perspective on memories as agential, dynamically reinterpreting cognitive glue.
+\newblock \emph{Entropy}, 26\penalty0 (6), 2024.
+\newblock ISSN 1099-4300.
+\newblock \doi{10.3390/e26060481}.
+\newblock URL \url{https://www.mdpi.com/1099-4300/26/6/481}.
+
+\bibitem[Levine and Davidson()]{levine_gene_2005}
+Michael Levine and Eric~H. Davidson.
+\newblock Gene regulatory networks for development.
+\newblock 102\penalty0 (14):\penalty0 4936--4942.
+\newblock ISSN 0027-8424, 1091-6490.
+\newblock \doi{10.1073/pnas.0408031102}.
+\newblock URL \url{https://pnas.org/doi/full/10.1073/pnas.0408031102}.
+
+\bibitem[Li and Yeh(2002)]{Li2002}
+Xia Li and Anthony Gar-On Yeh.
+\newblock Neural-network-based cellular automata for simulating multiple land use changes using gis.
+\newblock \emph{Int. J. Geogr. Inf. Sci.}, 16\penalty0 (4):\penalty0 323--343, 2002.
+\newblock \doi{10.1080/13658810210137004}.
+\newblock URL \url{https://doi.org/10.1080/13658810210137004}.
+
+\bibitem[Lombardi and Pant(2016)]{Lombardi2016KNNEntropy}
+Damiano Lombardi and Sanjay Pant.
+\newblock Nonparametric $k$-nearest-neighbor entropy estimator.
+\newblock \emph{Phys. Rev. E}, 93:\penalty0 013310, Jan 2016.
+\newblock \doi{10.1103/PhysRevE.93.013310}.
+\newblock URL \url{https://link.aps.org/doi/10.1103/PhysRevE.93.013310}.
+
+\bibitem[Lugmayr et~al.(2022)Lugmayr, Danelljan, Romero, Yu, Timofte, and Van~Gool]{Lugmayr2022RePaint}
+Andreas Lugmayr, Martin Danelljan, Andres Romero, Fisher Yu, Radu Timofte, and Luc Van~Gool.
+\newblock Repaint: Inpainting using denoising diffusion probabilistic models.
+\newblock In \emph{2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}, pages 11451--11461, 2022.
+\newblock \doi{10.1109/CVPR52688.2022.01117}.
+
+\bibitem[Mathews and Levin(2018)]{Mathews2018}
+Juanita Mathews and Michael Levin.
+\newblock The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering.
+\newblock \emph{Current Opinion in Biotechnology}, 52:\penalty0 134–144, August 2018.
+\newblock ISSN 0958-1669.
+\newblock \doi{10.1016/j.copbio.2018.03.008}.
+\newblock URL \url{http://dx.doi.org/10.1016/j.copbio.2018.03.008}.
+
+\bibitem[McMillen and Levin(2024)]{McMillen2024Collective}
+Patrick McMillen and Michael Levin.
+\newblock Collective intelligence: A unifying concept for integrating biology across scales and substrates.
+\newblock \emph{Communications Biology}, 7\penalty0 (1), March 2024.
+\newblock ISSN 2399-3642.
+\newblock \doi{10.1038/s42003-024-06037-4}.
+\newblock URL \url{http://dx.doi.org/10.1038/s42003-024-06037-4}.
+
+\bibitem[Mitchell and Cheney(2024)]{mitchell2024genomic}
+Kevin~J Mitchell and Nick Cheney.
+\newblock The genomic code: The genome instantiates a generative model of the organism.
+\newblock \emph{arXiv preprint arXiv:2407.15908}, 2024.
+
+\bibitem[Mordvintsev et~al.(2020)Mordvintsev, Randazzo, Niklasson, and Levin]{Mordvintsev2020}
+Alexander Mordvintsev, Ettore Randazzo, Eyvind Niklasson, and Michael Levin.
+\newblock Growing neural cellular automata.
+\newblock \emph{Distill}, 5\penalty0 (2), February 2020.
+\newblock \doi{10.23915/distill.00023}.
+\newblock URL \url{https://doi.org/10.23915/distill.00023}.
+
+\bibitem[Mordvintsev et~al.(2022)Mordvintsev, Randazzo, and Fouts]{Mordvintsev2022}
+Alexander Mordvintsev, Ettore Randazzo, and Craig Fouts.
+\newblock Growing isotropic neural cellular automata.
+\newblock In \emph{The 2022 Conference on Artificial Life}, ALIFE 2022. MIT Press, 2022.
+\newblock \doi{10.1162/isal_a_00552}.
+\newblock URL \url{http://dx.doi.org/10.1162/isal_a_00552}.
+
+\bibitem[Najarro et~al.(2022)Najarro, Sudhakaran, Glanois, and Risi]{najarro2022hypernca}
+Elias Najarro, Shyam Sudhakaran, Claire Glanois, and Sebastian Risi.
+\newblock Hyper{NCA}: Growing developmental networks with neural cellular automata.
+\newblock In \emph{From Cells to Societies: Collective Learning across Scales}, 2022.
+\newblock URL \url{https://openreview.net/forum?id=H5eErMka-9}.
+
+\bibitem[Najarro et~al.(2023)Najarro, Sudhakaran, and Risi]{najarro2023towards}
+Elias Najarro, Shyam Sudhakaran, and Sebastian Risi.
+\newblock Towards self-assembling artificial neural networks through neural developmental programs.
+\newblock In \emph{Artificial Life Conference Proceedings 35}, volume~1, page~80. MIT Press One Rogers Street, Cambridge, MA 02142-1209, USA journals-info~…, 2023.
+
+\bibitem[Ng et~al.(1999)Ng, Harada, and Russell]{Andrew1999PolicyInvarianceRewardTrafo}
+Andrew~Y. Ng, Daishi Harada, and Stuart~J. Russell.
+\newblock Policy invariance under reward transformations: Theory and application to reward shaping.
+\newblock In \emph{Proceedings of the Sixteenth International Conference on Machine Learning}, ICML '99, page 278–287, San Francisco, CA, USA, 1999. Morgan Kaufmann Publishers Inc.
+\newblock ISBN 1558606122.
+
+\bibitem[Peebles et~al.(2022)Peebles, Radosavovic, Brooks, Efros, and Malik]{peebles2022learninglearngenerativemodels}
+William Peebles, Ilija Radosavovic, Tim Brooks, Alexei~A. Efros, and Jitendra Malik.
+\newblock Learning to learn with generative models of neural network checkpoints, 2022.
+\newblock URL \url{https://arxiv.org/abs/2209.12892}.
+
+\bibitem[Pezzulo and Levin(2015)]{pezzulo_2015_remembering}
+G.~Pezzulo and M.~Levin.
+\newblock Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs.
+\newblock \emph{Integrative Biology}, 7:\penalty0 1487--1517, 2015.
+\newblock \doi{10.1039/c5ib00221d}.
+
+\bibitem[Pezzulo and Levin(2016)]{pezzulo_2016_topdown}
+Giovanni Pezzulo and Michael Levin.
+\newblock Top-down models in biology: explanation and control of complex living systems above the molecular level.
+\newblock \emph{Journal of The Royal Society Interface}, 13:\penalty0 20160555, 11 2016.
+\newblock \doi{10.1098/rsif.2016.0555}.
+
+\bibitem[Power et~al.(2015)Power, Watson, Szathm{\'a}ry, Mills, Powers, Doncaster, and Czapp]{power2015can}
+Daniel~A Power, Richard~A Watson, E{\"o}rs Szathm{\'a}ry, Rob Mills, Simon~T Powers, C~Patrick Doncaster, and B{\l}a{\.Z}ej Czapp.
+\newblock What can ecosystems learn? expanding evolutionary ecology with learning theory.
+\newblock \emph{Biology direct}, 10:\penalty0 1--24, 2015.
+
+\bibitem[Premakumar et~al.(2024)Premakumar, Vaiana, Pop, Rosenblatt, de~Lucena, Ziman, and Graziano]{premakumar2024unexpectedbenefitsselfmodelingneural}
+Vickram~N. Premakumar, Michael Vaiana, Florin Pop, Judd Rosenblatt, Diogo~Schwerz de~Lucena, Kirsten Ziman, and Michael S.~A. Graziano.
+\newblock Unexpected benefits of self-modeling in neural systems, 2024.
+\newblock URL \url{https://arxiv.org/abs/2407.10188}.
+
+\bibitem[Pugh et~al.(2016)Pugh, Soros, and Stanley]{pugh2016qualitydiversity}
+Justin~K. Pugh, Lisa~B. Soros, and Kenneth~O. Stanley.
+\newblock Quality diversity: A new frontier for evolutionary computation.
+\newblock \emph{Frontiers in Robotics and AI}, 3, 2016.
+\newblock ISSN 2296-9144.
+\newblock \doi{10.3389/frobt.2016.00040}.
+\newblock URL \url{https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2016.00040}.
+
+\bibitem[Ramstead et~al.(2019)Ramstead, Constant, Badcock, and Friston]{VariationalEcology_and_the_physics}
+Maxwell~J.D. Ramstead, Axel Constant, Paul~B. Badcock, and Karl~J. Friston.
+\newblock Variational ecology and the physics of sentient systems.
+\newblock \emph{Physics of Life Reviews}, 31:\penalty0 188--205, 2019.
+\newblock ISSN 1571-0645.
+\newblock \doi{https://doi.org/10.1016/j.plrev.2018.12.002}.
+\newblock URL \url{https://www.sciencedirect.com/science/article/pii/S157106451930003X}.
+\newblock Physics of Mind.
+
+\bibitem[Rombach et~al.(2022)Rombach, Blattmann, Lorenz, Esser, and Ommer]{rombach2022high}
+Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, and Bj{\"o}rn Ommer.
+\newblock High-resolution image synthesis with latent diffusion models.
+\newblock In \emph{Proceedings of the IEEE/CVF conference on computer vision and pattern recognition}, pages 10684--10695, 2022.
+
+\bibitem[Rumelhart et~al.(1986)Rumelhart, Hinton, and Williams]{Rumelhart1986a}
+D.~E. Rumelhart, G.~E. Hinton, and R.~J. Williams.
+\newblock \emph{Learning internal representations by error propagation}, page 318–362.
+\newblock MIT Press, Cambridge, MA, USA, 1986.
+\newblock ISBN 026268053X.
+
+\bibitem[Schlosser and Wagner(2004)]{Schlosser2004}
+Gerhard Schlosser and Günter~P Wagner, editors.
+\newblock \emph{Modularity in Development and Evolution}.
+\newblock University of Chicago Press, Chicago, IL, July 2004.
+
+\bibitem[Schmidhuber(2020)]{schmidhuber2020reinforcementlearningupsidedown}
+Juergen Schmidhuber.
+\newblock Reinforcement learning upside down: Don't predict rewards -- just map them to actions, 2020.
+\newblock URL \url{https://arxiv.org/abs/1912.02875}.
+
+\bibitem[Schulman et~al.(2017)Schulman, Wolski, Dhariwal, Radford, and Klimov]{schulman2017proximalpolicyoptimizationalgorithms}
+John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov.
+\newblock Proximal policy optimization algorithms, 2017.
+\newblock URL \url{https://arxiv.org/abs/1707.06347}.
+
+\bibitem[Sehnke et~al.(2010)Sehnke, Osendorfer, R{\"u}ckstie{\ss}, Graves, Peters, and Schmidhuber]{sehnke2010parameter}
+Frank Sehnke, Christian Osendorfer, Thomas R{\"u}ckstie{\ss}, Alex Graves, Jan Peters, and J{\"u}rgen Schmidhuber.
+\newblock Parameter-exploring policy gradients.
+\newblock \emph{Neural Networks}, 23\penalty0 (4):\penalty0 551--559, 2010.
+
+\bibitem[Shreesha and Levin(2023)]{Shreesha2023}
+Lakshwin Shreesha and Michael Levin.
+\newblock Cellular competency during development alters evolutionary dynamics in an artificial embryogeny model.
+\newblock \emph{Entropy}, 25\penalty0 (1), 2023.
+\newblock ISSN 1099-4300.
+\newblock \doi{10.3390/e25010131}.
+\newblock URL \url{https://www.mdpi.com/1099-4300/25/1/131}.
+
+\bibitem[Silver et~al.(2021)Silver, Singh, Precup, and Sutton]{Silver2021}
+David Silver, Satinder Singh, Doina Precup, and Richard~S. Sutton.
+\newblock Reward is enough.
+\newblock \emph{Artificial Intelligence}, 299:\penalty0 103535, October 2021.
+\newblock ISSN 0004-3702.
+\newblock \doi{10.1016/j.artint.2021.103535}.
+\newblock URL \url{http://dx.doi.org/10.1016/j.artint.2021.103535}.
+
+\bibitem[Sohl-Dickstein et~al.(2015)Sohl-Dickstein, Weiss, Maheswaranathan, and Ganguli]{sohl2015deep}
+Jascha Sohl-Dickstein, Eric Weiss, Niru Maheswaranathan, and Surya Ganguli.
+\newblock Deep unsupervised learning using nonequilibrium thermodynamics.
+\newblock In \emph{International conference on machine learning}, pages 2256--2265. PMLR, 2015.
+
+\bibitem[Song et~al.(2020)Song, Meng, and Ermon]{song2020denoising}
+Jiaming Song, Chenlin Meng, and Stefano Ermon.
+\newblock Denoising diffusion implicit models.
+\newblock \emph{arXiv preprint arXiv:2010.02502}, 2020.
+
+\bibitem[Srivastava et~al.(2021)Srivastava, Shyam, Mutz, Jaśkowski, and Schmidhuber]{srivastava2021trainingagentsusingupsidedown}
+Rupesh~Kumar Srivastava, Pranav Shyam, Filipe Mutz, Wojciech Jaśkowski, and Jürgen Schmidhuber.
+\newblock Training agents using upside-down reinforcement learning, 2021.
+\newblock URL \url{https://arxiv.org/abs/1912.02877}.
+
+\bibitem[Stanley and Lehman(2015)]{stanley2015greatness}
+Kenneth~O Stanley and Joel Lehman.
+\newblock \emph{Why greatness cannot be planned: The myth of the objective}.
+\newblock Springer, 2015.
+
+\bibitem[Stanley and Miikkulainen(2002)]{Stanley2002}
+Kenneth~O Stanley and Risto Miikkulainen.
+\newblock {Evolving Neural Networks through Augmenting Topologies}.
+\newblock \emph{Evol. Comput.}, 10\penalty0 (2):\penalty0 99--127, 2002.
+\newblock ISSN 1063-6560.
+\newblock \doi{10.1162/106365602320169811}.
+\newblock URL \url{https://doi.org/10.1162/106365602320169811}.
+
+\bibitem[Sutskever et~al.(2013)Sutskever, Martens, Dahl, and Hinton]{Sutskever2013Momentum}
+Ilya Sutskever, James Martens, George Dahl, and Geoffrey Hinton.
+\newblock On the importance of initialization and momentum in deep learning.
+\newblock In Sanjoy Dasgupta and David McAllester, editors, \emph{Proceedings of the 30th International Conference on Machine Learning}, volume~28 of \emph{Proceedings of Machine Learning Research}, pages 1139--1147, Atlanta, Georgia, USA, 17--19 Jun 2013. PMLR.
+\newblock URL \url{https://proceedings.mlr.press/v28/sutskever13.html}.
+
+\bibitem[Sutton and Barto(1998)]{sutton1998reinforcement}
+Richard~S Sutton and Andrew~G Barto.
+\newblock Reinforcement learning: an introduction mit press.
+\newblock \emph{Cambridge, MA}, 22447:\penalty0 10, 1998.
+
+\bibitem[Szathm{\'a}ry(2015)]{szathmary2015toward}
+E{\"o}rs Szathm{\'a}ry.
+\newblock Toward major evolutionary transitions theory 2.0.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 112\penalty0 (33):\penalty0 10104--10111, 2015.
+
+\bibitem[Tang and Ha(2021)]{Tang2021}
+Yujin Tang and David Ha.
+\newblock The sensory neuron as a transformer: Permutation-invariant neural networks for reinforcement learning.
+\newblock In A.~Beygelzimer, Y.~Dauphin, P.~Liang, and J.~Wortman Vaughan, editors, \emph{Advances in Neural Information Processing Systems}, 2021.
+\newblock URL \url{https://openreview.net/forum?id=wtLW-Amuds}.
+
+\bibitem[Tang et~al.(2020)Tang, Nguyen, and Ha]{Tang2020}
+Yujin Tang, Duong Nguyen, and David Ha.
+\newblock Neuroevolution of self-interpretable agents.
+\newblock In \emph{Proceedings of the 2020 Genetic and Evolutionary Computation Conference}, GECCO '20, page 414–424, New York, NY, USA, 2020. Association for Computing Machinery.
+\newblock ISBN 9781450371285.
+\newblock \doi{10.1145/3377930.3389847}.
+\newblock URL \url{https://doi.org/10.1145/3377930.3389847}.
+
+\bibitem[Ten~Tusscher and Hogeweg(2011)]{Tusscher2011}
+Kirsten~H. Ten~Tusscher and Paulien Hogeweg.
+\newblock Evolution of networks for body plan patterning; interplay of modularity, robustness and evolvability.
+\newblock \emph{PLoS Computational Biology}, 7\penalty0 (10):\penalty0 e1002208, 2011.
+\newblock ISSN 1553-7358.
+\newblock \doi{10.1371/journal.pcbi.1002208}.
+\newblock URL \url{http://dx.doi.org/10.1371/journal.pcbi.1002208}.
+
+\bibitem[Vanchurin et~al.(2022)Vanchurin, Wolf, Katsnelson, and Koonin]{vanchurin2022toward}
+Vitaly Vanchurin, Yuri~I Wolf, Mikhail~I Katsnelson, and Eugene~V Koonin.
+\newblock Toward a theory of evolution as multilevel learning.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 119\penalty0 (6):\penalty0 e2120037119, 2022.
+
+\bibitem[Vernon et~al.(2015)Vernon, Lowe, Thill, and Ziemke]{Vernon_EmbodiedCognition}
+David Vernon, Robert Lowe, Serge Thill, and Tom Ziemke.
+\newblock Embodied cognition and circular causality: on the role of constitutive autonomy in the reciprocal coupling of perception and action.
+\newblock \emph{Frontiers in Psychology}, 6, 2015.
+\newblock ISSN 1664-1078.
+\newblock \doi{10.3389/fpsyg.2015.01660}.
+\newblock URL \url{https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.01660}.
+
+\bibitem[Vikhar(2016)]{vikhar2016evolutionary}
+Pradnya~A Vikhar.
+\newblock Evolutionary algorithms: A critical review and its future prospects.
+\newblock In \emph{2016 International conference on global trends in signal processing, information computing and communication (ICGTSPICC)}, pages 261--265. IEEE, 2016.
+
+\bibitem[Wagner(2011)]{Wagner2011}
+Andreas Wagner.
+\newblock The molecular origins of evolutionary innovations.
+\newblock \emph{Trends in Genetics}, 27\penalty0 (10):\penalty0 397–410, 2011.
+\newblock ISSN 0168-9525.
+\newblock \doi{10.1016/j.tig.2011.06.002}.
+\newblock URL \url{http://dx.doi.org/10.1016/j.tig.2011.06.002}.
+
+\bibitem[Wagner and Rosen(2014)]{Wagner2014}
+Andreas Wagner and William Rosen.
+\newblock Spaces of the possible: universal darwinism and the wall between technological and biological innovation.
+\newblock \emph{Journal of The Royal Society Interface}, 11\penalty0 (97):\penalty0 20131190, 2014.
+\newblock \doi{10.1098/rsif.2013.1190}.
+\newblock URL \url{https://royalsocietypublishing.org/doi/abs/10.1098/rsif.2013.1190}.
+
+\bibitem[Wagner and Altenberg(1996)]{Wagner1996}
+G\"{u}nter~P. Wagner and Lee Altenberg.
+\newblock Perspective: Complex adaptations and the evolution of evolvability.
+\newblock \emph{Evolution}, 50\penalty0 (3):\penalty0 967--976, 1996.
+\newblock ISSN 00143820, 15585646.
+\newblock URL \url{http://www.jstor.org/stable/2410639}.
+
+\bibitem[Wagner et~al.(2007)Wagner, Pavlicev, and Cheverud]{Wagner2007}
+G\"{u}nter~P. Wagner, Mihaela Pavlicev, and James~M. Cheverud.
+\newblock The road to modularity.
+\newblock \emph{Nature Reviews Genetics}, 8\penalty0 (12):\penalty0 921–931, 2007.
+\newblock ISSN 1471-0064.
+\newblock \doi{10.1038/nrg2267}.
+\newblock URL \url{http://dx.doi.org/10.1038/nrg2267}.
+
+\bibitem[Watson and Levin(2023)]{watson2023collective}
+Richard Watson and Michael Levin.
+\newblock The collective intelligence of evolution and development.
+\newblock \emph{Collective Intelligence}, 2\penalty0 (2):\penalty0 26339137231168355, 2023.
+
+\bibitem[Watson and Szathm{\'a}ry(2016)]{watson2016can}
+Richard~A Watson and E{\"o}rs Szathm{\'a}ry.
+\newblock How can evolution learn?
+\newblock \emph{Trends in ecology \& evolution}, 31\penalty0 (2):\penalty0 147--157, 2016.
+
+\bibitem[Watson et~al.(2014)Watson, Wagner, Pavlicev, Weinreich, and Mills]{Watson2014}
+Richard~A. Watson, G\"{u}nter~P. Wagner, Mihaela Pavlicev, Daniel~M. Weinreich, and Rob Mills.
+\newblock {THE} {EVOLUTION} {OF} {PHENOTYPIC} {CORRELATIONS} {AND} {\textquotedblleft}{DEVELOPMENTAL} {MEMORY}{\textquotedblright}.
+\newblock \emph{Evolution}, 68\penalty0 (4):\penalty0 1124--1138, February 2014.
+\newblock \doi{10.1111/evo.12337}.
+\newblock URL \url{https://doi.org/10.1111/evo.12337}.
+
+\bibitem[Watson et~al.(2016)Watson, Mills, Buckley, Kouvaris, Jackson, Powers, Cox, Tudge, Davies, Kounios, et~al.]{watson2016evolutionary}
+Richard~A Watson, Rob Mills, CL~Buckley, Kostas Kouvaris, Adam Jackson, Simon~T Powers, Chris Cox, Simon Tudge, Adam Davies, Loizos Kounios, et~al.
+\newblock Evolutionary connectionism: algorithmic principles underlying the evolution of biological organisation in evo-devo, evo-eco and evolutionary transitions.
+\newblock \emph{Evolutionary biology}, 43:\penalty0 553--581, 2016.
+
+\bibitem[Watson et~al.(2022)Watson, Levin, and Buckley]{watson2022design}
+Richard~A Watson, Michael Levin, and Christopher~L Buckley.
+\newblock Design for an individual: connectionist approaches to the evolutionary transitions in individuality.
+\newblock \emph{Frontiers in Ecology and Evolution}, 10:\penalty0 823588, 2022.
+
+\bibitem[Wolfram(2002)]{Wolfram2002}
+Stephen Wolfram.
+\newblock \emph{A New Kind of Science}.
+\newblock Wolfram Media, 2002.
+\newblock ISBN 1579550088.
+\newblock URL \url{https://www.wolframscience.com}.
+
+\bibitem[Yan and Jin(2024)]{yan2024EmoDM}
+Xueming Yan and Yaochu Jin.
+\newblock Emodm: A diffusion model for evolutionary multi-objective optimization, 2024.
+\newblock URL \url{https://arxiv.org/abs/2401.15931}.
+
+\bibitem[Zagal and Lipson(2011)]{zagal2011towards}
+Juan~Cristobal Zagal and Hod Lipson.
+\newblock Towards self-reflecting machines: Two-minds in one robot.
+\newblock In \emph{Advances in Artificial Life. Darwin Meets von Neumann: 10th European Conference, ECAL 2009, Budapest, Hungary, September 13-16, 2009, Revised Selected Papers, Part I 10}, pages 156--164. Springer, 2011.
+
+\bibitem[Zhang et~al.(2024)Zhang, Hartl, Hazan, and Levin]{zhang2024diffevo}
+Yanbo Zhang, Benedikt Hartl, Hananel Hazan, and Michael Levin.
+\newblock Diffusion models are evolutionary algorithms, 2024.
+\newblock URL \url{https://arxiv.org/abs/2410.02543}.
+
+\end{thebibliography}

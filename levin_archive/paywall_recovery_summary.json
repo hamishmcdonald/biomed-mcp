@@ -1,0 +1,40 @@
+{
+  "attempted": 3,
+  "recovered": 0,
+  "still_paywalled": 3,
+  "results": [
+    {
+      "i": 1,
+      "year": "2026",
+      "title": "Reservoir Computing for Pattern Recognition and Time-Series Prediction Based on Nanofluidic Negative Differential Resistance",
+      "doi": "10.1155/int/4602147",
+      "before": "paywalled",
+      "after": "paywalled",
+      "path": null,
+      "resolved_url": null,
+      "notes": "no open LaTeX/XML/HTML/PDF found via site, Unpaywall, OpenAlex, EuropePMC, arXiv, bioRxiv/medRxiv recovery_pass_failed recovery_pass_failed"
+    },
+    {
+      "i": 2,
+      "year": "2026",
+      "title": "Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments",
+      "doi": "10.3390/philosophies11050161",
+      "before": "paywalled",
+      "after": "paywalled",
+      "path": null,
+      "resolved_url": null,
+      "notes": "no open LaTeX/XML/HTML/PDF found via site, Unpaywall, OpenAlex, EuropePMC, arXiv, bioRxiv/medRxiv recovery_pass_failed recovery_pass_failed"
+    },
+    {
+      "i": 3,
+      "year": "2026",
+      "title": "Lifetime imaging reveals long-distance non-neural bioelectric patterns on timescales from seconds to hours",
+      "doi": "10.1016/j.ydbio.2026.08.001",
+      "before": "paywalled",
+      "after": "paywalled",
+      "path": null,
+      "resolved_url": null,
+      "notes": "no open LaTeX/XML/HTML/PDF found via site, Unpaywall, OpenAlex, EuropePMC, arXiv, bioRxiv/medRxiv recovery_pass_failed recovery_pass_failed"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+\begin{thebibliography}{10}
+
+\bibitem{bongard2006resilient}
+Josh Bongard, Victor Zykov, and Hod Lipson.
+\newblock Resilient machines through continuous self-modeling.
+\newblock {\em Science}, 314(5802):1118--1121, 2006.
+
+\bibitem{cao2010evolving}
+Hongqing Cao, Francisco~J Romero-Campero, Stephan Heeb, Miguel C{\'a}mara, and Natalio Krasnogor.
+\newblock Evolving cell models for systems and synthetic biology.
+\newblock {\em Systems and synthetic biology}, 4:55--84, 2010.
+
+\bibitem{fields2020morphological}
+Chris Fields, Johanna Bischof, and Michael Levin.
+\newblock Morphological coordination: a common ancestral function unifying neural and non-neural signaling.
+\newblock {\em Physiology}, 35(1):16--30, 2020.
+
+\bibitem{hazan2022exploring}
+Hananel Hazan and Michael Levin.
+\newblock Exploring the behavior of bioelectric circuits using evolution heuristic search.
+\newblock {\em Bioelectricity}, 4(4):207--227, 2022.
+
+\bibitem{hoel2020emergence}
+Erik Hoel and Michael Levin.
+\newblock Emergence of informative higher scales in biological systems: a computational toolkit for optimal prediction and control.
+\newblock {\em Communicative \& Integrative Biology}, 13(1):108--118, 2020.
+
+\bibitem{hoel2016can}
+Erik~P Hoel, Larissa Albantakis, William Marshall, and Giulio Tononi.
+\newblock Can the macro beat the micro? integrated information across spatiotemporal scales.
+\newblock {\em Neuroscience of Consciousness}, 2016(1):niw012, 2016.
+
+\bibitem{holland1992genetic}
+John~H Holland.
+\newblock Genetic algorithms.
+\newblock {\em Scientific american}, 267(1):66--73, 1992.
+
+\bibitem{kalaivani2023prediction}
+K~Kalaivani, Pravin~R Kshirsagarr, J~Sirisha~Devi, Surekha~Reddy Bandela, Ilhami Colak, J~Nageswara~Rao, and A~Rajaram.
+\newblock Prediction of biomedical signals using deep learning techniques.
+\newblock {\em Journal of Intelligent \& Fuzzy Systems}, 44(6):9769--9782, 2023.
+
+\bibitem{karoui2022chemical}
+Hedi Karoui, Pankaj~Singh Patwal, BVVS Pavan~Kumar, and Nicolas Martin.
+\newblock Chemical communication in artificial cells: basic concepts, design and challenges.
+\newblock {\em Frontiers in Molecular Biosciences}, 9:880525, 2022.
+
+\bibitem{le2024emergent}
+Nam~H. Le, Richard Watson, Mike Levin, and Chrys Buckley.
+\newblock Emergent collective reproduction via evolving neuronal flocks, 2024.
+
+\bibitem{levin2013reprogramming}
+Michael Levin.
+\newblock Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities.
+\newblock {\em Wiley Interdisciplinary Reviews: Systems Biology and Medicine}, 5(6):657--676, 2013.
+
+\bibitem{levin2019computational}
+Michael Levin.
+\newblock The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition.
+\newblock {\em Frontiers in psychology}, 10:2688, 2019.
+
+\bibitem{levin2021bioelectric}
+Michael Levin.
+\newblock Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer.
+\newblock {\em Cell}, 184(8):1971--1989, 2021.
+
+\bibitem{levin2022collective}
+Michael Levin.
+\newblock Collective intelligence of morphogenesis as a teleonomic process.
+\newblock 2022.
+
+\bibitem{liu2024llavanext}
+Haotian Liu, Chunyuan Li, Yuheng Li, Bo~Li, Yuanhan Zhang, Sheng Shen, and Yong~Jae Lee.
+\newblock Llava-next: Improved reasoning, ocr, and world knowledge, January 2024.
+
+\bibitem{moen2019deep}
+Erick Moen, Dylan Bannon, Takamasa Kudo, William Graf, Markus Covert, and David Van~Valen.
+\newblock Deep learning for cellular image analysis.
+\newblock {\em Nature methods}, 16(12):1233--1246, 2019.
+
+\bibitem{openai2024gpt4technicalreport}
+OpenAI.
+\newblock Gpt-4 technical report, 2024.
+
+\bibitem{Ostermeier1994}
+Andreas Ostermeier, Andreas Gawelczyk, and Nikolaus Hansen.
+\newblock A derandomized approach to self-adaptation of evolution strategies.
+\newblock {\em Evolutionary Computation}, 2(4):369–380, December 1994.
+
+\bibitem{pezzulo2016top}
+Giovanni Pezzulo and Michael Levin.
+\newblock Top-down models in biology: explanation and control of complex living systems above the molecular level.
+\newblock {\em Journal of The Royal Society Interface}, 13(124):20160555, 2016.
+
+\bibitem{radford2021learning}
+Alec Radford, Jong~Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh, Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark, et~al.
+\newblock Learning transferable visual models from natural language supervision.
+\newblock In {\em International conference on machine learning}, pages 8748--8763. PmLR, 2021.
+
+\bibitem{ray1993evolutionary}
+Thomas~S Ray.
+\newblock An evolutionary approach to synthetic biology: Zen and the art of creating life.
+\newblock {\em Artificial Life}, 1(1\_2):179--209, 1993.
+
+\bibitem{salimans2017evolution}
+Tim Salimans, Jonathan Ho, Xi~Chen, Szymon Sidor, and Ilya Sutskever.
+\newblock Evolution strategies as a scalable alternative to reinforcement learning.
+\newblock {\em arXiv preprint arXiv:1703.03864}, 2017.
+
+\bibitem{schranz2020swarm}
+Melanie Schranz, Martina Umlauft, Micha Sende, and Wilfried Elmenreich.
+\newblock Swarm robotic behaviors and current applications.
+\newblock {\em Frontiers in Robotics and AI}, 7:36, 2020.
+
+\bibitem{stanley2019designing}
+Kenneth~O Stanley, Jeff Clune, Joel Lehman, and Risto Miikkulainen.
+\newblock Designing neural networks through neuroevolution.
+\newblock {\em Nature Machine Intelligence}, 1(1):24--35, 2019.
+
+\bibitem{subramanian2013ultrasonic}
+Anuradha Subramanian, Joseph~A Turner, Gaurav Budhiraja, Sanjukta~Guha Thakurta, Nicholas~P Whitney, and Sai~Siddhartha Nudurupati.
+\newblock Ultrasonic bioreactor as a platform for studying cellular response.
+\newblock {\em Tissue Engineering Part C: Methods}, 19(3):244--255, 2013.
+
+\bibitem{tessari2024surpassing}
+Federico Tessari and Neville Hogan.
+\newblock Surpassing cosine similarity for multidimensional comparisons: Dimension insensitive euclidean metric (diem).
+\newblock {\em arXiv preprint arXiv:2407.08623}, 2024.
+
+\bibitem{trianni2003evolving}
+Vito Trianni, Roderich Gro{\ss}, Thomas~H Labella, Erol {\c{S}}ahin, and Marco Dorigo.
+\newblock Evolving aggregation behaviors in a swarm of robots.
+\newblock In {\em Advances in Artificial Life: 7th European Conference, ECAL 2003, Dortmund, Germany, September 14-17, 2003. Proceedings 7}, pages 865--874. Springer, 2003.
+
+\bibitem{vik_2024}
+{vik}.
+\newblock moondream2 (revision 92d3d73), 2024.
+
+\bibitem{xu2019distance}
+Jinbo Xu.
+\newblock Distance-based protein folding powered by deep learning.
+\newblock {\em Proceedings of the National Academy of Sciences}, 116(34):16856--16865, 2019.
+
+\end{thebibliography}

@@ -1,0 +1,94 @@
+\section{Discussion}
+\label{sec:discussion}
+
+In this paper, scale invariant robot behavior was achieved using fractals.
+The results demonstrate that, under certain conditions, the nonrandom behavior of a single robot can be preserved when connected with copies of itself fractally.
+However, this depends on the morphology of the basal robot.
+A majority of the fractals tested did not exhibit the same behavior at multiple size scales.
+An evolutionary algorithm was used to weed out robots that behaved incorrectly at any of the tested size scales.
+
+
+Fractal robots were fabricated in reality using two distinct hardware platforms: 
+pneumatic soft robots and ciliated biobots.
+Using pneumatically actuated silicone bladders, two centimeters across, 
+self similar structure was readily assembled, and the physical robot exhibited scale invariant behavior.
+However, the amount of locomotion was limited and the direction did not always match the simulated prediction.
+The micrometer length scale biobots investigated here exhibited spontaneous attachment and scale invariant behavior up to supermillimeter length scales. However, self similar structure was more challenging to produce out of plane.
+
+
+The following discussion highlights the key limitations of the current methods and important opportunities for future work.
+
+
+\subsection{Limitations of current fractal design.}
+
+
+For locomotion on a flat surface plane, larger robots can move farther in terms of raw distance but not necessarily in terms of body lengths (Fig.~\ref{fig:fitness_curves}), and they cannot fit into smaller 3D spatial constraints.
+If a robot's task environment is constrained spatially in one dimension (e.g.~a low overhang) or two dimensions (e.g.~a narrow pipe) then the Mengerian fractalization (Figs.~\ref{fig:sponge} and \ref{fig:evolved_designs}) used here may not be appropriate.
+Thus, instead of uniformly repeating basal robots in 3D space, future work will explore allometry: how fractals may expand at different rates along different axes, as dictated by physical constraints and selection for specific target behaviors.
+
+
+It is also possible that the coordinate system itself was a poor choice.
+A cubic grid was assumed because the simulator we used was voxel-based.
+However, fractals formed using using spherical modules \cite{liang2020freebot,swissler2020fireant} and spherical coordinates (Mandelbulbs) may be better suited for forms and functions that depend on radial symmetries.
+
+% Certain basal robots with low Hausdorff dimension (e.g.~if they have a width and/or height of exactly two voxels) can result in a multiple disconnected robots, when fractalized. 
+% In this paper, such designs were considered invalid and were discarded.
+% Several non-latticed self-assembling robotic systems have been developed
+% \cite{liang2020freebot,swissler2020fireant,malley2020eciton}, which could be voxelized by drawing a cubic bounding region around a basal configuration of modules.
+% However, given their increased configuration space, there will be more ways of creating invalid fractals. 
+
+
+% % Finally, it may be beneficial if 
+In addition to self-similar geometry and movement,
+a system's statics (e.g.~structural integrity) could also be fratalic.
+% , in addition to its geometry and movement.
+Such a robot may not look the same at all scales but it would resist forces passively in the same way.
+Scale invariant statics could also provide an easier target than scale invariant movement for system identification and calibrating simulations prior to optimization and mass manufacture.
+
+
+% Finally, many robot behaviors are achievable using simple morphologies, and fractal assemblages might in such cases add unnecessary structural complexity.
+% In that setting, non-fractal methods for achieving scale invariant shapes \cite{stoy2004self} could provide a better path to scale invariant behavior.
+
+Finally, it should be noted that the choice of a synchronous evolutionary algorithm \cite{schmidt2011age} was somewhat arbitrary. 
+It is likely that other computational search methods that are capable of producing self similar robot forms \cite{van2019spatial,zhao2020robogrammar} could be modified to generate scale invariant behavior in a similar fashion.
+
+
+\subsection{Limitations of current physical fractal robots.}
+
+As the number of modules within a fractal robot increases at higher size scales, so does the volume of the air required to attain a given pressure level.
+This makes pressurizing a larger fractal robot at high frequency more challenging. 
+The modules fabricated here (Fig.~\ref{fig:teaser}e) had a chamber volume of 18 cm$^3$. 
+When 18 of these modules were assembled to form a fractal (Fig.~\ref{fig:manufacture}h) the chamber volume increased to $18^2=324\;$cm$^3$, which was more difficult to actuate at higher frequencies and thus slowed the robot's locomotion speed. 
+To facilitate the actuation of the physical fractal robots, the volume of the base module should be miniaturized as much as the fabrication procedure allows. 
+The number of pistons in the cam testing system could also be increased to allow for a higher pressure within robot while maintaining a high frequency.
+
+% Ongoing research seeks to determine how different different actuation parameters and controllers within a fractal robot affect its scale invariant behavior, however, this is beyond the scope of this work.
+The designs transferred from simulation to reality in this paper served as a proof of principle that fractal robots with scale invariant behavior could in fact be realized. 
+% Future work will also explore automated system identification to tune the simulator to the dynamical properties of the hardware.
+However, it may be impossible in practice to retain a \textit{useful} behavior across a meaningful range of length scales using current soft robot technologies, such as those that rely on pneumatic actuation.
+
+
+\subsection{Limitations of current fractal biobots.}
+
+% The emerging technology of biobots
+
+The construction of fractalized biobots faces a number of biological challenges and constraints.
+First, the developmental timing permissive for attachment is narrow and requires frequent manual manipulation.
+If development is too early (less than 24 hours of culturing), individuals fuse completely forming one large sphere, and if development is too late (48 hours or more) the outer surface becomes covered naturally occurring mucus, making attachment difficult.
+Second, individuals must be manually connected and observed for healing for 10-20 minutes each, necessitating significant time for husbandry from the investigator.
+Finally, living biological system are not static and continue to remodel throughout their lifespan.
+Cell division and cell death are natural components of all developmental systems, which makes the long-term stability of such fractalized designs an interesting area of study. 
+
+
+% \subsection{Combining them: evolving fractal biohybrids.}
+
+% The generality of this approach is as of yet unknown. 
+% It may be impossible to realize the same useful behavior across a meaningful range of length scales using current soft robot technologies, such as those that rely on pneumatic actuation.
+% It is also possible that the emerging technology of biobots resists scale invariant behaviors.
+
+% However, the complementary properties of 
+% living and artificial systems in their ability to recapitulate computer-imposed self similarity 
+% suggests that, if combined in the right admixture, together they might form a biohybrid machine 
+% \cite{ricotti2017biohybrid} 
+% that eases the computational search for transferable fractals with scale invariant behavior.
+

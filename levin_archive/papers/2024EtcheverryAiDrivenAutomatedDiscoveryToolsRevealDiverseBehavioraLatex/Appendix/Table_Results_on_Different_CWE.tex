@@ -1,0 +1,27 @@
+\begin{table*}[!htbp]
+    \centering
+    \footnotesize
+    \caption{Success rate of the seven AVR tools and two APR tools via the top-10 CWE types in \textsc{Vul4C}, where ``\texttt{-}'' means the tool is not applicable to the CWE.}
+    \label{tab: Evaluation results over different CWE}
+    \resizebox{\textwidth}{!}{
+    \begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}
+        \hline
+        \multirow{2}{*}{\bf CWE} & \multicolumn{7}{c|}{\bf AVR} &\multicolumn{2}{c|}{\bf APR} \\ \cline{2-10}
+        ~ & {\bf VulRepair} \cite{fu2022vulrepair} & {\bf VRepair} \cite{chen2023vrepair} & {\bf \color{black} VQM} \cite{fu2024vqm} & {\bf \color{black} VulMaster} \cite{zhou2024vulmaster} &{\bf VulnFix} \cite{zhang2022vulnfix} & {\bf ExtractFix} \cite{gao2021extractfix} & {\bf Senx} \cite{huang2019senx} 
+                   & {\bf CquenceR\cite{pinconschi2021comparative}} & {\bf NTR\cite{huang2025ntr}} \\ \hline
+        CWE-119   &{\color{black}0.0\%(0/21)}  &{\color{black}0.0\%(0/21)}  &{\color{black}0.0\%(0/21)}  &{\color{black}4.8\%(1/21)}   &{\color{black}14.3\%(5/35)}  &{\color{black}5.9\%(1/17)}     &{\color{black}0.0\%(0/35)}        & {\color{black}0.0\%(0/17)}   & {\color{black}35.3\%(6/17)}       \\ \hline
+        CWE-125   &0.0\%(0/13)                 &0.0\%(0/13)                &{\color{black}0.0\%(0/13)}  &{\color{black}0.0\%(0/13)}   &3.4\%(1/29)                &0.0\%(0/13)                   &0.0\%(0/24)                           &{\color{black}0.0\%(0/7)}    &{\color{black}0.0\%(0/7)} \\ \hline                                                                
+                                                                                             
+        CWE-476   &{\color{black}0.0\%(0/10)}  &{\color{black}0.0\%(0/10)}  &{\color{black}0.0\%(0/10)}  &{\color{black}0.0\%(0/10)}   &{\color{black}12.5\%(2/16)}   &{\color{black}0.0\%(0/7)} &-                                   &{\color{black}0.0\%(0/5)}   &{\color{black}0.0\%(0/5)}    \\ \hline
+        CWE-787   &0.0\%(0/8)                 &0.0\%(0/8)                 &{\color{black}0.0\%(0/8)}   &{\color{black}0.0\%(0/8)}    &7.1\%(1/14)                 &0.0\%(0/10)                   &0.0\%(0/14)                       &{\color{black}0.0\%(0/5)}    &{\color{black}0.0\%(0/5)}    \\ \hline
+        CWE-369   &0.0\%(0/7)                 &0.0\%(0/7)                 &{\color{black}0.0\%(0/7)}   &{\color{black}0.0\%(0/7)}    &36.4\%(4/11)                &0.0\%(0/7)                    &-                                 &{\color{black}0.0\%(0/9)}    &{\color{black}0.0\%(0/9)} \\ \hline
+        CWE-190   &0.0\%(0/6)                 &0.0\%(0/6)                 &{\color{black}0.0\%(0/6)}   &{\color{black}0.0\%(0/6)}    &0.0\%(0/8)                 &0.0\%(0/5)                    &0.0\%(0/9)                         & -  & -   \\ \hline
+       
+        CWE-20    &0.0\%(0/2)                 &0.0\%(0/2)                 &{\color{black}0.0\%(0/2)}   &{\color{black}0.0\%(0/2)}    &25.0\%(1/4)                 &-                             &-                                 &{\color{black}0.0\%(0/1)}   &{\color{black}0.0\%(0/1)}\\ \hline
+        CWE-416   &0.0\%(0/3)                 &0.0\%(0/3)                 &{\color{black}0.0\%(0/3)}   &{\color{black}0.0\%(0/3)}    & 0.0\%(0/4)                 &-                             &-                                 &-    
+        &-     \\ \hline
+        CWE-835   &0.0\%(0/1)                 &0.0\%(0/1)                 &{\color{black}0.0\%(0/1)}   &{\color{black}0.0\%(0/1)}    & 0.0\%(0/4)                 &-                             &-                                 &{\color{black}0.0\%(0/1)}   &{\color{black}0.0\%(0/1)}   \\ \hline
+        CWE-189   &0.0\%(0/2)                 &0.0\%(0/2)                 &{\color{black}0.0\%(0/2)}   &{\color{black}0.0\%(0/2)}    & 0.0\%(0/2)                 &0.0\%(0/1)                    &-                                 &{\color{black}100.0\%(1/1)}  &{\color{black}100.0\%(1/1)}  \\ \hline
+    \end{tabular}
+    }
+\end{table*}

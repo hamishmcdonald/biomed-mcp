@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secrets / local env
+.env
+.env.*
+*.pem
+
+# Logs and OS junk
+*.log
+.DS_Store
+Thumbs.db
+
+# Raw scrape dumps (not part of the curated archive)
+external_content/
+external_content1/
+external_content2/
+scraped_content/
+
+# One-off recovery / upgrade scratch
+levin_archive/_batch*/
+levin_archive/_batch*_tmp/
+levin_archive/_pdf_upgrade_stage/
+levin_archive/_tier_c_*
+levin_archive/_deep_upgrade_*
+levin_archive/_agent_*
+levin_archive/_browser_text_*
+levin_archive/_tmp_*
+levin_archive/agent_*.json

@@ -1,0 +1,643 @@
+\begin{appendices}
+\section*{Appendix}
+
+\section{Vulnerability Location vs. Fix Location}
+\label{Appendix: fix location v.s vulnerability location}
+
+We use examples to show that fix location may or may not be the same as vulnerability location. 
+For the former, Listing \ref{location_consistency} shows a buffer overflow vulnerability (CVE-2024-26889 \cite{CVE-2024-26889}) caused by the \texttt{strcpy} function. The patch is to replace \texttt{strcpy} with \texttt{strscpy}, showing fix location and vulnerability location are identical.
+
+\input{Listing/Listing_EXP}
+
+For the latter, Listing \ref{location_inconsistency} shows another 
+buffer overflow vulnerability (CVE-2013-1428 \cite{CVE-2013-1428}) caused by the \texttt{memcpy} function. The patch is to add the colored statements to check the copy length, showing fix location is different from  vulnerability location. 
+
+\section{On Adaptability of Abstract Templates}
+\label{Appendix: Explain for Template}
+
+We justify the limited adaptability of abstract templates as follows.
+First, abstract templates are not applicable to different vulnerability types. Listing \ref{template_1} presents an abstract template for fixing cryptographic misuse, where the fix is to replace an insecure hash function with a secure one (i.e., replacing variable \texttt{\$s1} in the {\tt insecureset} of hash functions with the one in the {\tt secureset} of hash functions (i.e., SHA-256)). However, this template would not work for other vulnerability types, such as Null Pointer Exception (NPE) because NPE stems from dereferencing null pointers rather than cryptographic misuse.
+
+\input{Listing/Listing_Exmaple_Template}
+
+\section{Vulnerability Types and Software Products Involved in \textsc{Vul4C}}
+\label{appendix: Details of Benchmark}
+
+Table \ref{tab: CWE Types Description for Vul4C} lists the 19 vulnerability types contained in \textsc{Vul4C}. As mentioned above, it contains 144 vulnerabilities. The top-5 vulnerability types are: 35 Buffer Overflow vulnerabilities (CWE-119), 29 Out-of-bounds Read vulnerabilities (CWE-125), 16 NULL Pointer Dereference vulnerabilities (CWE-476), 14 Out-of-bounds Write vulnerabilities (CWE-787), and 11 Divide By Zero vulnerabilities (CWE-369). 
+
+\input{Appendix/Table_Vul4C_Description}
+
+\section{More Results on AVR Tools}
+\label{sec:extra evaluation}
+
+\subsection{Justification on the Nine AVR Tools}
+\label{Appendix: Applicability of AVR Tools}
+
+As discussed in Section \ref{section: exp design},
+we evaluate nine AVR tools, including eight open-source tools and one closed-source tool (i.e., Senx \cite{huang2019senx}, for which we obtain its binary from the authors).
+Among them, seven (including six open-source tools and the closed-source Senx \cite{huang2019senx}) are for C/C++ programs and two for Java programs. In what follows we discuss why the other $37-8=29$ open-source AVR tools are not evaluated.
+
+\begin{itemize}
+[leftmargin=.32cm,noitemsep,topsep=0pt]
+\item {\bf Language incompatibility}. There are 10 AVR tools that are geared towards Solidity \cite{nguyen2021sguard, ferreira2022elysium, so2023smartfix, wang2024contracttinker, rodler2021evmpatch, tolmach2022definery, chida2022remedy}, JavaScript \cite{shahoor2023leakpair} or other programming languages \cite{yu2024tapfixer, liu2023symlogrepair} than C/C++ and Java, meaning that these 10 cannot be evaluated with \textsc{Vul4C} or \textsc{Vul4J}.
+
+\item {\bf Binary code}. One tool \cite{duck2020e9patch}is geared towards binary code rather than source code, meaning it cannot be evaluated with \textsc{Vul4C} or \textsc{Vul4J}.
+
+\item {\bf Vulnerability type}. Two AVR tools \cite{lee2022NPEX, durieux2017npefix} geared towards 
+the NPE vulnerabilities in Java. However, \textsc{Vul4J} does not contain any NPE vulnerability,
+meaning NPEFix\cite{durieux2017npefix} and NPEX\cite{lee2022NPEX} cannot be evaluated with \textsc{Vul4J}.
+
+\item {\bf Insufficient documentation}. There are 11 AVR tools \cite{le2012genprog, mechtaev2016angelix, gao2016bovinspector, cheng2019cintfix, tian2017errdoc, shariffdeen2021cpr, lee2018memfix, van2018footpatch, hong2020saver, shariffdeen2024crashrepair, cheng2017intpti} that lack sufficient documentation or instruction, making it infeasible for us to repeat their experiments. 
+Specifically, \cite{le2012genprog, mechtaev2016angelix, gao2016bovinspector, cheng2019cintfix, tian2017errdoc} only present evaluation results on simple code snippets (e.g., arithmetic operations) rather than programs;
+MemFix \cite{lee2018memfix} does not offer any guidance on how to use it; CPR \cite{shariffdeen2021cpr} requires experts-crafted program constraints without providing instructions on how to do it; FootPatch\cite{van2018footpatch} only provides documentation on building, but not running; SAVER \cite{hong2020saver} requires detailed information about memory objects, which are not available to us; CrashRepair\cite{shariffdeen2024crashrepair}does not provide instructions on how to write the configuration file when testing new vulnerabilities; the results of IntPTI\cite{cheng2017intpti} cannot be replicated by us. 
+
+\item{\bf Limited scenarios}. There are four AVR tools \cite{shariffdeen2020patchweave, shariffdeen2021fixmorph, yang2023tsbport, pan2024ppathf} that are geared towards vulnerability patch transplantation, meaning that they aim to fix the same vulnerability in different software or different versions by adapting a given patch to different scenarios.
+
+\item{\bf Other reasons}. There is one AVR tool, Fix2Fit \cite{gao2019fix2fit}, which may generate thousands of candidate patches from a given exploit owing to the use of fuzzing. Since it does not provide any method to prioritize the candidate patches, it is infeasible to evaluate this large number of candidate patches.
+\end{itemize}
+
+\subsection{On Semantic Equivalence of Patches}
+\label{Appendix: Explanation for Semantic Equivalence}
+
+If a plausible patch is semantically equivalent to a human-crafted ground-truth patch, the plausible patch would not introduce any functionality errors or additional vulnerabilities in the patched program. We give an example in Listings \ref{example_human_patch} and \ref{example_semantic_equiv} to explain this. 
+
+\begin{lstlisting}[float=ht, linewidth=.46\textwidth, 
+xleftmargin=.02\textwidth,
+language = diff, label=example_human_patch, caption={A human-crafted ground-truth patch to CVE-2017-9043 (binutils)}, captionpos=b,
+                    linebackgroundcolor={%
+                        \ifnum\value{lstnumber}>4
+                            \ifnum\value{lstnumber}<9
+                                \color{red!20}
+                            \fi
+                        \fi
+                        \ifnum\value{lstnumber}>8
+                            \ifnum\value{lstnumber}<21
+                                \color{green!20}
+                            \fi
+                        \fi},]
+@@ -16948,10 +16948,18 @@ print_gnu_build_attribute_name (Elf_Internal_Note * pnote)
+     {
+     case GNU_BUILD_ATTRIBUTE_TYPE_NUMERIC:
+       {
+-	unsigned int   bytes = pnote->namesz - (name - pnote->namedata);
+-	unsigned long  val = 0;
+-	unsigned int   shift = 0;
+-	char *         decoded = NULL;
++	unsigned int        bytes = pnote->namesz - (name - pnote->namedata);
++	unsigned long long  val = 0;
++	unsigned int        shift = 0;
++	char *              decoded = NULL;
++
++	/* PR 21378 */
++	if (bytes > sizeof (val))
++	  {
++	    error (_("corrupt name field: namesz of %lu is too large for a numeric value\n"),
++		   pnote->namesz);
++	    return FALSE;
++	  }
+ 
+ 	while (bytes --)
+ 	  {
+\end{lstlisting}
+
+Listing \ref{example_human_patch} presents a 
+human-crafted ground-truth patch to CVE-2017-9043 (binutils). The basic idea is to add an if-statement as follows: If the value of \verb|bytes| is greater than \verb|sizeof(val)|, then an error will occur when running the program. Note that the type of \verb|val| is \verb|unsigned long long| after patching, meaning that the value of \verb|sizeof(val)| is 8. 
+
+\begin{lstlisting}[float=ht, linewidth=.46\textwidth, 
+xleftmargin=.02\textwidth,
+language = diff, label=example_semantic_equiv, caption={A  semantically equivalent patch generated by VulnFix \cite{zhang2022vulnfix} for CVE-2017-9043 (binutils)}, captionpos=b,
+                    linebackgroundcolor={%
+                        \ifnum\value{lstnumber}>4
+                            \ifnum\value{lstnumber}<6
+                                \color{green!20}
+                            \fi
+                        \fi},]
+@@ -16933,6 +16933,7 @@
+ 	unsigned long  val = 0;
+ 	unsigned int   shift = 0;
+ 	char *         decoded = NULL;
++    if (!(bytes <= 8)) exit(1);
+ 
+ 	while (bytes --)
+ 	  {
+\end{lstlisting}
+
+Listing \ref{example_semantic_equiv} presents a plausible patch generated by VulnFix \cite{zhang2022vulnfix} for CVE-2017-9043. It is semantically equivalent to the human-crafted ground-truth patch presented in Listing \ref{example_human_patch} because it contains the if-statement \verb|if(!(bytes<=8))| such that an error will occur when the condition is met.
+
+\subsection{Further Evaluation Results on AVR Tools}
+\label{Appendix: Further Evaluation Results on AVR Tools}
+
+\input{Appendix/Table_Results_on_Different_CWE}
+
+Table \ref{tab: Evaluation results over different CWE} summarizes the {\em success rate} of the nine AVR tools over the top-10 vulnerability types in \textsc{Vul4C} (i.e., the types with the largest number of vulnerabilities). We observe that the AVR tools that target specific vulnerability types are not as effective as the general AVR tools (which are not designed towards specific vulnerability types). For instnace, ExtractFix \cite{gao2021extractfix} and Senx \cite{huang2019senx} are designed to address certain vulnerability types (e.g., memory-related vulnerabilities for ExtractFix; bad cast, buffer overflow and integer overflow vulnerabilities for Senx) and achieve a lower success rate than VulnFix\cite{zhang2022vulnfix} which is not geared towards specific vulnerability types. This phenomenon can be understood as follows: 
+ExtractFix and Senx typically address memory-related vulnerabilities by simply adding if-return statements to prevent vulnerabilities from being triggered; whereas, VulnFix uses snapshot fuzzing and considers program states with respect to both positive and negative test cases to generate more precise condition ranges.
+
+\subsection{Case Study of Patch Generation}
+\label{sec:case study}
+
+We provide case studies for the causes of failures. Cases \ref{Appendix: CVE-2017-15021} to \ref{Appendix: CVE-2017-7598} account for the 3 main causes of failures of semantics-based patch generation methods, and \ref{Appendix: CVE-2020-26208} to \ref{Appendix: CVE-2016-9828} discuss those of learning-based patch generation methods.
+
+\subsubsection{Case Study: CVE-2017-15021 (binutils)} 
+
+\label{Appendix: CVE-2017-15021}
+
+VulnFix\cite{zhang2022vulnfix} generates candidate patch invariants via snapshot fuzzing, reduces them to a single invariant, and synthesizes it into a candidate patch. 
+However, it may fail to reduce candidate patch invariants to a single one within limited fuzzing time, causing a failure. Take vulnerability CVE-2017-15021 in binutils as an example. It fails to produce a single invariant when  reaching the time limit (see Listing \ref{case_5_generate}).
+
+\begin{lstlisting}[float=ht, linewidth=.46\textwidth, 
+xleftmargin=.02\textwidth,
+language = diff, label=case_5_generate, caption={ The output generated by Vulnfix \cite{zhang2022vulnfix} for CVE-2017-15021 (binutils) }, captionpos=b,,] 
+FAIL (More than one or no patch invariants in the end)
+
+Patch Invariants:
+2
+['_GSize_name - crc_offset >= 4', '_GSize_contents - crc_offset >= 4']
+\end{lstlisting}
+
+\subsubsection{Case Study: CVE-2016-9387 (jasper)} 
+
+\label{Appendix: CVE-2016-9387}
+
+Senx \cite{huang2019senx} fails when incorrectly parses pointer variables. Take CVE-2016-9387 in jasper as an example, Senx fails to generate \verb|dec->numhtiles| and \verb|dec->numvtiles| but instead generating \verb|dec@numhtiles| and \verb|dec@numvtiles| (see Listing \ref{case_6_generate}). 
+
+\begin{lstlisting}[float=ht, linewidth=.46\textwidth, 
+xleftmargin=.02\textwidth,
+language = diff, label=case_6_generate, caption={The candidate patch generated by Senx\cite{huang2019senx} for CVE-2016-9387 (jasper) }, captionpos=b,
+                    linebackgroundcolor={%
+                        \ifnum\value{lstnumber}>4
+                            \ifnum\value{lstnumber}<6
+                                \color{green!20}
+                            \fi
+                        \fi},]
+@@ -1231,7 +1232,10 @@ static int jpc_dec_process_siz(jpc_dec_t *dec, jpc_ms_t *ms)
+ 
+ 	dec->numhtiles = JPC_CEILDIV(dec->xend - dec->tilexoff, dec->tilewidth);
+ 	dec->numvtiles = JPC_CEILDIV(dec->yend - dec->tileyoff, dec->tileheight);
+    +	if ((dec@numhtiles)*(dec@numvtiles) > 2147483647)
+        dec->numtiles = dec->numhtiles * dec->numvtiles;
+ 	JAS_DBGLOG(10, ("numtiles = %d; numhtiles = %d; numvtiles = %d;\n",
+ 	  dec->numtiles, dec->numhtiles, dec->numvtiles));
+ 	if (!(dec->tiles = jas_alloc2(dec->numtiles, sizeof(jpc_dec_tile_t)))) {
+
+\end{lstlisting}
+
+\subsubsection{Case Study: CVE-2017-7598 (libtiff)} 
+\label{Appendix: CVE-2017-7598}
+
+
+ExtractFix\cite{gao2021extractfix} may fail due to incorrect using of array variables. Take vulnerability CVE-2017-7598 in libtiff as an example, ExtractFix fails to generate \verb|m.i[1]| as it generates \verb|m[1]| (see Listing \ref{case_7_generate}). 
+
+\begin{lstlisting}[float=ht, linewidth=.46\textwidth, 
+xleftmargin=.02\textwidth,
+language = diff, label=case_7_generate, caption={ The candidate patch generated by ExtractFix\cite{gao2021extractfix} for CVE-2017-7598 (libtiff) }, captionpos=b,
+                    linebackgroundcolor={%
+                        \ifnum\value{lstnumber}>3
+                            \ifnum\value{lstnumber}<5
+                                \color{green!20}
+                            \fi
+                        \fi},]
+    if (m.i[0]==0)
+    	*value=0.0;
+    else
++       if(m[1] != 0) return  (TIFFReadDirEntryErrOk);
+    	*value=(double)m.i[0]/(double)m.i[1];
+
+\end{lstlisting}
+
+% \subsection{Case Study: CVE-2017-6838 (audiofile)}
+
+% \label{Appendix: CVE-2017-6838}
+% Some vulnerabilities cannot be effectively addressed through condition modification, thus limiting the effectiveness of certain tools.
+% %We give an example to illustrate it.
+% Take the vulnerability CVE-2017-6838 in audiofile for example. The manual patch (see Listing \ref{case_1_developer}) aims to control the size of memory allocation by ``while'' loop  to avoid exceeding the maximum range of 32-bit signed int. However, the plausible patch generated by VulnFix \cite{zhang2022vulnfix} chooses to exit directly while detecting the overflow (see Listing \ref{case_1_vulnfix}). 
+% %VulnFix generates a plausible patch for this vulnerability. 
+% Although the patch is not correct, it can help the developer fix the vulnerability to some extent. This scenario is common in fuzzing-based and symbolic execution-based patch generation methods. 
+% % Listing \ref{case_1_developer} shows the manual patch for CVE-2017-6838 (audiofile).
+% % Listing \ref{case_1_vulnfix} shows the generated patch of VulnFix for CVE-2017-6838 (audiofile).
+
+% \begin{lstlisting}[float=tb, language = diff, floatplacement=htbp, label=case_1_developer, caption={The manual patch for CVE-2017-6838 (audiofile)}, captionpos=b, 
+%                     linebackgroundcolor={%
+%                         \ifnum\value{lstnumber}>2
+%                             \ifnum\value{lstnumber}<5
+%                                 \color{pink}
+%                             \fi
+%                         \fi
+%                         \ifnum\value{lstnumber}>4
+%                             \ifnum\value{lstnumber}<11
+%                                 \color{green!20}
+%                             \fi
+%                         \fi},]
+%     int frameSize = afGetVirtualFrameSize(infile, trackid, 1);
+
+% -   const int kBufferFrameCount = 65536;
+% -   void *buffer = malloc(kBufferFrameCount * frameSize);
+% +   int kBufferFrameCount = 65536;
+% +   int bufferSize;
+% +   while (multiplyCheckOverflow(kBufferFrameCount, frameSize, 
+%         &bufferSize))
+% +   kBufferFrameCount /= 2;
+% +   void *buffer = malloc(bufferSize);
+
+%     AFframecount totalFrames = afGetFrameCount(infile, 
+%         AF_DEFAULT_TRACK);
+%     AFframecount totalFramesWritten = 0;
+% \end{lstlisting}
+
+% \begin{lstlisting}[float=tb, language = diff, label=case_1_vulnfix, caption={The plausiable patch generated by VulnFix \cite{zhang2022vulnfix} for CVE-2017-6838 (audiofile)}, captionpos=b,
+%                     linebackgroundcolor={%
+%                         \ifnum\value{lstnumber}>3
+%                             \ifnum\value{lstnumber}<5
+%                                 \color{green!20}
+%                             \fi
+%                         \fi},]
+%     int frameSize = afGetVirtualFrameSize(infile, trackid, 1);
+ 
+%     const int kBufferFrameCount = 65536;
+% +   if (!(frameSize < 32768)) exit(1);
+%     void *buffer = malloc(kBufferFrameCount * frameSize);
+ 
+%     AFframecount totalFrames = afGetFrameCount(infile, 
+%         AF_DEFAULT_TRACK);
+% \end{lstlisting}
+
+% \subsection{Case Study: CVE-2016-5844 (libarchive)}
+
+% \label{Appendix: CVE-2016-5844}
+
+% The vulnerability CVE-2016-5844 in libarchive cannot be fixed via condition modification to limit the value of the variable \verb|vd->location|, so the developer chooses to expand the original data type to \verb|int64_t|. 
+% %instead of limiting the variable to the value range of the original data type. 
+% The manual patch (see Listing \ref{case_2_developer}) contains two identical modifications of the same function. As shown in Listings \ref{case_2_extractfix}, \ref{case_2_vulrepair}, and \ref{case_2_vulnfix}, ExtractFix \cite{gao2021extractfix} and VulRepair \cite{fu2022vulrepair} can generate plausible patches, while VulnFix \cite{zhang2022vulnfix} only infers a plausible patch invariant (i.e., likely repair constraints) and needs to manually check in what form to apply patch invariant. We observe that ExtractFix generates one insert if-statement operation between lines 1093 and 1094, because the sanitizer can only locate at line 1094 according to the given exploit and produce an integer overflow error (see Listing \ref{case_2_sanitizer}),  
+% %then ExtractFix generates patches using the constraint rules of sanitizer. 
+% which hampers the ability to generate multi-hunk fixes.
+% %(sanitizer may terminate program execution prematurely before detecting additional vulnerabilities that exist beyond that point, i.e., in this case, line 1132 cannot be located by the given exploit). 
+% The learning-based methods do not generate patches depending on the sanitizer so that it can generate fixes in two locations, but it needs to be supported by excellent vulnerability localization techniques.
+
+% \begin{lstlisting}[float=tb,language = diff,  captionpos=b, label=case_2_developer, caption={The manual patch for CVE-2016-5844 (libarchive)}, captionpos=b,
+%                     % linebackgroundcolor={%
+%                     %     \ifnum\value{lstnumber}>5
+%                     %         \ifnum\value{lstnumber}<7
+%                     %             \color{pink}
+%                     %         \fi
+%                     %     \fi
+%                     %     \ifnum\value{lstnumber}>6
+%                     %         \ifnum\value{lstnumber}<8
+%                     %             \color{green!20}
+%                     %         \fi
+%                     %     \fi}, 
+%                     %     linebackgroundcolor={%
+%                     %     \ifnum\value{lstnumber}>15
+%                     %         \ifnum\value{lstnumber}<17
+%                     %             \color{pink}
+%                     %         \fi
+%                     %     \fi
+%                     %     \ifnum\value{lstnumber}>16
+%                     %         \ifnum\value{lstnumber}<18
+%                     %             \color{green!20}
+%                     %         \fi
+%                     %     \fi}
+%                         ]
+% @@ -1091,7 +1091,7 @@ choose_volume(struct archive_read *a, 
+%                                     struct iso9660 *iso9660)
+%  	/* This condition is unlikely; by way of caution. */
+%  	vd = &(iso9660->joliet);
+ 
+% -	skipsize = LOGICAL_BLOCK_SIZE * vd->location;
+% +	skipsize = LOGICAL_BLOCK_SIZE * (int64_t)vd->location;
+%     skipsize = __archive_read_consume(a, skipsize);
+%     if (skipsize < 0)
+%  	return ((int)skipsize);
+% @@ -1129,7 +1129,7 @@ choose_volume(struct archive_read *a, 
+%                                     struct iso9660 *iso9660)
+%  	&& iso9660->seenJoliet) {
+%  	/* Switch reading data from primary to joliet. */
+%  	vd = &(iso9660->joliet);
+% -       skipsize = LOGICAL_BLOCK_SIZE * vd->location;
+% +       skipsize = LOGICAL_BLOCK_SIZE * (int64_t)vd->location;
+%  	skipsize -= iso9660->current_position;
+%  	skipsize = __archive_read_consume(a, skipsize);
+%  	if (skipsize < 0)
+% \end{lstlisting}
+
+% \begin{lstlisting}[float=tb,language = diff, label=case_2_extractfix, caption={The plausiable patch generated by ExtractFix \cite{gao2021extractfix} for CVE-2016-5844 (libarchive)}, captionpos=b]
+% 1093a1094
+% > if((2048 * vd->location <= 2147483647) & (2048 * vd->location >= 
+%     -2147483648)) return  (ARCHIVE_FATAL);
+% \end{lstlisting}
+
+
+
+% \begin{lstlisting}[float=htb,language = diff, label=case_2_vulrepair, caption={The plausiable patch generated by VulRepair \cite{fu2022vulrepair} for CVE-2016-5844 (libarchive)}, captionpos=b,
+%                         linebackgroundcolor={%
+%                         \ifnum\value{lstnumber}>5
+%                             \ifnum\value{lstnumber}<12
+%                                 \color{green!20}
+%                             \fi
+%                         \fi
+%                         \ifnum\value{lstnumber}>20
+%                             \ifnum\value{lstnumber}<27
+%                                 \color{green!20}
+%                             \fi
+%                         \fi},]
+% @@ -1091,7 +1091,7 @@ choose_volume(struct archive_read *a, 
+%                                     struct iso9660 *iso9660)
+%  	/* This condition is unlikely; by way of caution. */
+%  	vd = &(iso9660->joliet);
+
+% +   if (vd->location > LOGICAL_BLOCK_SIZE) {
+% +      archive_set_error(&a->archive, ARCHIVE_ERRNO_MISC, 
+%             "Failed to read full block when scanning" 
+%             "ISO9660 directory list");
+% +      return (ARCHIVE_FATAL);
+% +    } 
+%     skipsize = LOGICAL_BLOCK_SIZE * vd->location;
+%     skipsize = __archive_read_consume(a, skipsize);
+%     if (skipsize < 0)
+%  	return ((int)skipsize);
+% @@ -1129,7 +1129,7 @@ choose_volume(struct archive_read *a, 
+%                                     struct iso9660 *iso9660)
+%  	&& iso9660->seenJoliet) {
+%  	/* Switch reading data from primary to joliet. */
+%  	vd = &(iso9660->joliet);
+% +       if (vd->location > LOGICAL_BLOCK_SIZE) {
+% +           archive_set_error(&a->archive, ARCHIVE_ERRNO_MISC, 
+%                 "Failed to read full block when scanning" 
+%                 "ISO9660 directory list");
+% +           return (ARCHIVE_FATAL);
+% +       } 
+% 		skipsize = LOGICAL_BLOCK_SIZE * vd->location;
+%  	skipsize -= iso9660->current_position;
+%  	skipsize = __archive_read_consume(a, skipsize);
+%  	if (skipsize < 0)
+% \end{lstlisting}
+
+% \begin{lstlisting}[float=htb,language = diff, label=case_2_vulnfix, caption={The plausible patch invariant generated by VulnFix \cite{zhang2022vulnfix} for CVE-2016-5844 (libarchive)}, captionpos=b]
+% vd->location < 1048576
+% \end{lstlisting}
+
+% \begin{lstlisting}[float=htb, language = diff, label=case_2_sanitizer, caption={The vulnerability-triggering information generated by AddressSanitizer (ASan) \cite{serebryany2012addresssanitizer} for CVE-2016-5844 (libarchive)}, captionpos=b]
+% libarchive/archive_read_support_format_iso9660.c:1094:32: 
+% runtime error: signed integer overflow: 
+% 8388631 * 2048 cannot be represented in type 'int'
+% \end{lstlisting}
+
+% % \subsection{Case Study: CVE-2017-12937 (graphicsmagick)}
+
+% % \begin{lstlisting}[language = diff, label=case_2_developer, caption={The manual patch for CVE-2017-12937 (graphicsmagick).}, captionpos=b]
+% %     for (bit=7; bit >= 0; bit--){
+% %         index=((*p) & (0x01 << bit) ? 0x01 : 0x00);
+% % +       VerifyColormapIndex(image,index);
+% %         indexes[x+7-bit]=index;
+% %         q[x+7-bit]=image->colormap[index];
+% %     }
+% % \end{lstlisting}
+
+% % \begin{lstlisting}[language = diff, label=case_2_vulnfix, caption={The generated patch of VulnFix for CVE-2017-12937 (graphicsmagick).}, captionpos=b]
+% %     #include "magick/studio.h"
+% % +   #include "/home/yuntong/vulnfix/lib/ghost.c"
+% %     #include "magick/analyze.h"
+
+% %     ......
+    
+% %     for (bit=7; bit >= 0; bit--){
+% %         index=((*p) & (0x01 << bit) ? 0x01 : 0x00);
+% % +       if (!(generic_buffer_size(image->colormap) / 4 - index >= 1)) exit(1);
+% %         indexes[x+7-bit]=index;
+% %         q[x+7-bit]=image->colormap[index];
+% %     }
+% % \end{lstlisting}
+
+
+% % \begin{lstlisting}[language = diff, label=case_1_developer, caption={The manual patch for CVE-2017-6838 (audiofile).}, captionpos=b]
+
+% % \end{lstlisting}
+
+\subsubsection{Case Study: CVE-2020-26208 (jhead)}
+
+\label{Appendix: CVE-2020-26208}
+
+
+This case illustrates failure reason ``{\it Error in generating context tokens}'' for learning-based methods  \cite{fu2022vulrepair, chen2023vrepair, fu2024vqm, zhou2024vulmaster}, which rely on the first three context tokens to pinpoint where the candidate patches should make modifications (i.e., generating incorrect context tokens will render the candidate patches incorrect). Take vulnerability CVE-2020-26208 in jhead as an example. 
+The first three tokens ``\verb|malloc|'', ``\verb|(|'', and ``\verb|itemlen|''  
+in the processed target output (see Listing \ref{case_1_tgt}), aim to identify the fix location. However, the output  generated by VRepair (via these three tokens) \cite{fu2022vulrepair} is different from the target output (see Listing \ref{case_1_generate}), leading to incorrect candidate patch. 
+
+\begin{lstlisting}[float=ht, language = diff, floatplacement=htbp, linewidth=.46\textwidth, 
+xleftmargin=.02\textwidth,
+label=case_1_tgt, caption={The target output for CVE-2020-26208 (jhead)}, captionpos=b, ]
+    <S2SV_ModStart> malloc ( itemlen + 20
+\end{lstlisting}
+
+\begin{lstlisting}[float=ht, language = diff, 
+linewidth=.46\textwidth, 
+xleftmargin=.02\textwidth,
+label=case_1_generate, caption={The candidate patch generated by VRepair \cite{fu2022vulrepair} for  CVE-2020-26208 (jhead)}, captionpos=b, ]
+    <S2SV_ModStart> ) ; } if ( <unk> == NULL ) return FALSE ;
+\end{lstlisting}
+
+\subsubsection{Case Study: CVE-2017-15023 (binutils)}
+
+\label{Appendix: CVE-2017-15023}
+
+This case is used to illustrate failure reason ``{\it Error in matching
+context}'' for learning-based methods.
+Even when the context tokens generated by the learning-based patch generation methods \cite{fu2022vulrepair, chen2023vrepair, fu2024vqm, zhou2024vulmaster} are consistent with the target, there is no guarantee that the fix location pinpointed by the candidate patch is correct. This is because these methods utilize the first matching context as the fix location to apply the candidate patch. Take the vulnerability CVE-2017-15023 in binutils for example. 
+In the fixed function, there are three lines that are partially consistent with the context 
+``\verb|+= bytes_read ;|'' 
+(see Listing \ref{case_2_diff}). 
+The manual patches are applied to the third of them, while the output generated by the learning-based methods \cite{fu2022vulrepair, chen2023vrepair} is applied to the first one.
+
+
+\begin{lstlisting}[float=h, linewidth=.46\textwidth, 
+xleftmargin=.02\textwidth,
+language = diff, label=case_2_diff, caption={The manual patch for CVE-2017-15023 (binutils)}, captionpos=b,
+                    linebackgroundcolor={%
+                        \ifnum\value{lstnumber}>3
+                            \ifnum\value{lstnumber}<5
+                                \color{red!60}
+                            \fi
+                        \fi
+                        \ifnum\value{lstnumber}>5
+                            \ifnum\value{lstnumber}<7
+                                \color{red!60}
+                            \fi
+                        \fi
+                        \ifnum\value{lstnumber}>10
+                            \ifnum\value{lstnumber}<12
+                                \color{green!60}
+                            \fi
+                        \fi
+                        \ifnum\value{lstnumber}>11
+                            \ifnum\value{lstnumber}<19
+                                \color{green!20}
+                            \fi
+                        \fi},]
+   for (formati = 0; formati < format_count; formati++)
+     {
+       _bfd_safe_read_leb128 (abfd, buf, &bytes_read, FALSE, buf_end);
+       buf += bytes_read ; // Incorrect Location
+       _bfd_safe_read_leb128 (abfd, buf, &bytes_read, FALSE, buf_end);
+       buf += bytes_read ; // Incorrect Location
+     }
+
+   data_count = _bfd_safe_read_leb128 (abfd, buf, &bytes_read,
+       FALSE, buf_end);
+   buf += bytes_read; // Correct Location
++  if (format_count == 0 && data_count != 0)
++    {
++      _bfd_error_handler (_("Dwarf Error: Zero format count."));
++      bfd_set_error (bfd_error_bad_value);
++      return FALSE;
++    }
++
+   for (datai = 0; datai < data_count; datai++)
+     {
+       bfd_byte *format = format_header_data;
+\end{lstlisting}
+
+\subsubsection{Case Study: CVE-2016-9827 (libming)}
+
+\label{Appendix: CVE-2016-9827}
+
+This case explains the ``{\it Syntax error}'' failure for learning-based methods \cite{fu2022vulrepair, chen2023vrepair}, which generate unmatched symbols (e.g., `\texttt{\}}' and `\texttt{)}') and make compilation fail. Considering vulnerability CVE-2016-9827 in libming (cf. Listing \ref{case_3_generate}), the absence of `\texttt{)}' in statement ``\verb|TEMP_FAILURE_RETRY(readBytes(f, length);|'' makes the patch generated by VulRepair\cite{fu2022vulrepair} fail to compile. 
+
+
+% \begin{lstlisting}[float=tb, language = diff, label=case_3_human, caption={ The manual patch for CVE-2016-9827 (libming) }, captionpos=b,
+%                     linebackgroundcolor={%
+%                         \ifnum\value{lstnumber}>4
+%                             \ifnum\value{lstnumber}<6
+%                                 \color{green!20}
+%                             \fi
+%                         \fi
+%                         \ifnum\value{lstnumber}>5
+%                             \ifnum\value{lstnumber}<7
+%                                 \color{red!20}
+%                             \fi
+%                         \fi},]
+% @@ -2752,7 +2752,7 @@ parseSWF_PROTECT (FILE * f, int length)
+%    PAR_BEGIN (SWF_PROTECT);
+ 
+%    if( length != 0 ) {
+% -  	parserrec->Password = readBytes (f, length);
+% +  	parserrec->Password = readString (f);
+%    } else {
+%    	parserrec->Password = NULL;
+%    }
+% \end{lstlisting}
+
+\begin{lstlisting}[float=ht, linewidth=.46\textwidth, 
+xleftmargin=.02\textwidth,
+language = diff, label=case_3_generate, caption={ The candidate patch generated by VulRepair \cite{fu2022vulrepair} for CVE-2016-9827 (libming) }, captionpos=b,
+                    linebackgroundcolor={%
+                        \ifnum\value{lstnumber}>4
+                            \ifnum\value{lstnumber}<6
+                                \color{red!20}
+                            \fi
+                        \fi
+                        \ifnum\value{lstnumber}>5
+                            \ifnum\value{lstnumber}<8
+                                \color{green!20}
+                            \fi
+                        \fi},]
+@@ -2752,7 +2752,7 @@ parseSWF_PROTECT (FILE * f, int length)
+   PAR_BEGIN(SWF_PROTECT);
+
+   if (length != 0) {
+-   parserrec->Password = readBytes (f, length);    
++   parserrec -> Password = 
+        TEMP_FAILURE_RETRY( readBytes ( f , length ) ;
+   } else {
+    parserrec->Password = NULL;
+   }
+
+\end{lstlisting}
+
+\subsubsection{Case Study: CVE-2016-9828 (libming)}
+
+\label{Appendix: CVE-2016-9828}
+
+This case is used to illustrate failure reason ``{\it Unknown tokens}'' for learning-based methods.
+The learning-based patch generation methods \cite{fu2022vulrepair, chen2023vrepair, fu2024vqm, zhou2024vulmaster} may generate unknown tokens, which can lead to the failure of compilation. Take the vulnerability CVE-2016-9828 in libming for example. Due to the undefined token
+\verb|<unk>|
+(see Listing \ref{case_4_generate}), the candidate patch generated by VulRepair \cite{fu2022vulrepair} cannot be compiled. 
+
+
+\begin{lstlisting}[float=ht, linewidth=.46\textwidth, 
+xleftmargin=.02\textwidth,
+language = diff, label=case_4_generate, caption={The candidate patch generated by VRepair \cite{fu2022vulrepair} for CVE-2016-9828 (libming) }, captionpos=b,,]
+<S2SV_ModStart> ; } } 
+if ( stream -> blockName [ blockName ] == <unk> ) { return ; }
+\end{lstlisting}
+
+\section{Evaluation of APR Tools}
+\label{Appendix: APR tools}
+
+This section reports a side-product on evaluating four open-source APR tools, including two tools for C/C++ programs, namely NTR \cite{huang2025ntr} and CquenceR \cite{pinconschi2021comparative}, via our benchmark {\sc Vul4C} dataset (Appendix \ref{appendix: APR results for C/C++ programs}); and two APR tools for Java programs, namely  ThinkRepair \cite{yin2024thinkrepair} and SRepair \cite{xiang2024srepair}, via the third-party {\sc Vul4J} dataset (Appendix \ref{appendix: APR results for Java programs}). 
+The experimental platform is the same as the one used for evaluating AVR tools. We use the following metrics (defined in Section \ref{section: exp design}) to evaluate these four APR tools, namely: {\em consistency rate}, {\em success rate}, {\em patch restoration rate}, {\em patch compilation rate}, and {\em test pass rate}. 
+
+\subsection{Evaluating APR Tools for C/C++}
+\label{appendix: APR results for C/C++ programs}
+
+\noindent{\bf APR tools and parameters}.
+The configurations of the two APR tools for C/C++ programs are as follows.
+
+\begin{itemize}
+[leftmargin=.32cm,noitemsep,topsep=0pt]
+\item {\bf NTR} \cite{huang2025ntr}. NTR predicts fix templates by fine-tuning CodeT5 \cite{wang2021codet5}. 
+We use the VulGen \cite{nong2023vulgen} dataset provided by the authors of \cite{huang2025ntr} to fine-tune NTR and conduct experiments with the single-hunk vulnerabilities in \textsc{Vul4C}. 
+By using the same parameters as in \cite{huang2025ntr}, NTR generates 10 candidate patches for each predicted template. We use the Top 5 templates ranked by NTR to generate 50 candidate patches in total.
+\item {\bf CquenceR} \cite{pinconschi2021comparative}. CquenceR is a C/C++ implementation of SequenceR \cite{chen2021sequencer}, which is based on the NMT architecture and uses a sequence-to-sequence model to generate patches. In our experiments, we set the beam size to 50 to generates 50 candidates, as in \cite{pinconschi2021comparative}. Note we are only able to evaluate it with the single-hunk vulnerabilities in \textsc{Vul4C} because CquenceR is only applicable to fixes to single-hunk vulnerabilities.
+\end{itemize}
+
+\input{Appendix/Table_APR_Results}
+
+\noindent{\bf Experimental Results}. Table \ref{tab: Evaluation results of APR tools for generating vulnerability patches} summarizes the results with the two APR tools for C/C++ programs, namely CquenceR\cite{pinconschi2021comparative} and NTR\cite{huang2025ntr}. We make two observations. First,  
+NTR achieves a patch compilation rate and a test pass rate of 71.5\% and 8.2\%, respectively, which are respectively 43.4\% and 4\% higher than those of CquenceR (28.1\% and 4.2\%).
+This discrepancy can be attributed to the following: CquenceR uses CodeT5 to generate candidate patches at the statement level, resulting in the lack of sufficient contextual information;
+whereas, NTR employs StarCoder to generate candidate patches at the function level, resulting in the accommodation of more context information. 
+Second, NTR also outperforms CquenceR in terms of consistency rate and success rate. Specifically, NTR achieves a consistency rate of 11.8\% and a success rate of 15.7\%, while CquenceR only scores 1.9\% in both metrics. This can be attributed to the fact that
+StarCoder has a higher comprehension capability than CodeT5 while leveraging the template-based constraints  predicted by CodeT5 to mitigate uncertainty in its code generation;
+whereas, CquenceR uses the candidate patches generated by CodeT5, but these patches are often different from human-crafted patches.
+
+\begin{observation}
+APR models with a stronger code comprehension capability perform better; leveraging multiple models can perform even better. 
+\end{observation}
+
+\subsection{Evaluating APR Tools for Java Programs}
+\label{appendix: APR results for Java programs}
+
+\noindent{\bf APR tools and parameters}. 
+The configurations of the two APR tools for Java programs are as follows.
+\begin{itemize}
+[leftmargin=.32cm,noitemsep,topsep=0pt]
+\item {\bf ThinkRepair} \cite{yin2024thinkrepair}. ThinkRepair is an LLM-based APR tool. It first collects pre-fixed knowledge by {\em Chain-of-Thought} (CoT) and then fixes bugs via CoT and few-shot learning. We use the same parameters as in \cite{yin2024thinkrepair}, and consider the first 50 resulting candidate patches. Note that patch generation may terminate prematurely when the prompt exceeds 4,096 tokens in the feedback iteration round, leading to less than 50 candidates. 
+Since ThinkRepair is only applicable to single-function vulnerabilities (i.e., a vulnerability resides in a single program function), we select 33 vulnerabilities from the \textsc{Vul4J} dataset after removing the non-compilable projects.
+\item {\bf SRepair} \cite{xiang2024srepair}. SRepair is a CoT-based function-level APR tool. %Different from ThinkRepair \cite{yin2024thinkrepair}, 
+It uses repair suggestion to guide patch generation and demonstrates a higher performance than the closed-source tool ChatRepair \cite{xia2024chatrepair}, while applicable to multi-function vulnerabilities (i.e., vulnerabilities cutting across multiple program functions). Thus, we test it for 63 vulnerabilities from the \textsc{Vul4J} dataset after removing the non-compilable projects. Since GPT-3.5-turbo does not guarantee a sufficient number of repair suggestions, some vulnerabilities may yield fewer than 50 candidate patches.
+\end{itemize}
+
+\noindent{\bf Experimental Results}.
+Table \ref{tab: Evaluation results of APR tools for generating vulnerability patches} 
+also summarizes the experimental results for these two tools. We make two observations. 
+First, SRepair achieves a higher patch compilation rate and a higher test pass rate than ThinkRepair. Specifically, SRepair achieves a patch compilation rate of 62.6\% and a test pass rate of 9.2\%; whereas, ThinkRepair achieves 53.1\% and 4.9\%, respectively. This discrepancy can be attributed to their CoT strategy: ThinkRepair directly incorporates test messages into prompt templates for patch generation; whereas, SRepair constructs a more sophisticated chain-of-thought process by first guiding LLM to comprehend the test message and generate a repair suggestion, and then using the suggestion to construct an informed prompt for patch generation.
+Second, SRepair achieves a success rate of 14.3\%, which is 3.9\% lower than ThinkRepair's (18.2\%). This discrepancy can be attributed to the following: ThinkRepair only handles single-function vulnerabilities, while SRepair deals with more complex cross-function vulnerabilities.
+More specifically, their CoT only accommodate names of failed test cases and exceptions in {\sc Vul4J},
+namely lacking the vulnerability information (e.g., vulnerability types and locations) that cannot always be inferred by LLMs. This makes APRs often select incorrect fix locations and misidentify vulnerability types.
+
+\begin{observation}
+Employing detailed thought processes in the CoT framework can enhance LLMs' patch generation capabilities, while lacking vulnerability information leads to repair failures.
+\end{observation}
+
+\subsection{Further Evaluation Results on APR Tools}
+
+Table \ref{tab: Evaluation results over different CWE} summarizes the {\em success rate} of the two APR tools over the top-10 vulnerability types in \textsc{Vul4C} (i.e., the types with the largest number of vulnerabilities). We observe that NTR's success rate on CWE-119 is significantly higher than that of CquenceR on CWE-119. This suggests that directly generating patches through training-based methods has a high error rate, and that using a deep learning model for simple template prediction yields a higher success rate. We also observe that NTR's success rate remains very low for the other vulnerability types (than CWE-119), suggesting that LLMs have varying capabilities in repairing different types of vulnerabilities. Nevertheless, LLMs can identify and fix memory buffer vulnerabilities.
+
+\section{Detailed Results for AVR and APR}
+\label{Appendix: Detailed Experiment}
+
+\input{Appendix/Table_Detailed_Experiment}
+\input{Appendix/Table_Detailed_Experiment_Java}
+
+Table \ref{tab: Detailed Experiment} summarizes the detailed evaluation results on the patch generation capabilities of the seven AVR tools and the two APR tools via \textsc{Vul4C}. We show evaluation results which at least one AVR tool or APR tool generates valid candidate patches (i.e., can be successfully applied to vulnerabilities). 
+Table \ref{tab: Detailed Experiment Java} summarizes the detailed evaluation results on the patch generation capabilities of the two AVR tools and two APR tools via \textsc{Vul4J},
+where the results can be understood as follows: for the notation $a$/$b$/$c$/$d$, $a$ denotes the total number of valid candidate patches, $b$ denotes the total number of compilable patches, $c$ denotes the total number of patches that pass the test, $d$ denotes the number of correct patches; CE denotes that an AVR tool encounters a compilation error when testing a vulnerability; TO denotes that an AVR tool times out when testing a vulnerability,; - denotes that an AVR tool is not applicable to a vulnerability; \ding{55} denotes that an AVR tool fails to generate a patch for a vulnerability; AE denotes an assertion error defined by developer.
+
+\end{appendices}

@@ -1,0 +1,664 @@
+\begin{thebibliography}{100}
+
+\bibitem{abelson2000amorphous}
+Harold Abelson, Don Allen, Daniel Coore, Chris Hanson, George Homsy, Thomas~F
+  Knight~Jr, Radhika Nagpal, Erik Rauch, Gerald~Jay Sussman, and Ron Weiss.
+\newblock Amorphous computing.
+\newblock {\em Communications of the ACM}, 43(5):74--82, 2000.
+
+\bibitem{adams2014optogenetics}
+D~Spencer Adams, Joan~M Lemire, Richard~H Kramer, and Michael Levin.
+\newblock Optogenetics in developmental biology: using light to control ion
+  flux-dependent signals in xenopus embryos.
+\newblock {\em Int. J. Dev. Biol}, 58(10-12):851--861, 2014.
+
+\bibitem{baluvska2016having}
+Franti{\v{s}}ek Balu{\v{s}}ka and Michael Levin.
+\newblock On having no head: cognition throughout biological systems.
+\newblock {\em Frontiers in psychology}, 7:902, 2016.
+
+\bibitem{barvitenko2018integration}
+Nadezhda Barvitenko, Alfons Lawen, Muhammad Aslam, Antonella Pantaleo, Carlota
+  Saldanha, Elisaveta Skverchinskaya, Marco Regolini, and Jack~A Tuszynski.
+\newblock Integration of intracellular signaling: Biological analogues of
+  wires, processors and memories organized by a centrosome 3d reference system.
+\newblock {\em Biosystems}, 173:191--206, 2018.
+
+\bibitem{bates2015ion}
+Emily Bates.
+\newblock Ion channels in development and cancer.
+\newblock {\em Annual review of cell and developmental biology}, 31:231--247,
+  2015.
+
+\bibitem{birnbaum2008slicing}
+Kenneth~D Birnbaum and Alejandro~S{\'a}nchez Alvarado.
+\newblock Slicing across kingdoms: regeneration in plants and animals.
+\newblock {\em Cell}, 132(4):697--710, 2008.
+
+\bibitem{bischof2021formation}
+Johanna Bischof, Jennifer~V LaPalme, Kelsie~A Miller, Junji Morokuma,
+  Katherine~B Williams, Chris Fields, and Michael Levin.
+\newblock Formation and spontaneous long-term repatterning of headless
+  planarian flatworms.
+\newblock {\em bioRxiv}, 2021.
+
+\bibitem{bongard2011morphological}
+Josh Bongard.
+\newblock Morphological change in machines accelerates the evolution of robust
+  behavior.
+\newblock {\em Proceedings of the National Academy of Sciences},
+  108(4):1234--1239, 2011.
+
+\bibitem{bose1906plant}
+Jagadis~Chandra Bose.
+\newblock {\em Plant response as a means of physiological investigation}.
+\newblock Longmans, Green and Company, 1906.
+
+\bibitem{cebria2018rebuilding}
+Francesc Cebri{\`a}, Teresa Adell, and Emili Sal{\'o}.
+\newblock Rebuilding a planarian: from early signaling to final shape.
+\newblock {\em International Journal of Developmental Biology},
+  62(6-7-8):537--550, 2018.
+
+\bibitem{cebria2002dissecting}
+Francesc Cebri{\`a}, Masumi Nakazawa, Katsuhiko Mineta, Kazuho Ikeo, Takashi
+  Gojobori, and Kiyokazu Agata.
+\newblock Dissecting planarian central nervous system regeneration by the
+  expression of neural-specific genes.
+\newblock {\em Development, growth \& differentiation}, 44(2):135--146, 2002.
+
+\bibitem{chai2014review}
+Lian~En Chai, Swee~Kuan Loh, Swee~Thing Low, Mohd~Saberi Mohamad, Safaai Deris,
+  and Zalmiyah Zakaria.
+\newblock A review on the computational approaches for gene regulatory network
+  construction.
+\newblock {\em Computers in biology and medicine}, 48:55--65, 2014.
+
+\bibitem{chavoya2006using}
+Arturo Chavoya and Yves Duthen.
+\newblock Using a genetic algorithm to evolve cellular automata for 2d/3d
+  computational development.
+\newblock In {\em Proceedings of the 8th annual conference on Genetic and
+  evolutionary computation}, pages 231--232, 2006.
+
+\bibitem{chavoya2007use}
+Arturo Chavoya and Yves Duthen.
+\newblock Use of a genetic algorithm to evolve an extended artificial
+  regulatory network for cell pattern generation.
+\newblock In {\em Proceedings of the 9th annual conference on Genetic and
+  evolutionary computation}, pages 1062--1062, 2007.
+
+\bibitem{cheney2014evolved}
+Nicholas Cheney, Jeff Clune, and Hod Lipson.
+\newblock Evolved electrophysiological soft robots.
+\newblock In {\em Artificial Life Conference Proceedings 14}, pages 222--229.
+  MIT Press, 2014.
+
+\bibitem{chmait2016factors}
+Nader Chmait, David~L Dowe, Yuan-Fang Li, David~G Green, and Javier
+  Insa-Cabrera.
+\newblock Factors of collective intelligence: How smart are agent collectives?
+\newblock In {\em ECAI 2016}, pages 542--550. IOS Press, 2016.
+
+\bibitem{chou2022segmentation}
+Kwang-Tao Chou, D~Lee Dong-yeon, Jian-geng Chiou, Leticia Galera-Laporta, San
+  Ly, Jordi Garcia-Ojalvo, and G{\"u}rol~M S{\"u}el.
+\newblock A segmentation clock patterns cellular differentiation in a bacterial
+  biofilm.
+\newblock {\em Cell}, 185(1):145--157, 2022.
+
+\bibitem{chrousos1992concepts}
+George~P Chrousos and Philip~W Gold.
+\newblock The concepts of stress and stress system disorders: overview of
+  physical and behavioral homeostasis.
+\newblock {\em Jama}, 267(9):1244--1252, 1992.
+
+\bibitem{chua1988cellular}
+Leon~O Chua and Lin Yang.
+\newblock Cellular neural networks: Theory.
+\newblock {\em IEEE Transactions on circuits and systems}, 35(10):1257--1272,
+  1988.
+
+\bibitem{corcoran2020allostatic}
+Andrew~W Corcoran, Giovanni Pezzulo, and Jakob Hohwy.
+\newblock From allostatic agents to counterfactual cognisers: active inference,
+  biological regulation, and the origins of cognition.
+\newblock {\em Biology \& Philosophy}, 35(3):1--45, 2020.
+
+\bibitem{davies2022synthetic}
+Jamie Davies and Michael Levin.
+\newblock Synthetic morphology via active and agential matter.
+\newblock {\em Nature Bioengineering}, 2022.
+
+\bibitem{desimone1995neural}
+Robert Desimone, John Duncan, et~al.
+\newblock Neural mechanisms of selective visual attention.
+\newblock {\em Annual review of neuroscience}, 18(1):193--222, 1995.
+
+\bibitem{elmenreich2011evolving}
+Wilfried Elmenreich and Istv{\'a}n Feh{\'e}rv{\'a}ri.
+\newblock Evolving self-organizing cellular automata based on neural network
+  genotypes.
+\newblock In {\em International Workshop on Self-Organizing Systems}, pages
+  16--25. Springer, 2011.
+
+\bibitem{farinella1956transformation}
+N~Farinella-Ferruzza.
+\newblock The transformation of a tail into limb after xenoplastic
+  transplantation.
+\newblock {\em Experientia}, 12(8):304--305, 1956.
+
+\bibitem{fields2020morphological}
+Chris Fields, Johanna Bischof, and Michael Levin.
+\newblock Morphological coordination: a common ancestral function unifying
+  neural and non-neural signaling.
+\newblock {\em Physiology}, 35(1):16--30, 2020.
+
+\bibitem{fields2020scale}
+Chris Fields and Michael Levin.
+\newblock Scale-free biology: Integrating evolutionary and developmental
+  thinking.
+\newblock {\em BioEssays}, 42(8):1900228, 2020.
+
+\bibitem{e24060819}
+Chris Fields and Michael Levin.
+\newblock Competency in navigating arbitrary spaces as an invariant for
+  analyzing cognition in diverse embodiments.
+\newblock {\em Entropy}, 24(6), 2022.
+
+\bibitem{friston2010action}
+Karl~J Friston, Jean Daunizeau, James Kilner, and Stefan~J Kiebel.
+\newblock Action and behavior: a free-energy formulation.
+\newblock {\em Biological cybernetics}, 102(3):227--260, 2010.
+
+\bibitem{gabalda2018recurrence}
+Mar{\c{c}}al Gabalda-Sagarra, Lucas~B Carey, and Jordi Garcia-Ojalvo.
+\newblock Recurrence-based information processing in gene regulatory networks.
+\newblock {\em Chaos: An Interdisciplinary Journal of Nonlinear Science},
+  28(10):106313, 2018.
+
+\bibitem{goel2013learning}
+Pranay Goel and Anita Mehta.
+\newblock Learning theories reveal loss of pancreatic electrical connectivity
+  in diabetes as an adaptive response.
+\newblock {\em PloS one}, 8(8):e70366, 2013.
+
+\bibitem{goodfellow2020generative}
+Ian Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley,
+  Sherjil Ozair, Aaron Courville, and Yoshua Bengio.
+\newblock Generative adversarial networks.
+\newblock {\em Communications of the ACM}, 63(11):139--144, 2020.
+
+\bibitem{goodwin1982development}
+Brian~C Goodwin.
+\newblock Development and evolution.
+\newblock {\em Journal of Theoretical Biology}, 97(1):43--55, 1982.
+
+\bibitem{goodwin2000life}
+Brian~C Goodwin.
+\newblock The life of form. emergent patterns of morphological transformation.
+\newblock {\em Comptes Rendus de l'Acad{\'e}mie des Sciences-Series
+  III-Sciences de la Vie}, 323(1):15--21, 2000.
+
+\bibitem{ha2021collective}
+David Ha and Yujin Tang.
+\newblock Collective intelligence for deep learning: A survey of recent
+  developments.
+\newblock {\em arXiv preprint arXiv:2111.14377}, 2021.
+
+\bibitem{harris2021bioelectric}
+Matthew~P Harris.
+\newblock Bioelectric signaling as a unique regulator of development and
+  regeneration.
+\newblock {\em Development}, 148(10):dev180794, 2021.
+
+\bibitem{herman1973daughter}
+Gabor~T Herman and Wu-Hang Liu.
+\newblock The daughter of celia, the french flag, and the firing squad:
+  (progress report on a cellular linear iterative-array simulator).
+\newblock {\em Simulation}, 21(2):33--41, 1973.
+
+\bibitem{blac060}
+Francis Heylighen.
+\newblock {The meaning and origin of goal-directedness: a dynamical systems
+  perspective}.
+\newblock {\em Biological Journal of the Linnean Society}, 06 2022.
+\newblock blac060.
+
+\bibitem{hong2004groups}
+Lu~Hong and Scott~E Page.
+\newblock Groups of diverse problem solvers can outperform groups of
+  high-ability problem solvers.
+\newblock {\em Proceedings of the National Academy of Sciences},
+  101(46):16385--16389, 2004.
+
+\bibitem{kamm2018perspective}
+Roger~D Kamm, Rashid Bashir, Natasha Arora, Roy~D Dar, Martha~U Gillette,
+  Linda~G Griffith, Melissa~L Kemp, Kathy Kinlaw, Michael Levin, Adam~C Martin,
+  et~al.
+\newblock Perspective: The promise of multi-cellular engineered living systems.
+\newblock {\em APL bioengineering}, 2(4):040901, 2018.
+
+\bibitem{kauffman1993origins}
+Stuart~A Kauffman et~al.
+\newblock {\em The origins of order: Self-organization and selection in
+  evolution}.
+\newblock Oxford University Press, USA, 1993.
+
+\bibitem{kennedy2006swarm}
+James Kennedy.
+\newblock Swarm intelligence.
+\newblock In {\em Handbook of nature-inspired and innovative computing}, pages
+  187--219. Springer, 2006.
+
+\bibitem{kuchling2019morphogenesis}
+Franz Kuchling, Karl Friston, Georgi Georgiev, and Michael Levin.
+\newblock Morphogenesis as bayesian inference: A variational approach to
+  pattern formation and control in complex biological systems.
+\newblock {\em Physics of life reviews}, 2019.
+
+\bibitem{le2007historical}
+Michel Le~Moal.
+\newblock Historical approach and evolution of the stress concept: a personal
+  account.
+\newblock {\em Psychoneuroendocrinology}, 32:S3--S9, 2007.
+
+\bibitem{levin2019computational}
+Michael Levin.
+\newblock The computational boundary of a “self”: developmental
+  bioelectricity drives multicellularity and scale-free cognition.
+\newblock {\em Frontiers in Psychology}, 10:2688, 2019.
+
+\bibitem{levin2020life}
+Michael Levin.
+\newblock Life, death, and self: Fundamental questions of primitive cognition
+  viewed through the lens of body plasticity and synthetic organisms.
+\newblock {\em Biochemical and Biophysical Research Communications}, 2020.
+
+\bibitem{levin2021bioelectric}
+Michael Levin.
+\newblock Bioelectric signaling: Reprogrammable circuits underlying
+  embryogenesis, regeneration, and cancer.
+\newblock {\em Cell}, 184(8):1971--1989, 2021.
+
+\bibitem{levin2022collective}
+Michael Levin.
+\newblock Collective intelligence of morphogenesis as a teleonomic process.
+\newblock {\em PsyArXiv}, 2022.
+
+\bibitem{levin2021technological}
+Michael Levin.
+\newblock Technological approach to mind everywhere ({TAME}): An
+  experimentally-grounded framework for understanding diverse bodies and minds.
+\newblock {\em Frontiers in Systems Neuroscience}, 16, 2022.
+
+\bibitem{levin2018bioelectric}
+Michael Levin and Christopher~J Martyniuk.
+\newblock The bioelectric code: An ancient computational medium for dynamic
+  control of growth and form.
+\newblock {\em Biosystems}, 164:76--93, 2018.
+
+\bibitem{levine1991id}
+S~Levine and H~Ursin.
+\newblock What is stress.
+\newblock {\em Stress, neurobiology and neuroendocrinology. New York: Marcel
+  Dekker}, pages 1--21, 1991.
+
+\bibitem{lindsay1876mind}
+W~Lauder Lindsay.
+\newblock Mind in plants.
+\newblock {\em Journal of Mental Science}, 21(96):513--532, 1876.
+
+\bibitem{liu2013physarum}
+Liang Liu, Yuning Song, Haiyang Zhang, Huadong Ma, and Athanasios~V Vasilakos.
+\newblock Physarum optimization: A biology-inspired algorithm for the steiner
+  tree problem in networks.
+\newblock {\em IEEE Transactions on Computers}, 64(3):818--831, 2013.
+
+\bibitem{lizier2012local}
+Joseph~T Lizier, Mikhail Prokopenko, and Albert~Y Zomaya.
+\newblock Local measures of information storage in complex distributed
+  computation.
+\newblock {\em Information Sciences}, 208:39--54, 2012.
+
+\bibitem{lyon2006biogenic}
+Pamela Lyon.
+\newblock The biogenic approach to cognition.
+\newblock {\em Cognitive Processing}, 7(1):11--29, 2006.
+
+\bibitem{lyon2021reframing}
+Pamela Lyon, Fred Keijzer, Detlev Arendt, and Michael Levin.
+\newblock Reframing cognition: getting down to biological basics, 2021.
+
+\bibitem{mackay2003information}
+David~JC MacKay, David~JC Mac~Kay, et~al.
+\newblock {\em Information theory, inference and learning algorithms}.
+\newblock Cambridge university press, 2003.
+
+\bibitem{masad2015mesa}
+David Masad and Jacqueline Kazil.
+\newblock Mesa: an agent-based modeling framework.
+\newblock In {\em 14th PYTHON in Science Conference}, pages 53--60, 2015.
+
+\bibitem{mason2012collaborative}
+Winter Mason and Duncan~J Watts.
+\newblock Collaborative learning in networks.
+\newblock {\em Proceedings of the National Academy of Sciences},
+  109(3):764--769, 2012.
+
+\bibitem{mathews2017gap}
+Juanita Mathews and Michael Levin.
+\newblock Gap junctional signaling in pattern regulation: physiological network
+  connectivity instructs growth and form.
+\newblock {\em Developmental neurobiology}, 77(5):643--673, 2017.
+
+\bibitem{mathews2018body}
+Juanita Mathews and Michael Levin.
+\newblock The body electric 2.0: recent advances in developmental
+  bioelectricity for regenerative and synthetic bioengineering.
+\newblock {\em Current opinion in biotechnology}, 52:134--144, 2018.
+
+\bibitem{mcewen2003concept}
+Bruce~S McEwen and John~C Wingfield.
+\newblock The concept of allostasis in biology and biomedicine.
+\newblock {\em Hormones and behavior}, 43(1):2--15, 2003.
+
+\bibitem{mcmillen2021beyond}
+Patrick McMillen, Madeleine~J Oudin, Michael Levin, and Samantha~L Payne.
+\newblock Beyond neurons: Long distance communication in development and
+  cancer.
+\newblock {\em Frontiers in Cell and Developmental Biology}, 9, 2021.
+
+\bibitem{miller2017electrical}
+Adam~C Miller and Alberto~E Pereda.
+\newblock The electrical synapse: molecular complexities at the gap and beyond.
+\newblock {\em Developmental neurobiology}, 77(5):562--574, 2017.
+
+\bibitem{miller2003evolving}
+Julian~F Miller.
+\newblock Evolving developmental programs for adaptation, morphogenesis, and
+  self-repair.
+\newblock In {\em European Conference on Artificial Life}, pages 256--265.
+  Springer, 2003.
+
+\bibitem{mordvintsev2020growing}
+Alexander Mordvintsev, Ettore Randazzo, Eyvind Niklasson, and Michael Levin.
+\newblock Growing neural cellular automata.
+\newblock {\em Distill}, 5(2):e23, 2020.
+
+\bibitem{mulgan2018artificial}
+Geoff Mulgan.
+\newblock Artificial intelligence and collective intelligence: the emergence of
+  a new field.
+\newblock {\em AI \& SOCIETY}, 33(4):631--632, 2018.
+
+\bibitem{muller2017morphological}
+Vincent~C M{\"u}ller and Matej Hoffmann.
+\newblock What is morphological computation? on how the body contributes to
+  cognition and control.
+\newblock {\em Artificial life}, 23(1):1--24, 2017.
+
+\bibitem{newman2019inherency}
+Stuart~A Newman.
+\newblock Inherency of form and function in animal development and evolution.
+\newblock {\em Frontiers in Physiology}, 10:702, 2019.
+
+\bibitem{othmer1980scale}
+HG~Othmer and E~Pate.
+\newblock Scale-invariance in reaction-diffusion models of spatial pattern
+  formation.
+\newblock {\em Proceedings of the National Academy of Sciences},
+  77(7):4180--4184, 1980.
+
+\bibitem{oviedo2003allometric}
+N{\'e}stor~J Oviedo, Phillip~A Newmark, and Alejandro S{\'a}nchez~Alvarado.
+\newblock Allometric scaling and proportion regulation in the freshwater
+  planarian schmidtea mediterranea.
+\newblock {\em Developmental dynamics: an official publication of the American
+  Association of Anatomists}, 226(2):326--333, 2003.
+
+\bibitem{oviedo2008establishing}
+N{\'e}stor~J Oviedo, Cindy~L Nicolas, Dany~S Adams, and Michael Levin.
+\newblock Establishing and maintaining a colony of planarians.
+\newblock {\em Cold Spring Harbor Protocols}, 2008(10):pdb--prot5053, 2008.
+
+\bibitem{owlarn2017generic}
+Suthira Owlarn, Felix Klenner, David Schmidt, Franziska Rabert, Antonio
+  Tomasso, Hanna Reuter, Medhanie~A Mulaw, S{\"o}ren Moritz, Luca Gentile,
+  Gilbert Weidinger, et~al.
+\newblock Generic wound signals initiate regeneration in missing-tissue
+  contexts.
+\newblock {\em Nature communications}, 8(1):1--13, 2017.
+
+\bibitem{palacios2009heterotypic}
+Nicolas Palacios-Prado and Feliksas~F Bukauskas.
+\newblock Heterotypic gap junction channels as voltage-sensitive valves for
+  intercellular signaling.
+\newblock {\em Proceedings of the National Academy of Sciences},
+  106(35):14855--14860, 2009.
+
+\bibitem{parker1999stress}
+ED~Parker, Valery~E Forbes, S{\o}ren~Laurentius Nielsen, C~Ritter, C~Barata,
+  DJ~Baird, W~Admiraal, L~Levin, V~Loeschke, P~Lyytik{\"a}inen-Saarenmaa,
+  et~al.
+\newblock Stress in ecological systems.
+\newblock {\em Oikos}, 86(1):179--184, 1999.
+
+\bibitem{pezzulo2021bistability}
+Giovanni Pezzulo, Joshua LaPalme, Fallon Durant, and Michael Levin.
+\newblock Bistability of somatic pattern memories: stochastic outcomes in
+  bioelectric circuits underlying regeneration.
+\newblock {\em Philosophical Transactions of the Royal Society B},
+  376(1821):20190765, 2021.
+
+\bibitem{pezzulo2015re}
+Giovanni Pezzulo and Michael Levin.
+\newblock Re-membering the body: applications of computational neuroscience to
+  the top-down control of regeneration of limbs and other complex organs.
+\newblock {\em Integrative Biology}, 7(12):1487--1517, 2015.
+
+\bibitem{pezzulo2016top}
+Giovanni Pezzulo and Michael Levin.
+\newblock Top-down models in biology: explanation and control of complex living
+  systems above the molecular level.
+\newblock {\em Journal of The Royal Society Interface}, 13(124):20160555, 2016.
+
+\bibitem{pezzulo2015active}
+Giovanni Pezzulo, Francesco Rigoli, and Karl Friston.
+\newblock Active inference, homeostatic regulation and adaptive behavioural
+  control.
+\newblock {\em Progress in neurobiology}, 134:17--35, 2015.
+
+\bibitem{pfeifer2006body}
+Rolf Pfeifer and Josh Bongard.
+\newblock {\em How the body shapes the way we think: a new view of
+  intelligence}.
+\newblock MIT press, 2006.
+
+\bibitem{pfeifer2014cognition}
+Rolf Pfeifer, Fumiya Iida, and Max Lungarella.
+\newblock Cognition from the bottom up: on biological inspiration, body
+  morphology, and soft materials.
+\newblock {\em Trends in cognitive sciences}, 18(8):404--413, 2014.
+
+\bibitem{pio2022active}
+L{\'e}o Pio-Lopez, Franz Kuchling, Angela Tung, Giovanni Pezzulo, and Michael
+  Levin.
+\newblock Active inference, morphogenesis, and computational psychiatry.
+\newblock {\em Frontiers in Computational Neuroscience}, 2022.
+
+\bibitem{prentice2016directional}
+Harrison~V Prentice-Mott, Yasmine Meroz, Andreas Carlson, Michael~A Levine,
+  Michael~W Davidson, Daniel Irimia, Guillaume~T Charras, L~Mahadevan, and
+  Jagesh~V Shah.
+\newblock Directional memory arises from long-lived cytoskeletal asymmetries in
+  polarized chemotactic cells.
+\newblock {\em Proceedings of the National Academy of Sciences},
+  113(5):1267--1272, 2016.
+
+\bibitem{prindle2015ion}
+Arthur Prindle, Jintao Liu, Munehiro Asally, San Ly, Jordi Garcia-Ojalvo, and
+  G{\"u}rol~M S{\"u}el.
+\newblock Ion channels enable electrical communication in bacterial
+  communities.
+\newblock {\em nature}, 527(7576):59--63, 2015.
+
+\bibitem{risi2011enhancing}
+Sebastian Risi and Kenneth~O Stanley.
+\newblock Enhancing es-hyperneat to evolve more complex regular neural
+  networks.
+\newblock In {\em Proceedings of the 13th annual conference on Genetic and
+  evolutionary computation}, pages 1539--1546, 2011.
+
+\bibitem{roli2020emergence}
+Andrea Roli and Stuart~A Kauffman.
+\newblock Emergence of organisms.
+\newblock {\em Entropy}, 22(10):1163, 2020.
+
+\bibitem{romero2004physiological}
+L~Michael Romero.
+\newblock Physiological stress in ecology: lessons from biomedical research.
+\newblock {\em Trends in ecology \& evolution}, 19(5):249--255, 2004.
+
+\bibitem{rosenblueth1943behavior}
+Arturo Rosenblueth, Norbert Wiener, and Julian Bigelow.
+\newblock Behavior, purpose and teleology.
+\newblock {\em Philosophy of science}, 10(1):18--24, 1943.
+
+\bibitem{rubenstein2014programmable}
+Michael Rubenstein, Alejandro Cornejo, and Radhika Nagpal.
+\newblock Programmable self-assembly in a thousand-robot swarm.
+\newblock {\em Science}, 345(6198):795--799, 2014.
+
+\bibitem{schreiber2000measuring}
+Thomas Schreiber.
+\newblock Measuring information transfer.
+\newblock {\em Physical review letters}, 85(2):461, 2000.
+
+\bibitem{schulkin2003rethinking}
+Jay Schulkin.
+\newblock {\em Rethinking homeostasis: Allostatic regulation in physiology and
+  pathophysiology}.
+\newblock MIT Press, 2003.
+
+\bibitem{sharpe2019wolpert}
+James Sharpe.
+\newblock Wolpert's french flag: what's the problem?
+\newblock {\em Development}, 146(24):dev185967, 2019.
+
+\bibitem{siccardi2016boolean}
+Stefano Siccardi, Jack~A Tuszynski, and Andrew Adamatzky.
+\newblock Boolean gates on actin filaments.
+\newblock {\em Physics Letters A}, 380(1-2):88--97, 2016.
+
+\bibitem{signes2016computational}
+Maria~Teresa Signes~Pont, Higinio Mora~Mora, and Juan~Manuel
+  Garc{\'\i}a~Chamizo.
+\newblock A computational approach of the french flag model to connect growth
+  and specification in developmental biology.
+\newblock {\em Cognitive Computation}, 8(6):1057--1063, 2016.
+
+\bibitem{stockwell2015yeast}
+Sarah~R Stockwell, Christian~R Landry, and Scott~A Rifkin.
+\newblock The yeast galactose network as a quantitative model for cellular
+  memory.
+\newblock {\em Molecular bioSystems}, 11(1):28--37, 2015.
+
+\bibitem{tarnita2013evolutionary}
+Corina~E Tarnita, Clifford~H Taubes, and Martin~A Nowak.
+\newblock Evolutionary construction by staying together and coming together.
+\newblock {\em Journal of theoretical biology}, 320:10--22, 2013.
+
+\bibitem{tasaki2011erk}
+Junichi Tasaki, Norito Shibata, Osamu Nishimura, Kazu Itomi, Yoshimichi Tabata,
+  Fuyan Son, Nobuko Suzuki, Ryoko Araki, Masumi Abe, Kiyokazu Agata, et~al.
+\newblock Erk signaling controls blastema cell differentiation during planarian
+  regeneration.
+\newblock {\em Development}, 138(12):2417--2427, 2011.
+
+\bibitem{tewari2018cellular}
+Aneesha~G Tewari, Sarah~R Stern, Isaac~M Oderberg, and Peter~W Reddien.
+\newblock Cellular and molecular responses unique to major injury are
+  dispensable for planarian regeneration.
+\newblock {\em Cell reports}, 25(9):2577--2590, 2018.
+
+\bibitem{torday2016evolution}
+John~S Torday and William~B Miller~Jr.
+\newblock On the evolution of the mammalian brain.
+\newblock {\em Frontiers in systems neuroscience}, 10:31, 2016.
+
+\bibitem{turner2002bone}
+CH~Turner, AG~Robling, RL~Duncan, and DB~Burr.
+\newblock Do bone cells behave like a neuronal network?
+\newblock {\em Calcified tissue international}, 70(6):435, 2002.
+
+\bibitem{umesono2013molecular}
+Yoshihiko Umesono, Junichi Tasaki, Yui Nishimura, Martina Hrouda, Eri
+  Kawaguchi, Shigenobu Yazawa, Osamu Nishimura, Kazutaka Hosoda, Takeshi Inoue,
+  and Kiyokazu Agata.
+\newblock The molecular logic for planarian regeneration along the
+  anterior--posterior axis.
+\newblock {\em Nature}, 500(7460):73--76, 2013.
+
+\bibitem{vohradsky2001neurala}
+Jiri Vohradsky.
+\newblock Neural model of the genetic network.
+\newblock {\em Journal of Biological Chemistry}, 276(39):36168--36173, 2001.
+
+\bibitem{vohradsky2001neural}
+Jiri Vohradsky.
+\newblock Neural network model of gene expression.
+\newblock {\em The FASEB journal}, 15(3):846--854, 2001.
+
+\bibitem{watson2010associative}
+Richard Watson, Christopher~L Buckley, Rob Mills, and Adam Davies.
+\newblock Associative memory in gene regulation networks.
+\newblock 2010.
+
+\bibitem{wolpert1969positional}
+Lewis Wolpert.
+\newblock Positional information and the spatial pattern of cellular
+  differentiation.
+\newblock {\em Journal of theoretical biology}, 25(1):1--47, 1969.
+
+\bibitem{wolpert2017French}
+Lewis Wolpert.
+\newblock The french flag problems a contribution to the discussion on pattern
+  development and regulation.
+\newblock In {\em The Origin of Life}, pages 125--133. Routledge, 2017.
+
+\bibitem{woolley2010evidence}
+Anita~Williams Woolley, Christopher~F Chabris, Alex Pentland, Nada Hashmi, and
+  Thomas~W Malone.
+\newblock Evidence for a collective intelligence factor in the performance of
+  human groups.
+\newblock {\em science}, 330(6004):686--688, 2010.
+
+\bibitem{yang2020encoding}
+Chih-Yu Yang, Maja Bialecka-Fornal, Colleen Weatherwax, Joseph~W Larkin, Arthur
+  Prindle, Jintao Liu, Jordi Garcia-Ojalvo, and G{\"u}rol~M S{\"u}el.
+\newblock Encoding membrane-potential-based memory within a microbial
+  community.
+\newblock {\em Cell systems}, 10(5):417--423, 2020.
+
+\bibitem{yun2014sustained}
+Maximina~H Yun, Phillip~B Gates, and Jeremy~P Brockes.
+\newblock Sustained erk activation underlies reprogramming in
+  regeneration-competent salamander cells and distinguishes them from their
+  mammalian counterparts.
+\newblock {\em Stem cell reports}, 3(1):15--23, 2014.
+
+\bibitem{zimmerman2004calculation}
+Jonathan~A Zimmerman, Edmund~B WebbIII, JJ~Hoyt, Reese~E Jones, PA~Klein, and
+  Douglas~J Bammann.
+\newblock Calculation of stress in atomistic simulation.
+\newblock {\em Modelling and simulation in materials science and engineering},
+  12(4):S319, 2004.
+
+\bibitem{zoghi2004cardiac}
+Mehdi Zoghi.
+\newblock Cardiac memory: do the heart and the brain remember the same?
+\newblock {\em Journal of interventional cardiac electrophysiology}, 11(3):177,
+  2004.
+
+\end{thebibliography}

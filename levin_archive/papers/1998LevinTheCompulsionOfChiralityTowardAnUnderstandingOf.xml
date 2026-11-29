@@ -1,0 +1,1369 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="review-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-title-group><journal-title>Development, Growth &amp; Differentiation</journal-title><abbrev-journal-title>Dev Growth Differ</abbrev-journal-title></journal-title-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11520981</article-id><article-id pub-id-type="pmcaid">11520981</article-id><article-id pub-id-type="pmcaiid">11520981</article-id><article-id pub-id-type="pmid">27273333</article-id><article-id pub-id-type="doi">10.1111/dgd.12297</article-id><title-group><article-title>
+GAP junctional communication in brain secondary organizers</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Bosone</surname><given-names initials="C">Camilla</given-names></name><xref ref-type="aff" rid="dgd12297-aff-0001">1</xref></contrib><contrib><name name-style="western"><surname>Andreu</surname><given-names initials="A">Abraham</given-names></name><xref ref-type="aff" rid="dgd12297-aff-0002">2</xref></contrib><contrib><name name-style="western"><surname>Echevarria</surname><given-names initials="D">Diego</given-names></name><xref ref-type="aff" rid="dgd12297-aff-0001">1</xref><xref ref-type="author-notes" rid="_fncrsp93pmc__">✉</xref></contrib></contrib-group><aff id="dgd12297-aff-0001"><label>
+<sup>1</sup>
+</label>Instituto de Neurociencias, Universidad Miguel Hernández &amp; Consejo Superior de Investigaciones Científicas, 03550, Sant Joan d'Alacant, Spain</aff><aff id="dgd12297-aff-0002"><label>
+<sup>2</sup>
+</label>Institut de Biologie Paris‐Seine (IBPS), Developmental Biology Laboratory, University Pierre and Marie Curie, Paris, France</aff><author-notes><fn id="correspondenceTo"><label>*</label><p>
+
+Author to whom all correspondence should be addressed. 
+Email: <email>diegoaza@umh.es</email>
+
+</p></fn><fn id="_fncrsp93pmc__"><label>✉</label><p>Corresponding author.</p></fn></author-notes><pub-date><day>8</day><month>6</month><year>2016</year></pub-date><volume>58</volume><issue>5</issue><fpage>446</fpage><page-range>446–455</page-range><pub-history><event event-type="pmc-release"><date><day>30</day><month>10</month><year>2024</year></date></event></pub-history><permissions><copyright-statement>© 2016 The Authors. <italic>Development, Growth &amp; Differentiation</italic> published by John Wiley &amp; Sons Australia, Ltd on behalf of Japanese Society of Developmental Biologists.</copyright-statement><license><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/" ext-link-type="uri">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="DGD-58-446.pdf" content-type="pmc-pdf"><?cloudpmc-path 3eba/11520981/61fc926ee2e6/DGD-58-446.pdf?><?cloudpmc-bucket app?><?size 604787?></self-uri><abstract id="dgd12297-abs-0001"><title>Abstract</title><p>Gap junctions (GJs) are integral membrane proteins that enable the direct cytoplasmic exchange of ions and low molecular weight metabolites between adjacent cells. They are formed by the apposition of two connexons belonging to adjacent cells. Each connexon is formed by six proteins, named connexins (Cxs). Current evidence suggests that gap junctions play an important part in ensuring normal embryo development. Mutations in connexin genes have been linked to a variety of human diseases, although the precise role and the cell biological mechanisms of their action remain almost unknown. Among the big family of Cxs, several are expressed in nervous tissue but just a few are expressed in the anterior neural tube of vertebrates. Many efforts have been made to elucidate the molecular bases of Cxs cell biology and how they influence the morphogenetic signal activity produced by brain signaling centers. These centers, orchestrated by transcription factors and morphogenes determine the axial patterning of the mammalian brain during its specification and regionalization. The present review revisits the findings of GJ composed by Cx43 and Cx36 in neural tube patterning and discuss Cx43 putative enrollment in the control of Fgf8 signal activity coming from the well known secondary organizer, the isthmic organizer.</p><sec id="kwd-group1" sec-type="kwd-group" disp-level="2"><p><bold>Keywords:</bold> Cx36, Cx43, Fgf8, gap junction, isthmic organizer, mammalian neural tube patterning, morphogenesis</p></sec></abstract><abstract id="dgd12297-abs-0002" abstract-type="graphical"><p>We provide recent findings of Cx43 and Cx36 in neural tube patterning and discuss Cx43 putative enrollment in the control of Fgf8 signal activity coming from the well known secondary organizer, the isthmic organizer.
+</p><boxed-text id="dgd12297-blkfxd-0001" position="anchor"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="jats-graphic-1" xlink:href="DGD-58-446-g001.jpg"><?cloudpmc-path blobs/3eba/11520981/87fce20d8c0b/DGD-58-446-g001.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 88?><?original-width 120?><?scaled-height 88?><?scaled-width 120?></graphic></boxed-text></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-in-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Revised 2016 May 5; Received 2016 Apr 29; Accepted 2016 May 5; Issue date 2016 Jun.</p></sec></notes></front><body><sec id="dgd12297-sec-0001" disp-level="1"><title>Gap junctional communication structure and function: An overview</title><p>Gap Junction (GJ) plaques are aggregations of juxtaposing connexons of abutting cells, creating hydrophilic pores bypassing both plasma membranes, which constitute a direct exchange hub between the two cytoplasms. Each connexon represent an hemichannel, and is formed by six monomers of connexins (Cxs) in a hexameric disposition. Cxs are transmembrane proteins, endowed with: an N‐terminal domain (NT) facing the inner surface of the cavity, four transmembrane hydrophobic portions (TM1–4) encompassing a cytoplasmic loop (CL) between TM2 and TM3 and two extracellular loops (E1–E2) between TM1–2 and TM3–4, and a C‐terminal tail (CT) extending into the cytosol (Fig. <xref rid="dgd12297-fig-0001" ref-type="fig">1</xref>a).</p><fig id="dgd12297-fig-0001" position="float"><?disp-level 2?><label>Figure 1</label><caption><p>Connexins structure and assembly into gap junctions (GJs). The sketch depicted in (a) show all the domains of a single connexin, the GJ monomer, as if it was ideally unraveled on a 2D plane in respect to the plasma membrane of a cell. Connexin protein feature four transmembrane hydrophobic domains (green), two extracellular domains (in purple), and three cytosolic domains: one conserved N‐terminal (in blue) and two variable cytoplasmic loops (CL) and tails (CT (in red). In this particular drawing, CT and CL are Cx43's ones, base on the hypothetical 3D model by (Sorgen <italic>et al</italic>. <xref rid="dgd12297-bib-0080" ref-type="bibr"><sup>2004</sup></xref>). CT and CL are mainly random coil regions, hosting post‐translational modification consensus sites, so their structure in this picture is arbitral, for length comparison. (b) Same color code as (a) is used to show the relative position of a Cx43 domains assembled into a connexon (in yellow) in the typical hexameric conformation. Note that the extracellular domains dock the interactions with the juxtaposing connexon of the neighbor cell (in cyan), thus sealing the GJ. Note the position of the N‐terminal domains (NTs), facing the lumen of the junction (also in c). Gray arrow indicates the view plane of c. (c) orthogonal vision of an homomeric Cx43 GJ. All images were obtained with “Phyre2” homology modeling using “PDB database”, and elaborated with UCSF “Chimera” program.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="jats-graphic-3" xlink:href="DGD-58-446-g002.jpg"><?cloudpmc-path blobs/3eba/11520981/586988547640/DGD-58-446-g002.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1118?><?original-width 1064?><?scaled-height 745?><?scaled-width 709?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="DGD-58-446-g002.gif"><?cloudpmc-path blobs/3eba/11520981/d2bd340f1b48/DGD-58-446-g002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>Historically, the first identification of a 27 kDa GJ's protein in bovine liver (Gorin <italic>et al</italic>. <xref rid="dgd12297-bib-0023" ref-type="bibr"><sup>1984</sup></xref>) was rapidly followed by its cloning (Kumar &amp; Gilula <xref rid="dgd12297-bib-0033" ref-type="bibr"><sup>1986</sup></xref>) and by the discovery of further Cxs (Beyer <italic>et al</italic>. <xref rid="dgd12297-bib-0006" ref-type="bibr"><sup>1987</sup></xref>; Nicholson <italic>et al</italic>. <xref rid="dgd12297-bib-0061" ref-type="bibr"><sup>1987</sup></xref>). Nowadays, it has been clarified that the Cxs family is broad, counting 21 members in human and 20 in mouse (reviewed in Sohl &amp; Willecke <xref rid="dgd12297-bib-0076" ref-type="bibr"><sup>2004</sup></xref>).</p><p>The regions of maximum sequence diversity between distinct family members are the cytosolic ones, CL and CT, while NT, E1/2 and TMs topology remains strongly conserved. In fact, since the first 2D and 3D structures of Cxs were resolved with X‐Ray diffraction (Makowski <italic>et al</italic>. <xref rid="dgd12297-bib-0043" ref-type="bibr"><sup>1977</sup></xref>) and electron crystallography (Unwin &amp; Zampighi <xref rid="dgd12297-bib-0088" ref-type="bibr"><sup>1980</sup></xref>; Unwin &amp; Ennis <xref rid="dgd12297-bib-0087" ref-type="bibr"><sup>1984</sup></xref>), comparative studies between different isoforms have become feasible, and Cxs cytoplasmic domains emerged as variable in length and sequence, thus accounting for the functional differences between Cxs types (see for review Bai <xref rid="dgd12297-bib-0002" ref-type="bibr"><sup>2016</sup></xref>).</p><p>Gap junctions can be constituted by the same kind of Cxs (thus named homomeric) or by different monomers (thus named heteromeric), hence giving rise to exponential combination of the 20 family members, resulting in an even vaster heterogeneity of gap junctional assembly. These channels differ from each other by their unitary conductance (Rackauskas <italic>et al</italic>. <xref rid="dgd12297-bib-0067" ref-type="bibr"><sup>2007</sup></xref>) permeability (Qu &amp; Dahl <xref rid="dgd12297-bib-0066" ref-type="bibr"><sup>2002</sup></xref>) and regulation (Harris <xref rid="dgd12297-bib-0025" ref-type="bibr">2001</xref>). The vast majority of Cxs have remarkably short half‐lives of only 1–3 h, much faster than typical integral membrane proteins (10–100 h) (Lauf <italic>et al</italic>. <xref rid="dgd12297-bib-0035" ref-type="bibr"><sup>2002</sup></xref>; Laird <xref rid="dgd12297-bib-0034" ref-type="bibr"><sup>2006</sup></xref>), therefore implicating a highly regulated signaling for turnover. GJs are known to allow the intercellular transfer of ions, amino acids, nucleotides, metabolites and secondary messengers (e.g., Ca<sup>++</sup>, glucose, cAMP, cGMP, ATP, IP3) while macromolecules are excluded, albeit small RNAs may pass (Suzhi <italic>et al</italic>. <xref rid="dgd12297-bib-0085" ref-type="bibr"><sup>2015</sup></xref>). The first studies on GJ's permeability to large molecules in the 1960s carried on with colorant and fluorescent tracers initially wrongly included the passage of 70 KDa proteins (Serum Albumine) probably due to degradation and translocation of the reporter subunit (Kanno &amp; Loewenstein <xref rid="dgd12297-bib-0030" ref-type="bibr"><sup>1966</sup></xref>). Nowadays the cutoff is defined at around 1.5 KDa, or 1–2 nm of diameter (for long and thin molecules like small RNAs).</p><p>Regarding the gating mechanism, numerous models have been proposed during the years, and yet there is not one uniquely accepted. Several researchers believe that the regulation of GJ gating requires the presence of Ca<sup>++</sup>, (Unwin &amp; Ennis <xref rid="dgd12297-bib-0087" ref-type="bibr"><sup>1984</sup></xref>; Bennett <italic>et al</italic>. <xref rid="dgd12297-bib-0004" ref-type="bibr"><sup>2016</sup></xref>). Others, suggest that the changes in cytoplasmic pH and voltage are the reason for regulation of GJ gating (Spray <italic>et al</italic>. <xref rid="dgd12297-bib-0083" ref-type="bibr"><sup>1979</sup></xref><sup>, </sup><xref rid="dgd12297-bib-0084" ref-type="bibr"><sup>1981</sup></xref>). Cx domains proposed to cause the closure of the pore are various too. Shibayama <italic>et al</italic>. proposed that both voltage and pH gating of Cx43 channels result from an interaction between CT and CL (Shibayama <italic>et al</italic>. <xref rid="dgd12297-bib-0075" ref-type="bibr"><sup>2006</sup></xref>) whereas others impute a hydrogen bond network in NTs aggregates (Fig. <xref rid="dgd12297-fig-0001" ref-type="fig">1</xref>b,c) (Purnick <italic>et al</italic>. <xref rid="dgd12297-bib-0065" ref-type="bibr"><sup>2000</sup></xref>). Such a variety described above in GJ's gating may be due to the difficulty in the extraction of these complex membrane proteins for structure determination, and impossibility of detecting a closed GJ being sure not to affect its closure state with the fixation itself.</p></sec><sec id="dgd12297-sec-0002" disp-level="1"><title>GJ in the nervous system</title><p>Since first identification of GJ by electron microscopy between large presynaptic terminals in cell bodies and dendrites of neurons from adult rat lateral vestibular nucleus (Sotelo &amp; Palay <xref rid="dgd12297-bib-0081" ref-type="bibr"><sup>1970</sup></xref>), many Cxs have been reported to be expressed in the nervous system. For example, both Cx32 and Cx29 are expressed in non‐compact myelin Schwann cells. Cx32 was demonstrated to form a reflexive communication pathway connecting the myelin layers. Mutations in <italic>Cx32</italic> cause a X‐linked form of the inherited neuropathy Charcot‐Marie‐Tooth (CMTX) syndrome, thus confirming its necessity in peripheral nervous system (Bergoffen <italic>et al</italic>. <xref rid="dgd12297-bib-0005" ref-type="bibr"><sup>1993</sup></xref>). On the other hand, Cx29 function is less clear, but it has been proposed to be involved in myelin‐forming glial cells proliferation (Sohl <italic>et al</italic>. <xref rid="dgd12297-bib-0078" ref-type="bibr"><sup>2001</sup></xref>).</p><p>In central nervous system (CNS) instead, Cxs are reported to be expressed in astrocytes, oligodendrocytes, and neurons. Oligodendrocytes express Cx32, Cx47, and Cx29, while astrocytes express Cx43, Cx30, and possibly Cx26 (Nagy <italic>et al</italic>. <xref rid="dgd12297-bib-0057" ref-type="bibr"><sup>2003</sup></xref>). In these cases, GJ communication seems to be necessary for spatial buffering of ions and neurotransmitters, and may influence the recovery of tissue damage after ischemia. Mutations in Cx47 cause Pelizaeus Merzbacher–like disease while mutations in CX43 cause oculo‐dento‐digital‐dysplasia (ODDD) syndrome. Only Cx36, Cx45 and Cx30.2 have been definitively identified in nonretinal brain neurons, where they form electrical synapses, synchronizing neuronal network oscillations. Therefore, neuron–neuron coupling malfunction is suspected to play a role in the pathogenesis of epilepsy. (Sohl <italic>et al</italic>. <xref rid="dgd12297-bib-0079" ref-type="bibr"><sup>2005</sup></xref>; Kreuzberg <italic>et al</italic>. <xref rid="dgd12297-bib-0032" ref-type="bibr"><sup>2008</sup></xref>) Cx57 instead, is exclusively expressed by horizontal cells in the retina (Shelley <italic>et al</italic>. <xref rid="dgd12297-bib-0074" ref-type="bibr"><sup>2006</sup></xref>). Several Cxs expression profile, Cx26, Cx30, Cx31.1, Cx32, Cx36 and Cx43 mRNAs, indicated that their expression is developmentally regulated in the dopaminergic neurons of substantia nigra pars compacta (Vandecasteele <italic>et al</italic>. <xref rid="dgd12297-bib-0089" ref-type="bibr"><sup>2006</sup></xref>). Last but not least, Cx30.3 protein is expressed in the progenitor cells of the olfactory epithelium and in the vomeronasal organ (Zheng‐Fischhofer <italic>et al</italic>. <xref rid="dgd12297-bib-0103" ref-type="bibr"><sup>2007</sup></xref>), in addition in the adult rat cochlea (Wang <italic>et al</italic>. <xref rid="dgd12297-bib-0093" ref-type="bibr"><sup>2010</sup></xref>). Cx43, the focus of this review, is by far the most abundantly and widely expressed gap junction protein, and its essential role is highlighted by the fact that Cx43 knockout mice die in perinatal period due to alterations in heart morphogenesis and severe pulmonary outflow tract obstructions (Reaume <italic>et al</italic>. <xref rid="dgd12297-bib-0069" ref-type="bibr"><sup>1995</sup></xref>).</p></sec><sec id="dgd12297-sec-0003" disp-level="1"><title>Secondary organizers and Cxs in neural tube patterning</title><p>The establishment of the vertebrate's body plan is a complex process requiring the precise control of induction, patterning and morphogenesis. The idea that specific molecules might control embryogenesis, often referred to as morphogens, is a well‐established concept in developmental biology, extending back to the middle of last century. Many embryological experiments have found ready explanations in terms of a gradient(s) of a substance or cellular property that provides embryonic cells with developmental cues and is interpreted to generate the appropriate cellular response. This was formalized in the concept of ‘positional information by Wolpert in <xref rid="dgd12297-bib-0502" ref-type="bibr"><sup>1969</sup></xref> (Wolpert <xref rid="dgd12297-bib-0502" ref-type="bibr">1969</xref>; see in Wolpert <xref rid="dgd12297-bib-0100" ref-type="bibr"><sup>2009</sup></xref>), a special interview of Wolpert L by Richardson MK). The collective cell response to exogenous cues depended on cell–cell interactions most probably to enhance sensitivity to weak or noisy stimuli (Ellison <italic>et al</italic>. <xref rid="dgd12297-bib-0019" ref-type="bibr"><sup>2016</sup></xref>). In fact, GJ communication is found critically important in many biological issues including control of cell proliferation, differentiation and proper migration, embryonic development, wound healing, and the coordinated contraction of electrically coupled tissues like heart and smooth muscle (Warner <xref rid="dgd12297-bib-0095" ref-type="bibr">1992</xref>).</p><p>Interestingly, GJs have been assumed to play a key role in establishing the neuromeric subdivisions in the vertebrate neural tube (Puelles &amp; Rubenstein <xref rid="dgd12297-bib-0503" ref-type="bibr"><sup>2003</sup></xref>), especially in intercellular communication within the neuroepithelium (Minkoff <italic>et al</italic>. <xref rid="dgd12297-bib-0052" ref-type="bibr"><sup>1991</sup></xref>; Martinez <italic>et al</italic>. <xref rid="dgd12297-bib-0045" ref-type="bibr"><sup>1992</sup></xref>) suggesting the presence of region‐specific signaling mechanisms and, possibly, an impedance of cell communication among subpopulations of cells at critical stages of development. On the other hand, modulation of GJs has been proposed just to redefining pre‐existent morphogenetic fields at newly formed boundaries, and perhaps contributing to position‐dependent fate specification. Thus, the topographic distribution of the neuronal gap junction in the neuroepithelium would bear on the related mechanism of clonal restriction according to (Gulisano <italic>et al</italic>. <xref rid="dgd12297-bib-0024" ref-type="bibr"><sup>2000</sup></xref>).</p><p>First experiments in GJs' pivotal role during early embryonic development were done in <italic>Xenopus</italic> morula (Warner <italic>et al</italic>. <xref rid="dgd12297-bib-0096" ref-type="bibr"><sup>1984</sup></xref>), showing that the administration of a connexin antibody disrupted its function, leading to insane one‐eyed tadpoles. The concept was then extended to 8‐cell mouse embryos (Lee <italic>et al</italic>. <xref rid="dgd12297-bib-0036" ref-type="bibr"><sup>1987</sup></xref>) hinting strongly at conserved roles for GJs in developmental processes across vertebrates. At later stages, dye injections at postimplantation mouse embryo blastocyst demonstrated cell–cell communication in inner cell mass and trophoblast (Lo &amp; Gilula <xref rid="dgd12297-bib-0041" ref-type="bibr"><sup>1979</sup></xref>).</p><p>During neural plate and tube patterning, when morphogens diffusion rules axial patterning, GJs act as conduit for information flow, which depends on the ability of cells to communicate each other (Rela &amp; Szczupak <xref rid="dgd12297-bib-0504" ref-type="bibr"><sup>2004</sup></xref>). The morphogenetic regulatory processes at specific locations of the developing neural primordium has led to the concept of secondary organizers, which regulate the identity and regional polarity of neighboring neuroepithelial regions (Ruiz i Altaba <xref rid="dgd12297-bib-0505" ref-type="bibr"><sup>1998</sup></xref>; for review see Nakamura <italic>et al</italic>. <xref rid="dgd12297-bib-0060" ref-type="bibr"><sup>2008</sup></xref>; Vieira <italic>et al</italic>. <xref rid="dgd12297-bib-0092" ref-type="bibr"><sup>2010</sup></xref>). Very recently, it was reported that polarized neuroepithelium depends on the topographical location of secondary organizers and the cues exerted from them (Crespo‐Enriquez <italic>et al</italic>. <xref rid="dgd12297-bib-0012" ref-type="bibr"><sup>2012</sup></xref>). These organizers, secondary to those that operate throughout the embryo during gastrulation, usually develop within the previously broadly regionalized neuroectoderm at given genetic boundaries (frequently where cells expressing different transcription factors are juxtaposed). Their subsequent activity refines local neural identities along the AP or DV axes and regionalizing the anterior neural plate and neural tube (Meinhardt <xref rid="dgd12297-bib-0049" ref-type="bibr">1983</xref>; Figdor &amp; Stern <xref rid="dgd12297-bib-0020" ref-type="bibr"><sup>1993</sup></xref>; Wassef &amp; Joyner <xref rid="dgd12297-bib-0098" ref-type="bibr"><sup>1997</sup></xref>; Rubenstein <italic>et al</italic>. <xref rid="dgd12297-bib-0073" ref-type="bibr"><sup>1998</sup></xref>; Joyner <italic>et al</italic>. <xref rid="dgd12297-bib-0029" ref-type="bibr"><sup>2000</sup></xref>) Crespo‐Enriquez <italic>et al</italic>. <xref rid="dgd12297-bib-0012" ref-type="bibr"><sup>2012</sup></xref>). Among them the isthmic organizer (IsO) at the mid‐hindbrain boundary has been extensively studied during the last three decades (Martinez &amp; Alvarado‐Mallart <xref rid="dgd12297-bib-0044" ref-type="bibr"><sup>1989</sup></xref>; Nakamura <xref rid="dgd12297-bib-0058" ref-type="bibr"><sup>1990</sup></xref>; Nakamura <italic>et al</italic>. <xref rid="dgd12297-bib-0059" ref-type="bibr"><sup>2005</sup></xref>; Vieira <italic>et al</italic>. <xref rid="dgd12297-bib-0092" ref-type="bibr"><sup>2010</sup></xref>; for review see Wurst &amp; Bally‐Cuif <xref rid="dgd12297-bib-0101" ref-type="bibr"><sup>2001</sup></xref>). It is involved in maintaining the mid‐hindbrain molecular boundary and providing structural polarity to the adjoining regions in order to orchestrate the complex cellular diversity of the mesencephalon (rostrally) and the cerebellum (caudally) (Itasaki &amp; Nakamura <xref rid="dgd12297-bib-0028" ref-type="bibr"><sup>1992</sup></xref>; Rhinn &amp; Brand <xref rid="dgd12297-bib-0071" ref-type="bibr"><sup>2001</sup></xref>; Crespo‐Enriquez <italic>et al</italic>. <xref rid="dgd12297-bib-0012" ref-type="bibr"><sup>2012</sup></xref>). Thus, it is clear that such signaling centers controls proper specification, migration and differentiation processes of nearby cells. In this sense GJ communication seems to coordinate migration events, for instance in neural crest development. Neural crest cells arise in early developmental stage from the dorsal neuroepithelium and migrate extensively through the embryo in order to reach target locations, where they differentiate in various cell types. A role for Cxs in this process is indicated by the presence of Cx43 in neural crest cells (Fig. <xref rid="dgd12297-fig-0002" ref-type="fig">2</xref>), and by defects associated with Cx43 misexpression in neural crest derived‐tissues, as well as the correlation between GJ inhibition and migration defects (Lo <italic>et al</italic>. <xref rid="dgd12297-bib-0042" ref-type="bibr"><sup>1997</sup></xref>). Another example of the role of GJ communication during brain patterning comes from the study during telencephalic regionalization (Elias <italic>et al</italic>. <xref rid="dgd12297-bib-0018" ref-type="bibr"><sup>2007</sup></xref>). This study shows that Cxs are expressed during migration throughout cortical development. In fact, Cx43 and Cx26 were present at the contacts between migrating neurons and their scaffold radial glia, indicating that junctional coupling in migration seems to control cell cytoskeleton and the establishment of polarity, thus allowing efficient forward motion.</p><fig id="dgd12297-fig-0002" position="float"><?disp-level 2?><label>Figure 2</label><caption><p>Fgf8‐related Isthmic organizer players in mouse neurulation stage E8.0–8.5. (a–d) whole mount in situ hybridization for <italic>Fgf8</italic> (a), <italic>Cx43</italic> (b), <italic>Mkp3</italic> (c) and whole mount immunohistochemistry for pERK (d). E represents the typical drawing of the morphogenetic activity of FGF8 protein arising from the isthmic organizer (IsO) in the rhombencephalon (Rh) that diffuses through the extracellular matrix and ventricle (vent), onto the mesencephalon (Mes) and diencephalon (Di) in a gradient manner. The pseudostratified neuroepithelial cells (NE) are inter‐connected and inter‐communicated by adherens junctions (AJ), tight junctions (TJ) and gap junctions (GJ‐Cx43). GJ made of Cx43 (in b) is distributed in a gradient along the NE as the protein FGF8, remembering also the expression pattern profile of Fgf8 downstream negative feedback modulator, Mkp3 (in c) and of Fgf8 intracellular MAP‐kinase product, the phosphorylated Extracellular signal‐Regulated Kinase 1/2 (pERK; in d).</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="jats-graphic-5" xlink:href="DGD-58-446-g003.jpg"><?cloudpmc-path blobs/3eba/11520981/cfccc5d4eae3/DGD-58-446-g003.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 781?><?original-width 1064?><?scaled-height 520?><?scaled-width 709?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="DGD-58-446-g003.gif"><?cloudpmc-path blobs/3eba/11520981/a0a42b2cd428/DGD-58-446-g003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec><sec id="dgd12297-sec-0004" disp-level="1"><title>Cxs and FGFs during brain patterning</title><p>It is well accepted that fibroblast growth factors (FGFs) control a variety of physiological responses during embryonic development and in adult organisms. The coordination of these events by FGFs must be tightly regulated, ensuring the correct doses at a particular time and place for proper embryogenesis to occur. The family of FGFs consists of a large group of structurally related polypeptides (Ornitz &amp; Itoh <xref rid="dgd12297-bib-0064" ref-type="bibr"><sup>2015</sup></xref>). In human, 22 FGF genes exist, 15 of which are paracrine factors, three are hormone‐like factors, and four are intracellular proteins lacking the capacity to bind FGF receptors at the cell surface.</p><p>An interesting link between FGFs and Cxs comes from the work of Bernhard Reuss and his team (Reuss <italic>et al</italic>. <xref rid="dgd12297-bib-0070" ref-type="bibr"><sup>1998</sup></xref>). They chose the fibroblast growth factor 2 (FGF‐2; also named bFGF) known as a potent multifunctional growth factor and highly abundant in brain. The authors demonstrated in vitro that FGF‐2 caused a reduction of Cx43‐protein, mRNA transcription, and intercellular communication revealed by dye spreading. Those changes occurred in cortical and striatal cells, but not in mesencephalic astroglial cells, and the effects were time‐ and concentration‐dependent. Others (Nadarajah <italic>et al</italic>. <xref rid="dgd12297-bib-0056" ref-type="bibr"><sup>1998</sup></xref>; Cheng <italic>et al</italic>. <xref rid="dgd12297-bib-0009" ref-type="bibr"><sup>2004</sup></xref>) found that the same FGF, applied to cortical progenitor cells in vitro, produced an increase in the expression of the gap junction protein Cx43 and in the mRNA encoding Cx43 but not of Cx26 mRNA. The latter results suggest that GJ channels provide a direct link for mitogens released in response to bFGF to effectively regulate proliferation during brain formation.</p><p>A member of this family, <italic>Fgf8</italic>, was found to be highly expressed in the most anterior hindbrain and the isthmic organizer (IsO; Crossley &amp; Martin <xref rid="dgd12297-bib-0013" ref-type="bibr"><sup>1995</sup></xref>). Fgf8 is required to maintain the expression of genes and transcription factors that play a role in neural tube patterning. Moreover, it is essential for cell survival, as evidenced by the finding that partial inactivation of Fgf8 at early neural plate stages causes extensive cell death throughout the mesencephalon and rostral hindbrain, resulting in full deletion of the midbrain and cerebellum (Martínez <italic>et al</italic>. <xref rid="dgd12297-bib-0047" ref-type="bibr"><sup>2012</sup></xref>).</p><p>
+<italic>Fgf8</italic> expression at E8.5 mouse embryos is detected in two distinct domains in the developing neural plate, one at its rostral end, and the other in a more caudal position in the region between the prospective midbrain and hindbrain (Fig. <xref rid="dgd12297-fig-0002" ref-type="fig">2</xref>a). From E8.5 until E14.5 the caudal <italic>Fgf8</italic> expression domain is restricted to a sharp, narrow band of neuroepithelial cells that extends from the dorsal midline around the lateral walls of the neural tube in the region of the isthmic constriction. This opened ring in the ventral midline lies at the interface of <italic>Otx2</italic> and <italic>Gbx2</italic> positive neuroepithelial cells (Millet <italic>et al</italic>. <xref rid="dgd12297-bib-0051" ref-type="bibr"><sup>1999</sup></xref>; Garda <italic>et al</italic>. <xref rid="dgd12297-bib-0022" ref-type="bibr"><sup>2001</sup></xref>; Liu &amp; Joyner <xref rid="dgd12297-bib-0040" ref-type="bibr"><sup>2001</sup></xref>). The caudal limit of <italic>Otx2</italic> expression and the rostral limit of <italic>Gbx2</italic> therefore mark the mid‐hindbrain molecular boundary (Millet <italic>et al</italic>. <xref rid="dgd12297-bib-0050" ref-type="bibr"><sup>1996</sup></xref>; Martinez‐Barbera <italic>et al</italic>. <xref rid="dgd12297-bib-0048" ref-type="bibr"><sup>2001</sup></xref>; Hidalgo‐Sanchez <italic>et al</italic>. <xref rid="dgd12297-bib-0027" ref-type="bibr"><sup>2005</sup></xref>). FGF8 signal may act at the IsO in concert with other signaling molecules, such as Wingless 1, Sonic Hedgehog and transforming growth factor family members (for review see Vieira <italic>et al</italic>. <xref rid="dgd12297-bib-0092" ref-type="bibr"><sup>2010</sup></xref>). On the other hand, mesencephalic and diencephalic epithelia are also receptive to FGF8 (Crossley <italic>et al</italic>. <xref rid="dgd12297-bib-0014" ref-type="bibr"><sup>1996</sup></xref>; Martinez <italic>et al</italic>. <xref rid="dgd12297-bib-0046" ref-type="bibr"><sup>1999</sup></xref>) which possibly regulates gene expression and neuroepithelial polarity in the alar plate of these territories (Vieira &amp; Martinez <xref rid="dgd12297-bib-0091" ref-type="bibr"><sup>2006</sup></xref>; Crespo‐Enriquez <italic>et al</italic>. <xref rid="dgd12297-bib-0012" ref-type="bibr"><sup>2012</sup></xref>). A decreasing gradient of FGF8 protein concentration in the alar plate of the isthmus and rhombomere 1 is fundamental for cell survival and the differential development of cerebellar regions (Wassarman <italic>et al</italic>. <xref rid="dgd12297-bib-0097" ref-type="bibr"><sup>1997</sup></xref>; Chi <italic>et al</italic>. <xref rid="dgd12297-bib-0010" ref-type="bibr"><sup>2003</sup></xref>; Nakamura <italic>et al</italic>. <xref rid="dgd12297-bib-0059" ref-type="bibr"><sup>2005</sup></xref>; Basson <italic>et al</italic>. <xref rid="dgd12297-bib-0003" ref-type="bibr"><sup>2008</sup></xref>).</p><p>Cx43 has a very interesting expression pattern profile during neurulation process. Its expression was found in the telencephalon, with strong signal at the roof and a gradient pattern extending caudally. In the midbrain, low levels of hybridization signal were observed, while in the hindbrain, a wide transversal expression (again, as a ring) was detected at the isthmic region that gradually diffuses either rostrally to mesencephalon or caudally to the cerebellar anlage (Fig. <xref rid="dgd12297-fig-0002" ref-type="fig">2</xref>b). Another remarkable staining is observed at the presumptive neural crest fold (Ruangvoravat &amp; Lo <xref rid="dgd12297-bib-0072" ref-type="bibr"><sup>1992</sup></xref>). Although not yet proved, based on these similarities on expression profile, it is plausible to think that Fgf8 requires stable conditions of Cx43 to control in space and time its planar induction properties along the anterior‐posterior axis (Ruangvoravat &amp; Lo <xref rid="dgd12297-bib-0072" ref-type="bibr"><sup>1992</sup></xref>). In this sense, Levin and Mercola reported the initial hint of long range signaling by GJC in 1998. By testing the hypothesis that Cx43 was important for normal laterality in vertebrate frog and chick primitive streak, they proposed that left‐right information is transferred unidirectionally throughout the epiblast by GJC in order to pattern left‐sided Shh expression at Hensen's node (Levin &amp; Mercola <xref rid="dgd12297-bib-0038" ref-type="bibr"><sup>1998</sup></xref>).</p><p>Cx36, the major detected Cx in neurons, is exclusively expressed in GABAergic interneurons in the adult mammalian brain. Cx36‐positive neurons have been described in the retina, dentate gyrus, CA1, CA3 and CA4 regions of the hippocampus, piriform cortex, amygdala, cerebellum, mesencephalon, suprachiasmatic nucleus, thalamus, hypothalamus and various brainstem nuclei (Condorelli <italic>et al</italic>. <xref rid="dgd12297-bib-0011" ref-type="bibr"><sup>1998</sup></xref>; Sohl <italic>et al</italic>. <xref rid="dgd12297-bib-0077" ref-type="bibr"><sup>1998</sup></xref>; Degen <italic>et al</italic>. <xref rid="dgd12297-bib-0015" ref-type="bibr"><sup>2004</sup></xref>; Rash <italic>et al</italic>. <xref rid="dgd12297-bib-0068" ref-type="bibr"><sup>2007</sup></xref>; Helbig <italic>et al</italic>. <xref rid="dgd12297-bib-0026" ref-type="bibr"><sup>2010</sup></xref>)</p><p>Interesting as ventral derivatives, Cx36 has been detected in the basal ganglia, including nucleus accumbens (Condorelli <italic>et al</italic>. <xref rid="dgd12297-bib-0011" ref-type="bibr"><sup>1998</sup></xref>), in dopaminergic neurons of the substantia nigra (Allison <italic>et al</italic>. <xref rid="dgd12297-bib-0001" ref-type="bibr"><sup>2006</sup></xref>; Vandecasteele <italic>et al</italic>. <xref rid="dgd12297-bib-0089" ref-type="bibr"><sup>2006</sup></xref>) that project to the neostriatum, and in GABAergic interneurons of the tegmental ventral area (Allison <italic>et al</italic>. <xref rid="dgd12297-bib-0001" ref-type="bibr"><sup>2006</sup></xref>). Cx36 transcript starts to be faintly expressed at E7 in decidual annexes (extraembryonic tissue). First detection in embryonic structures is evident only at E9.5, when it localizes in the most rostral region of the developing brain, the forebrain (Gulisano <italic>et al</italic>. <xref rid="dgd12297-bib-0024" ref-type="bibr"><sup>2000</sup></xref>). It is worth noting that at this stage the forebrain is undertaking a regionalization process into different neuromeric subdivisions, the prosomeres (Puelles &amp; Rubenstein <xref rid="dgd12297-bib-0503" ref-type="bibr"><sup>2003</sup></xref>). Thus, during these stages the Cx36 GJs could be mainly involved in coupling of neuroepithelial cells at the onset of neurogenesis, possibly establishing a functional coupled compartment (neuromere).</p><p>At later stages instead, from E12.5, its expression is in the diencephalon in the pretectum (prosomere 1;p1) and delineating the zona limitans intrathalamica (ZLI), another secondary organizer located between the future thalamus and prethalamus (between p2 and p3; Puelles &amp; Rubenstein <xref rid="dgd12297-bib-0503" ref-type="bibr"><sup>2003</sup></xref>, Vieira <italic>et al</italic>. <xref rid="dgd12297-bib-0092" ref-type="bibr"><sup>2010</sup></xref>) will differentiate. Finally in ventral secondary prosencephalon, the future hypothalamus was also positive for Cx36 hybridization signal. Thus, at this stage the Cx36 GJs could be involved in defining properties of the boundaries themselves via direct coupling. In fact, Cx36 GJs may play a role in confining the intercellular diffusion of morphogenetic molecules to single neuromere, in agreement with previous studies (Martinez <italic>et al</italic>. <xref rid="dgd12297-bib-0045" ref-type="bibr"><sup>1992</sup></xref>) These observations lead to the question about the nature of the molecules that are confined or are able to pass through these Cx36 GJ channels located at these boundaries. Further investigations should undertake these remarkable questions.</p></sec><sec id="dgd12297-sec-0005" disp-level="1"><title>Fgf8 long range signaling and Cx43 in morphogenesis</title><p>The proposed mechanism by which FGF8 signaling spreads over a field of target cells, at least in zebrafish, is established and maintained by two essential factors: firstly, free diffusion of single FGF8 molecules away from the secretion source through the extracellular space and secondly, an absorptive function of the receiving cells regulated by receptor‐mediated endocytosis (Nowak <italic>et al</italic>. <xref rid="dgd12297-bib-0063" ref-type="bibr"><sup>2011</sup></xref>; Muller <italic>et al</italic>. <xref rid="dgd12297-bib-0055" ref-type="bibr"><sup>2013</sup></xref>). Therefore, Fgf8 receiving cells seem to control both, the propagation width and the signal strength of the morphogen (Yu <italic>et al</italic>. <xref rid="dgd12297-bib-0102" ref-type="bibr"><sup>2009</sup></xref>). Thus, it is reasonable to think that these neuroepithelial cells may respond to exogenous morphogens depending on the cell–cell interaction. The multicellular sensitivity rather than monocellular, may enable detection of and respond properly even to shallow growth factor gradients (Fig. <xref rid="dgd12297-fig-0002" ref-type="fig">2</xref>e) (Ellison <italic>et al</italic>. <xref rid="dgd12297-bib-0019" ref-type="bibr"><sup>2016</sup></xref>).</p><p>Fibroblast growth factor signaling is mediated via receptor tyrosine‐ kinases (RTKs). These transmembrane FGF receptors (FGFRs) activate signaling cascades including the phosphatidylinositol‐3 kinase (PI3K) and Ras‐ERK pathways (MAPK) (Niehrs &amp; Meinhardt <xref rid="dgd12297-bib-0062" ref-type="bibr"><sup>2002</sup></xref>). The regulation of Cxs lay in the intracellular domains, CTs and CLs. These chain domains host characteristic and often multiple consensus sequences for post‐translational modifications fostering changes in the channel trafficking, protein‐protein interaction, and gating. Although there is evidence of phosphorylation, hydroxylation, acetylation, nitrosylation, and palmitoylation, the most important and characterized of these modifications is by far, phosphorylation. So far, various kinases have been identified as targeting Cxs, among them Akt, PKC, MAPKs, tyrosine kinases, (Contreras <italic>et al</italic>. <xref rid="dgd12297-bib-0506" ref-type="bibr"><sup>2003</sup></xref>)</p><p>In the mouse neural tube Mkp3 (Fig. <xref rid="dgd12297-fig-0002" ref-type="fig">2</xref>d), Sef and those belonging to the Sprouty family are feedback modulators induced by Fgf8 expression in the Fgf8‐related secondary organizers and may determine the spatial reduction of Fgf8 activity in a gradient manner by interaction with the intracellular mechanism of the MAP kinase cascade (Furthauer <italic>et al</italic>. <xref rid="dgd12297-bib-0021" ref-type="bibr"><sup>2002</sup></xref>; Tsang <italic>et al</italic>. <xref rid="dgd12297-bib-0086" ref-type="bibr"><sup>2002</sup></xref>; Echevarria <italic>et al</italic>. <xref rid="dgd12297-bib-0016" ref-type="bibr"><sup>2005a</sup></xref>; Echevarria <italic>et al</italic>. <xref rid="dgd12297-bib-0017" ref-type="bibr"><sup>2005b</sup></xref>; Vieira &amp; Martinez <xref rid="dgd12297-bib-0090" ref-type="bibr"><sup>2005</sup></xref>). In particular, Mkp3 selectively inactivates the ERK1/2 class of MAP kinases by dephosphorylation leading to catalytic inactivation. It thus prevents translocation into the nucleus, resulting in inhibition of ERK1/2‐dependent transcription (Fig. <xref rid="dgd12297-fig-0002" ref-type="fig">2</xref>c) (Camps <italic>et al</italic>. <xref rid="dgd12297-bib-0008" ref-type="bibr"><sup>1998</sup></xref>; Muda <italic>et al</italic>. <xref rid="dgd12297-bib-0054" ref-type="bibr"><sup>1998</sup></xref>; Crespo‐Enriquez <italic>et al</italic>. <xref rid="dgd12297-bib-0012" ref-type="bibr"><sup>2012</sup></xref>). In the same manner MAP kinases have been shown to phosphorylate Cx43 on serine residues at the cytoplasmatic CT (Warn‐Cramer <italic>et al</italic>. <xref rid="dgd12297-bib-0094" ref-type="bibr"><sup>1998</sup></xref>) and ERKs all have been reported to phosphorylate Cx43 (Cameron <italic>et al</italic>. <xref rid="dgd12297-bib-0007" ref-type="bibr"><sup>2003</sup></xref>; Leykauf <italic>et al</italic>. <xref rid="dgd12297-bib-0039" ref-type="bibr"><sup>2003</sup></xref>). Blocking GJs pharmacologically inhibits the proliferative of bFgfs. Cx43 expression increases proliferation in cultures not treated with bFGF but does not increase proliferation in cultures already treated with bFGF. Together, this suggests that the upregulation of Cx43 through MAP kinase signaling is necessary and sufficient for the proliferative effects of bFGF (Nadarajah <italic>et al</italic>. <xref rid="dgd12297-bib-0056" ref-type="bibr"><sup>1998</sup></xref>; Cheng <italic>et al</italic>. <xref rid="dgd12297-bib-0009" ref-type="bibr"><sup>2004</sup></xref>). Several studies have disclosed the position preferences of neuroepithelial cells to FGF8 planar signal activity. The differential orientation and polarity of the FGF8 signal seems to be directly dependent on the spatial position of mouse Fgf8‐related secondary organizers and on the activity of the negative modulators, <italic>Mkp3</italic> (Echevarria <italic>et al</italic>. <xref rid="dgd12297-bib-0016" ref-type="bibr"><sup>2005a</sup></xref><sup>,</sup><xref rid="dgd12297-bib-0017" ref-type="bibr"><sup>b</sup></xref> a), <italic>Sef</italic> (Furthauer <italic>et al</italic>. <xref rid="dgd12297-bib-0021" ref-type="bibr"><sup>2002</sup></xref>; Tsang <italic>et al</italic>. <xref rid="dgd12297-bib-0086" ref-type="bibr"><sup>2002</sup></xref>) and <italic>Sprouty1/2</italic> (Minowada <italic>et al</italic>. <xref rid="dgd12297-bib-0053" ref-type="bibr"><sup>1999</sup></xref>), for review see (Korsensky &amp; Ron <xref rid="dgd12297-bib-0031" ref-type="bibr"><sup>2016</sup></xref>). Thus, communication through the direct intercellular pathway mediated by gap junction may act alongside cellular interactions achieved by the release of growth factors and their subsequent binding to membrane receptors to coordinate embryogenesis and morphogenesis (Levin <xref rid="dgd12297-bib-0037" ref-type="bibr">2007</xref>).</p></sec><sec id="dgd12297-sec-0006" disp-level="1"><title>Concluding remarks</title><p>Here we have reviewed data suggesting that gap junction communication mediates neuronal migration and neuronal differentiation and morphogenetic activity during neural tube patterning. Gap junction‐mediated signaling is still a virgin field when considering the largely unknown downstream signaling pathways of connexin biology. One of the major challenges in the field of neuroembryology and connexins will be to identify the molecules exchanged between coupled cells and how they regulate the cell–cell multicellular response to exogenous cues. Current data suggest that hemichannels on cortical radial glial cells mediate ATP release that activates purinergic receptors and initiates Ca<sup>2+</sup> waves in the cortical ventricular zone (Weissman <italic>et al</italic>. <xref rid="dgd12297-bib-0099" ref-type="bibr"><sup>2004</sup></xref>). Recent reports suggest that gap junction expression might coordinate the expression of networks of genes, the so‐called connexin transcriptome, which might have diverse effects that are largely unexplored (Spray &amp; Iacobas <xref rid="dgd12297-bib-0082" ref-type="bibr"><sup>2007</sup></xref>). Thus we should take note that when designing future studies to discern the role of gap junctions in neural tube development, not only will it be necessary to consider the possible roles of gap junctions as channels, hemichannels, adhesions or signaling molecules but also how these functions are integrated into the cells signaling pathways and communication machinery for the final proper development of the brain as we know.</p></sec><sec id="dgd12297-sec-0007" sec-type="ack" disp-level="1"><title>Acknowledgments</title><p>We thank Dr Eduardo Puelles for critical reading of the manuscript and Ms Francisca Almagro for technical assistance. Ms Camilla Bosone Contract and manuscript was supported by the Spanish Ministerio de Ciencia y Tecnología Grant (BFU2013‐48230‐P).</p></sec><sec id="dgd12297-bibl-0001" sec-type="ref-list" disp-level="1"><title>References</title><sec id="dgd12297-bibl-0001_sec2" disp-level="2"><ref-list><ref id="dgd12297-bib-0001"><mixed-citation id="dgd12297-cit-0001"><named-content content-type="citation-string">
+
+Allison, D. W.
+, 
+Ohran, A. J.
+, 
+Stobbs, S. H.
+, 
+Mameli, M.
+, 
+Valenzuela, C. F.
+, 
+Sudweeks, S. N.
+, 
+Ray, A. P.
+, 
+Henriksen, S. J.
+ &amp; 
+Steffensen, S. C.
+
+2006. Connexin‐36 gap junctions mediate electrical coupling between ventral tegmental area GABA neurons. Synapse. 60, 20–31.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/syn.20272"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16575850"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Synapse&amp;title=Connexin‐36 gap junctions mediate electrical coupling between ventral tegmental area GABA neurons&amp;author=D. W. Allison&amp;author=A. J. Ohran&amp;author=S. H. Stobbs&amp;author=M. Mameli&amp;author=C. F. Valenzuela&amp;volume=60&amp;publication_year=2006&amp;pages=20-31&amp;pmid=16575850&amp;doi=10.1002/syn.20272&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0002"><mixed-citation id="dgd12297-cit-0002"><named-content content-type="citation-string">
+
+Bai, D.
+
+2016. Structural analysis of key gap junction domains‐Lessons from genome data and disease‐linked mutants. Semin. Cell Dev. Biol.
+50, 74–82.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.semcdb.2015.11.015"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26658099"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Semin. Cell Dev. Biol.&amp;title=Structural analysis of key gap junction domains‐Lessons from genome data and disease‐linked mutants&amp;author=D. Bai&amp;volume=50&amp;publication_year=2016&amp;pages=74-82&amp;pmid=26658099&amp;doi=10.1016/j.semcdb.2015.11.015&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0003"><mixed-citation id="dgd12297-cit-0003"><named-content content-type="citation-string">
+
+Basson, M. A.
+, 
+Echevarria, D.
+, 
+Ahn, C. P.
+, 
+Sudarov, A.
+, 
+Joyner, A. L.
+, 
+Mason, I. J.
+, 
+Martinez, S.
+ &amp; 
+Martin, G. R.
+
+2008. Specific regions within the embryonic midbrain and cerebellum require different levels of FGF signaling during development. Development. 135, 889–898.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/dev.011569"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2555978"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18216176"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Development&amp;title=Specific regions within the embryonic midbrain and cerebellum require different levels of FGF signaling during development&amp;author=M. A. Basson&amp;author=D. Echevarria&amp;author=C. P. Ahn&amp;author=A. Sudarov&amp;author=A. L. Joyner&amp;volume=135&amp;publication_year=2008&amp;pages=889-898&amp;pmid=18216176&amp;doi=10.1242/dev.011569&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0004"><mixed-citation id="dgd12297-cit-0004"><named-content content-type="citation-string">
+
+Bennett, B. C.
+, 
+Purdy, M. D.
+, 
+Baker, K. A.
+, 
+Acharya, C.
+, 
+McIntire, W. E.
+, 
+Stevens, R. C.
+, 
+Zhang, Q.
+, 
+Harris, A. L.
+, 
+Abagyan, R.
+ &amp; 
+Yeager, M.
+
+2016. An electrostatic mechanism for Ca(2 + )‐mediated regulation of gap junction channels. Nat. Commun.
+7, 8770.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/ncomms9770"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4730032"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26753910"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=An electrostatic mechanism for Ca(2 + )‐mediated regulation of gap junction channels&amp;author=B. C. Bennett&amp;author=M. D. Purdy&amp;author=K. A. Baker&amp;author=C. Acharya&amp;author=W. E. McIntire&amp;volume=7&amp;publication_year=2016&amp;pages=8770&amp;pmid=26753910&amp;doi=10.1038/ncomms9770&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0005"><mixed-citation id="dgd12297-cit-0005"><named-content content-type="citation-string">
+
+Bergoffen, J.
+, 
+Scherer, S. S.
+, 
+Wang, S.
+, 
+Scott, M. O.
+, 
+Bone, L. J.
+, 
+Paul, D. L.
+, 
+Chen, K.
+, 
+Lensch, M. W.
+, 
+Chance, P. F.
+ &amp; 
+Fischbeck, K. H.
+
+1993. Connexin mutations in X‐linked Charcot‐Marie‐Tooth disease. Science
+262, 2039–2042.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.8266101"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="8266101"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=Connexin mutations in X‐linked Charcot‐Marie‐Tooth disease&amp;author=J. Bergoffen&amp;author=S. S. Scherer&amp;author=S. Wang&amp;author=M. O. Scott&amp;author=L. J. Bone&amp;volume=262&amp;publication_year=1993&amp;pages=2039-2042&amp;pmid=8266101&amp;doi=10.1126/science.8266101&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0006"><mixed-citation id="dgd12297-cit-0006"><named-content content-type="citation-string">
+
+Beyer, E. C.
+, 
+Paul, D. L.
+ &amp; 
+Goodenough, D. A.
+
+1987. Connexin43: a protein from rat heart homologous to a gap junction protein from liver. J. Cell Biol.
+105, 2621–2629.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1083/jcb.105.6.2621"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2114703"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="2826492"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Cell Biol.&amp;title=Connexin43: a protein from rat heart homologous to a gap junction protein from liver&amp;author=E. C. Beyer&amp;author=D. L. Paul&amp;author=D. A. Goodenough&amp;volume=105&amp;publication_year=1987&amp;pages=2621-2629&amp;pmid=2826492&amp;doi=10.1083/jcb.105.6.2621&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0007"><mixed-citation id="dgd12297-cit-0007"><named-content content-type="citation-string">
+
+Cameron, S. J.
+, 
+Malik, S.
+, 
+Akaike, M.
+, 
+Lerner‐Marmarosh, N.
+, 
+Yan, C.
+, 
+Lee, J. D.
+, 
+Abe, J.
+ &amp; 
+Yang, J.
+
+2003. Regulation of epidermal growth factor‐induced connexin 43 gap junction communication by big mitogen‐activated protein kinase1/ERK5 but not ERK1/2 kinase activation. J. Biol. Chem.
+278, 18682–18688.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1074/jbc.M213283200"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="12637502"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Biol. Chem.&amp;title=Regulation of epidermal growth factor‐induced connexin 43 gap junction communication by big mitogen‐activated protein kinase1/ERK5 but not ERK1/2 kinase activation&amp;author=S. J. Cameron&amp;author=S. Malik&amp;author=M. Akaike&amp;author=N. Lerner‐Marmarosh&amp;author=C. Yan&amp;volume=278&amp;publication_year=2003&amp;pages=18682-18688&amp;pmid=12637502&amp;doi=10.1074/jbc.M213283200&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0008"><mixed-citation id="dgd12297-cit-0008"><named-content content-type="citation-string">
+
+Camps, M.
+, 
+Nichols, A.
+, 
+Gillieron, C.
+, 
+Antonsson, B.
+, 
+Muda, M.
+, 
+Chabert, C.
+, 
+Boschert, U.
+ &amp; 
+Arkinstall, S.
+
+1998. Catalytic activation of the phosphatase MKP‐3 by ERK2 mitogen‐activated protein kinase. Science. 280, 1262–1265.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.280.5367.1262"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9596579"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=Catalytic activation of the phosphatase MKP‐3 by ERK2 mitogen‐activated protein kinase&amp;author=M. Camps&amp;author=A. Nichols&amp;author=C. Gillieron&amp;author=B. Antonsson&amp;author=M. Muda&amp;volume=280&amp;publication_year=1998&amp;pages=1262-1265&amp;pmid=9596579&amp;doi=10.1126/science.280.5367.1262&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0009"><mixed-citation id="dgd12297-cit-0009"><named-content content-type="citation-string">
+
+Cheng, A.
+, 
+Tang, H.
+, 
+Cai, J.
+, 
+Zhu, M.
+, 
+Zhang, X.
+, 
+Rao, M.
+ &amp; 
+Mattson, M. P.
+
+2004. Gap junctional communication is required to maintain mouse cortical neural progenitor cells in a proliferative state. Dev. Biol.
+272, 203–216.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.ydbio.2004.04.031"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15242801"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Dev. Biol.&amp;title=Gap junctional communication is required to maintain mouse cortical neural progenitor cells in a proliferative state&amp;author=A. Cheng&amp;author=H. Tang&amp;author=J. Cai&amp;author=M. Zhu&amp;author=X. Zhang&amp;volume=272&amp;publication_year=2004&amp;pages=203-216&amp;pmid=15242801&amp;doi=10.1016/j.ydbio.2004.04.031&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0010"><mixed-citation id="dgd12297-cit-0010"><named-content content-type="citation-string">
+
+Chi, C. L.
+, 
+Martinez, S.
+, 
+Wurst, W.
+ &amp; 
+Martin, G. R.
+
+2003. The isthmic organizer signal FGF8 is required for cell survival in the prospective midbrain and cerebellum. Development. 130, 2633–2644.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/dev.00487"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="12736208"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Development&amp;title=The isthmic organizer signal FGF8 is required for cell survival in the prospective midbrain and cerebellum&amp;author=C. L. Chi&amp;author=S. Martinez&amp;author=W. Wurst&amp;author=G. R. Martin&amp;volume=130&amp;publication_year=2003&amp;pages=2633-2644&amp;pmid=12736208&amp;doi=10.1242/dev.00487&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0011"><mixed-citation id="dgd12297-cit-0011"><named-content content-type="citation-string">
+
+Condorelli, D. F.
+, 
+Parenti, R.
+, 
+Spinella, F.
+, 
+Trovato Salinaro, A.
+, 
+Belluardo, N.
+, 
+Cardile, V.
+ &amp; 
+Cicirata, F.
+
+1998. Cloning of a new gap junction gene (Cx36) highly expressed in mammalian brain neurons. Eur. J. Neurosci.
+10, 1202–1208.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1046/j.1460-9568.1998.00163.x"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9753189"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Eur. J. Neurosci.&amp;title=Cloning of a new gap junction gene (Cx36) highly expressed in mammalian brain neurons&amp;author=D. F. Condorelli&amp;author=R. Parenti&amp;author=F. Spinella&amp;author=A. Trovato Salinaro&amp;author=N. Belluardo&amp;volume=10&amp;publication_year=1998&amp;pages=1202-1208&amp;pmid=9753189&amp;doi=10.1046/j.1460-9568.1998.00163.x&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0506"><mixed-citation id="dgd12297-cit-0506"><named-content content-type="citation-string">
+
+Contreras, J. E.
+, 
+Sáez, J. C.
+, 
+Bukauskas, F. F.
+ &amp; 
+Bennett, M. V.
+
+2003. Gating and regulation of connexin 43 (Cx43) hemichannels. Proc. Natl Acad. Sci. USA
+100, 11388–11393.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.1434298100"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC208767"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="13130072"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl Acad. Sci. USA&amp;title=Gating and regulation of connexin 43 (Cx43) hemichannels&amp;author=J. E. Contreras&amp;author=J. C. Sáez&amp;author=F. F. Bukauskas&amp;author=M. V. Bennett&amp;volume=100&amp;publication_year=2003&amp;pages=11388-11393&amp;pmid=13130072&amp;doi=10.1073/pnas.1434298100&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0012"><mixed-citation id="dgd12297-cit-0012"><named-content content-type="citation-string">
+
+Crespo‐Enriquez, I.
+, 
+Partanen, J.
+, 
+Martinez, S.
+ &amp; 
+Echevarria, D.
+
+2012. Fgf8‐related secondary organizers exert different polarizing planar instructions along the mouse anterior neural tube. PLoS One. 7, e39977.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1371/journal.pone.0039977"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3391221"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="22792203"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=PLoS One&amp;title=Fgf8‐related secondary organizers exert different polarizing planar instructions along the mouse anterior neural tube&amp;author=I. Crespo‐Enriquez&amp;author=J. Partanen&amp;author=S. Martinez&amp;author=D. Echevarria&amp;volume=7&amp;publication_year=2012&amp;pages=e39977&amp;pmid=22792203&amp;doi=10.1371/journal.pone.0039977&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0013"><mixed-citation id="dgd12297-cit-0013"><named-content content-type="citation-string">
+
+Crossley, P. H.
+ &amp; 
+Martin, G. R.
+
+1995. The mouse Fgf8 gene encodes a family of polypeptides and is expressed in regions that direct outgrowth and patterning in the developing embryo. Development. 121, 439–451.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/dev.121.2.439"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="7768185"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Development&amp;title=The mouse Fgf8 gene encodes a family of polypeptides and is expressed in regions that direct outgrowth and patterning in the developing embryo&amp;author=P. H. Crossley&amp;author=G. R. Martin&amp;volume=121&amp;publication_year=1995&amp;pages=439-451&amp;pmid=7768185&amp;doi=10.1242/dev.121.2.439&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0014"><mixed-citation id="dgd12297-cit-0014"><named-content content-type="citation-string">
+
+Crossley, P. H.
+, 
+Martinez, S.
+ &amp; 
+Martin, G. R.
+
+1996. Midbrain development induced by FGF8 in the chick embryo. Nature
+380, 66–68.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/380066a0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="8598907"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Midbrain development induced by FGF8 in the chick embryo&amp;author=P. H. Crossley&amp;author=S. Martinez&amp;author=G. R. Martin&amp;volume=380&amp;publication_year=1996&amp;pages=66-68&amp;pmid=8598907&amp;doi=10.1038/380066a0&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0015"><mixed-citation id="dgd12297-cit-0015"><named-content content-type="citation-string">
+
+Degen, J.
+, 
+Meier, C.
+, 
+Van Der Giessen, R. S.
+, 
+Sohl, G.
+, 
+Petrasch‐Parwez, E.
+, 
+Urschel, S.
+, 
+Dermietzel, R.
+, 
+Schilling, K.
+, 
+De Zeeuw, C. I.
+ &amp; 
+Willecke, K.
+
+2004. Expression pattern of lacZ reporter gene representing connexin36 in transgenic mice. J Comp Neurol.
+473, 511–525.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cne.20085"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15116387"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J Comp Neurol.&amp;title=Expression pattern of lacZ reporter gene representing connexin36 in transgenic mice&amp;author=J. Degen&amp;author=C. Meier&amp;author=R. S. Van Der Giessen&amp;author=G. Sohl&amp;author=E. Petrasch‐Parwez&amp;volume=473&amp;publication_year=2004&amp;pages=511-525&amp;pmid=15116387&amp;doi=10.1002/cne.20085&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0016"><mixed-citation id="dgd12297-cit-0016"><named-content content-type="citation-string">
+
+Echevarria, D.
+, 
+Belo, J. A.
+ &amp; 
+Martinez, S.
+
+2005a. Modulation of Fgf8 activity during vertebrate brain development. Brain Res. Brain Res. Rev.
+49, 150–157.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.brainresrev.2004.12.035"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16111545"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Brain Res. Brain Res. Rev.&amp;title=Modulation of Fgf8 activity during vertebrate brain development&amp;author=D. Echevarria&amp;author=J. A. Belo&amp;author=S. Martinez&amp;volume=49&amp;publication_year=2005a&amp;pages=150-157&amp;pmid=16111545&amp;doi=10.1016/j.brainresrev.2004.12.035&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0017"><mixed-citation id="dgd12297-cit-0017"><named-content content-type="citation-string">
+
+Echevarria, D.
+, 
+Martinez, S.
+, 
+Marques, S.
+, 
+Lucas‐Teixeira, V.
+ &amp; 
+Belo, J. A.
+
+2005b. Mkp3 is a negative feedback modulator of Fgf8 signaling in the mammalian isthmic organizer. Dev. Biol.
+277, 114–128.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.ydbio.2004.09.011"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15572144"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Dev. Biol.&amp;title=Mkp3 is a negative feedback modulator of Fgf8 signaling in the mammalian isthmic organizer&amp;author=D. Echevarria&amp;author=S. Martinez&amp;author=S. Marques&amp;author=V. Lucas‐Teixeira&amp;author=J. A. Belo&amp;volume=277&amp;publication_year=2005b&amp;pages=114-128&amp;pmid=15572144&amp;doi=10.1016/j.ydbio.2004.09.011&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0018"><mixed-citation id="dgd12297-cit-0018"><named-content content-type="citation-string">
+
+Elias, L. A.
+, 
+Wang, D. D.
+ &amp; 
+Kriegstein, A. R.
+
+2007. Gap junction adhesion is necessary for radial migration in the neocortex. Nature
+448, 901–907.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nature06063"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17713529"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Gap junction adhesion is necessary for radial migration in the neocortex&amp;author=L. A. Elias&amp;author=D. D. Wang&amp;author=A. R. Kriegstein&amp;volume=448&amp;publication_year=2007&amp;pages=901-907&amp;pmid=17713529&amp;doi=10.1038/nature06063&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0019"><mixed-citation id="dgd12297-cit-0019"><named-content content-type="citation-string">
+
+Ellison, D.
+, 
+Mugler, A.
+, 
+Brennan, M. D.
+, 
+Lee, S. H.
+, 
+Huebner, R. J.
+, 
+Shamir, E. R.
+, 
+Woo, L. A.
+, 
+Kim, J.
+, 
+Amar, P.
+, 
+Nemenman, I.
+, 
+Ewald, A. J.
+ &amp; 
+Levchenko, A.
+
+2016. Cell‐cell communication enhances the capacity of cell ensembles to sense shallow gradients during morphogenesis. Proc Natl Acad Sci U S A. 113, E679–E688.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.1516503113"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4760786"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26792522"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc Natl Acad Sci U S A&amp;title=Cell‐cell communication enhances the capacity of cell ensembles to sense shallow gradients during morphogenesis&amp;author=D. Ellison&amp;author=A. Mugler&amp;author=M. D. Brennan&amp;author=S. H. Lee&amp;author=R. J. Huebner&amp;volume=113&amp;publication_year=2016&amp;pages=E679-E688&amp;pmid=26792522&amp;doi=10.1073/pnas.1516503113&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0020"><mixed-citation id="dgd12297-cit-0020"><named-content content-type="citation-string">
+
+Figdor, M. C.
+ &amp; 
+Stern, C. D.
+
+1993. Segmental organization of embryonic diencephalon. Nature
+363, 630–634.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/363630a0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="8510755"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Segmental organization of embryonic diencephalon&amp;author=M. C. Figdor&amp;author=C. D. Stern&amp;volume=363&amp;publication_year=1993&amp;pages=630-634&amp;pmid=8510755&amp;doi=10.1038/363630a0&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0021"><mixed-citation id="dgd12297-cit-0021"><named-content content-type="citation-string">
+
+Furthauer, M.
+, 
+Lin, W.
+, 
+Ang, S. L.
+, 
+Thisse, B.
+ &amp; 
+Thisse, C.
+
+2002. Sef is a feedback‐induced antagonist of Ras/MAPK‐mediated FGF signalling. Nat. Cell Biol.
+4, 170–174.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/ncb750"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11802165"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Cell Biol.&amp;title=Sef is a feedback‐induced antagonist of Ras/MAPK‐mediated FGF signalling&amp;author=M. Furthauer&amp;author=W. Lin&amp;author=S. L. Ang&amp;author=B. Thisse&amp;author=C. Thisse&amp;volume=4&amp;publication_year=2002&amp;pages=170-174&amp;pmid=11802165&amp;doi=10.1038/ncb750&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0022"><mixed-citation id="dgd12297-cit-0022"><named-content content-type="citation-string">
+
+Garda, A. L.
+, 
+Echevarria, D.
+ &amp; 
+Martinez, S.
+
+2001. Neuroepithelial co‐expression of Gbx2 and Otx2 precedes Fgf8 expression in the isthmic organizer. Mech. Dev.
+101, 111–118.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/s0925-4773(00)00567-0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11231064"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Mech. Dev.&amp;title=Neuroepithelial co‐expression of Gbx2 and Otx2 precedes Fgf8 expression in the isthmic organizer&amp;author=A. L. Garda&amp;author=D. Echevarria&amp;author=S. Martinez&amp;volume=101&amp;publication_year=2001&amp;pages=111-118&amp;pmid=11231064&amp;doi=10.1016/s0925-4773(00)00567-0&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0023"><mixed-citation id="dgd12297-cit-0023"><named-content content-type="citation-string">
+
+Gorin, M. B.
+, 
+Yancey, S. B.
+, 
+Cline, J.
+, 
+Revel, J. P.
+ &amp; 
+Horwitz, J.
+
+1984. The major intrinsic protein (MIP) of the bovine lens fiber membrane: characterization and structure based on cDNA cloning. Cell
+39, 49–59.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0092-8674(84)90190-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="6207938"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell&amp;title=The major intrinsic protein (MIP) of the bovine lens fiber membrane: characterization and structure based on cDNA cloning&amp;author=M. B. Gorin&amp;author=S. B. Yancey&amp;author=J. Cline&amp;author=J. P. Revel&amp;author=J. Horwitz&amp;volume=39&amp;publication_year=1984&amp;pages=49-59&amp;pmid=6207938&amp;doi=10.1016/0092-8674(84)90190-9&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0024"><mixed-citation id="dgd12297-cit-0024"><named-content content-type="citation-string">
+
+Gulisano, M.
+, 
+Parenti, R.
+, 
+Spinella, F.
+ &amp; 
+Cicirata, F.
+
+2000. Cx36 is dynamically expressed during early development of mouse brain and nervous system. NeuroReport
+11, 3823–3828.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1097/00001756-200011270-00045"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11117498"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=NeuroReport&amp;title=Cx36 is dynamically expressed during early development of mouse brain and nervous system&amp;author=M. Gulisano&amp;author=R. Parenti&amp;author=F. Spinella&amp;author=F. Cicirata&amp;volume=11&amp;publication_year=2000&amp;pages=3823-3828&amp;pmid=11117498&amp;doi=10.1097/00001756-200011270-00045&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0025"><mixed-citation id="dgd12297-cit-0025"><named-content content-type="citation-string">
+
+Harris, A. L.
+
+2001. Emerging issues of connexin channels: biophysics fills the gap. Q. Rev. Biophys.
+34, 325–472.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1017/s0033583501003705"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11838236"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Q. Rev. Biophys.&amp;title=Emerging issues of connexin channels: biophysics fills the gap&amp;author=A. L. Harris&amp;volume=34&amp;publication_year=2001&amp;pages=325-472&amp;pmid=11838236&amp;doi=10.1017/s0033583501003705&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0026"><mixed-citation id="dgd12297-cit-0026"><named-content content-type="citation-string">
+
+Helbig, I.
+, 
+Sammler, E.
+, 
+Eliava, M.
+, 
+Bolshakov, A. P.
+, 
+Rozov, A.
+, 
+Bruzzone, R.
+, 
+Monyer, H.
+ &amp; 
+Hormuzdi, S. G.
+
+2010. In vivo evidence for the involvement of the carboxy terminal domain in assembling connexin 36 at the electrical synapse. Mol. Cell Neurosci.
+45, 47–58.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.mcn.2010.05.008"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3025355"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="20510366"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Mol. Cell Neurosci.&amp;title=In vivo evidence for the involvement of the carboxy terminal domain in assembling connexin 36 at the electrical synapse&amp;author=I. Helbig&amp;author=E. Sammler&amp;author=M. Eliava&amp;author=A. P. Bolshakov&amp;author=A. Rozov&amp;volume=45&amp;publication_year=2010&amp;pages=47-58&amp;pmid=20510366&amp;doi=10.1016/j.mcn.2010.05.008&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0027"><mixed-citation id="dgd12297-cit-0027"><named-content content-type="citation-string">
+
+Hidalgo‐Sanchez, M.
+, 
+Millet, S.
+, 
+Bloch‐Gallego, E.
+ &amp; 
+Alvarado‐Mallart, R. M.
+
+2005. Specification of the meso‐isthmo‐cerebellar region: the Otx2/Gbx2 boundary. Brain Res. Brain Res. Rev.
+49, 134–149.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.brainresrev.2005.01.010"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16111544"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Brain Res. Brain Res. Rev.&amp;title=Specification of the meso‐isthmo‐cerebellar region: the Otx2/Gbx2 boundary&amp;author=M. Hidalgo‐Sanchez&amp;author=S. Millet&amp;author=E. Bloch‐Gallego&amp;author=R. M. Alvarado‐Mallart&amp;volume=49&amp;publication_year=2005&amp;pages=134-149&amp;pmid=16111544&amp;doi=10.1016/j.brainresrev.2005.01.010&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0028"><mixed-citation id="dgd12297-cit-0028"><named-content content-type="citation-string">
+
+Itasaki, N.
+ &amp; 
+Nakamura, H.
+
+1992. Rostrocaudal polarity of the tectum in birds: correlation of en gradient and topographic order in retinotectal projection. Neuron
+8, 787–798.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0896-6273(92)90099-y"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="1348950"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Neuron&amp;title=Rostrocaudal polarity of the tectum in birds: correlation of en gradient and topographic order in retinotectal projection&amp;author=N. Itasaki&amp;author=H. Nakamura&amp;volume=8&amp;publication_year=1992&amp;pages=787-798&amp;pmid=1348950&amp;doi=10.1016/0896-6273(92)90099-y&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0029"><mixed-citation id="dgd12297-cit-0029"><named-content content-type="citation-string">
+
+Joyner, A. L.
+, 
+Liu, A.
+ &amp; 
+Millet, S.
+
+2000. Otx2, Gbx2 and Fgf8 interact to position and maintain a mid‐hindbrain organizer. Curr. Opin. Cell Biol.
+12, 736–741.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/s0955-0674(00)00161-7"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11063941"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Curr. Opin. Cell Biol.&amp;title=Otx2, Gbx2 and Fgf8 interact to position and maintain a mid‐hindbrain organizer&amp;author=A. L. Joyner&amp;author=A. Liu&amp;author=S. Millet&amp;volume=12&amp;publication_year=2000&amp;pages=736-741&amp;pmid=11063941&amp;doi=10.1016/s0955-0674(00)00161-7&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0030"><mixed-citation id="dgd12297-cit-0030"><named-content content-type="citation-string">
+
+Kanno, Y.
+ &amp; 
+Loewenstein, W. R.
+
+1966. Cell‐to‐cell passage of large molecules. Nature
+212, 629–630.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/212629a0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="5971695"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Cell‐to‐cell passage of large molecules&amp;author=Y. Kanno&amp;author=W. R. Loewenstein&amp;volume=212&amp;publication_year=1966&amp;pages=629-630&amp;pmid=5971695&amp;doi=10.1038/212629a0&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0031"><mixed-citation id="dgd12297-cit-0031"><named-content content-type="citation-string">
+
+Korsensky, L.
+ &amp; 
+Ron, D.
+
+2016. “Regulation of FGF signaling: Recent insights from studying positive and negative modulators”. Semin. Cell Dev. Biol.
+53, 101–114.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.semcdb.2016.01.023"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26903404"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Semin. Cell Dev. Biol.&amp;title=Regulation of FGF signaling: Recent insights from studying positive and negative modulators&amp;author=L. Korsensky&amp;author=D. Ron&amp;volume=53&amp;publication_year=2016&amp;pages=101-114&amp;pmid=26903404&amp;doi=10.1016/j.semcdb.2016.01.023&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0032"><mixed-citation id="dgd12297-cit-0032"><named-content content-type="citation-string">
+
+Kreuzberg, M. M.
+, 
+Deuchars, J.
+, 
+Weiss, E.
+, 
+Schober, A.
+, 
+Sonntag, S.
+, 
+Wellershaus, K.
+, 
+Draguhn, A.
+ &amp; 
+Willecke, K.
+
+2008. Expression of connexin30.2 in interneurons of the central nervous system in the mouse. Mol. Cell Neurosci.
+37, 119–134.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.mcn.2007.09.003"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17942321"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Mol. Cell Neurosci.&amp;title=Expression of connexin30.2 in interneurons of the central nervous system in the mouse&amp;author=M. M. Kreuzberg&amp;author=J. Deuchars&amp;author=E. Weiss&amp;author=A. Schober&amp;author=S. Sonntag&amp;volume=37&amp;publication_year=2008&amp;pages=119-134&amp;pmid=17942321&amp;doi=10.1016/j.mcn.2007.09.003&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0033"><mixed-citation id="dgd12297-cit-0033"><named-content content-type="citation-string">
+
+Kumar, N. M.
+ &amp; 
+Gilula, N. B.
+
+1986. Cloning and characterization of human and rat liver cDNAs coding for a gap junction protein. J. Cell Biol.
+103, 767–776.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1083/jcb.103.3.767"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2114303"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="2875078"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Cell Biol.&amp;title=Cloning and characterization of human and rat liver cDNAs coding for a gap junction protein&amp;author=N. M. Kumar&amp;author=N. B. Gilula&amp;volume=103&amp;publication_year=1986&amp;pages=767-776&amp;pmid=2875078&amp;doi=10.1083/jcb.103.3.767&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0034"><mixed-citation id="dgd12297-cit-0034"><named-content content-type="citation-string">
+
+Laird, D. W.
+
+2006. Life cycle of connexins in health and disease. Biochem J. 394(Pt 3), 527–543.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1042/BJ20051922"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC1383703"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16492141"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biochem J&amp;title=Life cycle of connexins in health and disease&amp;author=D. W. Laird&amp;volume=394&amp;issue=Pt 3&amp;publication_year=2006&amp;pages=527-543&amp;pmid=16492141&amp;doi=10.1042/BJ20051922&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0035"><mixed-citation id="dgd12297-cit-0035"><named-content content-type="citation-string">
+
+Lauf, U.
+, 
+Giepmans, B. N.
+, 
+Lopez, P.
+, 
+Braconnot, S.
+, 
+Chen, S. C.
+ &amp; 
+Falk, M. M.
+
+2002. Dynamic trafficking and delivery of connexons to the plasma membrane and accretion to gap junctions in living cells. Proc Natl Acad Sci U S A. 99, 10446–10451.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.162055899"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC124935"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="12149451"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc Natl Acad Sci U S A&amp;title=Dynamic trafficking and delivery of connexons to the plasma membrane and accretion to gap junctions in living cells&amp;author=U. Lauf&amp;author=B. N. Giepmans&amp;author=P. Lopez&amp;author=S. Braconnot&amp;author=S. C. Chen&amp;volume=99&amp;publication_year=2002&amp;pages=10446-10451&amp;pmid=12149451&amp;doi=10.1073/pnas.162055899&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0036"><mixed-citation id="dgd12297-cit-0036"><named-content content-type="citation-string">
+
+Lee, S.
+, 
+Gilula, N. B.
+ &amp; 
+Warner, A. E.
+
+1987. Gap junctional communication and compaction during preimplantation stages of mouse development. Cell
+51, 851–860.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0092-8674(87)90108-5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="3677175"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell&amp;title=Gap junctional communication and compaction during preimplantation stages of mouse development&amp;author=S. Lee&amp;author=N. B. Gilula&amp;author=A. E. Warner&amp;volume=51&amp;publication_year=1987&amp;pages=851-860&amp;pmid=3677175&amp;doi=10.1016/0092-8674(87)90108-5&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0037"><mixed-citation id="dgd12297-cit-0037"><named-content content-type="citation-string">
+
+Levin, M.
+
+2007. Gap junctional communication in morphogenesis. Prog. Biophys. Mol. Biol.
+94, 186–206.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.pbiomolbio.2007.03.005"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2292839"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17481700"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Prog. Biophys. Mol. Biol.&amp;title=Gap junctional communication in morphogenesis&amp;author=M. Levin&amp;volume=94&amp;publication_year=2007&amp;pages=186-206&amp;pmid=17481700&amp;doi=10.1016/j.pbiomolbio.2007.03.005&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0038"><mixed-citation id="dgd12297-cit-0038"><named-content content-type="citation-string">
+
+Levin, M.
+ &amp; 
+Mercola, M.
+
+1998. The compulsion of chirality: toward an understanding of left‐right asymmetry. Genes Dev.
+12, 763–769.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1101/gad.12.6.763"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9512510"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Genes Dev.&amp;title=The compulsion of chirality: toward an understanding of left‐right asymmetry&amp;author=M. Levin&amp;author=M. Mercola&amp;volume=12&amp;publication_year=1998&amp;pages=763-769&amp;pmid=9512510&amp;doi=10.1101/gad.12.6.763&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0039"><mixed-citation id="dgd12297-cit-0039"><named-content content-type="citation-string">
+
+Leykauf, K.
+, 
+Durst, M.
+ &amp; 
+Alonso, A.
+
+2003. Phosphorylation and subcellular distribution of connexin43 in normal and stressed cells. Cell Tissue Res.
+311, 23–30.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s00441-002-0645-5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="12483281"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell Tissue Res.&amp;title=Phosphorylation and subcellular distribution of connexin43 in normal and stressed cells&amp;author=K. Leykauf&amp;author=M. Durst&amp;author=A. Alonso&amp;volume=311&amp;publication_year=2003&amp;pages=23-30&amp;pmid=12483281&amp;doi=10.1007/s00441-002-0645-5&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0040"><mixed-citation id="dgd12297-cit-0040"><named-content content-type="citation-string">
+
+Liu, A.
+ &amp; 
+Joyner, A. L.
+
+2001. EN and GBX2 play essential roles downstream of FGF8 in patterning the mouse mid/hindbrain region. Development
+128, 181–191.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/dev.128.2.181"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11124114"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Development&amp;title=EN and GBX2 play essential roles downstream of FGF8 in patterning the mouse mid/hindbrain region&amp;author=A. Liu&amp;author=A. L. Joyner&amp;volume=128&amp;publication_year=2001&amp;pages=181-191&amp;pmid=11124114&amp;doi=10.1242/dev.128.2.181&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0041"><mixed-citation id="dgd12297-cit-0041"><named-content content-type="citation-string">
+
+Lo, C. W.
+ &amp; 
+Gilula, N. B.
+
+1979. Gap junctional communication in the post‐implantation mouse embryo. Cell
+18, 411–422.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0092-8674(79)90060-6"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="498275"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell&amp;title=Gap junctional communication in the post‐implantation mouse embryo&amp;author=C. W. Lo&amp;author=N. B. Gilula&amp;volume=18&amp;publication_year=1979&amp;pages=411-422&amp;pmid=498275&amp;doi=10.1016/0092-8674(79)90060-6&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0042"><mixed-citation id="dgd12297-cit-0042"><named-content content-type="citation-string">
+
+Lo, C. W.
+, 
+Cohen, M. F.
+, 
+Huang, G. Y.
+, 
+Lazatin, B. O.
+, 
+Patel, N.
+, 
+Sullivan, R.
+, 
+Pauken, C.
+ &amp; 
+Park, S. M.
+
+1997. Cx43 gap junction gene expression and gap junctional communication in mouse neural crest cells. Dev. Genet.
+20, 119–132.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/(SICI)1520-6408(1997)20:2&lt;119::AID-DVG5&gt;3.0.CO;2-A"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9144923"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Dev. Genet.&amp;title=Cx43 gap junction gene expression and gap junctional communication in mouse neural crest cells&amp;author=C. W. Lo&amp;author=M. F. Cohen&amp;author=G. Y. Huang&amp;author=B. O. Lazatin&amp;author=N. Patel&amp;volume=20&amp;publication_year=1997&amp;pages=119-132&amp;pmid=9144923&amp;doi=10.1002/(SICI)1520-6408(1997)20:2&lt;119::AID-DVG5&gt;3.0.CO;2-A&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0043"><mixed-citation id="dgd12297-cit-0043"><named-content content-type="citation-string">
+
+Makowski, L.
+, 
+Caspar, D. L.
+, 
+Phillips, W. C.
+ &amp; 
+Goodenough, D. A.
+
+1977. Gap junction structures. II. Analysis of the x‐ray diffraction data. J. Cell Biol.
+74, 629–645.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1083/jcb.74.2.629"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2110084"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="889612"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Cell Biol.&amp;title=Gap junction structures. II. Analysis of the x‐ray diffraction data&amp;author=L. Makowski&amp;author=D. L. Caspar&amp;author=W. C. Phillips&amp;author=D. A. Goodenough&amp;volume=74&amp;publication_year=1977&amp;pages=629-645&amp;pmid=889612&amp;doi=10.1083/jcb.74.2.629&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0044"><mixed-citation id="dgd12297-cit-0044"><named-content content-type="citation-string">
+
+Martinez, S.
+ &amp; 
+Alvarado‐Mallart, R. M.
+
+1989. Transplanted mesencephalic quail cells colonize selectively all primary visual nuclei of chick diencephalon: a study using heterotopic transplants. Brain Res. Dev. Brain Res.
+47, 263–274.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0165-3806(89)90181-8"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="2519511"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Brain Res. Dev. Brain Res.&amp;title=Transplanted mesencephalic quail cells colonize selectively all primary visual nuclei of chick diencephalon: a study using heterotopic transplants&amp;author=S. Martinez&amp;author=R. M. Alvarado‐Mallart&amp;volume=47&amp;publication_year=1989&amp;pages=263-274&amp;pmid=2519511&amp;doi=10.1016/0165-3806(89)90181-8&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0045"><mixed-citation id="dgd12297-cit-0045"><named-content content-type="citation-string">
+
+Martinez, S.
+, 
+Geijo, E.
+, 
+Sanchez‐Vives, M. V.
+, 
+Puelles, L.
+ &amp; 
+Gallego, R.
+
+1992. Reduced junctional permeability at interrhombomeric boundaries. Development
+116, 1069–1076.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/dev.116.4.1069"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="1295729"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Development&amp;title=Reduced junctional permeability at interrhombomeric boundaries&amp;author=S. Martinez&amp;author=E. Geijo&amp;author=M. V. Sanchez‐Vives&amp;author=L. Puelles&amp;author=R. Gallego&amp;volume=116&amp;publication_year=1992&amp;pages=1069-1076&amp;pmid=1295729&amp;doi=10.1242/dev.116.4.1069&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0046"><mixed-citation id="dgd12297-cit-0046"><named-content content-type="citation-string">
+
+Martinez, S.
+, 
+Crossley, P. H.
+, 
+Cobos, I.
+, 
+Rubenstein, J. L.
+ &amp; 
+Martin, G. R.
+
+1999. FGF8 induces formation of an ectopic isthmic organizer and isthmocerebellar development via a repressive effect on Otx2 expression. Development
+126, 1189–1200.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/dev.126.6.1189"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="10021338"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Development&amp;title=FGF8 induces formation of an ectopic isthmic organizer and isthmocerebellar development via a repressive effect on Otx2 expression&amp;author=S. Martinez&amp;author=P. H. Crossley&amp;author=I. Cobos&amp;author=J. L. Rubenstein&amp;author=G. R. Martin&amp;volume=126&amp;publication_year=1999&amp;pages=1189-1200&amp;pmid=10021338&amp;doi=10.1242/dev.126.6.1189&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0047"><mixed-citation id="dgd12297-cit-0047"><named-content content-type="citation-string">
+
+Martínez, S.
+, 
+Puelles, E.
+, 
+Puelles, L.
+ &amp; 
+Echevarria, D.
+. (2012). Molecular regionalization of the developing neural tube.The Mouse Nervous System (ed. Watson C., Paxinos G. &amp; Puelles L.) Academic Press, UK.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="title=The Mouse Nervous System&amp;author=S. Martínez&amp;author=E. Puelles&amp;author=L. Puelles&amp;author=D. Echevarria&amp;publication_year=2012&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0048"><mixed-citation id="dgd12297-cit-0048"><named-content content-type="citation-string">
+
+Martinez‐Barbera, J. P.
+, 
+Signore, M.
+, 
+Boyl, P. P.
+, 
+Puelles, E.
+, 
+Acampora, D.
+, 
+Gogoi, R.
+, 
+Schubert, F.
+, 
+Lumsden, A.
+ &amp; 
+Simeone, A.
+
+2001. Regionalisation of anterior neuroectoderm and its competence in responding to forebrain and midbrain inducing activities depend on mutual antagonism between OTX2 and GBX2. Development
+128, 4789–4800.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/dev.128.23.4789"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11731459"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Development&amp;title=Regionalisation of anterior neuroectoderm and its competence in responding to forebrain and midbrain inducing activities depend on mutual antagonism between OTX2 and GBX2&amp;author=J. P. Martinez‐Barbera&amp;author=M. Signore&amp;author=P. P. Boyl&amp;author=E. Puelles&amp;author=D. Acampora&amp;volume=128&amp;publication_year=2001&amp;pages=4789-4800&amp;pmid=11731459&amp;doi=10.1242/dev.128.23.4789&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0049"><mixed-citation id="dgd12297-cit-0049"><named-content content-type="citation-string">
+
+Meinhardt, H.
+
+1983. Cell determination boundaries as organizing regions for secondary embryonic fields. Dev. Biol.
+96, 375–385.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0012-1606(83)90175-6"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="6832478"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Dev. Biol.&amp;title=Cell determination boundaries as organizing regions for secondary embryonic fields&amp;author=H. Meinhardt&amp;volume=96&amp;publication_year=1983&amp;pages=375-385&amp;pmid=6832478&amp;doi=10.1016/0012-1606(83)90175-6&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0050"><mixed-citation id="dgd12297-cit-0050"><named-content content-type="citation-string">
+
+Millet, S.
+, 
+Bloch‐Gallego, E.
+, 
+Simeone, A.
+ &amp; 
+Alvarado‐Mallart, R. M.
+
+1996. The caudal limit of Otx2 gene expression as a marker of the midbrain/hindbrain boundary: a study using in situ hybridisation and chick/quail homotopic grafts. Development
+122, 3785–3797.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/dev.122.12.3785"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9012500"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Development&amp;title=The caudal limit of Otx2 gene expression as a marker of the midbrain/hindbrain boundary: a study using in situ hybridisation and chick/quail homotopic grafts&amp;author=S. Millet&amp;author=E. Bloch‐Gallego&amp;author=A. Simeone&amp;author=R. M. Alvarado‐Mallart&amp;volume=122&amp;publication_year=1996&amp;pages=3785-3797&amp;pmid=9012500&amp;doi=10.1242/dev.122.12.3785&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0051"><mixed-citation id="dgd12297-cit-0051"><named-content content-type="citation-string">
+
+Millet, S.
+, 
+Campbell, K.
+, 
+Epstein, D. J.
+, 
+Losos, K.
+, 
+Harris, E.
+ &amp; 
+Joyner, A. L.
+
+1999. A role for Gbx2 in repression of Otx2 and positioning the mid/hindbrain organizer. Nature
+401, 161–164.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/43664"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="10490024"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=A role for Gbx2 in repression of Otx2 and positioning the mid/hindbrain organizer&amp;author=S. Millet&amp;author=K. Campbell&amp;author=D. J. Epstein&amp;author=K. Losos&amp;author=E. Harris&amp;volume=401&amp;publication_year=1999&amp;pages=161-164&amp;pmid=10490024&amp;doi=10.1038/43664&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0052"><mixed-citation id="dgd12297-cit-0052"><named-content content-type="citation-string">
+
+Minkoff, R.
+, 
+Parker, S. B.
+ &amp; 
+Hertzberg, E. L.
+
+1991. Analysis of distribution patterns of gap junctions during development of embryonic chick facial primordia and brain. Development
+111, 509–522.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/dev.111.2.509"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="1654251"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Development&amp;title=Analysis of distribution patterns of gap junctions during development of embryonic chick facial primordia and brain&amp;author=R. Minkoff&amp;author=S. B. Parker&amp;author=E. L. Hertzberg&amp;volume=111&amp;publication_year=1991&amp;pages=509-522&amp;pmid=1654251&amp;doi=10.1242/dev.111.2.509&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0053"><mixed-citation id="dgd12297-cit-0053"><named-content content-type="citation-string">
+
+Minowada, G.
+, 
+Jarvis, L. A.
+, 
+Chi, C. L.
+, 
+Neubuser, A.
+, 
+Sun, X.
+, 
+Hacohen, N.
+, 
+Krasnow, M. A.
+ &amp; 
+Martin, G. R.
+
+1999. Vertebrate Sprouty genes are induced by FGF signaling and can cause chondrodysplasia when overexpressed. Development
+126, 4465–4475.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/dev.126.20.4465"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="10498682"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Development&amp;title=Vertebrate Sprouty genes are induced by FGF signaling and can cause chondrodysplasia when overexpressed&amp;author=G. Minowada&amp;author=L. A. Jarvis&amp;author=C. L. Chi&amp;author=A. Neubuser&amp;author=X. Sun&amp;volume=126&amp;publication_year=1999&amp;pages=4465-4475&amp;pmid=10498682&amp;doi=10.1242/dev.126.20.4465&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0054"><mixed-citation id="dgd12297-cit-0054"><named-content content-type="citation-string">
+
+Muda, M.
+, 
+Theodosiou, A.
+, 
+Gillieron, C.
+, 
+Smith, A.
+, 
+Chabert, C.
+, 
+Camps, M.
+, 
+Boschert, U.
+, 
+Rodrigues, N.
+, 
+Davies, K.
+, 
+Ashworth, A.
+ &amp; 
+Arkinstall, S.
+
+1998. The mitogen‐activated protein kinase phosphatase‐3 N‐terminal noncatalytic region is responsible for tight substrate binding and enzymatic specificity. J. Biol. Chem.
+273, 9323–9329.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1074/jbc.273.15.9323"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9535927"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Biol. Chem.&amp;title=The mitogen‐activated protein kinase phosphatase‐3 N‐terminal noncatalytic region is responsible for tight substrate binding and enzymatic specificity&amp;author=M. Muda&amp;author=A. Theodosiou&amp;author=C. Gillieron&amp;author=A. Smith&amp;author=C. Chabert&amp;volume=273&amp;publication_year=1998&amp;pages=9323-9329&amp;pmid=9535927&amp;doi=10.1074/jbc.273.15.9323&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0055"><mixed-citation id="dgd12297-cit-0055"><named-content content-type="citation-string">
+
+Muller, P.
+, 
+Rogers, K. W.
+, 
+Yu, S. R.
+, 
+Brand, M.
+ &amp; 
+Schier, A. F.
+
+2013. Morphogen transport. Development
+140, 1621–1638.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/dev.083519"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3621481"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23533171"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Development&amp;title=Morphogen transport&amp;author=P. Muller&amp;author=K. W. Rogers&amp;author=S. R. Yu&amp;author=M. Brand&amp;author=A. F. Schier&amp;volume=140&amp;publication_year=2013&amp;pages=1621-1638&amp;pmid=23533171&amp;doi=10.1242/dev.083519&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0056"><mixed-citation id="dgd12297-cit-0056"><named-content content-type="citation-string">
+
+Nadarajah, B.
+, 
+Makarenkova, H.
+, 
+Becker, D. L.
+, 
+Evans, W. H.
+ &amp; 
+Parnavelas, J. G.
+
+1998. Basic FGF increases communication between cells of the developing neocortex. J. Neurosci.
+18, 7881–7890.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1523/JNEUROSCI.18-19-07881.1998"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6793024"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9742156"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Neurosci.&amp;title=Basic FGF increases communication between cells of the developing neocortex&amp;author=B. Nadarajah&amp;author=H. Makarenkova&amp;author=D. L. Becker&amp;author=W. H. Evans&amp;author=J. G. Parnavelas&amp;volume=18&amp;publication_year=1998&amp;pages=7881-7890&amp;pmid=9742156&amp;doi=10.1523/JNEUROSCI.18-19-07881.1998&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0057"><mixed-citation id="dgd12297-cit-0057"><named-content content-type="citation-string">
+
+Nagy, J. I.
+, 
+Ionescu, A. V.
+, 
+Lynn, B. D.
+ &amp; 
+Rash, J. E.
+
+2003. Coupling of astrocyte connexins Cx26, Cx30, Cx43 to oligodendrocyte Cx29, Cx32, Cx47: Implications from normal and connexin32 knockout mice. Glia
+44, 205–218.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/glia.10278"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC1852517"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="14603462"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Glia&amp;title=Coupling of astrocyte connexins Cx26, Cx30, Cx43 to oligodendrocyte Cx29, Cx32, Cx47: Implications from normal and connexin32 knockout mice&amp;author=J. I. Nagy&amp;author=A. V. Ionescu&amp;author=B. D. Lynn&amp;author=J. E. Rash&amp;volume=44&amp;publication_year=2003&amp;pages=205-218&amp;pmid=14603462&amp;doi=10.1002/glia.10278&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0058"><mixed-citation id="dgd12297-cit-0058"><named-content content-type="citation-string">
+
+Nakamura, H.
+
+1990. Do CNS anlagen have plasticity in differentiation? Analysis in quail‐chick chimera. Brain Res.
+511, 122–128.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0006-8993(90)90231-y"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="2331610"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Brain Res.&amp;title=Do CNS anlagen have plasticity in differentiation? Analysis in quail‐chick chimera&amp;author=H. Nakamura&amp;volume=511&amp;publication_year=1990&amp;pages=122-128&amp;pmid=2331610&amp;doi=10.1016/0006-8993(90)90231-y&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0059"><mixed-citation id="dgd12297-cit-0059"><named-content content-type="citation-string">
+
+Nakamura, H.
+, 
+Katahira, T.
+, 
+Matsunaga, E.
+ &amp; 
+Sato, T.
+
+2005. Isthmus organizer for midbrain and hindbrain development. Brain Res. Brain Res. Rev.
+49, 120–126.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.brainresrev.2004.10.005"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16111543"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Brain Res. Brain Res. Rev.&amp;title=Isthmus organizer for midbrain and hindbrain development&amp;author=H. Nakamura&amp;author=T. Katahira&amp;author=E. Matsunaga&amp;author=T. Sato&amp;volume=49&amp;publication_year=2005&amp;pages=120-126&amp;pmid=16111543&amp;doi=10.1016/j.brainresrev.2004.10.005&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0060"><mixed-citation id="dgd12297-cit-0060"><named-content content-type="citation-string">
+
+Nakamura, H.
+, 
+Sato, T.
+ &amp; 
+Suzuki‐Hirano, A.
+
+2008. Isthmus organizer for mesencephalon and metencephalon. Dev. Growth Differ.
+50(Suppl 1), S113–S118.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1111/j.1440-169X.2008.00995.x"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18494704"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Dev. Growth Differ.&amp;title=Isthmus organizer for mesencephalon and metencephalon&amp;author=H. Nakamura&amp;author=T. Sato&amp;author=A. Suzuki‐Hirano&amp;volume=50&amp;issue=Suppl 1&amp;publication_year=2008&amp;pages=S113-S118&amp;pmid=18494704&amp;doi=10.1111/j.1440-169X.2008.00995.x&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0061"><mixed-citation id="dgd12297-cit-0061"><named-content content-type="citation-string">
+
+Nicholson, B.
+, 
+Dermietzel, R.
+, 
+Teplow, D.
+, 
+Traub, O.
+, 
+Willecke, K.
+ &amp; 
+Revel, J. P.
+
+1987. Two homologous protein components of hepatic gap junctions. Nature
+329, 732–734.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/329732a0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="2823143"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Two homologous protein components of hepatic gap junctions&amp;author=B. Nicholson&amp;author=R. Dermietzel&amp;author=D. Teplow&amp;author=O. Traub&amp;author=K. Willecke&amp;volume=329&amp;publication_year=1987&amp;pages=732-734&amp;pmid=2823143&amp;doi=10.1038/329732a0&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0062"><mixed-citation id="dgd12297-cit-0062"><named-content content-type="citation-string">
+
+Niehrs, C.
+ &amp; 
+Meinhardt, H.
+
+2002. Modular feedback. Nature
+417, 35–36.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/417035a"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11986655"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Modular feedback&amp;author=C. Niehrs&amp;author=H. Meinhardt&amp;volume=417&amp;publication_year=2002&amp;pages=35-36&amp;pmid=11986655&amp;doi=10.1038/417035a&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0063"><mixed-citation id="dgd12297-cit-0063"><named-content content-type="citation-string">
+
+Nowak, M.
+, 
+Machate, A.
+, 
+Yu, S. R.
+, 
+Gupta, M.
+ &amp; 
+Brand, M.
+
+2011. Interpretation of the FGF8 morphogen gradient is regulated by endocytic trafficking. Nat. Cell Biol.
+13, 153–158.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/ncb2155"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="21258372"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Cell Biol.&amp;title=Interpretation of the FGF8 morphogen gradient is regulated by endocytic trafficking&amp;author=M. Nowak&amp;author=A. Machate&amp;author=S. R. Yu&amp;author=M. Gupta&amp;author=M. Brand&amp;volume=13&amp;publication_year=2011&amp;pages=153-158&amp;pmid=21258372&amp;doi=10.1038/ncb2155&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0064"><mixed-citation id="dgd12297-cit-0064"><named-content content-type="citation-string">
+
+Ornitz, D. M.
+ &amp; 
+Itoh, N.
+
+2015. The Fibroblast Growth Factor signaling pathway. Wiley Interdiscip Rev Dev Biol. 4, 215–266.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/wdev.176"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4393358"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25772309"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Wiley Interdiscip Rev Dev Biol&amp;title=The Fibroblast Growth Factor signaling pathway&amp;author=D. M. Ornitz&amp;author=N. Itoh&amp;volume=4&amp;publication_year=2015&amp;pages=215-266&amp;pmid=25772309&amp;doi=10.1002/wdev.176&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0503"><mixed-citation id="dgd12297-cit-0503"><named-content content-type="citation-string">
+
+Puelles, L.
+ &amp; 
+Rubenstein, J. L.
+
+2003. Forebrain gene expression domains and the evolving prosomeric model. Trends Neurosci.
+26, 469–476.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0166-2236(03)00234-0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="12948657"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Trends Neurosci.&amp;title=Forebrain gene expression domains and the evolving prosomeric model&amp;author=L. Puelles&amp;author=J. L. Rubenstein&amp;volume=26&amp;publication_year=2003&amp;pages=469-476&amp;pmid=12948657&amp;doi=10.1016/S0166-2236(03)00234-0&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0065"><mixed-citation id="dgd12297-cit-0065"><named-content content-type="citation-string">
+
+Purnick, P. E.
+, 
+Benjamin, D. C.
+, 
+Verselis, V. K.
+, 
+Bargiello, T. A.
+ &amp; 
+Dowd, T. L.
+
+2000. Structure of the amino terminus of a gap junction protein. Arch. Biochem. Biophys.
+381, 181–190.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1006/abbi.2000.1989"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11032405"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Arch. Biochem. Biophys.&amp;title=Structure of the amino terminus of a gap junction protein&amp;author=P. E. Purnick&amp;author=D. C. Benjamin&amp;author=V. K. Verselis&amp;author=T. A. Bargiello&amp;author=T. L. Dowd&amp;volume=381&amp;publication_year=2000&amp;pages=181-190&amp;pmid=11032405&amp;doi=10.1006/abbi.2000.1989&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0066"><mixed-citation id="dgd12297-cit-0066"><named-content content-type="citation-string">
+
+Qu, Y.
+ &amp; 
+Dahl, G.
+
+2002. Function of the voltage gate of gap junction channels: selective exclusion of molecules. Proc Natl Acad Sci U S A. 99, 697–702.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.022324499"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC117368"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11805325"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc Natl Acad Sci U S A&amp;title=Function of the voltage gate of gap junction channels: selective exclusion of molecules&amp;author=Y. Qu&amp;author=G. Dahl&amp;volume=99&amp;publication_year=2002&amp;pages=697-702&amp;pmid=11805325&amp;doi=10.1073/pnas.022324499&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0067"><mixed-citation id="dgd12297-cit-0067"><named-content content-type="citation-string">
+
+Rackauskas, M.
+, 
+Verselis, V. K.
+ &amp; 
+Bukauskas, F. F.
+
+2007. Permeability of homotypic and heterotypic gap junction channels formed of cardiac connexins mCx30.2, Cx40, Cx43, and Cx45. Am. J. Physiol. Heart Circ. Physiol.
+293, H1729–H1736.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1152/ajpheart.00234.2007"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2836796"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17557922"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Am. J. Physiol. Heart Circ. Physiol.&amp;title=Permeability of homotypic and heterotypic gap junction channels formed of cardiac connexins mCx30.2, Cx40, Cx43, and Cx45&amp;author=M. Rackauskas&amp;author=V. K. Verselis&amp;author=F. F. Bukauskas&amp;volume=293&amp;publication_year=2007&amp;pages=H1729-H1736&amp;pmid=17557922&amp;doi=10.1152/ajpheart.00234.2007&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0068"><mixed-citation id="dgd12297-cit-0068"><named-content content-type="citation-string">
+
+Rash, J. E.
+, 
+Olson, C. O.
+, 
+Davidson, K. G.
+, 
+Yasumura, T.
+, 
+Kamasawa, N.
+ &amp; 
+Nagy, J. I.
+
+2007. Identification of connexin36 in gap junctions between neurons in rodent locus coeruleus. Neuroscience
+147, 938–956.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.neuroscience.2007.04.061"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2034517"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17601673"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Neuroscience&amp;title=Identification of connexin36 in gap junctions between neurons in rodent locus coeruleus&amp;author=J. E. Rash&amp;author=C. O. Olson&amp;author=K. G. Davidson&amp;author=T. Yasumura&amp;author=N. Kamasawa&amp;volume=147&amp;publication_year=2007&amp;pages=938-956&amp;pmid=17601673&amp;doi=10.1016/j.neuroscience.2007.04.061&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0069"><mixed-citation id="dgd12297-cit-0069"><named-content content-type="citation-string">
+
+Reaume, A. G.
+, 
+de Sousa, P. A.
+, 
+Kulkarni, S.
+, 
+Langille, B. L.
+, 
+Zhu, D.
+, 
+Davies, T. C.
+, 
+Juneja, S. C.
+, 
+Kidder, G. M.
+ &amp; 
+Rossant, J.
+
+1995. Cardiac malformation in neonatal mice lacking connexin43. Science
+267, 1831–1834.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.7892609"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="7892609"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=Cardiac malformation in neonatal mice lacking connexin43&amp;author=A. G. Reaume&amp;author=P. A. de Sousa&amp;author=S. Kulkarni&amp;author=B. L. Langille&amp;author=D. Zhu&amp;volume=267&amp;publication_year=1995&amp;pages=1831-1834&amp;pmid=7892609&amp;doi=10.1126/science.7892609&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0504"><mixed-citation id="dgd12297-cit-0504"><named-content content-type="citation-string">
+
+Rela, L.
+ &amp; 
+Szczupak, L.
+
+2004. Gap junctions: their importance for the dynamics of neural circuits. Mol Neurobiol.
+30, 341–357.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1385/MN:30:3:341"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15655256"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Mol Neurobiol.&amp;title=Gap junctions: their importance for the dynamics of neural circuits&amp;author=L. Rela&amp;author=L. Szczupak&amp;volume=30&amp;publication_year=2004&amp;pages=341-357&amp;pmid=15655256&amp;doi=10.1385/MN:30:3:341&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0070"><mixed-citation id="dgd12297-cit-0070"><named-content content-type="citation-string">
+
+Reuss, B.
+, 
+Dermietzel, R.
+ &amp; 
+Unsicker, K.
+
+1998. Fibroblast growth factor 2 (FGF‐2) differentially regulates connexin (cx) 43 expression and function in astroglial cells from distinct brain regions. Glia
+22, 19–30.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9436785"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Glia&amp;title=Fibroblast growth factor 2 (FGF‐2) differentially regulates connexin (cx) 43 expression and function in astroglial cells from distinct brain regions&amp;author=B. Reuss&amp;author=R. Dermietzel&amp;author=K. Unsicker&amp;volume=22&amp;publication_year=1998&amp;pages=19-30&amp;pmid=9436785&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0071"><mixed-citation id="dgd12297-cit-0071"><named-content content-type="citation-string">
+
+Rhinn, M.
+ &amp; 
+Brand, M.
+
+2001. The midbrain–hindbrain boundary organizer. Curr. Opin. Neurobiol.
+11, 34–42.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/s0959-4388(00)00171-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11179870"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Curr. Opin. Neurobiol.&amp;title=The midbrain–hindbrain boundary organizer&amp;author=M. Rhinn&amp;author=M. Brand&amp;volume=11&amp;publication_year=2001&amp;pages=34-42&amp;pmid=11179870&amp;doi=10.1016/s0959-4388(00)00171-9&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0072"><mixed-citation id="dgd12297-cit-0072"><named-content content-type="citation-string">
+
+Ruangvoravat, C. P.
+ &amp; 
+Lo, C. W.
+
+1992. Connexin 43 expression in the mouse embryo: localization of transcripts within developmentally significant domains. Dev. Dyn.
+194, 261–281.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/aja.1001940403"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="1337483"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Dev. Dyn.&amp;title=Connexin 43 expression in the mouse embryo: localization of transcripts within developmentally significant domains&amp;author=C. P. Ruangvoravat&amp;author=C. W. Lo&amp;volume=194&amp;publication_year=1992&amp;pages=261-281&amp;pmid=1337483&amp;doi=10.1002/aja.1001940403&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0505"><mixed-citation id="dgd12297-cit-0505"><named-content content-type="citation-string">
+
+Ruiz i Altaba, A.
+
+1998. Neural patterning. Deconstructing the organizer. Nature
+391, 748–749.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/35761"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9486640"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Neural patterning. Deconstructing the organizer&amp;author=A. Ruiz i Altaba&amp;volume=391&amp;publication_year=1998&amp;pages=748-749&amp;pmid=9486640&amp;doi=10.1038/35761&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0073"><mixed-citation id="dgd12297-cit-0073"><named-content content-type="citation-string">
+
+Rubenstein, J. L.
+, 
+Shimamura, K.
+, 
+Martinez, S.
+ &amp; 
+Puelles, L.
+
+1998. Regionalization of the prosencephalic neural plate. Annu. Rev. Neurosci.
+21, 445–477.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1146/annurev.neuro.21.1.445"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9530503"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Annu. Rev. Neurosci.&amp;title=Regionalization of the prosencephalic neural plate&amp;author=J. L. Rubenstein&amp;author=K. Shimamura&amp;author=S. Martinez&amp;author=L. Puelles&amp;volume=21&amp;publication_year=1998&amp;pages=445-477&amp;pmid=9530503&amp;doi=10.1146/annurev.neuro.21.1.445&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0074"><mixed-citation id="dgd12297-cit-0074"><named-content content-type="citation-string">
+
+Shelley, J.
+, 
+Dedek, K.
+, 
+Schubert, T.
+, 
+Feigenspan, A.
+, 
+Schultz, K.
+, 
+Hombach, S.
+, 
+Willecke, K.
+ &amp; 
+Weiler, R.
+
+2006. Horizontal cell receptive fields are reduced in connexin57‐deficient mice. Eur. J. Neurosci.
+23, 3176–3186.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1111/j.1460-9568.2006.04848.x"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16820008"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Eur. J. Neurosci.&amp;title=Horizontal cell receptive fields are reduced in connexin57‐deficient mice&amp;author=J. Shelley&amp;author=K. Dedek&amp;author=T. Schubert&amp;author=A. Feigenspan&amp;author=K. Schultz&amp;volume=23&amp;publication_year=2006&amp;pages=3176-3186&amp;pmid=16820008&amp;doi=10.1111/j.1460-9568.2006.04848.x&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0075"><mixed-citation id="dgd12297-cit-0075"><named-content content-type="citation-string">
+
+Shibayama, J.
+, 
+Gutierrez, C.
+, 
+Gonzalez, D.
+, 
+Kieken, F.
+, 
+Seki, A.
+, 
+Carrion, J. R.
+, 
+Sorgen, P. L.
+, 
+Taffet, S. M.
+, 
+Barrio, L. C.
+ &amp; 
+Delmar, M.
+
+2006. Effect of charge substitutions at residue his‐142 on voltage gating of connexin43 channels. Biophys. J.
+91, 4054–4063.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1529/biophysj.106.085787"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC1635665"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16963503"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biophys. J.&amp;title=Effect of charge substitutions at residue his‐142 on voltage gating of connexin43 channels&amp;author=J. Shibayama&amp;author=C. Gutierrez&amp;author=D. Gonzalez&amp;author=F. Kieken&amp;author=A. Seki&amp;volume=91&amp;publication_year=2006&amp;pages=4054-4063&amp;pmid=16963503&amp;doi=10.1529/biophysj.106.085787&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0076"><mixed-citation id="dgd12297-cit-0076"><named-content content-type="citation-string">
+
+Sohl, G.
+ &amp; 
+Willecke, K.
+
+2004. Gap junctions and the connexin protein family. Cardiovasc. Res.
+62, 228–232.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.cardiores.2003.11.013"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15094343"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cardiovasc. Res.&amp;title=Gap junctions and the connexin protein family&amp;author=G. Sohl&amp;author=K. Willecke&amp;volume=62&amp;publication_year=2004&amp;pages=228-232&amp;pmid=15094343&amp;doi=10.1016/j.cardiores.2003.11.013&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0077"><mixed-citation id="dgd12297-cit-0077"><named-content content-type="citation-string">
+
+Sohl, G.
+, 
+Degen, J.
+, 
+Teubner, B.
+ &amp; 
+Willecke, K.
+
+1998. The murine gap junction gene connexin36 is highly expressed in mouse retina and regulated during brain development. FEBS Lett.
+428, 27–31.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/s0014-5793(98)00479-7"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9645468"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=FEBS Lett.&amp;title=The murine gap junction gene connexin36 is highly expressed in mouse retina and regulated during brain development&amp;author=G. Sohl&amp;author=J. Degen&amp;author=B. Teubner&amp;author=K. Willecke&amp;volume=428&amp;publication_year=1998&amp;pages=27-31&amp;pmid=9645468&amp;doi=10.1016/s0014-5793(98)00479-7&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0078"><mixed-citation id="dgd12297-cit-0078"><named-content content-type="citation-string">
+
+Sohl, G.
+, 
+Eiberger, J.
+, 
+Jung, Y. T.
+, 
+Kozak, C. A.
+ &amp; 
+Willecke, K.
+
+2001. The mouse gap junction gene connexin29 is highly expressed in sciatic nerve and regulated during brain development. Biol. Chem.
+382, 973–978.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1515/BC.2001.122"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11501764"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biol. Chem.&amp;title=The mouse gap junction gene connexin29 is highly expressed in sciatic nerve and regulated during brain development&amp;author=G. Sohl&amp;author=J. Eiberger&amp;author=Y. T. Jung&amp;author=C. A. Kozak&amp;author=K. Willecke&amp;volume=382&amp;publication_year=2001&amp;pages=973-978&amp;pmid=11501764&amp;doi=10.1515/BC.2001.122&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0079"><mixed-citation id="dgd12297-cit-0079"><named-content content-type="citation-string">
+
+Sohl, G.
+, 
+Maxeiner, S.
+ &amp; 
+Willecke, K.
+
+2005. Expression and functions of neuronal gap junctions. Nat. Rev. Neurosci.
+6, 191–200.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nrn1627"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15738956"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Rev. Neurosci.&amp;title=Expression and functions of neuronal gap junctions&amp;author=G. Sohl&amp;author=S. Maxeiner&amp;author=K. Willecke&amp;volume=6&amp;publication_year=2005&amp;pages=191-200&amp;pmid=15738956&amp;doi=10.1038/nrn1627&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0080"><mixed-citation id="dgd12297-cit-0080"><named-content content-type="citation-string">
+
+Sorgen, P. L.
+, 
+Duffy, H. S.
+, 
+Sahoo, P.
+, 
+Coombs, W.
+, 
+Delmar, M.
+ &amp; 
+Spray, D. C.
+
+2004. Structural changes in the carboxyl terminus of the gap junction protein connexin43 indicates signaling between binding domains for c‐Src and zonula occludens‐1. J. Biol. Chem.
+279, 54695–54701.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1074/jbc.M409552200"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15492000"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Biol. Chem.&amp;title=Structural changes in the carboxyl terminus of the gap junction protein connexin43 indicates signaling between binding domains for c‐Src and zonula occludens‐1&amp;author=P. L. Sorgen&amp;author=H. S. Duffy&amp;author=P. Sahoo&amp;author=W. Coombs&amp;author=M. Delmar&amp;volume=279&amp;publication_year=2004&amp;pages=54695-54701&amp;pmid=15492000&amp;doi=10.1074/jbc.M409552200&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0081"><mixed-citation id="dgd12297-cit-0081"><named-content content-type="citation-string">
+
+Sotelo, C.
+ &amp; 
+Palay, S. L.
+
+1970. The fine structure of the lateral vestibular nucleus in the rat: II. The synaptic organization. Brain Res.
+18, 93–115.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0006-8993(70)90459-2"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="4313893"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Brain Res.&amp;title=The fine structure of the lateral vestibular nucleus in the rat: II. The synaptic organization&amp;author=C. Sotelo&amp;author=S. L. Palay&amp;volume=18&amp;publication_year=1970&amp;pages=93-115&amp;pmid=4313893&amp;doi=10.1016/0006-8993(70)90459-2&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0082"><mixed-citation id="dgd12297-cit-0082"><named-content content-type="citation-string">
+
+Spray, D. C.
+ &amp; 
+Iacobas, D. A.
+
+2007. Organizational principles of the connexin‐related brain transcriptome. J. Membr. Biol.
+218, 39–47.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s00232-007-9049-5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17657523"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Membr. Biol.&amp;title=Organizational principles of the connexin‐related brain transcriptome&amp;author=D. C. Spray&amp;author=D. A. Iacobas&amp;volume=218&amp;publication_year=2007&amp;pages=39-47&amp;pmid=17657523&amp;doi=10.1007/s00232-007-9049-5&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0083"><mixed-citation id="dgd12297-cit-0083"><named-content content-type="citation-string">
+
+Spray, D. C.
+, 
+Harris, A. L.
+ &amp; 
+Bennett, M. V.
+
+1979. Voltage dependence of junctional conductance in early amphibian embryos. Science
+204, 432–434.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.312530"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="312530"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=Voltage dependence of junctional conductance in early amphibian embryos&amp;author=D. C. Spray&amp;author=A. L. Harris&amp;author=M. V. Bennett&amp;volume=204&amp;publication_year=1979&amp;pages=432-434&amp;pmid=312530&amp;doi=10.1126/science.312530&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0084"><mixed-citation id="dgd12297-cit-0084"><named-content content-type="citation-string">
+
+Spray, D. C.
+, 
+Harris, A. L.
+ &amp; 
+Bennett, M. V.
+
+1981. Gap junctional conductance is a simple and sensitive function of intracellular pH. Science
+211, 712–715.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.6779379"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="6779379"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=Gap junctional conductance is a simple and sensitive function of intracellular pH&amp;author=D. C. Spray&amp;author=A. L. Harris&amp;author=M. V. Bennett&amp;volume=211&amp;publication_year=1981&amp;pages=712-715&amp;pmid=6779379&amp;doi=10.1126/science.6779379&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0085"><mixed-citation id="dgd12297-cit-0085"><named-content content-type="citation-string">
+
+Suzhi, Z.
+, 
+Liang, T.
+, 
+Yuexia, P.
+, 
+Lucy, L.
+, 
+Xiaoting, H.
+, 
+Yuan, Z.
+ &amp; 
+Qin, W.
+
+2015. Gap Junctions Enhance the Antiproliferative Effect of MicroRNA‐124‐3p in Glioblastoma Cells. J. Cell. Physiol.
+230, 2476–2488.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/jcp.24982"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25753094"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Cell. Physiol.&amp;title=Gap Junctions Enhance the Antiproliferative Effect of MicroRNA‐124‐3p in Glioblastoma Cells&amp;author=Z. Suzhi&amp;author=T. Liang&amp;author=P. Yuexia&amp;author=L. Lucy&amp;author=H. Xiaoting&amp;volume=230&amp;publication_year=2015&amp;pages=2476-2488&amp;pmid=25753094&amp;doi=10.1002/jcp.24982&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0086"><mixed-citation id="dgd12297-cit-0086"><named-content content-type="citation-string">
+
+Tsang, M.
+, 
+Friesel, R.
+, 
+Kudoh, T.
+ &amp; 
+Dawid, I. B.
+
+2002. Identification of Sef, a novel modulator of FGF signalling. Nat. Cell Biol.
+4, 165–169.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/ncb749"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11802164"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Cell Biol.&amp;title=Identification of Sef, a novel modulator of FGF signalling&amp;author=M. Tsang&amp;author=R. Friesel&amp;author=T. Kudoh&amp;author=I. B. Dawid&amp;volume=4&amp;publication_year=2002&amp;pages=165-169&amp;pmid=11802164&amp;doi=10.1038/ncb749&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0087"><mixed-citation id="dgd12297-cit-0087"><named-content content-type="citation-string">
+
+Unwin, P. N.
+ &amp; 
+Ennis, P. D.
+
+1984. Two configurations of a channel‐forming membrane protein. Nature
+307, 609–613.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/307609a0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="6320017"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Two configurations of a channel‐forming membrane protein&amp;author=P. N. Unwin&amp;author=P. D. Ennis&amp;volume=307&amp;publication_year=1984&amp;pages=609-613&amp;pmid=6320017&amp;doi=10.1038/307609a0&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0088"><mixed-citation id="dgd12297-cit-0088"><named-content content-type="citation-string">
+
+Unwin, P. N.
+ &amp; 
+Zampighi, G.
+
+1980. Structure of the junction between communicating cells. Nature
+283, 545–549.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/283545a0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="7354837"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Structure of the junction between communicating cells&amp;author=P. N. Unwin&amp;author=G. Zampighi&amp;volume=283&amp;publication_year=1980&amp;pages=545-549&amp;pmid=7354837&amp;doi=10.1038/283545a0&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0089"><mixed-citation id="dgd12297-cit-0089"><named-content content-type="citation-string">
+
+Vandecasteele, M.
+, 
+Glowinski, J.
+ &amp; 
+Venance, L.
+
+2006. Connexin mRNA expression in single dopaminergic neurons of substantia nigra pars compacta. Neurosci. Res.
+56, 419–426.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.neures.2006.08.013"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17014920"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Neurosci. Res.&amp;title=Connexin mRNA expression in single dopaminergic neurons of substantia nigra pars compacta&amp;author=M. Vandecasteele&amp;author=J. Glowinski&amp;author=L. Venance&amp;volume=56&amp;publication_year=2006&amp;pages=419-426&amp;pmid=17014920&amp;doi=10.1016/j.neures.2006.08.013&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0090"><mixed-citation id="dgd12297-cit-0090"><named-content content-type="citation-string">
+
+Vieira, C.
+ &amp; 
+Martinez, S.
+
+2005. Experimental study of MAP kinase phosphatase‐3 (Mkp3) expression in the chick neural tube in relation to Fgf8 activity. Brain Res. Brain Res. Rev.
+49, 158–166.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.brainresrev.2004.12.038"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16111546"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Brain Res. Brain Res. Rev.&amp;title=Experimental study of MAP kinase phosphatase‐3 (Mkp3) expression in the chick neural tube in relation to Fgf8 activity&amp;author=C. Vieira&amp;author=S. Martinez&amp;volume=49&amp;publication_year=2005&amp;pages=158-166&amp;pmid=16111546&amp;doi=10.1016/j.brainresrev.2004.12.038&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0091"><mixed-citation id="dgd12297-cit-0091"><named-content content-type="citation-string">
+
+Vieira, C.
+ &amp; 
+Martinez, S.
+
+2006. Sonic hedgehog from the basal plate and the zona limitans intrathalamica exhibits differential activity on diencephalic molecular regionalization and nuclear structure. Neuroscience
+143, 129–140.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.neuroscience.2006.08.032"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17045408"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Neuroscience&amp;title=Sonic hedgehog from the basal plate and the zona limitans intrathalamica exhibits differential activity on diencephalic molecular regionalization and nuclear structure&amp;author=C. Vieira&amp;author=S. Martinez&amp;volume=143&amp;publication_year=2006&amp;pages=129-140&amp;pmid=17045408&amp;doi=10.1016/j.neuroscience.2006.08.032&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0092"><mixed-citation id="dgd12297-cit-0092"><named-content content-type="citation-string">
+
+Vieira, C.
+, 
+Pombero, A.
+, 
+Garcia‐Lopez, R.
+, 
+Gimeno, L.
+, 
+Echevarria, D.
+ &amp; 
+Martinez, S.
+
+2010. Molecular mechanisms controlling brain development: an overview of neuroepithelial secondary organizers. Int. J. Dev. Biol.
+54, 7–20.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1387/ijdb.092853cv"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19876817"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Int. J. Dev. Biol.&amp;title=Molecular mechanisms controlling brain development: an overview of neuroepithelial secondary organizers&amp;author=C. Vieira&amp;author=A. Pombero&amp;author=R. Garcia‐Lopez&amp;author=L. Gimeno&amp;author=D. Echevarria&amp;volume=54&amp;publication_year=2010&amp;pages=7-20&amp;pmid=19876817&amp;doi=10.1387/ijdb.092853cv&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0093"><mixed-citation id="dgd12297-cit-0093"><named-content content-type="citation-string">
+
+Wang, W. H.
+, 
+Yang, J. J.
+, 
+Lin, Y. C.
+, 
+Yang, J. T.
+ &amp; 
+Li, S. Y.
+
+2010. Novel expression patterns of connexin 30.3 in adult rat cochlea. Hear. Res.
+265, 77–82.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.heares.2010.02.008"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="20184948"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Hear. Res.&amp;title=Novel expression patterns of connexin 30.3 in adult rat cochlea&amp;author=W. H. Wang&amp;author=J. J. Yang&amp;author=Y. C. Lin&amp;author=J. T. Yang&amp;author=S. Y. Li&amp;volume=265&amp;publication_year=2010&amp;pages=77-82&amp;pmid=20184948&amp;doi=10.1016/j.heares.2010.02.008&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0094"><mixed-citation id="dgd12297-cit-0094"><named-content content-type="citation-string">
+
+Warn‐Cramer, B. J.
+, 
+Cottrell, G. T.
+, 
+Burt, J. M.
+ &amp; 
+Lau, A. F.
+
+1998. Regulation of connexin‐43 gap junctional intercellular communication by mitogen‐activated protein kinase. J. Biol. Chem.
+273, 9188–9196.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1074/jbc.273.15.9188"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9535909"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Biol. Chem.&amp;title=Regulation of connexin‐43 gap junctional intercellular communication by mitogen‐activated protein kinase&amp;author=B. J. Warn‐Cramer&amp;author=G. T. Cottrell&amp;author=J. M. Burt&amp;author=A. F. Lau&amp;volume=273&amp;publication_year=1998&amp;pages=9188-9196&amp;pmid=9535909&amp;doi=10.1074/jbc.273.15.9188&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0095"><mixed-citation id="dgd12297-cit-0095"><named-content content-type="citation-string">
+
+Warner, A.
+
+1992. Gap junctions in development–a perspective. Semin. Cell Biol.
+3, 81–91.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/s1043-4682(10)80009-1"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="1320432"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Semin. Cell Biol.&amp;title=Gap junctions in development–a perspective&amp;author=A. Warner&amp;volume=3&amp;publication_year=1992&amp;pages=81-91&amp;pmid=1320432&amp;doi=10.1016/s1043-4682(10)80009-1&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0096"><mixed-citation id="dgd12297-cit-0096"><named-content content-type="citation-string">
+
+Warner, A. E.
+, 
+Guthrie, S. C.
+ &amp; 
+Gilula, N. B.
+
+1984. Antibodies to gap‐junctional protein selectively disrupt junctional communication in the early amphibian embryo. Nature
+311, 127–131.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/311127a0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="6088995"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Antibodies to gap‐junctional protein selectively disrupt junctional communication in the early amphibian embryo&amp;author=A. E. Warner&amp;author=S. C. Guthrie&amp;author=N. B. Gilula&amp;volume=311&amp;publication_year=1984&amp;pages=127-131&amp;pmid=6088995&amp;doi=10.1038/311127a0&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0097"><mixed-citation id="dgd12297-cit-0097"><named-content content-type="citation-string">
+
+Wassarman, K. M.
+, 
+Lewandoski, M.
+, 
+Campbell, K.
+, 
+Joyner, A. L.
+, 
+Rubenstein, J. L.
+, 
+Martinez, S.
+ &amp; 
+Martin, G. R.
+
+1997. Specification of the anterior hindbrain and establishment of a normal mid/hindbrain organizer is dependent on Gbx2 gene function. Development
+124, 2923–2934.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/dev.124.15.2923"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9247335"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Development&amp;title=Specification of the anterior hindbrain and establishment of a normal mid/hindbrain organizer is dependent on Gbx2 gene function&amp;author=K. M. Wassarman&amp;author=M. Lewandoski&amp;author=K. Campbell&amp;author=A. L. Joyner&amp;author=J. L. Rubenstein&amp;volume=124&amp;publication_year=1997&amp;pages=2923-2934&amp;pmid=9247335&amp;doi=10.1242/dev.124.15.2923&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0098"><mixed-citation id="dgd12297-cit-0098"><named-content content-type="citation-string">
+
+Wassef, M.
+ &amp; 
+Joyner, A. L.
+
+1997. Early mesencephalon/metencephalon patterning and development of the cerebellum. Perspect. Dev. Neurobiol.
+5, 3–16.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9509514"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Perspect. Dev. Neurobiol.&amp;title=Early mesencephalon/metencephalon patterning and development of the cerebellum&amp;author=M. Wassef&amp;author=A. L. Joyner&amp;volume=5&amp;publication_year=1997&amp;pages=3-16&amp;pmid=9509514&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0099"><mixed-citation id="dgd12297-cit-0099"><named-content content-type="citation-string">
+
+Weissman, T. A.
+, 
+Riquelme, P. A.
+, 
+Ivic, L.
+, 
+Flint, A. C.
+ &amp; 
+Kriegstein, A. R.
+
+2004. Calcium waves propagate through radial glial cells and modulate proliferation in the developing neocortex. Neuron
+43, 647–661.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.neuron.2004.08.015"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15339647"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Neuron&amp;title=Calcium waves propagate through radial glial cells and modulate proliferation in the developing neocortex&amp;author=T. A. Weissman&amp;author=P. A. Riquelme&amp;author=L. Ivic&amp;author=A. C. Flint&amp;author=A. R. Kriegstein&amp;volume=43&amp;publication_year=2004&amp;pages=647-661&amp;pmid=15339647&amp;doi=10.1016/j.neuron.2004.08.015&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0100"><mixed-citation id="dgd12297-cit-0100"><named-content content-type="citation-string">
+
+Wolpert, L.
+
+2009. Diffusible gradients are out ‐ an interview with Lewis Wolpert. Interviewed by Richardson, Michael K. Int. J. Dev. Biol.
+53, 659–662.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1387/ijdb.072559mr"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19557674"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Int. J. Dev. Biol.&amp;title=Diffusible gradients are out ‐ an interview with Lewis Wolpert. Interviewed by Richardson, Michael K&amp;author=L. Wolpert&amp;volume=53&amp;publication_year=2009&amp;pages=659-662&amp;pmid=19557674&amp;doi=10.1387/ijdb.072559mr&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0502"><mixed-citation id="dgd12297-cit-0502"><named-content content-type="citation-string">
+
+Wolpert, L.
+
+1969. Positional information and the spatial pattern of cellular differentiation. J. Theor. Biol.
+25, 1–47.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/s0022-5193(69)80016-0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="4390734"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Theor. Biol.&amp;title=Positional information and the spatial pattern of cellular differentiation&amp;author=L. Wolpert&amp;volume=25&amp;publication_year=1969&amp;pages=1-47&amp;pmid=4390734&amp;doi=10.1016/s0022-5193(69)80016-0&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0101"><mixed-citation id="dgd12297-cit-0101"><named-content content-type="citation-string">
+
+Wurst, W.
+ &amp; 
+Bally‐Cuif, L.
+
+2001. Neural plate patterning: upstream and downstream of the isthmic organizer. Nat. Rev. Neurosci.
+2, 99–108.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/35053516"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11253000"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Rev. Neurosci.&amp;title=Neural plate patterning: upstream and downstream of the isthmic organizer&amp;author=W. Wurst&amp;author=L. Bally‐Cuif&amp;volume=2&amp;publication_year=2001&amp;pages=99-108&amp;pmid=11253000&amp;doi=10.1038/35053516&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0102"><mixed-citation id="dgd12297-cit-0102"><named-content content-type="citation-string">
+
+Yu, S. R.
+, 
+Burkhardt, M.
+, 
+Nowak, M.
+, 
+Ries, J.
+, 
+Petrasek, Z.
+, 
+Scholpp, S.
+, 
+Schwille, P.
+ &amp; 
+Brand, M.
+
+2009. Fgf8 morphogen gradient forms by a source‐sink mechanism with freely diffusing molecules. Nature
+461, 533–536.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nature08391"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19741606"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Fgf8 morphogen gradient forms by a source‐sink mechanism with freely diffusing molecules&amp;author=S. R. Yu&amp;author=M. Burkhardt&amp;author=M. Nowak&amp;author=J. Ries&amp;author=Z. Petrasek&amp;volume=461&amp;publication_year=2009&amp;pages=533-536&amp;pmid=19741606&amp;doi=10.1038/nature08391&amp;"/></mixed-citation></ref><ref id="dgd12297-bib-0103"><mixed-citation id="dgd12297-cit-0103"><named-content content-type="citation-string">
+
+Zheng‐Fischhofer, Q.
+, 
+Schnichels, M.
+, 
+Dere, E.
+, 
+Strotmann, J.
+, 
+Loscher, N.
+, 
+McCulloch, F.
+, 
+Kretz, M.
+, 
+Degen, J.
+, 
+Reucher, H.
+, 
+Nagy, J. I.
+, 
+Peti‐Peterdi, J.
+, 
+Huston, J. P.
+, 
+Breer, H.
+ &amp; 
+Willecke, K.
+
+2007. Characterization of connexin30.3‐deficient mice suggests a possible role of connexin30.3 in olfaction. Eur. J. Cell Biol.
+86, 683–700.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.ejcb.2007.01.005"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17728008"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Eur. J. Cell Biol.&amp;title=Characterization of connexin30.3‐deficient mice suggests a possible role of connexin30.3 in olfaction&amp;author=Q. Zheng‐Fischhofer&amp;author=M. Schnichels&amp;author=E. Dere&amp;author=J. Strotmann&amp;author=N. Loscher&amp;volume=86&amp;publication_year=2007&amp;pages=683-700&amp;pmid=17728008&amp;doi=10.1016/j.ejcb.2007.01.005&amp;"/></mixed-citation></ref></ref-list></sec></sec></body></article>

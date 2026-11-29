@@ -1,0 +1,20 @@
+\begin{table*}[tb]
+    \centering
+    \footnotesize
+    \caption{Statistics 
+    of causes of failures for {\it semantics-based} patch generation methods
+    in two steps: patch generation and patch validation, where $x$ is the number of test vulnerabilities that failed and $y$ is the total number of test vulnerabilities. Note that a test vulnerability may fail for reasons, as there can be multiple candidate patches for a vulnerability.
+    }
+    \label{tab: Failure for semantics-based patch generation methods}
+    \begin{tabular}{|l|c|c|c|c|}
+        \hline                       
+        \multirow{2}{*}{\bf Tool}                     & {\bf Patch generation}             & \multicolumn{3}{c|}{\bf Patch validation}                  \\ \cline{2-5}
+         ~                                            & Fail to generate candidate patches & Compilation error & Test failure & Semantic inequivalence  \\ \hline
+        VulnFix \cite{zhang2022vulnfix}               & 81.48\% (110/135) & 0.00\% (0/135) & 0.74\% (1/135) & 7.41\% (10/135)                           \\ \hline
+        ExtractFix \cite{gao2021extractfix}           & 82.61\% (57/69)   & 7.25\% (5/69)  & 7.25\% (5/69)  & 1.45\% (1/69)                             \\ \hline
+        Senx \cite{huang2019senx}                     & 77.65\% (66/85)   & 10.59\% (9/85) & 8.23\% (7/85)  & 3.53\% (3/85)                             \\ \hline
+    \end{tabular}
+\end{table*}
+
+
+

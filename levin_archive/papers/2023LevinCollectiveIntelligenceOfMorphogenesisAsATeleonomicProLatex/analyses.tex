@@ -1,0 +1,218 @@
+
+\paragraph{Analysis description} %[2156]
+%
+The analysis techniques used to obtain the results presented in this Letter are very similar to those used to obtain
+the individual result in each collaboration, described in more details in refs~\citen{LHCb-PAPER-2013-046,Chatrchyan:2013bka}.
+Here only the main analysis steps are reviewed and the  changes used in the combined analysis are highlighted.  
+Data samples for this analysis were collected by the two experiments in proton-proton 
+collisions at a centre-of-mass energy of 7 and 8\tev during 2011 and 
+2012, respectively. 
+These samples correspond to a total integrated luminosity of 
+$25$ and $3\invfb$ for the CMS and LHCb experiments, respectively, and represent their 
+complete data sets from the first running period of the LHC. 
+
+The trigger criteria 
+were slightly different between the two experiments.
+The large majority of events were triggered by requirements on one or both 
+muons of the signal decay: the LHCb 
+detector triggered on muons with transverse momentum $\pt>1.5\gevc$ while the CMS 
+detector, because of its geometry and  higher instantaneous luminosity, triggered on two muons with $\pt > 
+4 (3)\gevc$, for the leading (sub-leading) muon.
+
+
+
+The data analysis procedures in the two experiments follow similar strategies. 
+Pairs of high-quality oppositely charged particle tracks that have 
+one of the expected  patterns of hits in the muon detectors are fitted to form a 
+common vertex in three dimensions, which is required to be displaced from the primary interaction vertex (PV) and to 
+have a small $\chi^2$ in the fit. The resulting \Bsd candidate is further required to point back
+to the PV, for example to have a small impact parameter, consistent with zero, with respect to it.
+The final classification of data events is done in categories of the response of a multivariate discriminant (MVA) combining information from the 
+kinematics and vertex topology of the events. The type of MVA used is a boosted decision tree (BDT)~\cite{Breiman,Adaboost,Hocker:2007ht}.
+The branching fractions are then obtained by a fit to the  dimuon invariant mass, 
+\mmumu, of all categories simultaneously.  
+
+The signals appear as peaks at the \Bs and \Bd masses in the invariant-mass distributions, observed over background events.
+One of the components of the background is combinatorial in nature, as it is due to the random combinations of genuine muons. 
+These produce a smooth dimuon mass distribution in the vicinity of the \Bs and \Bd masses, estimated in the fit to the data by extrapolation 
+from the sidebands of the invariant-mass distribution. 
+In addition to the combinatorial background, certain specific $b$-hadron 
+decays can mimic the signal or contribute to the background in its vicinity. 
+In particular, the semi-leptonic decays \bdpimunu, \bskmunu, 
+\lbpmunu, can have reconstructed masses that are near the signal if one of the hadrons
+is misidentified as a muon, and is combined with a genuine muon.
+Similarly the dimuon coming from the rare \bpiZeromumu and \bpiPlusmumu decays can 
+also fake the signal.
+All these background decays, when reconstructed as a dimuon final state,
+have invariant masses that are lower than the masses of the \Bd and \Bs mesons,
+because they are missing one of the original decay particles.
+An exception is the decay \lbpmunu, which can also populate, with a smooth mass distribution,
+higher-mass regions.
+Furthermore, background due to misidentified hadronic two-body decays \bhhprime, where $h^{(\prime)} = 
+\pi$ or $K$, is present when both hadrons are misidentified as muons. These misidentified decays produce 
+an apparent dimuon invariant-mass peak close to the $B^0$ mass value. 
+Such a peak can mimic a \bdmumu signal and is estimated from control channels and added to the fit.
+
+The distributions of signal in the invariant mass and in the MVA discriminant
+are derived from simulations with a detailed description of the detector response 
+for CMS and are calibrated using exclusive two-body hadronic decays in data for LHCb.
+The distributions for the backgrounds are obtained from simulation with the exception 
+of the combinatorial background. 
+The latter is obtained by interpolating from the data invariant-mass sidebands separately for 
+each category, after the subtraction of the other background components.
+
+To compute the signal branching fractions, the numbers of \Bs and \Bd mesons that are produced, 
+as well as the numbers of those that have decayed into a dimuon pair, are needed.
+The latter numbers are the raw results of this analysis, whereas the former need to be determined from measurements of one or more `normalisation' decay channels, which are
+abundantly produced, have an absolute branching fraction that is already known with good precision, and that share characteristics with the signals, 
+so that their trigger and selection efficiencies do not differ significantly.
+Both experiments use the \bujpsik decay as a normalisation channel with $\BRof\bujpsikmm = (6.10\pm0.19)\times 10^{-5}$, 
+and LHCb also uses the \bdkpi channel with $\BRof\bdkpi = (1.96\pm0.05)\times 10^{-5}$.
+Both branching fraction values are taken from ref.~\citen{PDG2012}.
+Hence, the \bsmumu branching fraction is expressed as a function of the number of signal events 
+($N_{\bsmumu}$) in the data normalised to the numbers of \bujpsik and \bdkpi events: 
+\begin{equation}
+ \mathcal{B}(\bsmumu) = \frac{N_{\bsmumu}}{N_{\rm{norm.{}}}}
+\times\frac{f_d}{f_s} \times \frac{\varepsilon_{\rm{norm.{}}}}{\varepsilon_{\bsmumu}} 
+\times \mathcal{B}_{\rm{norm.{}}} = \alpha_{\rm{norm.{}}} \times N_{\bsmumu} ,
+\label{eq:normalisation}
+\end{equation}
+where the `norm.{}' subscript refers to either of the normalisation channels.
+The values of the normalisation parameter $\alpha_{\rm{norm.{}}}$ obtained by LHCb from the two normalisation channels are found in good agreement 
+and their weighted average is used.
+In this formula $\varepsilon$ indicates the total event detection efficiency including 
+geometrical acceptance, trigger selection, reconstruction, and analysis selection for the corresponding decay. 
+The \fdfs factor is the ratio of the probabilities for a $b$ quark to hadronise into a \Bd as compared 
+to a \Bs meson; the probability to hadronise into a \Bu ($f_u$) is assumed to be equal to that into \Bd ($f_d$) on the basis of theoretical grounds, and this assumption is checked on data. 
+The value of $\fdfs = 3.86\pm0.22$ measured by LHCb~\cite{LHCb-CONF-2013-011,LHCb-PAPER-2012-037,LHCb-PAPER-2011-018} is used in  
+this analysis. As the value of \fdfs depends on the kinematic range of the considered particles, which differs between LHCb and CMS, 
+CMS checked this observable with the decays \BsJpsiPhi and \BuJpsiK  
+within its acceptance, finding a consistent value. An additional 
+systematic uncertainty of $5\%$ was assigned to \fdfs to account for the extrapolation of the LHCb result to the CMS
+acceptance. 
+An analogous formula to that in equation~\eqref{eq:normalisation} holds for the normalisation of the 
+\bdmumu decay, with the notable difference that the \fdfs factor is replaced by $\fdfuinline=1$. 
+
+The antiparticle \Bdb (\Bsb) and the particle \Bd (\Bs) can both decay into two muons  and no attempt is made in this 
+analysis to determine whether the antiparticle or particle was produced (untagged method). 
+However, the \Bd and \Bs particles are known to oscillate, that is to transform continuously into their antiparticles and vice 
+versa. 
+Therefore, a quantum superposition of particle and antiparticle states propagates in the laboratory before decaying. 
+This superposition can be described by two `mass eigenstates', which are symmetric and anti-symmetric in the charge-parity (CP) quantum number, 
+and have slightly different masses. 
+In the \sm, the heavy eigenstate can decay into two muons, whereas the light eigenstate cannot
+without violating the CP quantum number conservation.
+In BSM models, this is not necessarily the case. 
+In addition to their masses, the two eigenstates of the \Bs system also differ in their lifetime values~\cite{PDG2012}.
+The lifetimes of the light and heavy eigenstates are also different from the average \Bs lifetime, which is used 
+by CMS and LHCb in the simulations of signal decays. 
+Since the information on the displacement of the secondary decay with respect to the 
+PV is used as a discriminant against combinatorial background in the analysis, 
+the efficiency versus lifetime has a model-dependent bias~\cite{DeBruyn:2012wk} that must be removed. 
+This bias is estimated assuming \sm dynamics. 
+Owing to the smaller difference between the lifetime of its heavy and light mass eigenstates, 
+no correction is required for the \Bd decay mode.
+
+Detector simulations are needed by both CMS and LHCb.
+CMS relies on simulated events to determine resolutions and trigger and reconstruction efficiencies,
+and to provide the signal sample for training the BDT.
+The dimuon mass resolution given by the simulation is validated using data on  $J/\psi$, $\Upsilon$, and
+$Z$-boson decays to two muons.
+The tracking and trigger efficiencies obtained from the simulation are checked 
+using special control samples from data.
+The LHCb analysis is designed to minimise the impact of discrepancies between simulations and data. 
+The mass resolution is measured with data. The distribution of the BDT for the signal and 
+for the background is also calibrated with data using control channels and mass sidebands.
+The efficiency ratio for the trigger is also largely determined from data.
+The simulations are used to determine the efficiency ratios of selection and reconstruction processes 
+between signal and normalisation channels.
+As for the overall detector simulation, each experiment has a  team dedicated to making the simulations
+as complete and realistic as possible.  The simulated data are constantly being compared to the actual data. 
+Agreement between simulation and data  in both experiments is quite good, often extending well 
+beyond the cores of distributions. Differences occur because, 
+for example, of incomplete description of the material of the detectors, approximations made to 
+keep the computer time manageable, residual uncertainties in calibration and alignment, and discrepancies or
+limitations in the underlying theory and experimental data used to model the relevant collisions and decays.
+Small differences between simulation and data that are known to have an  impact on  the result are
+treated either by reweighting the simulations to match the data or by assigning appropriate systematic
+uncertainties.
+
+
+Small changes are made to the analysis procedure with respect to 
+refs~\citen{LHCb-PAPER-2013-046,Chatrchyan:2013bka} in order to achieve a consistent combination between 
+the two experiments. 
+In the LHCb analysis, the \lbpmunu background component, which was not included in the fit for the previous result but
+whose effect was accounted for as an additional systematic uncertainty, is now included in the standard fit.
+The following modifications are made to the CMS analysis: the \lbpmunu 
+branching fraction is updated to a more recent prediction~\cite{Khodjamirian:2011jp,LHCB-PAPER-2014-003} of $\BRof\lbpmunu = (4.94\pm2.19)\times 10^{-4}$; 
+the phase space model of the decay \lbpmunu 
+is changed to a more appropriate semi-leptonic decay model~\cite{Khodjamirian:2011jp}; 
+and the decay time bias correction for the \Bs, previously absent from the analysis, is now calculated and applied with a different correction for each category of 
+the multivariate discriminant.
+
+These modifications result in changes in the individual results of each experiment.
+The modified CMS analysis, applied on the CMS data, yields 
+\begin{eqnarray}
+\BRof\Bsmumu  =  \CMSBsmumuMeasureMod  \quad\text{ and }\quad   \BRof\Bdmumu  = \CMSBdmumuMeasureMod,
+\end{eqnarray}
+while the LHCb results change to  
+\begin{eqnarray}
+\BRof\Bsmumu  = \LHCbBsmumuMeasureMod \quad\text{ and }\quad  \BRof\Bdmumu =  \LHCbBdmumuMeasureMod.
+\end{eqnarray}
+These results are only slightly different from the published ones and are in agreement with each other. 
+
+\paragraph{Simultaneous fit}
+%
+
+The goal of the analysis presented in this Letter is to combine the full data sets of the 
+two experiments to reduce the uncertainties on the branching fractions of the signal decays
+obtained from the individual determinations. 
+A simultaneous unbinned extended maximum likelihood fit is performed to the data of 
+the two experiments,
+using the invariant-mass distributions of all 20 MVA discriminant categories of both experiments.
+The invariant-mass distributions are defined in the dimuon mass ranges $m_{\mu^+ \mu^-} \in [4.9, 5.9]\gevcc$
+and  $[4.9, 6.0]\gevcc$ for the CMS and LHCb experiments, respectively.
+The branching fractions of the signal decays, 
+the hadronisation fraction ratio \fdfs, and the branching fraction of the normalisation channel \BuJpsiK 
+are treated as common parameters.
+\tblue{The value of the  \BuJpsiK branching fraction is the combination of  
+results from five different experiments~\cite{PDG2012}, taking advantage of all their data 
+to achieve the most precise input parameters for this analysis.} 
+The combined fit takes advantage of the larger data sample and proper treatment of the correlations between
+the individual measurements to increase the precision and reliability of the result, respectively.
+
+Fit parameters, other than those of primary physics interest, whose limited knowledge affects the results, are  called `nuisance parameters'.
+In particular, systematic uncertainties are modelled by introducing nuisance parameters into the statistical model 
+and allowing them to vary in the fit; those for which additional knowledge is present are constrained using Gaussian distributions. 
+The mean and standard deviation of these distributions are set 
+to the central value and uncertainty obtained either from other measurements or from control channels. 
+The statistical component of the final uncertainty on the branching fractions is obtained by repeating the fit 
+after fixing all of the constrained nuisance parameters to their best fitted values.  
+The systematic component is then calculated by subtracting in quadrature the statistical component from the total uncertainty.
+In addition to the free fit, a two-dimensional likelihood ratio scan in the plane  \BRof\Bdmumu versus \BRof\Bsmumu is 
+performed. 
+
+\paragraph{Feldman--Cousins Confidence Interval}
+%
+The Feldman--Cousins likelihood ratio ordering procedure~\cite{Feldman:1997qc} is a unified frequentist method 
+to construct single- and double-sided confidence intervals for parameters of a given model adapted to the data.
+It provides a natural transition between single-sided confidence intervals, used to define upper or lower limits, and double-sided ones.
+Since the single-experiment results~\cite{LHCb-PAPER-2013-046,Chatrchyan:2013bka} showed that the \Bdmumu 
+signal is at the edge of the probability region customarily used to assert statistically
+significant evidence for a result, a Feldman--Cousins procedure is performed.
+This allows a more reliable determination of the confidence interval and significance of this signal without the assumptions required for the use of Wilks' theorem. 
+In addition, a prescription for the treatment of nuisance parameters has to be chosen because scanning the whole parameter space in the presence of more than a few 
+parameters is computationally too intensive. 
+In this case the procedure described by the ATLAS and CMS Higgs combination group~\cite{Higgs-Comb} is adopted.
+For each point of the space of the relevant parameters, the nuisance parameters 
+are fixed to their best value estimated by the mean of a maximum likelihood fit to the data with the value of \BRof\Bdmumu fixed and all nuisance 
+parameters profiled with Gaussian penalties.
+Sampling distributions are constructed for each tested point of the parameter of interest    
+by generating simulated experiments and performing maximum likelihood fits  in which the Gaussian mean values of the external constraints on the nuisance parameters
+are randomised around the best-fit values for the nuisance parameters used to generate the simulated experiments.
+The sampling distribution is constructed from the distribution of the negative log-likelihood ratio evaluated on the simulated experiments by performing one likelihood fit
+in which the value of \BRof\Bdmumu is free to float and another with the \BRof\Bdmumu fixed to the tested point value. This sampling distribution is then converted to a confidence 
+level by evaluating the fraction
+of simulated experiments entries with a value for the negative log-likelihood ratio greater than or equal to the value observed in the data for each tested point. The results of this
+procedure are shown in Extended Data Fig.~\ref{fig:fc_results_lhcb}. 
+

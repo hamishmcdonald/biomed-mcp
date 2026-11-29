@@ -1,0 +1,55 @@
+
+\input{executive_summary}
+\input{introduction_reorg}
+\input{results}
+\input{discussion}
+%\input{methods_small}
+
+%\begin{comment}
+\renewcommand\refname{\bf\normalsize References}
+\bibliographystyle{LHCb}
+% The following line solves the problem with mciteplus
+% The citations made *after* the bibliography should be also in the following line
+% They need to be ordered
+\nocite{Giles:1984yg,Avery:1987cv,Avery:1989qi,Ammar:1993ez,Bergfeld:2000ui} %CLEO
+\nocite{Albrecht:1987rj} %ARGUS
+\nocite{Albajar:1988iq,Albajar:1991ct} %UA1
+\nocite{Abe:1996et,Abe:1998ah,Acosta:2004xj,Abulencia:2005pw,Aaltonen:2011fi,Aaltonen:2013as} %CDF
+\nocite{Acciarri:1996us} %L3
+\nocite{Abbott:1998hc,Abazov:2004dj,Abazov:2007iy,Abazov:2010fs,Abazov:2013wjb} %D0
+\nocite{Chang:2003yy} %Belle
+\nocite{Aubert:2004gm,Aubert:2007hb} %Babar
+\nocite{Aaij:2011rja,Aaij:2012ac,LHCb:2011ac,Aaij:2012nna,Aaij:2013aka} %LHCb
+\nocite{Chatrchyan:2011kr,Chatrchyan:2012rga,Chatrchyan:2013bka} %CMS
+\nocite{Aad:2012pn} %,TheATLAScollaboration:2013} %ATLAS
+\nocite{LHCb-CONF-2013-011,DeBruyn:2012wk,Khodjamirian:2011jp,LHCB-PAPER-2014-003,Higgs-Comb}
+
+\makeatletter
+\renewcommand\@biblabel[1]{#1.}
+\begin{comment}
+\bibliography{main}
+\end{comment}
+%
+%ref1 contains the first 30 citations used in the Letter.
+\input{ref1}
+%
+\input{end_notes}
+\clearpage
+%
+\input{methods_extended}
+%
+%ref2 contains the rest of the citations.
+% add \setcounter{enumiv}{30}%
+% to make the numbering start at 30
+\input{ref2}
+\clearpage
+%
+%author lists
+\input{CMS_AL.tex}
+\input{LHCb_AL.tex}
+\clearpage
+%
+\input{extended_data}
+\clearpage
+
+

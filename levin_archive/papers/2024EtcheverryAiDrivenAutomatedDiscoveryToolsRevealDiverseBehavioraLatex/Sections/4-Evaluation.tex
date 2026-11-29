@@ -1,0 +1,239 @@
+%-------------------------------------------------------------------------------
+\section{\textsc{Vul4C}: Benchmark Dataset for Repairing C/C++ Vulnerabilities}
+\label{sec:benchmark dataset}
+
+%-------------------------------------------------------------------------------
+\input{Tables/Table_2_Description_of_Evaluation_Dataset}
+
+
+An AVR benchmark should provide (i) 
+real-world vulnerabilities and their patches and (ii) at least one vulnerability trigger for each vulnerability and the corresponding test reports. Table \ref{tab: Comparison of our evaluation dataset with existing vulnerability datasets} summarizes existing C/C++ vulnerability datasets, including: 
+(i) two synthetic datasets \cite{okun2013report, pinconschi2021comparative};
+(ii) six datasets \cite{bhandari2021cvefixes, fan2020ac, nikitopoulos21crossvul, chen23diversevul, ni24megavul, wang24reposvul} that lack exploits, making them useful for model training but not for evaluating semantics-based patch generation methods;
+(iii) two datasets \cite{gao2021extractfix, shen2021vulnloc} that cover a very small number, and few types, of vulnerabilities; 
+(iv) one dataset, LinuxFlaw \cite{mu2018linuxflaw}, that contains 105 patches and five distinct exploit trigger methods, but four of them are not suitable for evaluating AVR
+because AVR often leverages fuzzing for patch generation 
+\cite{zhang2022vulnfix}.
+All these datasets, except CB-REPAIR \cite{pinconschi2021comparative}, do not include test cases. 
+This highlights the need of benchmark and prompts us to construct one, dubbed \textsc{Vul4C}, via the following four steps.
+
+\noindent{\bf Step 1: Collecting vulnerabilities}. We collect existing datasets \cite{gao2021extractfix, shen2021vulnloc, shariffdeen2020patchweave, mu2018linuxflaw}, including their associated exploits. Since Senx \cite{huang2019senx} does not release any dataset, we re-collect the dataset as described in \cite{huang2019senx}. 
+To accommodate vulnerabilities that do not belong to the datasets \cite{gao2021extractfix, shen2021vulnloc, shariffdeen2020patchweave, mu2018linuxflaw}, we crawl online blogs 
+\cite{Asarubbo}.
+Moreover, we accommodate small programs (i.e., smaller than 5K lines of code), which are just as important as large programs but are excluded from the existing datasets mentioned above, by searching vulnerabilities from the NVD spanning between 2010 and 2023. This leads to the identification of seven vulnerabilities with exploits.
+We remove redundant vulnerabilities according to their CVE IDs, leading to 239 unique vulnerabilities in total.
+
+
+\noindent{\bf Step 2: Collecting patches}.
+For the 239 vulnerabilities mentioned above, we collect their patches via their reference links described in the NVD. If a reference link is missing or invalid, the vulnerability is eliminated.
+In total, we eliminate 61 vulnerabilities, leading to 178 vulnerabilities.
+
+\noindent{\bf Step 3: Testing vulnerability exploitability}. Given the 178 vulnerabilities, we (re-)build the vulnerable programs to which they belong. We use the associated exploits to assure that the vulnerabilities can be exploited by leveraging sanitizers
+to generate error reports on whether an exploitation is successful or not \cite{zhang2022vulnfix,gao2021extractfix, song2019soksanitizing}.
+Examples of sanitizers include AddressSanitizer (ASAN) \cite{serebryany2012addresssanitizer}, UBSAN \cite{clang-ubsan}, and Low-fat Pointer \cite{duck2016heap, duck2017stack}.
+If a vulnerability is not successfully exploited, then it is eliminated. This leads to the elimination of 34 vulnerabilities, resulting in a benchmark of 144 vulnerabilities, which correspond to 19 CWE types and 23 software products (cf. Appendix \ref{appendix: Details of Benchmark} for details). 
+
+\noindent{\bf Step 4: Collecting test cases}.
+To collect test cases for the 23 software products, we use their built-in test modules, which contain test scripts and test inputs. We execute these test modules 
+to ensure that the associated test cases are valid.
+In total, we are able to collect test cases for 11 software product, as the other 12 software products do not have any test module in their repository or their test cases fail.
+
+
+\section{Evaluation of AVR Tools}
+\label{section: evaluation}
+
+
+\subsection{Experiment Design}
+\label{section: exp design}
+
+\noindent{\bf Collecting AVR tools}. 
+It is known to be difficult to evaluate AVR tools via real-world vulnerabilities \cite{pinconschi2021comparative, li2025sok}. This is reaffirmed with the fact that we are only able to evaluate nine out of the 37 AVR tools collected by this study (cf. Appendix \ref{Appendix: Applicability of AVR Tools}). 
+
+For C/C++ programs, we evaluate seven AVR tools recently published in top-tier conferences or journals for repairing vulnerabilities: 
+VRepair \cite{chen2023vrepair}, 
+VulRepair \cite{fu2022vulrepair}, 
+VQM \cite{fu2024vqm}, VulMaster \cite{zhou2024vulmaster}, 
+Senx \cite{huang2019senx}, ExtractFix \cite{gao2021extractfix}, and 
+VulnFix \cite{zhang2022vulnfix}. 
+Among them, Senx \cite{huang2019senx} is not open-source but we obtain its binary from the authors; VulMaster \cite{zhou2024vulmaster} is open-source but missing the data preprocessing code in the public repository, which we obtain from the authors (but only for C/C++).
+
+For AVR tools geared towards Java programs, we consider two tools, Seader \cite{zhang2022Seader} and SeqTrans \cite{chi2023seqtrans}, but not VulMaster \cite{zhou2024vulmaster} because we could not obtain its data preprocessing code from the authors. 
+
+\input{Tables/Table_new_Number_of_Evaluable_Vulnerabilities_for_AVR_Tools}
+\noindent{\bf Benchmarks}.
+We use \textsc{Vul4C} to evaluate the seven AVR tools and the third-party  \textsc{Vul4J} \cite{bui2022vul4j} to evaluate the two AVR tools.
+Table \ref{tab: Number of Evaluable Vulnerabilities for AVR Tools} summarizes the number of vulnerabilities that are suitable for evaluating the nine AVR tools. The four learning-based AVR tools  \cite{chen2023vrepair, fu2022vulrepair, fu2024vqm, zhou2024vulmaster} evaluated by \textsc{Vul4C} can only repair single-file vulnerabilities, leading to 81 vulnerabilities in each case. VulnFix\cite{zhang2022vulnfix} can only repair vulnerabilities with UBSAN or ASAN sanitizers, leading to 135 vulnerabilities. Both ExtractFix\cite{gao2021extractfix} and Senx\cite{huang2019senx} rely on specific compiler versions and can only repair certain vulnerability types, leading to 69 and 85 vulnerabilities, respectively.
+For the two AVR tools geared towards Java programs, Seader\cite{zhang2022Seader} is evaluated by all the 68 compilable vulnerabilities in {\sc Vul4J}, while SeqTrans\cite{chi2023seqtrans} can only fix vulnerabilities requiring single-line modifications (leading to 15 vulnerabilities).
+
+
+\noindent{\bf Training for AVR tools}. 
+Among the seven AVR tools geared towards C/C++ programs, four\cite{chen2023vrepair, fu2022vulrepair, zhou2024vulmaster, fu2024vqm} belong to learning-based patch generation, 
+meaning that we need to train their models. For this purpose, we use the union of the Big-Vul dataset \cite{fan2020ac} and the CVEfixes \cite{bhandari2021cvefixes} dataset, removing the duplicates between them and the vulnerabilities that are already contained our benchmark \textsc{Vul4C}. We use 80\% of the resulting dataset for training and 20\% for validation.
+Among the two AVR tools\cite{zhang2022Seader, chi2023seqtrans} geared towards Java programs,  one\cite{chi2023seqtrans} belongs to learning-based patch generation, for which we use the model
+provided by its authors.
+
+\noindent{\bf Experiments design}.
+We conduct experiments for three purposes.
+The first purpose is to evaluate the automated vulnerability analysis step of AVR tools, geared towards C/C++ programs and Java programs alike. 
+For this purpose, we observe that it is difficult to quantify some characteristics (e.g., security properties). Thus, we focus on evaluating the accuracy of fix locations because they point out where a patch should be applied and thus are critical to the subsequent patch generation. 
+We also observe that only two (of the nine) AVR tools provide their own vulnerability analysis \cite{huang2019senx, gao2021extractfix}
+and that the non-modular design of Senx \cite{huang2019senx} makes it impossible to carve out its vulnerability analysis. Thus, we use a localization tool, VulnLoc \cite{shen2021vulnloc}, %as baseline 
+to 
+identify fix locations. 
+For each vulnerability, we set the maximum execution time as four hours to prevent them from running indefinitely, which is the default time used in \cite{shen2021vulnloc}. We use following metrics to evaluate the competency of the vulnerability analysis step.
+\begin{itemize}
+[leftmargin=.32cm,noitemsep,topsep=0pt]
+\item {\bf\em File-level accuracy}. 
+Let $x$ denote the number of test vulnerabilities for which an AVR tool correctly localizes the files that need to be fixed
+and $y$ the total number of test vulnerabilities that are used to evaluate the AVR tool.
+This metric is defined as $x/y \times 100\%$.
+
+\item {\bf\em Statement-level accuracy}. 
+Let $x$ denote the number of test vulnerabilities for which an AVR tool correctly localizes the fix locations 
+in terms of the lines of code (or statements) that need to be fixed
+and $y$ the total number of test vulnerabilities that are used to evaluate the AVR tool. This metric is defined as $x/y \times 100\%$.
+\end{itemize}
+
+The second purpose is to evaluate the automated patch generation step of AVR tools via a unified automated patch validation step.
+For learning-based patch generation methods \cite{chen2023vrepair, fu2022vulrepair, zhou2024vulmaster, fu2024vqm, chi2023seqtrans}, we set the beam size as 50, meaning that each AVR tool generates 50 candidate patches for each applicable vulnerability. 
+We set their maximum execution time as one hour for each vulnerability, as suggested in \cite{shariffdeen2021cpr, noller2022trust}. We use following metrics for evaluation.
+\begin{itemize}
+[leftmargin=.32cm,noitemsep,topsep=0pt]
+
+\item {\bf\em Patch restoration rate}. 
+Let $x$ denote the number of candidate patches that can be successfully applied to their respective test vulnerabilities (i.e., successfully modify the vulnerable code but does not guarantee that the modified code fixed the vulnerability)
+and $y$ the total number of candidate patches. This metric is defined as $x/y \times 100\%$.
+
+\item {\bf\em Patch compilation rate}.
+Let $x$ denote the number of candidate patches that can be successfully compiled 
+and $y$ the total number of candidate patches.
+This metric is defined as $x/y \times 100\%$.
+
+\item {\bf\em Test pass rate}.
+Let $x$ be the number of candidate patches that successfully pass triggering tests (via exploits) and functions tests (via test cases)
+and $y$ the total number of candidate patches.
+It is defined as $x/y \times 100\%$.
+
+\end{itemize}
+
+The third purpose is to manually evaluate the validity of plausible patches that passed the automated patch validation step of AVR.
+This is important because a plausible patch that passes automated patch validation still can fail to fix a vulnerability.
+For this purpose, we compare an plausible patch with the human-crafted patch in question.
+This allows us to
+consider semantically equivalent patches. Specifically, we use following metrics.
+\begin{itemize}
+[leftmargin=.32cm,noitemsep,topsep=0pt]
+\item {\bf\em Consistency rate}. Let $x$ denote the number of test vulnerabilities for which an AVR tool generates at least one candidate patch that is the same as
+the human-crafted ground-truth patch 
+and $y$ the total number of test vulnerabilities. It is defined as $x/y \times 100\%$.
+
+\item {\bf\em Success rate}. 
+Let $x$ denote the number of test vulnerabilities for which an AVR tool generates at least one candidate patch that is the same or semantically equivalent
+to the human-crafted ground-truth patch
+and $y$ the total number of test vulnerabilities that are used to evaluate the AVR tool. This metric is defined as $x/y \times 100\%$.
+\end{itemize}
+This involvement of domain experts (i.e., co-authors of the present paper) is a common practice in APR and AVR research, as shown in (e.g.) \cite{yin2024thinkrepair, yang2023tsbport, zhang2022vulnfix}. As elaborated in the ``Ethics Considerations'' below, there are no ethical concerns, nor IRB is required.
+
+\noindent{\bf Experimental platform and parameters}. 
+Our experiments are conducted on a computer with four 16-core 2.90GHz Intel(R) Xeon(R) Gold 6226R CPUs, 256 GB RAM, and two NVIDIA RTX A6000 GPUs. 
+
+
+\subsection{Experimental Results for AVR Tools Geared Towards C/C++ Programs}
+
+\input{Tables/Table_3_Localization_Capabilities}
+
+
+\subsubsection{Evaluating Vulnerability Analysis (Localization)}
+\label{sec: evaluating localiztion}
+
+Table \ref{tab: results of localization competency} summarizes the vulnerability analysis (localization) results of  ExtractFix\cite{gao2021extractfix} and VulnLoc\cite{shen2021vulnloc}
+where we use the top-$k$ ($k=1,3,5$) locations in the sorted fix locations returned by VulnLoc. We observe that the total number of fix locations returned by
+ExtractFix
+is much smaller than 144 (i.e., the number of vulnerabilities in our benchmark dataset). This discrepancy is incurred by the fact that it is only applicable to some vulnerability types or may not produce results at all. 
+Experimental results show that ExtractFix and VulnLoc, both leveraging dynamic analysis techniques to trigger vulnerabilities, achieve a high file-level accuracy (68.4\% for ExtractFix and 59.3\% for VulnLoc) in localizing fix locations. However, their statement-level accuracy remains low, indicating that these tools can effectively identify the files that require modification for patching purposes, but they struggle to precisely pinpoint the exact statements that need to be fixed.
+
+
+Nevertheless, ExtractFix exhibits a higher statement-level accuracy (31.6\%) than VulnLoc, despite being limited to memory-related vulnerabilities. This relatively high precision can be attributed to ExtractFix's use of symbolic execution, which incorporates program semantics into its analysis. In contrast, VulnLoc relies on statistical methods and fuzzing-generated test cases, making its results dependent on the quality of the test cases; this explains its low effectiveness. Neither of these two tools provide explanations for the failed analyses (i.e., why they mistakenly identify the claimed fix locations).
+This lack of explainability hinders failure analysis.
+
+\begin{observation}
+Existing vulnerability analysis methods cannot accurately localize vulnerabilities to statement(s). 
+\end{observation}
+
+
+% ------------------------------------------------------------------------------------
+
+
+\subsubsection{Evaluating Patch Generation Capabilities}
+
+Table \ref{tab: Evaluation results of passing rate during patch validation} summarizes the number of patches, which are generated by 7 AVR tools and 2 APR tools,
+that pass the automated patch validation. 
+We observe that the semantics-based patch generator VulnFix \cite{zhang2022vulnfix} outperforms the others with a 96.0\% test pass rate, perhaps because its goal is to find a patch invariant to show that an exploit is thwarted. As a result, this approach, and thus VulnFix, generates candidate patches by finding solutions that satisfy the relevant constraints by, for instance, adding conditional checks to prevent a vulnerability from being triggered. Semantics-based patch generation methods \cite{gao2021extractfix, huang2019senx} outperform learning-based patch generation methods \cite{chen2023vrepair, fu2022vulrepair, fu2024vqm, zhou2024vulmaster} in all three metrics.
+
+\input{Tables/Table_4_Validation_Results_for_C}
+
+\begin{observation}
+AVR tools leveraging semantics-based patch generation methods demonstrate superior effectiveness in generating high-quality patches when
+compared with the AVR tools leveraging learning-based patch generation methods.
+\end{observation}
+
+Table \ref{tab: Evaluation results of the generation competency} summarizes the results with the 7
+applicable AVR tools while deferring (i) the detailed results with respect to different vulnerability types, edit types, and each vulnerability in \textsc{Vul4C},
+and (ii) an example for explaining semantic equivalence, to Appendix \ref{sec:extra evaluation}. Analysis will be provided below.
+
+\input{Tables/Table_5_Patch_Generation_Capabilities_for_C}
+
+\input{Tables/Table_6_Failure_for_Semantics}
+
+To understand why the plausible patches  fail, we manually analyze them and summarize the reasons in Tables \ref{tab: Failure for semantics-based patch generation methods} and \ref{tab: Failure reasons for learning-based patch generation methods}. 
+Specifically, for semantics-based patch generation methods\cite{zhang2022vulnfix, gao2021extractfix, huang2019senx}, the resulting plausible patches fail due to the following reasons.  
+
+First, they fail because of the analysis technique they use. 
+For instance, VulnFix \cite{zhang2022vulnfix}, which relies on inferring patch invariants via snapshot fuzzing, fails for the two main reasons: (i) fuzzing-related errors, including missing necessary resources (18 cases) or not being able to generate candidate patch invariants (39 cases) in the course of snapshot fuzzing; (ii) failure in reducing the candidate patch invariants to a single invariant (20 cases), as shown in the example of Listing \ref{Appendix: CVE-2017-15021}. 
+Senx \cite{huang2019senx} fails because of incorrect parsing of pointer variables, as shown in the examples in Appendix \ref{Appendix: CVE-2016-9387}.
+ExtractFix \cite{gao2021extractfix} fails because of incorrect use of array variables, as shown in the examples in Appendix \ref{Appendix: CVE-2017-7598}. 
+When applying them to our benchmark, they fail to generate candidate patches or the patched program cannot be compiled successfully, which are the main reason of failure.
+
+\begin{observation}
+The limited effectiveness of semantics-based patch generation tools primarily stems from their limited scalability. 
+\end{observation}
+
+\input{Listing/Listing_1_Help_Developer}
+
+Second, all these methods suffer from the patch overfitting problem. More specifically, they generate if-condition patches, which render vulnerability-triggering locations unreachable and thus lead to plausible but invalid patches. 
+Still, the plausible but invalid patches may alleviate the repairing burdens on developers because they can serve as a temporary mitigation to prevent vulnerability exploitation while developers only need to make minor adjustments on this basis to obtain valid patches.
+To see this, we consider Listings \ref{example_developer} and \ref{plausible_patch_vulnfix_1}. For CVE-2017-6838, the human-crafted patch checks the size of buffer allocation via function \texttt{multiplyCheckOverflow}, then limits the allocation of \texttt{buffer} in 65536/2 = 32678 to make the program run correctly while VulnFix\cite{zhang2022vulnfix} generates a plausible patch. Its conditions are equivalent to the human-crafted patch, but VulnFix chooses to end the program with exit code \texttt{1}. Thus, a developer can still get the correct conditions from the plausible patches. 
+
+
+\begin{observation}
+The plausible patches generated by semantics-based patch generation methods can serve as a temporary mitigation to prevent vulnerability exploitation, and developers can obtain valid patches with only minor modifications.
+\end{observation}
+
+
+\input{Tables/Table_7_Cause_of_Failure_for_Learning_Based_C}
+
+AVR tools leveraging learning-based patch generation methods\cite{chen2023vrepair, fu2022vulrepair} exhibit failures at various validation stages (e.g., patch placement and patch compilation, as shown in Table \ref{tab: Evaluation results of passing rate during patch validation}). 
+To understand the causes of these patch generation failures, we analyze the 4,050 candidate patches (i.e., 81 vulnerabilities $\times$ 50 candidate patches for each vulnerability) generated in our experiments. 
+Since \cite{fu2022vulrepair, chen2023vrepair, fu2024vqm, zhou2024vulmaster} do not follow the AVR workflow we propose (missing validation process), their original evaluation is based on comparing code sequence equivalence, which is inherent to their data preprocessing pipelines. When placing their generated patches (i.e., code fragments) back into the vulnerable code, issues may arise. This is the main reason for their failure. Note that all the four tools employ the three tokens to mark contexts of the patch designed by VRepair\cite{chen2023vrepair}. If the first three tokens are predicted by models incorrectly, the patch can not be placed (i.e, error in generating context tokens). Even with correct context, mismatches may still cause patch placement failures (i.e., error in matching context) due to the error patch placement strategy designed by VRepair\cite{chen2023vrepair}. The model may also introduce other issues, such as generating syntactically incorrect sequences or producing unknown tokens. We show 4 examples accounting for those 4 reasons in Appendix \ref{Appendix: CVE-2020-26208} to \ref{Appendix: CVE-2016-9828}. So the code sequence they generate may not actually fix the vulnerabilities, even though it is the same as the ground truth they process. 
+% While APR tools \cite{huang2025ntr, chen2021sequencer} are consistently tested on common benchmarks Defects4J \cite{Just2014Defects4J} that assess complete patch deployment (placement, compilation, and testing), they have a 100\% patch restoration rate. 
+This incomplete assessment and evaluation framework may stem from the lack of an evaluation benchmark.
+
+\begin{observation}
+AVR tools leveraging learning-based patch generation methods lack rigorous evaluation methodologies. The processed token sequences fail to accurately reflect their actual repair effectiveness due to the absence of comprehensive benchmarking in the AVR field.
+\end{observation}
+
+
+
+\subsection{Experimental Results for AVR Tools Geared Towards Java Programs}
+
+
+Table \ref{tab: Evaluation results of the generation competency for java} summarizes the experimental results. We observe that the two AVR tools for Java programs also perform poorly, which can be understood as follows. 
+First, 
+the poor performance of template-based patch generation methods can be attributed to the diversity of templates and their narrow scope of applicability. Even though Seader \cite{zhang2022Seader} performs well in addressing cryptography-related API misuses, it performs poorly when dealing with other types of vulnerabilities. Second, learning-based patch generation methods \cite{chi2023seqtrans} usually generate syntactically incorrect, and thus useless patches (e.g., presence of undefined macro and variables).
+
+\begin{observation}
+Current AVR tools for Java are incompetent.
+\end{observation}
+
+
+\input{Tables/Table_8_Java_Results}

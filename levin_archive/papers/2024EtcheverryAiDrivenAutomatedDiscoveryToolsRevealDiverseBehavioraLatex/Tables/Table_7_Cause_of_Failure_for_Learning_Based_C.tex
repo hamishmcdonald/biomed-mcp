@@ -1,0 +1,16 @@
+\begin{table*}[!htbp]
+    \centering
+    \caption{Statistics of the causes of failures for learning-based patch generation methods
+    }
+    \footnotesize
+    \label{tab: Failure reasons for learning-based patch generation methods}
+    \begin{tabular}{|l|c|c|c|c|}
+        \hline
+        {\bf Cause of failures}                & {\bf VulRepair \cite{fu2022vulrepair}} & {\bf VRepair \cite{chen2023vrepair}} & {\bf VQM \cite{fu2024vqm} } & {\bf VulMaster \cite{zhou2024vulmaster} } \\ \hline
+        Error in generating context tokens	   &81.78\% (3312/4050)	    &91.53\% (3707/4050) &75.28\%(3049/4050) &62.91\%(2548/4050) \\ \hline
+        Error in matching context	           &6.12\% (248/4050)	    &0.00\% (0/4050)     &3.90\%(158/4050)   &8.49\%(344/4050) \\ \hline
+        Syntax error	                       &8.89\% (360/4050)	    &3.48\% (141/4050)   &8.05\%(326/4050)   &13.31\%(539/4050)	 \\ \hline
+        Unknown tokens	                       &0.00\% (0/4050)	        &1.21\% (49/4050)    &0.00\% (0/4050)    &0.00\% (0/4050)   \\ \hline
+        Other reasons	                       &3.21\% (130/4050)	    &3.98\% (161/4050)	 &12.77\%(517/4050)  &15.23\%(617/4050)   \\ \hline
+    \end{tabular}
+\end{table*}

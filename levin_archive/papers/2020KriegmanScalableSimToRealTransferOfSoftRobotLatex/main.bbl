@@ -1,0 +1,245 @@
+\begin{thebibliography}{30}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Akkaya et~al.(2019)Akkaya, Andrychowicz, Chociej, Litwin, McGrew,
+  Petron, Paino, Plappert, Powell, Ribas, et~al.]{akkaya2019solving}
+Ilge Akkaya, Marcin Andrychowicz, Maciek Chociej, Mateusz Litwin, Bob McGrew,
+  Arthur Petron, Alex Paino, Matthias Plappert, Glenn Powell, Raphael Ribas,
+  et~al.
+\newblock Solving rubik's cube with a robot hand.
+\newblock \emph{arXiv preprint}, 2019.
+\newblock URL \url{https://arxiv.org/abs/1910.07113}.
+
+\bibitem[Bongard et~al.(2006)Bongard, Zykov, and Lipson]{bongard2006resilient}
+Josh Bongard, Victor Zykov, and Hod Lipson.
+\newblock Resilient machines through continuous self-modeling.
+\newblock \emph{Science}, 314\penalty0 (5802):\penalty0 1118--1121, 2006.
+\newblock URL \url{https://doi.org/10.1126/science.1133687}.
+
+\bibitem[Caluwaerts et~al.(2014)Caluwaerts, Despraz, I{\c{s}}{\c{c}}en,
+  Sabelhaus, Bruce, Schrauwen, and SunSpiral]{caluwaerts2014design}
+Ken Caluwaerts, J{\'e}r{\'e}mie Despraz, At{\i}l I{\c{s}}{\c{c}}en, Andrew~P
+  Sabelhaus, Jonathan Bruce, Benjamin Schrauwen, and Vytas SunSpiral.
+\newblock Design and control of compliant tensegrity robots through simulation
+  and hardware validation.
+\newblock \emph{Journal of the royal society interface}, 11\penalty0
+  (98):\penalty0 20140520, 2014.
+\newblock URL \url{https://doi.org/10.1098/rsif.2014.0520}.
+
+\bibitem[Cellucci et~al.(2017)Cellucci, MacCurdy, Lipson, and
+  Risi]{cellucci20171d}
+Daniel Cellucci, Robert MacCurdy, Hod Lipson, and Sebastian Risi.
+\newblock 1d printing of recyclable robots.
+\newblock \emph{IEEE Robotics and Automation Letters}, 2\penalty0 (4):\penalty0
+  1964--1971, 2017.
+\newblock URL \url{https://doi.org/10.1109/LRA.2017.2716418}.
+
+\bibitem[Cully et~al.(2015)Cully, Clune, Tarapore, and Mouret]{cully2015robots}
+Antoine Cully, Jeff Clune, Danesh Tarapore, and Jean-Baptiste Mouret.
+\newblock Robots that can adapt like animals.
+\newblock \emph{Nature}, 521:\penalty0 503--507, 2015.
+\newblock URL \url{https://doi.org/10.1038/nature14422}.
+
+\bibitem[Golemo et~al.(2018)Golemo, Taiga, Courville, and
+  Oudeyer]{pmlr-v87-golemo18a}
+Florian Golemo, Adrien~Ali Taiga, Aaron Courville, and Pierre-Yves Oudeyer.
+\newblock Sim-to-real transfer with neural-augmented robot simulation.
+\newblock In \emph{Proceedings of The 2nd Conference on Robot Learning},
+  volume~87 of \emph{Proceedings of Machine Learning Research}, pages 817--828.
+  PMLR, 2018.
+\newblock URL \url{http://proceedings.mlr.press/v87/golemo18a.html}.
+
+\bibitem[Harvey et~al.(1997)Harvey, Husbands, Cliff, Thompson, and
+  Jakobi]{HARVEY1997205}
+I.~Harvey, P.~Husbands, D.~Cliff, A.~Thompson, and N.~Jakobi.
+\newblock Evolutionary robotics: the sussex approach.
+\newblock \emph{Robotics and Autonomous Systems}, 20\penalty0 (2):\penalty0 205
+  -- 224, 1997.
+\newblock ISSN 0921-8890.
+\newblock URL \url{https://doi.org/10.1016/S0921-8890(96)00067-X}.
+
+\bibitem[Hiller and Lipson(2011)]{hiller2011automatic}
+Jonathan Hiller and Hod Lipson.
+\newblock Automatic design and manufacture of soft robots.
+\newblock \emph{IEEE Transactions on Robotics}, 28\penalty0 (2):\penalty0
+  457--466, 2011.
+\newblock URL \url{https://doi.org/10.1109/TRO.2011.2172702}.
+
+\bibitem[Hiller and Lipson(2014)]{hiller2014dynamic}
+Jonathan Hiller and Hod Lipson.
+\newblock Dynamic simulation of soft multimaterial 3{D}-printed objects.
+\newblock \emph{Soft Robotics}, 1\penalty0 (1):\penalty0 88--101, 2014.
+\newblock URL \url{https://doi.org/10.1089/soro.2013.0010}.
+
+\bibitem[Holden et~al.(2019)Holden, Duong, Datta, and
+  Nowrouzezahrai]{holden2019subspace}
+Daniel Holden, Bang~Chi Duong, Sayantan Datta, and Derek Nowrouzezahrai.
+\newblock Subspace neural physics: fast data-driven interactive simulation.
+\newblock In \emph{Proceedings of the 18th annual ACM SIGGRAPH/Eurographics
+  Symposium on Computer Animation}, page~6. ACM, 2019.
+\newblock URL \url{https://doi.org/10.1145/3309486.3340245}.
+
+\bibitem[Hwangbo et~al.(2019)Hwangbo, Lee, Dosovitskiy, Bellicoso, Tsounis,
+  Koltun, and Hutter]{hwangbo2019learning}
+Jemin Hwangbo, Joonho Lee, Alexey Dosovitskiy, Dario Bellicoso, Vassilios
+  Tsounis, Vladlen Koltun, and Marco Hutter.
+\newblock Learning agile and dynamic motor skills for legged robots.
+\newblock \emph{Science Robotics}, 4\penalty0 (26), 2019.
+\newblock URL \url{https://doi.org/10.1126/scirobotics.aau5872}.
+
+\bibitem[Jakobi et~al.(1995)Jakobi, Husbands, and Harvey]{jakobi1995noise}
+Nick Jakobi, Phil Husbands, and Inman Harvey.
+\newblock Noise and the reality gap: The use of simulation in evolutionary
+  robotics.
+\newblock In \emph{European Conference on Artificial Life}, pages 704--720.
+  Springer, 1995.
+\newblock URL \url{https://doi.org/10.1007/3-540-59496-5_337}.
+
+\bibitem[Koos et~al.(2012)Koos, Mouret, and Doncieux]{koos2012transferability}
+Sylvain Koos, Jean-Baptiste Mouret, and St{\'e}phane Doncieux.
+\newblock The transferability approach: Crossing the reality gap in
+  evolutionary robotics.
+\newblock \emph{IEEE Transactions on Evolutionary Computation}, 17\penalty0
+  (1):\penalty0 122--145, 2012.
+\newblock URL \url{https://doi.org/10.1109/TEVC.2012.2185849}.
+
+\bibitem[Kriegman et~al.(2019)Kriegman, Walker, Shah, Levin, Kramer-Bottiglio,
+  and Bongard]{kriegman2019automated}
+Sam Kriegman, Stephanie Walker, Dylan Shah, Michael Levin, Rebecca
+  Kramer-Bottiglio, and Josh Bongard.
+\newblock Automated shapeshifting for function recovery in damaged robots.
+\newblock In \emph{Proceedings of Robotics: Science and Systems}, 2019.
+\newblock URL \url{http://www.roboticsproceedings.org/rss15/p28.html}.
+
+\bibitem[Kwiatkowski and Lipson(2019)]{kwiatkowski2019task}
+Robert Kwiatkowski and Hod Lipson.
+\newblock Task-agnostic self-modeling machines.
+\newblock \emph{Science Robotics}, 4\penalty0 (26), 2019.
+\newblock URL \url{http://doi.org/10.1126/scirobotics.aau9354}.
+
+\bibitem[Levin(2013)]{levin2013reprogramming}
+Michael Levin.
+\newblock Reprogramming cells and tissue patterning via bioelectrical pathways:
+  molecular mechanisms and biomedical opportunities.
+\newblock \emph{Wiley Interdisciplinary Reviews: Systems Biology and Medicine},
+  5\penalty0 (6):\penalty0 657--676, 2013.
+\newblock URL \url{https://doi.org/10.1002/wsbm.1236}.
+
+\bibitem[Lipson and Pollack(2000)]{lipson2000automatic}
+Hod Lipson and Jordan~B Pollack.
+\newblock Automatic design and manufacture of robotic lifeforms.
+\newblock \emph{Nature}, 406\penalty0 (6799):\penalty0 974, 2000.
+\newblock URL \url{https://doi.org/10.1038/35023115}.
+
+\bibitem[Macklin et~al.(2019)Macklin, Erleben, M{\"u}ller, Chentanez, Jeschke,
+  and Makoviychuk]{macklin2019non}
+Miles Macklin, Kenny Erleben, Matthias M{\"u}ller, Nuttapong Chentanez, Stefan
+  Jeschke, and Viktor Makoviychuk.
+\newblock Non-smooth newton methods for deformable multi-body dynamics.
+\newblock \emph{ACM Transactions on Graphics (TOG)}, 38\penalty0 (5):\penalty0
+  140, 2019.
+\newblock URL \url{https://doi.org/10.1145/3338695}.
+
+\bibitem[Majidi et~al.(2013)Majidi, Shepherd, Kramer, Whitesides, and
+  Wood]{majidi2013influence}
+Carmel Majidi, Robert~F Shepherd, Rebecca~K Kramer, George~M Whitesides, and
+  Robert~J Wood.
+\newblock Influence of surface traction on soft robot undulation.
+\newblock \emph{The International Journal of Robotics Research}, 32\penalty0
+  (13):\penalty0 1577--1584, 2013.
+\newblock URL \url{https://doi.org/10.1177/0278364913498432}.
+
+\bibitem[Matas et~al.(2018)Matas, James, and Davison]{matas2018sim}
+Jan Matas, Stephen James, and Andrew~J Davison.
+\newblock Sim-to-real reinforcement learning for deformable object
+  manipulation.
+\newblock In \emph{Proceedings of The 2nd Conference on Robot Learning},
+  volume~87 of \emph{Proceedings of Machine Learning Research}, pages 734--743.
+  PMLR, 2018.
+\newblock URL \url{http://proceedings.mlr.press/v87/matas18a.html}.
+
+\bibitem[Miglino et~al.(1994)Miglino, Nafasi, and Taylor]{Miglino1994Selection}
+Orazio Miglino, Kourosh Nafasi, and Charles~E. Taylor.
+\newblock Selection for wandering behavior in a small robot.
+\newblock \emph{Artificial Life}, 2\penalty0 (1):\penalty0 101--116, 1994.
+\newblock URL \url{https://doi.org/10.1162/artl.1994.2.1.101}.
+
+\bibitem[Moeckel et~al.(2013)Moeckel, Perov, Nguyen, Vespignani, Bonardi,
+  Pouya, Sproewitz, van~den Kieboom, Wilhelm, and Ijspeert]{moeckel2013gait}
+Rico Moeckel, Yura~N Perov, Anh~The Nguyen, Massimo Vespignani, St{\'e}phane
+  Bonardi, Soha Pouya, Alexander Sproewitz, Jesse van~den Kieboom,
+  Fr{\'e}d{\'e}ric Wilhelm, and Auke~Jan Ijspeert.
+\newblock Gait optimization for roombots modular robots—matching simulation
+  and reality.
+\newblock In \emph{The IEEE/RSJ International Conference on Intelligent Robots
+  and Systems (IROS)}, pages 3265--3272, 2013.
+\newblock URL \url{https://doi.org/10.1109/IROS.2013.6696820}.
+
+\bibitem[Nachum et~al.(2019)Nachum, Ahn, Ponte, Gu, and Kumar]{nachum2019multi}
+Ofir Nachum, Michael Ahn, Hugo Ponte, Shixiang Gu, and Vikash Kumar.
+\newblock Multi-agent manipulation via locomotion using hierarchical sim2real.
+\newblock In \emph{Proceedings of The 3rd Conference on Robot Learning}, 2019.
+\newblock URL \url{https://arxiv.org/abs/1908.05224}.
+
+\bibitem[Peng et~al.(2018)Peng, Andrychowicz, Zaremba, and Abbeel]{peng2018sim}
+Xue~Bin Peng, Marcin Andrychowicz, Wojciech Zaremba, and Pieter Abbeel.
+\newblock Sim-to-real transfer of robotic control with dynamics randomization.
+\newblock In \emph{The IEEE International Conference on Robotics and Automation
+  (ICRA)}, 2018.
+\newblock URL \url{https://doi.org/10.1109/ICRA.2018.8460528}.
+
+\bibitem[Pinto et~al.(2018)Pinto, Andrychowicz, Welinder, Zaremba, and
+  Abbeel]{Pinto-RSS-18}
+Lerrel Pinto, Marcin Andrychowicz, Peter Welinder, Wojciech Zaremba, and Pieter
+  Abbeel.
+\newblock Asymmetric actor critic for image-based robot learning.
+\newblock In \emph{Proceedings of Robotics: Science and Systems}, 2018.
+\newblock URL \url{https://doi.org/10.15607/RSS.2018.XIV.008}.
+
+\bibitem[Rosser et~al.(2019)Rosser, Kok, Chahl, and
+  Bongard]{rosser2019sim2real}
+Kent Rosser, Jia Kok, Javaan Chahl, and Josh Bongard.
+\newblock Sim2real transfer degrades non-monotonically with morphological
+  complexity for flapping wing design.
+\newblock \emph{arXiv preprint}, 2019.
+\newblock URL \url{https://arxiv.org/abs/1910.13790}.
+
+\bibitem[Rusu et~al.(2017)Rusu, Večerík, Rothörl, Heess, Pascanu, and
+  Hadsell]{rusu2017sim}
+Andrei~A. Rusu, Matej Večerík, Thomas Rothörl, Nicolas Heess, Razvan
+  Pascanu, and Raia Hadsell.
+\newblock Sim-to-real robot learning from pixels with progressive nets.
+\newblock In \emph{Proceedings of the 1st Annual Conference on Robot Learning},
+  volume~78 of \emph{Proceedings of Machine Learning Research}, pages 262--270.
+  PMLR, 2017.
+\newblock URL \url{http://proceedings.mlr.press/v78/rusu17a.html}.
+
+\bibitem[Tan et~al.(2018)Tan, Zhang, Coumans, Iscen, Bai, Hafner, Bohez, and
+  Vanhoucke]{tan2018sim}
+Jie Tan, Tingnan Zhang, Erwin Coumans, Atil Iscen, Yunfei Bai, Danijar Hafner,
+  Steven Bohez, and Vincent Vanhoucke.
+\newblock Sim-to-real: Learning agile locomotion for quadruped robots.
+\newblock In \emph{Proceedings of Robotics: Science and Systems}, 2018.
+\newblock URL \url{https://doi.org/10.15607/RSS.2018.XIV.010}.
+
+\bibitem[Tobin et~al.(2017)Tobin, Fong, Ray, Schneider, Zaremba, and
+  Abbeel]{tobin2017domain}
+Josh Tobin, Rachel Fong, Alex Ray, Jonas Schneider, Wojciech Zaremba, and
+  Pieter Abbeel.
+\newblock Domain randomization for transferring deep neural networks from
+  simulation to the real world.
+\newblock In \emph{The IEEE/RSJ International Conference on Intelligent Robots
+  and Systems (IROS)}, 2017.
+\newblock URL \url{https://doi.org/10.1109/IROS.2017.8202133}.
+
+\bibitem[Zykov et~al.(2007)Zykov, Chan, and Lipson]{zykov2007molecubes}
+Victor Zykov, Andrew Chan, and Hod Lipson.
+\newblock Molecubes: An open-source modular robotics kit.
+\newblock In \emph{IROS Self-Reconfigurable Robotics Workshop}, 2007.
+\newblock URL \url{http://molecubes.org}.
+
+\end{thebibliography}

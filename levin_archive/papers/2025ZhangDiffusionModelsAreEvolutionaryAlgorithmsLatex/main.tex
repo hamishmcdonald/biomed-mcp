@@ -1,0 +1,638 @@
+\documentclass{article} % For LaTeX2e
+
+% Uncomment the following line for the arXiv version
+% \newcommand{\arxiv}{}
+\newcommand{\final}{}
+
+% for highlighting
+\newcommand{\anot}[1]{\textcolor{red}{#1}}
+
+% Conditional command to show content only in the arXiv version
+\newcommand{\ifarxiv}[2]{\ifthenelse{\isundefined{\arxiv}}{#2}{#1}}
+\newcommand{\iffinal}[2]{\ifthenelse{\isundefined{\final}}{#2}{#1}}
+
+\ifdefined\arxiv
+    \usepackage{arxiv,times, natbib}
+\else
+    \usepackage{iclr,times} % For ICLR
+\fi
+
+\usepackage{amsmath,amsfonts,bm}
+
+% Optional math commands from https://github.com/goodfeli/dlbook_notation.
+\input{math_commands.tex}
+
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{graphicx}
+\usepackage{algpseudocode}
+\usepackage{algorithm}
+\usepackage{tablefootnote}
+\usepackage{color}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{tabularx}
+\usepackage{multirow}
+
+\def\vx{{\bm{x}}}
+\def\veps{{\bm{\epsilon}}}
+\def\mE{{\bm{E}}}
+\def\mX{{\bm{X}}}
+\def\mZ{{\bm{Z}}}
+\def\vz{{\bm{z}}}
+\def\vw{{\bm{w}}}
+\newcommand{\revise}[1]{{\textcolor{black}{#1}}}
+% Define ranking commands
+\newcommand{\rankone}[1]{\textbf{#1}}
+\newcommand{\ranktwo}[1]{\underline{\underline{#1}}}
+\newcommand{\rankthree}[1]{\underline{#1}}
+
+
+\title{Diffusion Models are Evolutionary Algorithms}
+
+% Authors must not appear in the submitted version. They should be hidden
+% as long as the \iclrfinalcopy macro remains commented out below.
+% Non-anonymous submissions will be rejected without review.
+
+\author{Yanbo Zhang$^{1*}$ \quad Benedikt Hartl$^{1,2*}$ \quad Hananel Hazan$^{1\dagger}$\thanks{Equal contributions. $^\dagger$ Author of correspondence: \texttt{Hananel@Hazan.org.il}} \quad Michael Levin$^{1,3}$\\
+$^1$ Allen Discovery Center at Tufts University, Medford, MA, 02155, USA\\
+$^2$ Institute for Theoretical Physics, TU Wien, Austria\\
+$^3$ Wyss Institute for Biologically Inspired Engineering at Harvard University,\\
+~~~Boston, MA, 02115, USA
+}
+
+% The \author macro works with any number of authors. There are two commands
+% used to separate the names and addresses of multiple authors: \And and \AND.
+%
+% Using \And between authors leaves it to \LaTeX{} to determine where to break
+% the lines. Using \AND forces a linebreak at that point. So, if \LaTeX{}
+% puts 3 of 4 authors names on the first line, and the last on the second
+% line, try using \AND instead of \And before the third author name.
+
+\newcommand{\fix}{\marginpar{FIX}}
+\newcommand{\new}{\marginpar{NEW}}
+
+\ifdefined\arxiv
+\else
+    \iclrfinalcopy % Uncomment for camera-ready version, but NOT for submission.
+\fi
+\begin{document}
+
+
+\maketitle
+
+\begin{abstract}
+In a convergence of machine learning and biology, we reveal that diffusion models are evolutionary algorithms. By considering evolution as a denoising process and reversed evolution as diffusion, we mathematically demonstrate that diffusion models inherently perform evolutionary algorithms, naturally encompassing selection, mutation, and reproductive isolation. Building on this equivalence, we propose the Diffusion Evolution method: an evolutionary algorithm utilizing iterative denoising -- as originally introduced in the context of diffusion models -- to heuristically refine solutions in parameter spaces. Unlike traditional approaches, Diffusion Evolution efficiently identifies multiple optimal solutions and outperforms prominent mainstream evolutionary algorithms. Furthermore, leveraging advanced concepts from diffusion models, namely latent space diffusion and accelerated sampling, we introduce Latent Space Diffusion Evolution, which finds solutions for evolutionary tasks in high-dimensional complex parameter space while significantly reducing computational steps. This parallel between diffusion and evolution not only bridges two different fields but also opens new avenues for mutual enhancement, raising questions about open-ended evolution and potentially utilizing non-Gaussian or discrete diffusion models in the context of Diffusion Evolution. 
+\end{abstract}
+
+\ifdefined\arxiv
+\keywords{machine learning \and evolutionary computation \and evolutionary algorithms \and diffusion models\and optimization}
+\fi
+
+\section{Introduction}
+
+% [Evolution and learning are connected in many ways]
+At least two processes in the biosphere have been recognized as capable of generalizing and driving novelty: evolution, a slow variational process adapting organisms across generations to their environment through natural selection~\citep{darwin1959origin, dawkins2016selfish}; and learning, a faster transformational process allowing individuals to acquire knowledge and generalize from subjective experience during their lifetime~\citep{kandel_principles_2013, courville2006bayesian, holland2000emergence, dayan_theoretical_2001}. These processes are intensively studied in distinct domains within artificial intelligence. Relatively recent work has started drawing parallels between the seemingly unrelated processes of evolution and learning~\citep{watson2023collective, vanchurin2022toward, levin2022technological, watson2022design, kouvaris2017evolution, watson2016can, watson2016evolutionary, power2015can, hinton1987learning, baldwin2018new}. We here argue that in particular diffusion models~\citep{sohl2015deep, song2020score, ho2020denoising, song2020denoising}, where generative models trained to sample data points through incremental stochastic denoising, can be understood through evolutionary processes, inherently performing natural selection, mutation, and reproductive isolation.
+
+% # Diffusion models are similar to Evolutionary Process
+The evolutionary process is fundamental to biology, enabling species to adapt to changing environments through mechanisms like natural selection, genetic mutations, and hybridizations~\citep{rosen1991life, wagner2015arrival, dawkins1996blind}; this adaptive process introduces variations in organisms' genetic codes over time, leading to well-adapted and diverse individuals~\citep{mitchell2024genomic, levin2023darwin, gould2002structure, dennett1995darwin, smith1997major, szathmary2015toward}. Evolutionary algorithms utilize such biologically inspired variational principles to iteratively refine sets of numerical parameters that encode potential solutions to often rugged objective functions~\citep{vikhar2016evolutionary, goldberg1989genetic, grefenstette1993genetic, holland1992adaptation}. Notably, recent breakthroughs in deep learning have led to the development of diffusion models--generative algorithms that iteratively refine data points to sample novel yet realistic data following complex target distributions: models like Stable Diffusion~\citep{rombach2022high} and Sora~\citep{brooks2024video} demonstrate remarkable realism and diversity in generating image and video. Notably, both evolutionary processes and diffusion models rely on iterative refinements that combine directed updates with undirected perturbations: in evolution, random genetic mutations introduce diversity while natural selection guides populations toward greater fitness, and in diffusion models, random noise is progressively transformed into meaningful data through learned denoising steps that steer samples toward the target distribution. This parallel raises fundamental questions: Are the mechanisms underlying evolution and diffusion models fundamentally connected? Is this similarity merely an analogy, or does it reflect a deeper mathematical duality between biological evolution and generative modeling?
+
+% [evolution in view of generative model]
+To answer these questions, we first examine evolution from the perspective of generative models. By considering populations of species in the biosphere, the variational evolution process can also be viewed as a transformation of distributions: the distributions of genotypes and phenotypes. Over evolutionary time scales, mutation and selection collectively alter the shape of these distributions. Similarly, many biologically inspired evolutionary algorithms can be understood that way: they optimize an objective function by maintaining and iteratively changing a large population's distribution. This concept is central to most generative models: the transformation of distributions. Variational Autoencoders (VAEs)~\citep{kingma2013auto}, Generative Adversarial Networks (GANs)~\citep{goodfellow2014generative}, and diffusion models are all trained to transform simple distributions, typically standard Gaussian distributions, into complex distributions, where the samples represent meaningful images, videos, or audio, etc.
+
+% [diffusion in view of evolution]
+\revise{On the other hand, diffusion models can also be viewed from an evolutionary perspective. As a generative model, diffusion models transform Gaussian distributions in an iterative manner into complex, structured data points that resemble the training data distribution. During the training phase, the data points are corrupted by adding noise, and the model is trained to predict this added noise to reverse the process. In the sampling phase, starting with Gaussian-distributed data points, the model iteratively denoises to incrementally refine the data point samples. By considering noise-free samples as the desired outcome, such a directed denoising can be interpreted as directed selection, with each step introducing slight noise, akin to mutations. Together, this resembles an evolutionary process~\citep{fields2020does}, where evolution is formulated as a combination of deterministic dynamics (e.g., natural selection) and stochastic mutations~\citep{ao2005laws, ping2014equivalent}. 
+%This aligns with recent ideas that interpret the genome as a latent space parameterization of a multi-scale generative morphogenetic process, rather than a direct blueprint of an organism~\citep{mitchell2024genomic, hartl2024evolutionary, levin2023darwin, gould2002structure}. 
+If one were to revert the time direction of an evolutionary process, the evolved population of potentially highly correlated high-fitness solutions will dissolve gradually akin to the forward process in diffusion models, into the respectively chosen initial distribution, typically Gaussian noise, see Figure~\ref{fig:framework}.}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=\linewidth]{figures/framwork.pdf}
+    \caption{Evolution processes can be viewed as the inverse process of diffusion, where higher fitness populations (red points) have higher final probability density. The initially unstructured parameters are iteratively refined towards high-fitness regions in parameter space.}
+    \label{fig:framework}
+\end{figure}
+
+% [We found this connection is real]
+Driven by this intuition, we conduct a thorough investigation into the connections between diffusion models and evolutionary algorithms, discovering that these seemingly disparate concepts share the same mathematical foundations. This insight leads to a novel approach, the Diffusion Evolution algorithm, which directly utilizes the framework of diffusion models to perform evolutionary optimization. This can be obtained by inverting the diffusion process with the Bayesian method. Our analytical study of Diffusion Evolution reveals promising parallels to biological evolution, naturally incorporating concepts such as mutation, hybridization, and even reproductive isolation. 
+
+% [this connection we found is important]
+This equivalence provides a new way of improving evolutionary algorithms and has the potential to unify developments in both fields. Mimicking biological evolution, evolutionary algorithms have shown promising results in numerical optimization, particularly for tasks that cannot be effectively trained using gradient-based methods~\citep{wang2024neural, goodfellow2014generative}. These algorithms thus excel in exploring complex, rugged search spaces and finding globally optimal or near-optimal solutions~\citep{hansen2016cma, hansen2001completely, sehnke2010parameter}. While the biosphere exhibits extreme diversity in lifeforms, many evolutionary strategies, such as CMA-ES~\citep{hansen2001completely}, and PEPG~\citep{sehnke2010parameter}, struggle to find diverse solutions~\citep{lehman2011abandoning}. However, our Diffusion Evolution algorithm offers a new approach. By naturally incorporating mutation, hybridization, and reproductive isolation, our algorithm can discover diverse solutions, mirroring the diversity of the biosphere, rather than converging on a single solution as is often the case with traditional methods. Since this parallel between diffusion and evolution exists naturally and is not imposed by our design, the two fields – diffusion models and evolutionary computing -- can mutually benefit from each other. For example, we demonstrate that the concepts of latent diffusion~\citep{rombach2022high} and accelerated sampling~\citep{nichol2021improved} can significantly improve the performance of our Diffusion Evolution algorithm.
+% [We focusing on theory side, while we have another paper for application side]
+Here, we focus on the theoretical foundations. In a complementary contribution~\citep{hades}, deep-learning-based diffusion models are employed in an analogous evolutionary setting to leverage conditional sampling for explicit guidance. This approach enables controlling 
+desired outputs and conditioning on fitness, potentially accelerating optimization without additional shaping.
+
+% [structure of this paper]
+In the following sections, we will first review evolutionary strategies and diffusion models, introduce the mathematical connection between diffusion and evolution, and propose the Diffusion Evolution algorithm. Then, we will quantitatively compare our algorithm to conventional evolutionary strategies, demonstrating its capability to find multiple solutions, solve complex evolutionary tasks, and incorporate developments from diffusion model literature. Lastly, we will discuss the emerging connections between the derived algorithm and evolution, along with the potential implications of this finding and the limitations of our algorithm. Codes are available on Github\footnote{\url{https://github.com/Zhangyanbo/diffusion-evolution}}.
+
+\section{Background}
+
+\subsection{Evolutionary Algorithms}
+
+% [introduction of EAs]
+The principles of evolution extend far beyond biology, offering exceptional utility in addressing complex systems across various domains. The key components of this process -- imperfect replication with heredity and fitness-based selection -- are sufficiently general to find applications in diverse fields. In computer and data science, for instance, evolutionary algorithms play a crucial role in optimization~\citep{vikhar2016evolutionary, grefenstette1993genetic, goldberg1989genetic, holland1992adaptation}. These heuristic numerical techniques, such as CMA-ES~\citep{hansen2001completely} and PEPG~\citep{sehnke2010parameter}, maintain and optimize a population of genotypic parameters over successive generations through operations inspired by biological evolution, such as selection of the fittest, reproduction, genetic crossover, and mutations. The goal is to gradually adapt the parameters of the entire population in such a way that individual genotypic samples, or short individuals, perform well when evaluated against an objective- or fitness function. These algorithms harness the dynamics of evolutionary biology to discover optimal or near-optimal solutions within vast, complex, and otherwise intractable parameter spaces. The evaluated numerical fitness score of an individual correlates with its probability of survival and reproduction, ensuring that individuals with advantageous traits have a greater chance of passing their genetic information to the next generation, thus driving the evolutionary process toward more optimal solutions. Such approaches are particularly valuable when heuristic solutions are needed to explore extensive combinatorial and permutation landscapes.
+
+% [parameter space require iterative refinements]
+Some evolutionary algorithms operate with discrete, others with continuous sets of parameters. Here, we focus on the latter since discrete tasks can be seen as a subcategory of continuous tasks. Typically, the structure of the parameter space is a priori unknown. Thus, the initial population is often sampled from a standard normal distribution. As explained above, this initially random population is successively adapted and refined, generation by generation, to perform well on an arbitrary objective function. Thus, initially randomized parameters are successively varied by evolutionary algorithms into sets of potentially highly structured parameters that perform well on the specified task, eventually (and hopefully) solving the designated problem by optimizing the objective function.
+% [evolutionary algorithms are generative models]
+Thus, evolutionary algorithms can be understood as generative models that use heuristic information about already explored regions of the parameter space (at least from the previous generation) to sample potentially better-adapted offspring individuals for the next generation (c.f., CMA-ES~\citep{hansen2003reducing}, etc.). 
+
+\subsection{Diffusion Models}
+
+Diffusion models, such as denoising diffusion probabilistic models (DDPM)~\citep{ho2020denoising} and denoising diffusion implicit models (DDIM)~\citep{song2020denoising}, have shown promising generative capabilities in image, video, and even neural network parameters~\citep{wang2024neural}. Similar to other generative approaches such as GANs, VAEs, and flow-based models~\citep{dinh2016density, chen2019residual}, diffusion models transform a simple distribution, often a Gaussian, into a more complex distribution that captures the characteristics of the training data. Diffusion models achieve this, in contrast to other techniques, via iterative denoising steps, progressively transforming noisy data into less noisy~\citep{raya2024spontaneous}, more coherent representations~\citep{sohl2015deep}.  
+
+Diffusion models have two phases: diffusion and denoising. In the diffusion phase, we are blending original data points with some extent of Gaussian noise. Specifically, let $\vx_0$ be the original data point and $\vx_T$ be the fully distorted data, then the process of diffusion can be represented as:
+\begin{equation}
+    \vx_t =\sqrt{\alpha_t} \vx_0 + \sqrt{1- \alpha_t} \veps,
+\end{equation}
+where the amount of total noise $\veps \sim\mathcal N(0,I)$ added to the data $\vx_0$ at time step $t\in[0, T]$ is controlled by $\alpha_t$ that is monotonously decreasing from $\alpha_{0}=1$ to $\alpha_{T} \sim 0$. Thus, while $\vx_0$ represents the original data, $\vx_T$ will consist entirely of Gaussian noise. To restore such diffused data, a predictive model, typically a neural network $\veps_{\bm\theta}$ with parameter $\bm\theta$, is trained to predict the added total noise given $\vx_t$ and time step $t$. Thus, diffusion models can be trained by minimizing the loss function:
+\begin{equation}
+\mathcal L=\mathbb E_{\vx_0\sim p_\text{data}, \veps\sim\mathcal N(0,I)}\|\veps_{\bm\theta}(\sqrt{\alpha_t}\vx_0+\sqrt{1-\alpha_t}\veps,t)-\veps\|^2,
+\end{equation}
+where $p_\text{data}$ is the distribution of training data. So, conventionally, diffusion models are understood as predicting the added noise during the diffusion process.
+
+In the denoising phase, starting with a noisy pattern, the trained models are used to iteratively remove the predicted noise from current data: from $\vx_T \sim \mathcal N(0,I)$, iteratively refine to $\vx_{T-1} , \vx_{T-2}$, $\dotsc$, until restoring the data $\vx_0$. In the DDIM framework, this sampling process is given by:
+\begin{equation}
+\vx_{t-1}=\sqrt{\alpha_{t-1}}\left(\frac{\vx_t-\sqrt{1-\alpha_t}\veps_\theta(\vx_t,t)}{\sqrt{\alpha_t}}\right) + \sqrt{1-\alpha_{t-1}-\sigma_t^2}\veps_\theta(\vx_t,t)+\sigma_t \vw,\label{eq:ddim_sample_raw}
+\end{equation}
+where $\sigma_t$ controls the amount of noise $\vw\sim\mathcal N(0,I)$ added during the denoising phase. Notably, the schedule of $\alpha_t$ and $\sigma_t$ will both affect the denoising process and can be chosen based on our needs under the DDIM framework. 
+
+\section{Diffusion Models are Evolutionary Algorithms}
+% Diffusion and Evolution can be connected by density and reward
+Similar to the relationship between energy and probability in statistical physics, evolutionary search can be connected to generative tasks by mapping fitness to probability density: higher fitness corresponds to higher probability density. Thus, given a fitness function $f: \mathbb{R}^n \to \mathbb{R}$, we can choose a mapping $g$ to transform $f$ into a probability density function $p(\vx) = g[f(\vx)]$. When aligning the denoising process in a diffusion model with evolution, we want $\vx_0$ to follow this density function, i.e., $p(\vx_0=\vx)=g[f(\vx)]$. This requires an alternative view of diffusion models~\citep{song2020denoising}: diffusion models are directly predicting the original data samples from noisy versions of those samples at each time step. Given the diffusion process $\vx_t = \sqrt{\alpha_t} \vx_0 + \sqrt{1- \alpha_t} \veps$, we can easily express $\vx_0$ in terms of the noise $\veps$, and vise versa:
+\begin{equation}
+    {\vx}_0 =\frac{\vx_t - \sqrt{1- \alpha_t} \veps}{\sqrt{\alpha_t}} \text{, and } \veps = \frac{\vx_t - \sqrt{\alpha_t} {\vx}_0}{\sqrt{1- \alpha_t}}.\label{eq:predict_origin}
+\end{equation}
+In diffusion models, the error $\veps$ between $\vx_0$ and $\vx_t$ is estimated by a neural network, i.e., ${\hat\veps=\veps_\theta(\vx_t,t)}$. Thus, Equation~\ref{eq:predict_origin} provides an estimation $\hat \vx_0$ for $\vx_0$ when replacing $\veps$ with $\hat\veps$. Hence, the sampling process of DDIM~\citep{song2020denoising} in Equation~\ref{eq:ddim_sample_raw} can be written as:
+\begin{equation}
+    \vx_{t-1} = \sqrt{\alpha_{t-1}} {\hat\vx}_0 + \sqrt{1- \alpha_{t-1} - \sigma_t^2} \hat\veps + \sigma_t \vw.\label{eq:sample}
+\end{equation}
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=\linewidth]{figures/process.pdf}
+    \caption{\textbf{(a)} Diffusion Evolution on a two-peak fitness landscape: Populations near the two black crosses have higher fitness. For each individual $\vx_t$ (black star), its target ${\hat{\vx}}_0$ (red dots) is estimated by a weighted average of its neighbors (c.f., dots within the blue disks, respectively); larger dot-size indicates higher fitness. The individual then moves a small step forward to the next generation (orange star).  As evolution proceeds, the neighbor range decreases, making the process increasingly sensitive to local neighbors, thereby enabling global competition originally, while ``zooming in'' eventually to balance between optimization and diversity. \textbf{(b)} By mapping the population to a 1-D space (dashed lines in (a)), we track the progress of Diffusion Evolution. As evolution progresses, both the individuals (gray) and their estimated origins (red) move closer to the targets (vertical dashed lines), with the estimated origins advancing faster.}
+    \label{fig:process}
+\end{figure}
+% Core Theory
+Since the denoising step in diffusion models requires an estimation of $\vx_0$, we need to derive it from sample $\vx_t$ and the corresponding fitness $f(\vx_t)$. The estimation of $\vx_0$ can be expressed as a conditional probability $p( \vx_0 =\vx| \vx_t )$. Using Bayes' theorem and $p(\vx_0=\vx)=g[f(\vx)]$ yields:
+\begin{equation}
+p(\vx_0=\vx|\vx_t)=\frac{p(\vx_t|\vx_0=\vx)p(\vx_0=\vx)}{p(\vx_t)}=\frac{p(\vx_t|\vx)g[f(\vx)]}{p(\vx_t)}.
+\end{equation}
+Here, $p( \vx_t |\vx_0=\vx)$ can be computed easily by $\mathcal N( \vx_t ; \sqrt{\alpha_t} \vx,1- \alpha_t )$ given the design of the diffusion process, i.e., $\vx_t = \sqrt{\alpha_t} \vx_0 + \sqrt{1- \alpha_t} {\veps}$. Since deep-learning-based diffusion models are trained using mean squared error loss, the $\vx_0$ estimated by $\vx_t$ should be the weighted average of the sample $\vx$. Hence, the estimation function of $\vx_0$ becomes:
+\begin{equation}
+    \hat \vx_0(\vx_t, \bm{\alpha},t)=\sum_{\vx\sim p_\text{eval}(\vx)}  p(\vx_0=\vx|\vx_t)\vx=\sum_{\vx\sim p_\text{eval}(\vx)} g[f(\vx)]\frac{\mathcal N(\vx_t; \sqrt{\alpha_t}\vx, 1-\alpha_t)}{p(\vx_t)}\vx,
+    \label{eq:estim:x0}
+\end{equation}
+where $p_\text{eval}$ is the evaluation sample on which we compute the fitness score, here given by the current population $\mX_t=(\vx_{t}^{(1)},\vx_{t}^{(2)},...,\vx_{t}^{(N)})$ of $N$ individuals. Equation~\ref{eq:estim:x0} has three weight terms: The first term $g[f(\vx)]$ assigns larger weights to high fitness samples. For each individual sample $\vx_t$, the second Gaussian term $\mathcal N(\vx_t;\sqrt{\alpha_t}\vx,1-\alpha_t)$ makes each individual only sensitive to local neighbors of evaluation samples. The third term $p(\vx_t)$ is a normalization term. Hence, $\hat \vx_0$ can be simplified~to:
+\begin{equation}
+    \hat \vx_0(\vx_t,\bm{\alpha},t)=\frac{1}{Z}\sum_{\vx\in \mX_t} g[f(\vx)]\mathcal N(\vx_t; \sqrt{\alpha_t}\vx, 1-\alpha_t)\vx,\label{eq:estimation}
+\end{equation}
+where $Z$ is the normalization term:
+\begin{equation}
+    Z = p(\vx_t)=\sum_{\vx\in \mX_t} g[f(\vx)]\mathcal N(\vx_t; \sqrt{\alpha_t}\vx, 1-\alpha_t).
+\end{equation}
+When substituting Equation~\ref{eq:estimation} into Equation~\ref{eq:predict_origin} we can express $\hat\veps$ as:
+\begin{equation}
+\hat\veps(\vx_t,\bm{\alpha},t) = \cfrac{\vx_{t}-\sqrt{\alpha_t}\,\hat \vx_0(\vx_t,\bm{\alpha},t)}{\sqrt{1-\alpha_t}},
+\label{eq:estimation:eps}
+\end{equation}
+and by substituting Equations~\ref{eq:estimation} and \ref{eq:estimation:eps} into Equation~\ref{eq:sample}, we derive the Diffusion Evolution algorithm: an evolutionary optimization procedure based on iterative error correction akin to diffusion models but without relying on neural networks at all, unlike previous works~\citep{pmlr-v202-krishnamoorthy23a, emodm}. See the psuedocode of Diffusion Evolution in Algorithm~\ref{algo:diff_evo}. When inversely denoising, i.e., evolving from time $T$ to $0$, while increasing $\alpha_t$, the Gaussian term will initially have a high variance, allowing global exploration at first. As the evolution progresses, the variance decreases giving lower weight to distant populations, leads to local optimization (exploitation). \revise{This locality avoids global competition, akin to reproductive isolation in biology, enabling the algorithm to maintain multiple solutions and balance exploration and exploitation. The weighted average in Equation~\ref{eq:estim:x0} then acts as a gene recombination operation.} Hence, the denoising process of diffusion models can be understood in an evolutionary manner: ${\hat{\vx}}_0$ represents an estimated high fitness parameter target. In contrast, $\vx_t$ can be considered as diffused from high-fitness points. The first two parts in the Equation~\ref{eq:sample}, i.e.,  $\sqrt{\alpha_{t-1}} {\hat{\vx}}_0 + \sqrt{1- \alpha_{t-1} - \sigma_t^2} \hat{\veps} ,$ guide the individuals towards high fitness targets in small steps. The last part of Equation~\ref{eq:sample}, $\sigma_t \vw$, is an integral part of diffusion models, perturbing the parameters in our approach similarly to random mutations.
+
+\begin{algorithm}
+\caption{Diffusion Evolution}\label{algo:diff_evo}
+\begin{algorithmic}[1]
+\Require Population size $N$, parameter dimension $D$, fitness function $f$, density mapping function $g$, total evolution steps $T$, diffusion schedule $\bm\alpha$ and noise schedule $\bm\sigma$.
+\Ensure $\alpha_0\sim 1, \alpha_T \sim 0, \alpha_{i}>\alpha_{i+1}, 0<\sigma_i<\sqrt{1-\alpha_{i-1}}$
+
+\State $[\vx_{T}^{(1)}, \vx_{T}^{(2)}, ..., \vx_{T}^{(N)}] \gets \mathcal N(0,I^{N\times D})$ \Comment{Initialize population}
+
+\For{$t \in [T, T-1, ..., 2]$}
+    \State $\forall i\in [1,N]: Q_i\gets g[f(\vx^{(i)}_{t})]$ \Comment{Fitness are cached to avoid repeated evaluations}
+    \For{$i\in [1, 2, .., N]$}
+        \State $\displaystyle Z\gets \sum_{j=1}^N Q_j\mathcal N(\vx^{(i)}_{t};\sqrt{\alpha_t}\vx^{(j)}_{t},1-\alpha_t)$
+        \State $\displaystyle\hat \vx_0\gets\frac{1}{Z}\sum_{j=1}^N Q_j\mathcal N(\vx^{(i)}_{t};\sqrt{\alpha_t}\vx^{(j)}_{t},1-\alpha_t)\vx^{(j)}_{t}$
+        \State $\vw\gets \mathcal N(0, I^D)$
+        \State $\vx^{(i)}_{t-1} \gets \sqrt{\alpha_{t-1}}\hat \vx_0 + \sqrt{1-\alpha_{t-1}-\sigma_t^2}\cfrac{\vx^{(i)}_{t}-\sqrt{\alpha_t}\hat \vx_0}{\sqrt{1-\alpha_t}}+\sigma_t \vw$
+    \EndFor
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+Figure~\ref{fig:process}(a) demonstrates the detailed evolution process of a multi-target fitness landscape with two optimal points (see exact fitness function in Appendix~\ref{sec:two_peaks}). Each individual estimates high fitness parameter targets and moves toward the target along with random mutations. The high fitness parameter targets ${\hat{\vx}}_0$ are estimated based on their neighbors' fitness scores (neighbors are shown in blue disks, with radius proportional to $\sqrt{1- \alpha_t}/\sqrt{\alpha_t}$, see Appendix~\ref{app:neigh}). The estimated targets ${\hat{\vx}}_0$ typically moving toward targets faster than the individuals while the individuals are successively refined in small denoising steps in the direction of the estimated target, see Figure~\ref{fig:process}(b). Although ${\hat{\vx}}_0$ often have higher fitness, they exhibit lower diversity, hence they are used as a goal of individuals instead of the final solutions. This difference also provides flexibility in balancing between more greedy and more diverse strategies. 
+
+\section{Experiments}
+% Purpose: diversity, quality, diffusion model helps evolution
+% 
+We conduct two sets of experiments to study Diffusion Evolution in terms of diversity and solving complex reinforcement learning tasks. Moreover, we utilize techniques from the diffusion models literature to improve Diffusion Evolution. In the first experiment, we adopt an accelerated sampling method~\citep{nichol2021improved} to significantly reduce the number of iterations. In the second experiment, we propose Latent Space Diffusion Evolution, inspired by latent space diffusion models~\citep{rombach2022high}, allowing us to deploy our approach to complex problems with high-dimensional parameter spaces by exploring a lower-dimensional latent space.
+
+\subsection{Multi-target Evolution}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=\linewidth]{figures/benchmark.pdf}
+    \caption{Benchmark experiments (columns) on various fitness functions with selected evolutionary algorithms (rows). Blue (high fitness) and white (low fitness) regions represent a two-dimensional parameter space, with fitness normalized to $[0, 1]$ for comparability (see Appendix). The Diffusion Evolution algorithm identifies multiple optima in 2D benchmarks while preserving genetic diversity. Red dots mark the final population, and gray lines show trajectories for 64 individuals. In CMA-ES, gray ellipsoids represent covariance estimates, and gray lines trace the history of estimated averages.}
+    \label{fig:benchmark}
+\end{figure}
+% We choose 5 benchmark fitness functions
+To compare our method to selected mainstream evolutionary algorithms, we choose five different two-dimensional fitness landscapes as benchmarks: The Rosenbrock and Beale fitness functions have a single optimal point, while the Himmelblau, Ackley, and Rastrigin functions have multiple optimal solutions, see Appendix~\ref{sec:rescale} for more details; \revise{we compare our method to other evolutionary strategies, including CMA-ES~\citep{hansen2003reducing}, OpenES~\citep{salimans2017evolution}, PEPG~\citep{sehnke2010parameter}, and MAP-Elite~\citep{mapelite}.} The experiments show that our Diffusion Evolution algorithm can find diverse solutions on the Himmelblau, Ackley, and Rastrigin functions. In contrast, CMA-ES and OpenES struggle, as they either focus on finding a single solution or get distracted by multiple high-fitness peaks, leading to sub-optimal results. \revise{While the MAP-Elite method demonstrates diverse solutions, the corresponding average fitness is lower than that of our method.} Our experiments demonstrate that the Diffusion Evolution algorithm can identify high-fitness and diverse solutions and adapt to various fitness landscapes (see Figure~\ref{fig:benchmark} and Table~\ref{tab:benchmark}). 
+
+%  Accelerated sampling method from diffusion model literature can also accelerate evolution
+The most time-consuming part of evolutionary algorithms is often the fitness evaluation. In this experiment, we adopt an accelerated sampling method from the diffusion models literature to reduce the number of iterations. As proposed by \citet{nichol2021improved}, instead of the default $\alpha_t$ scheduling of DDPM, a cosine scheduling $\alpha_t = \cos(\pi t/T)/2 + 1/2$ leads to better performance when $T$ is small (see Appendix~\ref{sec:schedule} for a detailed comparison). With this, we can significantly reduce the number of fitness evaluations while maintaining sampling diversity and quality.
+\begin{table}[t]
+\caption{Average entropy of the top-64 elite populations with 100 different evolutions, along with average fitness (0~to~1) separated by commas. Higher entropy indicates greater diversity, and higher fitness reflects better solutions. \revise{See Table~\ref{tab:optimization-comparison} in the Appendix for details.}
+}
+\label{tab:benchmark}
+    \begin{center}
+    {\renewcommand{\arraystretch}{1.25}
+        \begin{tabularx}{\textwidth}{p{1.6cm}|*{6}{>{\raggedright\arraybackslash}X}}
+\hline
+& \textbf{Diffusion Evolution} & \revise{\textbf{Latent Diffusion Evolution}} & \textbf{CMA-ES} & \textbf{PEPG} & \textbf{OpenES} & \textbf{MAP-Elite} \\
+\hline
+Rosenbrock & \ranktwo{5.86}, \rankthree{0.88} & \rankthree{5.64}, \ranktwo{0.92} & 0.00, \rankone{1.00} & 0.85, \rankone{1.00} & 1.96, 0.71 & \rankone{6.00}, 0.77 \\
+
+Beale & \ranktwo{5.50}, \ranktwo{0.96} & \rankthree{5.11}, \rankthree{0.93} & 0.00, \rankone{1.00} & 0.35, \rankone{1.00} & 1.03, \rankone{1.00} & \rankone{6.00}, 0.37 \\
+
+Himmelblau & \ranktwo{5.23}, \ranktwo{0.96} & \rankthree{4.95}, \rankthree{0.89} & 0.00, \rankone{1.00} & 0.00, \rankone{1.00} & 0.28, \rankone{1.00} & \rankone{6.00}, 0.28 \\
+
+Ackley & \ranktwo{5.67}, \rankthree{0.78} & 5.31, 0.73 & \rankthree{5.34}, 0.66 & 0.04, \ranktwo{0.96} & 0.18, \rankone{1.00} & \rankone{5.98}, 0.50 \\
+
+Rastrigin$^{2}$ & \ranktwo{5.79}, \ranktwo{0.64} & 5.34, \rankthree{0.62} & \rankthree{5.70}, 0.57 & 0.00, 0.57 & 0.01, \rankone{1.00} & \rankone{5.95}, 0.61 \\
+
+\revise{Rastrigin$^{4}$} & \rankthree{5.82}, \rankthree{0.18} & \rankone{5.99}, \rankone{0.37} & 5.67, 0.17 & 0.00, 0.17 & 0.00, \ranktwo{0.25} & \ranktwo{5.95}, \rankthree{0.18} \\
+
+\revise{Rastrigin$^{32}$} & \rankthree{5.84}, \ranktwo{0.02} & \rankone{6.00}, \rankone{0.19} & 4.54, \rankthree{0.01} & 0.00, \ranktwo{0.02} & 0.00, \ranktwo{0.02} & \ranktwo{5.94}, \ranktwo{0.02} \\
+
+\revise{Rastrigin$^{256}$} & \rankthree{5.84}, 0.00 & \rankone{6.00}, \rankone{0.15} & 2.41, 0.00 & 0.00, 0.00 & 1.65, 0.00 & \ranktwo{5.95}, 0.00 \\
+\hline
+\end{tabularx}}
+    \end{center}
+    \small
+    \revise{Notations: \rankone{highest value}, \ranktwo{second highest value}, \rankthree{third highest value}. Superscript numbers on Rastrigin functions indicate the dimensions of the fitness function.}
+\end{table}
+
+
+
+% Our method consistantly outperform other methods
+To systematically compare different methods, we repeated the evolution~100 times for each method. In all experiments, we rescaled the fitness functions to the range~0 to~1, with~1 representing the highest fitness (see Appendix~\ref{sec:rescale}). Each experiment was conducted with a population of 512 for 25 iterations, except for the OpenES method, which requires 1000 steps to converge. To quantify diversity, we then calculated the Shannon entropy of the final population by gridding the space and counting the individuals in different grid cells (we select the top-64 fitness individuals, focusing solely on elite individuals). The results in Table~\ref{tab:benchmark} show that our method consistently finds diverse solutions without sacrificing fitness performance. \revise{While CMA-ES shows high entropy on the Ackley and Rastrigin functions, it finds significantly lower fitness solutions compared to Diffusion Evolution, suggesting CMA-ES is distracted by multiple solutions rather than finding diverse ones (see examples in Figure~\ref{fig:benchmark}). Similarly, the MAP-Elite algorithm shows the highest diversity but compromises on fitness, yielding the lowest fitness for most tasks. In contrast, our Diffusion Evolution algorithm neurally excels at balancing quality and diversity, despite not being explicitly designed for this purpose, as detailed in Appendix~\ref{app:QDScore}.}
+
+
+\subsection{Latent Space Diffusion Evolution}
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=\linewidth]{figures/cartpole.pdf}
+    \caption{\revise{\textbf{(a)} Evolution of cart-pole tasks: The horizontal axis shows survival time, and the vertical axis represents generations. Each point represents an individual's final state (pole angle, cart position). Over time, agents survive longer and achieve higher rewards. \textbf{(b)} Latent Diffusion Evolution methods (red) find effective solutions within ten steps, whereas CMA-ES (gray) fails within the given generations. This latent approach also works in high-dimensional spaces (orange) with up to 17,410 dimensions. Experiments are repeated 100 times, with medians (solid lines) and ranges (25\%–75\%) shown as shaded areas. \textbf{(c)} Projecting individuals' parameters into a latent space visualizes diversity. The same projection is used for all results except for the high-dimensional case. This highlights the increased solution diversity of the latent method. \textbf{(d)} The cart-pole system includes a pole hinged to a cart, where the controller balances the pole by moving the cart left or right.}}
+    \label{fig:lde}
+\end{figure}
+
+% Diffusion model studies can assist challenges on complex tasks
+Here, we apply the Diffusion Evolution method to reinforcement learning tasks~\citep{sutton1998reinforcement} to train neural networks for controlling the cart-pole system~\citep{barto1983neuronlike}, among other tasks (see Appendix~\ref{app:RL}). This system has a cart with a hinged pole, and the objective is to keep the pole vertical as long as possible by moving the cart sideways while not exceeding a certain range, see Figure~\ref{fig:lde}(d). The game is terminated if the pole angle exceeds $\pm 12^{\circ}$ or the cart position exceeds $\pm 2.4$. Thus, longer duration yields higher fitness. We use a two-layer neural network of 58 parameters to control the cart, with inputs being the current position, velocity, pole angle, and pole angular velocity. The output of the neural network determines whether to move left or right. See more details about the neural network in Appendix~\ref{sec:nn}. The task is considered solved when a fitness score (cumulative reward) of 500 is reached consistently over several episodes. 
+
+\revise{Deploying our original Diffusion Evolution method to high-dimensional parameter spaces may result in poor performance, see high-dimensional Rastrigin functions in Table~\ref{tab:benchmark}.}
+% studies in diffusion model field can help us: latent method
+To address this issue, we propose \textit{Latent Space Diffusion Evolution}: inspired by the latent space diffusion model~\citep{rombach2022high}, we map individual parameters into a lower-dimensional latent space in which we perform the Diffusion Evolution algorithm. This approach significantly improves performance. This approach is motivated from analyzing the Gaussian term in Equation~\ref{eq:estimation} which we use to estimate the original points  $\hat \vx_0$. In higher dimensions, the increased pairwise distances between parameters cause the evolution process to become more localized and consequently slower. Moreover, the parameter or genotype space may have dimensions that do not effectively impact fitness, known as sloppiness~\citep{gutenkunst2007universally}. Assigning random values to these dimensions often does not affect fitness, similar to genetic drift~\citep{KIMURA1991} or neutral genes~\citep{King&Jukes}, suggesting the true high-fitness genotype distribution is lower-dimensional. The straightforward approach is directly denoising in a lower-dimensional latent space $\vz$ and estimating high-quality targets~$\vz_0$ via:
+\begin{equation}
+    \hat \vz_0(\vz_t, \bm\alpha,t)=\sum_\vz  p(\vz|\vz_t)\vz=\frac{1}{Z}\sum_{\vx\sim p_\text{eval}(\vx)} g[f'(\vz)]\mathcal N(\vz_t; \sqrt{\alpha_t}\vz, 1-\alpha_t)\vz.\label{eq:lde_full}
+\end{equation}
+However, this approach requires a decoder and a new fitness function $f'$ for $\vz$, which can be challenging to obtain. To circumvent this, we approximate latent diffusion by using the latent space only to calculate the distance between individuals. Although we do not know the exact distribution of $\vx$ a priori, a random projection can often preserve distance relations between populations, as suggested by the Johnson-Lindenstrauss lemma~\citep{johnson1984extensions}. To this end, we change Equation~\ref{eq:lde_full} to:
+\begin{equation}
+    \hat \vx_0(\vx_t, \bm\alpha,t)=\sum_{\vx\sim p_\text{eval}(\vx)}  p(\vx|\vx_t)\vx\approx\frac{1}{Z}\sum_{\vx\sim p_\text{eval}(\vx)} g[f(\vx)]\mathcal N(\vz_t; \sqrt{\alpha_t}\vz, 1-\alpha_t)\vx,\label{eq:lde_half}
+\end{equation}
+where $\vz= \mE \vx$, $\mE_{ij} \sim \mathcal N^{(d,D)}(0,1/D)$, $D$ is the dimension of $\vx$, and $d$ is the latent space dimension~\citep{johnson1984extensions}, see Algorithm~\ref{algo:laten_diff_evo} in the Appendix. Here we choose $d=2$ in our experiments for visualization purposes. \revise{The results show the effectiveness of Latent Diffusion Evolution on the cart-pole task and significant improvements in benchmarks and other reinforcement learning tasks (see Table~\ref{tab:benchmark} and~\ref{tab:rl}}). We found that latent evolution remains effective even within a significantly higher-dimensional parameter space. For example, using a three-layer neural network with $17,410$ parameters, it still achieving strong performance, see Figure~\ref{fig:lde}(b). By combining this approach with an accelerated sampling method, the cart-pole task can be solved in just $10$ generations, using a population size of $512$ and one fitness evaluation per individual. \revise{As shown in Appendix~\ref{app:RL}, our approach demonstrates effectiveness in a variety of reinforcement learning tasks.} This highlights the potential of using tools and theories from the diffusion model domain in evolutionary optimization tasks and \textit{vice~versa}, opening up broad opportunities to improve and understand evolution from a new perspective.
+
+\section{Discussion}
+
+% [diffusion models are good evolutionary algorithms]
+By aligning diffusion models with evolutionary processes, we demonstrate that \textit{diffusion models are evolutionary algorithms, and evolution can be viewed as a generative process}. The Diffusion Evolution process inherently includes mutation, selection, hybridization, and reproductive isolation, indicating that diffusion and evolution are \textit{two sides of the same coin}. Our Diffusion Evolution algorithm leverages this theoretical connection to improve solution diversity without compromise quality too much compared to standard approaches. By integrating latent space diffusion and accelerated sampling, our method scales to high-dimensional spaces, enabling the training of neural network agents in reinforcement learning environments with exceptionally short training time.
+
+% [We gain significant insights: two viewpoints of evolution]
+This equivalence between the two fields offers valuable insights from both deep learning and evolutionary computation. Through the lens of machine learning, the evolutionary process can be viewed as nature's way of learning and optimizing strategies for survival of species over generations. Similarly, our Diffusion Evolution algorithm iteratively refines estimation of high-fitness parameters, continuously learning and adapting to the fitness landscape. 
+This positions evolutionary algorithms not merely as optimization tools, but also as learning frameworks that enhance understanding and functionality through iterative refinement. Conversely, framing evolution as a diffusion process offers a concrete mathematical formulation. In contrast to previous work~\citep{ao2005laws}, we provide an explicit and implementable evolutionary framework. 
+
+% [This equivalence allows mutual contribution to each fields]
+The connection between diffusion and evolution enables mutual contributions between the two fields. Diffusion models are extensively studied in the contexts of controlling, optimization, and probability theory, offering robust tools to analyze and enhance evolutionary algorithms. In our experiments, leveraging concepts from diffusion models enabled flexible strategies while maintaining the effectiveness of evolutionary processes. For instance, accelerated sampling methods~\citep{nichol2021improved} can be applied seamlessly to Diffusion Evolution to accelerate the optimization process. Latent diffusion models~\citep{rombach2022high} inspired our Latent Space Diffusion Evolution, enabling evolution in high-dimensional spaces and substantially improving performance. Other advancements in the diffusion model field hold the potential to enhance our understanding of evolutionary processes. \revise{For instance, non-Gaussian noise diffusion models~\citep{bansal2024cold}, discrete denoising diffusion models, classifier free guidance~\citep{ho2022classifier}, and theoretical studies, e.g., spontaneous symmetry breaking~\citep{raya2024spontaneous} in the generative process of diffusion models unveil entirely new possibilities and perspectives for understanding and advancing evolutionary methods; c.f. our complimentary Conditional Diffusion Evolution~\citep{hades}. While diffusion models are inherently designed with a finite number of sampling steps, viewing them through the lens of non-equilibrium thermodynamics, such as Langevin dynamics~\citep{song2020score}, may allow for open-ended evolution, a characteristic inherent in natural evolution.}
+
+% [Open questions remains]
+However, this parallel we draw here between evolution and diffusion models also gives rise to several challenges and open questions. Could other diffusion model implementations yield different evolutionary methods with diverse and unique features? Can advancements in diffusion models help introduce inductive biases into evolutionary algorithms? How do latent diffusion models correlate with neutral genes? Additionally, can insights from the field of evolution enhance diffusion models? These questions highlight the potential of this duality and synergy between diffusion and evolution.
+
+
+
+\section*{Acknowledgments}
+The authors acknowledge the Tufts University High Performance Compute Cluster~\footnote{\url{https://it.tufts.edu/high-performance-computing}} and the Vienna Scientific Cluster~\footnote{\url{https://www.vsc.ac.at}} which have been utilized for the research reported in this paper. M.L. gratefully acknowledges support via grant 62212
+from the John Templeton Foundation, via grant TWCF0606 from the Templeton World Charity Foundation, and via a sponsored research agreement from Astonishing Labs. BH acknowledges an APART-MINT stipend by the Austrian Academy of Sciences. 
+
+
+
+\bibliography{ref}
+\bibliographystyle{iclr}
+
+\newpage
+\appendix
+\section{Appendix}
+
+\subsection{Two-peaks models\label{sec:two_peaks}}
+
+We first apply our method to a simple two-dimensional fitness function, with two optimal points, to demonstrate its behavior and capability of finding multiple solutions. We choose a continuous mixed Gaussian density function. The fitness function is a mixed Gaussian density function with means located at $(1,1)$ and $(-1,-1)$. The fitness function is:
+
+\begin{equation}
+    f(x,y)=\left[\mathcal N((x,y);\bm\mu_1,\sigma^2)+\mathcal N((x,y);\bm\mu_2,\sigma^2)\right]/2,
+\end{equation}
+
+where $\bm\mu_1=(1,1)$ and $\bm\mu_2=(-1,-1)$. And the $\sigma=0.1$.
+\subsection{Alpha and Noise Schedule\label{sec:schedule}}
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=\linewidth]{figures/alpha.pdf}
+    \caption{\revise{\textbf{(a)} Different $\alpha$ scheduling methods used, here for a total of $T=100$ evolutionary steps. \textbf{(b)} Average final fitness and standard deviation of $100$ experiments of 2-dimensional Rastrigin function with different numbers of total evolutionary steps is analyzed under various $\alpha$ scheduling methods. In general, a larger number of total evolution steps lead to higher average fitness. Most $\alpha$ scheduling methods result in fitness plateauing around $T=100$. However, cosine scheduling achieves higher fitness when the total number of evolution steps is lower than $100$, demonstrating its capability to accelerate sampling by reducing the total number of fitness evaluations.}}
+    \label{fig:alpha_compare}
+\end{figure}
+In our experiments, we tested three different schedules for $\alpha_t$, \revise{see Figure~\ref{fig:alpha_compare}(a)}. The first is a simple linear schedule, used in the two-peaks demonstration:
+\begin{equation}
+    \alpha_t = 1 - \frac{t}{T}.
+\end{equation}
+The second is the schedule used in DDPM~\citep{ho2020denoising}, which can be approximated by:
+\begin{equation}
+    \alpha_t = \exp\left(-\beta_0 t - \frac{\gamma t^2}{T}\right),
+\end{equation}
+where $\beta_0$ and $\gamma$ are hyperparameters. These are calculated by constraining $\alpha_0 = 1 - \varepsilon$ and $\alpha_T = \varepsilon$, with $\varepsilon = 10^{-4}$ as the default.
+
+The third schedule is the cosine schedule proposed by \citet{nichol2021improved} and is used in both Figures~\ref{fig:benchmark} and~\ref{fig:lde}:
+\begin{equation}
+    \alpha_t = \frac{1}{2} \cos\left(\frac{\pi t}{T}\right) + \frac{1}{2}.
+\end{equation}
+\revise{The cosine $\alpha$ scheduling demonstrates better performance when the total number of evolution steps are fewer than $100$ (see Figure~\ref{fig:alpha_compare}(b)), aligning with the conclusions reported by~\citet{nichol2021improved}. Hence, we use cosine $\alpha$ scheduling by default unless otherwise specified.}
+
+For $\sigma_t$, we follow the DDIM setting with a slight modification for better control:
+\begin{equation}
+    \sigma_t = \sigma_m \sqrt{\frac{1 - \alpha_{t-1}}{1 - \alpha_t}} \sqrt{1 - \frac{\alpha_t}{\alpha_{t-1}}},
+\end{equation}
+where $0 \le \sigma_m \le 1$ is a hyperparameter to control the magnitude of noise. We use $\sigma_m = 1$ for most experiments, except for the experiment demonstrating the process in Figure~\ref{fig:process}, which requires a lower noise magnitude $\sigma_m=0.1$ for better visualization.
+
+\subsection{Neighborhood of Individuals}
+\label{app:neigh}
+In Figure~\ref{fig:process}, we use blue discs to represent the neighborhood of each individual. The mean and standard deviation of an individual's neighborhood can be derived from the Gaussian term in Equation~\ref{eq:estimation}. Transforming this term into an equivalent form with $\vx$ as the variable and $\vx_t$ as the parameter yields:
+\begin{equation}
+    \mathcal N(\vx_t;\sqrt{\alpha_t}\vx,1-\alpha_t)=\frac{1}{\sqrt{\alpha_t}}\mathcal N\left(\vx;\frac{\vx_t}{\sqrt{\alpha_t}},\sqrt{\frac{1-\alpha_t}{\alpha_t}}\right).
+\end{equation}
+Hence, this Gaussian term can be transformed into a form where $\vx$ is the variable, which is more intuitive for identifying data points $\vx$ as the neighbors of $\vx_t / \sqrt{\alpha_t}$. Thus, the neighborhood-discs are centered at $\bm{\mu} = \vx_t / \sqrt{\alpha_t}$ and have a squared radius of $r^2 = (1 - \alpha_t) / \alpha_t$.
+
+\subsection{Fitness Functions\label{sec:rescale}}
+
+\begin{table}[ht]
+    \caption{Fitness functions used in our experiments. The superscript on Rastrigin indicates the dimension of the function.}
+    \label{tab:benchmark_func}
+    \begin{center}
+    \small
+    {\renewcommand{\arraystretch}{1.5}
+    \begin{tabular}{lp{0.5\linewidth}p{0.3\linewidth}}
+     \hline
+\textbf{Name} & \textbf{Formula} & \textbf{features} \\ \hline
+Rosenbrock & $f(x,y)=100(y- x^2 )^2 +(1-x )^2$ & The minimal value position is $(x,y)=(1,1)$, where $f(1,1)=0$.\newline\\ %\hline
+Beale & $f(x,y)=(1.5-x+xy )^2 +(2.25-x+x y^2 )^2 +(2.625-x+x y^3 )^2$ & The minimal value position is $(x,y)=(3,0.5)$, where $f(3,0.5)=0$.\newline\\ %\hline
+Himmelblau & $f(x,y)=( x^2 +y-11 )^2 +(x+ y^2 -7 )^2$ & This function has four minimal value points, they are:\newline
+$f(3.0,\ 2.0)=0.0$,\newline
+$f(-2.81,3.13)=0.0$,\newline
+$f(-3.78,-3.28)=0.0$,\newline
+$f(3.58,-1.85)=0.0$\newline\\ %\hline
+Ackley & $f(x,y)=-20 \exp\left({-0.2 \sqrt{\frac{x^2 + y^2}{2}}}\right)- \exp\left(\frac{ \cos 2 \pi x+ \cos 2 \pi y}{2}\right)+e+20$& When restricting the range of $x,y$ between -4 to 4, the maximal points are located at the four corners.\newline\\ %\hline
+Rastrigin$^n$ & $f(\vx)=An+ \sum_{i=1}^n [ \vx_i^2 -A \cos (2 \pi \vx_i )]$ & Here $A=10$, and $n$ is the dimension. Similar as the Ackley function above, when restricting the range of $\vx$, the maximal points are located at the four corners. \\ \hline
+
+    \end{tabular}
+    }
+    \end{center}
+\end{table}
+
+To benchmark the solution diversity and performance, we choose eight different fitness functions to compare our method with other evolutionary strategies. All the functions depend on variable $\vx$, with the objective being to minimize or maximize the function value. Specifically, we constrain the range of $\vx_i$ to $(-4, 4)$ and set the objective of the Rastrigin function to be maximization instead of minimization to benchmark the capability of finding multiple solutions. \revise{All the functions are scaled by $4$, i.e., $f(\vx) \to f'(4\vx)$, to ensure that the standard Gaussian distribution can cover the parameter space. The details of these fitness functions are shown in Table~\ref{tab:benchmark_func}}.
+
+
+
+\subsubsection{Probability Mapping Function}
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=\linewidth]{figures/temperature_combined.pdf}
+    \caption{\revise{Effects of temperature $T$ on the probability mapping function $g$. \textbf{(a)} Average fitness and standard deviation of $100$ run  with $g$ functions under different temperature $T$ settings are shown. A value of one represents the highest fitness, while zero indicates the lowest fitness. The general trend reveals that as $T$ increases, Diffusion Evolution tends to sample fewer high-fitness populations. \textbf{(b)} The average entropy of sampled parameters increases as temperature rises, plateauing rapidly around $T=1$. The shaded areas indicate the standard deviation of the entropy. \textbf{(c)} When measured by QD-score, many tasks achieve their maximum QD-score around $T=1$, suggesting this is the optimal setting for most tasks.}}
+    \label{fig:temperature_fitness}
+\end{figure}
+
+To standardize the comparison, we apply the following fitness mapping function $g$ to convert target values to the highest fitness:
+\begin{equation}
+    \revise{(g\circ f)(\vx)=\cfrac{e^{-D(f(\vx),f^*)/(sT)}-g_{\min}}{1-g_{\min}}}\label{eq:g}
+\end{equation}
+\revise{Here, $T$ is the temperature parameter used to control the sharpness of the probability density function, and $f^*$ is the target fitness value, with $s$ as the scale factor to make different functions comparable. The $D$ represents the distance function, defined as $D(x, y) = |x - y|$, and $D_{\max}$ is the maximum possible distance between the target fitness and the sampled fitness within the given parameter region. The $g_{\min}$ is defined as $\exp(-D_{\max}/(sT))$, representing the minimal possible probability value before rescaling.} For each fitness function, we determine $f^*$ as the minimal or maximal value, depending on the optimization objective. The scale factor is determined by the standard deviation of fitness around their optimal points, with ranges adjusted for different functions. After this transformation, the lowest fitness is zero, and the highest fitness is one.
+
+\revise{While we acknowledge that the choice of the probability mapping function can vary depending on the task, we use Equation~\ref{eq:g} with a $T$ hyper-parameter to investigate how the probability mapping function affects the results and to determine the optimal $g$ function. As illustrated in Figure~\ref{fig:temperature_fitness}, higher temperatures generally make fitness values less distinguishable, leading the algorithm to sample fewer high-fitness individuals while simultaneously increasing diversity. By evaluating the QD-score, as shown in Figure~\ref{fig:temperature_fitness}(c), we recommend selecting $T=1$ for most probability mapping functions when an appropriate scale factor $s$ is applied. For this reason, we use $T=1$ for all benchmark and reinforcement learning experiments, except in Figure~\ref{fig:benchmark}, where we set $T=0.25$ for better visualization.}
+
+
+
+\begin{table}[ht]
+\caption{\revise{A detailed version of Table~\ref{tab:benchmark} is presented, where each cell contains two lines. The first line indicates the entropy of the top-64 elite populations after evolution, while the second line represents the average fitness (ranging from 0 to 1). Standard deviations for both entropy and fitness are provided in parentheses. The superscript numbers on the Rastrigin functions indicate the dimension of the fitness function.}}
+\small
+{\centering
+{\renewcommand{\arraystretch}{1.75}
+\begin{tabularx}{\textwidth}{p{1.6cm}|*{6}{>{\raggedright\arraybackslash}X}}
+\hline
+& \textbf{Diffusion Evolution} & \textbf{Latent Diffusion Evolution} & \textbf{CMA-ES} & \textbf{PEPG} & \textbf{OpenES} & \textbf{MAP-Elite} \\
+\hline
+Rosenbrock & \ranktwo{5.86} (0.10)\newline \rankthree{0.88} (0.06) & \rankthree{5.64} (0.24)\newline \ranktwo{0.92} (0.06) & 0.00 (0.00)\newline \rankone{1.00} (0.00) & 0.85 (0.26)\newline \rankone{1.00} (0.00) & 1.96 (0.21)\newline 0.71 (0.00) & \rankone{6.00} (0.01)\newline 0.77 (0.00) \\
+% \hline
+Beale & \ranktwo{5.50} (0.16)\newline \ranktwo{0.96} (0.01) & \rankthree{5.11} (0.37)\newline \rankthree{0.93} (0.06) & 0.00 (0.00)\newline \rankone{1.00} (0.00) & 0.35 (0.21)\newline \rankone{1.00} (0.00) & 1.03 (0.45)\newline \rankone{1.00} (0.01) & \rankone{6.00} (0.01)\newline 0.37 (0.01) \\
+% \hline
+Himmelblau & \ranktwo{5.23} (0.20)\newline \ranktwo{0.96} (0.01) & \rankthree{4.95} (0.39)\newline \rankthree{0.89} (0.11) & 0.00 (0.00)\newline \rankone{1.00} (0.00) & 0.00 (0.00)\newline \rankone{1.00} (0.00) & 0.28 (0.46)\newline \rankone{1.00} (0.00) & \rankone{6.00} (0.01)\newline 0.28 (0.01) \\
+% \hline
+Ackley & \ranktwo{5.67} (0.13)\newline \rankthree{0.78} (0.07) & 5.31 (0.42)\newline 0.73 (0.17) & \rankthree{5.34} (1.30)\newline 0.66 (0.20) & 0.04 (0.17)\newline \ranktwo{0.96} (0.13) & 0.18 (0.38)\newline \rankone{1.00} (0.00) & \rankone{5.98} (0.02)\newline 0.50 (0.01) \\
+% \hline
+Rastrigin$^{2}$ & \ranktwo{5.79} (0.10)\newline \ranktwo{0.64} (0.04) & 5.34 (0.43)\newline \rankthree{0.62} (0.08) & \rankthree{5.70} (0.38)\newline 0.57 (0.11) & 0.00 (0.00)\newline 0.57 (0.16) & 0.01 (0.04)\newline \rankone{1.00} (0.00) & \rankone{5.95} (0.04)\newline 0.61 (0.01) \\
+% \hline
+Rastrigin$^{4}$ & \rankthree{5.82} (0.09)\newline \rankthree{0.18} (0.01) & \rankone{5.99} (0.01)\newline \rankone{0.37} (0.03) & 5.67 (0.59)\newline 0.17 (0.02) & 0.00 (0.00)\newline 0.17 (0.03) & 0.00 (0.00)\newline \ranktwo{0.25} (0.00) & \ranktwo{5.95} (0.04)\newline \rankthree{0.18} (0.00) \\
+% \hline
+Rastrigin$^{32}$ & \rankthree{5.84} (0.07)\newline \ranktwo{0.02} (0.00) & \rankone{6.00} (0.00)\newline \rankone{0.19} (0.01) & 4.54 (1.13)\newline \rankthree{0.01} (0.00) & 0.00 (0.00)\newline \ranktwo{0.02} (0.00) & 0.00 (0.00)\newline \ranktwo{0.02} (0.00) & \ranktwo{5.94} (0.04)\newline \ranktwo{0.02} (0.00) \\
+% \hline
+Rastrigin$^{256}$ & \rankthree{5.84} (0.08)\newline 0.00 (0.00) & \rankone{6.00} (0.00)\newline \rankone{0.15} (0.00) & 2.41 (1.78)\newline 0.00 (0.00) & 0.00 (0.00)\newline 0.00 (0.00) & 1.65 (0.30)\newline 0.00 (0.00) & \ranktwo{5.95} (0.04)\newline 0.00 (0.00) \\
+\hline
+\end{tabularx}
+}}
+\small
+Notations: \rankone{highest value}, \ranktwo{second highest value}, \rankthree{third highest value}.
+
+Superscript numbers on Rastrigin functions indicate the dimensions of the fitness function.
+\label{tab:optimization-comparison}
+\end{table}
+
+\subsubsection{Estimating Entropy to Quantify Diversity}
+
+To quantify the diversity of the solutions, we divided the $D$-dimensional space into $80^D$ grids and counted the frequencies of elite solutions within this space. We intentionally used this simple and coarse method to quantify entropy in order to eliminate the contribution of local diversity, focusing solely on the diversity of solutions across different basins. The entropy is calculated by:
+
+\begin{equation}
+    H=\sum_{i=1}^N P_i\log_2 P_i,
+\end{equation}
+
+where $P_i$ is the probability of having a sample in grid $i$.
+
+\subsubsection{\revise{Quality-Diversity Search}}
+\label{app:QDScore}
+
+\revise{We use MAP-Elite~\citep{mapelite} to perform quality-diversity search experiments, enabling us to compare our method's ability to balance quality and diversity. Briefly, in addition to the fitness function, MAP-Elite requires an additional feature descriptor, $c(\vx)$. Using this feature descriptor, MAP-Elite only compares individuals within the same feature class. If a new individual introduces a novel feature, it is accepted and stored regardless of its fitness. Conversely, if the feature is already present, the fitness of the new individual is compared to the existing best individual within that feature class. To ensure a fair comparison between MAP-Elite and other evolutionary tasks, we use the same number of fitness evaluations. For instance, if Diffusion Evolution uses $512$ populations and $25$ iterations, then MAP-Elite is allocated $512 \times 25 = 12,800$ iterations, with each iteration proposing one new individual and evaluating its fitness once.}
+
+\revise{To apply MAP-Elite to benchmark functions, we manually designed a feature descriptor by dividing the parameter space into segments of a specified unit length $l$. Specifically, the feature descriptor is defined as:}
+
+\begin{equation}
+\revise{c(\vx) = \left(\lfloor \vx_1/l\rfloor, \lfloor \vx_2/l\rfloor, \cdots, \lfloor \vx_D/l\rfloor\right).}
+\end{equation}
+
+\revise{For simplicity, we set $l=1$ in all experiments. We quantify the balance between quality and diversity using the quality-diversity score (QD-score)~\citep{qdscore}, calculated as the sum of the highest rewards in each feature class. For methods other than MAP-Elite, we apply the same classification approach to divide individuals into feature classes and compute the QD-score by summing the highest rewards within each class. The comparison of QD-scores is presented in Table~\ref{tab:qdscore}.}
+
+\revise{In two-dimensional fitness functions, Diffusion Evolution and Latent Diffusion Evolution achieve QD-scores comparable to MAP-Elite. However, in higher-dimensional tasks, the QD-score of MAP-Elite drops significantly, whereas our Latent Diffusion Evolution demonstrates substantial better performance. This result indicates that our method effectively balances quality and diversity, particularly in high-dimensional settings, without being designed to do so.}
+
+\begin{table}[ht]
+\caption{\revise{The QD-scores of experiments on fitness functions with different algorithms are reported. All values are averaged over 100 experiments, with the standard deviations of the QD-scores provided in brackets. Our Diffusion Evolution demonstrates competitive performance on QD-scores compared to MAP-Elite. In higher-dimensional experiments, our Latent Diffusion Evolution achieves the highest QD-score among all tested methods.}}
+\small
+{\centering
+{\renewcommand{\arraystretch}{1.4}
+\begin{tabularx}{\textwidth}{p{1.5cm}|*{6}{>{\raggedright\arraybackslash}X}}
+\hline
+& \textbf{Diffusion Evolution} & \textbf{Latent Diffusion Evolution} & \textbf{CMA-ES} & \textbf{PEPG} & \textbf{Open-ES} & \textbf{MAP-Elite} \\
+\hline
+Rosenbrock & \ranktwo{35.4} (1.82) & \rankthree{23.4} (9.78) & 1.00 (0.00) & 1.25 (0.43) & 0.73 (0.12) & \rankone{42.0} (0.36) \\
+Beale & \ranktwo{20.0} (0.94) & \rankthree{13.0} (4.50) & 1.00 (0.00) & 2.00 (0.00) & 1.84 (0.72) & \rankone{23.7} (0.48) \\
+Himmelblau & \ranktwo{15.8} (1.18) & \rankthree{11.4} (3.99) & 1.00 (0.00) & 1.00 (0.00) & 1.00 (0.00) & \rankone{18.1} (0.42) \\
+Ackley & \ranktwo{28.3} (1.35) & \rankthree{16.7} (9.07) & 13.4 (4.53) & 1.13 (0.34) & 2.14 (0.63) & \rankone{33.0} (0.53) \\
+Rastrigin$^{2}$ & \ranktwo{35.2} (2.18) & \rankthree{17.8} (9.36) & 18.9 (6.24) & 2.30 (0.64) & 3.99 (0.00) & \rankone{45.2} (0.93) \\
+Rastrigin$^{4}$ & \rankthree{10.6} (0.50) & \rankone{33.1} (6.66) & 6.03 (2.30) & 0.67 (0.12) & 1.01 (0.00) & \ranktwo{13.5} (0.22) \\
+Rastrigin$^{32}$ & \rankthree{0.96} (0.04) & \rankone{73.4} (2.10) & 0.12 (0.03) & 0.06 (0.01) & 0.07 (0.01) & \ranktwo{1.20} (0.02) \\
+Rastrigin$^{256}$ & 0.11 (0.01) & \rankone{70.2} (0.62) & 0.01 (0.00) & 0.01 (0.00) & 0.00 (0.00) & \ranktwo{0.14} (0.00) \\
+\hline
+\end{tabularx}
+}}
+\small
+Notations: \rankone{highest value}, \ranktwo{second highest value}, \rankthree{third highest value}. 
+
+Superscript numbers on Rastrigin functions indicate the dimensions of the fitness function.
+\label{tab:qdscore}
+\end{table}
+
+\subsection{Reinforcement Learning Experiments}
+\label{app:RL}
+
+\revise{We applied our Diffusion Evolution and Latent Diffusion Evolution methods to various reinforcement learning tasks using neural network architectures described in Appendix~\ref{sec:nn}, including Acrobot, Cart Pole, Mountain Car, Continuous Mountain Car, and Pendulum. Our approach consistently achieves higher final rewards compared to CMA-ES, with statistically significant differences.}
+
+\revise{To assess the robustness of our method, we introduced a new scaling hyper-parameter $s$, which transforms the original fitness function $f(x)$ into $f_s(x) = f(sx)$. This enables evaluation of performance across diverse parameter spaces. The results, presented in Table~\ref{tab:rl} and~\ref{tab:rl_success}, demonstrate that our method is robust across different choices of the scaling parameter $s$. Furthermore, we observe that Latent Diffusion Evolution is always outperforming the original Diffusion Evolution in terms of success rate, supporting the rationale for introducing the latent approach. The CMA-ES method, although successful with certain populations, does not achieve a high success rate within the given steps. We hypothesize that the reason might be that CMA-ES is distracted by multiple solutions, leading to a significant proportion of unsuccessful outcomes.}
+
+
+\begin{table}[ht]
+\caption{\revise{Grid search of reinforcement learning tasks with multiple environments, incorporating a parameter scaling factor, was conducted. This scaling factor tests different landscapes of the parameter space and evaluates the robustness of evolutionary algorithms. Here, higher rewards indicate better performance, with the highest rewards per line shown in \rankone{bold}, and standard deviations (over 100 experiments) presented in brackets. The results demonstrate that Diffusion Evolution algorithms consistently achieve the highest rewards across different scaling factors. Furthermore, Latent Diffusion Evolution exhibits greater stability with respect to the scaling factor and often yields higher rewards.}}
+\small
+{\centering
+{\renewcommand{\arraystretch}{1.4}
+\begin{tabularx}{\textwidth}{l|l|*{4}{>{\raggedright\arraybackslash}X}}
+\hline
+\textbf{Scaling} & \textbf{Environment} & \textbf{Diffusion Evolution} & \textbf{Latent Diffusion Evolution} & \textbf{Large Latent Diffusion Evolution} & \textbf{CMA-ES} \\
+\hline
+\multirow{5}{*}{0.1} & Acrobot & \rankthree{-279.5} (187.2) & \rankone{-149.0} (115.0) & \ranktwo{-157.6} (116.9) & -486.9 (56.7) \\
+& Cart Pole & \rankone{447.4} (121.2) & \ranktwo{447.0} (124.3) & \rankthree{407.6} (154.9) & 32.64 (71.81) \\
+& Mountain Car & \rankthree{-163.2} (39.39) & \ranktwo{-139.7} (35.63) & \rankone{-138.1} (37.58) & -199.2 (7.29) \\
+& Mountain Car$^\dagger$ & -0.89 (1.19) & \ranktwo{-0.02} (0.05) & \rankone{-0.01} (0.05) & \rankthree{-0.14} (0.21) \\
+& Pendulum & \rankthree{-1231} (337.6) & \rankone{-1224} (347.0) & \ranktwo{-1227} (340.7) & -1257 (302.6) \\
+\hline
+\multirow{5}{*}{1.0} & Acrobot & \rankthree{-199.9} (160.3) & \rankone{-127.0} (93.06) & \ranktwo{-147.6} (107.2) & -471.0 (81.48) \\
+& Cart Pole & \ranktwo{482.9} (73.24) & \rankone{491.6} (50.2) & \rankthree{445.0} (124.20) & 77.67 (127.3) \\
+& Mountain Car & \ranktwo{-134.7} (34.8) & \rankone{-130.6} (33.3) & \rankthree{-134.8} (37.5) & -194.7 (18.3) \\
+& Mountain Car$^\dagger$ & \rankthree{55.97} (47.9) & \ranktwo{78.59} (39.05) & \rankone{88.58} (21.66) & 33.94 (63.75) \\
+& Pendulum & \rankthree{-1262} (330.4) & \ranktwo{-1187} (408.5) & \rankone{-1094} (532.6) & -1397 (217.4) \\
+\hline
+\multirow{5}{*}{10.0} & Acrobot & \rankthree{-191.8} (156.3) & \rankone{-121.0} (76.98) & \ranktwo{-149.8} (105.0) & -469.2 (83.56) \\
+& Cart Pole & \ranktwo{478.7} (78.58) & \rankone{488.6} (59.73) & \rankthree{428.9} (142.7) & 79.47 (130.3) \\
+& Mountain Car & \rankthree{-134.2} (34.9) & \rankone{-129.5} (32.78) & \ranktwo{-133.9} (36.60) & -194.85 (17.89) \\
+& Mountain Car$^\dagger$ & \rankthree{79.44} (37.46) & \rankone{91.66} (11.30) & \ranktwo{83.41} (33.82) & 10.90 (68.52) \\
+& Pendulum & \rankthree{-1132} (488.4) & \rankone{-1077} (520.5) & \ranktwo{-1101} (519.5) & -1368 (246.34) \\
+\hline
+\multirow{5}{*}{100.0} & Acrobot & \rankthree{-190.7} (156.28) & \rankone{-120.6} (76.73) & \ranktwo{-151.7} (110.32) & -469.6 (83.27) \\
+& Cart Pole & \ranktwo{477.9} (82.10) & \rankone{489.5} (57.86) & \rankthree{443.1} (128.48) & 77.72 (127.89) \\
+& Mountain Car & \ranktwo{-133.6} (34.99) & \rankone{-130.6} (33.74) & \rankthree{-134.6} (37.45) & -194.6 (18.22) \\
+& Mountain Car$^\dagger$ & \rankthree{78.56} (39.49) & \rankone{90.67} (16.02) & \ranktwo{82.38} (35.57) & 12.97 (69.27) \\
+& Pendulum & \rankthree{-1119} (494.4) & \rankone{-1066} (535.6) & \ranktwo{-1102} (521.7) & -1367 (243.0) \\
+\hline
+\end{tabularx}
+}}
+\small
+Mountain Car$^\dagger$: continuous version of Mountain Car
+
+Notations: \rankone{highest value}, \ranktwo{second highest value}, \rankthree{third highest value}.
+\label{tab:rl}
+\end{table}
+
+\begin{table}[ht]
+\caption{\revise{Success rate of selected environments with different scaling factors. The Pendulum experiment is not included as it does not have a definition of success.}}
+% \small
+{\centering
+{\renewcommand{\arraystretch}{1.4}
+\begin{tabularx}{\textwidth}{l|l|*{4}{>{\raggedright\arraybackslash}X}}
+\hline
+\textbf{Scaling} & \textbf{Environment} & \textbf{Diffusion Evolution} & \textbf{Latent Diffusion Evolution} & \textbf{Large Latent Diffusion Evolution} & \textbf{CMA-ES} \\
+\hline
+\multirow{4}{*}{0.1} & Acrobot & \rankthree{59.3\%} & \rankone{91.6\%} & \ranktwo{91.1\%} & 6.2\% \\
+& Cart Pole & \ranktwo{80.0\%} & \rankone{80.8\%} & \rankthree{68.7\%} & 1.5\% \\
+& Mountain Car & \rankthree{53.8\%} & \rankone{86.6\%} & \ranktwo{88.6\%} & 1.6\% \\
+& Mountain Car$^\dagger$ & 0.0\% & 0.0\% & 0.0\% & 0.0\% \\
+\hline
+\multirow{4}{*}{1.0} & Acrobot & \rankthree{79.1\%} & \rankone{95.2\%} & \ranktwo{93.0\%} & 13.5\% \\
+& Cart Pole & \ranktwo{92.5\%} & \rankone{96.4\%} & \rankthree{79.4\%} & 5.9\% \\
+& Mountain Car & \rankthree{92.0\%} & \rankone{97.1\%} & \ranktwo{91.9\%} & 10.2\% \\
+& Mountain Car$^\dagger$ & \rankthree{59.4\%} & \ranktwo{80.7\%} & \rankone{96.9\%} & 56.7\% \\
+\hline
+\multirow{4}{*}{10.0} & Acrobot & \rankthree{80.9\%} & \rankone{97.3\%} & \ranktwo{93.6\%} & 14.4\% \\
+& Cart Pole & \ranktwo{90.4\%} & \rankone{95.6\%} & \rankthree{76.4\%} & 6.4\% \\
+& Mountain Car & \rankthree{93.1\%} & \rankone{98.2\%} & \ranktwo{93.7\%} & 10.2\% \\
+& Mountain Car$^\dagger$ & \rankthree{92.0\%} & \rankone{99.3\%} & \ranktwo{94.0\%} & 43.5\% \\
+\hline
+\multirow{4}{*}{100.0} & Acrobot & \rankthree{81.0\%} & \rankone{97.2\%} & \ranktwo{92.6\%} & 14.1\% \\
+& Cart Pole & \ranktwo{90.9\%} & \rankone{95.8\%} & \rankthree{80.0\%} & 6.0\% \\
+& Mountain Car & \ranktwo{93.5\%} & \rankone{97.1\%} & \rankthree{92.1\%} & 10.5\% \\
+& Mountain Car$^\dagger$ & \rankthree{91.4\%} & \rankone{98.7\%} & \ranktwo{93.3\%} & 45.3\% \\
+\hline
+\end{tabularx}
+}}
+\small
+Mountain Car$^\dagger$: continuous version of Mountain Car
+
+Notations: \rankone{highest value}, \ranktwo{second highest value}, \rankthree{third highest value}.
+\label{tab:rl_success}
+\end{table}
+
+\subsubsection{Neural Network\label{sec:nn}}
+
+The controller of the cart-pole system has four observational inputs: the current position, velocity, pole angle, and pole angular velocity. The system accepts two actions: move left or right. To model the controller, we use artificial neural networks with an input layer of 4 neurons corresponding to the four observations and an output layer of 2 neurons corresponding to the two actions. The action is determined by which output neuron has the higher value.
+
+Our standard experiment uses a one-hidden-layer neural network with the hidden layer of 8 neurons, resulting in $(4 \times 8+8)+(8 \times 2+2)=58$ parameters. We also use a deeper neural network with two hidden layers (each has 128 neurons), totaling $(4 \times 128+128)+(128 \times 128+128)+(128 \times 2+2)=17,410$ parameters. Both neural networks use the ReLU activation function.
+
+\revise{We use similar neural network configurations for other reinforcement learning tasks, with adaptations based on the number of observations as well as the size and type (continuous or discrete) of operations. The design of neural networks generally follows similar principles in machine learning. Specifically, we rescaled the input to have a standard deviation of one to improve training.}
+
+\subsection{Latent Space Diffusion Evolution}
+Following is the pseudocode for Latent Space Diffusion Evolution algorithm. The difference from the original Diffusion Evolution (Algorithm~\ref{algo:diff_evo}) is indicated in {{\color{cyan}light blue}}.
+\begin{algorithm}
+\caption{Latent Space Diffusion Evolution}\label{algo:laten_diff_evo}
+\begin{algorithmic}[1]
+\Require Population size $N$, parameter dimension $D$, {\color{cyan}latent space dimension $d$}, fitness function $f$, density mapping function $g$, total evolution steps $T$, diffusion schedule $\bm\alpha$ and noise schedule $\bm\sigma$.
+\Ensure $\alpha_0\sim 1, \alpha_T \sim 0, \alpha_{i}>\alpha_{i+1}, 0<\sigma_i<\sqrt{1-\alpha_{i-1}}$
+
+\State $\color{cyan}\mE^{(d, D)}\gets \mathcal N(0,1/D)$\Comment{{\color{cyan}Initialize the random mapping}}
+\State $[\vx_{T}^{(1)}, \vx_{T}^{(2)}, ..., \vx_{T}^{(N)}] \gets \mathcal N(0,I^{N\times D})$ \Comment{Initialize population}
+
+\For{$t \in [T, T-1, ..., 2]$}
+    \State $\forall i\in [1,N]: Q_i\gets g[f(\vx_{t}^{(i)})]$ \Comment{Fitness are cached to avoid repeated evaluations}
+    \State $\color{cyan}\forall i\in [1,N]: \vz_t^{(i)} \gets \mE \vx_t^{(i)}$\Comment{{\color{cyan}Encode individual parameters into latent space}}
+    \For{$i\in [1, 2, .., N]$}
+        \State $\displaystyle Z\gets \sum_{j=1}^N Q_j\mathcal N(\vz_{t}^{(i)};\sqrt{\alpha_t}\vz_{t}^{(j)},1-\alpha_t)$
+        \State $\color{cyan}\displaystyle\hat \vx_0\gets\frac{1}{Z}\sum_{j=1}^N Q_j\mathcal N(\vz_{t}^{(i)};\sqrt{\alpha_t}\vz_{t}^{(j)},1-\alpha_t)\vx_{t}^{(j)}$
+        \State $\vw\gets \mathcal N(0, I^D)$
+        \State $\vx_{t-1}^{(i)} \gets \sqrt{\alpha_{t-1}}\hat \vx_0 + \sqrt{1-\alpha_{t-1}-\sigma_t^2}\cfrac{\vx_{t}^{(i)}-\sqrt{\alpha_t}\hat \vx_0}{\sqrt{1-\alpha_t}}+\sigma_t \vw$
+    \EndFor
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+
+\end{document}

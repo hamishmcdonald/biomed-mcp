@@ -1,0 +1,22 @@
+\contentsline {section}{\numberline {1}Introduction}{3}
+\contentsline {section}{\numberline {2}Minimal Cognition: the Bottom-up Approach to Cognition}{3}
+\contentsline {section}{\numberline {3}Defining the Nature of Slime Mould}{5}
+\contentsline {section}{\numberline {4}What Does a Slime Mould Know?}{6}
+\contentsline {section}{\numberline {5}Modifiable stimulus-response pathways from an autopoietic perspective [base of all behaviours]}{6}
+\contentsline {subsection}{\numberline {5.1}Recognition in regulators subsystems}{8}
+\contentsline {subsection}{\numberline {5.2}Recognition and equivalence classes}{9}
+\contentsline {section}{\numberline {6}Significant Regulation}{10}
+\contentsline {subsection}{\numberline {6.1}Electrical activity}{10}
+\contentsline {subsection}{\numberline {6.2}Regulatory subsystems independent of metabolic processes}{11}
+\contentsline {section}{\numberline {7}Minimal Cognitive Principles in Myxomycetes. Cognitive biology as framework}{13}
+\contentsline {section}{\numberline {8}Minimal Cognition Principles Illustrated by Tables of Conceptual Relationships}{14}
+\contentsline {subsection}{\numberline {8.1}Pamela Lyon's Table}{14}
+\contentsline {subsection}{\numberline {8.2}M{\"u}ller, di Primio and Lengeler's Table}{18}
+\contentsline {subsection}{\numberline {8.3}Gregory Bateson's Table}{21}
+\contentsline {subsection}{\numberline {8.4}Maturana's Table}{23}
+\contentsline {section}{\numberline {9}Emerging Sources of Cellular Levels of Sentience and Consciousness}{26}
+\contentsline {section}{\numberline {10}Proto-consciousness and Morgan's Canon}{27}
+\contentsline {section}{\numberline {11}The Computing Slime Mould as Kolmogorov-Uspensky Biomachine}{29}
+\contentsline {section}{\numberline {12}Slime mould complexity and brainless information integration system}{30}
+\contentsline {section}{\numberline {13}Concluding remarks}{32}
+\contentsline {section}{\numberline {14}Acknowledgements}{33}

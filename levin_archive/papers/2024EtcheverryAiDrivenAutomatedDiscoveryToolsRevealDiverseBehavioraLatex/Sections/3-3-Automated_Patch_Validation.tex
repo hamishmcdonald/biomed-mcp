@@ -1,0 +1,71 @@
+%-------------------------------------------------------------------------------
+\section{Automated Patch Validation}
+\label{section: patch-validation}
+%-------------------------------------------------------------------------------
+
+\subsection{Static Analysis-based Validation}
+
+This approach uses static analysis to determine whether a patched program is no longer vulnerable.
+Existing methods in this approach can be divided into two categories: 
+\begin{itemize}
+[leftmargin=.32cm,noitemsep,topsep=0pt]
+\item{\bf Reinspection}. 
+These validation methods
+use static analysis to rescan a program after applying a candidate patch to it. 
+Methods in this category include:
+(i) Elysium\cite{ferreira2022elysium} leverages Osiris, Mythril, and Oyente\cite{loi2016oyente} for patch validation.
+(ii) BovInspector \cite{gao2016bovinspector} leverages the rules defined by Fortify \cite{Fortify} to validate a patched program.
+(iii) SmartFix\cite{so2023smartfix} develops a patch verifier on top of VeriSmart\cite{VeriSmart} for patch validation.
+(iv) RLFixer \cite{Utture2023RLFixer} re-runs the resource-leak detector on a patched program to ensure that the previously detected leaks have been resolved. 
+(v) FootPatch \cite{van2018footpatch} leverages Infer \cite{FBInfer} to validate a patched program.  
+(vi) ContractTinker\cite{wang2024contracttinker} uses GPT-4 for patch validation. (vii) SMARTSHIELD\cite{zhang2020smartshield} leverages three state-of-the-art smart contract analysis tools, namely
+Securify\cite{petar2018securify}, Osiris\cite{ferreira2018osiris}, and Mythril\cite{mythril}, for patch validation.
+\item{\bf Constraint validation}.
+These validation methods
+use SMT to verify that a patched program indeed satisfies the desired security constraints. Methods in this category include:
+(i) ExtractFix \cite{gao2021extractfix} uses SMT to recalculate the satisfiability of security constraints with candidate patches.
+(ii) NPEX \cite{lee2022NPEX}, IntRepair \cite{muntean2019intrepair}, and Definery\cite{tolmach2022definery} use static symbolic execution to validate patched programs.
+(iii) FixMeUp\cite{son2013fix} uses access control templates and data dependences 
+to identify the missing access control checks.
+\end{itemize}
+
+This approach often incurs high false-negatives 
+because the rules are often limited and symbolic executions often encounter the problem of path explosion (i.e., forcing a limited depth of exploration).
+
+
+\subsection{Dynamic Analysis-based Validation} 
+
+This approach runs an exploit to confirm that a vulnerability can no longer be triggered. Existing methods under this approach can be divided into two categories:
+
+\begin{itemize}
+[leftmargin=.32cm,noitemsep,topsep=0pt]
+\item \noindent{\bf Triggering test}.
+These validation methods 
+compile a patched program and then run the associated exploit against the resulting executable, such that a failure in compromising the executable means the patch is valid. Methods in this category include:  
+(i) SafeStack\cite{chen2013safestack}, and OSSPatcher\cite{duan2019osspatcher}, Senx \cite{huang2019senx}, AutoPaG \cite{lin2007autopag}, and VULMET\cite{xu2020vulmet} apply a candidate patch to a vulnerable program and retest the patched version via a known exploit.
+(ii) IntPTI\cite{cheng2017intpti}, 
+CIntFix\cite{cheng2019cintfix}, NPEFix\cite{durieux2017npefix}, 
+Fix2Fit\cite{gao2019fix2fit}, 
+PAR\cite{kim2013par}, Genprog\cite{le2012genprog}, RegexScalpel\cite{li2022regexscalpel}, 
+LeakPair \cite{shahoor2023leakpair}, 
+\cite{weimer2009automatically},
+and
+VFix \cite{xu2019vfix} validate a candidate patch by executing positive and negative test cases to provide a nuanced view of the patch's effectiveness.
+(iii) EVMPatch\cite{rodler2021evmpatch} replays attacks against patched contracts to show the attacks are thwarted.
+
+\item \noindent{\bf Fuzzing test}.
+These validation methods 
+conduct more comprehensive security checks on candidate patches. Methods in this category include: 
+(i) Rupair\cite{hua2021rupair} uses the idea of trace validation in fuzzing to check the equivalence between a patched program and its original version to ensure that the patch introduces no additional security or functionality impacts.
+(ii) CrashRepair \cite{shariffdeen2024crashrepair} and PatchWeave\cite{shariffdeen2020patchweave} validate a candidate patch via differential fuzzing \cite{gulzar2019perception}. \end{itemize}
+
+This approach is effective in verifying whether a vulnerability has been fixed. However, it cannot guarantee that the patch does not alter the functionality or semantics of the vulnerable program, which demands comprehensive testing.
+Moreover, this approach is hindered by the availability of exploits, in contrast to APR where adequate test cases are often available. 
+
+
+
+
+
+%-------------------------------------------------------------------------------
+
+

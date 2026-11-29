@@ -1,0 +1,52 @@
+
+\begin{lstlisting}[float=ht, language = diff, label=location_consistency, linewidth=.46\textwidth, 
+xleftmargin=.02\textwidth,
+caption={An example of CVE-2024-26889 for showing vulnerability fix location is the same as vulnerability location.}, captionpos=b,
+                    linebackgroundcolor={%
+                        \ifnum\value{lstnumber}>4
+                            \ifnum\value{lstnumber}<6
+                                \color{red!20}
+                            \fi
+                        \fi
+                        \ifnum\value{lstnumber}>5
+                            \ifnum\value{lstnumber}<7
+                                \color{green!20}
+                            \fi
+                        \fi},]
+@@ -908,7 +908,7 @@ int hci_get_dev_info(void __user *arg)
+ 	else
+ 		flags = hdev->flags;
+        
+-	strcpy(di.name, hdev->name);
++	strscpy(di.name, hdev->name, sizeof(di.name));
+ 	di.bdaddr   = hdev->bdaddr;
+ 	di.type     = (hdev->bus & 0x0f) | ((hdev->dev_type & 0x03) << 4);
+ 	di.flags    = flags;
+\end{lstlisting}
+
+\begin{lstlisting}[float=ht, language = diff, linewidth=.46\textwidth, 
+xleftmargin=.02\textwidth,
+label=location_inconsistency, caption={An example of CVE-2013-1428 for showing fix location and vulnerability location are different.}, captionpos=b,
+                    linebackgroundcolor={%
+                        \ifnum\value{lstnumber}>4
+                            \ifnum\value{lstnumber}<8
+                                \color{green!20}
+                            \fi
+                        \fi},]
+@@ -394,27 +394,30 @@ void receive_tcppacket(connection_t *c, const char *buffer, int len)
+void receive_tcppacket(connection_t *c, const char *buffer, int len) {
+    vpn_packet_t outpkt;
+
++   if(len > sizeof outpkt.data)
++   return;
++
+    outpkt.len = len;
+    if(c->options & OPTION_TCPONLY)
+        outpkt.priority = 0;
+    else
+        outpkt.priority = -1;
+    memcpy(outpkt.data, buffer, len);
+
+    receive_packet(c->node, &outpkt);
+}
+\end{lstlisting}

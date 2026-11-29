@@ -1,0 +1,100 @@
+\section{Systematization Methodology}
+\label{section: framework}
+
+\subsection{Terminology and Scope}
+
+\noindent{\bf Terminology}.
+We use the following standard terms \cite{gazzola2019automatic, shen2021vulnloc}. A {\em test case}, or {\em test suite}, is often prepared by a software developer to verify whether a program meets its specification. A test case that meets the specification is called a {\em positive} case; otherwise, it is a {\em negative} case.
+An {\em exploit} is an input that leads to the compromise a security property.
+A {\em vulnerability location} is the lines of code (or statements) where a vulnerabilty resides;
+a vulnerability {\em fix location} refers to the lines of code that need to be modified in order to fix a vulnerability;
+these two locations may or may not be the same (see examples in Appendix \ref{Appendix: fix location v.s vulnerability location}).
+A {\em candidate patch} is a patch that has yet to be validated, meaning it may or may not be valid; 
+a {\em plausible patch} is a candidate patch that has been validated from a security perspective, but may not truly fix
+a vulnerability because patch validation may not be thorough enough (e.g., only considering a few test cases)  \cite{wang2020automated}.
+
+
+\noindent{\bf Scope}. We focus on AVR, which often takes the output of a vulnerability detection tool as input.
+Although AVR is a special case of APR, the literature does not always distinguish them \cite{monperrus2018living, monperrus2018automatic, gazzola2019automatic, huang2024evolving}, perhaps because some APR techniques can be leveraged for AVR purposes, as shown in the present paper.
+Nevertheless, the following three aspects highlight the difference between APR and AVR.
+
+\begin{itemize}
+[leftmargin=.32cm,noitemsep,topsep=0pt]
+\item{\bf Purpose}.
+AVR deals with vulnerabilities that can be exploited to compromise security properties. 
+APR deals with software defects that make programs behave unexpectedly but may not be exploited to compromise security properties.
+
+\item{\bf Input}.
+AVR often takes one exploit as input for triggering and validating a vulnerability, where the input is often obtained via fuzzing and often difficult to translate into test cases that are required by APR \cite{shen2021vulnloc}.
+Whereas, APR often takes as input a set of positive and negative test cases, 
+which are crafted by human developers to localize defects and validate correctness of repaired programs.
+
+
+\item{\bf Analysis}.
+AVR often starts with an analysis 
+to localize vulnerabilities (e.g., via the violated security constraints \cite{gao2021extractfix, huang2019senx} or exploitation behaviors \cite{shen2021vulnloc}) and then generates patches (e.g., by resolving the violated security constraints \cite{shariffdeen2024crashrepair} or by leveraging exploitation behaviors
+\cite{zhou2024vulmaster}). The analysis is often specific to vulnerability types, as different types exhibit different characteristics. On the other hand, APR is geared towards repairing the functionality of a program, which is orthogonal to security properties.
+\end{itemize}
+
+
+The preceding discussion highlights that APR solutions are not sufficient for AVR purposes, and thus the community should treat AVR as a separate research problem.
+
+
+\subsection{AVR Workflow}
+\label{subsection: proposed-workflow-and-framework}
+
+
+
+Figure \ref{fig: AVR Workflow} depicts the AVR workflow in three steps:
+automated vulnerability analysis, automated patch generation, and automated patch validation, which are highlighted below and elaborated in subsequent sections.
+
+
+\begin{figure}[!htbp]
+    \centering
+\includegraphics[width=0.9\linewidth]{Figures/Figure_1_AVR_Workflow.png}
+    \caption{AVR workflow (three steps)}
+    %: automated vulnerability localization, automated patch generation, and automated patch validation.}
+    \label{fig: AVR Workflow}
+\end{figure}
+
+
+\noindent{\bf Automated vulnerability analysis}. This step takes a vulnerable program as input (e.g., the output of a vulnerability detector), analyzes the vulnerable program, and outputs useful vulnerability characteristics (e.g., vulnerability type, violated security property, root cause, vulnerability location, fix location).
+There are four approaches to automated vulnerability analysis: 
+(i) {\em value-flow analysis}, which tracks the propagation of data and control in a program;
+(ii) {\em formal analysis}, which leverages mathematical modeling and logical reasoning;
+(iii) {\em symbolic execution}, which replaces program variables with symbolic expressions and systematically explores execution paths;
+(iv) {\em statistical analysis}, which leverages 
+statistical features to identify correlations.
+
+
+\noindent{\bf Automated patch generation}.
+This step generates one or multiple {\em candidate patches} for a given vulnerability.
+There are four approaches: 
+(i) {\em search-based}, which searches candidate patches in a pre-defined patch space; 
+(ii) {\em template-based}, which leverages abstract patch templates;   
+(iii) {\em semantics-based}, which leverages program semantics;
+and (iv) {\em learning-based}, which leverages deep learning.
+
+
+\noindent{\bf Automated patch validation}. 
+This step determines the validity of a candidate patch generated in the preceding step, rejecting or validating it as a {\em plausible patch}.
+There are two approaches to patch validation:  (i) {\em static analysis-based}, which verifies a candidate patch without executing the patched program;
+(ii) {\em dynamic analysis-based}, which executes a patched program with the exploit and test cases in question (if available) and observes the program's runtime behavior.
+
+%-------------------------------------------------------------------------------
+%-------- Refer to SoK: Prudent Evaluation Practices for Fuzzing ---------------
+\subsection{Identifying AVR Literature}
+\label{subsection: select-literature}
+%-------------------------------------------------------------------------------
+
+
+We use Google Scholar to search for papers published in the CORE2023 A/A* conferences \cite{CORERanking} or top-tier journals (TDSC, TIFS, TSE, TOSEM, ESE, TC)
+between 2000 and 2024
+using the following eight keywords: {\em vulnerability repair}, {\em vulnerability fix}, {\em vulnerability patch}, {\em vulnerability patch generation}, {\em vulnerability fix generation}, {\em automated vulnerability repair}, {\em automated vulnerability fix}, and {\em automated vulnerability patch}. For each keyword, we consider the first 100 entries ranked by relevance given by Google Scholar. This leads to 800 papers for our manual examination based on their technical relevance, which results in 32 papers, including: (i) 27 papers that present 27 AVR tools, respectively; (ii) five empirical studies on vulnerability repair.
+
+\input{Figures/Figure_2_Overview}
+
+For each of the 32 papers, we use the snowballing approach \cite{wohlin2014snowballing} (as in \cite{lopez2024sok}) to identify other relevant papers published in CORE2023 A/A* conferences \cite{CORERanking} or top-tier journals, leading to 38 additional papers that present 37 AVR tools and one empirical study.
+In total, we obtain $32+38=70$ papers for systematization, including 64 AVR tools and six empirical studies. 
+Figure \ref{fig: AVR overview} highlights the 64 AVR tools in terms of their workflow.
+Table \ref{tab: AVR-Comparison} compares the 64 AVR tools via attributes that will be described in Sections \ref{section: vulnerability_analysis}-\ref{section: patch-validation}.

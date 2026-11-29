@@ -1,0 +1,761 @@
+\begin{thebibliography}{100}
+
+\bibitem{CVE-2013-1428}
+Developer patch for cve-2013-1428.
+\newblock \url{https://github.com/gsliepen/tinc/commit/17a33dfd95b1a29e90db76414eb9622df9632320}.
+
+\bibitem{CVE-2024-26889}
+Developer patch for cve-2024-26889.
+\newblock \url{https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/?id=81137162bfaa7278785b24c1fd2e9e74f082e8e4}.
+
+\bibitem{agarwal2014fault}
+Pragya Agarwal and Arun~Prakash Agrawal.
+\newblock Fault-localization techniques for software systems: A literature review.
+\newblock {\em ACM SIGSOFT Software Engineering Notes}, 39(5):1--8, 2014.
+
+\bibitem{Asarubbo}
+Asarubbo.
+\newblock asarubbo/poc.
+\newblock \url{https://github.com/asarubbo/poc}, 2023.
+
+\bibitem{josh2005symbolic}
+Josh Berdine, Cristiano Calcagno, and Peter~W. O'Hearn.
+\newblock Symbolic execution with separation logic.
+\newblock In {\em Proceedings of the Third Asian Conference on Programming Languages and Systems (APLAS), Tsukuba, Japan}, pages 52--68, 2005.
+
+\bibitem{bhandari2021cvefixes}
+Guru Bhandari, Amara Naseer, and Leon Moonen.
+\newblock {CVEfixes}: Automated collection of vulnerabilities and their fixes from open-source software.
+\newblock In {\em Proceedings of the 17th International Conference on Predictive Models and Data Analytics in Software Engineering (PROMISE), Athens, Greece}, pages 30--39, 2021.
+
+\bibitem{blazytko2020aurora}
+Tim Blazytko, Moritz Schl\"{o}gel, Cornelius Aschermann, Ali Abbasi, Joel Frank, Simon W\"{o}rner, and Thorsten Holz.
+\newblock Aurora: statistical crash analysis for automated root cause explanation.
+\newblock In {\em Proceedings of the 29th USENIX Security Symposium (USENIX Security), USA}, 2020.
+
+\bibitem{bui24apr4vul}
+Quang-Cuong Bui, Ranindya Paramitha, Duc-Ly Vu, Fabio Massacci, and Riccardo Scandariato.
+\newblock Apr4vul: an empirical study of automatic program repair techniques on real-world java vulnerabilities.
+\newblock {\em Empirical Software Engineering (ESE)}, 29(18):1--40, 2024.
+
+\bibitem{bui2022vul4j}
+Quang-Cuong Bui, Riccardo Scandariato, and Nicol\'{a}s E.~D\'{\i}az Ferreyra.
+\newblock {Vul4J}: A dataset of reproducible java vulnerabilities geared towards the study of program repair techniques.
+\newblock In {\em Proceedings of the 19th International Conference on Mining Software Repositories (MSR), Pittsburgh, Pennsylvania, USA}, pages 464--468, 2022.
+
+\bibitem{carion2020end}
+Nicolas Carion, Francisco Massa, Gabriel Synnaeve, Nicolas Usunier, Alexander Kirillov, and Sergey Zagoruyko.
+\newblock End-to-end object detection with transformers.
+\newblock In {\em Proceedings ot the 2020 European Conference on Computer Vision (ECCV), Glasgow, United Kingdom}, pages 213--229, 2020.
+
+\bibitem{chen2013safestack}
+Gang Chen, Hai Jin, Deqing Zou, Bing~Bing Zhou, Zhenkai Liang, Weide Zheng, and Xuanhua Shi.
+\newblock Safestack: Automatically patching stack-based buffer overflow vulnerabilities.
+\newblock {\em IEEE Transactions on Dependable and Secure Computing (TDSC)}, 10(6):368--379, 2013.
+
+\bibitem{chen23diversevul}
+Yizheng Chen, Zhoujie Ding, Lamya Alowain, Xinyun Chen, and David Wagner.
+\newblock Diversevul: A new vulnerable source code dataset for deep learning based vulnerability detection.
+\newblock In {\em Proceedings of the 26th International Symposium on Research in Attacks, Intrusions and Defenses (RAID), Hong Kong, China}, page 654–668, 2023.
+
+\bibitem{chen2017karma}
+Yue Chen, Yulong Zhang, Zhi Wang, Liangzhao Xia, Chenfu Bao, and Tao Wei.
+\newblock Adaptive android kernel live patching.
+\newblock In {\em Proceedings of the 26th USENIX Security Symposium (USENIX Security), Vancouver, BC, Canada}, pages 1253--1270, 2017.
+
+\bibitem{chen2023vrepair}
+Zimin Chen, Steve Kommrusch, and Martin Monperrus.
+\newblock Neural transfer learning for repairing security vulnerabilities in c code.
+\newblock {\em IEEE Transactions on Software Engineering (TSE)}, 49(1):147--165, 2023.
+
+\bibitem{chen2021sequencer}
+Zimin Chen, Steve Kommrusch, Michele Tufano, Louis-Noel Pouchet, Denys Poshyvanyk, and Martin Monperrus.
+\newblock Sequencer: Sequence-to-sequence learning for end-to-end program repair.
+\newblock {\em IEEE Transactions on Software Engineering (TSE)}, 47(09):1943--1959, 2021.
+
+\bibitem{cheng2017intpti}
+Xi~Cheng, Min Zhou, Xiaoyu Song, Ming Gu, and Jiaguang Sun.
+\newblock Intpti: Automatic integer error repair with proper-type inference.
+\newblock In {\em Proceedings of the 32nd IEEE/ACM International Conference on Automated Software Engineering (ASE), Urbana, IL, USA}, pages 996--1001, 2017.
+
+\bibitem{cheng2019cintfix}
+Xi~Cheng, Min Zhou, Xiaoyu Song, Ming Gu, and Jiaguang Sun.
+\newblock Tolerating c integer error via precision elevation.
+\newblock {\em IEEE Transactions on Computers (TC)}, 68(2):270--286, 2019.
+
+\bibitem{chi2023seqtrans}
+Jianlei Chi, Yu~Qu, Ting Liu, Qinghua Zheng, and Heng Yin.
+\newblock Seqtrans: Automatic vulnerability fix via sequence to sequence learning.
+\newblock {\em IEEE Transactions on Software Engineering (TSE)}, 49(2):564--585, 2023.
+
+\bibitem{chida2022remedy}
+Nariyoshi Chida and Tachio Terauchi.
+\newblock Repairing {DoS} vulnerability of real-world regexes.
+\newblock In {\em Proceedings of the 43rd IEEE Symposium on Security and Privacy (S\&P), San Francisco, CA, USA}, pages 2060--2077, 2022.
+
+\bibitem{Chuzhoy2012graph}
+Julia Chuzhoy.
+\newblock Routing in undirected graphs with constant congestion.
+\newblock In {\em Proceedings of the Forty-Fourth Annual ACM Symposium on Theory of Computing (STOC), New York, New York, USA}, page 855–874, 2012.
+
+\bibitem{Coker2013cint}
+Zack Coker and Munawar Hafiz.
+\newblock Program transformations to fix {C} integers.
+\newblock In {\em Proceedings of the 35th International Conference on Software Engineering (ICSE), San Francisco, CA, USA}, page 792–801, 2013.
+
+\bibitem{mythril}
+ConsenSysDiligence.
+\newblock mythril.
+\newblock \url{https://github.com/ConsenSys/mythril}.
+
+\bibitem{deng2024pentestgpt}
+Gelei Deng, Yi~Liu, V{\'\i}ctor Mayoral-Vilches, Peng Liu, Yuekang Li, Yuan Xu, Tianwei Zhang, Yang Liu, Martin Pinzger, and Stefan Rass.
+\newblock Pentestgpt: Evaluating and harnessing large language models for automated penetration testing.
+\newblock In {\em Proceedings of the 33rd USENIX Security Symposium (USENIX Security), Philadelphia, PA, USA}, pages 847--864, 2024.
+
+\bibitem{duan2019osspatcher}
+Ruian Duan, Ashish Bijlani, Yang Ji, Omar Alrawi, Yiyuan Xiong, Moses Ike, Brendan Saltaformaggio, and Wenke Lee.
+\newblock Automating patching of vulnerable open-source software versions in application binaries.
+\newblock In {\em Proceedings of the 26th Annual Network and Distributed System Security Symposium (NDSS), San Diego, California, USA}, 2019.
+
+\bibitem{duck2020e9patch}
+Gregory~J. Duck, Xiang Gao, and Abhik Roychoudhury.
+\newblock Binary rewriting without control flow recovery.
+\newblock In {\em Proceedings of the 41st ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), London, UK}, page 151–163, 2020.
+
+\bibitem{duck2016heap}
+Gregory~J. Duck and Roland H.~C. Yap.
+\newblock Heap bounds protection with low fat pointers.
+\newblock In {\em Proceedings of the 25th International Conference on Compiler Construction (CC), Barcelona, Spain}, pages 132--142, 2016.
+
+\bibitem{duck2017stack}
+Gregory~J Duck, Roland~HC Yap, and Lorenzo Cavallaro.
+\newblock Stack bounds protection with low fat pointers.
+\newblock In {\em Proceedings of the 24th Annual Network and Distributed System Security Symposium (NDSS), San Diego, California, USA}, 2017.
+
+\bibitem{durieux2017npefix}
+Thomas Durieux, Benoit Cornu, Lionel Seinturier, and Martin Monperrus.
+\newblock Dynamic patch generation for null pointer exceptions using metaprogramming.
+\newblock In {\em Proceedings of the 2017 IEEE 24th International Conference on Software Analysis, Evolution and Reengineering (SANER), Klagenfurt, Austria}, pages 349--358, 2017.
+
+\bibitem{CORERanking}
+Computing Research~\& Education.
+\newblock Icore conference portal.
+\newblock \url{https://portal.core.edu.au/conf-ranks/}, 2025.
+
+\bibitem{FBInfer}
+Facebook.
+\newblock Facebook infer.
+\newblock \url{https://fbinfer.com/}, 2024.
+
+\bibitem{fan2020ac}
+Jiahao Fan, Yi~Li, Shaohua Wang, and Tien~N. Nguyen.
+\newblock A {C/C++} code vulnerability dataset with code changes and cve summaries.
+\newblock In {\em Proceedings of the 17th International Conference on Mining Software Repositories (MSR), Seoul, Republic of Korea}, pages 508--512, 2020.
+
+\bibitem{ferreira2022elysium}
+Christof Ferreira~Torres, Hugo Jonker, and Radu State.
+\newblock Elysium: Context-aware bytecode-level patching to automatically heal vulnerable smart contracts.
+\newblock In {\em Proceedings of the 25th International Symposium on Research in Attacks, Intrusions and Defenses (RAID), Limassol, Cyprus}, page 115–128, 2022.
+
+\bibitem{fu2024vqm}
+Michael Fu, Van Nguyen, Chakkrit Tantithamthavorn, Dinh Phung, and Trung Le.
+\newblock Vision transformer inspired automated vulnerability repair.
+\newblock {\em ACM Transactions on Software Engineering and Methodology (TOSEM)}, 33(3):1--29, 2024.
+
+\bibitem{fu2022vulrepair}
+Michael Fu, Chakkrit Tantithamthavorn, Trung Le, Van Nguyen, and Dinh Phung.
+\newblock Vulrepair: A t5-based automated software vulnerability repair.
+\newblock In {\em Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE), Singapore, Singapore}, page 935–947, 2022.
+
+\bibitem{gao2016bovinspector}
+Fengjuan Gao, Linzhang Wang, and Xuandong Li.
+\newblock Bovinspector: Automatic inspection and repair of buffer overflow vulnerabilities.
+\newblock In {\em Proceedings of the 31st IEEE/ACM International Conference on Automated Software Engineering (ASE), Singapore, Singapore}, page 786–791, 2016.
+
+\bibitem{gao2015leakfix}
+Qing Gao, Yingfei Xiong, Yaqing Mi, Lu~Zhang, Weikun Yang, Zhaoping Zhou, Bing Xie, and Hong Mei.
+\newblock Safe memory-leak fixing for {C} programs.
+\newblock In {\em Proceedings of the 37th International Conference on Software Engineering (ICSE), Florence, Italy}, page 459–470. IEEE, 2015.
+
+\bibitem{gao2019fix2fit}
+Xiang Gao, Sergey Mechtaev, and Abhik Roychoudhury.
+\newblock Crash-avoiding program repair.
+\newblock In {\em Proceedings of the 28th ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), Beijing, China}, page 8–18, 2019.
+
+\bibitem{gao2021extractfix}
+Xiang Gao, Bo~Wang, Gregory~J. Duck, Ruyi Ji, Yingfei Xiong, and Abhik Roychoudhury.
+\newblock Beyond tests: Program vulnerability repair via crash constraint extraction.
+\newblock {\em ACM Transactions on Software Engineering and Methodology (TOSEM)}, 30(2):1--27, 2021.
+
+\bibitem{gazzola2019automatic}
+Luca Gazzola, Daniela Micucci, and Leonardo Mariani.
+\newblock Automatic software repair: A survey.
+\newblock {\em IEEE Transactions on Software Engineering (TSE)}, 45(01):34--67, 2019.
+
+\bibitem{CodeQL}
+github.
+\newblock Codeql.
+\newblock \url{https://codeql.github.com/}, 2024.
+
+\bibitem{goodfellow2020generative}
+Ian Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley, Sherjil Ozair, Aaron Courville, and Yoshua Bengio.
+\newblock Generative adversarial networks.
+\newblock {\em Communications of the ACM}, 63(11):139–144, 2020.
+
+\bibitem{gulzar2019perception}
+Muhammad~Ali Gulzar, Yongkang Zhu, and Xiaofeng Han.
+\newblock Perception and practices of differential testing.
+\newblock In {\em Proceedings of the 2019 IEEE/ACM 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP), Montreal, Quebec, Canada}, pages 71--80, 2019.
+
+\bibitem{harer2018learning}
+Jacob Harer, Onur Ozdemir, Tomo Lazovich, Christopher Reale, Rebecca Russell, Louis Kim, and Peter Chin.
+\newblock Learning to repair software vulnerabilities with generative adversarial networks.
+\newblock In {\em Proceedings of the 2018 Annual Conference on Neural Information Processing Systems (NeurIPS), Montr{\'{e}}al, Canada}, pages 7944--7954, 2018.
+
+\bibitem{hong2020saver}
+Seongjoon Hong, Junhee Lee, Jeongsoo Lee, and Hakjoo Oh.
+\newblock {SAVER}: Scalable, precise, and safe memory-error repair.
+\newblock In {\em Proceedings of the ACM/IEEE 42nd International Conference on Software Engineering (ICSE), Seoul, South Korea}, page 271–283, 2020.
+
+\bibitem{hou2024survey}
+Xinyi Hou, Yanjie Zhao, Yue Liu, Zhou Yang, Kailong Wang, Li~Li, Xiapu Luo, David Lo, John Grundy, and Haoyu Wang.
+\newblock Large language models for software engineering: A systematic literature review.
+\newblock {\em ACM Transactions on Software Engineering and Methodology (TOSEM)}, 33(8):1--79, 2024.
+
+\bibitem{hua2021rupair}
+Baojian Hua, Wanrong Ouyang, Chengman Jiang, Qiliang Fan, and Zhizhong Pan.
+\newblock Rupair: Towards automatic buffer overflow detection and rectification for rust.
+\newblock In {\em Proceedings of the 37th Annual Computer Security Applications Conference (ACSAC), Virtual Event, USA}, page 812–823, 2021.
+
+\bibitem{huang2024evolving}
+Kai Huang, Zhengzi Xu, Su~Yang, Hongyu Sun, Xuejun Li, Zheng Yan, and Yuqing Zhang.
+\newblock Evolving paradigms in automated program repair: Taxonomy, challenges, and opportunities.
+\newblock {\em ACM Computing Surveys (CSUR)}, 57(2):1--43, 2024.
+
+\bibitem{huang2025ntr}
+Kai Huang, Jian Zhang, Xiangxin Meng, and Yang Liu.
+\newblock Template-guided program repair in the era of large language models.
+\newblock In {\em Proceedings of the 2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE), Ottawa, ON, Canada}, pages 367--379, 2025.
+
+\bibitem{huang2019senx}
+Zhen Huang, David Lie, Gang Tan, and Trent Jaeger.
+\newblock Using safety properties to generate vulnerability patches.
+\newblock In {\em Proceedings of the 2019 IEEE Symposium on Security and Privacy (S\&P), San Francisco, CA, USA}, pages 539--554, 2019.
+
+\bibitem{kim2013par}
+Dongsun Kim, Jaechang Nam, Jaewoo Song, and Sunghun Kim.
+\newblock Automatic patch generation learned from human-written patches.
+\newblock In {\em Proceedings of the 2013 35th International Conference on Software Engineering (ICSE), San Francisco, CA, USA}, pages 802--811, 2013.
+
+\bibitem{koza1992genetic}
+John~R Koza.
+\newblock Genetic programming: on the programming of computers by means of natural selection cambridge.
+\newblock {\em MA: MIT Press}, 4:87--112, 1992.
+
+\bibitem{kulsum24vrpilot}
+Ummay Kulsum, Haotian Zhu, Bowen Xu, and Marcelo d'Amorim.
+\newblock A case study of llm for automated vulnerability repair: Assessing impact of reasoning and patch validation feedback.
+\newblock In {\em Proceedings of the 1st ACM International Conference on AI-Powered Software (AIware), Porto de Galinhas, Brazil}, page 103–111. ACM, 2024.
+
+\bibitem{VeriSmart}
+kupl.
+\newblock Verismart: a formal verification tool for solidity smart contracts.
+\newblock \url{https://github.com/kupl/VeriSmart-public}.
+
+\bibitem{le2012genprog}
+Claire Le~Goues, ThanhVu Nguyen, Stephanie Forrest, and Westley Weimer.
+\newblock Genprog: A generic method for automatic software repair.
+\newblock {\em IEEE Transactions on Software Engineering (TSE)}, 38(1):54--72, 2012.
+
+\bibitem{lee2018memfix}
+Junhee Lee, Seongjoon Hong, and Hakjoo Oh.
+\newblock {MemFix}: Static analysis-based repair of memory deallocation errors for {C}.
+\newblock In {\em Proceedings of the 26th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE), Lake Buena Vista, FL, USA}, pages 95--106, 2018.
+
+\bibitem{lee2022NPEX}
+Junhee Lee, Seongjoon Hong, and Hakjoo Oh.
+\newblock {NPEX}: Repairing {Java} null pointer exceptions without tests.
+\newblock In {\em Proceedings of the 44th International Conference on Software Engineering (ICSE), Pittsburgh, Pennsylvania}, page 1532–1544, 2022.
+
+\bibitem{lewis2020retrieval}
+Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich K{\"u}ttler, Mike Lewis, Wen-tau Yih, Tim Rockt{\"a}schel, et~al.
+\newblock Retrieval-augmented generation for knowledge-intensive nlp tasks.
+\newblock In {\em Proceedings of the 34th International Conference on Neural Information Processing Systems (NIPS), Vancouver, BC, Canada}, pages 9459--9474, 2020.
+
+\bibitem{li2022regexscalpel}
+Yeting Li, Yecheng Sun, Zhiwu Xu, Jialun Cao, Yuekang Li, Rongchen Li, Haiming Chen, Shing-Chi Cheung, Yang Liu, and Yang Xiao.
+\newblock Regexscalpel: Regular expression denial of service (redos) defense by localize-and-fix.
+\newblock In {\em Proceedings of the 31st USENIX Security Symposium (USENIX Security), Boston, MA, USA}, pages 4183--4200, 2022.
+
+\bibitem{li2025sok}
+Ying Li, Faysal~Hossain Shezan, Bomin Wei, Gang Wang, and Yuan Tian.
+\newblock {SoK}: Towards effective automated vulnerability repair.
+\newblock {\em arXiv preprint arXiv:2501.18820}, 2025.
+
+\bibitem{li24crossfunction}
+Zhen Li, Ning Wang, Deqing Zou, Yating Li, Ruqian Zhang, Shouhuai Xu, Chao Zhang, and Hai Jin.
+\newblock On the effectiveness of function-level vulnerability detectors for inter-procedural vulnerabilities.
+\newblock In {\em Proceedings of the IEEE/ACM 46th International Conference on Software Engineering (ICSE), Lisbon, Portugal}, pages 1--12, 2024.
+
+\bibitem{li2021vuldeelocator}
+Zhen Li, Deqing Zou, Shouhuai Xu, Zhaoxuan Chen, Yawei Zhu, and Hai Jin.
+\newblock Vuldeelocator: A deep learning-based fine-grained vulnerability detector.
+\newblock {\em IEEE Transactions on Dependable and Secure Computing (TDSC)}, 19(4):2821--2837, 2021.
+
+\bibitem{lin2024one}
+Bo~Lin, Shangwen Wang, Ming Wen, Liqian Chen, and Xiaoguang Mao.
+\newblock One size does not fit all: Multi-granularity patch generation for better automated program repair.
+\newblock In {\em Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), Vienna, Austria}, pages 1554--1566, 2024.
+
+\bibitem{lin2007autopag}
+Zhiqiang Lin, Xuxian Jiang, Dongyan Xu, Bing Mao, and Li~Xie.
+\newblock Autopag: Towards automated software patch generation with source code root cause identification and repair.
+\newblock In {\em Proceedings of the 2nd ACM Symposium on Information, Computer and Communications Security (AsiaCCS), Singapore, Singapore}, page 329–340, 2007.
+
+\bibitem{liu2024exploring}
+Peiyu Liu, Junming Liu, Lirong Fu, Kangjie Lu, Yifan Xia, Xuhong Zhang, Wenzhi Chen, Haiqin Weng, Shouling Ji, and Wenhai Wang.
+\newblock Exploring chatgpt's capabilities on vulnerability management.
+\newblock In {\em Proceedings of the 33rd USENIX Security Symposium (USENIX Security), Philadelphia, PA, USA}, pages 811--828, 2024.
+
+\bibitem{liu2023symlogrepair}
+Yu~Liu, Sergey Mechtaev, Pavle Suboti\'{c}, and Abhik Roychoudhury.
+\newblock Program repair guided by datalog-defined static analysis.
+\newblock In {\em Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering, San Francisco (ESEC/FSE), CA, USA}, page 1216–1228, 2023.
+
+\bibitem{clang-ubsan}
+LLVM.
+\newblock Undefinedbehaviorsanitizer.
+\newblock \url{https://clang.llvm.org/docs/UndefinedBehaviorSanitizer.html}, 2024.
+
+\bibitem{lopez2024sok}
+Efr{\'e}n L{\'o}pez-Morales, Ulysse Planta, Carlos Rubio-Medrano, Ali Abbasi, and Alvaro~A Cardenas.
+\newblock {SoK}: Security of programmable logic controllers.
+\newblock In {\em Proceedings of the 33rd USENIX Security Symposium (USENIX Security)}, pages 7103--7122, 2024.
+
+\bibitem{loi2016oyente}
+Loi Luu, Duc-Hiep Chu, Hrishi Olickel, Prateek Saxena, and Aquinas Hobor.
+\newblock Making smart contracts smarter.
+\newblock In {\em Proceedings of the 2016 ACM SIGSAC Conference on Computer and Communications Security (CCS), Vienna, Austria}, page 254–269, 2016.
+
+\bibitem{ma2016cdrep}
+Siqi Ma, David Lo, Teng Li, and Robert~H. Deng.
+\newblock Cdrep: Automatic repair of cryptographic misuses in android applications.
+\newblock In {\em Proceedings of the 11th ACM on Asia Conference on Computer and Communications Security (AsiaCCS), Xi'an, China}, page 711–722, 2016.
+
+\bibitem{ma2017vurle}
+Siqi Ma, Ferdian Thung, David Lo, Cong Sun, and Robert~H Deng.
+\newblock Vurle: Automatic vulnerability detection and repair by learning from examples.
+\newblock In {\em Proceedings of 2017 Computer Security-European Symposium on Research in Computer Security (ESORICS), Oslo, Norway}, pages 229--246, 2017.
+
+\bibitem{mechtaev2018symbolic}
+Sergey Mechtaev, Alberto Griggio, Alessandro Cimatti, and Abhik Roychoudhury.
+\newblock Symbolic execution with existential second-order constraints.
+\newblock In {\em Proceedings of the 2018 26th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE), Lake Buena Vista, FL, USA}, page 389–399, 2018.
+
+\bibitem{mechtaev2016angelix}
+Sergey Mechtaev, Jooyong Yi, and Abhik Roychoudhury.
+\newblock Angelix: scalable multiline program patch synthesis via symbolic analysis.
+\newblock In {\em Proceedings of the 38th International Conference on Software Engineering (ICSE), Austin, Texas}, page 691–701, 2016.
+
+\bibitem{meng2024large}
+Ruijie Meng, Martin Mirchev, Marcel B{\"o}hme, and Abhik Roychoudhury.
+\newblock Large language model guided protocol fuzzing.
+\newblock In {\em Proceedings of the 31st Annual Network and Distributed System Security Symposium (NDSS), San Diego, CA, USA}, 2024.
+
+\bibitem{mesecan2021hypergi}
+Ibrahim Mesecan, Daniel Blackwell, David Clark, Myra~B. Cohen, and Justyna Petke.
+\newblock Hypergi: Automated detection and repair of information flow leakage.
+\newblock In {\em Proceedings of the 2021 36th IEEE/ACM International Conference on Automated Software Engineering (ASE), Melbourne, Australia}, pages 1358--1362, 2021.
+
+\bibitem{mirsky2023vulchecker}
+Yisroel Mirsky, George Macon, Michael Brown, Carter Yagemann, Matthew Pruett, Evan Downing, Sukarno Mertoguno, and Wenke Lee.
+\newblock Vulchecker: Graph-based vulnerability localization in source code.
+\newblock In {\em Proceedings of the 32nd USENIX Security Symposium (USENIX Security), Anaheim, CA, USA}, pages 6557--6574, 2023.
+
+\bibitem{CWE}
+MITRE.
+\newblock Common weakness enumeration.
+\newblock \url{https://cwe.mitre.org/}, 2025.
+
+\bibitem{monperrus2018automatic}
+Martin Monperrus.
+\newblock Automatic software repair: A bibliography.
+\newblock {\em ACM Computing Surveys (CSUR)}, 51(1):1--24, 2018.
+
+\bibitem{monperrus2018living}
+Martin Monperrus.
+\newblock {\em The Living Review on Automated Program Repair}.
+\newblock PhD thesis, HAL Archives Ouvertes, 2018.
+
+\bibitem{mu2018linuxflaw}
+Dongliang Mu, Alejandro Cuevas, Limin Yang, Hang Hu, Xinyu Xing, Bing Mao, and Gang Wang.
+\newblock Understanding the reproducibility of crowd-reported security vulnerabilities.
+\newblock In {\em Proceedings of the 27th USENIX Security Symposium (USENIX Security), Baltimore, MD, USA}, pages 919--936, 2018.
+
+\bibitem{muntean2019intrepair}
+Paul Muntean, Martin Monperrus, Hao Sun, Jens Grossklags, and Claudia Eckert.
+\newblock Intrepair: Informed repairing of integer overflows.
+\newblock {\em IEEE Transactions on Software Engineering (TSE)}, 47(10):2225--2241, 2019.
+
+\bibitem{nguyen2021sguard}
+Tai~D. Nguyen, Long~H. Pham, and Jun Sun.
+\newblock Sguard: Towards fixing vulnerable smart contracts automatically.
+\newblock In {\em Proceedings of the 2021 IEEE Symposium on Security and Privacy (S\&P), San Francisco, CA, USA}, pages 1215--1229, 2021.
+
+\bibitem{ni24megavul}
+Chao Ni, Liyu Shen, Xiaohu Yang, Yan Zhu, and Shaohua Wang.
+\newblock Megavul: A c/c++ vulnerability dataset with comprehensive code representations.
+\newblock In {\em Proceedings of the 21st International Conference on Mining Software Repositories (MSR), Lisbon, Portugal}, page 738–742, 2024.
+
+\bibitem{nikitopoulos21crossvul}
+Georgios Nikitopoulos, Konstantina Dritsa, Panos Louridas, and Dimitris Mitropoulos.
+\newblock Crossvul: a cross-language vulnerability dataset with commit data.
+\newblock In {\em Proceedings of the 29th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE), Athens, Greece}, page 1565–1569, 2021.
+
+\bibitem{noller2022trust}
+Yannic Noller, Ridwan Shariffdeen, Xiang Gao, and Abhik Roychoudhury.
+\newblock Trust enhancement issues in program repair.
+\newblock In {\em Proceedings of the 44th International Conference on Software Engineering (ICSE), Pittsburgh, Pennsylvania}, page 2228–2240, 2022.
+
+\bibitem{nong2023vulgen}
+Yu~Nong, Yuzhe Ou, Michael Pradel, Feng Chen, and Haipeng Cai.
+\newblock Vulgen: Realistic vulnerability generation via pattern mining and deep learning.
+\newblock In {\em Proceedings of the 2023 IEEE/ACM 45th International Conference on Software Engineering (ICSE), Melbourne, Australia}, pages 2527--2539, 2023.
+
+\bibitem{novark2007exterminator}
+Gene Novark, Emery~D. Berger, and Benjamin~G. Zorn.
+\newblock Exterminator: automatically correcting memory errors with high probability.
+\newblock In {\em Proceedings of the 28th ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), San Diego, California, USA}, page 1–11, 2007.
+
+\bibitem{NVDCategories}
+NVD.
+\newblock Nvd categories.
+\newblock \url{https://nvd.nist.gov/vuln/categories}, 2025.
+
+\bibitem{okun2013report}
+Vadim Okun, Aurelien Delaitre, Paul~E Black, et~al.
+\newblock Report on the static analysis tool exposition (sate) iv.
+\newblock {\em NIST Special Publication}, 500:297, 2013.
+
+\bibitem{Fortify}
+OpenText.
+\newblock Opentext fortify static code analyzer.
+\newblock \url{https://www.opentext.com/products/fortify-static-code-analyzer}, 2024.
+
+\bibitem{pan2024ppathf}
+Shengyi Pan, You Wang, Zhongxin Liu, Xing Hu, Xin Xia, and Shanping Li.
+\newblock Automating zero-shot patch porting for hard forks.
+\newblock In {\em Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), Vienna, Austria}, page 363–375, 2024.
+
+\bibitem{park2024benzene}
+Younggi Park, Hwiwon Lee, Jinho Jung, Hyungjoon Koo, and Huy~Kang Kim.
+\newblock Benzene: A practical root cause analysis system with an under-constrained state mutation.
+\newblock In {\em Proceedings of the 2024 IEEE Symposium on Security and Privacy (S\&P), San Francisco, CA, USA}, pages 1865--1883, 2024.
+
+\bibitem{matthew2008separation}
+Matthew~J. Parkinson and Gavin~M. Bierman.
+\newblock Separation logic, abstraction and inheritance.
+\newblock In {\em Proceedings of the 35th Annual ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL), San Francisco, California, USA}, pages 75--86, 2008.
+
+\bibitem{pearce2023examining}
+Hammond Pearce, Benjamin Tan, Baleegh Ahmad, Ramesh Karri, and Brendan Dolan-Gavitt.
+\newblock Examining zero-shot vulnerability repair with large language models.
+\newblock In {\em Proceedings of the 2023 IEEE Symposium on Security and Privacy (S\&P), San Francisco, CA, USA}, pages 2339--2356, 2023.
+
+\bibitem{pinconschi2021comparative}
+Eduard Pinconschi, Rui Abreu, and Pedro Ad{\~a}o.
+\newblock A comparative study of automatic program repair techniques for security vulnerabilities.
+\newblock In {\em Proceedings of the 32nd International Symposium on Software Reliability Engineering (ISSRE), Wuhan, China}, pages 196--207, 2021.
+
+\bibitem{reynolds2002sl}
+J.C. Reynolds.
+\newblock Separation logic: A logic for shared mutable data structures.
+\newblock In {\em Proceedings of the 17th Annual IEEE Symposium on Logic in Computer Science (LICS), Copenhagen, Denmark}, pages 55--74, 2002.
+
+\bibitem{rodler2021evmpatch}
+Michael Rodler, Wenting Li, Ghassan~O Karame, and Lucas Davi.
+\newblock Evmpatch: Timely and automated patching of ethereum smart contracts.
+\newblock In {\em Proceedings of the 30th USENIX Security Symposium (USENIX Security), Virtual Event}, pages 1289--1306, 2021.
+
+\bibitem{skybox2024}
+SKYBOX Security.
+\newblock Vulnerability and threat trends report 2024.
+\newblock \url{https://www.skyboxsecurity.com/resources/report/vulne-rability-threat-trends-report-2024/}, 2024.
+
+\bibitem{sen2007concolic}
+Koushik Sen.
+\newblock Concolic testing.
+\newblock In {\em Proceedings of the 22nd IEEE/ACM International Conference on Automated Software Engineering (ASE), Atlanta, Georgia, USA}, page 571–572, 2007.
+
+\bibitem{serebryany2012addresssanitizer}
+Konstantin Serebryany, Derek Bruening, Alexander Potapenko, and Dmitriy Vyukov.
+\newblock {AddressSanitizer}: A fast address sanity checker.
+\newblock In {\em Proceedings of the 2012 USENIX Annual Technical Conference (USENIX ATC), Boston, MA, USA}, pages 309--318, 2012.
+
+\bibitem{shahoor2023leakpair}
+Arooba Shahoor, Askar~Yeltayuly Khamit, Jooyong Yi, and Dongsun Kim.
+\newblock Leakpair: Proactive repairing of memory leaks in single page web applications.
+\newblock In {\em Proceedings of the 38th IEEE/ACM International Conference on Automated Software Engineering (ASE), Luxembourg}, pages 1175--1187, 2023.
+
+\bibitem{shariffdeen2021fixmorph}
+Ridwan Shariffdeen, Xiang Gao, Gregory~J. Duck, Shin~Hwei Tan, Julia Lawall, and Abhik Roychoudhury.
+\newblock Automated patch backporting in linux (experience paper).
+\newblock In {\em Proceedings of the 30th ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), Virtual Event, Denmark}, page 633–645, 2021.
+
+\bibitem{shariffdeen2021cpr}
+Ridwan Shariffdeen, Yannic Noller, Lars Grunske, and Abhik Roychoudhury.
+\newblock Concolic program repair.
+\newblock In {\em Proceedings of the 42nd ACM SIGPLAN International Conference on Programming Language Design and Implementation (PLDI), Virtual Event, Canada}, page 390–405, 2021.
+
+\bibitem{shariffdeen2024crashrepair}
+Ridwan Shariffdeen, Christopher~S. Timperley, Yannic Noller, Claire Le~Goues, and Abhik Roychoudhury.
+\newblock Vulnerability repair via concolic execution and code mutations.
+\newblock {\em ACM Transactions on Software Engineering and Methodology (TOSEM)}, 34(4):1--27, 2024.
+
+\bibitem{shariffdeen2020patchweave}
+Ridwan~Salihin Shariffdeen, Shin~Hwei Tan, Mingyuan Gao, and Abhik Roychoudhury.
+\newblock Automated patch transplantation.
+\newblock {\em ACM Transactions on Software Engineering and Methodology (TOSEM)}, 30(1):1--36, 2020.
+
+\bibitem{shaw2014automatically}
+Alex Shaw, Dusten Doggett, and Munawar Hafiz.
+\newblock Automatically fixing c buffer overflows using program transformations.
+\newblock In {\em Proceedings of the 2014 44th Annual IEEE/IFIP International Conference on Dependable Systems and Networks (DSN), Atlanta, GA, USA}, pages 124--135, 2014.
+
+\bibitem{shen2021vulnloc}
+Shiqi Shen, Aashish Kolluri, Zhen Dong, Prateek Saxena, and Abhik Roychoudhury.
+\newblock Localizing vulnerabilities statistically from one exploit.
+\newblock In {\em Proceedings of the 2021 ACM Asia Conference on Computer and Communications Security (AsiaCCS), Virtual Event, Hong Kong}, page 537–549, 2021.
+
+\bibitem{shi2022skyport}
+Youkun Shi, Yuan Zhang, Tianhan Luo, Xiangyu Mao, Yinzhi Cao, Ziwen Wang, Yudi Zhao, Zongan Huang, and Min Yang.
+\newblock Backporting security patches of web applications: A prototype design and implementation on injection vulnerability patches.
+\newblock In {\em Proceedings of the 31st USENIX Security Symposium (USENIX Security), Boston, MA, USA}, pages 1993--2010, 2022.
+
+\bibitem{so2023smartfix}
+Sunbeom So and Hakjoo Oh.
+\newblock Smartfix: Fixing vulnerable smart contracts by accelerating generate-and-verify repair using statistical models.
+\newblock In {\em Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE), San Francisco, CA, USA}, page 185–197, 2023.
+
+\bibitem{son2013fix}
+Sooel Son, Kathryn~S McKinley, and Vitaly Shmatikov.
+\newblock Fix me up: Repairing access-control bugs in web applications.
+\newblock In {\em Proceedings of the 20th Annual Network and Distributed System Security Symposium (NDSS), San Diego, California, USA}, 2013.
+
+\bibitem{song2019soksanitizing}
+Dokyung Song, Julian Lettner, Prabhu Rajasekaran, Yeoul Na, Stijn Volckaert, Per Larsen, and Michael Franz.
+\newblock {SoK}: Sanitizing for security.
+\newblock In {\em Proceedings of the 2019 IEEE Symposium on Security and Privacy (S\&P), San Francisco, CA, USA}, pages 1275--1295, 2019.
+
+\bibitem{stahlberg2020neural}
+Felix Stahlberg.
+\newblock Neural machine translation: A review.
+\newblock {\em Journal of Artificial Intelligence Research}, 69:343--418, 2020.
+
+\bibitem{sun2024gptscan}
+Yuqiang Sun, Daoyuan Wu, Yue Xue, Han Liu, Haijun Wang, Zhengzi Xu, Xiaofei Xie, and Yang Liu.
+\newblock Gptscan: Detecting logic vulnerabilities in smart contracts by combining gpt with program analysis.
+\newblock In {\em Proceedings of the IEEE/ACM 46th International Conference on Software Engineering (ICSE), Lisbon, Portugal}, pages 1--13, 2024.
+
+\bibitem{tian2017errdoc}
+Yuchi Tian and Baishakhi Ray.
+\newblock Automatically diagnosing and repairing error handling bugs in c.
+\newblock In {\em Proceedings of the 2017 11th Joint Meeting on Foundations of Software Engineering (ESEC/FSE), Paderborn, Germany}, page 752–762, 2017.
+
+\bibitem{tolmach2022definery}
+Palina Tolmach, Yi~Li, and Shang-Wei Lin.
+\newblock Property-based automated repair of defi protocols.
+\newblock In {\em Proceedings of the 37th IEEE/ACM International Conference on Automated Software Engineering (ASE), Rochester, MI, USA}, 2022.
+
+\bibitem{ferreira2018osiris}
+Christof~Ferreira Torres, Julian Sch\"{u}tte, and Radu State.
+\newblock Osiris: Hunting for integer bugs in ethereum smart contracts.
+\newblock In {\em Proceedings of the 34th Annual Computer Security Applications Conference (ACSAC), San Juan, PR, USA}, page 664–676, 2018.
+
+\bibitem{petar2018securify}
+Petar Tsankov, Andrei Dan, Dana Drachsler-Cohen, Arthur Gervais, Florian B\"{u}nzli, and Martin Vechev.
+\newblock Securify: Practical security analysis of smart contracts.
+\newblock In {\em Proceedings of the 2018 ACM SIGSAC Conference on Computer and Communications Security (CCS), Toronto, Canada}, page 67–82, 2018.
+
+\bibitem{Utture2023RLFixer}
+Akshay Utture and Jens Palsberg.
+\newblock From leaks to fixes: Automated repairs for resource leak warnings.
+\newblock In {\em Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE), San Francisco, USA}, page 159–171, 2023.
+
+\bibitem{van2018footpatch}
+Rijnard van Tonder and Claire~Le Goues.
+\newblock Static automated program repair for heap properties.
+\newblock In {\em Proceedings of the 40th International Conference on Software Engineering (ICSE), Gothenburg, Sweden}, page 151–162, 2018.
+
+\bibitem{ashish2017transformer}
+Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan~N. Gomez, \L{}ukasz Kaiser, and Illia Polosukhin.
+\newblock Attention is all you need.
+\newblock In {\em Proceedings of the 31st International Conference on Neural Information Processing Systems (NIPS), Long Beach, California, USA}, pages 6000--6010, 2017.
+
+\bibitem{wang2024contracttinker}
+Che Wang, Jiashuo Zhang, Jianbo Gao, Libin Xia, Zhi Guan, and Zhong Chen.
+\newblock Contracttinker: Llm-empowered vulnerability repair for real-world smart contracts.
+\newblock In {\em Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering (ASE), Sacramento, CA, USA}, page 2350–2353, 2024.
+
+\bibitem{wang2020automated}
+Shangwen Wang, Ming Wen, Bo~Lin, Hongjun Wu, Yihao Qin, Deqing Zou, Xiaoguang Mao, and Hai Jin.
+\newblock Automated patch correctness assessment: How far are we?
+\newblock In {\em Proceedings of the 35th IEEE/ACM International Conference on Automated Software Engineering (ASE), Virtual Event, Australia}, page 968–980, 2021.
+
+\bibitem{wang24reposvul}
+Xinchen Wang, Ruida Hu, Cuiyun Gao, Xin-Cheng Wen, Yujia Chen, and Qing Liao.
+\newblock Reposvul: A repository-level high-quality vulnerability dataset.
+\newblock In {\em Proceedings of the 2024 IEEE/ACM 46th International Conference on Software Engineering: Companion Proceedings (ICSE-Companion), Lisbon, Portugal}, page 472–483, 2024.
+
+\bibitem{wang2021codet5}
+Yue Wang, Weishi Wang, Shafiq Joty, and Steven~CH Hoi.
+\newblock Codet5: Identifier-aware unified pre-trained encoder-decoder models for code understanding and generation.
+\newblock In {\em Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing (EMNLP), Virtual Event, Punta Cana, Dominican Republic}, pages 8696--8708, 2021.
+
+\bibitem{weimer2009automatically}
+Westley Weimer, ThanhVu Nguyen, Claire Le~Goues, and Stephanie Forrest.
+\newblock Automatically finding patches using genetic programming.
+\newblock In {\em Proceedings of the 2009 IEEE 31st International Conference on Software Engineering (ICSE), Vancouver, BC, Canada}, pages 364--374, 2009.
+
+\bibitem{wohlin2014snowballing}
+Claes Wohlin.
+\newblock Guidelines for snowballing in systematic literature studies and a replication in software engineering.
+\newblock In {\em Proceedings of the 18th International Conference on Evaluation and Assessment in Software Engineering (EASE), London, England, United Kingdom}, pages 1--10, 2014.
+
+\bibitem{woodcock2009formal}
+Jim Woodcock, Peter~Gorm Larsen, Juan Bicarregui, and John Fitzgerald.
+\newblock Formal methods: Practice and experience.
+\newblock {\em ACM Computing Surveys (CSUR)}, 41(4):1--36, 2009.
+
+\bibitem{wu2023autogen}
+Qingyun Wu, Gagan Bansal, Jieyu Zhang, Yiran Wu, Shaokun Zhang, Erkang Zhu, Beibin Li, Li~Jiang, Xiaoyun Zhang, and Chi Wang.
+\newblock Autogen: Enabling next-gen llm applications via multi-agent conversation framework.
+\newblock {\em arXiv preprint arXiv:2308.08155}, 2023.
+
+\bibitem{wu2023effective}
+Yi~Wu, Nan Jiang, Hung~Viet Pham, Thibaud Lutellier, Jordan Davis, Lin Tan, Petr Babkin, and Sameena Shah.
+\newblock How effective are neural networks for fixing security vulnerabilities.
+\newblock In {\em Proceedings of the 32nd ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), Seattle, WA, USA}, page 1282–1294, 2023.
+
+\bibitem{xia2022less}
+Chunqiu~Steven Xia and Lingming Zhang.
+\newblock Less training, more repairing please: revisiting automated program repair via zero-shot learning.
+\newblock In {\em Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE), Singapore, Singapore}, pages 959--971, 2022.
+
+\bibitem{xia2024chatrepair}
+Chunqiu~Steven Xia and Lingming Zhang.
+\newblock Automated program repair via conversation: Fixing 162 out of 337 bugs for \$0.42 each using chatgpt.
+\newblock In {\em Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA). Vienna, Austria}, page 819–831, 2024.
+
+\bibitem{xiang2024srepair}
+Jiahong Xiang, Xiaoyang Xu, Fanchu Kong, Mingyuan Wu, Zizheng Zhang, Haotian Zhang, and Yuqun Zhang.
+\newblock How far can we go with practical function-level program repair?
+\newblock {\em arXiv preprint arXiv:2404.12833}, 2024.
+
+\bibitem{xing2024conch}
+Yunlong Xing, Shu Wang, Shiyu Sun, Xu~He, Kun Sun, and Qi~Li.
+\newblock What if is not enough? {Fixing Null} pointer dereference with contextual check.
+\newblock In {\em Proceedings of the 33rd USENIX Security Symposium (USENIX Security), Philadelphia, PA, USA}, pages 1367 -- 1382, 2024.
+
+\bibitem{xu2024racing}
+Dandan Xu, Di~Tang, Yi~Chen, XiaoFeng Wang, Kai Chen, Haixu Tang, and Longxing Li.
+\newblock Racing on the negative force: Efficient vulnerability root-cause analysis through reinforcement learning on counterexamples.
+\newblock In {\em Proceedings of the 33rd USENIX Security Symposium (USENIX Security), Philadelphia, PA, USA}, pages 4229--4246, 2024.
+
+\bibitem{xu2019vfix}
+Xuezheng Xu, Yulei Sui, Hua Yan, and Jingling Xue.
+\newblock Vfix: value-flow-guided precise program repair for null pointer dereferences.
+\newblock In {\em Proceedings of the 2019 IEEE/ACM 41st International Conference on Software Engineering (ICSE), Montreal, QC, Canada}, pages 512--523, 2019.
+
+\bibitem{xu2020vulmet}
+Zhengzi Xu, Yulong Zhang, Longri Zheng, Liangzhao Xia, Chenfu Bao, Zhi Wang, and Yang Liu.
+\newblock Automatic hot patch generation for android kernels.
+\newblock In {\em Proceedings of the 29th USENIX Security Symposium (USENIX Security), Virtual Event}, pages 2397--2414, 2020.
+
+\bibitem{yagemann21bunkerbuster}
+Carter Yagemann, Simon~P. Chung, Brendan Saltaformaggio, and Wenke Lee.
+\newblock Automated bug hunting with data-driven symbolic root cause analysis.
+\newblock In {\em Proceedings of the 2021 ACM SIGSAC Conference on Computer and Communications Security (CCS), Virtual Event, Republic of Korea}, page 320–336, 2021.
+
+\bibitem{yagemann2021arcus}
+Carter Yagemann, Matthew Pruett, Simon~P Chung, Kennon Bittick, Brendan Saltaformaggio, and Wenke Lee.
+\newblock Arcus: symbolic root cause analysis of exploits in production systems.
+\newblock In {\em Proceedings of the 30th USENIX Security Symposium (USENIX Security), Virtual Event}, pages 1989--2006, 2021.
+
+\bibitem{yamaguchi2014joern}
+Fabian Yamaguchi, Nico Golde, Daniel Arp, and Konrad Rieck.
+\newblock Modeling and discovering vulnerabilities with code property graphs.
+\newblock In {\em Proceedings of the 2014 IEEE Symposium on Security and Privacy (S\&P), Berkeley, CA, USA}, pages 590--604, 2014.
+
+\bibitem{yang2023tsbport}
+Su~Yang, Yang Xiao, Zhengzi Xu, Chengyi Sun, Chen Ji, and Yuqing Zhang.
+\newblock Enhancing oss patch backporting with semantics.
+\newblock In {\em Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security (CCS), Copenhagen, Denmark}, page 2366–2380, 2023.
+
+\bibitem{yin2024thinkrepair}
+Xin Yin, Chao Ni, Shaohua Wang, Zhenhao Li, Limin Zeng, and Xiaohu Yang.
+\newblock Thinkrepair: Self-directed automated program repair.
+\newblock In {\em Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), Vienna, Austria}, page 1274–1286, 2024.
+
+\bibitem{fang2016web}
+Fang Yu, Ching-Yuan Shueh, Chun-Han Lin, Yu-Fang Chen, Bow-Yaw Wang, and Tevfik Bultan.
+\newblock Optimal sanitization synthesis for web application vulnerability repair.
+\newblock In {\em Proceedings of the 25th International Symposium on Software Testing and Analysis (ISSTA), Saarbr\"{u}cken, Germany}, page 189–200, 2016.
+
+\bibitem{yu2024tapfixer}
+Yinbo Yu, Yuanqi Xu, Kepu Huang, and Jiajia Liu.
+\newblock Tapfixer: Automatic detection and repair of home automation vulnerabilities based on negated-property reasoning.
+\newblock In {\em Proceedings of the 33th USENIX Security Symposium (USENIX Security), Philadelphia, PA, USA}, pages 4945 -- 4962, 2024.
+
+\bibitem{zhang2010intpatch}
+Chao Zhang, Tielei Wang, Tao Wei, Yu~Chen, and Wei Zou.
+\newblock Intpatch: Automatically fix integer-overflow-to-buffer-overflow vulnerability at compile-time.
+\newblock In {\em Proceedings of the 15th European Symposium on Research in Computer Security (ESORICS), Athens, Greece}, pages 71--86, 2010.
+
+\bibitem{zhang2024vuladvisor}
+Jian Zhang, Chong Wang, Anran Li, Wenhan Wang, Tianlin Li, and Yang Liu.
+\newblock Vuladvisor: Natural language suggestion generation for software vulnerability repair.
+\newblock In {\em Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering (ASE), Sacramento, CA, USA}, page 1932–1944, 2024.
+
+\bibitem{zhang2024pre}
+Quanjun Zhang, Chunrong Fang, Bowen Yu, Weisong Sun, Tongke Zhang, and Zhenyu Chen.
+\newblock Pre-trained model-based automated software vulnerability repair: How far are we?
+\newblock {\em IEEE Transactions on Dependable and Secure Computing (TDSC)}, 21(4):2507--2525, 2024.
+
+\bibitem{zhang2022Seader}
+Ying Zhang, Ya~Xiao, Md~Mahir~Asef Kabir, Danfeng~(Daphne) Yao, and Na~Meng.
+\newblock Example-based vulnerability detection and repair in {Java} code.
+\newblock In {\em Proceedings of the 30th IEEE/ACM International Conference on Program Comprehension (ICPC), Virtual Event}, page 190–201, 2022.
+
+\bibitem{zhang2019sosp}
+Yongle Zhang, Kirk Rodrigues, Yu~Luo, Michael Stumm, and Ding Yuan.
+\newblock The inflection point hypothesis: a principled debugging approach for locating the root cause of a failure.
+\newblock In {\em Proceedings of the 27th ACM Symposium on Operating Systems Principles (SOSP), Huntsville, Ontario, Canada}, page 131–146, 2019.
+
+\bibitem{zhang2022vulnfix}
+Yuntong Zhang, Xiang Gao, Gregory~J. Duck, and Abhik Roychoudhury.
+\newblock Program vulnerability repair via inductive inference.
+\newblock In {\em Proceedings of the 31st ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), Virtual Event, South Korea}, page 691–702, 2022.
+
+\bibitem{zhang2020smartshield}
+Yuyao Zhang, Siqi Ma, Juanru Li, Kailai Li, Surya Nepal, and Dawu Gu.
+\newblock Smartshield: Automatic smart contract protection made easy.
+\newblock In {\em Proceedings of the 2020 IEEE 27th International Conference on Software Analysis, Evolution and Reengineering (SANER), London, Ontario, Canada}, pages 23--34, 2020.
+
+\bibitem{zhou2024large}
+Xin Zhou, Sicong Cao, Xiaobing Sun, and David Lo.
+\newblock Large language model for vulnerability detection and repair: Literature review and the road ahead.
+\newblock {\em ACM Transactions on Software Engineering and Methodology (TOSEM)}, 34(5):1--31, 2024.
+
+\bibitem{zhou2024vulmaster}
+Xin Zhou, Kisub Kim, Bowen Xu, Donggyun Han, and David Lo.
+\newblock Out of sight, out of mind: Better automatic vulnerability repair by broadening input ranges and sources.
+\newblock In {\em Proceedings of the IEEE/ACM 46th International Conference on Software Engineering (ICSE), Lisbon, Portugal}, pages 1071--1083, 2024.
+
+\bibitem{zhou2022spvf}
+Zhou Zhou, Lili Bo, Xiaoxue Wu, Xiaobing Sun, Tao Zhang, Bin Li, Jiale Zhang, and Sicong Cao.
+\newblock Spvf: Security property assisted vulnerability fixing via attention-based models.
+\newblock {\em Empirical Software Engineering (ESE)}, 27(7):171, 2022.
+
+\end{thebibliography}
