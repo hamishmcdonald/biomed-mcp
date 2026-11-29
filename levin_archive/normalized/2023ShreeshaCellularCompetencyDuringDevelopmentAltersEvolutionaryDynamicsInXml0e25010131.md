@@ -152,198 +152,149 @@ These results suggest a diverse research program on the evolutionary interplay b
 
 ## Bibliography
 
-- {{cite key="B1-entropy-25-00131" doi="10.1162/artl_a_00263" pmid="30485140" label="1." text="Huizinga et al., 2018"}}
-- {{cite key="B2-entropy-25-00131" label="2." text="2."}}
-- {{cite key="B3-entropy-25-00131" label="3." text="3."}}
-- {{cite key="B4-entropy-25-00131" doi="10.1109/Cec.2009.4983289" label="4." text="4."}}
-- {{cite key="B5-entropy-25-00131" doi="10.1111/cgf.142661" label="5." text="Lai et al., 2021"}}
-- {{cite key="B6-entropy-25-00131" label="6." text="Miller, 2004"}}
-- {{cite key="B7-entropy-25-00131" label="7." text="Hampton et al., 2004"}}
-- {{cite key="B8-entropy-25-00131" doi="10.1162/106454603322221487" pmid="12906725" label="8." text="Stanley et al., 2003"}}
-- {{cite key="B9-entropy-25-00131" label="9." text="Miller, 2003"}}
-- {{cite key="B10-entropy-25-00131" doi="10.1162/106454600568834" pmid="11224915" label="10." text="Astor et al., 2000"}}
-- {{cite key="B11-entropy-25-00131" label="11." text="11."}}
-- {{cite key="B12-entropy-25-00131" label="12." text="Gruau, 1992"}}
-- {{cite key="B13-entropy-25-00131" label="13." text="Kitano, 1990"}}
-- {{cite key="B14-entropy-25-00131" doi="10.3389/fphys.2019.00702" pmid="31275153" label="14." text="Newman, 2019"}}
-- {{cite key="B15-entropy-25-00131" doi="10.1016/j.gde.2019.05.006" pmid="31302471" label="15." text="Newman, 2019"}}
-- {{cite key="B16-entropy-25-00131" label="16." text="Newman et al., 2017"}}
-- {{cite key="B17-entropy-25-00131" doi="10.1134/S1062359012020045" pmid="22679767" label="17." text="Beloussov, 2012"}}
-- {{cite key="B18-entropy-25-00131" doi="10.1088/1478-3975/5/1/015009" pmid="18403831" label="18." text="Beloussov, 2008"}}
-- {{cite key="B19-entropy-25-00131" doi="10.1016/j.semcdb.2018.04.003" pmid="29635019" label="19." text="Levin et al., 2019"}}
-- {{cite key="B20-entropy-25-00131" doi="10.1016/j.semcdb.2009.04.005" pmid="19427247" label="20." text="Oviedo et al., 2009"}}
-- {{cite key="B21-entropy-25-00131" doi="10.1098/rsif.2013.0918" pmid="24402915" label="21." text="Lobo et al., 2014"}}
-- {{cite key="B22-entropy-25-00131" doi="10.1016/j.copbio.2018.03.008" pmid="29684787" label="22." text="Mathews et al., 2018"}}
-- {{cite key="B23-entropy-25-00131" doi="10.2217/rme.11.69" pmid="22050517" label="23." text="Levin, 2011"}}
-- {{cite key="B24-entropy-25-00131" doi="10.31234/osf.io/hqc9b" label="24." text="Levin, 2022"}}
-- {{cite key="B25-entropy-25-00131" doi="10.1016/j.biosystems.2018.09.012" pmid="30268925" label="25." text="Harris, 2018"}}
-- {{cite key="B26-entropy-25-00131" doi="10.31219/osf.io/xrv8h" label="26." text="Davies et al., 2022"}}
-- {{cite key="B27-entropy-25-00131" doi="10.3390/e24060819" pmid="35741540" label="27." text="Fields et al., 2022"}}
-- {{cite key="B28-entropy-25-00131" doi="10.1093/biolinnean/blac073" label="28." text="28."}}
-- {{cite key="B29-entropy-25-00131" doi="10.1016/j.cell.2008.01.040" pmid="18295584" label="29." text="Birnbaum et al., 2008"}}
-- {{cite key="B30-entropy-25-00131" doi="10.1002/dvdy.23770" pmid="22411736" label="30." text="Vandenberg et al., 2012"}}
-- {{cite key="B31-entropy-25-00131" doi="10.1016/j.ydbio.2019.04.001" pmid="30974103" label="31." text="Pinet et al., 2019"}}
-- {{cite key="B32-entropy-25-00131" doi="10.1242/dev.175893" pmid="31253636" label="32." text="Pinet et al., 2019"}}
-- {{cite key="B33-entropy-25-00131" doi="10.1242/jeb.074963" pmid="23447666" label="33." text="Blackiston et al., 2013"}}
-- {{cite key="B34-entropy-25-00131" doi="10.1098/rsif.2016.0555" pmid="27807271" label="34." text="Pezzulo et al., 2016"}}
-- {{cite key="B35-entropy-25-00131" doi="10.1039/C5IB00221D" pmid="26571046" label="35." text="Pezzulo et al., 2015"}}
-- {{cite key="B36-entropy-25-00131" doi="10.1073/pnas.95.15.8420" pmid="9671692" label="36." text="Kirschner et al., 1998"}}
-- {{cite key="B37-entropy-25-00131" doi="10.1007/BF00123979" pmid="1874440" label="37." text="Alberch, 1991"}}
-- {{cite key="B38-entropy-25-00131" doi="10.1038/nature08694" pmid="20090752" label="38." text="Draghi et al., 2010"}}
-- {{cite key="B39-entropy-25-00131" doi="10.1038/nrg2267" pmid="18007649" label="39." text="Wagner et al., 2007"}}
-- {{cite key="B40-entropy-25-00131" label="40." text="Schlosser et al., 2004"}}
-- {{cite key="B41-entropy-25-00131" doi="10.1016/S0303-2647(02)00140-5" pmid="12689732" label="41." text="Calabretta et al., 2003"}}
-- {{cite key="B42-entropy-25-00131" doi="10.1162/ARTL_a_00219" pmid="28140632" label="42." text="Muller et al., 2017"}}
-- {{cite key="B43-entropy-25-00131" doi="10.1016/j.tics.2014.04.004" pmid="24839893" label="43." text="Pfeifer et al., 2014"}}
-- {{cite key="B44-entropy-25-00131" label="44." text="Zahedi et al., 2013"}}
-- {{cite key="B45-entropy-25-00131" label="45." text="45."}}
-- {{cite key="B46-entropy-25-00131" doi="10.1038/s41598-018-31868-7" pmid="30224743" label="46." text="Kriegman et al., 2017"}}
-- {{cite key="B47-entropy-25-00131" doi="10.1242/dev.039651" pmid="20179091" label="47." text="Niehrs, 2010"}}
-- {{cite key="B48-entropy-25-00131" doi="10.1016/0962-8924(92)90191-O" pmid="14731517" label="48." text="Frankel, 1992"}}
-- {{cite key="B49-entropy-25-00131" doi="10.1145/792548.611918" label="49." text="Astrachan, 2003"}}
-- {{cite key="B50-entropy-25-00131" doi="10.1016/S0169-5347(98)01344-5" pmid="21238269" label="50." text="Jablonka et al., 1998"}}
-- {{cite key="B51-entropy-25-00131" label="51." text="Jablonka et al., 2014"}}
-- {{cite key="B52-entropy-25-00131" doi="10.1098/rstb.2019.0750" pmid="33487107" label="52." text="Lyon et al., 2021"}}
-- {{cite key="B53-entropy-25-00131" doi="10.1098/rstb.2020.0458" pmid="33550950" label="53." text="Levin et al., 2021"}}
-- {{cite key="B54-entropy-25-00131" doi="10.1177/1059712319871360" label="54." text="Lyon, 2020"}}
-- {{cite key="B55-entropy-25-00131" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="55." text="Lyon, 2015"}}
-- {{cite key="B56-entropy-25-00131" doi="10.1177/1059712312465330" label="56." text="Keijzer et al., 2013"}}
-- {{cite key="B57-entropy-25-00131" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="57." text="Lyon, 2006"}}
-- {{cite key="B58-entropy-25-00131" label="58." text="Hinton et al., 1987"}}
-- {{cite key="B59-entropy-25-00131" doi="10.1086/276408" label="59." text="Baldwin, 1896"}}
-- {{cite key="B60-entropy-25-00131" doi="10.1371/journal.pcbi.1005358" pmid="28384156" label="60." text="Kouvaris et al., 2017"}}
-- {{cite key="B61-entropy-25-00131" doi="10.1016/j.tree.2016.10.004" pmid="27814922" label="61." text="Livnat et al., 2016"}}
-- {{cite key="B62-entropy-25-00131" doi="10.1007/s11692-011-9155-2" pmid="22923852" label="62." text="Sznajder et al., 2012"}}
-- {{cite key="B63-entropy-25-00131" doi="10.1162/artl.2009.15.2.15204" pmid="19199384" label="63." text="Paenke et al., 2009"}}
-- {{cite key="B64-entropy-25-00131" doi="10.1006/bulm.2000.0207" pmid="11146879" label="64." text="Dopazo et al., 2001"}}
-- {{cite key="B65-entropy-25-00131" label="65." text="65."}}
-- {{cite key="B66-entropy-25-00131" doi="10.1016/0167-2789(86)90227-7" label="66." text="Farmer et al., 1986"}}
-- {{cite key="B67-entropy-25-00131" doi="10.1038/156046a0" label="67." text="Thorpe, 1945"}}
-- {{cite key="B68-entropy-25-00131" doi="10.1016/j.semcdb.2018.05.022" pmid="29787860" label="68." text="Rojo-Laguna et al., 2018"}}
-- {{cite key="B69-entropy-25-00131" doi="10.1098/rstb.1981.0163" pmid="6117914" label="69." text="French, 1981"}}
-- {{cite key="B70-entropy-25-00131" doi="10.1002/jez.1402020102" pmid="925660" label="70." text="Bryant et al., 1977"}}
-- {{cite key="B71-entropy-25-00131" doi="10.1126/science.948762" pmid="948762" label="71." text="French et al., 1976"}}
-- {{cite key="B72-entropy-25-00131" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="72." text="Levin, 2022"}}
-- {{cite key="B73-entropy-25-00131" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="73." text="Levin, 2019"}}
-- {{cite key="B74-entropy-25-00131" doi="10.1016/j.biopsycho.2022.108266" pmid="35051559" label="74." text="Tschantz et al., 2022"}}
-- {{cite key="B75-entropy-25-00131" doi="10.3389/fphys.2021.672457" pmid="34975512" label="75." text="Deans, 2021"}}
-- {{cite key="B76-entropy-25-00131" doi="10.1103/PhysRevResearch.2.023083" label="76." text="Matsushita et al., 2020"}}
-- {{cite key="B77-entropy-25-00131" doi="10.1016/j.physbeh.2019.112758" pmid="31785272" label="77." text="Colditz, 2020"}}
-- {{cite key="B78-entropy-25-00131" doi="10.1016/j.tig.2016.11.001" pmid="27939252" label="78." text="Houri-Zeevi et al., 2017"}}
-- {{cite key="B79-entropy-25-00131" doi="10.1242/bio.020149" pmid="27565761" label="79." text="Neuhof et al., 2016"}}
-- {{cite key="B80-entropy-25-00131" doi="10.1016/j.cell.2014.06.020" pmid="25018105" label="80." text="Rechavi et al., 2014"}}
-- {{cite key="B81-entropy-25-00131" doi="10.1016/j.tcb.2013.10.003" pmid="24231398" label="81." text="Rechavi, 2014"}}
-- {{cite key="B82-entropy-25-00131" doi="10.4161/21624054.2014.989798" pmid="26430554" label="82." text="Anava et al., 2014"}}
-- {{cite key="B83-entropy-25-00131" doi="10.1111/j.1420-9101.2006.01175.x" pmid="17040371" label="83." text="Dongen, 2006"}}
-- {{cite key="B84-entropy-25-00131" doi="10.1017/S1464793101005796" pmid="11911372" label="84." text="Lens et al., 2002"}}
-- {{cite key="B85-entropy-25-00131" doi="10.1038/372169a0" pmid="7969448" label="85." text="Enquist et al., 1994"}}
-- {{cite key="B86-entropy-25-00131" doi="10.1016/j.bandc.2004.08.056" pmid="15780460" label="86." text="Zaidel et al., 2005"}}
-- {{cite key="B87-entropy-25-00131" doi="10.1080/00207450590914464" pmid="16040358" label="87." text="Zaidel et al., 2005"}}
-- {{cite key="B88-entropy-25-00131" doi="10.1016/j.jtbi.2018.12.023" pmid="30571960" label="88." text="Frank, 2019"}}
-- {{cite key="B89-entropy-25-00131" doi="10.1016/j.jtbi.2019.02.012" pmid="30796941" label="89." text="Frank, 2019"}}
-- {{cite key="B90-entropy-25-00131" doi="10.1371/journal.pbio.1001578" pmid="23776403" label="90." text="Frank, 2013"}}
-- {{cite key="B91-entropy-25-00131" doi="10.1111/j.1420-9101.2011.02431.x" pmid="22150796" label="91." text="Frank, 2012"}}
-- {{cite key="B92-entropy-25-00131" doi="10.1371/journal.pone.0001021" pmid="17925869" label="92." text="Frank, 2007"}}
-- {{cite key="B93-entropy-25-00131" doi="10.7554/eLife.79247" pmid="36134886" label="93." text="Bailon-Zambrano et al., 2022"}}
-- {{cite key="B94-entropy-25-00131" doi="10.1242/dev.141036" pmid="27789622" label="94." text="Nichols et al., 2016"}}
-- {{cite key="B95-entropy-25-00131" doi="10.1371/journal.pgen.1008507" pmid="31790396" label="95." text="Sucharov et al., 2019"}}
-- {{cite key="B96-entropy-25-00131" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" label="96." text="Oviedo et al., 2010"}}
-- {{cite key="B97-entropy-25-00131" doi="10.1016/j.ydbio.2005.09.002" pmid="16243308" label="97." text="Nogi et al., 2005"}}
-- {{cite key="B98-entropy-25-00131" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" label="98." text="Durant et al., 2017"}}
-- {{cite key="B99-entropy-25-00131" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="99." text="Levin, 2021"}}
-- {{cite key="B100-entropy-25-00131" doi="10.1242/dev.180794" pmid="33999994" label="100." text="Harris, 2021"}}
-- {{cite key="B101-entropy-25-00131" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" label="101." text="Levin et al., 2017"}}
-- {{cite key="B102-entropy-25-00131" doi="10.1080/19420889.2016.1192733" pmid="27574538" label="102." text="Sullivan et al., 2016"}}
-- {{cite key="B103-entropy-25-00131" doi="10.3390/ijms161126065" pmid="26610482" label="103." text="Emmons-Bell et al., 2015"}}
-- {{cite key="B104-entropy-25-00131" doi="10.1073/pnas.95.15.8417" pmid="9671691" label="104." text="West-Eberhard, 1998"}}
-- {{cite key="B105-entropy-25-00131" doi="10.1002/jez.b.21071" pmid="16161068" label="105." text="West-Eberhard, 2005"}}
-- {{cite key="B106-entropy-25-00131" doi="10.1073/pnas.0501844102" pmid="15851679" label="106." text="West-Eberhard, 2005"}}
-- {{cite key="B107-entropy-25-00131" label="107." text="Kauffman, 1993"}}
-- {{cite key="B108-entropy-25-00131" doi="10.1016/S0022-5193(05)80094-3" pmid="2062105" label="108." text="Kauffman et al., 1991"}}
-- {{cite key="B109-entropy-25-00131" doi="10.1103/PhysRevLett.93.048701" pmid="15323803" label="109." text="Shmulevich et al., 2004"}}
-- {{cite key="B110-entropy-25-00131" doi="10.3389/fevo.2022.823588" label="110." text="Watson et al., 2022"}}
-- {{cite key="B111-entropy-25-00131" label="111." text="Buckley et al., 2023"}}
-- {{cite key="B112-entropy-25-00131" doi="10.1007/s11692-015-9358-z" pmid="27932852" label="112." text="Watson et al., 2016"}}
-- {{cite key="B113-entropy-25-00131" doi="10.1093/molbev/msab341" pmid="34865131" label="113." text="Karve et al., 2022"}}
-- {{cite key="B114-entropy-25-00131" doi="10.1016/j.jmp.2018.03.007" label="114." text="Calcagni, 2018"}}
-- {{cite key="B115-entropy-25-00131" doi="10.1162/ARTL_a_00099" pmid="23373974" label="115." text="Payne et al., 2014"}}
-- {{cite key="B116-entropy-25-00131" doi="10.1098/rsif.2010.0212" pmid="20534598" label="116." text="Raman et al., 2011"}}
-- {{cite key="B117-entropy-25-00131" doi="10.1007/s13752-014-0198-3" pmid="26085824" label="117." text="Calcott et al., 2015"}}
-- {{cite key="B118-entropy-25-00131" doi="10.1098/rsif.2013.1190" pmid="24850903" label="118." text="Wagner et al., 2014"}}
-- {{cite key="B119-entropy-25-00131" label="119." text="Wagner, 2014"}}
-- {{cite key="B120-entropy-25-00131" doi="10.1016/j.cell.2017.05.038" pmid="28622505" label="120." text="Boyle et al., 2017"}}
-- {{cite key="B121-entropy-25-00131" doi="10.1093/biolinnean/blac005" label="121." text="Baluska et al., 2022"}}
-- {{cite key="B122-entropy-25-00131" doi="10.1016/j.bbrc.2020.08.115" pmid="32950231" label="122." text="Reber et al., 2021"}}
-- {{cite key="B123-entropy-25-00131" doi="10.1016/j.pbiomolbio.2021.11.001" pmid="34742993" label="123." text="Baluska et al., 2021"}}
-- {{cite key="B124-entropy-25-00131" doi="10.1038/s41598-019-54859-8" pmid="31819119" label="124." text="Manicka et al., 2019"}}
-- {{cite key="B125-entropy-25-00131" doi="10.3390/e24010107" pmid="35052133" label="125." text="Manicka et al., 2022"}}
-- {{cite key="B126-entropy-25-00131" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="126." text="Bates, 2015"}}
-- {{cite key="B127-entropy-25-00131" doi="10.1016/j.isci.2021.102131" pmid="33748699" label="127." text="Biswas et al., 2021"}}
-- {{cite key="B128-entropy-25-00131" label="128." text="128."}}
-- {{cite key="B129-entropy-25-00131" doi="10.1177/1059712319826537" label="129." text="Smith-Ferguson et al., 2020"}}
-- {{cite key="B130-entropy-25-00131" doi="10.1016/j.biosystems.2022.104694" pmid="35595194" label="130." text="Baluska et al., 2022"}}
-- {{cite key="B131-entropy-25-00131" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="131." text="Baluška et al., 2016"}}
-- {{cite key="B132-entropy-25-00131" doi="10.1016/j.bbrc.2020.10.077" pmid="33162026" label="132." text="Levin, 2020"}}
-- {{cite key="B133-entropy-25-00131" doi="10.1016/S0140-1750(78)80001-3" label="133." text="Goodwin, 1978"}}
-- {{cite key="B134-entropy-25-00131" label="134." text="Goodwin, 1977"}}
-- {{cite key="B135-entropy-25-00131" label="135." text="Goodwin, 1976"}}
-- {{cite key="B136-entropy-25-00131" doi="10.1098/rspb.2015.0791" pmid="26085587" label="136." text="O’Donnell et al., 2015"}}
-- {{cite key="B137-entropy-25-00131" doi="10.1073/pnas.1523631113" pmid="27044094" label="137." text="Thompson et al., 2016"}}
-- {{cite key="B138-entropy-25-00131" doi="10.2307/2405510" label="138." text="Smith, 1952"}}
-- {{cite key="B139-entropy-25-00131" doi="10.1098/rsfs.2016.0123" pmid="28479983" label="139." text="Keijzer, 2017"}}
-- {{cite key="B140-entropy-25-00131" doi="10.1007/s10539-017-9565-3" pmid="28713189" label="140." text="Keijzer et al., 2017"}}
-- {{cite key="B141-entropy-25-00131" doi="10.1007/s10539-015-9483-1" pmid="26005236" label="141." text="Keijzer, 2015"}}
-- {{cite key="B142-entropy-25-00131" doi="10.1098/rstb.2015.0181" pmid="26554049" label="142." text="Jekely et al., 2015"}}
-- {{cite key="B143-entropy-25-00131" doi="10.3389/fncom.2015.00110" pmid="26441620" label="143." text="De Wiljes et al., 2015"}}
-- {{cite key="B144-entropy-25-00131" doi="10.1126/science.1133687" pmid="17110570" label="144." text="Bongard et al., 2006"}}
-- {{cite key="B145-entropy-25-00131" doi="10.1162/1064546053279017" pmid="15811222" label="145." text="Pfeifer et al., 2005"}}
-- {{cite key="B146-entropy-25-00131" doi="10.1016/j.biosystems.2016.01.002" pmid="26868302" label="146." text="Sole et al., 2016"}}
-- {{cite key="B6-entropy-25-00131" label="6." text="Miller et al., 2004"}}
-- {{cite key="B9-entropy-25-00131" label="9." text="Miller et al., 2003"}}
-- {{cite key="B12-entropy-25-00131" label="12." text="Gruau et al., 1992"}}
-- {{cite key="B13-entropy-25-00131" label="13." text="Kitano et al., 1990"}}
-- {{cite key="B14-entropy-25-00131" doi="10.3389/fphys.2019.00702" pmid="31275153" label="14." text="Newman et al., 2019"}}
-- {{cite key="B15-entropy-25-00131" doi="10.1016/j.gde.2019.05.006" pmid="31302471" label="15." text="Newman et al., 2019"}}
-- {{cite key="B17-entropy-25-00131" doi="10.1134/S1062359012020045" pmid="22679767" label="17." text="Beloussov et al., 2012"}}
-- {{cite key="B18-entropy-25-00131" doi="10.1088/1478-3975/5/1/015009" pmid="18403831" label="18." text="Beloussov et al., 2008"}}
-- {{cite key="B23-entropy-25-00131" doi="10.2217/rme.11.69" pmid="22050517" label="23." text="Levin et al., 2011"}}
-- {{cite key="B24-entropy-25-00131" doi="10.31234/osf.io/hqc9b" label="24." text="Levin et al., 2022"}}
-- {{cite key="B25-entropy-25-00131" doi="10.1016/j.biosystems.2018.09.012" pmid="30268925" label="25." text="Harris et al., 2018"}}
-- {{cite key="B37-entropy-25-00131" doi="10.1007/BF00123979" pmid="1874440" label="37." text="Alberch et al., 1991"}}
-- {{cite key="B47-entropy-25-00131" doi="10.1242/dev.039651" pmid="20179091" label="47." text="Niehrs et al., 2010"}}
-- {{cite key="B48-entropy-25-00131" doi="10.1016/0962-8924(92)90191-O" pmid="14731517" label="48." text="Frankel et al., 1992"}}
-- {{cite key="B49-entropy-25-00131" doi="10.1145/792548.611918" label="49." text="Astrachan et al., 2003"}}
-- {{cite key="B54-entropy-25-00131" doi="10.1177/1059712319871360" label="54." text="Lyon et al., 2020"}}
-- {{cite key="B55-entropy-25-00131" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="55." text="Lyon et al., 2015"}}
-- {{cite key="B57-entropy-25-00131" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="57." text="Lyon et al., 2006"}}
-- {{cite key="B59-entropy-25-00131" doi="10.1086/276408" label="59." text="Baldwin et al., 1896"}}
-- {{cite key="B67-entropy-25-00131" doi="10.1038/156046a0" label="67." text="Thorpe et al., 1945"}}
-- {{cite key="B69-entropy-25-00131" doi="10.1098/rstb.1981.0163" pmid="6117914" label="69." text="French et al., 1981"}}
-- {{cite key="B72-entropy-25-00131" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="72." text="Levin et al., 2022"}}
-- {{cite key="B73-entropy-25-00131" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="73." text="Levin et al., 2019"}}
-- {{cite key="B75-entropy-25-00131" doi="10.3389/fphys.2021.672457" pmid="34975512" label="75." text="Deans et al., 2021"}}
-- {{cite key="B77-entropy-25-00131" doi="10.1016/j.physbeh.2019.112758" pmid="31785272" label="77." text="Colditz et al., 2020"}}
-- {{cite key="B81-entropy-25-00131" doi="10.1016/j.tcb.2013.10.003" pmid="24231398" label="81." text="Rechavi et al., 2014"}}
-- {{cite key="B83-entropy-25-00131" doi="10.1111/j.1420-9101.2006.01175.x" pmid="17040371" label="83." text="Dongen et al., 2006"}}
-- {{cite key="B88-entropy-25-00131" doi="10.1016/j.jtbi.2018.12.023" pmid="30571960" label="88." text="Frank et al., 2019"}}
-- {{cite key="B89-entropy-25-00131" doi="10.1016/j.jtbi.2019.02.012" pmid="30796941" label="89." text="Frank et al., 2019"}}
-- {{cite key="B90-entropy-25-00131" doi="10.1371/journal.pbio.1001578" pmid="23776403" label="90." text="Frank et al., 2013"}}
-- {{cite key="B91-entropy-25-00131" doi="10.1111/j.1420-9101.2011.02431.x" pmid="22150796" label="91." text="Frank et al., 2012"}}
-- {{cite key="B92-entropy-25-00131" doi="10.1371/journal.pone.0001021" pmid="17925869" label="92." text="Frank et al., 2007"}}
-- {{cite key="B99-entropy-25-00131" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="99." text="Levin et al., 2021"}}
-- {{cite key="B100-entropy-25-00131" doi="10.1242/dev.180794" pmid="33999994" label="100." text="Harris et al., 2021"}}
-- {{cite key="B104-entropy-25-00131" doi="10.1073/pnas.95.15.8417" pmid="9671691" label="104." text="West-Eberhard et al., 1998"}}
-- {{cite key="B105-entropy-25-00131" doi="10.1002/jez.b.21071" pmid="16161068" label="105." text="West-Eberhard et al., 2005"}}
-- {{cite key="B106-entropy-25-00131" doi="10.1073/pnas.0501844102" pmid="15851679" label="106." text="West-Eberhard et al., 2005"}}
-- {{cite key="B107-entropy-25-00131" label="107." text="Kauffman et al., 1993"}}
-- {{cite key="B114-entropy-25-00131" doi="10.1016/j.jmp.2018.03.007" label="114." text="Calcagni et al., 2018"}}
-- {{cite key="B119-entropy-25-00131" label="119." text="Wagner et al., 2014"}}
-- {{cite key="B126-entropy-25-00131" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="126." text="Bates et al., 2015"}}
-- {{cite key="B132-entropy-25-00131" doi="10.1016/j.bbrc.2020.10.077" pmid="33162026" label="132." text="Levin et al., 2020"}}
-- {{cite key="B133-entropy-25-00131" doi="10.1016/S0140-1750(78)80001-3" label="133." text="Goodwin et al., 1978"}}
-- {{cite key="B134-entropy-25-00131" label="134." text="Goodwin et al., 1977"}}
-- {{cite key="B135-entropy-25-00131" label="135." text="Goodwin et al., 1976"}}
-- {{cite key="B138-entropy-25-00131" doi="10.2307/2405510" label="138." text="Smith et al., 1952"}}
-- {{cite key="B139-entropy-25-00131" doi="10.1098/rsfs.2016.0123" pmid="28479983" label="139." text="Keijzer et al., 2017"}}
-- {{cite key="B141-entropy-25-00131" doi="10.1007/s10539-015-9483-1" pmid="26005236" label="141." text="Keijzer et al., 2015"}}
-- {{cite key="B143-entropy-25-00131" doi="10.3389/fncom.2015.00110" pmid="26441620" label="143." text="De et al., 2015"}}
+- {{cite key="B1-entropy-25-00131" doi="10.1162/artl_a_00263" pmid="30485140" label="1." text="Huizinga et al., 2018"}} Huizinga, Stanley, Clune (2018). The Emergence of Canalization and Evolvability in an Open-Ended, Interactive Evolutionary System Artif. Life
+- {{cite key="B2-entropy-25-00131" label="2." text="2."}} Cheney, Bongard, Lipson (). Evolving Soft Robots in Tight Spaces Proceedings of the Gecco’15: Proceedings of the 2015 Genetic and Evolutionary Computation Conference
+- {{cite key="B3-entropy-25-00131" label="3." text="3."}} Auerbach, Bongard (). Evolving Complete Robots with CPPN-NEAT: The Utility of Recurrent Connections Proceedings of the Gecco-2011: Proceedings of the 13th Annual Genetic and Evolutionary Computation Conference
+- {{cite key="B4-entropy-25-00131" doi="10.1109/Cec.2009.4983289" label="4." text="4."}} Clune, Beckmann, Ofria et al. (). Evolving Coordinated Quadruped Gaits with the HyperNEAT Generative Encoding Proceedings of the 2009 IEEE Congress on Evolutionary Computation
+- {{cite key="B5-entropy-25-00131" doi="10.1111/cgf.142661" label="5." text="Lai et al., 2021"}} Lai, Leymarie, Latham et al. (2021). Virtual Creature Morphology—A Review Comput. Graph. Forum
+- {{cite key="B6-entropy-25-00131" label="6." text="Miller et al., 2004"}} Miller (2004).  Evolving a Self-Repairing, Self-Regulating, French Flag Organism
+- {{cite key="B7-entropy-25-00131" label="7." text="Hampton et al., 2004"}} Hampton, Adami (2004). Evolution of robust developmental neural networks Artif. Life IX
+- {{cite key="B8-entropy-25-00131" doi="10.1162/106454603322221487" pmid="12906725" label="8." text="Stanley et al., 2003"}} Stanley, Miikkulainen (2003). A taxonomy for artificial embryogeny Artif. Life
+- {{cite key="B9-entropy-25-00131" label="9." text="Miller et al., 2003"}} Miller (2003). Evolving developmental programs for adaptation, morphogenesis, and self-repair Lect. Notes Artif. Intell.
+- {{cite key="B10-entropy-25-00131" doi="10.1162/106454600568834" pmid="11224915" label="10." text="Astor et al., 2000"}} Astor, Adami (2000). A developmental model for the evolution of artificial neural networks Artif. Life
+- {{cite key="B11-entropy-25-00131" label="11." text="11."}} Gruau (). Genetic Synthesis of Modular Neural Networks Proceedings of the 5th International Conference on Genetic Algorithms, ICGA-93
+- {{cite key="B12-entropy-25-00131" label="12." text="Gruau et al., 1992"}} Gruau (1992).  Cellular Encoding of Genetic Neural Networks
+- {{cite key="B13-entropy-25-00131" label="13." text="Kitano et al., 1990"}} Kitano (1990). Designing neural networks using genetic algorithms with a graph generation system Complex Syst.
+- {{cite key="B14-entropy-25-00131" doi="10.3389/fphys.2019.00702" pmid="31275153" label="14." text="Newman et al., 2019"}} Newman (2019). Inherency of Form and Function in Animal Development and Evolution Front. Physiol.
+- {{cite key="B15-entropy-25-00131" doi="10.1016/j.gde.2019.05.006" pmid="31302471" label="15." text="Newman et al., 2019"}} Newman (2019). Inherency and homomorphy in the evolution of development Curr. Opin. Genet. Dev.
+- {{cite key="B16-entropy-25-00131" label="16." text="Newman et al., 2017"}} Newman, Nuno de la Rosa, Müller (2017). Inherency Evolutionary Developmental Biology: A Reference Guide
+- {{cite key="B17-entropy-25-00131" doi="10.1134/S1062359012020045" pmid="22679767" label="17." text="Beloussov et al., 2012"}} Beloussov (2012). Mechano-geometric generative rules of morphogenesis Biol. Bull.
+- {{cite key="B18-entropy-25-00131" doi="10.1088/1478-3975/5/1/015009" pmid="18403831" label="18." text="Beloussov et al., 2008"}} Beloussov (2008). Mechanically based generative laws of morphogenesis Phys. Biol.
+- {{cite key="B19-entropy-25-00131" doi="10.1016/j.semcdb.2018.04.003" pmid="29635019" label="19." text="Levin et al., 2019"}} Levin, Pietak, Bischof (2019). Planarian regeneration as a model of anatomical homeostasis: Recent progress in biophysical and computational approaches Semin. Cell Dev. Biol.
+- {{cite key="B20-entropy-25-00131" doi="10.1016/j.semcdb.2009.04.005" pmid="19427247" label="20." text="Oviedo et al., 2009"}} Oviedo, Beane (2009). Regeneration: The origin of cancer or a possible cure? Semin. Cell Dev. Biol.
+- {{cite key="B21-entropy-25-00131" doi="10.1098/rsif.2013.0918" pmid="24402915" label="21." text="Lobo et al., 2014"}} Lobo, Solano, Bubenik et al. (2014). A linear-encoding model explains the variability of the target morphology in regeneration J. R. Soc. Interface
+- {{cite key="B22-entropy-25-00131" doi="10.1016/j.copbio.2018.03.008" pmid="29684787" label="22." text="Mathews et al., 2018"}} Mathews, Levin (2018). The body electric 2.0: Recent advances in developmental bioelectricity for regenerative and synthetic bioengineering Curr. Opin. Biotechnol.
+- {{cite key="B23-entropy-25-00131" doi="10.2217/rme.11.69" pmid="22050517" label="23." text="Levin et al., 2011"}} Levin (2011). The wisdom of the body: Future techniques and approaches to morphogenetic fields in regenerative medicine, developmental biology and cancer Regen. Med.
+- {{cite key="B24-entropy-25-00131" doi="10.31234/osf.io/hqc9b" label="24." text="Levin et al., 2022"}} Levin (2022). Collective Intelligence of Morphogenesis as a Teleonomic Process PsyArxiv
+- {{cite key="B25-entropy-25-00131" doi="10.1016/j.biosystems.2018.09.012" pmid="30268925" label="25." text="Harris et al., 2018"}} Harris (2018). The need for a concept of shape homeostasis Biosystems
+- {{cite key="B26-entropy-25-00131" doi="10.31219/osf.io/xrv8h" label="26." text="Davies et al., 2022"}} Davies, Levin (2022). Synthetic morphology via active and agential matter Nat. Bioeng.
+- {{cite key="B27-entropy-25-00131" doi="10.3390/e24060819" pmid="35741540" label="27." text="Fields et al., 2022"}} Fields, Levin (2022). Competency in Navigating Arbitrary Spaces as an Invariant for Analyzing Cognition in Diverse Embodiments Entropy
+- {{cite key="B28-entropy-25-00131" doi="10.1093/biolinnean/blac073" label="28." text="28."}} Clawson, Levin (). Endless Forms Most Beautiful: Teleonomy and the bioengineering of chimeric and synthetic organisms Biol. J. Linn. Soc.
+- {{cite key="B29-entropy-25-00131" doi="10.1016/j.cell.2008.01.040" pmid="18295584" label="29." text="Birnbaum et al., 2008"}} Birnbaum, Sanchez Alvarado (2008). Slicing across kingdoms: Regeneration in plants and animals Cell
+- {{cite key="B30-entropy-25-00131" doi="10.1002/dvdy.23770" pmid="22411736" label="30." text="Vandenberg et al., 2012"}} Vandenberg, Adams, Levin (2012). Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology Dev. Dyn.
+- {{cite key="B31-entropy-25-00131" doi="10.1016/j.ydbio.2019.04.001" pmid="30974103" label="31." text="Pinet et al., 2019"}} Pinet, McLaughlin (2019). Mechanisms of physiological tissue remodeling in animals: Manipulating tissue, organ, and organism morphology Dev. Biol.
+- {{cite key="B32-entropy-25-00131" doi="10.1242/dev.175893" pmid="31253636" label="32." text="Pinet et al., 2019"}} Pinet, Deolankar, Leung et al. (2019). Adaptive correction of craniofacial defects in pre-metamorphic Xenopus laevis tadpoles involves thyroid hormone-independent tissue remodeling Development
+- {{cite key="B33-entropy-25-00131" doi="10.1242/jeb.074963" pmid="23447666" label="33." text="Blackiston et al., 2013"}} Blackiston, Levin (2013). Ectopic eyes outside the head in Xenopus tadpoles provide sensory data for light-mediated learning J. Exp. Biol.
+- {{cite key="B34-entropy-25-00131" doi="10.1098/rsif.2016.0555" pmid="27807271" label="34." text="Pezzulo et al., 2016"}} Pezzulo, Levin (2016). Top-down models in biology: Explanation and control of complex living systems above the molecular level J. R. Soc. Interface
+- {{cite key="B35-entropy-25-00131" doi="10.1039/C5IB00221D" pmid="26571046" label="35." text="Pezzulo et al., 2015"}} Pezzulo, Levin (2015). Re-membering the body: Applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs Integr. Biol.
+- {{cite key="B36-entropy-25-00131" doi="10.1073/pnas.95.15.8420" pmid="9671692" label="36." text="Kirschner et al., 1998"}} Kirschner, Gerhart (1998). Evolvability Proc. Natl. Acad. Sci. USA
+- {{cite key="B37-entropy-25-00131" doi="10.1007/BF00123979" pmid="1874440" label="37." text="Alberch et al., 1991"}} Alberch (1991). From genes to phenotype: Dynamical systems and evolvability Genetica
+- {{cite key="B38-entropy-25-00131" doi="10.1038/nature08694" pmid="20090752" label="38." text="Draghi et al., 2010"}} Draghi, Parsons, Wagner et al. (2010). Mutational robustness can facilitate adaptation Nature
+- {{cite key="B39-entropy-25-00131" doi="10.1038/nrg2267" pmid="18007649" label="39." text="Wagner et al., 2007"}} Wagner, Pavlicev, Cheverud (2007). The road to modularity Nat. Rev. Genet.
+- {{cite key="B40-entropy-25-00131" label="40." text="Schlosser et al., 2004"}} Schlosser, Wagner (2004).  Modularity in Development and Evolution
+- {{cite key="B41-entropy-25-00131" doi="10.1016/S0303-2647(02)00140-5" pmid="12689732" label="41." text="Calabretta et al., 2003"}} Calabretta, Ferdinando, Wagner et al. (2003). What does it take to evolve behaviorally complex organisms? Biosystems
+- {{cite key="B42-entropy-25-00131" doi="10.1162/ARTL_a_00219" pmid="28140632" label="42." text="Muller et al., 2017"}} Muller, Hoffmann (2017). What Is Morphological Computation? On How the Body Contributes to Cognition and Control Artif. Life
+- {{cite key="B43-entropy-25-00131" doi="10.1016/j.tics.2014.04.004" pmid="24839893" label="43." text="Pfeifer et al., 2014"}} Pfeifer, Iida, Lungarella (2014). Cognition from the bottom up: On biological inspiration, body morphology, and soft materials Trends Cogn. Sci.
+- {{cite key="B44-entropy-25-00131" label="44." text="Zahedi et al., 2013"}} Zahedi, Ay (2013). Quantifying Morphological Computation Entropy
+- {{cite key="B45-entropy-25-00131" label="45." text="45."}} Corucci, Cheney, Lipson et al. (). Material properties affect evolution’s ability to exploit morphological computation in growing soft-bodied creatures Proceedings of the The Fifteenth International Conference on the Synthesis and Simulation of Living Systems (ALIFE XV)
+- {{cite key="B46-entropy-25-00131" doi="10.1038/s41598-018-31868-7" pmid="30224743" label="46." text="Kriegman et al., 2017"}} Kriegman, Cheney, Bongard (2017). How morphological development can guide evolution arXiv
+- {{cite key="B47-entropy-25-00131" doi="10.1242/dev.039651" pmid="20179091" label="47." text="Niehrs et al., 2010"}} Niehrs (2010). On growth and form: A Cartesian coordinate system of Wnt and BMP signaling specifies bilaterian body axes Development
+- {{cite key="B48-entropy-25-00131" doi="10.1016/0962-8924(92)90191-O" pmid="14731517" label="48." text="Frankel et al., 1992"}} Frankel (1992). Positional information in cells and organisms Trends Cell Biol.
+- {{cite key="B49-entropy-25-00131" doi="10.1145/792548.611918" label="49." text="Astrachan et al., 2003"}} Astrachan (2003). Bubble sort: An archaeological algorithmic analysis ACM SIGCSE Bull.
+- {{cite key="B50-entropy-25-00131" doi="10.1016/S0169-5347(98)01344-5" pmid="21238269" label="50." text="Jablonka et al., 1998"}} Jablonka, Lamb, Avital (1998). ‘Lamarckian’ mechanisms in darwinian evolution Trends Ecol. Evol.
+- {{cite key="B51-entropy-25-00131" label="51." text="Jablonka et al., 2014"}} Jablonka, Lamb, Zeligowski (2014).  Evolution in Four Dimensions: Genetic, Epigenetic, Behavioral, and Symbolic Variation in the History of Life
+- {{cite key="B52-entropy-25-00131" doi="10.1098/rstb.2019.0750" pmid="33487107" label="52." text="Lyon et al., 2021"}} Lyon, Keijzer, Arendt et al. (2021). Reframing cognition: Getting down to biological basics Philos. Trans. R. Soc. Lond. B Biol. Sci.
+- {{cite key="B53-entropy-25-00131" doi="10.1098/rstb.2020.0458" pmid="33550950" label="53." text="Levin et al., 2021"}} Levin, Keijzer, Lyon et al. (2021). Uncovering cognitive similarities and differences, conservation and innovation Philos. Trans. R. Soc. Lond. B Biol. Sci.
+- {{cite key="B54-entropy-25-00131" doi="10.1177/1059712319871360" label="54." text="Lyon et al., 2020"}} Lyon (2020). Of what is “minimal cognition” the half-baked version? Adapt. Behav.
+- {{cite key="B55-entropy-25-00131" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="55." text="Lyon et al., 2015"}} Lyon (2015). The cognitive cell: Bacterial behavior reconsidered Front. Microbiol.
+- {{cite key="B56-entropy-25-00131" doi="10.1177/1059712312465330" label="56." text="Keijzer et al., 2013"}} Keijzer, van Duijn, Lyon (2013). What nervous systems do: Early evolution, input-output, and the skin brain thesis Adapt. Behav.
+- {{cite key="B57-entropy-25-00131" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="57." text="Lyon et al., 2006"}} Lyon (2006). The biogenic approach to cognition Cogn. Process.
+- {{cite key="B58-entropy-25-00131" label="58." text="Hinton et al., 1987"}} Hinton, Nowlan (1987). How learning can guide evolution Complex Syst.
+- {{cite key="B59-entropy-25-00131" doi="10.1086/276408" label="59." text="Baldwin et al., 1896"}} Baldwin (1896). A new factor in evolution Am. Nat.
+- {{cite key="B60-entropy-25-00131" doi="10.1371/journal.pcbi.1005358" pmid="28384156" label="60." text="Kouvaris et al., 2017"}} Kouvaris, Clune, Kounios et al. (2017). How evolution learns to generalise: Using the principles of learning theory to understand the evolution of developmental organisation PLoS Comput. Biol.
+- {{cite key="B61-entropy-25-00131" doi="10.1016/j.tree.2016.10.004" pmid="27814922" label="61." text="Livnat et al., 2016"}} Livnat, Papadimitriou (2016). Evolution and Learning: Used Together, Fused Together. A Response to Watson and Szathmary Trends Ecol. Evol.
+- {{cite key="B62-entropy-25-00131" doi="10.1007/s11692-011-9155-2" pmid="22923852" label="62." text="Sznajder et al., 2012"}} Sznajder, Sabelis, Egas (2012). How Adaptive Learning Affects Evolution: Reviewing Theory on the Baldwin Effect Evol. Biol.
+- {{cite key="B63-entropy-25-00131" doi="10.1162/artl.2009.15.2.15204" pmid="19199384" label="63." text="Paenke et al., 2009"}} Paenke, Kawecki, Sendhoff (2009). The Influence of Learning on Evolution: A Mathematical Framework Artif. Life
+- {{cite key="B64-entropy-25-00131" doi="10.1006/bulm.2000.0207" pmid="11146879" label="64." text="Dopazo et al., 2001"}} Dopazo, Gordon, Perazzo et al. (2001). A model for the interaction of learning and evolution Bull. Math. Biol.
+- {{cite key="B65-entropy-25-00131" label="65." text="65."}} Ackley, Litman (). Interactions Between Learning and Evolution Proceedings of the Second Conference on Artificial Life
+- {{cite key="B66-entropy-25-00131" doi="10.1016/0167-2789(86)90227-7" label="66." text="Farmer et al., 1986"}} Farmer, Packard (1986). Evolution, Games and Learning—Models for Adaptation in Machines and Nature—Proceedings of the 5th Annual International-Conference of the Center for Nonlinear Studies, Los-Alamos, Nm, May 20–24, 1985—Introduction Physical D
+- {{cite key="B67-entropy-25-00131" doi="10.1038/156046a0" label="67." text="Thorpe et al., 1945"}} Thorpe (1945). Animal Learning and Evolution Nature
+- {{cite key="B68-entropy-25-00131" doi="10.1016/j.semcdb.2018.05.022" pmid="29787860" label="68." text="Rojo-Laguna et al., 2018"}} Rojo-Laguna, Garcia-Cabot, Salo (2018). Tissue transplantation in planarians: A useful tool for molecular analysis of pattern formation Semin. Cell Dev. Biol.
+- {{cite key="B69-entropy-25-00131" doi="10.1098/rstb.1981.0163" pmid="6117914" label="69." text="French et al., 1981"}} French (1981). Pattern regulation and regeneration Philos. Trans. R. Soc. Lond. Ser. B Biol. Sci.
+- {{cite key="B70-entropy-25-00131" doi="10.1002/jez.1402020102" pmid="925660" label="70." text="Bryant et al., 1977"}} Bryant, Iten (1977). Intercalary and supernumerary regeneration in regenerating the mature limbs of Notophthalmus viridescens J. Exp. Zool.
+- {{cite key="B71-entropy-25-00131" doi="10.1126/science.948762" pmid="948762" label="71." text="French et al., 1976"}} French, Bryant, Bryant (1976). Pattern regulation in epimorphic fields Science
+- {{cite key="B72-entropy-25-00131" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="72." text="Levin et al., 2022"}} Levin (2022). Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds Front. Syst. Neurosci.
+- {{cite key="B73-entropy-25-00131" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="73." text="Levin et al., 2019"}} Levin (2019). The Computational Boundary of a “Self”: Developmental Bioelectricity Drives Multicellularity and Scale-Free Cognition Front. Psychol.
+- {{cite key="B74-entropy-25-00131" doi="10.1016/j.biopsycho.2022.108266" pmid="35051559" label="74." text="Tschantz et al., 2022"}} Tschantz, Barca, Maisto et al. (2022). Simulating homeostatic, allostatic and goal-directed forms of interoceptive control using active inference Biol. Psychol.
+- {{cite key="B75-entropy-25-00131" doi="10.3389/fphys.2021.672457" pmid="34975512" label="75." text="Deans et al., 2021"}} Deans (2021). Biological Prescience: The Role of Anticipation in Organismal Processes Front. Physiol.
+- {{cite key="B76-entropy-25-00131" doi="10.1103/PhysRevResearch.2.023083" label="76." text="Matsushita et al., 2020"}} Matsushita, Kaneko (2020). Homeorhesis in Waddington’s landscape by epigenetic feedback regulation Phys. Rev. Res.
+- {{cite key="B77-entropy-25-00131" doi="10.1016/j.physbeh.2019.112758" pmid="31785272" label="77." text="Colditz et al., 2020"}} Colditz (2020). A consideration of physiological regulation from the perspective of Bayesian enactivism Physiol. Behav.
+- {{cite key="B78-entropy-25-00131" doi="10.1016/j.tig.2016.11.001" pmid="27939252" label="78." text="Houri-Zeevi et al., 2017"}} Houri-Zeevi, Rechavi (2017). A Matter of Time: Small RNAs Regulate the Duration of Epigenetic Inheritance Trends Genet.
+- {{cite key="B79-entropy-25-00131" doi="10.1242/bio.020149" pmid="27565761" label="79." text="Neuhof et al., 2016"}} Neuhof, Levin, Rechavi (2016). Vertically- and horizontally-transmitted memories—The fading boundaries between regeneration and inheritance in planaria Biol. Open
+- {{cite key="B80-entropy-25-00131" doi="10.1016/j.cell.2014.06.020" pmid="25018105" label="80." text="Rechavi et al., 2014"}} Rechavi, Houri-Ze’evi, Anava et al. (2014). Starvation-induced transgenerational inheritance of small RNAs in C. elegans Cell
+- {{cite key="B81-entropy-25-00131" doi="10.1016/j.tcb.2013.10.003" pmid="24231398" label="81." text="Rechavi et al., 2014"}} Rechavi (2014). Guest list or black list: Heritable small RNAs as immunogenic memories Trends Cell Biol.
+- {{cite key="B82-entropy-25-00131" doi="10.4161/21624054.2014.989798" pmid="26430554" label="82." text="Anava et al., 2014"}} Anava, Posner, Rechavi (2014). The soft genome Worm
+- {{cite key="B83-entropy-25-00131" doi="10.1111/j.1420-9101.2006.01175.x" pmid="17040371" label="83." text="Dongen et al., 2006"}} Dongen (2006). Fluctuating asymmetry and developmental instability in evolutionary biology: Past, present and future J. Evol. Biol.
+- {{cite key="B84-entropy-25-00131" doi="10.1017/S1464793101005796" pmid="11911372" label="84." text="Lens et al., 2002"}} Lens, Van Dongen, Kark et al. (2002). Fluctuating asymmetry as an indicator of fitness: Can we bridge the gap between studies? Biol. Rev. Camb. Philos. Soc.
+- {{cite key="B85-entropy-25-00131" doi="10.1038/372169a0" pmid="7969448" label="85." text="Enquist et al., 1994"}} Enquist, Arak (1994). Symmetry, beauty and evolution Nature
+- {{cite key="B86-entropy-25-00131" doi="10.1016/j.bandc.2004.08.056" pmid="15780460" label="86." text="Zaidel et al., 2005"}} Zaidel, Aarde, Baig (2005). Appearance of symmetry, beauty, and health in human faces Brain Cogn.
+- {{cite key="B87-entropy-25-00131" doi="10.1080/00207450590914464" pmid="16040358" label="87." text="Zaidel et al., 2005"}} Zaidel, Cohen (2005). The face, beauty, and symmetry: Perceiving asymmetry in beautiful faces Int. J. Neurosci.
+- {{cite key="B88-entropy-25-00131" doi="10.1016/j.jtbi.2018.12.023" pmid="30571960" label="88." text="Frank et al., 2019"}} Frank (2019). Evolutionary design of regulatory control. I. A robust control theory analysis of tradeoffs J. Theor. Biol.
+- {{cite key="B89-entropy-25-00131" doi="10.1016/j.jtbi.2019.02.012" pmid="30796941" label="89." text="Frank et al., 2019"}} Frank (2019). Evolutionary design of regulatory control. II. Robust error-correcting feedback increases genetic and phenotypic variability J. Theor. Biol.
+- {{cite key="B90-entropy-25-00131" doi="10.1371/journal.pbio.1001578" pmid="23776403" label="90." text="Frank et al., 2013"}} Frank (2013). Evolution of robustness and cellular stochasticity of gene expression PLoS Biol.
+- {{cite key="B91-entropy-25-00131" doi="10.1111/j.1420-9101.2011.02431.x" pmid="22150796" label="91." text="Frank et al., 2012"}} Frank (2012). Natural selection. III. Selection versus transmission and the levels of selection J. Evol. Biol.
+- {{cite key="B92-entropy-25-00131" doi="10.1371/journal.pone.0001021" pmid="17925869" label="92." text="Frank et al., 2007"}} Frank (2007). Maladaptation and the paradox of robustness in evolution PLoS ONE
+- {{cite key="B93-entropy-25-00131" doi="10.7554/eLife.79247" pmid="36134886" label="93." text="Bailon-Zambrano et al., 2022"}} Bailon-Zambrano, Sucharov, Mumme-Monheit et al. (2022). Variable paralog expression underlies phenotype variation Elife
+- {{cite key="B94-entropy-25-00131" doi="10.1242/dev.141036" pmid="27789622" label="94." text="Nichols et al., 2016"}} Nichols, Blanco-Sanchez, Brooks et al. (2016). Ligament versus bone cell identity in the zebrafish hyoid skeleton is regulated by mef2ca Development
+- {{cite key="B95-entropy-25-00131" doi="10.1371/journal.pgen.1008507" pmid="31790396" label="95." text="Sucharov et al., 2019"}} Sucharov, Ray, Brooks et al. (2019). Selective breeding modifies mef2ca mutant incomplete penetrance by tuning the opposing Notch pathway PLoS Genet.
+- {{cite key="B96-entropy-25-00131" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" label="96." text="Oviedo et al., 2010"}} Oviedo, Morokuma, Walentek et al. (2010). Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration Dev. Biol.
+- {{cite key="B97-entropy-25-00131" doi="10.1016/j.ydbio.2005.09.002" pmid="16243308" label="97." text="Nogi et al., 2005"}} Nogi, Levin (2005). Characterization of innexin gene expression and functional roles of gap-junctional communication in planarian regeneration Dev. Biol.
+- {{cite key="B98-entropy-25-00131" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" label="98." text="Durant et al., 2017"}} Durant, Morokuma, Fields et al. (2017). Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous Bioelectric Gradients Biophys. J.
+- {{cite key="B99-entropy-25-00131" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="99." text="Levin et al., 2021"}} Levin (2021). Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer Cell
+- {{cite key="B100-entropy-25-00131" doi="10.1242/dev.180794" pmid="33999994" label="100." text="Harris et al., 2021"}} Harris (2021). Bioelectric signaling as a unique regulator of development and regeneration Development
+- {{cite key="B101-entropy-25-00131" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" label="101." text="Levin et al., 2017"}} Levin, Pezzulo, Finkelstein (2017). Endogenous Bioelectric Signaling Networks: Exploiting Voltage Gradients for Control of Growth and Form Annu. Rev. Biomed. Eng.
+- {{cite key="B102-entropy-25-00131" doi="10.1080/19420889.2016.1192733" pmid="27574538" label="102." text="Sullivan et al., 2016"}} Sullivan, Emmons-Bell, Levin (2016). Physiological inputs regulate species-specific anatomy during embryogenesis and regeneration Commun. Integr. Biol.
+- {{cite key="B103-entropy-25-00131" doi="10.3390/ijms161126065" pmid="26610482" label="103." text="Emmons-Bell et al., 2015"}} Emmons-Bell, Durant, Hammelman et al. (2015). Gap Junctional Blockade Stochastically Induces Different Species-Specific Head Anatomies in Genetically Wild-Type Girardia dorotocephala Flatworms Int. J. Mol. Sci.
+- {{cite key="B104-entropy-25-00131" doi="10.1073/pnas.95.15.8417" pmid="9671691" label="104." text="West-Eberhard et al., 1998"}} West-Eberhard (1998). Evolution in the light of developmental and cell biology, and vice versa Proc. Natl. Acad. Sci. USA
+- {{cite key="B105-entropy-25-00131" doi="10.1002/jez.b.21071" pmid="16161068" label="105." text="West-Eberhard et al., 2005"}} West-Eberhard (2005). Phenotypic accommodation: Adaptive innovation due to developmental plasticity J. Exp. Zool. B Mol. Dev. Evol.
+- {{cite key="B106-entropy-25-00131" doi="10.1073/pnas.0501844102" pmid="15851679" label="106." text="West-Eberhard et al., 2005"}} West-Eberhard (2005). Developmental plasticity and the origin of species differences Proc. Natl. Acad. Sci. USA
+- {{cite key="B107-entropy-25-00131" label="107." text="Kauffman et al., 1993"}} Kauffman (1993).  The Origins of Order: Self Organization and Selection in Evolution
+- {{cite key="B108-entropy-25-00131" doi="10.1016/S0022-5193(05)80094-3" pmid="2062105" label="108." text="Kauffman et al., 1991"}} Kauffman, Johnsen (1991). Coevolution to the edge of chaos: Coupled fitness landscapes, poised states, and coevolutionary avalanches J. Theor. Biol.
+- {{cite key="B109-entropy-25-00131" doi="10.1103/PhysRevLett.93.048701" pmid="15323803" label="109." text="Shmulevich et al., 2004"}} Shmulevich, Kauffman (2004). Activities and sensitivities in boolean network models Phys. Rev. Lett.
+- {{cite key="B110-entropy-25-00131" doi="10.3389/fevo.2022.823588" label="110." text="Watson et al., 2022"}} Watson, Levin, Buckley (2022). Design for an individual: Connectionist approaches to the evolutionary transitions in individuality Front. Ecol. Evol.
+- {{cite key="B111-entropy-25-00131" label="111." text="Buckley et al., 2023"}} Buckley, Watson (2023). Natural Induction
+- {{cite key="B112-entropy-25-00131" doi="10.1007/s11692-015-9358-z" pmid="27932852" label="112." text="Watson et al., 2016"}} Watson, Mills, Buckley et al. (2016). Evolutionary Connectionism: Algorithmic Principles Underlying the Evolution of Biological Organisation in Evo-Devo, Evo-Eco and Evolutionary Transitions Evol. Biol.
+- {{cite key="B113-entropy-25-00131" doi="10.1093/molbev/msab341" pmid="34865131" label="113." text="Karve et al., 2022"}} Karve, Wagner (2022). Multiple Novel Traits without Immediate Benefits Originate in Bacteria Evolving on Single Antibiotics Mol. Biol. Evol.
+- {{cite key="B114-entropy-25-00131" doi="10.1016/j.jmp.2018.03.007" label="114." text="Calcagni et al., 2018"}} Calcagni (2018). The geometry of learning J. Math. Psychol.
+- {{cite key="B115-entropy-25-00131" doi="10.1162/ARTL_a_00099" pmid="23373974" label="115." text="Payne et al., 2014"}} Payne, Moore, Wagner (2014). Robustness, evolvability, and the logic of genetic regulation Artif. Life
+- {{cite key="B116-entropy-25-00131" doi="10.1098/rsif.2010.0212" pmid="20534598" label="116." text="Raman et al., 2011"}} Raman, Wagner (2011). The evolvability of programmable hardware J. R. Soc. Interface
+- {{cite key="B117-entropy-25-00131" doi="10.1007/s13752-014-0198-3" pmid="26085824" label="117." text="Calcott et al., 2015"}} Calcott, Levy, Siegal et al. (2015). Engineering and Biology: Counsel for a Continued Relationship Biol. Theory
+- {{cite key="B118-entropy-25-00131" doi="10.1098/rsif.2013.1190" pmid="24850903" label="118." text="Wagner et al., 2014"}} Wagner, Rosen (2014). Spaces of the possible: Universal Darwinism and the wall between technological and biological innovation J. R. Soc. Interface
+- {{cite key="B119-entropy-25-00131" label="119." text="Wagner et al., 2014"}} Wagner (2014).  Arrival of the Fittest: Solving Evolution’s Greatest Puzzle
+- {{cite key="B120-entropy-25-00131" doi="10.1016/j.cell.2017.05.038" pmid="28622505" label="120." text="Boyle et al., 2017"}} Boyle, Li, Pritchard (2017). An Expanded View of Complex Traits: From Polygenic to Omnigenic Cell
+- {{cite key="B121-entropy-25-00131" doi="10.1093/biolinnean/blac005" label="121." text="Baluska et al., 2022"}} Baluska, Miller, Reber (2022). Cellular and evolutionary perspectives on organismal cognition: From unicellular to multicellular organisms Biol. J. Linn. Soc.
+- {{cite key="B122-entropy-25-00131" doi="10.1016/j.bbrc.2020.08.115" pmid="32950231" label="122." text="Reber et al., 2021"}} Reber, Baluska (2021). Cognition in some surprising places Biochem. Biophys. Res. Commun.
+- {{cite key="B123-entropy-25-00131" doi="10.1016/j.pbiomolbio.2021.11.001" pmid="34742993" label="123." text="Baluska et al., 2021"}} Baluska, Reber (2021). Cellular and organismal agency—Not based on genes: A comment on Baverstock Prog. Biophys. Mol. Biol.
+- {{cite key="B124-entropy-25-00131" doi="10.1038/s41598-019-54859-8" pmid="31819119" label="124." text="Manicka et al., 2019"}} Manicka, Levin (2019). Modeling somatic computation with non-neural bioelectric networks Sci. Rep.
+- {{cite key="B125-entropy-25-00131" doi="10.3390/e24010107" pmid="35052133" label="125." text="Manicka et al., 2022"}} Manicka, Levin (2022). Minimal Developmental Computation: A Causal Network Approach to Understand Morphogenetic Pattern Formation Entropy
+- {{cite key="B126-entropy-25-00131" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="126." text="Bates et al., 2015"}} Bates (2015). Ion Channels in Development and Cancer Annu. Rev. Cell Dev. Biol.
+- {{cite key="B127-entropy-25-00131" doi="10.1016/j.isci.2021.102131" pmid="33748699" label="127." text="Biswas et al., 2021"}} Biswas, Manicka, Hoel et al. (2021). Gene Regulatory Networks Exhibit Several Kinds of Memory: Quantification of Memory in Biological and Random Transcriptional Networks iScience
+- {{cite key="B128-entropy-25-00131" label="128." text="128."}} Watson, Buckley, Mills et al. (). Associative memory in gene regulation networks Proceedings of the Artificial Life Conference XII
+- {{cite key="B129-entropy-25-00131" doi="10.1177/1059712319826537" label="129." text="Smith-Ferguson et al., 2020"}} Smith-Ferguson, Beekman (2020). Who needs a brain? Slime moulds, behavioural ecology and minimal cognition Adapt. Behav.
+- {{cite key="B130-entropy-25-00131" doi="10.1016/j.biosystems.2022.104694" pmid="35595194" label="130." text="Baluska et al., 2022"}} Baluska, Reber, Miller (2022). Cellular sentience as the primary source of biological order and evolution Biosystems
+- {{cite key="B131-entropy-25-00131" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="131." text="Baluška et al., 2016"}} Baluška, Levin (2016). On Having No Head: Cognition throughout Biological Systems Front. Psychol.
+- {{cite key="B132-entropy-25-00131" doi="10.1016/j.bbrc.2020.10.077" pmid="33162026" label="132." text="Levin et al., 2020"}} Levin (2020). Life, death, and self: Fundamental questions of primitive cognition viewed through the lens of body plasticity and synthetic organisms Biochem. Biophys. Res. Commun.
+- {{cite key="B133-entropy-25-00131" doi="10.1016/S0140-1750(78)80001-3" label="133." text="Goodwin et al., 1978"}} Goodwin (1978). A cognitive view of biological process J. Soc. Biol. Struct.
+- {{cite key="B134-entropy-25-00131" label="134." text="Goodwin et al., 1977"}} Goodwin (1977). Cognitive Biology Commun. Cogn.
+- {{cite key="B135-entropy-25-00131" label="135." text="Goodwin et al., 1976"}} Goodwin (1976). On some relationships between embryogenesis and cognition Theor. Theory
+- {{cite key="B136-entropy-25-00131" doi="10.1098/rspb.2015.0791" pmid="26085587" label="136." text="O’Donnell et al., 2015"}} O’Donnell, Bulova, DeLeon et al. (2015). Distributed cognition and social brains: Reductions in mushroom body investment accompanied the origins of sociality in wasps (Hymenoptera: Vespidae) Proc. Biol. Sci.
+- {{cite key="B137-entropy-25-00131" doi="10.1073/pnas.1523631113" pmid="27044094" label="137." text="Thompson et al., 2016"}} Thompson, Kirby, Smith (2016). Culture shapes the evolution of cognition Proc. Natl. Acad. Sci. USA
+- {{cite key="B138-entropy-25-00131" doi="10.2307/2405510" label="138." text="Smith et al., 1952"}} Smith (1952). The Importance of the Nervous System in the Evolution of Animal Flight Evolution
+- {{cite key="B139-entropy-25-00131" doi="10.1098/rsfs.2016.0123" pmid="28479983" label="139." text="Keijzer et al., 2017"}} Keijzer (2017). Evolutionary convergence and biologically embodied cognition Interface Focus
+- {{cite key="B140-entropy-25-00131" doi="10.1007/s10539-017-9565-3" pmid="28713189" label="140." text="Keijzer et al., 2017"}} Keijzer, Arnellos (2017). The animal sensorimotor organization: A challenge for the environmental complexity thesis Biol. Philos.
+- {{cite key="B141-entropy-25-00131" doi="10.1007/s10539-015-9483-1" pmid="26005236" label="141." text="Keijzer et al., 2015"}} Keijzer (2015). Moving and sensing without input and output: Early nervous systems and the origins of the animal sensorimotor organization Biol. Philos.
+- {{cite key="B142-entropy-25-00131" doi="10.1098/rstb.2015.0181" pmid="26554049" label="142." text="Jekely et al., 2015"}} Jekely, Keijzer, Godfrey-Smith (2015). An option space for early neural evolution Philos. Trans. R. Soc. Lond. B Biol. Sci.
+- {{cite key="B143-entropy-25-00131" doi="10.3389/fncom.2015.00110" pmid="26441620" label="143." text="De et al., 2015"}} De Wiljes, van Elburg, Biehl et al. (2015). Modeling spontaneous activity across an excitable epithelium: Support for a coordination scenario of early neural evolution Front. Comput. Neurosci.
+- {{cite key="B144-entropy-25-00131" doi="10.1126/science.1133687" pmid="17110570" label="144." text="Bongard et al., 2006"}} Bongard, Zykov, Lipson (2006). Resilient machines through continuous self-modeling Science
+- {{cite key="B145-entropy-25-00131" doi="10.1162/1064546053279017" pmid="15811222" label="145." text="Pfeifer et al., 2005"}} Pfeifer, Iida, Bongard (2005). New robotics: Design principles for intelligent systems Artif. Life
+- {{cite key="B146-entropy-25-00131" doi="10.1016/j.biosystems.2016.01.002" pmid="26868302" label="146." text="Sole et al., 2016"}} Sole, Amor, Duran-Nebreda et al. (2016). Synthetic collective intelligence Biosystems

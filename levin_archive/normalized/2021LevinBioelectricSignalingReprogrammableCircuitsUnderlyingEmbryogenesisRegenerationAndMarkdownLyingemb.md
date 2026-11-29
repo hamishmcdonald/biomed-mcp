@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2021LevinBioelectricSignalingReprogrammableCi
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer
 
 Correspondence Corresponding author Send email to michael.levin@tufts.edu
@@ -35,8 +34,6 @@ Unicellular organisms are highly competent at managing their physiological, morp
 Figure 1 The challenge of anatomical homeostasis Show full caption Figure viewer (A) Significant remodeling processes turn tadpole heads into those of frogs. Remarkably, highly abnormal tadpole faces also make largely normal frogs as the organs rearrange and deform as needed, until a correct frog face is built. (B) Tails transplanted onto the flank of a salamander can slowly remodel into legs—a structure more appropriate in the global context schematized after data in Farinella-Ferruzza [1956] 48. Farinella-Ferruzza, N. The transformation of a tail into a limb after xenoplastic transformation Experientia. 1956 15:304-305 Crossref Scopus (24 Google Scholar close info and Holtfreter [1955] 60. Holtfreter, J. Transformation of a Tail into a Limb or Gill-Like Structures J. Exp. Zool. 1955; 129:623-648 Crossref Scopus (5) Google Scholar close info). This includes tail-tip cells, marked in blue, which become toes, despite a normal local environment, illustrating the remodeling of tissue structure based on a global target morphology. (C) Kidney tubules form with roughly correct diameter in newts despite polyploidy, which changes cell size. As the cells get bigger, the system adjusts to utilize a smaller number of cells to achieve the same geometrical endpoint as the cells enlarge due to polyploidy. Remarkably, when the cells get very large, development abandons normal multi-cellular coordination pathways and exploits cytoskeletal biomechanics to achieve the same lumen from just one cell bending around itself. This illustrates the use of diverse molecular mechanisms in novel circumstances to achieve the same large-scale anatomical target morphology. This figure was schematized after Fankhauser 1945 47. Fankhauser, G. Maintenance of normal structure in heteroploid salamander larvae, through compensation of changes in cell size by adjustment of cell number and cell shape J. Exp. Zool. 1945; 100:445-455 Crossref PubMed Google Scholar close info. All panels by Jeremy Guay of Peregrine Creative.
 
 In some animals, regeneration (e.g., after amputation at any point along the limb) produces a perfect replacement. Furthermore, regulative development (e.g., in early mammalian embryos) makes up for even massive trauma such as complete bisection, revealing that cellular collectives can adapt to radical, unpredictable changes along their normal morphogenetic progression. But this is much more powerful than simple repair along a constant, predictable trajectory through morphogenetic stages {{cite key="Pezzulo_and_Levin_2016" text="Pezzulo and Levin, 2016"}}
-
-Pezzulo, G. ∙ Levin, M.
 
 Top-down models in biology: explanation and control of complex living systems above the molecular level
 
@@ -102,8 +99,6 @@ Front. Physiol. 2019 10:702. Recent advances in bioelectrical signaling between 
 
 Ion flows are some of the first events of life. As early as 1891, W. Roux wrote about the effect of external fields on embryonic development, and a large body of subsequent work tested the role of endogenous fields via loss-of-function (shunting) experiments and applied fields of physiological strength in a range of developing, regenerating, and neoplastic contexts {{cite key="Borgens_1982" text="Borgens, 1982"}}
 
-Borgens, R.B.
-
 What is the role of naturally produced electric current in vertebrate regeneration and healing
 
 Int. Rev. Cytol. 1982 76:245-298. Classic workers used voltmeters, vibrating probes, and electrodes to reveal the importance of endogenous ion currents and transepithelial electric fields in morphogenesis and its disorders. However, developmental bioelectricity has been reinvigorated in the 21 st century by three main advances: a focus on patterns of resting potentials (voltage gradients) within tissues, mechanistic linkage with molecular genetics and biochemical pathways, and the appreciation of the evolutionary origins of bioelectricity as an information-processing modality that is ancestral to nervous system activity {{cite key="Fields_et_al__2020" text="Fields et al., 2020"}}
@@ -121,8 +116,6 @@ Palacios-Prado, N. ∙ Bukauskas, F.F.
 Heterotypic gap junction channels as voltage-sensitive valves for intercellular signaling
 
 Proc. Natl. Acad. Sci. USA. 2009 106:14855-14860. This system enabled multi-cellular computations before brains evolved and is amenable to the same conceptual framework and experimental tools used routinely by neuroscience {{cite key="Pezzulo_and_Levin_2015" text="Pezzulo and Levin, 2015"}}
-
-Pezzulo, G. ∙ Levin, M.
 
 Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs
 
@@ -171,8 +164,6 @@ Front. Cell Dev. Biol. 2018 6:21
 Figure 2 Developmental bioelectricity at the cellular level Show full caption Figure viewer (A Neural bioelectric dynamics are created by ion channels that set the resting potential across the plasma membrane and electrical synapses that communicate electric states across networks of neurons. (B) More ancient mechanisms present in all cells use ion channels to regulate cellular V mem (resting potential across the plasma membrane) and selectively propagate those bioelectric states to their neighbors. (C) The bioelectric state of a cell is a complex function of its past history and its neighbors’ bioelectrical states, due to context-sensitive (e.g., voltage-gated) ion channels determined by the genome and transcriptional mechanisms. (D) Tissues form bioelectrical networks similar to neural networks. Spatiotemporal V mem distributions are regulated by the temporal evolution of differential voltage states of individual cells and the changing topology of connections via electric synapses (gap junctions, which are themselves voltage sensitive). Bioelectric gradients use the movement of intracellular (e.g., neurotransmitters) and extracellular morphogens (signaling molecules) to regulate gene expression and morphogenesis. Genetic, optogenetic, and pharmacological approaches target the gap junctions and ion channels, exploiting synaptic and intrinsic plasticity non-neural cells, just as they are routinely used in neuroscience to modulate computation in neural circuits.
 
 Spatially organized bioelectric gradients (Figure 3) begin to be established as early as the two-cell stage in vertebrate embryos {{cite key="Levin_et_al__2002" text="Levin et al., 2002"}}
-
-Levin, M. ∙ Thorlin, T. ∙ Robinson, K.R. ...
 
 Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning
 
@@ -306,15 +297,7 @@ Inversion of Sonic hedgehog action on its canonical pathway by electrical activi
 
 Proc. Natl. Acad. Sci. USA. 2015 112:4140-4145. Calcium signaling is a particularly critical downstream component, mediating bioelectric controls of patterning of the limb/wing, skin, brain, and heart during development and head-tail axis during regeneration {{cite key="Atsuta_et_al__2019" text="Atsuta et al., 2019"}}
 
-Atsuta, Y. ∙ Tomizawa, R.R. ∙ Levin, M. ...
-
-L-type voltage-gated Ca2+ channel CaV1.2 regulates chondrogenesis during limb development
-
-Proc. Natl. Acad. Sci. USA. 2019 116:21592-21601
-
 {{cite key="Beane_et_al__2011" text="Beane et al., 2011"}}
-
-Beane, W.S. ∙ Morokuma, J. ∙ Adams, D.S. ...
 
 A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration
 
@@ -324,11 +307,7 @@ Full Text Full Text (PDF Scopus (124) PubMed Google Scholar
 
 Dahal et al., 2017
 
-Dahal, G.R. ∙ Pradhan, S.J. ∙ Bates, E.A.
-
 Inwardly rectifying potassium channels influence Drosophila wing morphogenesis by regulating Dpp release
-
-Development. 2017; 144:2771-2783
 
 Li et al., 2018a
 
@@ -372,31 +351,15 @@ Development. 2006; 133:3107-3114
 
 Changes of resting potential can regulate the expression and distribution of key developmental genes such as Notch in brain patterning {{cite key="Pai_et_al__2015b" text="Pai et al., 2015b"}}
 
-Pai, V.P. ∙ Lemire, J.M. ∙ Paré, J.F. ...
-
 Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation
 
 J. Neurosci. 2015 35:4366-4385, Shh in left-right axis determination {{cite key="Levin_et_al__2002" text="Levin et al., 2002"}}
-
-Levin, M. ∙ Thorlin, T. ∙ Robinson, K.R. ...
 
 Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning
 
 Cell. 2002 111:77-89, Sox9 and other chondrogenic differentiation genes {{cite key="Atsuta_et_al__2019" text="Atsuta et al., 2019"}}
 
-Atsuta, Y. ∙ Tomizawa, R.R. ∙ Levin, M. ...
-
-L-type voltage-gated Ca2+ channel CaV1.2 regulates chondrogenesis during limb development
-
-Proc. Natl. Acad. Sci. USA. 2019 116:21592-21601
-
 {{cite key="Belus_et_al__2018" text="Belus et al., 2018"}}
-
-Belus, M.T. ∙ Rogers, M.A. ∙ Elzubeir, A. ...
-
-Kir2.1 is important for efficient BMP signaling in mammalian face development
-
-Dev. Biol. 2018 444(Suppl 1:S297-S307
 
 Vandenberg et al., 2011
 
@@ -411,8 +374,6 @@ Dev. Dyn. 2011; 240:1889-1904
 4. Ashmore, J. ∙ Olsen, H. ∙ Sørensen, N. ... Wnts control membrane potential in mammalian cancer cells J. Physiol. 2019 597:5899-5914
 
 {{cite key="Beane_et_al__2011" text="Beane et al., 2011"}}
-
-Beane, W.S. ∙ Morokuma, J. ∙ Adams, D.S. ...
 
 A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration
 
@@ -430,23 +391,15 @@ Stem Cells Dev. 2011; 20:843-850
 
 Pai et al., 2015b
 
-Pai, V.P. ∙ Lemire, J.M. ∙ Paré, J.F. ...
-
 Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation
 
 J. Neurosci. 2015; 35:4366-4385
 
 ). Several of these pathways form control loops with bioelectric signals, such as the positive feedback of Notch and V mem in setting the borders of the nascent brain {{cite key="Pai_et_al__2015b" text="Pai et al., 2015b"}}
 
-Pai, V.P. ∙ Lemire, J.M. ∙ Paré, J.F. ...
-
 Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation
 
 J. Neurosci. 2015 35:4366-4385 or that of V mem and Pax6 in establishing the eye field {{cite key="Pai_et_al__2012" text="Pai et al., 2012"}}
-
-Pai, V.P. ∙ Aw, S. ∙ Shomrat, T. ...
-
-Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis
 
 Development. 2012 139:313-323. PDGF upregulates I K channel expression in vascular smooth muscle cells, implementing a negative feedback loop that controls platelet-derived growth factor (PDGF)-induced proliferation by suppressing the rise of intracellular calcium concentration and its own expression {{cite key="Bi_et_al__2013" text="Bi et al., 2013"}}
 
@@ -470,17 +423,11 @@ J. Clin. Exp. Oncol. 2013;
 
 Numerous molecular components—proteins and biomechanical signals—are widely conserved elements that modify bioelectric state (examples are briefly discussed in Box 1), and transcriptional (and other) events have now been characterized following induced V mem changes. It is therefore tempting to try to describe bioelectric controls in the familiar framework of pathways that focus on specific genes. It is important, however, to note that for understanding instructive influence in anatomical control, the focus needs to be on the bioelectric state, not a specific gene product. Since voltage is the result of the contributions of numerous ion types, the same voltage can be induced by the action of many different channel proteins, and the same morphogenetic outcome can often be induced by very diverse ion channels and ion types, as long as the V mem pattern is correctly established {{cite key="Adams_et_al__2007" text="Adams et al., 2007"}}
 
-Adams, D.S. ∙ Masi, A. ∙ Levin, M.
-
 H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration
 
 Development. 2007 134:1323-1335
 
 {{cite key="Pai_et_al__2012" text="Pai et al., 2012"}}
-
-Pai, V.P. ∙ Aw, S. ∙ Shomrat, T. ...
-
-Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis
 
 Development. 2012 139:313-323. This lack of 1:1 mapping between gene product and outcome is central to the design of loss- and gain-of-function experiments and biomedical interventions, which ought to consider V mem states as the driver variable. Transcriptomic or proteomic profiling gives very limited information for bioelectrics beyond revealing to the researcher what endogenous targets exist for V mem modulation—it is impossible to guess the bioelectric state of the tissue from knowing what the cells express because the channels and gap junctions (GJs) will be open or closed as a result of bioelectric dynamics, past states, and external inputs from biotic and abiotic aspects of the environment {{cite key="Justet_et_al__2013" text="Justet et al., 2013"}}
 
@@ -497,8 +444,6 @@ Bioelectrical coupling in multicellular domains regulated by gap junctions: A co
 Bioelectrochemistry. 2018 123:45-61
 
 {{cite key="Pietak_and_Levin_2016" text="Pietak and Levin, 2016"}}
-
-Pietak, A. ∙ Levin, M.
 
 Exploring Instructive Physiological Signaling with the Bioelectric Tissue Simulation Engine
 
@@ -519,8 +464,6 @@ Crossref Scopus (198 PubMed Google Scholar
 close info
 
 ), appendage regeneration {{cite key="Adams_et_al__2007" text="Adams et al., 2007"}}
-
-Adams, D.S. ∙ Masi, A. ∙ Levin, M.
 
 H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration
 
@@ -612,12 +555,6 @@ close info
 
 George et al., 2019
 
-George, L.F. ∙ Pradhan, S.J. ∙ Mitchell, D. ...
-
-Ion Channel Contributions to Wing Development in Drosophila melanogaster
-
-G3 (Bethesda). 2019; 9:999-1008
-
 Crossref Scopus (11) PubMed Google Scholar
 
 close info
@@ -648,12 +585,6 @@ close info
 
 ), providing a key example of conserved morphogenetic roles from fruit fly to human {{cite key="Belus_et_al__2018" text="Belus et al., 2018"}}
 
-Belus, M.T. ∙ Rogers, M.A. ∙ Elzubeir, A. ...
-
-Kir2.1 is important for efficient BMP signaling in mammalian face development
-
-Dev. Biol. 2018 444(Suppl 1:S297-S307
-
 Crossref Scopus (10) PubMed Google Scholar
 
 close info
@@ -662,11 +593,7 @@ close info
 
 Dahal et al., 2017
 
-Dahal, G.R. ∙ Pradhan, S.J. ∙ Bates, E.A.
-
 Inwardly rectifying potassium channels influence Drosophila wing morphogenesis by regulating Dpp release
-
-Development. 2017; 144:2771-2783
 
 Crossref Scopus (34) PubMed Google Scholar
 
@@ -742,8 +669,6 @@ close info
 
 Cells connect to their neighbors via gap junctions that allow current and small molecules to propagate among cells and stop at compartment boundaries. The study of large-scale, dynamic bioelectric properties has been advanced significantly by the use of voltage-sensitive fluorescent dyes, ion-channel misexpression, and optogenetics to specifically track and modulate these gradients in vivo {{cite key="Levin_et_al__2002" text="Levin et al., 2002"}}
 
-Levin, M. ∙ Thorlin, T. ∙ Robinson, K.R. ...
-
 Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning
 
 Cell. 2002 111:77-89
@@ -753,8 +678,6 @@ Full Text Full Text (PDF Scopus (317) PubMed Google Scholar
 ). These tools allow both broader and finer profiling and control over the standing bioelectric distributions across tissues than electrodes and classic electrophysiological impalement techniques.
 
 Anisotropic activity of ion channels and gap junctions within cell sheets result in slow, gradual changes in large-scale bioelectric maps across tissue (Figures 3 A and 3B). Functional experiments altering these patterns by channel misexpression, knockdown, and in-place optical or pharmacological stimulation have shown that they serve as instructive regulators of gradients of morphogens to align anterior-posterior {{cite key="Durant_et_al__2019" text="Durant et al., 2019"}}
-
-Durant, F. ∙ Bischof, J. ∙ Fields, C. ...
 
 The Role of Early Bioelectric Signals in the Regeneration of Planarian Anterior/Posterior Polarity
 
@@ -768,21 +691,11 @@ Development. 2006 133:1657-1671
 
 {{cite key="Levin_et_al__2002" text="Levin et al., 2002"}}
 
-Levin, M. ∙ Thorlin, T. ∙ Robinson, K.R. ...
-
 Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning
 
 Cell. 2002 111:77-89 axes and set the borders of gene-expression domains that establish organs such as limb {{cite key="Atsuta_et_al__2019" text="Atsuta et al., 2019"}}
 
-Atsuta, Y. ∙ Tomizawa, R.R. ∙ Levin, M. ...
-
-L-type voltage-gated Ca2+ channel CaV1.2 regulates chondrogenesis during limb development
-
-Proc. Natl. Acad. Sci. USA. 2019 116:21592-21601
-
 {{cite key="Borgens_1984" text="Borgens, 1984"}}
-
-Borgens, R.B.
 
 Are limb development and limb regeneration both initiated by an integumentary wounding? A hypothesis
 
@@ -810,23 +723,15 @@ V-ATPase-dependent ectodermal voltage and pH regionalization are required for cr
 
 Dev. Dyn. 2011 240:1889-1904, brain {{cite key="Pai_et_al__2015a" text="Pai et al., 2015a"}}
 
-Pai, V.P. ∙ Lemire, J.M. ∙ Chen, Y. ...
-
 Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS
 
 Int. J. Dev. Biol. 2015 59:327-340
 
 2015b
 
-Pai, V.P. ∙ Lemire, J.M. ∙ Paré, J.F. ...
-
 Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation
 
 J. Neurosci. 2015 35:4366-4385
-
-Pai, V.P. ∙ Pietak, A. ∙ Willocq, V. ...
-
-HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns
 
 Nat. Commun. 2018 9:998
 
@@ -846,17 +751,9 @@ Invest. Ophthalmol. Vis. Sci. 2009 50:893-905
 
 {{cite key="Pai_et_al__2012" text="Pai et al., 2012"}}
 
-Pai, V.P. ∙ Aw, S. ∙ Shomrat, T. ...
-
-Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis
-
 Development. 2012 139:313-323, and heart {{cite key="Pitcairn_et_al__2017" text="Pitcairn et al., 2017"}}
 
-Pitcairn, E. ∙ Harris, H. ∙ Epiney, J. ...
-
 Coordinating heart morphogenesis: A novel role for hyperpolarization-activated cyclic nucleotide-gated (HCN channels during cardiogenesis in Xenopus laevis
-
-Commun. Integr. Biol. 2017; 10:e1309488
 
 Numerous examples (Figure 4) in diverse model systems (including Drosophila, zebrafish, frog, planaria, chick, and mouse) show that slowly changing spatial distributions of bioelectric parameters across tissue guide organ-level geometry, regulating size {{cite key="Beane_et_al__2013" text="Beane et al., 2013"}}
 
@@ -874,8 +771,6 @@ Mutations in connexin43 (GJA1 perturb bone growth in zebrafish fins
 
 Dev. Biol. 2005; 278:208-219
 
-Perathoner et al., 2014
-
 119. Perathoner, S. ∙ Daane, J.M. ∙ Henrion, U. ... Bioelectric signaling regulates size in zebrafish fins PLoS Genet. 2014; 10:e1004080
 
 Sims et al., 2009
@@ -883,12 +778,6 @@ Sims et al., 2009
 135. Sims, Jr., K. ∙ Eble, D.M. ∙ Iovine, M.K. Connexin43 regulates joint location in zebrafish fins Dev. Biol. 2009; 327:410-418
 
 ), shape of organs such as the limb {{cite key="Atsuta_et_al__2019" text="Atsuta et al., 2019"}}
-
-Atsuta, Y. ∙ Tomizawa, R.R. ∙ Levin, M. ...
-
-L-type voltage-gated Ca2+ channel CaV1.2 regulates chondrogenesis during limb development
-
-Proc. Natl. Acad. Sci. USA. 2019 116:21592-21601
 
 {{cite key="Iovine_et_al__2005" text="Iovine et al., 2005"}}
 
@@ -908,11 +797,7 @@ Biol. Open. 2017; 6:1445-1457
 
 Pitcairn et al., 2017
 
-Pitcairn, E. ∙ Harris, H. ∙ Epiney, J. ...
-
 Coordinating heart morphogenesis: A novel role for hyperpolarization-activated cyclic nucleotide-gated (HCN) channels during cardiogenesis in Xenopus laevis
-
-Commun. Integr. Biol. 2017; 10:e1309488
 
 ), compartment boundaries for organ primordia {{cite key="Emmons_Bell_et_al__2020" text="Emmons-Bell et al., 2020"}}
 
@@ -923,8 +808,6 @@ Membrane potential regulates Hedgehog signaling and compartment boundary mainten
 bioRxiv. 2020 2020.2006.2002.128892
 
 {{cite key="Pai_et_al__2015b" text="Pai et al., 2015b"}}
-
-Pai, V.P. ∙ Lemire, J.M. ∙ Paré, J.F. ...
 
 Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation
 
@@ -939,8 +822,6 @@ Bioelectric signaling regulates head and organ size during planarian regeneratio
 Development. 2013 140:313-322
 
 {{cite key="Emmons_Bell_et_al__2015" text="Emmons-Bell et al., 2015"}}
-
-Emmons-Bell, M. ∙ Durant, F. ∙ Hammelman, J. ...
 
 Gap Junctional Blockade Stochastically Induces Different Species-Specific Head Anatomies in Genetically Wild-Type Girardia dorotocephala Flatworms
 
@@ -958,12 +839,6 @@ A Meta-Analysis of Bioelectric Data in Cancer, Embryogenesis, and Regeneration
 
 Bioelectricity. 2020 and unique phenotypes in traditional models such as zebrafish, Drosophila, and mouse {{cite key="Belus_et_al__2018" text="Belus et al., 2018"}}
 
-Belus, M.T. ∙ Rogers, M.A. ∙ Elzubeir, A. ...
-
-Kir2.1 is important for efficient BMP signaling in mammalian face development
-
-Dev. Biol. 2018 444(Suppl 1:S297-S307
-
 Crossref Scopus (10) PubMed Google Scholar
 
 Daane et al., 2018
@@ -978,19 +853,9 @@ Dahal et al., 2012
 
 39. Dahal, G.R. ∙ Rawson, J. ∙ Gassaway, B. ... An inwardly rectifying K+ channel is required for patterning Development. 2012; 139:3653-3664
 
-Dahal, G.R. ∙ Pradhan, S.J. ∙ Bates, E.A.
-
 Inwardly rectifying potassium channels influence Drosophila wing morphogenesis by regulating Dpp release
 
-Development. 2017; 144:2771-2783
-
 George et al., 2019
-
-George, L.F. ∙ Pradhan, S.J. ∙ Mitchell, D. ...
-
-Ion Channel Contributions to Wing Development in Drosophila melanogaster
-
-G3 (Bethesda). 2019; 9:999-1008
 
 Lanni et al., 2019
 
@@ -999,8 +864,6 @@ Lanni, J.S. ∙ Peal, D. ∙ Ekstrom, L. ...
 Integrated K+ channel and K+Cl- cotransporter functions are required for the coordination of size and proportion during development
 
 Dev. Biol. 2019; 456:164-178
-
-Perathoner et al., 2014
 
 119. Perathoner, S. ∙ Daane, J.M. ∙ Henrion, U. ... Bioelectric signaling regulates size in zebrafish fins PLoS Genet. 2014; 10:e1004080
 
@@ -1014,12 +877,6 @@ PLoS ONE. 2015; 10:e0139284
 
 ). While the developmental bases of these disorders are currently the focus of much research, it is already clear that endogenous non-neural bioelectric signaling via potassium channels and gap junctions is essential for normal development {{cite key="Belus_et_al__2018" text="Belus et al., 2018"}}
 
-Belus, M.T. ∙ Rogers, M.A. ∙ Elzubeir, A. ...
-
-Kir2.1 is important for efficient BMP signaling in mammalian face development
-
-Dev. Biol. 2018 444(Suppl 1:S297-S307
-
 Lanni et al., 2019
 
 Lanni, J.S. ∙ Peal, D. ∙ Ekstrom, L. ...
@@ -1030,10 +887,6 @@ Dev. Biol. 2019; 456:164-178
 
 Pai et al., 2012
 
-Pai, V.P. ∙ Aw, S. ∙ Shomrat, T. ...
-
-Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis
-
 Development. 2012; 139:313-323
 
 Pai, V.P. ∙ Willocq, V. ∙ Pitcairn, E.J. ...
@@ -1042,21 +895,13 @@ HCN4 ion channel function is required for early events that regulate anatomical 
 
 Biol. Open. 2017; 6:1445-1457
 
-Perathoner et al., 2014
-
 119. Perathoner, S. ∙ Daane, J.M. ∙ Henrion, U. ... Bioelectric signaling regulates size in zebrafish fins PLoS Genet. 2014; 10:e1004080
 
 Pitcairn et al., 2017
 
-Pitcairn, E. ∙ Harris, H. ∙ Epiney, J. ...
-
 Coordinating heart morphogenesis: A novel role for hyperpolarization-activated cyclic nucleotide-gated (HCN) channels during cardiogenesis in Xenopus laevis
 
-Commun. Integr. Biol. 2017; 10:e1309488
-
 ) and regeneration {{cite key="Adams_et_al__2007" text="Adams et al., 2007"}}
-
-Adams, D.S. ∙ Masi, A. ∙ Levin, M.
 
 H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration
 
@@ -1078,10 +923,6 @@ Ion channel signaling influences cellular proliferation and phagocyte activity d
 
 Mech. Dev. 2017 146:42-54. In addition to demonstration of necessity, misexpression of ion channels is sufficient to induce predictable bioelectric changes that push developing systems to novel phenotypes, for example, expanding the map of tissues with competency to form organs such as eyes {{cite key="Pai_et_al__2012" text="Pai et al., 2012"}}
 
-Pai, V.P. ∙ Aw, S. ∙ Shomrat, T. ...
-
-Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis
-
 Development. 2012 139:313-323. During regeneration, induction of novel bioelectric states can permanently modify anterior-posterior axial determination {{cite key="Durant_et_al__2017" text="Durant et al., 2017"}}
 
 Durant, F. ∙ Morokuma, J. ∙ Fields, C. ...
@@ -1094,8 +935,6 @@ Full Text Full Text (PDF Scopus (54) PubMed Google Scholar
 
 ) or induce regeneration of complex anatomical features appropriate to other species {{cite key="Emmons_Bell_et_al__2015" text="Emmons-Bell et al., 2015"}}
 
-Emmons-Bell, M. ∙ Durant, F. ∙ Hammelman, J. ...
-
 Gap Junctional Blockade Stochastically Induces Different Species-Specific Head Anatomies in Genetically Wild-Type Girardia dorotocephala Flatworms
 
 Int. J. Mol. Sci. 2015 16:27865-27896. Thus, human disease variants and mutation of channels and their regulators in model systems have shown that specific bioelectric signaling is both sufficient and necessary for developmental patterning {{cite key="Bates_2015" text="Bates, 2015"}}
@@ -1106,25 +945,13 @@ Recent work in Xenopus has shown that the strong defects of brain structure and 
 
 {{cite key="Pai_et_al__2018" text="Pai et al., 2018"}}
 
-Pai, V.P. ∙ Pietak, A. ∙ Willocq, V. ...
-
-HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns
-
 Nat. Commun. 2018 9:998. Remarkably, even the devastating effects of mutation of key neurogenesis genes such as Notch can be rescued {{cite key="Pai_et_al__2015b" text="Pai et al., 2015b"}}
-
-Pai, V.P. ∙ Lemire, J.M. ∙ Paré, J.F. ...
 
 Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation
 
 J. Neurosci. 2015 35:4366-4385, resulting in normal brain morphology and tadpole learning capacity by misexpression or by activation of native, HCN2 (hyperpolarization-activated cyclic nucleotide-gated) channels. These voltage-regulated channels act as context-sensitive “contrast enhancers” that sharpen differences in V mem across compartment boundaries by hyperpolarizing slightly polarized cells and not affecting depolarized ones. The ability to use these channels to reinforce the native V mem difference that demarcates the edges of the nascent brain (thus setting brain size and shape) was made possible by building a computational model of the endogenous circuit that sets the brain prepattern. This allowed us to understand its spatial properties and how they change during teratogenesis, and to simulate potential bioelectric interventions in silico {{cite key="Pai_et_al__2018" text="Pai et al., 2018"}}
 
-Pai, V.P. ∙ Pietak, A. ∙ Willocq, V. ...
-
-HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns
-
 Nat. Commun. 2018 9:998. The computational modeling not only makes it possible to identify already human-approved bioelectric drugs that reverse severe brain defects in this vertebrate model but also explains why the effect works at long range (via propagation of bioelectric state across tissues), such as from implanted HCN2-overexpressing cells outside the nervous system {{cite key="Pai_et_al__2015a" text="Pai et al., 2015a"}}
-
-Pai, V.P. ∙ Lemire, J.M. ∙ Chen, Y. ...
 
 Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS
 
@@ -1164,10 +991,6 @@ Some of the highest-resolution work merging theory and experiment in this area h
 
 {{cite key="McNamara_et_al__2016" text="McNamara et al., 2016"}}
 
-McNamara, H.M. ∙ Zhang, H. ∙ Werley, C.A. ...
-
-Optically Controlled Oscillators in an Engineered Bioelectric Tissue
-
 Phys. Rev. X. 2016 6:031001. Computational modeling and validation in real cells have enabled the building of bioelectric circuits from the ground up, demonstrating mechanisms that can stably store information in the dynamical state of the bioelectric pattern {{cite key="Lou_et_al__2016" text="Lou et al., 2016"}}
 
 Lou, S. ∙ Adam, Y. ∙ Weinstein, E.N. ...
@@ -1177,10 +1000,6 @@ Genetically Targeted All-Optical Electrophysiology with a Transgenic Cre-Depende
 J. Neurosci. 2016 36:11059-11073
 
 {{cite key="McNamara_et_al__2016" text="McNamara et al., 2016"}}
-
-McNamara, H.M. ∙ Zhang, H. ∙ Werley, C.A. ...
-
-Optically Controlled Oscillators in an Engineered Bioelectric Tissue
 
 Phys. Rev. X. 2016 6:031001
 
@@ -1224,8 +1043,6 @@ Crossref Scopus (62 PubMed Google Scholar
 
 ), enabling feedback loops to occur on a tissue level, thus setting and responding to changes in large-scale patterns {{cite key="Pietak_and_Levin_2017" text="Pietak and Levin, 2017"}}
 
-Pietak, A. ∙ Levin, M.
-
 Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation
 
 J. R. Soc. Interface. 2017 14:14
@@ -1260,21 +1077,13 @@ Theor. Biol. Med. Model. 2015 12:22
 
 {{cite key="Pietak_and_Levin_2016" text="Pietak and Levin, 2016"}}
 
-Pietak, A. ∙ Levin, M.
-
 Exploring Instructive Physiological Signaling with the Bioelectric Tissue Simulation Engine
 
 Front. Bioeng. Biotechnol. 2016 4:55
 
-Pietak, A. ∙ Levin, M.
-
 Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation
 
 J. R. Soc. Interface. 2017 14:14. These features in turn enable the dynamic, long-range coordination and anatomical decision making that is required to orient, scale, and sculpt organs precisely in accordance with the rest of the body during embryogenesis, regeneration, and remodeling. While living tissue is not similar to today’s familiar computer architectures, biological regulation exploits three key aspects of the deep concept of “software” as most clearly exploited in computer science. The first of these is reprogrammability—the ability of the exact same hardware to implement different dynamics based on inputs, or experiences/stimuli, not necessarily rewiring of the components or their connections. The second is the separation of instructive data from the machine that acts based on that information. And the third is modularity—the ability to kickstart defined, complex cascades of activity with simple triggers in different spatiotemporal contexts. One of the key aspects of software modularity (and a powerful element of evolvability) is that the trigger that initiates a module does not have to be any one specific gene, mechanistically tied to the mechanisms that follow. In the context of bioelectricity, this is implemented via patterns of V mem: for example, evidence suggests a specific V mem pattern triggers eye development, anywhere in the body, regardless of which ion-channel protein (or even which ion) is used to implement that state {{cite key="Pai_et_al__2012" text="Pai et al., 2012"}}
-
-Pai, V.P. ∙ Aw, S. ∙ Shomrat, T. ...
-
-Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis
 
 Development. 2012 139:313-323
 
@@ -1288,13 +1097,9 @@ Cytoplasmic Inheritance of the Organization of the Cell Cortex in Paramecium Aur
 
 Proc. Natl. Acad. Sci. USA. 1965 53:275-282. However, recent work has shown that permanent reprogramming of the entire body plan is possible in complex multicellular organisms as well (Figure 5). A bioelectric V mem prepattern determines head number and position in planaria, acting within 3 h of amputation (the earliest known steps in anterior-posterior axial patterning in planaria), which drives the correct pattern of downstream head- and tail-specific genes {{cite key="Durant_et_al__2019" text="Durant et al., 2019"}}
 
-Durant, F. ∙ Bischof, J. ∙ Fields, C. ...
-
 The Role of Early Bioelectric Signals in the Regeneration of Planarian Anterior/Posterior Polarity
 
 Biophys. J. 2019 116:948-961. Transient perturbation of the circuit via gap-junction blockers that inhibit network connectivity, or via ion-channel drugs that directly reset V mem states, leads to a change of the circuit dynamics that results in a V mem pattern that is depolarized on both ends. This produces viable mirrored two-head worms, and a converse change (targeting the H + /K + -ATPase) can induce no-head worms, illustrating instructive activity of the V mem prepattern {{cite key="Beane_et_al__2011" text="Beane et al., 2011"}}
-
-Beane, W.S. ∙ Morokuma, J. ∙ Adams, D.S. ...
 
 A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration
 
@@ -1310,15 +1115,11 @@ Encoding Membrane-Potential-Based Memory within a Microbial Community
 
 Cell Syst. 2020 10:417-423. The animals that are produced by modulating endogenous bioelectric distributions continue to regenerate as two headed when cut in plain water, in perpetuity, weeks or months after the initial brief drug treatment {{cite key="Oviedo_et_al__2010" text="Oviedo et al., 2010"}}
 
-Oviedo, N.J. ∙ Morokuma, J. ∙ Walentek, P. ...
-
 Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration
 
 Dev. Biol. 2010 339:188-199. In each cut, despite the fact that the ectopic heads are discarded and the genomic sequence has not been altered, normal trunk fragments re-grow 2 heads consistent with the bioelectric pattern memory that has been altered. It should be noted these lines of two-headed worms are the only permanent “lines” (different from wild-type anatomy) that exist in the planarian model system; no naturally occurring genetic lines of divergent morphology have been recovered in planaria, other than this bioelectric induction. This example reveals how the genome builds tissue that can support large-scale physiological (V mem) distribution patterns that are different from the species’ default pattern; these patterns are used to guide overall growth and form after injury. This stable change of the pattern to which animals regenerate upon damage does not require transgenes. Indeed, in all three cases—one-, two-, or zero-head worms—the information that determines the body’s axial patterning in future rounds of regeneration is invisible at the level of the genomic sequence—it can only be detected (for prediction of morphogenetic outcome) by physiological profiling.
 
 The permanent change of the planarians’ target morphology is triggered by a brief modulation of bioelectric circuit states. The ability of short-term stimuli sensed by ion-channel and electrical synaptic mechanisms to affect long-term behavior is a familiar situation in the nervous system (ranging from LTP to complex memory), utilizing both synaptic (in the case of electrical, or GJ, synapses) and intrinsic plasticity. It is now clear that a precedent for this in behavioral contexts also exists in the morphogenetic arena. Multi-stable bioelectric states in non-neural tissues are thought to be similar to neural memory {{cite key="Pezzulo_and_Levin_2015" text="Pezzulo and Levin, 2015"}}
-
-Pezzulo, G. ∙ Levin, M.
 
 Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs
 
@@ -1348,13 +1149,9 @@ Bioelectric control in planaria extends not only to the number of heads but also
 
 {{cite key="Emmons_Bell_et_al__2015" text="Emmons-Bell et al., 2015"}}
 
-Emmons-Bell, M. ∙ Durant, F. ∙ Hammelman, J. ...
-
 Gap Junctional Blockade Stochastically Induces Different Species-Specific Head Anatomies in Genetically Wild-Type Girardia dorotocephala Flatworms
 
 Int. J. Mol. Sci. 2015 16:27865-27896, resulting in regenerates with radical changes in the external shape of the head (among triangular, rounded, and flat morphologies). Morphometric analysis of the head shape, brain shape, and distribution of neoblasts showed that these regenerates were very similar to other known species of planaria (Figure 6 A): without genomic editing, a planarian fragment can be induced to produce heads appropriate to other species across ∼100 million years of evolutionary distance, including the species-specific distributions of stem cells (Figure 6 B) and brain shapes (Figure 6 C). The specific outcome was stochastic, with frequencies of these different species’ heads being produced proportionally to the evolutionary distance between them {{cite key="Emmons_Bell_et_al__2015" text="Emmons-Bell et al., 2015"}}
-
-Emmons-Bell, M. ∙ Durant, F. ∙ Hammelman, J. ...
 
 Gap Junctional Blockade Stochastically Induces Different Species-Specific Head Anatomies in Genetically Wild-Type Girardia dorotocephala Flatworms
 
@@ -1410,8 +1207,6 @@ Dev. Dyn. 1995 202:101-114 coordinate grids, it is now possible to formulate and
 
 {{cite key="Pietak_and_Levin_2017" text="Pietak and Levin, 2017"}}
 
-Pietak, A. ∙ Levin, M.
-
 Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation
 
 J. R. Soc. Interface. 2017 14:14
@@ -1434,21 +1229,15 @@ Bioelectrochemistry. 2018 123:45-61
 
 {{cite key="Pietak_and_Levin_2017" text="Pietak and Levin, 2017"}}
 
-Pietak, A. ∙ Levin, M.
-
 Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation
 
 J. R. Soc. Interface. 2017 14:14
-
-Pietak, A. ∙ Levin, M.
 
 Bioelectrical control of positional information in development and regeneration: A review of conceptual and computational advances
 
 Prog. Biophys. Mol. Biol. 2018 137:52-68. While biochemical, bioelectrical, and biomechanical processes are all crucial and work together for the control of morphogenesis, there are several unique aspects of bioelectrical signaling. In this context, “reprogram” is used in an expanded sense from its familiar meaning in stem cell biology. It denotes changing the logic of complex, multicellular patterning decisions without having to alter the physical structure of the cellular hardware that implements them.
 
 By taking advantage of the ability of bioelectric circuits to spatially integrate, stably store, process, and propagate information, biological systems acquire an important degree of plasticity. The rules governing the dynamic bioelectric patterns in tissues are in effect a versatile physiological “software” layer functioning between the cellular hardware (specified by the genome) and the variety of anatomical outcomes at multiple scales that can emerge from it. Bioelectric circuits enable considerable divergence between the default states associated with wild-type genomes and actual anatomical outcomes in vertebrates as well as planaria. Tissues bearing strong oncogenic KRAS mutations (otherwise sufficient to drive cells toward tumorigenesis) can exhibit completely normal histomorphology if forced to the normal bioelectric state of their neighbors {{cite key="Chernet_and_Levin_2013b" text="Chernet and Levin, 2013b"}}
-
-Chernet, B.T. ∙ Levin, M.
 
 Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model
 
@@ -1496,17 +1285,11 @@ Biophys. J. 2017 112:2231-2243
 
 Full Text Full Text (PDF Scopus (54) PubMed Google Scholar
 
-Durant, F. ∙ Bischof, J. ∙ Fields, C. ...
-
 The Role of Early Bioelectric Signals in the Regeneration of Planarian Anterior/Posterior Polarity
-
-Biophys. J. 2019; 116:948-961
 
 Full Text Full Text (PDF) Scopus (2) PubMed Google Scholar
 
 Oviedo et al., 2010
-
-Oviedo, N.J. ∙ Morokuma, J. ∙ Walentek, P. ...
 
 Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration
 
@@ -1550,10 +1333,6 @@ J. R. Soc. Interface. 2014;
 
 Pai et al., 2018
 
-Pai, V.P. ∙ Pietak, A. ∙ Willocq, V. ...
-
-HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns
-
 Nat. Commun. 2018; 9:998
 
 ). Of course, prepatterns of transcription factors and morphogens also exploit this direct encoding property.
@@ -1566,12 +1345,6 @@ Other morphogenetic features (e.g., precise shapes of appendages) have not yet b
 
 Tseng et al., 2010
 
-Tseng, A.S. ∙ Beane, W.S. ∙ Lemire, J.M. ...
-
-Induction of vertebrate regeneration by a transient sodium current
-
-J. Neurosci. 2010; 30:13192-13200
-
 Chernet et al., 2016
 
 Chernet, B.T. ∙ Adams, D.S. ∙ Lobikin, M. ...
@@ -1583,8 +1356,6 @@ Oncotarget. 2016; 7:19575-19588
 ], and permanent lines of animals with altered morphologies [
 
 Oviedo et al., 2010
-
-Oviedo, N.J. ∙ Morokuma, J. ∙ Walentek, P. ...
 
 Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration
 
@@ -1616,8 +1387,6 @@ Bioelectric states are an extremely convenient control parameter for rational co
 
 Beane et al., 2011
 
-Beane, W.S. ∙ Morokuma, J. ∙ Adams, D.S. ...
-
 A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration
 
 Chem. Biol. 2011; 18:77-89
@@ -1627,12 +1396,6 @@ Full Text Full Text (PDF) Scopus (124) PubMed Google Scholar
 ), or frog tails, including the correct pattern of spinal cord, vasculature, muscles, etc. (
 
 Tseng et al., 2010
-
-Tseng, A.S. ∙ Beane, W.S. ∙ Lemire, J.M. ...
-
-Induction of vertebrate regeneration by a transient sodium current
-
-J. Neurosci. 2010; 30:13192-13200
 
 ). Second, the bioelectric circuits tend to function as the early decision-making switch that selects among downstream morphogenetic programs that function long after the initial stimulus is gone. For example, prolonged osteogenic effects occur long after discontinuing electrical stimulation (
 
@@ -1648,17 +1411,7 @@ PeerJ. 2018; 6:e4959
 
 Durant et al., 2019
 
-Durant, F. ∙ Bischof, J. ∙ Fields, C. ...
-
 The Role of Early Bioelectric Signals in the Regeneration of Planarian Anterior/Posterior Polarity
-
-Biophys. J. 2019; 116:948-961
-
-Tseng, A.S. ∙ Beane, W.S. ∙ Lemire, J.M. ...
-
-Induction of vertebrate regeneration by a transient sodium current
-
-J. Neurosci. 2010; 30:13192-13200
 
 Third, ion-channel-targeting drugs are the 3 rd best-selling group of prescribed drugs, and only a few of the estimated 400 annotated ion-channel genes predicted in the human genome have yet been targeted (
 
@@ -1670,27 +1423,15 @@ Wilkinson et al., 2015
 
 Chernet and Levin, 2013b
 
-Chernet, B.T. ∙ Levin, M.
-
 Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model
 
 Dis. Model. Mech. 2013; 6:595-607
 
 Pai et al., 2018
 
-Pai, V.P. ∙ Pietak, A. ∙ Willocq, V. ...
-
-HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns
-
 Nat. Commun. 2018; 9:998
 
 Tseng et al., 2010
-
-Tseng, A.S. ∙ Beane, W.S. ∙ Lemire, J.M. ...
-
-Induction of vertebrate regeneration by a transient sodium current
-
-J. Neurosci. 2010; 30:13192-13200
 
 ) reveals ion-channel blockers and activators as a powerful toolkit of potential electroceuticals—more versatile than electrode-based devices for triggering nerves. Modulation of native ion-channel circuits in all tissues may be a path forward to rapid repurposing of ion-channel and neurotransmitter drugs for regenerative medicine (
 
@@ -1754,8 +1495,6 @@ dev164210
 
 Pai et al., 2015a
 
-Pai, V.P. ∙ Lemire, J.M. ∙ Chen, Y. ...
-
 Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS
 
 Int. J. Dev. Biol. 2015; 59:327-340
@@ -1763,8 +1502,6 @@ Int. J. Dev. Biol. 2015; 59:327-340
 ) and tumor normalization (
 
 Chernet and Levin, 2014
-
-Chernet, B.T. ∙ Levin, M.
 
 Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range
 
@@ -1776,11 +1513,7 @@ An important corollary to the above features is that the ideal bioelectric inter
 
 Durant et al., 2019
 
-Durant, F. ∙ Bischof, J. ∙ Fields, C. ...
-
 The Role of Early Bioelectric Signals in the Regeneration of Planarian Anterior/Posterior Polarity
-
-Biophys. J. 2019; 116:948-961
 
 Computer science achieved a revolution in information technology by moving from programming by physical rewiring of circuit boards in the 1940s to the implementation of hardware sophisticated enough to be reprogrammable, allowing the device to be controlled by “stimuli”—brief inputs (experiences) that take advantage of its intrinsic modularity, decision-making, and information-processing capacity. Analogous to the maturation of computer science, control of the bioelectric dynamics that regulates “organ”-level anatomical subroutines can help move biomedicine beyond the current focus on rewiring the “hardware” of cells to an exploitation of the flexible “software” that guides multi-scale morphogenesis (Box 2). Offloading much of the complexity of building functional organs onto the system itself, by taking advantage of high-level controls of innate plasticity and modularity, may bring about regenerative outcomes on a much faster timescale than attempting to recreate them by micromanaging individual stem cell derivatives and morphogen gradients by hand.
 
@@ -1805,8 +1538,6 @@ Crossref Scopus (41) PubMed Google Scholar
 close info
 
 ). In a recent screen for size control mutants, the only genes identified were all ion channels and GJs—not transcription factors (
-
-Perathoner et al., 2014
 
 119. Perathoner, S. ∙ Daane, J.M. ∙ Henrion, U. ... Bioelectric signaling regulates size in zebrafish fins PLoS Genet. 2014; 10:e1004080
 
@@ -1833,12 +1564,6 @@ close info
 ;
 
 George et al., 2019
-
-George, L.F. ∙ Pradhan, S.J. ∙ Mitchell, D. ...
-
-Ion Channel Contributions to Wing Development in Drosophila melanogaster
-
-G3 (Bethesda). 2019; 9:999-1008
 
 Crossref Scopus (11) PubMed Google Scholar
 
@@ -1887,8 +1612,6 @@ Crossref Scopus (118) PubMed Google Scholar
 close info
 
 ;
-
-Perathoner et al., 2014
 
 119. Perathoner, S. ∙ Daane, J.M. ∙ Henrion, U. ... Bioelectric signaling regulates size in zebrafish fins PLoS Genet. 2014; 10:e1004080
 
@@ -2076,8 +1799,6 @@ close info
 
 Pietak and Levin, 2017
 
-Pietak, A. ∙ Levin, M.
-
 Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation
 
 J. R. Soc. Interface. 2017; 14:14
@@ -2103,10 +1824,6 @@ close info
 ;
 
 McNamara et al., 2016
-
-McNamara, H.M. ∙ Zhang, H. ∙ Werley, C.A. ...
-
-Optically Controlled Oscillators in an Engineered Bioelectric Tissue
 
 Phys. Rev. X. 2016; 6:031001
 
@@ -2162,8 +1879,6 @@ Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right 
 
 Development. 2006; 133:1657-1671
 
-Adams, D.S. ∙ Masi, A. ∙ Levin, M.
-
 H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration
 
 Development. 2007; 134:1323-1335
@@ -2175,10 +1890,6 @@ Bioelectric signalling via potassium channels: a mechanism for craniofacial dysm
 J. Physiol. 2016; 594:3245-3270
 
 4. Ashmore, J. ∙ Olsen, H. ∙ Sørensen, N. ... Wnts control membrane potential in mammalian cancer cells J. Physiol. 2019; 597:5899-5914
-
-Atsuta, Y. ∙ Tomizawa, R.R. ∙ Levin, M. ...
-
-L-type voltage-gated Ca2+ channel CaV1.2 regulates chondrogenesis during limb development
 
 Proc. Natl. Acad. Sci. USA. 2019; 116:21592-21601
 
@@ -2195,8 +1906,6 @@ A potential molecular target for morphological defects of fetal alcohol syndrome
 Curr. Opin. Genet. Dev. 2013; 23:324-329
 
 8. Bates, E. Ion channels in development and cancer Annu. Rev. Cell Dev. Biol. 2015; 31:231-247
-
-Beane, W.S. ∙ Morokuma, J. ∙ Adams, D.S. ...
 
 A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration
 
@@ -2226,10 +1935,6 @@ Inversion of Sonic hedgehog action on its canonical pathway by electrical activi
 
 Proc. Natl. Acad. Sci. USA. 2015; 112:4140-4145
 
-Belus, M.T. ∙ Rogers, M.A. ∙ Elzubeir, A. ...
-
-Kir2.1 is important for efficient BMP signaling in mammalian face development
-
 Dev. Biol. 2018; 444(Suppl 1):S297-S307
 
 15. Bessonov, N. ∙ Levin, M. ∙ Morozova, N. ... On a model of pattern regeneration based on cell memory PLoS ONE. 2015; 10:e0118091
@@ -2250,13 +1955,9 @@ Bioelectric controls of cell proliferation: ion channels, membrane voltage and t
 
 Cell Cycle. 2009; 8:3527-3536
 
-Borgens, R.B.
-
 What is the role of naturally produced electric current in vertebrate regeneration and healing
 
 Int. Rev. Cytol. 1982; 76:245-298
-
-Borgens, R.B.
 
 Are limb development and limb regeneration both initiated by an integumentary wounding? A hypothesis
 
@@ -2326,13 +2027,9 @@ Endogenous Voltage Potentials and the Microenvironment: Bioelectric Signals that
 
 J. Clin. Exp. Oncol. 2013;
 
-Chernet, B.T. ∙ Levin, M.
-
 Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model
 
 Dis. Model. Mech. 2013; 6:595-607
-
-Chernet, B.T. ∙ Levin, M.
 
 Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range
 
@@ -2366,11 +2063,7 @@ Sci. Rep. 2018; 8:10391
 
 39. Dahal, G.R. ∙ Rawson, J. ∙ Gassaway, B. ... An inwardly rectifying K+ channel is required for patterning Development. 2012; 139:3653-3664
 
-Dahal, G.R. ∙ Pradhan, S.J. ∙ Bates, E.A.
-
 Inwardly rectifying potassium channels influence Drosophila wing morphogenesis by regulating Dpp release
-
-Development. 2017; 144:2771-2783
 
 Durant, F. ∙ Morokuma, J. ∙ Fields, C. ...
 
@@ -2378,11 +2071,7 @@ Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous B
 
 Biophys. J. 2017; 112:2231-2243
 
-Durant, F. ∙ Bischof, J. ∙ Fields, C. ...
-
 The Role of Early Bioelectric Signals in the Regeneration of Planarian Anterior/Posterior Polarity
-
-Biophys. J. 2019; 116:948-961
 
 Full Text Full Text (PDF) Scopus (2) PubMed Google Scholar
 
@@ -2391,8 +2080,6 @@ Eischen-Loges, M. ∙ Oliveira, K.M.C. ∙ Bhavsar, M.B. ...
 Pretreating mesenchymal stem cells with electrical stimulation causes sustained long-lasting pro-osteogenic effects
 
 PeerJ. 2018; 6:e4959
-
-Emmons-Bell, M. ∙ Durant, F. ∙ Hammelman, J. ...
 
 Gap Junctional Blockade Stochastically Induces Different Species-Specific Head Anatomies in Genetically Wild-Type Girardia dorotocephala Flatworms
 
@@ -2457,12 +2144,6 @@ Fukumoto, T. ∙ Kema, I.P. ∙ Levin, M.
 Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos
 
 Curr. Biol. 2005; 15:794-803
-
-George, L.F. ∙ Pradhan, S.J. ∙ Mitchell, D. ...
-
-Ion Channel Contributions to Wing Development in Drosophila melanogaster
-
-G3 (Bethesda). 2019; 9:999-1008
 
 Guo, R. ∙ Zhang, S. ∙ Xiao, M. ...
 
@@ -2606,8 +2287,6 @@ Endogenous bioelectrical networks store non-genetic patterning information durin
 
 J. Physiol. 2014; 592:2295-2305
 
-Levin, M. ∙ Thorlin, T. ∙ Robinson, K.R. ...
-
 Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning
 
 Cell. 2002; 111:77-89
@@ -2667,10 +2346,6 @@ McLaughlin, K.A. ∙ Levin, M.
 Bioelectric signaling in regeneration: Mechanisms of ionic controls of growth and form
 
 Dev. Biol. 2018; 433:177-189
-
-McNamara, H.M. ∙ Zhang, H. ∙ Werley, C.A. ...
-
-Optically Controlled Oscillators in an Engineered Bioelectric Tissue
 
 Phys. Rev. X. 2016; 6:031001
 
@@ -2758,25 +2433,15 @@ Biophys. J. 2012; 103:11-18
 
 Full Text Full Text (PDF) Scopus (37) PubMed Google Scholar
 
-Oviedo, N.J. ∙ Morokuma, J. ∙ Walentek, P. ...
-
 Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration
 
 Dev. Biol. 2010; 339:188-199
 
-Pai, V.P. ∙ Aw, S. ∙ Shomrat, T. ...
-
-Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis
-
 Development. 2012; 139:313-323
-
-Pai, V.P. ∙ Lemire, J.M. ∙ Chen, Y. ...
 
 Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS
 
 Int. J. Dev. Biol. 2015; 59:327-340
-
-Pai, V.P. ∙ Lemire, J.M. ∙ Paré, J.F. ...
 
 Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation
 
@@ -2787,10 +2452,6 @@ Pai, V.P. ∙ Willocq, V. ∙ Pitcairn, E.J. ...
 HCN4 ion channel function is required for early events that regulate anatomical left-right patterning in a nodal and lefty asymmetric gene expression-independent manner
 
 Biol. Open. 2017; 6:1445-1457
-
-Pai, V.P. ∙ Pietak, A. ∙ Willocq, V. ...
-
-HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns
 
 Nat. Commun. 2018; 9:998
 
@@ -2826,13 +2487,9 @@ Bistability of somatic pattern memories: stochastic outcomes in bioelectric circ
 
 Philos Trans R Soc Lond B Biol Sci. 2021; 376, 20190765
 
-Pezzulo, G. ∙ Levin, M.
-
 Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs
 
 Integr. Biol. 2015; 7:1487-1517
-
-Pezzulo, G. ∙ Levin, M.
 
 Top-down models in biology: explanation and control of complex living systems above the molecular level
 
@@ -2840,19 +2497,13 @@ J. R. Soc. Interface. 2016; 13
 
 20160555
 
-Pietak, A. ∙ Levin, M.
-
 Exploring Instructive Physiological Signaling with the Bioelectric Tissue Simulation Engine
 
 Front. Bioeng. Biotechnol. 2016; 4:55
 
-Pietak, A. ∙ Levin, M.
-
 Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation
 
 J. R. Soc. Interface. 2017; 14:14
-
-Pietak, A. ∙ Levin, M.
 
 Bioelectrical control of positional information in development and regeneration: A review of conceptual and computational advances
 
@@ -2872,11 +2523,7 @@ Osteogenic and Chondrogenic Master Genes Expression Is Dependent on the Kir2.1 P
 
 J. Bone Miner. Res. 2018; 33:1826-1841
 
-Pitcairn, E. ∙ Harris, H. ∙ Epiney, J. ...
-
 Coordinating heart morphogenesis: A novel role for hyperpolarization-activated cyclic nucleotide-gated (HCN) channels during cardiogenesis in Xenopus laevis
-
-Commun. Integr. Biol. 2017; 10:e1309488
 
 Rabinowitz, J.S. ∙ Robitaille, A.M. ∙ Wang, Y. ...
 
@@ -2953,12 +2600,6 @@ Treger, J.S. ∙ Priest, M.F. ∙ Bezanilla, F.
 Single-molecule fluorimetry and gating currents inspire an improved optical voltage indicator
 
 eLife. 2015; 4:e10482
-
-Tseng, A.S. ∙ Beane, W.S. ∙ Lemire, J.M. ...
-
-Induction of vertebrate regeneration by a transient sodium current
-
-J. Neurosci. 2010; 30:13192-13200
 
 Vandenberg, L.N. ∙ Morrie, R.D. ∙ Adams, D.S.
 

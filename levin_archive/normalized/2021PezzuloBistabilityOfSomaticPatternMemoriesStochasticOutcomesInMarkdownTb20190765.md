@@ -142,646 +142,646 @@ M.L. is supported by the Paul G. Allen Frontiers Group (via an Allen Discovery C
 
 ## References
 
-- 1. Lawrence PA, Levine M. 2006.
+- 1. Lawrence PA, Levine M. 2006. 
 Mosaic and regulative development: two faces of one coin. Curr. Biol.
 16, R236-R239. 10.1016/j.cub.2006.03.016 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 2. Shelton JN. 1988.
+- 2. Shelton JN. 1988. 
 Embryo manipulation in research and animal production. Aust. J. Biol. Sci.
 41, 117-132. ( 10.1071/BI9880117) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 3. Vandenberg LN, Adams DS, Levin M. 2012.
+- 3. Vandenberg LN, Adams DS, Levin M. 2012. 
 Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology. Dev. Dyn. Off. Publ. Am. Assoc. Anat.
 241, 863-878. ( 10.1002/dvdy.23770) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 4. Farinella-Ferruzza N. 1956.
+- 4. Farinella-Ferruzza N. 1956. 
 The transformation of a tail into limb after xenoplastic transplantation. Experientia
 12, 304-305. ( 10.1007/BF02159624) [ DOI ] [ Google Scholar ]
 
-- 5. Holtfreter J. 1955.
+- 5. Holtfreter J. 1955. 
 Transformation of a tail into a limb or gill-like structures. J. Exp. Zool.
 129, 623-648. ( 10.1002/jez.1401290310) [ DOI ] [ Google Scholar ]
 
-- 6. McCusker C, Gardiner DM. 2011.
+- 6. McCusker C, Gardiner DM. 2011. 
 The axolotl model for regeneration and aging research: a mini-review. Gerontology
 57, 565-571. ( 10.1159/000323761) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 7. Pezzulo G, Levin M. 2016.
+- 7. Pezzulo G, Levin M. 2016. 
 Top-down models in biology: explanation and control of complex living systems above the molecular level. J. R. Soc. Interface
 13, 20160555. 10.1098/rsif.2016.0555 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 8. Baluška F, Levin M. 2016.
+- 8. Baluška F, Levin M. 2016. 
 On having no head: cognition throughout biological systems. Cogn. Sci.
 7, 902. 10.3389/fpsyg.2016.00902 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 9. Calvo P, Baluška F. 2015.
+- 9. Calvo P, Baluška F. 2015. 
 Conditions for minimal intelligence across eukaryota: a cognitive science perspective. Front. Psychol.
 6, 1329. 10.3389/fpsyg.2015.01329 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 10. Keijzer F, van Duijn M, Lyon P. 2013.
+- 10. Keijzer F, van Duijn M, Lyon P. 2013. 
 What nervous systems do: early evolution, input–output, and the skin brain thesis. Adapt. Behav.
 21, 67-85. ( 10.1177/1059712312465330) [ DOI ] [ Google Scholar ]
 
-- 11. Lyon P. 2015.
+- 11. Lyon P. 2015. 
 The cognitive cell: bacterial behavior reconsidered. Front. Microbiol.
 6, 264. 10.3389/fmicb.2015.00264 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 12. Lyon P. 2006.
+- 12. Lyon P. 2006. 
 The biogenic approach to cognition. Cogn. Process.
 7, 11-29. ( 10.1007/s10339-005-0016-8) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 13. Reid CR, Garnier S, Beekman M, Latty T. 2015.
+- 13. Reid CR, Garnier S, Beekman M, Latty T. 2015. 
 Information integration and multiattribute decision making in non-neuronal organisms. Anim. Behav.
 100, 44-50. 10.1016/j.anbehav.2014.11.010 [ DOI ] [ Google Scholar ]
 
-- 14. Vallverdu J, et al.
-
+- 14. Vallverdu J, et al. 
+2018. 
 Slime mould: the fundamental mechanisms of biological cognition. Biosystems
 165, 57-70. 10.1016/j.biosystems.2017.12.011 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 15. Manicka S, Levin M. 2019.
+- 15. Manicka S, Levin M. 2019. 
 The cognitive lens: a primer on conceptual tools for analysing information processing in developmental and regenerative morphogenesis. Phil. Trans. R. Soc. B
 374, 20180369. 10.1098/rstb.2018.0369 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 16. Bessonov N, Levin M, Morozova N, Reinberg N, Tosenberger A, Volpert V. 2015.
+- 16. Bessonov N, Levin M, Morozova N, Reinberg N, Tosenberger A, Volpert V. 2015. 
 Target morphology and cell memory: a model of regenerative pattern formation. Neural Regen. Res.
 10, 1901-1905. ( 10.4103/1673-5374.165216) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 17. Blackiston D, Shomrat T, Levin M. 2015.
+- 17. Blackiston D, Shomrat T, Levin M. 2015. 
 The stability of memories during brain remodeling: a perspective. Commun. Integr. Biol.
 8, e1073424. 10.1080/19420889.2015.1073424 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 18. Pezzulo G, Levin M. 2015.
+- 18. Pezzulo G, Levin M. 2015. 
 Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Integr. Biol.
 7, 1487-1517. ( 10.1039/C5IB00221D) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 19. Keijzer FA. 2017.
+- 19. Keijzer FA. 2017. 
 Evolutionary convergence and biologically embodied cognition. Interface Focus
 7, 20160123. 10.1098/rsfs.2016.0123 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 20. Fields C, Bischof J, Levin M. 2020.
+- 20. Fields C, Bischof J, Levin M. 2020. 
 Morphological coordination: a common ancestral function unifying neural and non-neural signaling. Physiology
 35, 16-30. 10.1152/physiol.00027.2019 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 21. Humphries J, Xiong L, Liu J, Prindle A, Yuan F, Arjes HA, Tsimring L, Süel GM. 2017.
+- 21. Humphries J, Xiong L, Liu J, Prindle A, Yuan F, Arjes HA, Tsimring L, Süel GM. 2017. 
 Species-independent attraction to biofilms through electrical signaling. Cell
 168, 200-209.e12. 10.1016/j.cell.2016.12.014 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 22. Prindle A, Liu J, Asally M, Ly S, Garcia-Ojalvo J, Süel GM. 2015.
+- 22. Prindle A, Liu J, Asally M, Ly S, Garcia-Ojalvo J, Süel GM. 2015. 
 Ion channels enable electrical communication in bacterial communities. Nature
 527, 59-63. ( 10.1038/nature15709) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 23. Yang C-Y, Bialecka-Fornal M, Weatherwax C, Larkin JW, Prindle A, Liu J, Garcia-Ojalvo J, Süel GM. 2020.
+- 23. Yang C-Y, Bialecka-Fornal M, Weatherwax C, Larkin JW, Prindle A, Liu J, Garcia-Ojalvo J, Süel GM. 2020. 
 Encoding membrane-potential-based memory within a microbial community. Cell Syst.
 10, 417-423.e3. 10.1016/j.cels.2020.04.002 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 24. Liu J, Martinez-Corral R, Prindle A, Lee DD, Larkin J, Gabalda-Sagarra M, Garcia-Ojalvo J, Süel GM. 2017.
+- 24. Liu J, Martinez-Corral R, Prindle A, Lee DD, Larkin J, Gabalda-Sagarra M, Garcia-Ojalvo J, Süel GM. 2017. 
 Coupling between distant biofilms and emergence of nutrient time-sharing. Science
 356, 638-642. ( 10.1126/science.aah4204) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 25. Lund EJ, Rosene HF. 1947.
+- 25. Lund EJ, Rosene HF. 1947. 
 Bioelectric fields and growth. With a bibliography of continuous bioelectric currents and bioelectric fields in animals and plants by HF Rosene. Austin, Texas: University of Texas Press. [ Google Scholar ]
 
-- 26. Miller AL. 1989.
+- 26. Miller AL. 1989. 
 Ion currents and growth regulators in plant root development. Biol. Bull.
 176, 65-70. ( 10.2307/1541651) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 27. Rathore KS, Goldsworthy A. 1985.
+- 27. Rathore KS, Goldsworthy A. 1985. 
 Electrical control of growth in plant tissue cultures. Bio/technology
 3, 253-254. [ Google Scholar ]
 
-- 28. Goldsworthy A. 1983.
+- 28. Goldsworthy A. 1983. 
 The evolution of plant action potentials. J. Theor. Biol.
 103, 645-648. ( 10.1016/0022-5193(83)90287-4) [ DOI ] [ Google Scholar ]
 
-- 29. Goodwin B, Pateromichelakis S. 1979.
+- 29. Goodwin B, Pateromichelakis S. 1979. 
 The role of electrical fields, ions, and the cortex in the morphogenesis of Acetabularia . Planta
 145, 427-435. ( 10.1007/BF00380096) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 30. Baluška F, Mancuso S. 2013.
+- 30. Baluška F, Mancuso S. 2013. 
 Ion channels in plants: from bioelectricity, via signaling, to behavioral actions. Plant Signal. Behav.
 8, e23009. ( 10.4161/psb.23009) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 31. Mathews AP. 1903.
+- 31. Mathews AP. 1903. 
 Electrical polarity in the hydroids. Am. J. Physiol.-Leg. Content
 8, 294-299. 10.1152/ajplegacy.1903.8.4.294 [ DOI ] [ Google Scholar ]
 
-- 32. Bates E. 2015.
+- 32. Bates E. 2015. 
 Ion channels in development and cancer. Annu. Rev. Cell Dev. Biol.
 31, 231-247. ( 10.1146/annurev-cellbio-100814-125338) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 33. Levin M, Martyniuk CJ. 2017.
+- 33. Levin M, Martyniuk CJ. 2017. 
 The bioelectric code: an ancient computational medium for dynamic control of growth and form. Biosystems
 164, 76-93. 10.1016/j.biosystems.2017.08.009 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 34. Pai VP, Lemire JM, Chen Y, Lin G, Levin M. 2015.
+- 34. Pai VP, Lemire JM, Chen Y, Lin G, Levin M. 2015. 
 Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS. Int. J. Dev. Biol.
 59, 327-340. ( 10.1387/ijdb.150197ml) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 35. Pai VP, Lemire JM, Pare JF, Lin G, Chen Y, Levin M. 2015.
+- 35. Pai VP, Lemire JM, Pare JF, Lin G, Chen Y, Levin M. 2015. 
 Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation. J. Neurosci.
 35, 4366-4385. 10.1523/JNEUROSCI.1877-14.2015 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 36. Dahal GR, Pradhan SJ, Bates EA. 2017.
+- 36. Dahal GR, Pradhan SJ, Bates EA. 2017. 
 Inwardly rectifying potassium channels influence Drosophila wing morphogenesis by regulating Dpp release. Development
 144, 2771-2783. ( 10.1242/dev.146647) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 37. George LF, Pradhan SJ, Mitchell D, Josey M, Casey J, Belus MT, Dahal GR, Bates EA. 2019.
+- 37. George LF, Pradhan SJ, Mitchell D, Josey M, Casey J, Belus MT, Dahal GR, Bates EA. 2019. 
 Ion channel contributions to wing development in Drosophila melanogaster . G3 Bethesda
 9, 999-1008. ( 10.1534/g3.119.400028) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 38. Adams DS, Uzel SG, Akagi J, Wlodkowic D, Andreeva V, Yelick PC, Devitt-Lee A, Pare JF, Levin M. 2016.
+- 38. Adams DS, Uzel SG, Akagi J, Wlodkowic D, Andreeva V, Yelick PC, Devitt-Lee A, Pare JF, Levin M. 2016. 
 Bioelectric signalling via potassium channels: a mechanism for craniofacial dysmorphogenesis in KCNJ2-associated Andersen-Tawil Syndrome. J. Physiol.
 594, 3245-3270. 10.1113/JP271930 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 39. Vandenberg LN, Morrie RD, Adams DS. 2011.
+- 39. Vandenberg LN, Morrie RD, Adams DS. 2011. 
 V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev. Dyn.
 240, 1889-1904. ( 10.1002/dvdy.22685) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 40. Pai VP, Aw S, Shomrat T, Lemire JM, Levin M. 2012.
+- 40. Pai VP, Aw S, Shomrat T, Lemire JM, Levin M. 2012. 
 Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis . Development
 139, 313-323. ( 10.1242/dev.073759) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 41. McLaughlin KA, Levin M. 2018.
+- 41. McLaughlin KA, Levin M. 2018. 
 Bioelectric signaling in regeneration: mechanisms of ionic controls of growth and form. Dev. Biol.
 433, 177-189. 10.1016/j.ydbio.2017.08.032 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 42. Kortum F, et al.
-
+- 42. Kortum F, et al. 
+2015. 
 Mutations in KCNH1 and ATP6V1B2 cause Zimmermann-Laband syndrome. Nat. Genet.
 47, 661-667. ( 10.1038/ng.3282) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 43. Masotti A, et al.
-
+- 43. Masotti A, et al. 
+2015. 
 Keppen-Lubinsky syndrome is caused by mutations in the inwardly rectifying K + channel encoded by KCNJ6 . Am. J. Hum. Genet.
 96, 295-300. 10.1016/j.ajhg.2014.12.011 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 44. Tristani-Firouzi M, Etheridge SP. 2010.
+- 44. Tristani-Firouzi M, Etheridge SP. 2010. 
 Kir 2.1 channelopathies: the Andersen-Tawil syndrome. Pflugers Arch.
 460, 289-294. ( 10.1007/s00424-010-0820-6) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 45. Adams DS, Masi A, Levin M. 2007.
+- 45. Adams DS, Masi A, Levin M. 2007. 
 H + pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development
 134, 1323-1335. ( 10.1242/dev.02812) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 46. Tseng AS, Beane WS, Lemire JM, Masi A, Levin M. 2010.
+- 46. Tseng AS, Beane WS, Lemire JM, Masi A, Levin M. 2010. 
 Induction of vertebrate regeneration by a transient sodium current. J. Neurosci.
 30, 13 192-13 200. 10.1523/JNEUROSCI.3315-10.2010 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 47. Chernet BT, Adams DS, Lobikin M, Levin M. 2016.
+- 47. Chernet BT, Adams DS, Lobikin M, Levin M. 2016. 
 Use of genetically encoded, light-gated ion translocators to control tumorigenesis. Oncotarget
 7, 19 575-19 588. ( 10.18632/oncotarget.8036) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 48. Chernet BT, Fields C, Levin M. 2015.
+- 48. Chernet BT, Fields C, Levin M. 2015. 
 Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos. Front. Physiol.
 5, 519. 10.3389/fphys.2014.00519 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 49. Chernet BT, Levin M. 2013.
+- 49. Chernet BT, Levin M. 2013. 
 Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model. Dis. Model. Mech.
 6, 595-607. ( 10.1242/dmm.010835) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 50. Chernet BT, Levin M. 2014.
+- 50. Chernet BT, Levin M. 2014. 
 Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. Oncotarget
 5, 3287-3306. 10.18632/oncotarget.1935 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 51. Emmons-Bell M, et al.
-
+- 51. Emmons-Bell M, et al. 
+2015. 
 Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-type Girardia dorotocephala flatworms. Int. J. Mol. Sci.
 16, 27 865-27 896. ( 10.3390/ijms161126065) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 52. Sullivan KG, Emmons-Bell M, Levin M. 2016.
+- 52. Sullivan KG, Emmons-Bell M, Levin M. 2016. 
 Physiological inputs regulate species-specific anatomy during embryogenesis and regeneration. Commun. Integr. Biol.
 9, e1192733. 10.1080/19420889.2016.1192733 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 53. Cisek P. 2019.
+- 53. Cisek P. 2019. 
 Resynthesizing behavior through phylogenetic refinement. Atten. Percept. Psychophys.
 81, 2265-2287. ( 10.3758/s13414-019-01760-1) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 54. Pezzulo G, Castelfranchi C. 2009.
+- 54. Pezzulo G, Castelfranchi C. 2009. 
 Thinking as the control of imagination: a conceptual framework for goal-directed systems. Psychol. Res.
 73, 559-577. ( 10.1007/s00426-009-0237-z) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 55. Pezzulo G, Cisek P. 2016.
+- 55. Pezzulo G, Cisek P. 2016. 
 Navigating the affordance landscape: feedback control as a process model of behavior and cognition. Trends Cogn. Sci.
 20, 414-424. 10.1016/j.tics.2016.03.013 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 56. Busse SM, McMillen PT, Levin M. 2018.
+- 56. Busse SM, McMillen PT, Levin M. 2018. 
 Cross-limb communication during Xenopus hindlimb regenerative response: non-local bioelectric injury signals. Development
 145, dev164210. ( 10.1242/dev.164210) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 57. Levin M, Pezzulo G, Finkelstein JM. 2017.
+- 57. Levin M, Pezzulo G, Finkelstein JM. 2017. 
 Endogenous bioelectric signaling networks: exploiting voltage gradients for control of growth and form. Annu. Rev. Biomed. Eng.
 19, 353-387. ( 10.1146/annurev-bioeng-071114-040647) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 58. Cervera J, Pietak A, Levin M, Mafe S. 2018.
+- 58. Cervera J, Pietak A, Levin M, Mafe S. 2018. 
 Bioelectrical coupling in multicellular domains regulated by gap junctions: a conceptual approach. Bioelectrochemistry
 123, 45-61. 10.1016/j.bioelechem.2018.04.013 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 59. Pietak A, Levin M. 2016.
+- 59. Pietak A, Levin M. 2016. 
 Exploring instructive physiological signaling with the bioelectric tissue simulation engine (BETSE). Front. Bioeng. Biotechnol.
 4, 55. 10.3389/fbioe.2016.00055 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 60. Pietak A, Levin M. 2017.
+- 60. Pietak A, Levin M. 2017. 
 Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation. J. R Soc. Interface
 14, 20170425. 10.1098/rsif.2017.0425 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 61. Cervera J, Levin M, Mafe S. 2020.
+- 61. Cervera J, Levin M, Mafe S. 2020. 
 Bioelectrical coupling of single-cell states in multicellular systems. J. Phys. Chem. Lett.
 11, 3234-3241. ( 10.1021/acs.jpclett.0c00641) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 62. Cervera J, Meseguer S, Levin M, Mafe S. 2020.
+- 62. Cervera J, Meseguer S, Levin M, Mafe S. 2020. 
 Bioelectrical model of head-tail patterning based on cell ion channels and intercellular gap junctions. Bioelectrochemistry
 132, 107410. 10.1016/j.bioelechem.2019.107410 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 63. Cervera J, Pai VP, Levin M, Mafe S. 2019.
+- 63. Cervera J, Pai VP, Levin M, Mafe S. 2019. 
 From non-excitable single-cell to multicellular bioelectrical states supported by ion channels and gap junction proteins: electrical potentials as distributed controllers. Prog. Biophys. Mol. Biol.
 149, 39-53. 10.1016/j.pbiomolbio.2019.06.004 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 64. Cervera J, Manzanares JA, Mafe S, Levin M. 2019.
+- 64. Cervera J, Manzanares JA, Mafe S, Levin M. 2019. 
 Synchronization of bioelectric oscillations in networks of nonexcitable cells: from single-cell to multicellular states. J. Phys. Chem. B
 123, 3924-3934. ( 10.1021/acs.jpcb.9b01717) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 65. Pai VP, Pietak A, Willocq V, Ye B, Shi NQ, Levin M. 2018.
+- 65. Pai VP, Pietak A, Willocq V, Ye B, Shi NQ, Levin M. 2018. 
 HCN2 rescues brain defects by enforcing endogenous voltage pre-patterns. Nat. Commun.
 9, 1-5. ( 10.1038/s41467-018-03334-5) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 66. McNamara HM, Dodson S, Huang Y-L, Miller EW, Sandstede B, Cohen AE. 2018.
+- 66. McNamara HM, Dodson S, Huang Y-L, Miller EW, Sandstede B, Cohen AE. 2018. 
 Geometry-dependent arrhythmias in electrically excitable tissues. Cell Syst.
 7, 359-370. 10.1016/j.cels.2018.08.013 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 67. McNamara HM, Zhang H, Werley CA, Cohen AE. 2016.
+- 67. McNamara HM, Zhang H, Werley CA, Cohen AE. 2016. 
 Optically controlled oscillators in an engineered bioelectric tissue. Phys. Rev. X
 6, 031001. ( 10.1103/physrevx.6.031001) [ DOI ] [ Google Scholar ]
 
-- 68. McNamara HM, Salegame R, Al Tanoury Z, Xu H, Begum S, Ortiz G, Pourquie O, Cohen AE. 2020.
+- 68. McNamara HM, Salegame R, Al Tanoury Z, Xu H, Begum S, Ortiz G, Pourquie O, Cohen AE. 2020. 
 Bioelectrical signaling via domain wall migration. Nat. Phys.
 16, 357-364. ( 10.1038/s41567-019-0765-4) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 69. Johnson A, Fenton AA, Kentros C, Redish AD. 2009.
+- 69. Johnson A, Fenton AA, Kentros C, Redish AD. 2009. 
 Looking for cognition in the structure within the noise. Trends Cogn. Sci.
 13, 55-64. 10.1016/j.tics.2008.11.005 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 70. Kay KN, Naselaris T, Prenger RJ, Gallant JL. 2008.
+- 70. Kay KN, Naselaris T, Prenger RJ, Gallant JL. 2008. 
 Identifying natural images from human brain activity. Nature
 452, 352-355. ( 10.1038/nature06713) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 71. Wallis JD. 2018.
+- 71. Wallis JD. 2018. 
 Decoding cognitive processes from neural ensembles. Trends Cogn. Sci.
 22, 1091-1102. 10.1016/j.tics.2018.09.002 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 72. Levin M, Pietak AM, Bischof J. 2018.
+- 72. Levin M, Pietak AM, Bischof J. 2018. 
 Planarian regeneration as a model of anatomical homeostasis: recent progress in biophysical and computational approaches. Semin. Cell Dev. Biol.
 87, 125-144. 10.1016/j.semcdb.2018.04.003 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 73. Salo E, et al.
-
+- 73. Salo E, et al. 
+2009. 
 Planarian regeneration: achievements and future directions after 20 years of research. Int. J. Dev. Biol.
 53, 1317-1327. ( 10.1387/ijdb.072414es) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 74. Durant F, Lobo D, Hammelman J, Levin M. 2016.
+- 74. Durant F, Lobo D, Hammelman J, Levin M. 2016. 
 Physiological controls of large-scale patterning in planarian regeneration: a molecular and computational perspective on growth and form. Regen. Oxf
 3, 78-102. ( 10.1002/reg2.54) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 75. Beane WS, Morokuma J, Lemire JM, Levin M. 2013.
+- 75. Beane WS, Morokuma J, Lemire JM, Levin M. 2013. 
 Bioelectric signaling regulates head and organ size during planarian regeneration. Development
 140, 313-322. ( 10.1242/dev.086900) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 76. Beane WS, Morokuma J, Adams DS, Levin M. 2011.
+- 76. Beane WS, Morokuma J, Adams DS, Levin M. 2011. 
 A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chem. Biol.
 18, 77-89. 10.1016/j.chembiol.2010.11.012 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 77. Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB, Ahn JM, Hwang JS, Gojobori T, Levin M. 2010.
+- 77. Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB, Ahn JM, Hwang JS, Gojobori T, Levin M. 2010. 
 Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev. Biol.
 339, 188-199. 10.1016/j.ydbio.2009.12.012 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 78. Beisson J. 2008.
+- 78. Beisson J. 2008. 
 Preformed cell structure and cell heredity. Prion
 2, 1-8. ( 10.4161/pri.2.1.5063) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 79. Pilling OA, Rogers AJ, Gulla-Devaney B, Katz LA. 2017.
+- 79. Pilling OA, Rogers AJ, Gulla-Devaney B, Katz LA. 2017. 
 Insights into transgenerational epigenetics from studies of ciliates. Eur. J. Protistol. 61, 366-375. 10.1016/j.ejop.2017.05.004 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 80. Fields C, Levin M. 2017.
+- 80. Fields C, Levin M. 2017. 
 Multiscale memory and bioelectric error correction in the cytoplasm–cytoskeleton-membrane system. Wiley Interdiscip. Rev. Syst. Biol. Med.
 10, e1410. ( 10.1002/wsbm.1410) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 81. Durant F, Bischof J, Fields C, Morokuma J, LaPalme J, Hoi A, Levin M. 2019.
+- 81. Durant F, Bischof J, Fields C, Morokuma J, LaPalme J, Hoi A, Levin M. 2019. 
 The role of early bioelectric signals in the regeneration of planarian anterior/posterior polarity. Biophys. J.
 116, 948-961. 10.1016/j.bpj.2019.01.029 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 82. Durant F, Morokuma J, Fields C, Williams K, Adams DS, Levin M. 2017.
+- 82. Durant F, Morokuma J, Fields C, Williams K, Adams DS, Levin M. 2017. 
 Long-term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients. Biophys. J.
 112, 2231-2243. 10.1016/j.bpj.2017.04.011 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 83. Balaban NQ, Merrin J, Chait R, Kowalik L, Leibler S. 2004.
+- 83. Balaban NQ, Merrin J, Chait R, Kowalik L, Leibler S. 2004. 
 Bacterial persistence as a phenotypic switch. Science
 305, 1622-1625. ( 10.1126/science.1099390) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 84. Kussell E, Kishony R, Balaban NQ, Leibler S. 2005.
+- 84. Kussell E, Kishony R, Balaban NQ, Leibler S. 2005. 
 Bacterial persistence: a model of survival in changing environments. Genetics
 169, 1807-1814. ( 10.1534/genetics.104.035352) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 85. Pietak A, Bischof J, LaPalme J, Morokuma J, Levin M. 2019.
+- 85. Pietak A, Bischof J, LaPalme J, Morokuma J, Levin M. 2019. 
 Neural control of body-plan axis in regenerating planaria. PLoS Comput. Biol.
 15, e1006904. ( 10.1371/journal.pcbi.1006904) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 86. Bischof J, Day ME, Miller KA, LaPalme J, Levin M. 2019.
+- 86. Bischof J, Day ME, Miller KA, LaPalme J, Levin M. 2019. 
 Nervous system and tissue polarity dynamically adapt to new morphologies in planaria. bioRxiv , 815688. ( 10.1101/815688) [ DOI ]
 
-- 87. Levin M, Thorlin T, Robinson KR, Nogi T, Mercola M. 2002.
+- 87. Levin M, Thorlin T, Robinson KR, Nogi T, Mercola M. 2002. 
 Asymmetries in H + /K + -ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell
 111, 77-89. ( 10.1016/S0092-8674(02)00939-X) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 88. Lobikin M, Lobo D, Blackiston DJ, Martyniuk CJ, Tkachenko E, Levin M. 2015.
+- 88. Lobikin M, Lobo D, Blackiston DJ, Martyniuk CJ, Tkachenko E, Levin M. 2015. 
 Serotonergic regulation of melanocyte conversion: a bioelectrically regulated network for stochastic all-or-none hyperpigmentation. Sci. Signal
 8, ra99. ( 10.1126/scisignal.aac6609) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 89. Lobo D, Lobikin M, Levin M. 2017.
+- 89. Lobo D, Lobikin M, Levin M. 2017. 
 Discovering novel phenotypes with automatically inferred dynamic models: a partial melanocyte conversion in Xenopus . Sci. Rep.
 7, 41339. ( 10.1038/srep41339) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 90. Moreno-Bote R, Rinzel J, Rubin N. 2007.
+- 90. Moreno-Bote R, Rinzel J, Rubin N. 2007. 
 Noise-induced alternations in an attractor network model of perceptual bistability. J. Neurophysiol.
 98, 1125-1139. 10.1152/jn.00116.2007 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 91. Deco G, Martí D. 2007.
+- 91. Deco G, Martí D. 2007. 
 Deterministic analysis of stochastic bifurcations in multi-stable neurodynamical systems. Biol. Cybern.
 96, 487-496. ( 10.1007/s00422-007-0144-6) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 92. Wang X-J. 2008.
+- 92. Wang X-J. 2008. 
 Decision making in recurrent neuronal circuits. Neuron
 60, 215-234. 10.1016/j.neuron.2008.09.034 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 93. Wang X-J. 2002.
+- 93. Wang X-J. 2002. 
 Probabilistic decision making by slow reverberation in cortical circuits. Neuron
 36, 955-968. ( 10.1016/S0896-6273(02)01092-9) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 94. Grossberg S. 1968.
+- 94. Grossberg S. 1968. 
 Some nonlinear networks capable of learning a spatial pattern of arbitrary complexity. Proc. Natl Acad. Sci. USA
 59, 368-372. ( 10.1073/pnas.59.2.368) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 95. Hopfield JJ. 1982.
+- 95. Hopfield JJ. 1982. 
 Neural networks and physical systems with emergent collective computational abilities. Proc. Natl Acad. Sci. USA
 79, 2554-2558. ( 10.1073/pnas.79.8.2554) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 96. Amit DJ, Gutfreund H, Sompolinsky H. 1985.
+- 96. Amit DJ, Gutfreund H, Sompolinsky H. 1985. 
 Storing infinite numbers of patterns in a spin-glass model of neural networks. Phys. Rev. Lett.
 55, 1530-1533. ( 10.1103/PhysRevLett.55.1530) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 97. Kirillov AB, Myre CD, Woodward DJ. 1993.
+- 97. Kirillov AB, Myre CD, Woodward DJ. 1993. 
 Bistability, switches and working memory in a two-neuron inhibitory-feedback model. Biol. Cybern.
 68, 441-449. 10.1007/BF00198776 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 98. Miller P, Katz DB. 2010.
+- 98. Miller P, Katz DB. 2010. 
 Stochastic transitions between neural states in taste processing and decision-making. J. Neurosci.
 30, 2559-2570. 10.1523/JNEUROSCI.3047-09.2010 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 99. Rabinovich MI, Huerta R, Varona P, Afraimovich VS. 2008.
+- 99. Rabinovich MI, Huerta R, Varona P, Afraimovich VS. 2008. 
 Transient cognitive dynamics, metastability, and decision making. PLoS Comput. Biol.
 4, e1000072. ( 10.1371/journal.pcbi.1000072) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 100. Xiong W, Ferrell JE. 2003.
+- 100. Xiong W, Ferrell JE. 2003. 
 A positive-feedback-based bistable ‘memory module’ that governs a cell fate decision. Nature
 426, 460-465. 10.1038/nature02089 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 101. Burrill DR, Silver PA. 2010.
+- 101. Burrill DR, Silver PA. 2010. 
 Making cellular memories. Cell
 140, 13-18. 10.1016/j.cell.2009.12.034 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 102. Doncic A, Atay O, Valk E, Grande A, Bush A, Vasen G, Colman-Lerner A, Loog M, Skotheim JM. 2015.
+- 102. Doncic A, Atay O, Valk E, Grande A, Bush A, Vasen G, Colman-Lerner A, Loog M, Skotheim JM. 2015. 
 Compartmentalization of a bistable switch enables memory to cross a feedback-driven transition. Cell
 160, 1182-1195. 10.1016/j.cell.2015.02.032 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 103. Merriam EB, Netoff TI, Banks MI. 2005.
+- 103. Merriam EB, Netoff TI, Banks MI. 2005. 
 Bistable network behavior of layer I interneurons in auditory cortex. J. Neurosci.
 25, 6175-6186. 10.1523/JNEUROSCI.0512-05.2005 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 104. Loewenstein Y, Mahon S, Chadderton P, Kitamura K, Sompolinsky H, Yarom Y, Häusser M. 2005.
+- 104. Loewenstein Y, Mahon S, Chadderton P, Kitamura K, Sompolinsky H, Yarom Y, Häusser M. 2005. 
 Bistability of cerebellar Purkinje cells modulated by sensory stimulation. Nat. Neurosci.
 8, 202-211. ( 10.1038/nn1393) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 105. Shu Y, Hasenstaub A, McCormick DA. 2003.
+- 105. Shu Y, Hasenstaub A, McCormick DA. 2003. 
 Turning on and off recurrent balanced cortical activity. Nature
 423, 288-293. ( 10.1038/nature01616) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 106. McNaughton BL, Morris RGM. 1987.
+- 106. McNaughton BL, Morris RGM. 1987. 
 Hippocampal synaptic enhancement and information storage within a distributed memory system. Trends Neurosci.
 10, 408-415. ( 10.1016/0166-2236(87)90011-7) [ DOI ] [ Google Scholar ]
 
-- 107. Treves A, Rolls ET. 1994.
+- 107. Treves A, Rolls ET. 1994. 
 Computational analysis of the role of the hippocampus in memory. Hippocampus
 4, 374-391. ( 10.1002/hipo.450040319) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 108. Wills TJ, Lever C, Cacucci F, Burgess N, O'Keefe J. 2005.
+- 108. Wills TJ, Lever C, Cacucci F, Burgess N, O'Keefe J. 2005. 
 Attractor dynamics in the hippocampal representation of the local environment. Science
 308, 873-876. ( 10.1126/science.1108905) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 109. Buzsáki G. 2015.
+- 109. Buzsáki G. 2015. 
 Hippocampal sharp wave-ripple: a cognitive biomarker for episodic memory and planning. Hippocampus
 25, 1073-1188. ( 10.1002/hipo.22488) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 110. Davidson TJ, Kloosterman F, Wilson MA. 2009.
+- 110. Davidson TJ, Kloosterman F, Wilson MA. 2009. 
 Hippocampal replay of extended experience. Neuron
 63, 497-507. 10.1016/j.neuron.2009.07.027 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 111. Foster DJ, Wilson MA. 2006.
+- 111. Foster DJ, Wilson MA. 2006. 
 Reverse replay of behavioural sequences in hippocampal place cells during the awake state. Nature
 440, 680-683. ( 10.1038/nature04587) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 112. Buzsáki G, Tingley D. 2018.
+- 112. Buzsáki G, Tingley D. 2018. 
 Space and time: the hippocampus as a sequence generator. Trends Cogn. Sci.
 22, 853-869. 10.1016/j.tics.2018.07.006 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 113. Pezzulo G, Kemere C, van der Meer M. 2017.
+- 113. Pezzulo G, Kemere C, van der Meer M. 2017. 
 Internally generated hippocampal sequences as a vantage point to probe future-oriented cognition. Ann. N. Y. Acad. Sci.
 1396, 144-165. ( 10.1111/nyas.13329) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 114. Pezzulo G, van der Meer MAA, Lansink CS, Pennartz CMA. 2014.
+- 114. Pezzulo G, van der Meer MAA, Lansink CS, Pennartz CMA. 2014. 
 Internally generated sequences in learning and executing goal-directed behavior. Trends Cogn. Sci.
 18, 647-657. 10.1016/j.tics.2014.06.011 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 115. Pfeiffer BE, Foster DJ. 2013.
+- 115. Pfeiffer BE, Foster DJ. 2013. 
 Hippocampal place-cell sequences depict future paths to remembered goals. Nature
 497, 74-79. ( 10.1038/nature12112) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 116. Foster DJ, Wilson MA. 2007.
+- 116. Foster DJ, Wilson MA. 2007. 
 Hippocampal theta sequences. Hippocampus
 17, 1093-1099. 10.1002/hipo.20345 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 117. Lisman J, Redish AD. 2009.
+- 117. Lisman J, Redish AD. 2009. 
 Prediction, sequences and the hippocampus. Phil. Trans. R. Soc. B
 364, 1193-1201. 10.1098/rstb.2008.0316 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 118. Jezek K, Henriksen EJ, Treves A, Moser EI, Moser M-B. 2011.
+- 118. Jezek K, Henriksen EJ, Treves A, Moser EI, Moser M-B. 2011. 
 Theta-paced flickering between place-cell maps in the hippocampus. Nature
 478, 246-249. ( 10.1038/nature10439) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 119. Friston KJ. 2005.
+- 119. Friston KJ. 2005. 
 A theory of cortical responses. Phil. Trans. R Soc. B
 360, 815-836. 10.1098/rstb.2005.1622 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 120. Doya K, Ishii S, Pouget A, Rao RPN (eds). 2007.
+- 120. Doya K, Ishii S, Pouget A, Rao RPN (eds). 2007. 
 Bayesian brain: probabilistic approaches to neural coding, 1st edn. Cambridge, MA: MIT Press. See http://www.amazon.com/exe℅bidos/redirect?tag=citeulike07-20&path=ASIN/026204238X . [ Google Scholar ]
 
-- 121. Penny WD, Zeidman P, Burgess N. 2013.
+- 121. Penny WD, Zeidman P, Burgess N. 2013. 
 Forward and backward inference in spatial cognition. PLoS Comput. Biol.
 9, e1003383. ( 10.1371/journal.pcbi.1003383) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 122. Stoianov I, Maisto D, Pezzulo G..
-
+- 122. Stoianov I, Maisto D, Pezzulo G.. 
+2020. 
 The hippocampal formation as a hierarchical generative model supporting generative replay and continual learning. bioRxiv , 908889. 10.1101/2020.01.16.908889 [ DOI ]
 
-- 123. Dayan P, Hinton GE, Neal RM, Zemel RS. 1995.
+- 123. Dayan P, Hinton GE, Neal RM, Zemel RS. 1995. 
 The Helmholtz machine. Neural Comput.
 7, 889-904. 10.1162/neco.1995.7.5.889 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 124. Fiser J, Berkes P, Orbán G, Lengyel M. 2010.
+- 124. Fiser J, Berkes P, Orbán G, Lengyel M. 2010. 
 Statistically optimal perception and learning: from behavior to neural representations. Trends Cogn. Sci.
 14, 119-130. 10.1016/j.tics.2010.01.003 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 125. Hinton GE. 2007.
+- 125. Hinton GE. 2007. 
 To recognize shapes, first learn to generate images. Prog. Brain Res.
 165, 535-547. ( 10.1016/S0079-6123(06)65034-6) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 126. Kingma DP, Welling M. 2013.
+- 126. Kingma DP, Welling M. 2013. 
 Auto-encoding variational bayes. ArXiv Prepr. ArXiv13126114.
 
-- 127. Rao RP, Ballard DH. 1999.
+- 127. Rao RP, Ballard DH. 1999. 
 Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects. Nat. Neurosci.
 2, 79-87. ( 10.1038/4580) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 128. Friston KJ, FitzGerald T, Rigoli F, Schwartenbeck P, Pezzulo G. 2016.
+- 128. Friston KJ, FitzGerald T, Rigoli F, Schwartenbeck P, Pezzulo G. 2016. 
 Active inference: a process theory. Neural Comput.
 29, 1-49. ( 10.1162/NECO_a_00912) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 129. Pezzulo G, Rigoli F, Friston K. 2018.
+- 129. Pezzulo G, Rigoli F, Friston K. 2018. 
 Hierarchical active inference: a theory of motivated control. Trends Cogn. Sci.
 22, 294-306. 10.1016/j.tics.2018.01.009 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 130. Pezzulo G, Rigoli F, Friston KJ. 2015.
+- 130. Pezzulo G, Rigoli F, Friston KJ. 2015. 
 Active inference, homeostatic regulation and adaptive behavioural control. Prog. Neurobiol.
 136, 17-35. 10.1016/j.pneurobio.2015.09.001 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 131. Buesing L, Bill J, Nessler B, Maass W. 2011.
+- 131. Buesing L, Bill J, Nessler B, Maass W. 2011. 
 Neural dynamics as sampling: a model for stochastic computation in recurrent networks of spiking neurons. PLoS Comput. Biol.
 7, e1002211. ( 10.1371/journal.pcbi.1002211) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 132. Klampfl S, Maass W. 2013.
+- 132. Klampfl S, Maass W. 2013. 
 Emergence of dynamic memory traces in cortical microcircuit models through STDP. J. Neurosci.
 33, 11 515-11 529. 10.1523/JNEUROSCI.5044-12.2013 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 133. Rueckert E, Kappel D, Tanneberg D, Pecevski D, Peters J. 2016.
+- 133. Rueckert E, Kappel D, Tanneberg D, Pecevski D, Peters J. 2016. 
 Recurrent spiking networks solve planning tasks. Sci. Rep.
 6, 21142. ( 10.1038/srep21142) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 134. McClelland JL, McNaughton BL, O'Reilly RC. 1995.
+- 134. McClelland JL, McNaughton BL, O'Reilly RC. 1995. 
 Why there are complementary learning systems in the hippocampus and neocortex: insights from the successes and failures of connectionist models of learning and memory. Psychol. Rev.
 102, 419-457. ( 10.1037/0033-295X.102.3.419) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 135. Ego-Stengel V, Wilson MA. 2010.
+- 135. Ego-Stengel V, Wilson MA. 2010. 
 Disruption of ripple-associated hippocampal activity during rest impairs spatial learning in the rat. Hippocampus
 20, 1-10. 10.1002/hipo.20707 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 136. Girardeau G, Benchenane K, Wiener SI, Buzsáki G, Zugaro MB. 2009.
+- 136. Girardeau G, Benchenane K, Wiener SI, Buzsáki G, Zugaro MB. 2009. 
 Selective suppression of hippocampal ripples impairs spatial memory. Nat. Neurosci.
 12, 1222-1223. ( 10.1038/nn.2384) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 137. Andrychowicz M, et al.
-
+- 137. Andrychowicz M, et al. 
+2017. 
 Hindsight experience replay. In Advances in neural information processing systems 30 (eds I Guyon, UV Luxburg, S Bengio, H Wallach, R Fergus, S Vishwanathan, R Garnett), pp. 5048–5058. Red Hook, NY: Curran Associates. [ Google Scholar ]
 
-- 138. Shin H, Lee JK, Kim J, Kim J..
-
+- 138. Shin H, Lee JK, Kim J, Kim J.. 
+2017. 
 Continual learning with deep generative replay. ArXiv170508690 Cs .
 
-- 139. Penagos H, Varela C, Wilson MA. 2017.
+- 139. Penagos H, Varela C, Wilson MA. 2017. 
 Oscillations, neural computations and learning during wake and sleep. Curr. Opin. Neurobiol.
 44, 193-201. 10.1016/j.conb.2017.05.009 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 140. Addis DR, Cheng T, Roberts RP, Schacter DL. 2011.
+- 140. Addis DR, Cheng T, Roberts RP, Schacter DL. 2011. 
 Hippocampal contributions to the episodic simulation of specific and general future events. Hippocampus
 21, 1045-1052. 10.1002/hipo.20870 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 141. Atance CM, OíNeill DK. 2001.
+- 141. Atance CM, OíNeill DK. 2001. 
 Episodic future thinking. Trends Cogn. Sci.
 5, 533-539. ( 10.1016/S1364-6613(00)01804-0) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 142. Gilbert DT, Wilson TD. 2007.
+- 142. Gilbert DT, Wilson TD. 2007. 
 Prospection: experiencing the future. Science
 317, 1351-1354. ( 10.1126/science.1144161) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 143. Schacter DL. 2012.
+- 143. Schacter DL. 2012. 
 Constructive memory: past and future. Dialog. Clin. Neurosci.
 14, 7. 10.31887/DCNS.2012.14.1/dschacter [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 144. Schacter DL, Addis DR, Hassabis D, Martin VC, Spreng RN, Szpunar KK. 2012.
+- 144. Schacter DL, Addis DR, Hassabis D, Martin VC, Spreng RN, Szpunar KK. 2012. 
 The future of memory: remembering, imagining, and the brain. Neuron
 76, 677-694. 10.1016/j.neuron.2012.11.001 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 145. Schacter DL, Addis DR. 2007.
+- 145. Schacter DL, Addis DR. 2007. 
 The cognitive neuroscience of constructive memory: remembering the past and imagining the future. Phil. Trans. R. Soc. B
 362, 773-786. 10.1098/rstb.2007.2087 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 146. Oviedo NJ, Nicolas CL, Adams DS, Levin M. 2008.
+- 146. Oviedo NJ, Nicolas CL, Adams DS, Levin M. 2008. 
 Live imaging of planarian membrane potential using DiBAC4(3). CSH Protoc.
 2008, pdb prot5055. ( 10.1101/pdb.prot5055) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 147. Rana MA, Yao N, Mukhopadhyay S, Zhang F, Warren E, Payne C. 2016.
+- 147. Rana MA, Yao N, Mukhopadhyay S, Zhang F, Warren E, Payne C. 2016. 
 Modeling the effect of nanoparticles & the bistability of transmembrane potential in non-excitable cells. In 2016 American Control Conf. (ACC), 6–8 July 2016, pp. 400-405. Boston, MA: IEEE. [ Google Scholar ]
 
-- 148. Law R, Levin M. 2015.
+- 148. Law R, Levin M. 2015. 
 Bioelectric memory: modeling resting potential bistability in amphibian embryos and mammalian cells. Theor. Biol. Med. Model.
 12, 22. ( 10.1186/s12976-015-0019-9) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 149. Cang C, Aranda K, Ren D. 2014.
+- 149. Cang C, Aranda K, Ren D. 2014. 
 A non-inactivating high-voltage-activated two-pore Na + channel that supports ultra-long action potentials and membrane bistability. Nat. Commun.
 5, 5015. ( 10.1038/ncomms6015) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 150. van Mil H, van Heukelom JS, Bier M. 2003.
+- 150. van Mil H, van Heukelom JS, Bier M. 2003. 
 A bistable membrane potential at low extracellular potassium concentration. Biophys. Chem.
 106, 15-21. ( 10.1016/S0301-4622(03)00135-2) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 151. Williams SR, Christensen SR, Stuart GJ, Häusser M. 2002.
+- 151. Williams SR, Christensen SR, Stuart GJ, Häusser M. 2002. 
 Membrane potential bistability is controlled by the hyperpolarization-activated current I H in rat cerebellar Purkinje neurons in vitro . J. Physiol.
 539, 469-483. 10.1113/jphysiol.2001.013136 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 152. Foppen RG, Van Mil H, van Heukelom JS. 2002.
+- 152. Foppen RG, Van Mil H, van Heukelom JS. 2002. 
 Effects of chloride transport on bistable behaviour of the membrane potential in mouse skeletal muscle. J. Physiol.
 542, 181-191. 10.1113/jphysiol.2001.013298 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 153. Marom S. 1994.
+- 153. Marom S. 1994. 
 A note on bistability in a simple synapseless ‘point neuron’ model. Netw. Comput. Neural Syst.
 5, 327-331. ( 10.1088/0954-898X_5_3_001) [ DOI ] [ Google Scholar ]
 
-- 154. Grossberg S. 1978.
+- 154. Grossberg S. 1978. 
 Communication, memory, and development. Prog. Theor. Biol.
 5, 183-232. ( 10.1016/B978-0-12-543105-7.50012-9) [ DOI ] [ Google Scholar ]
 
-- 155. Adams RA, Huys QJ, Roiser JP. 2016.
+- 155. Adams RA, Huys QJ, Roiser JP. 2016. 
 Computational psychiatry: towards a mathematically informed understanding of mental illness. J. Neurol. Neurosurg. Psychiatry
 87, 53-63. 10.1136/jnnp-2015-310737 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 156. Friston KJ, Stephan KE, Montague R, Dolan RJ. 2014.
+- 156. Friston KJ, Stephan KE, Montague R, Dolan RJ. 2014. 
 Computational psychiatry: the brain as a phantastic organ. Lancet Psychiatry
 1, 148-158. ( 10.1016/S2215-0366(14)70275-5) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 157. Wang XJ, Krystal JH. 2014.
+- 157. Wang XJ, Krystal JH. 2014. 
 Computational psychiatry. Neuron
 84, 638-654. 10.1016/j.neuron.2014.10.018 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 158. Huang S, Ingber DE. 2006.
+- 158. Huang S, Ingber DE. 2006. 
 A non-genetic basis for cancer progression and metastasis: self-organizing attractors in cell regulatory networks. Breast Dis.
 26, 27-54. 10.3233/{{cite key="BD__2007" text="BD-, 2007"}}-26104 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 159. Moore D, Walker SI, Levin M. 2017.
+- 159. Moore D, Walker SI, Levin M. 2017. 
 Cancer as a disorder of patterning information: computational and biophysical perspectives on the cancer problem. Converg. Sci. Phys. Oncol.
 3, 043001. 10.1088/2057-1739/aa8548 [ DOI ] [ Google Scholar ]
 
-- 160. Hernandez-Diaz S, Levin M. 2014.
+- 160. Hernandez-Diaz S, Levin M. 2014. 
 Alteration of bioelectrically-controlled processes in the embryo: a teratogenic mechanism for anticonvulsants. Reprod. Toxicol.
 47, 111-114. 10.1016/j.reprotox.2014.04.008 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 161. Herrera-Rincon C, Levin M. 2018.
+- 161. Herrera-Rincon C, Levin M. 2018. 
 Booting up the organism during development: pre-behavioral functions of the vertebrate brain in guiding body morphogenesis. Commun. Integr. Biol.
 11, e1433440. 10.1080/19420889.2018.1433440 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -790,8 +790,3 @@ Booting up the organism during development: pre-behavioral functions of the vert
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 Primary data are available as electronic supplementary material.
-
-## Bibliography
-
-- {{cite key="10.6084/m9.figshare.c.5252414" doi="10.6084/m9.figshare.c.5252414" text="10.6084/m9.figshare.c.5252414"}}
-- {{cite key="BD__2007" text="BD-, 2007"}}

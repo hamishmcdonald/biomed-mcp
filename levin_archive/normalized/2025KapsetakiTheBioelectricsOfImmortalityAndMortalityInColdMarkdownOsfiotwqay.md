@@ -168,17 +168,17 @@ This research was supported by a sponsored research agreement from Astonishing L
 
 ## References
 
-- 1. Akushevich I, Kravchenko J, Akushevich L, et al.
+- 1. Akushevich I, Kravchenko J, Akushevich L, et al. 
 Medical cost trajectories and onsets of cancer and noncancer diseases in US elderly population. Comput Math Methods Med
 2011;2011:857892; doi: 10.1155/2011/857892 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 2. Akushevich I, Kravchenko J, Arbeev KG, et al.
+- 2. Akushevich I, Kravchenko J, Arbeev KG, et al. 
 Medical cost trajectories and onset of age-associated diseases. In: Biodemography of Aging.Yashin AI, Stallard E and Land KC, eds. Springer: Dordrecht; 2016; pp. 143–162. [ Google Scholar ]
 
 - 3. Sousounis K, Baddour JA, Tsonis PA. Aging and regeneration in vertebrates. Curr Top Dev Biol
 2014;108:217–246; doi: 10.1016/B978-0-12-391498-9.00008-5 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 4. Miller WB Jr, Baluška F, Reber AS, et al.
+- 4. Miller WB Jr, Baluška F, Reber AS, et al. 
 Why death and aging? All memories are imperfect. Prog Biophys Mol Biol
 2024;187:21–35; doi: 10.1016/j.pbiomolbio.2024.02.001 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -208,11 +208,11 @@ Why death and aging? All memories are imperfect. Prog Biophys Mol Biol
 - 13. Gladyshev VN. On the cause of aging and control of lifespan: Heterogeneity leads to inevitable damage accumulation, causing aging; control of damage composition and rate of accumulation define lifespan. Bioessays
 2012;34(11):925–929; doi: 10.1002/bies.201200092 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 14. Gladyshev VN, Kritchevsky SB, Clarke SG, et al.
+- 14. Gladyshev VN, Kritchevsky SB, Clarke SG, et al. 
 Molecular damage in aging. Nat Aging
 2021;1(12):1096–1106; doi: 10.1038/s43587-021-00150-3 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 15. Yang JH, Hayano M, Griffin PT, et al.
+- 15. Yang JH, Hayano M, Griffin PT, et al. 
 Loss of epigenetic information as a cause of mammalian aging. Cell
 2024;187(5):1312–1313; doi: 10.1016/j.cell.2024.01.049 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -255,7 +255,7 @@ Loss of epigenetic information as a cause of mammalian aging. Cell
 - 28. Krüger J, Bohrmann J. Bioelectric patterning during oogenesis: Stage-specific distribution of membrane potentials, intracellular pH and ion-transport mechanisms in Drosophila ovarian follicles. BMC Dev Biol
 2015;15:1; doi: 10.1186/s12861-015-0051-3 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 29. Adams DS, Uzel SG, Akagi J, et al.
+- 29. Adams DS, Uzel SG, Akagi J, et al. 
 Bioelectric signalling via potassium channels: A mechanism for craniofacial dysmorphogenesis in KCNJ2-associated Andersen–Tawil Syndrome. J Physiol
 2016;594(12):3245–3270; doi: 10.1113/JP271930 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -265,23 +265,23 @@ Bioelectric signalling via potassium channels: A mechanism for craniofacial dysm
 - 31. Chernet BT, Levin M. Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model. Dis Model Mech
 2013;6(3):595–607; doi: 10.1242/dmm.010835 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 32. Perez FP, Zhou X, Morisaki J, et al.
+- 32. Perez FP, Zhou X, Morisaki J, et al. 
 Engineered repeated electromagnetic field shock therapy for cellular senescence and age-related diseases. Rejuvenation Res
 2008;11(6):1049–1057; doi: 10.1089/rej.2008.0793 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 33. Xu J, Liu K, Chen T, et al.
+- 33. Xu J, Liu K, Chen T, et al. 
 Rotating magnetic field delays human umbilical vein endothelial cell aging and prolongs the lifespan of Caenorhabditis elegans . Aging (Albany NY)
 2019;11(22):10385–10408; doi: 10.18632/aging.102466 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 34. Marędziak M, Tomaszewski K, Polinceusz P, et al.
+- 34. Marędziak M, Tomaszewski K, Polinceusz P, et al. 
 Static magnetic field enhances the viability and proliferation rate of adipose tissue-derived mesenchymal stem cells potentially through activation of the phosphoinositide 3-kinase/Akt (PI3K/Akt) pathway. Electromagn Biol Med
 2017;36(1):45–54; doi: 10.3109/15368378.2016.1149860 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 35. Li S, Tang Y, Zhou Y, et al.
+- 35. Li S, Tang Y, Zhou Y, et al. 
 Effects of transcranial direct current stimulation on cognitive function in older adults with and without mild cognitive impairment: A systematic review and meta-analysis of randomized controlled trials. Gerontology
 2024;70(5):544–560; doi: 10.1159/000537848 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 36. Chen J, Wang Z, Chen Q, et al.
+- 36. Chen J, Wang Z, Chen Q, et al. 
 Transcranial direct current stimulation enhances cognitive function in patients with mild cognitive impairment and early/mid Alzheimer’s disease: A systematic review and meta-analysis. Brain Sci
 2022;12(5):562; doi: 10.3390/brainsci12050562 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -294,19 +294,19 @@ Transcranial direct current stimulation enhances cognitive function in patients 
 - 39. Sundelacruz S, Levin M, Kaplan DL. Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells. PLoS One
 2008;3(11):e3737; doi: 10.1371/journal.pone.0003737 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 40. Huang Y, Yao K, Zhang Q, et al.
+- 40. Huang Y, Yao K, Zhang Q, et al. 
 Bioelectronics for electrical stimulation: Materials, devices and biomedical applications. Chem Soc Rev
 2024;53(17):8632–8712; doi: 10.1039/d4cs00413b [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 41. Vogg MC, Buzgariu W, Suknovic NS, et al.
+- 41. Vogg MC, Buzgariu W, Suknovic NS, et al. 
 Cellular, metabolic, and developmental dimensions of whole-body regeneration in hydra. Cold Spring Harb Perspect Biol
 2021;13(12):a040725; doi: 10.1101/cshperspect.a040725 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 42. Tomczyk S, Fischer K, Austad S, et al.
+- 42. Tomczyk S, Fischer K, Austad S, et al. 
 Hydra, a powerful model for aging studies. Invertebr Reprod Dev
 2015;59(sup1):11–16; doi: 10.1080/07924259.2014.927805 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 43. Reiter S, Crescenzi M, Galliot B, et al.
+- 43. Reiter S, Crescenzi M, Galliot B, et al. 
 Hydra, a versatile model to study the homeostatic and developmental functions of cell death. Int J Dev Biol
 2012;56(6–8):593–604; doi: 10.1387/ijdb.123499sr [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -349,15 +349,15 @@ University of Miami Press: Miami, FL; 1961. [ Google Scholar ]
 - 56. Newman SA. Reversible abolition of normal morphology in Hydra. Nat New Biol
 1973;244(134):126–128; doi: 10.1038/newbio244126a0 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 57. Domazet-Lošo T, Klimovich A, Anokhin B, et al.
+- 57. Domazet-Lošo T, Klimovich A, Anokhin B, et al. 
 Naturally occurring tumours in the basal metazoan Hydra. Nat Commun
 2014;5:4222; doi: 10.1038/ncomms5222 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 58. Boutry J, Mistral J, Berlioz L, et al.
+- 58. Boutry J, Mistral J, Berlioz L, et al. 
 Tumors (re)shape biotic interactions within ecosystems: Experimental evidence from the freshwater cnidarian Hydra. Sci Total Environ
 2022;803:149923; doi: 10.1016/j.scitotenv.2021.149923 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 59. Boutry J, Buysse M, Tissot S, et al.
+- 59. Boutry J, Buysse M, Tissot S, et al. 
 Spontaneously occurring tumors in different wild-derived strains of hydra. Sci Rep
 2023;13(1):7449; doi: 10.1038/s41598-023-34656-0 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -373,11 +373,11 @@ Spontaneously occurring tumors in different wild-derived strains of hydra. Sci R
 - 63. Hanson A. Spontaneous electrical low-frequency oscillations: A possible role in Hydra and all living systems. Philos Trans R Soc Lond B Biol Sci
 2021;376(1820):20190763; doi: 10.1098/rstb.2019.0763 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 64. David CN, Schmidt N, Schade M, et al.
+- 64. David CN, Schmidt N, Schade M, et al. 
 Hydra and the evolution of apoptosis. Integr Comp Biol
 2005;45(4):631–638; doi: 10.1093/icb/45.4.631 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 65. Schenkelaars Q, Tomczyk S, Wenger Y, et al.
+- 65. Schenkelaars Q, Tomczyk S, Wenger Y, et al. 
 Model system for deciphering the mechanisms of aging and resistance to aging. In: Conn’s Handbook of Models for Human Aging. JL Ram and Conn PM, eds. Academic Press: Cambridge, MA; 2018; pp. 507–520. [ Google Scholar ]
 
 - 66. Adams DS, Levin M. Measuring resting membrane potential using the fluorescent voltage reporters DiBAC4(3) and CC2-DMPE. Cold Spring Harb Protoc
@@ -395,11 +395,11 @@ Model system for deciphering the mechanisms of aging and resistance to aging. In
 - 70. Brien P. La pérennité somatique. Biol Rev Camb Philos Soc
 1953;28(3):308–349; doi: 10.1111/j.1469-185x.1953.tb01381.x [ DOI ] [ Google Scholar ]
 
-- 71. Yoshida K, Fujisawa T, Hwang JS, et al.
+- 71. Yoshida K, Fujisawa T, Hwang JS, et al. 
 Degeneration after sexual differentiation in hydra and its relevance to the evolution of aging. Gene
 2006;385:64–70; doi: 10.1016/j.gene.2006.06.031 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 72. Pai VP, Lemire JM, Paré JF, et al.
+- 72. Pai VP, Lemire JM, Paré JF, et al. 
 Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation. J Neurosci
 2015;35(10):4366–4385; doi: 10.1523/JNEUROSCI.1877-14.2015 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -408,7 +408,7 @@ Endogenous gradients of resting potential instructively pattern embryonic neural
 
 - 74. Python Software Foundation. (n.d.). IDLE.
 
-- 75. Miller EW, Lin JY, Frady EP, et al.
+- 75. Miller EW, Lin JY, Frady EP, et al. 
 Optically monitoring voltage in neurons by photo-induced electron transfer through molecular wires. Proc Natl Acad Sci U S A
 2012;109(6):2114–2119; doi: 10.1073/pnas.1120694109 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -428,15 +428,15 @@ Optically monitoring voltage in neurons by photo-induced electron transfer throu
 - 81. Hirvonen LM, Suhling K. Fast timing techniques in FLIM applications. Front Phys
 2020;8; doi: 10.3389/fphy.2020.00161 [ DOI ] [ Google Scholar ]
 
-- 82. Tomczyk S, Buzgariu W, Perruchoud C, et al.
+- 82. Tomczyk S, Buzgariu W, Perruchoud C, et al. 
 Loss of neurogenesis in aging Hydra. Dev Neurobiol
 2019;79(5):479–496; doi: 10.1002/dneu.22676 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 83. Boggess SC, Lazzari-Dean JR, Raliski BK, et al.
+- 83. Boggess SC, Lazzari-Dean JR, Raliski BK, et al. 
 Fluorescence lifetime predicts performance of voltage sensitive fluorophores in cardiomyocytes and neurons. RSC Chem Biol
 2021;2(1):248–258; doi: 10.1039/d0cb00152j [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 84. Deal PE, Grenier V, Kulkarni RU, et al.
+- 84. Deal PE, Grenier V, Kulkarni RU, et al. 
 Making life visible: Fluorescent indicators to probe membrane potential. In: Make life visible. Springer: Singapore; 2020; pp. 89–104. [ Google Scholar ]
 
 - 85. Lazzari-Dean JR, Gest AM, Miller EW. Optical estimation of absolute membrane potential using fluorescence lifetime imaging. Elife
@@ -445,22 +445,22 @@ Making life visible: Fluorescent indicators to probe membrane potential. In: Mak
 - 86. Efimov IR, Nikolski VP, Salama G. Optical imaging of the heart. Circ Res
 2004;95(1):21–33; doi: 10.1161/01.RES.0000130529.18016.35 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 87. O’Shea C, Winter J, Kabir SN, et al.
+- 87. O’Shea C, Winter J, Kabir SN, et al. 
 High resolution optical mapping of cardiac electrophysiology in pre-clinical models. Sci Data
 2022;9(1):135; doi: 10.1038/s41597-022-01253-1 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 88. Prindle A, Liu J, Asally M, et al.
+- 88. Prindle A, Liu J, Asally M, et al. 
 Ion channels enable electrical communication in bacterial communities. Nature
 2015;527(7576):59–63; doi: 10.1038/nature15709 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 89. Fromm J, Lautner S. Electrical signals and their physiological significance in plants. Plant Cell Environ
 2007;30(3):249–257; doi: 10.1111/j.1365-3040.2006.01614.x [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 90. Zhao DJ, Chen Y, Wang ZY, et al.
+- 90. Zhao DJ, Chen Y, Wang ZY, et al. 
 High-resolution non-contact measurement of the electrical activity of plants in situ using optical recording. Sci Rep
 2015;5:13425; doi: 10.1038/srep13425 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 91. Grinvald A, Anglister L, Freeman JA, et al.
+- 91. Grinvald A, Anglister L, Freeman JA, et al. 
 Real-time optical imaging of naturally evoked electrical activity in intact frog brain. Nature
 1984;308(5962):848–850; doi: 10.1038/308848a0 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -479,19 +479,19 @@ Real-time optical imaging of naturally evoked electrical activity in intact frog
 - 96. Wachowiak M, Cohen LB, Zochowski MR. Distributed and concentration-invariant spatial representations of odorants by receptor neuron input to the turtle olfactory bulb. J Neurophysiol
 2002;87(2):1035–1045; doi: 10.1152/jn.00522.2001 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 97. Kamino K, Komuro H, Sakai T, et al.
+- 97. Kamino K, Komuro H, Sakai T, et al. 
 Functional pacemaking area in the early embryonic chick heart assessed by simultaneous multiple-site optical recording of spontaneous action potentials. J Gen Physiol
 1988;91(4):573–591; doi: 10.1085/jgp.91.4.573 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 98. Lee P, Quintanilla JG, Alfonso-Almazán JM, et al.
+- 98. Lee P, Quintanilla JG, Alfonso-Almazán JM, et al. 
 In vivo ratiometric optical mapping enables high-resolution cardiac electrophysiology in pig models. Cardiovasc Res
 2019;115(11):1659–1671; doi: 10.1093/cvr/cvz039 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 99. Rentschler S, Vaidya DM, Tamaddon H, et al.
+- 99. Rentschler S, Vaidya DM, Tamaddon H, et al. 
 Visualization and functional characterization of the developing murine cardiac conduction system. Development
 2001;128(10):1785–1792; doi: 10.1242/dev.128.10.1785 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 100. Tang Q, Tsytsarev V, Frank A, et al.
+- 100. Tang Q, Tsytsarev V, Frank A, et al. 
 In vivo mesoscopic voltage-sensitive dye imaging of brain activation. Sci Rep
 2016;6:25269; doi: 10.1038/srep25269 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -501,23 +501,23 @@ In vivo mesoscopic voltage-sensitive dye imaging of brain activation. Sci Rep
 - 102. Levin M, Pezzulo G, Finkelstein JM. Endogenous bioelectric signaling networks: Exploiting voltage gradients for control of growth and form. Annu Rev Biomed Eng
 2017;19:353–387; doi: 10.1146/annurev-bioeng-071114-040647 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 103. Adams DS, Robinson KR, Fukumoto T, et al.
+- 103. Adams DS, Robinson KR, Fukumoto T, et al. 
 Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates. Development
 2006;133(9):1657–1671; doi: 10.1242/dev.02341 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 104. Levin M, Thorlin T, Robinson KR, et al.
+- 104. Levin M, Thorlin T, Robinson KR, et al. 
 Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell
 2002;111(1):77–89; doi: 10.1016/s0092-8674(02)00939-x [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 105. Beane WS, Morokuma J, Adams DS, et al.
+- 105. Beane WS, Morokuma J, Adams DS, et al. 
 A chemical genetics approach reveals H, K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chem Biol
 2011;18(1):77–89; doi: 10.1016/j.chembiol.2010.11.012 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 106. Pezzulo G, LaPalme J, Durant F, et al.
+- 106. Pezzulo G, LaPalme J, Durant F, et al. 
 Bistability of somatic pattern memories: Stochastic outcomes in bioelectric circuits underlying regeneration. Philos Trans R Soc Lond B Biol Sci
 2021;376(1821):20190765; doi: 10.1098/rstb.2019.0765 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 107. Rodrigues M, Leclère P, Flammang P, et al.
+- 107. Rodrigues M, Leclère P, Flammang P, et al. 
 The cellular basis of bioadhesion of the freshwater polyp Hydra. BMC Zool
 2016;1(1):1–15; doi: 10.1186/s40850-016-0005-7 [ DOI ] [ Google Scholar ]
 
@@ -527,55 +527,55 @@ The cellular basis of bioadhesion of the freshwater polyp Hydra. BMC Zool
 - 109. Nin V, Hernández JA, Chifflet S. Hyperpolarization of the plasma membrane potential provokes reorganization of the actin cytoskeleton and increases the stability of adherens junctions in bovine corneal endothelial cells in culture. Cell Motil Cytoskeleton
 2009;66(12):1087–1099; doi: 10.1002/cm.20416 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 110. Smithers HE, Terry JR, Brown JT, et al.
+- 110. Smithers HE, Terry JR, Brown JT, et al. 
 Aging-associated changes to intrinsic neuronal excitability in the bed nucleus of the stria terminalis is cell type-dependent. Front Aging Neurosci
 2017;9:424; doi: 10.3389/fnagi.2017.00424 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 111. Thibault O, Hadley R, Landfield PW. Elevated postsynaptic [Ca2+]i and L-type calcium channel activity in aged hippocampal neurons: Relationship to impaired synaptic plasticity. J Neurosci
 2001;21(24):9744–9756; doi: 10.1523/JNEUROSCI.21-24-09744.2001 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 112. Chang YM, Rosene DL, Killiany RJ, et al.
+- 112. Chang YM, Rosene DL, Killiany RJ, et al. 
 Increased action potential firing rates of layer 2/3 pyramidal cells in the prefrontal cortex are significantly related to cognitive performance in aged monkeys. Cereb Cortex
 2005;15(4):409–418; doi: 10.1093/cercor/bhh144 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 113. Hardy CC, Al-Naggar IM, Kuo CL, et al.
+- 113. Hardy CC, Al-Naggar IM, Kuo CL, et al. 
 Aging changes in bladder hyperpolarization-activated cyclic nucleotide-gated channels are associated with increasing heterogeneity of adrenergic/mucosal influence on detrusor control in the mouse. J Gerontol A Biol Sci Med Sci
 2021;76(7):1153–1160; doi: 10.1093/gerona/glab070 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 114. Baker EC, Layden MJ, van Rossum DB, et al.
+- 114. Baker EC, Layden MJ, van Rossum DB, et al. 
 Functional characterization of cnidarian HCN channels points to an early evolution of Ih. PLoS One
 2015;10(11):e0142730; doi: 10.1371/journal.pone.0142730 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 115. Levin M, Martyniuk CJ. The bioelectric code: An ancient computational medium for dynamic control of growth and form. Biosystems
 2018;164:76–93; doi: 10.1016/j.biosystems.2017.08.009 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 116. Pai VP, Lemire JM, Chen Y, et al.
+- 116. Pai VP, Lemire JM, Chen Y, et al. 
 Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS. Int J Dev Biol
 2015;59(7–9):327–340; doi: 10.1387/ijdb.150197ml [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 117. Pai VP, Levin M. HCN2 channel-induced rescue of brain, eye, heart and gut teratogenesis caused by nicotine, ethanol and aberrant notch signalling. Wound Repair Regen
 2022;30(6):681–706; doi: 10.1111/wrr.13032 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 118. Pai VP, Cervera J, Mafé S, et al.
+- 118. Pai VP, Cervera J, Mafé S, et al. 
 HCN2 channel-induced rescue of brain teratogenesis via local and long-range bioelectric repair. Front Cell Neurosci
 2020;14:136; doi: 10.3389/fncel.2020.00136 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 119. Pai VP, Pietak A, Willocq V, et al.
+- 119. Pai VP, Pietak A, Willocq V, et al. 
 HCN2 rescues brain defects by enforcing endogenous voltage pre-patterns. Nat Commun
 2018;9(1):998; doi: 10.1038/s41467-018-03334-5 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 120. Juliano CE, Lin H, Steele RE. Generation of transgenic Hydra by embryo microinjection. J Vis Exp
 2014(91):51888; doi: 10.3791/51888 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 121. Anton-Erxleben F, Thomas A, Wittlieb J, et al.
+- 121. Anton-Erxleben F, Thomas A, Wittlieb J, et al. 
 Plasticity of epithelial cell shape in response to upstream signals: A whole-organism study using transgenic Hydra. Zoology (Jena)
 2009;112(3):185–194; doi: 10.1016/j.zool.2008.09.002 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 122. Khalturin K, Anton-Erxleben F, Milde S, et al.
+- 122. Khalturin K, Anton-Erxleben F, Milde S, et al. 
 Transgenic stem cells in Hydra reveal an early evolutionary origin for key elements controlling self-renewal and differentiation. Dev Biol
 2007;309(1):32–44; doi: 10.1016/j.ydbio.2007.06.013 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 123. Wittlieb J, Khalturin K, Lohmann JU, et al.
+- 123. Wittlieb J, Khalturin K, Lohmann JU, et al. 
 Transgenic Hydra allow in vivo tracking of individual stem cells during morphogenesis. Proc Natl Acad Sci U S A
 2006;103(16):6208–6211; doi: 10.1073/pnas.0510163103 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -590,7 +590,3 @@ Transgenic Hydra allow in vivo tracking of individual stem cells during morphog
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 ### Supplementary Materials
-
-## Bibliography
-
-- {{cite key="10.31219/osf.io/twqay" doi="10.31219/osf.io/twqay" text="10.31219/osf.io/twqay"}}

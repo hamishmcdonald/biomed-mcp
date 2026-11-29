@@ -437,13 +437,3 @@ The authors would like to thank the reviewers for their insightful comments that
 - 51. Shi Y., Karl W. C., “A real-time algorithm for the approximation of level-set-based curve evolution,” IEEE Trans. Image Process. 17, 645–656 2008. 10.1109/TIP.2008.920737 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 Articles from Biomedical Optics Express are provided here courtesy of Optica Publishing Group
-
-## Bibliography
-
-- {{cite key="Springer_Verlag_2002" text="Springer-Verlag, 2002"}}
-- {{cite key="Press_1999" text="Press, 1999"}}
-- {{cite key="Publications_2012" text="Publications, 2012"}}
-- {{cite key="Wiley_2001" text="Wiley, 2001"}}
-- {{cite key="Hall_2007" text="Hall, 2007"}}
-- {{cite key="Publishing_2009" text="Publishing, 2009"}}
-- {{cite key="Springer_2002" text="Springer, 2002"}}

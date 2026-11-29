@@ -206,89 +206,81 @@ KC designed and carried out the experiments, and wrote the manuscript. BK, CD, a
 
 ## Bibliography
 
-- {{cite key="B1" text="Neville, 1976"}}
-- {{cite key="B2" doi="10.1016/j.semcdb.2008.11.010" pmid="19084609" text="Vandenberg et al., 2009"}}
-- {{cite key="B4" doi="10.1016/j.gde.2007.05.008" pmid="17643981" text="Speder et al., 2007"}}
-- {{cite key="B5" doi="10.1016/j.ejmg.2005.12.003" pmid="16461029" text="Peeters et al., 2006"}}
-- {{cite key="B6" doi="10.1016/j.ydbio.2005.07.038" pmid="16289136" text="Ramsdell, 2005"}}
-- {{cite key="B7" doi="10.1242/dev.109.1.1" pmid="2209459" text="Brown et al., 1990"}}
-- {{cite key="B8" doi="10.1016/S0070-2153(08)00806-5" pmid="19147005" text="Basu et al., 2008"}}
-- {{cite key="B9" doi="10.1038/16796" pmid="9950421" text="Vogan et al., 1999"}}
-- {{cite key="B10" doi="10.1242/dev.015974" pmid="19141667" text="S et al., 2009"}}
-- {{cite key="B12" doi="10.1016/S0306-9877(97)90092-X" pmid="9421811" text="Levin et al., 1997"}}
-- {{cite key="B13" doi="10.1159/000091915" pmid="16679764" text="Levin et al., 2006"}}
-- {{cite key="B14" doi="10.1242/dev.02341" pmid="16554361" text="Adams et al., 2006"}}
-- {{cite key="B16" doi="10.1159/000088451" pmid="16280633" text="Fukumoto et al., 2005"}}
-- {{cite key="B17" doi="10.1016/j.mod.2007.10.011" pmid="18160269" text="Aw et al., 2008"}}
-- {{cite key="B18" doi="10.1016/S0092-8674(02)00939-X" pmid="12372302" text="Levin et al., 2002"}}
-- {{cite key="B19" doi="10.1002/dvdy.22016" pmid="19618466" text="Zhang et al., 2009"}}
-- {{cite key="B20" doi="10.1002/dvdy.20870" pmid="16786594" text="Esser et al., 2006"}}
-- {{cite key="B21" doi="10.1016/S0028-3908(99)00010-6" pmid="10462127" text="Barnes et al., 1999"}}
-- {{cite key="B22" doi="10.1038/47412" pmid="10638745" text="Strahl et al., 2000"}}
-- {{cite key="B23" pmid="2123192" text="Marvin et al., 1990"}}
-- {{cite key="B24" doi="10.1042/BJ20021321" pmid="12429021" text="de Ruijter et al., 2003"}}
-- {{cite key="B25" doi="10.1016/S1471-4892(03)00084-5" pmid="12901942" text="Marks et al., 2003"}}
-- {{cite key="B26" doi="10.1146/annurev.pharmtox.45.120403.095825" pmid="15822187" text="Drummond et al., 2005"}}
-- {{cite key="B27" doi="10.1038/nrg1690" pmid="16205715" text="Di Prospero et al., 2005"}}
-- {{cite key="B28" doi="10.1016/S0960-9822(06)00183-7" pmid="9197243" text="Sommer et al., 1997"}}
-- {{cite key="B29" doi="10.1016/S0378-1119(97)00325-9" pmid="9370292" text="Ladomery et al., 1997"}}
-- {{cite key="B30" doi="10.1242/jcs.112.14.2441" pmid="10381399" text="Ryan et al., 1999"}}
-- {{cite key="B31" doi="10.1101/gad.1563807" pmid="17639084" text="Montgomery et al., 2007"}}
-- {{cite key="B32" doi="10.1093/emboj/21.11.2672" pmid="12032080" text="Lagger et al., 2002"}}
-- {{cite key="B33" doi="10.1242/dev.01881" pmid="15944187" text="Yamaguchi et al., 2005"}}
-- {{cite key="B34" doi="10.1242/dev.01166" pmid="15169759" text="Cunliffe, 2004"}}
-- {{cite key="B35" doi="10.1128/MCB.01220-06" pmid="16940178" text="Zupkovitz et al., 2006"}}
-- {{cite key="B36" doi="10.1242/jcs.01008" pmid="15075245" text="Smillie et al., 2004"}}
-- {{cite key="B37" text="Sive et al., 2000"}}
-- {{cite key="B38" doi="10.1006/dbio.1998.9024" pmid="9806775" text="Levin et al., 1998"}}
-- {{cite key="B39" doi="10.1006/dbio.1996.0148" pmid="8660880" text="Danos et al., 1996"}}
-- {{cite key="B40" doi="10.1242/dev.009548" pmid="18057103" text="Ogino et al., 2008"}}
-- {{cite key="B41" doi="10.1002/dvdy.21931" pmid="19334278" text="Blythe et al., 2009"}}
-- {{cite key="B42" doi="10.1016/S0022-2836(05)80360-2" pmid="2231712" text="Altschul et al., 1990"}}
-- {{cite key="B43" doi="10.1074/jbc.M800188200" pmid="18445596" text="Mans et al., 2008"}}
-- {{cite key="B44" doi="10.1002/(sici)1097-0134(1997)1+<50::aid-prot8>3.3.co;2-w" pmid="9485495" text="Sanchez et al., 1997"}}
-- {{cite key="B45" doi="10.1074/jbc.271.25.14672" pmid="8663249" text="Almaula et al., 1996"}}
-- {{cite key="B46" doi="10.1006/jmbi.1996.0897" pmid="9126849" text="Jones et al., 1997"}}
-- {{cite key="B47" doi="10.1023/A:1007996124545" pmid="9385547" text="Eldridge et al., 1997"}}
-- {{cite key="B48" doi="10.1016/j.cub.2006.10.067" pmid="17208188" text="Schweickert et al., 2007"}}
-- {{cite key="B49" doi="10.1016/j.ydbio.2009.05.547" pmid="19450574" text="Vick et al., 2009"}}
-- {{cite key="B15" doi="10.1016/j.cub.2005.03.044" pmid="15886096" text="Fukumoto et al., 2005"}}
-- {{cite key="B50" doi="10.1074/jbc.M807273200" pmid="18957438" text="Shechter et al., 2009"}}
-- {{cite key="B51" doi="10.1006/dbio.1994.1283" pmid="7958429" text="Almouzni et al., 1994"}}
-- {{cite key="B52" doi="10.1242/dev.127.6.1221" pmid="10683175" text="Hyde et al., 2000"}}
-- {{cite key="B53" doi="10.1242/dev.127.11.2503" pmid="10804190" text="Osada et al., 2000"}}
-- {{cite key="B54" doi="10.1074/jbc.M606773200" pmid="17166833" text="Nightingale et al., 2007"}}
-- {{cite key="B55" doi="10.1038/emboj.2009.108" pmid="19407817" text="Pinskaya et al., 2009"}}
-- {{cite key="B56" doi="10.1038/nature04835" pmid="16728974" text="Shi et al., 2006"}}
-- {{cite key="B57" doi="10.1101/gad.292104" pmid="15155579" text="Chambeyron et al., 2004"}}
-- {{cite key="B58" doi="10.1016/0092-8674(93)90661-9" pmid="8425218" text="Ayer et al., 1993"}}
-- {{cite key="B59" doi="10.1016/S0092-8674(00)80215-9" pmid="9150134" text="Laherty et al., 1997"}}
-- {{cite key="B60" doi="10.1101/gad928101" pmid="11511533" text="Eisenman, 2001"}}
-- {{cite key="B61" doi="10.1073/pnas.94.24.13017" pmid="9371792" text="Kessler, 1997"}}
-- {{cite key="B62" doi="10.1016/S0958-1669(99)00054-3" pmid="10679342" text="Rich et al., 2000"}}
-- {{cite key="B63" doi="10.1016/S0028-3908(97)00044-0" pmid="9225289" text="Boess et al., 1997"}}
-- {{cite key="B65" doi="10.1074/jbc.M301801200" pmid="12660235" text="Schreiter et al., 2003"}}
-- {{cite key="B66" doi="10.1093/embo-reports/kvf053" pmid="11882541" text="Eberharter et al., 2002"}}
-- {{cite key="B67" doi="10.1016/j.cell.2007.02.005" pmid="17320507" text="Kouzarides, 2007"}}
-- {{cite key="B68" doi="10.1016/S0959-437X(00)00174-X" pmid="11250139" text="Khochbin et al., 2001"}}
-- {{cite key="B69" doi="10.1038/nature04020" pmid="16079795" text="Metzger et al., 2005"}}
-- {{cite key="B70" doi="10.1016/j.cell.2005.01.001" pmid="15680324" text="Bernstein et al., 2005"}}
-- {{cite key="B71" doi="10.1038/sj.emboj.7601152" pmid="16724113" text="Knoepfler et al., 2006"}}
-- {{cite key="B72" pmid="8617250" text="Hurlin et al., 1996"}}
-- {{cite key="B73" doi="10.1523/JNEUROSCI.1758-09.2009" pmid="19759294" text="Covington et al., 2009"}}
-- {{cite key="B11" doi="10.1002/bies.20545" pmid="17295291" text="Levin et al., 2007"}}
-- {{cite key="B74" doi="10.1016/j.cell.2007.05.005" pmid="17512395" text="Oviedo et al., 2007"}}
-- {{cite key="B75" doi="10.1016/j.gde.2007.05.008" pmid="17643981" text="Speder et al., 2007"}}
-- {{cite key="B76" doi="10.1126/stke.2001.64.re1" pmid="11752633" text="Whitman et al., 2001"}}
-- {{cite key="B77" doi="10.1016/S1097-2765(00)80401-3" pmid="10678167" text="Saijoh et al., 2000"}}
-- {{cite key="B78" doi="10.1002/(SICI)1520-6408(1998)23:3<194::AID-DVG5>3.0.CO;2-0" pmid="9842714" text="Lohr et al., 1998"}}
-- {{cite key="B1" text="Neville et al., 1976"}}
-- {{cite key="B3" doi="10.1016/j.mod.2004.08.006" pmid="15582774" text="Levin et al., 2005"}}
-- {{cite key="B6" doi="10.1016/j.ydbio.2005.07.038" pmid="16289136" text="Ramsdell et al., 2005"}}
-- {{cite key="B24" doi="10.1042/BJ20021321" pmid="12429021" text="de et al., 2003"}}
-- {{cite key="B27" doi="10.1038/nrg1690" pmid="16205715" text="Di et al., 2005"}}
-- {{cite key="B34" doi="10.1242/dev.01166" pmid="15169759" text="Cunliffe et al., 2004"}}
-- {{cite key="B60" doi="10.1101/gad928101" pmid="11511533" text="Eisenman et al., 2001"}}
-- {{cite key="B61" doi="10.1073/pnas.94.24.13017" pmid="9371792" text="Kessler et al., 1997"}}
-- {{cite key="B64" doi="10.1016/0922-4106(92)90129-J" pmid="1358663" text="Mansour et al., 1992"}}
-- {{cite key="B67" doi="10.1016/j.cell.2007.02.005" pmid="17320507" text="Kouzarides et al., 2007"}}
+- {{cite key="B1" text="Neville et al., 1976"}} Neville (1976).  Animal Asymmetry
+- {{cite key="B2" doi="10.1016/j.semcdb.2008.11.010" pmid="19084609" text="Vandenberg et al., 2009"}} Vandenberg, Levin (2009). Perspectives and open problems in the early phases of left-right patterning Semin Cell Dev Biol
+- {{cite key="B3" doi="10.1016/j.mod.2004.08.006" pmid="15582774" text="Levin et al., 2005"}} Levin (2005). Left-right asymmetry in embryonic development: a comprehensive review Mech Dev
+- {{cite key="B4" doi="10.1016/j.gde.2007.05.008" pmid="17643981" text="Speder et al., 2007"}} Speder, Petzoldt, Suzanne et al. (2007). Strategies to establish left/right asymmetry in vertebrates and invertebrates Curr Opin Genet Dev
+- {{cite key="B5" doi="10.1016/j.ejmg.2005.12.003" pmid="16461029" text="Peeters et al., 2006"}} Peeters, Devriendt (2006). Human laterality disorders Eur J Med Genet
+- {{cite key="B6" doi="10.1016/j.ydbio.2005.07.038" pmid="16289136" text="Ramsdell et al., 2005"}} Ramsdell (2005). Left-right asymmetry and congenital cardiac defects: getting to the heart of the matter in vertebrate left-right axis determination Dev Biol
+- {{cite key="B7" doi="10.1242/dev.109.1.1" pmid="2209459" text="Brown et al., 1990"}} Brown, Wolpert (1990). The development of handedness in left/right asymmetry Development
+- {{cite key="B8" doi="10.1016/S0070-2153(08)00806-5" pmid="19147005" text="Basu et al., 2008"}} Basu, Brueckner (2008). Cilia: multifunctional organelles at the center of vertebrate left-right asymmetry Curr Top Dev Biol
+- {{cite key="B9" doi="10.1038/16796" pmid="9950421" text="Vogan et al., 1999"}} Vogan, Tabin (1999). A new spin on handed asymmetry Nature
+- {{cite key="B10" doi="10.1242/dev.015974" pmid="19141667" text="S et al., 2009"}} S, Levin (2009). Is left-right asymmetry a form of planar cell polarity? Development
+- {{cite key="B11" doi="10.1002/bies.20545" pmid="17295291" text="Levin et al., 2007"}} Levin, Palmer (2007). Left-right patterning from the inside out: widespread evidence for intracellular control Bioessays
+- {{cite key="B12" doi="10.1016/S0306-9877(97)90092-X" pmid="9421811" text="Levin et al., 1997"}} Levin, Nascone (1997). Two molecular models of initial left-right asymmetry generation Med Hypotheses
+- {{cite key="B13" doi="10.1159/000091915" pmid="16679764" text="Levin et al., 2006"}} Levin, Buznikov, Lauder (2006). Of minds and embryos: left-right asymmetry and the serotonergic controls of pre-neural morphogenesis Dev Neurosci
+- {{cite key="B14" doi="10.1242/dev.02341" pmid="16554361" text="Adams et al., 2006"}} Adams, Robinson, Fukumoto et al. (2006). Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates Development
+- {{cite key="B15" doi="10.1016/j.cub.2005.03.044" pmid="15886096" text="Fukumoto et al., 2005"}} Fukumoto, Kema, Levin (2005). Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos Curr Biol
+- {{cite key="B16" doi="10.1159/000088451" pmid="16280633" text="Fukumoto et al., 2005"}} Fukumoto, Blakely, Levin (2005). Serotonin transporter function is an early step in left-right patterning in chick and frog embryos Dev Neurosci
+- {{cite key="B17" doi="10.1016/j.mod.2007.10.011" pmid="18160269" text="Aw et al., 2008"}} Aw, Adams, Qiu et al. (2008). H,K-ATPase protein localization and Kir4.1 function reveal concordance of three axes during early determination of left-right asymmetry Mech Dev
+- {{cite key="B18" doi="10.1016/S0092-8674(02)00939-X" pmid="12372302" text="Levin et al., 2002"}} Levin, Thorlin, Robinson et al. (2002). Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning Cell
+- {{cite key="B19" doi="10.1002/dvdy.22016" pmid="19618466" text="Zhang et al., 2009"}} Zhang, Levin (2009). Particle tracking model of electrophoretic morphogen movement reveals stochastic dynamics of embryonic gradient Dev Dyn
+- {{cite key="B20" doi="10.1002/dvdy.20870" pmid="16786594" text="Esser et al., 2006"}} Esser, Smith, Weaver et al. (2006). Mathematical model of morphogen electrophoresis through gap junctions Dev Dyn
+- {{cite key="B21" doi="10.1016/S0028-3908(99)00010-6" pmid="10462127" text="Barnes et al., 1999"}} Barnes, Sharp (1999). A review of central 5-HT receptors and their function Neuropharmacology
+- {{cite key="B22" doi="10.1038/47412" pmid="10638745" text="Strahl et al., 2000"}} Strahl, Allis (2000). The language of covalent histone modifications Nature
+- {{cite key="B23" pmid="2123192" text="Marvin et al., 1990"}} Marvin, Yau, Bradbury (1990). Isolation and characterization of acetylated histones H3 and H4 and their assembly into nucleosomes J Biol Chem
+- {{cite key="B24" doi="10.1042/BJ20021321" pmid="12429021" text="de et al., 2003"}} de Ruijter, van Gennip, Caron et al. (2003). Histone deacetylases (HDACs): characterization of the classical HDAC family Biochem J
+- {{cite key="B25" doi="10.1016/S1471-4892(03)00084-5" pmid="12901942" text="Marks et al., 2003"}} Marks, Miller, Richon (2003). Histone deacetylases Curr Opin Pharmacol
+- {{cite key="B26" doi="10.1146/annurev.pharmtox.45.120403.095825" pmid="15822187" text="Drummond et al., 2005"}} Drummond, Noble, Kirpotin et al. (2005). Clinical development of histone deacetylase inhibitors as anticancer agents Annu Rev Pharmacol Toxicol
+- {{cite key="B27" doi="10.1038/nrg1690" pmid="16205715" text="Di et al., 2005"}} Di Prospero, Fischbeck (2005). Therapeutics development for triplet repeat expansion diseases Nat Rev Genet
+- {{cite key="B28" doi="10.1016/S0960-9822(06)00183-7" pmid="9197243" text="Sommer et al., 1997"}} Sommer, Hilfenhaus, Menkel et al. (1997). Cell growth inhibition by the Mad/Max complex through recruitment of histone deacetylase activity Curr Biol
+- {{cite key="B29" doi="10.1016/S0378-1119(97)00325-9" pmid="9370292" text="Ladomery et al., 1997"}} Ladomery, Lyons, Sommerville (1997). Xenopus HDm, a maternally expressed histone deacetylase, belongs to an ancient family of acetyl-metabolizing enzymes Gene
+- {{cite key="B30" doi="10.1242/jcs.112.14.2441" pmid="10381399" text="Ryan et al., 1999"}} Ryan, Llinas, White et al. (1999). Maternal histone deacetylase is accumulated in the nuclei of Xenopus oocytes as protein complexes with potential enzyme activity J Cell Sci
+- {{cite key="B31" doi="10.1101/gad.1563807" pmid="17639084" text="Montgomery et al., 2007"}} Montgomery, Davis, Potthoff et al. (2007). Histone deacetylases 1 and 2 redundantly regulate cardiac morphogenesis, growth, and contractility Genes Dev
+- {{cite key="B32" doi="10.1093/emboj/21.11.2672" pmid="12032080" text="Lagger et al., 2002"}} Lagger, O'Carroll, Rembold et al. (2002). Essential function of histone deacetylase 1 in proliferation control and CDK inhibitor repression EMBO J
+- {{cite key="B33" doi="10.1242/dev.01881" pmid="15944187" text="Yamaguchi et al., 2005"}} Yamaguchi, Tonou-Fujimori, Komori et al. (2005). Histone deacetylase 1 regulates retinal neurogenesis in zebrafish by suppressing Wnt and Notch signaling pathways Development
+- {{cite key="B34" doi="10.1242/dev.01166" pmid="15169759" text="Cunliffe et al., 2004"}} Cunliffe (2004). Histone deacetylase 1 is required to repress Notch target gene expression during zebrafish neurogenesis and to maintain the production of motoneurones in response to hedgehog signalling Development
+- {{cite key="B35" doi="10.1128/MCB.01220-06" pmid="16940178" text="Zupkovitz et al., 2006"}} Zupkovitz, Tischler, Posch et al. (2006). Negative and positive regulation of gene expression by mouse histone deacetylase 1 Mol Cell Biol
+- {{cite key="B36" doi="10.1242/jcs.01008" pmid="15075245" text="Smillie et al., 2004"}} Smillie, Llinas, Ryan et al. (2004). Nuclear import and activity of histone deacetylase in Xenopus oocytes is regulated by phosphorylation J Cell Sci
+- {{cite key="B37" text="Sive et al., 2000"}} Sive, Grainger, Harland (2000).  Early Development of Xenopus Laevis
+- {{cite key="B38" doi="10.1006/dbio.1998.9024" pmid="9806775" text="Levin et al., 1998"}} Levin, Mercola (1998). Gap junctions are involved in the early generation of left right asymmetry Dev Biol
+- {{cite key="B39" doi="10.1006/dbio.1996.0148" pmid="8660880" text="Danos et al., 1996"}} Danos, Yost (1996). Role of notochord in specification of cardiac left-right orientation in zebrafish and Xenopus Developmental Biology
+- {{cite key="B40" doi="10.1242/dev.009548" pmid="18057103" text="Ogino et al., 2008"}} Ogino, Fisher, Grainger (2008). Convergence of a head-field selector Otx2 and Notch signaling: a mechanism for lens specification Development
+- {{cite key="B41" doi="10.1002/dvdy.21931" pmid="19334278" text="Blythe et al., 2009"}} Blythe, Reid, Kessler et al. (2009). Chromatin immunoprecipitation in early Xenopus laevis embryos Dev Dyn
+- {{cite key="B42" doi="10.1016/S0022-2836(05)80360-2" pmid="2231712" text="Altschul et al., 1990"}} Altschul, Gish, Miller et al. (1990). Basic local alignment search tool J Mol Biol
+- {{cite key="B43" doi="10.1074/jbc.M800188200" pmid="18445596" text="Mans et al., 2008"}} Mans, Ribeiro, Andersen (2008). Structure, function, and evolution of biogenic amine-binding proteins in soft ticks J Biol Chem
+- {{cite key="B44" doi="10.1002/(sici)1097-0134(1997)1+<50::aid-prot8>3.3.co;2-w" pmid="9485495" text="Sanchez et al., 1997"}} Sanchez, Sali (1997). Evaluation of comparative protein structure modeling by MODELLER-3 Proteins
+- {{cite key="B45" doi="10.1074/jbc.271.25.14672" pmid="8663249" text="Almaula et al., 1996"}} Almaula, Ebersole, Zhang et al. (1996). Mapping the binding site pocket of the serotonin 5-Hydroxytryptamine2A receptor. Ser3.36(159) provides a second interaction site for the protonated amine of serotonin but not of lysergic acid diethylamide or bufotenin J Biol Chem
+- {{cite key="B46" doi="10.1006/jmbi.1996.0897" pmid="9126849" text="Jones et al., 1997"}} Jones, Willett, Glen et al. (1997). Development and validation of a genetic algorithm for flexible docking J Mol Biol
+- {{cite key="B47" doi="10.1023/A:1007996124545" pmid="9385547" text="Eldridge et al., 1997"}} Eldridge, Murray, Auton et al. (1997). Empirical scoring functions: I. The development of a fast empirical scoring function to estimate the binding affinity of ligands in receptor complexes J Comput Aided Mol Des
+- {{cite key="B48" doi="10.1016/j.cub.2006.10.067" pmid="17208188" text="Schweickert et al., 2007"}} Schweickert, Weber, Beyer et al. (2007). Cilia-driven leftward flow determines laterality in Xenopus Curr Biol
+- {{cite key="B49" doi="10.1016/j.ydbio.2009.05.547" pmid="19450574" text="Vick et al., 2009"}} Vick, Schweickert, Weber et al. (2009). Flow on the right side of the gastrocoel roof plate is dispensable for symmetry breakage in the frog Xenopus laevis Dev Biol
+- {{cite key="B50" doi="10.1074/jbc.M807273200" pmid="18957438" text="Shechter et al., 2009"}} Shechter, Nicklay, Chitta et al. (2009). Analysis of histones in Xenopus laevis. I. A distinct index of enriched variants and modifications exists in each cell type and is remodeled during developmental transitions J Biol Chem
+- {{cite key="B51" doi="10.1006/dbio.1994.1283" pmid="7958429" text="Almouzni et al., 1994"}} Almouzni, Khochbin, Dimitrov et al. (1994). Histone acetylation influences both gene expression and development of Xenopus laevis Dev Biol
+- {{cite key="B52" doi="10.1242/dev.127.6.1221" pmid="10683175" text="Hyde et al., 2000"}} Hyde, Old (2000). Regulation of the early expression of the Xenopus nodal-related 1 gene, Xnr1 Development
+- {{cite key="B53" doi="10.1242/dev.127.11.2503" pmid="10804190" text="Osada et al., 2000"}} Osada, Saijoh, Frisch et al. (2000). Activin/nodal responsiveness and asymmetric expression of a Xenopus nodal-related gene converge on a FAST-regulated module in intron 1 Development
+- {{cite key="B54" doi="10.1074/jbc.M606773200" pmid="17166833" text="Nightingale et al., 2007"}} Nightingale, Gendreizig, White et al. (2007). Cross-talk between histone modifications in response to histone deacetylase inhibitors: MLL4 links histone H3 acetylation and histone H3K4 methylation J Biol Chem
+- {{cite key="B55" doi="10.1038/emboj.2009.108" pmid="19407817" text="Pinskaya et al., 2009"}} Pinskaya, Gourvennec, Morillon (2009). H3 lysine 4 di- and tri-methylation deposited by cryptic transcription attenuates promoter activation EMBO J
+- {{cite key="B56" doi="10.1038/nature04835" pmid="16728974" text="Shi et al., 2006"}} Shi, Hong, Walter et al. (2006). ING2 PHD domain links histone H3 lysine 4 methylation to active gene repression Nature
+- {{cite key="B57" doi="10.1101/gad.292104" pmid="15155579" text="Chambeyron et al., 2004"}} Chambeyron, Bickmore (2004). Chromatin decondensation and nuclear reorganization of the HoxB locus upon induction of transcription Genes Dev
+- {{cite key="B58" doi="10.1016/0092-8674(93)90661-9" pmid="8425218" text="Ayer et al., 1993"}} Ayer, Kretzner, Eisenman (1993). Mad: a heterodimeric partner for Max that antagonizes Myc transcriptional activity Cell
+- {{cite key="B59" doi="10.1016/S0092-8674(00)80215-9" pmid="9150134" text="Laherty et al., 1997"}} Laherty, Yang, Sun et al. (1997). Histone deacetylases associated with the mSin3 corepressor mediate mad transcriptional repression Cell
+- {{cite key="B60" doi="10.1101/gad928101" pmid="11511533" text="Eisenman et al., 2001"}} Eisenman (2001). Deconstructing myc Genes Dev
+- {{cite key="B61" doi="10.1073/pnas.94.24.13017" pmid="9371792" text="Kessler et al., 1997"}} Kessler (1997). Siamois is required for formation of Spemann's organizer Proc Natl Acad Sci USA
+- {{cite key="B62" doi="10.1016/S0958-1669(99)00054-3" pmid="10679342" text="Rich et al., 2000"}} Rich, Myszka (2000). Advances in surface plasmon resonance biosensor analysis Curr Opin Biotechnol
+- {{cite key="B63" doi="10.1016/S0028-3908(97)00044-0" pmid="9225289" text="Boess et al., 1997"}} Boess, Steward, Steele et al. (1997). Analysis of the ligand binding site of the 5-HT3 receptor using site directed mutagenesis: importance of glutamate 106 Neuropharmacology
+- {{cite key="B64" doi="10.1016/0922-4106(92)90129-J" pmid="1358663" text="Mansour et al., 1992"}} Mansour, Meng, Meador-Woodruff et al. (1992). Site-directed mutagenesis of the human dopamine D2 receptor Eur J Pharmacol
+- {{cite key="B65" doi="10.1074/jbc.M301801200" pmid="12660235" text="Schreiter et al., 2003"}} Schreiter, Hovius, Costioli et al. (2003). Characterization of the ligand-binding site of the serotonin 5-HT3 receptor: the role of glutamate residues 97, 224, AND 235 J Biol Chem
+- {{cite key="B66" doi="10.1093/embo-reports/kvf053" pmid="11882541" text="Eberharter et al., 2002"}} Eberharter, Becker (2002). Histone acetylation: a switch between repressive and permissive chromatin. Second in review series on chromatin dynamics EMBO Rep
+- {{cite key="B67" doi="10.1016/j.cell.2007.02.005" pmid="17320507" text="Kouzarides et al., 2007"}} Kouzarides (2007). Chromatin modifications and their function Cell
+- {{cite key="B68" doi="10.1016/S0959-437X(00)00174-X" pmid="11250139" text="Khochbin et al., 2001"}} Khochbin, Verdel, Lemercier et al. (2001). Functional significance of histone deacetylase diversity Curr Opin Genet Dev
+- {{cite key="B69" doi="10.1038/nature04020" pmid="16079795" text="Metzger et al., 2005"}} Metzger, Wissmann, Yin et al. (2005). LSD1 demethylates repressive histone marks to promote androgen-receptor-dependent transcription Nature
+- {{cite key="B70" doi="10.1016/j.cell.2005.01.001" pmid="15680324" text="Bernstein et al., 2005"}} Bernstein, Kamal, Lindblad-Toh et al. (2005). Genomic maps and comparative analysis of histone modifications in human and mouse Cell
+- {{cite key="B71" doi="10.1038/sj.emboj.7601152" pmid="16724113" text="Knoepfler et al., 2006"}} Knoepfler, Zhang, Cheng et al. (2006). Myc influences global chromatin structure EMBO J
+- {{cite key="B72" pmid="8617250" text="Hurlin et al., 1996"}} Hurlin, Queva, Koskinen et al. (1996). Mad3 and Mad4: novel Max-interacting transcriptional repressors that suppress c-myc dependent transformation and are expressed during neural and epidermal differentiation EMBO J
+- {{cite key="B73" doi="10.1523/JNEUROSCI.1758-09.2009" pmid="19759294" text="Covington et al., 2009"}} Covington, Maze, LaPlant et al. (2009). Antidepressant actions of histone deacetylase inhibitors J Neurosci
+- {{cite key="B74" doi="10.1016/j.cell.2007.05.005" pmid="17512395" text="Oviedo et al., 2007"}} Oviedo, Levin (2007). Gap junctions provide new links in left-right patterning Cell
+- {{cite key="B75" doi="10.1016/j.gde.2007.05.008" pmid="17643981" text="Speder et al., 2007"}} Speder, Petzoldt, Suzanne et al. (2007). Strategies to establish left/right asymmetry in vertebrates and invertebrates Curr Opin Genet Dev
+- {{cite key="B76" doi="10.1126/stke.2001.64.re1" pmid="11752633" text="Whitman et al., 2001"}} Whitman, Mercola (2001). TGF-beta superfamily signaling and left-right asymmetry Science's STKE [Electronic Resource]: Signal Transduction Knowledge Environment
+- {{cite key="B77" doi="10.1016/S1097-2765(00)80401-3" pmid="10678167" text="Saijoh et al., 2000"}} Saijoh, Adachi, Sakuma et al. (2000). Left-right asymmetric expression of lefty2 and nodal is induced by a signaling pathway that includes the transcription factor FAST2 Mol Cell
+- {{cite key="B78" doi="10.1002/(SICI)1520-6408(1998)23:3<194::AID-DVG5>3.0.CO;2-0" pmid="9842714" text="Lohr et al., 1998"}} Lohr, Danos, Groth et al. (1998). Maintenance of asymmetric nodal expression in Xenopus laevis Dev Gen

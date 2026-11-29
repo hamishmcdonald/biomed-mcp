@@ -100,203 +100,203 @@ The guest editors and many of the contributors to this theme issue are indebted 
 
 ## References
 
-- 1. Baluška F, Levin M. 2016.
+- 1. Baluška F, Levin M. 2016. 
 On having no head: cognition throughout biological systems. Front. Psychol.
 7, 902. 10.3389/fpsyg.2016.00902 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 2. Lyon P. 2015.
+- 2. Lyon P. 2015. 
 The cognitive cell: bacterial behaviour reconsidered. Front. Microbiol.
 6, 264. 10.3389/fmicb.2015.00264 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 3. Manicka s, Levin M. 2019.
+- 3. Manicka s, Levin M. 2019. 
 The Cognitive Lens: a primer on conceptual tools for analysing information processing in developmental and regenerative morphogenesis. Phil. Trans. of R. Soc. B
 374, 20180369. 10.1098/rstb.2018.0369 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 4. Levin M. 2019.
+- 4. Levin M. 2019. 
 The computational boundary of a ‘Self’: developmental bioelectricity drives multicellularity and scale-free cognition. Front. Psychol.
 10, 2688. 10.3389/fpsyg.2019.02688 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 5. Zakirov B, Charalambous G, Thuret R, Aspalter IM, Van-Vuuren K, Mead T, Harrington K, Regan ER, Herbert SP, Bentley K. 2021.
+- 5. Zakirov B, Charalambous G, Thuret R, Aspalter IM, Van-Vuuren K, Mead T, Harrington K, Regan ER, Herbert SP, Bentley K. 2021. 
 Active perception during angiogenesis: filopodia speed up Notch selection of tip cells in silico and in vivo . Phil. Trans. R. Soc. B
 376, 20190753. 10.1098/rstb.2019.0753 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 6. Churchland PS, Sejnowski TJ. 2017.
+- 6. Churchland PS, Sejnowski TJ. 2017. 
 The computational brain, 25th Anniversary edition. Cambridge, MA: The MIT Press. [ Google Scholar ]
 
-- 7. Bronfman ZZ, Ginsburg S, Jablonka E. 2016.
+- 7. Bronfman ZZ, Ginsburg S, Jablonka E. 2016. 
 The transition to minimal consciousness through the evolution of associative learning. Front. Psychol.
 7, 1954. 10.3389/fpsyg.2016.01954 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 8. Beer RD. 2014.
+- 8. Beer RD. 2014. 
 The cognitive domain of a glider in the game of life. Artif. Life
 20, 183-206. ( 10.1162/ARTL_a_00125) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 9. Churchland PM. 2005.
+- 9. Churchland PM. 2005. 
 Functionalism at forty: a critical retrospective. J. Phil. CII
 102, 33-50. 10.5840/jphil2005102136 [ DOI ] [ Google Scholar ]
 
-- 10. Fodor J. 2000.
+- 10. Fodor J. 2000. 
 The mind doesn't work that Way, The scope and limits of computational psychology. Cambridge, MA: MIT Press/Bradford. [ Google Scholar ]
 
-- 11. Lyon P, Keijzer F, Arendt D, Levin M. 2021.
+- 11. Lyon P, Keijzer F, Arendt D, Levin M. 2021. 
 Reframing cognition: getting down to biological basics. Phil. Trans. R. Soc. B
 376, 20190750. 10.1098/rstb.2019.0750 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 12. Moroz LL, Romanova DY, Kohn AB. 2021.
+- 12. Moroz LL, Romanova DY, Kohn AB. 2021. 
 Neural versus alternative integrative systems: molecular insights into origins of neurotransmitters. Phil. Trans. R. Soc. B
 376, 20190762. 10.1098/rstb.2019.0762 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 13. Göhde R, Naumann B, Laundon D, Imig C, McDonald K, Cooper BH, Varoqueaux F, Fasshauer D, Burkhardt P. 2021.
+- 13. Göhde R, Naumann B, Laundon D, Imig C, McDonald K, Cooper BH, Varoqueaux F, Fasshauer D, Burkhardt P. 2021. 
 Choanoflagellates and the ancestry of neurosecretory vesicles. Phil. Trans. R. Soc. B
 376, 20190759. 10.1098/rstb.2019.0759 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 14. Arendt D. 2020.
+- 14. Arendt D. 2020. 
 The evolutionary assembly of neuronal machinery. Curr. Biol.
 30, R603-R616. 10.1016/j.cub.2020.04.008 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 15. Yuste R. 2015.
+- 15. Yuste R. 2015. 
 From the neuron doctrine to neural networks. Nat. Rev. Neurosci.
 16, 487-497. ( 10.1038/nrn3962) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 16. Sourjik V, Armitage JP. 2010.
+- 16. Sourjik V, Armitage JP. 2010. 
 Spatial organization in bacterial chemotaxis. EMBO J.
 29, 2724-2733. 10.1038/emboj.2010.178 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 17. Ni B, Colin R, Link H, Endres RG, Sourjik V. 2020.
+- 17. Ni B, Colin R, Link H, Endres RG, Sourjik V. 2020. 
 Growth-rate dependent resource investment in bacterial motile behavior quantitatively follows potential benefit of chemotaxis. Proc. Natl Acad. Sci. USA
 117, 595-601. 10.1073/pnas.1910849117 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 18. Knoll AH. 2011.
+- 18. Knoll AH. 2011. 
 The multiple origins of complex multicellularity. Annu. Rev. Earth Planet. Sci.
 39, 217-239. ( 10.1146/annurev.earth.031208.100209) [ DOI ] [ Google Scholar ]
 
-- 19. Niklas KJ, Newman SA. 2013.
+- 19. Niklas KJ, Newman SA. 2013. 
 The origins of multicellular organisms. Evol. Dev.
 15, 41-52. 10.1111/ede.12013 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 20. Keijzer F. 2020.
+- 20. Keijzer F. 2020. 
 Demarcating cognition: the cognitive life sciences. Synthese ( 10.1007/s11229-020-02797-8) [ DOI ] [ Google Scholar ]
 
-- 21. Keijzer FA. 2017.
+- 21. Keijzer FA. 2017. 
 Evolutionary convergence and biologically embodied cognition. Interface Focus
 7, 20160123. 10.1098/rsfs.2016.0123 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 22. Etxebeste O, Espeso EA. 2016.
+- 22. Etxebeste O, Espeso EA. 2016. 
 Neurons show the path: tip-to-nucleus communication in filamentous fungal development and pathogenesis. FEMS Microbiol. Rev.
 40, 610-624. ( 10.1093/femsre/fuw021) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 23. Thorn RG, Barron GL.
-
+- 23. Thorn RG, Barron GL. 
+1984. 
 Carnivorous mushrooms. Science
 224, 76-78. ( 10.1126/science.224.4644.76) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 24. Barron GL. 1977.
+- 24. Barron GL. 1977. 
 The nematode-destroying fungi. Guelph, Ontario: Canadian Biological Publications Ltd. [ Google Scholar ]
 
-- 25. Heaton L, Obara B, Grau V, Jones N, Nakagaki T, Boddy L, Fricker MD. 2012.
+- 25. Heaton L, Obara B, Grau V, Jones N, Nakagaki T, Boddy L, Fricker MD. 2012. 
 Analysis of fungal networks. Fungal Biol. Rev.
 26, 12-29. 10.1016/j.fbr.2012.02.001 [ DOI ] [ Google Scholar ]
 
-- 26. Ugalde U, Rodriguez-Urra AB. 2014.
+- 26. Ugalde U, Rodriguez-Urra AB. 2014. 
 The Mycelium Blueprint: insights into the cues that shape the filamentous fungal colony. Appl. Microbiol. Biotechnol.
 98, 8809-8819. ( 10.1007/s00253-014-6019-6) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 27. Parniske M. 2008.
+- 27. Parniske M. 2008. 
 Arbuscular mycorrhiza: the mother of plant root endosymbioses. Nat. Rev. Microbiol.
 6, 763-775. 10.1038/nrmicro1987 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 28. Adamatzky A. 2018.
+- 28. Adamatzky A. 2018. 
 On spiking behaviour of oyster fungi Pleurotus djamor . Sci. Rep.
 8, 1-7. ( 10.1038/s41598-018-26007-1) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 29. Gow NAR. 2013.
+- 29. Gow NAR. 2013. 
 Polarity and branching in fungi induced by electrical fields [1987]. In AGRIS, pp. 25-41. Rome, Italy: Food and Agriculture Organization of the United Nations. [ Google Scholar ]
 
-- 30. Slayman CL, Scott Long W, Gradmann D. 1976.
+- 30. Slayman CL, Scott Long W, Gradmann D. 1976. 
 ‘Action potentials’ in NEUROSPORA CRASSA , a mycelial fungus. Biochim. Biophys. Acta
 426, 732-744. ( 10.1016/0005-2736(76)90138-3) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 31. Olsson S, Hansson BS. 1995.
+- 31. Olsson S, Hansson BS. 1995. 
 Action potential-like activity found in fungal mycelia is sensitive to stimulation. Naturwissenschaften
 82, 30-31. [ Google Scholar ]
 
-- 32. Sheldrake M. 2020.
+- 32. Sheldrake M. 2020. 
 Entangled life: how fungi make our worlds, change our minds, and shape our futures. London, UK: Bodley Head. [ Google Scholar ]
 
-- 33. Baluška F, Mancuso S. 2021.
+- 33. Baluška F, Mancuso S. 2021. 
 Individuality, self and sociality of vascular plants. Phil. Trans. R. Soc. B
 376, 20190760. 10.1098/rstb.2019.0760 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 34. Baluška F, Mancuso S, Volkmann D, Barlow PW. 2010.
+- 34. Baluška F, Mancuso S, Volkmann D, Barlow PW. 2010. 
 Root apex transition zone: a signalling–response nexus in the root. Trends Plant Sci.
 15, 402-408. 10.1016/j.tplants.2010.04.007 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 35. Brenner ED, Stahlberg R, Mancuso S, Vivanco J, Baluška F, Van Volkenburgh E. 2006.
+- 35. Brenner ED, Stahlberg R, Mancuso S, Vivanco J, Baluška F, Van Volkenburgh E. 2006. 
 Plant neurobiology: an integrated view of plant signaling. Trends Plant Sci.
 11, 413-419. 10.1016/j.tplants.2006.06.009 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 36. Mancuso S, Viola A. 2015.
+- 36. Mancuso S, Viola A. 2015. 
 Brilliant green: the surprising history and science of plant intelligence. Washington, DC: Island Press. [ Google Scholar ]
 
-- 37. Jékely G. 2021.
+- 37. Jékely G. 2021. 
 The chemical brain hypothesis for the origin of nervous systems. Phil. Trans. R. Soc. B
 376, 20190761. 10.1098/rstb.2019.0761 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 38. Leys SP, Mah JL, McGill PR, Hamonic L, De Leo FC, Kahn AS. 2019.
+- 38. Leys SP, Mah JL, McGill PR, Hamonic L, De Leo FC, Kahn AS. 2019. 
 Sponge behavior and the chemical basis of responses: a post-genomic view. Integr. Comp. Biol.
 59, 751-764. ( 10.1093/icb/icz122) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 39. Parker GH. 1919.
+- 39. Parker GH. 1919. 
 The elementary nervous system. Philadelphia, PA: JB Lippincott. [ Google Scholar ]
 
-- 40. Arendt D. 2021.
+- 40. Arendt D. 2021. 
 Elementary nervous systems. Phil. Trans. R. Soc. B
 376, 20200347. 10.1098/rstb.2020.0347 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 41. Jékely G, Godfrey-Smith P, Keijzer F. 2021.
+- 41. Jékely G, Godfrey-Smith P, Keijzer F. 2021. 
 Reafference and the origin of the self in early nervous system evolution. Phil. Trans. R. Soc. B
 376, 20190764. 10.1098/rstb.2019.0764 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 42. Ginsburg S, Jablonka E. 2021.
+- 42. Ginsburg S, Jablonka E. 2021. 
 Evolutionary transitions in learning and cognition. Phil. Trans. R. Soc. B
 376, 20190766. 10.1098/rstb.2019.0766 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 43. Fields C, Bischof J, Levin M. 2020.
+- 43. Fields C, Bischof J, Levin M. 2020. 
 Morphological coordination: a common ancestral function unifying neural and non-neural signaling. Physiology
 35, 16-30. 10.1152/physiol.00027.2019 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 44. Bechtel W, Shagrir O. 2015.
+- 44. Bechtel W, Shagrir O. 2015. 
 The non-redundant contributions of Marr's three levels of analysis for explaining information-processing mechanisms. Topics Cogn. Sci.
 7, 312-322. ( 10.1111/tops.12141) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 45. Noble D. 2012.
+- 45. Noble D. 2012. 
 A theory of biological relativity: no privileged level of causation. Interface Focus
 2, 55-64. 10.1098/rsfs.2011.0067 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 46. Hoel EP, Albantakis L, Tononi G. 2013.
+- 46. Hoel EP, Albantakis L, Tononi G. 2013. 
 Quantifying causal emergence shows that macro can beat micro. Proc. Natl Acad. Sci. USA
 110, 19 790-19 795. ( 10.1073/pnas.1314922110) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 47. Friston K, Levin M, Sengupta B, Pezzulo G. 2015.
+- 47. Friston K, Levin M, Sengupta B, Pezzulo G. 2015. 
 Knowing one's place: a free-energy approach to pattern regulation. Interface Focus
 12, 20141383. 10.1098/rsif.2014.1383 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 48. Grossberg S. 1978.
+- 48. Grossberg S. 1978. 
 Communication, memory and development. In Progress in theoretical biology (eds Rosen RJ, Snell FM), pp. 183-232. New York, NY: Academic Press. [ Google Scholar ]
 
-- 49. Pezzulo G, LaPalme J, Durant F, Levin M. 2021.
+- 49. Pezzulo G, LaPalme J, Durant F, Levin M. 2021. 
 Bistability of somatic pattern memories: stochastic outcomes in bioelectric circuits underlying regeneration. Phil. Trans. R. Soc. B
 376, 20190765. 10.1098/rstb.2019.0765 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 50. Durant F, Morokuma J, Fields C, Williams K, Adams DS, Levin M. 2017.
+- 50. Durant F, Morokuma J, Fields C, Williams K, Adams DS, Levin M. 2017. 
 Long-term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients. Biophys. J.
 112, 2231-2243. 10.1016/j.bpj.2017.04.011 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 51. Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB, Ahn J-M, Hwang JS, Gojobori T, Levin M. 2010.
+- 51. Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB, Ahn J-M, Hwang JS, Gojobori T, Levin M. 2010. 
 Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev. Biol.
 339, 188-199. 10.1016/j.ydbio.2009.12.012 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 52. Mathews J, Levin M. 2018.
+- 52. Mathews J, Levin M. 2018. 
 The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering. Curr. Opin Biotechnol.
 52, 134-144. 10.1016/j.copbio.2018.03.008 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 

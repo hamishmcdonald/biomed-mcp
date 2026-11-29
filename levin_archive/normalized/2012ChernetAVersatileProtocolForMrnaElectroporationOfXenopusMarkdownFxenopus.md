@@ -1,5 +1,5 @@
 ---
-title: "\\\"A versatile protocol for mRNA electroporation of Xenopus laevis embryos\\\", Cold Spring Harbor Protocols , 2012(4): 447-452"
+title: "\\\\\"A versatile protocol for mRNA electroporation of Xenopus laevis embryos\\\\\", Cold Spring Harbor Protocols , 2012(4): 447-452"
 year: "2012"
 doi: ""
 source_format: "markdown"
@@ -8,7 +8,7 @@ quality: "ok"
 quality_reasons: ""
 ---
 
-# \"A versatile protocol for mRNA electroporation of Xenopus laevis embryos\", Cold Spring Harbor Protocols , 2012(4): 447-452
+# \\"A versatile protocol for mRNA electroporation of Xenopus laevis embryos\\", Cold Spring Harbor Protocols , 2012(4): 447-452
 
 Author for correspondence: michael.levin@tufts.edu tel. (617) 627-6161
 

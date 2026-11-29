@@ -192,122 +192,122 @@ Birnbaum K.D., Sánchez Alvarado A. Slicing across kingdoms: regeneration in pla
 
 ## Bibliography
 
-- {{cite key="bib1" doi="10.1016/j.cell.2008.01.040" pmid="18295584" label="1." text="1."}}
-- {{cite key="bib2" doi="10.1126/science.1147888" pmid="18388284" label="2." text="2."}}
-- {{cite key="bib3" doi="10.1016/j.cub.2006.04.024" pmid="16713941" label="3." text="3."}}
-- {{cite key="bib4" doi="10.1152/physrev.00020.2004" pmid="15987799" label="4." text="4."}}
-- {{cite key="bib5" doi="10.1016/s0166-2236(02)02174-4" pmid="12079763" label="5." text="5."}}
-- {{cite key="bib6" label="6." text="6."}}
-- {{cite key="bib7" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="7." text="7."}}
-- {{cite key="bib8" label="8." text="8."}}
-- {{cite key="bib9" label="9." text="9."}}
-- {{cite key="bib10" doi="10.1091/mbc.E13-12-0708" pmid="25425556" label="10." text="10."}}
-- {{cite key="bib11" label="11." text="11."}}
-- {{cite key="bib12" doi="10.1098/rstb.1981.0160" pmid="6117911" label="12." text="12."}}
-- {{cite key="bib13" doi="10.1083/jcb.101.6.2023" pmid="3905820" label="13." text="13."}}
-- {{cite key="bib14" doi="10.1146/annurev.bb.06.060177.002305" pmid="326151" label="14." text="14."}}
-- {{cite key="bib15" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" label="15." text="15."}}
-- {{cite key="bib16" doi="10.4161/cib.22595" pmid="23802040" label="16." text="16."}}
-- {{cite key="bib17" label="17." text="17."}}
-- {{cite key="bib18" label="18." text="18."}}
-- {{cite key="bib19" pmid="6042257" label="19." text="19."}}
-- {{cite key="bib20" doi="10.4161/cc.8.21.9888" pmid="19823012" label="20." text="20."}}
-- {{cite key="bib21" doi="10.1007/s12015-009-9080-2" pmid="19562527" label="21." text="21."}}
-- {{cite key="bib22" doi="10.1016/s0070-2153(03)58001-2" pmid="14711011" label="22." text="22."}}
-- {{cite key="bib23" doi="10.1089/wound.2013.0442" pmid="24761358" label="23." text="23."}}
-- {{cite key="bib24" doi="10.1016/j.semcdb.2008.12.009" pmid="19146969" label="24." text="24."}}
-- {{cite key="bib25" doi="10.1089/wound.2013.0451" pmid="24761353" label="25." text="25."}}
-- {{cite key="bib26" label="26." text="26."}}
-- {{cite key="bib27" doi="10.1111/j.1749-6632.1974.tb26816.x" pmid="4548335" label="27." text="27."}}
-- {{cite key="bib28" doi="10.1038/srep18353" pmid="26678416" label="28." text="28."}}
-- {{cite key="bib29" doi="10.1002/jez.1402000310" pmid="301554" label="29." text="29."}}
-- {{cite key="bib30" doi="10.1038/235109a0" pmid="4550399" label="30." text="30."}}
-- {{cite key="bib31" doi="10.1111/j.1432-0436.1984.tb00270.x" pmid="6526168" label="31." text="31."}}
-- {{cite key="bib32" doi="10.1006/dbio.1996.0216" pmid="8812127" label="32." text="32."}}
-- {{cite key="bib33" doi="10.1242/dev.02812" pmid="17329365" label="33." text="33."}}
-- {{cite key="bib34" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="34." text="34."}}
-- {{cite key="bib35" doi="10.1089/ten.tea.2008.0080" pmid="18601591" label="35." text="35."}}
-- {{cite key="bib36" doi="10.18632/oncotarget.8036" pmid="26988909" label="36." text="36."}}
-- {{cite key="bib37" doi="10.1387/ijdb.140207ml" pmid="25896279" label="37." text="37."}}
-- {{cite key="bib38" doi="10.1242/bio.20133665" pmid="23519324" label="38." text="38."}}
-- {{cite key="bib39" doi="10.1038/nature04925" pmid="16871217" label="39." text="39."}}
-- {{cite key="bib40" doi="10.1002/reg2.48" pmid="27499876" label="40." text="40."}}
-- {{cite key="bib41" doi="10.1002/ar.22495" pmid="22933452" label="41." text="41."}}
-- {{cite key="bib42" doi="10.1113/JP271930" pmid="26864374" label="42." text="42."}}
-- {{cite key="bib43" doi="10.1016/j.ajhg.2014.12.011" pmid="25620207" label="43." text="43."}}
-- {{cite key="bib44" doi="10.1093/cercor/bhs387" pmid="23236211" label="44." text="44."}}
-- {{cite key="bib45" doi="10.1038/nrc3635" pmid="24336491" label="45." text="45."}}
-- {{cite key="bib46" doi="10.1152/ajpcell.00047.2011" pmid="21430288" label="46." text="46."}}
-- {{cite key="bib47" doi="10.1098/rstb.2013.0092" pmid="24493741" label="47." text="47."}}
-- {{cite key="bib48" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" label="48." text="48."}}
-- {{cite key="bib49" doi="10.1016/j.biomaterials.2013.05.040" pmid="23764116" label="49." text="49."}}
-- {{cite key="bib50" doi="10.1089/ten.tea.2012.0425.rev" pmid="23738690" label="50." text="50."}}
-- {{cite key="bib51" doi="10.1371/journal.pone.0003737" pmid="19011685" label="51." text="51."}}
-- {{cite key="bib52" doi="10.1111/j.1471-4159.2010.06822.x" pmid="20492359" label="52." text="52."}}
-- {{cite key="bib53" doi="10.1155/2013/238635" pmid="23766766" label="53." text="53."}}
-- {{cite key="bib54" doi="10.1080/19420889.2016.1192733" pmid="27574538" label="54." text="54."}}
-- {{cite key="bib55" doi="10.1002/jcp.1030390203" pmid="14946235" label="55." text="55."}}
-- {{cite key="bib56" label="56." text="56."}}
-- {{cite key="bib57" label="57." text="57."}}
-- {{cite key="bib58" pmid="20342775" label="58." text="58."}}
-- {{cite key="bib59" doi="10.3390/ijms161126065" pmid="26610482" label="59." text="59."}}
-- {{cite key="bib60" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" label="60." text="60."}}
-- {{cite key="bib61" doi="10.1242/dev.086900" pmid="23250205" label="61." text="61."}}
-- {{cite key="bib62" label="62." text="62."}}
-- {{cite key="bib63" doi="10.1002/reg2.54" pmid="27499881" label="63." text="63."}}
-- {{cite key="bib64" label="64." text="64."}}
-- {{cite key="bib65" doi="10.1007/s10441-015-9249-9" pmid="25822060" label="65." text="65."}}
-- {{cite key="bib66" doi="10.1371/journal.pcbi.1004295" pmid="26042810" label="66." text="66."}}
-- {{cite key="bib67" doi="10.1113/jphysiol.2014.271940" pmid="24882814" label="67." text="67."}}
-- {{cite key="bib68" doi="10.1101/pdb.prot5053" pmid="21356691" label="68." text="68."}}
-- {{cite key="bib69" doi="10.1016/j.ydbio.2005.09.002" pmid="16243308" label="69." text="69."}}
-- {{cite key="bib70" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" label="70." text="70."}}
-- {{cite key="bib71" doi="10.1002/dvdy.21849" pmid="19161223" label="71." text="71."}}
-- {{cite key="bib72" doi="10.2108/zsj.15.433" pmid="18466009" label="72." text="72."}}
-- {{cite key="bib73" doi="10.1073/pnas.0907464106" pmid="20018728" label="73." text="73."}}
-- {{cite key="bib74" doi="10.1093/molbev/msg086" pmid="12679532" label="74." text="74."}}
-- {{cite key="bib75" doi="10.1038/nature01042" pmid="12374980" label="75." text="75."}}
-- {{cite key="bib76" doi="10.1016/j.devcel.2005.02.014" pmid="15866156" label="76." text="76."}}
-- {{cite key="bib77" doi="10.1101/pdb.prot5055" pmid="21356693" label="77." text="77."}}
-- {{cite key="bib78" doi="10.1038/srep06388" pmid="25227263" label="78." text="78."}}
-- {{cite key="bib79" doi="10.1002/brb3.295" pmid="25722947" label="79." text="79."}}
-- {{cite key="bib80" doi="10.1101/pdb.prot067702" pmid="22474652" label="80." text="80."}}
-- {{cite key="bib81" doi="10.1101/pdb.top067710" pmid="22474653" label="81." text="81."}}
-- {{cite key="bib82" doi="10.1016/0009-3084(94)90035-3" pmid="8181103" label="82." text="82."}}
-- {{cite key="bib83" doi="10.1016/s0092-8674(02)00939-x" pmid="12372302" label="83." text="83."}}
-- {{cite key="bib84" doi="10.1002/dvdy.22685" pmid="21761475" label="84." text="84."}}
-- {{cite key="bib85" doi="10.1387/ijdb.072414es" pmid="19247944" label="85." text="85."}}
-- {{cite key="bib86" doi="10.1002/reg2.56" pmid="27606065" label="86." text="86."}}
-- {{cite key="bib87" doi="10.1242/dmm.006692" pmid="21135057" label="87." text="87."}}
-- {{cite key="bib88" doi="10.1186/s12976-015-0019-9" pmid="26472354" label="88." text="88."}}
-- {{cite key="bib89" doi="10.1016/j.biosystems.2010.05.007" pmid="20566338" label="89." text="89."}}
-- {{cite key="bib90" doi="10.1242/dev.073759" pmid="22159581" label="90." text="90."}}
-- {{cite key="bib91" doi="10.1002/dneu.22405" pmid="27265625" label="91." text="91."}}
-- {{cite key="bib92" doi="10.1007/s004240050517" pmid="9382947" label="92." text="92."}}
-- {{cite key="bib93" doi="10.1016/j.pnpbp.2008.12.014" pmid="19162118" label="93." text="93."}}
-- {{cite key="bib94" label="94." text="94."}}
-- {{cite key="bib95" label="95." text="95."}}
-- {{cite key="bib96" doi="10.1126/science.1149943" pmid="18063755" label="96." text="96."}}
-- {{cite key="bib97" doi="10.1126/science.1150029" pmid="18063757" label="97." text="97."}}
-- {{cite key="bib98" doi="10.1038/nature12403" pmid="23883929" label="98." text="98."}}
-- {{cite key="bib99" doi="10.1038/nature12414" pmid="23883932" label="99." text="99."}}
-- {{cite key="bib100" doi="10.1242/dev.060194" pmid="21828095" label="100." text="100."}}
-- {{cite key="bib101" doi="10.1006/dbio.2000.9645" pmid="10753506" label="101." text="101."}}
-- {{cite key="bib102" doi="10.1242/dev.078592" pmid="22949619" label="102." text="102."}}
-- {{cite key="bib103" doi="10.1152/ajpcell.00002.2010" pmid="21411724" label="103." text="103."}}
-- {{cite key="bib104" pmid="10926373" label="104." text="104."}}
-- {{cite key="bib105" doi="10.1002/wsbm.1236" pmid="23897652" label="105." text="105."}}
-- {{cite key="bib106" doi="10.1002/bies.201100136" pmid="22237730" label="106." text="106."}}
-- {{cite key="bib107" doi="10.1159/000097901" pmid="17164572" label="107." text="107."}}
-- {{cite key="bib108" doi="10.1007/s00441-012-1329-4" pmid="22350846" label="108." text="108."}}
-- {{cite key="bib109" doi="10.1038/ng.110" pmid="18362885" label="109." text="109."}}
-- {{cite key="bib110" doi="10.1038/nature06965" pmid="18497826" label="110." text="110."}}
-- {{cite key="bib111" doi="10.1098/rsif.2013.0918" pmid="24402915" label="111." text="111."}}
-- {{cite key="bib112" doi="10.1016/j.cell.2009.11.035" pmid="20005801" label="112." text="112."}}
-- {{cite key="bib113" doi="10.1098/rstb.2014.0218" pmid="25750229" label="113." text="113."}}
-- {{cite key="bib114" doi="10.1016/j.gde.2007.05.004" pmid="17627806" label="114." text="114."}}
-- {{cite key="bib115" doi="10.1016/j.neunet.2012.09.017" pmid="23149242" label="115." text="115."}}
-- {{cite key="bib116" doi="10.3389/fbioe.2016.00055" pmid="27458581" label="116." text="116."}}
-- {{cite key="bib117" doi="10.1039/c5ib00221d" pmid="26571046" label="117." text="117."}}
-- {{cite key="bib118" doi="10.1098/rsif.2016.0555" pmid="27807271" label="118." text="118."}}
-- {{cite key="bib119" doi="10.1098/rsif.2014.1383" pmid="25788538" label="119." text="119."}}
+- {{cite key="bib1" doi="10.1016/j.cell.2008.01.040" pmid="18295584" label="1." text="1."}}  (2008). Birnbaum K.D., Sánchez Alvarado A. Slicing across kingdoms: regeneration in plants and animals. Cell. 2008;132:697–710. doi: 10.1016/j.cell.2008.01.040.
+- {{cite key="bib2" doi="10.1126/science.1147888" pmid="18388284" label="2." text="2."}}  (2008). Losick R., Desplan C. Stochasticity and cell fate. Science. 2008;320:65–68. doi: 10.1126/science.1147888.
+- {{cite key="bib3" doi="10.1016/j.cub.2006.04.024" pmid="16713941" label="3." text="3."}}  (2006). Somel M., Khaitovich P., Lachmann M. Gene expression becomes heterogeneous with age. Curr. Biol. 2006;16:R359–R360. doi: 10.1016/j.cub.2006.04.024.
+- {{cite key="bib4" doi="10.1152/physrev.00020.2004" pmid="15987799" label="4." text="4."}}  (2005). McCaig C.D., Rajnicek A.M., Zhao M. Controlling cell behavior electrically: current views and future potential. Physiol. Rev. 2005;85:943–978. doi: 10.1152/physrev.00020.2004.
+- {{cite key="bib5" doi="10.1016/s0166-2236(02)02174-4" pmid="12079763" label="5." text="5."}}  (2002). McCaig C.D., Rajnicek A.M., Zhao M. Has electrical growth cone guidance found its potential? Trends Neurosci. 2002;25:354–359. doi: 10.1016/s0166-2236(02)02174-4.
+- {{cite key="bib6" label="6." text="6."}}  (2013). Funk R. Ion gradients in tissue and organ biology (Review) Biol. Sys. Open Access. 2013
+- {{cite key="bib7" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="7." text="7."}}  (2015). Bates E. Ion channels in development and cancer. Annu. Rev. Cell Dev. Biol. 2015;31:231–247. doi: 10.1146/annurev-cellbio-100814-125338.
+- {{cite key="bib8" label="8." text="8."}}  (2011). Pullar C.E. CRC Press; Boca Raton, FL: 2011. The Physiology of Bioelectricity in Development, Tissue Regeneration, and Cancer.
+- {{cite key="bib9" label="9." text="9."}}  (2014). Mustard J., Levin M. Bioelectrical mechanisms for programming growth and form: taming physiological networks for soft body robotics. Soft Robotics. 2014;1:169–191.
+- {{cite key="bib10" doi="10.1091/mbc.E13-12-0708" pmid="25425556" label="10." text="10."}}  (2014). Levin M. Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo. Mol. Biol. Cell. 2014;25:3835–3850. doi: 10.1091/mbc.E13-12-0708.
+- {{cite key="bib11" label="11." text="11."}}  (1982). Jaffe L. Developmental currents, voltages, and gradients. In: Subtelny S., editor. Developmental Order: Its Origin and Regulation. Alan R. Liss; New York: 1982. pp. 183–215.
+- {{cite key="bib12" doi="10.1098/rstb.1981.0160" pmid="6117911" label="12." text="12."}}  (1981). Jaffe L.F. The role of ionic currents in establishing developmental pattern. Philos. Trans. R. Soc. Lond. B Biol. Sci. 1981;295:553–566. doi: 10.1098/rstb.1981.0160.
+- {{cite key="bib13" doi="10.1083/jcb.101.6.2023" pmid="3905820" label="13." text="13."}}  (1985). Robinson K.R. The responses of cells to electrical fields: a review. J. Cell Biol. 1985;101:2023–2027. doi: 10.1083/jcb.101.6.2023.
+- {{cite key="bib14" doi="10.1146/annurev.bb.06.060177.002305" pmid="326151" label="14." text="14."}}  (1977). Jaffe L.F., Nuccitelli R. Electrical controls of development. Annu. Rev. Biophys. Bioeng. 1977;6:445–476. doi: 10.1146/annurev.bb.06.060177.002305.
+- {{cite key="bib15" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" label="15." text="15."}}  (2012). Levin M., Stevenson C.G. Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering. Annu. Rev. Biomed. Eng. 2012;14:295–323. doi: 10.1146/annurev-bioeng-071811-150114
+- {{cite key="bib16" doi="10.4161/cib.22595" pmid="23802040" label="16." text="16."}}  (2013). Tseng A., Levin M. Cracking the bioelectric code: probing endogenous ionic controls of pattern formation. Commun. Integr. Biol. 2013;6:e22595. doi: 10.4161/cib.22595.
+- {{cite key="bib17" label="17." text="17."}}  (1947). Lund E. University of Texas Press; Austin, TX: 1947. Bioelectric Fields and Growth.
+- {{cite key="bib18" label="18." text="18."}}  (1935). Burr H.S., Northrop F.S.C. The electro-dynamic theory of life. Q. Rev. Biol. 1935;10:322–333.
+- {{cite key="bib19" pmid="6042257" label="19." text="19."}}  (1967). Becker R.O. The electrical control of growth processes. Med. Times. 1967;95:657–669.
+- {{cite key="bib20" doi="10.4161/cc.8.21.9888" pmid="19823012" label="20." text="20."}}  (2009). Blackiston D.J., McLaughlin K.A., Levin M. Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle. Cell Cycle. 2009;8:3527–3536. doi: 10.4161/cc.8.21.9888.
+- {{cite key="bib21" doi="10.1007/s12015-009-9080-2" pmid="19562527" label="21." text="21."}}  (2009). Sundelacruz S., Levin M., Kaplan D.L. Role of membrane potential in the regulation of cell proliferation and differentiation. Stem Cell Rev. 2009;5:231–246. doi: 10.1007/s12015-009-9080-2.
+- {{cite key="bib22" doi="10.1016/s0070-2153(03)58001-2" pmid="14711011" label="22." text="22."}}  (2003). Nuccitelli R. A role for endogenous electric fields in wound healing. Curr. Top. Dev. Biol. 2003;58:1–26. doi: 10.1016/s0070-2153(03)58001-2.
+- {{cite key="bib23" doi="10.1089/wound.2013.0442" pmid="24761358" label="23." text="23."}}  (2014). Reid B., Zhao M. The electrical response to injury: molecular mechanisms and wound healing. Adv. Wound Care (New Rochelle) 2014;3:184–201. doi: 10.1089/wound.2013.0442.
+- {{cite key="bib24" doi="10.1016/j.semcdb.2008.12.009" pmid="19146969" label="24." text="24."}}  (2009). Zhao M. Electrical fields in wound healing-an overriding signal that directs cell migration. Semin. Cell Dev. Biol. 2009;20:674–682. doi: 10.1016/j.semcdb.2008.12.009.
+- {{cite key="bib25" doi="10.1089/wound.2013.0451" pmid="24761353" label="25." text="25."}}  (2014). Martin-Granados C., McCaig C.D. Harnessing the electric spark of life to cure skin wounds. Adv. Wound Care (New Rochelle) 2014;3:127–138. doi: 10.1089/wound.2013.0451.
+- {{cite key="bib26" label="26." text="26."}}  (1981). Smith S.D. The role of electrode position in the electrical induction of limb regeneration in subadult rats. Bioelectrochem. Bioenerg. 1981;8:661–670.
+- {{cite key="bib27" doi="10.1111/j.1749-6632.1974.tb26816.x" pmid="4548335" label="27." text="27."}}  (1974). Smith S.D. Effects of electrode placement on stimulation of adult frog limb regeneration. Ann. N. Y. Acad. Sci. 1974;238:500–507. doi: 10.1111/j.1749-6632.1974.tb26816.x.
+- {{cite key="bib28" doi="10.1038/srep18353" pmid="26678416" label="28." text="28."}}  (2015). Leppik L.P., Froemel D., Barker J.H. Effects of electrical stimulation on rat limb regeneration, a new look at an old model. Sci. Rep. 2015;5:18353. doi: 10.1038/srep18353.
+- {{cite key="bib29" doi="10.1002/jez.1402000310" pmid="301554" label="29." text="29."}}  (1977). Borgens R.B., Vanable J.W., Jr., Jaffe L.F. Bioelectricity and regeneration. I. Initiation of frog limb regeneration by minute currents. J. Exp. Zool. 1977;200:403–416. doi: 10.1002/jez.1402000310.
+- {{cite key="bib30" doi="10.1038/235109a0" pmid="4550399" label="30." text="30."}}  (1972). Becker R.O. Stimulation of partial limb regeneration in rats. Nature. 1972;235:109–111. doi: 10.1038/235109a0.
+- {{cite key="bib31" doi="10.1111/j.1432-0436.1984.tb00270.x" pmid="6526168" label="31." text="31."}}  (1984). Borgens R.B. Are limb development and limb regeneration both initiated by an integumentary wounding? A hypothesis. Differentiation. 1984;28:87–93. doi: 10.1111/j.1432-0436.1984.tb00270.x.
+- {{cite key="bib32" doi="10.1006/dbio.1996.0216" pmid="8812127" label="32." text="32."}}  (1996). Jenkins L.S., Duerstock B.S., Borgens R.B. Reduction of the current of injury leaving the amputation inhibits limb regeneration in the red spotted newt. Dev. Biol. 1996;178:251–262. doi: 10.1006/dbio.1996.0216.
+- {{cite key="bib33" doi="10.1242/dev.02812" pmid="17329365" label="33." text="33."}}  (2007). Adams D.S., Masi A., Levin M. H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development. 2007;134:1323–1335. doi: 10.1242/dev.02812.
+- {{cite key="bib34" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="34." text="34."}}  (2010). Tseng A.S., Beane W.S., Levin M. Induction of vertebrate regeneration by a transient sodium current. J. Neurosci. 2010;30:13192–13200. doi: 10.1523/JNEUROSCI.3315-10.2010.
+- {{cite key="bib35" doi="10.1089/ten.tea.2008.0080" pmid="18601591" label="35." text="35."}}  (2008). Adams D.S. A new tool for tissue engineers: ions as regulators of morphogenesis during development and regeneration. Tissue Eng. Part A. 2008;14:1461–1468. doi: 10.1089/ten.tea.2008.0080.
+- {{cite key="bib36" doi="10.18632/oncotarget.8036" pmid="26988909" label="36." text="36."}}  (2016). Chernet B.T., Adams D.S., Levin M. Use of genetically encoded, light-gated ion translocators to control tumorigenesis. Oncotarget. 2016;7:19575–19588. doi: 10.18632/oncotarget.8036.
+- {{cite key="bib37" doi="10.1387/ijdb.140207ml" pmid="25896279" label="37." text="37."}}  (2014). Spencer Adams D., Lemire J.M., Levin M. Optogenetics in developmental biology: using light to control ion flux-dependent signals in Xenopus embryos. Int. J. Dev. Biol. 2014;58:851–861. doi: 10.1387/ijdb.140207ml.
+- {{cite key="bib38" doi="10.1242/bio.20133665" pmid="23519324" label="38." text="38."}}  (2013). Adams D.S., Tseng A.S., Levin M. Light-activation of the Archaerhodopsin H+-pump reverses age-dependent loss of vertebrate regeneration: sparking system-level controls in vivo. Biol. Open. 2013;2:306–313. doi: 10.1242/bio.20133665.
+- {{cite key="bib39" doi="10.1038/nature04925" pmid="16871217" label="39." text="39."}}  (2006). Zhao M., Song B., Penninger J.M. Electrical signals control wound healing through phosphatidylinositol-3-OH kinase-γ and PTEN. Nature. 2006;442:457–460. doi: 10.1038/nature04925.
+- {{cite key="bib40" doi="10.1002/reg2.48" pmid="27499876" label="40." text="40."}}  (2015). Pai V.P., Martyniuk C.J., Levin M. Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation. Regeneration (O
+- {{cite key="bib41" doi="10.1002/ar.22495" pmid="22933452" label="41." text="41."}}  (2012). Tseng A.S., Levin M. Transducing bioelectric signals into epigenetic pathways during tadpole tail regeneration. Anat. Rec. (Hoboken) 2012;295:1541–1551. doi: 10.1002/ar.22495.
+- {{cite key="bib42" doi="10.1113/JP271930" pmid="26864374" label="42." text="42."}}  (2016). Adams D.S., Uzel S.G., Levin M. Bioelectric signalling via potassium channels: a mechanism for craniofacial dysmorphogenesis in KCNJ2-associated Andersen-Tawil Syndrome. J Physiol. 2016;594:3245–3270. doi: 10.1113/JP271930.
+- {{cite key="bib43" doi="10.1016/j.ajhg.2014.12.011" pmid="25620207" label="43." text="43."}}  (2015). Masotti A., Uva P., Dallapiccola B. Keppen-Lubinsky syndrome is caused by mutations in the inwardly rectifying K+ channel encoded by KCNJ6. Am. J. Hum. Genet. 2015;96:295–300. doi: 10.1016/j.ajhg.2014.12.011.
+- {{cite key="bib44" doi="10.1093/cercor/bhs387" pmid="23236211" label="44." text="44."}}  (2014). Bando Y., Hirano T., Tagawa Y. Dysfunction of KCNK potassium channels impairs neuronal migration in the developing mouse cerebral cortex. Cereb. Cortex. 2014;24:1017–1029. doi: 10.1093/cercor/bhs387.
+- {{cite key="bib45" doi="10.1038/nrc3635" pmid="24336491" label="45." text="45."}}  (2014). Pardo L.A., Stühmer W. The roles of K+ channels in cancer. Nat. Rev. Cancer. 2014;14:39–48. doi: 10.1038/nrc3635.
+- {{cite key="bib46" doi="10.1152/ajpcell.00047.2011" pmid="21430288" label="46." text="46."}}  (2011). Becchetti A. Ion channels and transporters in cancer. 1. Ion channels and cell proliferation in cancer. Am. J. Physiol. Cell Physiol. 2011;301:C255–C265. doi: 10.1152/ajpcell.00047.2011.
+- {{cite key="bib47" doi="10.1098/rstb.2013.0092" pmid="24493741" label="47." text="47."}}  (2014). Djamgoz M.B., Coombes R.C., Schwab A. Ion transport and cancer: from initiation to metastasis. Philos. Trans. R. Soc. Lond. B Biol. Sci. 2014;369:20130092. doi: 10.1098/rstb.2013.0092.
+- {{cite key="bib48" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" label="48." text="48."}}  (2012). Lobikin M., Chernet B., Levin M. Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo. Phys. Biol. 2012;9:065002. doi: 10.1088/1478-3975/9/6/065002.
+- {{cite key="bib49" doi="10.1016/j.biomaterials.2013.05.040" pmid="23764116" label="49." text="49."}}  (2013). Sundelacruz S., Li C., Kaplan D.L. Bioelectric modulation of wound healing in a 3D in vitro model of tissue-engineered bone. Biomaterials. 2013;34:6695–6705. doi: 10.1016/j.biomaterials.2013.05.040.
+- {{cite key="bib50" doi="10.1089/ten.tea.2012.0425.rev" pmid="23738690" label="50." text="50."}}  (2013). Sundelacruz S., Levin M., Kaplan D.L. Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells. Tissue Eng. Part A. 2013;19:1889–1908. doi: 10.1089/ten.tea.2012.0425.rev.
+- {{cite key="bib51" doi="10.1371/journal.pone.0003737" pmid="19011685" label="51." text="51."}}  (2008). Sundelacruz S., Levin M., Kaplan D.L. Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells. PLoS One. 2008;3:e3737. doi: 10.1371/journal.pone.0003737.
+- {{cite key="bib52" doi="10.1111/j.1471-4159.2010.06822.x" pmid="20492359" label="52." text="52."}}  (2010). Yasuda T., Adams D.J. Physiological roles of ion channels in adult neural stem cells and their progeny. J. Neurochem. 2010;114:946–959. doi: 10.1111/j.1471-4159.2010.06822.x.
+- {{cite key="bib53" doi="10.1155/2013/238635" pmid="23766766" label="53." text="53."}}  (2013). Liebau S., Kleger A., Yu S.P. Stem cells and ion channels. Stem Cells Int. 2013;2013:238635. doi: 10.1155/2013/238635.
+- {{cite key="bib54" doi="10.1080/19420889.2016.1192733" pmid="27574538" label="54." text="54."}}  (2016). Sullivan K.G., Emmons-Bell M., Levin M. Physiological inputs regulate species-specific anatomy during embryogenesis and regeneration. Commun. Integr. Biol. 2016;9:e1192733. doi: 10.1080/19420889.2016.1192733.
+- {{cite key="bib55" doi="10.1002/jcp.1030390203" pmid="14946235" label="55." text="55."}}  (1952). Marsh G., Beams H.W. Electrical control of morphogenesis in regenerating Dugesia tigrina. I. Relation of axial polarity to field strength. J. Cell. Comp. Physiol. 1952;39:191–213. doi: 10.1002/jcp.1030390203.
+- {{cite key="bib56" label="56." text="56."}}  (1950). Marsh G., Beams H.W. Electrical control of growth axis in a regenerating annelid. Anat. Rec. 1950;108:512.
+- {{cite key="bib57" label="57." text="57."}}  (1949). Marsh G., Beams H.W. Electrical control of axial polarity in a regenerating annelid. Anat. Rec. 1949;105:513–514.
+- {{cite key="bib58" pmid="20342775" label="58." text="58."}}  (1947). Marsh G., Beams H.W. Electrical control of growth polarity in regenerating Dugesia tigrina. Fed. Proc. 1947;6:163–164.
+- {{cite key="bib59" doi="10.3390/ijms161126065" pmid="26610482" label="59." text="59."}}  (2015). Emmons-Bell M., Durant F., Levin M. Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-type Girardia dorotocephala flatworms. Int. J. Mol. Sci. 2015;16:27865–27896. doi: 10.3390/ijms
+- {{cite key="bib60" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" label="60." text="60."}}  (2011). Beane W.S., Morokuma J., Levin M. A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chem. Biol. 2011;18:77–89. doi: 10.1016/j.chembiol.2010.11.012.
+- {{cite key="bib61" doi="10.1242/dev.086900" pmid="23250205" label="61." text="61."}}  (2013). Beane W.S., Morokuma J., Levin M. Bioelectric signaling regulates head and organ size during planarian regeneration. Development. 2013;140:313–322. doi: 10.1242/dev.086900.
+- {{cite key="bib62" label="62." text="62."}}  (2017). García-Quismondo M., Levin M., Lobo D. Modeling regenerative processes with membrane computing. Inf. Sci. 2017;381:229–249.
+- {{cite key="bib63" doi="10.1002/reg2.54" pmid="27499881" label="63." text="63."}}  (2016). Durant F., Lobo D., Levin M. Physiological controls of large-scale patterning in planarian regeneration: a molecular and computational perspective on growth and form. Regeneration (Oxf) 2016;3:78–102. doi: 10.1002/reg2.54.
+- {{cite key="bib64" label="64." text="64."}}  (2016). De A., Chakravarthy V.S., Levin M. A computational model of planarian regeneration. Int. J. Parallel Emergent Distributed Syst. 2016:1–17.
+- {{cite key="bib65" doi="10.1007/s10441-015-9249-9" pmid="25822060" label="65." text="65."}}  (2015). Tosenberger A., Bessonov N., Morozova N. A conceptual model of morphogenesis and regeneration. Acta Biotheor. 2015;63:283–294. doi: 10.1007/s10441-015-9249-9.
+- {{cite key="bib66" doi="10.1371/journal.pcbi.1004295" pmid="26042810" label="66." text="66."}}  (2015). Lobo D., Levin M. Inferring regulatory networks from experimental morphological phenotypes: a computational method reverse-engineers planarian regeneration. PLOS Comput. Biol. 2015;11:e1004295. doi: 10.1371/journal.pcbi.1004295.
+- {{cite key="bib67" doi="10.1113/jphysiol.2014.271940" pmid="24882814" label="67." text="67."}}  (2014). Levin M. Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration. J. Physiol. 2014;592:2295–2305. doi: 10.1113/jphysiol.2014.271940.
+- {{cite key="bib68" doi="10.1101/pdb.prot5053" pmid="21356691" label="68." text="68."}}  (2008). Oviedo N.J., Nicolas C.L., Adams D.S., Levin M. Establishing and maintaining a colony of planarians. CSH Protoc. 2008;2008 doi: 10.1101/pdb.prot5053. pdb-prot5053.
+- {{cite key="bib69" doi="10.1016/j.ydbio.2005.09.002" pmid="16243308" label="69." text="69."}}  (2005). Nogi T., Levin M. Characterization of innexin gene expression and functional roles of gap-junctional communication in planarian regeneration. Dev. Biol. 2005;287:314–335. doi: 10.1016/j.ydbio.2005.09.002.
+- {{cite key="bib70" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" label="70." text="70."}}  (2010). Oviedo N.J., Morokuma J., Levin M. Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev. Biol. 2010;339:188–199. doi: 10.1016/j.ydbio.2009.12.012.
+- {{cite key="bib71" doi="10.1002/dvdy.21849" pmid="19161223" label="71." text="71."}}  (2009). Pearson B.J., Eisenhoffer G.T., Sánchez Alvarado A. Formaldehyde-based whole-mount in situ hybridization method for planarians. Dev. Dyn. 2009;238:443–450. doi: 10.1002/dvdy.21849.
+- {{cite key="bib72" doi="10.2108/zsj.15.433" pmid="18466009" label="72." text="72."}}  (1998). Agata K., Soejima Y., Watanabe K. Structure of the planarian central nervous system (CNS) revealed by neuronal cell markers. Zoolog. Sci. 1998;15:433–440. doi: 10.2108/zsj.15.433.
+- {{cite key="bib73" doi="10.1073/pnas.0907464106" pmid="20018728" label="73." text="73."}}  (2009). Yazawa S., Umesono Y., Agata K. Planarian hedgehog/patched establishes anterior-posterior polarity by regulating Wnt signaling. Proc. Natl. Acad. Sci. USA. 2009;106:22329–22334. doi: 10.1073/pnas.0907464106.
+- {{cite key="bib74" doi="10.1093/molbev/msg086" pmid="12679532" label="74." text="74."}}  (2003). Nakazawa M., Cebrià F., Gojobori T. Search for the evolutionary origin of a brain: planarian brain characterized by microarray. Mol. Biol. Evol. 2003;20:784–791. doi: 10.1093/molbev/msg086.
+- {{cite key="bib75" doi="10.1038/nature01042" pmid="12374980" label="75." text="75."}}  (2002). Cebrià F., Kobayashi C., Agata K. FGFR-related gene nou-darake restricts brain tissues to the head region of planarians. Nature. 2002;419:620–624. doi: 10.1038/nature01042.
+- {{cite key="bib76" doi="10.1016/j.devcel.2005.02.014" pmid="15866156" label="76." text="76."}}  (2005). Reddien P.W., Bermange A.L., Sánchez Alvarado A. Identification of genes needed for regeneration, stem cell function, and tissue homeostasis by systematic gene perturbation in planaria. Dev. Cell. 2005;8:635–649. doi: 10.1016/j.devcel.2005.
+- {{cite key="bib77" doi="10.1101/pdb.prot5055" pmid="21356693" label="77." text="77."}}  (2008). Oviedo N.J., Nicolas C.L., Adams D.S., Levin M. Live imaging of planarian membrane potential using DiBAC43. CSH Protoc. 2008;2008 doi: 10.1101/pdb.prot5055. pdb-prot5055.
+- {{cite key="bib78" doi="10.1038/srep06388" pmid="25227263" label="78." text="78."}}  (2014). Dexter J.P., Tamme M.B., Collins E.-M.S. On-chip immobilization of planarians for in vivo imaging. Sci. Rep. 2014;4:6388. doi: 10.1038/srep06388.
+- {{cite key="bib79" doi="10.1002/brb3.295" pmid="25722947" label="79." text="79."}}  (2015). Özkucur N., Quinn K.P., Kaplan D.L. Membrane potential depolarization causes alterations in neuron arrangement and connectivity in cocultures. Brain Behav. 2015;5:24–38. doi: 10.1002/brb3.295.
+- {{cite key="bib80" doi="10.1101/pdb.prot067702" pmid="22474652" label="80." text="80."}}  (2012). Adams D.S., Levin M. Measuring resting membrane potential using the fluorescent voltage reporters DiBAC43 and CC2-DMPE. Cold Spring Harb. Protoc. 2012;2012:459–464. doi: 10.1101/pdb.prot067702.
+- {{cite key="bib81" doi="10.1101/pdb.top067710" pmid="22474653" label="81." text="81."}}  (2012). Adams D.S., Levin M. General principles for measuring resting membrane potential and ion concentration using fluorescent bioelectricity reporters. Cold Spring Harb. Protoc. 2012;2012:385–397. doi: 10.1101/pdb.top067710.
+- {{cite key="bib82" doi="10.1016/0009-3084(94)90035-3" pmid="8181103" label="82." text="82."}}  (1994). Epps D.E., Wolfe M.L., Groppi V. Characterization of the steady-state and dynamic fluorescence properties of the potential-sensitive dye bis-(1,3-dibutylbarbituric acid)trimethine oxonol (Dibac4(3)) in model systems and cells. Chem. Phys. L
+- {{cite key="bib83" doi="10.1016/s0092-8674(02)00939-x" pmid="12372302" label="83." text="83."}}  (2002). Levin M., Thorlin T., Mercola M. Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell. 2002;111:77–89. doi: 10.1016/s0092-8674(02)00939-x.
+- {{cite key="bib84" doi="10.1002/dvdy.22685" pmid="21761475" label="84." text="84."}}  (2011). Vandenberg L.N., Morrie R.D., Adams D.S. V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev. Dyn. 2011;240:1889–1904. doi: 10.1002/dvdy.22685.
+- {{cite key="bib85" doi="10.1387/ijdb.072414es" pmid="19247944" label="85." text="85."}}  (2009). Saló E., Abril J.F., Rodríguez-Esteban G. Planarian regeneration: achievements and future directions after 20 years of research. Int. J. Dev. Biol. 2009;53:1317–1327. doi: 10.1387/ijdb.072414es.
+- {{cite key="bib86" doi="10.1002/reg2.56" pmid="27606065" label="86." text="86."}}  (2016). Owlarn S., Bartscherer K. Go ahead, grow a head! A planarian’s guide to anterior regeneration. Regeneration (Oxf) 2016;3:139–155. doi: 10.1002/reg2.56.
+- {{cite key="bib87" doi="10.1242/dmm.006692" pmid="21135057" label="87." text="87."}}  (2011). Gentile L., Cebrià F., Bartscherer K. The planarian flatworm: an in vivo model for stem cell biology and nervous system regeneration. Dis. Model. Mech. 2011;4:12–19. doi: 10.1242/dmm.006692.
+- {{cite key="bib88" doi="10.1186/s12976-015-0019-9" pmid="26472354" label="88." text="88."}}  (2015). Law R., Levin M. Bioelectric memory: modeling resting potential bistability in amphibian embryos and mammalian cells. Theor. Biol. Med. Model. 2015;12:22. doi: 10.1186/s12976-015-0019-9.
+- {{cite key="bib89" doi="10.1016/j.biosystems.2010.05.007" pmid="20566338" label="89." text="89."}}  (2010). Gallaher J., Bier M., van Heukelom J.S. First order phase transition and hysteresis in a cell’s maintenance of the membrane potential—an essential role for the inward potassium rectifiers. Biosystems. 2010;101:149–155. doi: 10.1016/j.biosys
+- {{cite key="bib90" doi="10.1242/dev.073759" pmid="22159581" label="90." text="90."}}  (2012). Pai V.P., Aw S., Levin M. Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development. 2012;139:313–323. doi: 10.1242/dev.073759.
+- {{cite key="bib91" doi="10.1002/dneu.22405" pmid="27265625" label="91." text="91."}}  (2016). Mathews J., Levin M. Gap junctional signaling in pattern regulation: physiological network connectivity instructs growth and form. Dev. Neurobiol. 2016;77:643–673. doi: 10.1002/dneu.22405.
+- {{cite key="bib92" doi="10.1007/s004240050517" pmid="9382947" label="92." text="92."}}  (1998). Weingart R., Bukauskas F.F. Long-chain n-alkanols and arachidonic acid interfere with the Vm-sensitive gating mechanism of gap junction channels. Pflugers Arch. 1998;435:310–319. doi: 10.1007/s004240050517.
+- {{cite key="bib93" doi="10.1016/j.pnpbp.2008.12.014" pmid="19162118" label="93." text="93."}}  (2009). Juszczak G.R., Swiergiel A.H. Properties of gap junction blockers and their behavioural, cognitive and electrophysiological effects: animal and human studies. Prog. Neuropsychopharmacol. Biol. Psychiatry. 2009;33:181–198. doi: 10.1016/j.pnp
+- {{cite key="bib94" label="94." text="94."}}  (). Morgan T. Experimental studies of the regeneration of Planaria maculata. Dev. Genes Evol. 1898;7:364–397.
+- {{cite key="bib95" label="95." text="95."}}  (1904). Morgan T.H. The control of heteromorphosis in Planaria maculata. Arch. Entwicklungsmech. Org. 1904;17:683–694.
+- {{cite key="bib96" doi="10.1126/science.1149943" pmid="18063755" label="96." text="96."}}  (2008). Petersen C.P., Reddien P.W. Smed-betacatenin-1 is required for anteroposterior blastema polarity in planarian regeneration. Science. 2008;319:327–330. doi: 10.1126/science.1149943.
+- {{cite key="bib97" doi="10.1126/science.1150029" pmid="18063757" label="97." text="97."}}  (2008). Gurley K.A., Rink J.C., Sánchez Alvarado A. β-catenin defines head versus tail identity during planarian regeneration and homeostasis. Science. 2008;319:323–327. doi: 10.1126/science.1150029.
+- {{cite key="bib98" doi="10.1038/nature12403" pmid="23883929" label="98." text="98."}}  (2013). Sikes J.M., Newmark P.A. Restoration of anterior regeneration in a planarian with limited regenerative ability. Nature. 2013;500:77–80. doi: 10.1038/nature12403.
+- {{cite key="bib99" doi="10.1038/nature12414" pmid="23883932" label="99." text="99."}}  (2013). Liu S.Y., Selck C., Rink J.C. Reactivating head regrowth in a regeneration-deficient planarian species. Nature. 2013;500:81–84. doi: 10.1038/nature12414.
+- {{cite key="bib100" doi="10.1242/dev.060194" pmid="21828095" label="100." text="100."}}  (2011). Hayashi T., Motoishi M., Tarui H. A LIM-homeobox gene is required for differentiation of Wnt-expressing cells at the posterior end of the planarian body. Development. 2011;138:3679–3688. doi: 10.1242/dev.060194.
+- {{cite key="bib101" doi="10.1006/dbio.2000.9645" pmid="10753506" label="101." text="101."}}  (2000). Newmark P.A., Sánchez Alvarado A. Bromodeoxyuridine specifically labels the regenerative stem cells of planarians. Dev. Biol. 2000;220:142–153. doi: 10.1006/dbio.2000.9645.
+- {{cite key="bib102" doi="10.1242/dev.078592" pmid="22949619" label="102." text="102."}}  (2012). Dahal G.R., Rawson J., Bates E. An inwardly rectifying K+ channel is required for patterning. Development. 2012;139:3653–3664. doi: 10.1242/dev.078592.
+- {{cite key="bib103" doi="10.1152/ajpcell.00002.2010" pmid="21411724" label="103." text="103."}}  (2011). Jang S.S., Park J., Kim S.J. Endothelial progenitor cells functionally express inward rectifier potassium channels. Am. J. Physiol. Cell Physiol. 2011;301:C150–C161. doi: 10.1152/ajpcell.00002.2010.
+- {{cite key="bib104" pmid="10926373" label="104." text="104."}}  (2000). Klyubin I.V., Kirpichnikova K.M., Gamaley I.A. The role of reactive oxygen species in membrane potential changes in macrophages and astrocytes. Membr. Cell Biol. 2000;13:557–566.
+- {{cite key="bib105" doi="10.1002/wsbm.1236" pmid="23897652" label="105." text="105."}}  (2013). Levin M. Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities. Wiley Interdiscip. Rev. Syst. Biol. Med. 2013;5:657–676. doi: 10.1002/wsbm.1236.
+- {{cite key="bib106" doi="10.1002/bies.201100136" pmid="22237730" label="106." text="106."}}  (2012). Levin M. Molecular bioelectricity in developmental biology: new tools and recent discoveries: control of cell behavior and pattern formation by transmembrane potential gradients. BioEssays. 2012;34:205–217. doi: 10.1002/bies.201100136.
+- {{cite key="bib107" doi="10.1159/000097901" pmid="17164572" label="107." text="107."}}  (2007). Forrester J.V., Lois N., McCaig C. The spark of life: the role of electric fields in regulating cell behaviour using the eye as a model system. Ophthalmic Res. 2007;39:4–16. doi: 10.1159/000097901.
+- {{cite key="bib108" doi="10.1007/s00441-012-1329-4" pmid="22350846" label="108." text="108."}}  (2013). Adams D.S., Levin M. Endogenous voltage gradients as mediators of cell-cell communication: strategies for investigating bioelectrical signals during pattern formation. Cell Tissue Res. 2013;352:95–122. doi: 10.1007/s00441-012-1329-4.
+- {{cite key="bib109" doi="10.1038/ng.110" pmid="18362885" label="109." text="109."}}  (2008). Acar M., Mettetal J.T., van Oudenaarden A. Stochastic switching as a survival strategy in fluctuating environments. Nat. Genet. 2008;40:471–475. doi: 10.1038/ng.110.
+- {{cite key="bib110" doi="10.1038/nature06965" pmid="18497826" label="110." text="110."}}  (2008). Chang H.H., Hemberg M., Huang S. Transcriptome-wide noise controls lineage choice in mammalian progenitor cells. Nature. 2008;453:544–547. doi: 10.1038/nature06965.
+- {{cite key="bib111" doi="10.1098/rsif.2013.0918" pmid="24402915" label="111." text="111."}}  (2014). Lobo D., Solano M., Levin M. A linear-encoding model explains the variability of the target morphology in regeneration. J. R. Soc. Interface. 2014;11:20130918. doi: 10.1098/rsif.2013.0918.
+- {{cite key="bib112" doi="10.1016/j.cell.2009.11.035" pmid="20005801" label="112." text="112."}}  (2009). Petersen C.P., Reddien P.W. Wnt signaling and the polarity of the primary body axis. Cell. 2009;139:1056–1068. doi: 10.1016/j.cell.2009.11.035.
+- {{cite key="bib113" doi="10.1098/rstb.2014.0218" pmid="25750229" label="113." text="113."}}  (1952). Turing A.M. The chemical basis of morphogenesis. Philos. Trans. R. Soc. Lond. B Biol. Sci. 1952;237:37–72. doi: 10.1098/rstb.2014.0218.
+- {{cite key="bib114" doi="10.1016/j.gde.2007.05.004" pmid="17627806" label="114." text="114."}}  (2007). Meinhardt H. Computational modelling of epithelial patterning. Curr. Opin. Genet. Dev. 2007;17:272–280. doi: 10.1016/j.gde.2007.05.004.
+- {{cite key="bib115" doi="10.1016/j.neunet.2012.09.017" pmid="23149242" label="115." text="115."}}  (2013). Grossberg S. Adaptive resonance theory: how a brain learns to consciously attend, learn, and recognize a changing world. Neural Netw. 2013;37:1–47. doi: 10.1016/j.neunet.2012.09.017.
+- {{cite key="bib116" doi="10.3389/fbioe.2016.00055" pmid="27458581" label="116." text="116."}}  (2016). Pietak A., Levin M. Exploring instructive physiological signaling with the bioelectric tissue simulation engine. Front. Bioeng. Biotechnol. 2016;4:55. doi: 10.3389/fbioe.2016.00055.
+- {{cite key="bib117" doi="10.1039/c5ib00221d" pmid="26571046" label="117." text="117."}}  (2015). Pezzulo G., Levin M. Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Integr. Biol. 2015;7:1487–1517. doi: 10.1039/c5ib00221d.
+- {{cite key="bib118" doi="10.1098/rsif.2016.0555" pmid="27807271" label="118." text="118."}}  (2016). Pezzulo G., Levin M. Top-down models in biology: explanation and control of complex living systems above the molecular level. J. R. Soc. Interface. 2016;13:13. doi: 10.1098/rsif.2016.0555.
+- {{cite key="bib119" doi="10.1098/rsif.2014.1383" pmid="25788538" label="119." text="119."}}  (2015). Friston K., Levin M., Pezzulo G. Knowing one’s place: a free-energy approach to pattern regulation. J. R. Soc. Interface. 2015;12:12. doi: 10.1098/rsif.2014.1383.

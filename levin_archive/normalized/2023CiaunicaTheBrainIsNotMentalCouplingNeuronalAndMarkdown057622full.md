@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2023CiaunicaTheBrainIsNotMentalCouplingNeuron
 quality: "ok"
 quality_reasons: ""
 ---
-
 # The brain is not mental! coupling neuronal and immune cellular processing in human organisms
 
 - A C Anna Ciaunica 1,2 *
@@ -220,287 +219,161 @@ The opinions expressed in this publication are those of the author(s) and do not
 
 Armand E. J. Li J. Xie F. Luo C. Mukamel E. A. ( 2021 ). Single-cell sequencing of brain cell transcriptomes and epigenomes. Neuron 109 11 – 26 . 10.1016/j.neuron.2020.12.010
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 2 Ashby W. R. ( 1947 ). Principles of the self-organizing dynamic system. J. Gen. Psychol. 37 125 – 128 . 10.1080/00221309.1947.9918144 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Ashby W. R. ( 1947 ). Principles of the self-organizing dynamic system. J. Gen. Psychol. 37 125 – 128 . 10.1080/00221309.1947.9918144
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 3 Balázsi G. van Oudenaarden A. Collins J. ( 2011 ). Cellular decision making and biological noise: From microbes to mammals. Cell 144 910 – 925 . 10.1016/j.cell.2011.01.030 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Balázsi G. van Oudenaarden A. Collins J. ( 2011 ). Cellular decision making and biological noise: From microbes to mammals. Cell 144 910 – 925 . 10.1016/j.cell.2011.01.030
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 4 Baluška F. Levin M. ( 2016 ). On having no head: Cognition throughout biological systems. Front. Psychol. 7 : 902 . 10.3389/fpsyg.2016.00902 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Baluška F. Levin M. ( 2016 ). On having no head: Cognition throughout biological systems. Front. Psychol. 7 : 902 . 10.3389/fpsyg.2016.00902
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 5 Bausch-Fluck D. Goldmann U. Müller S. van Oostrum M. Müller M. Schubert O. et al ( 2018 ). The in silico human surfaceome. Proc. Natl. Acad. Sci. U.S.A. 115 E10988 – E10997 . 10.1073/pnas.1808790115 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Bausch-Fluck D. Goldmann U. Müller S. van Oostrum M. Müller M. Schubert O. et al ( 2018 ). The in silico human surfaceome. Proc. Natl. Acad. Sci. U.S.A. 115 E10988 – E10997 . 10.1073/pnas.1808790115
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 6 Ben Haim L. Rowitch D. H. ( 2017 ). Functional diversity of astrocytes in neural circuit regulation. Nat. Rev. Neurosci. 18 31 – 41 . 10.1038/nrn.2016.159 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Ben Haim L. Rowitch D. H. ( 2017 ). Functional diversity of astrocytes in neural circuit regulation. Nat. Rev. Neurosci. 18 31 – 41 . 10.1038/nrn.2016.159
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 7 Bennett M. R. Hacker P. M. S. ( 2003 ). Philosophical foundations of neuroscience. Oxford : Blackwell Publishing . Google Scholar View reference in article
 
 Bennett M. R. Hacker P. M. S. ( 2003 ). Philosophical foundations of neuroscience. Oxford : Blackwell Publishing .
 
-- Google Scholar
-
-- View reference in article
-
 - 8 Bergthaler A. Menche J. ( 2017 ). The immune system as a social network. Nat. Immunol. 18 481 – 482 . 10.1038/ni.3727 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Bergthaler A. Menche J. ( 2017 ). The immune system as a social network. Nat. Immunol. 18 481 – 482 . 10.1038/ni.3727
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 9 Besedovsky H. Rey A. ( 2007 ). Physiology of psychoneuroimmunology: A personal view. Brain Behav. Immun. 21 34 – 44 . 10.1016/j.bbi.2006.09.008 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Besedovsky H. Rey A. ( 2007 ). Physiology of psychoneuroimmunology: A personal view. Brain Behav. Immun. 21 34 – 44 . 10.1016/j.bbi.2006.09.008
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 10 Bhat A. Parr T. Ramstead M. Friston K. ( 2021 ). Immunoceptive inference: Why are psychiatric disorders and immune responses intertwined? Biol. Philos. 36 : 27 . 10.1007/s10539-021-09801-6 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Bhat A. Parr T. Ramstead M. Friston K. ( 2021 ). Immunoceptive inference: Why are psychiatric disorders and immune responses intertwined? Biol. Philos. 36 : 27 . 10.1007/s10539-021-09801-6
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 11 Bilbo S. D. Schwarz J. M. ( 2012 ). The immune system and developmental programming of brain and behavior. Front. Neuroendocrinol. 33 : 267 – 286 . 10.1016/j.yfrne.2012.08.006 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Bilbo S. D. Schwarz J. M. ( 2012 ). The immune system and developmental programming of brain and behavior. Front. Neuroendocrinol. 33 : 267 – 286 . 10.1016/j.yfrne.2012.08.006
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 12 Black P. H. Garbutt L. D. ( 2002 ). Stress, inflammation and cardiovascular disease . J Psychosom. Res. 52 , 1 – 23 . 10.1016/S0022-3999(01)00302-6 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Black P. H. Garbutt L. D. ( 2002 ). Stress, inflammation and cardiovascular disease . J Psychosom. Res. 52 , 1 – 23 . 10.1016/S0022-3999(01)00302-6
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 13 Blackiston D. Shomrat T. Levin M. ( 2015 ). The stability of memories during brain remodeling: A perspective. Commun Integr Biol. 8 : e1073424 . 10.1080/19420889.2015.1073424 Pubmed Abstract CrossRef Google Scholar
 
 Blackiston D. Shomrat T. Levin M. ( 2015 ). The stability of memories during brain remodeling: A perspective. Commun Integr Biol. 8 : e1073424 . 10.1080/19420889.2015.1073424
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 14 Blakemore S. J. ( 2012 ). Development of the social brain in adolescence. J. R. Soc. Med. 105 111 – 116 . 10.1258/jrsm.2011.110221 Pubmed Abstract CrossRef Google Scholar
 
 Blakemore S. J. ( 2012 ). Development of the social brain in adolescence. J. R. Soc. Med. 105 111 – 116 . 10.1258/jrsm.2011.110221
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 15 Blalock J. E. ( 2005 ). The immune system as the sixth sense. J. Intern. Med. 257 126 – 138 . 10.1111/j.1365-2796.2004.01441.x Pubmed Abstract CrossRef Google Scholar
 
 Blalock J. E. ( 2005 ). The immune system as the sixth sense. J. Intern. Med. 257 126 – 138 . 10.1111/j.1365-2796.2004.01441.x
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 16 Blalock J. E. Smith E. M. ( 2007 ). Conceptual development of the immune system as a sixth sense. Brain Behav. Immun. 21 23 – 33 . 10.1016/j.bbi.2006.09.004 Pubmed Abstract CrossRef Google Scholar
 
 Blalock J. E. Smith E. M. ( 2007 ). Conceptual development of the immune system as a sixth sense. Brain Behav. Immun. 21 23 – 33 . 10.1016/j.bbi.2006.09.004
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 17 Boussard A. Delescluse J. Pérez-Escudero A. Dussutour A. ( 2019 ). Memory inception and preservation in slime moulds: The quest for a common mechanism. Philos. Trans. R. Soc. Lond. B Biol. Sci. 374 : 20180368 . 10.1098/rstb.2018.0368 Pubmed Abstract CrossRef Google Scholar
 
 Boussard A. Delescluse J. Pérez-Escudero A. Dussutour A. ( 2019 ). Memory inception and preservation in slime moulds: The quest for a common mechanism. Philos. Trans. R. Soc. Lond. B Biol. Sci. 374 : 20180368 . 10.1098/rstb.2018.0368
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 18 Braddon-Mitchell D. Jackson F. ( 1996 ). The philosophy of mind and cognition: An introduction. Malden, MA : Blackwell . Google Scholar
 
 Braddon-Mitchell D. Jackson F. ( 1996 ). The philosophy of mind and cognition: An introduction. Malden, MA : Blackwell .
 
-- Google Scholar
-
 - 19 Brain Initiative Cell Census Network [BICCN] ( 2021 ). A multimodal cell census and atlas of the mammalian primary motor cortex. Nature 598 86 – 102 . Google Scholar
 
 Brain Initiative Cell Census Network [BICCN] ( 2021 ). A multimodal cell census and atlas of the mammalian primary motor cortex. Nature 598 86 – 102 .
-
-- Google Scholar
 
 - 20 Branchi I. ( 2022 ). Recentering neuroscience on behavior: The interface between brain and environment is a privileged level of control of neural activity. Neurosci. Biobehav. Rev. 138 : 104678 . 10.1016/j.neubiorev.2022.104678 Pubmed Abstract CrossRef Google Scholar
 
 Branchi I. ( 2022 ). Recentering neuroscience on behavior: The interface between brain and environment is a privileged level of control of neural activity. Neurosci. Biobehav. Rev. 138 : 104678 . 10.1016/j.neubiorev.2022.104678
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 21 Bruineberg J. Dolega K. Dewhurst J. Baltieri M. ( 2021 ). The Emperor’s new markov blankets. Behav. Brain Sci. 22 1 – 63 . 10.1017/S0140525X21002351 Pubmed Abstract CrossRef Google Scholar
 
 Bruineberg J. Dolega K. Dewhurst J. Baltieri M. ( 2021 ). The Emperor’s new markov blankets. Behav. Brain Sci. 22 1 – 63 . 10.1017/S0140525X21002351
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 22 Butovsky O. Weiner H. L. ( 2018 ). Microglial signatures and their role in health and disease. Nat. Rev. Neurosci. 19 622 – 635 . 10.1038/s41583-018-0057-5 Pubmed Abstract CrossRef Google Scholar
 
 Butovsky O. Weiner H. L. ( 2018 ). Microglial signatures and their role in health and disease. Nat. Rev. Neurosci. 19 622 – 635 . 10.1038/s41583-018-0057-5
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 23 Camazine S. ( 2003 ). Self-organization in biological systems. Princeton, NJ : Princeton University Press . Google Scholar
 
 Camazine S. ( 2003 ). Self-organization in biological systems. Princeton, NJ : Princeton University Press .
 
-- Google Scholar
-
 - 24 Camazine S. Deneubourg J. Franks N. Sneyd J. Theraulaz G. Bonabeau E. ( 2001 ). Self-organization in biological systems. Princeton NJ : Princeton University Press . Google Scholar
 
 Camazine S. Deneubourg J. Franks N. Sneyd J. Theraulaz G. Bonabeau E. ( 2001 ). Self-organization in biological systems. Princeton NJ : Princeton University Press .
-
-- Google Scholar
 
 - 25 Carter J. H. ( 2000 ). The immune system as a model for pattern recognition and classification. J. Am. Med. Inform. Assoc. 7 28 – 41 . 10.1136/jamia.2000.0070028 Pubmed Abstract CrossRef Google Scholar
 
 Carter J. H. ( 2000 ). The immune system as a model for pattern recognition and classification. J. Am. Med. Inform. Assoc. 7 28 – 41 . 10.1136/jamia.2000.0070028
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 26 Choi G. B. Yim Y. S. Wong H. Kim S. Kim H. Kim S. V. et al ( 2016 ). The maternal interleukin-17a pathway in mice promotes autism-like phenotypes in offspring. Science (New York, N.Y.) 351 933 – 939 . 10.1126/science.aad0314 Pubmed Abstract CrossRef Google Scholar
 
 Choi G. B. Yim Y. S. Wong H. Kim S. Kim H. Kim S. V. et al ( 2016 ). The maternal interleukin-17a pathway in mice promotes autism-like phenotypes in offspring. Science (New York, N.Y.) 351 933 – 939 . 10.1126/science.aad0314
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 27 Chvykov P. Berrueta T. Vardhan A. Savoie W. Samland A. Murphey T. et al ( 2021 ). Low rattling: A predictive principle for self-organization in active collectives. Science 371 90 – 95 . 10.1126/science.abc6182 Pubmed Abstract CrossRef Google Scholar
 
 Chvykov P. Berrueta T. Vardhan A. Savoie W. Samland A. Murphey T. et al ( 2021 ). Low rattling: A predictive principle for self-organization in active collectives. Science 371 90 – 95 . 10.1126/science.abc6182
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 28 Ciaunica A. ( 2016 ). “ Basic forms of pre-reflective self-consciousness: A developmental perspective ,” in Pre-reflective self-consciousness: Sartre and contemporary philosophy of mind , eds Miguens S. Preyer G. Morando C. ( London : Routledge ), 422 – 438 . Google Scholar
 
 Ciaunica A. ( 2016 ). “ Basic forms of pre-reflective self-consciousness: A developmental perspective ,” in Pre-reflective self-consciousness: Sartre and contemporary philosophy of mind , eds Miguens S. Preyer G. Morando C. ( London : Routledge ), 422 – 438 .
 
-- Google Scholar
-
 - 29 Ciaunica A. Crucianelli L. ( 2019 ). Minimal self-awareness: From within a developmental perspective. J. Conscious. Stud. 26 207 – 226 . Google Scholar
 
 Ciaunica A. Crucianelli L. ( 2019 ). Minimal self-awareness: From within a developmental perspective. J. Conscious. Stud. 26 207 – 226 .
-
-- Google Scholar
 
 - 30 Ciaunica A. Fotopoulou A. ( 2017 ). “ The touched self: Psychological and philosophical perspectives on proximal intersubjectivity and the self ,” in Embodiment, enaction, and culture—investigating the constitution of the shared world , eds Durt C. Fuchs T. Tewes C. ( Cambridge MA : MIT Press ), 173 – 192 . 10.7551/mitpress/9780262035552.003.0009 CrossRef Google Scholar
 
@@ -508,35 +381,23 @@ Ciaunica A. Fotopoulou A. ( 2017 ). “ The touched self: Psychological and phil
 
 - CrossRef
 
-- Google Scholar
-
 - 31 Ciaunica A. Safron A. Delafield-Butt J. ( 2021a ). Back to square one: The bodily roots of conscious experiences in early life. Neurosci. Conscious. 2021 : niab037 . 10.31234/osf.io/zspm2 CrossRef Google Scholar
 
 Ciaunica A. Safron A. Delafield-Butt J. ( 2021a ). Back to square one: The bodily roots of conscious experiences in early life. Neurosci. Conscious. 2021 : niab037 . 10.31234/osf.io/zspm2
 
 - CrossRef
 
-- Google Scholar
-
 - 32 Ciaunica A. Constant A. Preissl H. Fotopoulou K. ( 2021b ). The first prior: From co-embodiment to co-homeostasis in early life. Conscious. Cogn. 91 : 103117 . 10.1016/j.concog.2021.103117 Pubmed Abstract CrossRef Google Scholar
 
 Ciaunica A. Constant A. Preissl H. Fotopoulou K. ( 2021b ). The first prior: From co-embodiment to co-homeostasis in early life. Conscious. Cogn. 91 : 103117 . 10.1016/j.concog.2021.103117
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 33 Clark A. ( 2013 ). Whatever next? Predictive brains, situated agents, and the future of cognitive science. Behav. Brain Sci. 36 181 – 204 . 10.1017/S0140525X12000477 Pubmed Abstract CrossRef Google Scholar
 
 Clark A. ( 2013 ). Whatever next? Predictive brains, situated agents, and the future of cognitive science. Behav. Brain Sci. 36 181 – 204 . 10.1017/S0140525X12000477
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 34 Coers J. ( 2013 ). Self and non-self discrimination of intracellular membranes by the innate immune system. PLoS Pathog. 9 : e1003538 . 10.1371/journal.ppat.1003538 CrossRef Google Scholar
 
@@ -544,17 +405,11 @@ Coers J. ( 2013 ). Self and non-self discrimination of intracellular membranes b
 
 - CrossRef
 
-- Google Scholar
-
 - 35 Cohen I. ( 1992 ). The cognitive paradigm and the immunological homunculus. Immunol. Today 13 490 – 494 . 10.1016/0167-5699(92)90024-2 Pubmed Abstract CrossRef Google Scholar
 
 Cohen I. ( 1992 ). The cognitive paradigm and the immunological homunculus. Immunol. Today 13 490 – 494 . 10.1016/0167-5699(92)90024-2
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 36 Cohen I. ( 2000 ). Tending Adam’s garden: Evolving the cognitive immune self. San Diego, CA : Academic Press . 10.1016/B978-012178355-6/50030-5 CrossRef Google Scholar
 
@@ -562,37 +417,23 @@ Cohen I. ( 2000 ). Tending Adam’s garden: Evolving the cognitive immune self. 
 
 - CrossRef
 
-- Google Scholar
-
 - 37 Cohen I. Efroni S. ( 2019 ). The immune system computes the state of the body: Crowd wisdom, machine learning, and immune cell reference repertoires help manage inflammation. Front. Immunol. 10 : 10 . 10.3389/fimmu.2019.00010 Pubmed Abstract CrossRef Google Scholar
 
 Cohen I. Efroni S. ( 2019 ). The immune system computes the state of the body: Crowd wisdom, machine learning, and immune cell reference repertoires help manage inflammation. Front. Immunol. 10 : 10 . 10.3389/fimmu.2019.00010
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 38 Colditz I. ( 2020 ). A consideration of physiological regulation from the perspective of Bayesian enactivism. Physiol. Behav. 214 : 112758 . 10.1016/j.physbeh.2019.112758 Pubmed Abstract CrossRef Google Scholar
 
 Colditz I. ( 2020 ). A consideration of physiological regulation from the perspective of Bayesian enactivism. Physiol. Behav. 214 : 112758 . 10.1016/j.physbeh.2019.112758
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 39 Criscuolo A. Schwartze M. Kotz S. ( 2022 ). Cognition through the lens of a body-brain dynamic system. Trends Neurosci. 45 : 667 – 677 . 10.1016/j.tins.2022.06.004 Pubmed Abstract CrossRef Google Scholar
 
 Criscuolo A. Schwartze M. Kotz S. ( 2022 ). Cognition through the lens of a body-brain dynamic system. Trends Neurosci. 45 : 667 – 677 . 10.1016/j.tins.2022.06.004
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 40 Critchley H. D. Garfinkel S. N. ( 2018 ). The influence of physiological signals on cognition. Curr. Opin. Behav. Sci. 19 13 – 18 . 10.1016/j.cobeha.2017.08.014 CrossRef Google Scholar
 
@@ -600,43 +441,27 @@ Critchley H. D. Garfinkel S. N. ( 2018 ). The influence of physiological signals
 
 - CrossRef
 
-- Google Scholar
-
 - 41 Damasio A. ( 2000 ). The feeling of what happens. body, emotion and the making of consciousness. London : Vintage . Google Scholar
 
 Damasio A. ( 2000 ). The feeling of what happens. body, emotion and the making of consciousness. London : Vintage .
-
-- Google Scholar
 
 - 42 Damasio A. Carvalho G. ( 2013 ). The nature of feelings: Evolutionary and neurobiological origins. Nat. Rev. Neurosci. 14 143 – 152 . 10.1038/nrn3403 Pubmed Abstract CrossRef Google Scholar
 
 Damasio A. Carvalho G. ( 2013 ). The nature of feelings: Evolutionary and neurobiological origins. Nat. Rev. Neurosci. 14 143 – 152 . 10.1038/nrn3403
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 43 Dantzer R. ( 2018 ). Neuroimmune interactions: From the brain to the immune system and vice versa. Physiol. Rev. 98 477 – 504 . 10.1152/physrev.00039.2016 Pubmed Abstract CrossRef Google Scholar
 
 Dantzer R. ( 2018 ). Neuroimmune interactions: From the brain to the immune system and vice versa. Physiol. Rev. 98 477 – 504 . 10.1152/physrev.00039.2016
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 44 Dantzer R. O’Connor J. C. Freund G. G. Johnson R. W. Kelley K. W. ( 2008 ). From inflammation to sickness and depression: When the immune system subjugates the brain. Nat. Rev. 9 46 – 56 . 10.1038/nrn2297 Pubmed Abstract CrossRef Google Scholar
 
 Dantzer R. O’Connor J. C. Freund G. G. Johnson R. W. Kelley K. W. ( 2008 ). From inflammation to sickness and depression: When the immune system subjugates the brain. Nat. Rev. 9 46 – 56 . 10.1038/nrn2297
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 45 De Jaegher H. Froese T. ( 2009 ). On the role of social interaction in individual agency. Adapt. Behav. 17 444 – 460 . 10.1177/1059712309343822 CrossRef Google Scholar
 
@@ -644,215 +469,131 @@ De Jaegher H. Froese T. ( 2009 ). On the role of social interaction in individua
 
 - CrossRef
 
-- Google Scholar
-
 - 46 Dennett D. ( 1992 ). Consciousness explained. New York, NY : Back Bay Books . Google Scholar
 
 Dennett D. ( 1992 ). Consciousness explained. New York, NY : Back Bay Books .
-
-- Google Scholar
 
 - 47 Dennis E. El Hady A. Michaiel A. Clemens A. Tervo D. Voigts J. et al ( 2021 ). Systems neuroscience of natural behaviors in rodents. J. Neurosci. 41 911 – 919 . 10.1523/JNEUROSCI.1877-20.2020 Pubmed Abstract CrossRef Google Scholar
 
 Dennis E. El Hady A. Michaiel A. Clemens A. Tervo D. Voigts J. et al ( 2021 ). Systems neuroscience of natural behaviors in rodents. J. Neurosci. 41 911 – 919 . 10.1523/JNEUROSCI.1877-20.2020
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 48 Dhabhar F. S. Malarkey W. B. Neri E. McEwen B. S. ( 2012 ). Stress-induced redistribution of immune cells–from barracks to boulevards to battlefields: A tale of three hormones–Curt Richter Award winner. Psychoneuroendocrinology 37 1345 – 1368 . 10.1016/j.psyneuen.2012.05.008 Pubmed Abstract CrossRef Google Scholar
 
 Dhabhar F. S. Malarkey W. B. Neri E. McEwen B. S. ( 2012 ). Stress-induced redistribution of immune cells–from barracks to boulevards to battlefields: A tale of three hormones–Curt Richter Award winner. Psychoneuroendocrinology 37 1345 – 1368 . 10.1016/j.psyneuen.2012.05.008
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 49 Di Virgilio F. Sarti A. C. Coutinho-Silva R. ( 2020 ). Purinergic signaling, DAMPs, and inflammation. Am. J. Physiol. Cell Physiol. 318 C832 – C835 . 10.1152/ajpcell.00053.2020 Pubmed Abstract CrossRef Google Scholar
 
 Di Virgilio F. Sarti A. C. Coutinho-Silva R. ( 2020 ). Purinergic signaling, DAMPs, and inflammation. Am. J. Physiol. Cell Physiol. 318 C832 – C835 . 10.1152/ajpcell.00053.2020
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 50 Dimitrov S. Benedict C. Heutling D. Westermann J. Born J. Lange T. ( 2009 ). Cortisol and epinephrine control opposing circadian rhythms in T cell subsets. Blood 113 5134 – 5143 . 10.1182/blood-2008-11-190769 Pubmed Abstract CrossRef Google Scholar
 
 Dimitrov S. Benedict C. Heutling D. Westermann J. Born J. Lange T. ( 2009 ). Cortisol and epinephrine control opposing circadian rhythms in T cell subsets. Blood 113 5134 – 5143 . 10.1182/blood-2008-11-190769
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 51 Drummond P. D. ( 2014 ). Neuronal changes resulting in up-regulation of alpha-1 adrenoceptors after peripheral nerve injury. Neural Regen. Res. 9 1337 – 1340 . 10.4103/1673-5374.137583 Pubmed Abstract CrossRef Google Scholar
 
 Drummond P. D. ( 2014 ). Neuronal changes resulting in up-regulation of alpha-1 adrenoceptors after peripheral nerve injury. Neural Regen. Res. 9 1337 – 1340 . 10.4103/1673-5374.137583
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 52 Engel A. Fries P. König P. Brecht M. Singer W. ( 1999 ). Temporal binding, binocular rivalry, and consciousness. Conscious. Cogn. 8 128 – 151 . 10.1006/ccog.1999.0389 Pubmed Abstract CrossRef Google Scholar
 
 Engel A. Fries P. König P. Brecht M. Singer W. ( 1999 ). Temporal binding, binocular rivalry, and consciousness. Conscious. Cogn. 8 128 – 151 . 10.1006/ccog.1999.0389
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 53 Eskandari F. Webster J. I. Sternberg E. M. ( 2003 ). Neural immune pathways and their connection to inflammatory diseases. Arth. Res. Ther. 5 251 – 265 . 10.1186/ar1002 Pubmed Abstract CrossRef Google Scholar
 
 Eskandari F. Webster J. I. Sternberg E. M. ( 2003 ). Neural immune pathways and their connection to inflammatory diseases. Arth. Res. Ther. 5 251 – 265 . 10.1186/ar1002
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 54 Farnsworth K. Nelson J. Gershenson C. ( 2013 ). Living is information processing: From molecules to global systems. Acta Biotheor. 61 203 – 222 . 10.1007/s10441-013-9179-3 Pubmed Abstract CrossRef Google Scholar
 
 Farnsworth K. Nelson J. Gershenson C. ( 2013 ). Living is information processing: From molecules to global systems. Acta Biotheor. 61 203 – 222 . 10.1007/s10441-013-9179-3
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 55 Fields C. Levin M. ( 2022 ). Competency in navigating arbitrary spaces as an invariant for analyzing cognition in diverse embodiments. Entropy (Basel) 24 : 819 . 10.3390/e24060819 Pubmed Abstract CrossRef Google Scholar
 
 Fields C. Levin M. ( 2022 ). Competency in navigating arbitrary spaces as an invariant for analyzing cognition in diverse embodiments. Entropy (Basel) 24 : 819 . 10.3390/e24060819
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 56 Fleshner M. Crane C. R. ( 2017 ). Exosomes, DAMPs and miRNA: Features of stress physiology and immune homeostasis. Trends Immunol. 38 768 – 776 . 10.1016/j.it.2017.08.002 Pubmed Abstract CrossRef Google Scholar
 
 Fleshner M. Crane C. R. ( 2017 ). Exosomes, DAMPs and miRNA: Features of stress physiology and immune homeostasis. Trends Immunol. 38 768 – 776 . 10.1016/j.it.2017.08.002
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 57 Fodor J. A. ( 1968 ). Psychological explanation: An introduction to the philosophy of psychology. New York City, NY : Crown Publishing Group/Random House . Google Scholar
 
 Fodor J. A. ( 1968 ). Psychological explanation: An introduction to the philosophy of psychology. New York City, NY : Crown Publishing Group/Random House .
 
-- Google Scholar
-
 - 58 Foerster H. V. ( 1960 ). On self-organizing systems and their environments. In Understanding Understanding. New York, NY : Springer . Google Scholar
 
 Foerster H. V. ( 1960 ). On self-organizing systems and their environments. In Understanding Understanding. New York, NY : Springer .
-
-- Google Scholar
 
 - 59 Franz K. M. Kagan J. C. ( 2017 ). Innate immune receptors as competitive determinants of cell fate. Mol. Cell. 66 750 – 760 . 10.1016/j.molcel.2017.05.009 Pubmed Abstract CrossRef Google Scholar
 
 Franz K. M. Kagan J. C. ( 2017 ). Innate immune receptors as competitive determinants of cell fate. Mol. Cell. 66 750 – 760 . 10.1016/j.molcel.2017.05.009
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 60 Friston K. ( 2010 ). The free-energy principle: A unified brain theory. Nat. Rev. Neurosci. 11 127 – 138 . 10.1038/nrn2787 Pubmed Abstract CrossRef Google Scholar
 
 Friston K. ( 2010 ). The free-energy principle: A unified brain theory. Nat. Rev. Neurosci. 11 127 – 138 . 10.1038/nrn2787
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 61 Friston K. FitzGerald T. Rigoli F. Schwartenbeck P. Pezzulo G. ( 2017 ). Active inference: A process theory. Neural Comput. 29 1 – 49 . 10.1162/NECO_a_00912 Pubmed Abstract CrossRef Google Scholar
 
 Friston K. FitzGerald T. Rigoli F. Schwartenbeck P. Pezzulo G. ( 2017 ). Active inference: A process theory. Neural Comput. 29 1 – 49 . 10.1162/NECO_a_00912
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 62 Gallo R. L. Hooper L. V. ( 2012 ). Epithelial antimicrobial defence of the skin and intestine. Nat. Rev. Immunol. 12 503 – 516 . 10.1038/nri3228 Pubmed Abstract CrossRef Google Scholar
 
 Gallo R. L. Hooper L. V. ( 2012 ). Epithelial antimicrobial defence of the skin and intestine. Nat. Rev. Immunol. 12 503 – 516 . 10.1038/nri3228
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 63 Grace P. M. Hutchinson M. R. Maier S. F. Watkins L. R. ( 2014 ). Pathological pain and the neuroimmune interface. Nat. Rev. Immunol. 14 217 – 231 . 10.1038/nri3621 Pubmed Abstract CrossRef Google Scholar
 
 Grace P. M. Hutchinson M. R. Maier S. F. Watkins L. R. ( 2014 ). Pathological pain and the neuroimmune interface. Nat. Rev. Immunol. 14 217 – 231 . 10.1038/nri3621
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 64 Grund M. Al E. Pabst M. Dabbagh A. Stephani T. Nierhaus T. et al ( 2022 ). Respiration, heartbeat, and conscious tactile perception. J. Neurosci. 42 643 – 656 . 10.1523/JNEUROSCI.0592-21.2021 Pubmed Abstract CrossRef Google Scholar
 
 Grund M. Al E. Pabst M. Dabbagh A. Stephani T. Nierhaus T. et al ( 2022 ). Respiration, heartbeat, and conscious tactile perception. J. Neurosci. 42 643 – 656 . 10.1523/JNEUROSCI.0592-21.2021
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 65 Gupta K. Harvima I. T. ( 2018 ). Mast cell-neural interactions contribute to pain and itch. Immunol. Rev. 282 168 – 187 . 10.1111/imr.12622 Pubmed Abstract CrossRef Google Scholar
 
 Gupta K. Harvima I. T. ( 2018 ). Mast cell-neural interactions contribute to pain and itch. Immunol. Rev. 282 168 – 187 . 10.1111/imr.12622
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 66 Herrera-Rincon C. Levin M. ( 2018 ). Booting up the organism during development: Pre-behavioral functions of the vertebrate brain in guiding body morphogenesis. Commun. Integr. Biol. 11 : e1433440 . 10.1080/19420889.2018.1433440 Pubmed Abstract CrossRef Google Scholar
 
 Herrera-Rincon C. Levin M. ( 2018 ). Booting up the organism during development: Pre-behavioral functions of the vertebrate brain in guiding body morphogenesis. Commun. Integr. Biol. 11 : e1433440 . 10.1080/19420889.2018.1433440
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 67 Herz J. Kipnis J. ( 2016 ). Bugs and brain: How infection makes you feel blue. Immunity 44 718 – 720 . 10.1016/j.immuni.2016.03.010 Pubmed Abstract CrossRef Google Scholar
 
 Herz J. Kipnis J. ( 2016 ). Bugs and brain: How infection makes you feel blue. Immunity 44 718 – 720 . 10.1016/j.immuni.2016.03.010
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 68 Hohwy J. ( 2014 ). The self-evidencing brain. Nouŝ 50 259 – 285 . 10.1111/nous.12062 CrossRef Google Scholar
 
@@ -860,225 +601,137 @@ Hohwy J. ( 2014 ). The self-evidencing brain. Nouŝ 50 259 – 285 . 10.1111/nou
 
 - CrossRef
 
-- Google Scholar
-
 - 69 Hu W. Pasare C. ( 2013 ). Location, location, location: Tissue-specific regulation of immune responses. J. Leukoc. Biol. 94 409 – 421 . 10.1189/jlb.0413207 Pubmed Abstract CrossRef Google Scholar
 
 Hu W. Pasare C. ( 2013 ). Location, location, location: Tissue-specific regulation of immune responses. J. Leukoc. Biol. 94 409 – 421 . 10.1189/jlb.0413207
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 70 Iwasaki A. Medzhitov R. ( 2015 ). Control of adaptive immunity by the innate immune system. Nat. Immunol. 16 343 – 353 . 10.1038/ni.3123 Pubmed Abstract CrossRef Google Scholar
 
 Iwasaki A. Medzhitov R. ( 2015 ). Control of adaptive immunity by the innate immune system. Nat. Immunol. 16 343 – 353 . 10.1038/ni.3123
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 71 Jentho E. Weis S. ( 2021 ). DAMPs and innate immune training. Front. Immunol. 12 : 699563 . 10.3389/fimmu.2021.699563 Pubmed Abstract CrossRef Google Scholar
 
 Jentho E. Weis S. ( 2021 ). DAMPs and innate immune training. Front. Immunol. 12 : 699563 . 10.3389/fimmu.2021.699563
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 72 Josefowicz S. Z. Lu L. F. Rudensky A. Y. ( 2012 ). Regulatory T cells: Mechanisms of differentiation and function. Annu. Rev. Immunol. 30 531 – 564 . 10.1146/annurev.immunol.25.022106.141623 Pubmed Abstract CrossRef Google Scholar
 
 Josefowicz S. Z. Lu L. F. Rudensky A. Y. ( 2012 ). Regulatory T cells: Mechanisms of differentiation and function. Annu. Rev. Immunol. 30 531 – 564 . 10.1146/annurev.immunol.25.022106.141623
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 73 Kapitaniak T. Jafari S. ( 2018 ). Nonlinear effects in life sciences. Eur. Phys. J. Spec. Top. 227 693 – 696 . 10.1140/epjst/e2018-800104-6 Pubmed Abstract CrossRef Google Scholar
 
 Kapitaniak T. Jafari S. ( 2018 ). Nonlinear effects in life sciences. Eur. Phys. J. Spec. Top. 227 693 – 696 . 10.1140/epjst/e2018-800104-6
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 74 Kelso J. S. ( 1997 ). Dynamic patterns: The self-organization of brain and behavior. London : MIT Press . Google Scholar
 
 Kelso J. S. ( 1997 ). Dynamic patterns: The self-organization of brain and behavior. London : MIT Press .
 
-- Google Scholar
-
 - 75 Kim S. Kim H. Yim Y. S. Ha S. Atarashi K. Tan T. G. et al ( 2017 ). Maternal gut bacteria promote neurodevelopmental abnormalities in mouse offspring. Nature 549 528 – 532 . 10.1038/nature23910 Pubmed Abstract CrossRef Google Scholar
 
 Kim S. Kim H. Yim Y. S. Ha S. Atarashi K. Tan T. G. et al ( 2017 ). Maternal gut bacteria promote neurodevelopmental abnormalities in mouse offspring. Nature 549 528 – 532 . 10.1038/nature23910
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 76 Kim S. Poursine-Laurent J. Truscott S. M. Lybarger L. Song Y. J. Yang L. et al ( 2005 ). Licensing of natural killer cells by host major histocompatibility complex class I molecules. Nature 436 709 – 713 . 10.1038/nature03847 Pubmed Abstract CrossRef Google Scholar
 
 Kim S. Poursine-Laurent J. Truscott S. M. Lybarger L. Song Y. J. Yang L. et al ( 2005 ). Licensing of natural killer cells by host major histocompatibility complex class I molecules. Nature 436 709 – 713 . 10.1038/nature03847
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 77 Kipnis J. ( 2016 ). Multifaceted interactions between adaptive immunity and the central nervous system. Science (New York, N.Y.) 353 766 – 771 . 10.1126/science.aag2638 Pubmed Abstract CrossRef Google Scholar
 
 Kipnis J. ( 2016 ). Multifaceted interactions between adaptive immunity and the central nervous system. Science (New York, N.Y.) 353 766 – 771 . 10.1126/science.aag2638
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 78 Klein L. Kyewski B. Allen P. M. Hogquist K. A. ( 2014 ). Positive and negative selection of the T cell repertoire: What thymocytes see (and don’t see). Nat. Rev. Immunol. 14 377 – 391 . 10.1038/nri3667 Pubmed Abstract CrossRef Google Scholar
 
 Klein L. Kyewski B. Allen P. M. Hogquist K. A. ( 2014 ). Positive and negative selection of the T cell repertoire: What thymocytes see (and don’t see). Nat. Rev. Immunol. 14 377 – 391 . 10.1038/nri3667
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 79 Kohm A. P. Sanders V. M. ( 2000 ). Norepinephrine: A messenger from the brain to the immune system. Immunol. Today 21 539 – 542 . 10.1016/S0167-5699(00)01747-3 Pubmed Abstract CrossRef Google Scholar
 
 Kohm A. P. Sanders V. M. ( 2000 ). Norepinephrine: A messenger from the brain to the immune system. Immunol. Today 21 539 – 542 . 10.1016/S0167-5699(00)01747-3
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 80 Koseska A. Bastiaens P. ( 2017 ). Cell signaling as a cognitive process. EMBO J. 36 568 – 582 . 10.15252/embj.201695383 Pubmed Abstract CrossRef Google Scholar
 
 Koseska A. Bastiaens P. ( 2017 ). Cell signaling as a cognitive process. EMBO J. 36 568 – 582 . 10.15252/embj.201695383
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 81 Koseska A. Zaikin A. Kurths J. Garcia-Ojalvo J. ( 2009 ). Timing cellular decision making under noise via cell-cell communication. PLoS One 4 : e4872 . 10.1371/journal.pone.0004872 Pubmed Abstract CrossRef Google Scholar
 
 Koseska A. Zaikin A. Kurths J. Garcia-Ojalvo J. ( 2009 ). Timing cellular decision making under noise via cell-cell communication. PLoS One 4 : e4872 . 10.1371/journal.pone.0004872
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 82 Kralj J. Hochbaum D. Douglass A. Cohen A. ( 2011 ). Electrical spiking in Escherichia coli probed with a fluorescent voltage-indicating protein. Science 15 345 – 348 . 10.1126/science.1204763 Pubmed Abstract CrossRef Google Scholar
 
 Kralj J. Hochbaum D. Douglass A. Cohen A. ( 2011 ). Electrical spiking in Escherichia coli probed with a fluorescent voltage-indicating protein. Science 15 345 – 348 . 10.1126/science.1204763
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 83 Kurosaki T. Kometani K. Ise W. ( 2015 ). Memory B cells. Nat. Rev. Immunol. 15 149 – 159 . 10.1038/nri3802 Pubmed Abstract CrossRef Google Scholar
 
 Kurosaki T. Kometani K. Ise W. ( 2015 ). Memory B cells. Nat. Rev. Immunol. 15 149 – 159 . 10.1038/nri3802
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 84 Levin M. ( 2019 ). The computational boundary of a “Self”: Developmental bioelectricity drives multicellularity and scale-free cognition. Front. Psychol. 10 : 2688 . 10.3389/fpsyg.2019.02688 Pubmed Abstract CrossRef Google Scholar
 
 Levin M. ( 2019 ). The computational boundary of a “Self”: Developmental bioelectricity drives multicellularity and scale-free cognition. Front. Psychol. 10 : 2688 . 10.3389/fpsyg.2019.02688
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 85 Levin M. ( 2021a ). Bioelectrical approaches to cancer as a problem of the scaling of the cellular self. Prog. Biophys. Mol. Biol. 165 102 – 113 . 10.1016/j.pbiomolbio.2021.04.007 Pubmed Abstract CrossRef Google Scholar
 
 Levin M. ( 2021a ). Bioelectrical approaches to cancer as a problem of the scaling of the cellular self. Prog. Biophys. Mol. Biol. 165 102 – 113 . 10.1016/j.pbiomolbio.2021.04.007
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 86 Levin M. ( 2021b ). Life, death, and self: Fundamental questions of primitive cognition viewed through the lens of body plasticity and synthetic organisms. Biochem. Biophys. Res. Commun. 564 114 – 133 . 10.1016/j.bbrc.2020.10.077 Pubmed Abstract CrossRef Google Scholar
 
 Levin M. ( 2021b ). Life, death, and self: Fundamental questions of primitive cognition viewed through the lens of body plasticity and synthetic organisms. Biochem. Biophys. Res. Commun. 564 114 – 133 . 10.1016/j.bbrc.2020.10.077
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 87 Levin M. Dennett ( 2020 ). Cognition all the way down. Available online at: https://aeon.co/essays/how-to-understand-cells-tissues-and-organisms-as-agents-with-agendas (accessed September 29, 2022) . Google Scholar
 
 Levin M. Dennett ( 2020 ). Cognition all the way down. Available online at: https://aeon.co/essays/how-to-understand-cells-tissues-and-organisms-as-agents-with-agendas (accessed September 29, 2022) .
 
-- Google Scholar
-
 - 88 Liu J. Prindle A. Humphries J. Gabalda-Sagarra M. Asally M. Lee D. et al ( 2015 ). Metabolic co-dependence gives rise to collective oscillations within biofilms. Nature 523 550 – 554 . 10.1038/nature14660 Pubmed Abstract CrossRef Google Scholar
 
 Liu J. Prindle A. Humphries J. Gabalda-Sagarra M. Asally M. Lee D. et al ( 2015 ). Metabolic co-dependence gives rise to collective oscillations within biofilms. Nature 523 550 – 554 . 10.1038/nature14660
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 89 Lycan W. (ed.) ( 1990 ). Mind and cognition: A reader. Hoboken, NJ : Blackwell . Google Scholar
 
 Lycan W. (ed.) ( 1990 ). Mind and cognition: A reader. Hoboken, NJ : Blackwell .
 
-- Google Scholar
-
 - 90 Lyon P. ( 2006 ). The biogenic approach to cognition. Cogn. Process. 7 11 – 29 . 10.1007/s10339-005-0016-8 Pubmed Abstract CrossRef Google Scholar
 
 Lyon P. ( 2006 ). The biogenic approach to cognition. Cogn. Process. 7 11 – 29 . 10.1007/s10339-005-0016-8
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 91 Lyon P. ( 2015 ). The cognitive cell: Bacterial behavior reconsidered. Front. Microbiol. 6 : 26410.3389 . 10.3389/fmicb.2015.00264 Pubmed Abstract CrossRef Google Scholar
 
 Lyon P. ( 2015 ). The cognitive cell: Bacterial behavior reconsidered. Front. Microbiol. 6 : 26410.3389 . 10.3389/fmicb.2015.00264
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 92 Lyon P. ( 2020 ). Of what is “minimal cognition” the half-baked version? Adapt. Behav. 28 407 – 424 . 10.1177/1059712319871360 CrossRef Google Scholar
 
@@ -1086,23 +739,15 @@ Lyon P. ( 2020 ). Of what is “minimal cognition” the half-baked version? Ada
 
 - CrossRef
 
-- Google Scholar
-
 - 93 Lyon P. Keijzer F. Arendt D. Levin M. ( 2021 ). Reframing cognition: Getting down to biological basics. Phil. Trans. R. Soc. B 376 : 20190750 . 10.1098/rstb.2019.0750 Pubmed Abstract CrossRef Google Scholar
 
 Lyon P. Keijzer F. Arendt D. Levin M. ( 2021 ). Reframing cognition: Getting down to biological basics. Phil. Trans. R. Soc. B 376 : 20190750 . 10.1098/rstb.2019.0750
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 94 Martin E. Hine R. ( 2000 ). A dictionary of biology. In Oxford reference paperback , 4th Edn . Oxford : Oxford University Press , 641 . Google Scholar
 
 Martin E. Hine R. ( 2000 ). A dictionary of biology. In Oxford reference paperback , 4th Edn . Oxford : Oxford University Press , 641 .
-
-- Google Scholar
 
 - 95 Matsushita Y. Kaneko K. ( 2020 ). Homeorhesis in Waddington’s landscape by epigenetic feedback regulation. Phys. Rev. Research 2 023083 . 10.1103/PhysRevResearch.2.023083 CrossRef Google Scholar
 
@@ -1110,13 +755,9 @@ Matsushita Y. Kaneko K. ( 2020 ). Homeorhesis in Waddington’s landscape by epi
 
 - CrossRef
 
-- Google Scholar
-
 - 96 Maturana H. R. Varela F. J. ( 1987 ). The tree of knowledge: The biological roots of human understanding. Boulder, CO : New Science Library/Shambhala Publications . Google Scholar
 
 Maturana H. R. Varela F. J. ( 1987 ). The tree of knowledge: The biological roots of human understanding. Boulder, CO : New Science Library/Shambhala Publications .
-
-- Google Scholar
 
 - 97 Maturana H. Varela F. ( 1980 ). Autopoiesis and cognition: The realization of the living. London : D. Reidel Publishing Company . 10.1007/978-94-009-8947-4 CrossRef Google Scholar
 
@@ -1124,239 +765,145 @@ Maturana H. Varela F. ( 1980 ). Autopoiesis and cognition: The realization of th
 
 - CrossRef
 
-- Google Scholar
-
 - 98 Mazzarello P. ( 1999 ). A unifying concept: The history of cell theory. Nat. Cell Biol. 1 E13 – E15 . 10.1038/8964 Pubmed Abstract CrossRef Google Scholar
 
 Mazzarello P. ( 1999 ). A unifying concept: The history of cell theory. Nat. Cell Biol. 1 E13 – E15 . 10.1038/8964
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 99 McEwen B. ( 1998 ). Stress, adaptation, and disease. Allostasis and allostatic load. Ann. N. Y. Acad. Sci. 840 33 – 44 . 10.1111/j.1749-6632.1998.tb09546.x Pubmed Abstract CrossRef Google Scholar
 
 McEwen B. ( 1998 ). Stress, adaptation, and disease. Allostasis and allostatic load. Ann. N. Y. Acad. Sci. 840 33 – 44 . 10.1111/j.1749-6632.1998.tb09546.x
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 100 McMahon S. B. Cafferty W. B. Marchand F. ( 2005 ). Immune and glial cell factors as pain mediators and modulators. Exp. Neurol. 192 444 – 462 . 10.1016/j.expneurol.2004.11.001 Pubmed Abstract CrossRef Google Scholar
 
 McMahon S. B. Cafferty W. B. Marchand F. ( 2005 ). Immune and glial cell factors as pain mediators and modulators. Exp. Neurol. 192 444 – 462 . 10.1016/j.expneurol.2004.11.001
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 101 Medzhitov R. ( 2008 ). Origin and physiological roles of inflammation. Nature 454 428 – 435 . 10.1038/nature07201 Pubmed Abstract CrossRef Google Scholar
 
 Medzhitov R. ( 2008 ). Origin and physiological roles of inflammation. Nature 454 428 – 435 . 10.1038/nature07201
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 102 Medzhitov R. ( 2021 ). The spectrum of inflammatory responses. Science (New York, N.Y.) 374 1070 – 1075 . 10.1126/science.abi5200 Pubmed Abstract CrossRef Google Scholar
 
 Medzhitov R. ( 2021 ). The spectrum of inflammatory responses. Science (New York, N.Y.) 374 1070 – 1075 . 10.1126/science.abi5200
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 103 Medzhitov R. Schneider D. S. Soares M. P. ( 2012 ). Disease tolerance as a defense strategy. Science (New York, N.Y.) 335 936 – 941 . 10.1126/science.1214935 Pubmed Abstract CrossRef Google Scholar
 
 Medzhitov R. Schneider D. S. Soares M. P. ( 2012 ). Disease tolerance as a defense strategy. Science (New York, N.Y.) 335 936 – 941 . 10.1126/science.1214935
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 104 Mineta K. Nakazawa M. Cebria F. Ikeo K. Agata K. Gojobori T. ( 2003 ). Origin and evolutionary process of the CNS elucidated by comparative genomics analysis of planarian ESTs. Proc. Natl Acad. Sci. U.S.A. 100 7666 – 7671 . 10.1073/pnas.1332513100 Pubmed Abstract CrossRef Google Scholar
 
 Mineta K. Nakazawa M. Cebria F. Ikeo K. Agata K. Gojobori T. ( 2003 ). Origin and evolutionary process of the CNS elucidated by comparative genomics analysis of planarian ESTs. Proc. Natl Acad. Sci. U.S.A. 100 7666 – 7671 . 10.1073/pnas.1332513100
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 105 Moriarty O. McGuire B. E. Finn D. P. ( 2011 ). The effect of pain on cognitive function: A review of clinical and preclinical research. Prog. Neurobiol. 93 385 – 404 . 10.1016/j.pneurobio.2011.01.002 Pubmed Abstract CrossRef Google Scholar
 
 Moriarty O. McGuire B. E. Finn D. P. ( 2011 ). The effect of pain on cognitive function: A review of clinical and preclinical research. Prog. Neurobiol. 93 385 – 404 . 10.1016/j.pneurobio.2011.01.002
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 106 Nagata S. Tanaka M. ( 2017 ). Programmed cell death and the immune system. Nat. Rev. Immunol. 17 333 – 340 . 10.1038/nri.2016.153 Pubmed Abstract CrossRef Google Scholar
 
 Nagata S. Tanaka M. ( 2017 ). Programmed cell death and the immune system. Nat. Rev. Immunol. 17 333 – 340 . 10.1038/nri.2016.153
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 107 Nemazee D. ( 2006 ). Receptor editing in lymphocyte development and central tolerance. Nat. Rev. Immunol. 6 728 – 740 . 10.1038/nri1939 Pubmed Abstract CrossRef Google Scholar
 
 Nemazee D. ( 2006 ). Receptor editing in lymphocyte development and central tolerance. Nat. Rev. Immunol. 6 728 – 740 . 10.1038/nri1939
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 108 Netea M. G. Domínguez-Andrés J. Barreiro L. B. Chavakis T. Divangahi M. Fuchs E. et al ( 2020 ). Defining trained immunity and its role in health and disease. Nat. Rev. Immunol. 20 375 – 388 . 10.1038/s41577-020-0285-6 Pubmed Abstract CrossRef Google Scholar
 
 Netea M. G. Domínguez-Andrés J. Barreiro L. B. Chavakis T. Divangahi M. Fuchs E. et al ( 2020 ). Defining trained immunity and its role in health and disease. Nat. Rev. Immunol. 20 375 – 388 . 10.1038/s41577-020-0285-6
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 109 Netea M. G. Quintin J. van der Meer J. W. ( 2011 ). Trained immunity: A memory for innate host defense. Cell Host Microbe 9 355 – 361 . 10.1016/j.chom.2011.04.006 Pubmed Abstract CrossRef Google Scholar
 
 Netea M. G. Quintin J. van der Meer J. W. ( 2011 ). Trained immunity: A memory for innate host defense. Cell Host Microbe 9 355 – 361 . 10.1016/j.chom.2011.04.006
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 110 Opal S. M. DePalo V. A. ( 2000 ). Anti-inflammatory cytokines. Chest 117 1162 – 1172 . 10.1378/chest.117.4.1162 Pubmed Abstract CrossRef Google Scholar
 
 Opal S. M. DePalo V. A. ( 2000 ). Anti-inflammatory cytokines. Chest 117 1162 – 1172 . 10.1378/chest.117.4.1162
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 111 Orr M. T. Lanier L. L. ( 2010 ). Natural killer cell education and tolerance. Cell 142 847 – 856 . 10.1016/j.cell.2010.08.031 Pubmed Abstract CrossRef Google Scholar
 
 Orr M. T. Lanier L. L. ( 2010 ). Natural killer cell education and tolerance. Cell 142 847 – 856 . 10.1016/j.cell.2010.08.031
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 112 Palacios E. Razi A. Parr T. Kirchhoff M. Friston K. ( 2020 ). On Markov blankets and hierarchical self-organisation. J. Theor. Biol. 486 : 110089 . 10.1016/j.jtbi.2019.110089 Pubmed Abstract CrossRef Google Scholar
 
 Palacios E. Razi A. Parr T. Kirchhoff M. Friston K. ( 2020 ). On Markov blankets and hierarchical self-organisation. J. Theor. Biol. 486 : 110089 . 10.1016/j.jtbi.2019.110089
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 113 Pardoll D. M. ( 2012 ). The blockade of immune checkpoints in cancer immunotherapy. Nat. Rev. Cancer 12 252 – 264 . 10.1038/nrc3239 Pubmed Abstract CrossRef Google Scholar
 
 Pardoll D. M. ( 2012 ). The blockade of immune checkpoints in cancer immunotherapy. Nat. Rev. Cancer 12 252 – 264 . 10.1038/nrc3239
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 114 Park H. D. Blanke O. ( 2019 ). Coupling inner and outer body for self-consciousness. Trends Cogn. Sci. 23 377 – 388 . 10.1016/j.tics.2019.02.002 Pubmed Abstract CrossRef Google Scholar
 
 Park H. D. Blanke O. ( 2019 ). Coupling inner and outer body for self-consciousness. Trends Cogn. Sci. 23 377 – 388 . 10.1016/j.tics.2019.02.002
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 115 Park H. Tallon-Baudry C. ( 2014 ). The neural subjective frame: From bodily signals to perceptual consciousness. Philos. Trans. R. Soc. Lond. B Biol. Sci. 369 : 20130208 . 10.1098/rstb.2013.0208 Pubmed Abstract CrossRef Google Scholar
 
 Park H. Tallon-Baudry C. ( 2014 ). The neural subjective frame: From bodily signals to perceptual consciousness. Philos. Trans. R. Soc. Lond. B Biol. Sci. 369 : 20130208 . 10.1098/rstb.2013.0208
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 116 Pavlov V. A. Tracey K. J. ( 2005 ). The cholinergic anti-inflammatory pathway. Brain Behav. Immun. 19 493 – 499 . 10.1016/j.bbi.2005.03.015 Pubmed Abstract CrossRef Google Scholar
 
 Pavlov V. A. Tracey K. J. ( 2005 ). The cholinergic anti-inflammatory pathway. Brain Behav. Immun. 19 493 – 499 . 10.1016/j.bbi.2005.03.015
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 117 Pearl J. ( 1988 ). Probabilistic reasoning in intelligent systems. San Francisco, CA : Morgan Kaufmann Publishers . Google Scholar
 
 Pearl J. ( 1988 ). Probabilistic reasoning in intelligent systems. San Francisco, CA : Morgan Kaufmann Publishers .
 
-- Google Scholar
-
 - 118 Perbal B. ( 2003 ). Communication is the key. Cell Commun. Signal. 1 1 – 4 . 10.1186/1478-811X-1-3 Pubmed Abstract CrossRef Google Scholar
 
 Perbal B. ( 2003 ). Communication is the key. Cell Commun. Signal. 1 1 – 4 . 10.1186/1478-811X-1-3
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 119 Perunov N. Marsland R. England J. ( 2014 ). Statistical physics of adaptation. arXiv. Available online at: http://arxiv.org/pdf/1412.1875v1 . Google Scholar
 
 Perunov N. Marsland R. England J. ( 2014 ). Statistical physics of adaptation. arXiv. Available online at: http://arxiv.org/pdf/1412.1875v1 .
 
-- Google Scholar
-
 - 120 Pessoa L. Medina L. Desfilis E. ( 2021 ). Refocusing neuroscience: Moving away from mental categories and towards complex behaviours. Phil. Trans. R. Soc. B 377 : 20200534 . 10.1098/rstb.2020.0534 Pubmed Abstract CrossRef Google Scholar
 
 Pessoa L. Medina L. Desfilis E. ( 2021 ). Refocusing neuroscience: Moving away from mental categories and towards complex behaviours. Phil. Trans. R. Soc. B 377 : 20200534 . 10.1098/rstb.2020.0534
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 121 Pessoa L. Medina L. Hof P. Desfilis E. ( 2019 ). Neural architecture of the vertebrate brain: Implications for the interaction between emotion and cognition. Neurosci. Biobehav. Rev. 107 296 – 312 . 10.1016/j.neubiorev.2019.09.021 Pubmed Abstract CrossRef Google Scholar
 
 Pessoa L. Medina L. Hof P. Desfilis E. ( 2019 ). Neural architecture of the vertebrate brain: Implications for the interaction between emotion and cognition. Neurosci. Biobehav. Rev. 107 296 – 312 . 10.1016/j.neubiorev.2019.09.021
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 122 Prigogine I. Nicolis G. ( 1967 ). On symmetry-breaking instabilities in dissipative systems. J. Chem. Phys. 46 3542 – 3550 . 10.1063/1.1841255 CrossRef Google Scholar
 
@@ -1364,109 +911,67 @@ Prigogine I. Nicolis G. ( 1967 ). On symmetry-breaking instabilities in dissipat
 
 - CrossRef
 
-- Google Scholar
-
 - 123 Prindle A. Liu J. Asally M. Ly S. Garcia-Ojalvo J. Suel G. ( 2015 ). Ion channels enable electrical communication in bacterial communities. Nature 527 59 – 63 . 10.1038/nature15709 Pubmed Abstract CrossRef Google Scholar
 
 Prindle A. Liu J. Asally M. Ly S. Garcia-Ojalvo J. Suel G. ( 2015 ). Ion channels enable electrical communication in bacterial communities. Nature 527 59 – 63 . 10.1038/nature15709
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 124 Rankin L. C. Artis D. ( 2018 ). Beyond host defense: Emerging functions of the immune system in regulating complex tissue physiology. Cell 173 554 – 567 . 10.1016/j.cell.2018.03.013 Pubmed Abstract CrossRef Google Scholar
 
 Rankin L. C. Artis D. ( 2018 ). Beyond host defense: Emerging functions of the immune system in regulating complex tissue physiology. Cell 173 554 – 567 . 10.1016/j.cell.2018.03.013
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 125 Regev A. Teichmann S. A. Lander E. S. Amit I. Benoist C. Birney E. et al ( 2017 ). The human cell atlas. eLife 6 : e27041 . 10.7554/eLife.27041 Pubmed Abstract CrossRef Google Scholar
 
 Regev A. Teichmann S. A. Lander E. S. Amit I. Benoist C. Birney E. et al ( 2017 ). The human cell atlas. eLife 6 : e27041 . 10.7554/eLife.27041
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 126 Ren K. Torres R. ( 2009 ). Role of interleukin-1beta during pain and inflammation. Brain Res. Rev. 60 57 – 64 . 10.1016/j.brainresrev.2008.12.020 Pubmed Abstract CrossRef Google Scholar
 
 Ren K. Torres R. ( 2009 ). Role of interleukin-1beta during pain and inflammation. Brain Res. Rev. 60 57 – 64 . 10.1016/j.brainresrev.2008.12.020
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 127 Rieckmann J. C. Geiger R. Hornburg D. Wolf T. Kveler K. Jarrossay D. et al ( 2017 ). Social network architecture of human immune cells unveiled by quantitative proteomics. Nat. Immunol. 18 583 – 593 . 10.1038/ni.3693 Pubmed Abstract CrossRef Google Scholar
 
 Rieckmann J. C. Geiger R. Hornburg D. Wolf T. Kveler K. Jarrossay D. et al ( 2017 ). Social network architecture of human immune cells unveiled by quantitative proteomics. Nat. Immunol. 18 583 – 593 . 10.1038/ni.3693
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 128 Rosas F. Mediano P. Ugarte M. Jensen H. ( 2018 ). An information-theoretic approach to self-organisation: Emergence of complex interdependencies in coupled dynamical systems. Entropy (Basel) 20 : 793 . 10.3390/e20100793 Pubmed Abstract CrossRef Google Scholar
 
 Rosas F. Mediano P. Ugarte M. Jensen H. ( 2018 ). An information-theoretic approach to self-organisation: Emergence of complex interdependencies in coupled dynamical systems. Entropy (Basel) 20 : 793 . 10.3390/e20100793
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 129 Rosen R. ( 2005 ). Life itself. A comprehensive inquiry into the nature, origin, and fabrication of life. New York, NY : Columbia University Press . Google Scholar
 
 Rosen R. ( 2005 ). Life itself. A comprehensive inquiry into the nature, origin, and fabrication of life. New York, NY : Columbia University Press .
 
-- Google Scholar
-
 - 130 Schedlowski M. Jacobs R. Stratmann G. Richter S. Hädicke A. Tewes U. et al ( 1993 ). Changes of natural killer cells during acute psychological stress. J. Clin. Immunol. 13 119 – 126 . 10.1007/BF00919268 Pubmed Abstract CrossRef Google Scholar
 
 Schedlowski M. Jacobs R. Stratmann G. Richter S. Hädicke A. Tewes U. et al ( 1993 ). Changes of natural killer cells during acute psychological stress. J. Clin. Immunol. 13 119 – 126 . 10.1007/BF00919268
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 131 Schlee M. Hartmann G. ( 2016 ). Discriminating self from non-self in nucleic acid sensing. Nat. Rev. Immunol. 16 566 – 580 . 10.1038/nri.2016.78 Pubmed Abstract CrossRef Google Scholar
 
 Schlee M. Hartmann G. ( 2016 ). Discriminating self from non-self in nucleic acid sensing. Nat. Rev. Immunol. 16 566 – 580 . 10.1038/nri.2016.78
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 132 Schr’́odinger E. ( 1944 ). What is life? UK. Cambridge : Cambridge University Press . Google Scholar
 
 Schr’́odinger E. ( 1944 ). What is life? UK. Cambridge : Cambridge University Press .
 
-- Google Scholar
-
 - 133 Schulkin J. Sterling P. ( 2019 ). Allostasis: A brain-centered, predictive mode of physiological regulation. Trends Neurosci. 42 740 – 752 . 10.1016/j.tins.2019.07.010 Pubmed Abstract CrossRef Google Scholar
 
 Schulkin J. Sterling P. ( 2019 ). Allostasis: A brain-centered, predictive mode of physiological regulation. Trends Neurosci. 42 740 – 752 . 10.1016/j.tins.2019.07.010
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 134 Schwartz M. Abellanas M. Tsitsou-Kampeli A. Suzzi S. ( 2022 ). The brain-immune ecosystem: Implications for immunotherapy in defeating neurodegenerative diseases. Neuron 110 3421 – 3424 . 10.1016/j.neuron.2022.09.007 CrossRef Google Scholar
 
@@ -1474,57 +979,35 @@ Schwartz M. Abellanas M. Tsitsou-Kampeli A. Suzzi S. ( 2022 ). The brain-immune 
 
 - CrossRef
 
-- Google Scholar
-
 - 135 Seth A. Tsakiris M. ( 2018 ). Being a beast machine: The somatic basis of selfhood. Trends Cogn. Sci. 22 969 – 981 . 10.1016/j.tics.2018.08.008 Pubmed Abstract CrossRef Google Scholar
 
 Seth A. Tsakiris M. ( 2018 ). Being a beast machine: The somatic basis of selfhood. Trends Cogn. Sci. 22 969 – 981 . 10.1016/j.tics.2018.08.008
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 136 Sharon G. Sampson T. R. Geschwind D. H. Mazmanian S. K. ( 2016 ). The central nervous system and the gut microbiome. Cell 167 915 – 932 . 10.1016/j.cell.2016.10.027 Pubmed Abstract CrossRef Google Scholar
 
 Sharon G. Sampson T. R. Geschwind D. H. Mazmanian S. K. ( 2016 ). The central nervous system and the gut microbiome. Cell 167 915 – 932 . 10.1016/j.cell.2016.10.027
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 137 Shechter R. London A. Schwartz M. ( 2013 ). Orchestrated leukocyte recruitment to immune-privileged sites: Absolute barriers versus educational gates. Nat. Rev. Immunol. 13 206 – 218 . 10.1038/nri3391 Pubmed Abstract CrossRef Google Scholar
 
 Shechter R. London A. Schwartz M. ( 2013 ). Orchestrated leukocyte recruitment to immune-privileged sites: Absolute barriers versus educational gates. Nat. Rev. Immunol. 13 206 – 218 . 10.1038/nri3391
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 138 Shilts J. Severin Y. Galaway F. Müller-Sienerth N. Chong Z. Pritchard S. et al ( 2022 ). A physical wiring diagram for the human immune system. Nature 608 397 – 404 . 10.1038/s41586-022-05028-x Pubmed Abstract CrossRef Google Scholar
 
 Shilts J. Severin Y. Galaway F. Müller-Sienerth N. Chong Z. Pritchard S. et al ( 2022 ). A physical wiring diagram for the human immune system. Nature 608 397 – 404 . 10.1038/s41586-022-05028-x
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 139 Singer W. ( 1999 ). Neuronal synchrony: A versatile code for the definition of relations? Neuron 24 49 – 65 , 111 – 125 . 10.1016/S0896-6273(00)80821-1 Pubmed Abstract CrossRef Google Scholar
 
 Singer W. ( 1999 ). Neuronal synchrony: A versatile code for the definition of relations? Neuron 24 49 – 65 , 111 – 125 . 10.1016/S0896-6273(00)80821-1
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 140 Smart J. ( 1959 ). Sensations and brain processes. Philos. Rev. 68 141 – 156 . 10.2307/2182164 CrossRef Google Scholar
 
@@ -1532,77 +1015,47 @@ Smart J. ( 1959 ). Sensations and brain processes. Philos. Rev. 68 141 – 156 .
 
 - CrossRef
 
-- Google Scholar
-
 - 141 Spalding K. Bergmann O. Alkass K. Bernard S. Salehpour M. Huttner H. et al ( 2013 ). Dynamics of hippocampal neurogenesis in adult humans. Cell 153 1219 – 1227 . 10.1016/j.cell.2013.05.002 Pubmed Abstract CrossRef Google Scholar
 
 Spalding K. Bergmann O. Alkass K. Bernard S. Salehpour M. Huttner H. et al ( 2013 ). Dynamics of hippocampal neurogenesis in adult humans. Cell 153 1219 – 1227 . 10.1016/j.cell.2013.05.002
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 142 Stadler T. Pybus O. G. Stumpf M. P. H. ( 2021 ). Phylodynamics for cell biologists. Science 371 : eaah6266 . 10.1126/science.aah6266 Pubmed Abstract CrossRef Google Scholar
 
 Stadler T. Pybus O. G. Stumpf M. P. H. ( 2021 ). Phylodynamics for cell biologists. Science 371 : eaah6266 . 10.1126/science.aah6266
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 143 Strandwitz P. ( 2018 ). Neurotransmitter modulation by the gut microbiota. Brain Res. 1693(Pt B) 128 – 133 . 10.1016/j.brainres.2018.03.015 Pubmed Abstract CrossRef Google Scholar
 
 Strandwitz P. ( 2018 ). Neurotransmitter modulation by the gut microbiota. Brain Res. 1693(Pt B) 128 – 133 . 10.1016/j.brainres.2018.03.015
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 144 Strasser A. Jost P. J. Nagata S. ( 2009 ). The many roles of FAS receptor signaling in the immune system. Immunity 30 180 – 192 . 10.1016/j.immuni.2009.01.001 Pubmed Abstract CrossRef Google Scholar
 
 Strasser A. Jost P. J. Nagata S. ( 2009 ). The many roles of FAS receptor signaling in the immune system. Immunity 30 180 – 192 . 10.1016/j.immuni.2009.01.001
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 145 Sultan S. E. ( 2015 ). Organism and environment: Ecological development, niche construction and adaptation. London : Oxford University Press . 10.1093/acprof:oso/9780199587070.001.0001 Pubmed Abstract CrossRef Google Scholar
 
 Sultan S. E. ( 2015 ). Organism and environment: Ecological development, niche construction and adaptation. London : Oxford University Press . 10.1093/acprof:oso/9780199587070.001.0001
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 146 Sultan S. E. Moczek A. P. Walsh D. ( 2022 ). Bridging the explanatory gaps: What can we learn from a biological agency perspective? BioEssays 44 : e2100185 . 10.1002/bies.202100185 Pubmed Abstract CrossRef Google Scholar
 
 Sultan S. E. Moczek A. P. Walsh D. ( 2022 ). Bridging the explanatory gaps: What can we learn from a biological agency perspective? BioEssays 44 : e2100185 . 10.1002/bies.202100185
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 147 Swanson L. W. ( 2000 ). What is the brain? Trends Neurosci. 23 519 – 527 . 10.1016/S0166-2236(00)01639-8 Pubmed Abstract CrossRef Google Scholar
 
 Swanson L. W. ( 2000 ). What is the brain? Trends Neurosci. 23 519 – 527 . 10.1016/S0166-2236(00)01639-8
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 148 Swanson L. W. ( 2012 ). Brain architecture: Understanding the basic plan , 2nd Edn . Oxford : Oxford University Press . 10.1093/med/9780195378580.001.0001 CrossRef Google Scholar
 
@@ -1610,63 +1063,39 @@ Swanson L. W. ( 2012 ). Brain architecture: Understanding the basic plan , 2nd E
 
 - CrossRef
 
-- Google Scholar
-
 - 149 Takeuchi O. Akira S. ( 2010 ). Pattern recognition receptors and inflammation. Cell 140 805 – 820 . 10.1016/j.cell.2010.01.022 Pubmed Abstract CrossRef Google Scholar
 
 Takeuchi O. Akira S. ( 2010 ). Pattern recognition receptors and inflammation. Cell 140 805 – 820 . 10.1016/j.cell.2010.01.022
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 150 Thion M. S. Garel S. ( 2020 ). Microglial ontogeny, diversity and neurode- velopmental functions. Curr. Opin. Genet. Dev. 65 186 – 194 . 10.1016/j.gde.2020.06.013 Pubmed Abstract CrossRef Google Scholar
 
 Thion M. S. Garel S. ( 2020 ). Microglial ontogeny, diversity and neurode- velopmental functions. Curr. Opin. Genet. Dev. 65 186 – 194 . 10.1016/j.gde.2020.06.013
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 151 Thompson E. ( 2007 ). Mind in life: Biology, phenomenology, and the sciences of mind. London : Harvard University Press . Google Scholar
 
 Thompson E. ( 2007 ). Mind in life: Biology, phenomenology, and the sciences of mind. London : Harvard University Press .
 
-- Google Scholar
-
 - 152 Tognoli E. Kelso J. S. ( 2014 ). The metastable brain. Neuron 81 35 – 48 . 10.1016/j.neuron.2013.12.022 Pubmed Abstract CrossRef Google Scholar
 
 Tognoli E. Kelso J. S. ( 2014 ). The metastable brain. Neuron 81 35 – 48 . 10.1016/j.neuron.2013.12.022
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 153 Tu M. M. Mahmoud A. B. Makrigiannis A. P. ( 2016 ). Licensed and unlicensed NK cells: Differential roles in cancer and viral control. Front. Immunol. 7 : 166 . 10.3389/fimmu.2016.00166 Pubmed Abstract CrossRef Google Scholar
 
 Tu M. M. Mahmoud A. B. Makrigiannis A. P. ( 2016 ). Licensed and unlicensed NK cells: Differential roles in cancer and viral control. Front. Immunol. 7 : 166 . 10.3389/fimmu.2016.00166
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 154 Turing A. ( 1952 ). The chemical basis of morphogenesis. Philos. Trans. R. Soc. Lond. B Biol. Sci. 237 37 – 72 . 10.1098/rstb.1952.0012 Pubmed Abstract CrossRef Google Scholar
 
 Turing A. ( 1952 ). The chemical basis of morphogenesis. Philos. Trans. R. Soc. Lond. B Biol. Sci. 237 37 – 72 . 10.1098/rstb.1952.0012
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 155 Turner M. D. Nedjai B. Hurst T. Pennington D. J. ( 2014 ). Cytokines and chemokines: At the crossroads of cell signalling and inflammatory disease. Biochim. Biophys. Acta 1843 2563 – 2582 . 10.1016/j.bbamcr.2014.05.014 CrossRef Google Scholar
 
@@ -1674,19 +1103,13 @@ Turner M. D. Nedjai B. Hurst T. Pennington D. J. ( 2014 ). Cytokines and chemoki
 
 - CrossRef
 
-- Google Scholar
-
 - 156 Varela F. ( 1979 ). Principles of Biological Autonomy. New York, NY : Elsevier/North-Holland . Google Scholar
 
 Varela F. ( 1979 ). Principles of Biological Autonomy. New York, NY : Elsevier/North-Holland .
 
-- Google Scholar
-
 - 157 Varela F. J. Coutinho A. ( 1991a ). “ Immuknowledge: Learning mechanisms of somatic individuation ,” in Doing Science , ed. John Brockman ( New York, NY : Prentice-Hall ), 237 – 256 . Google Scholar
 
 Varela F. J. Coutinho A. ( 1991a ). “ Immuknowledge: Learning mechanisms of somatic individuation ,” in Doing Science , ed. John Brockman ( New York, NY : Prentice-Hall ), 237 – 256 .
-
-- Google Scholar
 
 - 158 Varela F. J. Coutinho A. ( 1991b ). Second-generation immune networks. Immunol. Today 5 159 – 165 . 10.1016/S0167-5699(05)80046-5 CrossRef Google Scholar
 
@@ -1694,13 +1117,9 @@ Varela F. J. Coutinho A. ( 1991b ). Second-generation immune networks. Immunol. 
 
 - CrossRef
 
-- Google Scholar
-
 - 159 Varela F. J. Coutinho A. Dupire B. Vaz N. N. ( 1998 ). “ Cognitive networks: Immune, neural, and otherwise ,” in Theoretical Immunology, Part 2 , ed. Perelson A. ( Reading, MA : Addison-Wesley ), 359 – 375 . Google Scholar
 
 Varela F. J. Coutinho A. Dupire B. Vaz N. N. ( 1998 ). “ Cognitive networks: Immune, neural, and otherwise ,” in Theoretical Immunology, Part 2 , ed. Perelson A. ( Reading, MA : Addison-Wesley ), 359 – 375 .
-
-- Google Scholar
 
 - 160 Varela F. Thompson E. Rosch E. ( 1991 ). The embodied mind: Cognitive science and human experience. Cambridge, MA : MIT Press . 10.7551/mitpress/6730.001.0001 CrossRef Google Scholar
 
@@ -1708,107 +1127,67 @@ Varela F. Thompson E. Rosch E. ( 1991 ). The embodied mind: Cognitive science an
 
 - CrossRef
 
-- Google Scholar
-
 - 161 Vaz N. M. ( 2011 ). Francisco varela and the immunological self. Syst. Res. Behav. Sci. 28 696 – 703 . 10.1002/sres.1126 CrossRef Google Scholar
 
 Vaz N. M. ( 2011 ). Francisco varela and the immunological self. Syst. Res. Behav. Sci. 28 696 – 703 . 10.1002/sres.1126
 
 - CrossRef
 
-- Google Scholar
-
 - 162 Vogel D. Dussutour A. ( 2016 ). Direct transfer of learned behaviour via cell fusion in non-neural organisms. Proc. R. Soc. B 283 : 20162382 . Google Scholar
 
 Vogel D. Dussutour A. ( 2016 ). Direct transfer of learned behaviour via cell fusion in non-neural organisms. Proc. R. Soc. B 283 : 20162382 .
-
-- Google Scholar
 
 - 163 Von Bertalanffy L. ( 1968 ). General system theory: Foundations, development. New York, NY : George Braziller . Google Scholar
 
 Von Bertalanffy L. ( 1968 ). General system theory: Foundations, development. New York, NY : George Braziller .
 
-- Google Scholar
-
 - 164 Weigent D. A. ( 2013 ). Lymphocyte GH-axis hormones in immunity. Cell Immunol. 285 118 – 132 . 10.1016/j.cellimm.2013.10.003 Pubmed Abstract CrossRef Google Scholar
 
 Weigent D. A. ( 2013 ). Lymphocyte GH-axis hormones in immunity. Cell Immunol. 285 118 – 132 . 10.1016/j.cellimm.2013.10.003
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 165 Wohleb E. S. McKim D. B. Sheridan J. F. Godbout J. P. ( 2015 ). Monocyte trafficking to the brain with stress and inflammation: A novel axis of immune-to-brain communication that influences mood and behavior. Front. Neurosci. 8 : 447 . 10.3389/fnins.2014.00447 Pubmed Abstract CrossRef Google Scholar
 
 Wohleb E. S. McKim D. B. Sheridan J. F. Godbout J. P. ( 2015 ). Monocyte trafficking to the brain with stress and inflammation: A novel axis of immune-to-brain communication that influences mood and behavior. Front. Neurosci. 8 : 447 . 10.3389/fnins.2014.00447
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 166 Yang J. Zheng P. Li Y. Wu J. Tan X. Zhou J. et al ( 2020 ). Landscapes of bacterial and metabolic signatures and their interaction in major depressive disorders. Sci. Adv. 6 : eaba8555 . 10.1126/sciadv.aba8555 Pubmed Abstract CrossRef Google Scholar
 
 Yang J. Zheng P. Li Y. Wu J. Tan X. Zhou J. et al ( 2020 ). Landscapes of bacterial and metabolic signatures and their interaction in major depressive disorders. Sci. Adv. 6 : eaba8555 . 10.1126/sciadv.aba8555
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 167 Yirmiya R. Goshen I. ( 2011 ). Immune modulation of learning, memory, neural plasticity and neurogenesis. Brain Behav. Immun. 25 181 – 213 . 10.1016/j.bbi.2010.10.015 Pubmed Abstract CrossRef Google Scholar
 
 Yirmiya R. Goshen I. ( 2011 ). Immune modulation of learning, memory, neural plasticity and neurogenesis. Brain Behav. Immun. 25 181 – 213 . 10.1016/j.bbi.2010.10.015
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 168 Zeng H. ( 2022 ). What is a cell type and how to define it? Cell 185 2739 – 2755 . 10.1016/j.cell.2022.06.031 Pubmed Abstract CrossRef Google Scholar
 
 Zeng H. ( 2022 ). What is a cell type and how to define it? Cell 185 2739 – 2755 . 10.1016/j.cell.2022.06.031
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 169 Zeng H. Sanes J. ( 2017 ). Neuronal cell-type classification: Challenges, opportunities and the path forward. Nat. Rev. Neurosci. 18 530 – 546 . 10.1038/nrn.2017.85 Pubmed Abstract CrossRef Google Scholar
 
 Zeng H. Sanes J. ( 2017 ). Neuronal cell-type classification: Challenges, opportunities and the path forward. Nat. Rev. Neurosci. 18 530 – 546 . 10.1038/nrn.2017.85
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 170 Zindel J. Kubes P. ( 2020 ). DAMPs, PAMPs, and LAMPs in immunity and sterile inflammation. Annu. Rev. Pathol. 15 493 – 518 . 10.1146/annurev-pathmechdis-012419-032847 Pubmed Abstract CrossRef Google Scholar
 
 Zindel J. Kubes P. ( 2020 ). DAMPs, PAMPs, and LAMPs in immunity and sterile inflammation. Annu. Rev. Pathol. 15 493 – 518 . 10.1146/annurev-pathmechdis-012419-032847
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 171 Ziv Y. Ron N. Butovsky O. Landa G. Sudai E. Greenberg N. et al ( 2006 ). Immune cells contribute to the maintenance of neurogenesis and spatial learning abilities in adulthood. Nat. Neurosci. 9 268 – 275 . 10.1038/nn1629 Pubmed Abstract CrossRef Google Scholar
 
 Ziv Y. Ron N. Butovsky O. Landa G. Sudai E. Greenberg N. et al ( 2006 ). Immune cells contribute to the maintenance of neurogenesis and spatial learning abilities in adulthood. Nat. Neurosci. 9 268 – 275 . 10.1038/nn1629
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 ## Summary
 

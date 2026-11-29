@@ -70,6 +70,8 @@ Thus, cells have the capacity to solve problems in metabolic, physiological, and
 
 ## The Collective Intelligence of Cell Groups
 
+3
+
 ## Morphogenesis as Behavior in Anatomical Space
 
 3.1We previously argued that morphogenesis can be viewed as *behavior in anatomical morphospace* [{{cite key="bies202400196-bib-0013" doi="10.3390/e24060819" pmid="35741540" label="13" text="Fields et al., 2022"}}]; on this model, cellular collectives are systems that actively navigate from various starting states to a region corresponding to the species‐specific target morphology (Figure 2). As with all autonomous systems, the navigation process can exhibit diverse degrees of competency, ranging from a constrained random walk to highly advanced pathfinding and problem‐solving [{{cite key="bies202400196-bib-0089" label="89" text="Rosenblueth et al., 1943"}}]. The practical benefit of entertaining this metaphor (in parallel to other equally metaphorical terms, such as “pathways” and “genes for traits”) is that it encourages a specific research program: the use of tools from behavioral and cognitive sciences that offer mature and powerful frameworks for understanding, predicting, controlling, and creating agents that navigate problem spaces.
@@ -85,6 +87,8 @@ A few instructive cases of morphogenetic problem‐solving are shown in Table 1
 A kind of creative problem solving enables life to handle novel scenarios by using the tools at cells’ disposal in new ways (a classic definition of intelligence). For example, “scrambled” tadpole faces remodel during metamorphosis to form a normal frog face, and polyploid newts made with multiple copies of the genome, and therefore larger cells, are of normal size because structures such as kidney tubules use fewer cells to make the same overall shape [{{cite key="bies202400196-bib-0071" doi="10.1002/jez.1401000310" pmid="21010861" label="71" text="Fankhauser, 1945"}}, {{cite key="bies202400196-bib-0100" label="100" text="Fankhauser, 1945"}}]. Most remarkably, when the cells are made to be truly gigantic, a single cell may create the tubule, wrapping around and leaving the needed lumen in the middle. This can be analyzed as a kind of downward causation, in which under different conditions, distinct mechanisms (cell:cell communication and tubulogenesis vs. cytoskeletal bending) are triggered toward the same specific large‐scale outcome. It arises because evolution does not just make specific solutions to specific problems, it makes problem‐solving systems that do not over‐train on prior history, knowing that both environment and genetics will change over time [{{cite key="bies202400196-bib-0056" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="56" text="Levin, 2023"}}, {{cite key="bies202400196-bib-0101" doi="10.3390/e26060481" pmid="38920491" label="101" text="Levin, 2024"}}]. This enables incredible robustness and noise‐tolerance for development [{{cite key="bies202400196-bib-0056" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="56" text="Levin, 2023"}}] and has fascinating implications for how we think about both evolution and applied biomedicine.
 
 ## Bioelectricity as the Interface to Multicellularity
+
+4
 
 ## Bioelectric Networks: A Cognitive Glue
 
@@ -187,335 +191,280 @@ My laboratory has sponsored research agreements with Morphoceuticals and Astonis
 
 ## Bibliography
 
-- {{cite key="bies202400196-bib-0001" label="1" text="Raza, 2019"}}
-- {{cite key="bies202400196-bib-0002" doi="10.1016/j.biopsycho.2022.108266" pmid="35051559" label="2" text="Tschantz et al., 2022"}}
-- {{cite key="bies202400196-bib-0003" doi="10.1111/j.1749-6632.1998.tb09546.x" pmid="9629234" label="3" text="McEwen, 1998"}}
-- {{cite key="bies202400196-bib-0004" label="4" text="Cannon, 1932"}}
-- {{cite key="bies202400196-bib-0005" label="5" text="Cannon, 1929"}}
-- {{cite key="bies202400196-bib-0006" doi="10.1098/rsta.2008.0086" pmid="18559318" label="6" text="Noble, 2008"}}
-- {{cite key="bies202400196-bib-0007" doi="10.1098/rsfs.2011.0067" pmid="23386960" label="7" text="Noble, 2012"}}
-- {{cite key="bies202400196-bib-0008" doi="10.1371/journal.pbio.3000255" pmid="31112549" label="8" text="Steenwyk et al., 2019"}}
-- {{cite key="bies202400196-bib-0009" doi="10.1387/ijdb.180042es" pmid="29938765" label="9" text="Cebrià et al., 2018"}}
-- {{cite key="bies202400196-bib-0010" doi="10.1371/journal.pone.0143525" pmid="26588467" label="10" text="Nishimura et al., 2015"}}
-- {{cite key="bies202400196-bib-0011" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="11" text="Baluška et al., 2016"}}
-- {{cite key="bies202400196-bib-0012" doi="10.1038/s42003-024-06037-4" pmid="38548821" label="12" text="McMillen et al., 2024"}}
-- {{cite key="bies202400196-bib-0013" doi="10.3390/e24060819" pmid="35741540" label="13" text="Fields et al., 2022"}}
-- {{cite key="bies202400196-bib-0014" doi="10.1098/rsif.2016.0555" pmid="27807271" label="14" text="Pezzulo et al., 2016"}}
-- {{cite key="bies202400196-bib-0015" doi="10.1039/c5ib00221d" pmid="26571046" label="15" text="Pezzulo et al., 2015"}}
-- {{cite key="bies202400196-bib-0016" label="16" text="Davies et al., 2023"}}
-- {{cite key="bies202400196-bib-0017" doi="10.1080/19420889.2021.2005863" pmid="34925687" label="17" text="Abramson et al., 2021"}}
-- {{cite key="bies202400196-bib-0018" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="18" text="Levin, 2022"}}
-- {{cite key="bies202400196-bib-0019" label="19" text="Bongard et al., 2021"}}
-- {{cite key="bies202400196-bib-0020" doi="10.1016/j.molmed.2023.06.007" pmid="37481382" label="20" text="Lagasse et al., 2023"}}
-- {{cite key="bies202400196-bib-0021" doi="10.1007/s10071-023-01780-3" pmid="37204591" label="21" text="Levin, 2023"}}
-- {{cite key="bies202400196-bib-0022" label="22" text="James, 1890"}}
-- {{cite key="bies202400196-bib-0025" doi="10.1007/s00422-010-0364-z" pmid="20148260" label="25" text="Friston et al., 2010"}}
-- {{cite key="bies202400196-bib-0026" doi="10.1098/rsif.2013.0475" pmid="23825119" label="26" text="Friston, 2013"}}
-- {{cite key="bies202400196-bib-0027" doi="10.1016/j.biosystems.2022.104694" pmid="35595194" label="27" text="Baluska et al., 2022"}}
-- {{cite key="bies202400196-bib-0028" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="28" text="Lyon, 2006"}}
-- {{cite key="bies202400196-bib-0029" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="29" text="Lyon, 2015"}}
-- {{cite key="bies202400196-bib-0030" doi="10.1111/bph.13042" pmid="25521834" label="30" text="Headrick et al., 2015"}}
-- {{cite key="bies202400196-bib-0031" doi="10.17219/acem/70192" pmid="29912480" label="31" text="Kunecki et al., 2018"}}
-- {{cite key="bies202400196-bib-0032" doi="10.1016/j.cell.2017.08.015" pmid="28886385" label="32" text="Antebi et al., 2017"}}
-- {{cite key="bies202400196-bib-0033" doi="10.1083/jcb.201612094" pmid="28003330" label="33" text="Bugaj et al., 2017"}}
-- {{cite key="bies202400196-bib-0034" doi="10.1002/bies.201600090" pmid="27461864" label="34" text="Mitchell et al., 2016"}}
-- {{cite key="bies202400196-bib-0035" doi="10.1016/j.cels.2018.05.002" pmid="29859829" label="35" text="Dine et al., 2018"}}
-- {{cite key="bies202400196-bib-0036" doi="10.1016/j.molcel.2017.07.016" pmid="28826673" label="36" text="Wilson et al., 2017"}}
-- {{cite key="bies202400196-bib-0037" doi="10.1098/rstb.2019.0753" pmid="33550953" label="37" text="Zakirov et al., 2021"}}
-- {{cite key="bies202400196-bib-0038" doi="10.1098/rstb.2015.0522" pmid="28348255" label="38" text="Bentley et al., 2017"}}
-- {{cite key="bies202400196-bib-0039" doi="10.1016/j.devcel.2014.03.019" pmid="24780735" label="39" text="Bentley et al., 2014"}}
-- {{cite key="bies202400196-bib-0023" doi="10.3390/ijms24010285" pmid="36613729" label="23" text="Biswas et al., 2022"}}
-- {{cite key="bies202400196-bib-0024" doi="10.1016/j.isci.2021.102131" pmid="33748699" label="24" text="Biswas et al., 2021"}}
-- {{cite key="bies202400196-bib-0040" doi="10.1016/j.tibs.2019.12.005" pmid="32008897" label="40" text="Csermely et al., 2020"}}
-- {{cite key="bies202400196-bib-0041" doi="10.3390/e24050629" pmid="35626513" label="41" text="Katz et al., 2022"}}
-- {{cite key="bies202400196-bib-0042" label="42" text="Katz et al., 2018"}}
-- {{cite key="bies202400196-bib-0043" doi="10.15252/embj.201695383" pmid="28137748" label="43" text="Koseska et al., 2017"}}
-- {{cite key="bies202400196-bib-0044" doi="10.1007/978-1-4757-4723-2_1" pmid="4039627" label="44" text="Albrecht‐Buehler, 1985"}}
-- {{cite key="bies202400196-bib-0045" doi="10.1016/j.pbiomolbio.2023.05.005" pmid="37268025" label="45" text="Miller et al., 2023"}}
-- {{cite key="bies202400196-bib-0046" label="46" text="Baluska et al., 2022"}}
-- {{cite key="bies202400196-bib-0047" doi="10.3390/ijms22052545" pmid="33802617" label="47" text="47"}}
-- {{cite key="bies202400196-bib-0048" doi="10.1016/j.pbiomolbio.2019.08.006" pmid="31415772" label="48" text="Miller et al., 2020"}}
-- {{cite key="bies202400196-bib-0049" doi="10.3390/ijms222111868" pmid="34769300" label="49" text="Timsit et al., 2021"}}
-- {{cite key="bies202400196-bib-0050" doi="10.1080/19420889.2018.1489184" pmid="30214674" label="50" text="Baluska, 2018"}}
-- {{cite key="bies202400196-bib-0051" doi="10.1126/science.181.4097.310" pmid="4198229" label="51" text="Kauffman, 1973"}}
-- {{cite key="bies202400196-bib-0052" label="52" text="Kauffman, 1993"}}
-- {{cite key="bies202400196-bib-0053" doi="10.1016/S2215-0366(14)70275-5" pmid="26360579" label="53" text="Friston et al., 2014"}}
-- {{cite key="bies202400196-bib-0054" doi="10.1016/j.patter.2023.100737" pmid="37223267" label="54" text="Mathews et al., 2023"}}
-- {{cite key="bies202400196-bib-0055" doi="10.3390/e25010131" pmid="36673272" label="55" text="Shreesha et al., 2023"}}
-- {{cite key="bies202400196-bib-0056" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="56" text="Levin, 2023"}}
-- {{cite key="bies202400196-bib-0057" label="57" text="Watson et al., 2010"}}
-- {{cite key="bies202400196-bib-0058" doi="10.1016/j.tree.2015.11.009" pmid="26705684" label="58" text="Watson et al., 2016"}}
-- {{cite key="bies202400196-bib-0059" doi="10.3390/e26070532" pmid="39056895" label="59" text="Hartl et al., 2024"}}
-- {{cite key="bies202400196-bib-0060" label="60" text="Hinton et al., 1987"}}
-- {{cite key="bies202400196-bib-0061" doi="10.7554/eLife.31867" pmid="29620524" label="61" text="Freddolino et al., 2018"}}
-- {{cite key="bies202400196-bib-0062" doi="10.1146/annurev-cellbio-092910-154129" pmid="22559263" label="62" text="Freddolino et al., 2012"}}
-- {{cite key="bies202400196-bib-0063" doi="10.1038/ncomms14826" pmid="28429717" label="63" text="Schreier et al., 2017"}}
-- {{cite key="bies202400196-bib-0064" doi="10.1186/s13062-015-0097-y" pmid="26631109" label="64" text="Soen et al., 2015"}}
-- {{cite key="bies202400196-bib-0065" doi="10.1016/j.bbagrm.2014.08.004" pmid="25134463" label="65" text="Elgart et al., 2015"}}
-- {{cite key="bies202400196-bib-0066" doi="10.1016/j.isci.2019.11.014" pmid="31765995" label="66" text="Emmons‐Bell et al., 2019"}}
-- {{cite key="bies202400196-bib-0089" label="89" text="Rosenblueth et al., 1943"}}
-- {{cite key="bies202400196-bib-0095" doi="10.1152/physiol.00027.2019" pmid="31799909" label="95" text="Fields et al., 2020"}}
-- {{cite key="bies202400196-bib-0096" label="96" text="O'Brien et al., 2024"}}
-- {{cite key="bies202400196-bib-0097" doi="10.1098/rsif.2014.1383" pmid="25788538" label="97" text="Friston et al., 2015"}}
-- {{cite key="bies202400196-bib-0098" doi="10.1098/rstb.2019.0752" pmid="33487109" label="98" text="Lyon et al., 2021"}}
-- {{cite key="bies202400196-bib-0099" label="99" text="Heylighen et al., 2023"}}
-- {{cite key="bies202400196-bib-0071" doi="10.1002/jez.1401000310" pmid="21010861" label="71" text="Fankhauser, 1945"}}
-- {{cite key="bies202400196-bib-0100" label="100" text="Fankhauser, 1945"}}
-- {{cite key="bies202400196-bib-0101" doi="10.3390/e26060481" pmid="38920491" label="101" text="Levin, 2024"}}
-- {{cite key="bies202400196-bib-0102" doi="10.1186/s12976-015-0019-9" pmid="26472354" label="102" text="Law et al., 2015"}}
-- {{cite key="bies202400196-bib-0103" label="103" text="Koshland, 1983"}}
-- {{cite key="bies202400196-bib-0104" doi="10.1038/nature15709" pmid="26503040" label="104" text="Prindle et al., 2015"}}
-- {{cite key="bies202400196-bib-0105" doi="10.1098/rstb.2018.0382" pmid="31006362" label="105" text="Martinez‐Corral et al., 2019"}}
-- {{cite key="bies202400196-bib-0106" doi="10.1016/j.plrev.2019.06.001" pmid="31320316" label="106" text="Kuchling et al., 2020"}}
-- {{cite key="bies202400196-bib-0107" doi="10.1098/rstb.2019.0765" pmid="33550952" label="107" text="Pezzulo et al., 2021"}}
-- {{cite key="bies202400196-bib-0108" doi="10.1242/bio.020149" pmid="27565761" label="108" text="Neuhof et al., 2016"}}
-- {{cite key="bies202400196-bib-0109" label="109" text="Grossberg et al., 1978"}}
-- {{cite key="bies202400196-bib-0110" doi="10.1089/bioe.2019.0034" pmid="34476377" label="110" text="Srivastava et al., 2020"}}
-- {{cite key="bies202400196-bib-0111" doi="10.1534/g3.119.400028" pmid="30733380" label="111" text="George et al., 2019"}}
-- {{cite key="bies202400196-bib-0112" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="112" text="Bates, 2015"}}
-- {{cite key="bies202400196-bib-0113" doi="10.1242/dev.180794" pmid="33999994" label="113" text="Harris, 2021"}}
-- {{cite key="bies202400196-bib-0114" doi="10.1093/oxfordjournals.rpd.a006375" pmid="14690282" label="114" text="Nuccitelli, 2003"}}
-- {{cite key="bies202400196-bib-0115" label="115" text="Robinson et al., 1996"}}
-- {{cite key="bies202400196-bib-0116" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="116" text="Levin, 2021"}}
-- {{cite key="bies202400196-bib-0117" doi="10.1007/s12015-009-9080-2" pmid="19562527" label="117" text="Sundelacruz et al., 2009"}}
-- {{cite key="bies202400196-bib-0090" doi="10.1016/j.biosystems.2017.08.009" pmid="28855098" label="90" text="Levin et al., 2018"}}
-- {{cite key="bies202400196-bib-0118" doi="10.1002/dvdy.22685" pmid="21761475" label="118" text="Vandenberg et al., 2011"}}
-- {{cite key="bies202400196-bib-0119" pmid="20301441" label="119" text="Statland et al., 1993"}}
-- {{cite key="bies202400196-bib-0120" doi="10.1242/dev.073759" pmid="22159581" label="120" text="Pai et al., 2012"}}
-- {{cite key="bies202400196-bib-0123" doi="10.1242/dev.126.19.4213" pmid="10477290" label="123" text="Chow et al., 1999"}}
-- {{cite key="bies202400196-bib-0124" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="124" text="Pai et al., 2015"}}
-- {{cite key="bies202400196-bib-0125" doi="10.1038/s41467-018-03334-5" pmid="29519998" label="125" text="Pai et al., 2018"}}
-- {{cite key="bies202400196-bib-0126" doi="10.1111/wrr.13032" pmid="35662339" label="126" text="Pai et al., 2022"}}
-- {{cite key="bies202400196-bib-0128" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="128" text="Tseng et al., 2010"}}
-- {{cite key="bies202400196-bib-0129" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" label="129" text="Beane et al., 2011"}}
-- {{cite key="bies202400196-bib-0130" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" label="130" text="Durant et al., 2017"}}
-- {{cite key="bies202400196-bib-0131" doi="10.1016/j.bpj.2019.01.029" pmid="30799071" label="131" text="Durant et al., 2019"}}
-- {{cite key="bies202400196-bib-0132" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" label="132" text="Oviedo et al., 2010"}}
-- {{cite key="bies202400196-bib-0133" doi="10.4161/pri.2.1.5063" pmid="19164887" label="133" text="Beisson, 2008"}}
-- {{cite key="bies202400196-bib-0134" doi="10.1073/pnas.53.2.275" pmid="14294056" label="134" text="Beisson et al., 1965"}}
-- {{cite key="bies202400196-bib-0135" doi="10.1002/jez.1401590302" pmid="5883952" label="135" text="Bubenik et al., 1965"}}
-- {{cite key="bies202400196-bib-0136" doi="10.1098/rsif.2013.0918" pmid="24402915" label="136" text="Lobo et al., 2014"}}
-- {{cite key="bies202400196-bib-0137" doi="10.1158/1078-0432.CCR-13-2158" pmid="24100626" label="137" text="Pienta et al., 2013"}}
-- {{cite key="bies202400196-bib-0138" doi="10.1038/nrc3606" pmid="24213474" label="138" text="Aktipis et al., 2013"}}
-- {{cite key="bies202400196-bib-0139" doi="10.1016/B978-0-12-387688-1.00010-7" pmid="21925308" label="139" text="Vincent, 2011"}}
-- {{cite key="bies202400196-bib-0140" doi="10.1148/radiol.2017171004" pmid="28628406" label="140" text="Gatenby, 2017"}}
-- {{cite key="bies202400196-bib-0141" doi="10.3892/ijo.1.2.161" pmid="21584526" label="141" text="Del Rio‐Tsonis et al., 1992"}}
-- {{cite key="bies202400196-bib-0142" doi="10.1093/carcin/18.8.1439" pmid="9276613" label="142" text="Prehn, 1997"}}
-- {{cite key="bies202400196-bib-0068" doi="10.1073/pnas.72.9.3585" pmid="1059147" label="68" text="Mintz et al., 1975"}}
-- {{cite key="bies202400196-bib-0143" doi="10.1002/dvdy.21613" pmid="18629870" label="143" text="Kasemeier‐Kulesa et al., 2008"}}
-- {{cite key="bies202400196-bib-0144" label="144" text="Waddington, 1935"}}
-- {{cite key="bies202400196-bib-0145" pmid="21433882" label="145" text="Burr, 1940"}}
-- {{cite key="bies202400196-bib-0146" doi="10.1016/S0065-230X(06)98004-X" pmid="17433909" label="146" text="Rubin, 2007"}}
-- {{cite key="bies202400196-bib-0147" doi="10.1002/bies.20403" pmid="16615084" label="147" text="Rubin, 2006"}}
-- {{cite key="bies202400196-bib-0148" doi="10.4172/2324-9110.S1-002" pmid="25525610" label="148" text="Chernet et al., 2013"}}
-- {{cite key="bies202400196-bib-0149" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" label="149" text="Lobikin et al., 2012"}}
-- {{cite key="bies202400196-bib-0150" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="150" text="Levin, 2021"}}
-- {{cite key="bies202400196-bib-0151" doi="10.1371/journal.pone.0176258" pmid="28441401" label="151" text="Cisneros et al., 2017"}}
-- {{cite key="bies202400196-bib-0152" doi="10.1073/pnas.1706990114" pmid="28584134" label="152" text="Bussey et al., 2017"}}
-- {{cite key="bies202400196-bib-0153" doi="10.1088/1478-3975/8/1/015001" pmid="21301065" label="153" text="Davies et al., 2011"}}
-- {{cite key="bies202400196-bib-0154" doi="10.1007/s10441-016-9281-4" pmid="27283400" label="154" text="Bizzarri et al., 2016"}}
-- {{cite key="bies202400196-bib-0155" doi="10.1007/s12038-013-9403-y" pmid="24736160" label="155" text="Sonnenschein et al., 2014"}}
-- {{cite key="bies202400196-bib-0156" doi="10.1089/dst.2013.0008" pmid="24587978" label="156" text="Soto et al., 2013"}}
-- {{cite key="bies202400196-bib-0157" label="157" text="Baker, 2013"}}
-- {{cite key="bies202400196-bib-0158" doi="10.1002/bies.201100025" pmid="21503935" label="158" text="Soto et al., 2011"}}
-- {{cite key="bies202400196-bib-0159" pmid="9225159" label="159" text="Krutovskikh et al., 1997"}}
-- {{cite key="bies202400196-bib-0160" doi="10.1016/j.bbamem.2005.11.004" pmid="16359943" label="160" text="Mesnil et al., 2005"}}
-- {{cite key="bies202400196-bib-0161" doi="10.1159/000385997" pmid="14317768" label="161" text="Bischoff et al., 1964"}}
-- {{cite key="bies202400196-bib-0162" doi="10.3181/00379727-79-19380" pmid="14920429" label="162" text="Oppenheimer et al., 1952"}}
-- {{cite key="bies202400196-bib-0163" doi="10.3181/00379727-67-16195p" pmid="18902284" label="163" text="Oppenheimer et al., 1948"}}
-- {{cite key="bies202400196-bib-0164" doi="10.2147/OTT.S326614" pmid="35899081" label="164" text="Zuniga et al., 2022"}}
-- {{cite key="bies202400196-bib-0165" doi="10.1152/physrev.00044.2016" pmid="29412049" label="165" text="Prevarskaya et al., 2018"}}
-- {{cite key="bies202400196-bib-0166" doi="10.1007/s00249-016-1169-3" pmid="27649700" label="166" text="Gentile, 2016"}}
-- {{cite key="bies202400196-bib-0167" doi="10.3390/cancers7020813" pmid="26010603" label="167" text="Rao et al., 2015"}}
-- {{cite key="bies202400196-bib-0168" doi="10.3389/fncel.2015.00086" pmid="25852478" label="168" text="Litan et al., 2015"}}
-- {{cite key="bies202400196-bib-0169" doi="10.1016/j.bbamem.2015.03.034" pmid="25843679" label="169" text="Kale et al., 2015"}}
-- {{cite key="bies202400196-bib-0170" doi="10.3892/ijo.2015.3239" pmid="26718772" label="170" text="Mohammed et al., 2016"}}
-- {{cite key="bies202400196-bib-0171" doi="10.1136/bmjopen-2016-011661" pmid="27601493" label="171" text="Fairhurst et al., 2016"}}
-- {{cite key="bies202400196-bib-0172" doi="10.1016/j.canlet.2012.03.036" pmid="22484465" label="172" text="Yildirim et al., 2012"}}
-- {{cite key="bies202400196-bib-0173" doi="10.1016/j.isci.2024.109614" pmid="38632985" label="173" text="Niraula et al., 2024"}}
-- {{cite key="bies202400196-bib-0174" doi="10.1038/s41598-017-15182-2" pmid="29118414" label="174" text="Gatenby et al., 2017"}}
-- {{cite key="bies202400196-bib-0175" doi="10.1242/dmm.010835" pmid="23471912" label="175" text="Chernet et al., 2013"}}
-- {{cite key="bies202400196-bib-0176" doi="10.1242/dmm.005561" pmid="20959630" label="176" text="Blackiston et al., 2011"}}
-- {{cite key="bies202400196-bib-0177" doi="10.1038/srep41339" pmid="28128301" label="177" text="Lobo et al., 2017"}}
-- {{cite key="bies202400196-bib-0178" doi="10.1126/scisignal.aac6609" pmid="26443706" label="178" text="Lobikin et al., 2015"}}
-- {{cite key="bies202400196-bib-0179" doi="10.18632/oncotarget.8036" pmid="26988909" label="179" text="Chernet et al., 2016"}}
-- {{cite key="bies202400196-bib-0180" doi="10.3389/fphys.2014.00519" pmid="25646081" label="180" text="Chernet et al., 2015"}}
-- {{cite key="bies202400196-bib-0181" doi="10.18632/oncotarget.1935" pmid="24830454" label="181" text="Chernet et al., 2014"}}
-- {{cite key="bies202400196-bib-0182" doi="10.1016/j.cdp.2006.06.002" pmid="16971052" label="182" text="Felipe et al., 2006"}}
-- {{cite key="bies202400196-bib-0189" doi="10.1126/science.aah4204" pmid="28386026" label="189" text="Liu et al., 2017"}}
-- {{cite key="bies202400196-bib-0190" doi="10.1080/19420889.2020.1802914" pmid="33014263" label="190" text="Hoel et al., 2020"}}
-- {{cite key="bies202400196-bib-0191" label="191" text="Klein et al., 2019"}}
-- {{cite key="bies202400196-bib-0192" doi="10.1016/s1364-6613(98)01259-5" pmid="21227298" label="192" text="Tononi et al., 1998"}}
-- {{cite key="bies202400196-bib-0193" doi="10.1073/pnas.91.11.5033" pmid="8197179" label="193" text="Tononi et al., 1994"}}
-- {{cite key="bies202400196-bib-0194" doi="10.1016/j.cell.2023.06.019" pmid="37480850" label="194" text="Fan et al., 2023"}}
-- {{cite key="bies202400196-bib-0122" doi="10.1242/dev.164210" pmid="30126906" label="122" text="Busse et al., 2018"}}
-- {{cite key="bies202400196-bib-0127" doi="10.3389/fncel.2020.00136" pmid="32528251" label="127" text="Pai et al., 2020"}}
-- {{cite key="bies202400196-bib-0195" doi="10.1387/ijdb.150197ml" pmid="26198142" label="195" text="Pai et al., 2015"}}
-- {{cite key="bies202400196-bib-0196" doi="10.1002/bies.201900228" pmid="32537770" label="196" text="Fields et al., 2020"}}
-- {{cite key="bies202400196-bib-0197" doi="10.1038/s41467-023-44522-2" pmid="38233424" label="197" text="Tung et al., 2023"}}
-- {{cite key="bies202400196-bib-0198" doi="10.1016/j.cmet.2023.12.009" pmid="38118440" label="198" text="Bacigalupa et al., 2024"}}
-- {{cite key="bies202400196-bib-0199" doi="10.1038/s41536-017-0012-5" pmid="29302344" label="199" text="Blackiston et al., 2017"}}
-- {{cite key="bies202400196-bib-0200" doi="10.4161/cib.22595" pmid="23802040" label="200" text="Tseng et al., 2013"}}
-- {{cite key="bies202400196-bib-0201" doi="10.3389/fnins.2017.00329" pmid="28638319" label="201" text="Perez Velazquez, 2017"}}
-- {{cite key="bies202400196-bib-0202" doi="10.7554/eLife.92683" pmid="39804159" label="202" text="Etcheverry et al., 2024"}}
-- {{cite key="bies202400196-bib-0203" doi="10.1001/jama.2024.1017" pmid="38639975" label="203" text="Rubin, 2024"}}
-- {{cite key="bies202400196-bib-0204" doi="10.1080/10550887.2024.2315365" pmid="38369467" label="204" text="Nicolau et al., 2024"}}
-- {{cite key="bies202400196-bib-0205" doi="10.1126/science.adk5720" pmid="37651529" label="205" text="Leslie, 2023"}}
-- {{cite key="bies202400196-bib-0206" label="206" text="Moore et al., 2017"}}
-- {{cite key="bies202400196-bib-0207" doi="10.1016/j.celrep.2018.05.022" pmid="29898390" label="207" text="Ly et al., 2018"}}
-- {{cite key="bies202400196-bib-0208" doi="10.3389/fphar.2018.00330" pmid="29674970" label="208" text="Inserra, 2018"}}
-- {{cite key="bies202400196-bib-0188" doi="10.1002/advs.202303575" pmid="38032125" label="188" text="Gumuskaya et al., 2024"}}
-- {{cite key="bies202400196-bib-0209" doi="10.1126/science.aaz6964" pmid="33602855" label="209" text="Sampaziotis et al., 2021"}}
-- {{cite key="bies202400196-bib-0210" doi="10.1111/jep.12587" pmid="27421249" label="210" text="Sturmberg et al., 2017"}}
-- {{cite key="bies202400196-bib-0211" label="211" text="Alon, 2023"}}
-- {{cite key="bies202400196-bib-0212" doi="10.1002/jez.1401400106" pmid="13846546" label="212" text="Yntema, 1959"}}
-- {{cite key="bies202400196-bib-0213" doi="10.1002/jez.1401420119" pmid="13787331" label="213" text="Yntema, 1959"}}
-- {{cite key="bies202400196-bib-0214" doi="10.1002/jez.1402730407" pmid="8530914" label="214" text="Filoni et al., 1995"}}
-- {{cite key="bies202400196-bib-0215" doi="10.1016/j.neubiorev.2023.105196" pmid="37094741" label="215" text="Kalivas et al., 2023"}}
-- {{cite key="bies202400196-bib-0216" doi="10.1007/BF02797383" pmid="2436795" label="216" text="Prigogine, 1986"}}
-- {{cite key="bies202400196-bib-0217" doi="10.1017/s0033583500000615" pmid="4257403" label="217" text="Prigogine et al., 1971"}}
-- {{cite key="bies202400196-bib-0218" doi="10.1098/rsta.2017.0376" pmid="29891498" label="218" text="Goldbeter, 2018"}}
-- {{cite key="bies202400196-bib-0219" label="219" text="Belintsev, 1983"}}
-- {{cite key="bies202400196-bib-0220" doi="10.1038/s41567-019-0765-4" pmid="33790984" label="220" text="McNamara et al., 2020"}}
-- {{cite key="bies202400196-bib-0221" doi="10.1016/j.eplepsyres.2013.03.010" pmid="23668947" label="221" text="Sobayo et al., 2013"}}
-- {{cite key="bies202400196-bib-0222" doi="10.1038/nn1125" pmid="14502289" label="222" text="Khalilov et al., 2003"}}
-- {{cite key="bies202400196-bib-0223" doi="10.1016/s0074-7742(01)45022-7" pmid="11130910" label="223" text="Wilder, 2001"}}
-- {{cite key="bies202400196-bib-0224" pmid="10608998" label="224" text="Morrell et al., 1999"}}
-- {{cite key="bies202400196-bib-0225" pmid="4165589" label="225" text="Wilder et al., 1967"}}
-- {{cite key="bies202400196-bib-0226" doi="10.1111/j.1528-1157.1959.tb04288.x" pmid="14424294" label="226" text="Morrell, 1960"}}
-- {{cite key="bies202400196-bib-0227" doi="10.1001/archneur.1985.04060040028009" pmid="3921008" label="227" text="Morrell, 1985"}}
-- {{cite key="bies202400196-bib-0228" doi="10.1016/j.neubiorev.2023.105478" pmid="38007168" label="228" text="Schoeller et al., 2024"}}
-- {{cite key="bies202400196-bib-0229" doi="10.1016/j.pneurobio.2017.05.004" pmid="28576664" label="229" text="Peters et al., 2017"}}
-- {{cite key="bies202400196-bib-0230" doi="10.1016/j.tics.2011.11.018" pmid="22177032" label="230" text="Montague et al., 2012"}}
-- {{cite key="bies202400196-bib-0231" label="231" text="Liversage et al., 1986"}}
-- {{cite key="bies202400196-bib-0232" label="232" text="Liversage et al., 1995"}}
-- {{cite key="bies202400196-bib-0233" label="233" text="Schotte et al., 1944"}}
-- {{cite key="bies202400196-bib-0234" pmid="6886605" label="234" text="Liversage et al., 1983"}}
-- {{cite key="bies202400196-bib-0235" doi="10.1016/j.arr.2024.102310" pmid="38636560" label="235" text="Pio‐Lopez et al., 2024"}}
-- {{cite key="bies202400196-bib-0236" doi="10.1073/pnas.95.25.14711" pmid="9843954" label="236" text="Lelievre et al., 1998"}}
-- {{cite key="bies202400196-bib-0237" doi="10.1083/jcb.137.1.231" pmid="9105051" label="237" text="Weaver et al., 1997"}}
-- {{cite key="bies202400196-bib-0238" doi="10.1016/s0959-437x(00)00156-8" pmid="11163151" label="238" text="Tlsty et al., 2001"}}
-- {{cite key="bies202400196-bib-0239" doi="10.1007/978-3-030-40204-4_7" pmid="32297214" label="239" text="Grunberg et al., 2020"}}
-- {{cite key="bies202400196-bib-0240" doi="10.1088/1741-2552/ac160f" pmid="34284369" label="240" text="Lu et al., 2021"}}
-- {{cite key="bies202400196-bib-0241" doi="10.3389/fnsys.2016.00081" pmid="27781035" label="241" text="Huth et al., 2016"}}
-- {{cite key="bies202400196-bib-0242" doi="10.1016/j.cub.2011.08.031" pmid="21945275" label="242" text="Nishimoto et al., 2011"}}
-- {{cite key="bies202400196-bib-0243" doi="10.1016/j.neuron.2009.09.006" pmid="19778517" label="243" text="Naselaris et al., 2009"}}
-- {{cite key="bies202400196-bib-0244" doi="10.1136/bmj.2.4781.422" pmid="14944845" label="244" text="Mason, 1952"}}
-- {{cite key="bies202400196-bib-0245" doi="10.2147/prbm.s7072" pmid="22110329" label="245" text="Shenefelt, 2010"}}
-- {{cite key="bies202400196-bib-0246" pmid="3058396" label="246" text="Tsushima, 1988"}}
-- {{cite key="bies202400196-bib-0247" doi="10.1136/bmj.315.7123.1685" pmid="9448541" label="247" text="Azuonye, 1997"}}
-- {{cite key="bies202400196-bib-0248" label="248" text="Flock et al., 2023"}}
-- {{cite key="bies202400196-bib-0249" doi="10.1001/archderm.136.3.393" pmid="10724204" label="249" text="Shenefelt, 2000"}}
-- {{cite key="bies202400196-bib-0250" doi="10.1056/NEJMp1917461" pmid="32268025" label="250" text="Dossett et al., 2020"}}
-- {{cite key="bies202400196-bib-0251" doi="10.1176/ajp.140.8.1110b" pmid="6869614" label="251" text="Rogers et al., 1983"}}
-- {{cite key="bies202400196-bib-0252" doi="10.1097/00006842-197903000-00008" pmid="375277" label="252" text="Rogers et al., 1979"}}
-- {{cite key="bies202400196-bib-0253" doi="10.1097/00006842-197611000-00009" pmid="1005635" label="253" text="Rogers et al., 1976"}}
-- {{cite key="bies202400196-bib-0254" doi="10.1016/j.tips.2024.03.001" pmid="38641490" label="254" text="Balasubramanian et al., 2024"}}
-- {{cite key="bies202400196-bib-0001" label="1" text="Raza et al., 2019"}}
-- {{cite key="bies202400196-bib-0003" doi="10.1111/j.1749-6632.1998.tb09546.x" pmid="9629234" label="3" text="McEwen et al., 1998"}}
-- {{cite key="bies202400196-bib-0004" label="4" text="Cannon et al., 1932"}}
-- {{cite key="bies202400196-bib-0005" label="5" text="Cannon et al., 1929"}}
-- {{cite key="bies202400196-bib-0006" doi="10.1098/rsta.2008.0086" pmid="18559318" label="6" text="Noble et al., 2008"}}
-- {{cite key="bies202400196-bib-0007" doi="10.1098/rsfs.2011.0067" pmid="23386960" label="7" text="Noble et al., 2012"}}
-- {{cite key="bies202400196-bib-0018" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="18" text="Levin et al., 2022"}}
-- {{cite key="bies202400196-bib-0021" doi="10.1007/s10071-023-01780-3" pmid="37204591" label="21" text="Levin et al., 2023"}}
-- {{cite key="bies202400196-bib-0022" label="22" text="James et al., 1890"}}
-- {{cite key="bies202400196-bib-0026" doi="10.1098/rsif.2013.0475" pmid="23825119" label="26" text="Friston et al., 2013"}}
-- {{cite key="bies202400196-bib-0028" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="28" text="Lyon et al., 2006"}}
-- {{cite key="bies202400196-bib-0029" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="29" text="Lyon et al., 2015"}}
-- {{cite key="bies202400196-bib-0044" doi="10.1007/978-1-4757-4723-2_1" pmid="4039627" label="44" text="Albrecht‐Buehler et al., 1985"}}
-- {{cite key="bies202400196-bib-0050" doi="10.1080/19420889.2018.1489184" pmid="30214674" label="50" text="Baluska et al., 2018"}}
-- {{cite key="bies202400196-bib-0051" doi="10.1126/science.181.4097.310" pmid="4198229" label="51" text="Kauffman et al., 1973"}}
-- {{cite key="bies202400196-bib-0052" label="52" text="Kauffman et al., 1993"}}
-- {{cite key="bies202400196-bib-0056" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="56" text="Levin et al., 2023"}}
-- {{cite key="bies202400196-bib-0067" doi="10.1002/dvdy.23770" pmid="22411736" label="67" text="Vandenberg et al., 2012"}}
-- {{cite key="bies202400196-bib-0069" doi="10.1155/2021/2347506" pmid="34887927" label="69" text="Rahbaran et al., 2021"}}
-- {{cite key="bies202400196-bib-0070" doi="10.1038/190857a0" pmid="13775333" label="70" text="Tarkowski et al., 1961"}}
-- {{cite key="bies202400196-bib-0071" doi="10.1002/jez.1401000310" pmid="21010861" label="71" text="Fankhauser et al., 1945"}}
-- {{cite key="bies202400196-bib-0072" doi="10.1016/0896-6273(91)90053-3" pmid="1901716" label="72" text="Harris et al., 1991"}}
-- {{cite key="bies202400196-bib-0073" doi="10.1242/dev.022673" pmid="18480162" label="73" text="Zhang et al., 2008"}}
-- {{cite key="bies202400196-bib-0074" doi="10.1038/290775a0" pmid="7219562" label="74" text="Cooke et al., 1981"}}
-- {{cite key="bies202400196-bib-0075" doi="10.1016/j.ydbio.2014.08.001" pmid="25111151" label="75" text="Zarzosa et al., 2014"}}
-- {{cite key="bies202400196-bib-0076" label="76" text="Holtfreter et al., 1955"}}
-- {{cite key="bies202400196-bib-0077" label="77" text="Farinella‐Ferruzza et al., 1956"}}
-- {{cite key="bies202400196-bib-0078" doi="10.1242/dev.200885" pmid="37067451" label="78" text="Serrano et al., 2023"}}
-- {{cite key="bies202400196-bib-0079" doi="10.1096/fj.06-7337com" pmid="17289924" label="79" text="Voskoboynik et al., 2007"}}
-- {{cite key="bies202400196-bib-0080" doi="10.1073/pnas.1711516115" pmid="29440382" label="80" text="Kirillova et al., 2018"}}
-- {{cite key="bies202400196-bib-0081" doi="10.1371/journal.pbio.2005086" pmid="29944650" label="81" text="Rosello‐Diez et al., 2018"}}
-- {{cite key="bies202400196-bib-0082" doi="10.1016/j.devcel.2017.04.021" pmid="28586643" label="82" text="Hiscock et al., 2017"}}
-- {{cite key="bies202400196-bib-0083" doi="10.1242/dev.122374" pmid="26062940" label="83" text="Huang et al., 2015"}}
-- {{cite key="bies202400196-bib-0084" doi="10.1038/s41467-019-10306-w" pmid="31160580" label="84" text="Mehring et al., 2019"}}
-- {{cite key="bies202400196-bib-0085" doi="10.1016/0922-3371(90)90078-b" pmid="2386888" label="85" text="Hurle et al., 1990"}}
-- {{cite key="bies202400196-bib-0086" doi="10.1371/journal.pbio.1000098" pmid="19402755" label="86" text="Little et al., 2009"}}
-- {{cite key="bies202400196-bib-0087" label="87" text="Slijper et al., 1942"}}
-- {{cite key="bies202400196-bib-0088" doi="10.3389/fcell.2021.777951" pmid="34901022" label="88" text="Almazan et al., 2021"}}
-- {{cite key="bies202400196-bib-0091" doi="10.1016/s0025-5564(96)00186-1" pmid="9125858" label="91" text="Stone et al., 1997"}}
-- {{cite key="bies202400196-bib-0092" doi="10.1126/science.147.3663.1294" pmid="17790826" label="92" text="Raup et al., 1965"}}
-- {{cite key="bies202400196-bib-0093" doi="10.1080/19420889.2016.1192733" pmid="27574538" label="93" text="Sullivan et al., 2016"}}
-- {{cite key="bies202400196-bib-0094" doi="10.3390/ijms161126065" pmid="26610482" label="94" text="Emmons‐Bell et al., 2015"}}
-- {{cite key="bies202400196-bib-0100" label="100" text="Fankhauser et al., 1945"}}
-- {{cite key="bies202400196-bib-0101" doi="10.3390/e26060481" pmid="38920491" label="101" text="Levin et al., 2024"}}
-- {{cite key="bies202400196-bib-0103" label="103" text="Koshland et al., 1983"}}
-- {{cite key="bies202400196-bib-0112" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="112" text="Bates et al., 2015"}}
-- {{cite key="bies202400196-bib-0113" doi="10.1242/dev.180794" pmid="33999994" label="113" text="Harris et al., 2021"}}
-- {{cite key="bies202400196-bib-0114" doi="10.1093/oxfordjournals.rpd.a006375" pmid="14690282" label="114" text="Nuccitelli et al., 2003"}}
-- {{cite key="bies202400196-bib-0116" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="116" text="Levin et al., 2021"}}
-- {{cite key="bies202400196-bib-0121" doi="10.1093/genetics/iyad018" pmid="36755307" label="121" text="Fisher et al., 2023"}}
-- {{cite key="bies202400196-bib-0133" doi="10.4161/pri.2.1.5063" pmid="19164887" label="133" text="Beisson et al., 2008"}}
-- {{cite key="bies202400196-bib-0139" doi="10.1016/B978-0-12-387688-1.00010-7" pmid="21925308" label="139" text="Vincent et al., 2011"}}
-- {{cite key="bies202400196-bib-0140" doi="10.1148/radiol.2017171004" pmid="28628406" label="140" text="Gatenby et al., 2017"}}
-- {{cite key="bies202400196-bib-0141" doi="10.3892/ijo.1.2.161" pmid="21584526" label="141" text="Del et al., 1992"}}
-- {{cite key="bies202400196-bib-0142" doi="10.1093/carcin/18.8.1439" pmid="9276613" label="142" text="Prehn et al., 1997"}}
-- {{cite key="bies202400196-bib-0144" label="144" text="Waddington et al., 1935"}}
-- {{cite key="bies202400196-bib-0145" pmid="21433882" label="145" text="Burr et al., 1940"}}
-- {{cite key="bies202400196-bib-0146" doi="10.1016/S0065-230X(06)98004-X" pmid="17433909" label="146" text="Rubin et al., 2007"}}
-- {{cite key="bies202400196-bib-0147" doi="10.1002/bies.20403" pmid="16615084" label="147" text="Rubin et al., 2006"}}
-- {{cite key="bies202400196-bib-0150" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="150" text="Levin et al., 2021"}}
-- {{cite key="bies202400196-bib-0157" label="157" text="Baker et al., 2013"}}
-- {{cite key="bies202400196-bib-0166" doi="10.1007/s00249-016-1169-3" pmid="27649700" label="166" text="Gentile et al., 2016"}}
-- {{cite key="bies202400196-bib-0183" doi="10.1016/j.drudis.2023.103585" pmid="37059328" label="183" text="Pio‐Lopez et al., 2023"}}
-- {{cite key="bies202400196-bib-0184" doi="10.3389/fphys.2019.00702" pmid="31275153" label="184" text="Newman et al., 2019"}}
-- {{cite key="bies202400196-bib-0185" doi="10.1016/j.gde.2019.05.006" pmid="31302471" label="185" text="Newman et al., 2019"}}
-- {{cite key="bies202400196-bib-0186" label="186" text="Newman et al., 2017"}}
-- {{cite key="bies202400196-bib-0187" label="187" text="Gatjens‐Boniche et al., 2019"}}
-- {{cite key="bies202400196-bib-0201" doi="10.3389/fnins.2017.00329" pmid="28638319" label="201" text="Perez et al., 2017"}}
-- {{cite key="bies202400196-bib-0203" doi="10.1001/jama.2024.1017" pmid="38639975" label="203" text="Rubin et al., 2024"}}
-- {{cite key="bies202400196-bib-0205" doi="10.1126/science.adk5720" pmid="37651529" label="205" text="Leslie et al., 2023"}}
-- {{cite key="bies202400196-bib-0208" doi="10.3389/fphar.2018.00330" pmid="29674970" label="208" text="Inserra et al., 2018"}}
-- {{cite key="bies202400196-bib-0211" label="211" text="Alon et al., 2023"}}
-- {{cite key="bies202400196-bib-0212" doi="10.1002/jez.1401400106" pmid="13846546" label="212" text="Yntema et al., 1959"}}
-- {{cite key="bies202400196-bib-0213" doi="10.1002/jez.1401420119" pmid="13787331" label="213" text="Yntema et al., 1959"}}
-- {{cite key="bies202400196-bib-0216" doi="10.1007/BF02797383" pmid="2436795" label="216" text="Prigogine et al., 1986"}}
-- {{cite key="bies202400196-bib-0218" doi="10.1098/rsta.2017.0376" pmid="29891498" label="218" text="Goldbeter et al., 2018"}}
-- {{cite key="bies202400196-bib-0219" label="219" text="Belintsev et al., 1983"}}
-- {{cite key="bies202400196-bib-0223" doi="10.1016/s0074-7742(01)45022-7" pmid="11130910" label="223" text="Wilder et al., 2001"}}
-- {{cite key="bies202400196-bib-0226" doi="10.1111/j.1528-1157.1959.tb04288.x" pmid="14424294" label="226" text="Morrell et al., 1960"}}
-- {{cite key="bies202400196-bib-0227" doi="10.1001/archneur.1985.04060040028009" pmid="3921008" label="227" text="Morrell et al., 1985"}}
-- {{cite key="bies202400196-bib-0244" doi="10.1136/bmj.2.4781.422" pmid="14944845" label="244" text="Mason et al., 1952"}}
-- {{cite key="bies202400196-bib-0245" doi="10.2147/prbm.s7072" pmid="22110329" label="245" text="Shenefelt et al., 2010"}}
-- {{cite key="bies202400196-bib-0246" pmid="3058396" label="246" text="Tsushima et al., 1988"}}
-- {{cite key="bies202400196-bib-0247" doi="10.1136/bmj.315.7123.1685" pmid="9448541" label="247" text="Azuonye et al., 1997"}}
-- {{cite key="bies202400196-bib-0249" doi="10.1001/archderm.136.3.393" pmid="10724204" label="249" text="Shenefelt et al., 2000"}}
-- {{cite key="bies202400196-bib-0255" doi="10.1016/s0092-8674(00)81685-2" pmid="10647933" label="255" text="Kirschner et al., 2000"}}
-- {{cite key="bies202400196-bib-0256" label="256" text="Keller et al., 2010"}}
-- {{cite key="bies202400196-bib-0257" doi="10.1002/9780470515488.ch7" pmid="9653717" label="257" text="Nurse et al., 1998"}}
-- {{cite key="bies202400196-bib-0258" doi="10.1126/science.168.3937.1312" pmid="5444262" label="258" text="Delbruck et al., 1970"}}
-- {{cite key="bies202400196-bib-0259" label="259" text="Monod et al., 1972"}}
-- {{cite key="bies202400196-bib-0260" label="260" text="Rosen et al., 2012"}}
-- {{cite key="bies202400196-bib-0261" label="261" text="Maturana et al., 1980"}}
-- {{cite key="bies202400196-bib-0262" doi="10.1016/0303-2647(74)90031-8" pmid="4407425" label="262" text="Varela et al., 1974"}}
-- {{cite key="bies202400196-bib-0263" label="263" text="Noble et al., 2017"}}
-- {{cite key="bies202400196-bib-0264" label="264" text="Ho et al., 1993"}}
-- {{cite key="bies202400196-bib-0265" label="265" text="Ho et al., 1988"}}
-- {{cite key="bies202400196-bib-0266" label="266" text="Keller et al., 1984"}}
-- {{cite key="bies202400196-bib-0267" label="267" text="Gissis et al., 2011"}}
-- {{cite key="bies202400196-bib-0268" label="268" text="Rosenberg et al., 2006"}}
-- {{cite key="bies202400196-bib-0269" doi="10.1055/s-0031-1271703" pmid="21544748" label="269" text="Noble et al., 2011"}}
-- {{cite key="bies202400196-bib-0270" doi="10.1016/s0764-4469(00)00107-4" pmid="10742907" label="270" text="Goodwin et al., 2000"}}
-- {{cite key="bies202400196-bib-0271" label="271" text="Webster et al., 1996"}}
-- {{cite key="bies202400196-bib-0272" label="272" text="Goodwin et al., 1994"}}
-- {{cite key="bies202400196-bib-0273" label="273" text="Goodwin et al., 1977"}}
-- {{cite key="bies202400196-bib-0274" label="274" text="Rosen et al., 1985"}}
-- {{cite key="bies202400196-bib-0275" label="275" text="Rosen et al., 1979"}}
-- {{cite key="bies202400196-bib-0276" label="276" text="Maturana et al., 1980"}}
-- {{cite key="bies202400196-bib-0277" doi="10.3390/biomimetics8010110" pmid="36975340" label="277" text="Bongard et al., 2023"}}
+- {{cite key="bies202400196-bib-0001" label="1" text="Raza et al., 2019"}} Raza (2019).  The First Cell: And the Human Costs of Pursuing Cancer to the Last
+- {{cite key="bies202400196-bib-0002" doi="10.1016/j.biopsycho.2022.108266" pmid="35051559" label="2" text="Tschantz et al., 2022"}} Tschantz, Barca, Maisto et al. (2022). Simulating Homeostatic, Allostatic and Goal‐Directed Forms of Interoceptive Control Using Active Inference Biological Psychology
+- {{cite key="bies202400196-bib-0003" doi="10.1111/j.1749-6632.1998.tb09546.x" pmid="9629234" label="3" text="McEwen et al., 1998"}} McEwen (1998). Stress, Adaptation, and Disease: Allostasis and Allostatic Load Annals of the New York Academy of Sciences
+- {{cite key="bies202400196-bib-0004" label="4" text="Cannon et al., 1932"}} Cannon (1932).  The Wisdom of the Body
+- {{cite key="bies202400196-bib-0005" label="5" text="Cannon et al., 1929"}} Cannon (1929). Organization for Physiological Homeostasis Physiological Reviews
+- {{cite key="bies202400196-bib-0006" doi="10.1098/rsta.2008.0086" pmid="18559318" label="6" text="Noble et al., 2008"}} Noble (2008). Genes and Causation Philosophical Transactions of the Royal Society A
+- {{cite key="bies202400196-bib-0007" doi="10.1098/rsfs.2011.0067" pmid="23386960" label="7" text="Noble et al., 2012"}} Noble (2012). A Theory of Biological Relativity: No Privileged Level of Causation Interface Focus
+- {{cite key="bies202400196-bib-0008" doi="10.1371/journal.pbio.3000255" pmid="31112549" label="8" text="Steenwyk et al., 2019"}} Steenwyk, Opulente, Kominek (2019). Extensive Loss of Cell‐Cycle and DNA Repair Genes in an Ancient Lineage of Bipolar Budding Yeasts PLoS Biology
+- {{cite key="bies202400196-bib-0009" doi="10.1387/ijdb.180042es" pmid="29938765" label="9" text="Cebrià et al., 2018"}} Cebrià, Adell, Saló (2018). Rebuilding a Planarian: From Early Signaling to Final Shape International Journal of Developmental Biology
+- {{cite key="bies202400196-bib-0010" doi="10.1371/journal.pone.0143525" pmid="26588467" label="10" text="Nishimura et al., 2015"}} Nishimura, Hosoda, Kawaguchi (2015). Unusually Large Number of Mutations in Asexually Reproducing Clonal Planarian Dugesia japonica PLoS ONE
+- {{cite key="bies202400196-bib-0011" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="11" text="Baluška et al., 2016"}} Baluška, Levin (2016). On Having no Head: Cognition throughout Biological Systems Frontiers in Psychology
+- {{cite key="bies202400196-bib-0012" doi="10.1038/s42003-024-06037-4" pmid="38548821" label="12" text="McMillen et al., 2024"}} McMillen, Levin (2024). Collective Intelligence: A Unifying Concept for Integrating Biology across Scales and Substrates Communications Biology
+- {{cite key="bies202400196-bib-0013" doi="10.3390/e24060819" pmid="35741540" label="13" text="Fields et al., 2022"}} Fields, Levin (2022). Competency in Navigating Arbitrary Spaces as an Invariant for Analyzing Cognition in Diverse Embodiments Entropy
+- {{cite key="bies202400196-bib-0014" doi="10.1098/rsif.2016.0555" pmid="27807271" label="14" text="Pezzulo et al., 2016"}} Pezzulo, Levin (2016). Top‐Down Models in Biology: Explanation and Control of Complex Living Systems above the Molecular Level Journal of the Royal Society, Interface
+- {{cite key="bies202400196-bib-0015" doi="10.1039/c5ib00221d" pmid="26571046" label="15" text="Pezzulo et al., 2015"}} Pezzulo, Levin (2015). Re‐Membering the Body: Applications of Computational Neuroscience to the Top‐Down Control of Regeneration of Limbs and Other Complex Organs Integrative Biology
+- {{cite key="bies202400196-bib-0016" label="16" text="Davies et al., 2023"}} Davies, Levin (2023). Synthetic Morphology With Agential Materials Nature Reviews Bioengineering
+- {{cite key="bies202400196-bib-0017" doi="10.1080/19420889.2021.2005863" pmid="34925687" label="17" text="Abramson et al., 2021"}} Abramson, Levin (2021). Behaviorist Approaches to Investigating Memory and Learning: A Primer for Synthetic Biology and Bioengineering Communicative & Integrative Biology
+- {{cite key="bies202400196-bib-0018" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="18" text="Levin et al., 2022"}} Levin (2022). Technological Approach to Mind Everywhere: An Experimentally‐Grounded Framework for Understanding Diverse Bodies and Minds Frontiers in Systems Neuroscience
+- {{cite key="bies202400196-bib-0019" label="19" text="Bongard et al., 2021"}} Bongard, Levin (2021). Living Things Are Not (20th Century) Machines: Updating Mechanism Metaphors in Light of the Modern Science of Machine Behavior Frontiers in Ecology and Evolution
+- {{cite key="bies202400196-bib-0020" doi="10.1016/j.molmed.2023.06.007" pmid="37481382" label="20" text="Lagasse et al., 2023"}} Lagasse, Levin (2023). Future Medicine: From Molecular Pathways to the Collective Intelligence of the Body Trends in Molecular Medicine
+- {{cite key="bies202400196-bib-0021" doi="10.1007/s10071-023-01780-3" pmid="37204591" label="21" text="Levin et al., 2023"}} Levin (2023). Bioelectric Networks: The Cognitive Glue Enabling Evolutionary Scaling from Physiology to Mind Animal Cognition
+- {{cite key="bies202400196-bib-0022" label="22" text="James et al., 1890"}} James (1890).  The Principles of Psychology
+- {{cite key="bies202400196-bib-0023" doi="10.3390/ijms24010285" pmid="36613729" label="23" text="Biswas et al., 2022"}} Biswas, Clawson, Levin (2022). Learning in Transcriptional Network Models: Computational Discovery of Pathway‐Level Memory and Effective Interventions International Journal of Molecular Sciences
+- {{cite key="bies202400196-bib-0024" doi="10.1016/j.isci.2021.102131" pmid="33748699" label="24" text="Biswas et al., 2021"}} Biswas, Manicka, Hoel et al. (2021). Gene Regulatory Networks Exhibit Several Kinds of Memory: Quantification of Memory in Biological and Random Transcriptional Networks Iscience
+- {{cite key="bies202400196-bib-0025" doi="10.1007/s00422-010-0364-z" pmid="20148260" label="25" text="Friston et al., 2010"}} Friston, Daunizeau, Kilner et al. (2010). Action and Behavior: A Free‐Energy Formulation Biological Cybernetics
+- {{cite key="bies202400196-bib-0026" doi="10.1098/rsif.2013.0475" pmid="23825119" label="26" text="Friston et al., 2013"}} Friston (2013). Life as We Know It Journal of the Royal Society, Interface /the Royal Society
+- {{cite key="bies202400196-bib-0027" doi="10.1016/j.biosystems.2022.104694" pmid="35595194" label="27" text="Baluska et al., 2022"}} Baluska, Reber (2022). Cellular Sentience as the Primary Source of Biological Order and Evolution Bio Systems
+- {{cite key="bies202400196-bib-0028" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="28" text="Lyon et al., 2006"}} Lyon (2006). The Biogenic Approach to Cognition Cognitive Process
+- {{cite key="bies202400196-bib-0029" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="29" text="Lyon et al., 2015"}} Lyon (2015). The Cognitive Cell: Bacterial Behavior Reconsidered Frontiers in Microbiology
+- {{cite key="bies202400196-bib-0030" doi="10.1111/bph.13042" pmid="25521834" label="30" text="Headrick et al., 2015"}} Headrick, See Hoe, Du Toit et al. (2015). Opioid Receptors and Cardioprotection—‘Opioidergic Conditioning’ of the Heart British Journal of Pharmacology
+- {{cite key="bies202400196-bib-0031" doi="10.17219/acem/70192" pmid="29912480" label="31" text="Kunecki et al., 2018"}} Kunecki, Roleder, Biernat (2018). Opioidergic Conditioning of the Human Heart Muscle in Nitric Oxide‐Dependent Mechanism Advances in Clinical and Experimental Medicine: Official Organ Wroclaw Medical University
+- {{cite key="bies202400196-bib-0032" doi="10.1016/j.cell.2017.08.015" pmid="28886385" label="32" text="Antebi et al., 2017"}} Antebi, Linton, Klumpe (2017). Combinatorial Signal Perception in the BMP Pathway Cell
+- {{cite key="bies202400196-bib-0033" doi="10.1083/jcb.201612094" pmid="28003330" label="33" text="Bugaj et al., 2017"}} Bugaj, O'Donoghue, Lim (2017). Interrogating Cellular Perception and Decision Making With Optogenetic Tools Journal of Cell Biology
+- {{cite key="bies202400196-bib-0034" doi="10.1002/bies.201600090" pmid="27461864" label="34" text="Mitchell et al., 2016"}} Mitchell, Lim (2016). Cellular Perception and Misperception: Internal Models for Decision‐Making Shaped by Evolutionary Experience BioEssays
+- {{cite key="bies202400196-bib-0035" doi="10.1016/j.cels.2018.05.002" pmid="29859829" label="35" text="Dine et al., 2018"}} Dine, Gil, Uribe et al. (2018). Protein Phase Separation Provides Long‐Term Memory of Transient Spatial Stimuli Cell Systems
+- {{cite key="bies202400196-bib-0036" doi="10.1016/j.molcel.2017.07.016" pmid="28826673" label="36" text="Wilson et al., 2017"}} Wilson, Ravindran, Lim et al. (2017). Tracing Information Flow from Erk to Target Gene Induction Reveals Mechanisms of Dynamic and Combinatorial Control Molecular Cell
+- {{cite key="bies202400196-bib-0037" doi="10.1098/rstb.2019.0753" pmid="33550953" label="37" text="Zakirov et al., 2021"}} Zakirov, Charalambous, Thuret (2021). Active Perception During Angiogenesis: Filopodia Speed up Notch Selection of Tip Cells in Silico and in Vivo Philosophical Transactions of the Royal Society of London Series B: Biological Sciences
+- {{cite key="bies202400196-bib-0038" doi="10.1098/rstb.2015.0522" pmid="28348255" label="38" text="Bentley et al., 2017"}} Bentley, Chakravartula (2017). The Temporal Basis of Angiogenesis Philosophical Transactions of the Royal Society of London Series B: Biological Sciences
+- {{cite key="bies202400196-bib-0039" doi="10.1016/j.devcel.2014.03.019" pmid="24780735" label="39" text="Bentley et al., 2014"}} Bentley, Philippides, Ravasz Regan (2014). Do Endothelial Cells Dream of Eclectic Shape? Developmental Cell
+- {{cite key="bies202400196-bib-0040" doi="10.1016/j.tibs.2019.12.005" pmid="32008897" label="40" text="Csermely et al., 2020"}} Csermely, Kunsic, Mendik (2020). Learning of Signaling Networks: Molecular Mechanisms Trends in Biochemical Sciences
+- {{cite key="bies202400196-bib-0041" doi="10.3390/e24050629" pmid="35626513" label="41" text="Katz et al., 2022"}} Katz, Fontana (2022). Probabilistic Inference With Polymerizing Biochemical Circuits Entropy
+- {{cite key="bies202400196-bib-0042" label="42" text="Katz et al., 2018"}} Katz, Springer, Fontana (2018). Embodying Probabilistic Inference in Biochemical Circuits
+- {{cite key="bies202400196-bib-0043" doi="10.15252/embj.201695383" pmid="28137748" label="43" text="Koseska et al., 2017"}} Koseska, Bastiaens (2017). Cell Signaling as a Cognitive Process Embo Journal
+- {{cite key="bies202400196-bib-0044" doi="10.1007/978-1-4757-4723-2_1" pmid="4039627" label="44" text="Albrecht‐Buehler et al., 1985"}} Albrecht‐Buehler (1985). Is Cytoplasm Intelligent Too? Cell & Muscle Motility
+- {{cite key="bies202400196-bib-0045" doi="10.1016/j.pbiomolbio.2023.05.005" pmid="37268025" label="45" text="Miller et al., 2023"}} Miller, Baluska, Reber (2023). A Revised central Dogma for the 21st Century: All Biology Is Cognitive Information Processing Progress in Biophysics and Molecular Biology
+- {{cite key="bies202400196-bib-0046" label="46" text="Baluska et al., 2022"}} Baluska, Miller, Reber (2022). Cellular and Evolutionary Perspectives on Organismal Cognition: From Unicellular to Multicellular Organisms Biological Journal of the Linnean Society
+- {{cite key="bies202400196-bib-0047" doi="10.3390/ijms22052545" pmid="33802617" label="47" text="47"}} Baluska, Miller, Reber (). 2021. Biomolecular Basis of Cellular Consciousness via Subcellular Nanobrains International Journal of Molecular Sciences
+- {{cite key="bies202400196-bib-0048" doi="10.1016/j.pbiomolbio.2019.08.006" pmid="31415772" label="48" text="Miller et al., 2020"}} Miller, Torday, Baluska (2020). The N‐Space Episenome Unifies Cellular Information Space‐Time Within Cognition‐Based Evolution Progress in Biophysics and Molecular Biology
+- {{cite key="bies202400196-bib-0049" doi="10.3390/ijms222111868" pmid="34769300" label="49" text="Timsit et al., 2021"}} Timsit, Gregoire (2021). Towards the Idea of Molecular Brains International Journal of Molecular Sciences
+- {{cite key="bies202400196-bib-0050" doi="10.1080/19420889.2018.1489184" pmid="30214674" label="50" text="Baluska et al., 2018"}} Baluska (2018). Senomic View of the Cell: Senome versus Genome Communicative & Integrative Biology
+- {{cite key="bies202400196-bib-0051" doi="10.1126/science.181.4097.310" pmid="4198229" label="51" text="Kauffman et al., 1973"}} Kauffman (1973). Control Circuits for Determination and Transdetermination Science
+- {{cite key="bies202400196-bib-0052" label="52" text="Kauffman et al., 1993"}} Kauffman (1993).  The Origins of Order: Self Organization and Selection in Evolution
+- {{cite key="bies202400196-bib-0053" doi="10.1016/S2215-0366(14)70275-5" pmid="26360579" label="53" text="Friston et al., 2014"}} Friston, Stephan, Montague et al. (2014). Computational Psychiatry: The Brain as a Phantastic Organ Lancet Psychiatry
+- {{cite key="bies202400196-bib-0054" doi="10.1016/j.patter.2023.100737" pmid="37223267" label="54" text="Mathews et al., 2023"}} Mathews, Chang, Devlin et al. (2023). Cellular Signaling Pathways as Plastic, Proto‐Cognitive Systems: Implications for Biomedicine Patterns
+- {{cite key="bies202400196-bib-0055" doi="10.3390/e25010131" pmid="36673272" label="55" text="Shreesha et al., 2023"}} Shreesha, Levin (2023). Cellular Competency During Development Alters Evolutionary Dynamics in an Artificial Embryogeny Model Entropy
+- {{cite key="bies202400196-bib-0056" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="56" text="Levin et al., 2023"}} Levin (2023). Darwin's Agential Materials: Evolutionary Implications of Multiscale Competency in Developmental Biology Cellular and Molecular Life Sciences
+- {{cite key="bies202400196-bib-0057" label="57" text="Watson et al., 2010"}} Watson, Buckley, Mills et al. (2010). Proceedings of the Artificial Life Conference XII
+- {{cite key="bies202400196-bib-0058" doi="10.1016/j.tree.2015.11.009" pmid="26705684" label="58" text="Watson et al., 2016"}} Watson, Szathmary (2016). How Can Evolution Learn? Trends in Ecology & Evolution
+- {{cite key="bies202400196-bib-0059" doi="10.3390/e26070532" pmid="39056895" label="59" text="Hartl et al., 2024"}} Hartl, Risi, Levin (2024). Evolutionary Implications of Self‐Assembling Cybernetic Materials With Collective Problem‐Solving Intelligence at Multiple Scales Entropy
+- {{cite key="bies202400196-bib-0060" label="60" text="Hinton et al., 1987"}} Hinton, Nowlan (1987). How Learning Can Guide Evolution Complex System
+- {{cite key="bies202400196-bib-0061" doi="10.7554/eLife.31867" pmid="29620524" label="61" text="Freddolino et al., 2018"}} Freddolino, Yang, Momen‐Roknabadi et al. (2018). Stochastic Tuning of Gene Expression Enables Cellular Adaptation in the Absence of Pre‐Existing Regulatory Circuitry Elife
+- {{cite key="bies202400196-bib-0062" doi="10.1146/annurev-cellbio-092910-154129" pmid="22559263" label="62" text="Freddolino et al., 2012"}} Freddolino, Tavazoie (2012). Beyond Homeostasis: A Predictive‐Dynamic Framework for Understanding Cellular Behavior Annual Review of Cell and Developmental Biology
+- {{cite key="bies202400196-bib-0063" doi="10.1038/ncomms14826" pmid="28429717" label="63" text="Schreier et al., 2017"}} Schreier, Soen, Brenner (2017). Exploratory Adaptation in Large Random Networks Nature Communications
+- {{cite key="bies202400196-bib-0064" doi="10.1186/s13062-015-0097-y" pmid="26631109" label="64" text="Soen et al., 2015"}} Soen, Knafo, Elgart (2015). A Principle of Organization Which Facilitates Broad Lamarckian‐Like Adaptations by Improvisation Biology Direct
+- {{cite key="bies202400196-bib-0065" doi="10.1016/j.bbagrm.2014.08.004" pmid="25134463" label="65" text="Elgart et al., 2015"}} Elgart, Snir, Soen (2015). Stress‐Mediated Tuning of Developmental Robustness and Plasticity in Flies Biochimica Et Biophysica Acta
+- {{cite key="bies202400196-bib-0066" doi="10.1016/j.isci.2019.11.014" pmid="31765995" label="66" text="Emmons‐Bell et al., 2019"}} Emmons‐Bell, Durant, Tung (2019). Regenerative Adaptation to Electrochemical Perturbation in Planaria: A Molecular Analysis of Physiological Plasticity Iscience
+- {{cite key="bies202400196-bib-0067" doi="10.1002/dvdy.23770" pmid="22411736" label="67" text="Vandenberg et al., 2012"}} Vandenberg, Adams, Levin (2012). Normalized Shape and Location of Perturbed Craniofacial Structures in the Xenopus Tadpole Reveal an Innate Ability to Achieve Correct Morphology Developmental Dynamics
+- {{cite key="bies202400196-bib-0068" doi="10.1073/pnas.72.9.3585" pmid="1059147" label="68" text="Mintz et al., 1975"}} Mintz, Illmensee (1975). Normal Genetically Mosaic Mice Produced from Malignant Teratocarcinoma Cells Proceedings of the National Academy of Sciences
+- {{cite key="bies202400196-bib-0069" doi="10.1155/2021/2347506" pmid="34887927" label="69" text="Rahbaran et al., 2021"}} Rahbaran, Razeghian, Maashi (2021). Cloning and Embryo Splitting in Mammalians: Brief History, Methods, and Achievements Stem Cells International
+- {{cite key="bies202400196-bib-0070" doi="10.1038/190857a0" pmid="13775333" label="70" text="Tarkowski et al., 1961"}} Tarkowski (1961). Mouse Chimæras Developed from Fused Eggs Nature
+- {{cite key="bies202400196-bib-0071" doi="10.1002/jez.1401000310" pmid="21010861" label="71" text="Fankhauser et al., 1945"}} Fankhauser (1945). Maintenance of Normal Structure in Heteroploid Salamander Larvae, through Compensation of Changes in Cell Size by Adjustment of Cell Number and Cell Shape Journal of Experimental Zoology
+- {{cite key="bies202400196-bib-0072" doi="10.1016/0896-6273(91)90053-3" pmid="1901716" label="72" text="Harris et al., 1991"}} Harris, Hartenstein (1991). Neuronal Determination Without Cell Division in Xenopus Embryos Neuron
+- {{cite key="bies202400196-bib-0073" doi="10.1242/dev.022673" pmid="18480162" label="73" text="Zhang et al., 2008"}} Zhang, Kendrick, Julich et al. (2008). Cell Cycle Progression Is Required for Zebrafish Somite Morphogenesis but Not Segmentation Clock Function Development
+- {{cite key="bies202400196-bib-0074" doi="10.1038/290775a0" pmid="7219562" label="74" text="Cooke et al., 1981"}} Cooke (1981). Scale of Body Pattern Adjusts to Available Cell Number in Amphibian Embryos Nature
+- {{cite key="bies202400196-bib-0075" doi="10.1016/j.ydbio.2014.08.001" pmid="25111151" label="75" text="Zarzosa et al., 2014"}} Zarzosa, Grassme, Tanaka (2014). Axolotls With an Under‐ or Oversupply of Neural Crest Can Regulate the Sizes of Their Dorsal Root Ganglia to Normal Levels Developmental Biology
+- {{cite key="bies202400196-bib-0076" label="76" text="Holtfreter et al., 1955"}} Holtfreter (1955). Transformation of a Tail into a Limb or Gill‐like Structures Journal of Experimental Zoology
+- {{cite key="bies202400196-bib-0077" label="77" text="Farinella‐Ferruzza et al., 1956"}} Farinella‐Ferruzza (1956). The Transformation of a Tail into Limb after Xenoplastic Transplantation Experientia
+- {{cite key="bies202400196-bib-0078" doi="10.1242/dev.200885" pmid="37067451" label="78" text="Serrano et al., 2023"}} Serrano Najera, Weijer (2023). The Evolution of Gastrulation Morphologies Development
+- {{cite key="bies202400196-bib-0079" doi="10.1096/fj.06-7337com" pmid="17289924" label="79" text="Voskoboynik et al., 2007"}} Voskoboynik, Simon‐Blecher, Soen (2007). Striving for Normality: Whole Body Regeneration through a Series of Abnormal Generations FASEB Journal
+- {{cite key="bies202400196-bib-0080" doi="10.1073/pnas.1711516115" pmid="29440382" label="80" text="Kirillova et al., 2018"}} Kirillova, Genikhovich, Pukhlyakova et al. (2018). Germ‐Layer Commitment and Axis Formation in Sea Anemone Embryonic Cell Aggregates Proceedings of National Academy of Sciences
+- {{cite key="bies202400196-bib-0081" doi="10.1371/journal.pbio.2005086" pmid="29944650" label="81" text="Rosello‐Diez et al., 2018"}} Rosello‐Diez, Madisen, Bastide et al. (2018). Cell‐Nonautonomous Local and Systemic Responses to Cell Arrest Enable Long‐Bone Catch‐up Growth in Developing Mice PLoS Biology
+- {{cite key="bies202400196-bib-0082" doi="10.1016/j.devcel.2017.04.021" pmid="28586643" label="82" text="Hiscock et al., 2017"}} Hiscock, Tschopp, Tabin (2017). On the Formation of Digits and Joints During Limb Development Developmental Cell
+- {{cite key="bies202400196-bib-0083" doi="10.1242/dev.122374" pmid="26062940" label="83" text="Huang et al., 2015"}} Huang, Riordan, Pryce (2015). Musculoskeletal Integration at the Wrist Underlies the Modular Development of Limb Tendons Development
+- {{cite key="bies202400196-bib-0084" doi="10.1038/s41467-019-10306-w" pmid="31160580" label="84" text="Mehring et al., 2019"}} Mehring, Akselrod, Bashford (2019). Augmented Manipulation Ability in Humans With Six‐Fingered Hands Nature Communications
+- {{cite key="bies202400196-bib-0085" doi="10.1016/0922-3371(90)90078-b" pmid="2386888" label="85" text="Hurle et al., 1990"}} Hurle, Ros, Ganan et al. (1990). Experimental Analysis of the Role of ECM in the Patterning of the Distal Tendons of the Developing Limb Bud Cell Differentiation and Development
+- {{cite key="bies202400196-bib-0086" doi="10.1371/journal.pbio.1000098" pmid="19402755" label="86" text="Little et al., 2009"}} Little, Lopez‐Bendito, Runker (2009). Specificity and Plasticity of Thalamocortical Connections in Sema6A Mutant Mice PLoS Biology
+- {{cite key="bies202400196-bib-0087" label="87" text="Slijper et al., 1942"}} Slijper (1942). Biologic Anatomical Investigations on the Bipedal Gait and Upright Posture in Mammals—With Special Reference to a Little Goat Born Without Forelegs II Proceedings of the Koninklijke Nederlandse Akademie Van Wetenschappen
+- {{cite key="bies202400196-bib-0088" doi="10.3389/fcell.2021.777951" pmid="34901022" label="88" text="Almazan et al., 2021"}} Almazan, Ryan, Rouhana (2021). Regeneration of Planarian Auricles and Reestablishment of Chemotactic Ability Frontiers in Cell and Developmental Biology
+- {{cite key="bies202400196-bib-0089" label="89" text="Rosenblueth et al., 1943"}} Rosenblueth, Wiener, Bigelow (1943). Behavior, Purpose, and Teleology Philosophy of Science
+- {{cite key="bies202400196-bib-0090" doi="10.1016/j.biosystems.2017.08.009" pmid="28855098" label="90" text="Levin et al., 2018"}} Levin, Martyniuk (2018). The Bioelectric Code: An Ancient Computational Medium for Dynamic Control of Growth and Form Bio Systems
+- {{cite key="bies202400196-bib-0091" doi="10.1016/s0025-5564(96)00186-1" pmid="9125858" label="91" text="Stone et al., 1997"}} Stone (1997). The Spirit of D'arcy Thompson Dwells in Empirical Morphospace Mathematical Biosciences
+- {{cite key="bies202400196-bib-0092" doi="10.1126/science.147.3663.1294" pmid="17790826" label="92" text="Raup et al., 1965"}} Raup, Michelson (1965). Theoretical Morphology of the Coiled Shell Science
+- {{cite key="bies202400196-bib-0093" doi="10.1080/19420889.2016.1192733" pmid="27574538" label="93" text="Sullivan et al., 2016"}} Sullivan, Emmons‐Bell, Levin (2016). Physiological Inputs Regulate Species‐Specific Anatomy During Embryogenesis and Regeneration Communicative & Integrative Biology
+- {{cite key="bies202400196-bib-0094" doi="10.3390/ijms161126065" pmid="26610482" label="94" text="Emmons‐Bell et al., 2015"}} Emmons‐Bell, Durant, Hammelman (2015). Gap Junctional Blockade Stochastically Induces Different Species‐Specific Head Anatomies in Genetically Wild‐Type Girardia Dorotocephala Flatworms International Journal of Molecular Sciences
+- {{cite key="bies202400196-bib-0095" doi="10.1152/physiol.00027.2019" pmid="31799909" label="95" text="Fields et al., 2020"}} Fields, Bischof, Levin (2020). Morphological Coordination: A Common Ancestral Function Unifying Neural and Non‐Neural Signaling Physiology
+- {{cite key="bies202400196-bib-0096" label="96" text="O'Brien et al., 2024"}} O'Brien, Stremmel, Pio‐Lopez et al. (2024). Machine Learning for Hypothesis Generation in Biology and Medicine: Exploring the Latent Space of Neuroscience and Developmental Bioelectricity Digital Discovery
+- {{cite key="bies202400196-bib-0097" doi="10.1098/rsif.2014.1383" pmid="25788538" label="97" text="Friston et al., 2015"}} Friston, Levin, Sengupta et al. (2015). Knowing One's Place: A Free‐Energy Approach to Pattern Regulation Journal of the Royal Society, Interface
+- {{cite key="bies202400196-bib-0098" doi="10.1098/rstb.2019.0752" pmid="33487109" label="98" text="Lyon et al., 2021"}} Lyon, Kuchling (2021). Valuing What Happens: A Biogenic Approach to Valence and (Potentially) Affect Philosophical Transactions of the Royal Society of London Series B: Biological Sciences
+- {{cite key="bies202400196-bib-0099" label="99" text="Heylighen et al., 2023"}} Heylighen, Corning, Kauffman et al. (2023).  Evolution ‘on Purpose’: Teleonomy in Living Systems
+- {{cite key="bies202400196-bib-0100" label="100" text="Fankhauser et al., 1945"}} Fankhauser (1945). The Effects of Changes in Chromosome Number on Amphibian Development Quarterly Review of Biology
+- {{cite key="bies202400196-bib-0101" doi="10.3390/e26060481" pmid="38920491" label="101" text="Levin et al., 2024"}} Levin (2024). Self‐Improvising Memories: A Perspective on Memories as Agential, Dynamically‐Reinterpreting Cognitive Glue Entropy
+- {{cite key="bies202400196-bib-0102" doi="10.1186/s12976-015-0019-9" pmid="26472354" label="102" text="Law et al., 2015"}} Law, Levin (2015). Bioelectric Memory: Modeling Resting Potential Bistability in Amphibian Embryos and Mammalian Cells Theoretical Biology and Medical Modelling
+- {{cite key="bies202400196-bib-0103" label="103" text="Koshland et al., 1983"}} Koshland (1983). The Bacterium as a Model Neuron Trends in Neurosciences
+- {{cite key="bies202400196-bib-0104" doi="10.1038/nature15709" pmid="26503040" label="104" text="Prindle et al., 2015"}} Prindle, Liu, Asally et al. (2015). Ion Channels Enable Electrical Communication in Bacterial Communities Nature
+- {{cite key="bies202400196-bib-0105" doi="10.1098/rstb.2018.0382" pmid="31006362" label="105" text="Martinez‐Corral et al., 2019"}} Martinez‐Corral, Liu, Prindle et al. (2019). Metabolic Basis of Brain‐Like Electrical Signalling in Bacterial Communities Philosophical Transactions of the Royal Society of London Series B: Biological Sciences
+- {{cite key="bies202400196-bib-0106" doi="10.1016/j.plrev.2019.06.001" pmid="31320316" label="106" text="Kuchling et al., 2020"}} Kuchling, Friston, Georgiev et al. (2020). Morphogenesis as Bayesian Inference: A Variational Approach to Pattern Formation and Control in Complex Biological Systems Physics of Life Reviews
+- {{cite key="bies202400196-bib-0107" doi="10.1098/rstb.2019.0765" pmid="33550952" label="107" text="Pezzulo et al., 2021"}} Pezzulo, LaPalme, Durant et al. (2021). Bistability of Somatic Pattern Memories: Stochastic Outcomes in Bioelectric Circuits Underlying Regeneration Philosophical Transactions of the Royal Society of London Series B: Biological Sciences
+- {{cite key="bies202400196-bib-0108" doi="10.1242/bio.020149" pmid="27565761" label="108" text="Neuhof et al., 2016"}} Neuhof, Levin, Rechavi (2016). Vertically‐ and Horizontally‐Transmitted Memories—The Fading Boundaries between Regeneration and Inheritance in planaria Biology Open
+- {{cite key="bies202400196-bib-0109" label="109" text="Grossberg et al., 1978"}} Grossberg, Rosen, Snell (1978).  Progress in Theoretical Biology
+- {{cite key="bies202400196-bib-0110" doi="10.1089/bioe.2019.0034" pmid="34476377" label="110" text="Srivastava et al., 2020"}} Srivastava, Kane, Harrison et al. (2020). A Meta‐Analysis of Bioelectric Data in Cancer, Embryogenesis, and Regeneration Bioelectricity
+- {{cite key="bies202400196-bib-0111" doi="10.1534/g3.119.400028" pmid="30733380" label="111" text="George et al., 2019"}} George, Pradhan, Mitchell (2019). Ion Channel Contributions to Wing Development in Drosophila Melanogaster G3 Genes|Genomes|Genetics
+- {{cite key="bies202400196-bib-0112" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="112" text="Bates et al., 2015"}} Bates (2015). Ion Channels in Development and Cancer Annual Review of Cell and Developmental Biology
+- {{cite key="bies202400196-bib-0113" doi="10.1242/dev.180794" pmid="33999994" label="113" text="Harris et al., 2021"}} Harris (2021). Bioelectric Signaling as a Unique Regulator of Development and Regeneration Development
+- {{cite key="bies202400196-bib-0114" doi="10.1093/oxfordjournals.rpd.a006375" pmid="14690282" label="114" text="Nuccitelli et al., 2003"}} Nuccitelli (2003). Endogenous Electric Fields in Embryos During Development, Regeneration and Wound Healing Radiation Protection Dosimetry
+- {{cite key="bies202400196-bib-0115" label="115" text="Robinson et al., 1996"}} Robinson, Messerli, McCaig (1996).  Nerve Growth and Guidance
+- {{cite key="bies202400196-bib-0116" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="116" text="Levin et al., 2021"}} Levin (2021). Bioelectric Signaling: Reprogrammable Circuits Underlying Embryogenesis, Regeneration, and Cancer Cell
+- {{cite key="bies202400196-bib-0117" doi="10.1007/s12015-009-9080-2" pmid="19562527" label="117" text="Sundelacruz et al., 2009"}} Sundelacruz, Levin, Kaplan (2009). Role of Membrane Potential in the Regulation of Cell Proliferation and Differentiation Stem Cell Reviews and Reports
+- {{cite key="bies202400196-bib-0118" doi="10.1002/dvdy.22685" pmid="21761475" label="118" text="Vandenberg et al., 2011"}} Vandenberg, Morrie, Adams (2011). V‐ATPase‐Dependent Ectodermal Voltage and Ph Regionalization Are Required for Craniofacial Morphogenesis Developmental Dynamics
+- {{cite key="bies202400196-bib-0119" pmid="20301441" label="119" text="Statland et al., 1993"}} Statland, Tawil, Venance et al. (1993).  GeneReviews(R)
+- {{cite key="bies202400196-bib-0120" doi="10.1242/dev.073759" pmid="22159581" label="120" text="Pai et al., 2012"}} Pai, Aw, Shomrat et al. (2012). Transmembrane Voltage Potential Controls Embryonic Eye Patterning in Xenopus laevis Development
+- {{cite key="bies202400196-bib-0121" doi="10.1093/genetics/iyad018" pmid="36755307" label="121" text="Fisher et al., 2023"}} Fisher, James‐Zorn, Ponferrada (2023). Xenbase: key features and resources of the Xenopus model organism knowledgebase Genetics
+- {{cite key="bies202400196-bib-0122" doi="10.1242/dev.164210" pmid="30126906" label="122" text="Busse et al., 2018"}} Busse, McMillen, Levin (2018). Cross‐Limb Communication During Xenopus Hindlimb Regenerative Response: Non‐Local Bioelectric Injury Signals Development
+- {{cite key="bies202400196-bib-0123" doi="10.1242/dev.126.19.4213" pmid="10477290" label="123" text="Chow et al., 1999"}} Chow, Altmann, Lang et al. (1999). Pax6 induces Ectopic Eyes in a Vertebrate Development
+- {{cite key="bies202400196-bib-0124" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="124" text="Pai et al., 2015"}} Pai, Lemire, Pare et al. (2015). Endogenous Gradients of Resting Potential Instructively Pattern Embryonic Neural Tissue via Notch Signaling and Regulation of Proliferation Journal of Neuroscience
+- {{cite key="bies202400196-bib-0125" doi="10.1038/s41467-018-03334-5" pmid="29519998" label="125" text="Pai et al., 2018"}} Pai, Pietak, Willocq et al. (2018). HCN2 Rescues Brain Defects by Enforcing Endogenous Voltage Pre‐Patterns Nature Communications
+- {{cite key="bies202400196-bib-0126" doi="10.1111/wrr.13032" pmid="35662339" label="126" text="Pai et al., 2022"}} Pai, Levin (2022). HCN2 Channel‐Induced Rescue of Brain, Eye, Heart and Gut Teratogenesis Caused by Nicotine, Ethanol and Aberrant Notch Signalling Wound Repair and Regeneration
+- {{cite key="bies202400196-bib-0127" doi="10.3389/fncel.2020.00136" pmid="32528251" label="127" text="Pai et al., 2020"}} Pai, Cervera, Mafe et al. (2020). HCN2 Channel‐INDUCED Rescue of Brain Teratogenesis via Local and Long‐Range Bioelectric Repair Frontiers in Cellular Neuroscience
+- {{cite key="bies202400196-bib-0128" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="128" text="Tseng et al., 2010"}} Tseng, Beane, Lemire et al. (2010). Induction of Vertebrate Regeneration by a Transient Sodium Current Journal of Neuroscience
+- {{cite key="bies202400196-bib-0129" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" label="129" text="Beane et al., 2011"}} Beane, Morokuma, Adams et al. (2011). A Chemical Genetics Approach Reveals H,K‐ATPase‐Mediated Membrane Voltage Is Required for Planarian Head Regeneration Chemistry & Biology
+- {{cite key="bies202400196-bib-0130" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" label="130" text="Durant et al., 2017"}} Durant, Morokuma, Fields et al. (2017). Long‐Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous Bioelectric Gradients Biophysical Journal
+- {{cite key="bies202400196-bib-0131" doi="10.1016/j.bpj.2019.01.029" pmid="30799071" label="131" text="Durant et al., 2019"}} Durant, Bischof, Fields (2019). The Role of Early Bioelectric Signals in the Regeneration of Planarian Anterior/Posterior Polarity Biophysical Journal
+- {{cite key="bies202400196-bib-0132" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" label="132" text="Oviedo et al., 2010"}} Oviedo, Morokuma, Walentek (2010). Long‐Range Neural and Gap Junction Protein‐Mediated Cues Control Polarity During Planarian Regeneration Developmental Biology
+- {{cite key="bies202400196-bib-0133" doi="10.4161/pri.2.1.5063" pmid="19164887" label="133" text="Beisson et al., 2008"}} Beisson (2008). Preformed Cell Structure and Cell Heredity Prion
+- {{cite key="bies202400196-bib-0134" doi="10.1073/pnas.53.2.275" pmid="14294056" label="134" text="Beisson et al., 1965"}} Beisson, Sonneborn (1965). Cytoplasmic Inheritance of the Organization of the Cell Cortex in Paramecium Aurelia Proceedings of the National Academy of Sciences
+- {{cite key="bies202400196-bib-0135" doi="10.1002/jez.1401590302" pmid="5883952" label="135" text="Bubenik et al., 1965"}} Bubenik, Pavlansky (1965). Trophic Responses to Trauma in Growing Antlers Journal of Experimental Zoology
+- {{cite key="bies202400196-bib-0136" doi="10.1098/rsif.2013.0918" pmid="24402915" label="136" text="Lobo et al., 2014"}} Lobo, Solano, Bubenik et al. (2014). A Linear‐Encoding Model Explains the Variability of the Target Morphology in Regeneration Journal of the Royal Society, Interface /the Royal Society
+- {{cite key="bies202400196-bib-0137" doi="10.1158/1078-0432.CCR-13-2158" pmid="24100626" label="137" text="Pienta et al., 2013"}} Pienta, Robertson, Coffey et al. (2013). The Cancer Diaspora: Metastasis beyond the Seed and Soil Hypothesis Clinical Cancer Research
+- {{cite key="bies202400196-bib-0138" doi="10.1038/nrc3606" pmid="24213474" label="138" text="Aktipis et al., 2013"}} Aktipis, Boddy, Gatenby et al. (2013). Life History Trade‐Offs in Cancer Evolution Nature Reviews Cancer
+- {{cite key="bies202400196-bib-0139" doi="10.1016/B978-0-12-387688-1.00010-7" pmid="21925308" label="139" text="Vincent et al., 2011"}} Vincent (2011). Cancer: Beyond Speciation Advances in Cancer Research
+- {{cite key="bies202400196-bib-0140" doi="10.1148/radiol.2017171004" pmid="28628406" label="140" text="Gatenby et al., 2017"}} Gatenby (2017). Is the Genetic Paradigm of Cancer Complete? Radiology
+- {{cite key="bies202400196-bib-0141" doi="10.3892/ijo.1.2.161" pmid="21584526" label="141" text="Del et al., 1992"}} Del Rio‐Tsonis, Tsonis (1992). Amphibian Tissue Regeneration—A Model for Cancer Regulation International Journal of Oncology
+- {{cite key="bies202400196-bib-0142" doi="10.1093/carcin/18.8.1439" pmid="9276613" label="142" text="Prehn et al., 1997"}} Prehn (1997). Regeneration versus Neoplastic Growth Carcinogenesis
+- {{cite key="bies202400196-bib-0143" doi="10.1002/dvdy.21613" pmid="18629870" label="143" text="Kasemeier‐Kulesa et al., 2008"}} Kasemeier‐Kulesa, Teddy, Postovit (2008). Reprogramming Multipotent Tumor Cells With the Embryonic Neural Crest Microenvironment Developmental Dynamics
+- {{cite key="bies202400196-bib-0144" label="144" text="Waddington et al., 1935"}} Waddington (1935). Cancer and the Theory of Organisers Nature
+- {{cite key="bies202400196-bib-0145" pmid="21433882" label="145" text="Burr et al., 1940"}} Burr (1940). Biologic Organization and the Cancer Problem Yale Journal of Biology and Medicine
+- {{cite key="bies202400196-bib-0146" doi="10.1016/S0065-230X(06)98004-X" pmid="17433909" label="146" text="Rubin et al., 2007"}} Rubin (2007). Ordered Heterogeneity and Its Decline in Cancer and Aging Advances in Cancer Research
+- {{cite key="bies202400196-bib-0147" doi="10.1002/bies.20403" pmid="16615084" label="147" text="Rubin et al., 2006"}} Rubin (2006). What Keeps Cells in Tissues Behaving Normally in the Face of Myriad Mutations? BioEssays
+- {{cite key="bies202400196-bib-0148" doi="10.4172/2324-9110.S1-002" pmid="25525610" label="148" text="Chernet et al., 2013"}} Chernet, Levin (2013). Endogenous Voltage Potentials and the Microenvironment: Bioelectric Signals That Reveal, Induce and Normalize Cancer Journal of Clinical & Experimental Oncology
+- {{cite key="bies202400196-bib-0149" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" label="149" text="Lobikin et al., 2012"}} Lobikin, Chernet, Lobo et al. (2012). Resting Potential, Oncogene‐Induced Tumorigenesis, and Metastasis: The Bioelectric Basis of Cancer in Vivo Physical Biology
+- {{cite key="bies202400196-bib-0150" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="150" text="Levin et al., 2021"}} Levin (2021). Bioelectrical Approaches to Cancer as a Problem of the Scaling of the Cellular Self Progress in Biophysics and Molecular Biology
+- {{cite key="bies202400196-bib-0151" doi="10.1371/journal.pone.0176258" pmid="28441401" label="151" text="Cisneros et al., 2017"}} Cisneros, Bussey, Orr et al. (2017). Ancient Genes Establish Stress‐Induced Mutation as a Hallmark of Cancer PLoS ONE
+- {{cite key="bies202400196-bib-0152" doi="10.1073/pnas.1706990114" pmid="28584134" label="152" text="Bussey et al., 2017"}} Bussey, Cisneros, Lineweaver et al. (2017). Ancestral Gene Regulatory Networks Drive Cancer Proceedings of the National Academy of Sciences of the United States of America
+- {{cite key="bies202400196-bib-0153" doi="10.1088/1478-3975/8/1/015001" pmid="21301065" label="153" text="Davies et al., 2011"}} Davies, Lineweaver (2011). Cancer Tumors as Metazoa 1.0: Tapping Genes of Ancient Ancestors Physical Biology
+- {{cite key="bies202400196-bib-0154" doi="10.1007/s10441-016-9281-4" pmid="27283400" label="154" text="Bizzarri et al., 2016"}} Bizzarri, Cucina (2016). SMT and TOFT: Why and How They Are Opposite and Incompatible Paradigms Acta Biotheoretica
+- {{cite key="bies202400196-bib-0155" doi="10.1007/s12038-013-9403-y" pmid="24736160" label="155" text="Sonnenschein et al., 2014"}} Sonnenschein, Soto, Rangarajan et al. (2014). Competing Views on Cancer Journal of Biosciences
+- {{cite key="bies202400196-bib-0156" doi="10.1089/dst.2013.0008" pmid="24587978" label="156" text="Soto et al., 2013"}} Soto, Sonnenschein (2013). Paradoxes in Carcinogenesis: There Is Light at the End of that Tunnel! Disruptive Science and Technology
+- {{cite key="bies202400196-bib-0157" label="157" text="Baker et al., 2013"}} Baker (2013). Paradox‐Driven Cancer Research Disruptive Science and Technology
+- {{cite key="bies202400196-bib-0158" doi="10.1002/bies.201100025" pmid="21503935" label="158" text="Soto et al., 2011"}} Soto, Sonnenschein (2011). The Tissue Organization Field Theory of Cancer: A Testable Replacement for the Somatic Mutation Theory BioEssays
+- {{cite key="bies202400196-bib-0159" pmid="9225159" label="159" text="Krutovskikh et al., 1997"}} Krutovskikh, Yamasaki (1997). The Role of Gap Junctional Intercellular Communication (GJIC) Disorders in Experimental and Human Carcinogenesis Histology and Histopathology
+- {{cite key="bies202400196-bib-0160" doi="10.1016/j.bbamem.2005.11.004" pmid="16359943" label="160" text="Mesnil et al., 2005"}} Mesnil, Crespin, Avanzo et al. (2005). Defective Gap Junctional Intercellular Communication in the Carcinogenic Process Biochimica Et Biophysica Acta
+- {{cite key="bies202400196-bib-0161" doi="10.1159/000385997" pmid="14317768" label="161" text="Bischoff et al., 1964"}} Bischoff, Bryson (1964). Carcinogenesis through Solid State Surfaces Progress in Experimental Tumor Research
+- {{cite key="bies202400196-bib-0162" doi="10.3181/00379727-79-19380" pmid="14920429" label="162" text="Oppenheimer et al., 1952"}} Oppenheimer, Oppenheimer, Stout (1952). Sarcomas Induced in Rodents by Imbedding Various Plastic Films Proceedings of the Society for Experimental Biology and Medicine
+- {{cite key="bies202400196-bib-0163" doi="10.3181/00379727-67-16195p" pmid="18902284" label="163" text="Oppenheimer et al., 1948"}} Oppenheimer, Oppenheimer, Stout (1948). Sarcomas Induced in Rats by Implanting Cellophane Proceedings of the Society for Experimental Biology and Medicine
+- {{cite key="bies202400196-bib-0164" doi="10.2147/OTT.S326614" pmid="35899081" label="164" text="Zuniga et al., 2022"}} Zuniga, Cayo, Gonzalez et al. (2022). Potassium Channels as a Target for Cancer Therapy: Current Perspectives OncoTargets and Therapy
+- {{cite key="bies202400196-bib-0165" doi="10.1152/physrev.00044.2016" pmid="29412049" label="165" text="Prevarskaya et al., 2018"}} Prevarskaya, Skryma, Shuba (2018). Ion Channels in Cancer: Are Cancer Hallmarks Oncochannelopathies? Physiological Reviews
+- {{cite key="bies202400196-bib-0166" doi="10.1007/s00249-016-1169-3" pmid="27649700" label="166" text="Gentile et al., 2016"}} Gentile (2016). hERG1 potassium Channel in Cancer Cells: A Tool to Reprogram Immortality European Biophysics Journal
+- {{cite key="bies202400196-bib-0167" doi="10.3390/cancers7020813" pmid="26010603" label="167" text="Rao et al., 2015"}} Rao, Perez‐Neut, Kaja et al. (2015). Voltage‐Gated Ion Channels in Cancer Cell Proliferation Cancers
+- {{cite key="bies202400196-bib-0168" doi="10.3389/fncel.2015.00086" pmid="25852478" label="168" text="Litan et al., 2015"}} Litan, Langhans (2015). Cancer as a Channelopathy: Ion Channels and Pumps in Tumor Development and Progression Frontiers in cellular neuroscience
+- {{cite key="bies202400196-bib-0169" doi="10.1016/j.bbamem.2015.03.034" pmid="25843679" label="169" text="Kale et al., 2015"}} Kale, Amin, Pandey (2015). Targeting Ion Channels for Cancer Therapy by Repurposing the Approved Drugs Biochimica Et Biophysica Acta
+- {{cite key="bies202400196-bib-0170" doi="10.3892/ijo.2015.3239" pmid="26718772" label="170" text="Mohammed et al., 2016"}} Mohammed, Khajah, Yang et al. (2016). Blockade of Voltage‐Gated Sodium Channels Inhibits Invasion of Endocrine‐Resistant Breast Cancer Cells International Journal of Oncology
+- {{cite key="bies202400196-bib-0171" doi="10.1136/bmjopen-2016-011661" pmid="27601493" label="171" text="Fairhurst et al., 2016"}} Fairhurst, Martin, Watt et al. (2016). Sodium Channel‐Inhibiting Drugs and Cancer Survival: Protocol for a Cohort Study Using the CPRD Primary Care Database BMJ Open
+- {{cite key="bies202400196-bib-0172" doi="10.1016/j.canlet.2012.03.036" pmid="22484465" label="172" text="Yildirim et al., 2012"}} Yildirim, Altun, Gumushan et al. (2012). Voltage‐Gated Sodium Channel Activity Promotes Prostate Cancer Metastasis in Vivo Cancer Letters
+- {{cite key="bies202400196-bib-0173" doi="10.1016/j.isci.2024.109614" pmid="38632985" label="173" text="Niraula et al., 2024"}} Niraula, El Naqa, Tuszynski et al. (2024). Modeling Non‐Genetic Information Dynamics in Cells Using Reservoir Computing Iscience
+- {{cite key="bies202400196-bib-0174" doi="10.1038/s41598-017-15182-2" pmid="29118414" label="174" text="Gatenby et al., 2017"}} Gatenby, Frieden (2017). Cellular Information Dynamics Through Transmembrane Flow of Ions Scientific Reports
+- {{cite key="bies202400196-bib-0175" doi="10.1242/dmm.010835" pmid="23471912" label="175" text="Chernet et al., 2013"}} Chernet, Levin (2013). Transmembrane Voltage Potential Is an Essential Cellular Parameter for the Detection and Control of Tumor Development in a Xenopus Model Disease Models & Mechanisms
+- {{cite key="bies202400196-bib-0176" doi="10.1242/dmm.005561" pmid="20959630" label="176" text="Blackiston et al., 2011"}} Blackiston, Adams, Lemire et al. (2011). Transmembrane Potential of GlyCl‐Expressing Instructor Cells Induces a Neoplastic‐Like Conversion of Melanocytes via a Serotonergic Pathway Disease Models & Mechanisms
+- {{cite key="bies202400196-bib-0177" doi="10.1038/srep41339" pmid="28128301" label="177" text="Lobo et al., 2017"}} Lobo, Lobikin, Levin (2017). Discovering Novel Phenotypes With Automatically Inferred Dynamic Models: A Partial Melanocyte Conversion in Xenopus Scientific Reports
+- {{cite key="bies202400196-bib-0178" doi="10.1126/scisignal.aac6609" pmid="26443706" label="178" text="Lobikin et al., 2015"}} Lobikin, Lobo, Blackiston et al. (2015). Serotonergic Regulation of Melanocyte Conversion: A Bioelectrically Regulated Network for Stochastic All‐or‐None Hyperpigmentation Science Signaling
+- {{cite key="bies202400196-bib-0179" doi="10.18632/oncotarget.8036" pmid="26988909" label="179" text="Chernet et al., 2016"}} Chernet, Adams, Lobikin et al. (2016). Use of Genetically Encoded, Light‐Gated Ion Translocators to Control Tumorigenesis Oncotarget
+- {{cite key="bies202400196-bib-0180" doi="10.3389/fphys.2014.00519" pmid="25646081" label="180" text="Chernet et al., 2015"}} Chernet, Fields, Levin (2015). Long‐Range Gap Junctional Signaling Controls Oncogene‐Mediated Tumorigenesis in Xenopus laevis Embryos Frontiers in Physiology
+- {{cite key="bies202400196-bib-0181" doi="10.18632/oncotarget.1935" pmid="24830454" label="181" text="Chernet et al., 2014"}} Chernet, Levin (2014). Transmembrane Voltage Potential of Somatic Cells Controls Oncogene‐Mediated Tumorigenesis at Long‐Range Oncotarget
+- {{cite key="bies202400196-bib-0182" doi="10.1016/j.cdp.2006.06.002" pmid="16971052" label="182" text="Felipe et al., 2006"}} Felipe, Vicente, Villalonga (2006). Potassium Channels: New Targets in Cancer Therapy Cancer Detection and Prevention
+- {{cite key="bies202400196-bib-0183" doi="10.1016/j.drudis.2023.103585" pmid="37059328" label="183" text="Pio‐Lopez et al., 2023"}} Pio‐Lopez, Levin (2023). Morphoceuticals: Perspectives for discovery of drugs targeting anatomical control mechanisms in regenerative medicine, cancer and aging Drug Discovery Today
+- {{cite key="bies202400196-bib-0184" doi="10.3389/fphys.2019.00702" pmid="31275153" label="184" text="Newman et al., 2019"}} Newman (2019). Inherency of Form and Function in Animal Development and Evolution Frontiers in Physiology
+- {{cite key="bies202400196-bib-0185" doi="10.1016/j.gde.2019.05.006" pmid="31302471" label="185" text="Newman et al., 2019"}} Newman (2019). Inherency and Homomorphy in the Evolution of Development Current Opinion in Genetics & Development
+- {{cite key="bies202400196-bib-0186" label="186" text="Newman et al., 2017"}} Newman, Nuno de la Rosa, Müller (2017).  Evolutionary Developmental Biology: A Reference Guide
+- {{cite key="bies202400196-bib-0187" label="187" text="Gatjens‐Boniche et al., 2019"}} Gatjens‐Boniche (2019). The Mechanism of Plant Gall Induction by Insects: Revealing Clues, Facts, and Consequences in a Cross‐Kingdom Complex Interaction Revista De Biologia Tropical
+- {{cite key="bies202400196-bib-0188" doi="10.1002/advs.202303575" pmid="38032125" label="188" text="Gumuskaya et al., 2024"}} Gumuskaya, Srivastava, Cooper (2024). Motile Living Biobots Self‐Construct from Adult Human Somatic Progenitor Seed Cells Advancement of Science
+- {{cite key="bies202400196-bib-0189" doi="10.1126/science.aah4204" pmid="28386026" label="189" text="Liu et al., 2017"}} Liu, Martinez‐Corral, Prindle (2017). Coupling between Distant Biofilms and Emergence of Nutrient Time‐Sharing Science
+- {{cite key="bies202400196-bib-0190" doi="10.1080/19420889.2020.1802914" pmid="33014263" label="190" text="Hoel et al., 2020"}} Hoel, Levin (2020). Emergence of Informative Higher Scales in Biological Systems: A Computational Toolkit for Optimal Prediction and Control Communicative & Integrative Biology
+- {{cite key="bies202400196-bib-0191" label="191" text="Klein et al., 2019"}} Klein, Hoel (2019). Uncertainty and Causal Emergence in Complex Networks
+- {{cite key="bies202400196-bib-0192" doi="10.1016/s1364-6613(98)01259-5" pmid="21227298" label="192" text="Tononi et al., 1998"}} Tononi, Edelman, Sporns (1998). Complexity and Coherency: Integrating Information in the Brain Trends in Cognitive Sciences
+- {{cite key="bies202400196-bib-0193" doi="10.1073/pnas.91.11.5033" pmid="8197179" label="193" text="Tononi et al., 1994"}} Tononi, Sporns, Edelman (1994). A Measure for Brain Complexity: Relating Functional Segregation and Integration in the Nervous System Proceedings of the National Academy of Sciences
+- {{cite key="bies202400196-bib-0194" doi="10.1016/j.cell.2023.06.019" pmid="37480850" label="194" text="Fan et al., 2023"}} Fan, Chai, Li et al. (2023). Ultrafast Distant Wound Response Is Essential for Whole‐Body Regeneration Cell
+- {{cite key="bies202400196-bib-0195" doi="10.1387/ijdb.150197ml" pmid="26198142" label="195" text="Pai et al., 2015"}} Pai, Lemire, Chen et al. (2015). Local and Long‐Range Endogenous Resting Potential Gradients Antagonistically Regulate Apoptosis and Proliferation in the Embryonic CNS International Journal of Developmental Biology
+- {{cite key="bies202400196-bib-0196" doi="10.1002/bies.201900228" pmid="32537770" label="196" text="Fields et al., 2020"}} Fields, Levin (2020). Scale‐Free Biology: Integrating Evolutionary and Developmental Thinking BioEssays
+- {{cite key="bies202400196-bib-0197" doi="10.1038/s41467-023-44522-2" pmid="38233424" label="197" text="Tung et al., 2023"}} Tung, Sperry, Clawson (2023). Embryos Assist each Other's Morphogenesis: Calcium and ATP Signaling Mechanisms in Collective Resistance to Teratogens Nature Communications
+- {{cite key="bies202400196-bib-0198" doi="10.1016/j.cmet.2023.12.009" pmid="38118440" label="198" text="Bacigalupa et al., 2024"}} Bacigalupa, Landis, Rathmell (2024). Nutrient Inputs and Social Metabolic Control of T Cell Fate Cell Metabolism
+- {{cite key="bies202400196-bib-0199" doi="10.1038/s41536-017-0012-5" pmid="29302344" label="199" text="Blackiston et al., 2017"}} Blackiston, Vien, Levin (2017). Serotonergic Stimulation Induces Nerve Growth and Promotes Visual Learning via Posterior Eye Grafts in a Vertebrate Model of Induced Sensory Plasticity NPJ Regenerative Medicine
+- {{cite key="bies202400196-bib-0200" doi="10.4161/cib.22595" pmid="23802040" label="200" text="Tseng et al., 2013"}} Tseng, Levin (2013). Cracking the Bioelectric Code: Probing Endogenous Ionic Controls of Pattern Formation Communicative & Integrative Biology
+- {{cite key="bies202400196-bib-0201" doi="10.3389/fnins.2017.00329" pmid="28638319" label="201" text="Perez et al., 2017"}} Perez Velazquez (2017). Dynamiceuticals: The Next Stage in Personalized Medicine Frontiers in Neuroscience
+- {{cite key="bies202400196-bib-0202" doi="10.7554/eLife.92683" pmid="39804159" label="202" text="Etcheverry et al., 2024"}} Etcheverry, Moulin‐Frier, Oudeyer et al. (2024). AI‐Driven Automated Discovery Tools Reveal Diverse Behavioral Competencies of Biological Networks Elife
+- {{cite key="bies202400196-bib-0203" doi="10.1001/jama.2024.1017" pmid="38639975" label="203" text="Rubin et al., 2024"}} Rubin (2024). Could GLP‐1 Receptor Agonists like Semaglutide Treat Addiction, Alzheimer Disease, and Other Conditions? Journal of American Medical Association
+- {{cite key="bies202400196-bib-0204" doi="10.1080/10550887.2024.2315365" pmid="38369467" label="204" text="Nicolau et al., 2024"}} Nicolau, Tamayo, Sanchis (2024). Short‐Term Effects of Semaglutide among Patients With Obesity With and Without Food Addiction: An Observational Study Journal of Addictive Diseases
+- {{cite key="bies202400196-bib-0205" doi="10.1126/science.adk5720" pmid="37651529" label="205" text="Leslie et al., 2023"}} Leslie (2023). Hot Weight Loss Drugs Tested against Addiction Science
+- {{cite key="bies202400196-bib-0206" label="206" text="Moore et al., 2017"}} Moore, Walker, Levin (2017). Cancer as a Disorder of Patterning Information: Computational and Biophysical Perspectives on the Cancer Problem Convergent Science Physical Oncology
+- {{cite key="bies202400196-bib-0207" doi="10.1016/j.celrep.2018.05.022" pmid="29898390" label="207" text="Ly et al., 2018"}} Ly, Greb, Cameron (2018). Psychedelics Promote Structural and Functional Neural Plasticity Cell reports
+- {{cite key="bies202400196-bib-0208" doi="10.3389/fphar.2018.00330" pmid="29674970" label="208" text="Inserra et al., 2018"}} Inserra (2018). Hypothesis: The Psychedelic Ayahuasca Heals Traumatic Memories via a Sigma 1 Receptor‐Mediated Epigenetic‐Mnemonic Process Frontiers in Pharmacology
+- {{cite key="bies202400196-bib-0209" doi="10.1126/science.aaz6964" pmid="33602855" label="209" text="Sampaziotis et al., 2021"}} Sampaziotis, Muraro, Tysoe (2021). Cholangiocyte Organoids Can Repair Bile Ducts after Transplantation in the Human Liver Science
+- {{cite key="bies202400196-bib-0210" doi="10.1111/jep.12587" pmid="27421249" label="210" text="Sturmberg et al., 2017"}} Sturmberg, Bennett, Martin et al. (2017). ‘Multimorbidity’ as the Manifestation of Network Disturbances Journal of Evaluation in Clinical Practice
+- {{cite key="bies202400196-bib-0211" label="211" text="Alon et al., 2023"}} Alon (2023).  Periodic Table of Diseases
+- {{cite key="bies202400196-bib-0212" doi="10.1002/jez.1401400106" pmid="13846546" label="212" text="Yntema et al., 1959"}} Yntema (1959). Regeneration in Sparsely Innervated and Aneurogenic Forelimbs of Amblystoma Larvae Journal of Experimental Zoology
+- {{cite key="bies202400196-bib-0213" doi="10.1002/jez.1401420119" pmid="13787331" label="213" text="Yntema et al., 1959"}} Yntema (1959). Blastema Formation in Sparsely Innervated and Aneurogenic Forelimbs of Amblystoma Larvae Journal of Experimental Zoology
+- {{cite key="bies202400196-bib-0214" doi="10.1002/jez.1402730407" pmid="8530914" label="214" text="Filoni et al., 1995"}} Filoni, Velloso, Bernardini et al. (1995). Acquisition of Nerve Dependence for the Formation of a Regeneration Blastema in Amputated Hindlimbs of Larval Xenopus Laevis: The Role of Limb Innervation and That of Limb Differentiation Journal of Experimental Zoology
+- {{cite key="bies202400196-bib-0215" doi="10.1016/j.neubiorev.2023.105196" pmid="37094741" label="215" text="Kalivas et al., 2023"}} Kalivas, Gourley, Paulus (2023). Intrusive Thinking: Circuit and Synaptic Mechanisms of a Transdiagnostic Psychiatric Symptom Neuroscience and Biobehavioral Reviews
+- {{cite key="bies202400196-bib-0216" doi="10.1007/BF02797383" pmid="2436795" label="216" text="Prigogine et al., 1986"}} Prigogine (1986). Life and Physics Cell Biophysics
+- {{cite key="bies202400196-bib-0217" doi="10.1017/s0033583500000615" pmid="4257403" label="217" text="Prigogine et al., 1971"}} Prigogine, Nicolis (1971). Biological Order, Structure and Instabilities Quarterly Reviews of Biophysics
+- {{cite key="bies202400196-bib-0218" doi="10.1098/rsta.2017.0376" pmid="29891498" label="218" text="Goldbeter et al., 2018"}} Goldbeter (2018). Dissipative Structures in Biological Systems: Bistability, Oscillations, Spatial Patterns and Waves Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences
+- {{cite key="bies202400196-bib-0219" label="219" text="Belintsev et al., 1983"}} Belintsev (1983). Dissipative Structures and the Problem of Biological Pattern Formation Usp Fiz Nauk+
+- {{cite key="bies202400196-bib-0220" doi="10.1038/s41567-019-0765-4" pmid="33790984" label="220" text="McNamara et al., 2020"}} McNamara, Salegame, Tanoury (2020). Bioelectrical Domain Walls in Homogeneous Tissues Nature Physics
+- {{cite key="bies202400196-bib-0221" doi="10.1016/j.eplepsyres.2013.03.010" pmid="23668947" label="221" text="Sobayo et al., 2013"}} Sobayo, Mogul (2013). Rapid Onset of a Kainate‐Induced Mirror Focus in Rat Hippocampus Is Mediated by Contralateral AMPA Receptors Epilepsy Research
+- {{cite key="bies202400196-bib-0222" doi="10.1038/nn1125" pmid="14502289" label="222" text="Khalilov et al., 2003"}} Khalilov, Holmes, Ben‐Ari (2003). In Vitro Formation of a Secondary Epileptogenic Mirror Focus by Interhippocampal Propagation of Seizures Nature Neuroscience
+- {{cite key="bies202400196-bib-0223" doi="10.1016/s0074-7742(01)45022-7" pmid="11130910" label="223" text="Wilder et al., 2001"}} Wilder (2001). The Mirror Focus and Secondary Epileptogenesis International Review of Neurobiology
+- {{cite key="bies202400196-bib-0224" pmid="10608998" label="224" text="Morrell et al., 1999"}} Morrell, deToledo‐Morrell (1999). From Mirror Focus to Secondary Epileptogenesis in Man: An Historical Review Advances in Neurology
+- {{cite key="bies202400196-bib-0225" pmid="4165589" label="225" text="Wilder et al., 1967"}} Wilder, Morrell (1967). Analysis of Single Cell Activity in the Mirror Focus of the Frog Electroencephalography and Clinical Neurophysiology
+- {{cite key="bies202400196-bib-0226" doi="10.1111/j.1528-1157.1959.tb04288.x" pmid="14424294" label="226" text="Morrell et al., 1960"}} Morrell (1960). Secondary Epileptogenic Lesions Epilepsia
+- {{cite key="bies202400196-bib-0227" doi="10.1001/archneur.1985.04060040028009" pmid="3921008" label="227" text="Morrell et al., 1985"}} Morrell (1985). Secondary Epileptogenesis in Man Archives of Neurology
+- {{cite key="bies202400196-bib-0228" doi="10.1016/j.neubiorev.2023.105478" pmid="38007168" label="228" text="Schoeller et al., 2024"}} Schoeller, Horowitz, Jain (2024). Interoceptive Technologies for Psychiatric Interventions: From Diagnosis to Clinical Applications Neuroscience and Biobehavioral Reviews
+- {{cite key="bies202400196-bib-0229" doi="10.1016/j.pneurobio.2017.05.004" pmid="28576664" label="229" text="Peters et al., 2017"}} Peters, McEwen, Friston (2017). Uncertainty and Stress: Why It Causes Diseases and How It Is Mastered by the Brain Progress in Neurobiology
+- {{cite key="bies202400196-bib-0230" doi="10.1016/j.tics.2011.11.018" pmid="22177032" label="230" text="Montague et al., 2012"}} Montague, Dolan, Friston et al. (2012). Computational Psychiatry Trends in Cognitive Sciences
+- {{cite key="bies202400196-bib-0231" label="231" text="Liversage et al., 1986"}} Liversage, Crawford, Mclaughlin (1986). Effects of Concomitant Denervation and Re‐Amputation through the Regenerative Forelimb Outgrowth in Xenopus laevis Froglets Canadian Journal of Zoology – Reviews of Canadian Zoology
+- {{cite key="bies202400196-bib-0232" label="232" text="Liversage et al., 1995"}} Liversage, Tsilfidis (1995). Denervation and Concomitant Amputation of Advanced Forelimb Regenerative Outgrowths in Adult Xenopus Laevis Canadian Journal of Zoology – Reviews of Canadian Zoology
+- {{cite key="bies202400196-bib-0233" label="233" text="Schotte et al., 1944"}} Schotte, Butler (1944). Phases in Regeneration of the Urodele Limb and Their Dependence Upon the Nervous System Journal of Experimental Zoology
+- {{cite key="bies202400196-bib-0234" pmid="6886605" label="234" text="Liversage et al., 1983"}} Liversage, McLaughlin (1983). Effects of Delayed Amputation on Denervated Forelimbs of Adult Newt Journal of Embryology and Experimental Morphology
+- {{cite key="bies202400196-bib-0235" doi="10.1016/j.arr.2024.102310" pmid="38636560" label="235" text="Pio‐Lopez et al., 2024"}} Pio‐Lopez, Levin (2024). Aging as a Loss of Morphostatic Information: A Developmental Bioelectricity Perspective Ageing Research Reviews
+- {{cite key="bies202400196-bib-0236" doi="10.1073/pnas.95.25.14711" pmid="9843954" label="236" text="Lelievre et al., 1998"}} Lelievre, Weaver, Nickerson (1998). Tissue Phenotype Depends on Reciprocal Interactions between the Extracellular Matrix and the Structural Organization of the Nucleus Proceedings of the National Academy of Sciences
+- {{cite key="bies202400196-bib-0237" doi="10.1083/jcb.137.1.231" pmid="9105051" label="237" text="Weaver et al., 1997"}} Weaver, Petersen, Wang (1997). Reversion of the Malignant Phenotype of Human Breast Cells in Three‐Dimensional Culture and in Vivo by Integrin Blocking Antibodies Journal of Cell Biology
+- {{cite key="bies202400196-bib-0238" doi="10.1016/s0959-437x(00)00156-8" pmid="11163151" label="238" text="Tlsty et al., 2001"}} Tlsty, Hein (2001). Know Thy Neighbor: Stromal Cells Can Contribute Oncogenic Signals Current Opinion in Genetics & Development
+- {{cite key="bies202400196-bib-0239" doi="10.1007/978-3-030-40204-4_7" pmid="32297214" label="239" text="Grunberg et al., 2020"}} Grunberg, Levi‐Galibov, Scherz‐Shouval (2020). The Role of HSF1 and the Chaperone Network in the Tumor Microenvironment Advances in Experimental Medicine and Biology
+- {{cite key="bies202400196-bib-0240" doi="10.1088/1741-2552/ac160f" pmid="34284369" label="240" text="Lu et al., 2021"}} Lu, Lorenc, Zhu (2021). Multi‐Scale Neural Decoding and Analysis Journal of Neural Engineering
+- {{cite key="bies202400196-bib-0241" doi="10.3389/fnsys.2016.00081" pmid="27781035" label="241" text="Huth et al., 2016"}} Huth, Lee, Nishimoto et al. (2016). Decoding the Semantic Content of Natural Movies from Human Brain Activity Frontiers in Systems Neuroscience
+- {{cite key="bies202400196-bib-0242" doi="10.1016/j.cub.2011.08.031" pmid="21945275" label="242" text="Nishimoto et al., 2011"}} Nishimoto, Vu, Naselaris et al. (2011). Reconstructing Visual Experiences from Brain Activity Evoked by Natural Movies Current Biology: CB
+- {{cite key="bies202400196-bib-0243" doi="10.1016/j.neuron.2009.09.006" pmid="19778517" label="243" text="Naselaris et al., 2009"}} Naselaris, Prenger, Kay et al. (2009). Bayesian Reconstruction of Natural Images from Human Brain Activity Neuron
+- {{cite key="bies202400196-bib-0244" doi="10.1136/bmj.2.4781.422" pmid="14944845" label="244" text="Mason et al., 1952"}} Mason (1952). Case of Congenital Ichthyosiform Erythrodermia of Brocq Treated by Hypnosis British Medical Journal
+- {{cite key="bies202400196-bib-0245" doi="10.2147/prbm.s7072" pmid="22110329" label="245" text="Shenefelt et al., 2010"}} Shenefelt (2010). Psychological Interventions in the Management of Common Skin Conditions Psychology Research and Behavior Management
+- {{cite key="bies202400196-bib-0246" pmid="3058396" label="246" text="Tsushima et al., 1988"}} Tsushima (1988). Current Psychological Treatments for Stress‐Related Skin Disorders Cutis: Cutaneous Medicine for the Practitioner
+- {{cite key="bies202400196-bib-0247" doi="10.1136/bmj.315.7123.1685" pmid="9448541" label="247" text="Azuonye et al., 1997"}} Azuonye (1997). A Difficult Case: Diagnosis Made by Hallucinatory Voices British Medical Journal
+- {{cite key="bies202400196-bib-0248" label="248" text="Flock et al., 2023"}} Flock, Grapp, Oldsen et al. (2023). Therapeutic Alliance in Psycho‐Oncology: A Systematic Review Counselling and Psychotherapy Research
+- {{cite key="bies202400196-bib-0249" doi="10.1001/archderm.136.3.393" pmid="10724204" label="249" text="Shenefelt et al., 2000"}} Shenefelt (2000). Hypnosis in Dermatology Archives of Dermatology
+- {{cite key="bies202400196-bib-0250" doi="10.1056/NEJMp1917461" pmid="32268025" label="250" text="Dossett et al., 2020"}} Dossett, Fricchione, Benson (2020). A New Era for Mind–Body Medicine New England Journal of Medicine
+- {{cite key="bies202400196-bib-0251" doi="10.1176/ajp.140.8.1110b" pmid="6869614" label="251" text="Rogers et al., 1983"}} Rogers, Peteet, Reich (1983). Conditioned Immunosuppression? American Journal of Psychiatry
+- {{cite key="bies202400196-bib-0252" doi="10.1097/00006842-197903000-00008" pmid="375277" label="252" text="Rogers et al., 1979"}} Rogers, Dubey, Reich (1979). The Influence of the Psyche and the Brain on Immunity and Disease Susceptibility: A Critical Review Psychosomatic Medicine
+- {{cite key="bies202400196-bib-0253" doi="10.1097/00006842-197611000-00009" pmid="1005635" label="253" text="Rogers et al., 1976"}} Rogers, Reich, Strom et al. (1976). Behaviorally Conditioned Immunosuppression: Replication of a Recent Study Psychosomatic Medicine
+- {{cite key="bies202400196-bib-0254" doi="10.1016/j.tips.2024.03.001" pmid="38641490" label="254" text="Balasubramanian et al., 2024"}} Balasubramanian, Weston, Levin et al. (2024). Electroceuticals: Emerging Applications beyond the Nervous System and Excitable Tissues Trends in Pharmacological Sciences
+- {{cite key="bies202400196-bib-0255" doi="10.1016/s0092-8674(00)81685-2" pmid="10647933" label="255" text="Kirschner et al., 2000"}} Kirschner, Gerhart, Mitchison (2000). Molecular “Vitalism” Cell
+- {{cite key="bies202400196-bib-0256" label="256" text="Keller et al., 2010"}} Keller, Ayala, Arp (2010).  Contemporary Debates in Philosophy of Biology
+- {{cite key="bies202400196-bib-0257" doi="10.1002/9780470515488.ch7" pmid="9653717" label="257" text="Nurse et al., 1998"}} Nurse (1998). Reductionism and Explanation in Cell Biology Novartis Foundation Symposium
+- {{cite key="bies202400196-bib-0258" doi="10.1126/science.168.3937.1312" pmid="5444262" label="258" text="Delbruck et al., 1970"}} Delbruck (1970). A Physicist's Renewed Look at Biology: Twenty Years Later Science
+- {{cite key="bies202400196-bib-0259" label="259" text="Monod et al., 1972"}} Monod (1972).  Chance and Necessity: An Essay on the Natural Philosophy of Modern Biology
+- {{cite key="bies202400196-bib-0260" label="260" text="Rosen et al., 2012"}} Rosen (2012).  Anticipatory Systems: Philosophical, Mathematical, and Methodological Foundations
+- {{cite key="bies202400196-bib-0261" label="261" text="Maturana et al., 1980"}} Maturana, Varela (1980).  Autopoiesis and Cognition the Realization of the Living. Boston Studies in the Philosophy of Science
+- {{cite key="bies202400196-bib-0262" doi="10.1016/0303-2647(74)90031-8" pmid="4407425" label="262" text="Varela et al., 1974"}} Varela, Maturana, Uribe (1974). Autopoiesis: The Organization of Living Systems, Its Characterization and a Model Currents in Modern Biology
+- {{cite key="bies202400196-bib-0263" label="263" text="Noble et al., 2017"}} Noble (2017).  Dance to the Tune of Life: Biological Relativity Cambridge
+- {{cite key="bies202400196-bib-0264" label="264" text="Ho et al., 1993"}} Ho (1993).  The Rainbow and the Worm: The Physics of Organisms Singapore
+- {{cite key="bies202400196-bib-0265" label="265" text="Ho et al., 1988"}} Ho, Fox (1988).  Evolutionary Processes and Metaphors Chichester
+- {{cite key="bies202400196-bib-0266" label="266" text="Keller et al., 1984"}} Keller (1984).  A Feeling for the Organism: The Life and Work of Barbara McClintock
+- {{cite key="bies202400196-bib-0267" label="267" text="Gissis et al., 2011"}} Gissis, Jablonka (2011).  Transformations of Lamarckism: From Subtle Fluids to Molecular Biology
+- {{cite key="bies202400196-bib-0268" label="268" text="Rosenberg et al., 2006"}} Rosenberg (2006).  Darwinian Reductionism, or, How to Stop Worrying and Love Molecular Biology Chicago
+- {{cite key="bies202400196-bib-0269" doi="10.1055/s-0031-1271703" pmid="21544748" label="269" text="Noble et al., 2011"}} Noble (2011). The Aims of Systems Biology: Between Molecules and Organisms Pharmacopsychiatry
+- {{cite key="bies202400196-bib-0270" doi="10.1016/s0764-4469(00)00107-4" pmid="10742907" label="270" text="Goodwin et al., 2000"}} Goodwin (2000). The Life of Form. Emergent Patterns of Morphological Transformation Comptes Rendus De L'academie Des Sciences Serie III
+- {{cite key="bies202400196-bib-0271" label="271" text="Webster et al., 1996"}} Webster, Goodwin (1996).  Form and Transformation: Generative and Relational Principles in Biology
+- {{cite key="bies202400196-bib-0272" label="272" text="Goodwin et al., 1994"}} Goodwin (1994).  How the Leopard Changed Its Spots: The Evolution of Complexity New York
+- {{cite key="bies202400196-bib-0273" label="273" text="Goodwin et al., 1977"}} Goodwin (1977). Cognitive Biology Communication and Cognition
+- {{cite key="bies202400196-bib-0274" label="274" text="Rosen et al., 1985"}} Rosen (1985).  Anticipatory Systems: Philosophical, Mathematical, and Methodological Foundations
+- {{cite key="bies202400196-bib-0275" label="275" text="Rosen et al., 1979"}} Rosen (1979). Anticipatory Systems in Retrospect and Prospect General Systems
+- {{cite key="bies202400196-bib-0276" label="276" text="Maturana et al., 1980"}} Maturana, Varela (1980).  Autopoiesis and Cognition: The Realization of the Living Dordrecht
+- {{cite key="bies202400196-bib-0277" doi="10.3390/biomimetics8010110" pmid="36975340" label="277" text="Bongard et al., 2023"}} Bongard, Levin (2023). There's Plenty of Room Right Here: Biological Systems as Evolved, Overloaded, Multi‐Scale Machines Biomimetics

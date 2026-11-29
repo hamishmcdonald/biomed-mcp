@@ -273,7 +273,7 @@ Navarro X., Vivó M., and Valero‐Cabré A., “Neural Plasticity After Periphe
 353 (2016): 158–162, 10.1126/science.aaf4292.20.Wang J., Zhang X., Park J., et al., “Computationally Assisted Design and Selection of Maneuverable Biological Walking Machines,” Advanced Intelligent Systems
 3 (2021): 2000237, 10.1002/aisy.202000237.21.Ando N. and Kanzaki R., “Insect‐Machine Hybrid Robot,” Current Opinion in Insect Science
 42 (2020): 61–69, 10.1016/j.cois.2020.09.006.22.Tsuda S., Artmann S., and Zauner K., Artificial Life Models in Hardware ed. Faust M.‐E. and Carrier S. (Springer, 2009), 213–232, 10.1007/978-1-84882-530-7.23.Clawson W. P. and Levin M., “Endless Forms Most Beautiful 2.0: Teleonomy and the Bioengineering of Chimaeric and Synthetic Organisms,” Biological Journal of the Linnean Society
-139 (2023): 457–486, 10.1093/biolinnean/blac073.24.Potter S. M., Wagenaar D. A., Madhavan R., and DeMarse T. B., “Long‐Term Bidirectional Neuron Interfaces for Robotic Control, and In Vitro Learning Studies,” in
+139 (2023): 457–486, 10.1093/biolinnean/blac073.24.Potter S. M., Wagenaar D. A., Madhavan R., and DeMarse T. B., “Long‐Term Bidirectional Neuron Interfaces for Robotic Control, and In Vitro Learning Studies,” in 
 Proceedings of the 25th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (IEEE Cat. No.03CH37439)
  (IEEE, 2004), 3690–3693.25.Blackiston D., Lederer E., Kriegman S., Garnier S., Bongard J., and Levin M., “A Cellular Platform for the Development of Synthetic Living Machines,” Science Robotics
 6 (2021): abf1571, 10.1126/scirobotics.abf1571.26.Kang H. J. and Kim H. Y., “Mucociliary Epithelial Organoids From Xenopus Embryonic Cells: Generation, Culture and High‐Resolution Live Imaging,” Journal of Visualized Experiments
@@ -371,195 +371,191 @@ RNA‐sequencing data generated during this study are available in the NCBI Gene
 
 ## Bibliography
 
-- {{cite key="advs74389-bib-0001" doi="10.1016/j.pneurobio.2007.06.005" pmid="17643733" label="1." text="Navarro X., 2007"}}
-- {{cite key="advs74389-bib-0002" doi="10.1126/science.8511592" pmid="8511592" label="2." text="Antonini A. and Stryker M. P., 1993"}}
-- {{cite key="advs74389-bib-0003" doi="10.1016/j.neuroscience.2022.11.032" pmid="36470479" label="3." text="Cline H. T., 2023"}}
-- {{cite key="advs74389-bib-0004" doi="10.1016/j.neuroimage.2020.116943" pmid="32428706" label="4." text="Makin T. R. and Flor H., 2020"}}
-- {{cite key="advs74389-bib-0005" doi="10.1242/jeb.074963" pmid="23447666" label="5." text="Blackiston D. J. and Levin M., 2013"}}
-- {{cite key="advs74389-bib-0006" doi="10.1016/j.isci.2020.101589" pmid="33083749" label="6." text="George R., 2020"}}
-- {{cite key="advs74389-bib-0007" doi="10.3390/biophysica3010012" label="7." text="Soriano J., 2023"}}
-- {{cite key="advs74389-bib-0008" doi="10.1038/nature25032" pmid="29364288" label="8." text="Pașca S. P., 2018"}}
-- {{cite key="advs74389-bib-0009" doi="10.1038/nature12517" pmid="23995685" label="9." text="Lancaster M. A., 2013"}}
-- {{cite key="advs74389-bib-0010" doi="10.1016/j.stem.2019.08.002" pmid="31474560" label="10." text="Trujillo C. A., 2019"}}
-- {{cite key="advs74389-bib-0011" doi="10.1038/nm.4214" pmid="27783065" label="11." text="Quadrato G., 2016"}}
-- {{cite key="advs74389-bib-0012" doi="10.1038/s42003-025-08632-5" pmid="40819006" label="12." text="El Din A., 2025"}}
-- {{cite key="advs74389-bib-0013" doi="10.1088/1741-2560/5/3/004" pmid="18714127" label="13." text="Bakkum D. J., 2008"}}
-- {{cite key="advs74389-bib-0014" doi="10.1155/2007/12725" pmid="18350128" label="14." text="Novellino A., 2007"}}
-- {{cite key="advs74389-bib-0015" doi="10.1016/j.neuron.2022.09.001" pmid="36228614" label="15." text="Kagan B. J., 2022"}}
-- {{cite key="advs74389-bib-0016" doi="10.1016/j.tics.2021.01.005" pmid="33546973" label="16." text="Rouleau N., 2021"}}
-- {{cite key="advs74389-bib-0017" doi="10.1073/pnas.1907051116" pmid="31527266" label="17." text="Aydin O., 2019"}}
-- {{cite key="advs74389-bib-0018" doi="10.1063/1.5134477" pmid="32161837" label="18." text="Aydin O., 2020"}}
-- {{cite key="advs74389-bib-0019" doi="10.1126/science.aaf4292" pmid="27387948" label="19." text="Park S., 2016"}}
-- {{cite key="advs74389-bib-0020" doi="10.1002/aisy.202000237" label="20." text="Wang J., 2021"}}
-- {{cite key="advs74389-bib-0021" doi="10.1016/j.cois.2020.09.006" pmid="32992040" label="21." text="Ando N. and Kanzaki R., 2020"}}
-- {{cite key="advs74389-bib-0022" doi="10.1007/978-1-84882-530-7" label="22." text="22."}}
-- {{cite key="advs74389-bib-0023" doi="10.1093/biolinnean/blac073" label="23." text="Clawson W. P. and Levin M., 2023"}}
-- {{cite key="advs74389-bib-0024" label="24." text="Potter S. M., 2004"}}
-- {{cite key="advs74389-bib-0025" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="25." text="Blackiston D., 2021"}}
-- {{cite key="advs74389-bib-0026" doi="10.3791/61604" pmid="32804169" label="26." text="Kang H. J. and Kim H. Y., 2020"}}
-- {{cite key="advs74389-bib-0027" doi="10.1002/dvg.23001" pmid="28095645" label="27." text="Walentek P. and Quigley I. K., 2017"}}
-- {{cite key="advs74389-bib-0028" doi="10.1242/dmm.006494" pmid="21183475" label="28." text="Dubaissi E. and Papalopulu N., 2011"}}
-- {{cite key="advs74389-bib-0029" doi="10.1242/dev.102343" pmid="24598162" label="29." text="Walentek P., 2014"}}
-- {{cite key="advs74389-bib-0030" doi="10.1177/1059712312465330" label="30." text="Keijzer F., 2013"}}
-- {{cite key="advs74389-bib-0031" doi="10.1007/s10539-015-9483-1" pmid="26005236" label="31." text="Keijzer F., 2015"}}
-- {{cite key="advs74389-bib-0032" doi="10.7554/eLife.26000" pmid="28508746" label="32." text="Verasztó C., 2017"}}
-- {{cite key="advs74389-bib-0033" doi="10.2307/1540713" pmid="963121" label="33." text="Mackie G. O., 1976"}}
-- {{cite key="advs74389-bib-0034" doi="10.1666/0094-8373(2000)026<0047:MMCTAT>2.0.CO;2" label="34." text="Collins A. G., 2000"}}
-- {{cite key="advs74389-bib-0035" doi="10.3390/geosciences9090395" label="35." text="Ivantsov A., 2019"}}
-- {{cite key="advs74389-bib-0036" doi="10.31219/osf.io/n2jre" label="36." text="Pai V., 2024"}}
-- {{cite key="advs74389-bib-0037" doi="10.1038/s41598-021-93524-x" pmid="34267234" label="37." text="Satou‐Kobayashi Y., 2021"}}
-- {{cite key="advs74389-bib-0038" doi="10.1126/sciadv.add5745" pmid="37027470" label="38." text="Lee J., 2023"}}
-- {{cite key="advs74389-bib-0039" doi="10.1093/nar/gky771" pmid="30165493" label="39." text="Angerilli A., 2018"}}
-- {{cite key="advs74389-bib-0040" doi="10.1038/nn747" pmid="11687825" label="40." text="Wilson S. I. and Edlund T., 2001"}}
-- {{cite key="advs74389-bib-0041" doi="10.1016/0922-3371(89)90006-3" pmid="2620262" label="41." text="Grunz H. and Tacke L., 1989"}}
-- {{cite key="advs74389-bib-0042" doi="10.1186/gb-2004-6-1-204" pmid="15642108" label="42." text="Dehmelt L. and Halpain S., 2005"}}
-- {{cite key="advs74389-bib-0043" doi="10.1016/j.cellsig.2010.10.014" pmid="20940043" label="43." text="Perdiz D., 2011"}}
-- {{cite key="advs74389-bib-0044" doi="10.1146/annurev-biophys-042910-155359" pmid="21314430" label="44." text="Dominguez R. and Holmes K. C., 2011"}}
-- {{cite key="advs74389-bib-0045" doi="10.3389/fnins.2020.00095" pmid="32733179" label="45." text="Esquibel C. R., 2020"}}
-- {{cite key="advs74389-bib-0046" doi="10.1242/jcs.023820" pmid="21123617" label="46." text="Frantz C., 2010"}}
-- {{cite key="advs74389-bib-0047" doi="10.1038/nn.4359" pmid="27571193" label="47." text="Lin M. Z. and Schnitzer M. J., 2016"}}
-- {{cite key="advs74389-bib-0048" doi="10.1073/pnas.2112672118" pmid="34845026" label="48." text="Kriegman S., 2021"}}
-- {{cite key="advs74389-bib-0049" doi="10.1088/1748-3182/3/3/034001" pmid="18591738" label="49." text="Hedrick T. L., 2008"}}
-- {{cite key="advs74389-bib-0050" doi="10.3791/56573" pmid="29985308" label="50." text="Shimada T. and Yamagata K., 2018"}}
-- {{cite key="advs74389-bib-0051" doi="10.1038/s41536-017-0012-5" pmid="29302344" label="51." text="Blackiston D. J., 2017"}}
-- {{cite key="advs74389-bib-0052" doi="10.1146/annurev.neuro.31.060407.125631" pmid="18558867" label="52." text="Flavell S. W. and Greenberg M. E., 2008"}}
-- {{cite key="advs74389-bib-0053" doi="10.1038/s41467-017-00597-2" pmid="28943634" label="53." text="Herrera‐Rincon C., 2017"}}
-- {{cite key="advs74389-bib-0054" doi="10.1038/nbt.3519" pmid="27043002" label="54." text="Bray N. L., 2016"}}
-- {{cite key="advs74389-bib-0055" doi="10.1016/j.gep.2020.119153" pmid="33186756" label="55." text="Colozza G. and De Robertis E. M., 2020"}}
-- {{cite key="advs74389-bib-0056" doi="10.1038/2131234a0" label="56." text="Pawlowski A. and Weddell G., 1967"}}
-- {{cite key="advs74389-bib-0057" pmid="13032953" label="57." text="Scharrer B., 1953"}}
-- {{cite key="advs74389-bib-0058" doi="10.3181/00379727-60-15132" pmid="21006288" label="58." text="Scharrer B., 1945"}}
-- {{cite key="advs74389-bib-0059" doi="10.1016/j.tins.2012.08.003" pmid="22989534" label="59." text="Kumar A. and Brockes J. P., 2012"}}
-- {{cite key="advs74389-bib-0060" doi="10.1080/19420889.2018.1433440" pmid="29497473" label="60." text="Herrera‐Rincon C. and Levin M., 2018"}}
-- {{cite key="advs74389-bib-0061" label="61." text="Wang X., 2017"}}
-- {{cite key="advs74389-bib-0062" doi="10.1093/nar/gkad347" pmid="37144459" label="62." text="Kolberg L., 2023"}}
-- {{cite key="advs74389-bib-0063" doi="10.1038/s41586-023-06638-9" pmid="38092908" label="63." text="Hahn J., 2023"}}
-- {{cite key="advs74389-bib-0064" doi="10.1083/jcb.111.6.3155" pmid="2269669" label="64." text="Argraves W. S., 1990"}}
-- {{cite key="advs74389-bib-0065" doi="10.1073/pnas.1910837117" pmid="31932426" label="65." text="Kriegman S., 2020"}}
-- {{cite key="advs74389-bib-0066" doi="10.1242/jcs.263877" pmid="40856002" label="66." text="Joshi S. D., 2025"}}
-- {{cite key="advs74389-bib-0067" doi="10.3390/ijms19041222" pmid="29669994" label="67." text="Dosch M., 2018"}}
-- {{cite key="advs74389-bib-0068" doi="10.1113/jphysiol.2002.028704" pmid="12563000" label="68." text="Zhang L. and Sanderson M. J., 2003"}}
-- {{cite key="advs74389-bib-0069" doi="10.1126/science.1173869" pmid="19628819" label="69." text="Shah A. S., 2009"}}
-- {{cite key="advs74389-bib-0070" doi="10.1111/joa.13835" pmid="36708289" label="70." text="Shan Z., 2023"}}
-- {{cite key="advs74389-bib-0071" doi="10.17912/micropub.biology.000750" pmid="36824381" label="71." text="Adebogun G. T., 2023"}}
-- {{cite key="advs74389-bib-0072" doi="10.3389/fnsyn.2010.00013" pmid="21423499" label="72." text="Tsui J., 2010"}}
-- {{cite key="advs74389-bib-0073" doi="10.1371/journal.pone.0193310" pmid="29470529" label="73." text="Sim H. J., 2018"}}
-- {{cite key="advs74389-bib-0074" doi="10.1016/j.neuint.2024.105841" pmid="39214154" label="74." text="Monteiro Á. B., 2024"}}
-- {{cite key="advs74389-bib-0075" doi="10.1016/j.neuropharm.2023.109758" pmid="37827445" label="75." text="Al‐Halboosi D. A. N., 2023"}}
-- {{cite key="advs74389-bib-0076" doi="10.1038/ncomms6524" pmid="25409778" label="76." text="Murthy S., 2014"}}
-- {{cite key="advs74389-bib-0077" doi="10.1098/rstb.2015.0040" pmid="26598723" label="77." text="Wenger Y., 2016"}}
-- {{cite key="advs74389-bib-0078" doi="10.1038/ncomms14826" pmid="28429717" label="78." text="Schreier H. I., 2017"}}
-- {{cite key="advs74389-bib-0079" doi="10.1038/msb4100147" pmid="17453047" label="79." text="Stern S., 2007"}}
-- {{cite key="advs74389-bib-0080" doi="10.1088/0034-4885/78/3/036602" pmid="25719211" label="80." text="Braun E., 2015"}}
-- {{cite key="advs74389-bib-0081" doi="10.3390/e24060819" pmid="35741540" label="81." text="Fields C. and Levin M., 2022"}}
-- {{cite key="advs74389-bib-0082" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="82." text="Levin M., 2022"}}
-- {{cite key="advs74389-bib-0083" doi="10.1038/nmeth.2019" pmid="22743772" label="83." text="Schindelin J., 2012"}}
-- {{cite key="advs74389-bib-0084" doi="10.1101/061507" label="84." text="Pachitariu M., 2016"}}
-- {{cite key="advs74389-bib-0085" doi="10.1038/nmeth.1226" pmid="18516045" label="85." text="Mortazavi A., 2008"}}
-- {{cite key="advs74389-bib-0086" doi="10.1038/nbt.3122" pmid="25690850" label="86." text="Pertea M., 2015"}}
-- {{cite key="advs74389-bib-0087" doi="10.1093/bioinformatics/btt656" pmid="24227677" label="87." text="Liao Y., 2014"}}
-- {{cite key="advs74389-bib-0088" doi="10.1186/s13059-014-0550-8" pmid="25516281" label="88." text="Love M. I., 2014"}}
-- {{cite key="advs74389-bib-0089" doi="10.1093/bib/bbab155" pmid="33959747" label="89." text="Yates B., 2021"}}
-- {{cite key="advs74389-bib-0090" label="90." text="90."}}
-- {{cite key="advs74389-bib-0091" doi="10.1038/nrg2918" pmid="21164525" label="91." text="Barabási A., 2011"}}
-- {{cite key="advs74389-bib-0092" doi="10.3389/fgene.2019.00381" pmid="31118945" label="92." text="Nelson W., 2019"}}
-- {{cite key="advs74389-bib-0093" doi="10.1038/srep17386" pmid="26639632" label="93." text="Cantini L., 2015"}}
-- {{cite key="advs74389-bib-0094" doi="10.1038/s41598-021-87987-1" pmid="33888761" label="94." text="Pio‐Lopez L., 2021"}}
-- {{cite key="advs74389-bib-0095" doi="10.1093/nar/gkac888" pmid="36243972" label="95." text="Seal R. L., 2023"}}
-- {{cite key="advs74389-bib-0096" doi="10.1093/nar/gkac1000" pmid="36370105" label="96." text="Szklarczyk D., 2023"}}
-- {{cite key="advs74389-bib-0097" doi="10.1093/bioinformatics/btz171" pmid="30873536" label="97." text="Arendsee Z., 2019"}}
-- {{cite key="advs74389-bib-0001" doi="10.1016/j.pneurobio.2007.06.005" pmid="17643733" label="1." text="Navarro et al., 2007"}}
-- {{cite key="advs74389-bib-0002" doi="10.1126/science.8511592" pmid="8511592" label="2." text="Antonini et al., 1993"}}
-- {{cite key="advs74389-bib-0003" doi="10.1016/j.neuroscience.2022.11.032" pmid="36470479" label="3." text="Cline et al., 2023"}}
-- {{cite key="advs74389-bib-0004" doi="10.1016/j.neuroimage.2020.116943" pmid="32428706" label="4." text="Makin et al., 2020"}}
-- {{cite key="advs74389-bib-0005" doi="10.1242/jeb.074963" pmid="23447666" label="5." text="Blackiston et al., 2013"}}
-- {{cite key="advs74389-bib-0006" doi="10.1016/j.isci.2020.101589" pmid="33083749" label="6." text="George et al., 2020"}}
-- {{cite key="advs74389-bib-0007" doi="10.3390/biophysica3010012" label="7." text="Soriano et al., 2023"}}
-- {{cite key="advs74389-bib-0008" doi="10.1038/nature25032" pmid="29364288" label="8." text="Pașca et al., 2018"}}
-- {{cite key="advs74389-bib-0009" doi="10.1038/nature12517" pmid="23995685" label="9." text="Lancaster et al., 2013"}}
-- {{cite key="advs74389-bib-0010" doi="10.1016/j.stem.2019.08.002" pmid="31474560" label="10." text="Trujillo et al., 2019"}}
-- {{cite key="advs74389-bib-0011" doi="10.1038/nm.4214" pmid="27783065" label="11." text="Quadrato et al., 2016"}}
-- {{cite key="advs74389-bib-0012" doi="10.1038/s42003-025-08632-5" pmid="40819006" label="12." text="El et al., 2025"}}
-- {{cite key="advs74389-bib-0013" doi="10.1088/1741-2560/5/3/004" pmid="18714127" label="13." text="Bakkum et al., 2008"}}
-- {{cite key="advs74389-bib-0014" doi="10.1155/2007/12725" pmid="18350128" label="14." text="Novellino et al., 2007"}}
-- {{cite key="advs74389-bib-0015" doi="10.1016/j.neuron.2022.09.001" pmid="36228614" label="15." text="Kagan et al., 2022"}}
-- {{cite key="advs74389-bib-0016" doi="10.1016/j.tics.2021.01.005" pmid="33546973" label="16." text="Rouleau et al., 2021"}}
-- {{cite key="advs74389-bib-0017" doi="10.1073/pnas.1907051116" pmid="31527266" label="17." text="Aydin et al., 2019"}}
-- {{cite key="advs74389-bib-0018" doi="10.1063/1.5134477" pmid="32161837" label="18." text="Aydin et al., 2020"}}
-- {{cite key="advs74389-bib-0019" doi="10.1126/science.aaf4292" pmid="27387948" label="19." text="Park et al., 2016"}}
-- {{cite key="advs74389-bib-0020" doi="10.1002/aisy.202000237" label="20." text="Wang et al., 2021"}}
-- {{cite key="advs74389-bib-0021" doi="10.1016/j.cois.2020.09.006" pmid="32992040" label="21." text="Ando et al., 2020"}}
-- {{cite key="advs74389-bib-0023" doi="10.1093/biolinnean/blac073" label="23." text="Clawson et al., 2023"}}
-- {{cite key="advs74389-bib-0024" label="24." text="Potter et al., 2004"}}
-- {{cite key="advs74389-bib-0025" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="25." text="Blackiston et al., 2021"}}
-- {{cite key="advs74389-bib-0026" doi="10.3791/61604" pmid="32804169" label="26." text="Kang et al., 2020"}}
-- {{cite key="advs74389-bib-0027" doi="10.1002/dvg.23001" pmid="28095645" label="27." text="Walentek et al., 2017"}}
-- {{cite key="advs74389-bib-0028" doi="10.1242/dmm.006494" pmid="21183475" label="28." text="Dubaissi et al., 2011"}}
-- {{cite key="advs74389-bib-0029" doi="10.1242/dev.102343" pmid="24598162" label="29." text="Walentek et al., 2014"}}
-- {{cite key="advs74389-bib-0030" doi="10.1177/1059712312465330" label="30." text="Keijzer et al., 2013"}}
-- {{cite key="advs74389-bib-0031" doi="10.1007/s10539-015-9483-1" pmid="26005236" label="31." text="Keijzer et al., 2015"}}
-- {{cite key="advs74389-bib-0032" doi="10.7554/eLife.26000" pmid="28508746" label="32." text="Verasztó et al., 2017"}}
-- {{cite key="advs74389-bib-0033" doi="10.2307/1540713" pmid="963121" label="33." text="Mackie et al., 1976"}}
-- {{cite key="advs74389-bib-0034" doi="10.1666/0094-8373(2000)026<0047:MMCTAT>2.0.CO;2" label="34." text="Collins et al., 2000"}}
-- {{cite key="advs74389-bib-0035" doi="10.3390/geosciences9090395" label="35." text="Ivantsov et al., 2019"}}
-- {{cite key="advs74389-bib-0036" doi="10.31219/osf.io/n2jre" label="36." text="Pai et al., 2024"}}
-- {{cite key="advs74389-bib-0037" doi="10.1038/s41598-021-93524-x" pmid="34267234" label="37." text="Satou‐Kobayashi et al., 2021"}}
-- {{cite key="advs74389-bib-0038" doi="10.1126/sciadv.add5745" pmid="37027470" label="38." text="Lee et al., 2023"}}
-- {{cite key="advs74389-bib-0039" doi="10.1093/nar/gky771" pmid="30165493" label="39." text="Angerilli et al., 2018"}}
-- {{cite key="advs74389-bib-0040" doi="10.1038/nn747" pmid="11687825" label="40." text="Wilson et al., 2001"}}
-- {{cite key="advs74389-bib-0041" doi="10.1016/0922-3371(89)90006-3" pmid="2620262" label="41." text="Grunz et al., 1989"}}
-- {{cite key="advs74389-bib-0042" doi="10.1186/gb-2004-6-1-204" pmid="15642108" label="42." text="Dehmelt et al., 2005"}}
-- {{cite key="advs74389-bib-0043" doi="10.1016/j.cellsig.2010.10.014" pmid="20940043" label="43." text="Perdiz et al., 2011"}}
-- {{cite key="advs74389-bib-0044" doi="10.1146/annurev-biophys-042910-155359" pmid="21314430" label="44." text="Dominguez et al., 2011"}}
-- {{cite key="advs74389-bib-0045" doi="10.3389/fnins.2020.00095" pmid="32733179" label="45." text="Esquibel et al., 2020"}}
-- {{cite key="advs74389-bib-0046" doi="10.1242/jcs.023820" pmid="21123617" label="46." text="Frantz et al., 2010"}}
-- {{cite key="advs74389-bib-0047" doi="10.1038/nn.4359" pmid="27571193" label="47." text="Lin et al., 2016"}}
-- {{cite key="advs74389-bib-0048" doi="10.1073/pnas.2112672118" pmid="34845026" label="48." text="Kriegman et al., 2021"}}
-- {{cite key="advs74389-bib-0049" doi="10.1088/1748-3182/3/3/034001" pmid="18591738" label="49." text="Hedrick et al., 2008"}}
-- {{cite key="advs74389-bib-0050" doi="10.3791/56573" pmid="29985308" label="50." text="Shimada et al., 2018"}}
-- {{cite key="advs74389-bib-0051" doi="10.1038/s41536-017-0012-5" pmid="29302344" label="51." text="Blackiston et al., 2017"}}
-- {{cite key="advs74389-bib-0052" doi="10.1146/annurev.neuro.31.060407.125631" pmid="18558867" label="52." text="Flavell et al., 2008"}}
-- {{cite key="advs74389-bib-0053" doi="10.1038/s41467-017-00597-2" pmid="28943634" label="53." text="Herrera‐Rincon et al., 2017"}}
-- {{cite key="advs74389-bib-0054" doi="10.1038/nbt.3519" pmid="27043002" label="54." text="Bray et al., 2016"}}
-- {{cite key="advs74389-bib-0055" doi="10.1016/j.gep.2020.119153" pmid="33186756" label="55." text="Colozza et al., 2020"}}
-- {{cite key="advs74389-bib-0056" doi="10.1038/2131234a0" label="56." text="Pawlowski et al., 1967"}}
-- {{cite key="advs74389-bib-0057" pmid="13032953" label="57." text="Scharrer et al., 1953"}}
-- {{cite key="advs74389-bib-0058" doi="10.3181/00379727-60-15132" pmid="21006288" label="58." text="Scharrer et al., 1945"}}
-- {{cite key="advs74389-bib-0059" doi="10.1016/j.tins.2012.08.003" pmid="22989534" label="59." text="Kumar et al., 2012"}}
-- {{cite key="advs74389-bib-0060" doi="10.1080/19420889.2018.1433440" pmid="29497473" label="60." text="Herrera‐Rincon et al., 2018"}}
-- {{cite key="advs74389-bib-0061" label="61." text="Wang et al., 2017"}}
-- {{cite key="advs74389-bib-0062" doi="10.1093/nar/gkad347" pmid="37144459" label="62." text="Kolberg et al., 2023"}}
-- {{cite key="advs74389-bib-0063" doi="10.1038/s41586-023-06638-9" pmid="38092908" label="63." text="Hahn et al., 2023"}}
-- {{cite key="advs74389-bib-0064" doi="10.1083/jcb.111.6.3155" pmid="2269669" label="64." text="Argraves et al., 1990"}}
-- {{cite key="advs74389-bib-0065" doi="10.1073/pnas.1910837117" pmid="31932426" label="65." text="Kriegman et al., 2020"}}
-- {{cite key="advs74389-bib-0066" doi="10.1242/jcs.263877" pmid="40856002" label="66." text="Joshi et al., 2025"}}
-- {{cite key="advs74389-bib-0067" doi="10.3390/ijms19041222" pmid="29669994" label="67." text="Dosch et al., 2018"}}
-- {{cite key="advs74389-bib-0068" doi="10.1113/jphysiol.2002.028704" pmid="12563000" label="68." text="Zhang et al., 2003"}}
-- {{cite key="advs74389-bib-0069" doi="10.1126/science.1173869" pmid="19628819" label="69." text="Shah et al., 2009"}}
-- {{cite key="advs74389-bib-0070" doi="10.1111/joa.13835" pmid="36708289" label="70." text="Shan et al., 2023"}}
-- {{cite key="advs74389-bib-0071" doi="10.17912/micropub.biology.000750" pmid="36824381" label="71." text="Adebogun et al., 2023"}}
-- {{cite key="advs74389-bib-0072" doi="10.3389/fnsyn.2010.00013" pmid="21423499" label="72." text="Tsui et al., 2010"}}
-- {{cite key="advs74389-bib-0073" doi="10.1371/journal.pone.0193310" pmid="29470529" label="73." text="Sim et al., 2018"}}
-- {{cite key="advs74389-bib-0074" doi="10.1016/j.neuint.2024.105841" pmid="39214154" label="74." text="Monteiro et al., 2024"}}
-- {{cite key="advs74389-bib-0075" doi="10.1016/j.neuropharm.2023.109758" pmid="37827445" label="75." text="Al‐Halboosi et al., 2023"}}
-- {{cite key="advs74389-bib-0076" doi="10.1038/ncomms6524" pmid="25409778" label="76." text="Murthy et al., 2014"}}
-- {{cite key="advs74389-bib-0077" doi="10.1098/rstb.2015.0040" pmid="26598723" label="77." text="Wenger et al., 2016"}}
-- {{cite key="advs74389-bib-0078" doi="10.1038/ncomms14826" pmid="28429717" label="78." text="Schreier et al., 2017"}}
-- {{cite key="advs74389-bib-0079" doi="10.1038/msb4100147" pmid="17453047" label="79." text="Stern et al., 2007"}}
-- {{cite key="advs74389-bib-0080" doi="10.1088/0034-4885/78/3/036602" pmid="25719211" label="80." text="Braun et al., 2015"}}
-- {{cite key="advs74389-bib-0081" doi="10.3390/e24060819" pmid="35741540" label="81." text="Fields et al., 2022"}}
-- {{cite key="advs74389-bib-0082" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="82." text="Levin et al., 2022"}}
-- {{cite key="advs74389-bib-0083" doi="10.1038/nmeth.2019" pmid="22743772" label="83." text="Schindelin et al., 2012"}}
-- {{cite key="advs74389-bib-0084" doi="10.1101/061507" label="84." text="Pachitariu et al., 2016"}}
-- {{cite key="advs74389-bib-0085" doi="10.1038/nmeth.1226" pmid="18516045" label="85." text="Mortazavi et al., 2008"}}
-- {{cite key="advs74389-bib-0086" doi="10.1038/nbt.3122" pmid="25690850" label="86." text="Pertea et al., 2015"}}
-- {{cite key="advs74389-bib-0087" doi="10.1093/bioinformatics/btt656" pmid="24227677" label="87." text="Liao et al., 2014"}}
-- {{cite key="advs74389-bib-0088" doi="10.1186/s13059-014-0550-8" pmid="25516281" label="88." text="Love et al., 2014"}}
-- {{cite key="advs74389-bib-0089" doi="10.1093/bib/bbab155" pmid="33959747" label="89." text="Yates et al., 2021"}}
-- {{cite key="advs74389-bib-0091" doi="10.1038/nrg2918" pmid="21164525" label="91." text="Barabási et al., 2011"}}
-- {{cite key="advs74389-bib-0092" doi="10.3389/fgene.2019.00381" pmid="31118945" label="92." text="Nelson et al., 2019"}}
-- {{cite key="advs74389-bib-0093" doi="10.1038/srep17386" pmid="26639632" label="93." text="Cantini et al., 2015"}}
-- {{cite key="advs74389-bib-0094" doi="10.1038/s41598-021-87987-1" pmid="33888761" label="94." text="Pio‐Lopez et al., 2021"}}
-- {{cite key="advs74389-bib-0095" doi="10.1093/nar/gkac888" pmid="36243972" label="95." text="Seal et al., 2023"}}
-- {{cite key="advs74389-bib-0096" doi="10.1093/nar/gkac1000" pmid="36370105" label="96." text="Szklarczyk et al., 2023"}}
-- {{cite key="advs74389-bib-0097" doi="10.1093/bioinformatics/btz171" pmid="30873536" label="97." text="Arendsee et al., 2019"}}
+- {{cite key="advs74389-bib-0001" doi="10.1016/j.pneurobio.2007.06.005" pmid="17643733" label="1." text="Navarro et al., 2007"}} Navarro X. (2007). Navarro X., Vivó M., and Valero‐Cabré A., “Neural Plasticity After Peripheral Nerve Injury and Regeneration,” Progress in Neurobiology
+82 (2007): 163–201, 10.1016/j.pneurobio.2007.06.005.
+- {{cite key="advs74389-bib-0002" doi="10.1126/science.8511592" pmid="8511592" label="2." text="Antonini et al., 1993"}} Antonini A. and Stryker M. P. (1993). Antonini A. and Stryker M. P., “Rapid Remodeling of Axonal Arbors in the Visual Cortex,” Science
+260 (1993): 1819–1821, 10.1126/science.8511592.
+- {{cite key="advs74389-bib-0003" doi="10.1016/j.neuroscience.2022.11.032" pmid="36470479" label="3." text="Cline et al., 2023"}} Cline H. T. (2023). Cline H. T., Lau M., and Hiramoto M., “Activity‐Dependent Organization of Topographic Neural Circuits,” Neuroscience
+508 (2023): 3–18, 10.1016/j.neuroscience.2022.11.032.
+- {{cite key="advs74389-bib-0004" doi="10.1016/j.neuroimage.2020.116943" pmid="32428706" label="4." text="Makin et al., 2020"}} Makin T. R. and Flor H. (2020). Makin T. R. and Flor H., “Brain (re)Organisation Following Amputation: Implications for Phantom Limb Pain,” Neuroimage
+218 (2020): 116943, 10.1016/j.neuroimage.2020.116943.
+- {{cite key="advs74389-bib-0005" doi="10.1242/jeb.074963" pmid="23447666" label="5." text="Blackiston et al., 2013"}} Blackiston D. J. and Levin M. (2013). Blackiston D. J. and Levin M., “Ectopic Eyes Outside the Head in Xenopus Tadpoles Provide Sensory Data for Light‐Mediated Learning,” Journal of Experimental Biology
+216 (2013): 1031–1040, 10.1242/jeb.074963.
+- {{cite key="advs74389-bib-0006" doi="10.1016/j.isci.2020.101589" pmid="33083749" label="6." text="George et al., 2020"}} George R. (2020). George R., Chiappalone M., Giugliano M., et al., “Plasticity and Adaptation in Neuromorphic Biohybrid Systems,” iScience
+23 (2020): 101589.
+- {{cite key="advs74389-bib-0007" doi="10.3390/biophysica3010012" label="7." text="Soriano et al., 2023"}} Soriano J. (2023). Soriano J., “Neuronal Cultures: Exploring Biophysics, Complex Systems, and Medicine in a Dish,” Biophysica
+3 (2023): 181–202, 10.3390/biophysica3010012.
+- {{cite key="advs74389-bib-0008" doi="10.1038/nature25032" pmid="29364288" label="8." text="Pașca et al., 2018"}} Pașca S. P. (2018). Pașca S. P., “The Rise of Three‐Dimensional Human Brain Cultures,” Nature
+553 (2018): 437–445.
+- {{cite key="advs74389-bib-0009" doi="10.1038/nature12517" pmid="23995685" label="9." text="Lancaster et al., 2013"}} Lancaster M. A. (2013). Lancaster M. A., Renner M., Martin C., et al., “Cerebral Organoids Model human Brain Development and Microcephaly,” Nature
+501 (2013): 373–379, 10.1038/nature12517.
+- {{cite key="advs74389-bib-0010" doi="10.1016/j.stem.2019.08.002" pmid="31474560" label="10." text="Trujillo et al., 2019"}} Trujillo C. A. (2019). Trujillo C. A., Gao R., Negraes P. D., et al., “Complex Oscillatory Waves Emerging From Cortical Organoids Model Early human Brain Network Development,” Cell Stem Cell
+25 (2019): 558–569.e7, 10.1016/j.stem.2019.08.002.
+- {{cite key="advs74389-bib-0011" doi="10.1038/nm.4214" pmid="27783065" label="11." text="Quadrato et al., 2016"}} Quadrato G. (2016). Quadrato G., Brown J., and Arlotta P., “The Promises and Challenges of Human Brain Organoids as Models of Neuropsychiatric Disease,” Nature Medicine
+22 (2016): 1220–1228, 10.1038/nm.4214.
+- {{cite key="advs74389-bib-0012" doi="10.1038/s42003-025-08632-5" pmid="40819006" label="12." text="El et al., 2025"}} El Din A. (2025). El Din A., Moenkemoeller L., Loeffler A., et al., “Human Neural Organoid Microphysiological Systems Show the Building Blocks Necessary for Basic Learning and Memory,” Communications Biology
+8 (2025): 1237, 10.1038/s42003-025-08632-5.
+- {{cite key="advs74389-bib-0013" doi="10.1088/1741-2560/5/3/004" pmid="18714127" label="13." text="Bakkum et al., 2008"}} Bakkum D. J. (2008). Bakkum D. J., Chao Z. C., and Potter S. M., “Spatio‐Temporal Electrical Stimuli Shape Behavior of an Embodied Cortical Network in a Goal‐Directed Learning Task,” Journal of Neural Engineering
+5 (2008): 310–323, 10.1088/1741-2560/5/3/004.
+- {{cite key="advs74389-bib-0014" doi="10.1155/2007/12725" pmid="18350128" label="14." text="Novellino et al., 2007"}} Novellino A. (2007). Novellino A., D'Angelo P., Cozzi L., Chiappalone M., Sanguineti V., and Martinoia S., “Connecting Neurons to a Mobile Robot: An In Vitro Bidirectional Neural Interface,” Computational Intelligence and Neuroscience
+2007 (2007): 12725, 10.115
+- {{cite key="advs74389-bib-0015" doi="10.1016/j.neuron.2022.09.001" pmid="36228614" label="15." text="Kagan et al., 2022"}} Kagan B. J. (2022). Kagan B. J., Kitchen A. C., Tran N. T., et al., “In Vitro Neurons Learn and Exhibit Sentience When Embodied in a Simulated Game‐World,” Neuron
+110 (2022): 3952–3969.e8, 10.1016/j.neuron.2022.09.001.
+- {{cite key="advs74389-bib-0016" doi="10.1016/j.tics.2021.01.005" pmid="33546973" label="16." text="Rouleau et al., 2021"}} Rouleau N. (2021). Rouleau N., Murugan N. J., and Kaplan D. L., “Toward Studying Cognition in a Dish,” Trends in Cognitive Sciences
+25 (2021): 294–304, 10.1016/j.tics.2021.01.005.
+- {{cite key="advs74389-bib-0017" doi="10.1073/pnas.1907051116" pmid="31527266" label="17." text="Aydin et al., 2019"}} Aydin O. (2019). Aydin O., “Neuromuscular Actuation of Biohybrid Motile Bots,” Proceedings of the National Academy of Sciences of the United States of America (2019), 19841–19847.
+- {{cite key="advs74389-bib-0018" doi="10.1063/1.5134477" pmid="32161837" label="18." text="Aydin et al., 2020"}} Aydin O. (2020). Aydin O., Passaro A. P., Elhebeary M., et al., “Development of 3D Neuromuscular Bioactuators,” APL Bioengineering
+4 (2020): 016107, 10.1063/1.5134477.
+- {{cite key="advs74389-bib-0019" doi="10.1126/science.aaf4292" pmid="27387948" label="19." text="Park et al., 2016"}} Park S. (2016). Park S., Gazzola M., Park K. S., et al., “Phototactic Guidance of a Tissue‐Engineered Soft‐Robotic Ray,” Science
+353 (2016): 158–162, 10.1126/science.aaf4292.
+- {{cite key="advs74389-bib-0020" doi="10.1002/aisy.202000237" label="20." text="Wang et al., 2021"}} Wang J. (2021). Wang J., Zhang X., Park J., et al., “Computationally Assisted Design and Selection of Maneuverable Biological Walking Machines,” Advanced Intelligent Systems
+3 (2021): 2000237, 10.1002/aisy.202000237.
+- {{cite key="advs74389-bib-0021" doi="10.1016/j.cois.2020.09.006" pmid="32992040" label="21." text="Ando et al., 2020"}} Ando N. and Kanzaki R. (2020). Ando N. and Kanzaki R., “Insect‐Machine Hybrid Robot,” Current Opinion in Insect Science
+42 (2020): 61–69, 10.1016/j.cois.2020.09.006.
+- {{cite key="advs74389-bib-0022" doi="10.1007/978-1-84882-530-7" label="22." text="22."}}  (2009). Tsuda S., Artmann S., and Zauner K., Artificial Life Models in Hardware ed. Faust M.‐E. and Carrier S. (Springer, 2009), 213–232, 10.1007/978-1-84882-530-7.
+- {{cite key="advs74389-bib-0023" doi="10.1093/biolinnean/blac073" label="23." text="Clawson et al., 2023"}} Clawson W. P. and Levin M. (2023). Clawson W. P. and Levin M., “Endless Forms Most Beautiful 2.0: Teleonomy and the Bioengineering of Chimaeric and Synthetic Organisms,” Biological Journal of the Linnean Society
+139 (2023): 457–486, 10.1093/biolinnean/blac073.
+- {{cite key="advs74389-bib-0024" label="24." text="Potter et al., 2004"}} Potter S. M. (2004). Potter S. M., Wagenaar D. A., Madhavan R., and DeMarse T. B., “Long‐Term Bidirectional Neuron Interfaces for Robotic Control, and In Vitro Learning Studies,” in 
+Proceedings of the 25th Annual International Conference of the IEEE Engineerin
+- {{cite key="advs74389-bib-0025" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="25." text="Blackiston et al., 2021"}} Blackiston D. (2021). Blackiston D., Lederer E., Kriegman S., Garnier S., Bongard J., and Levin M., “A Cellular Platform for the Development of Synthetic Living Machines,” Science Robotics
+6 (2021): abf1571, 10.1126/scirobotics.abf1571.
+- {{cite key="advs74389-bib-0026" doi="10.3791/61604" pmid="32804169" label="26." text="Kang et al., 2020"}} Kang H. J. and Kim H. Y. (2020). Kang H. J. and Kim H. Y., “Mucociliary Epithelial Organoids From Xenopus Embryonic Cells: Generation, Culture and High‐Resolution Live Imaging,” Journal of Visualized Experiments
+161 (2020): 61604, 10.3791/61604.
+- {{cite key="advs74389-bib-0027" doi="10.1002/dvg.23001" pmid="28095645" label="27." text="Walentek et al., 2017"}} Walentek P. and Quigley I. K. (2017). Walentek P. and Quigley I. K., “What We Can Learn From a Tadpole About Ciliopathies and Airway Diseases: Using Systems Biology in Xenopus to Study Cilia and Mucociliary Epithelia,” Genesis
+55 (2017): 23001, 10.1002/dvg.23001.
+- {{cite key="advs74389-bib-0028" doi="10.1242/dmm.006494" pmid="21183475" label="28." text="Dubaissi et al., 2011"}} Dubaissi E. and Papalopulu N. (2011). Dubaissi E. and Papalopulu N., “Embryonic Frog Epidermis: A Model for the Study of Cell‐Cell Interactions in the Development of Mucociliary Disease,” Disease Models & Mechanisms
+4 (2011): 179–192, 10.1242/dmm.006494.
+- {{cite key="advs74389-bib-0029" doi="10.1242/dev.102343" pmid="24598162" label="29." text="Walentek et al., 2014"}} Walentek P. (2014). Walentek P., Bogusch S., Thumberger T., et al., “A Novel Serotonin‐Secreting Cell Type Regulates Ciliary Motility in the Mucociliary Epidermis of Xenopus Tadpoles,” Development
+141 (2014): 1526–1533.
+- {{cite key="advs74389-bib-0030" doi="10.1177/1059712312465330" label="30." text="Keijzer et al., 2013"}} Keijzer F. (2013). Keijzer F., van Duijn M., and Lyon P., “What Nervous Systems Do: Early Evolution, Input–Output, and the Skin Brain Thesis,” Adaptive Behavior
+21 (2013): 67–85, 10.1177/1059712312465330.
+- {{cite key="advs74389-bib-0031" doi="10.1007/s10539-015-9483-1" pmid="26005236" label="31." text="Keijzer et al., 2015"}} Keijzer F. (2015). Keijzer F., “Moving and Sensing Without Input and Output: Early Nervous Systems and the Origins of the Animal Sensorimotor Organization,” Biology & Philosophy
+30 (2015): 311–331, 10.1007/s10539-015-9483-1.
+- {{cite key="advs74389-bib-0032" doi="10.7554/eLife.26000" pmid="28508746" label="32." text="Verasztó et al., 2017"}} Verasztó C. (2017). Verasztó C., Ueda N., and Bezares‐Calderón L. A., “Ciliomotor Circuitry Underlying Whole‐Body Coordination of Ciliary Activity in the Platynereis Larva,” Elife
+6 (2017): e26000, 10.7554/eLife.26000.
+- {{cite key="advs74389-bib-0033" doi="10.2307/1540713" pmid="963121" label="33." text="Mackie et al., 1976"}} Mackie G. O. (1976). Mackie G. O., Singla C. L., and Thiriot‐Quievreux C., “Nervous Control of Ciliary Activity in Gastropod Larvae,” The Biological Bulletin
+151 (1976): 182–199, 10.2307/1540713.
+- {{cite key="advs74389-bib-0034" doi="10.1666/0094-8373(2000)026<0047:MMCTAT>2.0.CO;2" label="34." text="Collins et al., 2000"}} Collins A. G. (2000). Collins A. G., Lipps J. H., and Valentine J. W., “Modern Mucociliary Creeping Trails and the Bodyplans of Neoproterozoic Trace‐makers,” Paleobiology
+26 (2000): 47–55, 10.1666/0094-8373(2000)026<0047:MMCTAT>2.0.CO;2.
+- {{cite key="advs74389-bib-0035" doi="10.3390/geosciences9090395" label="35." text="Ivantsov et al., 2019"}} Ivantsov A. (2019). Ivantsov A., Nagovitsyn A., and Zakrevskaya M., “Traces of Locomotion of Ediacaran Macroorganisms,” Geosciences
+9 (2019): 395, 10.3390/geosciences9090395.
+- {{cite key="advs74389-bib-0036" doi="10.31219/osf.io/n2jre" label="36." text="Pai et al., 2024"}} Pai V. (2024). Pai V., Pio‐Lopez L., Sperry M., Erickson P., and Levin M. X. T., “Gene Expression Changes in Wild‐Type Cells Comprising a Form of Biobot,” preprint, bioRxiv, August (2024), 10.31219/osf.io/n2jre.
+- {{cite key="advs74389-bib-0037" doi="10.1038/s41598-021-93524-x" pmid="34267234" label="37." text="Satou‐Kobayashi et al., 2021"}} Satou‐Kobayashi Y. (2021). Satou‐Kobayashi Y., Kim J., Fukamizu A., and Asashima M., “Temporal Transcriptomic Profiling Reveals Dynamic Changes in Gene Expression of Xenopus Animal Cap Upon Activin Treatment,” Scientific Reports
+11 (2021): 14537, 10.1038/s41598-021-9
+- {{cite key="advs74389-bib-0038" doi="10.1126/sciadv.add5745" pmid="37027470" label="38." text="Lee et al., 2023"}} Lee J. (2023). Lee J., Møller A. F., Chae S., et al., “A Single‐Cell, Time‐Resolved Profiling of Xenopus Mucociliary Epithelium Reveals Nonhierarchical Model of Development,” Science Advances
+9 (2023): add5745, 10.1126/sciadv.add5745.
+- {{cite key="advs74389-bib-0039" doi="10.1093/nar/gky771" pmid="30165493" label="39." text="Angerilli et al., 2018"}} Angerilli A. (2018). Angerilli A., Smialowski P., and Rupp R. A., “The Xenopus Animal Cap Transcriptome: Building a Mucociliary Epithelium,” Nucleic Acids Research
+46 (2018): 8772–8787, 10.1093/nar/gky771.
+- {{cite key="advs74389-bib-0040" doi="10.1038/nn747" pmid="11687825" label="40." text="Wilson et al., 2001"}} Wilson S. I. and Edlund T. (2001). Wilson S. I. and Edlund T., “Neural Induction: Toward a Unifying Mechanism,” Nature Neuroscience
+4, no. 4 (2001): 1161–1168, 10.1038/nn747.
+- {{cite key="advs74389-bib-0041" doi="10.1016/0922-3371(89)90006-3" pmid="2620262" label="41." text="Grunz et al., 1989"}} Grunz H. and Tacke L. (1989). Grunz H. and Tacke L., “Neural Differentiation of Xenopus Laevis Ectoderm Takes Place After Disaggregation and Delayed Reaggregation Without Inducer,” Cell Differentiation and Development
+28 (1989): 211–217, 10.1016/0922-3371(89)90006-3.
+- {{cite key="advs74389-bib-0042" doi="10.1186/gb-2004-6-1-204" pmid="15642108" label="42." text="Dehmelt et al., 2005"}} Dehmelt L. and Halpain S. (2005). Dehmelt L. and Halpain S., “The MAP2/Tau Family of Microtubule‐Associated Proteins,” Genome Biology
+6 (2005): 204, 10.1186/gb-2004-6-1-204.
+- {{cite key="advs74389-bib-0043" doi="10.1016/j.cellsig.2010.10.014" pmid="20940043" label="43." text="Perdiz et al., 2011"}} Perdiz D. (2011). Perdiz D., Mackeh R., Poüs C., and Baillet A., “The Ins and Outs of Tubulin Acetylation: More Than Just a Post‐Translational Modification?,” Cellular Signalling
+23 (2011): 763–771, 10.1016/j.cellsig.2010.10.014.
+- {{cite key="advs74389-bib-0044" doi="10.1146/annurev-biophys-042910-155359" pmid="21314430" label="44." text="Dominguez et al., 2011"}} Dominguez R. and Holmes K. C. (2011). Dominguez R. and Holmes K. C., “Actin Structure and Function,” Annual Review of Biophysics
+40 (2011): 169–186, 10.1146/annurev-biophys-042910-155359.
+- {{cite key="advs74389-bib-0045" doi="10.3389/fnins.2020.00095" pmid="32733179" label="45." text="Esquibel et al., 2020"}} Esquibel C. R. (2020). Esquibel C. R., Wendt K. D., Lee H. C., et al., “Second Harmonic Generation Imaging of Collagen in Chronically Implantable Electrodes in Brain Tissue,” Frontiers in Neuroscience
+14 (2020): 95, 10.3389/fnins.2020.00095.
+- {{cite key="advs74389-bib-0046" doi="10.1242/jcs.023820" pmid="21123617" label="46." text="Frantz et al., 2010"}} Frantz C. (2010). Frantz C., Stewart K. M., and Weaver V. M., “The Extracellular Matrix at a Glance,” Journal of Cell Science
+123 (2010): 4195–4200, 10.1242/jcs.023820.
+- {{cite key="advs74389-bib-0047" doi="10.1038/nn.4359" pmid="27571193" label="47." text="Lin et al., 2016"}} Lin M. Z. and Schnitzer M. J. (2016). Lin M. Z. and Schnitzer M. J., “Genetically Encoded Indicators of Neuronal Activity,” Nature Neuroscience
+19 (2016): 1142–1153, 10.1038/nn.4359.
+- {{cite key="advs74389-bib-0048" doi="10.1073/pnas.2112672118" pmid="34845026" label="48." text="Kriegman et al., 2021"}} Kriegman S. (2021). Kriegman S., Blackiston D., Levin M., and Bongard J., “Kinematic Self‐Replication in Reconfigurable Organisms,” Proceedings of the National Academy of Sciences of the United States of America
+118 (2021): 2112672118, 10.1073/pnas.2112672118.
+- {{cite key="advs74389-bib-0049" doi="10.1088/1748-3182/3/3/034001" pmid="18591738" label="49." text="Hedrick et al., 2008"}} Hedrick T. L. (2008). Hedrick T. L., “Software Techniques for Two‐ and Three‐Dimensional Kinematic Measurements of Biological and Biomimetic Systems,” Bioinspiration & Biomimetics
+3 (2008): 034001, 10.1088/1748-3182/3/3/034001.
+- {{cite key="advs74389-bib-0050" doi="10.3791/56573" pmid="29985308" label="50." text="Shimada et al., 2018"}} Shimada T. and Yamagata K. (2018). Shimada T. and Yamagata K., “Pentylenetetrazole‐Induced Kindling Mouse Model,” Journal of Visualized Experiments
+136 (2018): 56573, 10.3791/56573.
+- {{cite key="advs74389-bib-0051" doi="10.1038/s41536-017-0012-5" pmid="29302344" label="51." text="Blackiston et al., 2017"}} Blackiston D. J. (2017). Blackiston D. J., Vien K., and Levin M., “Serotonergic Stimulation Induces Nerve Growth and Promotes Visual Learning via Posterior Eye Grafts in a Vertebrate Model of Induced Sensory Plasticity,” npj Regenerative Medicine
+2 (2017): 8, 10.10
+- {{cite key="advs74389-bib-0052" doi="10.1146/annurev.neuro.31.060407.125631" pmid="18558867" label="52." text="Flavell et al., 2008"}} Flavell S. W. and Greenberg M. E. (2008). Flavell S. W. and Greenberg M. E., “Signaling Mechanisms Linking Neuronal Activity to Gene Expression and Plasticity of the Nervous System,” Annual Review of Neuroscience
+31 (2008): 563–590, 10.1146/annurev.neuro.31.060407.125631.
+- {{cite key="advs74389-bib-0053" doi="10.1038/s41467-017-00597-2" pmid="28943634" label="53." text="Herrera‐Rincon et al., 2017"}} Herrera‐Rincon C. (2017). Herrera‐Rincon C., Pai V. P., Moran K. M., Lemire J. M., and Levin M., “The Brain Is Required for Normal Muscle and Nerve Patterning During Early Xenopus Development,” Nature Communications
+8 (2017): 587, 10.1038/s41467-017-00597-2.
+- {{cite key="advs74389-bib-0054" doi="10.1038/nbt.3519" pmid="27043002" label="54." text="Bray et al., 2016"}} Bray N. L. (2016). Bray N. L., Pimentel H., Melsted P., and Pachter L., “Near‐Optimal Probabilistic RNA‐Seq Quantification,” Nature Biotechnology
+34 (2016): 525–527, 10.1038/nbt.3519.
+- {{cite key="advs74389-bib-0055" doi="10.1016/j.gep.2020.119153" pmid="33186756" label="55." text="Colozza et al., 2020"}} Colozza G. and De Robertis E. M. (2020). Colozza G. and De Robertis E. M., “Dact‐4 Is a Xenopus laevis Spemann Organizer Gene Related to the Dapper/Frodo Antagonist of β‐Catenin Family of Proteins,” Gene Expression Patterns
+38 (2020): 119153, 10.1016/j.gep.2020.119153.
+- {{cite key="advs74389-bib-0056" doi="10.1038/2131234a0" label="56." text="Pawlowski et al., 1967"}} Pawlowski A. and Weddell G. (1967). Pawlowski A. and Weddell G., “Induction of Tumours in Denervated Skin,” Nature
+213 (1967): 1234–1236, 10.1038/2131234a0.
+- {{cite key="advs74389-bib-0057" pmid="13032953" label="57." text="Scharrer et al., 1953"}} Scharrer B. (1953). Scharrer B., “Insect Tumors Induced by Nerve Severance: Incidence and Mortality,” Cancer Research
+13 (1953): 73–76.
+- {{cite key="advs74389-bib-0058" doi="10.3181/00379727-60-15132" pmid="21006288" label="58." text="Scharrer et al., 1945"}} Scharrer B. (1945). Scharrer B., “Experimental Tumors After Nerve Section in an Insect,” Experimental Biology and Medicine
+60 (1945): 184–189, 10.3181/00379727-60-15132.
+- {{cite key="advs74389-bib-0059" doi="10.1016/j.tins.2012.08.003" pmid="22989534" label="59." text="Kumar et al., 2012"}} Kumar A. and Brockes J. P. (2012). Kumar A. and Brockes J. P., “Nerve Dependence in Tissue, Organ, and Appendage Regeneration,” Trends in Neurosciences
+35 (2012): 691–699, 10.1016/j.tins.2012.08.003.
+- {{cite key="advs74389-bib-0060" doi="10.1080/19420889.2018.1433440" pmid="29497473" label="60." text="Herrera‐Rincon et al., 2018"}} Herrera‐Rincon C. and Levin M. (2018). Herrera‐Rincon C. and Levin M., “Booting up the Organism During Development: Pre‐Behavioral Functions of the Vertebrate Brain in Guiding Body Morphogenesis,” Communicative & Integrative Biology
+11 (2018): 1433440, 10.1080/19420889.2018.1433
+- {{cite key="advs74389-bib-0061" label="61." text="Wang et al., 2017"}} Wang X. (2017). Wang X., “Community Preserving Network Embedding,” in AAAI'17: Proceedings of the Thirty‐First AAAI Conference on Artificial Intelligence (AAAI Press, 2017), 203–209.
+- {{cite key="advs74389-bib-0062" doi="10.1093/nar/gkad347" pmid="37144459" label="62." text="Kolberg et al., 2023"}} Kolberg L. (2023). Kolberg L., Raudvere U., Kuzmin I., Adler P., Vilo J., and Peterson H., “g:Profiler—Interoperable Web Service for functional enrichment Analysis and Gene Identifier Mapping (2023 Update),” Nucleic Acids Research
+51 (2023): W207–W212, 10.109
+- {{cite key="advs74389-bib-0063" doi="10.1038/s41586-023-06638-9" pmid="38092908" label="63." text="Hahn et al., 2023"}} Hahn J. (2023). Hahn J., Monavarfeshani A., Qiao M., et al., “Evolution of Neuronal Cell Classes and Types in the Vertebrate Retina,” Nature
+624 (2023): 415–424, 10.1038/s41586-023-06638-9.
+- {{cite key="advs74389-bib-0064" doi="10.1083/jcb.111.6.3155" pmid="2269669" label="64." text="Argraves et al., 1990"}} Argraves W. S. (1990). Argraves W. S., Tran H., Burgess W. H., and Dickerson K., “Fibulin Is an Extracellular Matrix and Plasma Glycoprotein With Repeated Domain Structure,” The Journal of Cell Biology
+111 (1990): 3155–3164, 10.1083/jcb.111.6.3155.
+- {{cite key="advs74389-bib-0065" doi="10.1073/pnas.1910837117" pmid="31932426" label="65." text="Kriegman et al., 2020"}} Kriegman S. (2020). Kriegman S., Blackiston D., Levin M., and Bongard J., “A Scalable Pipeline for Designing Reconfigurable Organisms,” Proceedings of the National Academy of Sciences of the United States of America
+117 (2020): 1853–1859, 10.1073/pnas.19108371
+- {{cite key="advs74389-bib-0066" doi="10.1242/jcs.263877" pmid="40856002" label="66." text="Joshi et al., 2025"}} Joshi S. D. (2025). Joshi S. D., Jackson T. R., Zhang L., Stuckenholz C., and Davidson L. A., “Supracellular Contractility in Xenopus Embryo Epithelia Regulated by Extracellular ATP and the Purinergic Receptor P2Y2,” Journal of Cell Science
+138 (2025): jcs2638
+- {{cite key="advs74389-bib-0067" doi="10.3390/ijms19041222" pmid="29669994" label="67." text="Dosch et al., 2018"}} Dosch M. (2018). Dosch M., Gerber J., Jebbawi F., and Beldi G., “Mechanisms of ATP Release by Inflammatory Cells,” International Journal of Molecular Sciences
+19 (2018): 1222, 10.3390/ijms19041222.
+- {{cite key="advs74389-bib-0068" doi="10.1113/jphysiol.2002.028704" pmid="12563000" label="68." text="Zhang et al., 2003"}} Zhang L. and Sanderson M. J. (2003). Zhang L. and Sanderson M. J., “Oscillations in Ciliary Beat Frequency and Intracellular Calcium Concentration in Rabbit Tracheal Epithelial Cells Induced by ATP,” The Journal of Physiology
+546 (2003): 733–749, 10.1113/jphysiol.2002.028704.
+- {{cite key="advs74389-bib-0069" doi="10.1126/science.1173869" pmid="19628819" label="69." text="Shah et al., 2009"}} Shah A. S. (2009). Shah A. S., Ben‐Shahar Y., Moninger T. O., Kline J. N., and Welsh M. J., “Motile Cilia of Human Airway Epithelia Are Chemosensory,” Science
+325 (2009): 1131–1134, 10.1126/science.1173869.
+- {{cite key="advs74389-bib-0070" doi="10.1111/joa.13835" pmid="36708289" label="70." text="Shan et al., 2023"}} Shan Z. (2023). Shan Z., Li S., Yu C., et al., “Embryonic and Skeletal Development of the Albino African Clawed Frog (Xenopus laevis),” Journal of Anatomy
+242 (2023): 1051–1066, 10.1111/joa.13835.
+- {{cite key="advs74389-bib-0071" doi="10.17912/micropub.biology.000750" pmid="36824381" label="71." text="Adebogun et al., 2023"}} Adebogun G. T. (2023). Adebogun G. T., et al., “Albino Xenopus Laevis Tadpoles Prefer Dark Environments Compared to Wild Type,” MicroPublication Biology
+2023 (2023): 750.
+- {{cite key="advs74389-bib-0072" doi="10.3389/fnsyn.2010.00013" pmid="21423499" label="72." text="Tsui et al., 2010"}} Tsui J. (2010). Tsui J., Schwartz N., and Ruthazer E. S., “A Developmental Sensitive Period for Spike Timing‐Dependent Plasticity in the Retinotectal Projection,” Frontiers in Synaptic Neuroscience
+2 (2010): 13, 10.3389/fnsyn.2010.00013.
+- {{cite key="advs74389-bib-0073" doi="10.1371/journal.pone.0193310" pmid="29470529" label="73." text="Sim et al., 2018"}} Sim H. J. (2018). Sim H. J., Kim S., Myung K., Kwon T., Lee H., and Park T. J., “Xenopus: An Alternative Model System for Identifying Muco‐Active Agents,” PLoS One
+13 (2018): 0193310, 10.1371/journal.pone.0193310.
+- {{cite key="advs74389-bib-0074" doi="10.1016/j.neuint.2024.105841" pmid="39214154" label="74." text="Monteiro et al., 2024"}} Monteiro Á. B. (2024). Monteiro Á. B., Alves A. F., Ribeiro Portela A. C., et al., “Pentylenetetrazole: A Review,” Neurochemistry International
+180 (2024): 105841, 10.1016/j.neuint.2024.105841.
+- {{cite key="advs74389-bib-0075" doi="10.1016/j.neuropharm.2023.109758" pmid="37827445" label="75." text="Al‐Halboosi et al., 2023"}} Al‐Halboosi D. A. N. (2023). Al‐Halboosi D. A. N., Savchenko O., Heisler L. K., and Sylantyev S., “Modulation of GABA Release by 5‐HT1B Receptors: An Interplay With AMPA‐Receptors and Voltage‐Gated Ca2+ Channels,” Neuropharmacology
+241 (2023): 109758, 10.1016/j.neuroph
+- {{cite key="advs74389-bib-0076" doi="10.1038/ncomms6524" pmid="25409778" label="76." text="Murthy et al., 2014"}} Murthy S. (2014). Murthy S., Niquille M., Hurni N., et al., “Serotonin Receptor 3A Controls Interneuron Migration Into the Neocortex,” Nature Communications
+5 (2014): 5524, 10.1038/ncomms6524.
+- {{cite key="advs74389-bib-0077" doi="10.1098/rstb.2015.0040" pmid="26598723" label="77." text="Wenger et al., 2016"}} Wenger Y. (2016). Wenger Y., Buzgariu W., and Galliot B., “Loss of Neurogenesis in Hydra Leads to Compensatory Regulation of Neurogenic and Neurotransmission Genes in Epithelial Cells,” Philosophical Transactions of the Royal Society B: Biological Sciences
+3
+- {{cite key="advs74389-bib-0078" doi="10.1038/ncomms14826" pmid="28429717" label="78." text="Schreier et al., 2017"}} Schreier H. I. (2017). Schreier H. I., Soen Y., and Brenner N., “Exploratory Adaptation in Large Random Networks,” Nature Communications
+8 (2017): 14826, 10.1038/ncomms14826.
+- {{cite key="advs74389-bib-0079" doi="10.1038/msb4100147" pmid="17453047" label="79." text="Stern et al., 2007"}} Stern S. (2007). Stern S., Dror T., Stolovicki E., Brenner N., and Braun E., “Genome‐wide Transcriptional Plasticity Underlies Cellular Adaptation to Novel Challenge,” Molecular Systems Biology
+3 (2007): MSB4100147, 10.1038/msb4100147.
+- {{cite key="advs74389-bib-0080" doi="10.1088/0034-4885/78/3/036602" pmid="25719211" label="80." text="Braun et al., 2015"}} Braun E. (2015). Braun E., “The Unforeseen Challenge: From Genotype‐to‐Phenotype in Cell Populations,” Reports on Progress in Physics
+78 (2015): 036602, 10.1088/0034-4885/78/3/036602.
+- {{cite key="advs74389-bib-0081" doi="10.3390/e24060819" pmid="35741540" label="81." text="Fields et al., 2022"}} Fields C. and Levin M. (2022). Fields C. and Levin M., “Competency in Navigating Arbitrary Spaces as an Invariant for Analyzing Cognition in Diverse Embodiments,” Entropy
+24 (2022): 819, 10.3390/e24060819.
+- {{cite key="advs74389-bib-0082" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="82." text="Levin et al., 2022"}} Levin M. (2022). Levin M., “Technological Approach to Mind Everywhere: An Experimentally‐Grounded Framework for Understanding Diverse Bodies and Minds,” Frontiers in Systems Neuroscience
+16 (2022): 768201, 10.3389/fnsys.2022.768201.
+- {{cite key="advs74389-bib-0083" doi="10.1038/nmeth.2019" pmid="22743772" label="83." text="Schindelin et al., 2012"}} Schindelin J. (2012). Schindelin J., Arganda‐Carreras I., Frise E., et al., “Fiji: An Open‐Source Platform for Biological‐Image Analysis,” Nature Methods
+9 (2012): 676–682, 10.1038/nmeth.2019.
+- {{cite key="advs74389-bib-0084" doi="10.1101/061507" label="84." text="Pachitariu et al., 2016"}} Pachitariu M. (2016). Pachitariu M., Stringer C., Dipoppa M., et al., “Suite2p: Beyond 10,000 Neurons With Standard Two‐Photon Microscopy,” BioRxiv (2016): 061507, 10.1101/061507.
+- {{cite key="advs74389-bib-0085" doi="10.1038/nmeth.1226" pmid="18516045" label="85." text="Mortazavi et al., 2008"}} Mortazavi A. (2008). Mortazavi A., Williams B. A., McCue K., Schaeffer L., and Wold B., “Mapping and Quantifying Mammalian Transcriptomes by RNA‐Seq,” Nature Methods
+5 (2008): 621–628, 10.1038/nmeth.1226.
+- {{cite key="advs74389-bib-0086" doi="10.1038/nbt.3122" pmid="25690850" label="86." text="Pertea et al., 2015"}} Pertea M. (2015). Pertea M., Pertea G. M., Antonescu C. M., Chang T., Mendell J. T., and Salzberg S. L., “StringTie Enables Improved Reconstruction of a Transcriptome From RNA‐Seq Reads,” Nature Biotechnology
+33 (2015): 290–295, 10.1038/nbt.3122.
+- {{cite key="advs74389-bib-0087" doi="10.1093/bioinformatics/btt656" pmid="24227677" label="87." text="Liao et al., 2014"}} Liao Y. (2014). Liao Y., Smyth G. K., and Shi W., “featureCounts: An Efficient General Purpose Program for Assigning Sequence Reads to Genomic Features,” Bioinformatics
+30 (2014): 923–930, 10.1093/bioinformatics/btt656.
+- {{cite key="advs74389-bib-0088" doi="10.1186/s13059-014-0550-8" pmid="25516281" label="88." text="Love et al., 2014"}} Love M. I. (2014). Love M. I., Huber W., and Anders S., “Moderated Estimation of Fold Change and Dispersion for RNA‐Seq Data With DESeq2,” Genome Biology
+15 (2014): 550, 10.1186/s13059-014-0550-8.
+- {{cite key="advs74389-bib-0089" doi="10.1093/bib/bbab155" pmid="33959747" label="89." text="Yates et al., 2021"}} Yates B. (2021). Yates B., Gray K. A., Jones T. E. M., and Bruford E. A., “Updates to HCOP: The HGNC Comparison of Orthology Predictions Tool,” Briefings in Bioinformatics
+22 (2021): bbab155, 10.1093/bib/bbab155.
+- {{cite key="advs74389-bib-0090" label="90." text="90."}}  (2016). Wickham H., Ggplot2: Elegant Graphics for Data Analysis (Springer International Publishing, 2016).
+- {{cite key="advs74389-bib-0091" doi="10.1038/nrg2918" pmid="21164525" label="91." text="Barabási et al., 2011"}} Barabási A. (2011). Barabási A., Gulbahce N., and Loscalzo J., “Network Medicine: A Network‐Based Approach to Human Disease,” Nature Reviews Genetics
+12 (2011): 56–68, 10.1038/nrg2918.
+- {{cite key="advs74389-bib-0092" doi="10.3389/fgene.2019.00381" pmid="31118945" label="92." text="Nelson et al., 2019"}} Nelson W. (2019). Nelson W., Zitnik M., Wang B., Leskovec J., Goldenberg A., and Sharan R., “To Embed or Not: Network Embedding as a Paradigm in Computational Biology,” Frontiers in Genetics
+10 (2019): 381, 10.3389/fgene.2019.00381.
+- {{cite key="advs74389-bib-0093" doi="10.1038/srep17386" pmid="26639632" label="93." text="Cantini et al., 2015"}} Cantini L. (2015). Cantini L., Medico E., Fortunato S., and Caselle M., “Detection of Gene Communities in Multi‐Networks Reveals Cancer Drivers,” Scientific Reports
+5 (2015): 17386, 10.1038/srep17386.
+- {{cite key="advs74389-bib-0094" doi="10.1038/s41598-021-87987-1" pmid="33888761" label="94." text="Pio‐Lopez et al., 2021"}} Pio‐Lopez L. (2021). Pio‐Lopez L., Valdeolivas A., Tichit L., Remy É., and Baudot A., “MultiVERSE: A Multiplex and Multiplex‐Heterogeneous Network Embedding Approach,” Scientific Reports
+11 (2021): 8794, 10.1038/s41598-021-87987-1.
+- {{cite key="advs74389-bib-0095" doi="10.1093/nar/gkac888" pmid="36243972" label="95." text="Seal et al., 2023"}} Seal R. L. (2023). Seal R. L., Braschi B., Gray K., et al., “Genenames.Org: The HGNC Resources in 2023,” Nucleic Acids Research
+51 (2023): D1003–D1009, 10.1093/nar/gkac888.
+- {{cite key="advs74389-bib-0096" doi="10.1093/nar/gkac1000" pmid="36370105" label="96." text="Szklarczyk et al., 2023"}} Szklarczyk D. (2023). Szklarczyk D., Kirsch R., Koutrouli M., et al., “The STRING Database in 2023: Protein–Protein Association Networks and Functional Enrichment Analyses for Any Sequenced Genome of Interest,” Nucleic Acids Research
+51 (2023): D638–D646, 10.109
+- {{cite key="advs74389-bib-0097" doi="10.1093/bioinformatics/btz171" pmid="30873536" label="97." text="Arendsee et al., 2019"}} Arendsee Z. (2019). Arendsee Z., Li J., Singh U., Seetharam A., Dorman K., and Wurtele E. S., “Phylostratr: A Framework for Phylostratigraphy,” Bioinformatics
+35 (2019): 3617–3627, 10.1093/bioinformatics/btz171.

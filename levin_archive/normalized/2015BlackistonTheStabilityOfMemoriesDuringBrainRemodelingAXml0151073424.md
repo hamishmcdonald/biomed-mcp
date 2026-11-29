@@ -98,222 +98,199 @@ This novel interdisciplinary area, at the intersection of behavioral neuroscienc
 
 ## Bibliography
 
-- {{cite key="cit0001" doi="10.1016/j.cell.2008.01.040" pmid="18295584" label="1." text="Birnbaum et al., 2008"}}
-- {{cite key="cit0002" doi="10.1098/rsif.2013.0918" pmid="24402915" label="2." text="Lobo et al., 2014"}}
-- {{cite key="cit0003" doi="10.1159/000323761" pmid="21372551" label="3." text="McCusker et al., 2011"}}
-- {{cite key="cit0005" doi="10.1007/BF02159624" label="5." text="Farinella-Ferruzza, 1956"}}
-- {{cite key="cit0006" doi="10.1016/S0301-0082(99)00069-6" pmid="10821983" label="6." text="Tissot et al., 2000"}}
-- {{cite key="cit0009" doi="10.1016/j.conb.2014.04.007" pmid="24800935" label="9." text="Arlotta et al., 2014"}}
-- {{cite key="cit0010" doi="10.1098/rstb.2008.2260" pmid="18375378" label="10." text="Agata et al., 2008"}}
-- {{cite key="cit0011" doi="10.2217/17460751.1.2.207" pmid="17465804" label="11." text="Zupanc et al., 2006"}}
-- {{cite key="cit0014" doi="10.1146/annurev.ento.51.110104.150954" pmid="16332210" label="14." text="Fahrbach, 2006"}}
-- {{cite key="cit0016" doi="10.1146/annurev.ps.44.020193.001533" pmid="8434892" label="16." text="Lavond et al., 1993"}}
-- {{cite key="cit0018" label="18." text="Black, 1991"}}
-- {{cite key="cit0019" doi="10.1126/science.aaa5542" pmid="26023136" label="19." text="Ryan et al., 2015"}}
-- {{cite key="cit0021" doi="10.7554/eLife.03896" pmid="25402831" label="21." text="Chen et al., 2014"}}
-- {{cite key="cit0023" doi="10.1007/s00381-013-2304-4" pmid="24178233" label="23." text="Chicha et al., 2014"}}
-- {{cite key="cit0025" doi="10.1371/journal.pone.0019109" pmid="21526157" label="25." text="Porto-Pazos et al., 2011"}}
-- {{cite key="cit0027" doi="10.1007/s10439-013-0902-7" pmid="24006130" label="27." text="Kamm et al., 2014"}}
-- {{cite key="cit0030" doi="10.1162/artl.2008.14.2.203" pmid="18331191" label="30." text="Bull et al., 2008"}}
-- {{cite key="cit0032" label="32." text="32."}}
-- {{cite key="cit0033" doi="10.1023/A:1024802328458" pmid="12956511" label="33." text="Akhtar et al., 2003"}}
-- {{cite key="cit0037" doi="10.1111/j.1365-2311.1985.tb00543.x" label="37." text="Corbet, 1985"}}
-- {{cite key="cit0038" doi="10.1023/A:1013033332535" label="38." text="Barron, 2001"}}
-- {{cite key="cit0040" doi="10.1111/j.1365-3032.1996.tb00873.x" label="40." text="van Emden et al., 1996"}}
-- {{cite key="cit0041" doi="10.1098/rspb.2003.2541" pmid="14728786" label="41." text="Gandolfi et al., 2003"}}
-- {{cite key="cit0043" doi="10.1523/JNEUROSCI.14-01-00068.1994" pmid="8283252" label="43." text="Tully et al., 1994"}}
-- {{cite key="cit0045" doi="10.1126/science.8303280" pmid="8303280" label="45." text="Debelle et al., 1994"}}
-- {{cite key="cit0047" doi="10.1242/dev.126.18.4065" pmid="10457015" label="47." text="Lee et al., 1999"}}
-- {{cite key="cit0049" label="49." text="Sheiman et al., 1984"}}
-- {{cite key="cit0052" doi="10.1016/0300-9629(88)90947-4" pmid="2468441" label="52." text="Punzo et al., 1988"}}
-- {{cite key="cit0053" doi="10.1051/medsci/2010263297" pmid="20346280" label="53." text="Bonneton, 2010"}}
-- {{cite key="cit0055" doi="10.1146/annurev.cellbio.20.010403.095114" pmid="15473858" label="55." text="Reddien et al., 2004"}}
-- {{cite key="cit0063" doi="10.2741/3160" pmid="18508666" label="63." text="Handberg-Thorsager et al., 2008"}}
-- {{cite key="cit0068" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" label="68." text="Beane et al., 2011"}}
-- {{cite key="cit0074" doi="10.1017/s031716710003537x" pmid="4084864" label="74." text="Sarnat et al., 1985"}}
-- {{cite key="cit0061" doi="10.1016/j.cbpc.2008.01.009" pmid="18294919" label="61." text="Buttarelli et al., 2008"}}
-- {{cite key="cit0076" label="76." text="Brown et al., 1964"}}
-- {{cite key="cit0078" doi="10.3389/fnsyn.2011.00004" pmid="22007168" label="78." text="Markram et al., 2011"}}
-- {{cite key="cit0080" label="80." text="McConnell, 1965"}}
-- {{cite key="cit0083" doi="10.1037/h0041147" pmid="14354075" label="83." text="Thompson et al., 1955"}}
-- {{cite key="cit0077" doi="10.1037/h0048028" pmid="13641455" label="77." text="McConnell et al., 1959"}}
-- {{cite key="cit0085" doi="10.1080/09647049709525701" pmid="11619520" label="85." text="Setlow, 1997"}}
-- {{cite key="cit0082" label="82." text="McConnell, 1962"}}
-- {{cite key="cit0086" doi="10.1007/BF02704104" pmid="17006014" label="86." text="Morange, 2006"}}
-- {{cite key="cit0087" doi="10.1016/S0166-2236(00)01739-2" pmid="11250005" label="87." text="Smalheiser et al., 2001"}}
-- {{cite key="cit0088" label="88." text="Cherkashin et al., 1967"}}
-- {{cite key="cit0089" pmid="6005064" label="89." text="Cherkashin et al., 1966"}}
-- {{cite key="cit0093" doi="10.1007/s12038-009-0081-8" pmid="19920348" label="93." text="Ginsburg et al., 2009"}}
-- {{cite key="cit0097" doi="10.1038/nn.3594" pmid="24292232" label="97." text="Dias et al., 2014"}}
-- {{cite key="cit0099" doi="10.1016/j.cell.2011.10.042" pmid="22119442" label="99." text="Rechavi et al., 2011"}}
-- {{cite key="cit0100" doi="10.1177/1073858408319187" pmid="18997122" label="100." text="Mercer et al., 2008"}}
-- {{cite key="cit0101" doi="10.1037/0033-2909.131.3.340" pmid="15869332" label="101." text="Harper, 2005"}}
-- {{cite key="cit0110" doi="10.1002/wdev.82" pmid="23799578" label="110." text="Elliott et al., 2013"}}
-- {{cite key="cit0112" doi="10.1371/journal.pone.0014370" pmid="21179424" label="112." text="Blackiston et al., 2010"}}
-- {{cite key="cit0113" doi="10.1242/jeb.087809" pmid="23821717" label="113." text="Shomrat et al., 2013"}}
-- {{cite key="cit0114" doi="10.1387/ijdb.113463jb" pmid="22252540" label="114." text="Baguñà, 2012"}}
-- {{cite key="cit0022" doi="10.1101/lm.026575.112" pmid="23322554" label="22." text="Zovkic et al., 2013"}}
-- {{cite key="cit0117" doi="10.1037/0033-2909.131.3.340" pmid="15869332" label="117." text="Harper, 2005"}}
-- {{cite key="cit0120" doi="10.1016/j.expneurol.2006.04.039" pmid="16904107" label="120." text="Gao et al., 2006"}}
-- {{cite key="cit0123" pmid="6909910" label="123." text="Lorber, 1981"}}
-- {{cite key="cit0125" doi="10.1146/annurev.ph.41.030179.001513" pmid="373593" label="125." text="Heller, 1979"}}
-- {{cite key="cit0126" doi="10.1007/s003600100226" pmid="11824403" label="126." text="Hut et al., 2002"}}
-- {{cite key="cit0128" doi="10.1371/journal.pone.0071627" pmid="23951209" label="128." text="Hindle et al., 2013"}}
-- {{cite key="cit0129" doi="10.1523/JNEUROSCI.2874-06.2006" pmid="17035545" label="129." text="von der Ohe et al., 2006"}}
-- {{cite key="cit0131" doi="10.1016/0306-4522(92)90336-Z" pmid="1584424" label="131." text="Popov et al., 1992"}}
-- {{cite key="cit0133" doi="10.1006/anbe.1999.1363" pmid="10715170" label="133." text="Mateo et al., 2000"}}
-- {{cite key="cit0134" doi="10.1016/j.anbehav.2010.08.019" label="134." text="Mateo, 2010"}}
-- {{cite key="cit0135" doi="10.1177/074873001129001971" pmid="11407786" label="135." text="Millesi et al., 2001"}}
-- {{cite key="cit0136" doi="10.1016/j.physbeh.2009.04.013" pmid="19393672" label="136." text="Clemens et al., 2009"}}
-- {{cite key="cit0026" doi="10.1002/glia.22862" pmid="26010831" label="26." text="Goldman et al., 2015"}}
-- {{cite key="cit0137" doi="10.1155/2011/867525" pmid="21773054" label="137." text="Popov et al., 2011"}}
-- {{cite key="cit0138" doi="10.1371/journal.pone.0014530" pmid="21267079" label="138." text="Stieler et al., 2011"}}
-- {{cite key="cit0139" doi="10.1146/annurev.neuro.23.1.649" pmid="10845078" label="139." text="Martin et al., 2000"}}
-- {{cite key="cit0140" doi="10.1113/jphysiol.1973.sp010273" pmid="4727084" label="140." text="Bliss et al., 1973"}}
-- {{cite key="cit0141" doi="10.1016/j.tins.2007.02.005" pmid="17335914" label="141." text="Massey et al., 2007"}}
-- {{cite key="cit0144" doi="10.1371/journal.pone.0063191" pmid="23658807" label="144." text="Cohen et al., 2013"}}
-- {{cite key="cit0146" doi="10.1111/j.1749-6632.2010.05443.x" pmid="20392274" label="146." text="Nader et al., 2010"}}
-- {{cite key="cit0147" doi="10.1016/j.brainresbull.2013.09.005" pmid="24076105" label="147." text="Kwapis et al., 2014"}}
-- {{cite key="cit0096" doi="10.1016/j.pneurobio.2006.09.004" pmid="17074430" label="96." text="Arshavsky, 2006"}}
-- {{cite key="cit0148" doi="10.1038/nrn1607" pmid="15685217" label="148." text="Frankland et al., 2005"}}
-- {{cite key="cit0149" doi="10.1242/jeb.39.4.557" pmid="13936679" label="149." text="Muntz et al., 1962"}}
-- {{cite key="cit0152" doi="10.1080/02724999208250611" pmid="1598418" label="152." text="Hepper et al., 1992"}}
-- {{cite key="cit0153" doi="10.1098/rspb.2008.0754" pmid="18682368" label="153." text="Mathis et al., 2008"}}
-- {{cite key="cit0154" doi="10.1039/c5ib00221d" pmid="26571046" label="154." text="Levin et al., 2015"}}
-- {{cite key="cit0155" doi="10.1016/j.tcb.2013.10.004" pmid="24342435" label="155." text="Alvarez et al., 2013"}}
-- {{cite key="cit0156" doi="10.1016/j.biosystems.2013.01.008" pmid="23438635" label="156." text="Zhu et al., 2013"}}
-- {{cite key="cit0157" doi="10.1016/j.cell.2013.10.046" pmid="24315096" label="157." text="Caudron et al., 2013"}}
-- {{cite key="cit0158" doi="10.1007/s00442-013-2873-7" pmid="24390479" label="158." text="Gagliano et al., 2014"}}
-- {{cite key="cit0165" doi="10.1063/1.4793995" label="165." text="Sahu et al., 2013"}}
-- {{cite key="cit0166" doi="10.4161/psb.3.7.5684" pmid="19704496" label="166." text="Volkov et al., 2008"}}
-- {{cite key="cit0168" doi="10.1038/81444" pmid="11127834" label="168." text="Koch et al., 2000"}}
-- {{cite key="cit0169" doi="10.1016/0167-5699(92)90071-E" pmid="1476598" label="169." text="Cohen, 1992"}}
-- {{cite key="cit0171" doi="10.1007/s00223-001-1024-z" pmid="12149636" label="171." text="Turner et al., 2002"}}
-- {{cite key="cit0173" doi="10.1023/B:JICE.0000048567.18088.a2" pmid="15548883" label="173." text="Zoghi, 2004"}}
-- {{cite key="cit0175" doi="10.1371/journal.pone.0070366" pmid="23936417" label="175." text="Goel et al., 2013"}}
-- {{cite key="cit0176" label="176." text="Mcculloch et al., 1951"}}
-- {{cite key="cit0177" label="177." text="Mustard et al., 2014"}}
-- {{cite key="cit0181" doi="10.2217/rme.11.69" pmid="22050517" label="181." text="Levin, 2011"}}
-- {{cite key="cit0185" doi="10.1002/bies.20656" pmid="17935197" label="185." text="Stewart et al., 2007"}}
-- {{cite key="cit0178" doi="10.1113/jphysiol.2014.271940" pmid="24882814" label="178." text="Levin, 2014"}}
-- {{cite key="cit0190" doi="10.1016/0303-2647(93)90078-q" pmid="8318677" label="190." text="Lahoz-Beltra et al., 1993"}}
-- {{cite key="cit0192" doi="10.1016/j.biosystems.2013.08.004" pmid="24012741" label="192." text="Ling et al., 2013"}}
-- {{cite key="cit0193" doi="10.1098/rsif.2014.1383" pmid="25788538" label="193." text="Friston et al., 2015"}}
-- {{cite key="cit0012" doi="10.1016/0006-8993(69)90210-8" pmid="5822440" label="12." text="Pietsch et al., 1969"}}
-- {{cite key="cit0004" doi="10.1007/978-1-60327-483-8_32" pmid="19030817" label="4." text="Maden et al., 2008"}}
-- {{cite key="cit0005" doi="10.1007/BF02159624" label="5." text="Farinella-Ferruzza et al., 1956"}}
-- {{cite key="cit0007" doi="10.1002/neu.480231005" pmid="1487742" label="7." text="Truman et al., 1992"}}
-- {{cite key="cit0008" doi="10.1016/S0742-8413(98)00011-5" pmid="9826995" label="8." text="Denver et al., 1998"}}
-- {{cite key="cit0013" doi="10.1242/dev.055541" pmid="21068061" label="13." text="Berg et al., 2010"}}
-- {{cite key="cit0014" doi="10.1146/annurev.ento.51.110104.150954" pmid="16332210" label="14." text="Fahrbach et al., 2006"}}
-- {{cite key="cit0015" doi="10.1002/neu.480210711" pmid="1979610" label="15." text="Truman et al., 1990"}}
-- {{cite key="cit0017" doi="10.1076/jhin.10.3.308.9086" pmid="11770197" label="17." text="Bruce et al., 2001"}}
-- {{cite key="cit0018" label="18." text="Black et al., 1991"}}
-- {{cite key="cit0020" doi="10.1016/S0079-6123(07)00010-6" pmid="18394474" label="20." text="Bailey et al., 2008"}}
-- {{cite key="cit0024" doi="10.1016/j.neuron.2013.10.037" pmid="24183012" label="24." text="Gage et al., 2013"}}
-- {{cite key="cit0028" doi="10.1089/soro.2014.0014" label="28." text="Doursat et al., 2014"}}
-- {{cite key="cit0029" doi="10.1007/s11047-013-9398-1" label="29." text="Doursat et al., 2013"}}
-- {{cite key="cit0031" label="31." text="Adamatzky et al., 2008"}}
-- {{cite key="cit0034" doi="10.1007/s00049-005-0304-x" label="34." text="Chow et al., 2005"}}
-- {{cite key="cit0035" doi="10.1016/j.anbehav.2005.10.023" label="35." text="Olsson et al., 2006"}}
-- {{cite key="cit0036" doi="10.1046/j.1365-3032.1999.00117.x" label="36." text="Rojas et al., 1999"}}
-- {{cite key="cit0037" doi="10.1111/j.1365-2311.1985.tb00543.x" label="37." text="Corbet et al., 1985"}}
-- {{cite key="cit0038" doi="10.1023/A:1013033332535" label="38." text="Barron et al., 2001"}}
-- {{cite key="cit0039" doi="10.1006/anbe.1999.1169" pmid="10479377" label="39." text="Barron et al., 1999"}}
-- {{cite key="cit0040" doi="10.1111/j.1365-3032.1996.tb00873.x" label="40." text="van et al., 1996"}}
-- {{cite key="cit0042" doi="10.1046/j.1365-3032.2002.00289.x" label="42." text="Rietdorf et al., 2002"}}
-- {{cite key="cit0044" doi="10.1371/journal.pone.0001736" pmid="18320055" label="44." text="Blackiston et al., 2008"}}
-- {{cite key="cit0046" pmid="10454381" label="46." text="Wolf et al., 1998"}}
-- {{cite key="cit0048" doi="10.1242/dev.01614" pmid="15659487" label="48." text="Marin et al., 2005"}}
-- {{cite key="cit0050" pmid="4757212" label="50." text="Sheiman et al., 1973"}}
-- {{cite key="cit0051" label="51." text="Alloway et al., 1971"}}
-- {{cite key="cit0053" doi="10.1051/medsci/2010263297" pmid="20346280" label="53." text="Bonneton et al., 2010"}}
-- {{cite key="cit0054" doi="10.1098/rstb.2007.2244" pmid="18192180" label="54." text="Peel et al., 2008"}}
-- {{cite key="cit0056" doi="10.1002/dvdy.10232" pmid="12557195" label="56." text="Slack et al., 2003"}}
-- {{cite key="cit0057" doi="10.1016/S0959-437X(03)00082-0" pmid="12888018" label="57." text="Sanchez et al., 2003"}}
-- {{cite key="cit0058" doi="10.1002/jez.90001" pmid="12115936" label="58." text="Salo et al., 2002"}}
-- {{cite key="cit0059" doi="10.1371/journal.pcbi.1002481" pmid="22570595" label="59." text="Lobo et al., 2012"}}
-- {{cite key="cit0060" label="60." text="Nicolas et al., 2008"}}
-- {{cite key="cit0062" doi="10.1038/202469a0" pmid="14167828" label="62." text="Brown et al., 1964"}}
-- {{cite key="cit0064" doi="10.1016/j.ydbio.2011.05.669" pmid="21664348" label="64." text="Forsthoefel et al., 2011"}}
-- {{cite key="cit0065" doi="10.1126/science.1203983" pmid="21566185" label="65." text="Wagner et al., 2011"}}
-- {{cite key="cit0066" doi="10.1126/science.1116110" pmid="16311336" label="66." text="Reddien et al., 2005"}}
-- {{cite key="cit0067" doi="10.1242/dmm.006692" pmid="21135057" label="67." text="Gentile et al., 2011"}}
-- {{cite key="cit0069" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" label="69." text="Oviedo et al., 2010"}}
-- {{cite key="cit0070" doi="10.1242/dev.086900" pmid="23250205" label="70." text="Beane et al., 2013"}}
-- {{cite key="cit0071" doi="10.1371/journal.pcbi.1004295" pmid="26042810" label="71." text="Lobo et al., 2015"}}
-- {{cite key="cit0072" doi="10.1007/s12264-008-0610-8" pmid="18839027" label="72." text="Zhang et al., 2008"}}
-- {{cite key="cit0073" doi="10.1111/j.1440-169X.2009.01099.x" pmid="19379275" label="73." text="Umesono et al., 2009"}}
-- {{cite key="cit0075" label="75." text="Pagán et al., 2014"}}
-- {{cite key="cit0079" label="79." text="Hebb et al., 1949"}}
-- {{cite key="cit0080" label="80." text="McConnell et al., 1965"}}
-- {{cite key="cit0081" doi="10.1053/spen.2002.32502" pmid="12523550" label="81." text="Sarnat et al., 2002"}}
-- {{cite key="cit0082" label="82." text="McConnell et al., 1962"}}
-- {{cite key="cit0084" doi="10.1038/scientificamerican0263-54" pmid="13967782" label="84." text="Best et al., 1963"}}
-- {{cite key="cit0085" doi="10.1080/09647049709525701" pmid="11619520" label="85." text="Setlow et al., 1997"}}
-- {{cite key="cit0086" doi="10.1007/BF02704104" pmid="17006014" label="86." text="Morange et al., 2006"}}
-- {{cite key="cit0090" pmid="5994947" label="90." text="Cherkashin et al., 1966"}}
-- {{cite key="cit0091" pmid="5994947" label="91." text="Cherkashin et al., 1966"}}
-- {{cite key="cit0092" doi="10.1037/0003-066X.51.6.589" label="92." text="Rilling et al., 1996"}}
-- {{cite key="cit0094" doi="10.1038/nrn1604" pmid="15654323" label="94." text="Levenson et al., 2005"}}
-- {{cite key="cit0095" doi="10.1038/nn.2666" pmid="20975755" label="95." text="Day et al., 2010"}}
-- {{cite key="cit0096" doi="10.1016/j.pneurobio.2006.09.004" pmid="17074430" label="96." text="Arshavsky et al., 2006"}}
-- {{cite key="cit0098" doi="10.1038/nature07994" pmid="19412161" label="98." text="Fehér et al., 2009"}}
-- {{cite key="cit0101" doi="10.1037/0033-2909.131.3.340" pmid="15869332" label="101." text="Harper et al., 2005"}}
-- {{cite key="cit0102" doi="10.1002/ijch.197500057" label="102." text="Ungar et al., 1975"}}
-- {{cite key="cit0103" doi="10.1016/0024-3205(74)90394-4" pmid="4595997" label="103." text="Ungar et al., 1974"}}
-- {{cite key="cit0104" doi="10.1016/0006-2952(74)90366-9" pmid="4603211" label="104." text="Ungar et al., 1974"}}
-- {{cite key="cit0105" label="105." text="Ungar et al., 1972"}}
-- {{cite key="cit0106" doi="10.1007/BF00591779" pmid="5019284" label="106." text="Ungar et al., 1972"}}
-- {{cite key="cit0107" label="107." text="McConnell et al., 1970"}}
-- {{cite key="cit0108" doi="10.1353/pbm.1968.0062" pmid="4296038" label="108." text="Ungar et al., 1968"}}
-- {{cite key="cit0109" label="109." text="Ungar et al., 1966"}}
-- {{cite key="cit0111" doi="10.1038/nrg759" pmid="11972158" label="111." text="Newmark et al., 2002"}}
-- {{cite key="cit0114" doi="10.1387/ijdb.113463jb" pmid="22252540" label="114." text="Baguñà et al., 2012"}}
-- {{cite key="cit0115" doi="10.1016/j.nlm.2010.12.008" pmid="21195202" label="115." text="Day et al., 2011"}}
-- {{cite key="cit0116" doi="10.1016/j.neuron.2011.05.019" pmid="21658577" label="116." text="Day et al., 2011"}}
-- {{cite key="cit0117" doi="10.1037/0033-2909.131.3.340" pmid="15869332" label="117." text="Harper et al., 2005"}}
-- {{cite key="cit0118" doi="10.1101/lm.026575.112" pmid="23322554" label="118." text="Zovkic et al., 2013"}}
-- {{cite key="cit0119" doi="10.1038/nature12517" pmid="23995685" label="119." text="Lancaster et al., 2013"}}
-- {{cite key="cit0121" doi="10.1089/089771504322778622" pmid="15000757" label="121." text="Hoane et al., 2004"}}
-- {{cite key="cit0122" doi="10.1038/jcbfm.2010.81" pmid="20531461" label="122." text="Darsalia et al., 2011"}}
-- {{cite key="cit0123" pmid="6909910" label="123." text="Lorber et al., 1981"}}
-- {{cite key="cit0124" label="124." text="Lorber et al., 1978"}}
-- {{cite key="cit0125" doi="10.1146/annurev.ph.41.030179.001513" pmid="373593" label="125." text="Heller et al., 1979"}}
-- {{cite key="cit0127" doi="10.1006/bbrc.1998.9960" pmid="9918854" label="127." text="MacDonald et al., 1999"}}
-- {{cite key="cit0129" doi="10.1523/JNEUROSCI.2874-06.2006" pmid="17035545" label="129." text="von et al., 2006"}}
-- {{cite key="cit0130" doi="10.1073/pnas.0608785103" pmid="17121986" label="130." text="Magarinos et al., 2006"}}
-- {{cite key="cit0132" doi="10.1016/j.neuroscience.2007.07.059" pmid="17919827" label="132." text="Popov et al., 2007"}}
-- {{cite key="cit0134" doi="10.1016/j.anbehav.2010.08.019" label="134." text="Mateo et al., 2010"}}
-- {{cite key="cit0142" doi="10.1038/484410a" pmid="22441246" label="142." text="Liu et al., 2012"}}
-- {{cite key="cit0143" doi="10.1016/j.tins.2010.01.001" pmid="20138375" label="143." text="Kasai et al., 2010"}}
-- {{cite key="cit0145" doi="10.1038/462859a" pmid="20016588" label="145." text="Ziv et al., 2009"}}
-- {{cite key="cit0150" doi="10.1080/17470216308416562" label="150." text="Muntz et al., 1963"}}
-- {{cite key="cit0151" doi="10.1016/j.tins.2007.09.005" pmid="17983670" label="151." text="Barbour et al., 2007"}}
-- {{cite key="cit0159" doi="10.4161/psb.27886" pmid="24476640" label="159." text="Gremiaux et al., 2014"}}
-- {{cite key="cit0160" doi="10.7554/eLife.00669" pmid="23805380" label="160." text="Scialdone et al., 2013"}}
-- {{cite key="cit0161" doi="10.1073/pnas.96.8.4216" pmid="10200239" label="161." text="Trewavas et al., 1999"}}
-- {{cite key="cit0162" doi="10.1093/aob/mcg101" pmid="12740212" label="162." text="Trewavas et al., 2003"}}
-- {{cite key="cit0163" doi="10.1238/Physica.Topical.106a00009" label="163." text="Bose et al., 2003"}}
-- {{cite key="cit0164" doi="10.1073/pnas.0804640106" pmid="19234119" label="164." text="Masi et al., 2009"}}
-- {{cite key="cit0167" doi="10.1016/S0079-6123(07)68014-5" pmid="18166394" label="167." text="Inoue et al., 2008"}}
-- {{cite key="cit0169" doi="10.1016/0167-5699(92)90071-E" pmid="1476598" label="169." text="Cohen et al., 1992"}}
-- {{cite key="cit0170" doi="10.1016/0167-5699(92)90024-2" pmid="1463581" label="170." text="Cohen et al., 1992"}}
-- {{cite key="cit0172" doi="10.1186/1471-2121-4-9" pmid="12892570" label="172." text="Spencer et al., 2003"}}
-- {{cite key="cit0173" doi="10.1023/B:JICE.0000048567.18088.a2" pmid="15548883" label="173." text="Zoghi et al., 2004"}}
-- {{cite key="cit0174" doi="10.1007/s004220050333" pmid="9151418" label="174." text="Chakravarthy et al., 1997"}}
-- {{cite key="cit0178" doi="10.1113/jphysiol.2014.271940" pmid="24882814" label="178." text="Levin et al., 2014"}}
-- {{cite key="cit0179" doi="10.4161/cib.22595" pmid="23802040" label="179." text="Tseng et al., 2013"}}
-- {{cite key="cit0180" doi="10.1002/wsbm.1236" pmid="23897652" label="180." text="Levin et al., 2013"}}
-- {{cite key="cit0181" doi="10.2217/rme.11.69" pmid="22050517" label="181." text="Levin et al., 2011"}}
-- {{cite key="cit0182" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" label="182." text="Levin et al., 2012"}}
-- {{cite key="cit0183" doi="10.1159/000091915" pmid="16679764" label="183." text="Levin et al., 2006"}}
-- {{cite key="cit0184" doi="10.1007/BF02152056" pmid="8956008" label="184." text="Buznikov et al., 1996"}}
-- {{cite key="cit0186" doi="10.1152/physrev.00020.2004" pmid="15987799" label="186." text="McCaig et al., 2005"}}
-- {{cite key="cit0187" doi="10.1002/bies.201100136" pmid="22237730" label="187." text="Levin et al., 2012"}}
-- {{cite key="cit0188" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" label="188." text="Levin et al., 2012"}}
-- {{cite key="cit0189" doi="10.1091/mbc.E13-12-0708" pmid="25425556" label="189." text="Levin et al., 2014"}}
-- {{cite key="cit0191" doi="10.1016/0167-2789(90)90093-5" label="191." text="Rasmussen et al., 1990"}}
-- {{cite key="cit0194" doi="10.1016/S0304-3940(98)00892-1" pmid="10027550" label="194." text="Ray et al., 1999"}}
-- {{cite key="cit0195" doi="10.1016/0031-9384(76)90223-7" pmid="987593" label="195." text="Maldonado et al., 1976"}}
-- {{cite key="cit0196" doi="10.1007/BF00657051" label="196." text="Martin et al., 1978"}}
+- {{cite key="cit0001" doi="10.1016/j.cell.2008.01.040" pmid="18295584" label="1." text="Birnbaum et al., 2008"}} Birnbaum, Alvarado (2008). Slicing across kingdoms: regeneration in plants and animals Cell
+- {{cite key="cit0002" doi="10.1098/rsif.2013.0918" pmid="24402915" label="2." text="Lobo et al., 2014"}} Lobo, Solano, Bubenik et al. (2014). A linear-encoding model explains the variability of the target morphology in regeneration J R Soc Interface
+- {{cite key="cit0003" doi="10.1159/000323761" pmid="21372551" label="3." text="McCusker et al., 2011"}} McCusker, Gardiner (2011). The axolotl model for regeneration and aging research: a mini-review Gerontology
+- {{cite key="cit0004" doi="10.1007/978-1-60327-483-8_32" pmid="19030817" label="4." text="Maden et al., 2008"}} Maden (2008). Axolotl/newt Methods Mol Biol
+- {{cite key="cit0005" doi="10.1007/BF02159624" label="5." text="Farinella-Ferruzza et al., 1956"}} Farinella-Ferruzza (1956). The transformation of a tail into a limb after xenoplastic transformation Experientia
+- {{cite key="cit0006" doi="10.1016/S0301-0082(99)00069-6" pmid="10821983" label="6." text="Tissot et al., 2000"}} Tissot, Stocker (2000). Metamorphosis in drosophila and other insects: the fate of neurons throughout the stages Prog Neurobiol
+- {{cite key="cit0007" doi="10.1002/neu.480231005" pmid="1487742" label="7." text="Truman et al., 1992"}} Truman (1992). Developmental neuroethology of insect metamorphosis J Neurobiol
+- {{cite key="cit0008" doi="10.1016/S0742-8413(98)00011-5" pmid="9826995" label="8." text="Denver et al., 1998"}} Denver (1998). The molecular basis of thyroid hormone-dependent central nervous system remodeling during amphibian metamorphosis Comp Biochem Physiol C Pharmacol Toxicol Endocrinol
+- {{cite key="cit0009" doi="10.1016/j.conb.2014.04.007" pmid="24800935" label="9." text="Arlotta et al., 2014"}} Arlotta, Berninger (2014). Brains in metamorphosis: reprogramming cell identity within the central nervous system Curr Opin Neurobiol
+- {{cite key="cit0010" doi="10.1098/rstb.2008.2260" pmid="18375378" label="10." text="Agata et al., 2008"}} Agata, Umesono (2008). Brain regeneration from pluripotent stem cells in planarian Philos Trans R Soc Lond B Biol Sci
+- {{cite key="cit0011" doi="10.2217/17460751.1.2.207" pmid="17465804" label="11." text="Zupanc et al., 2006"}} Zupanc, Zupanc (2006). New neurons for the injured brain: mechanisms of neuronal regeneration in adult teleost fish Regen Med
+- {{cite key="cit0012" doi="10.1016/0006-8993(69)90210-8" pmid="5822440" label="12." text="Pietsch et al., 1969"}} Pietsch, Schneider (1969). Brain Transplantation in Salamanders - an Approach to Memory Transfer Brain Res
+- {{cite key="cit0013" doi="10.1242/dev.055541" pmid="21068061" label="13." text="Berg et al., 2010"}} Berg, Kirkham, Beljajeva et al. (2010). Efficient regeneration by activation of neurogenesis in homeostatically quiescent regions of the adult vertebrate brain Development
+- {{cite key="cit0014" doi="10.1146/annurev.ento.51.110104.150954" pmid="16332210" label="14." text="Fahrbach et al., 2006"}} Fahrbach (2006). Structure of the mushroom bodies of the insect brain Ann Rev Entomol
+- {{cite key="cit0015" doi="10.1002/neu.480210711" pmid="1979610" label="15." text="Truman et al., 1990"}} Truman (1990). Metamorphosis of the central nervous system of Drosophila J Neurobiol
+- {{cite key="cit0016" doi="10.1146/annurev.ps.44.020193.001533" pmid="8434892" label="16." text="Lavond et al., 1993"}} Lavond, Kim, Thompson (1993). Mammalian brain substrates of aversive classical conditioning Annu Rev Psychol
+- {{cite key="cit0017" doi="10.1076/jhin.10.3.308.9086" pmid="11770197" label="17." text="Bruce et al., 2001"}} Bruce (2001). Fifty years since Lashley's In search of the Engram: refutations and conjectures J Hist Neurosci
+- {{cite key="cit0018" label="18." text="Black et al., 1991"}} Black (1991).  Information in the brain : a molecular perspective
+- {{cite key="cit0019" doi="10.1126/science.aaa5542" pmid="26023136" label="19." text="Ryan et al., 2015"}} Ryan, Roy, Pignatelli et al. (2015). Memory. Engram cells retain memory under retrograde amnesia Science
+- {{cite key="cit0020" doi="10.1016/S0079-6123(07)00010-6" pmid="18394474" label="20." text="Bailey et al., 2008"}} Bailey, Kandel (2008). Synaptic remodeling, synaptic growth and the storage of long-term memory in Aplysia Prog Brain Res
+- {{cite key="cit0021" doi="10.7554/eLife.03896" pmid="25402831" label="21." text="Chen et al., 2014"}} Chen, Cai, Pearce et al. (2014). Reinstatement of long-term memory following erasure of its behavioral and synaptic expression in Aplysia Elife
+- {{cite key="cit0022" doi="10.1101/lm.026575.112" pmid="23322554" label="22." text="Zovkic et al., 2013"}} Zovkic, Guzman-Karlsson, Sweatt (2013). Epigenetic regulation of memory formation and maintenance Learn Mem
+- {{cite key="cit0023" doi="10.1007/s00381-013-2304-4" pmid="24178233" label="23." text="Chicha et al., 2014"}} Chicha, Smith, Guzman (2014). Stem cells for brain repair in neonatal hypoxia-ischemia Childs Nerv Syst
+- {{cite key="cit0024" doi="10.1016/j.neuron.2013.10.037" pmid="24183012" label="24." text="Gage et al., 2013"}} Gage, Temple (2013). Neural stem cells: generating and regenerating the brain Neuron
+- {{cite key="cit0025" doi="10.1371/journal.pone.0019109" pmid="21526157" label="25." text="Porto-Pazos et al., 2011"}} Porto-Pazos, Veiguela, Mesejo et al. (2011). Artificial astrocytes improve neural network performance PloS one
+- {{cite key="cit0026" doi="10.1002/glia.22862" pmid="26010831" label="26." text="Goldman et al., 2015"}} Goldman, Nedergaard, Windrem (2015). Modeling cognition and disease using human glial chimeric mice Glia
+- {{cite key="cit0027" doi="10.1007/s10439-013-0902-7" pmid="24006130" label="27." text="Kamm et al., 2014"}} Kamm, Bashir (2014). Creating living cellular machines Ann Biomed Eng
+- {{cite key="cit0028" doi="10.1089/soro.2014.0014" label="28." text="Doursat et al., 2014"}} Doursat, Sanchez (2014). Growing fine-grained multicellular robots Soft Robotics
+- {{cite key="cit0029" doi="10.1007/s11047-013-9398-1" label="29." text="Doursat et al., 2013"}} Doursat, Sayama, Michel (2013). A review of morphogenetic engineering Nat Comput
+- {{cite key="cit0030" doi="10.1162/artl.2008.14.2.203" pmid="18331191" label="30." text="Bull et al., 2008"}} Bull, Budd, Stone et al. (2008). Towards unconventional computing through simulated evolution: control of nonlinear media by a learning classifier system Artif Life
+- {{cite key="cit0031" label="31." text="Adamatzky et al., 2008"}} Adamatzky, Stepney (2008). Towards theory of unconventional computing Int J Unconv Comput
+- {{cite key="cit0032" label="32." text="32."}} Hopkins (). Economic investigations of the scolytid bark and timber beetles of North America US Department of Agriculture Program of Work for 1917
+- {{cite key="cit0033" doi="10.1023/A:1024802328458" pmid="12956511" label="33." text="Akhtar et al., 2003"}} Akhtar, Isman (2003). Larval exposure to oviposition deterrents alters subsequent oviposition behavior in generalist, Trichoplusia ni and specialist, Plutella xylostella moths J Chem Ecol
+- {{cite key="cit0034" doi="10.1007/s00049-005-0304-x" label="34." text="Chow et al., 2005"}} Chow, Akhtar, Isman (2005). The effects of larval experience with a complex plant latex on subsequent feeding and oviposition by the cabbage looper moth: Trichoplusia ni (Lepidoptera: Noctuidae) Chemoecology
+- {{cite key="cit0035" doi="10.1016/j.anbehav.2005.10.023" label="35." text="Olsson et al., 2006"}} Olsson, Anderbrant, Lofstedt (2006). Experience influences oviposition behaviour in two pyralid moths, Ephestia cautella and Plodia interpunctella Animal Behav
+- {{cite key="cit0036" doi="10.1046/j.1365-3032.1999.00117.x" label="36." text="Rojas et al., 1999"}} Rojas, Wyatt (1999). The role of pre- and post-imaginal experience in the host-finding and oviposition behaviour of the cabbage moth Physiol Entomol
+- {{cite key="cit0037" doi="10.1111/j.1365-2311.1985.tb00543.x" label="37." text="Corbet et al., 1985"}} Corbet (1985). Insect chemosensory responses - a chemical legacy hypothesis Ecolog Entomol
+- {{cite key="cit0038" doi="10.1023/A:1013033332535" label="38." text="Barron et al., 2001"}} Barron (2001). The life and death of Hopkins' host-selection principle J Insect Behav
+- {{cite key="cit0039" doi="10.1006/anbe.1999.1169" pmid="10479377" label="39." text="Barron et al., 1999"}} Barron, Corbet (1999). Preimaginal conditioning in Drosophila revisited Animal Behav
+- {{cite key="cit0040" doi="10.1111/j.1365-3032.1996.tb00873.x" label="40." text="van et al., 1996"}} van Emden, Sponagl, Baker et al. (1996). Hopkins ‘host selection principle’, another nail in its coffin Physiolog Entomol
+- {{cite key="cit0041" doi="10.1098/rspb.2003.2541" pmid="14728786" label="41." text="Gandolfi et al., 2003"}} Gandolfi, Mattiacci, Dorn (2003). Preimaginal learning determines adult response to chemical stimuli in a parasitic wasp Proc Biol Sci
+- {{cite key="cit0042" doi="10.1046/j.1365-3032.2002.00289.x" label="42." text="Rietdorf et al., 2002"}} Rietdorf, Steidle (2002). Was Hopkins right? Influence of larval and early adult experience on the olfactory response in the granary weevil Sitophilus granarius (Coleoptera, Curculionidae) Physiolog Entomol
+- {{cite key="cit0043" doi="10.1523/JNEUROSCI.14-01-00068.1994" pmid="8283252" label="43." text="Tully et al., 1994"}} Tully, Cambiazo, Kruse (1994). Memory through metamorphosis in normal and mutant Drosophila J Neurosci
+- {{cite key="cit0044" doi="10.1371/journal.pone.0001736" pmid="18320055" label="44." text="Blackiston et al., 2008"}} Blackiston, Silva Casey, Weiss (2008). Retention of memory through metamorphosis: can a moth remember what it learned as a caterpillar? PLoS One
+- {{cite key="cit0045" doi="10.1126/science.8303280" pmid="8303280" label="45." text="Debelle et al., 1994"}} Debelle, Heisenberg (1994). Associative odor learning in Drosophila abolished by chemical ablation of mushroom bodies Science
+- {{cite key="cit0046" pmid="10454381" label="46." text="Wolf et al., 1998"}} Wolf, Wittig, Liu et al. (1998). Drosophila mushroom bodies are dispensable for visual, tactile, and motor learning Learning & Memory
+- {{cite key="cit0047" doi="10.1242/dev.126.18.4065" pmid="10457015" label="47." text="Lee et al., 1999"}} Lee, Lee, Luo (1999). Development of the Drosophila mushroom bodies: sequential generation of three distinct types of neurons from a neuroblast Development
+- {{cite key="cit0048" doi="10.1242/dev.01614" pmid="15659487" label="48." text="Marin et al., 2005"}} Marin, Watts, Tanaka et al. (2005). Developmentally programmed remodeling of the Drosophila olfactory circuit Development
+- {{cite key="cit0049" label="49." text="Sheiman et al., 1984"}} Sheiman, Balobanova, Martinovich et al. (1984). Effects of Luliberin and Its Fragments on the Memory of the Beetle Tenebrio-Molitor J Evol Biochem Phys+
+- {{cite key="cit0050" pmid="4757212" label="50." text="Sheiman et al., 1973"}} Sheiman (1973). Training of Tenebrio Molitor Larvae at Various Stages of Postembryonal Development Zhurnal Obshchei Biol
+- {{cite key="cit0051" label="51." text="Alloway et al., 1971"}} Alloway (1971). Retention of learning through metamorphosis in the grain beetle (Tenebrio molitor) Am Zoologist
+- {{cite key="cit0052" doi="10.1016/0300-9629(88)90947-4" pmid="2468441" label="52." text="Punzo et al., 1988"}} Punzo, Malatesta (1988). Brain-Rna Synthesis and the Retention of Learning through Metamorphosis in Tenebrio-Obscurus (Insecta, Coleoptera) Comp Biochem Phys A
+- {{cite key="cit0053" doi="10.1051/medsci/2010263297" pmid="20346280" label="53." text="Bonneton et al., 2010"}} Bonneton (2010). ; When Tribolium complements the genetics of Drosophila Med Sci (Paris)
+- {{cite key="cit0054" doi="10.1098/rstb.2007.2244" pmid="18192180" label="54." text="Peel et al., 2008"}} Peel (2008). The evolution of developmental gene networks: lessons from comparative studies on holometabolous insects Philos Trans R Soc Lond B Biol Sci
+- {{cite key="cit0055" doi="10.1146/annurev.cellbio.20.010403.095114" pmid="15473858" label="55." text="Reddien et al., 2004"}} Reddien, Sanchez Alvarado (2004). Fundamentals of planarian regeneration Annu Rev Cell Dev Biol
+- {{cite key="cit0056" doi="10.1002/dvdy.10232" pmid="12557195" label="56." text="Slack et al., 2003"}} Slack (2003). Regeneration research today Dev Dyn
+- {{cite key="cit0057" doi="10.1016/S0959-437X(03)00082-0" pmid="12888018" label="57." text="Sanchez et al., 2003"}} Sanchez Alvarado (2003). The freshwater planarian Schmidtea mediterranea: embryogenesis, stem cells and regeneration Curr Opin Genet Dev
+- {{cite key="cit0058" doi="10.1002/jez.90001" pmid="12115936" label="58." text="Salo et al., 2002"}} Salo, Baguna (2002). Regeneration in planarians and other worms: New findings, new tools, and new perspectives J Exp Zool
+- {{cite key="cit0059" doi="10.1371/journal.pcbi.1002481" pmid="22570595" label="59." text="Lobo et al., 2012"}} Lobo, Beane, Levin (2012). Modeling planarian regeneration: a primer for reverse-engineering the worm PLoS Comput Biol
+- {{cite key="cit0060" label="60." text="Nicolas et al., 2008"}} Nicolas, Abramson, Levin et al. (2008).  Planaria: A Model for Drug Action and Abuse
+- {{cite key="cit0061" doi="10.1016/j.cbpc.2008.01.009" pmid="18294919" label="61." text="Buttarelli et al., 2008"}} Buttarelli, Pellicano, Pontieri (2008). Neuropharmacology and behavior in planarians: translations to mammals Comp Biochem Physiol C Toxicol Pharmacol
+- {{cite key="cit0062" doi="10.1038/202469a0" pmid="14167828" label="62." text="Brown et al., 1964"}} Brown, Park (1964). Seasonal variations in sign and strength of gamma-taxis in planarians Nature
+- {{cite key="cit0063" doi="10.2741/3160" pmid="18508666" label="63." text="Handberg-Thorsager et al., 2008"}} Handberg-Thorsager, Fernandez, Salo (2008). Stem cells and regeneration in planarians Front Biosci
+- {{cite key="cit0064" doi="10.1016/j.ydbio.2011.05.669" pmid="21664348" label="64." text="Forsthoefel et al., 2011"}} Forsthoefel, Park, Newmark (2011). Stem cell-based growth, regeneration, and remodeling of the planarian intestine Dev Biol
+- {{cite key="cit0065" doi="10.1126/science.1203983" pmid="21566185" label="65." text="Wagner et al., 2011"}} Wagner, Wang, Reddien (2011). Clonogenic neoblasts are pluripotent adult stem cells that underlie planarian regeneration Science
+- {{cite key="cit0066" doi="10.1126/science.1116110" pmid="16311336" label="66." text="Reddien et al., 2005"}} Reddien, Oviedo, Jennings et al. (2005). SMEDWI-2 is a PIWI-like protein that regulates planarian stem cells Science
+- {{cite key="cit0067" doi="10.1242/dmm.006692" pmid="21135057" label="67." text="Gentile et al., 2011"}} Gentile, Cebria, Bartscherer (2011). The planarian flatworm: an in vivo model for stem cell biology and nervous system regeneration Dis Model Mech
+- {{cite key="cit0068" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" label="68." text="Beane et al., 2011"}} Beane, Morokuma, Adams et al. (2011). A Chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration Chem Biol
+- {{cite key="cit0069" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" label="69." text="Oviedo et al., 2010"}} Oviedo, Morokuma, Walentek et al. (2010). Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration Dev Biol
+- {{cite key="cit0070" doi="10.1242/dev.086900" pmid="23250205" label="70." text="Beane et al., 2013"}} Beane, Morokuma, Lemire et al. (2013). Bioelectric signaling regulates head and organ size during planarian regeneration Development
+- {{cite key="cit0071" doi="10.1371/journal.pcbi.1004295" pmid="26042810" label="71." text="Lobo et al., 2015"}} Lobo, Levin (2015). Inferring regulatory networks from experimental morphological phenotypes: a computational method reverse-engineers planarian regeneration PLoS Comput Biol
+- {{cite key="cit0072" doi="10.1007/s12264-008-0610-8" pmid="18839027" label="72." text="Zhang et al., 2008"}} Zhang, Ye, Wang (2008). Molecular actions guiding neural regeneration in planarian Neurosci Bull
+- {{cite key="cit0073" doi="10.1111/j.1440-169X.2009.01099.x" pmid="19379275" label="73." text="Umesono et al., 2009"}} Umesono, Agata (2009). Evolution and regeneration of the planarian central nervous system Dev Growth Differ
+- {{cite key="cit0074" doi="10.1017/s031716710003537x" pmid="4084864" label="74." text="Sarnat et al., 1985"}} Sarnat, Netsky (1985). The brain of the planarian as the ancestor of the human brain Can J Neurolog Sci
+- {{cite key="cit0075" label="75." text="Pagán et al., 2014"}} Pagán (2014). The first brain : the neuroscience of planarians
+- {{cite key="cit0076" label="76." text="Brown et al., 1964"}} Brown, Beck (1964). Does Learning in Planaria Survive Regeneration Federation Proc
+- {{cite key="cit0077" doi="10.1037/h0048028" pmid="13641455" label="77." text="McConnell et al., 1959"}} McConnell, Jacobson, Kimble (1959). The effects of regeneration upon retention of a conditioned response in the planarian J Comparat Physiol Psychol
+- {{cite key="cit0078" doi="10.3389/fnsyn.2011.00004" pmid="22007168" label="78." text="Markram et al., 2011"}} Markram, Gerstner, Sjöström (2011). A history of spike-timing-dependent plasticity Front Synaptic Neurosci
+- {{cite key="cit0079" label="79." text="Hebb et al., 1949"}} Hebb (1949).  The organization of behavior; a neuropsychological theory
+- {{cite key="cit0080" label="80." text="McConnell et al., 1965"}} McConnell (1965).
+- {{cite key="cit0081" doi="10.1053/spen.2002.32502" pmid="12523550" label="81." text="Sarnat et al., 2002"}} Sarnat, Netsky (2002). When does a ganglion become a brain? Evolutionary origin of the central nervous system Semin Pediatr Neurol
+- {{cite key="cit0082" label="82." text="McConnell et al., 1962"}} McConnell (1962). Memory transfer through cannibalism in planarium J Neuropsychiat
+- {{cite key="cit0083" doi="10.1037/h0041147" pmid="14354075" label="83." text="Thompson et al., 1955"}} Thompson, McConnell (1955). Classical conditioning in the planarian, Dugesia dorotocephala J Comp Physiol Psychol
+- {{cite key="cit0084" doi="10.1038/scientificamerican0263-54" pmid="13967782" label="84." text="Best et al., 1963"}} Best (1963). Protopsychology Sci Am
+- {{cite key="cit0085" doi="10.1080/09647049709525701" pmid="11619520" label="85." text="Setlow et al., 1997"}} Setlow (1997). Georges Ungar and memory transfer Journal of the history of the neurosciences
+- {{cite key="cit0086" doi="10.1007/BF02704104" pmid="17006014" label="86." text="Morange et al., 2006"}} Morange (2006). What history tells us VI. The transfer of behaviours by macromolecules J Biosci
+- {{cite key="cit0087" doi="10.1016/S0166-2236(00)01739-2" pmid="11250005" label="87." text="Smalheiser et al., 2001"}} Smalheiser, Manev, Costa (2001). RNAi and brain function: was McConnell on the right track? Trends Neurosci
+- {{cite key="cit0088" label="88." text="Cherkashin et al., 1967"}} Cherkashin, Sheiman (1967). Conditioning inplanarians and RNA content J Biol Psychol
+- {{cite key="cit0089" pmid="6005064" label="89." text="Cherkashin et al., 1966"}} Cherkashin, Sheiman, Bogorovskaya (1966). Uslovniye reflexi y planarii i opiti s regenerazei Zhurnal Vysshei Nervnoi Deiatelnosti Imeni I P Pavlova
+- {{cite key="cit0090" pmid="5994947" label="90." text="Cherkashin et al., 1966"}} Cherkashin, Sheiman (1966). Effect Produced by Ribonucleose on Nervous Activity of Planaria Dokl Akad Nauk SSSR
+- {{cite key="cit0091" pmid="5994947" label="91." text="Cherkashin et al., 1966"}} Cherkashin, Sheiman (1966). O vliianii ribonukleazy na nervnuiu deiatel'nost' planarii Dokl Akad Nauk SSSR
+- {{cite key="cit0092" doi="10.1037/0003-066X.51.6.589" label="92." text="Rilling et al., 1996"}} Rilling (1996). The mystery of the vanished citations: James McConnell's forgotten 1960s quest for planarian learning, a biochemical engram, and celebrity American Psychologist
+- {{cite key="cit0093" doi="10.1007/s12038-009-0081-8" pmid="19920348" label="93." text="Ginsburg et al., 2009"}} Ginsburg, Jablonka (2009). Epigenetic learning in non-neural organisms J Biosci
+- {{cite key="cit0094" doi="10.1038/nrn1604" pmid="15654323" label="94." text="Levenson et al., 2005"}} Levenson, Sweatt (2005). Epigenetic mechanisms in memory formation Nat Rev Neurosci
+- {{cite key="cit0095" doi="10.1038/nn.2666" pmid="20975755" label="95." text="Day et al., 2010"}} Day, Sweatt (2010). DNA methylation and memory formation Nat Neurosci
+- {{cite key="cit0096" doi="10.1016/j.pneurobio.2006.09.004" pmid="17074430" label="96." text="Arshavsky et al., 2006"}} Arshavsky (2006). “The seven sins” of the Hebbian synapse: can the hypothesis of synaptic plasticity explain long-term memory consolidation? Prog Neurobiol
+- {{cite key="cit0097" doi="10.1038/nn.3594" pmid="24292232" label="97." text="Dias et al., 2014"}} Dias, Ressler (2014). Parental olfactory experience influences behavior and neural structure in subsequent generations Nat Neurosci
+- {{cite key="cit0098" doi="10.1038/nature07994" pmid="19412161" label="98." text="Fehér et al., 2009"}} Fehér, Wang, Saar et al. (2009). De novo establishment of wild-type song culture in the zebra finch Nature
+- {{cite key="cit0099" doi="10.1016/j.cell.2011.10.042" pmid="22119442" label="99." text="Rechavi et al., 2011"}} Rechavi, Minevich, Hobert (2011). Transgenerational inheritance of an acquired small RNA-based antiviral response in C. elegans Cell
+- {{cite key="cit0100" doi="10.1177/1073858408319187" pmid="18997122" label="100." text="Mercer et al., 2008"}} Mercer, Dinger, Mariani et al. (2008). Noncoding RNAs in Long-Term Memory Formation Neuroscientist
+- {{cite key="cit0101" doi="10.1037/0033-2909.131.3.340" pmid="15869332" label="101." text="Harper et al., 2005"}} Harper (2005). Epigenetic inheritance and the intergenerational transfer of experience Psychological bulletin
+- {{cite key="cit0102" doi="10.1002/ijch.197500057" label="102." text="Ungar et al., 1975"}} Ungar (1975). Is there a chemical memory trace Israel J Chem
+- {{cite key="cit0103" doi="10.1016/0024-3205(74)90394-4" pmid="4595997" label="103." text="Ungar et al., 1974"}} Ungar (1974). Molecular coding of memory Life Sciences
+- {{cite key="cit0104" doi="10.1016/0006-2952(74)90366-9" pmid="4603211" label="104." text="Ungar et al., 1974"}} Ungar (1974). Peptides and memory Biochem Pharmacol
+- {{cite key="cit0105" label="105." text="Ungar et al., 1972"}} Ungar (1972). Molecular code in memory Recherche
+- {{cite key="cit0106" doi="10.1007/BF00591779" pmid="5019284" label="106." text="Ungar et al., 1972"}} Ungar (1972). Molecular coding of information in nervous-system Naturwissenschaften
+- {{cite key="cit0107" label="107." text="McConnell et al., 1970"}} McConnell, Shelby, Ungar (1970).  Molecular mechanisms in memory and learning
+- {{cite key="cit0108" doi="10.1353/pbm.1968.0062" pmid="4296038" label="108." text="Ungar et al., 1968"}} Ungar (1968). Molecular mechanisms in learning Perspect Biol Med
+- {{cite key="cit0109" label="109." text="Ungar et al., 1966"}} Ungar (1966). Chemical transfer of learning - its stimulus specificity Federation Proceedings
+- {{cite key="cit0110" doi="10.1002/wdev.82" pmid="23799578" label="110." text="Elliott et al., 2013"}} Elliott, Sánchez Alvarado (2013). The history and enduring contributions of planarians to the study of animal regeneration Wiley Interdiscip Rev Dev Biol
+- {{cite key="cit0111" doi="10.1038/nrg759" pmid="11972158" label="111." text="Newmark et al., 2002"}} Newmark, Sánchez Alvarado (2002). Not your father's planarian: a classic model enters the era of functional genomics Nat Rev Genet
+- {{cite key="cit0112" doi="10.1371/journal.pone.0014370" pmid="21179424" label="112." text="Blackiston et al., 2010"}} Blackiston, Shomrat, Nicolas et al. (2010). A second-generation device for automated training and quantitative behavior analyses of molecularly-tractable model organisms PLoS One
+- {{cite key="cit0113" doi="10.1242/jeb.087809" pmid="23821717" label="113." text="Shomrat et al., 2013"}} Shomrat, Levin (2013). An automated training paradigm reveals long-term memory in planarians and its persistence through head regeneration J Exp Biol
+- {{cite key="cit0114" doi="10.1387/ijdb.113463jb" pmid="22252540" label="114." text="Baguñà et al., 2012"}} Baguñà (2012). The planarian neoblast: the rambling history of its origin and some current black boxes Int J Dev Biol
+- {{cite key="cit0115" doi="10.1016/j.nlm.2010.12.008" pmid="21195202" label="115." text="Day et al., 2011"}} Day, Sweatt (2011). Cognitive neuroepigenetics: a role for epigenetic mechanisms in learning and memory Neurobiol Learn Mem
+- {{cite key="cit0116" doi="10.1016/j.neuron.2011.05.019" pmid="21658577" label="116." text="Day et al., 2011"}} Day, Sweatt (2011). Epigenetic mechanisms in cognition Neuron
+- {{cite key="cit0117" doi="10.1037/0033-2909.131.3.340" pmid="15869332" label="117." text="Harper et al., 2005"}} Harper (2005). Epigenetic inheritance and the intergenerational transfer of experience Psychol Bull
+- {{cite key="cit0118" doi="10.1101/lm.026575.112" pmid="23322554" label="118." text="Zovkic et al., 2013"}} Zovkic, Guzman-Karlsson, Sweatt (2013). Epigenetic regulation of memory formation and maintenance Learn Mem
+- {{cite key="cit0119" doi="10.1038/nature12517" pmid="23995685" label="119." text="Lancaster et al., 2013"}} Lancaster, Renner, Martin et al. (2013). Cerebral organoids model human brain development and microcephaly Nature
+- {{cite key="cit0120" doi="10.1016/j.expneurol.2006.04.039" pmid="16904107" label="120." text="Gao et al., 2006"}} Gao, Prough, McAdoo et al. (2006). Transplantation of primed human fetal neural stem cells improves cognitive function in rats after traumatic brain injury Experimental neurology
+- {{cite key="cit0121" doi="10.1089/089771504322778622" pmid="15000757" label="121." text="Hoane et al., 2004"}} Hoane, Becerra, Shank et al. (2004). Transplantation of neuronal and glial precursors dramatically improves sensorimotor function but not cognitive function in the traumatically injured brain J Neurotrauma
+- {{cite key="cit0122" doi="10.1038/jcbfm.2010.81" pmid="20531461" label="122." text="Darsalia et al., 2011"}} Darsalia, Allison, Cusulin et al. (2011). Cell number and timing of transplantation determine survival of human neural stem cell grafts in stroke-damaged rat brain J Cereb Blood Flow Metab
+- {{cite key="cit0123" pmid="6909910" label="123." text="Lorber et al., 1981"}} Lorber (1981). Is your brain really necessary? Nurs Mirror
+- {{cite key="cit0124" label="124." text="Lorber et al., 1978"}} Lorber (1978). Is your brain really necessary Arch Dis Child
+- {{cite key="cit0125" doi="10.1146/annurev.ph.41.030179.001513" pmid="373593" label="125." text="Heller et al., 1979"}} Heller (1979). Hibernation: neural aspects Annu Rev Physiol
+- {{cite key="cit0126" doi="10.1007/s003600100226" pmid="11824403" label="126." text="Hut et al., 2002"}} Hut, Barnes, Daan (2002). Body temperature patterns before, during, and after semi-natural hibernation in the European ground squirrel J Comp Physiol B
+- {{cite key="cit0127" doi="10.1006/bbrc.1998.9960" pmid="9918854" label="127." text="MacDonald et al., 1999"}} MacDonald, Storey (1999). Regulation of ground squirrel Na+K+-ATPase activity by reversible phosphorylation during hibernation Biochem Biophys Res Commun
+- {{cite key="cit0128" doi="10.1371/journal.pone.0071627" pmid="23951209" label="128." text="Hindle et al., 2013"}} Hindle, Martin (2013). Cytoskeletal regulation dominates temperature-sensitive proteomic changes of hibernation in forebrain of 13-lined ground squirrels PLoS One
+- {{cite key="cit0129" doi="10.1523/JNEUROSCI.2874-06.2006" pmid="17035545" label="129." text="von et al., 2006"}} von der Ohe, Darian-Smith, Garner et al. (2006). Ubiquitous and temperature-dependent neural plasticity in hibernators J Neurosci
+- {{cite key="cit0130" doi="10.1073/pnas.0608785103" pmid="17121986" label="130." text="Magarinos et al., 2006"}} Magarinos, McEwen, Saboureau et al. (2006). Rapid and reversible changes in intrahippocampal connectivity during the course of hibernation in European hamsters Proc Natl Acad Sci U S A
+- {{cite key="cit0131" doi="10.1016/0306-4522(92)90336-Z" pmid="1584424" label="131." text="Popov et al., 1992"}} Popov, Bocharova, Bragin (1992). Repeated changes of dendritic morphology in the hippocampus of ground squirrels in the course of hibernation Neuroscience
+- {{cite key="cit0132" doi="10.1016/j.neuroscience.2007.07.059" pmid="17919827" label="132." text="Popov et al., 2007"}} Popov, Medvedev, Patrushev et al. (2007). Reversible reduction in dendritic spines in CA1 of rat and ground squirrel subjected to hypothermia-normothermia in vivo: A three-dimensional electron microscope study Neuroscience
+- {{cite key="cit0133" doi="10.1006/anbe.1999.1363" pmid="10715170" label="133." text="Mateo et al., 2000"}} Mateo, Johnston (2000). Retention of social recognition after hibernation in Belding's ground squirrels Anim Behav
+- {{cite key="cit0134" doi="10.1016/j.anbehav.2010.08.019" label="134." text="Mateo et al., 2010"}} Mateo (2010). Self-referent phenotype matching and long-term maintenance of kin recognition Animal Behav
+- {{cite key="cit0135" doi="10.1177/074873001129001971" pmid="11407786" label="135." text="Millesi et al., 2001"}} Millesi, Prossinger, Dittami et al. (2001). Hibernation effects on memory in European ground squirrels (Spermophilus citellus) J Biol Rhythms
+- {{cite key="cit0136" doi="10.1016/j.physbeh.2009.04.013" pmid="19393672" label="136." text="Clemens et al., 2009"}} Clemens, Heldmaier, Exner (2009). Keep cool: Memory is retained during hibernation in Alpine marmots Physiol Behav
+- {{cite key="cit0137" doi="10.1155/2011/867525" pmid="21773054" label="137." text="Popov et al., 2011"}} Popov, Kraev, Ignat'ev et al. (2011). Suspension of mitotic activity in dentate gyrus of the hibernating ground squirrel Neural Plast
+- {{cite key="cit0138" doi="10.1371/journal.pone.0014530" pmid="21267079" label="138." text="Stieler et al., 2011"}} Stieler, Bullmann, Kohl et al. (2011). The Physiological Link between Metabolic Rate Depression and Tau Phosphorylation in Mammalian Hibernation PLoS One
+- {{cite key="cit0139" doi="10.1146/annurev.neuro.23.1.649" pmid="10845078" label="139." text="Martin et al., 2000"}} Martin, Grimwood, Morris (2000). Synaptic plasticity and memory: An evaluation of the hypothesis Annual Review Of Neuroscience
+- {{cite key="cit0140" doi="10.1113/jphysiol.1973.sp010273" pmid="4727084" label="140." text="Bliss et al., 1973"}} Bliss, Lomo (1973). Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path J Physiol
+- {{cite key="cit0141" doi="10.1016/j.tins.2007.02.005" pmid="17335914" label="141." text="Massey et al., 2007"}} Massey, Bashir (2007). Long-term depression: multiple forms and implications for brain function Trends Neurosci
+- {{cite key="cit0142" doi="10.1038/484410a" pmid="22441246" label="142." text="Liu et al., 2012"}} Liu, Ramirez, Pang et al. (2012). Optogenetic stimulation of a hippocampal engram activates fear memory recall Nature
+- {{cite key="cit0143" doi="10.1016/j.tins.2010.01.001" pmid="20138375" label="143." text="Kasai et al., 2010"}} Kasai, Fukuda, Watanabe et al. (2010). Structural dynamics of dendritic spines in memory and cognition Trends Neurosci
+- {{cite key="cit0144" doi="10.1371/journal.pone.0063191" pmid="23658807" label="144." text="Cohen et al., 2013"}} Cohen, Zuchman, Sorokina et al. (2013). Metabolic turnover of synaptic proteins: kinetics, interdependencies and implications for synaptic maintenance PLoS One
+- {{cite key="cit0145" doi="10.1038/462859a" pmid="20016588" label="145." text="Ziv et al., 2009"}} Ziv, Ahissar (2009). Neuroscience: New tricks and old spines Nature
+- {{cite key="cit0146" doi="10.1111/j.1749-6632.2010.05443.x" pmid="20392274" label="146." text="Nader et al., 2010"}} Nader, Einarsson (2010). Memory reconsolidation: an update Ann N Y Acad Sci
+- {{cite key="cit0147" doi="10.1016/j.brainresbull.2013.09.005" pmid="24076105" label="147." text="Kwapis et al., 2014"}} Kwapis, Helmstetter (2014). Does PKM(zeta) maintain memory? Brain Res Bull
+- {{cite key="cit0148" doi="10.1038/nrn1607" pmid="15685217" label="148." text="Frankland et al., 2005"}} Frankland, Bontempi (2005). The organization of recent and remote memories Nat Rev Neurosci
+- {{cite key="cit0149" doi="10.1242/jeb.39.4.557" pmid="13936679" label="149." text="Muntz et al., 1962"}} Muntz, Sutherland, Young (1962). Simultaneous Shape Discrimination in Octopus after Removal of the Vertical Lobe J Exp Biol
+- {{cite key="cit0150" doi="10.1080/17470216308416562" label="150." text="Muntz et al., 1963"}} Muntz (1963). Intraocular transfer and the function of the optic lobes in Octopus Q J Exp Psychol
+- {{cite key="cit0151" doi="10.1016/j.tins.2007.09.005" pmid="17983670" label="151." text="Barbour et al., 2007"}} Barbour, Brunel, Hakim et al. (2007). What can we learn from synaptic weight distributions? Trends Neurosci
+- {{cite key="cit0152" doi="10.1080/02724999208250611" pmid="1598418" label="152." text="Hepper et al., 1992"}} Hepper, Waldman (1992). Embryonic olfactory learning in frogs Q J Exp Psychol
+- {{cite key="cit0153" doi="10.1098/rspb.2008.0754" pmid="18682368" label="153." text="Mathis et al., 2008"}} Mathis, Ferrari, Windel et al. (2008). Learning by embryos and the ghost of predation future Proc Biol Sci
+- {{cite key="cit0154" doi="10.1039/c5ib00221d" pmid="26571046" label="154." text="Levin et al., 2015"}} Levin, Pezzulo (2015). Re-Membering the Body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs Ann Rev Biomed Engineering
+- {{cite key="cit0155" doi="10.1016/j.tcb.2013.10.004" pmid="24342435" label="155." text="Alvarez et al., 2013"}} Alvarez, Friedrich, Gompper et al. (2013). The computational sperm cell Trends Cell Biol
+- {{cite key="cit0156" doi="10.1016/j.biosystems.2013.01.008" pmid="23438635" label="156." text="Zhu et al., 2013"}} Zhu, Aono, Kim et al. (2013). Amoeba-based computing for traveling salesman problem: Long-term correlations between spatially separated individual cells of Physarum polycephalum Bio Systems
+- {{cite key="cit0157" doi="10.1016/j.cell.2013.10.046" pmid="24315096" label="157." text="Caudron et al., 2013"}} Caudron, Barral (2013). A super-assembly of Whi3 encodes memory of deceptive encounters by single cells during yeast courtship Cell
+- {{cite key="cit0158" doi="10.1007/s00442-013-2873-7" pmid="24390479" label="158." text="Gagliano et al., 2014"}} Gagliano, Renton, Depczynski et al. (2014). Experience teaches plants to learn faster and forget slower in environments where it matters Oecologia
+- {{cite key="cit0159" doi="10.4161/psb.27886" pmid="24476640" label="159." text="Gremiaux et al., 2014"}} Gremiaux, Yokawa, Mancuso et al. (2014). Plant anesthesia supports similarities between animals and plants: Claude Bernard's forgotten studies Plant Signal Behav
+- {{cite key="cit0160" doi="10.7554/eLife.00669" pmid="23805380" label="160." text="Scialdone et al., 2013"}} Scialdone, Mugford, Feike et al. (2013). Arabidopsis plants perform arithmetic division to prevent starvation at night Elife
+- {{cite key="cit0161" doi="10.1073/pnas.96.8.4216" pmid="10200239" label="161." text="Trewavas et al., 1999"}} Trewavas (1999). How plants learn Proc Natl Acad Sci U S A
+- {{cite key="cit0162" doi="10.1093/aob/mcg101" pmid="12740212" label="162." text="Trewavas et al., 2003"}} Trewavas (2003). Aspects of plant intelligence Ann Bot (Lond)
+- {{cite key="cit0163" doi="10.1238/Physica.Topical.106a00009" label="163." text="Bose et al., 2003"}} Bose, Karmakar (2003). Simple models of plant learning and memory Physica Scripta
+- {{cite key="cit0164" doi="10.1073/pnas.0804640106" pmid="19234119" label="164." text="Masi et al., 2009"}} Masi, Ciszak, Stefano et al. (2009). Spatiotemporal dynamics of the electrical network activity in the root apex Proc Natl Acad Sci U S A
+- {{cite key="cit0165" doi="10.1063/1.4793995" label="165." text="Sahu et al., 2013"}} Sahu, Ghosh, Hirata et al. (2013). Multi-level memory-switching properties of a single brain microtubule Appl Phys Lett
+- {{cite key="cit0166" doi="10.4161/psb.3.7.5684" pmid="19704496" label="166." text="Volkov et al., 2008"}} Volkov, Carrell, Adesina et al. (2008). Plant electrical memory Plant Signal Behav
+- {{cite key="cit0167" doi="10.1016/S0079-6123(07)68014-5" pmid="18166394" label="167." text="Inoue et al., 2008"}} Inoue (2008). A simple Hopfield-like cellular network model of plant intelligence Prog Brain Res
+- {{cite key="cit0168" doi="10.1038/81444" pmid="11127834" label="168." text="Koch et al., 2000"}} Koch, Segev (2000). The role of single neurons in information processing Nat Neurosci
+- {{cite key="cit0169" doi="10.1016/0167-5699(92)90071-E" pmid="1476598" label="169." text="Cohen et al., 1992"}} Cohen (1992). The cognitive principle challenges clonal selection Immunol Today
+- {{cite key="cit0170" doi="10.1016/0167-5699(92)90024-2" pmid="1463581" label="170." text="Cohen et al., 1992"}} Cohen (1992). The cognitive paradigm and the immunological homunculus Immunol Today
+- {{cite key="cit0171" doi="10.1007/s00223-001-1024-z" pmid="12149636" label="171." text="Turner et al., 2002"}} Turner, Robling, Duncan et al. (2002). Do bone cells behave like a neuronal network? Calcif Tissue Int
+- {{cite key="cit0172" doi="10.1186/1471-2121-4-9" pmid="12892570" label="172." text="Spencer et al., 2003"}} Spencer, Genever (2003). Long-term potentiation in bone–a role for glutamate in strain-induced cellular memory? BMC Cell Biol
+- {{cite key="cit0173" doi="10.1023/B:JICE.0000048567.18088.a2" pmid="15548883" label="173." text="Zoghi et al., 2004"}} Zoghi (2004). Cardiac memory: do the heart and the brain remember the same? J Interv Card Electrophysiol
+- {{cite key="cit0174" doi="10.1007/s004220050333" pmid="9151418" label="174." text="Chakravarthy et al., 1997"}} Chakravarthy, Ghosh (1997). On Hebbian-like adaptation in heart muscle: a proposal for ‘cardiac memory’ Biol Cybern
+- {{cite key="cit0175" doi="10.1371/journal.pone.0070366" pmid="23936417" label="175." text="Goel et al., 2013"}} Goel, Mehta (2013). Learning theories reveal loss of pancreatic electrical connectivity in diabetes as an adaptive response PLoS One
+- {{cite key="cit0176" label="176." text="Mcculloch et al., 1951"}} Mcculloch, Jeffress (1951).  Cerebral Mechanisms in Behavior: The Hixon Symposium, New York: Jon Wiley Publ
+- {{cite key="cit0177" label="177." text="Mustard et al., 2014"}} Mustard, Levin (2014). Bioelectrical Mechanisms for Programming Growth and Form: Taming Physiological Networks for Soft Body Robotics Soft Robotics
+- {{cite key="cit0178" doi="10.1113/jphysiol.2014.271940" pmid="24882814" label="178." text="Levin et al., 2014"}} Levin (2014). Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration J Physiol
+- {{cite key="cit0179" doi="10.4161/cib.22595" pmid="23802040" label="179." text="Tseng et al., 2013"}} Tseng, Levin (2013). Cracking the bioelectric code: Probing endogenous ionic controls of pattern formation Commun Integ Biol
+- {{cite key="cit0180" doi="10.1002/wsbm.1236" pmid="23897652" label="180." text="Levin et al., 2013"}} Levin (2013). Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities Wiley Interdisciplinary Reviews: Systems Biology and Medicine
+- {{cite key="cit0181" doi="10.2217/rme.11.69" pmid="22050517" label="181." text="Levin et al., 2011"}} Levin (2011). The wisdom of the body: future techniques and approaches to morphogenetic fields in regenerative medicine, developmental biology and cancer Regen Med
+- {{cite key="cit0182" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" label="182." text="Levin et al., 2012"}} Levin (2012). Morphogenetic fields in embryogenesis, regeneration, and cancer: non-local control of complex patterning Bio Systems
+- {{cite key="cit0183" doi="10.1159/000091915" pmid="16679764" label="183." text="Levin et al., 2006"}} Levin, Buznikov, Lauder (2006). Of minds and embryos: left-right asymmetry and the serotonergic controls of pre-neural morphogenesis Dev Neurosci
+- {{cite key="cit0184" doi="10.1007/BF02152056" pmid="8956008" label="184." text="Buznikov et al., 1996"}} Buznikov, Shmukler, Lauder (1996). From oocyte to neuron: do neurotransmitters function in the same way throughout development? Cell Molec Neurobiol
+- {{cite key="cit0185" doi="10.1002/bies.20656" pmid="17935197" label="185." text="Stewart et al., 2007"}} Stewart, Rojas-Munoz, Izpisua Belmonte (2007). Bioelectricity and epimorphic regeneration Bioessays
+- {{cite key="cit0186" doi="10.1152/physrev.00020.2004" pmid="15987799" label="186." text="McCaig et al., 2005"}} McCaig, Rajnicek, Song et al. (2005). Controlling cell behavior electrically: current views and future potential Physiol Rev
+- {{cite key="cit0187" doi="10.1002/bies.201100136" pmid="22237730" label="187." text="Levin et al., 2012"}} Levin (2012). Molecular bioelectricity in developmental biology: new tools and recent discoveries: control of cell behavior and pattern formation by transmembrane potential gradients Bioessays
+- {{cite key="cit0188" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" label="188." text="Levin et al., 2012"}} Levin, Stevenson (2012). Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering Annu Rev Biomed Eng
+- {{cite key="cit0189" doi="10.1091/mbc.E13-12-0708" pmid="25425556" label="189." text="Levin et al., 2014"}} Levin (2014). Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo Mol Biol Cell
+- {{cite key="cit0190" doi="10.1016/0303-2647(93)90078-q" pmid="8318677" label="190." text="Lahoz-Beltra et al., 1993"}} Lahoz-Beltra, Hameroff, Dayhoff (1993). Cytoskeletal logic: a model for molecular computation via Boolean operations in microtubules and microtubule-associated proteins Biosystems
+- {{cite key="cit0191" doi="10.1016/0167-2789(90)90093-5" label="191." text="Rasmussen et al., 1990"}} Rasmussen, Karampurwala, Vaidyanath et al. (1990). Computational Connectionism within Neurons - a Model of Cytoskeletal Automata Subserving Neural Networks Physica D
+- {{cite key="cit0192" doi="10.1016/j.biosystems.2013.08.004" pmid="24012741" label="192." text="Ling et al., 2013"}} Ling, Samarasinghe, Kulasiri (2013). Novel recurrent neural network for modelling biological networks: oscillatory p53 interaction dynamics Biosystems
+- {{cite key="cit0193" doi="10.1098/rsif.2014.1383" pmid="25788538" label="193." text="Friston et al., 2015"}} Friston, Levin, Sengupta et al. (2015). Knowing one's place: a free-energy approach to pattern regulation J R Soc Interface
+- {{cite key="cit0194" doi="10.1016/S0304-3940(98)00892-1" pmid="10027550" label="194." text="Ray et al., 1999"}} Ray (1999). Survival of olfactory memory through metamorphosis in the fly Musca domestica Neuroscience Letters
+- {{cite key="cit0195" doi="10.1016/0031-9384(76)90223-7" pmid="987593" label="195." text="Maldonado et al., 1976"}} Maldonado, Tablante (1976). Behavioral transfer in praying mantis by injection of brain homogenate Physiol Behav
+- {{cite key="cit0196" doi="10.1007/BF00657051" label="196." text="Martin et al., 1978"}} Martin, Martin, Lindauer (1978). Transplantation of a Time-Signal in Honeybees J Comparative Physiol

@@ -135,64 +135,60 @@ Beyond limitations of longevity associated with the use of rodent cells, there a
 
 ## Bibliography
 
-- {{cite key="B1-biomolecules-10-01196" label="1." text="Faul et al., 2010"}}
-- {{cite key="B2-biomolecules-10-01196" doi="10.1111/j.1750-3639.1995.tb00618.x" pmid="8974622" label="2." text="Graham et al., 1995"}}
-- {{cite key="B3-biomolecules-10-01196" doi="10.1016/j.eplepsyres.2006.09.008" pmid="17126531" label="3." text="Taylor et al., 2007"}}
-- {{cite key="B4-biomolecules-10-01196" doi="10.1016/j.jneumeth.2012.06.003" pmid="22698665" label="4." text="Elias et al., 2012"}}
-- {{cite key="B5-biomolecules-10-01196" doi="10.1016/B978-0-444-52892-6.00004-0" pmid="25702209" label="5." text="McKee et al., 2015"}}
-- {{cite key="B6-biomolecules-10-01196" doi="10.1503/cmaj.080282" pmid="18427091" label="6." text="Park et al., 2008"}}
-- {{cite key="B7-biomolecules-10-01196" doi="10.1097/00003643-199605000-00004" pmid="8737117" label="7." text="Siesjö et al., 1996"}}
-- {{cite key="B8-biomolecules-10-01196" doi="10.1093/bja/aem131" pmid="17573392" label="8." text="Werner et al., 2007"}}
-- {{cite key="B9-biomolecules-10-01196" doi="10.1007/s00401-001-0510-8" pmid="12012093" label="9." text="Bramlett et al., 2002"}}
-- {{cite key="B10-biomolecules-10-01196" doi="10.1007/s00401-005-1010-z" pmid="15877231" label="10." text="Rodriguez-Paez et al., 2005"}}
-- {{cite key="B11-biomolecules-10-01196" doi="10.1016/j.expneurol.2015.03.014" pmid="25819105" label="11." text="Hinzman et al., 2015"}}
-- {{cite key="B12-biomolecules-10-01196" doi="10.1111/j.1471-4159.1993.tb07437.x" pmid="7504079" label="12." text="Palmer et al., 1993"}}
-- {{cite key="B13-biomolecules-10-01196" doi="10.1016/j.neuint.2005.12.001" pmid="16473439" label="13." text="Yi et al., 2006"}}
-- {{cite key="B14-biomolecules-10-01196" doi="10.3171/jns.1998.89.6.0971" pmid="9833824" label="14." text="Vespa et al., 1998"}}
-- {{cite key="B15-biomolecules-10-01196" doi="10.1212/WNL.59.9_suppl_5.S21" pmid="12428028" label="15." text="Herman, 2002"}}
-- {{cite key="B16-biomolecules-10-01196" doi="10.1007/s13311-014-0260-7" pmid="24554454" label="16." text="Pitkänen et al., 2014"}}
-- {{cite key="B17-biomolecules-10-01196" doi="10.1016/j.neuroimage.2008.08.030" pmid="18804539" label="17." text="Sidaros et al., 2009"}}
-- {{cite key="B18-biomolecules-10-01196" doi="10.1002/(SICI)1096-9861(19970728)384:2<312::AID-CNE10>3.0.CO;2-K" pmid="9215725" label="18." text="Pakkenberg et al., 1997"}}
-- {{cite key="B19-biomolecules-10-01196" doi="10.1089/neu.2011.1957" pmid="22017610" label="19." text="Saing et al., 2012"}}
-- {{cite key="B20-biomolecules-10-01196" doi="10.1002/ana.24367" pmid="25623048" label="20." text="Cole et al., 2015"}}
-- {{cite key="B21-biomolecules-10-01196" doi="10.1016/0013-4694(87)90213-6" pmid="2435524" label="21." text="Gorelova et al., 1987"}}
-- {{cite key="B22-biomolecules-10-01196" doi="10.1016/0304-3940(93)90739-8" pmid="8233056" label="22." text="Smith et al., 1993"}}
-- {{cite key="B23-biomolecules-10-01196" doi="10.1097/TA.0b013e31821c38bd" pmid="21817985" label="23." text="Ward et al., 2011"}}
-- {{cite key="B24-biomolecules-10-01196" doi="10.1161/STROKEAHA.109.549303" pmid="19520992" label="24." text="Sakowitz et al., 2009"}}
-- {{cite key="B25-biomolecules-10-01196" doi="10.3390/ph6070788" pmid="24276315" label="25." text="Gurkoff et al., 2013"}}
-- {{cite key="B26-biomolecules-10-01196" doi="10.1016/j.expneurol.2004.07.003" pmid="15473981" label="26." text="Lee et al., 2004"}}
-- {{cite key="B27-biomolecules-10-01196" doi="10.1016/0006-8993(94)91544-X" pmid="7907934" label="27." text="Regan et al., 1994"}}
-- {{cite key="B28-biomolecules-10-01196" doi="10.1073/pnas.1324214111" pmid="25114234" label="28." text="Tang-Schomer et al., 2014"}}
-- {{cite key="B29-biomolecules-10-01196" doi="10.1146/annurev-bioeng-071910-124706" pmid="21529164" label="29." text="Morrison III et al., 2011"}}
-- {{cite key="B30-biomolecules-10-01196" doi="10.1016/j.stemcr.2016.07.017" pmid="27569063" label="30." text="Cairns et al., 2016"}}
-- {{cite key="B31-biomolecules-10-01196" doi="10.1021/acsbiomaterials.8b00622" pmid="33304995" label="31." text="Cantley et al., 2018"}}
-- {{cite key="B32-biomolecules-10-01196" doi="10.1021/acsbiomaterials.8b00976" pmid="33405867" label="32." text="Collins et al., 2018"}}
-- {{cite key="B33-biomolecules-10-01196" doi="10.1016/j.neuron.2015.03.034" pmid="25856490" label="33." text="Grosenick et al., 2015"}}
-- {{cite key="B34-biomolecules-10-01196" doi="10.1021/bm034327e" pmid="15132652" label="34." text="Nazarov et al., 2004"}}
-- {{cite key="B35-biomolecules-10-01196" doi="10.1038/nprot.2011.379" pmid="21959241" label="35." text="Rockwood et al., 2011"}}
-- {{cite key="B36-biomolecules-10-01196" doi="10.1016/j.progpolymsci.2007.05.013" pmid="19543442" label="36." text="Vepari et al., 2007"}}
-- {{cite key="B37-biomolecules-10-01196" doi="10.1038/nprot.2015.091" pmid="26270395" label="37." text="Chwalek et al., 2015"}}
-- {{cite key="B38-biomolecules-10-01196" doi="10.1002/mabi.202000004" pmid="32065736" label="38." text="Rouleau et al., 2020"}}
-- {{cite key="B39-biomolecules-10-01196" doi="10.1016/j.coph.2005.11.003" pmid="16376147" label="39." text="Sills, 2006"}}
-- {{cite key="B40-biomolecules-10-01196" doi="10.1016/j.biomaterials.2018.11.031" pmid="30529870" label="40." text="Liaudanskaya et al., 2019"}}
-- {{cite key="B41-biomolecules-10-01196" doi="10.1021/acsbiomaterials.7b00318" pmid="33445283" label="41." text="Du et al., 2017"}}
-- {{cite key="B42-biomolecules-10-01196" doi="10.1016/j.neulet.2011.02.045" pmid="21352896" label="42." text="Peng et al., 2011"}}
-- {{cite key="B43-biomolecules-10-01196" doi="10.1046/j.1528-1157.2003.36802.x" pmid="12558567" label="43." text="Surges et al., 2003"}}
-- {{cite key="B44-biomolecules-10-01196" doi="10.1016/j.bbadis.2006.10.002" pmid="17158035" label="44." text="Yang et al., 2007"}}
-- {{cite key="B45-biomolecules-10-01196" doi="10.1016/j.nbd.2006.07.007" pmid="16959492" label="45." text="Keller et al., 2006"}}
-- {{cite key="B46-biomolecules-10-01196" doi="10.1371/journal.pone.0024341" pmid="21957448" label="46." text="Krajewska et al., 2011"}}
-- {{cite key="B47-biomolecules-10-01196" doi="10.1097/TA.0b013e31825133c0" pmid="22710775" label="47." text="Wei et al., 2012"}}
-- {{cite key="B48-biomolecules-10-01196" doi="10.1111/j.1750-3639.2005.tb00526.x" pmid="16196390" label="48." text="Johnston, 2005"}}
-- {{cite key="B49-biomolecules-10-01196" doi="10.1111/j.1460-9568.2006.05189.x" pmid="17156362" label="49." text="Hilton et al., 2006"}}
-- {{cite key="B50-biomolecules-10-01196" doi="10.1038/s41419-019-1731-x" pmid="31235685" label="50." text="Luo et al., 2019"}}
-- {{cite key="B51-biomolecules-10-01196" doi="10.1159/000064344" pmid="12119449" label="51." text="Dixit et al., 2002"}}
-- {{cite key="B52-biomolecules-10-01196" doi="10.1016/j.neulet.2012.12.024" pmid="23274708" label="52." text="Singh et al., 2013"}}
-- {{cite key="B53-biomolecules-10-01196" doi="10.1021/jm00111a053" pmid="2067001" label="53." text="Silverman et al., 1991"}}
-- {{cite key="B54-biomolecules-10-01196" doi="10.1016/j.neulet.2008.08.037" pmid="18723075" label="54." text="Li et al., 2008"}}
-- {{cite key="B55-biomolecules-10-01196" doi="10.1016/S0361-9230(98)00024-0" pmid="9671259" label="55." text="Martin et al., 1998"}}
-- {{cite key="B56-biomolecules-10-01196" doi="10.1002/(SICI)1096-9861(19970203)378:1<10::AID-CNE4>3.0.CO;2-N" pmid="9120055" label="56." text="Portera-Cailliau et al., 1997"}}
-- {{cite key="B57-biomolecules-10-01196" doi="10.1177/0883911506074025" label="57." text="Zhang et al., 2007"}}
-- {{cite key="B15-biomolecules-10-01196" doi="10.1212/WNL.59.9_suppl_5.S21" pmid="12428028" label="15." text="Herman et al., 2002"}}
-- {{cite key="B29-biomolecules-10-01196" doi="10.1146/annurev-bioeng-071910-124706" pmid="21529164" label="29." text="Morrison et al., 2011"}}
-- {{cite key="B39-biomolecules-10-01196" doi="10.1016/j.coph.2005.11.003" pmid="16376147" label="39." text="Sills et al., 2006"}}
-- {{cite key="B48-biomolecules-10-01196" doi="10.1111/j.1750-3639.2005.tb00526.x" pmid="16196390" label="48." text="Johnston et al., 2005"}}
+- {{cite key="B1-biomolecules-10-01196" label="1." text="Faul et al., 2010"}} Faul, Wald, Xu et al. (2010).  Traumatic Brain Injury in the United States
+- {{cite key="B2-biomolecules-10-01196" doi="10.1111/j.1750-3639.1995.tb00618.x" pmid="8974622" label="2." text="Graham et al., 1995"}} Graham, Adams, Nicoll et al. (1995). The nature, distribution and causes of traumatic brain injury Brain Pathol.
+- {{cite key="B3-biomolecules-10-01196" doi="10.1016/j.eplepsyres.2006.09.008" pmid="17126531" label="3." text="Taylor et al., 2007"}} Taylor, Angelotti, Fauman (2007). Pharmacology and mechanism of action of pregabalin: The calcium channel α2–δ (alpha2–delta) subunit as a target for antiepileptic drug discovery Epilepsy Res.
+- {{cite key="B4-biomolecules-10-01196" doi="10.1016/j.jneumeth.2012.06.003" pmid="22698665" label="4." text="Elias et al., 2012"}} Elias, Spector (2012). Implantation of a collagen scaffold seeded with adult rat hippocampal progenitors in a rat model of penetrating brain injury J. Neurosci. Methods.
+- {{cite key="B5-biomolecules-10-01196" doi="10.1016/B978-0-444-52892-6.00004-0" pmid="25702209" label="5." text="McKee et al., 2015"}} McKee, Daneshvar (2015). The neuropathology of traumatic brain injury Handbook of Clinical Neurology
+- {{cite key="B6-biomolecules-10-01196" doi="10.1503/cmaj.080282" pmid="18427091" label="6." text="Park et al., 2008"}} Park, Bell, Baker (2008). Traumatic brain injury: Can the consequences be stopped? Cmaj
+- {{cite key="B7-biomolecules-10-01196" doi="10.1097/00003643-199605000-00004" pmid="8737117" label="7." text="Siesjö et al., 1996"}} Siesjö, Siesjö (1996). Mechanisms of secondary brain injury Eur. J. Anaesthesiol.
+- {{cite key="B8-biomolecules-10-01196" doi="10.1093/bja/aem131" pmid="17573392" label="8." text="Werner et al., 2007"}} Werner, Engelhard (2007). Pathophysiology of traumatic brain injury BJA Br. J. Anaesth.
+- {{cite key="B9-biomolecules-10-01196" doi="10.1007/s00401-001-0510-8" pmid="12012093" label="9." text="Bramlett et al., 2002"}} Bramlett, Dietrich (2002). Quantitative structural changes in white and gray matter 1 year following traumatic brain injury in rats Acta Neuropathol.
+- {{cite key="B10-biomolecules-10-01196" doi="10.1007/s00401-005-1010-z" pmid="15877231" label="10." text="Rodriguez-Paez et al., 2005"}} Rodriguez-Paez, Brunschwig, Bramlett (2005). Light and electron microscopic assessment of progressive atrophy following moderate traumatic brain injury in the rat Acta Neuropathol.
+- {{cite key="B11-biomolecules-10-01196" doi="10.1016/j.expneurol.2015.03.014" pmid="25819105" label="11." text="Hinzman et al., 2015"}} Hinzman, di Napoli, Mahoney et al. (2015). Spreading depolarizations mediate excitotoxicity in the development of acute cortical lesions Exp. Neurol.
+- {{cite key="B12-biomolecules-10-01196" doi="10.1111/j.1471-4159.1993.tb07437.x" pmid="7504079" label="12." text="Palmer et al., 1993"}} Palmer, Marion, Botscheller et al. (1993). Traumatic brain injury-induced excitotoxicity assessed in a controlled cortical impact model J. Neurochem.
+- {{cite key="B13-biomolecules-10-01196" doi="10.1016/j.neuint.2005.12.001" pmid="16473439" label="13." text="Yi et al., 2006"}} Yi, Hazell (2006). Excitotoxic mechanisms and the role of astrocytic glutamate transporters in traumatic brain injury Neurochem. Int.
+- {{cite key="B14-biomolecules-10-01196" doi="10.3171/jns.1998.89.6.0971" pmid="9833824" label="14." text="Vespa et al., 1998"}} Vespa, Prins, Ronne-Engstrom et al. (1998). Increase in extracellular glutamate caused by reduced cerebral perfusion pressure and seizures after human traumatic brain injury: A microdialysis study J. Neurosurg.
+- {{cite key="B15-biomolecules-10-01196" doi="10.1212/WNL.59.9_suppl_5.S21" pmid="12428028" label="15." text="Herman et al., 2002"}} Herman (2002). Epilepsy after brain insult: Targeting epileptogenesis Neurology
+- {{cite key="B16-biomolecules-10-01196" doi="10.1007/s13311-014-0260-7" pmid="24554454" label="16." text="Pitkänen et al., 2014"}} Pitkänen, Immonen (2014). Epilepsy related to traumatic brain injury Neurotherapeutics
+- {{cite key="B17-biomolecules-10-01196" doi="10.1016/j.neuroimage.2008.08.030" pmid="18804539" label="17." text="Sidaros et al., 2009"}} Sidaros, Skimminge, Liptrot et al. (2009). Long-term global and regional brain volume changes following severe traumatic brain injury: A longitudinal study with clinical correlates Neuroimage
+- {{cite key="B18-biomolecules-10-01196" doi="10.1002/(SICI)1096-9861(19970728)384:2<312::AID-CNE10>3.0.CO;2-K" pmid="9215725" label="18." text="Pakkenberg et al., 1997"}} Pakkenberg, Gundersen (1997). Neocortical neuron number in humans: Effect of sex and age J. Comp. Neurol.
+- {{cite key="B19-biomolecules-10-01196" doi="10.1089/neu.2011.1957" pmid="22017610" label="19." text="Saing et al., 2012"}} Saing, Dick, Nelson et al. (2012). Frontal cortex neuropathology in dementia pugilistica J. Neurotrauma
+- {{cite key="B20-biomolecules-10-01196" doi="10.1002/ana.24367" pmid="25623048" label="20." text="Cole et al., 2015"}} Cole, Leech, Sharp (2015). Alzheimer’s Disease Neuroimaging Initiative. Prediction of brain age suggests accelerated atrophy after traumatic brain injury Ann. Neurol.
+- {{cite key="B21-biomolecules-10-01196" doi="10.1016/0013-4694(87)90213-6" pmid="2435524" label="21." text="Gorelova et al., 1987"}} Gorelova, Koroleva, Amemori et al. (1987). Ketamine blockade of cortical spreading depression in rats Electroencephalogr. Clin. Neurophysiol.
+- {{cite key="B22-biomolecules-10-01196" doi="10.1016/0304-3940(93)90739-8" pmid="8233056" label="22." text="Smith et al., 1993"}} Smith, Okiyama, Gennarelli et al. (1993). Magnesium and ketamine attenuate cognitive dysfunction following experimental brain injury Neurosci. Lett.
+- {{cite key="B23-biomolecules-10-01196" doi="10.1097/TA.0b013e31821c38bd" pmid="21817985" label="23." text="Ward et al., 2011"}} Ward, Harting, Cox et al. (2011). Effects of ketamine on endotoxin and traumatic brain injury induced cytokine production in the rat J. Trauma
+- {{cite key="B24-biomolecules-10-01196" doi="10.1161/STROKEAHA.109.549303" pmid="19520992" label="24." text="Sakowitz et al., 2009"}} Sakowitz, Kiening, Krajewski et al. (2009). Preliminary evidence that ketamine inhibits spreading depolarizations in acute human brain injury Stroke
+- {{cite key="B25-biomolecules-10-01196" doi="10.3390/ph6070788" pmid="24276315" label="25." text="Gurkoff et al., 2013"}} Gurkoff, Shahlaie, Lyeth et al. (2013). Voltage-gated calcium channel antagonists and traumatic brain injury Pharmaceuticals
+- {{cite key="B26-biomolecules-10-01196" doi="10.1016/j.expneurol.2004.07.003" pmid="15473981" label="26." text="Lee et al., 2004"}} Lee, Galo, Lyeth et al. (2004). Neuroprotection in the rat lateral fluid percussion model of traumatic brain injury by SNX-185, an N-type voltage-gated calcium channel blocker Exp. Neurol.
+- {{cite key="B27-biomolecules-10-01196" doi="10.1016/0006-8993(94)91544-X" pmid="7907934" label="27." text="Regan et al., 1994"}} Regan, Choi (1994). The effect of NMDA, AMPA/kainate, and calcium channel antagonists on traumatic cortical neuronal injury in culture Brain Res.
+- {{cite key="B28-biomolecules-10-01196" doi="10.1073/pnas.1324214111" pmid="25114234" label="28." text="Tang-Schomer et al., 2014"}} Tang-Schomer, White, Tien et al. (2014). Bioengineered functional brain-like cortical tissue Proc. Natl. Acad. Sci. USA
+- {{cite key="B29-biomolecules-10-01196" doi="10.1146/annurev-bioeng-071910-124706" pmid="21529164" label="29." text="Morrison et al., 2011"}} Morrison III, Elkin, Dollé et al. (2011). In vitro models of traumatic brain injury Annu. Rev. Biomed. Eng.
+- {{cite key="B30-biomolecules-10-01196" doi="10.1016/j.stemcr.2016.07.017" pmid="27569063" label="30." text="Cairns et al., 2016"}} Cairns, Chwalek, Moore et al. (2016). Expandable and rapidly differentiating human induced neural stem cell lines for multiple tissue engineering applications Stem Cell Rep.
+- {{cite key="B31-biomolecules-10-01196" doi="10.1021/acsbiomaterials.8b00622" pmid="33304995" label="31." text="Cantley et al., 2018"}} Cantley, Du, Lomoio et al. (2018). Functional and sustainable 3D human neural network models from pluripotent stem cells ACS Biomater. Sci. Eng.
+- {{cite key="B32-biomolecules-10-01196" doi="10.1021/acsbiomaterials.8b00976" pmid="33405867" label="32." text="Collins et al., 2018"}} Collins, Rouleau, Bonzanni et al. (2018). Functional Effects of a Neuromelanin Analogue on Dopaminergic Neurons in 3D Cell Culture ACS Biomater. Sci. Eng.
+- {{cite key="B33-biomolecules-10-01196" doi="10.1016/j.neuron.2015.03.034" pmid="25856490" label="33." text="Grosenick et al., 2015"}} Grosenick, Marshel, Deisseroth (2015). Closed-loop and activity-guided optogenetic control Neuron
+- {{cite key="B34-biomolecules-10-01196" doi="10.1021/bm034327e" pmid="15132652" label="34." text="Nazarov et al., 2004"}} Nazarov, Jin, Kaplan (2004). Porous 3-D scaffolds from regenerated silk fibroin Biomacromolecules
+- {{cite key="B35-biomolecules-10-01196" doi="10.1038/nprot.2011.379" pmid="21959241" label="35." text="Rockwood et al., 2011"}} Rockwood, Preda, Yücel et al. (2011). Materials fabrication from Bombyx mori silk fibroin Nat. Protoc.
+- {{cite key="B36-biomolecules-10-01196" doi="10.1016/j.progpolymsci.2007.05.013" pmid="19543442" label="36." text="Vepari et al., 2007"}} Vepari, Kaplan (2007). Silk as a biomaterial Prog. Polym. Sci.
+- {{cite key="B37-biomolecules-10-01196" doi="10.1038/nprot.2015.091" pmid="26270395" label="37." text="Chwalek et al., 2015"}} Chwalek, Tang-Schomer, Omenetto et al. (2015). In vitro bioengineered model of cortical brain tissue Nat. Protoc.
+- {{cite key="B38-biomolecules-10-01196" doi="10.1002/mabi.202000004" pmid="32065736" label="38." text="Rouleau et al., 2020"}} Rouleau, Cantley, Liaudanskaya et al. (2020). A Long-Living Bioengineered Neural Tissue Platform to Study Neurodegeneration Macromol. Biosci.
+- {{cite key="B39-biomolecules-10-01196" doi="10.1016/j.coph.2005.11.003" pmid="16376147" label="39." text="Sills et al., 2006"}} Sills (2006). The mechanisms of action of gabapentin and pregabalin Curr. Opin. Pharmacol.
+- {{cite key="B40-biomolecules-10-01196" doi="10.1016/j.biomaterials.2018.11.031" pmid="30529870" label="40." text="Liaudanskaya et al., 2019"}} Liaudanskaya, Jgamadze, Berk et al. (2019). Engineering advanced neural tissue constructs to mitigate acute cerebral inflammation after brain transplantation in rats Biomaterialia
+- {{cite key="B41-biomolecules-10-01196" doi="10.1021/acsbiomaterials.7b00318" pmid="33445283" label="41." text="Du et al., 2017"}} Du, Collins, Cantley et al. (2017). Tutorials for electrophysiological recordings in neuronal tissue engineering ACS Biomater. Sci. Eng.
+- {{cite key="B42-biomolecules-10-01196" doi="10.1016/j.neulet.2011.02.045" pmid="21352896" label="42." text="Peng et al., 2011"}} Peng, Justice, Zhang et al. (2011). Gabapentin promotes inhibition by enhancing hyperpolarization-activated cation currents and spontaneous firing in hippocampal CA1 interneurons Neurosci. Lett.
+- {{cite key="B43-biomolecules-10-01196" doi="10.1046/j.1528-1157.2003.36802.x" pmid="12558567" label="43." text="Surges et al., 2003"}} Surges, Freiman, Feuerstein (2003). Gabapentin increases the hyperpolarization-activated cation current Ih in rat CA1 pyramidal cells Epilepsia
+- {{cite key="B44-biomolecules-10-01196" doi="10.1016/j.bbadis.2006.10.002" pmid="17158035" label="44." text="Yang et al., 2007"}} Yang, Herrup (2007). Cell division in the CNS: Protective response or lethal event in post-mitotic neurons? Biochim. Biophys. Acta Mol. Basis Dis.
+- {{cite key="B45-biomolecules-10-01196" doi="10.1016/j.nbd.2006.07.007" pmid="16959492" label="45." text="Keller et al., 2006"}} Keller, Yang, Griesmaier et al. (2006). Erythropoietin is neuroprotective against NMDA-receptor-mediated excitotoxic brain injury in newborn mice Neurobiol. Dis.
+- {{cite key="B46-biomolecules-10-01196" doi="10.1371/journal.pone.0024341" pmid="21957448" label="46." text="Krajewska et al., 2011"}} Krajewska, You, Rong et al. (2011). Neuronal deletion of caspase 8 protects against brain injury in mouse models of controlled cortical impact and kainic acid-induced excitotoxicity PLoS ONE
+- {{cite key="B47-biomolecules-10-01196" doi="10.1097/TA.0b013e31825133c0" pmid="22710775" label="47." text="Wei et al., 2012"}} Wei, Pan, Pei et al. (2012). The beta-lactam antibiotic, ceftriaxone, provides neuroprotective potential via anti-excitotoxicity and anti-inflammation response in a rat model of traumatic brain injury J. Trauma Acute Care Surg.
+- {{cite key="B48-biomolecules-10-01196" doi="10.1111/j.1750-3639.2005.tb00526.x" pmid="16196390" label="48." text="Johnston et al., 2005"}} Johnston (2005). Excitotoxicity in perinatal brain injury Brain Pathol.
+- {{cite key="B49-biomolecules-10-01196" doi="10.1111/j.1460-9568.2006.05189.x" pmid="17156362" label="49." text="Hilton et al., 2006"}} Hilton, Nunez, Bambrick et al. (2006). Glutamate-mediated excitotoxicity in neonatal hippocampal neurons is mediated by mGluR-induced release of Ca++ from intracellular stores and is prevented by estradiol Eur. J. Neurosci.
+- {{cite key="B50-biomolecules-10-01196" doi="10.1038/s41419-019-1731-x" pmid="31235685" label="50." text="Luo et al., 2019"}} Luo, Li, Wu et al. (2019). Preso regulates NMDA receptor-mediated excitotoxicity via modulating nitric oxide and calcium responses after traumatic brain injury Cell Death Dis.
+- {{cite key="B51-biomolecules-10-01196" doi="10.1159/000064344" pmid="12119449" label="51." text="Dixit et al., 2002"}} Dixit, Bhargava (2002). Neurotransmitter mechanisms in gabapentin antinociception Pharmacology
+- {{cite key="B52-biomolecules-10-01196" doi="10.1016/j.neulet.2012.12.024" pmid="23274708" label="52." text="Singh et al., 2013"}} Singh, Paul, Torjman et al. (2013). Gabapentin and (S)-pregabalin decrease intracellular D-serine concentrations in PC-12 cells Neurosci. Lett.
+- {{cite key="B53-biomolecules-10-01196" doi="10.1021/jm00111a053" pmid="2067001" label="53." text="Silverman et al., 1991"}} Silverman, Andruszkiewicz, Nanavati et al. (1991). 3-Alkyl-4-aminobutyric acids: The first class of anticonvulsant agents that activates L-glutamic acid decarboxylase J. Med. Chem.
+- {{cite key="B54-biomolecules-10-01196" doi="10.1016/j.neulet.2008.08.037" pmid="18723075" label="54." text="Li et al., 2008"}} Li, Yang, Ma et al. (2008). Necroptosis contributes to the NMDA-induced excitotoxicity in rat’s cultured cortical neurons Neurosci. Lett.
+- {{cite key="B55-biomolecules-10-01196" doi="10.1016/S0361-9230(98)00024-0" pmid="9671259" label="55." text="Martin et al., 1998"}} Martin, Al-Abdulla, Brambrink et al. (1998). Neurodegeneration in excitotoxicity, global cerebral ischemia, and target deprivation: A perspective on the contributions of apoptosis and necrosis Brain Res. Bull.
+- {{cite key="B56-biomolecules-10-01196" doi="10.1002/(SICI)1096-9861(19970203)378:1<10::AID-CNE4>3.0.CO;2-N" pmid="9120055" label="56." text="Portera-Cailliau et al., 1997"}} Portera-Cailliau, Price, Martin (1997). Excitotoxic neuronal death in the immature brain is an apoptosis-necrosis morphological continuum J. Comp. Neurol.
+- {{cite key="B57-biomolecules-10-01196" doi="10.1177/0883911506074025" label="57." text="Zhang et al., 2007"}} Zhang, Yan, Wang et al. (2007). Three-dimensional gelatin and gelatin/hyaluronan hydrogel structures for traumatic brain injury J. Bioact. Compat. Polym.

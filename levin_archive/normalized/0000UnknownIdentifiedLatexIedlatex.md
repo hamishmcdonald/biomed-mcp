@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\0000UnknownIdentifiedLatex"
 quality: "ok"
 quality_reasons: ""
 ---
-
 # identified
 
 ## Abstract
@@ -215,8 +214,6 @@ Moreover, every prior $_0 _0$ induces the same marginal distribution $_0$ over t
 
  Suppose $: (Y)$ set-identifies $$ up to a coarsening of $$. If $_0 ( )$ is partially identified by $(_0, )$, then $(_0, )$ is consistent and $_0 ^-1 = _0$ for all $_0 _0$.
 
- See Appendix .
-
 The random set framework also provides a natural way to formulate our set-valued generalization of the rational expectations property. Let $_Y: Y ()$ denote the posterior correspondence $_Y(y) = _y$, where $_y$ is obtained by updating $_0$ prior-by-prior under $$. Under consistency, $_Y$ defines a random set on the probability space $(Y,,)$. The Aumann plausibility condition requires the Aumann expectation of $_Y$ to equal the prior set.
 
 [Aumann Plausibility]
@@ -260,8 +257,6 @@ where $ _0( )$ and $(,y) _0,y( )$ are measurable kernels. Consequently,
 
  (_0) = ^*^*(_0): Y_^*, , , , ^*(,Y)_0 .
 
-See Appendix .
-
 The robust Bayesian literature often describes conditional $$-minimax as the more conservative or robust criterion []christensen2026optimal. Our result above makes this distinction explicit in terms of an adversarial Nature's set of strategies in the game underlying minimax analysis. Under ex ante $$-minimax, Nature must commit to a single conditional distribution $_0( )$ over each identified set. On the other hand, conditional $$-minimax allows Nature to select a profile $ _0,y( ) _y$ of conditional distributions that can vary across data realizations. Note that joint beliefs under both criteria preserve the reduced-form likelihood $( )$.
 
  [Conservatism]
@@ -283,16 +278,12 @@ We first show that Bayesian updating preserves the structure of partially identi
 
  _y = __y[_].
 
- See Appendix .
-
 The preceding lemma provides the key insight behind the sufficiency of partially identified ambiguity for Aumann plausibility. Since Bayesian updating changes only the reduced-form distribution, the law of iterated (Aumann) expectations implies that averaging the posterior sets under the prior predictive $$ recovers the original prior set $_0$. Our main characterization result establishes that the converse also holds. That is, partially identified ambiguity is not only sufficient, but also necessary for Aumann plausibility.
 
 Suppose $$ is compact. If $_0 ^c( )$ and $: (Y)$ are consistent, then the following are equivalent:
 
  There exists some $_0 (_)$ such that $_0$ is partially identified by $(_0, _)$.
  The pair $(_0, )$ satisfies Aumann plausibility.
-
- See Appendix .
 
 The necessity of partially identified ambiguity for Aumann plausibility is particularly striking because it imposes substantial restrictions on the collection of permissible prior sets, ruling out prior sets like the restricted ambiguity set $_0^R$ from the motivating example. The proof proceeds by first showing that the collection of conditional distributions over identified sets is decomposable, then uses a Castaing representation argument to construct the random set $_$ underlying the Aumann expectation representation of partially identified prior sets []Molchanov_Molinari_2018.
 
@@ -314,8 +305,6 @@ As we show in the following lemma, this means that $_0$ and induce identical pre
 
  $(_0,)$ satisfies Aumann plausibility.
  For every finite action space $$ and continuous loss $L$, the $_0$-minimax and -minimax criteria induce identical preferences over $$.
-
- See Appendix .
 
 In other words, Aumann plausibility is equivalent to preserving the DM's original preferences over actions. This property is normatively desirable because conditional $$-minimax can be viewed as the dynamically consistent extension of the DM's original preferences over actions to data-contingent decision rules (see Section ). Under this interpretation, the extension should preserve the DM's preferences over actions, instead of implicitly revising the preferences represented by $_0$. Hence, Lemma provides a behavioral justification for Aumann plausibility, complementing its interpretation as a set-valued generalization of the rational expectations property.
 
@@ -382,8 +371,6 @@ When the prior set $_0$ is a singleton, Blackwell's theorem of informativeness s
  $W__0, A,L(_1) W__0, A,L(_2)$ for every $(, L)$ and $_0$ partially identified by some $(_0,)$.
 
  Moreover, the inequalities hold with equality for singleton $$.
-
-See Appendix .
 
 The above result establishes that Blackwell's ordering of statistical experiments is preserved under conditional $$-minimax with partially identified ambiguity, regardless of whether the DM can randomize over actions. This includes the KL-neighborhood and $$-contamination specifications discussed above. More broadly, Proposition complements our earlier characterization of Aumann plausibility by illustrating how conditional $$-minimax retains desirable properties of Bayesian decision theory under partially identified ambiguity.
 

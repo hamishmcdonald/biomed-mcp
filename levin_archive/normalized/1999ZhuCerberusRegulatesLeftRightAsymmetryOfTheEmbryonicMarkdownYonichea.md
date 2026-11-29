@@ -131,11 +131,15 @@ We are grateful to Andrea Streit for helpful comments on the manuscript. This wo
 
 ## References
 
+1.
+
 Waddington, CH
 
 The dependence of head curvature on the development of the heart in the chick embryo
 
 J Exp Biol. 1937; 14:229-231
+
+3.
 
 Levin, M ∙ Mercola, M
 
@@ -143,11 +147,15 @@ Evolutionary conservation of mechanisms upstream of asymmetric Nodal expression:
 
 Dev Genet. 1998; 23:185-193
 
+4.
+
 Levin, M ∙ Mercola, M
 
 Gap junctions are involved in the early generation of left-right asymmetry
 
 Dev Biol. 1998; 203:90-105
+
+5.
 
 Levin, M ∙ Mercola, M
 
@@ -156,6 +164,8 @@ The compulsion of chirality: toward an understanding of left-right asymmetry
 Genes Dev. 1998; 12:763-769
 
 6. Ramsdell, AF ∙ Yost, HJ Molecular mechanisms of vertebrate left-right development Trends Genet. 1998; 14:459-465
+
+7.
 
 Nonaka, S ∙ Tanaka, Y ∙ Okada, Y ...
 
@@ -173,11 +183,15 @@ Full Text Full Text (PDF) Scopus (20) PubMed Google Scholar
 
 10. Levin, M Left-right asymmetry in vertebrate embryogenesis Bioessays. 1997; 19:287-296
 
+11.
+
 Levin, M ∙ Johnson, RL ∙ Stern, CD ...
 
 A molecular pathway determining left-right asymmetry in chick embryogenesis
 
 Cell. 1995; 82:803-814
+
+12.
 
 Levin, M ∙ Pagén, S ∙ Roberts, DJ ...
 
@@ -185,17 +199,23 @@ Left/right patterning signals and the independent regulation of different aspect
 
 Dev Biol. 1997; 189:57-67
 
+13.
+
 Chen, JN ∙ van Eeden, FJ ∙ Warren, KS ...
 
 Left-right pattern of cardiac BMP4 may drive asymmetry of the heart in zebrafish
 
 Development. 1997; 124:4373-4382
 
+14.
+
 Levin, M
 
 The roles of activin and follistatin signaling in chick gastrulation
 
 Int J Dev Biol. 1998; 42:553-559
+
+15.
 
 Boettger, T ∙ Wittler, L ∙ Kessel, M
 
@@ -205,11 +225,15 @@ Curr Biol. 1999; 9:277-280
 
 Full Text Full Text (PDF) Scopus (136) PubMed Google Scholar
 
+16.
+
 Shimeld, SM
 
 The evolution of the hedgehog gene family in chordates: insights from Amphioxus hedgehog
 
 Dev Genes Evol. 1999; 209:40-47
+
+17.
 
 Logan, M ∙ Pagén-Westphal, SM ∙ Smith, DM ...
 
@@ -219,6 +243,8 @@ Cell. 1998; 94:307-317
 
 Full Text Full Text (PDF) Scopus (401) PubMed Google Scholar
 
+18.
+
 Meno, C ∙ Shimono, A ∙ Saijoh, Y ...
 
 lefty-1 is required for left-right determination as a regulator of lefty-2 and nodal
@@ -227,11 +253,15 @@ Cell. 1998; 94:287-297
 
 Full Text Full Text (PDF) Scopus (464) PubMed Google Scholar
 
+19.
+
 Ryan, AK ∙ Blumberg, B ∙ Rodréguez-Esteban, C ...
 
 Pitx2 determines left-right asymmetry of internal organs in vertebrates
 
 Nature. 1998; 394:545-551
+
+20.
 
 St. Amand, TR ∙ Ra, J ∙ Zhang, Y ...
 
@@ -239,11 +269,15 @@ Cloning and expression pattern of chicken Pitx2: a new component in the SHH sign
 
 Biochem Biophys Res Commun. 1998; 247:100-105
 
+21.
+
 Yoshioka, H ∙ Meno, C ∙ Koshiba, K ...
 
 Pitx2, a bicoid-type homeobox gene, is involved in a lefty-signaling pathway in determination of left-right asymmetry
 
 Cell. 1998; 94:299-305
+
+22.
 
 Piedra, ME ∙ Icardo, JM ∙ Albajar, M ...
 
@@ -251,11 +285,15 @@ Pitx2 participates in the late phase of the pathway controlling left-right asymm
 
 Cell. 1998; 94:319-324
 
+23.
+
 Campione, M ∙ Steinbeisser, H ∙ Schweickert, A ...
 
 The homeobox gene Pitx2: mediator of asymmetric left-right signaling in vertebrate heart and gut looping
 
 Development. 1999; 126:1225-1234
+
+24.
 
 Bouwmeester, T ∙ Kim, S ∙ Sasai, Y ...
 
@@ -263,11 +301,15 @@ Cerberus is a head-inducing secreted factor expressed in the anterior endoderm o
 
 Nature. 1996; 382:595-601
 
+25.
+
 Belo, JA ∙ Bouwmeester, T ∙ Leyns, L ...
 
 Cerberus-like is a secreted factor with neuralizing activity expressed in the anterior primitive endoderm of the mouse gastrula
 
 Mech Dev. 1997; 68:45-57
+
+26.
 
 Biben, C ∙ Stanley, E ∙ Fabri, L ...
 
@@ -275,11 +317,15 @@ Murine cerberus homologue mCer-1: a candidate anterior patterning molecule
 
 Dev Biol. 1998; 194:135-151
 
+27.
+
 Knezevic, V ∙ Ranson, M ∙ Mackem, S
 
 The organizer-associated chick homeobox gene, Gnot1, is expressed before gastrulation and regulated synergistically by activin and retinoic acid
 
 Dev Biol. 1995; 171:458-470
+
+28.
 
 Hamburger, V ∙ Hamilton, HL
 
@@ -287,11 +333,15 @@ A series of normal stages in the development of the chick embryo
 
 J Morph. 1951; 88:49-92
 
+29.
+
 Pagén-Westphal, SM ∙ Tabin, CJ
 
 The transfer of left-right positional information during chick embryogenesis
 
 Cell. 1998; 93:25-35
+
+30.
 
 Vasiliauskas, D ∙ Hancock, S ∙ Stern, CD
 
@@ -299,11 +349,15 @@ SWiP-1: novel SOCS box containing WD-protein regulated by signalling centres and
 
 Mech Dev. 1999; 82:79-94
 
+31.
+
 Hsu, DR ∙ Economides, AN ∙ Wang, X ...
 
 The Xenopus dorsalizing factor Gremlin identifies a novel family of secreted proteins that antagonize BMP activities
 
 Mol Cell. 1998; 1:673-683
+
+32.
 
 Osada, SI ∙ Wright, CV
 
@@ -311,11 +365,15 @@ Xenopus nodal-related signaling is essential for mesendodermal patterning during
 
 Development. 1999; 126:3229-3240
 
+33.
+
 Piccolo, S ∙ Agius, E ∙ Leyns, L ...
 
 The head inducer Cerberus is a multifunctional antagonist of Nodal, BMP and Wnt signals
 
 Nature. 1999; 397:707-710
+
+34.
 
 Schultheiss, TM ∙ Burch, JB ∙ Lassar, AB
 
@@ -323,11 +381,15 @@ A role for bone morphogenetic proteins in the induction of cardiac myogenesis
 
 Genes Dev. 1997; 11:451-462
 
+35.
+
 Tonegawa, A ∙ Funayama, N ∙ Ueno, N ...
 
 Mesodermal subdivision along the mediolateral axis in chicken controlled by different concentrations of BMP-4
 
 Development. 1997; 124:1975-1984
+
+36.
 
 Streit, A ∙ Stern, CD
 
@@ -337,11 +399,15 @@ Mech Dev. 1999; 82:51-66
 
 37. Pearce, JJ ∙ Penny, G ∙ Rossant, J A mouse cerberus/Dan-related gene family Dev Biol. 1999; 209:98-110
 
+38.
+
 Streit, A ∙ Stern, CD
 
 Mesoderm patterning and somite formation during node regression: differential effects of chordin and noggin
 
 Mech Dev. 1999; 85:85-96
+
+39.
 
 Morgan, BA ∙ Fekete, DM
 
@@ -349,11 +415,15 @@ Manipulating gene expression with replication-competent retroviruses
 
 Methods Cell Biol. 1996; 51:185-218
 
+40.
+
 Stern, CD ∙ Kakizuka, A ∙ Kintner, CR ...
 
 Activin and its receptors during gastrulation and the early phases of mesoderm development in the chick embryo
 
 Dev Biol. 1995; 172:192-205
+
+41.
 
 Sundin, O ∙ Eichele, G
 
@@ -361,11 +431,15 @@ An early marker of axial pattern in the chick embryo and its respecification by 
 
 Development. 1992; 114:841-852
 
+42.
+
 Streit, A ∙ Lee, KJ ∙ Woo, I ...
 
 Chordin regulates primitive streak development and the stability of induced neural cells, but is not sufficient for neural induction in the chick embryo
 
 Development. 1998; 125:507-519
+
+43.
 
 New, DAT
 
@@ -373,11 +447,15 @@ A new technique for the cultivation of the chick embryo in vitro
 
 J Embryol Exp Morph. 1955; 3:326-331
 
+44.
+
 Stern, CD ∙ Ireland, GW
 
 An integrated experimental study of endoderm formation in avian embryos
 
 Anat Embryol. 1981; 163:245-263
+
+45.
 
 Stern, CD
 

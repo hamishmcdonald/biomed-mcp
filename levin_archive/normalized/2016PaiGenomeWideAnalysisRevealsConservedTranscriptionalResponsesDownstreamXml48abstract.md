@@ -280,24 +280,707 @@ We thank Asipu Sivaprasadarao for the DN‐KATP plasmid, Daryl Davies and Miriam
 
 ## References
 
-- Abud, H.E. (2004). Shaping developing tissues by apoptosis. Cell Death Differ, 11, 797–799.Adams, D.S. & Levin, M. (2013). Endogenous voltage gradients as mediators of cell−cell communication: strategies for investigating bioelectrical signals during pattern formation. Cell Tissue Res, 352, 95–122.++XenopusAdams, D.S. , Tseng, A.S. & Levin, M. (2013). Light‐activation of the Archaerhodopsin H(+)‐pump reverses age‐dependent loss of vertebrate regeneration: sparking system‐level controls in vivo. Biol Open, 2, 306–313.Xenopus laevisArcangeli, A. , Crociani, O. , Lastraioli, E. , Masi, A. , Pillozzi, S. & Becchetti, A. (2009). Targeting ion channels in cancer: a novel frontier in antineoplastic therapy. Curr Med Chem, 16, 66–93.Xenopus laevisBauer, C.K. & Schwarz, J.R. (2001). Physiology of EAG K+ channels. J Membr Biol, 182, 1–15.Beane, W.S. , Morokuma, J. , Adams, D.S. & Levin, M. (2011). A chemical genetics approach reveals H,K‐ATPase‐mediated membrane voltage is required for planarian head regeneration. Chem Biol, 18, 77–89.Beane, W.S. , Tseng, A.S. , Morokuma, J. , Lemire, J.M. & Levin, M. (2012). Inhibition of planar cell polarity extends neural growth during regeneration, homeostasis, and development. Stem Cells Dev, 21, 2085–2094.Beane, W.S. , Morokuma, J. , Lemire, J.M. & Levin, M. (2013). Bioelectric signaling regulates head and organ size during planarian regeneration.
-- Development, 140, 313–322.Becchetti, A. & Arcangeli, A. (2010). Integrins and ion channels in cell migration: implications for neuronal development, wound healing and metastatic spread. Adv Exp Med Biol, 674, 107–123.Bernstein, J.G. , Garrity, P.A. & Boyden, E.S. (2012). Optogenetics and thermogenetics: technologies for controlling the activity of targeted cells within intact neural circuits. Cur Opin Neurobio, 22, 61–71.Bhatia‐Gaur, R. , Donjacour, A.A. , Sciavolino, P.J. , Kim, M. , Desai, N. , Young, P. et al. (1999). Roles for Nkx3.1 in prostate development and cancer. Genes Dev, 13, 966–977.Blackiston, D.J. , McLaughlin, K.A. & Levin, M. (2009). Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle. Cell Cycle, 8, 3519–3528.Blackiston, D. , Adams, D.S. , Lemire, J.M. , Lobikin, M. & Levin, M. (2011). Transmembrane potential of GlyCl‐expressing instructor cells induces a neoplastic‐like conversion of melanocytes via a serotonergic pathway. Dis Model Mech, 4, 67–85.Blackiston, D. , Anderson, G.M. , Rahman, N. , Bieck, C. & Levin, M. (2015). A novel method for inducing nerve growth via modulation of host resting potential.
-- Neurotherapeutics, 12(1): 170–84.Borgens, R.B. (1984). Are limb development and limb regeneration both initiated by an integumentary wounding? A hypothesis.
-- Differentiation, 28, 87–93.Borgens, R.B. (1988). Voltage gradients and ionic currents in injured and regenerating axons. Adv Neurol, 47, 51–66.Borgens, R.B. , Vanable, J.W., Jr & Jaffe, L.F. (1977a). Bioelectricity and regeneration. I. Initiation of frog limb regeneration by minute currents. Journal of Experimental Zoology, 200, 403–416.Borgens, R.B. , Vanable, J.W., Jr & Jaffe, L.F. (1977b). Bioelectricity and regeneration: large currents leave the stumps of regenerating newt limbs. Proc Natl Acad Sci USA, 74, 4528–4532.Borgens, R.B. , Vanable, J.W., Jr & Jaffe, L.F. (1979). Reduction of sodium dependent stump currents disturbs urodele limb regeneration. Journal of Experimental Zoology, 209, 377–386.Borgens, R.B. , Rouleau, M.F. & DeLanney, L.E. (1983). A steady efflux of ionic current predicts hind limb development in the axolotl. Journal of Experimental Zoology, 228, 491–503.Borgens, R.B. , Blight, A.R. & McGinnis, M.E. (1990). Functional recovery after spinal cord hemisection in guinea pigs: the effects of applied electric fields. J Comp Neurol, 296, 634–653.Borgens, R.B. , Toombs, J.P. , Breur, G. , Widmer, W.R. , Waters, D. , Harbath, A.M. et al. (1999). An imposed oscillating electrical field improves the recovery of function in neurologically complete paraplegic dogs. J Neurotrauma, 16, 639–657.Bregestovski, P. , Medina, I. & Goyda, E. (1992). Regulation of potassium conductance in the cellular membrane at early embryogenesis. J Physiol Paris, 86, 109–115.Cao, L. , Graue‐Hernandez, E.O. , Tran, V. , Reid, B. , Pu, J. , Mannis, M.J. et al. (2011a). Downregulation of PTEN at corneal wound sites accelerates wound healing through increased cell migration. Invest Ophthalmol Vis Sci, 52, 2272–2278.Cao, L. , Pu, J. & Zhao, M. (2011b). GSK‐3beta is essential for physiological electric field‐directed Golgi polarization and optimal electrotaxis. Cell Mol Life Sci, 68, 3081–3093.XenopusXenopus tropicalisXenopus laevisChernet, B.T. & Levin, M. (2013a). Endogenous voltage potentials and the microenvironment: Bioelectric signals that reveal, induce and normalize cancer. J Clin Exp Oncol. 2013; Suppl 1. pii: S1‐002.XenopusChernet, B.T. & Levin, M. (2014). Transmembrane voltage potential of somatic cells controls oncogene‐mediated tumorigenesis at long‐range.
-- Oncotarget, 5, 3287–3306.Chifflet, S. , Hernandez, J.A. & Grasso, S. (2005). A possible role for membrane depolarization in epithelial wound healing. Am J Physiol Cell Physiol, 288, C1420–C1430.Chittajallu, R. , Chen, Y. , Wang, H. , Yuan, X. , Ghiani, C.A. , Heckman, T. et al. (2002). Regulation of Kv1 subunit expression in oligodendrocyte progenitor cells and their role in G1/S phase progression of the cell cycle. Proc Natl Acad Sci USA, 99, 2350–2355.Cone, C.D., Jr & Cone, C.M. (1976). Induction of mitosis in mature neurons in central nervous system by sustained depolarization.
-- Science, 192, 155–158.Cone, C.D., Jr & Tongier, M., Jr (1971). Control of somatic cell mitosis by simulated changes in the transmembrane potential level.
-- Oncology, 25, 168–182.+XenopusDiaz Quiroz, J.F. & Echeverri, K. (2012). In vivo modulation of microRNA levels during spinal cord regeneration In: Laboratory Methods in Cell Biology: Biochemistry and Cell Culture, ed. Conn P.M. Academic Press, Elsevier, Oxford, UK. Ch. 12, pp. 235–246.Du, P. , Kibbe, W.A. & Lin, S.M. (2008). lumi: a pipeline for processing Illumina microarray.
-- Bioinformatics, 24, 1547–1548.+XenopusFamm, K. , Litt, B. , Tracey, K.J. , Boyden, E.S. & Slaoui, M. (2013). Drug discovery: a jump‐start for electroceuticals.
-- Nature, 496, 159–161.Felipe, A. , Vicente, R. , Villalonga, N. , Roura‐Ferrer, M. , Martinez‐Marmol, R. , Sole, L. et al. (2006). Potassium channels: new targets in cancer therapy. Cancer Detect Prev, 30, 375–385.Fiske, J.L. , Fomin, V.P. , Brown, M.L. , Duncan, R.L. & Sikes, R.A. (2006). Voltage‐sensitive ion channels and cancer. Cancer Metastasis Rev, 25, 493–500.XenopusForrester, J.V. , Lois, N. , Zhao, M. & McCaig, C. (2007). The spark of life: the role of electric fields in regulating cell behaviour using the eye as a model system. Ophthalmic Res, 39, 4–16.Fukamachi, H. & Takayama, S. (1980). Epithelial−mesenchymal interaction in differentiation of duodenal epithelium of fetal rats in organ culture.
-- Experientia, 36, 335–336.Galanopoulou, A.S. (2010). Mutations affecting GABAergic signaling in seizures and epilepsy. Pflugers Arch, 460, 505–523.Gentleman, R. (2004). Using GO for statistical analyses In: COMPSTAT 2004 Proceedings in Computational Statistics: 16th Symposium, Prague, Czech Republic, ed. Antoch J., Springer‐Verlag Berlin Heidelberg, Germany, pp. 171–180.+Gilbert, S.F. (2010). Lateral plate mesoderm and the endoderm In: Developmental Biology, 9th ed. Sinauer Associates Inc, Sunderland, MA, ed. Gilbert S.F., pp. 445–485.Gilbert, M. & Knox, S. (1997). Influence of Bcl‐2 overexpression on Na+/K(+)‐ATPase pump activity: correlation with radiation‐induced programmed cell death. J Cell Physiol, 171, 299–304.Xenopus laevisAmbystoma mexicanumHarrington, D.B. & Becker, R.O. (1973). Electrical stimulation of RNA and protein synthesis in the frog erythrocyte. Exp Cell Res, 76, 95–98.Hough, E. , Beech, D.J. & Sivaprasadarao, A. (2000). Identification of molecular regions responsible for the membrane trafficking of Kir6.2. Pflugers Arch, 440, 481–487.+Kedinger, M. , Simon‐Assmann, P. , Bouziges, F. , Arnold, C. , Alexandre, E. & Haffen, K. (1990). Smooth muscle actin expression during rat gut development and induction in fetal skin fibroblastic cells associated with intestinal embryonic epithelium.
-- Differentiation, 43, 87–97.Kohler, B. , Lin, L. , Ferraz‐de‐Souza, B. , Wieacker, P. , Heidemann, P. , Schroder, V.D. et al. (2008). Five novel mutations in steroidogenic factor 1 (SF1, NR5A1) in 46 XY patients with severe underandrogenization but without adrenal insufficiency. Hum Mutat, 29, 59–64.Kong, S.K. , Suen, Y.K. , Choy, Y.M. , Fung, K.P. & Lee, C.Y. (1991). Membrane depolarization was required to induce DNA synthesis in murine macrophage cell line PU5‐1.8. Immunopharmacol Immunotoxicol, 13, 329–339.Kunzelmann, K. (2005). Ion channels and cancer. J Membr Biol, 205, 159–173.Lang, F. & Stournaras, C. (2014). Ion channels in cancer: future perspectives and clinical potential. Philos Trans R Soc Lond B Biol Sci 369, 20130108.Lang, F. , Foller, M. , Lang, K.S. , Lang, P.A. , Ritter, M. , Gulbins, E. et al. (2005). Ion channels in cell proliferation and apoptotic cell death. J Membr Biol, 205, 147–157.Lange, C. , Prenninger, S. , Knuckles, P. , Taylor, V. , Levin, M. & Calegari, F. (2011). The H(+) vacuolar ATPase maintains neural stem cells in the developing mouse cortex. Stem cells and development, 20, 843–850.SiluranaXenopustropicalisLevin, M. (2012). Molecular bioelectricity in developmental biology: new tools and recent discoveries: control of cell behavior and pattern formation by transmembrane potential gradients.
-- BioEssays, 34, 205–217.Levin, M. (2013). Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities. Wiley Interdisciplinary Reviews: Systems Biology and Medicine, 5, 657–676.Levin, M. (2014a). Endogenous bioelectrical networks store non‐genetic patterning information during development and regeneration. J Physiol, 592, 2295–2305.Levin, M. (2014b). Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo. Mol Biol Cell, 25, 3835–3850.Levin, M. & Stevenson, C.G. (2012). Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering. Annu Rev Biomed Eng, 14, 295–323.++Levin, M. , Buznikov, G.A. & Lauder, J.M. (2006). Of minds and embryos: left−right asymmetry and the serotonergic controls of pre‐neural morphogenesis. Dev Neurosci, 28, 171–185.Li, F. , Huang, Q. , Chen, J. , Peng, Y. , Roop, D.R. , Bedford, J.S. et al. (2010). Apoptotic cells activate the “phoenix rising” pathway to promote wound healing and tissue regeneration. Sci Signal, 3, ra13.Oreochromis niloticusLin, S.M. , Du, P. , Huber, W. & Kibbe, W.A. (2008). Model‐based variance‐stabilizing transformation for Illumina microarray data. Nucleic Acids Research, Nucleic Acids Res. 2008 Feb;36(2):e11.Lobikin, M. , Chernet, B. , Lobo, D. & Levin, M. (2012). Resting potential, oncogene‐induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo. Phys Biol 9, 065002.Lobo, D. , Beane, W.S. & Levin, M. (2012). Modeling planarian regeneration: a primer for reverse‐engineering the worm. PLoS Comput Biol, 8, e1002481.Luxardi, G. , Reid, B. , Maillard, P. & Zhao, M. (2014). Single cell wound generates electric current circuit and cell membrane potential variations that requires calcium influx. Integr Biol (Camb), 6, 662–672.Marrus, S.B. , Cuculich, P.S. , Wang, W. & Nerbonne, J.M. (2011). Characterization of a novel, dominant negative KCNJ2 mutation associated with Andersen−Tawil syndrome. Channels (Austin), 5, 500–509.Masotti, A. , Uva, P. , Davis‐Keppen, L. , Basel‐Vanagaite, L. , Cohen, L. , Pisaneschi, E. et al. (2015). Keppen−Lubinsky syndrome is caused by mutations in the inwardly rectifying K(+) channel encoded by KCNJ6. Am J Hum Genet, 96, 295–300.McCaig, C.D. , Rajnicek, A.M. , Song, B. & Zhao, M. (2005). Controlling cell behavior electrically: current views and future potential. Physiol Rev, 85, 943–978.McCaig, C.D. , Song, B. & Rajnicek, A.M. (2009). Electrical dimensions in cell science. J Cell Sci, 122, 4267–4276.Mi, H. & Thomas, P. (2009). PANTHER pathway: an ontology‐based pathway database coupled with data analysis tools. Methods Mol Biol, 563, 123–140.Mi, H. , Muruganujan, A. , Casagrande, J.T. & Thomas, P.D. (2013a). Large‐scale gene function analysis with the PANTHER classification system. Nat Protoc, 8, 1551–1566.Mi, H. , Muruganujan, A. & Thomas, P.D. (2013b). PANTHER in 2013: modeling the evolution of gene function, and other gene attributes, in the context of phylogenetic trees. Nucleic Acids Res, 41, D377–D386.Xenopus laevisXenopus laevishttp://bioinfogp.cnb.csic.es/tools/venny/index.htmlOviedo, N.J. , Morokuma, J. , Walentek, P. , Kema, I.P. , Gu, M.B. , Ahn, J.M. et al. (2010). Long‐range neural and gap junction protein‐mediated cues control polarity during planarian regeneration. Dev Biol, 339, 188–199.Ozkucur, N. , Epperlein, H.H. & Funk, R.H. (2010). Ion imaging during axolotl tail regeneration in vivo. Dev Dyn, 239, 2048–2057.Pai, V.P. & Levin, M. (2014). Bioelectric control of stem cell function In: Stem Cells: From Basic Research to Therapy, eds Calegari F. & Waskov C. Science Publisher, Boca Raton, FL, USA, Ch. 5, pp. 106–148.Xenopus laevisXenopus laevisPai, V.P. , Lemire, J.M. , Pare, J.F. , Lin, G. , Chen, Y. & Levin, M. (2015). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation. J Neurosci, 35, 4366–4385.Pardo, L.A. , Contreras‐Jurado, C. , Zientkowska, M. , Alves, F. & Stuhmer, W. (2005). Role of voltage‐gated potassium channels in cancer. J Membr Biol, 205, 115–124.Perathoner, S. , Daane, J.M. , Henrion, U. , Seebohm, G. , Higdon, C.W. , Johnson, S.L. et al. (2014). Bioelectric signaling regulates size in zebrafish fins. PLoS Genet, 10, e1004080.Pillozzi, S. & Becchetti, A. (2012). Ion channels in hematopoietic and mesenchymal stem cells. Stem Cells Int, 2012, 217910.Prevarskaya, N. , Skryma, R. & Shuba, Y. (2010). Ion channels and the hallmarks of cancer. Trends Mol Med, 16, 107–121.Pullar, C.E. (2011). The Physiology of Bioelectricity in Development, Tissue Regeneration, and Cancer. CRC Press, Boca Raton, FL, USA.Ryoo, H.D. & Bergmann, A. (2012). The role of apoptosis‐induced proliferation for regeneration and cancer. Cold Spring Harb Perspect Biol, 4, a008797.Schonherr, R. (2005). Clinical relevance of ion channels for diagnosis and therapy of cancer. J Membr Biol, 205, 175–184.Schwab, A. , Fabian, A. , Hanley, P.J. & Stock, C. (2012). Role of ion channels and transporters in cell migration. Physiol Rev, 92, 1865–1913.Schwartz, L.M. (1991). The role of cell death genes during development.
-- Bioessays, 13, 389–395.Shapiro, S. , Borgens, R. , Pascuzzi, R. , Roos, K. , Groff, M. , Purvines, S. et al. (2005). Oscillating field stimulation for complete spinal cord injury in humans: a phase 1 trial. J Neurosurg Spine, 2, 3–10.Shen, J.X. , Qin, D. , Wang, H. , Wu, C. , Shi, F.D. & Wu, J. (2013). Roles of nicotinic acetylcholine receptors in stem cell survival/apoptosis, proliferation and differentiation. Curr Mol Med, 13, 1455–1464.Shiojima, I. , Komuro, I. , Inazawa, J. , Nakahori, Y. , Matsushita, I. , Abe, T. et al. (1995). Assignment of cardiac homeobox gene CSX to human chromosome 5q34.
-- Genomics, 27, 204–206.Sinha, G. (2013). Charged by GSK investment, battery of electroceuticals advance. Nature Medicine, 19, 654.Sisken, B.F. , Fowler, I. & Romm, S. (1984). Response of amputated rat limbs to fetal nerve tissue implants and direct current. J Orthop Res, 2, 177–189.Sive, H. , Grainger, R. M. & Harland, R. (2000). Early Development of Xenopus laevis. Cold Spring Harbor Laboratory Press, New York.Smyth, G.K. (2004). Linear models and empirical Bayes methods for assessing differential expression in microarray experiments. Statistical Applications in Genetics and Molecular Biology, 3, Online Article 3.XenopusStanger, B.Z. (2008a). The biology of organ size determination. Diabetes Obes Metab, 10, Suppl 4, 16–22.Stanger, B.Z. (2008b). Organ size determination and the limits of regulation. Cell Cycle, 7, 318–324.Stewart, S. , Rojas‐Munoz, A. & Izpisua Belmonte, J.C. (2007). Bioelectricity and epimorphic regeneration.
-- Bioessays, 29, 1133–1137.Stillwell, E.F. , Cone, C.M. & Cone, C.D., Jr (1973). Stimulation of DNA synthesis in CNS neurones by sustained depolarisation. Nat New Biol, 246, 110–111.Stock, C. , Ludwig, F.T. , Hanley, P.J. & Schwab, A. (2013). Roles of ion transport in control of cell motility. Compr Physiol, 3, 59–119.Stuhmer, W. , Alves, F. , Hartung, F. , Zientkowska, M. & Pardo, L.A. (2006). Potassium channels as tumour markers. FEBS Lett, 580, 2850–2852.Sundelacruz, S. , Levin, M. & Kaplan, D.L. (2008). Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells. PLoS One, 3, e3737.Sundelacruz, S. , Levin, M. & Kaplan, D.L. (2009). Role of membrane potential in the regulation of cell proliferation and differentiation. Stem Cell Rev, 5, 231–246.Sundelacruz, S. , Levin, M. & Kaplan, D.L. (2013a). Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells. Tissue Eng Part A, 19, 1889–1908.Sundelacruz, S. , Li, C. , Choi, Y.J. , Levin, M. & Kaplan, D.L. (2013b). Bioelectric modulation of wound healing in a 3D in vitro model of tissue‐engineered bone.
-- Biomaterials, 34, 6695–6705.Swapna, I. & Borodinsky, L.N. (2012). Interplay between electrical activity and bone morphogenetic protein signaling regulates spinal neuron differentiation. Proc Natl Acad Sci USA, 109, 16336–16341.Swayne, L.A. & Wicki‐Stordeur, L. (2012). Ion channels in postnatal neurogenesis: potential targets for brain repair. Channels (Austin), 6, 69–74.Thomas, P.D. , Kejariwal, A. , Guo, N. , Mi, H. , Campbell, M.J. , Muruganujan, A. et al. (2006). Applications for protein sequence−function evolution data: mRNA/protein expression analysis and coding SNP scoring tools. Nucleic Acids Res, 34, W645–W650.Tomancak, P. , Berman, B.P. , Beaton, A. , Weiszmann, R. , Kwan, E. , Hartenstein, V. et al. (2007). Global analysis of patterns of gene expression during Drosophila embryogenesis. Genome Biol, 8, R145.Tristani‐Firouzi, M. & Etheridge, S.P. (2010). Kir 2.1 channelopathies: the Andersen−Tawil syndrome. Pflugers Arch, 460, 289–294.Tronche, F. & Yaniv, M. (1992). HNF1, a homeoprotein member of the hepatic transcription regulatory network.
-- Bioessays, 14, 579–587.Tseng, A.S. & Levin, M. (2012). Transducing bioelectric signals into epigenetic pathways during tadpole tail regeneration. Anatomical Record, 295, 1541–1551.Tseng, A. & Levin, M. (2013a). Cracking the bioelectric code: probing endogenous ionic controls of pattern formation. Communicative & Integrative Biology, 6, 1–8.Tseng, A. & Levin, M. (2013b). Cracking the bioelectric code: probing endogenous ionic controls of pattern formation. Commun Integr Biol, 6, e22595.Xenopus laevisTseng, A.S. , Beane, W.S. , Lemire, J.M. , Masi, A. & Levin, M. (2010). Induction of vertebrate regeneration by a transient sodium current. J Neurosci, 30, 13192–13200.Vandenberg, L.N. , Morrie, R.D. & Adams, D.S. (2011). V‐ATPase‐dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev Dyn, 240, 1889–1904.Vieira, A.C. , Reid, B. , Cao, L. , Mannis, M.J. , Schwab, I.R. & Zhao, M. (2011). Ionic components of electric current at rat corneal wounds. PloS One, 6, e17411.Wang, L. , Zhou, P. , Craig, R.W. & Lu, L. (1999). Protection from cell death by mcl‐1 is mediated by membrane hyperpolarization induced by K(+) channel activation. J Membr Biol, 172, 113–120.Wang, E. , Yin, Y. , Zhao, M. , Forrester, J.V. & McCaig, C.D. (2003). Physiological electric fields control the G1/S phase cell cycle checkpoint to inhibit endothelial cell proliferation. FASEB J, 17, 458–460.Wang, S.J. , Weng, C.H. , Xu, H.W. , Zhao, C.J. & Yin, Z.Q. (2014). Effect of optogenetic stimulus on the proliferation and cell cycle progression of neural stem cells. The Journal of membrane biology, 247, 493–500.Weihua, Z. , Tsan, R. , Schroit, A.J. & Fidler, I.J. (2005). Apoptotic cells initiate endothelial cell sprouting via electrostatic signaling. Cancer Res, 65, 11529–11535.Xenopus laevisXenopusYang, M. & Brackenbury, W.J. (2013). Membrane potential and cancer progression. Front Physiol 4, 185.Zhao, M. , Song, B. , Pu, J. , Wada, T. , Reid, B. , Tai, G. et al. (2006). Electrical signals control wound healing through phosphatidylinositol‐3‐OH kinase‐gamma and PTEN.
-- Nature, 442, 457–460.Zhou, P. , He, A. & Pu, W.T. (2012). Regulation of GATA4 transcriptional activity in cardiovascular development and disease. Curr Top Dev Biol, 100, 143–169.Zhu, W. , Shiojima, I. , Hiroi, Y. , Zou, Y. , Akazawa, H. , Mizukami, M. et al. (2000). Functional analyses of three Csx/Nkx‐2.5 mutations that cause human congenital heart disease. J Biol Chem, 275, 35291–35296.Zuberi, M. , Liu‐Snyder, P. , Ul Haque, A. , Porterfield, D.M. & Borgens, R.B. (2008). Large naturally‐produced electric currents and voltage traverse damaged mammalian spinal cord. J Biol Eng, 2, 17.
+Abud, H.E.
+ (2004). Shaping developing tissues by apoptosis. Cell Death Differ, 11, 797–799.Adams, D.S.
+ & 
+Levin, M.
+ (2013). Endogenous voltage gradients as mediators of cell−cell communication: strategies for investigating bioelectrical signals during pattern formation. Cell Tissue Res, 352, 95–122.++XenopusAdams, D.S.
+, 
+Tseng, A.S.
+ & 
+Levin, M.
+ (2013). Light‐activation of the Archaerhodopsin H(+)‐pump reverses age‐dependent loss of vertebrate regeneration: sparking system‐level controls in vivo. Biol Open, 2, 306–313.Xenopus laevisArcangeli, A.
+, 
+Crociani, O.
+, 
+Lastraioli, E.
+, 
+Masi, A.
+, 
+Pillozzi, S.
+ & 
+Becchetti, A.
+ (2009). Targeting ion channels in cancer: a novel frontier in antineoplastic therapy. Curr Med Chem, 16, 66–93.Xenopus laevisBauer, C.K.
+ & 
+Schwarz, J.R.
+ (2001). Physiology of EAG K+ channels. J Membr Biol, 182, 1–15.Beane, W.S.
+, 
+Morokuma, J.
+, 
+Adams, D.S.
+ & 
+Levin, M.
+ (2011). A chemical genetics approach reveals H,K‐ATPase‐mediated membrane voltage is required for planarian head regeneration. Chem Biol, 18, 77–89.Beane, W.S.
+, 
+Tseng, A.S.
+, 
+Morokuma, J.
+, 
+Lemire, J.M.
+ & 
+Levin, M.
+ (2012). Inhibition of planar cell polarity extends neural growth during regeneration, homeostasis, and development. Stem Cells Dev, 21, 2085–2094.Beane, W.S.
+, 
+Morokuma, J.
+, 
+Lemire, J.M.
+ & 
+Levin, M.
+ (2013). Bioelectric signaling regulates head and organ size during planarian regeneration. Development, 140, 313–322.Becchetti, A.
+ & 
+Arcangeli, A.
+ (2010). Integrins and ion channels in cell migration: implications for neuronal development, wound healing and metastatic spread. Adv Exp Med Biol, 674, 107–123.Bernstein, J.G.
+, 
+Garrity, P.A.
+ & 
+Boyden, E.S.
+ (2012). Optogenetics and thermogenetics: technologies for controlling the activity of targeted cells within intact neural circuits. Cur Opin Neurobio, 22, 61–71.Bhatia‐Gaur, R.
+, 
+Donjacour, A.A.
+, 
+Sciavolino, P.J.
+, 
+Kim, M.
+, 
+Desai, N.
+, 
+Young, P.
+ et al. (1999). Roles for Nkx3.1 in prostate development and cancer. Genes Dev, 13, 966–977.Blackiston, D.J.
+, 
+McLaughlin, K.A.
+ & 
+Levin, M.
+ (2009). Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle. Cell Cycle, 8, 3519–3528.Blackiston, D.
+, 
+Adams, D.S.
+, 
+Lemire, J.M.
+, 
+Lobikin, M.
+ & 
+Levin, M.
+ (2011). Transmembrane potential of GlyCl‐expressing instructor cells induces a neoplastic‐like conversion of melanocytes via a serotonergic pathway. Dis Model Mech, 4, 67–85.Blackiston, D.
+, 
+Anderson, G.M.
+, 
+Rahman, N.
+, 
+Bieck, C.
+ & 
+Levin, M.
+ (2015). A novel method for inducing nerve growth via modulation of host resting potential. Neurotherapeutics, 12(1): 170–84.Borgens, R.B.
+ (1984). Are limb development and limb regeneration both initiated by an integumentary wounding? A hypothesis. Differentiation, 28, 87–93.Borgens, R.B.
+ (1988). Voltage gradients and ionic currents in injured and regenerating axons. Adv Neurol, 47, 51–66.Borgens, R.B.
+, 
+Vanable, J.W., Jr
+ & 
+Jaffe, L.F.
+ (1977a). Bioelectricity and regeneration. I. Initiation of frog limb regeneration by minute currents. Journal of Experimental Zoology, 200, 403–416.Borgens, R.B.
+, 
+Vanable, J.W., Jr
+ & 
+Jaffe, L.F.
+ (1977b). Bioelectricity and regeneration: large currents leave the stumps of regenerating newt limbs. Proc Natl Acad Sci USA, 74, 4528–4532.Borgens, R.B.
+, 
+Vanable, J.W., Jr
+ & 
+Jaffe, L.F.
+ (1979). Reduction of sodium dependent stump currents disturbs urodele limb regeneration. Journal of Experimental Zoology, 209, 377–386.Borgens, R.B.
+, 
+Rouleau, M.F.
+ & 
+DeLanney, L.E.
+ (1983). A steady efflux of ionic current predicts hind limb development in the axolotl. Journal of Experimental Zoology, 228, 491–503.Borgens, R.B.
+, 
+Blight, A.R.
+ & 
+McGinnis, M.E.
+ (1990). Functional recovery after spinal cord hemisection in guinea pigs: the effects of applied electric fields. J Comp Neurol, 296, 634–653.Borgens, R.B.
+, 
+Toombs, J.P.
+, 
+Breur, G.
+, 
+Widmer, W.R.
+, 
+Waters, D.
+, 
+Harbath, A.M.
+ et al. (1999). An imposed oscillating electrical field improves the recovery of function in neurologically complete paraplegic dogs. J Neurotrauma, 16, 639–657.Bregestovski, P.
+, 
+Medina, I.
+ & 
+Goyda, E.
+ (1992). Regulation of potassium conductance in the cellular membrane at early embryogenesis. J Physiol Paris, 86, 109–115.Cao, L.
+, 
+Graue‐Hernandez, E.O.
+, 
+Tran, V.
+, 
+Reid, B.
+, 
+Pu, J.
+, 
+Mannis, M.J.
+ et al. (2011a). Downregulation of PTEN at corneal wound sites accelerates wound healing through increased cell migration. Invest Ophthalmol Vis Sci, 52, 2272–2278.Cao, L.
+, 
+Pu, J.
+ & 
+Zhao, M.
+ (2011b). GSK‐3beta is essential for physiological electric field‐directed Golgi polarization and optimal electrotaxis. Cell Mol Life Sci, 68, 3081–3093.XenopusXenopus tropicalisXenopus laevisChernet, B.T.
+ & 
+Levin, M.
+ (2013a). Endogenous voltage potentials and the microenvironment: Bioelectric signals that reveal, induce and normalize cancer. J Clin Exp Oncol. 2013; Suppl 1. pii: S1‐002.XenopusChernet, B.T.
+ & 
+Levin, M.
+ (2014). Transmembrane voltage potential of somatic cells controls oncogene‐mediated tumorigenesis at long‐range. Oncotarget, 5, 3287–3306.Chifflet, S.
+, 
+Hernandez, J.A.
+ & 
+Grasso, S.
+ (2005). A possible role for membrane depolarization in epithelial wound healing. Am J Physiol Cell Physiol, 288, C1420–C1430.Chittajallu, R.
+, 
+Chen, Y.
+, 
+Wang, H.
+, 
+Yuan, X.
+, 
+Ghiani, C.A.
+, 
+Heckman, T.
+ et al. (2002). Regulation of Kv1 subunit expression in oligodendrocyte progenitor cells and their role in G1/S phase progression of the cell cycle. Proc Natl Acad Sci USA, 99, 2350–2355.Cone, C.D., Jr
+ & 
+Cone, C.M.
+ (1976). Induction of mitosis in mature neurons in central nervous system by sustained depolarization. Science, 192, 155–158.Cone, C.D., Jr
+ & 
+Tongier, M., Jr
+ (1971). Control of somatic cell mitosis by simulated changes in the transmembrane potential level. Oncology, 25, 168–182.+XenopusDiaz Quiroz, J.F.
+ & 
+Echeverri, K.
+ (2012). In vivo modulation of microRNA levels during spinal cord regeneration In: Laboratory Methods in Cell Biology: Biochemistry and Cell Culture, ed. Conn P.M.
+Academic Press, Elsevier, Oxford, UK. Ch. 12, pp. 235–246.Du, P.
+, 
+Kibbe, W.A.
+ & 
+Lin, S.M.
+ (2008). lumi: a pipeline for processing Illumina microarray. Bioinformatics, 24, 1547–1548.+XenopusFamm, K.
+, 
+Litt, B.
+, 
+Tracey, K.J.
+, 
+Boyden, E.S.
+ & 
+Slaoui, M.
+ (2013). Drug discovery: a jump‐start for electroceuticals. Nature, 496, 159–161.Felipe, A.
+, 
+Vicente, R.
+, 
+Villalonga, N.
+, 
+Roura‐Ferrer, M.
+, 
+Martinez‐Marmol, R.
+, 
+Sole, L.
+ et al. (2006). Potassium channels: new targets in cancer therapy. Cancer Detect Prev, 30, 375–385.Fiske, J.L.
+, 
+Fomin, V.P.
+, 
+Brown, M.L.
+, 
+Duncan, R.L.
+ & 
+Sikes, R.A.
+ (2006). Voltage‐sensitive ion channels and cancer. Cancer Metastasis Rev, 25, 493–500.XenopusForrester, J.V.
+, 
+Lois, N.
+, 
+Zhao, M.
+ & 
+McCaig, C.
+ (2007). The spark of life: the role of electric fields in regulating cell behaviour using the eye as a model system. Ophthalmic Res, 39, 4–16.Fukamachi, H.
+ & 
+Takayama, S.
+ (1980). Epithelial−mesenchymal interaction in differentiation of duodenal epithelium of fetal rats in organ culture. Experientia, 36, 335–336.Galanopoulou, A.S.
+ (2010). Mutations affecting GABAergic signaling in seizures and epilepsy. Pflugers Arch, 460, 505–523.Gentleman, R.
+ (2004). Using GO for statistical analyses In: COMPSTAT 2004 Proceedings in Computational Statistics: 16th Symposium, Prague, Czech Republic, ed. Antoch J., Springer‐Verlag Berlin Heidelberg, Germany, pp. 171–180.+Gilbert, S.F.
+ (2010). Lateral plate mesoderm and the endoderm In: Developmental Biology, 9th ed.
+Sinauer Associates Inc, Sunderland, MA, ed. Gilbert S.F., pp. 445–485.Gilbert, M.
+ & 
+Knox, S.
+ (1997). Influence of Bcl‐2 overexpression on Na+/K(+)‐ATPase pump activity: correlation with radiation‐induced programmed cell death. J Cell Physiol, 171, 299–304.Xenopus laevisAmbystoma mexicanumHarrington, D.B.
+ & 
+Becker, R.O.
+ (1973). Electrical stimulation of RNA and protein synthesis in the frog erythrocyte. Exp Cell Res, 76, 95–98.Hough, E.
+, 
+Beech, D.J.
+ & 
+Sivaprasadarao, A.
+ (2000). Identification of molecular regions responsible for the membrane trafficking of Kir6.2. Pflugers Arch, 440, 481–487.+Kedinger, M.
+, 
+Simon‐Assmann, P.
+, 
+Bouziges, F.
+, 
+Arnold, C.
+, 
+Alexandre, E.
+ & 
+Haffen, K.
+ (1990). Smooth muscle actin expression during rat gut development and induction in fetal skin fibroblastic cells associated with intestinal embryonic epithelium. Differentiation, 43, 87–97.Kohler, B.
+, 
+Lin, L.
+, 
+Ferraz‐de‐Souza, B.
+, 
+Wieacker, P.
+, 
+Heidemann, P.
+, 
+Schroder, V.D.
+ et al. (2008). Five novel mutations in steroidogenic factor 1 (SF1, NR5A1) in 46 XY patients with severe underandrogenization but without adrenal insufficiency. Hum Mutat, 29, 59–64.Kong, S.K.
+, 
+Suen, Y.K.
+, 
+Choy, Y.M.
+, 
+Fung, K.P.
+ & 
+Lee, C.Y.
+ (1991). Membrane depolarization was required to induce DNA synthesis in murine macrophage cell line PU5‐1.8. Immunopharmacol Immunotoxicol, 13, 329–339.Kunzelmann, K.
+ (2005). Ion channels and cancer. J Membr Biol, 205, 159–173.Lang, F.
+ & 
+Stournaras, C.
+ (2014). Ion channels in cancer: future perspectives and clinical potential. Philos Trans R Soc Lond B Biol Sci
+369, 20130108.Lang, F.
+, 
+Foller, M.
+, 
+Lang, K.S.
+, 
+Lang, P.A.
+, 
+Ritter, M.
+, 
+Gulbins, E.
+ et al. (2005). Ion channels in cell proliferation and apoptotic cell death. J Membr Biol, 205, 147–157.Lange, C.
+, 
+Prenninger, S.
+, 
+Knuckles, P.
+, 
+Taylor, V.
+, 
+Levin, M.
+ & 
+Calegari, F.
+ (2011). The H(+) vacuolar ATPase maintains neural stem cells in the developing mouse cortex. Stem cells and development, 20, 843–850.SiluranaXenopustropicalisLevin, M.
+ (2012). Molecular bioelectricity in developmental biology: new tools and recent discoveries: control of cell behavior and pattern formation by transmembrane potential gradients. BioEssays, 34, 205–217.Levin, M.
+ (2013). Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities. Wiley Interdisciplinary Reviews: Systems Biology and Medicine, 5, 657–676.Levin, M.
+ (2014a). Endogenous bioelectrical networks store non‐genetic patterning information during development and regeneration. J Physiol, 592, 2295–2305.Levin, M.
+ (2014b). Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo. Mol Biol Cell, 25, 3835–3850.Levin, M.
+ & 
+Stevenson, C.G.
+ (2012). Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering. Annu Rev Biomed Eng, 14, 295–323.++Levin, M.
+, 
+Buznikov, G.A.
+ & 
+Lauder, J.M.
+ (2006). Of minds and embryos: left−right asymmetry and the serotonergic controls of pre‐neural morphogenesis. Dev Neurosci, 28, 171–185.Li, F.
+, 
+Huang, Q.
+, 
+Chen, J.
+, 
+Peng, Y.
+, 
+Roop, D.R.
+, 
+Bedford, J.S.
+ et al. (2010). Apoptotic cells activate the “phoenix rising” pathway to promote wound healing and tissue regeneration. Sci Signal, 3, ra13.Oreochromis niloticusLin, S.M.
+, 
+Du, P.
+, 
+Huber, W.
+ & 
+Kibbe, W.A.
+ (2008). Model‐based variance‐stabilizing transformation for Illumina microarray data. Nucleic Acids Research, Nucleic Acids Res. 2008 Feb;36(2):e11.Lobikin, M.
+, 
+Chernet, B.
+, 
+Lobo, D.
+ & 
+Levin, M.
+ (2012). Resting potential, oncogene‐induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo. Phys Biol
+9, 065002.Lobo, D.
+, 
+Beane, W.S.
+ & 
+Levin, M.
+ (2012). Modeling planarian regeneration: a primer for reverse‐engineering the worm. PLoS Comput Biol, 8, e1002481.Luxardi, G.
+, 
+Reid, B.
+, 
+Maillard, P.
+ & 
+Zhao, M.
+ (2014). Single cell wound generates electric current circuit and cell membrane potential variations that requires calcium influx. Integr Biol (Camb), 6, 662–672.Marrus, S.B.
+, 
+Cuculich, P.S.
+, 
+Wang, W.
+ & 
+Nerbonne, J.M.
+ (2011). Characterization of a novel, dominant negative KCNJ2 mutation associated with Andersen−Tawil syndrome. Channels (Austin), 5, 500–509.Masotti, A.
+, 
+Uva, P.
+, 
+Davis‐Keppen, L.
+, 
+Basel‐Vanagaite, L.
+, 
+Cohen, L.
+, 
+Pisaneschi, E.
+ et al. (2015). Keppen−Lubinsky syndrome is caused by mutations in the inwardly rectifying K(+) channel encoded by KCNJ6. Am J Hum Genet, 96, 295–300.McCaig, C.D.
+, 
+Rajnicek, A.M.
+, 
+Song, B.
+ & 
+Zhao, M.
+ (2005). Controlling cell behavior electrically: current views and future potential. Physiol Rev, 85, 943–978.McCaig, C.D.
+, 
+Song, B.
+ & 
+Rajnicek, A.M.
+ (2009). Electrical dimensions in cell science. J Cell Sci, 122, 4267–4276.Mi, H.
+ & 
+Thomas, P.
+ (2009). PANTHER pathway: an ontology‐based pathway database coupled with data analysis tools. Methods Mol Biol, 563, 123–140.Mi, H.
+, 
+Muruganujan, A.
+, 
+Casagrande, J.T.
+ & 
+Thomas, P.D.
+ (2013a). Large‐scale gene function analysis with the PANTHER classification system. Nat Protoc, 8, 1551–1566.Mi, H.
+, 
+Muruganujan, A.
+ & 
+Thomas, P.D.
+ (2013b). PANTHER in 2013: modeling the evolution of gene function, and other gene attributes, in the context of phylogenetic trees. Nucleic Acids Res, 41, D377–D386.Xenopus laevisXenopus laevishttp://bioinfogp.cnb.csic.es/tools/venny/index.htmlOviedo, N.J.
+, 
+Morokuma, J.
+, 
+Walentek, P.
+, 
+Kema, I.P.
+, 
+Gu, M.B.
+, 
+Ahn, J.M.
+ et al. (2010). Long‐range neural and gap junction protein‐mediated cues control polarity during planarian regeneration. Dev Biol, 339, 188–199.Ozkucur, N.
+, 
+Epperlein, H.H.
+ & 
+Funk, R.H.
+ (2010). Ion imaging during axolotl tail regeneration in vivo. Dev Dyn, 239, 2048–2057.Pai, V.P.
+ & 
+Levin, M.
+ (2014). Bioelectric control of stem cell function In: Stem Cells: From Basic Research to Therapy, eds Calegari F. & Waskov C.
+Science Publisher, Boca Raton, FL, USA, Ch. 5, pp. 106–148.Xenopus laevisXenopus laevisPai, V.P.
+, 
+Lemire, J.M.
+, 
+Pare, J.F.
+, 
+Lin, G.
+, 
+Chen, Y.
+ & 
+Levin, M.
+ (2015). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation. J Neurosci, 35, 4366–4385.Pardo, L.A.
+, 
+Contreras‐Jurado, C.
+, 
+Zientkowska, M.
+, 
+Alves, F.
+ & 
+Stuhmer, W.
+ (2005). Role of voltage‐gated potassium channels in cancer. J Membr Biol, 205, 115–124.Perathoner, S.
+, 
+Daane, J.M.
+, 
+Henrion, U.
+, 
+Seebohm, G.
+, 
+Higdon, C.W.
+, 
+Johnson, S.L.
+ et al. (2014). Bioelectric signaling regulates size in zebrafish fins. PLoS Genet, 10, e1004080.Pillozzi, S.
+ & 
+Becchetti, A.
+ (2012). Ion channels in hematopoietic and mesenchymal stem cells. Stem Cells Int, 2012, 217910.Prevarskaya, N.
+, 
+Skryma, R.
+ & 
+Shuba, Y.
+ (2010). Ion channels and the hallmarks of cancer. Trends Mol Med, 16, 107–121.Pullar, C.E.
+ (2011). The Physiology of Bioelectricity in Development, Tissue Regeneration, and Cancer. CRC Press, Boca Raton, FL, USA.Ryoo, H.D.
+ & 
+Bergmann, A.
+ (2012). The role of apoptosis‐induced proliferation for regeneration and cancer. Cold Spring Harb Perspect Biol, 4, a008797.Schonherr, R.
+ (2005). Clinical relevance of ion channels for diagnosis and therapy of cancer. J Membr Biol, 205, 175–184.Schwab, A.
+, 
+Fabian, A.
+, 
+Hanley, P.J.
+ & 
+Stock, C.
+ (2012). Role of ion channels and transporters in cell migration. Physiol Rev, 92, 1865–1913.Schwartz, L.M.
+ (1991). The role of cell death genes during development. Bioessays, 13, 389–395.Shapiro, S.
+, 
+Borgens, R.
+, 
+Pascuzzi, R.
+, 
+Roos, K.
+, 
+Groff, M.
+, 
+Purvines, S.
+ et al. (2005). Oscillating field stimulation for complete spinal cord injury in humans: a phase 1 trial. J Neurosurg Spine, 2, 3–10.Shen, J.X.
+, 
+Qin, D.
+, 
+Wang, H.
+, 
+Wu, C.
+, 
+Shi, F.D.
+ & 
+Wu, J.
+ (2013). Roles of nicotinic acetylcholine receptors in stem cell survival/apoptosis, proliferation and differentiation. Curr Mol Med, 13, 1455–1464.Shiojima, I.
+, 
+Komuro, I.
+, 
+Inazawa, J.
+, 
+Nakahori, Y.
+, 
+Matsushita, I.
+, 
+Abe, T.
+ et al. (1995). Assignment of cardiac homeobox gene CSX to human chromosome 5q34. Genomics, 27, 204–206.Sinha, G.
+ (2013). Charged by GSK investment, battery of electroceuticals advance. Nature Medicine, 19, 654.Sisken, B.F.
+, 
+Fowler, I.
+ & 
+Romm, S.
+ (1984). Response of amputated rat limbs to fetal nerve tissue implants and direct current. J Orthop Res, 2, 177–189.Sive, H.
+, 
+Grainger, R. M.
+ & 
+Harland, R.
+ (2000). Early Development of Xenopus laevis. Cold Spring Harbor Laboratory Press, New York.Smyth, G.K.
+ (2004). Linear models and empirical Bayes methods for assessing differential expression in microarray experiments. Statistical Applications in Genetics and Molecular Biology, 3, Online Article 3.XenopusStanger, B.Z.
+ (2008a). The biology of organ size determination. Diabetes Obes Metab, 10, Suppl 4, 16–22.Stanger, B.Z.
+ (2008b). Organ size determination and the limits of regulation. Cell Cycle, 7, 318–324.Stewart, S.
+, 
+Rojas‐Munoz, A.
+ & 
+Izpisua Belmonte, J.C.
+ (2007). Bioelectricity and epimorphic regeneration. Bioessays, 29, 1133–1137.Stillwell, E.F.
+, 
+Cone, C.M.
+ & 
+Cone, C.D., Jr
+ (1973). Stimulation of DNA synthesis in CNS neurones by sustained depolarisation. Nat New Biol, 246, 110–111.Stock, C.
+, 
+Ludwig, F.T.
+, 
+Hanley, P.J.
+ & 
+Schwab, A.
+ (2013). Roles of ion transport in control of cell motility. Compr Physiol, 3, 59–119.Stuhmer, W.
+, 
+Alves, F.
+, 
+Hartung, F.
+, 
+Zientkowska, M.
+ & 
+Pardo, L.A.
+ (2006). Potassium channels as tumour markers. FEBS Lett, 580, 2850–2852.Sundelacruz, S.
+, 
+Levin, M.
+ & 
+Kaplan, D.L.
+ (2008). Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells. PLoS One, 3, e3737.Sundelacruz, S.
+, 
+Levin, M.
+ & 
+Kaplan, D.L.
+ (2009). Role of membrane potential in the regulation of cell proliferation and differentiation. Stem Cell Rev, 5, 231–246.Sundelacruz, S.
+, 
+Levin, M.
+ & 
+Kaplan, D.L.
+ (2013a). Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells. Tissue Eng Part A, 19, 1889–1908.Sundelacruz, S.
+, 
+Li, C.
+, 
+Choi, Y.J.
+, 
+Levin, M.
+ & 
+Kaplan, D.L.
+ (2013b). Bioelectric modulation of wound healing in a 3D in vitro model of tissue‐engineered bone. Biomaterials, 34, 6695–6705.Swapna, I.
+ & 
+Borodinsky, L.N.
+ (2012). Interplay between electrical activity and bone morphogenetic protein signaling regulates spinal neuron differentiation. Proc Natl Acad Sci USA, 109, 16336–16341.Swayne, L.A.
+ & 
+Wicki‐Stordeur, L.
+ (2012). Ion channels in postnatal neurogenesis: potential targets for brain repair. Channels (Austin), 6, 69–74.Thomas, P.D.
+, 
+Kejariwal, A.
+, 
+Guo, N.
+, 
+Mi, H.
+, 
+Campbell, M.J.
+, 
+Muruganujan, A.
+ et al. (2006). Applications for protein sequence−function evolution data: mRNA/protein expression analysis and coding SNP scoring tools. Nucleic Acids Res, 34, W645–W650.Tomancak, P.
+, 
+Berman, B.P.
+, 
+Beaton, A.
+, 
+Weiszmann, R.
+, 
+Kwan, E.
+, 
+Hartenstein, V.
+ et al. (2007). Global analysis of patterns of gene expression during Drosophila embryogenesis. Genome Biol, 8, R145.Tristani‐Firouzi, M.
+ & 
+Etheridge, S.P.
+ (2010). Kir 2.1 channelopathies: the Andersen−Tawil syndrome. Pflugers Arch, 460, 289–294.Tronche, F.
+ & 
+Yaniv, M.
+ (1992). HNF1, a homeoprotein member of the hepatic transcription regulatory network. Bioessays, 14, 579–587.Tseng, A.S.
+ & 
+Levin, M.
+ (2012). Transducing bioelectric signals into epigenetic pathways during tadpole tail regeneration. Anatomical Record, 295, 1541–1551.Tseng, A.
+ & 
+Levin, M.
+ (2013a). Cracking the bioelectric code: probing endogenous ionic controls of pattern formation. Communicative & Integrative Biology, 6, 1–8.Tseng, A.
+ & 
+Levin, M.
+ (2013b). Cracking the bioelectric code: probing endogenous ionic controls of pattern formation. Commun Integr Biol, 6, e22595.Xenopus laevisTseng, A.S.
+, 
+Beane, W.S.
+, 
+Lemire, J.M.
+, 
+Masi, A.
+ & 
+Levin, M.
+ (2010). Induction of vertebrate regeneration by a transient sodium current. J Neurosci, 30, 13192–13200.Vandenberg, L.N.
+, 
+Morrie, R.D.
+ & 
+Adams, D.S.
+ (2011). V‐ATPase‐dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev Dyn, 240, 1889–1904.Vieira, A.C.
+, 
+Reid, B.
+, 
+Cao, L.
+, 
+Mannis, M.J.
+, 
+Schwab, I.R.
+ & 
+Zhao, M.
+ (2011). Ionic components of electric current at rat corneal wounds. PloS One, 6, e17411.Wang, L.
+, 
+Zhou, P.
+, 
+Craig, R.W.
+ & 
+Lu, L.
+ (1999). Protection from cell death by mcl‐1 is mediated by membrane hyperpolarization induced by K(+) channel activation. J Membr Biol, 172, 113–120.Wang, E.
+, 
+Yin, Y.
+, 
+Zhao, M.
+, 
+Forrester, J.V.
+ & 
+McCaig, C.D.
+ (2003). Physiological electric fields control the G1/S phase cell cycle checkpoint to inhibit endothelial cell proliferation. FASEB J, 17, 458–460.Wang, S.J.
+, 
+Weng, C.H.
+, 
+Xu, H.W.
+, 
+Zhao, C.J.
+ & 
+Yin, Z.Q.
+ (2014). Effect of optogenetic stimulus on the proliferation and cell cycle progression of neural stem cells. The Journal of membrane biology, 247, 493–500.Weihua, Z.
+, 
+Tsan, R.
+, 
+Schroit, A.J.
+ & 
+Fidler, I.J.
+ (2005). Apoptotic cells initiate endothelial cell sprouting via electrostatic signaling. Cancer Res, 65, 11529–11535.Xenopus laevisXenopusYang, M.
+ & 
+Brackenbury, W.J.
+ (2013). Membrane potential and cancer progression. Front Physiol
+4, 185.Zhao, M.
+, 
+Song, B.
+, 
+Pu, J.
+, 
+Wada, T.
+, 
+Reid, B.
+, 
+Tai, G.
+ et al. (2006). Electrical signals control wound healing through phosphatidylinositol‐3‐OH kinase‐gamma and PTEN. Nature, 442, 457–460.Zhou, P.
+, 
+He, A.
+ & 
+Pu, W.T.
+ (2012). Regulation of GATA4 transcriptional activity in cardiovascular development and disease. Curr Top Dev Biol, 100, 143–169.Zhu, W.
+, 
+Shiojima, I.
+, 
+Hiroi, Y.
+, 
+Zou, Y.
+, 
+Akazawa, H.
+, 
+Mizukami, M.
+ et al. (2000). Functional analyses of three Csx/Nkx‐2.5 mutations that cause human congenital heart disease. J Biol Chem, 275, 35291–35296.Zuberi, M.
+, 
+Liu‐Snyder, P.
+, 
+Ul Haque, A.
+, 
+Porterfield, D.M.
+ & 
+Borgens, R.B.
+ (2008). Large naturally‐produced electric currents and voltage traverse damaged mammalian spinal cord. J Biol Eng, 2, 17.
 
 ## Associated Data
 
@@ -329,148 +1012,1030 @@ Click here for additional data file.
 
 ## Bibliography
 
-- {{cite key="reg248-bib-0020" pmid="3278528" text="reg248-bib-0020"}}
-- {{cite key="reg248-bib-0083" doi="10.1152/physrev.00020.2004" pmid="15987799" text="reg248-bib-0083"}}
-- {{cite key="reg248-bib-0143" doi="10.1038/nature04925" pmid="16871217" text="reg248-bib-0143"}}
-- {{cite key="reg248-bib-0048" doi="10.1159/000097901" pmid="17164572" text="reg248-bib-0048"}}
-- {{cite key="reg248-bib-0115" doi="10.1002/bies.20656" pmid="17935197" text="reg248-bib-0115"}}
-- {{cite key="reg248-bib-0146" doi="10.1186/1754-1611-2-17" pmid="19116024" text="reg248-bib-0146"}}
-- {{cite key="reg248-bib-0032" doi="10.4172/2324-9110.S1-002" pmid="25525610" text="reg248-bib-0032"}}
-- {{cite key="reg248-bib-0142" doi="10.3389/fphys.2013.00185" pmid="23882223" text="reg248-bib-0142"}}
-- {{cite key="reg248-bib-0070" doi="10.1091/mbc.E13-12-0708" pmid="25425556" text="reg248-bib-0070"}}
-- {{cite key="reg248-bib-0054" doi="10.1002/(SICI)1097-4652(199706)171:3<299::AID-JCP8>3.0.CO;2-J" pmid="9180899" text="reg248-bib-0054"}}
-- {{cite key="reg248-bib-0136" doi="10.1007/s002329900589" pmid="10556359" text="reg248-bib-0136"}}
-- {{cite key="reg248-bib-0139" doi="10.1158/0008-5472.CAN-05-2718" pmid="16357162" text="reg248-bib-0139"}}
-- {{cite key="reg248-bib-0016" doi="10.4161/cc.8.21.9888" pmid="19823012" text="reg248-bib-0016"}}
-- {{cite key="reg248-bib-0120" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="reg248-bib-0120"}}
-- {{cite key="reg248-bib-0119" doi="10.1371/journal.pone.0003737" pmid="19011685" text="reg248-bib-0119"}}
-- {{cite key="reg248-bib-0121" doi="10.1089/ten.tea.2012.0425.rev" pmid="23738690" text="reg248-bib-0121"}}
-- {{cite key="reg248-bib-0098" doi="10.1155/2012/217910" pmid="22919401" text="reg248-bib-0098"}}
-- {{cite key="reg248-bib-0124" doi="10.4161/chan.19721" pmid="22614818" text="reg248-bib-0124"}}
-- {{cite key="reg248-bib-0106" doi="10.2174/15665240113139990074" pmid="23971734" text="reg248-bib-0106"}}
-- {{cite key="reg248-bib-0122" doi="10.1016/j.biomaterials.2013.05.040" pmid="23764116" text="reg248-bib-0122"}}
-- {{cite key="reg248-bib-0138" doi="10.1007/s00232-014-9659-7" pmid="24748510" text="reg248-bib-0138"}}
-- {{cite key="reg248-bib-0067" doi="10.1002/bies.201100136" pmid="22237730" text="reg248-bib-0067"}}
-- {{cite key="reg248-bib-0068" doi="10.1002/wsbm.1236" pmid="23897652" text="reg248-bib-0068"}}
-- {{cite key="reg248-bib-0069" doi="10.1113/jphysiol.2014.271940" pmid="24882814" text="reg248-bib-0069"}}
-- {{cite key="reg248-bib-0002" doi="10.1007/s00441-012-1329-4" pmid="22350846" text="reg248-bib-0002"}}
-- {{cite key="reg248-bib-0130" doi="10.4161/cib.22595" pmid="23802040" text="reg248-bib-0130"}}
-- {{cite key="reg248-bib-0004" doi="10.1242/dev.02812" pmid="17329365" text="reg248-bib-0004"}}
-- {{cite key="reg248-bib-0091" doi="10.1002/dvdy.22323" pmid="20549718" text="reg248-bib-0091"}}
-- {{cite key="reg248-bib-0065" doi="10.1089/scd.2010.0484" pmid="21126173" text="reg248-bib-0065"}}
-- {{cite key="reg248-bib-0039" doi="10.1242/dev.078592" pmid="22949619" text="reg248-bib-0039"}}
-- {{cite key="reg248-bib-0012" doi="10.1242/dev.086900" pmid="23250205" text="reg248-bib-0012"}}
-- {{cite key="reg248-bib-0097" doi="10.1371/journal.pgen.1004080" pmid="24453984" text="reg248-bib-0097"}}
-- {{cite key="reg248-bib-0050" doi="10.1007/s00424-010-0816-2" pmid="20352446" text="reg248-bib-0050"}}
-- {{cite key="reg248-bib-0127" doi="10.1007/s00424-010-0820-6" pmid="20306271" text="reg248-bib-0127"}}
-- {{cite key="reg248-bib-0082" doi="10.1016/j.ajhg.2014.12.011" pmid="25620207" text="reg248-bib-0082"}}
-- {{cite key="reg248-bib-0093" doi="10.1242/dev.073759" pmid="22159581" text="reg248-bib-0093"}}
-- {{cite key="reg248-bib-0025" doi="10.1002/cne.902960409" pmid="2358555" text="reg248-bib-0025"}}
-- {{cite key="reg248-bib-0026" doi="10.1089/neu.1999.16.639" pmid="10447075" text="reg248-bib-0026"}}
-- {{cite key="reg248-bib-0105" doi="10.3171/spi.2005.2.1.0003" pmid="15658119" text="reg248-bib-0105"}}
-- {{cite key="reg248-bib-0133" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" text="reg248-bib-0133"}}
-- {{cite key="reg248-bib-0080" doi="10.4161/chan.5.6.18524" pmid="22186697" text="reg248-bib-0080"}}
-- {{cite key="reg248-bib-0134" doi="10.1002/dvdy.22685" pmid="21761475" text="reg248-bib-0134"}}
-- {{cite key="reg248-bib-0071" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" text="reg248-bib-0071"}}
-- {{cite key="reg248-bib-0129" doi="10.1002/ar.22495" pmid="22933452" text="reg248-bib-0129"}}
-- {{cite key="reg248-bib-0006" doi="10.1006/dbio.2001.0298" pmid="11456444" text="reg248-bib-0006"}}
-- {{cite key="reg248-bib-0008" doi="10.1016/j.mod.2004.11.007" pmid="15763214" text="reg248-bib-0008"}}
-- {{cite key="reg248-bib-0031" doi="10.1016/j.mod.2004.09.004" pmid="15763212" text="reg248-bib-0031"}}
-- {{cite key="reg248-bib-0126" doi="10.1186/gb-2007-8-7-r145" pmid="17645804" text="reg248-bib-0126"}}
-- {{cite key="reg248-bib-0141" doi="10.1016/j.devcel.2011.03.015" pmid="21497761" text="reg248-bib-0141"}}
-- {{cite key="reg248-bib-0066" doi="10.1016/j.mod.2012.12.002" pmid="23295496" text="reg248-bib-0066"}}
-- {{cite key="reg248-bib-0022" doi="10.1073/pnas.74.10.4528" pmid="270701" text="reg248-bib-0022"}}
-- {{cite key="reg248-bib-0100" text="reg248-bib-0100"}}
-- {{cite key="reg248-bib-0077" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" text="reg248-bib-0077"}}
-- {{cite key="reg248-bib-0033" doi="10.1242/dmm.010835" pmid="23471912" text="reg248-bib-0033"}}
-- {{cite key="reg248-bib-0034" doi="10.18632/oncotarget.1935" pmid="24830454" text="reg248-bib-0034"}}
-- {{cite key="reg248-bib-0131" doi="10.4161/cib.22595" pmid="23802040" text="reg248-bib-0131"}}
-- {{cite key="reg248-bib-0092" text="reg248-bib-0092"}}
-- {{cite key="reg248-bib-0140" pmid="5667408" text="reg248-bib-0140"}}
-- {{cite key="reg248-bib-0047" doi="10.1083/jcb.97.1.62" pmid="6190822" text="reg248-bib-0047"}}
-- {{cite key="reg248-bib-0030" doi="10.1242/dev.100.2.297" pmid="2443334" text="reg248-bib-0030"}}
-- {{cite key="reg248-bib-0005" doi="10.1242/bio.20133665" pmid="23519324" text="reg248-bib-0005"}}
-- {{cite key="reg248-bib-0057" doi="10.1007/s004240000311" pmid="10954336" text="reg248-bib-0057"}}
-- {{cite key="reg248-bib-0040" doi="10.1097/01.ALC.0000065722.31109.A1" pmid="12766618" text="reg248-bib-0040"}}
-- {{cite key="reg248-bib-0017" doi="10.1242/dmm.005561" pmid="20959630" text="reg248-bib-0017"}}
-- {{cite key="reg248-bib-0041" text="reg248-bib-0041"}}
-- {{cite key="reg248-bib-0052" doi="10.1523/JNEUROSCI.19-13-05380.1999" pmid="10377348" text="reg248-bib-0052"}}
-- {{cite key="reg248-bib-0009" doi="10.1007/s00232-001-0031-3" pmid="11426295" text="reg248-bib-0009"}}
-- {{cite key="reg248-bib-0036" doi="10.1073/pnas.042698399" pmid="11854528" text="reg248-bib-0036"}}
-- {{cite key="reg248-bib-0013" doi="10.1007/978-1-4419-6066-5_10" pmid="20549944" text="reg248-bib-0013"}}
-- {{cite key="reg248-bib-0103" doi="10.1152/physrev.00018.2011" pmid="23073633" text="reg248-bib-0103"}}
-- {{cite key="reg248-bib-0117" doi="10.1002/cphy.c110056" pmid="23720281" text="reg248-bib-0117"}}
-- {{cite key="reg248-bib-0128" doi="10.1002/bies.950140902" pmid="1365913" text="reg248-bib-0128"}}
-- {{cite key="reg248-bib-0107" doi="10.1006/geno.1995.1027" pmid="7665173" text="reg248-bib-0107"}}
-- {{cite key="reg248-bib-0015" doi="10.1101/gad.13.8.966" pmid="10215624" text="reg248-bib-0015"}}
-- {{cite key="reg248-bib-0145" doi="10.1074/jbc.M000525200" pmid="10948187" text="reg248-bib-0145"}}
-- {{cite key="reg248-bib-0060" doi="10.1002/humu.20588" pmid="17694559" text="reg248-bib-0060"}}
-- {{cite key="reg248-bib-0075" doi="10.1262/jrd.11-131s" pmid="22186677" text="reg248-bib-0075"}}
-- {{cite key="reg248-bib-0144" doi="10.1016/B978-0-12-387786-4.00005-1" pmid="22449843" text="reg248-bib-0144"}}
-- {{cite key="reg248-bib-0085" doi="10.1007/978-1-60761-175-2_7" pmid="19597783" text="reg248-bib-0085"}}
-- {{cite key="reg248-bib-0086" doi="10.1038/nprot.2013.092" pmid="23868073" text="reg248-bib-0086"}}
-- {{cite key="reg248-bib-0094" doi="10.1155/2012/353491" pmid="23346115" text="reg248-bib-0094"}}
-- {{cite key="reg248-bib-0095" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" text="reg248-bib-0095"}}
-- {{cite key="reg248-bib-0021" doi="10.1002/jez.1402000310" pmid="301554" text="reg248-bib-0021"}}
-- {{cite key="reg248-bib-0023" doi="10.1002/jez.1402090304" pmid="490133" text="reg248-bib-0023"}}
-- {{cite key="reg248-bib-0024" doi="10.1002/jez.1402280309" pmid="6663262" text="reg248-bib-0024"}}
-- {{cite key="reg248-bib-0019" doi="10.1111/j.1432-0436.1984.tb00270.x" pmid="6526168" text="reg248-bib-0019"}}
-- {{cite key="reg248-bib-0109" doi="10.1002/jor.1100020209" pmid="6491811" text="reg248-bib-0109"}}
-- {{cite key="reg248-bib-0049" doi="10.1007/BF01952310" pmid="7371793" text="reg248-bib-0049"}}
-- {{cite key="reg248-bib-0059" doi="10.1111/j.1432-0436.1990.tb00434.x" pmid="2197142" text="reg248-bib-0059"}}
-- {{cite key="reg248-bib-0053" text="reg248-bib-0053"}}
-- {{cite key="reg248-bib-0001" doi="10.1038/sj.cdd.4401455" pmid="15167902" text="reg248-bib-0001"}}
-- {{cite key="reg248-bib-0113" doi="10.1111/j.1463-1326.2008.00938.x" pmid="18834429" text="reg248-bib-0113"}}
-- {{cite key="reg248-bib-0114" doi="10.4161/cc.7.3.5348" pmid="18235243" text="reg248-bib-0114"}}
-- {{cite key="reg248-bib-0090" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" text="reg248-bib-0090"}}
-- {{cite key="reg248-bib-0010" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="reg248-bib-0010"}}
-- {{cite key="reg248-bib-0072" doi="10.1016/s0092-8674(02)00939-x" pmid="12372302" text="reg248-bib-0072"}}
-- {{cite key="reg248-bib-0003" doi="10.1242/dev.02341" pmid="16554361" text="reg248-bib-0003"}}
-- {{cite key="reg248-bib-0027" doi="10.1016/s0928-4257(05)80014-2" pmid="1343588" text="reg248-bib-0027"}}
-- {{cite key="reg248-bib-0084" doi="10.1242/jcs.023564" pmid="19923270" text="reg248-bib-0084"}}
-- {{cite key="reg248-bib-0061" doi="10.3109/08923979109019708" pmid="1940052" text="reg248-bib-0061"}}
-- {{cite key="reg248-bib-0137" doi="10.1096/fj.02-0510fje" pmid="12551844" text="reg248-bib-0137"}}
-- {{cite key="reg248-bib-0038" doi="10.1159/000224567" pmid="5148061" text="reg248-bib-0038"}}
-- {{cite key="reg248-bib-0056" doi="10.1016/0014-4827(73)90423-0" pmid="4118777" text="reg248-bib-0056"}}
-- {{cite key="reg248-bib-0116" doi="10.1038/newbio246110a0" pmid="4518935" text="reg248-bib-0116"}}
-- {{cite key="reg248-bib-0037" doi="10.1126/science.56781" pmid="56781" text="reg248-bib-0037"}}
-- {{cite key="reg248-bib-0104" doi="10.1002/bies.950130805" pmid="1659391" text="reg248-bib-0104"}}
-- {{cite key="reg248-bib-0132" doi="10.1016/j.ydbio.2006.10.048" pmid="17150209" text="reg248-bib-0132"}}
-- {{cite key="reg248-bib-0074" doi="10.1126/scisignal.2000634" pmid="20179271" text="reg248-bib-0074"}}
-- {{cite key="reg248-bib-0101" doi="10.1101/cshperspect.a008797" pmid="22855725" text="reg248-bib-0101"}}
-- {{cite key="reg248-bib-0064" doi="10.1007/s00232-005-0780-5" pmid="16362503" text="reg248-bib-0064"}}
-- {{cite key="reg248-bib-0043" doi="10.1371/journal.pone.0088381" pmid="24586320" text="reg248-bib-0043"}}
-- {{cite key="reg248-bib-0044" doi="10.1038/496159a" pmid="23579662" text="reg248-bib-0044"}}
-- {{cite key="reg248-bib-0108" doi="10.1038/nm0613-654" pmid="23744134" text="reg248-bib-0108"}}
-- {{cite key="reg248-bib-0014" doi="10.1016/j.conb.2011.10.023" pmid="22119320" text="reg248-bib-0014"}}
-- {{cite key="reg248-bib-0112" doi="10.1387/ijdb.140207ml" pmid="25896279" text="reg248-bib-0112"}}
-- {{cite key="reg248-bib-0123" doi="10.1073/pnas.1202818109" pmid="22991474" text="reg248-bib-0123"}}
-- {{cite key="reg248-bib-0073" doi="10.1159/000091915" pmid="16679764" text="reg248-bib-0073"}}
-- {{cite key="reg248-bib-0018" doi="10.1007/s13311-014-0317-7" pmid="25449797" text="reg248-bib-0018"}}
-- {{cite key="reg248-bib-0011" doi="10.1089/scd.2011.0605" pmid="22339734" text="reg248-bib-0011"}}
-- {{cite key="reg248-bib-0078" doi="10.1371/journal.pcbi.1002481" pmid="22570595" text="reg248-bib-0078"}}
-- {{cite key="reg248-bib-0062" doi="10.1007/s00232-005-0781-4" pmid="16362504" text="reg248-bib-0062"}}
-- {{cite key="reg248-bib-0096" doi="10.1007/s00232-005-0776-1" pmid="16362499" text="reg248-bib-0096"}}
-- {{cite key="reg248-bib-0045" doi="10.1016/j.cdp.2006.06.002" pmid="16971052" text="reg248-bib-0045"}}
-- {{cite key="reg248-bib-0118" doi="10.1016/j.febslet.2006.03.062" pmid="16783874" text="reg248-bib-0118"}}
-- {{cite key="reg248-bib-0099" doi="10.1016/j.molmed.2010.01.005" pmid="20167536" text="reg248-bib-0099"}}
-- {{cite key="reg248-bib-0063" doi="10.1098/rstb.2013.0108" pmid="24493756" text="reg248-bib-0063"}}
-- {{cite key="reg248-bib-0102" doi="10.1007/s00232-005-0782-3" pmid="16362505" text="reg248-bib-0102"}}
-- {{cite key="reg248-bib-0046" doi="10.1007/s10555-006-9017-z" pmid="17111226" text="reg248-bib-0046"}}
-- {{cite key="reg248-bib-0007" doi="10.2174/092986709787002835" pmid="19149563" text="reg248-bib-0007"}}
-- {{cite key="reg248-bib-0058" doi="10.1158/0008-5472.CAN-10-1169" pmid="20651255" text="reg248-bib-0058"}}
-- {{cite key="reg248-bib-0035" doi="10.1152/ajpcell.00259.2004" pmid="15897322" text="reg248-bib-0035"}}
-- {{cite key="reg248-bib-0028" doi="10.1167/iovs.10-5972" pmid="21212174" text="reg248-bib-0028"}}
-- {{cite key="reg248-bib-0029" doi="10.1007/s00018-010-0608-z" pmid="21207103" text="reg248-bib-0029"}}
-- {{cite key="reg248-bib-0135" doi="10.1371/journal.pone.0017411" pmid="21364900" text="reg248-bib-0135"}}
-- {{cite key="reg248-bib-0079" doi="10.1039/c4ib00041b" pmid="24801267" text="reg248-bib-0079"}}
-- {{cite key="reg248-bib-0110" text="reg248-bib-0110"}}
-- {{cite key="reg248-bib-0055" doi="10.1113/jphysiol.1983.sp014945" pmid="6655587" text="reg248-bib-0055"}}
-- {{cite key="reg248-bib-0088" text="reg248-bib-0088"}}
-- {{cite key="reg248-bib-0042" doi="10.1093/bioinformatics/btn224" pmid="18467348" text="reg248-bib-0042"}}
-- {{cite key="reg248-bib-0076" doi="10.1093/nar/gkm1075" pmid="18178591" text="reg248-bib-0076"}}
-- {{cite key="reg248-bib-0111" doi="10.2202/1544-6115.1027" pmid="16646809" text="reg248-bib-0111"}}
-- {{cite key="reg248-bib-0051" text="reg248-bib-0051"}}
-- {{cite key="reg248-bib-0089" text="reg248-bib-0089"}}
-- {{cite key="reg248-bib-0125" doi="10.1093/nar/gkl229" pmid="16912992" text="reg248-bib-0125"}}
-- {{cite key="reg248-bib-0087" doi="10.1093/nar/gks1118" pmid="23193289" text="reg248-bib-0087"}}
+- {{cite key="reg248-bib-0001" doi="10.1038/sj.cdd.4401455" pmid="15167902" text="reg248-bib-0001"}}  (2004). Abud, H.E.
+ (2004). Shaping developing tissues by apoptosis. Cell Death Differ, 11, 797–799.
+- {{cite key="reg248-bib-0002" doi="10.1007/s00441-012-1329-4" pmid="22350846" text="reg248-bib-0002"}}  (2013). Adams, D.S.
+ & 
+Levin, M.
+ (2013). Endogenous voltage gradients as mediators of cell−cell communication: strategies for investigating bioelectrical signals during pattern formation. Cell Tissue Res, 352, 95–122.
+- {{cite key="reg248-bib-0003" doi="10.1242/dev.02341" pmid="16554361" text="reg248-bib-0003"}}  (2006). Adams, D.S.
+, 
+Robinson, K.R.
+, 
+Fukumoto, T.
+, 
+Yuan, S.
+, 
+Albertson, R.C.
+, 
+Yelick, P.
+ et al. (2006). Early, H+‐V‐ATPase‐dependent proton flux is necessary for consistent left−right patterning of non‐mammalian vertebrates. Development,
+- {{cite key="reg248-bib-0004" doi="10.1242/dev.02812" pmid="17329365" text="reg248-bib-0004"}}  (2007). Adams, D.S.
+, 
+Masi, A.
+ & 
+Levin, M.
+ (2007). H+ pump‐dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development, 134, 1323–1335.
+- {{cite key="reg248-bib-0005" doi="10.1242/bio.20133665" pmid="23519324" text="reg248-bib-0005"}}  (2013). Adams, D.S.
+, 
+Tseng, A.S.
+ & 
+Levin, M.
+ (2013). Light‐activation of the Archaerhodopsin H(+)‐pump reverses age‐dependent loss of vertebrate regeneration: sparking system‐level controls in vivo. Biol Open, 2, 306–313.
+- {{cite key="reg248-bib-0006" doi="10.1006/dbio.2001.0298" pmid="11456444" text="reg248-bib-0006"}}  (2001). Altmann, C.R.
+, 
+Bell, E.
+, 
+Sczyrba, A.
+, 
+Pun, J.
+, 
+Bekiranov, S.
+, 
+Gaasterland, T.
+ et al. (2001). Microarray‐based analysis of early development in Xenopus laevis
+. Dev Biol, 236, 64–75.
+- {{cite key="reg248-bib-0007" doi="10.2174/092986709787002835" pmid="19149563" text="reg248-bib-0007"}}  (2009). Arcangeli, A.
+, 
+Crociani, O.
+, 
+Lastraioli, E.
+, 
+Masi, A.
+, 
+Pillozzi, S.
+ & 
+Becchetti, A.
+ (2009). Targeting ion channels in cancer: a novel frontier in antineoplastic therapy. Curr Med Chem, 16, 66–93.
+- {{cite key="reg248-bib-0008" doi="10.1016/j.mod.2004.11.007" pmid="15763214" text="reg248-bib-0008"}}  (2005). Baldessari, D.
+, 
+Shin, Y.
+, 
+Krebs, O.
+, 
+Konig, R.
+, 
+Koide, T.
+, 
+Vinayagam, A.
+ et al. (2005). Global gene expression profiling and cluster analysis in Xenopus laevis
+. Mech Dev, 122, 441–475.
+- {{cite key="reg248-bib-0009" doi="10.1007/s00232-001-0031-3" pmid="11426295" text="reg248-bib-0009"}}  (2001). Bauer, C.K.
+ & 
+Schwarz, J.R.
+ (2001). Physiology of EAG K+ channels. J Membr Biol, 182, 1–15.
+- {{cite key="reg248-bib-0010" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="reg248-bib-0010"}}  (2011). Beane, W.S.
+, 
+Morokuma, J.
+, 
+Adams, D.S.
+ & 
+Levin, M.
+ (2011). A chemical genetics approach reveals H,K‐ATPase‐mediated membrane voltage is required for planarian head regeneration. Chem Biol, 18, 77–89.
+- {{cite key="reg248-bib-0011" doi="10.1089/scd.2011.0605" pmid="22339734" text="reg248-bib-0011"}}  (2012). Beane, W.S.
+, 
+Tseng, A.S.
+, 
+Morokuma, J.
+, 
+Lemire, J.M.
+ & 
+Levin, M.
+ (2012). Inhibition of planar cell polarity extends neural growth during regeneration, homeostasis, and development. Stem Cells Dev, 21, 2085–2094.
+- {{cite key="reg248-bib-0012" doi="10.1242/dev.086900" pmid="23250205" text="reg248-bib-0012"}}  (2013). Beane, W.S.
+, 
+Morokuma, J.
+, 
+Lemire, J.M.
+ & 
+Levin, M.
+ (2013). Bioelectric signaling regulates head and organ size during planarian regeneration. Development, 140, 313–322.
+- {{cite key="reg248-bib-0013" doi="10.1007/978-1-4419-6066-5_10" pmid="20549944" text="reg248-bib-0013"}}  (2010). Becchetti, A.
+ & 
+Arcangeli, A.
+ (2010). Integrins and ion channels in cell migration: implications for neuronal development, wound healing and metastatic spread. Adv Exp Med Biol, 674, 107–123.
+- {{cite key="reg248-bib-0014" doi="10.1016/j.conb.2011.10.023" pmid="22119320" text="reg248-bib-0014"}}  (2012). Bernstein, J.G.
+, 
+Garrity, P.A.
+ & 
+Boyden, E.S.
+ (2012). Optogenetics and thermogenetics: technologies for controlling the activity of targeted cells within intact neural circuits. Cur Opin Neurobio, 22, 61–71.
+- {{cite key="reg248-bib-0015" doi="10.1101/gad.13.8.966" pmid="10215624" text="reg248-bib-0015"}}  (1999). Bhatia‐Gaur, R.
+, 
+Donjacour, A.A.
+, 
+Sciavolino, P.J.
+, 
+Kim, M.
+, 
+Desai, N.
+, 
+Young, P.
+ et al. (1999). Roles for Nkx3.1 in prostate development and cancer. Genes Dev, 13, 966–977.
+- {{cite key="reg248-bib-0016" doi="10.4161/cc.8.21.9888" pmid="19823012" text="reg248-bib-0016"}}  (2009). Blackiston, D.J.
+, 
+McLaughlin, K.A.
+ & 
+Levin, M.
+ (2009). Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle. Cell Cycle, 8, 3519–3528.
+- {{cite key="reg248-bib-0017" doi="10.1242/dmm.005561" pmid="20959630" text="reg248-bib-0017"}}  (2011). Blackiston, D.
+, 
+Adams, D.S.
+, 
+Lemire, J.M.
+, 
+Lobikin, M.
+ & 
+Levin, M.
+ (2011). Transmembrane potential of GlyCl‐expressing instructor cells induces a neoplastic‐like conversion of melanocytes via a serotonergic pathway. Dis Model Mech,
+- {{cite key="reg248-bib-0018" doi="10.1007/s13311-014-0317-7" pmid="25449797" text="reg248-bib-0018"}}  (2015). Blackiston, D.
+, 
+Anderson, G.M.
+, 
+Rahman, N.
+, 
+Bieck, C.
+ & 
+Levin, M.
+ (2015). A novel method for inducing nerve growth via modulation of host resting potential. Neurotherapeutics, 12(1): 170–84.
+- {{cite key="reg248-bib-0019" doi="10.1111/j.1432-0436.1984.tb00270.x" pmid="6526168" text="reg248-bib-0019"}}  (1984). Borgens, R.B.
+ (1984). Are limb development and limb regeneration both initiated by an integumentary wounding? A hypothesis. Differentiation, 28, 87–93.
+- {{cite key="reg248-bib-0020" pmid="3278528" text="reg248-bib-0020"}}  (1988). Borgens, R.B.
+ (1988). Voltage gradients and ionic currents in injured and regenerating axons. Adv Neurol, 47, 51–66.
+- {{cite key="reg248-bib-0021" doi="10.1002/jez.1402000310" pmid="301554" text="reg248-bib-0021"}}  (). Borgens, R.B.
+, 
+Vanable, J.W., Jr
+ & 
+Jaffe, L.F.
+ (1977a). Bioelectricity and regeneration. I. Initiation of frog limb regeneration by minute currents. Journal of Experimental Zoology, 200, 403–416.
+- {{cite key="reg248-bib-0022" doi="10.1073/pnas.74.10.4528" pmid="270701" text="reg248-bib-0022"}}  (). Borgens, R.B.
+, 
+Vanable, J.W., Jr
+ & 
+Jaffe, L.F.
+ (1977b). Bioelectricity and regeneration: large currents leave the stumps of regenerating newt limbs. Proc Natl Acad Sci USA, 74, 4528–4532.
+- {{cite key="reg248-bib-0023" doi="10.1002/jez.1402090304" pmid="490133" text="reg248-bib-0023"}}  (1979). Borgens, R.B.
+, 
+Vanable, J.W., Jr
+ & 
+Jaffe, L.F.
+ (1979). Reduction of sodium dependent stump currents disturbs urodele limb regeneration. Journal of Experimental Zoology, 209, 377–386.
+- {{cite key="reg248-bib-0024" doi="10.1002/jez.1402280309" pmid="6663262" text="reg248-bib-0024"}}  (1983). Borgens, R.B.
+, 
+Rouleau, M.F.
+ & 
+DeLanney, L.E.
+ (1983). A steady efflux of ionic current predicts hind limb development in the axolotl. Journal of Experimental Zoology, 228, 491–503.
+- {{cite key="reg248-bib-0025" doi="10.1002/cne.902960409" pmid="2358555" text="reg248-bib-0025"}}  (1990). Borgens, R.B.
+, 
+Blight, A.R.
+ & 
+McGinnis, M.E.
+ (1990). Functional recovery after spinal cord hemisection in guinea pigs: the effects of applied electric fields. J Comp Neurol, 296, 634–653.
+- {{cite key="reg248-bib-0026" doi="10.1089/neu.1999.16.639" pmid="10447075" text="reg248-bib-0026"}}  (1999). Borgens, R.B.
+, 
+Toombs, J.P.
+, 
+Breur, G.
+, 
+Widmer, W.R.
+, 
+Waters, D.
+, 
+Harbath, A.M.
+ et al. (1999). An imposed oscillating electrical field improves the recovery of function in neurologically complete paraplegic dogs. J Neurotrauma, 1
+- {{cite key="reg248-bib-0027" doi="10.1016/s0928-4257(05)80014-2" pmid="1343588" text="reg248-bib-0027"}}  (1992). Bregestovski, P.
+, 
+Medina, I.
+ & 
+Goyda, E.
+ (1992). Regulation of potassium conductance in the cellular membrane at early embryogenesis. J Physiol Paris, 86, 109–115.
+- {{cite key="reg248-bib-0028" doi="10.1167/iovs.10-5972" pmid="21212174" text="reg248-bib-0028"}}  (). Cao, L.
+, 
+Graue‐Hernandez, E.O.
+, 
+Tran, V.
+, 
+Reid, B.
+, 
+Pu, J.
+, 
+Mannis, M.J.
+ et al. (2011a). Downregulation of PTEN at corneal wound sites accelerates wound healing through increased cell migration. Invest Ophthalmol Vis Sci, 52, 227
+- {{cite key="reg248-bib-0029" doi="10.1007/s00018-010-0608-z" pmid="21207103" text="reg248-bib-0029"}}  (). Cao, L.
+, 
+Pu, J.
+ & 
+Zhao, M.
+ (2011b). GSK‐3beta is essential for physiological electric field‐directed Golgi polarization and optimal electrotaxis. Cell Mol Life Sci, 68, 3081–3093.
+- {{cite key="reg248-bib-0030" doi="10.1242/dev.100.2.297" pmid="2443334" text="reg248-bib-0030"}}  (1987). Cascio, S.
+ & 
+Gurdon, J.B.
+ (1987). The initiation of new gene transcription during Xenopus gastrulation requires immediately preceding protein synthesis. Development, 100, 297–305.
+- {{cite key="reg248-bib-0031" doi="10.1016/j.mod.2004.09.004" pmid="15763212" text="reg248-bib-0031"}}  (2005). Chalmers, A.D.
+, 
+Goldstone, K.
+, 
+Smith, J.C.
+, 
+Gilchrist, M.
+, 
+Amaya, E.
+ & 
+Papalopulu, N.
+ (2005). A Xenopus tropicalis oligonucleotide microarray works across species using RNA from Xenopus laevis
+. Mech Dev, 122, 355–363.
+- {{cite key="reg248-bib-0032" doi="10.4172/2324-9110.S1-002" pmid="25525610" text="reg248-bib-0032"}}  (2013). Chernet, B.T.
+ & 
+Levin, M.
+ (2013a). Endogenous voltage potentials and the microenvironment: Bioelectric signals that reveal, induce and normalize cancer. J Clin Exp Oncol. 2013; Suppl 1. pii: S1‐002.
+- {{cite key="reg248-bib-0033" doi="10.1242/dmm.010835" pmid="23471912" text="reg248-bib-0033"}}  (). Chernet, B.T.
+ & 
+Levin, M.
+ (2013b). Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model. Dis Model Mech, 6, 595–607.
+- {{cite key="reg248-bib-0034" doi="10.18632/oncotarget.1935" pmid="24830454" text="reg248-bib-0034"}}  (2014). Chernet, B.T.
+ & 
+Levin, M.
+ (2014). Transmembrane voltage potential of somatic cells controls oncogene‐mediated tumorigenesis at long‐range. Oncotarget, 5, 3287–3306.
+- {{cite key="reg248-bib-0035" doi="10.1152/ajpcell.00259.2004" pmid="15897322" text="reg248-bib-0035"}}  (2005). Chifflet, S.
+, 
+Hernandez, J.A.
+ & 
+Grasso, S.
+ (2005). A possible role for membrane depolarization in epithelial wound healing. Am J Physiol Cell Physiol, 288, C1420–C1430.
+- {{cite key="reg248-bib-0036" doi="10.1073/pnas.042698399" pmid="11854528" text="reg248-bib-0036"}}  (2002). Chittajallu, R.
+, 
+Chen, Y.
+, 
+Wang, H.
+, 
+Yuan, X.
+, 
+Ghiani, C.A.
+, 
+Heckman, T.
+ et al. (2002). Regulation of Kv1 subunit expression in oligodendrocyte progenitor cells and their role in G1/S phase progression of the cell cycle. Proc Nat
+- {{cite key="reg248-bib-0037" doi="10.1126/science.56781" pmid="56781" text="reg248-bib-0037"}}  (1976). Cone, C.D., Jr
+ & 
+Cone, C.M.
+ (1976). Induction of mitosis in mature neurons in central nervous system by sustained depolarization. Science, 192, 155–158.
+- {{cite key="reg248-bib-0038" doi="10.1159/000224567" pmid="5148061" text="reg248-bib-0038"}}  (1971). Cone, C.D., Jr
+ & 
+Tongier, M., Jr
+ (1971). Control of somatic cell mitosis by simulated changes in the transmembrane potential level. Oncology, 25, 168–182.
+- {{cite key="reg248-bib-0039" doi="10.1242/dev.078592" pmid="22949619" text="reg248-bib-0039"}}  (2012). Dahal, G.R.
+, 
+Rawson, J.
+, 
+Gassaway, B.
+, 
+Kwok, B.
+, 
+Tong, Y.
+, 
+Ptacek, L.J.
+ et al. (2012). An inwardly rectifying K+ channel is required for patterning. Development, 139, 3653–3664.
+- {{cite key="reg248-bib-0040" doi="10.1097/01.ALC.0000065722.31109.A1" pmid="12766618" text="reg248-bib-0040"}}  (2003). Davies, D.L.
+, 
+Trudell, J.R.
+, 
+Mihic, S.J.
+, 
+Crawford, D.K.
+ & 
+Alkana, R.L.
+ (2003). Ethanol potentiation of glycine receptors expressed in Xenopus oocytes antagonized by increased atmospheric pressure. Alcohol Clin Exp Res, 27, 743–755
+- {{cite key="reg248-bib-0041" text="reg248-bib-0041"}}  (2012). Diaz Quiroz, J.F.
+ & 
+Echeverri, K.
+ (2012). In vivo modulation of microRNA levels during spinal cord regeneration In: Laboratory Methods in Cell Biology: Biochemistry and Cell Culture, ed. Conn P.M.
+Academic Press, Elsevier, Oxford, UK. Ch
+- {{cite key="reg248-bib-0042" doi="10.1093/bioinformatics/btn224" pmid="18467348" text="reg248-bib-0042"}}  (2008). Du, P.
+, 
+Kibbe, W.A.
+ & 
+Lin, S.M.
+ (2008). lumi: a pipeline for processing Illumina microarray. Bioinformatics, 24, 1547–1548.
+- {{cite key="reg248-bib-0043" doi="10.1371/journal.pone.0088381" pmid="24586320" text="reg248-bib-0043"}}  (2014). Englund, U.H.
+, 
+Gertow, J.
+, 
+Kagedal, K.
+ & 
+Elinder, F.
+ (2014). A voltage dependent non‐inactivating Na+ channel activated during apoptosis in Xenopus oocytes. PLoS One, 9, e88381.
+- {{cite key="reg248-bib-0044" doi="10.1038/496159a" pmid="23579662" text="reg248-bib-0044"}}  (2013). Famm, K.
+, 
+Litt, B.
+, 
+Tracey, K.J.
+, 
+Boyden, E.S.
+ & 
+Slaoui, M.
+ (2013). Drug discovery: a jump‐start for electroceuticals. Nature, 496, 159–161.
+- {{cite key="reg248-bib-0045" doi="10.1016/j.cdp.2006.06.002" pmid="16971052" text="reg248-bib-0045"}}  (2006). Felipe, A.
+, 
+Vicente, R.
+, 
+Villalonga, N.
+, 
+Roura‐Ferrer, M.
+, 
+Martinez‐Marmol, R.
+, 
+Sole, L.
+ et al. (2006). Potassium channels: new targets in cancer therapy. Cancer Detect Prev, 30, 375–385.
+- {{cite key="reg248-bib-0046" doi="10.1007/s10555-006-9017-z" pmid="17111226" text="reg248-bib-0046"}}  (2006). Fiske, J.L.
+, 
+Fomin, V.P.
+, 
+Brown, M.L.
+, 
+Duncan, R.L.
+ & 
+Sikes, R.A.
+ (2006). Voltage‐sensitive ion channels and cancer. Cancer Metastasis Rev, 25, 493–500.
+- {{cite key="reg248-bib-0047" doi="10.1083/jcb.97.1.62" pmid="6190822" text="reg248-bib-0047"}}  (1983). Forbes, D.J.
+, 
+Kornberg, T.B.
+ & 
+Kirschner, M.W.
+ (1983). Small nuclear RNA transcription and ribonucleoprotein assembly in early Xenopus development. J Cell Biol, 97, 62–72.
+- {{cite key="reg248-bib-0048" doi="10.1159/000097901" pmid="17164572" text="reg248-bib-0048"}}  (2007). Forrester, J.V.
+, 
+Lois, N.
+, 
+Zhao, M.
+ & 
+McCaig, C.
+ (2007). The spark of life: the role of electric fields in regulating cell behaviour using the eye as a model system. Ophthalmic Res, 39, 4–16.
+- {{cite key="reg248-bib-0049" doi="10.1007/BF01952310" pmid="7371793" text="reg248-bib-0049"}}  (1980). Fukamachi, H.
+ & 
+Takayama, S.
+ (1980). Epithelial−mesenchymal interaction in differentiation of duodenal epithelium of fetal rats in organ culture. Experientia, 36, 335–336.
+- {{cite key="reg248-bib-0050" doi="10.1007/s00424-010-0816-2" pmid="20352446" text="reg248-bib-0050"}}  (2010). Galanopoulou, A.S.
+ (2010). Mutations affecting GABAergic signaling in seizures and epilepsy. Pflugers Arch, 460, 505–523.
+- {{cite key="reg248-bib-0051" text="reg248-bib-0051"}}  (2004). Gentleman, R.
+ (2004). Using GO for statistical analyses In: COMPSTAT 2004 Proceedings in Computational Statistics: 16th Symposium, Prague, Czech Republic, ed. Antoch J., Springer‐Verlag Berlin Heidelberg, Germany, pp. 171–180.
+- {{cite key="reg248-bib-0052" doi="10.1523/JNEUROSCI.19-13-05380.1999" pmid="10377348" text="reg248-bib-0052"}}  (1999). Ghiani, C.A.
+, 
+Yuan, X.
+, 
+Eisen, A.M.
+, 
+Knutson, P.L.
+, 
+DePinho, R.A.
+, 
+McBain, C.J.
+ et al. (1999). Voltage‐activated K+ channels and membrane depolarization regulate accumulation of the cyclin‐dependent kinase inhibitors p27(Kip1) an
+- {{cite key="reg248-bib-0053" text="reg248-bib-0053"}}  (2010). Gilbert, S.F.
+ (2010). Lateral plate mesoderm and the endoderm In: Developmental Biology, 9th ed.
+Sinauer Associates Inc, Sunderland, MA, ed. Gilbert S.F., pp. 445–485.
+- {{cite key="reg248-bib-0054" doi="10.1002/(SICI)1097-4652(199706)171:3<299::AID-JCP8>3.0.CO;2-J" pmid="9180899" text="reg248-bib-0054"}}  (1997). Gilbert, M.
+ & 
+Knox, S.
+ (1997). Influence of Bcl‐2 overexpression on Na+/K(+)‐ATPase pump activity: correlation with radiation‐induced programmed cell death. J Cell Physiol, 171, 299–304.
+- {{cite key="reg248-bib-0055" doi="10.1113/jphysiol.1983.sp014945" pmid="6655587" text="reg248-bib-0055"}}  (1983). Gillespie, J.I.
+ (1983). The distribution of small ions during the early development of Xenopus laevis and Ambystoma mexicanum embryos. J Physiol, 344, 359–377.
+- {{cite key="reg248-bib-0056" doi="10.1016/0014-4827(73)90423-0" pmid="4118777" text="reg248-bib-0056"}}  (1973). Harrington, D.B.
+ & 
+Becker, R.O.
+ (1973). Electrical stimulation of RNA and protein synthesis in the frog erythrocyte. Exp Cell Res, 76, 95–98.
+- {{cite key="reg248-bib-0057" doi="10.1007/s004240000311" pmid="10954336" text="reg248-bib-0057"}}  (2000). Hough, E.
+, 
+Beech, D.J.
+ & 
+Sivaprasadarao, A.
+ (2000). Identification of molecular regions responsible for the membrane trafficking of Kir6.2. Pflugers Arch, 440, 481–487.
+- {{cite key="reg248-bib-0058" doi="10.1158/0008-5472.CAN-10-1169" pmid="20651255" text="reg248-bib-0058"}}  (2010). House, C.D.
+, 
+Vaske, C.J.
+, 
+Schwartz, A.M.
+, 
+Obias, V.
+, 
+Frank, B.
+, 
+Luu, T.
+ et al. (2010). Voltage‐gated Na+ channel SCN5A is a key regulator of a gene transcriptional network that controls colon cancer invasion. Cancer Res, 70, 6957
+- {{cite key="reg248-bib-0059" doi="10.1111/j.1432-0436.1990.tb00434.x" pmid="2197142" text="reg248-bib-0059"}}  (1990). Kedinger, M.
+, 
+Simon‐Assmann, P.
+, 
+Bouziges, F.
+, 
+Arnold, C.
+, 
+Alexandre, E.
+ & 
+Haffen, K.
+ (1990). Smooth muscle actin expression during rat gut development and induction in fetal skin fibroblastic cells associated with intestinal emb
+- {{cite key="reg248-bib-0060" doi="10.1002/humu.20588" pmid="17694559" text="reg248-bib-0060"}}  (2008). Kohler, B.
+, 
+Lin, L.
+, 
+Ferraz‐de‐Souza, B.
+, 
+Wieacker, P.
+, 
+Heidemann, P.
+, 
+Schroder, V.D.
+ et al. (2008). Five novel mutations in steroidogenic factor 1 (SF1, NR5A1) in 46 XY patients with severe underandrogenization but without adren
+- {{cite key="reg248-bib-0061" doi="10.3109/08923979109019708" pmid="1940052" text="reg248-bib-0061"}}  (1991). Kong, S.K.
+, 
+Suen, Y.K.
+, 
+Choy, Y.M.
+, 
+Fung, K.P.
+ & 
+Lee, C.Y.
+ (1991). Membrane depolarization was required to induce DNA synthesis in murine macrophage cell line PU5‐1.8. Immunopharmacol Immunotoxicol, 13, 329–339.
+- {{cite key="reg248-bib-0062" doi="10.1007/s00232-005-0781-4" pmid="16362504" text="reg248-bib-0062"}}  (2005). Kunzelmann, K.
+ (2005). Ion channels and cancer. J Membr Biol, 205, 159–173.
+- {{cite key="reg248-bib-0063" doi="10.1098/rstb.2013.0108" pmid="24493756" text="reg248-bib-0063"}}  (2014). Lang, F.
+ & 
+Stournaras, C.
+ (2014). Ion channels in cancer: future perspectives and clinical potential. Philos Trans R Soc Lond B Biol Sci
+369, 20130108.
+- {{cite key="reg248-bib-0064" doi="10.1007/s00232-005-0780-5" pmid="16362503" text="reg248-bib-0064"}}  (2005). Lang, F.
+, 
+Foller, M.
+, 
+Lang, K.S.
+, 
+Lang, P.A.
+, 
+Ritter, M.
+, 
+Gulbins, E.
+ et al. (2005). Ion channels in cell proliferation and apoptotic cell death. J Membr Biol, 205, 147–157.
+- {{cite key="reg248-bib-0065" doi="10.1089/scd.2010.0484" pmid="21126173" text="reg248-bib-0065"}}  (2011). Lange, C.
+, 
+Prenninger, S.
+, 
+Knuckles, P.
+, 
+Taylor, V.
+, 
+Levin, M.
+ & 
+Calegari, F.
+ (2011). The H(+) vacuolar ATPase maintains neural stem cells in the developing mouse cortex. Stem cells and development, 20, 843–850.
+- {{cite key="reg248-bib-0066" doi="10.1016/j.mod.2012.12.002" pmid="23295496" text="reg248-bib-0066"}}  (2013). Langlois, V.S.
+ & 
+Martyniuk, C.J.
+ (2013). Genome wide analysis of Silurana (Xenopus) tropicalis development reveals dynamic expression using network enrichment analysis. Mech Dev, 130, 304–322.
+- {{cite key="reg248-bib-0067" doi="10.1002/bies.201100136" pmid="22237730" text="reg248-bib-0067"}}  (2012). Levin, M.
+ (2012). Molecular bioelectricity in developmental biology: new tools and recent discoveries: control of cell behavior and pattern formation by transmembrane potential gradients. BioEssays, 34, 205–217.
+- {{cite key="reg248-bib-0068" doi="10.1002/wsbm.1236" pmid="23897652" text="reg248-bib-0068"}}  (2013). Levin, M.
+ (2013). Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities. Wiley Interdisciplinary Reviews: Systems Biology and Medicine, 5, 657–676.
+- {{cite key="reg248-bib-0069" doi="10.1113/jphysiol.2014.271940" pmid="24882814" text="reg248-bib-0069"}}  (). Levin, M.
+ (2014a). Endogenous bioelectrical networks store non‐genetic patterning information during development and regeneration. J Physiol, 592, 2295–2305.
+- {{cite key="reg248-bib-0070" doi="10.1091/mbc.E13-12-0708" pmid="25425556" text="reg248-bib-0070"}}  (). Levin, M.
+ (2014b). Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo. Mol Biol Cell, 25, 3835–3850.
+- {{cite key="reg248-bib-0071" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" text="reg248-bib-0071"}}  (2012). Levin, M.
+ & 
+Stevenson, C.G.
+ (2012). Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering. Annu Rev Biomed Eng, 14, 295–323.
+- {{cite key="reg248-bib-0072" doi="10.1016/s0092-8674(02)00939-x" pmid="12372302" text="reg248-bib-0072"}}  (2002). Levin, M.
+, 
+Thorlin, T.
+, 
+Robinson, K.R.
+, 
+Nogi, T.
+ & 
+Mercola, M.
+ (2002). Asymmetries in H+/K+‐ATPase and cell membrane potentials comprise a very early step in left−right patterning. Cell, 111, 77–89.
+- {{cite key="reg248-bib-0073" doi="10.1159/000091915" pmid="16679764" text="reg248-bib-0073"}}  (2006). Levin, M.
+, 
+Buznikov, G.A.
+ & 
+Lauder, J.M.
+ (2006). Of minds and embryos: left−right asymmetry and the serotonergic controls of pre‐neural morphogenesis. Dev Neurosci, 28, 171–185.
+- {{cite key="reg248-bib-0074" doi="10.1126/scisignal.2000634" pmid="20179271" text="reg248-bib-0074"}}  (2010). Li, F.
+, 
+Huang, Q.
+, 
+Chen, J.
+, 
+Peng, Y.
+, 
+Roop, D.R.
+, 
+Bedford, J.S.
+ et al. (2010). Apoptotic cells activate the “phoenix rising” pathway to promote wound healing and tissue regeneration. Sci Signal, 3, ra13.
+- {{cite key="reg248-bib-0075" doi="10.1262/jrd.11-131s" pmid="22186677" text="reg248-bib-0075"}}  (2012). Li, J.
+, 
+Chen, W.
+, 
+Wang, D.
+, 
+Zhou, L.
+, 
+Sakai, F.
+, 
+Guan, G.
+ et al. (2012). GATA4 is involved in the gonadal development and maturation of the teleost fish tilapia, Oreochromis niloticus
+. J Reprod Dev, 58, 237–242.
+- {{cite key="reg248-bib-0076" doi="10.1093/nar/gkm1075" pmid="18178591" text="reg248-bib-0076"}}  (2008). Lin, S.M.
+, 
+Du, P.
+, 
+Huber, W.
+ & 
+Kibbe, W.A.
+ (2008). Model‐based variance‐stabilizing transformation for Illumina microarray data. Nucleic Acids Research, Nucleic Acids Res. 2008 Feb;36(2):e11.
+- {{cite key="reg248-bib-0077" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" text="reg248-bib-0077"}}  (2012). Lobikin, M.
+, 
+Chernet, B.
+, 
+Lobo, D.
+ & 
+Levin, M.
+ (2012). Resting potential, oncogene‐induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo. Phys Biol
+9, 065002.
+- {{cite key="reg248-bib-0078" doi="10.1371/journal.pcbi.1002481" pmid="22570595" text="reg248-bib-0078"}}  (2012). Lobo, D.
+, 
+Beane, W.S.
+ & 
+Levin, M.
+ (2012). Modeling planarian regeneration: a primer for reverse‐engineering the worm. PLoS Comput Biol, 8, e1002481.
+- {{cite key="reg248-bib-0079" doi="10.1039/c4ib00041b" pmid="24801267" text="reg248-bib-0079"}}  (2014). Luxardi, G.
+, 
+Reid, B.
+, 
+Maillard, P.
+ & 
+Zhao, M.
+ (2014). Single cell wound generates electric current circuit and cell membrane potential variations that requires calcium influx. Integr Biol (Camb), 6, 662–672.
+- {{cite key="reg248-bib-0080" doi="10.4161/chan.5.6.18524" pmid="22186697" text="reg248-bib-0080"}}  (2011). Marrus, S.B.
+, 
+Cuculich, P.S.
+, 
+Wang, W.
+ & 
+Nerbonne, J.M.
+ (2011). Characterization of a novel, dominant negative KCNJ2 mutation associated with Andersen−Tawil syndrome. Channels (Austin), 5, 500–509.
+- {{cite key="reg248-bib-0082" doi="10.1016/j.ajhg.2014.12.011" pmid="25620207" text="reg248-bib-0082"}}  (2015). Masotti, A.
+, 
+Uva, P.
+, 
+Davis‐Keppen, L.
+, 
+Basel‐Vanagaite, L.
+, 
+Cohen, L.
+, 
+Pisaneschi, E.
+ et al. (2015). Keppen−Lubinsky syndrome is caused by mutations in the inwardly rectifying K(+) channel encoded by KCNJ6. Am J Hum Genet, 96, 2
+- {{cite key="reg248-bib-0083" doi="10.1152/physrev.00020.2004" pmid="15987799" text="reg248-bib-0083"}}  (2005). McCaig, C.D.
+, 
+Rajnicek, A.M.
+, 
+Song, B.
+ & 
+Zhao, M.
+ (2005). Controlling cell behavior electrically: current views and future potential. Physiol Rev, 85, 943–978.
+- {{cite key="reg248-bib-0084" doi="10.1242/jcs.023564" pmid="19923270" text="reg248-bib-0084"}}  (2009). McCaig, C.D.
+, 
+Song, B.
+ & 
+Rajnicek, A.M.
+ (2009). Electrical dimensions in cell science. J Cell Sci, 122, 4267–4276.
+- {{cite key="reg248-bib-0085" doi="10.1007/978-1-60761-175-2_7" pmid="19597783" text="reg248-bib-0085"}}  (2009). Mi, H.
+ & 
+Thomas, P.
+ (2009). PANTHER pathway: an ontology‐based pathway database coupled with data analysis tools. Methods Mol Biol, 563, 123–140.
+- {{cite key="reg248-bib-0086" doi="10.1038/nprot.2013.092" pmid="23868073" text="reg248-bib-0086"}}  (). Mi, H.
+, 
+Muruganujan, A.
+, 
+Casagrande, J.T.
+ & 
+Thomas, P.D.
+ (2013a). Large‐scale gene function analysis with the PANTHER classification system. Nat Protoc, 8, 1551–1566.
+- {{cite key="reg248-bib-0087" doi="10.1093/nar/gks1118" pmid="23193289" text="reg248-bib-0087"}}  (2013). Mi, H.
+, 
+Muruganujan, A.
+ & 
+Thomas, P.D.
+ (2013b). PANTHER in 2013: modeling the evolution of gene function, and other gene attributes, in the context of phylogenetic trees. Nucleic Acids Res, 41, D377–D386.
+- {{cite key="reg248-bib-0088" text="reg248-bib-0088"}}  (1967). Nieuwkoop P.D. & Faber J. (1967). Normal table of Xenopus laevis (Daudin). Normal table of Xenopus laevis (Daudin) Garland Science, New York, NY, USA.
+- {{cite key="reg248-bib-0089" text="reg248-bib-0089"}}  (2007). Oliveros, J.C.
+ (2007). VENNY, An interactive tool for comparing lists with Venn diagrams. http://bioinfogp.cnb.csic.es/tools/venny/index.html.
+- {{cite key="reg248-bib-0090" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" text="reg248-bib-0090"}}  (2010). Oviedo, N.J.
+, 
+Morokuma, J.
+, 
+Walentek, P.
+, 
+Kema, I.P.
+, 
+Gu, M.B.
+, 
+Ahn, J.M.
+ et al. (2010). Long‐range neural and gap junction protein‐mediated cues control polarity during planarian regeneration. Dev Biol, 339, 188–199.
+- {{cite key="reg248-bib-0091" doi="10.1002/dvdy.22323" pmid="20549718" text="reg248-bib-0091"}}  (2010). Ozkucur, N.
+, 
+Epperlein, H.H.
+ & 
+Funk, R.H.
+ (2010). Ion imaging during axolotl tail regeneration in vivo. Dev Dyn, 239, 2048–2057.
+- {{cite key="reg248-bib-0092" text="reg248-bib-0092"}}  (2014). Pai, V.P.
+ & 
+Levin, M.
+ (2014). Bioelectric control of stem cell function In: Stem Cells: From Basic Research to Therapy, eds Calegari F. & Waskov C.
+Science Publisher, Boca Raton, FL, USA, Ch. 5, pp. 106–148.
+- {{cite key="reg248-bib-0093" doi="10.1242/dev.073759" pmid="22159581" text="reg248-bib-0093"}}  (). Pai, V.P.
+, 
+Aw, S.
+, 
+Shomrat, T.
+, 
+Lemire, J.M.
+ & 
+Levin, M.
+ (2012a). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis
+. Development, 139, 313–323.
+- {{cite key="reg248-bib-0094" doi="10.1155/2012/353491" pmid="23346115" text="reg248-bib-0094"}}  (2012). Pai, V.P.
+, 
+Vandenberg, L.N.
+, 
+Blackiston, D.
+ & 
+Levin, M.
+ (2012b). Neurally Derived Tissues in Xenopus laevis Embryos Exhibit a Consistent Bioelectrical Left−Right Asymmetry. Stem Cells Int, 2012, 353491.
+- {{cite key="reg248-bib-0095" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" text="reg248-bib-0095"}}  (2015). Pai, V.P.
+, 
+Lemire, J.M.
+, 
+Pare, J.F.
+, 
+Lin, G.
+, 
+Chen, Y.
+ & 
+Levin, M.
+ (2015). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation. J Neurosci, 3
+- {{cite key="reg248-bib-0096" doi="10.1007/s00232-005-0776-1" pmid="16362499" text="reg248-bib-0096"}}  (2005). Pardo, L.A.
+, 
+Contreras‐Jurado, C.
+, 
+Zientkowska, M.
+, 
+Alves, F.
+ & 
+Stuhmer, W.
+ (2005). Role of voltage‐gated potassium channels in cancer. J Membr Biol, 205, 115–124.
+- {{cite key="reg248-bib-0097" doi="10.1371/journal.pgen.1004080" pmid="24453984" text="reg248-bib-0097"}}  (2014). Perathoner, S.
+, 
+Daane, J.M.
+, 
+Henrion, U.
+, 
+Seebohm, G.
+, 
+Higdon, C.W.
+, 
+Johnson, S.L.
+ et al. (2014). Bioelectric signaling regulates size in zebrafish fins. PLoS Genet, 10, e1004080.
+- {{cite key="reg248-bib-0098" doi="10.1155/2012/217910" pmid="22919401" text="reg248-bib-0098"}}  (2012). Pillozzi, S.
+ & 
+Becchetti, A.
+ (2012). Ion channels in hematopoietic and mesenchymal stem cells. Stem Cells Int, 2012, 217910.
+- {{cite key="reg248-bib-0099" doi="10.1016/j.molmed.2010.01.005" pmid="20167536" text="reg248-bib-0099"}}  (2010). Prevarskaya, N.
+, 
+Skryma, R.
+ & 
+Shuba, Y.
+ (2010). Ion channels and the hallmarks of cancer. Trends Mol Med, 16, 107–121.
+- {{cite key="reg248-bib-0100" text="reg248-bib-0100"}}  (2011). Pullar, C.E.
+ (2011). The Physiology of Bioelectricity in Development, Tissue Regeneration, and Cancer. CRC Press, Boca Raton, FL, USA.
+- {{cite key="reg248-bib-0101" doi="10.1101/cshperspect.a008797" pmid="22855725" text="reg248-bib-0101"}}  (2012). Ryoo, H.D.
+ & 
+Bergmann, A.
+ (2012). The role of apoptosis‐induced proliferation for regeneration and cancer. Cold Spring Harb Perspect Biol, 4, a008797.
+- {{cite key="reg248-bib-0102" doi="10.1007/s00232-005-0782-3" pmid="16362505" text="reg248-bib-0102"}}  (2005). Schonherr, R.
+ (2005). Clinical relevance of ion channels for diagnosis and therapy of cancer. J Membr Biol, 205, 175–184.
+- {{cite key="reg248-bib-0103" doi="10.1152/physrev.00018.2011" pmid="23073633" text="reg248-bib-0103"}}  (2012). Schwab, A.
+, 
+Fabian, A.
+, 
+Hanley, P.J.
+ & 
+Stock, C.
+ (2012). Role of ion channels and transporters in cell migration. Physiol Rev, 92, 1865–1913.
+- {{cite key="reg248-bib-0104" doi="10.1002/bies.950130805" pmid="1659391" text="reg248-bib-0104"}}  (1991). Schwartz, L.M.
+ (1991). The role of cell death genes during development. Bioessays, 13, 389–395.
+- {{cite key="reg248-bib-0105" doi="10.3171/spi.2005.2.1.0003" pmid="15658119" text="reg248-bib-0105"}}  (2005). Shapiro, S.
+, 
+Borgens, R.
+, 
+Pascuzzi, R.
+, 
+Roos, K.
+, 
+Groff, M.
+, 
+Purvines, S.
+ et al. (2005). Oscillating field stimulation for complete spinal cord injury in humans: a phase 1 trial. J Neurosurg Spine, 2, 3–10.
+- {{cite key="reg248-bib-0106" doi="10.2174/15665240113139990074" pmid="23971734" text="reg248-bib-0106"}}  (2013). Shen, J.X.
+, 
+Qin, D.
+, 
+Wang, H.
+, 
+Wu, C.
+, 
+Shi, F.D.
+ & 
+Wu, J.
+ (2013). Roles of nicotinic acetylcholine receptors in stem cell survival/apoptosis, proliferation and differentiation. Curr Mol Med, 13, 1455–1464.
+- {{cite key="reg248-bib-0107" doi="10.1006/geno.1995.1027" pmid="7665173" text="reg248-bib-0107"}}  (1995). Shiojima, I.
+, 
+Komuro, I.
+, 
+Inazawa, J.
+, 
+Nakahori, Y.
+, 
+Matsushita, I.
+, 
+Abe, T.
+ et al. (1995). Assignment of cardiac homeobox gene CSX to human chromosome 5q34. Genomics, 27, 204–206.
+- {{cite key="reg248-bib-0108" doi="10.1038/nm0613-654" pmid="23744134" text="reg248-bib-0108"}}  (2013). Sinha, G.
+ (2013). Charged by GSK investment, battery of electroceuticals advance. Nature Medicine, 19, 654.
+- {{cite key="reg248-bib-0109" doi="10.1002/jor.1100020209" pmid="6491811" text="reg248-bib-0109"}}  (1984). Sisken, B.F.
+, 
+Fowler, I.
+ & 
+Romm, S.
+ (1984). Response of amputated rat limbs to fetal nerve tissue implants and direct current. J Orthop Res, 2, 177–189.
+- {{cite key="reg248-bib-0110" text="reg248-bib-0110"}}  (2000). Sive, H.
+, 
+Grainger, R. M.
+ & 
+Harland, R.
+ (2000). Early Development of Xenopus laevis. Cold Spring Harbor Laboratory Press, New York.
+- {{cite key="reg248-bib-0111" doi="10.2202/1544-6115.1027" pmid="16646809" text="reg248-bib-0111"}}  (2004). Smyth, G.K.
+ (2004). Linear models and empirical Bayes methods for assessing differential expression in microarray experiments. Statistical Applications in Genetics and Molecular Biology, 3, Online Article 3.
+- {{cite key="reg248-bib-0112" doi="10.1387/ijdb.140207ml" pmid="25896279" text="reg248-bib-0112"}}  (2014). Spencer Adams, D.
+, 
+Lemire, J.M.
+, 
+Kramer, R.H.
+ & 
+Levin, M.
+ (2014). Optogenetics in developmental biology: using light to control ion flux‐dependent signals in Xenopus embryos. Int J Dev Biol, 58, 851–861.
+- {{cite key="reg248-bib-0113" doi="10.1111/j.1463-1326.2008.00938.x" pmid="18834429" text="reg248-bib-0113"}}  (). Stanger, B.Z.
+ (2008a). The biology of organ size determination. Diabetes Obes Metab, 10, Suppl 4, 16–22.
+- {{cite key="reg248-bib-0114" doi="10.4161/cc.7.3.5348" pmid="18235243" text="reg248-bib-0114"}}  (). Stanger, B.Z.
+ (2008b). Organ size determination and the limits of regulation. Cell Cycle, 7, 318–324.
+- {{cite key="reg248-bib-0115" doi="10.1002/bies.20656" pmid="17935197" text="reg248-bib-0115"}}  (2007). Stewart, S.
+, 
+Rojas‐Munoz, A.
+ & 
+Izpisua Belmonte, J.C.
+ (2007). Bioelectricity and epimorphic regeneration. Bioessays, 29, 1133–1137.
+- {{cite key="reg248-bib-0116" doi="10.1038/newbio246110a0" pmid="4518935" text="reg248-bib-0116"}}  (1973). Stillwell, E.F.
+, 
+Cone, C.M.
+ & 
+Cone, C.D., Jr
+ (1973). Stimulation of DNA synthesis in CNS neurones by sustained depolarisation. Nat New Biol, 246, 110–111.
+- {{cite key="reg248-bib-0117" doi="10.1002/cphy.c110056" pmid="23720281" text="reg248-bib-0117"}}  (2013). Stock, C.
+, 
+Ludwig, F.T.
+, 
+Hanley, P.J.
+ & 
+Schwab, A.
+ (2013). Roles of ion transport in control of cell motility. Compr Physiol, 3, 59–119.
+- {{cite key="reg248-bib-0118" doi="10.1016/j.febslet.2006.03.062" pmid="16783874" text="reg248-bib-0118"}}  (2006). Stuhmer, W.
+, 
+Alves, F.
+, 
+Hartung, F.
+, 
+Zientkowska, M.
+ & 
+Pardo, L.A.
+ (2006). Potassium channels as tumour markers. FEBS Lett, 580, 2850–2852.
+- {{cite key="reg248-bib-0119" doi="10.1371/journal.pone.0003737" pmid="19011685" text="reg248-bib-0119"}}  (2008). Sundelacruz, S.
+, 
+Levin, M.
+ & 
+Kaplan, D.L.
+ (2008). Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells. PLoS One, 3, e3737.
+- {{cite key="reg248-bib-0120" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="reg248-bib-0120"}}  (2009). Sundelacruz, S.
+, 
+Levin, M.
+ & 
+Kaplan, D.L.
+ (2009). Role of membrane potential in the regulation of cell proliferation and differentiation. Stem Cell Rev, 5, 231–246.
+- {{cite key="reg248-bib-0121" doi="10.1089/ten.tea.2012.0425.rev" pmid="23738690" text="reg248-bib-0121"}}  (1908). Sundelacruz, S.
+, 
+Levin, M.
+ & 
+Kaplan, D.L.
+ (2013a). Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells. Tissue Eng Part A, 19, 1889–1908.
+- {{cite key="reg248-bib-0122" doi="10.1016/j.biomaterials.2013.05.040" pmid="23764116" text="reg248-bib-0122"}}  (). Sundelacruz, S.
+, 
+Li, C.
+, 
+Choi, Y.J.
+, 
+Levin, M.
+ & 
+Kaplan, D.L.
+ (2013b). Bioelectric modulation of wound healing in a 3D in vitro model of tissue‐engineered bone. Biomaterials, 34, 6695–6705.
+- {{cite key="reg248-bib-0123" doi="10.1073/pnas.1202818109" pmid="22991474" text="reg248-bib-0123"}}  (2012). Swapna, I.
+ & 
+Borodinsky, L.N.
+ (2012). Interplay between electrical activity and bone morphogenetic protein signaling regulates spinal neuron differentiation. Proc Natl Acad Sci USA, 109, 16336–16341.
+- {{cite key="reg248-bib-0124" doi="10.4161/chan.19721" pmid="22614818" text="reg248-bib-0124"}}  (2012). Swayne, L.A.
+ & 
+Wicki‐Stordeur, L.
+ (2012). Ion channels in postnatal neurogenesis: potential targets for brain repair. Channels (Austin), 6, 69–74.
+- {{cite key="reg248-bib-0125" doi="10.1093/nar/gkl229" pmid="16912992" text="reg248-bib-0125"}}  (2006). Thomas, P.D.
+, 
+Kejariwal, A.
+, 
+Guo, N.
+, 
+Mi, H.
+, 
+Campbell, M.J.
+, 
+Muruganujan, A.
+ et al. (2006). Applications for protein sequence−function evolution data: mRNA/protein expression analysis and coding SNP scoring tools. Nucleic Acids
+- {{cite key="reg248-bib-0126" doi="10.1186/gb-2007-8-7-r145" pmid="17645804" text="reg248-bib-0126"}}  (2007). Tomancak, P.
+, 
+Berman, B.P.
+, 
+Beaton, A.
+, 
+Weiszmann, R.
+, 
+Kwan, E.
+, 
+Hartenstein, V.
+ et al. (2007). Global analysis of patterns of gene expression during Drosophila embryogenesis. Genome Biol, 8, R145.
+- {{cite key="reg248-bib-0127" doi="10.1007/s00424-010-0820-6" pmid="20306271" text="reg248-bib-0127"}}  (2010). Tristani‐Firouzi, M.
+ & 
+Etheridge, S.P.
+ (2010). Kir 2.1 channelopathies: the Andersen−Tawil syndrome. Pflugers Arch, 460, 289–294.
+- {{cite key="reg248-bib-0128" doi="10.1002/bies.950140902" pmid="1365913" text="reg248-bib-0128"}}  (1992). Tronche, F.
+ & 
+Yaniv, M.
+ (1992). HNF1, a homeoprotein member of the hepatic transcription regulatory network. Bioessays, 14, 579–587.
+- {{cite key="reg248-bib-0129" doi="10.1002/ar.22495" pmid="22933452" text="reg248-bib-0129"}}  (2012). Tseng, A.S.
+ & 
+Levin, M.
+ (2012). Transducing bioelectric signals into epigenetic pathways during tadpole tail regeneration. Anatomical Record, 295, 1541–1551.
+- {{cite key="reg248-bib-0130" doi="10.4161/cib.22595" pmid="23802040" text="reg248-bib-0130"}}  (). Tseng, A.
+ & 
+Levin, M.
+ (2013a). Cracking the bioelectric code: probing endogenous ionic controls of pattern formation. Communicative & Integrative Biology, 6, 1–8.
+- {{cite key="reg248-bib-0131" doi="10.4161/cib.22595" pmid="23802040" text="reg248-bib-0131"}}  (). Tseng, A.
+ & 
+Levin, M.
+ (2013b). Cracking the bioelectric code: probing endogenous ionic controls of pattern formation. Commun Integr Biol, 6, e22595.
+- {{cite key="reg248-bib-0132" doi="10.1016/j.ydbio.2006.10.048" pmid="17150209" text="reg248-bib-0132"}}  (2007). Tseng, A.S.
+, 
+Adams, D.S.
+, 
+Qiu, D.
+, 
+Koustubhan, P.
+ & 
+Levin, M.
+ (2007). Apoptosis is required during early stages of tail regeneration in Xenopus laevis
+. Dev Biol, 301, 62–69.
+- {{cite key="reg248-bib-0133" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" text="reg248-bib-0133"}}  (2010). Tseng, A.S.
+, 
+Beane, W.S.
+, 
+Lemire, J.M.
+, 
+Masi, A.
+ & 
+Levin, M.
+ (2010). Induction of vertebrate regeneration by a transient sodium current. J Neurosci, 30, 13192–13200.
+- {{cite key="reg248-bib-0134" doi="10.1002/dvdy.22685" pmid="21761475" text="reg248-bib-0134"}}  (2011). Vandenberg, L.N.
+, 
+Morrie, R.D.
+ & 
+Adams, D.S.
+ (2011). V‐ATPase‐dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev Dyn, 240, 1889–1904.
+- {{cite key="reg248-bib-0135" doi="10.1371/journal.pone.0017411" pmid="21364900" text="reg248-bib-0135"}}  (2011). Vieira, A.C.
+, 
+Reid, B.
+, 
+Cao, L.
+, 
+Mannis, M.J.
+, 
+Schwab, I.R.
+ & 
+Zhao, M.
+ (2011). Ionic components of electric current at rat corneal wounds. PloS One, 6, e17411.
+- {{cite key="reg248-bib-0136" doi="10.1007/s002329900589" pmid="10556359" text="reg248-bib-0136"}}  (1999). Wang, L.
+, 
+Zhou, P.
+, 
+Craig, R.W.
+ & 
+Lu, L.
+ (1999). Protection from cell death by mcl‐1 is mediated by membrane hyperpolarization induced by K(+) channel activation. J Membr Biol, 172, 113–120.
+- {{cite key="reg248-bib-0137" doi="10.1096/fj.02-0510fje" pmid="12551844" text="reg248-bib-0137"}}  (2003). Wang, E.
+, 
+Yin, Y.
+, 
+Zhao, M.
+, 
+Forrester, J.V.
+ & 
+McCaig, C.D.
+ (2003). Physiological electric fields control the G1/S phase cell cycle checkpoint to inhibit endothelial cell proliferation. FASEB J, 17, 458–460.
+- {{cite key="reg248-bib-0138" doi="10.1007/s00232-014-9659-7" pmid="24748510" text="reg248-bib-0138"}}  (2014). Wang, S.J.
+, 
+Weng, C.H.
+, 
+Xu, H.W.
+, 
+Zhao, C.J.
+ & 
+Yin, Z.Q.
+ (2014). Effect of optogenetic stimulus on the proliferation and cell cycle progression of neural stem cells. The Journal of membrane biology, 247, 493–500.
+- {{cite key="reg248-bib-0139" doi="10.1158/0008-5472.CAN-05-2718" pmid="16357162" text="reg248-bib-0139"}}  (2005). Weihua, Z.
+, 
+Tsan, R.
+, 
+Schroit, A.J.
+ & 
+Fidler, I.J.
+ (2005). Apoptotic cells initiate endothelial cell sprouting via electrostatic signaling. Cancer Res, 65, 11529–11535.
+- {{cite key="reg248-bib-0140" pmid="5667408" text="reg248-bib-0140"}}  (1968). Woodland, H.R.
+ & 
+Gurdon, J.B.
+ (1968). The relative rates of synthesis of DNA, sRNA and rRNA in the endodermal region and other parts of Xenopus laevis embryos. J Embryol Exp Morphol, 19, 363–385.
+- {{cite key="reg248-bib-0141" doi="10.1016/j.devcel.2011.03.015" pmid="21497761" text="reg248-bib-0141"}}  (2011). Yanai, I.
+, 
+Peshkin, L.
+, 
+Jorgensen, P.
+ & 
+Kirschner, M.W.
+ (2011). Mapping gene expression in two Xenopus species: evolutionary constraints and developmental flexibility. Dev Cell, 20, 483–496.
+- {{cite key="reg248-bib-0142" doi="10.3389/fphys.2013.00185" pmid="23882223" text="reg248-bib-0142"}}  (2013). Yang, M.
+ & 
+Brackenbury, W.J.
+ (2013). Membrane potential and cancer progression. Front Physiol
+4, 185.
+- {{cite key="reg248-bib-0143" doi="10.1038/nature04925" pmid="16871217" text="reg248-bib-0143"}}  (2006). Zhao, M.
+, 
+Song, B.
+, 
+Pu, J.
+, 
+Wada, T.
+, 
+Reid, B.
+, 
+Tai, G.
+ et al. (2006). Electrical signals control wound healing through phosphatidylinositol‐3‐OH kinase‐gamma and PTEN. Nature, 442, 457–460.
+- {{cite key="reg248-bib-0144" doi="10.1016/B978-0-12-387786-4.00005-1" pmid="22449843" text="reg248-bib-0144"}}  (2012). Zhou, P.
+, 
+He, A.
+ & 
+Pu, W.T.
+ (2012). Regulation of GATA4 transcriptional activity in cardiovascular development and disease. Curr Top Dev Biol, 100, 143–169.
+- {{cite key="reg248-bib-0145" doi="10.1074/jbc.M000525200" pmid="10948187" text="reg248-bib-0145"}}  (2000). Zhu, W.
+, 
+Shiojima, I.
+, 
+Hiroi, Y.
+, 
+Zou, Y.
+, 
+Akazawa, H.
+, 
+Mizukami, M.
+ et al. (2000). Functional analyses of three Csx/Nkx‐2.5 mutations that cause human congenital heart disease. J Biol Chem, 275, 35291–35296.
+- {{cite key="reg248-bib-0146" doi="10.1186/1754-1611-2-17" pmid="19116024" text="reg248-bib-0146"}}  (2008). Zuberi, M.
+, 
+Liu‐Snyder, P.
+, 
+Ul Haque, A.
+, 
+Porterfield, D.M.
+ & 
+Borgens, R.B.
+ (2008). Large naturally‐produced electric currents and voltage traverse damaged mammalian spinal cord. J Biol Eng, 2, 17.

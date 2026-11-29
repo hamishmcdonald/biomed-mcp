@@ -217,3 +217,12 @@ We thank Franz Oswald for the kind gift of EosFP construct. Grant Sponsors: NIH 
 - Wacker SA, Oswald F, Wiedenmann J, Knochel W. A green to red photoconvertible protein as an analyzing tool for early vertebrate development. Dev Dyn. 2007;236(2):473–480. doi: 10.1002/dvdy.20955. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Wiedenmann J, Ivanchenko S, Oswald F, Schmitt F, Rocker C, Salih A, Spindler KD, Nienhaus GU. EosFP, a fluorescent marker protein with UV-inducible greento- red fluorescence conversion. Proc Natl Acad Sci U S A. 2004;101(45):15905–15910. doi: 10.1073/pnas.0403668101. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+## Bibliography
+
+- {{cite key="Wacker_et_al__2007" text="Wacker et al., 2007"}}
+- {{cite key="Nienhaus_et_al__2006" text="Nienhaus et al., 2006"}}
+- {{cite key="Nieuwkoop_and_Faber_1967" text="Nieuwkoop and Faber, 1967"}}
+- {{cite key="Wiedenmann_et_al__2004" text="Wiedenmann et al., 2004"}}
+- {{cite key="Pai_et_al__2011" text="Pai et al., 2011"}}
+- {{cite key="Bowes_et_al__2009" text="Bowes et al., 2009"}}

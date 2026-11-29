@@ -68,7 +68,7 @@ No funding was received for this article.
 
 ## References
 
-- 1. Liu H, Weng J, Huang CL, et al.
+- 1. Liu H, Weng J, Huang CL, et al. 
 Voltage-gated sodium channels in cancers. Biomark Res
 2024;12(1):70; doi: 10.1186/s40364-024-00620-x [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -78,27 +78,27 @@ Voltage-gated sodium channels in cancers. Biomark Res
 - 3. Djamgoz MBA. Electrical excitability of cancer cells-CELEX model updated. Cancer Metastasis Rev
 2024; doi: 10.1007/s10555-024-10195-6 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 4. Fraser SP, Diss JK, Chioni AM, et al.
+- 4. Fraser SP, Diss JK, Chioni AM, et al. 
 Voltage-gated sodium channel expression and potentiation of human breast cancer metastasis. Clin Cancer Res. Clin Cancer Res
 2005;11(15):5381–5389; doi: 10.1158/1078-0432.CCR-05-0327 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 5. Brackenbury WJ, Chioni AM, Diss JK, et al.
+- 5. Brackenbury WJ, Chioni AM, Diss JK, et al. 
 The neonatal splice variant of Nav1.5 potentiates in vitro invasive behaviour of MDA-MB-231 human breast cancer cells. Breast Cancer Res Treat
 2007;101(2):149–160; doi: 10.1007/s10549-006-9281-1 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 6. Chioni AM, Shao D, Grose R, et al.
+- 6. Chioni AM, Shao D, Grose R, et al. 
 Protein kinase A and regulation of neonatal Nav1.5 expression in human breast cancer cells: Activity-dependent positive feedback and cellular migration. Int J Biochem Cell Biol
 2010;42(2):346–358; doi: 10.1016/j.biocel.2009.11.021 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 7. Roundtree IA, Evans ME, Pan T, et al.
+- 7. Roundtree IA, Evans ME, Pan T, et al. 
 Dynamic RNA modifications in gene expression regulation. Cell
 2017;169(7):1187–1200; doi: 10.1016/j.cell.2017.05.045 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 8. Yang M, Kozminski DJ, Wold LA, et al.
+- 8. Yang M, Kozminski DJ, Wold LA, et al. 
 Therapeutic potential for phenytoin: Targeting Na(v)1.5 sodium channels to reduce migration and invasion in metastatic breast cancer. Breast Cancer Res Treat
 2012;134(2):603–615; doi: 10.1007/s10549-012-2102-9 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 9. Leslie TK, Tripp A, James AD, et al.
+- 9. Leslie TK, Tripp A, James AD, et al. 
 A novel Nav1.5-dependent feedback mechanism driving glycolytic acidification in breast cancer metastasis. Oncogene
 2024;43(34):2578–2594; doi: 10.1038/s41388-024-03098-x [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 

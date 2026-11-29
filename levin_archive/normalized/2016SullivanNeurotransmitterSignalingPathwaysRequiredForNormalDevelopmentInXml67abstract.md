@@ -15,7 +15,7 @@ Official websites use .gov
 A
 .gov
 website belongs to an official
-                            government organization in the United States.
+ government organization in the United States.
 Secure .gov websites use HTTPS
 A
 lock
@@ -25,8 +25,8 @@ Locked padlock icon
 ) or
 https://
 means you've safely
-                                connected to the .gov website. Share sensitive
-                                information only on official, secure websites.
+ connected to the .gov website. Share sensitive
+ information only on official, secure websites.
 Search
 Log in
 Dashboard
@@ -49,7 +49,7 @@ User Guide
 PERMALINK
 Copy
 As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
-    the contents by NLM or the National Institutes of Health.
+ the contents by NLM or the National Institutes of Health.
 Learn more:
 PMC Disclaimer
 |
@@ -66,15 +66,12 @@ Xenopus laevis
 embryos: a pharmacological survey screen
 Kelly G Sullivan
 Kelly G Sullivan
-1
 Biology Department, Center for Regenerative and Developmental Biology, Tufts University, Medford, MA, USA
 Find articles by
 Kelly G Sullivan
-1
 ,
 Michael Levin
 Michael Levin
-1
 Biology Department, Center for Regenerative and Developmental Biology, Tufts University, Medford, MA, USA
 Find articles by
 Michael Levin
@@ -83,10 +80,9 @@ Michael Levin
 Author information
 Article notes
 Copyright and License information
-1
 Biology Department, Center for Regenerative and Developmental Biology, Tufts University, Medford, MA, USA
 *
-Correspondence, 
+Correspondence,
 Michael Levin, Biology Department, Center for Regenerative and Developmental Biology, Tufts University, 200 Boston Ave, Suite 4600, Medford, MA 02155, USA. T: +1 617 627 6161; E:
 michael.levin@tufts.edu
 ✉
@@ -98,140 +94,93 @@ PMCID: PMC5013058  NIHMSID:
 NIHMS782296
 PMID:
 27060969
-Abstract
+
+## Abstract
+
 Neurotransmitters are not only involved in brain function but are also important signaling molecules for many diverse cell types. Neurotransmitters are widely conserved, from evolutionarily ancient organisms lacking nervous systems through man. Here, results are reported from a loss‐ and gain‐of‐function survey, using pharmacological modulators of several neurotransmitter pathways to examine possible roles for these pathways in normal embryogenesis. Applying reagents targeting the glutamatergic, adrenergic and dopaminergic pathways to embryos of
 Xenopus laevis
 from gastrulation to organogenesis stages, we observed and quantified numerous malformations, including craniofacial defects, hyperpigmentation, muscle mispatterning and miscoiling of the gut. These data implicate several key neurotransmitters in new embryonic patterning roles, reveal novel earlier stages for processes involved in eye development, suggest new targets for subsequent molecular‐genetic investigation, and highlight the necessity for in‐depth toxicology studies of psychoactive compounds to which human embryos might be exposed during pregnancy.
 Keywords:
 acetylcholine, adrenaline, BAY 36‐7620, Cimaterol, development, dopamine, drug screen, embryogenesis, glutamate, malformation, neurotransmitter, Nicergoline, noradrenaline, Norketamine, Propranolol, Riluzole, SCH23390, serotonin, teratogen, toxicology,
 Xenopus
-Introduction
+
+## Introduction
+
 Although neurotransmitters are most often investigated for their role relaying information throughout the nervous system, they also participate as chemical messengers in many signaling events of a non‐neuronal nature (Lauder,
-1988
 ; Entschladen et al.
-2002
 ; Levin et al.
-2006
 ; Dube & Amireault,
-2007
 ). Neurotransmitters precede the appearance of nervous systems on both developmental and evolutionary time scales. Classical neurotransmitters have been found in oocytes and pre‐nervous embryos of both vertebrates and invertebrates, including mammals, amphibians, fish, insects and echinoderms (Buznikov & Shmukler,
-1981
 ; Kusano et al.
-1982
 ). In addition, neurotransmitters are so evolutionarily ancient that they are found in organisms outside the animal kingdom. For example, acetylcholine is present in all kingdoms of life including fungi and bacteria (Horiuchi et al.
-2003
 ), and serotonin is present in plants (Levin et al.
-2006
 ; Pelagio‐Flores et al.
-2011
 ). It has thus been hypothesized that the complex cognitive functions occurring in animal brains, and partially mediated by neurotransmitters, evolved from much simpler cell–cell signaling events responsible for developmental patterning and maintenance of homeostasis in primitive organisms (Buznikov & Shmukler,
-1981
 ).
 Humans and other vertebrates express serotonergic, glutamatergic, cholinergic and dopaminergic receptors in non‐neural tissues, where these receptors participate in a variety of physiological events (Levin et al.
-2006
 ; Wessler & Kirkpatrick,
-2008
 ; Bozic & Valdivielso,
-2015
 ; Tank & Lee Wong,
-2015
 ). Most remarkably, complete neurotransmitter systems containing not only receptors, but also machinery for neurotransmitter synthesis and degradation, are present in several somatic organs. For example, the kidney possesses its own dopaminergic system that protects it from oxidative stress and inflammation, and regulates sodium excretion (Choi et al.
-2015
 ). In addition, the epidermis has cholinergic and adrenergic systems that control cell growth, motility and pigmentation (Grando et al.
-2006
 ), as well as a serotonergic system responsible for a wide range of responses to environmental rhythms and stresses (Slominski et al.
-2003
 ,
-2005
 ).
 Perhaps most interestingly, neurotransmitters have been shown to participate in embryonic development as well as in maintenance of physiological states. They are best known for organizing the developing mammalian brain (Nguyen et al.
-2001
 ), but also act as important body‐wide patterning signals in a wide variety of animals. In the sea urchin embryo, cleavage and gastrulation are, in part, regulated by serotonin (Levin et al.
-2006
 ); a similar role was found for serotonin in the fruit fly model (Colas et al.
 1999a
 ,
 b
 ). In addition, lipophilic analogs of serotonin, acetylcholine and cannabinoids have been shown to rescue sea urchin embryos from developmental defects induced by the amyloid protein fragments responsible for Alzheimer's disease (Buznikov et al.
-2008
 ).
 In vertebrates, several developmental roles of serotonin are well documented. Serotonin regulates many different aspects of bone development, including chondrogenic differentiation (Bhasin et al.
-2004
 ), osteoblast proliferation (Cray et al.
-2014
 ) and maintenance of bone mass (Ducy & Karsenty,
-2010
 ). Serotonergic signaling is also an invaluable regulator of craniofacial development, stimulating neural crest cell migration (Moiseiwitsch & Lauder,
-1995
 ; Choi et al.
-1997
 ), morphogenesis of the jaw joint and branchial arches (Reisoli et al.
-2010
 ), skull ossification (Cray et al.
-2014
 ), formation of the teeth (Moiseiwitsch & Lauder,
-1996
 ), and organization of the retina (Reisoli et al.
-2008
 ). In addition, it has been shown in both frog and chick that serotonin acts as a very early signal in left–right patterning, acting upstream of the earliest asymmetrically transcribed genes (Fukumoto et al.
 2005a
 ,
 b
 ; Carneiro et al.
-2011
 ; Beyer et al.
-2012
 ; Vandenberg et al.
-2012
 ,
-2014
 ).
 Although serotonin is well established as a player in vertebrate embryonic development, the developmental functions of other neurotransmitter families are yet to be characterized. Information on involvement of neurotransmitters in pattern formation would not only identify novel components of embryogenesis, but also give important insight into potential new endpoints for teratogenic (embryotoxic) effects of widespread pharmaceuticals (Alwan et al.
-2007
 ; Louik et al.
-2007
 ; Colvin et al.
-2011
 ; Myles et al.
-2013
 ; Hurault‐Delarue et al.
-2014
 ; Yazdy et al.
-2014
 ). To begin to identify possible patterning roles for other neurotransmitter families, this study took advantage of compounds developed for neuropharmacological research, and an exploratory drug screen was conducted in the
 Xenopus laevis
 embryo, a popular vertebrate model for the study of well‐conserved developmental mechanisms (Kaltenbrun et al.
-2011
 ; King et al.
-2012
 ; Ori et al.
-2013
 ; Pratt & Khakhalin,
-2013
 ; Schmitt et al.
-2014
 ), as well as for studies of developmental toxicology (Sunderman et al.
-1991
 ,
-1992
 ; Fort et al.
-1992
 ; Mouche et al.
-2011
 ; Leconte & Mouche,
-2013
 ). This preliminary screen represents the first tier of an inverse drug screen, of the variety described by (Adams & Levin,
-2006
 ), in which drugs are tested in a hierarchical manner according to target specificity, to rapidly bypass large families with no apparent roles and progressively home in on targets with interesting functions. Here, representative pharmacological loss‐ and gain‐of‐function experiments were presented using reagents targeting the glutamatergic, adrenergic and dopaminergic systems indiscriminately (ex. glutamate release inhibitor) or at the first level of receptor categorization (ex. adrenergic β‐agonist). This study specifically focused on reagents whose effects revealed true patterning defects as opposed to simply generalized toxicity at the cellular level. The results of this screen demonstrate that neuroactive drugs, many of which are used clinically, are capable of inducing a wide variety of craniofacial, pigmentation, muscle and body axis abnormalities. These data implicate several interesting targets for further pharmacological testing, as well as for future molecular‐genetic experiments and analysis of developmental marker expression.
-Materials and methods
+
+## Materials and Methods
+
 Animal husbandry
 Xenopus laevis
 eggs were fertilized
 in vitro
 and embryos were cultured according to standard protocols (Sive et al.
-2000
 ) in 0.1 × modified Mark's Ringer (MMR, pH 7.8) solution with 0.1% gentamycin. Embryos were housed at 14–22 °C and staged according to Nieuwkoop & Faber (
-1994
 ). All experimental procedures involving use of laboratory animals were approved by the Institutional Animal Care and Use Committee (IACUC) and Division of Laboratory Animal Medicine at Tufts University, under protocol number (M2014‐79).
 Pharmacological screen
 All compounds were obtained from Tocris, with the exception of propranolol, which was obtained from Sigma. Drugs were dissolved in water or dimethylsulfoxide (DMSO; if water insoluble), aliquotted and stored at −20 °C until use.
@@ -242,35 +191,27 @@ m
 ) groups. Doses were established for each drug on an individual basis as follows. To establish an initial reference point for dosing, literature using the drug in either a cell culture, syaptosome Xenopus oocyte, or mammalian brain slice system was examined. The dose was then adjusted upwards or downwards from the value found in the literature, until a dose was reached at which embryos displayed developmental phenotypes but no increase in mortality or overt toxicity compared with controls. If drugs caused different phenotypes at different doses, all such results were discussed. All doses discussed were within about one order of magnitude of the doses found in the literature: riluzole, 4 μ
 m
 (Westphalen & Hemmings,
-2003
 ); norketamine, 39 μ
 m
 (Ebert et al. 1997a); BAY 36‐7620, 10 μ
 m
 (Carroll et al.
-2001
 ); propranolol, 50 μ
 m
 (Pan et al.
-2015
 ); nicergoline, 10 μ
 m
 (Caraci et al.
-2005
 ); cimaterol, 100 μ
 m
 (Hu et al.
-1988
 ); and SCH 23390, 10 μ
 m
 (Szulczyk et al.
-2012
 ). Vehicle (DMSO for water‐insoluble compounds) levels never exceeded 0.5%, a level that permits completely normal embryonic development. Water was used as vehicle whenever possible. Drug exposures began at gastrulation (Stages 10–11) and continued until Stage 45. If this length of exposure was unable to produce any aberrant phenotypes, an earlier exposure starting at cleavage was tested (2/4 cell‐Stage 45). At Stage 45, embryos were imaged on a Nikon (SMZ‐1500) microscope with a combination of incident light and transmitted light that best highlighted anatomical features.
 Statistics
 At Stage 45, embryos were morphologically scored for craniofacial defects (compressed head, microcephaly, indentation or projection of nose), abnormal eye development (cyclopia, missing eyes, ectopic retinal pigment epithelium (RPE), pigmented optic nerves, and undersized or misshapen eyes), miscoiling of the gut and hyperpigmentation, via a Zeiss SV6 microscope. Hyperpigmentation was an all‐or‐nothing phenotype (Blackiston et al.
-2011
 ; Lobikin et al.
-2015
 ) characterized by large numbers of ectopic melanocytes being present around the eyes and in the peripheral regions of the head, as well as increased melanocyte arborization and coverage of the gut and tail. Occasional dead embryos and embryos lacking basic body organization (such as exogastrulates) were considered unscorable and excluded from analysis. The incidences of unscorable embryos did not differ between control and drug‐treated groups. Counts of normal and abnormal embryos in control and drug‐treated groups were plotted on a 2 × 2 contingency table and statistically analyzed with Fisher's Exact Test, using
 graphpad
 software.
@@ -291,7 +232,6 @@ m
 ethylene‐glycol tetraacetic acid, 1 m
 m
 MgSO
-4
 , 3.7% formaldehyde] for 2 h. Embryos were then washed 3 × in phosphate‐buffered saline (PBS), permeabilized at room temperature in PBTr [PBS, 2 mg mL
 −1
 bovine serum albumin (BSA), 0.1% Triton X‐100] for 30 min, and blocked for 1 h at room temperature with 10% goat serum in PBT (PBS, 2 mg mL
@@ -299,14 +239,13 @@ bovine serum albumin (BSA), 0.1% Triton X‐100] for 30 min, and blocked for 1
 BSA, 0.1% Tween‐20). Embryos were rocked overnight at 4 °C with 12/101 primary antibody (DHSB, 1 : 100 dilution in blocking solution). Following primary exposure, embryos were washed 6 × in PBT (1 h per wash) and blocked for 1 h with 10% goat serum in PBT. Embryos were then rocked overnight at 4 °C with AlexaFluor‐555 (1 : 500 dilution in blocking solution). Following secondary incubation, embryos were washed 6 × in PBT (1 h per wash) and imaged on a Nikon (SMZ‐1500) microscope.
 Alcian Blue staining
 Alcian Blue staining was performed on embryos with phenotypes in which examination of craniofacial cartilages would be informative for characterizing their specific defects. Embryos were continuously exposed to drugs from gastrulation until Stage 45. They were then washed 3 × in MMR. Embryos were then grown in MMR and fed every other day with spirulina until they reached Stage 48 (except for riluzole and Bay 36‐7620, which were analyzed at Stage 45 because of viability problems at later stages.). Tadpoles were then killed with an overdose of tricaine (MS‐222) and fixed overnight in MEMFA. Tadpoles were then stained in Alcian Blue according to Pasqualetti et al. (
-2000
 ) and imaged with a Nikon (SMZ‐1500) microscope.
-Results
+
+## Results
+
 Riluzole treatment caused hyperpigmentation, edema, miscoiling of the gut and craniofacial defects
 Riluzole is an anticonvulsive drug that increases γ‐aminobutyric acid (GABA)‐ergic signaling by blocking its reuptake, and decreases glutamatergic signaling by inhibiting glutamate release (Cifra et al.
-2013
 ). At all riluzole doses tested (exposed from gastrula to Stage 45), over 90% of embryos were hyperpigmented due to the presence of excess (including ectopic) abnormally arborized melanocytes darkening the gut, tail and peripheral regions of the head (Fig.
-1
 ). The frequency of total developmental abnormalities in riluzole‐treated embryos (
 n
 = 54, 61 and 58 for 5, 33 and 50 μ
@@ -318,15 +257,11 @@ P
 < 0.01 for all doses). Although riluzole caused a high occurrence of defects regardless of dose, the frequencies of different sub‐classes of defects changed according to the dose tested, with the exception of hyperpigmentation. In
 Xenopus
 , hyperpigmentation results from a neoplastic‐like conversion of melanocytes (Morokuma et al.
-2008
 ; Blackiston et al.
-2011
 ), and in humans, can be a sign of systemic diseases resulting from the dysregulation of endocrine or cell–cell signaling pathways (Speeckaert et al.
-2014
 ). Hyperpigmentation was not observed at all in controls. Quantification of gut and tail melanocytes revealed that embryos treated with 5 μ
 m
 riluzole had significantly larger populations of melanocytes in these body areas than did controls (Table
-1
 ;
 P
 < 0.02 for gut,
@@ -426,7 +361,6 @@ h
 0.81
 0.03
 0.84
-0
 No,
 P
 = 0.30
@@ -447,7 +381,6 @@ b
 0.27
 0.01
 0.26
-0
 No,
 P
 = 0.30
@@ -465,7 +398,6 @@ Eye ratio
 0.65
 0.01
 0.65
-0
 No,
 P
 = 0.53
@@ -475,7 +407,6 @@ No,
 P
 = 0.09
 0.22
-0
 Yes,
 P
 < 0.02
@@ -489,7 +420,6 @@ b
 No,
 P
 = 0.53
-10
 0.51
 No,
 P
@@ -500,10 +430,6 @@ Yes,
 P
 < 0.05
 Gut melanocytes
-48
-5
-68
-11
 Yes,
 P
 < 0.02
@@ -514,10 +440,6 @@ n/a
 n/a
 n/a
 Tail melanocytes
-20
-4
-34
-4
 Yes,
 P
 < 0.03
@@ -535,7 +457,6 @@ U
 ‐test. Statistically significant p values are in bold type.
 IQR, interquartile range; med., median.
 Unlike hyperpigmentation, all other classes of defect increased in a dose‐dependent manner (Fig.
-1
 b). Edema, while not present in controls, was observed in 26% of embryos treated with 5 μ
 m
 riluzole. All embryos at the 33 and 50 μ
@@ -547,9 +468,7 @@ m
 riluzole and 100% of embryos treated with 50 μ
 m
 riluzole. In addition, staining with skeletal muscle antibody 12/101 (Fig.
-1
 a; Kintner & Brockes,
-1984
 ) demonstrated that occurrence of muscle defects increased in a dose‐dependent manner. Disorganization of hypaxial muscles lining the gut was only observed in 7.4% of control embryos (
 n
 = 27), while this defect was present in 21.1% of 5 μ
@@ -574,15 +493,11 @@ embryos.
 Craniofacial anomalies were yet another class of defects that varied according to dose of riluzole. Quantification of craniofacial dimensions and Alcian blue staining reveal that the facial morphology of embryos exposed to 5 μ
 m
 riluzole was indistinguishable from that of controls (Fig.
-1
 a; Table
-1
 ). However, embryos treated with 33 μ
 m
 had significantly squatter heads (Fig.
-1
 a; Table
-1
 ). This is evident in the shape of their craniofacial skeletons and confirmed by their shorter head lengths (
 P
 < 0.02), as well as their smaller head length : head width (
@@ -592,9 +507,7 @@ P
 < 0.02). All embryos treated with 50 μ
 m
 had a similar but more severe craniofacial morphology (Fig.
-1
 a; Table
-1
 ). Heads of 50 μ
 m
 embryos were significantly smaller than controls in both length (
@@ -613,11 +526,9 @@ P
 In addition to changes in facial shape and size, 76% of embryos treated with 50 μ
 m
 riluzole had a RPE defect characterized by the thickening and pigmentation of connections between the eye and brain (Fig.
-1
 b). This same defect was never observed at frequencies over 4% in control embryos or embryos treated with lower doses of drug. Quantification of eye ratio (distance between eyes relative to maximum head width) confirmed that the RPE of embryos exposed to 50 μ
 m
 riluzole extended significantly closer to the midline than that of controls (Table
-1
 ;
 P
 < 0.02).
@@ -629,13 +540,11 @@ d
 ‐aspartate (NMDA) non‐competitive inhibitor (Ebert et al.
 1997b
 ). Embryos were continuously exposed to norketamine, starting at either cleavage (early exposure) or gastrulation (late exposure; Fig.
-2
 a). Embryos exposed to 100 μ
 m
 norketamine starting at gastrulation developed defects at a significantly higher frequency than controls (
 P
 < 0.01). The most common defect observed in these late‐exposure embryos was a truncated tail on a rounded fin (Fig.
-3
 b). This defect was present in 45% of drug‐treated embryos, but was not observed at all in controls. There was no significant difference in the occurrence of eye defects between controls and late exposure embryos.
 Figure 2.
 Open in a new tab
@@ -668,10 +577,8 @@ n
 = 87,
 P
 < 0.01 for all doses). The eye defects observed in norketamine‐treated embryos could be divided into four different and mutually exclusive categories. The first was cyclopia, or the fusion of both eyes in the center of the head to form one large eye. The second included defects of the RPE, such as pigmentation of the optic nerves, or thickening and pigmentation of the connection between the eye and brain. The third category consisted of embryos missing either one or both eyes. The final category contained embryos with ocular defects that could not fit easily into the previous three groups. These included embryos with defects such as undersized or generally misshapen eyes, as well as embryos possessing two different defects simultaneously (Fig.
-2
 c).
 Both RPE and other defects were present at small percentages (< 3%) in control embryos, and increased in a dose‐dependent manner (Fig.
-2
 d). While only 2.3% of control embryos (
 n
 = 87) developed abnormal RPE, this class of defects was observed in 26% of embryos treated with 100 μ
@@ -689,13 +596,10 @@ m
 norketamine, but were not observed at all at 200 μ
 m
 (Fig.
-2
 d).
 Treatment with BAY 36‐7620 induced abnormal patterning of the head, gut and tail
 BAY 36‐7620 (BAY) is a potent, non‐competitive antagonist of the mGlu1 receptor (Carroll et al.
-2001
 ). Embryos treated with BAY from gastrulation until Stage 45 developed craniofacial, gut and tail defects that increased in both penetrance and severity according to the dose administered (Fig.
-2
 ). At both 27 µ
 m
 (
@@ -712,17 +616,13 @@ P
 Embryos treated with 27 μ
 m
 BAY developed permutations of four different developmental abnormalities that were apparent via gross morphological observation: a curved tail; a compressed, rectangular head; pigmented optic nerves (RPE defects); and a miscoiled gut (Fig.
-3
 a). While the craniofacial, gut and RPE defects did occur in control embryos, they occurred at notably higher frequencies in BAY‐treated embryos (Fig.
-3
 b). Miscoiled guts were only present in 5% of control embryos, but were observed in 18% of embryos administered 27 μ
 m
 BAY. Similarly, one‐third of BAY‐treated embryos had pigmented optic nerves, while RPE abnormalities were only seen in < 5% of controls. Calculation of eye ratio revealed that the RPE of BAY embryos did indeed extend closer to the midline than that of controls (Table
-2
 ;
 P
 < 0.02). Most remarkably, only 2% of control embryos developed misshapen faces, while craniofacial abnormalities were observed in 46% of embryos treated with BAY. Alcian blue staining showed that the craniofacial skeletons of BAY embryos were notably reduced in size (Fig.
-3
 a). Quantification of craniofacial dimensions confirmed that the heads of 27 μ
 m
 embryos were significantly smaller than those of controls in terms of both length (
@@ -734,11 +634,8 @@ P
 < 0.05) reveal that they were significantly squatter in shape, while the smaller head length : body length ratios (
 P
 < 0.02) show that they were specifically compressed on the A–P axis (Table
-2
 ). Interestingly, 23% of BAY‐treated embryos developed tails that curved along the dorso‐ventral axis, a defect that was not observed at all in controls (Fig.
-3
 b). Calculation of string length : straight length (curvature) ratios confirmed that the bodies of BAY embryos were indeed significantly more curved than those of controls (Table
-2
 ;
 P
 < 0.05).
@@ -877,22 +774,18 @@ n
 = 21). These same defects were only observed in 7.4% and 3.7% of control embryos, respectively (
 n
 = 27). Another interesting defect was observed in 23.8% of BAY embryos: normally stained hypaxial muscles but overall dim staining of the craniofacial muscles (Fig.
-3
 a). This defect was not observed in controls.
 At 40 μ
 m
 BAY (
 n
 = 58), all embryos developed a unique phenotype consisting of a curved tail, microcephaly and an uncoiled gut (Fig.
-3
 a). No control embryos developed this phenotype. Straight length : string length ratios confirm that the bodies of 40 μ
 m
 embryos were, in fact, significantly more curved than those of controls (
 P
 < 0.02; Table
-2
 ). In addition, quantification of head dimensions (Table
-2
 ) confirmed that the heads of 40 μ
 m
 embryos were significantly smaller than those of controls in terms of both length (
@@ -908,15 +801,12 @@ P
 < 0.02). Alcian blue staining revealed that 40 μ
 m
 embryos lacked an organized craniofacial skeleton. In addition, hypaxial muscles were reduced and disorganized, and no muscle was present in the heads of these embryos (Fig.
-3
 a;
 n
 = 15).
 Adrenergic antagonists induced abnormal patterning of the head, gut and skeletal muscles
 Propranolol is an antagonist of the β‐adrenergic receptor (Wolter et al.
-2014
 ), and nicergoline is an α‐adrenergic antagonist (Alvarez‐Guerra et al.
-1999
 ). Embryos treated from gastrulation to Stage 45 with both nicergoline (
 n
 = 63, CTRL
@@ -930,11 +820,8 @@ P
 < 0.01 for both drugs). Embryos treated with 100 μ
 m
 propranolol developed a phenotype that was 100% penetrant, consisting of a miscoiled gut and a rectangular face (Fig.
-4
 b,e,h). Alcian blue staining of propranolol‐treated embryos revealed that all elements of their cartilaginous craniofacial skeleton were reduced in size compared with that of controls, and that the jaw formed a pointed, triangular shape as opposed to the arched shape of controls (Fig.
-4
 n). Quantification of craniofacial dimensions (Table
-3
 ) revealed that the heads of propranolol embryos were significantly shorter (
 P
 < 0.02) and narrower (
@@ -948,7 +835,6 @@ P
 < 0.02), their head length : body length ratios are also notably smaller (
 P
 = 0.09), suggesting that the heads of propranolol embryos are somewhat compressed on the A–P axis (Table
-3
 ).
 Figure 4.
 Open in a new tab
@@ -1041,18 +927,10 @@ Yes,
 P
 < 0.02
 Gut melanocytes
-51
-18
-76
-2
 Yes,
 P
 < 0.05
 Tail melanocytes
-21
-7
-34
-9
 Yes,
 P
 < 0.02
@@ -1062,24 +940,18 @@ U
 test. Statistically significant p values are in bold type.
 IQR, interquartile range.
 In addition, 90% of propranolol‐treated embryos were hyperpigmented, with abnormally arborized melanocytes darkening the gut, tail and peripheral regions of the head (Fig.
-4
 b,h). Quantification of gut (
 P
 < 0.05) and tail (
 P
 < 0.02) melanocytes indicated that propranolol‐exposed embryos had significantly larger melanocyte populations in these body areas than controls (Table
-3
 ). In addition, 50% of embryos developed an RPE defect in which the inner side of the eye was subtly pointed (Fig.
-4
 h). Calculation of the eye ratio revealed that the RPE of propranolol embryos did indeed extend significantly closer to the midline than that of controls (
 P
 < 0.03; Table
-3
 ). Gut and RPE defects occurred in < 4% of control embryos, while hyperpigmentation and craniofacial abnormalities were not observed at all.
 Immunostaining with the skeletal muscle antibody 12/101 (Kintner & Brockes,
-1984
 ) revealed that propranolol treatment also induced abnormal muscle patterning (Fig.
-4
 k). Notably, all propranolol‐treated embryos (
 n
 = 33) had severe disorganization of the hypaxial muscles surrounding the gut. In addition, continuity of the interhyoideus muscle across the lower jaw was disrupted in ~24% of propranolol‐treated embryos. While all control embryos (
@@ -1088,9 +960,7 @@ n
 Embryos treated with 33 μ
 m
 nicergoline developed a similar phenotype to those treated with propranolol, with the exception of hyperpigmentation, which was not observed (Fig.
-4
 c,f,i). All nicergoline‐treated embryos had miscoiled guts and 95% developed small, square‐shaped heads. Alcian blue staining revealed that the craniofacial skeleton of nicergoline‐treated embryos was quite similar to that observed in embryos treated with propranolol. Similarly, all face cartilages were reduced in size, and the jaw formed an abnormally pointed shape (Fig.
-4
 o). Quantification of craniofacial dimensions confirmed that the heads of nicergoline‐treated embryos were significantly shorter (
 P
 < 0.02) and narrower (
@@ -1100,19 +970,15 @@ P
 < 0.02) than those of controls, they had the same head length to body length proportions. The faces of nicergoline embryos, however, differed in shape from control embryos. For example, the head length to width ratio of nicergoline embryos was notably closer to 1 : 1, showing that their heads were indeed squarer in shape. In addition, anterior protrusion of the nose relative to head length was significantly smaller than that of controls, as seen in propranolol embryos (
 P
 < 0.02; Table
-4
 ). RPE defects were also observed in 59% of nicergoline‐treated embryos, and eye ratio (
 P
 < 0.02) was significantly smaller than that of controls (Fig.
-4
 i; Table
-4
 ). Miscoiled gut, abnormal face morphology and RPE defects were only observed in 3.8%, 5.7% and 3.8% of control embryos, respectively. As with propranolol, nicergoline treatment induced defects of the hypaxial and interhyoideus muscles, which were not observed in controls (
 n
 = 30). All nicergoline‐treated embryos (
 n
 = 27) developed disorganized hypaxial muscles, and partial and full disruptions at the midline of the interhyoideus muscle were observed in 48% and 15% of embryos, respectively (Fig.
-4
 l).
 Table 4.
 Median and interquartile range for measurements of head dimensions and body length in control and nicergoline‐treated Stage 45 embryos
@@ -1204,7 +1070,6 @@ U
 IQR, interquartile range.
 Embryos treated with cimaterol developed a variety of craniofacial malformations
 Cimaterol acts as an agonist at the β‐adrenergic receptor (Smith,
-1998
 ). The occurrence of developmental defects in embryos treated (exposure from gastrulation to Stage 45) with 500 μ
 m
 cimaterol (
@@ -1214,9 +1079,7 @@ n
 = 53,
 P
 < 0.01). Ninety‐five percent of cimaterol‐treated embryos had misshapen mouths, which were shorter in length and rounder than properly developed mouths. In addition, one can observe from a ventral view that the mouth opening of drug‐treated embryos extended in the posterior direction by about 60% of their mouth length (Fig.
-5
 a). Although 5.6% of control embryos had some form of craniofacial anomaly, only 1.8% had the specific mouth shape observed in cimaterol‐treated embryos. In addition to abnormally shaped mouths, 33% of cimaterol‐treated embryos developed a proboscis‐like projection between their nostrils, which gave their heads a pointed shape (Fig.
-5
 b). This phenotype was not observed at all in control embryos. Craniofacial dimensions of cimaterol embryos also differed from those of controls. Heads of cimaterol embryos were significantly narrower (
 P
 < 0.05) and shorter (
@@ -1230,7 +1093,6 @@ P
 < 0.03), their heads were specifically compressed on the A–P axis, as evidenced by their significantly smaller head length : body length ratio (
 P
 < 0.05; Table
-5
 ).
 Figure 5.
 Open in a new tab
@@ -1326,15 +1188,10 @@ U
 ‐test. Statistically significant p values in bold type.
 IQR, interquartile range.
 Alcian blue staining shows that cimaterol treatment altered the shape and arrangement of the cartilaginous craniofacial skeleton, especially the nasal and jaw cartilages. In embryos that developed the ‘proboscis’ nose, the ethmoidal plate was longer on the anterior–posterior axis and the lower jaw appeared to be absent (Fig.
-5
 b). Embryos with malformed mouths but no ‘proboscis’ had misshapen jaws that were indented or punched‐in when compared with the arch‐like shape of normal jaws (Fig.
-5
 a). Immunostaining with 12/101 revealed that cimaterol treatment also altered patterning of mandibular and branchial arch muscles. Embryos with the proboscis nose had interhyoideus muscles that curved in a sharper inverted ‘U’ shape than those of controls, likely to accommodate for these embryos’ more pointed head shape (Fig.
-5
 b). Embryos with malformed mouths and no proboscis also displayed a unique jaw muscle phenotype. In these individuals, the levator mandibulae muscles were located at the same position as the interhyoideus muscle on the anterior–posterior axis (Fig.
-5
 a). In control embryos, the levator mandibulae muscles extend anteriorly beyond the interhyoideus by about a third of a millimeter. In addition, cimaterol treatment induced branching of the branchial arch muscles, which are normally linear structures (Fig.
-5
 a). This phenotype was observed in 60% of cimaterol‐treated embryos (
 n
 = 30), but was only seen in 3% of control embryos (
@@ -1342,7 +1199,6 @@ n
 = 30).
 Treatment with SCH 23390 induced abnormal patterning of the head and gut
 SCH 23390 (SCH) acts as an antagonist at the dopaminergic D1‐like (D1/D5) receptors (Szulczyk et al.
-2012
 ). Embryos treated with both 50 μ
 m
 (
@@ -1358,9 +1214,7 @@ P
 < 0.01). All embryos treated with 50 μ
 m
 SCH developed a rectangular head morphology resembling a muted version of that seen in embryos treated with adrenergic antagonists (Fig.
-6
 h). Alcian blue staining revealed that craniofacial skeletal elements such as the branchial arches, mandibular cartilages and ceratohyal cartilage were reduced in size compared with those of controls (Fig.
-6
 n). Quantification of craniofacial dimensions revealed that the heads of SCH embryos were significantly squatter than those of controls, as evidenced by their shorter length (
 P
 < 0.02) and smaller head length : head width ratio (
@@ -1370,15 +1224,12 @@ P ≤
 0.02). The anterior protrusion of the nose relative to head length (
 P
 < 0.02) and the distance between the eyes relative to maximum head width were also significantly smaller than those of controls (Table
-6
 ;
 P
 < 0.02). In addition, 26% of embryos treated with 50 μ
 m
 SCH developed miscoiled guts (Fig.
-6
 e). Both the rectangular‐headed phenotype and miscoiled guts were only observed in 2% of control embryos. Staining with skeletal muscle antibody 12/101 showed that all embryos also developed disorganized hypaxial muscles (Fig.
-6
 k).
 Figure 6.
 Open in a new tab
@@ -1512,9 +1363,7 @@ IQR, interquartile range. Statistically significant p values are in bold type.
 All embryos treated with 100 μ
 m
 SCH developed a phenotype that was not observed in controls: a miscoiled gut, visibly reduced body size and microcephaly (Fig.
-6
 c,f,i). Quantification of craniofacial dimensions confirmed (Table
-6
 ) that the heads of 100 μ
 m
 embryos were smaller in both length (
@@ -1532,11 +1381,9 @@ P
 < 0.02). These findings are in accordance with Alcian blue staining, which showed that the craniofacial skeletons of embryos treated with 100 μ
 m
 SCH were markedly reduced in size (Fig.
-6
 o). In addition, the eyes of 100 μ
 m
 embryos were quite inset in the head, as the distance between the eyes relative to maximum head width was significantly smaller than that of controls (Table
-6
 ;
 P
 < 0.02). Craniofacial muscles were also mispatterned, as 37% and 59% of embryos treated with 100 μ
@@ -1544,28 +1391,22 @@ m
 SCH displayed partial and full disruptions, respectively, across the midline of their interhyoideus muscle (
 n
 = 27). In addition, all embryos developed disorganized hypaxial muscles (Fig.
-6
 l). Neither hypaxial nor interhyoideus muscle defects were observed in controls (
 n
 = 30).
-Discussion
+
+## Discussion
+
 Neurotransmitters are typically studied within the context of the CNS, where they modulate neuronal activity and mediate the conversion of specific spiking regimes to transcriptional and epigenetic changes. However, classical neurotransmitters also act as instructive chemical signals that guide cell behavior during embryonic development. This is not entirely unsurprising, as a number of developmental events are likely driven by changes in resting potential (Levin,
-2012
 ,
-2014
 ; Tseng & Levin,
-2013
 ). The movement of serotonin and subsequent serotonergic signaling as a function of cell resting potential is known to transduce bioelectrical gradients into cascades of gene expression (Fukumoto et al.
 2005b
 ; Levin et al.
-2006
 ; Blackiston et al.
-2015
 ), and it is tempting to speculate that neurotransmitters could play a conserved role as a layer of chemical signaling mediating between endogenous bioelectric gradients and downstream transcriptional cascades that regulate cell behavior and thus anatomy.
 Several families of neurotransmitter are known to participate in the early development (i.e. cleavage and gastrulation) of invertebrates such as the sea urchin (Levin et al.
-2006
 ; Buznikov et al.
-2008
 ) and
 Drosophila
 (Colas et al.
@@ -1573,56 +1414,37 @@ Drosophila
 ,
 b
 ). In vertebrates, several developmental roles for serotonin have been outlined, most notably craniofacial development (Reisoli et al.
-2010
 ) and patterning of the left–right axis (Fukumoto et al.
 2005a
 ,
 b
 ; Carneiro et al.
-2011
 ; Beyer et al.
-2012
 ; Vandenberg et al.
-2012
 ,
-2014
 ). However, the developmental roles of other neurotransmitter families in the vertebrate embryo are relatively unknown. To begin to characterize the possible patterning roles of other neurotransmitter groups, an investigatory pharmacological screen was conducted in
 Xenopus laevis
 embryos, using compounds targeting the glutamatergic, adrenergic and dopaminergic pathways. Compounds modulating each of these pathways were capable of inducing a variety of craniofacial, eye, muscle and pigmentation abnormalities.
 Glutamatergic drugs
 To test possible roles for glutamate neurotransmission in development, the glutamatergic pathway was probed in three different ways: inhibiting glutamate release with riluzole; antagonizing the NMDA receptor with norketamine; and antagonism of mGlu receptors with BAY 36‐7620 (BAY). All three compounds induced craniofacial defects, implicating the glutamatergic system in craniofacial development. This is consistent with studies showing that misregulation of mGlu1 receptor signaling is implicated in the pathology of Fragile X syndrome, a developmental disorder characterized by craniofacial deformities as well as aberrant synapse morphology and mental retardation (Tucker et al.
-2006
 ). Likewise, the ability of norketamine to induce cyclopia and other eye defects is in accordance with many clinical and toxicological studies on other drugs acting at the NMDA receptor. In mouse embryonic stem cell embryoid bodies, norketamine's parent compound ketamine impaired differentiation of the neuroectoderm, from which neural crest and retina are derived. In addition, ketamine downregulated Otx2, which is necessary for RPE development (Beby & Lamonerie,
-2013
 ; Akeju et al.
-2014
 ). Like ketamine, ethanol also works primarily through NMDA receptors (Silvestre de Ferron et al.
-2015
 ), and fetal alcohol syndrome is associated with craniofacial and ocular abnormalities in humans. Ethanol treatment has also been shown to induce eye defects in a variety of animals, including cyclopia in zebrafish (Blader & Strahle,
-1998
 ; Tufan et al.
-2007
 ; Yelin et al.
-2007
 ).
 It was unexpected that riluzole treatment induced hyperpigmentation. As riluzole inhibits glutamate release, it should decrease the amount of signaling occurring at mGlu1 receptor. In mouse and human, mGlu1 receptor hyperactivity is one possible mechanism of oncogenic transformation of melanocytes into melanoma, and both riluzole and mGlu1 antagonist BAY reduce melanoma proliferation and invasion (Teh & Chen,
-2012
 ). The effect observed here was in the opposite direction. In
 Xenopus
 , hyperpigmentation results from over‐proliferation of melanocytes and invasion into inappropriate (ectopic) areas, not involving a cell fate switch of other cell types into melanocytes or excess melanin production per cell (Blackiston et al.
-2011
 ; Lobikin et al.
-2015
 ). The increased number of melanocytes in treated embryos confirms that here, as in prior studies, hyperpigmentation is due to excess cells, not explainable by excess pigment production per cell. In this study, changes in cell fate cannot be ruled out, although the melanocyte phenotype was extremely similar to that previously described for disruption of serotonergic signaling (Blackiston et al.
-2011
 ; Lobikin et al.
-2012
 ,
-2015
 ), including the induction of 1.5‐ to twofold excess melanocytes in ectopic locations and their abnormally arborized morphology. It is possible that riluzole's GABA‐ergic activity was responsible for the hyperpigmentation phenotype. Riluzole increases GABA‐ergic signaling by inhibiting GABA uptake. GABA
 A
 is an ion channel, whose depolarizing activity in frog embryos would be similar to the glycine‐gated chloride channel that readily induces melanocyte conversion (Blackiston et al.
-2011
 ); consistent with this, it has been observed that treatment with the GABA
 A
 agonist muscimol induces the same type of hyperpigmentation in
@@ -1632,19 +1454,13 @@ Catecholamines
 Drugs targeting both the adrenergic and dopaminergic pathways were screened. The α‐adrenoreceptor (α‐AR) was antagonized with nicergoline, the β‐adrenoreceptor (β‐AR) antagonized with propranolol, and the β‐AR agonized with cimaterol. Finally, the dopaminergic D1‐receptor was antagonized with SCH 23390. Both adrenergic antagonists induced the development of square‐shaped heads with undersized craniofacial skeletons, while the agonist caused deformities of the jaw and nasal cartilages. These results are consistent with mammalian studies implicating adrenergic signaling in craniofacial development. In the mouse, α2
 A
 ‐AR mRNA is expressed in the maxillary and hyoid arch at 10.5–13.5 days post coitum. In addition, the mRNA can be found in the nasal cavity, where its expression pattern changes spatially and temporally to correlate with the folding and expansion of the cavity (Wang & Limbird,
-1997
 ). Similarly, β‐ARs can be found in fetal palate tissues (Garbarino & Greene,
-1984
 ). In addition, biochemical assays show that both adrenaline and noradrenaline are capable of activating the adenylyl cyclase thought to be necessary for palatal fusion (Waterman et al.
-1976
 ; Garbarino & Greene,
-1984
 ). Adrenergic agonists and antagonists also have been shown to modulate proliferation of mouse embryonic palate mesenchymal cells
 in vitro
 (Pisano et al.
-1986
 ). As dopamine is also present in the mouse embryonic palate and capable (albeit to a lesser extent than adrenaline and noradrenaline) of activating adenylyl cyclase, it is reasonable that D1‐antagonist SCH 23390 induced craniofacial skeletal defects (Pisano et al.
-1986
 ). Interestingly, thioridazine, an antipsychotic with D2‐blocking activity, and A412997, a D4 agonist, were able to induce similar, but subtler craniofacial anomalies (unpublished data). The current results in
 Xenopus
 provide
@@ -1652,99 +1468,62 @@ in vivo
 evidence of a phenomenon only described
 in vitro
 in mammals: that catecholamines modulate the development of craniofacial cartilages. In addition, the ability of adrenergic antagonists to induce RPE defects, and the ability of both adrenergic and dopaminergic modulators to induce muscle mispatterning, suggest novel roles for catecholamines in development. It was also observed that propranolol was capable of inducing hyperpigmentation. Wnorowski et al. (
-2015
 ) demonstrated that treatment with a strong β‐agonist was capable of decreasing migration, proliferation and invasiveness of three human melanoma cell lines. This is consistent with the finding that antagonizing the β‐receptor in
 Xenopus
 is capable of encouraging a neoplastic‐like phenotype, as was previously shown for serotonergic signaling (Blackiston et al.
-2011
 ; Lobikin et al.
-2012
 ,
-2015
 ).
 Each class of phenotype can be induced via multiple pathways
 Interestingly, it was difficult to cleanly segregate the different phenotypes based exclusively on the drug family used (Figure
-7
 ), although the phenotypes observed here were distinct and discrete patterning abnormalities (not just generalized toxicity, which in
 Xenopus
 is recognized by gastrulation defects, open neural tubes, and appearance of necrotic cells and debris during hatching). For example, craniofacial and eye defects could be induced by drugs targeting the α‐AR, β‐AR, D1R, NMDAR and mGlu1R. Gut miscoiling was also induced by a diverse array of drugs targeting the glutamatergic, adrenergic and dopaminergic pathways. Hyperpigmentation was induced by inhibition of glutamate release via riluzole, as well as antagonism of the β‐AR via propranolol. The one exception was tail defects, which were only caused by glutamatergic drugs in the current screen. Truncation of the tail was induced by NMDA antagonist norketamine, while severe curvature of the tail axis was induced by mGlu1 antagonist BAY. A much more exhaustive screen is required to conclusively state whether glutamatergic drugs are more likely to cause tail defects than those targeting other neurotransmitter pathways. The general lack of correlation between target class and resultant phenotype is not entirely surprising. In the brain, complex cognitive functions such as attention, behavioral flexibility and memory are mediated by several different neurotransmitter pathways. In addition, one neurotransmitter pathway can be involved in a diverse array of cognitive functions (Figure
-7
 ). Therefore, it makes sense that embryonic developmental events, such as spreading of pigmentation or craniofacial patterning, can be regulated by several different neurotransmitters, and that one type of neurotransmitter can aid in patterning multiple parts of the body. This suggests that the evolution of patterning mechanisms opportunistically utilized specific chemical messengers without much regard for the family to which it belongs.
 Figure 7.
 Open in a new tab
 Developmental defects can be induced by drugs of varying neurotransmitter targets and clinical/experimental functions. Drugs are grouped according to their clinical and experimental functions, and lines are drawn to their targets, as well as the classes of phenotype they are capable of inducing. Nicergoline and riluzole prevent neuronal death (Caraci et al.
-2005
 ; Nagoshi et al.
-2015
 ) and age‐related cognitive decline (McArthur et al.
-1997
 ; Pereira et al.
-2014
 ). Riluzole and propranolol aid fear extinction in animal models (Fitzgerald et al.
-2015
 ; Sugiyama et al.
-2015
 ), and are being investigated as potential treatments for human anxiety disorders (Pittenger et al.
-2008
 ; Nandhra et al.
-2013
 ). Propranolol, SCH 23390 and BAY 36‐7620 impede learning and memory in rodents. While no literature exists on the cognitive effects of norketamine, it was listed in both the anxiolytic and learning/memory categories as other non‐competitive NMDA agonists have these properties (Rapanelli et al.
-2013
 ; Zhang et al.
-2015
 ). Cimaterol is alone in the ‘physiological effects’ category, as it has no known psychoactive effects, but is known to play a role in lean body mass acquisition (Hu et al.
-1988
 ).
 Novel time points in eye organogenesis
 With respect to the finding that norketamine‐treated embryos developed malformed eyes, the timing of effective exposure revealed an unexpected surprise. Embryos whose norketamine treatment started at cleavage developed a host of ocular abnormalities, while those whose treatment began at early gastrulation (Stages 10–11) developed completely normal eyes. This is striking, because the optic vesicle, from which the RPE is derived, does not evaginate from the brain until the period immediately following neurulation (Fuhrmann,
-2010
 ). In addition, the eye field is not specified until the time between gastrulation and neurulation (Stage 12.5), at which point all necessary eye field transcription factors are expressed in the anterior neural ectoderm (Zuber et al.
-2003
 ). No eye‐relevant events are known to be occurring in the embryo between cleavage and gastrulation, and the lack of phenotypes from slightly later exposure argues that persistence of drug within tissues after the washout cannot explain this effect (i.e. it is not due to exposure of later stages to remnant compound). One possibility is that earlier norketamine treatment interferes with genes acting upstream of eye field specification. However, the lack of overall neural (head specification) disruption hints at a novel, eye‐specific process that occurs prior to the known steps of eye induction that remains to be discovered. This unexpected finding underscores the importance of timing studies in pharmacological screens, and serves as a reminder for developmental toxicology studies that teratogenic effects can be caused by disruption of developmental processes ongoing long before the morphogenesis of a specific targeted organ. Future molecular analysis of the very early processes targeted by norketamine will elucidate this fascinating new element of development.
 Implications for teratogenesis
 The results of this screen suggest that perturbation of neurotransmission by clinical/recreational drug use is one possible mechanism by which birth defects could be induced. Therefore, this study highlights the need for conducting in‐depth developmental toxicology studies for any neuroactive drug that may be used during pregnancy. Various studies have shown that maternal use of many commonly used drugs regulating neurotransmitter signaling, such as anticonvulsants and selective serotonin reuptake inhibitors, are associated with gross morphological defects as well as behavioral teratogenicity, behavioral and learning defects resulting from abnormal brain development (Salisbury et al.
-2009
 ; Hernandez‐Diaz & Levin,
-2014
 ; Huybrechts et al.
-2014
 ). As observed in the current screen, modulation of glutamatergic and catecholamine pathways has been shown to alter proper development in clinical and mammalian studies. Many anticonvulsants, such as valproic acid, lamotrigine and topiramate have some level of glutamate‐blocking activity. Valproic acid is a well‐established teratogen that causes neural tube defects. Use of both lamotrigine and topiramate during pregnancy is correlated with increased risk of oral clefts in the offspring (Hernandez‐Diaz & Levin,
-2014
 ). In addition, ketamine is well known to induce behavioral teratogenicity. In mice, prenatal and neonatal ketamine exposure induces neuronal death, and leads to learning and behavioral defects that last into adulthood (Scallet et al.
-2004
 ; Viberg et al.
-2008
 ; Dong & Anand,
-2013
 ).
 Like glutamatergic drugs, many compounds modulating the catecholamine pathways are also capable of inducing developmental malformations. Recreationally used psychostimulants such as cocaine and methamphetamine work by increasing the synaptic levels of monoamines, including noradrenaline and dopamine. Both cocaine and methamphetamine are behavioral teratogens, and mouse studies have shown that prenatal exposure to methamphetamine can induce morphological abnormalities such as cleft lip, eye defects and rib defects (Salisbury et al.
-2009
 ). In addition, a meta‐analysis conducted by Yakoob et al. (
-2013
 ) found that maternal use of beta blockers, including propranolol, is correlated with the occurrence of organ‐specific malformations in the offspring, including cardiac defects, neural tube defects and cleft palate.
 Future directions
 This screen implicates glutamatergic, adrenergic and dopaminergic signaling as important regulators of several different aspects of vertebrate embryonic development, including craniofacial, body axis and pigmentation development. Other neurotransmitter systems, such as the cholinergic and cannabinoid pathways, present additional interesting targets for pharmacological screening. In addition, further experimentation is required in order to dissect the mechanistic developmental roles of the neurotransmitter pathways implicated in the current screen. Although embryos in this screen displayed no overt toxicity, it is possible that some of their defects may have been due to a drug's off‐target effects. A number of drugs in this screen are pleiotropic, affecting ion channels as well as other neurotransmitter receptors. For example, both propranolol and riluzole have the ability to block voltage‐gated Na
 +
 channels (Wang et al.
-2008
 ,
-2010
 ), and SCH 23390 can block inwardly‐rectifying K
 +
 channels (Kuzhikandathil & Oxford,
-2002
 ). In addition, norketamine has been shown to block nicotinic acetylcholine channels (Moaddel et al.
-2013
 ), and SCH 23390 can act as an agonist at serotonin 1C and 2C receptors (Briggs et al.
-1991
 ; Millan et al.
-2001
 ). Future pharmacological experiments could test whether a drug‐induced phenotype can be rescued by co‐application of a drug with an opposing function (i.e. seeing if a phenotype induced by a D1 antagonist can be prevented by co‐administration of a D1 agonist). Overall, however, this pharmacological survey represents the first tier of an inverse drug screen designed to implicate targets for future molecular testing using gene‐specific knockdown and overexpression. Therefore, the next step will consist of testing drugs with greater target specificity (i.e. β1‐AR vs. all β‐ARs) to narrow down the list of candidates and home in on the optimal receptor subtypes for gain‐ and loss‐of‐function studies using transgenesis, CRISPR, morpholino knockdown, and expression of dominant negative or constitutively active mutants of each target. Future studies will also characterize the endogenous expression patterns of important developmental markers as well as endogenous physiological gradients, in embryos in which specific neurotransmitter pathways have been perturbed. This screen reported here represents a necessary first step, and specifically suggests focusing attention on new developmental roles of catecholamines and glutamate. It is imperative to study early and other non‐neural roles of neurotransmitter signaling, as a layer of regulation perhaps mediating between bioelectric signaling and cell behavior. This will shed light on novel developmental controls, contribute to the understanding of the etiology of various birth defects and the teratogenic potential of cognitive modulators in medical use, and reveal new aspects of the evolutionary origins and roles of neurotransmitters (Buznikov & Shmukler,
-1981
 ; Buznikov et al.
-1996
 ; Levin et al.
-2006
 ). Such knowledge will enable use of the constantly increasing pantheon of neurotransmitter pharmacological agents as a powerful toolkit for augmenting control over growth and form.
 Disclosure
 M. L. has served as a paid consultant on the topic of embryonic functions of molecular pathways, and the potential influence of pharmacological and genetic perturbations on development.
@@ -1755,9 +1534,13 @@ Fig. S1.
 Measurements used to quantify craniofacial shape, pigmentation and body length.
 Click here for additional data file.
 (5MB, tif)
-Acknowledgements
+
+## Acknowledgements
+
 The authors thank Erin Switzer for animal husbandry, Drs. Dany Adams and Doug Blackiston for assistance with statistical analysis, Dr. Laura Vandenberg for a critical reading of the manuscript, and members of the Levin lab for many useful discussions. M. L. gratefully acknowledges funding from the Templeton World Charity Foundation (TWCF0089/AB55), The G. Harold and Leila Y. Mathers Charitable Foundation, and the NIH (1R01HD081326‐01).
-References
+
+## References
+
 Adams DS, Levin M (2006) Inverse drug screens: a rapid and inexpensive method for implicating molecular targets. Genesis
 44, 530–540.
 [
@@ -2877,7 +2660,9 @@ Google Scholar
 ]
 Associated Data
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
-Supplementary Materials
+
+## Supplementary Materials
+
 Fig. S1.
 Measurements used to quantify craniofacial shape, pigmentation and body length.
 Click here for additional data file.

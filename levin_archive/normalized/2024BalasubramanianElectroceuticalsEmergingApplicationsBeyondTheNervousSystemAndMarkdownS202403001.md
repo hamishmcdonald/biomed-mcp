@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2024BalasubramanianElectroceuticalsEmergingAp
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Electroceuticals: emerging applications beyond the nervous system and excitable tissues
 
 Swarnalatha Balasubramanian
@@ -56,11 +55,7 @@ Nat. Rev. Drug Discov. 2022; 21:330-331
 
 ]. However, with many devices in clinical trials and new research delving into the interplay between electroceuticals and bioelectricity, the field is poised to make a significant impact in not just neurological disorders but also inflammation, cancer, and regeneration [
 
-Genovese, M.C. ...
-
 Safety and efficacy of neurostimulation with a miniaturised vagus nerve stimulation device in patients with multidrug-refractory rheumatoid arthritis: a two-stage multicentre, randomised pilot study
-
-Lancet Rheumatol. 2020; 2:e527-e538
 
 Full Text Full Text (PDF) Scopus (66) PubMed Google Scholar
 
@@ -90,19 +85,11 @@ Nat. Rev. Drug Discov. 2022; 21:330-331
 
 ]. Since their initial description, the sophistication and application of electroceuticals have deepened and widened respectively, providing an emerging ecosystem of interventions to target a wide range of diseases [
 
-Lee, S.K. ...
-
 Next-generation bioelectric medicine: harnessing the therapeutic potential of neural implants
-
-Bioelectricity. 2020; 2:321-327
 
 ]. The first generation of electroceuticals cover a set of established therapeutic interventions, such as pacemakers, cardiac defibrillators, cochlear and retinal implants, transcutaneous electrical nerve stimulation, spinal cord stimulation, and deep brain stimulation, that utilize electric current to cause an effect (Figure 1) [
 
-Lee, S.K. ...
-
 Next-generation bioelectric medicine: harnessing the therapeutic potential of neural implants
-
-Bioelectricity. 2020; 2:321-327
 
 6. Knotkova, H. ... Neuromodulation for chronic pain Lancet. 2021; 397:2111-2124
 
@@ -116,27 +103,15 @@ Figure 1 Evolution of electroceuticals. Show full caption Figure viewer Over tim
 
 The second generation of electroceuticals aims for a more targeted electromodulation for disease modification. This includes utilizing miniaturized devices that target a subset of nerve fibers or bundles, underpinned by a more thorough mechanistic understanding of biology [
 
-Genovese, M.C. ...
-
 Safety and efficacy of neurostimulation with a miniaturised vagus nerve stimulation device in patients with multidrug-refractory rheumatoid arthritis: a two-stage multicentre, randomised pilot study
-
-Lancet Rheumatol. 2020; 2:e527-e538
 
 ]. The clinical trials of these devices align more closely to pharmaceutical drug development, with the scope extending beyond neurological disorders (Figure 1) [
 
-Genovese, M.C. ...
-
 Safety and efficacy of neurostimulation with a miniaturised vagus nerve stimulation device in patients with multidrug-refractory rheumatoid arthritis: a two-stage multicentre, randomised pilot study
-
-Lancet Rheumatol. 2020; 2:e527-e538
 
 ]. SetPoint’s MicroRegulator system [
 
-Genovese, M.C. ...
-
 Safety and efficacy of neurostimulation with a miniaturised vagus nerve stimulation device in patients with multidrug-refractory rheumatoid arthritis: a two-stage multicentre, randomised pilot study
-
-Lancet Rheumatol. 2020; 2:e527-e538
 
 ] and Galvani’s splenic stimulation system [
 
@@ -148,11 +123,7 @@ Front. Immunol. 2021; 12, 649786
 
 ] are good examples of this category. Although vagus nerve stimulation (VNS) has been around for more than 30 years, and some of the VNS devices (such as transcutaneous vagus nerve stimulators) would be considered first generation, these two devices target the vagus nerve with increasing precision and are built on a deeper understanding of the neural–molecular–inflammatory pathways [
 
-Genovese, M.C. ...
-
 Safety and efficacy of neurostimulation with a miniaturised vagus nerve stimulation device in patients with multidrug-refractory rheumatoid arthritis: a two-stage multicentre, randomised pilot study
-
-Lancet Rheumatol. 2020; 2:e527-e538
 
 Sokal, D.M. ...
 
@@ -166,19 +137,11 @@ Front. Immunol. 2021; 12, 649786
 
 ]. Genovese et al. followed this observation in a sham-controlled study and showed that VNS is safe and well tolerated and improves symptoms in multidrug refractory rheumatoid arthritis (RA) patients [
 
-Genovese, M.C. ...
-
 Safety and efficacy of neurostimulation with a miniaturised vagus nerve stimulation device in patients with multidrug-refractory rheumatoid arthritis: a two-stage multicentre, randomised pilot study
-
-Lancet Rheumatol. 2020; 2:e527-e538
 
 ]. This hypothesis on the vagal inflammatory reflex is now being further evaluated in larger patient cohorts in SetPoint’s RESET-RA clinical study [
 
-Genovese, M.C. ...
-
 Safety and efficacy of neurostimulation with a miniaturised vagus nerve stimulation device in patients with multidrug-refractory rheumatoid arthritis: a two-stage multicentre, randomised pilot study
-
-Lancet Rheumatol. 2020; 2:e527-e538
 
 ] and Galvani’s splenic stimulation study [
 
@@ -196,11 +159,7 @@ Some of the key unknowns here are that we do not yet know how big of a mechanist
 
 ]. However, development of new methods to guide therapy, such as neural and nonneural biomarkers and closed loop and synchronized electrical stimulation, is now underway to address some of these challenges [
 
-Lee, S.K. ...
-
 Next-generation bioelectric medicine: harnessing the therapeutic potential of neural implants
-
-Bioelectricity. 2020; 2:321-327
 
 Li, S. ...
 
@@ -222,27 +181,9 @@ Cell. 2021; 184:1971-1989
 
 Full Text Full Text (PDF) Scopus (163) PubMed Google Scholar
 
-Harris, M.P.
-
-Bioelectric signaling as a unique regulator of development and regeneration
-
-Development. 2021; 148, dev180794
-
 ] that the relevance of electroceuticals extends far beyond the nervous system and excitable tissues to a much wider set of cell types and organs, bringing forth potential for intervention in areas as diverse as oncology, birth defects, regenerative medicine, and metabolic disease (Figure 1). Electroceuticals leverage fundamental bioelectric properties of tissues first observed by Harold Saxton Burr and Elmer J. Lund, who recorded bioelectric phenomena such as changing electrical potential in developing chick and amphibian embryos and temporal changes in the wounds of guinea pigs [
 
-Harris, M.P.
-
-Bioelectric signaling as a unique regulator of development and regeneration
-
-Development. 2021; 148, dev180794
-
 ]. This laid the foundation for our understanding that endogenous bioelectric signaling via resting potentials of all cell types (‘developmental bioelectricity’) is a powerful interface to exert system-level controls of form and function [
-
-Harris, M.P.
-
-Bioelectric signaling as a unique regulator of development and regeneration
-
-Development. 2021; 148, dev180794
 
 ]. The molecular components (ion channel and gap junction proteins) of the networks by which groups of cells process information are ancient and predate the evolution of nerves and muscles. The nature of the bioelectric control system is evidenced in mechanisms enabling cells during embryogenesis to know what structures to build, when to stop, and how to repair it when processes go wrong, with bioelectricity deeply intertwined in the dogma of cellular information processing [
 
@@ -251,12 +192,6 @@ Levin, M.
 Bioelectric signaling: reprogrammable circuits underlying embryogenesis, regeneration, and cancer
 
 Cell. 2021; 184:1971-1989
-
-Harris, M.P.
-
-Bioelectric signaling as a unique regulator of development and regeneration
-
-Development. 2021; 148, dev180794
 
 ]. Thus, the bioelectric control mechanisms present in every tissue in the body are a powerful, ubiquitous interface for reprogramming the software of life. This control can be achieved via manipulating ionic or faradaic currents in the cell using electrode- or drug-based electroceuticals. This has major implications not only for addressing diseases of structure and function but also for novel efforts in animal and plant bioengineering.
 
@@ -342,11 +277,7 @@ Full Text Full Text (PDF) Scopus (12) PubMed Google Scholar
 
 ]. We see several initial research efforts along these lines, including in the precise treatment of diseases by reading and writing the body’s electric data in real time [
 
-Lee, S.K. ...
-
 Next-generation bioelectric medicine: harnessing the therapeutic potential of neural implants
-
-Bioelectricity. 2020; 2:321-327
 
 ], noninvasively diagnosing diseases [
 
@@ -365,12 +296,6 @@ A semiconductor 96-microplate platform for electrical-imaging based high-through
 Nat. Commun. 2023; 14:7576
 
 ]; promotion of limb and organ regeneration by instating correct bioelectric pattern memories into tissue [
-
-Harris, M.P.
-
-Bioelectric signaling as a unique regulator of development and regeneration
-
-Development. 2021; 148, dev180794
 
 ]; use of electromic datasets to guide drug development [
 

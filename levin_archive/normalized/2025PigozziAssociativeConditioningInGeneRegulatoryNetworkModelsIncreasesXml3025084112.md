@@ -246,162 +246,162 @@ We released all the code necessary to reproduce and replicate the experiments of
 
 ## Bibliography
 
-- {{cite key="CR1" label="1." text="1."}}
-- {{cite key="CR5" doi="10.1098/rsif.2016.0555" pmid="27807271" label="5." text="5."}}
-- {{cite key="CR6" doi="10.1016/j.molmed.2023.06.007" pmid="37481382" label="6." text="6."}}
-- {{cite key="CR13" doi="10.1111/j.1558-5646.2009.00929.x" pmid="20100213" label="13." text="13."}}
-- {{cite key="CR14" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="14." text="14."}}
-- {{cite key="CR15" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="15." text="15."}}
-- {{cite key="CR16" doi="10.3390/e24060819" pmid="35741540" label="16." text="16."}}
-- {{cite key="CR17" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="17." text="17."}}
-- {{cite key="CR19" doi="10.1016/j.cub.2024.10.041" pmid="39566497" label="19." text="19."}}
-- {{cite key="CR20" doi="10.1098/rsta.2016.0358" pmid="29133455" label="20." text="20."}}
-- {{cite key="CR23" doi="10.1371/journal.pcbi.1006114" pmid="29684020" label="23." text="23."}}
-- {{cite key="CR24" label="24." text="24."}}
-- {{cite key="CR25" doi="10.1126/science.1069883" pmid="11872831" label="25." text="25."}}
-- {{cite key="CR26" doi="10.1007/s00018-017-2679-6" pmid="29018868" label="26." text="26."}}
-- {{cite key="CR28" doi="10.1016/j.pharmthera.2013.01.016" pmid="23384594" label="28." text="28."}}
-- {{cite key="CR29" doi="10.1371/journal.pcbi.1002208" pmid="21998573" label="29." text="29."}}
-- {{cite key="CR31" doi="10.1534/genetics.118.300995" pmid="30049818" label="31." text="31."}}
-- {{cite key="CR32" doi="10.1016/j.tibtech.2017.11.003" pmid="29229492" label="32." text="32."}}
-- {{cite key="CR35" doi="10.18388/abp.2020_5744" pmid="34460209" label="35." text="35."}}
-- {{cite key="CR36" doi="10.1038/ncomms12959" pmid="27694830" label="36." text="36."}}
-- {{cite key="CR41" doi="10.1162/artl_a_00262" pmid="29664344" label="41." text="41."}}
-- {{cite key="CR42" pmid="14756344" label="42." text="42."}}
-- {{cite key="CR48" label="48." text="48."}}
-- {{cite key="CR49" doi="10.1016/j.tibs.2019.12.005" pmid="32008897" label="49." text="49."}}
-- {{cite key="CR55" doi="10.1186/s13062-015-0097-y" pmid="26631109" label="55." text="55."}}
-- {{cite key="CR56" doi="10.1080/19420889.2020.1802914" pmid="33014263" label="56." text="56."}}
-- {{cite key="CR59" doi="10.1093/nc/niw012" pmid="30788150" label="59." text="59."}}
-- {{cite key="CR60" label="60." text="60."}}
-- {{cite key="CR61" doi="10.1038/s41467-020-15968-5" pmid="32350282" label="61." text="61."}}
-- {{cite key="CR62" doi="10.1038/s42003-023-04843-w" pmid="37095282" label="62." text="62."}}
-- {{cite key="CR63" doi="10.1371/journal.pcbi.1003588" pmid="24811198" label="63." text="63."}}
-- {{cite key="CR64" label="64." text="64."}}
-- {{cite key="CR65" doi="10.1098/rsta.2021.0246" pmid="35599558" label="65." text="65."}}
-- {{cite key="CR66" doi="10.1371/journal.pcbi.1008289" pmid="33347467" label="66." text="66."}}
-- {{cite key="CR67" doi="10.1038/s41593-022-01070-0" pmid="35618951" label="67." text="67."}}
-- {{cite key="CR68" doi="10.7554/eLife.88173" pmid="39022924" label="68." text="68."}}
-- {{cite key="CR69" doi="10.1016/j.neuroimage.2023.119926" pmid="36740030" label="69." text="69."}}
-- {{cite key="CR70" doi="10.1093/nar/gkz1055" pmid="31701150" label="70." text="70."}}
-- {{cite key="CR71" doi="10.1016/0925-4773(94)00310-j" pmid="7748785" label="71." text="71."}}
-- {{cite key="CR72" doi="10.1038/nature14539" pmid="26017442" label="72." text="72."}}
-- {{cite key="CR73" label="73." text="73."}}
-- {{cite key="CR74" label="74." text="74."}}
-- {{cite key="CR75" label="75." text="75."}}
-- {{cite key="CR76" label="76." text="76."}}
-- {{cite key="CR77" label="77." text="77."}}
-- {{cite key="CR78" label="78." text="78."}}
-- {{cite key="CR79" doi="10.1089/10665270252833208" pmid="11911796" label="79." text="79."}}
-- {{cite key="CR80" doi="10.1038/s41540-023-00312-6" pmid="37857632" label="80." text="80."}}
-- {{cite key="CR81" doi="10.1186/1471-2105-8-S6-S9" pmid="17903290" label="81." text="81."}}
-- {{cite key="CR82" doi="10.1016/j.stemcr.2021.04.007" pmid="33979593" label="82." text="82."}}
-- {{cite key="CR83" doi="10.1038/nature10011" pmid="21562557" label="83." text="83."}}
-- {{cite key="CR84" doi="10.1073/pnas.1617387114" pmid="28655847" label="84." text="84."}}
-- {{cite key="CR85" doi="10.1038/srep24456" pmid="27087469" label="85." text="85."}}
-- {{cite key="CR86" doi="10.1016/j.isci.2021.102131" pmid="33748699" label="86." text="86."}}
-- {{cite key="CR87" doi="10.3390/ijms24010285" pmid="36613729" label="87." text="87."}}
-- {{cite key="CR88" doi="10.1016/j.patter.2023.100737" pmid="37223267" label="88." text="88."}}
-- {{cite key="CR18" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="18." text="18."}}
-- {{cite key="CR89" label="89." text="89."}}
-- {{cite key="CR92" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="92." text="92."}}
-- {{cite key="CR93" doi="10.1080/19420889.2021.2005863" pmid="34925687" label="93." text="93."}}
-- {{cite key="CR94" doi="10.1080/15592324.2015.1071750" pmid="26237427" label="94." text="94."}}
-- {{cite key="CR95" label="95." text="95."}}
-- {{cite key="CR96" doi="10.1063/5.0200425" pmid="38865092" label="96." text="96."}}
-- {{cite key="CR97" doi="10.3389/fnhum.2015.00346" pmid="26124719" label="97." text="97."}}
-- {{cite key="CR98" doi="10.1093/nc/niy008" pmid="30254752" label="98." text="98."}}
-- {{cite key="CR99" label="99." text="99."}}
-- {{cite key="CR100" label="100." text="100."}}
-- {{cite key="CR101" doi="10.1134/S0006350922020051" pmid="35789557" label="101." text="101."}}
-- {{cite key="CR102" doi="10.1016/j.biosystems.2017.12.011" pmid="29326068" label="102." text="102."}}
-- {{cite key="CR103" doi="10.1210/edrv.22.2.0428" pmid="11294822" label="103." text="103."}}
-- {{cite key="CR104" doi="10.1007/s00018-024-05112-7" pmid="38372750" label="104." text="104."}}
-- {{cite key="CR105" doi="10.1016/j.bbrc.2024.150396" pmid="39018974" label="105." text="105."}}
-- {{cite key="CR106" doi="10.3389/fpls.2018.01697" pmid="30515185" label="106." text="106."}}
-- {{cite key="CR107" label="107." text="107."}}
-- {{cite key="CR108" doi="10.7554/eLife.92683" pmid="39804159" label="108." text="108."}}
-- {{cite key="CR109" doi="10.1098/rsif.2017.0425" pmid="28954851" label="109." text="109."}}
-- {{cite key="CR114" doi="10.1021/acs.jpcb.9b01717" pmid="31003574" label="114." text="114."}}
-- {{cite key="CR115" doi="10.1371/journal.pcbi.1012629" pmid="39621778" label="115." text="115."}}
-- {{cite key="CR117" doi="10.1080/1025584021000047641" pmid="12623438" label="117." text="117."}}
-- {{cite key="CR118" doi="10.1083/jcb.201612094" pmid="28003330" label="118." text="118."}}
-- {{cite key="CR119" doi="10.3390/e14112100" pmid="23204829" label="119." text="119."}}
-- {{cite key="CR120" doi="10.3389/frai.2020.00030" pmid="33733149" label="120." text="120."}}
-- {{cite key="CR121" doi="10.1371/journal.pcbi.1011346" pmid="37862364" label="121." text="121."}}
-- {{cite key="CR122" doi="10.1098/rsfs.2016.0158" pmid="28479986" label="122." text="122."}}
-- {{cite key="CR129" label="129." text="129."}}
-- {{cite key="CR57" doi="10.1038/nrn.2016.44" pmid="27225071" label="57." text="57."}}
-- {{cite key="CR130" doi="10.1093/nc/niy007" pmid="30042860" label="130." text="130."}}
-- {{cite key="CR132" doi="10.2307/25470707" pmid="19098144" label="132." text="132."}}
-- {{cite key="CR133" doi="10.1016/j.biosystems.2022.104694" pmid="35595194" label="133." text="133."}}
-- {{cite key="CR146" doi="10.1016/j.copbio.2015.02.011" pmid="25765672" label="146." text="146."}}
-- {{cite key="CR147" label="147." text="147."}}
-- {{cite key="CR148" doi="10.1371/journal.pcbi.1012149" pmid="40228211" label="148." text="148."}}
-- {{cite key="CR149" doi="10.1016/j.neuroimage.2017.02.036" pmid="28213118" label="149." text="149."}}
-- {{cite key="CR150" doi="10.1016/j.neuroimage.2019.05.011" pmid="31158478" label="150." text="150."}}
-- {{cite key="CR151" label="151." text="151."}}
-- {{cite key="CR152" doi="10.3390/ijms23179580" pmid="36076979" label="152." text="152."}}
-- {{cite key="CR153" label="153." text="153."}}
-- {{cite key="CR154" doi="10.1186/1471-2202-5-42" pmid="15522121" label="154." text="154."}}
-- {{cite key="CR155" doi="10.1103/PhysRevE.100.032305" pmid="31640038" label="155." text="155."}}
-- {{cite key="CR156" doi="10.1103/PhysRevE.91.052802" pmid="26066207" label="156." text="156."}}
-- {{cite key="CR157" doi="10.1089/brain.2011.0008" pmid="22432952" label="157." text="157."}}
-- {{cite key="CR158" label="158." text="158."}}
-- {{cite key="CR159" doi="10.3390/e20030173" pmid="33265264" label="159." text="159."}}
-- {{cite key="CR2" label="2." text="2."}}
-- {{cite key="CR3" doi="10.1098/rsif.2008.0018" pmid="18319208" label="3." text="3."}}
-- {{cite key="CR4" label="4." text="4."}}
-- {{cite key="CR7" doi="10.1038/s42003-024-06037-4" pmid="38548821" label="7." text="7."}}
-- {{cite key="CR8" doi="10.1038/445715a" pmid="17301775" label="8." text="8."}}
-- {{cite key="CR9" doi="10.1002/bies.200800084" pmid="19204991" label="9." text="9."}}
-- {{cite key="CR10" label="10." text="10."}}
-- {{cite key="CR11" label="11." text="11."}}
-- {{cite key="CR12" doi="10.1126/scirobotics.aau9178" pmid="33141694" label="12." text="12."}}
-- {{cite key="CR21" label="21." text="21."}}
-- {{cite key="CR22" doi="10.1371/journal.pcbi.1006343" pmid="30048445" label="22." text="22."}}
-- {{cite key="CR27" doi="10.1016/j.semcancer.2013.06.005" pmid="23796463" label="27." text="27."}}
-- {{cite key="CR30" doi="10.1016/j.cell.2011.02.017" pmid="21414487" label="30." text="30."}}
-- {{cite key="CR33" doi="10.1038/nmeth.2926" pmid="24781324" label="33." text="33."}}
-- {{cite key="CR34" doi="10.1016/j.bios.2021.113028" pmid="33508538" label="34." text="34."}}
-- {{cite key="CR37" doi="10.1038/ncomms7226" pmid="25670371" label="37." text="37."}}
-- {{cite key="CR38" doi="10.1093/nar/gkt605" pmid="23847100" label="38." text="38."}}
-- {{cite key="CR39" doi="10.1038/nrg3227" pmid="22596318" label="39." text="39."}}
-- {{cite key="CR40" doi="10.1371/journal.pone.0022490" pmid="21850228" label="40." text="40."}}
-- {{cite key="CR43" doi="10.3390/e24030311" pmid="35327822" label="43." text="43."}}
-- {{cite key="CR44" doi="10.1098/rsta.2007.2092" pmid="17673410" label="44." text="44."}}
-- {{cite key="CR45" doi="10.1089/cmb.2010.0069" pmid="21214342" label="45." text="45."}}
-- {{cite key="CR46" doi="10.1089/cmb.2010.0224" pmid="21417939" label="46." text="46."}}
-- {{cite key="CR47" doi="10.1016/j.jtbi.2010.04.012" pmid="20399217" label="47." text="47."}}
-- {{cite key="CR50" doi="10.1038/srep10182" pmid="25960144" label="50." text="50."}}
-- {{cite key="CR51" doi="10.1038/srep13786" pmid="26348923" label="51." text="51."}}
-- {{cite key="CR52" doi="10.2174/1389557515666150219144336" pmid="25694072" label="52." text="52."}}
-- {{cite key="CR53" doi="10.1016/j.semcancer.2013.12.004" pmid="24412105" label="53." text="53."}}
-- {{cite key="CR54" doi="10.1038/ncomms14826" pmid="28429717" label="54." text="54."}}
-- {{cite key="CR58" doi="10.1371/journal.pcbi.1000462" pmid="19680424" label="58." text="58."}}
-- {{cite key="CR90" doi="10.1016/j.bbrc.2020.08.115" pmid="32950231" label="90." text="90."}}
-- {{cite key="CR91" label="91." text="91."}}
-- {{cite key="CR110" doi="10.3389/fbioe.2016.00055" pmid="27458581" label="110." text="110."}}
-- {{cite key="CR111" doi="10.3390/cancers13215300" pmid="34771463" label="111." text="111."}}
-- {{cite key="CR112" doi="10.1021/acs.jpclett.0c00641" pmid="32243754" label="112." text="112."}}
-- {{cite key="CR113" doi="10.1016/j.pbiomolbio.2019.06.004" pmid="31255702" label="113." text="113."}}
-- {{cite key="CR116" doi="10.1038/ncomms13929" pmid="28112150" label="116." text="116."}}
-- {{cite key="CR123" doi="10.1016/j.tree.2015.11.009" pmid="26705684" label="123." text="123."}}
-- {{cite key="CR124" doi="10.1007/s11692-015-9358-z" pmid="27932852" label="124." text="124."}}
-- {{cite key="CR125" doi="10.1007/s11692-011-9155-2" pmid="22923852" label="125." text="125."}}
-- {{cite key="CR126" doi="10.3390/e25010131" pmid="36673272" label="126." text="126."}}
-- {{cite key="CR127" doi="10.1098/rsfs.2022.0072" pmid="37065270" label="127." text="127."}}
-- {{cite key="CR128" label="128." text="128."}}
-- {{cite key="CR131" doi="10.4449/aib.v149i5.1388" pmid="23165867" label="131." text="131."}}
-- {{cite key="CR134" doi="10.1038/s41586-022-04889-6" pmid="35831595" label="134." text="134."}}
-- {{cite key="CR135" doi="10.1073/pnas.2111142118" pmid="34853169" label="135." text="135."}}
-- {{cite key="CR136" doi="10.1073/pnas.2010542118" pmid="33547237" label="136." text="136."}}
-- {{cite key="CR137" label="137." text="137."}}
-- {{cite key="CR138" label="138." text="138."}}
-- {{cite key="CR139" doi="10.1002/adma.201707028" pmid="30256463" label="139." text="139."}}
-- {{cite key="CR140" doi="10.1038/s41586-021-03453-y" pmid="34135518" label="140." text="140."}}
-- {{cite key="CR141" doi="10.1039/c9sm01806a" pmid="31976998" label="141." text="141."}}
-- {{cite key="CR142" label="142." text="142."}}
-- {{cite key="CR143" doi="10.1007/s12668-017-0425-z" pmid="29600158" label="143." text="143."}}
-- {{cite key="CR144" doi="10.1098/rsfs.2018.0029" pmid="30443330" label="144." text="144."}}
-- {{cite key="CR145" doi="10.1162/ARTL_a_00243" pmid="28985113" label="145." text="145."}}
+- {{cite key="CR1" label="1." text="1."}}  (2009). Juarrero, A. Top-down causation and autonomy in complex systems. In Downward Causation and the Neurobiology of Free Will (eds Murphy N., Ellis G. F. R., O’Connor T.) (Springer, 2009).
+- {{cite key="CR2" label="2." text="2."}}  (2009). Ellis, G. F. R. Top-down causation and the human brain. In Downward Causation and the Neurobiology of Free Will (eds Murphy N., Ellis G. F. R., O’Connor T.) 63–81 (Springer, 2009).
+- {{cite key="CR3" doi="10.1098/rsif.2008.0018" pmid="18319208" label="3." text="3."}}  (2008). Auletta, G., Ellis, G. F. & Jaeger, L. Top-down causation by information control: from a philosophical problem to a scientific research programme. J. R. Soc. Interface5, 1159–1172 (2008).
+- {{cite key="CR4" label="4." text="4."}}  (2012). Walker S., Cisneros L., Davies P. C. W. Evolutionary transitions and top-down causation. In Proc. ALIFE 2012: The Thirteenth International Conference on the Synthesis and Simulation of Living Systems (ASME, 2012).
+- {{cite key="CR5" doi="10.1098/rsif.2016.0555" pmid="27807271" label="5." text="5."}}  (2016). Pezzulo, G. & Levin, M. Top-down models in biology: explanation and control of complex living systems above the molecular level. J. R. Soc. Interface13, 20160555 (2016).
+- {{cite key="CR6" doi="10.1016/j.molmed.2023.06.007" pmid="37481382" label="6." text="6."}}  (2023). Lagasse, E. & Levin, M. Future medicine: from molecular pathways to the collective intelligence of the body. Trends Mol. Med.29, 687–710 (2023).
+- {{cite key="CR7" doi="10.1038/s42003-024-06037-4" pmid="38548821" label="7." text="7."}}  (2024). McMillen, P. & Levin, M. Collective intelligence: a unifying concept for integrating biology across scales and substrates. Commun. Biol.7, 378 (2024).
+- {{cite key="CR8" doi="10.1038/445715a" pmid="17301775" label="8." text="8."}}  (2007). Couzin, I. Collective minds. Nature445, 715 (2007).
+- {{cite key="CR9" doi="10.1002/bies.200800084" pmid="19204991" label="9." text="9."}}  (2009). Deisboeck, T. S. & Couzin, I. D. Collective behavior in cancer cell populations. Bioessays31, 190–197 (2009).
+- {{cite key="CR10" label="10." text="10."}}  (2012). Werfel J. Collective construction with robot swarms. In: Morphogenetic Engineering (eds Doursat R., Sayama H., Michel O.) (Springer, 2012).
+- {{cite key="CR11" label="11." text="11."}}  (2022). Abdel-Rahman, A., Cameron, C., Jenett, B., Smith, M. & Gershenfeld, N. Self-replicating hierarchical modular robotic swarms. Commun. Eng.1, 35 (2022).
+- {{cite key="CR12" doi="10.1126/scirobotics.aau9178" pmid="33141694" label="12." text="12."}}  (2018). Slavkov, I. et al. Morphogenesis in robot swarms. Sci. Robot.3, eaau9178 (2018).
+- {{cite key="CR13" doi="10.1111/j.1558-5646.2009.00929.x" pmid="20100213" label="13." text="13."}}  (2010). Strassmann, J. E. & Queller, D. C. The social organism: congresses, parties, and committees. Evolution64, 605–616 (2010).
+- {{cite key="CR14" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="14." text="14."}}  (2019). Levin, M. The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition. Front. Psychol.10, 2688 (2019).
+- {{cite key="CR15" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="15." text="15."}}  (2022). Levin, M. Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds. Front. Syst. Neurosci.16, 768201 (2022).
+- {{cite key="CR16" doi="10.3390/e24060819" pmid="35741540" label="16." text="16."}}  (2022). Fields, C. & Levin, M. Competency in navigating arbitrary spaces as an invariant for analyzing cognition in diverse embodiments. Entropy24, 819 (2022).
+- {{cite key="CR17" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="17." text="17."}}  (2016). Baluška, F. & Levin, M. On having no head: cognition throughout biological systems. Front. Psychol.7, 902 (2016).
+- {{cite key="CR18" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="18." text="18."}}  (2015). Lyon, P. The cognitive cell: bacterial behavior reconsidered. Front. Microbiol.6, 264 (2015).
+- {{cite key="CR19" doi="10.1016/j.cub.2024.10.041" pmid="39566497" label="19." text="19."}}  (2024). Eckert, L. et al. Biochemically plausible models of habituation for single-cell learning. Curr. Biol.34, 5646–5658 e5643 (2024).
+- {{cite key="CR20" doi="10.1098/rsta.2016.0358" pmid="29133455" label="20." text="20."}}  (2017). Marshall, W., Kim, H., Walker, S. I., Tononi, G. & Albantakis, L. How causal analysis can reveal autonomy in models of biological systems. Philos. Trans. A375, 20160358 (2017).
+- {{cite key="CR21" label="21." text="21."}}  (2019). Juel, B. E., Comolatti, R., Tononi, G. & Albantakis, L. When is an action caused from within? Quantifying the causal chain leading to actions in simulated agents. ALIFE 2019: The 2019 Conference on Artificial Life (2019).
+- {{cite key="CR22" doi="10.1371/journal.pcbi.1006343" pmid="30048445" label="22." text="22."}}  (2018). Mayner, W. G. P. et al. PyPhi: a toolbox for integrated information theory. PLoS Comput. Biol.14, e1006343 (2018).
+- {{cite key="CR23" doi="10.1371/journal.pcbi.1006114" pmid="29684020" label="23." text="23."}}  (2018). Marshall, W., Albantakis, L. & Tononi, G. Black-boxing and cause-effect power. PLoS Comput. Biol.14, e1006114 (2018).
+- {{cite key="CR24" label="24." text="24."}}  (1976). Dewan, E. M. Consciousness as an emergent causal agent in the context of control system theory. (eds Globus G., Maxwell G., Savodnik I.) (Plenum Press, 1976).
+- {{cite key="CR25" doi="10.1126/science.1069883" pmid="11872831" label="25." text="25."}}  (2002). Davidson, E. H. et al. A genomic regulatory network for development. Science295, 1669–1678 (2002).
+- {{cite key="CR26" doi="10.1007/s00018-017-2679-6" pmid="29018868" label="26." text="26."}}  (2018). Singh, A. J., Ramsey, S. A., Filtz, T. M. & Kioussi, C. Differential gene regulatory networks in development and disease. Cell Mol. Life Sci.75, 1013–1025 (2018).
+- {{cite key="CR27" doi="10.1016/j.semcancer.2013.06.005" pmid="23796463" label="27." text="27."}}  (2013). Gyurkó, D. M. et al. Adaptation and learning of molecular networks as a description of cancer development at the systems-level: potential use in anti-cancer therapies. Semin. Cancer Biol.23, 262–269 (2013).
+- {{cite key="CR28" doi="10.1016/j.pharmthera.2013.01.016" pmid="23384594" label="28." text="28."}}  (2013). Csermely, P., Korcsmáros, T., Kiss, H. J., London, G. & Nussinov, R. Structure and dynamics of molecular networks: a novel paradigm of drug discovery: a comprehensive review. Pharm. Ther.138, 333–408 (2013).
+- {{cite key="CR29" doi="10.1371/journal.pcbi.1002208" pmid="21998573" label="29." text="29."}}  (2011). Ten Tusscher, K. H. & Hogeweg, P. Evolution of networks for body plan patterning; interplay of modularity, robustness and evolvability. PLoS Comput. Biol.7, e1002208 (2011).
+- {{cite key="CR30" doi="10.1016/j.cell.2011.02.017" pmid="21414487" label="30." text="30."}}  (2011). Peter, I. S. & Davidson, E. H. Evolution of gene regulatory networks controlling body plan development. Cell144, 970–985 (2011).
+- {{cite key="CR31" doi="10.1534/genetics.118.300995" pmid="30049818" label="31." text="31."}}  (2018). Uller, T., Moczek, A. P., Watson, R. A., Brakefield, P. M. & Laland, K. N. Developmental bias and evolution: a regulatory network perspective. Genetics209, 949–966 (2018).
+- {{cite key="CR32" doi="10.1016/j.tibtech.2017.11.003" pmid="29229492" label="32." text="32."}}  (2018). Velazquez, J. J., Su, E., Cahan, P. & Ebrahimkhani, M. R. Programming morphogenesis through systems and synthetic biology. Trends Biotechnol.36, 415–429 (2018).
+- {{cite key="CR33" doi="10.1038/nmeth.2926" pmid="24781324" label="33." text="33."}}  (2014). Brophy, J. A. & Voigt, C. A. Principles of genetic circuit design. Nat. Methods11, 508–520 (2014).
+- {{cite key="CR34" doi="10.1016/j.bios.2021.113028" pmid="33508538" label="34." text="34."}}  (2021). Saltepe, B., Bozkurt, E. U., Güngen, M. A., Çiçek, A. E. & Şeker, U. O. S. Genetic circuits combined with machine learning provides fast responding living sensors. Biosens. Bioelectron.178, 113028 (2021).
+- {{cite key="CR35" doi="10.18388/abp.2020_5744" pmid="34460209" label="35." text="35."}}  (2021). Krzysztoń, R., Wan, Y., Petreczky, J. & Balázsi, G. Gene-circuit therapy on the horizon: synthetic biology tools for engineered therapeutics. Acta Biochim. Pol.68, 377–383 (2021).
+- {{cite key="CR36" doi="10.1038/ncomms12959" pmid="27694830" label="36." text="36."}}  (2016). Peng, W., Song, R. & Acar, M. Noise reduction facilitated by dosage compensation in gene networks. Nat. Commun.7, 12959 (2016).
+- {{cite key="CR37" doi="10.1038/ncomms7226" pmid="25670371" label="37." text="37."}}  (2015). Peng, W., Liu, P., Xue, Y. & Acar, M. Evolution of gene network activity by tuning the strength of negative-feedback regulation. Nat. Commun.6, 6226 (2015).
+- {{cite key="CR38" doi="10.1093/nar/gkt605" pmid="23847100" label="38." text="38."}}  (2013). Guye, P., Li, Y., Wroblewska, L., Duportet, X. & Weiss, R. Rapid, modular and reliable construction of complex mammalian gene circuits. Nucleic Acids Res.41, e156 (2013).
+- {{cite key="CR39" doi="10.1038/nrg3227" pmid="22596318" label="39." text="39."}}  (2012). Slusarczyk, A. L., Lin, A. & Weiss, R. Foundations for the design and implementation of synthetic genetic circuits. Nat. Rev. Genet.13, 406–420 (2012).
+- {{cite key="CR40" doi="10.1371/journal.pone.0022490" pmid="21850228" label="40." text="40."}}  (2011). Beal, J., Lu, T. & Weiss, R. Automatic compilation from high-level biologically-oriented programming language to genetic regulatory networks. PLoS ONE6, e22490 (2011).
+- {{cite key="CR41" doi="10.1162/artl_a_00262" pmid="29664344" label="41." text="41."}}  (2018). Kim, H. & Sayama, H. How criticality of gene regulatory networks affects the resulting morphogenesis under genetic perturbations. Artif. Life24, 85–105 (2018).
+- {{cite key="CR42" pmid="14756344" label="42." text="42."}}  (2003). Solé, R. V., Fernández, P. & Kauffman, S. A. Adaptive walks in a gene network model of morphogenesis: insights into the Cambrian explosion. Int. J. Dev. Biol.47, 685–693 (2003).
+- {{cite key="CR43" doi="10.3390/e24030311" pmid="35327822" label="43." text="43."}}  (2022). Villani M., D’Addese G., Kauffman S. A., Serra R. Attractor-specific and common expression values in random boolean network models (with a preliminary look at single-cell data). Entropy24, 311(2022).
+- {{cite key="CR44" doi="10.1098/rsta.2007.2092" pmid="17673410" label="44." text="44."}}  (2008). Beggs, J. M. The criticality hypothesis: how local cortical networks might optimize information processing. Philos. Trans. A366, 329–343 (2008).
+- {{cite key="CR45" doi="10.1089/cmb.2010.0069" pmid="21214342" label="45." text="45."}}  (2011). Graudenzi, A. et al. Dynamical properties of a boolean model of gene regulatory network with memory. J. Comput. Biol.18, 1291–1303 (2011).
+- {{cite key="CR46" doi="10.1089/cmb.2010.0224" pmid="21417939" label="46." text="46."}}  (2011). Graudenzi, A., Serra, R., Villani, M., Colacci, A. & Kauffman, S. A. Robustness analysis of a Boolean model of gene regulatory network with memory. J. Comput. Biol.18, 559–577 (2011).
+- {{cite key="CR47" doi="10.1016/j.jtbi.2010.04.012" pmid="20399217" label="47." text="47."}}  (2010). Serra, R., Villani, M., Barbieri, A., Kauffman, S. A. & Colacci, A. On the dynamics of random boolean networks subject to noise: attractors, ergodic sets and cell types. J. Theor. Biol.265, 185–193 (2010).
+- {{cite key="CR48" label="48." text="48."}}  (2010). Damiani, C., Kauffman, S. A., Serra, R., Villani, M. & Colacci, A. Information transfer among coupled random boolean networks. Lect. Notes Comput. Sci.6350, 1 (2010).
+- {{cite key="CR49" doi="10.1016/j.tibs.2019.12.005" pmid="32008897" label="49." text="49."}}  (2020). Csermely, P. et al. Learning of signaling networks: molecular mechanisms. Trends Biochem. Sci.45, 284–294 (2020).
+- {{cite key="CR50" doi="10.1038/srep10182" pmid="25960144" label="50." text="50."}}  (2015). Perez-Lopez, A. R. et al. Targets of drugs are generally, and targets of drugs having side effects are specifically good spreaders of human interactome perturbations. Sci. Rep.5, 10182 (2015).
+- {{cite key="CR51" doi="10.1038/srep13786" pmid="26348923" label="51." text="51."}}  (2015). Kovács, I. A., Mizsei, R. & Csermely, P. A unified data representation theory for network visualization, ordering and coarse-graining. Sci. Rep.5, 13786 (2015).
+- {{cite key="CR52" doi="10.2174/1389557515666150219144336" pmid="25694072" label="52." text="52."}}  (2015). Gyurkó, M. D., Steták, A., Sőti, C. & Csermely, P. Multitarget network strategies to influence memory and forgetting: the Ras/MAPK pathway as a novel option. Mini Rev. Med. Chem.15, 696–704 (2015).
+- {{cite key="CR53" doi="10.1016/j.semcancer.2013.12.004" pmid="24412105" label="53." text="53."}}  (2015). Csermely, P. et al. Cancer stem cells display extremely large evolvability: alternating plastic and rigid networks as a potential Mechanism: network models, novel therapeutic target strategies, and the contributions of hypoxia, inflammation
+- {{cite key="CR54" doi="10.1038/ncomms14826" pmid="28429717" label="54." text="54."}}  (2017). Schreier, H. I., Soen, Y. & Brenner, N. Exploratory adaptation in large random networks. Nat. Commun.8, 14826 (2017).
+- {{cite key="CR55" doi="10.1186/s13062-015-0097-y" pmid="26631109" label="55." text="55."}}  (2015). Soen, Y., Knafo, M. & Elgart, M. A principle of organization which facilitates broad Lamarckian-like adaptations by improvisation. Biol. Direct.10, 68 (2015).
+- {{cite key="CR56" doi="10.1080/19420889.2020.1802914" pmid="33014263" label="56." text="56."}}  (2020). Hoel, E. & Levin, M. Emergence of informative higher scales in biological systems: a computational toolkit for optimal prediction and control. Commun. Integr. Biol.13, 108–118 (2020).
+- {{cite key="CR57" doi="10.1038/nrn.2016.44" pmid="27225071" label="57." text="57."}}  (2016). Tononi, G., Boly, M., Massimini, M. & Koch, C. Integrated information theory: from consciousness to its physical substrate. Nat. Rev. Neurosci.17, 450–461 (2016).
+- {{cite key="CR58" doi="10.1371/journal.pcbi.1000462" pmid="19680424" label="58." text="58."}}  (2009). Balduzzi, D. & Tononi, G. Qualia: the geometry of integrated information. PLoS Comput. Biol.5, e1000462 (2009).
+- {{cite key="CR59" doi="10.1093/nc/niw012" pmid="30788150" label="59." text="59."}}  (2016). Hoel, E. P., Albantakis, L., Marshall, W. & Tononi, G. Can the macro beat the micro? Integrated information across spatiotemporal scales. Neurosci. Conscious2016, niw012 (2016).
+- {{cite key="CR60" label="60." text="60."}}  (2023). Rajpal, H. et al. Quantifying Hierarchical Selection. Preprint at https://arxiv.org/abs/2310.20386 (2023).
+- {{cite key="CR61" doi="10.1038/s41467-020-15968-5" pmid="32350282" label="61." text="61."}}  (2084). Cang, Z. & Nie, Q. Inferring spatial and signaling relationships between cells from single cell transcriptomic data. Nat. Commun.11, 2084 (2020).
+- {{cite key="CR62" doi="10.1038/s42003-023-04843-w" pmid="37095282" label="62." text="62."}}  (2023). Varley, T. F., Pope, M., Faskowitz, J. & Sporns, O. Multivariate information theory uncovers synergistic subsystems of the human cerebral cortex. Commun. Biol.6, 451 (2023).
+- {{cite key="CR63" doi="10.1371/journal.pcbi.1003588" pmid="24811198" label="63." text="63."}}  (2014). Oizumi, M., Albantakis, L. & Tononi, G. From the phenomenology to the mechanisms of consciousness: Integrated Information Theory 3.0. PLoS Comput. Biol.10, e1003588 (2014).
+- {{cite key="CR64" label="64." text="64."}}  (1909). Mediano, P. A. M., Rosas, F. E., Carhart-Harris, R. L., Seth, A. K. & Barrett, A. B. Beyond integrated information: a taxonomy of information dynamics phenomena. Preprint at https://arxiv.org/abs/1909.02297 (2019).
+- {{cite key="CR65" doi="10.1098/rsta.2021.0246" pmid="35599558" label="65." text="65."}}  (2022). Mediano, P. A. M. et al. Greater than the parts: a review of the information decomposition approach to causal emergence. Philos. Trans. A380, 20210246 (2022).
+- {{cite key="CR66" doi="10.1371/journal.pcbi.1008289" pmid="33347467" label="66." text="66."}}  (2020). Rosas, F. E. et al. Reconciling emergences: an information-theoretic approach to identify causal emergence in multivariate data. PLoS Comput. Biol.16, e1008289 (2020).
+- {{cite key="CR67" doi="10.1038/s41593-022-01070-0" pmid="35618951" label="67." text="67."}}  (2022). Luppi, A. I. et al. A synergistic core for human brain evolution and cognition. Nat. Neurosci.25, 771–782 (2022).
+- {{cite key="CR68" doi="10.7554/eLife.88173" pmid="39022924" label="68." text="68."}}  (2024). Luppi, A. I. et al. A synergistic workspace for human consciousness revealed by Integrated Information Decomposition. Elife12, RP88173 (2024).
+- {{cite key="CR69" doi="10.1016/j.neuroimage.2023.119926" pmid="36740030" label="69." text="69."}}  (2023). Luppi, A. I. et al. Reduced emergent character of neural dynamics in patients with a disrupted connectome. Neuroimage269, 119926 (2023).
+- {{cite key="CR70" doi="10.1093/nar/gkz1055" pmid="31701150" label="70." text="70."}}  (2020). Malik-Sheriff, R. S. et al. BioModels-15 years of sharing computational models in life science. Nucleic Acids Res.48, D407–D415 (2020).
+- {{cite key="CR71" doi="10.1016/0925-4773(94)00310-j" pmid="7748785" label="71." text="71."}}  (1995). Reinitz, J. & Sharp, D. H. Mechanism of eve stripe formation. Mech. Dev.49, 133–158 (1995).
+- {{cite key="CR72" doi="10.1038/nature14539" pmid="26017442" label="72." text="72."}}  (2015). LeCun, Y., Bengio, Y. & Hinton, G. Deep learning. Nature521, 436–444 (2015).
+- {{cite key="CR73" label="73." text="73."}}  (1979). Hartigan, J. A. & Wong, M. A. Algorithm AS 136: a K-means clustering algorithm. Appl. Stat.28, 100–108 (1979).
+- {{cite key="CR74" label="74." text="74."}}  (2008). van der Maaten, L. & Hinton, G. Visualizing data using t-SNE. J. Mach. Learn. Res.9, 2579–2605 (2008).
+- {{cite key="CR75" label="75." text="75."}}  (2023). Clawson, W. P. & Levin, M. Endless forms most beautiful 2.0: teleonomy and the bioengineering of chimaeric and synthetic organisms. Biol. J. Linn. Soc.139, 457–486 (2023).
+- {{cite key="CR76" label="76." text="76."}}  (1943). Rosenblueth, A., Wiener, N. & Bigelow, J. Behavior, purpose, and teleology. Philos. Sci.10, 18–24 (1943).
+- {{cite key="CR77" label="77." text="77."}}  (2017). Latora, V., Nicosia, V. & Russo, G. Complex Methods: Principles, Methods and Applications (Cambridge University Press, 2017).
+- {{cite key="CR78" label="78." text="78."}}  (2002). Brin M., Stuck G. Introduction to Dynamical Systems (Cambridge University Press, 2002).
+- {{cite key="CR79" doi="10.1089/10665270252833208" pmid="11911796" label="79." text="79."}}  (2002). de Jong, H. Modeling and simulation of genetic regulatory systems: a literature review. J. Comput. Biol.9, 67–103 (2002).
+- {{cite key="CR80" doi="10.1038/s41540-023-00312-6" pmid="37857632" label="80." text="80."}}  (2023). Kim, D. et al. Gene regulatory network reconstruction: harnessing the power of single-cell multi-omic data. NPJ Syst. Biol. Appl.9, 51 (2023).
+- {{cite key="CR81" doi="10.1186/1471-2105-8-S6-S9" pmid="17903290" label="81." text="81."}}  (2007). Schlitt, T. & Brazma, A. Current approaches to gene regulatory network modelling. BMC Bioinform.8, S9 (2007).
+- {{cite key="CR82" doi="10.1016/j.stemcr.2021.04.007" pmid="33979593" label="82." text="82."}}  (2021). Ho, C. & Morsut, L. Novel synthetic biology approaches for developmental systems. Stem Cell Rep.16, 1051–1064 (2021).
+- {{cite key="CR83" doi="10.1038/nature10011" pmid="21562557" label="83." text="83."}}  (2011). Liu, Y. Y., Slotine, J. J. & Barabási, A. L. Controllability of complex networks. Nature473, 167–173 (2011).
+- {{cite key="CR84" doi="10.1073/pnas.1617387114" pmid="28655847" label="84." text="84."}}  (2017). Zañudo, J. G. T., Yang, G. & Albert, R. Structure-based control of complex networks with nonlinear dynamics. Proc. Natl. Acad. Sci. USA114, 7234–7239 (2017).
+- {{cite key="CR85" doi="10.1038/srep24456" pmid="27087469" label="85." text="85."}}  (2016). Gates, A. J. & Rocha, L. M. Control of complex networks requires both structure and dynamics. Sci. Rep.6, 24456 (2016).
+- {{cite key="CR86" doi="10.1016/j.isci.2021.102131" pmid="33748699" label="86." text="86."}}  (2021). Biswas, S., Manicka, S., Hoel, E. & Levin, M. Gene regulatory networks exhibit several kinds of memory: quantification of memory in biological and random transcriptional networks. iScience24, 102131 (2021).
+- {{cite key="CR87" doi="10.3390/ijms24010285" pmid="36613729" label="87." text="87."}}  (2022). Biswas, S., Clawson, W. & Levin, M. Learning in transcriptional network models: computational discovery of pathway-level memory and effective interventions. Int. J. Mol. Sci.24, 285 (2022).
+- {{cite key="CR88" doi="10.1016/j.patter.2023.100737" pmid="37223267" label="88." text="88."}}  (2023). Mathews, J., Chang, A. J., Devlin, L. & Levin, M. Cellular signaling pathways as plastic, proto-cognitive systems: Implications for biomedicine. Patterns4, 100737 (2023).
+- {{cite key="CR89" label="89." text="89."}}  (2023). Baluška, F., Miller, W. B. & Reber, A. S. Cellular and evolutionary perspectives on organismal cognition: from unicellular to multicellular organisms. Biol. J. Linn. Soc.139, 503–513 (2023).
+- {{cite key="CR90" doi="10.1016/j.bbrc.2020.08.115" pmid="32950231" label="90." text="90."}}  (2021). Reber, A. S. & Baluška, F. Cognition in some surprising places. Biochem. Biophys. Res. Commun.564, 150–157 (2021).
+- {{cite key="CR91" label="91." text="91."}}  (2019). Lyon, P. Of what is “minimal cognition” the half-baked version? Adapt. Behav.28, 407–424 (2019).
+- {{cite key="CR92" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="92." text="92."}}  (2006). Lyon, P. The biogenic approach to cognition. Cogn. Process7, 11–29 (2006).
+- {{cite key="CR93" doi="10.1080/19420889.2021.2005863" pmid="34925687" label="93." text="93."}}  (2021). Abramson, C. I. & Levin, M. Behaviorist approaches to investigating memory and learning: a primer for synthetic biology and bioengineering. Commun. Integr. Biol.14, 230–247 (2021).
+- {{cite key="CR94" doi="10.1080/15592324.2015.1071750" pmid="26237427" label="94." text="94."}}  (2015). Volkov, A. G., Nyasani, E. K., Blockmon, A. L. & Volkova, M. I. Memristors: memory elements in potato tubers. Plant Signal Behav.10, e1071750 (2015).
+- {{cite key="CR95" label="95." text="95."}}  (1993). Kauffman S. A. The Origins of Order:Self Organization and Selection in Evolution (Oxford University Press, 1993).
+- {{cite key="CR96" doi="10.1063/5.0200425" pmid="38865092" label="96." text="96."}}  (2024). Varley, T. F. & Bongard, J. Evolving higher-order synergies reveals a trade-off between stability and information-integration capacity in complex systems. Chaos34, 063127 (2024).
+- {{cite key="CR97" doi="10.3389/fnhum.2015.00346" pmid="26124719" label="97." text="97."}}  (2015). Gallimore, A. R. Restructuring consciousness -the psychedelic state in light of integrated information theory. Front. Hum. Neurosci.9, 346 (2015).
+- {{cite key="CR98" doi="10.1093/nc/niy008" pmid="30254752" label="98." text="98."}}  (2018). Bayne, T. & Carter, O. Dimensions of consciousness and the psychedelic state. Neurosci. Conscious.2018, niy008 (2018).
+- {{cite key="CR99" label="99." text="99."}}  (1997). Evolution and Diversification of Land Plants (Springer 1997).
+- {{cite key="CR100" label="100." text="100."}}  (2014). Gullan, P. J. & Cranston, P. S. The Insects: an Outline of Entomology 5th edn (Wiley Blackwell, 2014).
+- {{cite key="CR101" doi="10.1134/S0006350922020051" pmid="35789557" label="101." text="101."}}  (2022). Eryomin, A. L. Biophysics of evolution of intellectual systems. Biophysics67, 320–326 (2022).
+- {{cite key="CR102" doi="10.1016/j.biosystems.2017.12.011" pmid="29326068" label="102." text="102."}}  (2018). Vallverdú, J. et al. Slime mould: the fundamental mechanisms of biological cognition. Biosystems165, 57–70 (2018).
+- {{cite key="CR103" doi="10.1210/edrv.22.2.0428" pmid="11294822" label="103." text="103."}}  (2001). Pearson, G. et al. Mitogen-activated protein (MAP) kinase pathways: regulation and physiological functions. Endocr. Rev.22, 153–183 (2001).
+- {{cite key="CR104" doi="10.1007/s00018-024-05112-7" pmid="38372750" label="104." text="104."}}  (2024). Veres, T. et al. Cellular forgetting, desensitisation, stress and ageing in signalling networks. When do cells refuse to learn more?. Cell Mol. Life Sci.81, 97 (2024).
+- {{cite key="CR105" doi="10.1016/j.bbrc.2024.150396" pmid="39018974" label="105." text="105."}}  (2024). Shreesha, L. & Levin, M. Stress sharing as cognitive glue for collective intelligences: a computational model of stress as a coordinator for morphogenesis. Biochem. Biophys. Res. Commun.731, 150396 (2024).
+- {{cite key="CR106" doi="10.3389/fpls.2018.01697" pmid="30515185" label="106." text="106."}}  (2018). Jiang, L., Chen, Y., Luo, L. & Peck, S. C. Central roles and regulatory mechanisms of dual-specificity MAPK phosphatases in developmental and stress signaling. Front. Plant Sci.9, 1697 (2018).
+- {{cite key="CR107" label="107." text="107."}}  (2020). Barbuti, R., Gori, R., Milazzo, P. & Nasti, L. A survey of gene regulatory networks modelling methods: from differential equations, to Boolean and qualitative bioinspired models. J. Membr. Comput.2, 207–226 (2020).
+- {{cite key="CR108" doi="10.7554/eLife.92683" pmid="39804159" label="108." text="108."}}  (2024). Etcheverry, M., Moulin-Frier, C., Oudeyer, P.-Y. & Levin, M. AI-driven automated discovery tools reveal diverse behavioral competencies of biological networks. Elife13, RP92683 (2024).
+- {{cite key="CR109" doi="10.1098/rsif.2017.0425" pmid="28954851" label="109." text="109."}}  (2017). Pietak, A. & Levin, M. Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation. J. R. Soc. Interface14, 20170425 (2017).
+- {{cite key="CR110" doi="10.3389/fbioe.2016.00055" pmid="27458581" label="110." text="110."}}  (2016). Pietak, A. & Levin, M. Exploring instructive physiological signaling with the bioelectric tissue simulation engine. Front. Bioeng. Biotechnol.4, 55 (2016).
+- {{cite key="CR111" doi="10.3390/cancers13215300" pmid="34771463" label="111." text="111."}}  (2021). Riol, A., Cervera, J., Levin, M. & Mafé, S. Cell systems bioelectricity: how different intercellular gap junctions could regionalize a multicellular aggregate. Cancers13, 5300 (2021).
+- {{cite key="CR112" doi="10.1021/acs.jpclett.0c00641" pmid="32243754" label="112." text="112."}}  (2020). Cervera, J., Levin, M. & Mafé, S. Bioelectrical coupling of single-cell states in multicellular systems. J. Phys. Chem. Lett.11, 3234–3241 (2020).
+- {{cite key="CR113" doi="10.1016/j.pbiomolbio.2019.06.004" pmid="31255702" label="113." text="113."}}  (2019). Cervera, J., Pai, V. P., Levin, M. & Mafé, S. From non-excitable single-cell to multicellular bioelectrical states supported by ion channels and gap junction proteins: Electrical potentials as distributed controllers. Prog. Biophys. Mol. Bi
+- {{cite key="CR114" doi="10.1021/acs.jpcb.9b01717" pmid="31003574" label="114." text="114."}}  (2019). Cervera, J., Manzanares, J. A., Mafé, S. & Levin, M. Synchronization of bioelectric oscillations in networks of nonexcitable cells: from single-cell to multicellular states. J. Phys. Chem. B123, 3924–3934 (2019).
+- {{cite key="CR115" doi="10.1371/journal.pcbi.1012629" pmid="39621778" label="115." text="115."}}  (2024). Vanslambrouck, M. et al. Image-based force inference by biomechanical simulation. PLoS Comput. Biol.20, e1012629 (2024).
+- {{cite key="CR116" doi="10.1038/ncomms13929" pmid="28112150" label="116." text="116."}}  (2017). Delile, J., Herrmann, M., Peyriéras, N. & Doursat, R. A cell-based computational model of early embryogenesis coupling mechanical behaviour and gene regulation. Nat. Commun.8, 13929 (2017).
+- {{cite key="CR117" doi="10.1080/1025584021000047641" pmid="12623438" label="117." text="117."}}  (2003). Beloussov, L. V. & Grabovsky, V. I. A Geometro-mechanical model for pulsatile morphogenesis. Comput. Methods Biomech. Biomed. Eng.6, 53–63 (2003).
+- {{cite key="CR118" doi="10.1083/jcb.201612094" pmid="28003330" label="118." text="118."}}  (2017). Bugaj, L. J., O’Donoghue, G. P. & Lim, W. A. Interrogating cellular perception and decision making with optogenetic tools. J. Cell Biol.216, 25–28 (2017).
+- {{cite key="CR119" doi="10.3390/e14112100" pmid="23204829" label="119." text="119."}}  (2012). Friston, K. J. A free energy principle for biological systems. Entropy14, 2100–2121 (2012).
+- {{cite key="CR120" doi="10.3389/frai.2020.00030" pmid="33733149" label="120." text="120."}}  (2020). Safron, A. An integrated world modeling theory (IWMT) of consciousness: combining integrated information and global neuronal workspace theories with the free energy principle and active inference framework; toward solving the hard problem a
+- {{cite key="CR121" doi="10.1371/journal.pcbi.1011346" pmid="37862364" label="121." text="121."}}  (2023). Lundbak Olesen, C., Waade, P. T., Albantakis, L. & Mathys, C. Phi fluctuates with surprisal: an empirical pre-study for the synthesis of the free energy principle and integrated information theory. PLoS Comput. Biol.19, e1011346 (2023).
+- {{cite key="CR122" doi="10.1098/rsfs.2016.0158" pmid="28479986" label="122." text="122."}}  (2017). van Duijn, M. Phylogenetic origins of biological cognition: convergent patterns in the early evolution of learning. Interface Focus7, 20160158 (2017).
+- {{cite key="CR123" doi="10.1016/j.tree.2015.11.009" pmid="26705684" label="123." text="123."}}  (2016). Watson, R. A. & Szathmáry, E. How can evolution learn? Trends Ecol. Evol.31, 147–157 (2016).
+- {{cite key="CR124" doi="10.1007/s11692-015-9358-z" pmid="27932852" label="124." text="124."}}  (2016). Watson, R. A. et al. Evolutionary connectionism: algorithmic principles underlying the evolution of biological organisation in evo-devo, evo-eco and evolutionary transitions. Evol. Biol.43, 553–581 (2016).
+- {{cite key="CR125" doi="10.1007/s11692-011-9155-2" pmid="22923852" label="125." text="125."}}  (2012). Sznajder, B., Sabelis, M. W. & Egas, M. How adaptive learning affects evolution: reviewing theory on the Baldwin effect. Evol. Biol.39, 301–310 (2012).
+- {{cite key="CR126" doi="10.3390/e25010131" pmid="36673272" label="126." text="126."}}  (2023). Shreesha L., Levin M. Cellular competency during development alters evolutionary dynamics in an artificial embryogeny model. Entropy25, 131 (2023).
+- {{cite key="CR127" doi="10.1098/rsfs.2022.0072" pmid="37065270" label="127." text="127."}}  (2023). Pio-Lopez, L., Bischof, J., LaPalme, J. V. & Levin, M. The scaling of goals from cellular to anatomical homeostasis: an evolutionary simulation, experiment and analysis. Interface Focus13, 20220072 (2023).
+- {{cite key="CR128" label="128." text="128."}}  (2022). Jablonka, E. & Ginsburg, S. Learning and the evolution of conscious agents. Biosemiotics15, 401–437 (2022).
+- {{cite key="CR129" label="129." text="129."}}  (1987). Hinton, G. E. & Nowlan, J. How learning can guide evolution. Complex Syst.1, 495–502 (1987).
+- {{cite key="CR130" doi="10.1093/nc/niy007" pmid="30042860" label="130." text="130."}}  (2018). Bayne, T. On the axiomatic foundations of the integrated information theory of consciousness. Neurosci. Conscious.2018, niy007 (2018).
+- {{cite key="CR131" doi="10.4449/aib.v149i5.1388" pmid="23165867" label="131." text="131."}}  (2012). Tononi, G. Integrated information theory of consciousness: an updated account. Arch. Ital. Biol.150, 56–90 (2012).
+- {{cite key="CR132" doi="10.2307/25470707" pmid="19098144" label="132." text="132."}}  (2008). Tononi, G. Consciousness as integrated information: a provisional manifesto. Biol. Bull.215, 216–242 (2008).
+- {{cite key="CR133" doi="10.1016/j.biosystems.2022.104694" pmid="35595194" label="133." text="133."}}  (2022). Baluška, F., Reber, A. S. & Miller, W. B. Jr Cellular sentience as the primary source of biological order and evolution. Biosystems218, 104694 (2022).
+- {{cite key="CR134" doi="10.1038/s41586-022-04889-6" pmid="35831595" label="134." text="134."}}  (2022). Tan, T. H. et al. Odd dynamics of living chiral crystals. Nature607, 287–293 (2022).
+- {{cite key="CR135" doi="10.1073/pnas.2111142118" pmid="34853169" label="135." text="135."}}  (2021). Zampetaki A. V., Liebchen B., Ivlev A. V., Löwen H. Collective self-optimization of communicating active particles. Proc. Natl. Acad. Sci. USA118, e2111142118 (2021).
+- {{cite key="CR136" doi="10.1073/pnas.2010542118" pmid="33547237" label="136." text="136."}}  (2021). Ozkan-Aydin, Y., Goldman, D. I. & Bhamla, M. S. Collective dynamics in entangled worm and robot blobs. Proc. Natl. Acad. Sci. USA118, e2010542118 (2021).
+- {{cite key="CR137" label="137." text="137."}}  (2020). Stern, M., Pinson, M. B. & Murugan, A. Continual learning of multiple memories in mechanical networks. Phys. Rev. X10, 031044 (2020).
+- {{cite key="CR138" label="138." text="138."}}  (2019). McGivern, P. Active materials: minimal models of cognition?. Adapt. Behav.28, 441–451 (2019).
+- {{cite key="CR139" doi="10.1002/adma.201707028" pmid="30256463" label="139." text="139."}}  (2018). Bernheim-Groswasser, A., Gov, N. S., Safran, S. A. & Tzlil, S. Living matter: mesoscopic active materials. Adv. Mater.30, e1707028 (2018).
+- {{cite key="CR140" doi="10.1038/s41586-021-03453-y" pmid="34135518" label="140." text="140."}}  (2021). Kaspar, C., Ravoo, B. J., van der Wiel, W. G., Wegner, S. V. & Pernice, W. H. P. The rise of intelligent matter. Nature594, 345–355 (2021).
+- {{cite key="CR141" doi="10.1039/c9sm01806a" pmid="31976998" label="141." text="141."}}  (2020). Adamatzky, A., Chiolerio, A. & Szaciłowski, K. Liquid metal droplet solves maze. Soft Matter16, 1455–1462 (2020).
+- {{cite key="CR142" label="142." text="142."}}  (2018). Safonov, A. A. Computing via natural erosion of sandstone. Int. J. Parallel, Emerg. Distrib. Syst.33, 742–751 (2018).
+- {{cite key="CR143" doi="10.1007/s12668-017-0425-z" pmid="29600158" label="143." text="143."}}  (2018). Mayne, R., Whiting, J. & Adamatzky, A. Toxicity and applications of internalised magnetite nanoparticles within live paramecium caudatum cells. Bionanoscience8, 90–94 (2018).
+- {{cite key="CR144" doi="10.1098/rsfs.2018.0029" pmid="30443330" label="144." text="144."}}  (2018). Adamatzky, A. Towards fungal computer. Interface Focus8, 20180029 (2018).
+- {{cite key="CR145" doi="10.1162/ARTL_a_00243" pmid="28985113" label="145." text="145."}}  (2017). Čejková, J., Banno, T., Hanczyc, M. M. & Štěpánek, F. Droplets as liquid robots. Artif. Life23, 528–549 (2017).
+- {{cite key="CR146" doi="10.1016/j.copbio.2015.02.011" pmid="25765672" label="146." text="146."}}  (2015). Katz, E. Biocomputing—tools, aims, perspectives. Curr. Opin. Biotechnol.34, 202–208 (2015).
+- {{cite key="CR147" label="147." text="147."}}  (2023). Etcheverry, M., Levin, M., Moulin-Frier, C. & Oudeyer P.-Y. SBMLtoODEjax: efficient simulation and optimization of biological network models in JAX. NeurIPS 2023 AI for Science Workshop (2023).
+- {{cite key="CR148" doi="10.1371/journal.pcbi.1012149" pmid="40228211" label="148." text="148."}}  (2024). Blackiston, D. et al. Revealing non-trivial information structures in aneural biological tissues via functional connectivity. PLOS Comput. Biol.21, e1012149 (2024).
+- {{cite key="CR149" doi="10.1016/j.neuroimage.2017.02.036" pmid="28213118" label="149." text="149."}}  (2017). Liu, T. T., Nalci, A. & Falahpour, M. The global signal in fMRI: nuisance or information? Neuroimage150, 213–229 (2017).
+- {{cite key="CR150" doi="10.1016/j.neuroimage.2019.05.011" pmid="31158478" label="150." text="150."}}  (2019). Afyouni, S., Smith, S. M. & Nichols, T. E. Effective degrees of freedom of the Pearson’s correlation coefficient under autocorrelation. Neuroimage199, 609–625 (2019).
+- {{cite key="CR151" label="151." text="151."}}  (2022). Daube, C., Gross, J. & Ince, R. A. A. A whitening approach for transfer entropy permits the application to narrow-band signals. Preprint at https://arxiv.org/abs/2201.02461 (2022).
+- {{cite key="CR152" doi="10.3390/ijms23179580" pmid="36076979" label="152." text="152."}}  (2022). McMillen P., Walker S. I. & Levin M. Information theory as an experimental tool for integrating disparate biophysical signaling modules. Int. J. Mol. Sci. 23, 9580 (2022).
+- {{cite key="CR153" label="153." text="153."}}  (2010). Williams, P. L. & Beer, R. D. Nonnegative decomposition of multivariate information. Preprint at https://arxiv.org/abs/1004.2515 (2010).
+- {{cite key="CR154" doi="10.1186/1471-2202-5-42" pmid="15522121" label="154." text="154."}}  (2004). Tononi, G. An information integration theory of consciousness. BMC Neurosci.5, 42 (2004).
+- {{cite key="CR155" doi="10.1103/PhysRevE.100.032305" pmid="31640038" label="155." text="155."}}  (2019). Rosas, F. E., Mediano, P. A. M., Gastpar, M. & Jensen, H. J. Quantifying high-order interdependencies via multivariate extensions of the mutual information. Phys. Rev. E100, 032305 (2019).
+- {{cite key="CR156" doi="10.1103/PhysRevE.91.052802" pmid="26066207" label="156." text="156."}}  (2015). Barrett, A. B. Exploration of synergistic and redundant information sharing in static and dynamical Gaussian systems. Phys. Rev. E91, 052802 (2015).
+- {{cite key="CR157" doi="10.1089/brain.2011.0008" pmid="22432952" label="157." text="157."}}  (2011). Friston, K. J. Functional and effective connectivity: a review. Brain Connect1, 13–36 (2011).
+- {{cite key="CR158" label="158." text="158."}}  (2024). Jansma, A., Mediano, P. A. M. & Rosas, F. E. The Fast Möbius Transform: an algebraic approach to information decomposition. Preprint at https://arxiv.org/abs/2410.06224 (2024).
+- {{cite key="CR159" doi="10.3390/e20030173" pmid="33265264" label="159." text="159."}}  (2018). Kitazono, J., Kanai, R. & Oizumi, M. Efficient algorithms for searching the minimum information partition in integrated information theory. Entropy20, 173 (2018).

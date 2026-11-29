@@ -126,63 +126,45 @@ Supplementary FileSupplementary File
 
 ## Bibliography
 
-- {{cite key="r1" doi="10.1063/1.5038337" pmid="31069321" label="1" text="Kamm, 2018"}}
-- {{cite key="r2" doi="10.1038/s41563-020-00804-4" pmid="33199860" label="2" text="Garreta, 2021"}}
-- {{cite key="r3" doi="10.1126/science.1188302" pmid="20576885" label="3" text="Huh, 2010"}}
-- {{cite key="r4" doi="10.1186/s12938-020-0752-0" pmid="32050989" label="4" text="Wu, 2020"}}
-- {{cite key="r5" doi="10.1038/s41536-021-00130-6" pmid="33795702" label="5" text="Losner et al., 2021"}}
-- {{cite key="r6" label="6" text="Hussey et al., 2018"}}
-- {{cite key="r7" doi="10.3390/cells8080886" pmid="31412678" label="7" text="Han, 2019"}}
-- {{cite key="r8" doi="10.1002/1097-0177(2000)9999:9999<::AID-DVDY1036>3.0.CO;2-A" pmid="10974666" label="8" text="Gilbert et al., 2000"}}
-- {{cite key="r9" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="9" text="Blackiston, 2021"}}
-- {{cite key="r10" doi="10.1073/pnas.1910837117" pmid="31932426" label="10" text="Kriegman et al., 2020"}}
-- {{cite key="r11" doi="10.1016/0092-8674(86)90769-5" pmid="3943127" label="11" text="Jones et al., 1986"}}
-- {{cite key="r12" doi="10.1038/s41467-020-14385-y" pmid="32005801" label="12" text="Kim et al., 2020"}}
-- {{cite key="r13" doi="10.1007/978-1-4939-8784-9_18" pmid="30151772" label="13" text="13"}}
-- {{cite key="r14" doi="10.1242/dev.02417" pmid="16728476" label="14" text="Stubbs et al., 2006"}}
-- {{cite key="r15" label="15" text="von Neumann et al., 1966"}}
-- {{cite key="r16" label="16" text="Ray, 1994"}}
-- {{cite key="r17" label="17" text="Chou et al., 1997"}}
-- {{cite key="r18" label="18" text="Studer et al., 2006"}}
-- {{cite key="r19" label="19" text="Penrose, 1959"}}
-- {{cite key="r20" label="20" text="Jacobson, 1958"}}
-- {{cite key="r21" label="21" text="Chirikjian et al., 2002"}}
-- {{cite key="r22" doi="10.1038/435163a" pmid="15889080" label="22" text="Zykov et al., 2005"}}
-- {{cite key="r23" doi="10.1038/437636a" pmid="16193036" label="23" text="Griffith et al., 2005"}}
-- {{cite key="r24" label="24" text="Adams et al., 2009"}}
-- {{cite key="r25" label="25" text="Chirikjian, 2008"}}
-- {{cite key="r26" label="26" text="Qu, 2020"}}
-- {{cite key="r27" doi="10.1038/nnano.2015.118" pmid="26076467" label="27" text="Kim, 2015"}}
-- {{cite key="r28" doi="10.1021/acs.accounts.8b00500" pmid="30767497" label="28" text="Gao et al., 2019"}}
-- {{cite key="r29" doi="10.1126/scirobotics.aaq0495" pmid="33157905" label="29" text="Ricotti, 2017"}}
-- {{cite key="r30" doi="10.1126/science.aaf4292" pmid="27387948" label="30" text="Park, 2016"}}
-- {{cite key="r31" doi="10.1007/s00018-018-2797-9" pmid="29550973" label="31" text="Maury, 2018"}}
-- {{cite key="r32" doi="10.1128/MCB.02127-06" pmid="17548473" label="32" text="Tank et al., 2007"}}
-- {{cite key="r33" label="33" text="Boer et al., 2020"}}
-- {{cite key="r34" doi="10.1038/nature03906" pmid="16056221" label="34" text="Emanuel, 2005"}}
-- {{cite key="r35" doi="10.1073/pnas.1604386113" pmid="27790992" label="35" text="Lin et al., 2016"}}
-- {{cite key="r36" doi="10.1038/nature10011" pmid="21562557" label="36" text="Liu et al., 2011"}}
-- {{cite key="r37" label="37" text="Nieuwkoop et al., 1994"}}
-- {{cite key="r38" label="38" text="Schmidt et al., 2011"}}
-- {{cite key="r39" label="39" text="Stanley, 2007"}}
-- {{cite key="r40" label="40" text="Hiller et al., 2014"}}
-- {{cite key="r41" label="41" text="Benjamini et al., 1995"}}
-- {{cite key="r42" doi="10.1126/science.1165893" pmid="19342586" label="42" text="Schmidt et al., 2009"}}
-- {{cite key="r1" doi="10.1063/1.5038337" pmid="31069321" label="1" text="Kamm et al., 2018"}}
-- {{cite key="r2" doi="10.1038/s41563-020-00804-4" pmid="33199860" label="2" text="Garreta et al., 2021"}}
-- {{cite key="r3" doi="10.1126/science.1188302" pmid="20576885" label="3" text="Huh et al., 2010"}}
-- {{cite key="r4" doi="10.1186/s12938-020-0752-0" pmid="32050989" label="4" text="Wu et al., 2020"}}
-- {{cite key="r7" doi="10.3390/cells8080886" pmid="31412678" label="7" text="Han et al., 2019"}}
-- {{cite key="r9" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="9" text="Blackiston et al., 2021"}}
-- {{cite key="r15" label="15" text="von et al., 1966"}}
-- {{cite key="r16" label="16" text="Ray et al., 1994"}}
-- {{cite key="r19" label="19" text="Penrose et al., 1959"}}
-- {{cite key="r20" label="20" text="Jacobson et al., 1958"}}
-- {{cite key="r25" label="25" text="Chirikjian et al., 2008"}}
-- {{cite key="r26" label="26" text="Qu et al., 2020"}}
-- {{cite key="r27" doi="10.1038/nnano.2015.118" pmid="26076467" label="27" text="Kim et al., 2015"}}
-- {{cite key="r29" doi="10.1126/scirobotics.aaq0495" pmid="33157905" label="29" text="Ricotti et al., 2017"}}
-- {{cite key="r30" doi="10.1126/science.aaf4292" pmid="27387948" label="30" text="Park et al., 2016"}}
-- {{cite key="r31" doi="10.1007/s00018-018-2797-9" pmid="29550973" label="31" text="Maury et al., 2018"}}
-- {{cite key="r34" doi="10.1038/nature03906" pmid="16056221" label="34" text="Emanuel et al., 2005"}}
-- {{cite key="r39" label="39" text="Stanley et al., 2007"}}
+- {{cite key="r1" doi="10.1063/1.5038337" pmid="31069321" label="1" text="Kamm et al., 2018"}} Kamm (2018). Perspective: The promise of multi-cellular engineered living systems APL Bioeng.
+- {{cite key="r2" doi="10.1038/s41563-020-00804-4" pmid="33199860" label="2" text="Garreta et al., 2021"}} Garreta (2021). Rethinking organoid technology through bioengineering Nat. Mater.
+- {{cite key="r3" doi="10.1126/science.1188302" pmid="20576885" label="3" text="Huh et al., 2010"}} Huh (2010). Reconstituting organ-level lung functions on a chip Science
+- {{cite key="r4" doi="10.1186/s12938-020-0752-0" pmid="32050989" label="4" text="Wu et al., 2020"}} Wu (2020). Organ-on-a-chip: Recent breakthroughs and future prospects Biomed. Eng. Online
+- {{cite key="r5" doi="10.1038/s41536-021-00130-6" pmid="33795702" label="5" text="Losner et al., 2021"}} Losner, Courtemanche, Whited (2021). A cross-species analysis of systemic mediators of repair and complex tissue regeneration NPJ Regen. Med.
+- {{cite key="r6" label="6" text="Hussey et al., 2018"}} Hussey, Dziki, Badylak (2018). Extracellular matrix-based materials for regenerative medicine Nat. Rev. Mater.
+- {{cite key="r7" doi="10.3390/cells8080886" pmid="31412678" label="7" text="Han et al., 2019"}} Han (2019). Mesenchymal stem cells for regenerative medicine Cells
+- {{cite key="r8" doi="10.1002/1097-0177(2000)9999:9999<::AID-DVDY1036>3.0.CO;2-A" pmid="10974666" label="8" text="Gilbert et al., 2000"}} Gilbert, Sarkar (2000). Embracing complexity: Organicism for the 21st century Dev. Dyn.
+- {{cite key="r9" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="9" text="Blackiston et al., 2021"}} Blackiston (2021). A cellular platform for the development of synthetic living machines Sci. Robot.
+- {{cite key="r10" doi="10.1073/pnas.1910837117" pmid="31932426" label="10" text="Kriegman et al., 2020"}} Kriegman, Blackiston, Levin et al. (2020). A scalable pipeline for designing reconfigurable organisms Proc. Natl. Acad. Sci. U.S.A.
+- {{cite key="r11" doi="10.1016/0092-8674(86)90769-5" pmid="3943127" label="11" text="Jones et al., 1986"}} Jones, Woodland (1986). Development of the ectoderm in Xenopus: Tissue specification and the role of cell association and division Cell
+- {{cite key="r12" doi="10.1038/s41467-020-14385-y" pmid="32005801" label="12" text="Kim et al., 2020"}} Kim, Jackson, Stuckenholz et al. (2020). Tissue mechanics drives regeneration of a mucociliated epidermis on the surface of Xenopus embryonic aggregates Nat. Commun.
+- {{cite key="r13" doi="10.1007/978-1-4939-8784-9_18" pmid="30151772" label="13" text="13"}} Walentek (). Manipulating and analyzing cell type composition of the Xenopus mucociliary epidermis Methods Mol. Biol.
+- {{cite key="r14" doi="10.1242/dev.02417" pmid="16728476" label="14" text="Stubbs et al., 2006"}} Stubbs, Davidson, Keller et al. (2006). Radial intercalation of ciliated cells during Xenopus skin development Development
+- {{cite key="r15" label="15" text="von et al., 1966"}} von Neumann, Burks (1966).  Theory of Self-Reproducing Automata
+- {{cite key="r16" label="16" text="Ray et al., 1994"}} Ray (1994). Evolution, complexity, entropy and artificial reality Physica D
+- {{cite key="r17" label="17" text="Chou et al., 1997"}} Chou, Reggia (1997). Emergence of self-replicating structures in a cellular automata space Physica D
+- {{cite key="r18" label="18" text="Studer et al., 2006"}} Studer, Lipson (2006).
+- {{cite key="r19" label="19" text="Penrose et al., 1959"}} Penrose (1959). Self-reproducing machines Sci. Am.
+- {{cite key="r20" label="20" text="Jacobson et al., 1958"}} Jacobson (1958). On models of reproduction Am. Sci.
+- {{cite key="r21" label="21" text="Chirikjian et al., 2002"}} Chirikjian, Zhou, Suthakorn (2002). Self-replicating robots for lunar development IEEE Trans. Mechatron.
+- {{cite key="r22" doi="10.1038/435163a" pmid="15889080" label="22" text="Zykov et al., 2005"}} Zykov, Mytilinaios, Adams et al. (2005). Robotics: Self-reproducing machines Nature
+- {{cite key="r23" doi="10.1038/437636a" pmid="16193036" label="23" text="Griffith et al., 2005"}} Griffith, Goldwater, Jacobson (2005). Robotics: Self-replication from random parts Nature
+- {{cite key="r24" label="24" text="Adams et al., 2009"}} Adams, Lipson (2009). A universal framework for analysis of self-replication phenomena Entropy (Basel)
+- {{cite key="r25" label="25" text="Chirikjian et al., 2008"}} Chirikjian (2008).
+- {{cite key="r26" label="26" text="Qu et al., 2020"}} Qu (2020). Towards high-performance microscale batteries: Configurations and optimization of electrode materials by in-situ analytical platforms Energy Storage Mater.
+- {{cite key="r27" doi="10.1038/nnano.2015.118" pmid="26076467" label="27" text="Kim et al., 2015"}} Kim (2015). Bright visible light emission from graphene Nat. Nanotechnol.
+- {{cite key="r28" doi="10.1021/acs.accounts.8b00500" pmid="30767497" label="28" text="Gao et al., 2019"}} Gao, Ota, Kiriya et al. (2019). Flexible electronics toward wearable sensing Acc. Chem. Res.
+- {{cite key="r29" doi="10.1126/scirobotics.aaq0495" pmid="33157905" label="29" text="Ricotti et al., 2017"}} Ricotti (2017). Biohybrid actuators for robotics: A review of devices actuated by living cells Sci. Robot.
+- {{cite key="r30" doi="10.1126/science.aaf4292" pmid="27387948" label="30" text="Park et al., 2016"}} Park (2016). Phototactic guidance of a tissue-engineered soft-robotic ray Science
+- {{cite key="r31" doi="10.1007/s00018-018-2797-9" pmid="29550973" label="31" text="Maury et al., 2018"}} Maury (2018). Amyloid and the origin of life: Self-replicating catalytic amyloids as prebiotic informational and protometabolic entities Cell. Mol. Life Sci.
+- {{cite key="r32" doi="10.1128/MCB.02127-06" pmid="17548473" label="32" text="Tank et al., 2007"}} Tank, Harris, Desai et al. (2007). Prion protein repeat expansion results in increased aggregation and reveals phenotypic variability Mol. Cell. Biol.
+- {{cite key="r33" label="33" text="Boer et al., 2020"}} Boer, de Dios, Bradstock (2020). Unprecedented burn area of Australian mega forest fires Nat. Clim. Chang.
+- {{cite key="r34" doi="10.1038/nature03906" pmid="16056221" label="34" text="Emanuel et al., 2005"}} Emanuel (2005). Increasing destructiveness of tropical cyclones over the past 30 years Nature
+- {{cite key="r35" doi="10.1073/pnas.1604386113" pmid="27790992" label="35" text="Lin et al., 2016"}} Lin, Kopp, Horton et al. (2016). Hurricane Sandy’s flood frequency increasing from year 1800 to 2100 Proc. Natl. Acad. Sci. U.S.A.
+- {{cite key="r36" doi="10.1038/nature10011" pmid="21562557" label="36" text="Liu et al., 2011"}} Liu, Slotine, Barabási (2011). Controllability of complex networks Nature
+- {{cite key="r37" label="37" text="Nieuwkoop et al., 1994"}} Nieuwkoop, Faber (1994).  Normal Table of Xenopus laevis
+- {{cite key="r38" label="38" text="Schmidt et al., 2011"}} Schmidt, Lipson (2011). Age-fitness pareto optimization Genetic Programming Theory and Practice
+- {{cite key="r39" label="39" text="Stanley et al., 2007"}} Stanley (2007). Compositional pattern producing networks: A novel abstraction of development Genet. Program. Evolvable Mach.
+- {{cite key="r40" label="40" text="Hiller et al., 2014"}} Hiller, Lipson (2014). Dynamic simulation of soft multimaterial 3D-printed objects Soft Robot.
+- {{cite key="r41" label="41" text="Benjamini et al., 1995"}} Benjamini, Hochberg (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing J. R. Stat. Soc. B
+- {{cite key="r42" doi="10.1126/science.1165893" pmid="19342586" label="42" text="Schmidt et al., 2009"}} Schmidt, Lipson (2009). Distilling free-form natural laws from experimental data Science

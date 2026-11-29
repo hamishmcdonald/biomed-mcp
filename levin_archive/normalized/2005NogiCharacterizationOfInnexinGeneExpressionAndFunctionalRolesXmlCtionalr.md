@@ -276,122 +276,109 @@ S6 File(XLSX)
 
 ## Bibliography
 
-- {{cite key="pgen.1011944.ref001" label="1" text="Williams, 1966"}}
-- {{cite key="pgen.1011944.ref002" doi="10.1371/journal.pone.0019639" pmid="21625556" label="2" text="Eitel et al., 2011"}}
-- {{cite key="pgen.1011944.ref007" doi="10.1111/j.1440-169X.2009.01149.x" pmid="20039928" label="7" text="Yoshida-Noro et al., 2010"}}
-- {{cite key="pgen.1011944.ref008" label="8" text="Bell, 1982"}}
-- {{cite key="pgen.1011944.ref009" doi="10.1007/BF02143204" pmid="7768309" label="9" text="Schierwater, 1995"}}
-- {{cite key="pgen.1011944.ref010" doi="10.1038/nbt1331" pmid="17704765" label="10" text="Kawahara et al., 2007"}}
-- {{cite key="pgen.1011944.ref011" doi="10.1038/nature02402" pmid="15103378" label="11" text="Kono et al., 2004"}}
-- {{cite key="pgen.1011944.ref012" doi="10.1126/science.1156407" pmid="18511688" label="12" text="Gladyshev et al., 2008"}}
-- {{cite key="pgen.1011944.ref014" doi="10.1073/pnas.0307677100" pmid="14747655" label="14" text="Mark Welch et al., 2004"}}
-- {{cite key="pgen.1011944.ref015" doi="10.1093/icb/33.3.365" label="15" text="Laufer et al., 1993"}}
-- {{cite key="pgen.1011944.ref019" doi="10.1002/jat.2922" pmid="24038158" label="19" text="Toyota et al., 2014"}}
-- {{cite key="pgen.1011944.ref020" doi="10.1371/journal.pgen.1001345" pmid="21455482" label="20" text="Kato et al., 2011"}}
-- {{cite key="pgen.1011944.ref021" doi="10.1016/j.tcb.2011.01.005" pmid="21353778" label="21" text="Aboobaker, 2011"}}
-- {{cite key="pgen.1011944.ref028" doi="10.1016/j.cell.2018.05.006" pmid="29906446" label="28" text="Zeng et al., 2018"}}
-- {{cite key="pgen.1011944.ref029" doi="10.1038/s41467-021-26986-2" pmid="34795249" label="29" text="Arnold et al., 2021"}}
-- {{cite key="pgen.1011944.ref032" doi="10.1073/pnas.1700762114" pmid="28973880" label="32" text="Malinowski et al., 2017"}}
-- {{cite key="pgen.1011944.ref033" label="33" text="Curtis, 1902"}}
-- {{cite key="pgen.1011944.ref036" doi="10.1242/dev.26.3.587" pmid="5169508" label="36" text="Vowinckel et al., 1971"}}
-- {{cite key="pgen.1011944.ref037" label="37" text="Benazzi et al., 1977"}}
-- {{cite key="pgen.1011944.ref043" doi="10.1007/bf00046250" label="43" text="Teshirogi, 1986"}}
-- {{cite key="pgen.1011944.ref044" doi="10.1016/j.isci.2022.105776" pmid="36594009" label="44" text="Sekii et al., 2023"}}
-- {{cite key="pgen.1011944.ref045" doi="10.2108/zs210029" pmid="34854286" label="45" text="Kitamura et al., 2021"}}
-- {{cite key="pgen.1011944.ref041" doi="10.2108/zsj.16.291" label="41" text="Kobayashi et al., 1999"}}
-- {{cite key="pgen.1011944.ref046" doi="10.1186/1742-9994-8-23" pmid="22005169" label="46" text="Kobayashi et al., 2011"}}
-- {{cite key="pgen.1011944.ref047" doi="10.1038/s41598-019-42025-z" pmid="30992461" label="47" text="Sekii et al., 2019"}}
-- {{cite key="pgen.1011944.ref048" doi="10.2108/zsj.24.31" pmid="17409714" label="48" text="Ishizuka et al., 2007"}}
-- {{cite key="pgen.1011944.ref049" doi="10.1007/s00441-021-03506-8" pmid="34319433" label="49" text="Kawase et al., 2021"}}
-- {{cite key="pgen.1011944.ref050" doi="10.1038/ncomms2811" pmid="23652002" label="50" text="Chong et al., 2013"}}
-- {{cite key="pgen.1011944.ref051" doi="10.1016/j.ydbio.2014.09.024" pmid="25278423" label="51" text="Tharp et al., 2014"}}
-- {{cite key="pgen.1011944.ref052" doi="10.1371/journal.pbio.3001472" pmid="35839223" label="52" text="Issigonis et al., 2022"}}
-- {{cite key="pgen.1011944.ref053" doi="10.1016/j.ydbio.2011.10.014" pmid="22024321" label="53" text="Nakagawa et al., 2012"}}
-- {{cite key="pgen.1011944.ref054" doi="10.1007/s00427-002-0288-2" pmid="12536322" label="54" text="Hase et al., 2003"}}
-- {{cite key="pgen.1011944.ref055" doi="10.1387/ijdb.113433hn" pmid="22451004" label="55" text="Nakagawa et al., 2012"}}
-- {{cite key="pgen.1011944.ref056" doi="10.1101/gad.1951010" pmid="20844018" label="56" text="Wang et al., 2010"}}
-- {{cite key="pgen.1011944.ref057" doi="10.1242/dev.123448" pmid="26116660" label="57" text="Smendziuk et al., 2015"}}
-- {{cite key="pgen.1011944.ref058" doi="10.1016/j.chembiol.2005.02.013" pmid="15911372" label="58" text="Bauer et al., 2005"}}
-- {{cite key="pgen.1011944.ref061" doi="10.1016/j.pbiomolbio.2007.03.006" pmid="17507077" label="61" text="Yen et al., 2007"}}
-- {{cite key="pgen.1011944.ref062" doi="10.1016/j.ydbio.2005.09.002" pmid="16243308" label="62" text="Nogi et al., 2005"}}
-- {{cite key="pgen.1011944.ref063" doi="10.1111/j.1440-169X.2006.00897.x" pmid="17118016" label="63" text="Sato et al., 2006"}}
-- {{cite key="pgen.1011944.ref064" doi="10.1073/pnas.0609708104" pmid="17376870" label="64" text="Wang et al., 2007"}}
-- {{cite key="pgen.1011944.ref065" doi="10.1387/ijdb.113452cg" pmid="22252539" label="65" text="González-Estévez et al., 2012"}}
-- {{cite key="pgen.1011944.ref066" label="66" text="Sekii et al., 2020"}}
-- {{cite key="pgen.1011944.ref067" doi="10.1371/journal.pbio.1002457" pmid="27163480" label="67" text="Saberi et al., 2016"}}
-- {{cite key="pgen.1011944.ref068" doi="10.1016/j.mce.2010.06.018" pmid="20615454" label="68" text="Sladek, 2011"}}
-- {{cite key="pgen.1011944.ref069" doi="10.7554/eLife.58619" pmid="32735213" label="69" text="Starich et al., 2020"}}
-- {{cite key="pgen.1011944.ref073" doi="10.1016/j.semcdb.2019.09.002" pmid="31558347" label="73" text="Landschaft, 2020"}}
-- {{cite key="pgen.1011944.ref074" doi="10.1016/j.ydbio.2011.08.014" pmid="21889935" label="74" text="Edmonds et al., 2011"}}
-- {{cite key="pgen.1011944.ref078" doi="10.1016/j.ydbio.2006.08.038" pmid="16982048" label="78" text="Whitten et al., 2007"}}
-- {{cite key="pgen.1011944.ref076" doi="10.1534/genetics.114.168815" pmid="25195067" label="76" text="Starich et al., 2014"}}
-- {{cite key="pgen.1011944.ref060" doi="10.1371/journal.pgen.1010417" pmid="36174062" label="60" text="Pesch et al., 2022"}}
-- {{cite key="pgen.1011944.ref077" doi="10.7554/eLife.74955" pmid="36098634" label="77" text="Tolkin et al., 2022"}}
-- {{cite key="pgen.1011944.ref079" doi="10.1242/dev.00804" pmid="14597570" label="79" text="Extavour et al., 2003"}}
-- {{cite key="pgen.1011944.ref080" doi="10.1242/dev.00853" pmid="14660550" label="80" text="Gilboa et al., 2003"}}
-- {{cite key="pgen.1011944.ref081" doi="10.1242/dev.129.10.2529" pmid="11973283" label="81" text="Tazuke et al., 2002"}}
-- {{cite key="pgen.1011944.ref082" doi="10.1016/j.semcdb.2006.05.004" pmid="16807003" label="82" text="Agata et al., 2006"}}
-- {{cite key="pgen.1011944.ref085" doi="10.1186/2041-9139-4-2" pmid="23294912" label="85" text="Solana, 2013"}}
-- {{cite key="pgen.1011944.ref086" doi="10.1186/s40851-018-0096-9" pmid="29942643" label="86" text="Nakagawa et al., 2018"}}
-- {{cite key="pgen.1011944.ref087" doi="10.1371/journal.pbio.1000509" pmid="20967238" label="87" text="Collins et al., 2010"}}
-- {{cite key="pgen.1011944.ref088" doi="10.1016/j.xpro.2023.102625" pmid="39491554" label="88" text="Sekii et al., 2023"}}
-- {{cite key="pgen.1011944.ref089" doi="10.1038/nmeth.1923" pmid="22388286" label="89" text="Langmead et al., 2012"}}
-- {{cite key="pgen.1011944.ref090" doi="10.1038/nmeth.2251" pmid="23160280" label="90" text="Roberts et al., 2013"}}
-- {{cite key="pgen.1011944.ref091" doi="10.1093/nar/gks042" pmid="22287627" label="91" text="McCarthy et al., 2012"}}
-- {{cite key="pgen.1011944.ref092" doi="10.1093/bioinformatics/btp616" pmid="19910308" label="92" text="Robinson et al., 2010"}}
-- {{cite key="pgen.1011944.ref093" doi="10.1002/imt2.107" pmid="38868435" label="93" text="Chen, 2023"}}
-- {{cite key="pgen.1011944.ref094" doi="10.1093/bioinformatics/bty560" pmid="30423086" label="94" text="Chen et al., 2018"}}
-- {{cite key="pgen.1011944.ref095" doi="10.48550/arXiv.1303.3997" label="95" text="Li, 2013"}}
-- {{cite key="pgen.1011944.ref097" doi="10.1093/bioinformatics/btp698" pmid="20080505" label="97" text="Li et al., 2010"}}
-- {{cite key="pgen.1011944.ref096" doi="10.1093/bioinformatics/btp324" pmid="19451168" label="96" text="Li et al., 2009"}}
-- {{cite key="pgen.1011944.ref098" doi="10.1038/nmeth.4197" pmid="28263959" label="98" text="Patro et al., 2017"}}
-- {{cite key="pgen.1011944.ref099" doi="10.1186/s40851-021-00173-z" pmid="33743841" label="99" text="Maezawa et al., 2021"}}
-- {{cite key="pgen.1011944.ref100" doi="10.1016/j.mod.2013.12.003" pmid="24434168" label="100" text="Maezawa et al., 2014"}}
-- {{cite key="pgen.1011944.ref101" doi="10.2108/zsj.29.265" pmid="22468837" label="101" text="Kobayashi et al., 2012"}}
-- {{cite key="pgen.1011944.ref102" label="102" text="102"}}
-- {{cite key="pgen.1011944.ref103" doi="10.1002/jez.1401740303" pmid="5424682" label="103" text="Betchaku, 1970"}}
-- {{cite key="pgen.1011944.ref104" doi="10.1046/j.1440-169x.1997.t01-5-00008.x" pmid="9493832" label="104" text="Umesono et al., 1997"}}
-- {{cite key="pgen.1011944.ref105" doi="10.1111/dgd.12263" pmid="26857440" label="105" text="Akiyama-Oda et al., 2016"}}
-- {{cite key="pgen.1011944.ref106" doi="10.1186/1749-8104-6-10" pmid="21466670" label="106" text="Lauter et al., 2011"}}
-- {{cite key="pgen.1011944.ref001" label="1" text="Williams et al., 1966"}}
-- {{cite key="pgen.1011944.ref003" doi="10.1080/19420889.2020.1838809" pmid="33403054" label="3" text="Fields et al., 2020"}}
-- {{cite key="pgen.1011944.ref004" doi="10.1016/j.cdev.2023.203846" pmid="37121433" label="4" text="Holstein et al., 2023"}}
-- {{cite key="pgen.1011944.ref005" doi="10.1186/s13227-021-00185-y" pmid="34911568" label="5" text="Nourizadeh et al., 2021"}}
-- {{cite key="pgen.1011944.ref006" doi="10.1016/j.cub.2006.04.036" pmid="16713959" label="6" text="Tadokoro et al., 2006"}}
-- {{cite key="pgen.1011944.ref008" label="8" text="Bell et al., 1982"}}
-- {{cite key="pgen.1011944.ref009" doi="10.1007/BF02143204" pmid="7768309" label="9" text="Schierwater et al., 1995"}}
-- {{cite key="pgen.1011944.ref013" doi="10.1126/science.288.5469.1211" pmid="10817991" label="13" text="Mark et al., 2000"}}
-- {{cite key="pgen.1011944.ref014" doi="10.1073/pnas.0307677100" pmid="14747655" label="14" text="Mark et al., 2004"}}
-- {{cite key="pgen.1011944.ref016" doi="10.1016/j.chemosphere.2005.02.075" pmid="16263386" label="16" text="Oda et al., 2005"}}
-- {{cite key="pgen.1011944.ref017" doi="10.1016/j.chemosphere.2004.12.080" pmid="15910904" label="17" text="Oda et al., 2005"}}
-- {{cite key="pgen.1011944.ref018" doi="10.1016/S0045-6535(03)00761-6" pmid="14505703" label="18" text="Tatarazako et al., 2003"}}
-- {{cite key="pgen.1011944.ref021" doi="10.1016/j.tcb.2011.01.005" pmid="21353778" label="21" text="Aboobaker et al., 2011"}}
-- {{cite key="pgen.1011944.ref022" doi="10.1242/dev.107.1.77" label="22" text="Baguñà et al., 1989"}}
-- {{cite key="pgen.1011944.ref023" label="23" text="Baguñá et al., 1994"}}
-- {{cite key="pgen.1011944.ref024" doi="10.1080/09553006814551221" pmid="5304062" label="24" text="Lange et al., 1968"}}
-- {{cite key="pgen.1011944.ref025" doi="10.1006/dbio.2000.9645" pmid="10753506" label="25" text="Newmark et al., 2000"}}
-- {{cite key="pgen.1011944.ref026" doi="10.1387/ijdb.113434ns" pmid="22450997" label="26" text="Shibata et al., 2012"}}
-- {{cite key="pgen.1011944.ref027" doi="10.1016/j.ydbio.2010.06.017" pmid="20599901" label="27" text="Wenemoser et al., 2010"}}
-- {{cite key="pgen.1011944.ref030" doi="10.1126/science.164.3879.565" pmid="5778008" label="30" text="Best et al., 1969"}}
-- {{cite key="pgen.1011944.ref031" doi="10.1088/1478-3975/ac2f29" pmid="34638110" label="31" text="Goel et al., 2021"}}
-- {{cite key="pgen.1011944.ref033" label="33" text="Curtis et al., 1902"}}
-- {{cite key="pgen.1011944.ref034" doi="10.1242/dev.23.2.407" pmid="5449480" label="34" text="Vowinckel et al., 1970"}}
-- {{cite key="pgen.1011944.ref035" doi="10.1242/dev.26.3.599" pmid="5169509" label="35" text="Vowinckel et al., 1971"}}
-- {{cite key="pgen.1011944.ref038" doi="10.1242/dev.30.2.317" pmid="4761669" label="38" text="Grasso et al., 1973"}}
-- {{cite key="pgen.1011944.ref039" doi="10.1016/s0022-5320(75)80078-5" pmid="1159885" label="39" text="Grasso et al., 1975"}}
-- {{cite key="pgen.1011944.ref040" label="40" text="Hauser et al., 1987"}}
-- {{cite key="pgen.1011944.ref042" label="42" text="Sakurai et al., 1981"}}
-- {{cite key="pgen.1011944.ref043" doi="10.1007/bf00046250" label="43" text="Teshirogi et al., 1986"}}
-- {{cite key="pgen.1011944.ref059" doi="10.3390/ijms21020485" pmid="31940951" label="59" text="Peracchia et al., 2020"}}
-- {{cite key="pgen.1011944.ref068" doi="10.1016/j.mce.2010.06.018" pmid="20615454" label="68" text="Sladek et al., 2011"}}
-- {{cite key="pgen.1011944.ref070" doi="10.1371/journal.pbio.3003045" pmid="39965028" label="70" text="Vachias et al., 2025"}}
-- {{cite key="pgen.1011944.ref071" doi="10.1016/j.semcdb.2015.12.019" pmid="26780117" label="71" text="Kidder et al., 2016"}}
-- {{cite key="pgen.1011944.ref072" doi="10.3390/ijms22115918" pmid="34072911" label="72" text="Kordowitzki et al., 2021"}}
-- {{cite key="pgen.1011944.ref073" doi="10.1016/j.semcdb.2019.09.002" pmid="31558347" label="73" text="Landschaft et al., 2020"}}
-- {{cite key="pgen.1011944.ref075" doi="10.3390/biom10121655" pmid="33321846" label="75" text="Starich et al., 2020"}}
-- {{cite key="pgen.1011944.ref083" doi="10.1242/dev.047969" pmid="21098563" label="83" text="Juliano et al., 2010"}}
-- {{cite key="pgen.1011944.ref084" doi="10.1186/s13227-022-00207-3" pmid="36717890" label="84" text="Piccinini et al., 2023"}}
-- {{cite key="pgen.1011944.ref085" doi="10.1186/2041-9139-4-2" pmid="23294912" label="85" text="Solana et al., 2013"}}
-- {{cite key="pgen.1011944.ref093" doi="10.1002/imt2.107" pmid="38868435" label="93" text="Chen et al., 2023"}}
-- {{cite key="pgen.1011944.ref095" doi="10.48550/arXiv.1303.3997" label="95" text="Li et al., 2013"}}
-- {{cite key="pgen.1011944.ref103" doi="10.1002/jez.1401740303" pmid="5424682" label="103" text="Betchaku et al., 1970"}}
+- {{cite key="pgen.1011944.ref001" label="1" text="Williams et al., 1966"}} Williams (1966).  Adaptation and natural selection
+- {{cite key="pgen.1011944.ref002" doi="10.1371/journal.pone.0019639" pmid="21625556" label="2" text="Eitel et al., 2011"}} Eitel, Guidi, Hadrys et al. (2011). New insights into placozoan sexual reproduction and development PLoS One
+- {{cite key="pgen.1011944.ref003" doi="10.1080/19420889.2020.1838809" pmid="33403054" label="3" text="Fields et al., 2020"}} Fields, Levin (2020). Why isn’t sex optional? Stem-cell competition, loss of regenerative capacity, and cancer in metazoan evolution Commun Integr Biol
+- {{cite key="pgen.1011944.ref004" doi="10.1016/j.cdev.2023.203846" pmid="37121433" label="4" text="Holstein et al., 2023"}} Holstein (2023). The Hydra stem cell system - Revisited Cells Dev
+- {{cite key="pgen.1011944.ref005" doi="10.1186/s13227-021-00185-y" pmid="34911568" label="5" text="Nourizadeh et al., 2021"}} Nourizadeh, Kassmer, Rodriguez et al. (2021). Whole body regeneration and developmental competition in two botryllid ascidians Evodevo
+- {{cite key="pgen.1011944.ref006" doi="10.1016/j.cub.2006.04.036" pmid="16713959" label="6" text="Tadokoro et al., 2006"}} Tadokoro, Sugio, Kutsuna et al. (2006). Early segregation of germ and somatic lineages during gonadal regeneration in the annelid Enchytraeus japonensis Curr Biol
+- {{cite key="pgen.1011944.ref007" doi="10.1111/j.1440-169X.2009.01149.x" pmid="20039928" label="7" text="Yoshida-Noro et al., 2010"}} Yoshida-Noro, Tochinai (2010). Stem cell system in asexual and sexual reproduction of Enchytraeus japonensis (Oligochaeta, Annelida) Dev Growth Differ
+- {{cite key="pgen.1011944.ref008" label="8" text="Bell et al., 1982"}} Bell (1982).  The Masterpiece of Nature
+- {{cite key="pgen.1011944.ref009" doi="10.1007/BF02143204" pmid="7768309" label="9" text="Schierwater et al., 1995"}} Schierwater (1995). Developmental genes as a potential tool in population ecology of complex animal life cycles? Experientia
+- {{cite key="pgen.1011944.ref010" doi="10.1038/nbt1331" pmid="17704765" label="10" text="Kawahara et al., 2007"}} Kawahara, Wu, Takahashi et al. (2007). High-frequency generation of viable mice from engineered bi-maternal embryos Nat Biotechnol
+- {{cite key="pgen.1011944.ref011" doi="10.1038/nature02402" pmid="15103378" label="11" text="Kono et al., 2004"}} Kono, Obata, Wu et al. (2004). Birth of parthenogenetic mice that can develop to adulthood Nature
+- {{cite key="pgen.1011944.ref012" doi="10.1126/science.1156407" pmid="18511688" label="12" text="Gladyshev et al., 2008"}} Gladyshev, Meselson, Arkhipova (2008). Massive horizontal gene transfer in bdelloid rotifers Science
+- {{cite key="pgen.1011944.ref013" doi="10.1126/science.288.5469.1211" pmid="10817991" label="13" text="Mark et al., 2000"}} Mark Welch, Meselson (2000). Evidence for the evolution of bdelloid rotifers without sexual reproduction or genetic exchange Science
+- {{cite key="pgen.1011944.ref014" doi="10.1073/pnas.0307677100" pmid="14747655" label="14" text="Mark et al., 2004"}} Mark Welch, Mark Welch, Meselson (2004). Cytogenetic evidence for asexual evolution of bdelloid rotifers Proc Natl Acad Sci U S A
+- {{cite key="pgen.1011944.ref015" doi="10.1093/icb/33.3.365" label="15" text="Laufer et al., 1993"}} Laufer, Ahl, Sagi (1993). The Role of Juvenile Hormones in Crustacean Reproduction Am Zool
+- {{cite key="pgen.1011944.ref016" doi="10.1016/j.chemosphere.2005.02.075" pmid="16263386" label="16" text="Oda et al., 2005"}} Oda, Tatarazako, Watanabe et al. (2005). Production of male neonates in Daphnia magna (Cladocera, Crustacea) exposed to juvenile hormones and their analogs Chemosphere
+- {{cite key="pgen.1011944.ref017" doi="10.1016/j.chemosphere.2004.12.080" pmid="15910904" label="17" text="Oda et al., 2005"}} Oda, Tatarazako, Watanabe et al. (2005). Production of male neonates in four cladoceran species exposed to a juvenile hormone analog, fenoxycarb Chemosphere
+- {{cite key="pgen.1011944.ref018" doi="10.1016/S0045-6535(03)00761-6" pmid="14505703" label="18" text="Tatarazako et al., 2003"}} Tatarazako, Oda, Watanabe et al. (2003). Juvenile hormone agonists affect the occurrence of male Daphnia Chemosphere
+- {{cite key="pgen.1011944.ref019" doi="10.1002/jat.2922" pmid="24038158" label="19" text="Toyota et al., 2014"}} Toyota, Kato, Miyakawa et al. (2014). Molecular impact of juvenile hormone agonists on neonatal Daphnia magna J Appl Toxicol
+- {{cite key="pgen.1011944.ref020" doi="10.1371/journal.pgen.1001345" pmid="21455482" label="20" text="Kato et al., 2011"}} Kato, Kobayashi, Watanabe et al. (2011). Environmental sex determination in the branchiopod crustacean Daphnia magna: deep conservation of a Doublesex gene in the sex-determining pathway PLoS Genet
+- {{cite key="pgen.1011944.ref021" doi="10.1016/j.tcb.2011.01.005" pmid="21353778" label="21" text="Aboobaker et al., 2011"}} Aboobaker (2011). Planarian stem cells: a simple paradigm for regeneration Trends Cell Biol
+- {{cite key="pgen.1011944.ref022" doi="10.1242/dev.107.1.77" label="22" text="Baguñà et al., 1989"}} Baguñà, Saló, Auladell (1989). Regeneration and pattern formation in planarians: III. Evidence that neoblasts are totipotent stem cells and the source of blastema cells Development
+- {{cite key="pgen.1011944.ref023" label="23" text="Baguñá et al., 1994"}} Baguñá, Saló, Romero et al. (1994). Regeneration and pattern formation in planarians: cells, molecules and genes Zool Sci
+- {{cite key="pgen.1011944.ref024" doi="10.1080/09553006814551221" pmid="5304062" label="24" text="Lange et al., 1968"}} Lange, Gilbert (1968). Studies on the cellular basis of radiation lethality. 3. The measurement of stem-cell repopulation probability Int J Radiat Biol Relat Stud Phys Chem Med
+- {{cite key="pgen.1011944.ref025" doi="10.1006/dbio.2000.9645" pmid="10753506" label="25" text="Newmark et al., 2000"}} Newmark, Sánchez Alvarado (2000). Bromodeoxyuridine specifically labels the regenerative stem cells of planarians Dev Biol
+- {{cite key="pgen.1011944.ref026" doi="10.1387/ijdb.113434ns" pmid="22450997" label="26" text="Shibata et al., 2012"}} Shibata, Hayashi, Fukumura et al. (2012). Comprehensive gene expression analyses in pluripotent stem cells of a planarian, Dugesia japonica Int J Dev Biol
+- {{cite key="pgen.1011944.ref027" doi="10.1016/j.ydbio.2010.06.017" pmid="20599901" label="27" text="Wenemoser et al., 2010"}} Wenemoser, Reddien (2010). Planarian regeneration involves distinct stem cell responses to wounds and tissue absence Dev Biol
+- {{cite key="pgen.1011944.ref028" doi="10.1016/j.cell.2018.05.006" pmid="29906446" label="28" text="Zeng et al., 2018"}} Zeng, Li, Guo et al. (2018). Prospectively Isolated Tetraspanin+ Neoblasts Are Adult Pluripotent Stem Cells Underlying Planaria Regeneration Cell
+- {{cite key="pgen.1011944.ref029" doi="10.1038/s41467-021-26986-2" pmid="34795249" label="29" text="Arnold et al., 2021"}} Arnold, Lozano, Mann et al. (2021). Hox genes regulate asexual reproductive behavior and tissue segmentation in adult animals Nat Commun
+- {{cite key="pgen.1011944.ref030" doi="10.1126/science.164.3879.565" pmid="5778008" label="30" text="Best et al., 1969"}} Best, Goodman, Pigon (1969). Fissioning in planarians: control by the brain Science
+- {{cite key="pgen.1011944.ref031" doi="10.1088/1478-3975/ac2f29" pmid="34638110" label="31" text="Goel et al., 2021"}} Goel, Ireland, Shetty et al. (2021). Let it rip: the mechanics of self-bisection in asexual planarians determines their population reproductive strategies Phys Biol
+- {{cite key="pgen.1011944.ref032" doi="10.1073/pnas.1700762114" pmid="28973880" label="32" text="Malinowski et al., 2017"}} Malinowski, Cochet-Escartin, Kaj et al. (2017). Mechanics dictate where and how freshwater planarians fission Proc Natl Acad Sci U S A
+- {{cite key="pgen.1011944.ref033" label="33" text="Curtis et al., 1902"}} Curtis (1902). The life history, the normal fission and the reproductive organs of Planaria maculata Proc Boston Soc Nat Hist
+- {{cite key="pgen.1011944.ref034" doi="10.1242/dev.23.2.407" pmid="5449480" label="34" text="Vowinckel et al., 1970"}} Vowinckel (1970). Stimulation of germ cell proliferation in the planarian Dugesia tigrina (Girard) J Embryol Exp Morphol
+- {{cite key="pgen.1011944.ref035" doi="10.1242/dev.26.3.599" pmid="5169509" label="35" text="Vowinckel et al., 1971"}} Vowinckel, Marsden (1971). Reproduction of Dugesia tigrina under short-day and long-day conditions at different temperatures. II. Asexually derived individuals J Embryol Exp Morphol
+- {{cite key="pgen.1011944.ref036" doi="10.1242/dev.26.3.587" pmid="5169508" label="36" text="Vowinckel et al., 1971"}} Vowinckel, Marsden (1971). Reproduction of Dugesia tigrina under short-day and long-day conditions at different temperatures Development
+- {{cite key="pgen.1011944.ref037" label="37" text="Benazzi et al., 1977"}} Benazzi, Grasso (1977). Comparative research on the sexualization of fissiparous planarians treated with substances contained in sexual planarians Ita J Zool
+- {{cite key="pgen.1011944.ref038" doi="10.1242/dev.30.2.317" pmid="4761669" label="38" text="Grasso et al., 1973"}} Grasso, Benazzi (1973). Genetic and physiologic control of fissioning and sexuality in planarians J Embryol Exp Morphol
+- {{cite key="pgen.1011944.ref039" doi="10.1016/s0022-5320(75)80078-5" pmid="1159885" label="39" text="Grasso et al., 1975"}} Grasso, Montanaro, Quaglia (1975). Studies on the role of neurosecretion in the induction of sexuality in a planarian agamic strain J Ultrastruct Res
+- {{cite key="pgen.1011944.ref040" label="40" text="Hauser et al., 1987"}} Hauser (1987). Sexualization of Dugesia anderlani by feeding Acta biologica leopoldensia
+- {{cite key="pgen.1011944.ref041" doi="10.2108/zsj.16.291" label="41" text="Kobayashi et al., 1999"}} Kobayashi, Koyanagi, Matsumoto et al. (1999). Switching from Asexual to Sexual Reproduction in the Planarian Dugesia ryukyuensis: Bioassay System and Basic Description of Sexualizing Process Zoological Science
+- {{cite key="pgen.1011944.ref042" label="42" text="Sakurai et al., 1981"}} Sakurai (1981). Sexual induction by feeding in an asexual strain of the fresh-water planarian, Dugesia japonica japonica Annot Zool Jap
+- {{cite key="pgen.1011944.ref043" doi="10.1007/bf00046250" label="43" text="Teshirogi et al., 1986"}} Teshirogi (1986). On the origin of neoblasts in freshwater planarians (Turbellaria) Hydrobiologia
+- {{cite key="pgen.1011944.ref044" doi="10.1016/j.isci.2022.105776" pmid="36594009" label="44" text="Sekii et al., 2023"}} Sekii, Miyashita, Yamaguchi et al. (2023). Sex-inducing effects toward planarians widely present among parasitic flatworms iScience
+- {{cite key="pgen.1011944.ref045" doi="10.2108/zs210029" pmid="34854286" label="45" text="Kitamura et al., 2021"}} Kitamura, Tanaka, Horiguchi et al. (2021). Sex-Inducing Activities of the Land Planarian Bipalium nobile Extract Fractions, Obtained Using Bioassay-Guided Fractionation, in the Freshwater Planarian Dugesia ryukyuensis Zoolog Sci
+- {{cite key="pgen.1011944.ref046" doi="10.1186/1742-9994-8-23" pmid="22005169" label="46" text="Kobayashi et al., 2011"}} Kobayashi, Hoshi (2011). Sex-inducing effect of a hydrophilic fraction on reproductive switching in the planarian Dugesia ryukyuensis (Seriata, Tricladida) Front Zool
+- {{cite key="pgen.1011944.ref047" doi="10.1038/s41598-019-42025-z" pmid="30992461" label="47" text="Sekii et al., 2019"}} Sekii, Yorimoto, Okamoto et al. (2019). Transcriptomic analysis reveals differences in the regulation of amino acid metabolism in asexual and sexual planarians Sci Rep
+- {{cite key="pgen.1011944.ref048" doi="10.2108/zsj.24.31" pmid="17409714" label="48" text="Ishizuka et al., 2007"}} Ishizuka, Maezawa, Kawauchi et al. (2007). The Dugesia ryukyuensis database as a molecular resource for studying switching of the reproductive system Zoolog Sci
+- {{cite key="pgen.1011944.ref049" doi="10.1007/s00441-021-03506-8" pmid="34319433" label="49" text="Kawase et al., 2021"}} Kawase, Iwaya, Asano et al. (2021). Identification of novel yolk ferritins unique to planarians: planarians supply aluminum rather than iron to vitellaria in egg capsules Cell Tissue Res
+- {{cite key="pgen.1011944.ref050" doi="10.1038/ncomms2811" pmid="23652002" label="50" text="Chong et al., 2013"}} Chong, Collins, Brubacher et al. (2013). A sex-specific transcription factor controls male identity in a simultaneous hermaphrodite Nat Commun
+- {{cite key="pgen.1011944.ref051" doi="10.1016/j.ydbio.2014.09.024" pmid="25278423" label="51" text="Tharp et al., 2014"}} Tharp, Collins, Newmark (2014). A lophotrochozoan-specific nuclear hormone receptor is required for reproductive system development in the planarian Dev Biol
+- {{cite key="pgen.1011944.ref052" doi="10.1371/journal.pbio.3001472" pmid="35839223" label="52" text="Issigonis et al., 2022"}} Issigonis, Redkar, Rozario et al. (2022). A Krüppel-like factor is required for development and regeneration of germline and yolk cells from somatic stem cells in planarians PLoS Biol
+- {{cite key="pgen.1011944.ref053" doi="10.1016/j.ydbio.2011.10.014" pmid="22024321" label="53" text="Nakagawa et al., 2012"}} Nakagawa, Ishizu, Hasegawa et al. (2012). Drpiwi-1 is essential for germline cell formation during sexualization of the planarian Dugesia ryukyuensis Dev Biol
+- {{cite key="pgen.1011944.ref054" doi="10.1007/s00427-002-0288-2" pmid="12536322" label="54" text="Hase et al., 2003"}} Hase, Kobayashi, Koyanagi et al. (2003). Transcriptional pattern of a novel gene, expressed specifically after the point-of-no-return during sexualization, in planaria Dev Genes Evol
+- {{cite key="pgen.1011944.ref055" doi="10.1387/ijdb.113433hn" pmid="22451004" label="55" text="Nakagawa et al., 2012"}} Nakagawa, Ishizu, Chinone et al. (2012). The Dr-nanos gene is essential for germ cell specification in the planarian Dugesia ryukyuensis Int J Dev Biol
+- {{cite key="pgen.1011944.ref056" doi="10.1101/gad.1951010" pmid="20844018" label="56" text="Wang et al., 2010"}} Wang, Stary, Wilhelm et al. (2010). A functional genomic screen in planarians identifies novel regulators of germ cell development Genes Dev
+- {{cite key="pgen.1011944.ref057" doi="10.1242/dev.123448" pmid="26116660" label="57" text="Smendziuk et al., 2015"}} Smendziuk, Messenberg, Vogl et al. (2015). Bi-directional gap junction-mediated soma-germline communication is essential for spermatogenesis Development
+- {{cite key="pgen.1011944.ref058" doi="10.1016/j.chembiol.2005.02.013" pmid="15911372" label="58" text="Bauer et al., 2005"}} Bauer, Löer, Ostrowski et al. (2005). Intercellular communication: the Drosophila innexin multiprotein family of gap junction proteins Chem Biol
+- {{cite key="pgen.1011944.ref059" doi="10.3390/ijms21020485" pmid="31940951" label="59" text="Peracchia et al., 2020"}} Peracchia (2020). Calmodulin-Mediated Regulation of Gap Junction Channels Int J Mol Sci
+- {{cite key="pgen.1011944.ref060" doi="10.1371/journal.pgen.1010417" pmid="36174062" label="60" text="Pesch et al., 2022"}} Pesch, Dang, Fairchild et al. (2022). Gap junctions mediate discrete regulatory steps during fly spermatogenesis PLoS Genet
+- {{cite key="pgen.1011944.ref061" doi="10.1016/j.pbiomolbio.2007.03.006" pmid="17507077" label="61" text="Yen et al., 2007"}} Yen, Saier (2007). Gap junctional proteins of animals: the innexin/pannexin superfamily Prog Biophys Mol Biol
+- {{cite key="pgen.1011944.ref062" doi="10.1016/j.ydbio.2005.09.002" pmid="16243308" label="62" text="Nogi et al., 2005"}} Nogi, Levin (2005). Characterization of innexin gene expression and functional roles of gap-junctional communication in planarian regeneration Dev Biol
+- {{cite key="pgen.1011944.ref063" doi="10.1111/j.1440-169X.2006.00897.x" pmid="17118016" label="63" text="Sato et al., 2006"}} Sato, Shibata, Orii et al. (2006). Identification and origin of the germline stem cells as revealed by the expression of nanos-related gene in planarians Dev Growth Differ
+- {{cite key="pgen.1011944.ref064" doi="10.1073/pnas.0609708104" pmid="17376870" label="64" text="Wang et al., 2007"}} Wang, Zayas, Guo et al. (2007). nanos function is essential for development and regeneration of planarian germ cells Proc Natl Acad Sci U S A
+- {{cite key="pgen.1011944.ref065" doi="10.1387/ijdb.113452cg" pmid="22252539" label="65" text="González-Estévez et al., 2012"}} González-Estévez, Felix, Rodríguez-Esteban et al. (2012). Decreased neoblast progeny and increased cell death during starvation-induced planarian degrowth Int J Dev Biol
+- {{cite key="pgen.1011944.ref066" label="66" text="Sekii et al., 2020"}} Sekii, Kobayashi, Saleuddin et al. (2020). Sex-inducing substances terminate dormancy in planarian postembryonic reproductive development. Advances in Invertebrate (Neuro)Endocrinology. A Collection of Reviews in the Post-Genomic Era Volume 1: Phyla Other Than Anthropoda
+- {{cite key="pgen.1011944.ref067" doi="10.1371/journal.pbio.1002457" pmid="27163480" label="67" text="Saberi et al., 2016"}} Saberi, Jamal, Beets et al. (2016). GPCRs Direct Germline Development and Somatic Gonad Function in Planarians PLoS Biol
+- {{cite key="pgen.1011944.ref068" doi="10.1016/j.mce.2010.06.018" pmid="20615454" label="68" text="Sladek et al., 2011"}} Sladek (2011). What are nuclear receptor ligands? Mol Cell Endocrinol
+- {{cite key="pgen.1011944.ref069" doi="10.7554/eLife.58619" pmid="32735213" label="69" text="Starich et al., 2020"}} Starich, Bai, Greenstein (2020). Gap junctions deliver malonyl-CoA from soma to germline to support embryogenesis in Caenorhabditis elegans Elife
+- {{cite key="pgen.1011944.ref070" doi="10.1371/journal.pbio.3003045" pmid="39965028" label="70" text="Vachias et al., 2025"}} Vachias, Tourlonias, Grelée et al. (2025). Gap junctions allow transfer of metabolites between germ cells and somatic cells to promote germ cell growth in the Drosophila ovary PLoS Biol
+- {{cite key="pgen.1011944.ref071" doi="10.1016/j.semcdb.2015.12.019" pmid="26780117" label="71" text="Kidder et al., 2016"}} Kidder, Cyr (2016). Roles of connexins in testis development and spermatogenesis Semin Cell Dev Biol
+- {{cite key="pgen.1011944.ref072" doi="10.3390/ijms22115918" pmid="34072911" label="72" text="Kordowitzki et al., 2021"}} Kordowitzki, Sokołowska, Wasielak-Politowska et al. (2021). Pannexins and Connexins: Their Relevance for Oocyte Developmental Competence Int J Mol Sci
+- {{cite key="pgen.1011944.ref073" doi="10.1016/j.semcdb.2019.09.002" pmid="31558347" label="73" text="Landschaft et al., 2020"}} Landschaft (2020). Gaps and barriers: Gap junctions as a channel of communication between the soma and the germline Semin Cell Dev Biol
+- {{cite key="pgen.1011944.ref074" doi="10.1016/j.ydbio.2011.08.014" pmid="21889935" label="74" text="Edmonds et al., 2011"}} Edmonds, McKinney, Prasain et al. (2011). The gap junctional protein INX-14 functions in oocyte precursors to promote C. elegans sperm guidance Dev Biol
+- {{cite key="pgen.1011944.ref075" doi="10.3390/biom10121655" pmid="33321846" label="75" text="Starich et al., 2020"}} Starich, Greenstein (2020). A Limited and Diverse Set of Suppressor Mutations Restore Function to INX-8 Mutant Hemichannels in the Caenorhabditis elegans Somatic Gonad Biomolecules
+- {{cite key="pgen.1011944.ref076" doi="10.1534/genetics.114.168815" pmid="25195067" label="76" text="Starich et al., 2014"}} Starich, Hall, Greenstein (2014). Two classes of gap junction channels mediate soma-germline interactions essential for germline proliferation and gametogenesis in Caenorhabditis elegans Genetics
+- {{cite key="pgen.1011944.ref077" doi="10.7554/eLife.74955" pmid="36098634" label="77" text="Tolkin et al., 2022"}} Tolkin, Mohammad, Starich et al. (2022). Innexin function dictates the spatial relationship between distal somatic cells in the Caenorhabditis elegans gonad without impacting the germline stem cell pool Elife
+- {{cite key="pgen.1011944.ref078" doi="10.1016/j.ydbio.2006.08.038" pmid="16982048" label="78" text="Whitten et al., 2007"}} Whitten, Miller (2007). The role of gap junctions in Caenorhabditis elegans oocyte maturation and fertilization Dev Biol
+- {{cite key="pgen.1011944.ref079" doi="10.1242/dev.00804" pmid="14597570" label="79" text="Extavour et al., 2003"}} Extavour, Akam (2003). Mechanisms of germ cell specification across the metazoans: epigenesis and preformation Development
+- {{cite key="pgen.1011944.ref080" doi="10.1242/dev.00853" pmid="14660550" label="80" text="Gilboa et al., 2003"}} Gilboa, Forbes, Tazuke et al. (2003). Germ line stem cell differentiation in Drosophila requires gap junctions and proceeds via an intermediate state Development
+- {{cite key="pgen.1011944.ref081" doi="10.1242/dev.129.10.2529" pmid="11973283" label="81" text="Tazuke et al., 2002"}} Tazuke, Schulz, Gilboa et al. (2002). A germline-specific gap junction protein required for survival of differentiating early germ cells Development
+- {{cite key="pgen.1011944.ref082" doi="10.1016/j.semcdb.2006.05.004" pmid="16807003" label="82" text="Agata et al., 2006"}} Agata, Nakajima, Funayama et al. (2006). Two different evolutionary origins of stem cell systems and their molecular basis Semin Cell Dev Biol
+- {{cite key="pgen.1011944.ref083" doi="10.1242/dev.047969" pmid="21098563" label="83" text="Juliano et al., 2010"}} Juliano, Swartz, Wessel (2010). A conserved germline multipotency program Development
+- {{cite key="pgen.1011944.ref084" doi="10.1186/s13227-022-00207-3" pmid="36717890" label="84" text="Piccinini et al., 2023"}} Piccinini, Milani (2023). Germline-related molecular phenotype in Metazoa: conservation and innovation highlighted by comparative transcriptomics Evodevo
+- {{cite key="pgen.1011944.ref085" doi="10.1186/2041-9139-4-2" pmid="23294912" label="85" text="Solana et al., 2013"}} Solana (2013). Closing the circle of germline and stem cells: the Primordial Stem Cell hypothesis Evodevo
+- {{cite key="pgen.1011944.ref086" doi="10.1186/s40851-018-0096-9" pmid="29942643" label="86" text="Nakagawa et al., 2018"}} Nakagawa, Sekii, Maezawa et al. (2018). A comprehensive comparison of sex-inducing activity in asexual worms of the planarian Dugesia ryukyuensis: the crucial sex-inducing substance appears to be present in yolk glands in Tricladida Zoological Lett
+- {{cite key="pgen.1011944.ref087" doi="10.1371/journal.pbio.1000509" pmid="20967238" label="87" text="Collins et al., 2010"}} Collins, Hou, Romanova et al. (2010). Genome-wide analyses reveal a role for peptide hormones in planarian germline development PLoS Biol
+- {{cite key="pgen.1011944.ref088" doi="10.1016/j.xpro.2023.102625" pmid="39491554" label="88" text="Sekii et al., 2023"}} Sekii, Watanabe, Ito et al. (2023). Fractionation of a sex-inducing substance from flatworms using open-column chromatography and reverse-phase high-performance liquid chromatography STAR Protoc
+- {{cite key="pgen.1011944.ref089" doi="10.1038/nmeth.1923" pmid="22388286" label="89" text="Langmead et al., 2012"}} Langmead, Salzberg (2012). Fast gapped-read alignment with Bowtie 2 Nat Methods
+- {{cite key="pgen.1011944.ref090" doi="10.1038/nmeth.2251" pmid="23160280" label="90" text="Roberts et al., 2013"}} Roberts, Pachter (2013). Streaming fragment assignment for real-time analysis of sequencing experiments Nat Methods
+- {{cite key="pgen.1011944.ref091" doi="10.1093/nar/gks042" pmid="22287627" label="91" text="McCarthy et al., 2012"}} McCarthy, Chen, Smyth (2012). Differential expression analysis of multifactor RNA-Seq experiments with respect to biological variation Nucleic Acids Res
+- {{cite key="pgen.1011944.ref092" doi="10.1093/bioinformatics/btp616" pmid="19910308" label="92" text="Robinson et al., 2010"}} Robinson, McCarthy, Smyth (2010). edgeR: a Bioconductor package for differential expression analysis of digital gene expression data Bioinformatics
+- {{cite key="pgen.1011944.ref093" doi="10.1002/imt2.107" pmid="38868435" label="93" text="Chen et al., 2023"}} Chen (2023). Ultrafast one-pass FASTQ data preprocessing, quality control, and deduplication using fastp Imeta
+- {{cite key="pgen.1011944.ref094" doi="10.1093/bioinformatics/bty560" pmid="30423086" label="94" text="Chen et al., 2018"}} Chen, Zhou, Chen et al. (2018). fastp: an ultra-fast all-in-one FASTQ preprocessor Bioinformatics
+- {{cite key="pgen.1011944.ref095" doi="10.48550/arXiv.1303.3997" label="95" text="Li et al., 2013"}} Li (2013).  Aligning sequence reads, clone sequences and assembly contigs with BWA-MEM. arXiv
+- {{cite key="pgen.1011944.ref096" doi="10.1093/bioinformatics/btp324" pmid="19451168" label="96" text="Li et al., 2009"}} Li, Durbin (2009). Fast and accurate short read alignment with Burrows-Wheeler transform Bioinformatics
+- {{cite key="pgen.1011944.ref097" doi="10.1093/bioinformatics/btp698" pmid="20080505" label="97" text="Li et al., 2010"}} Li, Durbin (2010). Fast and accurate long-read alignment with Burrows-Wheeler transform Bioinformatics
+- {{cite key="pgen.1011944.ref098" doi="10.1038/nmeth.4197" pmid="28263959" label="98" text="Patro et al., 2017"}} Patro, Duggal, Love et al. (2017). Salmon provides fast and bias-aware quantification of transcript expression Nat Methods
+- {{cite key="pgen.1011944.ref099" doi="10.1186/s40851-021-00173-z" pmid="33743841" label="99" text="Maezawa et al., 2021"}} Maezawa, Ishikawa, Sekii et al. (2021). D-Tryptophan enhances the reproductive organ-specific expression of the amino acid transporter homolog Dr-SLC38A9 involved in the sexual induction of planarian Dugesia ryukyuensis Zoological Lett
+- {{cite key="pgen.1011944.ref100" doi="10.1016/j.mod.2013.12.003" pmid="24434168" label="100" text="Maezawa et al., 2014"}} Maezawa, Tanaka, Nakagawa et al. (2014). Planarian D-amino acid oxidase is involved in ovarian development during sexual induction Mech Dev
+- {{cite key="pgen.1011944.ref101" doi="10.2108/zsj.29.265" pmid="22468837" label="101" text="Kobayashi et al., 2012"}} Kobayashi, Maezawa, Nakagawa et al. (2012). Existence of two sexual races in the planarian species switching between asexual and sexual reproduction Zoolog Sci
+- {{cite key="pgen.1011944.ref102" label="102" text="102"}}  (2021).  R: A language and environment for statistical computing
+- {{cite key="pgen.1011944.ref103" doi="10.1002/jez.1401740303" pmid="5424682" label="103" text="Betchaku et al., 1970"}} Betchaku (1970). The cellular mechanism of the formation of a regeneration blastema of fresh-water planaria, Dugesia dorotocephala. I. The behavior of cells in a tiny body fragment isolated in vitro J Exp Zool
+- {{cite key="pgen.1011944.ref104" doi="10.1046/j.1440-169x.1997.t01-5-00008.x" pmid="9493832" label="104" text="Umesono et al., 1997"}} Umesono, Watanabe, Agata (1997). A planarian orthopedia homolog is specifically expressed in the branch region of both the mature and regenerating brain Dev Growth Differ
+- {{cite key="pgen.1011944.ref105" doi="10.1111/dgd.12263" pmid="26857440" label="105" text="Akiyama-Oda et al., 2016"}} Akiyama-Oda, Oda (2016). Multi-color FISH facilitates analysis of cell-type diversification and developmental gene regulation in the Parasteatoda spider embryo Dev Growth Differ
+- {{cite key="pgen.1011944.ref106" doi="10.1186/1749-8104-6-10" pmid="21466670" label="106" text="Lauter et al., 2011"}} Lauter, Söll, Hauptmann (2011). Multicolor fluorescent in situ hybridization to define abutting and overlapping gene expression in the embryonic zebrafish brain Neural Dev

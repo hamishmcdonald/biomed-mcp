@@ -106,37 +106,37 @@ In embryos from genetically dextral mothers, the micromeres twist dextrally as t
 
 ## Bibliography
 
-- {{cite key="bib9" doi="10.1242/dev.109.1.1" pmid="2209459" label="9." text="9."}}
-- {{cite key="bib10" doi="10.1126/science.58.1501.269" pmid="17837785" label="10." text="10."}}
-- {{cite key="bib11" label="11." text="11."}}
-- {{cite key="bib12" doi="10.15252/embr.201438972" pmid="25150102" label="12." text="12."}}
-- {{cite key="bib13" doi="10.1242/dev.100560" pmid="24715452" label="13." text="13."}}
-- {{cite key="bib14" doi="10.1002/dvdy.21788" pmid="19035360" label="14." text="14."}}
-- {{cite key="bib15" doi="10.1016/j.gde.2007.05.008" pmid="17643981" label="15." text="15."}}
-- {{cite key="bib1" doi="10.1038/nature07603" pmid="19098895" label="1." text="1."}}
-- {{cite key="bib2" label="2." text="2."}}
-- {{cite key="bib16" doi="10.1387/ijdb.140133cg" pmid="25690967" label="16." text="16."}}
-- {{cite key="bib17" doi="10.1007/s00114-05-0045-2" pmid="16217668" label="17." text="17."}}
-- {{cite key="bib18" doi="10.1371/journal.pone.0071067" pmid="23951082" label="18." text="18."}}
-- {{cite key="bib19" doi="10.1016/j.cub.2004.08.018" pmid="15324662" label="19." text="19."}}
-- {{cite key="bib20" doi="10.1111/j.1420-9101.2009.01770.x" pmid="19523040" label="20." text="20."}}
-- {{cite key="bib21" doi="10.1111/j.1558-5646.2011.01293.x" pmid="21790585" label="21." text="21."}}
-- {{cite key="bib22" doi="10.1093/icb/icu096" pmid="24994072" label="22." text="22."}}
-- {{cite key="bib23" doi="10.1186/s12861-015-0068-7" pmid="25879449" label="23." text="23."}}
-- {{cite key="bib3" label="3." text="3."}}
-- {{cite key="bib4" doi="10.1038/nature01241" pmid="12478296" label="4." text="4."}}
-- {{cite key="bib5" label="5." text="5."}}
-- {{cite key="bib24" doi="10.1007/BF00848080" pmid="28304794" label="24." text="24."}}
-- {{cite key="bib25" doi="10.1016/j.ydbio.2009.07.007" pmid="19607823" label="25." text="25."}}
-- {{cite key="bib26" doi="10.1016/j.chembiol.2009.10.006" pmid="19942139" label="26." text="26."}}
-- {{cite key="bib27" doi="10.1038/nature08231" pmid="19648907" label="27." text="27."}}
-- {{cite key="bib28" doi="10.1371/journal.pbio.0030282" pmid="16149849" label="28." text="28."}}
-- {{cite key="bib29" doi="10.1016/j.cub.2007.05.006" pmid="17610827" label="29." text="29."}}
-- {{cite key="bib8" doi="10.4161/cib.27155" pmid="24505508" label="8." text="8."}}
-- {{cite key="bib30" doi="10.1073/pnas.1202659109" pmid="22802643" label="30." text="30."}}
-- {{cite key="bib31" doi="10.1039/c5ib00281h" pmid="26928161" label="31." text="31."}}
-- {{cite key="bib7" doi="10.1038/ncb3137" pmid="25799062" label="7." text="7."}}
-- {{cite key="bib32" doi="10.1016/j.ydbio.2009.05.547" pmid="19450574" label="32." text="32."}}
-- {{cite key="bib6" doi="10.1016/j.cub.2015.04.039" pmid="26079081" label="6." text="6."}}
-- {{cite key="bib33" doi="10.1016/j.devcel.2010.08.014" pmid="20833362" label="33." text="33."}}
-- {{cite key="bib34" doi="10.1016/j.ceb.2016.01.004" pmid="26829488" label="34." text="34."}}
+- {{cite key="bib1" doi="10.1038/nature07603" pmid="19098895" label="1." text="1."}}  (2009). Grande C., Patel N.H. Nodal signalling is involved in left-right asymmetry in snails. Nature. 2009;457:1007–1011. doi: 10.1038/nature07603.
+- {{cite key="bib2" label="2." text="2."}}  (2005). Hierck B.P., Witte B., Poelmann R.E., Gittenberger-de Groot A.C., Gittenberger E. Chirality in snails is determined by highly conserved asymmetry genes. J. Molluscan Stud. 2005;71:192–195.
+- {{cite key="bib3" label="3." text="3."}}  (1992). Freeman G., Lundelius J.W. Evolutionary implications of the mode of D quadrant specification in coelomates with spiral cleavage. J. Evol. Biol. 1992;5:205–247.
+- {{cite key="bib4" doi="10.1038/nature01241" pmid="12478296" label="4." text="4."}}  (2002). Lambert J.D., Nagy L.M. Asymmetric inheritance of centrosomally localized mRNAs during embryonic cleavages. Nature. 2002;420:682–686. doi: 10.1038/nature01241.
+- {{cite key="bib5" label="5." text="5."}}  (1986). Martindale M.Q. The ‘organizing’ role of the D quadrant in an equal-cleaving spiralian, Lymnaea stagnalis as studied by UV laser deletion of macromeres at intervals between third and fourth quartet formation. International Journal of Invert
+- {{cite key="bib6" doi="10.1016/j.cub.2015.04.039" pmid="26079081" label="6." text="6."}}  (2015). Mogilner A., Fogelson B. Cytoskeletal chirality: swirling cells tell left from right. Curr. Biol. 2015;25:R501–R503. doi: 10.1016/j.cub.2015.04.039.
+- {{cite key="bib7" doi="10.1038/ncb3137" pmid="25799062" label="7." text="7."}}  (2015). Tee Y.H., Shemesh T., Thiagarajan V., Hariadi R.F., Anderson K.L., Page C., Volkmann N., Hanein D., Sivaramakrishnan S., Kozlov M.M., Bershadsky A.D. Cellular chirality arising from the self-organization of the actin cytoskeleton. Nat. Cell
+- {{cite key="bib8" doi="10.4161/cib.27155" pmid="24505508" label="8." text="8."}}  (2013). Vandenberg L.N., Lemire J.M., Levin M. It’s never too early to get it right: a conserved role for the cytoskeleton in left-right asymmetry. Commun. Integr. Biol. 2013;6:e27155. doi: 10.4161/cib.27155.
+- {{cite key="bib9" doi="10.1242/dev.109.1.1" pmid="2209459" label="9." text="9."}}  (1990). Brown N.A., Wolpert L. The development of handedness in left/right asymmetry. Development. 1990;109:1–9. doi: 10.1242/dev.109.1.1.
+- {{cite key="bib10" doi="10.1126/science.58.1501.269" pmid="17837785" label="10." text="10."}}  (1923). Sturtevant A.H. Inheritance of direction of coiling in Limnaea. Science. 1923;58:269–270. doi: 10.1126/science.58.1501.269.
+- {{cite key="bib11" label="11." text="11."}}  (1923). Boycott A.E., Diver C. On the inheritance of sinistrality in Limnaea peregra. Proc. R. Soc. Lond. B Biol. Sci. 1923;95:207–213.
+- {{cite key="bib12" doi="10.15252/embr.201438972" pmid="25150102" label="12." text="12."}}  (2014). Coutelis J.-B., González-Morales N., Géminard C., Noselli S. Diversity and convergence in the mechanisms establishing L/R asymmetry in metazoa. EMBO Rep. 2014;15:926–937. doi: 10.15252/embr.201438972.
+- {{cite key="bib13" doi="10.1242/dev.100560" pmid="24715452" label="13." text="13."}}  (2014). Blum M., Feistel K., Thumberger T., Schweickert A. The evolution and conservation of left-right patterning mechanisms. Development. 2014;141:1603–1613. doi: 10.1242/dev.100560.
+- {{cite key="bib14" doi="10.1002/dvdy.21788" pmid="19035360" label="14." text="14."}}  (2008). Okumura T., Utsuno H., Kuroda J., Gittenberger E., Asami T., Matsuno K. The development and evolution of left-right asymmetry in invertebrates: lessons from Drosophila and snails. Dev. Dyn. 2008;237:3497–3515. doi: 10.1002/dvdy.21788.
+- {{cite key="bib15" doi="10.1016/j.gde.2007.05.008" pmid="17643981" label="15." text="15."}}  (2007). Spéder P., Petzoldt A., Suzanne M., Noselli S. Strategies to establish left/right asymmetry in vertebrates and invertebrates. Curr. Opin. Genet. Dev. 2007;17:351–358. doi: 10.1016/j.gde.2007.05.008.
+- {{cite key="bib16" doi="10.1387/ijdb.140133cg" pmid="25690967" label="16." text="16."}}  (2014). Grande C., Martín-Durán J.M., Kenny N.J., Truchado-García M., Hejnol A. Evolution, divergence and loss of the Nodal signalling pathway: new data and a synthesis across the Bilateria. Int. J. Dev. Biol. 2014;58:521–532. doi: 10.1387/ijdb.140
+- {{cite key="bib17" doi="10.1007/s00114-05-0045-2" pmid="16217668" label="17." text="17."}}  (2005). Schilthuizen M., Davison A. The convoluted evolution of snail chirality. Naturwissenschaften. 2005;92:504–515. doi: 10.1007/s00114-05-0045-2.
+- {{cite key="bib18" doi="10.1371/journal.pone.0071067" pmid="23951082" label="18." text="18."}}  (2013). Liu M.M., Davey J.W., Banerjee R., Han J., Yang F., Aboobaker A., Blaxter M.L., Davison A. Fine mapping of the pond snail left-right asymmetry (chirality) locus using RAD-Seq and fibre-FISH. PLoS ONE. 2013;8:e71067. doi: 10.1371/journal.pon
+- {{cite key="bib19" doi="10.1016/j.cub.2004.08.018" pmid="15324662" label="19." text="19."}}  (2004). Shibazaki Y., Shimizu M., Kuroda R. Body handedness is directed by genetically determined cytoskeletal dynamics in the early embryo. Curr. Biol. 2004;14:1462–1467. doi: 10.1016/j.cub.2004.08.018.
+- {{cite key="bib20" doi="10.1111/j.1420-9101.2009.01770.x" pmid="19523040" label="20." text="20."}}  (2009). Davison A., Barton N.H., Clarke B. The effect of coil phenotypes and genotypes on the fecundity and viability of Partula suturalis and Lymnaea stagnalis: implications for the evolution of sinistral snails. J. Evol. Biol. 2009;22:1624–1635.
+- {{cite key="bib21" doi="10.1111/j.1558-5646.2011.01293.x" pmid="21790585" label="21." text="21."}}  (2011). Utsuno H., Asami T., Van Dooren T.J.M., Gittenberger E. Internal selection against the evolution of left-right reversal. Evolution. 2011;65:2399–2411. doi: 10.1111/j.1558-5646.2011.01293.x.
+- {{cite key="bib22" doi="10.1093/icb/icu096" pmid="24994072" label="22." text="22."}}  (2014). Kuroda R. How a single gene twists a snail. Integr. Comp. Biol. 2014;54:677–687. doi: 10.1093/icb/icu096.
+- {{cite key="bib23" doi="10.1186/s12861-015-0068-7" pmid="25879449" label="23." text="23."}}  (2015). Hohagen J., Herlitze I., Jackson D.J. An optimised whole mount in situ hybridisation protocol for the mollusc Lymnaea stagnalis. BMC Dev. Biol. 2015;15:19. doi: 10.1186/s12861-015-0068-7.
+- {{cite key="bib24" doi="10.1007/BF00848080" pmid="28304794" label="24." text="24."}}  (1975). Meshcheryakov V.N., Beloussov L.V. Asymmetrical rotations of blastomeres in early cleavage of Gastropoda. Wilhelm Rouxs Archives of Developmental Biology. 1975;177:193–203. doi: 10.1007/BF00848080.
+- {{cite key="bib25" doi="10.1016/j.ydbio.2009.07.007" pmid="19607823" label="25." text="25."}}  (2009). Lyons D.C., Weisblat D.A. D quadrant specification in the leech Helobdella: actomyosin contractility controls the unequal cleavage of the CD blastomere. Dev. Biol. 2009;334:46–58. doi: 10.1016/j.ydbio.2009.07.007.
+- {{cite key="bib26" doi="10.1016/j.chembiol.2009.10.006" pmid="19942139" label="26." text="26."}}  (2009). Rizvi S.A., Neidt E.M., Cui J., Feiger Z., Skau C.T., Gardel M.L., Kozmin S.A., Kovar D.R. Identification and characterization of a small molecule inhibitor of formin-mediated actin assembly. Chem. Biol. 2009;16:1158–1168. doi: 10.1016/j.ch
+- {{cite key="bib27" doi="10.1038/nature08231" pmid="19648907" label="27." text="27."}}  (2009). Nolen B.J., Tomasevic N., Russell A., Pierce D.W., Jia Z., McCormick C.D., Hartman J., Sakowicz R., Pollard T.D. Characterization of two classes of small molecule inhibitors of Arp2/3 complex. Nature. 2009;460:1031–1034. doi: 10.1038/nature
+- {{cite key="bib28" doi="10.1371/journal.pbio.0030282" pmid="16149849" label="28." text="28."}}  (2005). Davison A., Chiba S., Barton N.H., Clarke B. Speciation and gene flow between snails of opposite chirality. PLoS Biol. 2005;3:e282. doi: 10.1371/journal.pbio.0030282.
+- {{cite key="bib29" doi="10.1016/j.cub.2007.05.006" pmid="17610827" label="29." text="29."}}  (2007). Lee T., Burch J.B., Jung Y., Coote T., Pearce-Kelly P., O Foighil D. Tahitian tree snail mitochondrial clades survived recent mass extirpation. Curr. Biol. 2007;17:R502–R503. doi: 10.1016/j.cub.2007.05.006.
+- {{cite key="bib30" doi="10.1073/pnas.1202659109" pmid="22802643" label="30." text="30."}}  (2012). Lobikin M., Wang G., Xu J., Hsieh Y.-W., Chuang C.-F., Lemire J.M., Levin M. Early, nonciliary role for microtubule proteins in left-right patterning is conserved across kingdoms. Proc. Natl. Acad. Sci. USA. 2012;109:12586–12591. doi: 10.10
+- {{cite key="bib31" doi="10.1039/c5ib00281h" pmid="26928161" label="31." text="31."}}  (2016). McDowell G.S., Lemire J.M., Pare J., Cammarata G., Lowery L.A., Levin M. Conserved roles for cytoskeletal components in determining laterality. Integrative Biology. 2016 doi: 10.1039/c5ib00281h. 10.1039/C5IB00281H.
+- {{cite key="bib32" doi="10.1016/j.ydbio.2009.05.547" pmid="19450574" label="32." text="32."}}  (2009). Vick P., Schweickert A., Weber T., Eberhardt M., Mencl S., Shcherbakov D., Beyer T., Blum M. Flow on the right side of the gastrocoel roof plate is dispensable for symmetry breakage in the frog Xenopus laevis. Dev. Biol. 2009;331:281–291. d
+- {{cite key="bib33" doi="10.1016/j.devcel.2010.08.014" pmid="20833362" label="33." text="33."}}  (2010). Pohl C., Bao Z.R. Chiral forces organize left-right patterning in C. elegans by uncoupling midline and anteroposterior axis. Dev. Cell. 2010;19:402–412. doi: 10.1016/j.devcel.2010.08.014.
+- {{cite key="bib34" doi="10.1016/j.ceb.2016.01.004" pmid="26829488" label="34." text="34."}}  (2016). Naganathan S.R., Middelkoop T.C., Fürthauer S., Grill S.W. Actomyosin-driven left-right asymmetry: from molecular torques to chiral self organization. Current Opinion in Cell Biology. 2016;38:24–30. doi: 10.1016/j.ceb.2016.01.004.

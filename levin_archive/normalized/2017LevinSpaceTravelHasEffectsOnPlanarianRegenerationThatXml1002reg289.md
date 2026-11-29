@@ -21,15 +21,13 @@ In conclusion, we welcome interest in our data but cannot see any substantive ar
 
 ## Bibliography
 
-- {{cite key="reg289-bib-0009" doi="10.1002/reg2.90" pmid="29299320" text="Sluys et al., 2017"}}
-- {{cite key="reg289-bib-0005" doi="10.1002/reg2.79" pmid="28616247" text="Morokuma et al., 2017"}}
-- {{cite key="reg289-bib-0006" doi="10.1016/j.ydbio.2005.09.002" pmid="16243308" text="Nogi et al., 2005"}}
-- {{cite key="reg289-bib-0007" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" text="Oviedo et al., 2010"}}
-- {{cite key="reg289-bib-0001" text="Brøndsted, 1969"}}
-- {{cite key="reg289-bib-0011" text="Ichikawa et al., 1964"}}
-- {{cite key="reg289-bib-0004" text="Kanatani, 1958"}}
-- {{cite key="reg289-bib-0008" doi="10.1038/nature12359" pmid="23883928" text="Umesono et al., 2013"}}
-- {{cite key="reg289-bib-0002" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" text="Durant et al., 2017"}}
-- {{cite key="reg289-bib-0003" doi="10.3390/ijms161126065" pmid="26610482" text="Emmons‐Bell et al., 2015"}}
-- {{cite key="reg289-bib-0001" text="Brøndsted et al., 1969"}}
-- {{cite key="reg289-bib-0004" text="Kanatani et al., 1958"}}
+- {{cite key="reg289-bib-0001" text="Brøndsted et al., 1969"}} Brøndsted (1969).  Planarian Regeneration
+- {{cite key="reg289-bib-0002" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" text="Durant et al., 2017"}} Durant, Morokuma, Fields et al. (2017). Long‐term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients Biophys J
+- {{cite key="reg289-bib-0003" doi="10.3390/ijms161126065" pmid="26610482" text="Emmons‐Bell et al., 2015"}} Emmons‐Bell, Durant, Hammelman et al. (2015). Gap junctional blockade stochastically induces different species‐specific head anatomies in genetically wild‐type Girardia dorotocephala flatworms International Journal of Molecular Sciences
+- {{cite key="reg289-bib-0011" text="Ichikawa et al., 1964"}} Ichikawa, Kawakatsu (1964). A new freshwater planarian, Dugesia japonica, commonly but erroneously known as Dugesia gonocephala (Dugès) Annotationes Zoologicae Japonenses
+- {{cite key="reg289-bib-0004" text="Kanatani et al., 1958"}} Kanatani (1958). Formation of bipolar heads induced by demecolcine in the planarian, Dugesia gonocephala The journal of the College of Science, Imperial University of Tokyo, Japan
+- {{cite key="reg289-bib-0005" doi="10.1002/reg2.79" pmid="28616247" text="Morokuma et al., 2017"}} Morokuma, Durant, Williams et al. (2017). Planarian regeneration in space: persistent anatomical, behavioral, and bacteriological changes induced by space travel Regeneration (Oxf)
+- {{cite key="reg289-bib-0006" doi="10.1016/j.ydbio.2005.09.002" pmid="16243308" text="Nogi et al., 2005"}} Nogi, Levin (2005). Characterization of innexin gene expression and functional roles of gap‐junctional communication in planarian regeneration Journal of Developmental Biology
+- {{cite key="reg289-bib-0007" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" text="Oviedo et al., 2010"}} Oviedo, Morokuma, Walentek et al. (2010). Long‐range neural and gap junction protein‐mediated cues control polarity during planarian regeneration Journal of Developmental Biology
+- {{cite key="reg289-bib-0008" doi="10.1038/nature12359" pmid="23883928" text="Umesono et al., 2013"}} Umesono, Tasaki, Nishimura et al. (2013). The molecular logic for planarian regeneration along the anterior−posterior axis Nature
+- {{cite key="reg289-bib-0009" doi="10.1002/reg2.90" pmid="29299320" text="Sluys et al., 2017"}} Sluys, Stocchino (2017). Bipolarity in planarians is not induced by space travel Regeneration

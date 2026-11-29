@@ -513,7 +513,3 @@ The following are the Supplementary data to this article.
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 ### Supplementary Materials
-
-## Bibliography
-
-- {{cite key="10.1016/j.bbrc.2024.150396" doi="10.1016/j.bbrc.2024.150396" text="10.1016/j.bbrc.2024.150396"}}

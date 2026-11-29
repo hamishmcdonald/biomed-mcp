@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2023ManickaTheNonlinearityOfRegulationInBiolo
 quality: "ok"
 quality_reasons: ""
 ---
-
 # The nonlinearity of regulation in biological networks , npj Systems Biology and Applications , 9(1): 10
 
 ## Abstract
@@ -148,8 +147,6 @@ Kapitaniak, T. & Jafari, S. Nonlinear Effects in Life Sciences {{cite key="Sprin
 
 Savageau, M. A. Design principles for elementary gene circuits: elements, methods, and examples. Chaos 11 , 142–159 2001.
 
-Article CAS PubMed Google Scholar
-
 - Kadelka, C., Butrie, T.-M., Hilton, E., Kinseth, J. & Serdarevic, H. A meta-analysis of Boolean network models reveals design principles of gene regulatory networks. arXiv {{cite key="10.48550/arXiv.2009.01216" doi="10.48550/arXiv.2009.01216" text="10.48550/arXiv.2009.01216"}} 2020.
 
 Kadelka, C., Butrie, T.-M., Hilton, E., Kinseth, J. & Serdarevic, H. A meta-analysis of Boolean network models reveals design principles of gene regulatory networks. arXiv {{cite key="10.48550/arXiv.2009.01216" doi="10.48550/arXiv.2009.01216" text="10.48550/arXiv.2009.01216"}} 2020.
@@ -162,43 +159,29 @@ Borriello, E. & Daniels, B. C. The basis of easy controllability in Boolean netw
 
 Stoof, R. & Goñi-Moreno, Á. Modelling co-translational dimerization for programmable nonlinearity in synthetic biology. J. R. Soc. Interface 17 , 20200561 2020.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Pezzulo, G. & Levin, M. Top-down models in biology: explanation and control of complex living systems above the molecular level. J. R. Soc. Interface 13 , 20160555 2016. Article PubMed PubMed Central Google Scholar
 
 Pezzulo, G. & Levin, M. Top-down models in biology: explanation and control of complex living systems above the molecular level. J. R. Soc. Interface 13 , 20160555 2016.
-
-Article PubMed PubMed Central Google Scholar
 
 - Lobo, D., Solano, M., Bubenik, G. A. & Levin, M. A linear-encoding model explains the variability of the target morphology in regeneration. J. R. Soc. Interface 11 , 20130918 2014. Article PubMed PubMed Central Google Scholar
 
 Lobo, D., Solano, M., Bubenik, G. A. & Levin, M. A linear-encoding model explains the variability of the target morphology in regeneration. J. R. Soc. Interface 11 , 20130918 2014.
 
-Article PubMed PubMed Central Google Scholar
-
 - Saadatpour, A. & Albert, R. A comparative study of qualitative and quantitative dynamic models of biological regulatory networks. EPJ Nonlinear Biomed. Phys. 4 , 1–13 2016. Article Google Scholar
 
 Saadatpour, A. & Albert, R. A comparative study of qualitative and quantitative dynamic models of biological regulatory networks. EPJ Nonlinear Biomed. Phys. 4 , 1–13 2016.
-
-Article Google Scholar
 
 - Helikar, T., Kowal, B. & Rogers, J. A cell simulator platform: the cell collective. Clin. Pharmacol. Ther. 93 , 393–395 2013. Article CAS PubMed Google Scholar
 
 Helikar, T., Kowal, B. & Rogers, J. A cell simulator platform: the cell collective. Clin. Pharmacol. Ther. 93 , 393–395 2013.
 
-Article CAS PubMed Google Scholar
-
 - Daniels, B. C. et al. Criticality distinguishes the ensemble of biological regulatory networks. Phys. Rev. Lett. 121 , 138102 2018. Article CAS PubMed Google Scholar
 
 Daniels, B. C. et al. Criticality distinguishes the ensemble of biological regulatory networks. Phys. Rev. Lett. 121 , 138102 2018.
 
-Article CAS PubMed Google Scholar
-
 - Manicka, S., Marques-Pita, M. & Rocha, L. M. Effective connectivity determines the critical dynamics of biochemical networks. J. R. Soc. Interface 19 , 20210659 2022. Article PubMed PubMed Central Google Scholar
 
 Manicka, S., Marques-Pita, M. & Rocha, L. M. Effective connectivity determines the critical dynamics of biochemical networks. J. R. Soc. Interface 19 , 20210659 2022.
-
-Article PubMed PubMed Central Google Scholar
 
 - Boole, G. Collected Logical Works, Vol. I. Studies in Logic and Probability (ed. Rhees, R.) Open Court Publishing {{cite key="Company_1952" text="Company, 1952"}}.
 
@@ -216,37 +199,25 @@ Yanushkevich, S. & Shmerko, V. Taylor expansion of logic functions: from convent
 
 Grieb, M. et al. Predicting variabilities in cardiac gene expression with a Boolean network incorporating uncertainty. PLoS ONE 10 , e0131832 2015.
 
-Article PubMed PubMed Central Google Scholar
-
 - Betel, H. & Flocchini, P. On the relationship between fuzzy and Boolean cellular automata. The. Comput. Sci. 412 , 703–713 2011. Google Scholar
 
 Betel, H. & Flocchini, P. On the relationship between fuzzy and Boolean cellular automata. The. Comput. Sci. 412 , 703–713 2011.
-
-Google Scholar
 
 - Ebrahimkhani, M. R. & Levin, M. Synthetic living machines: a new window on life. Iscience 24 , 102505 2021. Article CAS PubMed PubMed Central Google Scholar
 
 Ebrahimkhani, M. R. & Levin, M. Synthetic living machines: a new window on life. Iscience 24 , 102505 2021.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Merchan, L. & Nemenman, I. On the sufficiency of pairwise interactions in maximum entropy models of networks. J. Stat. Phys. 162 , 1294–1308 2016. Article Google Scholar
 
 Merchan, L. & Nemenman, I. On the sufficiency of pairwise interactions in maximum entropy models of networks. J. Stat. Phys. 162 , 1294–1308 2016.
-
-Article Google Scholar
 
 - Gutenkunst, R. N. et al. Universally sloppy parameter sensitivities in systems biology models. PLoS Comput. Biol. 3 , e189 2007. Article PubMed PubMed Central Google Scholar
 
 Gutenkunst, R. N. et al. Universally sloppy parameter sensitivities in systems biology models. PLoS Comput. Biol. 3 , e189 2007.
 
-Article PubMed PubMed Central Google Scholar
-
 - Hanahan, D. & Weinberg, R. A. Hallmarks of cancer: the next generation. Cell 144 , 646–674 2011. Article CAS PubMed Google Scholar
 
 Hanahan, D. & Weinberg, R. A. Hallmarks of cancer: the next generation. Cell 144 , 646–674 2011.
-
-Article CAS PubMed Google Scholar
 
 - Choi, M., Shi, J., Jung, S. H., Chen, X. & Cho, K.-H. Attractor landscape analysis reveals feedback loops in the p53 network that control the cellular response to dna damage. Sci. Signal. 5 , ra83–ra83 2012. Article PubMed Google Scholar
 
@@ -258,55 +229,37 @@ Article PubMed Google Scholar
 
 Cohen, D. P. et al. Mathematical modelling of molecular pathways enabling tumour cell invasion and migration. PLoS Comput. Biol. 11 , e1004571 2015.
 
-Article PubMed PubMed Central Google Scholar
-
 - Derrida, B. & Pomeau, Y. Random networks of automata: a simple annealed approximation. Europhys. Lett. 1 , 45 1986. Article Google Scholar
 
 Derrida, B. & Pomeau, Y. Random networks of automata: a simple annealed approximation. Europhys. Lett. 1 , 45 1986.
-
-Article Google Scholar
 
 - Levin, M. Bioelectrical approaches to cancer as a problem of the scaling of the cellular self. Prog. Biophys. Mol. Biol. 165 , 102–113 2021. Article CAS PubMed Google Scholar
 
 Levin, M. Bioelectrical approaches to cancer as a problem of the scaling of the cellular self. Prog. Biophys. Mol. Biol. 165 , 102–113 2021.
 
-Article CAS PubMed Google Scholar
-
 - Linardatos, P., Papastefanopoulos, V. & Kotsiantis, S. Explainable AI: a review of machine learning interpretability methods. Entropy 23 , 18 2020. Article PubMed PubMed Central Google Scholar
 
 Linardatos, P., Papastefanopoulos, V. & Kotsiantis, S. Explainable AI: a review of machine learning interpretability methods. Entropy 23 , 18 2020.
-
-Article PubMed PubMed Central Google Scholar
 
 - Manicka, S. & Levin, M. Minimal developmental computation: a causal network approach to understand morphogenetic pattern formation. Entropy 24 , 107 2022. Article PubMed PubMed Central Google Scholar
 
 Manicka, S. & Levin, M. Minimal developmental computation: a causal network approach to understand morphogenetic pattern formation. Entropy 24 , 107 2022.
 
-Article PubMed PubMed Central Google Scholar
-
 - Watson, R. A., Levin, M. & Buckley, C. L. Design for an individual: connectionist approaches to the evolutionary transitions in individuality. Front. Ecol. Evol. 64 , 64–87 2022. Google Scholar
 
 Watson, R. A., Levin, M. & Buckley, C. L. Design for an individual: connectionist approaches to the evolutionary transitions in individuality. Front. Ecol. Evol. 64 , 64–87 2022.
-
-Google Scholar
 
 - Kauffman, S. The large scale structure and dynamics of gene control circuits: an ensemble approach. J. Theor. Biol. 44 , 167–190 1974. Article CAS PubMed Google Scholar
 
 Kauffman, S. The large scale structure and dynamics of gene control circuits: an ensemble approach. J. Theor. Biol. 44 , 167–190 1974.
 
-Article CAS PubMed Google Scholar
-
 - Reichhardt, C. O. & Bassler, K. E. Canalization and symmetry in Boolean models for genetic regulatory networks. J. Phys. A 40 , 4339 2007. Article Google Scholar
 
 Reichhardt, C. O. & Bassler, K. E. Canalization and symmetry in Boolean models for genetic regulatory networks. J. Phys. A 40 , 4339 2007.
 
-Article Google Scholar
-
 - Gates, A. J. & Rocha, L. M. Control of complex networks requires both structure and dynamics. Sci. Rep. 6 , 1–11 2016. Article Google Scholar
 
 Gates, A. J. & Rocha, L. M. Control of complex networks requires both structure and dynamics. Sci. Rep. 6 , 1–11 2016.
-
-Article Google Scholar
 
 - Müller, F.-J. & Schuppert, A. Few inputs can reprogram biological networks. Nature 478 , E4–E4 2011. Article PubMed Google Scholar
 
@@ -324,13 +277,9 @@ Article PubMed Google Scholar
 
 Biswas, S., Manicka, S., Hoel, E. & Levin, M. Gene regulatory networks exhibit several kinds of memory: quantification of memory in biological and random transcriptional networks. Iscience 24 , 102131 2021.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Mitchell, M. Ubiquity 2011, 1-7. Ubiquity 2011 , 1–7 2011. Google Scholar
 
 Mitchell, M. Ubiquity 2011, 1-7. Ubiquity 2011 , 1–7 2011.
-
-Google Scholar
 
 - Chu, D., Prokopenko, M. & Ray, J. C. J. Computation by natural systems 2018.
 
@@ -340,13 +289,9 @@ Chu, D., Prokopenko, M. & Ray, J. C. J. Computation by natural systems 2018.
 
 Cook, M. et al. Universality in elementary cellular automata. Complex Syst. 15 , 1–40 2004.
 
-Google Scholar
-
 - Wolfram, S. Statistical mechanics of cellular automata. Rev. Mod. Phys. 55 , 601 1983. Article Google Scholar
 
 Wolfram, S. Statistical mechanics of cellular automata. Rev. Mod. Phys. 55 , 601 1983.
-
-Article Google Scholar
 
 - Zenil, H. & Riedel, J. Asymptotic intrinsic universality and natural reprogrammability by behavioural emulation. In Advances in Unconventional Computing (ed Adamatzky, A.) 205–220 {{cite key="Springer_2017" text="Springer, 2017"}}.
 
@@ -360,8 +305,6 @@ Manicka, S. V. S. The Role of Canalization in the Spreading of Perturbations in 
 
 Marques-Pita, M. & Rocha, L. M. Canalization and control in automata networks: body segmentation in drosophila melanogaster. PLoS ONE 8 , e55946 2013.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Rocha, L. M. On the feasibility of dynamical analysis of network models of biochemical regulation. arXiv {{cite key="10.48550/arXiv.2110.10821" doi="10.48550/arXiv.2110.10821" text="10.48550/arXiv.2110.10821"}} 2021.
 
 Rocha, L. M. On the feasibility of dynamical analysis of network models of biochemical regulation. arXiv {{cite key="10.48550/arXiv.2110.10821" doi="10.48550/arXiv.2110.10821" text="10.48550/arXiv.2110.10821"}} 2021.
@@ -369,8 +312,6 @@ Rocha, L. M. On the feasibility of dynamical analysis of network models of bioch
 - Gates, A. J., Brattig Correia, R., Wang, X. & Rocha, L. M. The effective graph reveals redundancy, canalization, and control pathways in biochemical regulation and signaling. Proc. Natl. Acad. Sci. USA 118 , e2022598118 2021. Article CAS PubMed PubMed Central Google Scholar
 
 Gates, A. J., Brattig Correia, R., Wang, X. & Rocha, L. M. The effective graph reveals redundancy, canalization, and control pathways in biochemical regulation and signaling. Proc. Natl. Acad. Sci. USA 118 , e2022598118 2021.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Press, W. H., Flannery, B. P., Teukolsky, S. A. & Vetterling, W. T. Numeric Recipes in C: The Art of Scientific Computing Cambridge University {{cite key="Press_1992" text="Press, 1992"}}.
 
@@ -380,13 +321,9 @@ Press, W. H., Flannery, B. P., Teukolsky, S. A. & Vetterling, W. T. Numeric Reci
 
 Petri, V. et al. The pathway ontology–updates and applications. J. Biomed. Semant. 5 , 1–12 2014.
 
-Article Google Scholar
-
 - Hammer, P. L. et al. On the determination of the minima of pseudo-Boolean functions. Studii si Cercetari Matematice 14 , 359–364 1963. Google Scholar
 
 Hammer, P. L. et al. On the determination of the minima of pseudo-Boolean functions. Studii si Cercetari Matematice 14 , 359–364 1963.
-
-Google Scholar
 
 - Battiston, F. et al. The physics of higher-order interactions in complex systems. Nat. Phys. 17 , 1093–1098 2021. Article CAS Google Scholar
 
@@ -420,19 +357,11 @@ Kathleen Johnson & David Murrugarra
 
 - Santosh Manicka View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Kathleen Johnson View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 - Michael Levin View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - David Murrugarra View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 S.M. and D.M. conceived the study; S.M. and K.J. designed code; K.J. performed research and simulations; S.M., K.J. and D.M. analyzed data; M.L. helped bridge the theory to biology. All authors helped in the writing of the manuscript. All authors approved the final version of the manuscript.
 

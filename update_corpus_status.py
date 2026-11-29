@@ -85,23 +85,34 @@ def load_review_grades() -> dict[str, str]:
         return {}
     data = json.loads(REVIEW.read_text(encoding="utf-8"))
     out: dict[str, str] = {}
-    # support list or dict shapes
-    rows = data.get("papers") or data.get("results") or data.get("files") or data
-    if isinstance(rows, dict):
-        for k, v in rows.items():
-            if isinstance(v, dict):
-                out[Path(k).stem] = (v.get("grade") or v.get("quality") or "").lower()
-            elif isinstance(v, str):
-                out[Path(k).stem] = v.lower()
-        return out
-    if isinstance(rows, list):
-        for item in rows:
-            if not isinstance(item, dict):
-                continue
-            fn = item.get("file") or item.get("path") or item.get("name") or ""
-            grade = (item.get("grade") or item.get("quality") or "").lower()
-            if fn:
-                out[Path(fn).stem] = grade
+
+    def ingest(rows) -> None:
+        if isinstance(rows, list):
+            for item in rows:
+                if not isinstance(item, dict):
+                    continue
+                fn = item.get("file") or item.get("path") or item.get("name") or ""
+                grade = (item.get("grade") or item.get("quality") or "").lower()
+                if fn and grade:
+                    out[Path(fn).stem] = grade
+                    out[Path(fn).stem.lower()] = grade
+        elif isinstance(rows, dict):
+            for k, v in rows.items():
+                if isinstance(v, dict):
+                    grade = (v.get("grade") or v.get("quality") or "").lower()
+                    if grade:
+                        out[Path(k).stem] = grade
+                        out[Path(k).stem.lower()] = grade
+                elif isinstance(v, str) and v.lower() in {"ok", "warn", "fail"}:
+                    out[Path(k).stem] = v.lower()
+                    out[Path(k).stem.lower()] = v.lower()
+
+    # normalize_review.json uses ok/warn/fail lists; also accept papers/results/files
+    for key in ("papers", "results", "files", "ok", "warn", "fail"):
+        if key in data:
+            ingest(data[key])
+    if not out:
+        ingest(data)
     return out
 
 
@@ -122,6 +133,10 @@ def doi_from_md(path: Path) -> str:
         return ""
     m = re.search(r'(?im)^doi:\s*"?([^"\n]+)"?', head)
     return (m.group(1).strip().lower().rstrip("/") if m else "")
+
+
+def _alnum_lower(s: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", (s or "").lower())
 
 
 def match_normalized(entry: dict, by_stem: dict[str, Path], by_doi: dict[str, Path]) -> Path | None:
@@ -150,7 +165,7 @@ def match_normalized(entry: dict, by_stem: dict[str, Path], by_doi: dict[str, Pa
         hits = [p for s, p in by_stem.items() if s.startswith(prefix)]
         if len(hits) == 1:
             return hits[0]
-    # local_path stem camel match
+    # local_path stem match (exact / prefix / alnum containment)
     lp = entry.get("local_path") or ""
     if lp:
         stem = Path(lp).stem
@@ -160,6 +175,24 @@ def match_normalized(entry: dict, by_stem: dict[str, Path], by_doi: dict[str, Pa
         ).lower()
         if camel in by_stem:
             return by_stem[camel]
+        raw = stem.lower()
+        if raw in by_stem:
+            return by_stem[raw]
+        # normalized stems often append Format+id; prefer unique prefix hit
+        pref_hits = [p for s, p in by_stem.items() if s.startswith(raw) or s.startswith(camel)]
+        if len(pref_hits) == 1:
+            return pref_hits[0]
+        if len(pref_hits) > 1:
+            # prefer longest stem (more specific) among prefix hits
+            return max(pref_hits, key=lambda p: len(p.stem))
+        # alnum-only: source stem contained at start of normalized stem
+        key = _alnum_lower(stem)
+        if len(key) >= 16:
+            alnum_hits = [p for s, p in by_stem.items() if _alnum_lower(s).startswith(key[:24])]
+            if len(alnum_hits) == 1:
+                return alnum_hits[0]
+            if len(alnum_hits) > 1:
+                return max(alnum_hits, key=lambda p: len(p.stem))
     return None
 
 
@@ -226,9 +259,21 @@ def pipeline_status(
     return "normalised"
 
 
+def _is_citation_entry(entry: dict) -> bool:
+    depth = entry.get("citation_depth")
+    return (
+        (isinstance(depth, int) and depth > 0)
+        or (entry.get("content_type") in {"cited_paper", "cited_unresolved"})
+        or (entry.get("discovery_source") in {"openalex", "openalex_citation"})
+        or str(entry.get("id") or "").startswith("openalex:")
+    )
+
+
 def build_table() -> str:
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     entries = list(manifest.get("entries") or [])
+    primary = [e for e in entries if not _is_citation_entry(e)]
+    cited = [e for e in entries if _is_citation_entry(e)]
     by_stem = normalized_index()
     by_doi: dict[str, Path] = {}
     for p in by_stem.values():
@@ -241,7 +286,7 @@ def build_table() -> str:
 
     counts: dict[str, int] = {}
     rows: list[tuple[str, str, str, str, str]] = []
-    for e in entries:
+    for e in primary:
         title = md_escape(e.get("title") or "")
         author = md_escape(e.get("authors") or "")
         year = md_escape(str(e.get("year") or ""))
@@ -259,11 +304,21 @@ def build_table() -> str:
 
     rows.sort(key=lambda r: (r[2], r[0]))
 
+    depth_counts: dict[int, int] = {}
+    cited_status: dict[str, int] = {}
+    for e in cited:
+        d = e.get("citation_depth") if isinstance(e.get("citation_depth"), int) else 0
+        depth_counts[d] = depth_counts.get(d, 0) + 1
+        st = (e.get("status") or "pending").lower()
+        cited_status[st] = cited_status.get(st, 0) + 1
+
     lines = [
         "## Corpus status",
         "",
         f"Auto-generated by `update_corpus_status.py` from `levin_archive/manifest.json`, "
-        f"`normalized/`, review/approval state, and RAG chunks. Entries: **{len(rows)}**.",
+        f"`normalized/`, review/approval state, and RAG chunks. "
+        f"Primary entries: **{len(rows)}**. Citation-graph entries: **{len(cited)}**. "
+        f"Manifest total: **{len(entries)}**.",
         "",
         "### Summary",
         "",
@@ -286,7 +341,33 @@ def build_table() -> str:
 
     lines += [
         "",
-        "### Full catalog",
+        "### Citation graph",
+        "",
+        "Manifest stores cited works discovered via OpenAlex up to depth 5. "
+        "Fetch/normalize is limited to depth ≤ 3.",
+        "",
+        "| Citation depth | Count |",
+        "|---|---:|",
+    ]
+    if depth_counts:
+        for d in sorted(depth_counts):
+            lines.append(f"| {d} | {depth_counts[d]} |")
+    else:
+        lines.append("| (none) | 0 |")
+    lines += [
+        "",
+        "| Cited entry status | Count |",
+        "|---|---:|",
+    ]
+    if cited_status:
+        for k, v in sorted(cited_status.items()):
+            lines.append(f"| {k} | {v} |")
+    else:
+        lines.append("| (none) | 0 |")
+
+    lines += [
+        "",
+        "### Full catalog (primary sources)",
         "",
         "| Title | Author | Publish date | Resource type | Status |",
         "|---|---|---|---|---|",
@@ -298,6 +379,8 @@ def build_table() -> str:
 
 
 def upsert_readme(section: str) -> None:
+    import time
+
     text = README.read_text(encoding="utf-8") if README.exists() else "# Levin archive / biomed corpus\n\n"
     block = f"{START}\n{section}{END}"
     if START in text and END in text:
@@ -310,8 +393,29 @@ def upsert_readme(section: str) -> None:
         )
     else:
         text = text.rstrip() + "\n\n" + block + "\n"
-    with README.open("w", encoding="utf-8", newline="\n") as f:
-        f.write(text)
+    last_err: Exception | None = None
+    for attempt in range(8):
+        tmp = README.with_suffix(f".md.tmp{attempt}")
+        try:
+            with tmp.open("w", encoding="utf-8", newline="\n") as f:
+                f.write(text)
+            tmp.replace(README)
+            return
+        except OSError as ex:
+            last_err = ex
+            time.sleep(0.3 * (attempt + 1))
+            try:
+                if tmp.exists():
+                    tmp.unlink()
+            except OSError:
+                pass
+    try:
+        with README.open("w", encoding="utf-8", newline="\n") as f:
+            f.write(text)
+    except OSError:
+        if last_err:
+            raise last_err
+        raise
 
 
 def main() -> None:

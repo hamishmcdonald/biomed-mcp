@@ -140,46 +140,43 @@ Statistics were analyzed in Prism 5 and significance was determined using a two 
 
 ## Bibliography
 
-- {{cite key="R1" label="1" text="1"}}
-- {{cite key="R2" doi="10.1038/nrclinonc.2011.59" pmid="21502993" label="2" text="Mina et al., 2011"}}
-- {{cite key="R3" doi="10.1016/j.ceca.2013.01.001" pmid="23357407" label="3" text="Huber, 2013"}}
-- {{cite key="R4" doi="10.1038/nrc1713" pmid="16175178" label="4" text="Cardone et al., 2005"}}
-- {{cite key="R6" doi="10.1186/s12943-014-0277-x" pmid="25623198" label="6" text="Nelson et al., 2015"}}
-- {{cite key="R7" doi="10.1385/CBB:41:2:233" pmid="15475611" label="7" text="Okada, 2004"}}
-- {{cite key="R8" doi="10.1158/0008-5472.CAN-10-1169" pmid="20651255" label="8" text="House et al., 2010"}}
-- {{cite key="R9" doi="10.1093/emboj/18.20.5540" pmid="10523298" label="9" text="Pardo et al., 1999"}}
-- {{cite key="R10" doi="10.1007/s00232-005-0781-4" pmid="16362504" label="10" text="Kunzelmann, 2005"}}
-- {{cite key="R11" doi="10.1152/ajpcell.00488.2003" pmid="14985237" label="11" text="Ouadid-Ahidouch et al., 2004"}}
-- {{cite key="R16" doi="10.1038/sj.onc.1210308" pmid="17310992" label="16" text="Wang et al., 2007"}}
-- {{cite key="R17" doi="10.1038/onc.2009.25" pmid="19270724" label="17" text="Lallet-Daher et al., 2009"}}
-- {{cite key="R12" doi="10.1016/s0014-2999(03)01825-9" pmid="12826234" label="12" text="Parihar et al., 2003"}}
-- {{cite key="R18" doi="10.1371/journal.pone.0154471" pmid="27124117" label="18" text="Zhang et al., 2016"}}
-- {{cite key="R19" doi="10.1371/journal.pgen.1003789" pmid="24068959" label="19" text="Rajaram et al., 2013"}}
-- {{cite key="R20" doi="10.1074/jbc.M010001200" pmid="11134030" label="20" text="Pedarzani et al., 2001"}}
-- {{cite key="R13" doi="10.1002/jcp.22776" pmid="21465474" label="13" text="Schwab et al., 2012"}}
-- {{cite key="R21" pmid="1981145" label="21" text="Ciardiello et al., 1990"}}
-- {{cite key="R22" doi="10.1016/j.canlet.2008.10.013" pmid="19022565" label="22" text="Kim et al., 2009"}}
-- {{cite key="R24" doi="10.1038/onc.2011.41" pmid="21358676" label="24" text="Buache et al., 2011"}}
-- {{cite key="R25" doi="10.1002/ijc.2910630612" pmid="8847140" label="25" text="Giunciuglio et al., 1995"}}
-- {{cite key="R26" doi="10.1152/ajpcell.2001.280.4.C970" pmid="11245614" label="26" text="Krick et al., 2001"}}
-- {{cite key="R14" doi="10.7150/jca.11913" pmid="26078795" label="14" text="Liu et al., 2015"}}
-- {{cite key="R27" doi="10.1093/cercor/bht090" pmid="23585521" label="27" text="Turner et al., 2014"}}
-- {{cite key="R28" doi="10.1038/sj.onc.1210308" pmid="17310992" label="28" text="Wang et al., 2007"}}
-- {{cite key="R15" doi="10.1002/glia.22655" pmid="24585442" label="15" text="Turner et al., 2014"}}
-- {{cite key="R29" doi="10.1124/mol.65.3.630" pmid="14978241" label="29" text="Jager et al., 2004"}}
-- {{cite key="R30" doi="10.1002/biot.201300492" pmid="25174503" label="30" text="Hickman et al., 2014"}}
-- {{cite key="R32" doi="10.1016/j.addr.2014.01.001" pmid="24412474" label="32" text="Weigelt et al., 2014"}}
-- {{cite key="R33" doi="10.1152/ajplung.00126.2007" pmid="17720874" label="33" text="Marino et al., 2007"}}
-- {{cite key="R34" doi="10.1007/s00424-010-0917-y" pmid="21279380" label="34" text="Eisenhut et al., 2011"}}
-- {{cite key="R35" doi="10.1042/BST0320826" pmid="15494025" label="35" text="Arcangeli et al., 2004"}}
-- {{cite key="R36" doi="10.1182/blood-2006-02-003772" pmid="17420287" label="36" text="Pillozzi et al., 2007"}}
-- {{cite key="R5" doi="10.1083/jcb.201404136" pmid="25049269" label="5" text="Huang et al., 2014"}}
-- {{cite key="R37" doi="10.1186/s12931-015-0263-x" pmid="26335442" label="37" text="Girault et al., 2015"}}
-- {{cite key="R38" doi="10.1007/s00424-016-1891-9" pmid="27752766" label="38" text="Bonito et al., 2016"}}
-- {{cite key="R39" doi="10.1002/ijc.28890" pmid="24729314" label="39" text="Nelson et al., 2014"}}
-- {{cite key="R40" doi="10.18632/oncotarget.5441" pmid="26452220" label="40" text="Nelson et al., 2015"}}
-- {{cite key="R3" doi="10.1016/j.ceca.2013.01.001" pmid="23357407" label="3" text="Huber et al., 2013"}}
-- {{cite key="R7" doi="10.1385/CBB:41:2:233" pmid="15475611" label="7" text="Okada et al., 2004"}}
-- {{cite key="R10" doi="10.1007/s00232-005-0781-4" pmid="16362504" label="10" text="Kunzelmann et al., 2005"}}
-- {{cite key="R23" doi="10.3892/ijo.2014.2809" pmid="25544568" label="23" text="Zhang et al., 2015"}}
-- {{cite key="R31" doi="10.1200/JCO.1999.17.5.1625" pmid="10334552" label="31" text="Cortazar et al., 1999"}}
+- {{cite key="R1" label="1" text="1"}}  (2012). SEER Stat Fact Sheets: Female Breast Cancer. Surveillance, Epidemiology, and End Results Program
+- {{cite key="R2" doi="10.1038/nrclinonc.2011.59" pmid="21502993" label="2" text="Mina et al., 2011"}} Mina, Sledge (2011). Rethinking the metastatic cascade as a therapeutic target Nat Rev Clin Oncol
+- {{cite key="R3" doi="10.1016/j.ceca.2013.01.001" pmid="23357407" label="3" text="Huber et al., 2013"}} Huber (2013). Oncochannels Cell calcium
+- {{cite key="R4" doi="10.1038/nrc1713" pmid="16175178" label="4" text="Cardone et al., 2005"}} Cardone, Casavola, Reshkin (2005). The role of disturbed pH dynamics and the Na+/H+ exchanger in metastasis Nature Reviews Cancer
+- {{cite key="R5" doi="10.1083/jcb.201404136" pmid="25049269" label="5" text="Huang et al., 2014"}} Huang, Jan (2014). Targeting potassium channels in cancer Journal of Cell Biology
+- {{cite key="R6" doi="10.1186/s12943-014-0277-x" pmid="25623198" label="6" text="Nelson et al., 2015"}} Nelson, Yang, Dowle et al. (2015). The sodium channel-blocking antiepileptic drug phenytoin inhibits breast tumour growth and metastasis Mol Cancer
+- {{cite key="R7" doi="10.1385/CBB:41:2:233" pmid="15475611" label="7" text="Okada et al., 2004"}} Okada (2004). Ion channels and transporters involved in cell volume regulation and sensor mechanisms Cell Biochemistry and Biophysics
+- {{cite key="R8" doi="10.1158/0008-5472.CAN-10-1169" pmid="20651255" label="8" text="House et al., 2010"}} House, Vaske, Schwartz et al. (2010). Voltage-Gated Na+ Channel SCN5A Is a Key Regulator of a Gene Transcriptional Network That Controls Colon Cancer Invasion Cancer research
+- {{cite key="R9" doi="10.1093/emboj/18.20.5540" pmid="10523298" label="9" text="Pardo et al., 1999"}} Pardo, del Camino, Sanchez et al. (1999). Oncogenic potential of EAG K+ channels Embo Journal
+- {{cite key="R10" doi="10.1007/s00232-005-0781-4" pmid="16362504" label="10" text="Kunzelmann et al., 2005"}} Kunzelmann (2005). Ion channels and cancer Journal of Membrane Biology
+- {{cite key="R11" doi="10.1152/ajpcell.00488.2003" pmid="14985237" label="11" text="Ouadid-Ahidouch et al., 2004"}} Ouadid-Ahidouch, Roudbaraki, Delcourt et al. (2004). Functional and molecular identification of intermediate-conductance Ca2+-activated K+ channels in breast cancer cells: association with cell cycle progression American Journal of Physiology-Cell Physiology
+- {{cite key="R12" doi="10.1016/s0014-2999(03)01825-9" pmid="12826234" label="12" text="Parihar et al., 2003"}} Parihar, Coghlan, Gopalakrishnan et al. (2003). Effects of intermediate-conductance Ca2+ activated K+-channel modulators on human prostate cancer cell proliferation European journal of pharmacology
+- {{cite key="R13" doi="10.1002/jcp.22776" pmid="21465474" label="13" text="Schwab et al., 2012"}} Schwab, Nechyporuk-Zloy, Gassner et al. (2012). Dynamic redistribution of calcium sensitive potassium channels (hKCa3.1) in migrating cells Journal of cellular physiology
+- {{cite key="R14" doi="10.7150/jca.11913" pmid="26078795" label="14" text="Liu et al., 2015"}} Liu, Zhao, Ma et al. (2015). The Blockage of KCa3.1 Channel Inhibited Proliferation, Migration and Promoted Apoptosis of Human Hepatocellular Carcinoma Cells Journal of Cancer
+- {{cite key="R15" doi="10.1002/glia.22655" pmid="24585442" label="15" text="Turner et al., 2014"}} Turner, Honasoge, Robert et al. (2014). A proinvasive role for the Ca2+-activated K+ channel KCa3.1 in malignant glioma Glia
+- {{cite key="R16" doi="10.1038/sj.onc.1210308" pmid="17310992" label="16" text="Wang et al., 2007"}} Wang, Shen, Yao et al. (2007). Blockage of intermediate-conductance-Ca2(+)-activated K+ channels inhibits progression of human endometrial cancer Oncogene
+- {{cite key="R17" doi="10.1038/onc.2009.25" pmid="19270724" label="17" text="Lallet-Daher et al., 2009"}} Lallet-Daher, Roudbaraki, Bavencoffe et al. (2009). Intermediate-conductance Ca2+-activated K+ channels (IKCa1) regulate human prostate cancer cell proliferation through a close control of calcium entry Oncogene
+- {{cite key="R18" doi="10.1371/journal.pone.0154471" pmid="27124117" label="18" text="Zhang et al., 2016"}} Zhang, Yang, Yin et al. (2016). Inhibition of SK4 Potassium Channels Suppresses Cell Proliferation, Migration and the Epithelial-Mesenchymal Transition in Triple-Negative Breast Cancer Cells Plos One
+- {{cite key="R19" doi="10.1371/journal.pgen.1003789" pmid="24068959" label="19" text="Rajaram et al., 2013"}} Rajaram, Li, Egeblad et al. (2013). System-Wide Analysis Reveals a Complex Network of Tumor-Fibroblast Interactions Involved in Tumorigenicity Plos Genetics
+- {{cite key="R20" doi="10.1074/jbc.M010001200" pmid="11134030" label="20" text="Pedarzani et al., 2001"}} Pedarzani, Mosbacher, Rivard et al. (2001). Control of electrical activity in central neurons by modulating the gating of small conductance Ca2+-activated K+ channels Journal of Biological Chemistry
+- {{cite key="R21" pmid="1981145" label="21" text="Ciardiello et al., 1990"}} Ciardiello, McGeady, Kim et al. (1990). Transforming growth factor-alpha expression is enhanced in human mammary epithelial-cells transformed by an activated C-HA-Ras protooncogene but not by the c-Neu Protooncogene, and overexpression of the Transforming growth factor-alpha complementary-DNA leads to transformation Cell Growth & Differentiation
+- {{cite key="R22" doi="10.1016/j.canlet.2008.10.013" pmid="19022565" label="22" text="Kim et al., 2009"}} Kim, Yong, Kang et al. (2009). Overexpression of ErbB2 induces invasion of MCF10A human breast epithelial cells via MMP-9 Cancer Letters
+- {{cite key="R23" doi="10.3892/ijo.2014.2809" pmid="25544568" label="23" text="Zhang et al., 2015"}} Zhang, Zhao, Shao et al. (2015). Notch1 induces epithelial-mesenchymal transition and the cancer stem cell phenotype in breast cancer cells and STAT3 plays a key role International Journal of Oncology
+- {{cite key="R24" doi="10.1038/onc.2011.41" pmid="21358676" label="24" text="Buache et al., 2011"}} Buache, Etique, Alpy et al. (2011). Deficiency in trefoil factor 1 (TFF1) increases tumorigenicity of human breast cancer cells and mammary tumor development in TFF1-knockout mice Oncogene
+- {{cite key="R25" doi="10.1002/ijc.2910630612" pmid="8847140" label="25" text="Giunciuglio et al., 1995"}} Giunciuglio, Culty, Fassina et al. (1995). Invasive phenotype of MCF10A cells overexpressing c-Ha-ras and c-erbB-2 oncogenes International Journal of Cancer
+- {{cite key="R26" doi="10.1152/ajpcell.2001.280.4.C970" pmid="11245614" label="26" text="Krick et al., 2001"}} Krick, Platoshyn, Sweeney et al. (2001). Activation of K+ channels induces apoptosis in vascular smooth muscle cells American Journal of Physiology-Cell Physiology
+- {{cite key="R27" doi="10.1093/cercor/bht090" pmid="23585521" label="27" text="Turner et al., 2014"}} Turner, Sontheimer (2014). KCa3.1 modulates neuroblast migration along the rostral migratory stream (RMS) in vivo Cereb Cortex
+- {{cite key="R28" doi="10.1038/sj.onc.1210308" pmid="17310992" label="28" text="Wang et al., 2007"}} Wang, Shen, Yao et al. (2007). Blockage of intermediate-conductance-Ca(2+) -activated K(+) channels inhibits progression of human endometrial cancer Oncogene
+- {{cite key="R29" doi="10.1124/mol.65.3.630" pmid="14978241" label="29" text="Jager et al., 2004"}} Jager, Dreker, Buck et al. (2004). Blockage of intermediate-conductance Ca2+-activated K+ channels inhibit human pancreatic cancer cell growth in vitro Molecular Pharmacology
+- {{cite key="R30" doi="10.1002/biot.201300492" pmid="25174503" label="30" text="Hickman et al., 2014"}} Hickman, Graeser, de Hoogt et al. (2014). Three-dimensional models of cancer for pharmacology and cancer cell biology: Capturing tumor complexity in vitro/ex vivo Biotechnol J
+- {{cite key="R31" doi="10.1200/JCO.1999.17.5.1625" pmid="10334552" label="31" text="Cortazar et al., 1999"}} Cortazar, Johnson (1999). Review of the efficacy of individualized chemotherapy selected by in vitro drug sensitivity testing for patients with cancer J Clin Oncol
+- {{cite key="R32" doi="10.1016/j.addr.2014.01.001" pmid="24412474" label="32" text="Weigelt et al., 2014"}} Weigelt, Ghajar, Bissell (2014). The need for complex 3D culture models to unravel novel pathways and identify accurate biomarkers in breast cancer Advanced Drug Delivery Reviews
+- {{cite key="R33" doi="10.1152/ajplung.00126.2007" pmid="17720874" label="33" text="Marino et al., 2007"}} Marino, Beny, Peyter et al. (2007). Perinatal hypoxia triggers alterations in K+ channels of adult pulmonary artery smooth muscle cells American Journal of Physiology-Lung Cellular and Molecular Physiology
+- {{cite key="R34" doi="10.1007/s00424-010-0917-y" pmid="21279380" label="34" text="Eisenhut et al., 2011"}} Eisenhut, Wallace (2011). Ion channels in inflammation Pflugers Archiv-European Journal of Physiology
+- {{cite key="R35" doi="10.1042/BST0320826" pmid="15494025" label="35" text="Arcangeli et al., 2004"}} Arcangeli, Becchetti, Cherubini et al. (2004). Physical and functional interaction between integrins and hERG potassium channels Biochemical Society Transactions
+- {{cite key="R36" doi="10.1182/blood-2006-02-003772" pmid="17420287" label="36" text="Pillozzi et al., 2007"}} Pillozzi, Brizzi, Bernabei et al. (2007). VEGFR-1 (FLT-1), beta(1) integrin, and hERG K+ channel for a macromolecular signaling complex in acute myeloid leukemia: role in cell migration and clinical outcome Blood
+- {{cite key="R37" doi="10.1186/s12931-015-0263-x" pmid="26335442" label="37" text="Girault et al., 2015"}} Girault, Chebli, Prive et al. (2015). Complementary roles of KCa3.1 channels and beta1-integrin during alveolar epithelial repair Respir Res
+- {{cite key="R38" doi="10.1007/s00424-016-1891-9" pmid="27752766" label="38" text="Bonito et al., 2016"}} Bonito, Sauter, Schwab et al. (2016). K(Ca)3.1 (IK) modulates pancreatic cancer cell migration, invasion and proliferation: anomalous effects on TRAM-34 Pflugers Archiv-European Journal of Physiology
+- {{cite key="R39" doi="10.1002/ijc.28890" pmid="24729314" label="39" text="Nelson et al., 2014"}} Nelson, Millican-Slater, Forrest et al. (2014). The sodium channel beta1 subunit mediates outgrowth of neurite-like processes on breast cancer cells and promotes tumour growth and metastasis Int J Cancer
+- {{cite key="R40" doi="10.18632/oncotarget.5441" pmid="26452220" label="40" text="Nelson et al., 2015"}} Nelson, Yang, Millican-Slater et al. (2015). Nav1.5 regulates breast tumor growth and metastatic dissemination in vivo Oncotarget

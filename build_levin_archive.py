@@ -280,6 +280,10 @@ def _blank_entry(
         "local_path": None,
         "resolved_url": None,
         "notes": notes,
+        "citation_depth": 0,
+        "discovery_parent": None,
+        "discovery_source": "seed",
+        "access_state": "unknown",
     }
 
 
@@ -559,7 +563,16 @@ def parse_source_page(content_type: str, url: str, parse_mode: str) -> list[dict
 
 def _merge_progress(new: dict[str, Any], old: dict[str, Any]) -> dict[str, Any]:
     # Always preserve fetch progress from an existing record.
-    for key in ("status", "format", "local_path", "resolved_url"):
+    for key in (
+        "status",
+        "format",
+        "local_path",
+        "resolved_url",
+        "citation_depth",
+        "discovery_parent",
+        "discovery_source",
+        "access_state",
+    ):
         if old.get(key) is not None and old.get(key) != "":
             new[key] = old[key]
     old_notes = (old.get("notes") or "").strip()
@@ -620,7 +633,17 @@ def build_checklist(manifest: dict[str, Any]) -> dict[str, Any]:
             continue
         if path and path in seen_paths:
             continue
-        if old.get("local_path") or old.get("status") not in {None, "", "pending"}:
+        is_citation_node = (
+            (old.get("content_type") in {"cited_paper", "cited_unresolved"})
+            or (old.get("discovery_source") in {"openalex", "openalex_citation"})
+            or (isinstance(old.get("citation_depth"), int) and old.get("citation_depth", 0) > 0)
+            or str(old.get("id") or "").startswith("openalex:")
+        )
+        if (
+            is_citation_node
+            or old.get("local_path")
+            or old.get("status") not in {None, "", "pending"}
+        ):
             if "content_type" not in old:
                 old["content_type"] = old.get("category") or "papers"
             all_entries.append(old)
@@ -1320,6 +1343,12 @@ def main() -> None:
         action="store_true",
         help="Also retry paywalled/failed entries (default: only status=pending)",
     )
+    parser.add_argument(
+        "--max-citation-fetch-depth",
+        type=int,
+        default=3,
+        help="Skip pending citation-graph entries deeper than this level (default: 3).",
+    )
     args = parser.parse_args()
 
     ARCHIVE.mkdir(exist_ok=True)
@@ -1349,6 +1378,16 @@ def main() -> None:
             e.get("status") in {"latex", "xml", "markdown", "pdf"}
             and e.get("local_path")
             and not (ROOT / e["local_path"]).exists()
+        )
+    ]
+    pending = [
+        e
+        for e in pending
+        if not (
+            isinstance(e.get("citation_depth"), int)
+            and e.get("citation_depth", 0) > args.max_citation_fetch_depth
+            and e.get("content_type") in {"cited_paper", "cited_unresolved"}
+            and e.get("status") in retry_statuses
         )
     ]
     if args.category != "all":

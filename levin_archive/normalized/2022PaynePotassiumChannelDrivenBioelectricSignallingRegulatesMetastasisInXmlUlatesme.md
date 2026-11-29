@@ -169,101 +169,95 @@ ML receives funding from Augmanity Inc. for a separate project. There are no oth
 
 ## Bibliography
 
-- {{cite key="bib0001" doi="10.1002/cncr.32207" pmid="31282032" label="1" text="Scott et al., 2019"}}
-- {{cite key="bib0002" doi="10.1007/s10549-008-0086-2" pmid="18543098" label="2" text="Dent et al., 2009"}}
-- {{cite key="bib0003" doi="10.1002/pros.23711" pmid="30242862" label="3" text="Wang et al., 2019"}}
-- {{cite key="bib0004" doi="10.1007/s10549-012-2102-9" pmid="22678159" label="4" text="Yang et al., 2012"}}
-- {{cite key="bib0005" doi="10.2174/1381612823666170530105837" pmid="28554310" label="5" text="Tuszynski et al., 2017"}}
-- {{cite key="bib0006" doi="10.18632/oncotarget.8036" pmid="26988909" label="6" text="Chernet et al., 2016"}}
-- {{cite key="bib0007" doi="10.1242/dmm.010835" pmid="23471912" label="7" text="Chernet et al., 2013"}}
-- {{cite key="bib0008" doi="10.1152/advan.00029.2004" pmid="15545342" label="8" text="Wright, 2004"}}
-- {{cite key="bib0009" doi="10.1158/1078-0432.CCR-05-0327" pmid="16061851" label="9" text="Fraser et al., 2005"}}
-- {{cite key="bib0010" label="10" text="Al Ahmad et al., 2018"}}
-- {{cite key="bib0011" doi="10.3390/cancers11111675" pmid="31661908" label="11" text="Djamgoz et al., 2019 Oct 28"}}
-- {{cite key="bib0012" doi="10.1016/j.biocel.2006.12.007" pmid="17307016" label="12" text="Roger et al., 2007 Jan 1"}}
-- {{cite key="bib0013" doi="10.1073/pnas.1718177115" pmid="29432180" label="13" text="Pardo-Pastor et al., 2018 Feb 20"}}
-- {{cite key="bib0014" doi="10.1158/1535-7163.MCT-06-0194" pmid="17121942" label="14" text="Potier et al., 2006 Nov 1"}}
-- {{cite key="bib0015" doi="10.1038/s41598-019-55197-5" pmid="31819138" label="15" text="Gradek et al., 2019"}}
-- {{cite key="bib0016" doi="10.1083/jcb.201404136" pmid="25049269" label="16" text="Huang et al., 2014"}}
-- {{cite key="bib0017" doi="10.1089/bioe.2019.0013" pmid="32292893" label="17" text="Payne et al., 2019"}}
-- {{cite key="bib0018" doi="10.1007/s12011-008-8253-1" pmid="18972071" label="18" text="Şişman et al., 2009"}}
-- {{cite key="bib0019" doi="10.1158/0008-5472.CAN-12-4572" pmid="23774210" label="19" text="Chantome et al., 2013 Aug 1"}}
-- {{cite key="bib0020" doi="10.1152/physrev.00018.2011" pmid="23073633" label="20" text="Schwab et al., 2012 Oct"}}
-- {{cite key="bib0021" doi="10.1038/s41419-019-1429-0" pmid="30792401" label="21" text="Breuer et al., 2019 Mar 1"}}
-- {{cite key="bib0022" doi="10.1038/cddis.2013.279" pmid="23949222" label="22" text="d'Alessandro et al., 2013"}}
-- {{cite key="bib0071" doi="10.1016/j.yexcr.2009.07.021" pmid="19646982" label="71" text="Chantome et al., 2009 Dec 10"}}
-- {{cite key="bib0092" doi="10.1038/nn.4088" pmid="26258683" label="92" text="Huang et al., 2015"}}
-- {{cite key="bib0023" doi="10.3332/ecancer.2018.886" pmid="30679953" label="23" text="Pantziarka et al., 2018"}}
-- {{cite key="bib0024" doi="10.1152/physrev.00044.2016" pmid="29412049" label="24" text="Prevarskaya et al., 2018"}}
-- {{cite key="bib0025" doi="10.1387/ijdb.200114jw" pmid="33200809" label="25" text="Sousounis et al., 2020"}}
-- {{cite key="bib0026" doi="10.1242/bio.048553" pmid="31852666" label="26" text="Bonzanni et al., 2020"}}
-- {{cite key="bib0027" doi="10.1016/0076-6879(92)07008-c" pmid="1528115" label="27" text="Neher, 1992"}}
-- {{cite key="bib0028" doi="10.1186/s13059-016-0881-8" pmid="26813401" label="28" text="Conesa et al., 2016 Dec 26"}}
-- {{cite key="bib0029" label="29" text="Andrews, 2010"}}
-- {{cite key="bib0030" doi="10.1093/bioinformatics/btu170" pmid="24695404" label="30" text="Bolger et al., 2014"}}
-- {{cite key="bib0031" doi="10.1093/bioinformatics/bts635" pmid="23104886" label="31" text="Dobin et al., 2013 Jan 1"}}
-- {{cite key="bib0032" doi="10.1371/journal.pone.0157022" pmid="27280887" label="32" text="Varet et al., 2016"}}
-- {{cite key="bib0033" doi="10.1093/bioinformatics/btp616" pmid="19910308" label="33" text="Robinson et al., 2010"}}
-- {{cite key="bib0034" doi="10.1038/ng1180" pmid="12808457" label="34" text="Mootha et al., 2003"}}
-- {{cite key="bib0035" doi="10.1073/pnas.0506580102" pmid="16199517" label="35" text="Subramanian et al., 2005 Oct 25"}}
-- {{cite key="bib0036" doi="10.3390/jcm8020148" pmid="30691241" label="36" text="Satriyo et al., 2019"}}
-- {{cite key="bib0037" doi="10.1242/jcs.086231" pmid="21670198" label="37" text="Roussos et al., 2011"}}
-- {{cite key="bib0038" doi="10.1158/2159-8290.CD-12-0095" pmid="22588877" label="38" text="Cerami et al., 2012"}}
-- {{cite key="bib0039" doi="10.1101/pdb.prot067702" pmid="22474652" label="39" text="Adams et al., 2012"}}
-- {{cite key="bib0040" doi="10.1038/s41551-019-0400-9" pmid="31061459" label="40" text="Yankaskas et al., 2019"}}
-- {{cite key="bib0041" doi="10.1016/j.jmb.2019.10.029" pmid="31711960" label="41" text="McMillen et al., 2020"}}
-- {{cite key="bib0042" doi="10.1113/JP271930" pmid="26864374" label="42" text="Adams et al., 2016"}}
-- {{cite key="bib0043" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="43" text="Pai et al., 2015"}}
-- {{cite key="bib0044" doi="10.1101/pdb.ip067876" pmid="22301656" label="44" text="Szymczak-Workman et al., 2012"}}
-- {{cite key="bib0045" doi="10.1016/j.bbamem.2003.07.001" pmid="14561467" label="45" text="Roger et al., 2003 Oct 13"}}
-- {{cite key="bib0046" doi="10.1002/1097-0045(20010301)46:4<262::aid-pros1032>3.0.co;2-f" pmid="11241548" label="46" text="Laniado et al., 2001"}}
-- {{cite key="bib0047" doi="10.1016/j.mattod.2020.03.021" pmid="42273396" label="47" text="Wu et al., 2020"}}
-- {{cite key="bib0048" doi="10.1063/1.5143779" pmid="32455252" label="48" text="Baskaran et al., 2020"}}
-- {{cite key="bib0049" doi="10.1038/srep18437" pmid="26675084" label="49" text="Wu et al., 2015"}}
-- {{cite key="bib0050" doi="10.1186/bcr3065" pmid="22315958" label="50" text="Andrews et al., 2012"}}
-- {{cite key="bib0051" doi="10.1177/1947601911433129" pmid="22593800" label="51" text="Li et al., 2011"}}
-- {{cite key="bib0052" doi="10.1038/ncomms10909" pmid="26952325" label="52" text="Langhe et al., 2016"}}
-- {{cite key="bib0053" doi="10.3892/ol.2016.5236" pmid="28101202" label="53" text="Pohlodek et al., 2016"}}
-- {{cite key="bib0054" pmid="10029089" label="54" text="Pishvaian et al., 1999"}}
-- {{cite key="bib0055" doi="10.1186/s12885-019-5811-1" pmid="31248373" label="55" text="Chen et al., 2019"}}
-- {{cite key="bib0056" doi="10.1083/jcb.200605022" pmid="16982802" label="56" text="Yanagisawa et al., 2006"}}
-- {{cite key="bib0057" doi="10.1016/j.bbadis.2019.03.001" pmid="30876808" label="57" text="Madarampalli et al., 2019"}}
-- {{cite key="bib0058" doi="10.1371/journal.pone.0034012" pmid="22514613" label="58" text="Wang et al., 2012"}}
-- {{cite key="bib0059" doi="10.3332/ecancer.2014.442" pmid="25075216" label="59" text="Pantziarka et al., 2014"}}
-- {{cite key="bib0060" pmid="8014865" label="60" text="Sato et al., 1994"}}
-- {{cite key="bib0061" doi="10.1016/j.bcp.2016.05.013" pmid="27256139" label="61" text="Zhang et al., 2016"}}
-- {{cite key="bib0062" doi="10.1007/s00210-016-1232-8" pmid="27030392" label="62" text="Li et al., 2016"}}
-- {{cite key="bib0063" doi="10.3390/ijms20163978" pmid="31443312" label="63" text="Huang et al., 2019"}}
-- {{cite key="bib0064" doi="10.1159/000217878" pmid="8184256" label="64" text="Marino et al., 1994"}}
-- {{cite key="bib0065" doi="10.1159/000217885" pmid="8073228" label="65" text="Marmo et al., 1994"}}
-- {{cite key="bib0066" doi="10.4161/cc.8.21.9888" pmid="19823012" label="66" text="Blackiston et al., 2009"}}
-- {{cite key="bib0067" doi="10.1002/(SICI)1097-4652(199809)176:3<456::AID-JCP2>3.0.CO;2-N" pmid="9699498" label="67" text="WSMZWKCCD, 1998"}}
-- {{cite key="bib0068" doi="10.1098/rstb.2013.0094" pmid="24493742" label="68" text="Urrego et al., 2014"}}
-- {{cite key="bib0069" doi="10.1002/jcp.29290" pmid="31612502" label="69" text="Yang et al., 2020"}}
-- {{cite key="bib0070" doi="10.3389/fphar.2020.01111" pmid="32792949" label="70" text="Luo et al., 2020"}}
-- {{cite key="bib0072" doi="10.1152/ajpcell.00361.2001" pmid="11880277" label="72" text="Rao et al., 2002"}}
-- {{cite key="bib0073" doi="10.1021/acsmedchemlett.0c00300" pmid="32832033" label="73" text="Mayorga-Flores et al., 2020"}}
-- {{cite key="bib0074" doi="10.1002/cm.20416" pmid="19753628" label="74" text="Nin et al., 2009"}}
-- {{cite key="bib0075" doi="10.1111/j.1476-5381.1996.tb16713.x" pmid="8882613" label="75" text="Varró et al., 1996 Mar 1"}}
-- {{cite key="bib0076" doi="10.1046/j.1540-8167.2003.03064.x" pmid="12890054" label="76" text="Lalevée et al., 2003 Aug 1"}}
-- {{cite key="bib0077" doi="10.1016/j.eplepsyres.2018.01.003" pmid="29329017" label="77" text="Banach et al., 2018"}}
-- {{cite key="bib0078" doi="10.1038/s41598-020-75142-1" pmid="33093573" label="78" text="Steinberg et al., 2020"}}
-- {{cite key="bib0079" doi="10.1007/s40256-020-00401-5" pmid="32166725" label="79" text="Hamilton et al., 2020"}}
-- {{cite key="bib0080" doi="10.1016/j.amjmed.2004.11.028" pmid="15989900" label="80" text="Basaria et al., 2005"}}
-- {{cite key="bib0081" doi="10.1210/edrv.22.2.0427" pmid="11294826" label="81" text="Martino et al., 2001"}}
-- {{cite key="bib0082" doi="10.1016/j.bbamem.2015.03.034" pmid="25843679" label="82" text="Kale et al., 2015"}}
-- {{cite key="bib0083" doi="10.1016/j.bbamcr.2015.11.032" pmid="26658642" label="83" text="Leanza et al., 2016"}}
-- {{cite key="bib0084" pmid="3940645" label="84" text="Chauffert et al., 1986"}}
-- {{cite key="bib0085" pmid="7923167" label="85" text="van der Graaf et al., 1994"}}
-- {{cite key="bib0086" doi="10.1021/jm800493j" pmid="18783209" label="86" text="Theodossiou et al., 2008"}}
-- {{cite key="bib0087" doi="10.1097/00001813-200111000-00003" pmid="11707647" label="87" text="Favoulet et al., 2001"}}
-- {{cite key="bib0088" doi="10.1016/j.dld.2011.06.016" pmid="21802381" label="88" text="Boulin et al., 2011"}}
-- {{cite key="bib0089" doi="10.1002/(SICI)1097-4652(199809)176:3<456::AID-JCP2>3.0.CO;2-N" pmid="9699498" label="89" text="Strobl et al., 2002"}}
-- {{cite key="bib0090" doi="10.1002/jcp.1041650121" pmid="7559799" label="90" text="Wonderlin et al., 1995"}}
-- {{cite key="bib0091" doi="10.1038/s41598-018-24460-6" pmid="29662080" label="91" text="Zhu et al., 2018"}}
-- {{cite key="bib0008" doi="10.1152/advan.00029.2004" pmid="15545342" label="8" text="Wright et al., 2004"}}
-- {{cite key="bib0010" label="10" text="Al et al., 2018"}}
-- {{cite key="bib0027" doi="10.1016/0076-6879(92)07008-c" pmid="1528115" label="27" text="Neher et al., 1992"}}
-- {{cite key="bib0029" label="29" text="Andrews et al., 2010"}}
-- {{cite key="bib0067" doi="10.1002/(SICI)1097-4652(199809)176:3<456::AID-JCP2>3.0.CO;2-N" pmid="9699498" label="67" text="WSMZWKCCD et al., 1998"}}
-- {{cite key="bib0085" pmid="7923167" label="85" text="van et al., 1994"}}
+- {{cite key="bib0001" doi="10.1002/cncr.32207" pmid="31282032" label="1" text="Scott et al., 2019"}} Scott, Mobley, Kuo et al. (2019). Update on triple-negative breast cancer disparities for the United States: a population-based study from the United States Cancer Statistics database, 2010 through 2014 Cancer
+- {{cite key="bib0002" doi="10.1007/s10549-008-0086-2" pmid="18543098" label="2" text="Dent et al., 2009"}} Dent, Hanna, Trudeau et al. (2009). Pattern of metastatic spread in triple-negative breast cancer Breast Cancer Res Treat
+- {{cite key="bib0003" doi="10.1002/pros.23711" pmid="30242862" label="3" text="Wang et al., 2019"}} Wang, Lu, Wu et al. (2019). Evaluation of the anticancer and anti-metastasis effects of novel synthetic sodium channel blockers in prostate cancer cells in vitro and in vivo Prostate
+- {{cite key="bib0004" doi="10.1007/s10549-012-2102-9" pmid="22678159" label="4" text="Yang et al., 2012"}} Yang, Kozminski, Wold et al. (2012). Therapeutic potential for phenytoin: targeting Nav1.5 sodium channels to reduce migration and invasion in metastatic breast cancer Breast Cancer Res Treat
+- {{cite key="bib0005" doi="10.2174/1381612823666170530105837" pmid="28554310" label="5" text="Tuszynski et al., 2017"}} Tuszynski, Tilli, Levin (2017). Ion channel and neurotransmitter modulators as electroceutical approaches to the control of cancer Curr Pharm Des
+- {{cite key="bib0006" doi="10.18632/oncotarget.8036" pmid="26988909" label="6" text="Chernet et al., 2016"}} Chernet, Adams, Lobikin et al. (2016). Use of genetically encoded, light-gated ion translocators to control tumorigenesis Oncotarget
+- {{cite key="bib0007" doi="10.1242/dmm.010835" pmid="23471912" label="7" text="Chernet et al., 2013"}} Chernet, Levin (2013). Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model Dis Model Mech
+- {{cite key="bib0008" doi="10.1152/advan.00029.2004" pmid="15545342" label="8" text="Wright et al., 2004"}} Wright (2004). Generation of resting membrane potential Adv Physiol Educ
+- {{cite key="bib0009" doi="10.1158/1078-0432.CCR-05-0327" pmid="16061851" label="9" text="Fraser et al., 2005"}} Fraser, Diss, Chioni et al. (2005). Voltage-gated sodium channel expression and potentiation of human breast cancer metastasis Clin Cancer Res
+- {{cite key="bib0010" label="10" text="Al et al., 2018"}} Al Ahmad, Al Natour, Mustafa et al. (2018). Electrical characterization of normal and cancer cells IEEE Access
+- {{cite key="bib0011" doi="10.3390/cancers11111675" pmid="31661908" label="11" text="Djamgoz et al., 2019 Oct 28"}} Djamgoz, Fraser, Brackenbury (2019 Oct 28). In vivo evidence for voltage-gated sodium channel expression in carcinomas and potentiation of metastasis Cancers (Basel) [Internet]
+- {{cite key="bib0012" doi="10.1016/j.biocel.2006.12.007" pmid="17307016" label="12" text="Roger et al., 2007 Jan 1"}} Roger, Rollin, Barascu et al. (2007 Jan 1). Voltage-gated sodium channels potentiate the invasive capacities of human non-small-cell lung cancer cell lines Int J Biochem Cell Biol [Internet]
+- {{cite key="bib0013" doi="10.1073/pnas.1718177115" pmid="29432180" label="13" text="Pardo-Pastor et al., 2018 Feb 20"}} Pardo-Pastor, Rubio-Moscardo, Vogel-González et al. (2018 Feb 20). Piezo2 channel regulates RhoA and actin cytoskeleton to promote cell mechanobiological responses Proc Natl Acad Sci U S A [Internet].
+- {{cite key="bib0014" doi="10.1158/1535-7163.MCT-06-0194" pmid="17121942" label="14" text="Potier et al., 2006 Nov 1"}} Potier, Joulin, Roger et al. (2006 Nov 1). Identification of SK3 channel as a new mediator of breast cancer cell migration Mol Cancer Ther [Internet]
+- {{cite key="bib0015" doi="10.1038/s41598-019-55197-5" pmid="31819138" label="15" text="Gradek et al., 2019"}} Gradek, Lopez-Charcas, Chadet et al. (2019). Sodium channel nav1.5 controls epithelial-to-mesenchymal transition and invasiveness in breast cancer cells through its regulation by the salt-inducible kinase-1 Sci Rep [Internet]
+- {{cite key="bib0016" doi="10.1083/jcb.201404136" pmid="25049269" label="16" text="Huang et al., 2014"}} Huang, Jan (2014). Targeting potassium channels in cancer J Cell Biol
+- {{cite key="bib0017" doi="10.1089/bioe.2019.0013" pmid="32292893" label="17" text="Payne et al., 2019"}} Payne, Levin, Oudin (2019). Bioelectric control of metastasis in solid tumors Bioelectricty
+- {{cite key="bib0018" doi="10.1007/s12011-008-8253-1" pmid="18972071" label="18" text="Şişman et al., 2009"}} Şişman, Sis, Canda et al. (2009). Electrolytes and trace elements in human breast cyst fluid Biol Trace Elem Res
+- {{cite key="bib0019" doi="10.1158/0008-5472.CAN-12-4572" pmid="23774210" label="19" text="Chantome et al., 2013 Aug 1"}} Chantome, Potier-Cartereau, Clarysse et al. (2013 Aug 1). Pivotal role of the lipid raft SK3-Orai1 complex in human cancer cell migration and bone metastases Cancer Res [Internet]
+- {{cite key="bib0020" doi="10.1152/physrev.00018.2011" pmid="23073633" label="20" text="Schwab et al., 2012 Oct"}} Schwab, Fabian, Hanley et al. (2012 Oct). Role of ion channels and transporters in cell migration Physiol Rev [Internet]
+- {{cite key="bib0021" doi="10.1038/s41419-019-1429-0" pmid="30792401" label="21" text="Breuer et al., 2019 Mar 1"}} Breuer, Fukushiro-Lopes, Dalheim et al. (2019 Mar 1). Potassium channel activity controls breast cancer metastasis by affecting β-catenin signaling Cell Death Dis
+- {{cite key="bib0022" doi="10.1038/cddis.2013.279" pmid="23949222" label="22" text="d'Alessandro et al., 2013"}} d'Alessandro, Catalano, Sciaccaluga et al. (2013). KCa3. 1 channels are involved in the infiltrative behavior of glioblastoma in vivo Cell Death Dis
+- {{cite key="bib0023" doi="10.3332/ecancer.2018.886" pmid="30679953" label="23" text="Pantziarka et al., 2018"}} Pantziarka, Verbaanderd, Sukhatme et al. (2018). Redo_DB: the repurposing drugs in oncology database Ecancermedicalscience
+- {{cite key="bib0024" doi="10.1152/physrev.00044.2016" pmid="29412049" label="24" text="Prevarskaya et al., 2018"}} Prevarskaya, Skryma, Shuba (2018). Ion channels in cancer: are cancer hallmarks oncochannelopathies? Physiol Rev
+- {{cite key="bib0025" doi="10.1387/ijdb.200114jw" pmid="33200809" label="25" text="Sousounis et al., 2020"}} Sousounis, Erdogan, Levin et al. (2020). Precise control of ion channel and gap junction expression is required for patterning of the regenerating axolotl limb Int J Dev Biol
+- {{cite key="bib0026" doi="10.1242/bio.048553" pmid="31852666" label="26" text="Bonzanni et al., 2020"}} Bonzanni, Payne, Adelfio et al. (2020). Defined extracellular ionic solutions to study and manipulate the cellular resting membrane potential Biol Open
+- {{cite key="bib0027" doi="10.1016/0076-6879(92)07008-c" pmid="1528115" label="27" text="Neher et al., 1992"}} Neher (1992). 6]Correction for liquid junction potentials in patch clamp experiments Methods Enzymol
+- {{cite key="bib0028" doi="10.1186/s13059-016-0881-8" pmid="26813401" label="28" text="Conesa et al., 2016 Dec 26"}} Conesa, Madrigal, Tarazona et al. (2016 Dec 26). A survey of best practices for RNA-seq data analysis Genome Biol [Internet]
+- {{cite key="bib0029" label="29" text="Andrews et al., 2010"}} Andrews (2010).
+- {{cite key="bib0030" doi="10.1093/bioinformatics/btu170" pmid="24695404" label="30" text="Bolger et al., 2014"}} Bolger, Lohse, Usadel (2014). Trimmomatic: a flexible trimmer for Illumina sequence data Bioinformatics
+- {{cite key="bib0031" doi="10.1093/bioinformatics/bts635" pmid="23104886" label="31" text="Dobin et al., 2013 Jan 1"}} Dobin, Davis, Schlesinger et al. (2013 Jan 1). STAR: ultrafast universal RNA-seq aligner Bioinformatics [Internet]
+- {{cite key="bib0032" doi="10.1371/journal.pone.0157022" pmid="27280887" label="32" text="Varet et al., 2016"}} Varet, Brillet-Guéguen, Coppée et al. (2016). SARTools: a DESeq2-and EdgeR-based R pipeline for comprehensive differential analysis of RNA-Seq data PLoS ONE
+- {{cite key="bib0033" doi="10.1093/bioinformatics/btp616" pmid="19910308" label="33" text="Robinson et al., 2010"}} Robinson, McCarthy, Smyth (2010). edgeR: a Bioconductor package for differential expression analysis of digital gene expression data Bioinformatics
+- {{cite key="bib0034" doi="10.1038/ng1180" pmid="12808457" label="34" text="Mootha et al., 2003"}} Mootha, Lindgren, Eriksson et al. (2003). PGC-1α-responsive genes involved in oxidative phosphorylation are coordinately downregulated in human diabetes Nat Genet [Internet]
+- {{cite key="bib0035" doi="10.1073/pnas.0506580102" pmid="16199517" label="35" text="Subramanian et al., 2005 Oct 25"}} Subramanian, Tamayo, Mootha et al. (2005 Oct 25). Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles Proc Natl Acad Sci [Internet]
+- {{cite key="bib0036" doi="10.3390/jcm8020148" pmid="30691241" label="36" text="Satriyo et al., 2019"}} Satriyo, Bamodu, Chen et al. (2019). Cadherin 11 inhibition downregulates β-catenin, deactivates the canonical WNT signalling pathway and suppresses the cancer stem cell-like phenotype of triple negative breast cancer J Clin Med
+- {{cite key="bib0037" doi="10.1242/jcs.086231" pmid="21670198" label="37" text="Roussos et al., 2011"}} Roussos, Balsamo, Alford et al. (2011). Mena invasive (MenaINV) promotes multicellular streaming motility and transendothelial migration in a mouse model of breast cancer J Cell Sci
+- {{cite key="bib0038" doi="10.1158/2159-8290.CD-12-0095" pmid="22588877" label="38" text="Cerami et al., 2012"}} Cerami, Gao, Dogrusoz et al. (2012).
+- {{cite key="bib0039" doi="10.1101/pdb.prot067702" pmid="22474652" label="39" text="Adams et al., 2012"}} Adams, Levin (2012). Measuring resting membrane potential using the fluorescent voltage reporters DiBAC4 (3) and CC2-DMPE Cold Spring Harb Protoc
+- {{cite key="bib0040" doi="10.1038/s41551-019-0400-9" pmid="31061459" label="40" text="Yankaskas et al., 2019"}} Yankaskas, Thompson, Paul et al. (2019). A microfluidic assay for the quantification of the metastatic propensity of breast cancer specimens Nat Biomed Eng
+- {{cite key="bib0041" doi="10.1016/j.jmb.2019.10.029" pmid="31711960" label="41" text="McMillen et al., 2020"}} McMillen, Novak, Levin (2020). Toward decoding bioelectric events in xenopus embryogenesis: new methodology for tracking interplay between calcium and resting potentials in vivo J Mol Biol
+- {{cite key="bib0042" doi="10.1113/JP271930" pmid="26864374" label="42" text="Adams et al., 2016"}} Adams, Uzel, Akagi et al. (2016). Bioelectric signalling via potassium channels: a mechanism for craniofacial dysmorphogenesis in KCNJ2-associated Andersen–Tawil Syndrome J Physiol
+- {{cite key="bib0043" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="43" text="Pai et al., 2015"}} Pai, Lemire, Paré et al. (2015). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation J Neurosci
+- {{cite key="bib0044" doi="10.1101/pdb.ip067876" pmid="22301656" label="44" text="Szymczak-Workman et al., 2012"}} Szymczak-Workman, Vignali, Vignali (2012). Design and construction of 2A peptide-linked multicistronic vectors Cold Spring Harb Protoc
+- {{cite key="bib0045" doi="10.1016/j.bbamem.2003.07.001" pmid="14561467" label="45" text="Roger et al., 2003 Oct 13"}} Roger, Besson, Le Guennec (2003 Oct 13). Involvement of a novel fast inward sodium current in the invasion capacity of a breast cancer cell line Biochim Biophys Acta - Biomembr [Internet]
+- {{cite key="bib0046" doi="10.1002/1097-0045(20010301)46:4<262::aid-pros1032>3.0.co;2-f" pmid="11241548" label="46" text="Laniado et al., 2001"}} Laniado, Fraser, Djamgoz (2001). Voltage-gated K+ channel activity in human prostate cancer cell lines of markedly different metastatic potential: distinguishing characteristics of PC-3 and LNCaP cells Prostate
+- {{cite key="bib0047" doi="10.1016/j.mattod.2020.03.021" pmid="42273396" label="47" text="Wu et al., 2020"}} Wu, Gambhir, Hale et al. (2020). Particle tracking microrheology of cancer cells in living subjects Mater Today [Internet]
+- {{cite key="bib0048" doi="10.1063/1.5143779" pmid="32455252" label="48" text="Baskaran et al., 2020"}} Baskaran, Weldy, Guarin et al. (2020). Cell shape, and not 2D migration, predicts extracellular matrix-driven 3D cell invasion in breast cancer APL Bioeng
+- {{cite key="bib0049" doi="10.1038/srep18437" pmid="26675084" label="49" text="Wu et al., 2015"}} Wu, Phillip, Khatau et al. (2015). Evolution of cellular morpho-phenotypes in cancer metastasis Sci Rep
+- {{cite key="bib0050" doi="10.1186/bcr3065" pmid="22315958" label="50" text="Andrews et al., 2012"}} Andrews, Kim, Hens (2012). The role and function of cadherins in the mammary gland Breast Cancer Res
+- {{cite key="bib0051" doi="10.1177/1947601911433129" pmid="22593800" label="51" text="Li et al., 2011"}} Li, Guo, Chen et al. (2011). HOXC8-dependent cadherin 11 expression facilitates breast cancer cell migration through Trio and Rac Genes Cancer
+- {{cite key="bib0052" doi="10.1038/ncomms10909" pmid="26952325" label="52" text="Langhe et al., 2016"}} Langhe, Gudzenko, Bachmann et al. (2016). Cadherin-11 localizes to focal adhesions and promotes cell–substrate adhesion Nat Commun
+- {{cite key="bib0053" doi="10.3892/ol.2016.5236" pmid="28101202" label="53" text="Pohlodek et al., 2016"}} Pohlodek, Tan, Singer et al. (2016). Cadherin-11 expression is upregulated in invasive human breast cancer Oncol Lett
+- {{cite key="bib0054" pmid="10029089" label="54" text="Pishvaian et al., 1999"}} Pishvaian, Feltes, Thompson et al. (1999). Cadherin-11 is expressed in invasive breast cancer cell lines Cancer Res
+- {{cite key="bib0055" doi="10.1186/s12885-019-5811-1" pmid="31248373" label="55" text="Chen et al., 2019"}} Chen, Huang, Bamodu et al. (2019). Monospecific antibody targeting of CDH11 inhibits epithelial-to-mesenchymal transition and represses cancer stem cell-like phenotype by up-regulating miR-335 in metastatic breast cancer, in vitro and in vivo BMC Cancer
+- {{cite key="bib0056" doi="10.1083/jcb.200605022" pmid="16982802" label="56" text="Yanagisawa et al., 2006"}} Yanagisawa, Anastasiadis (2006). p120 catenin is essential for mesenchymal cadherin–mediated regulation of cell motility and invasiveness J Cell Biol
+- {{cite key="bib0057" doi="10.1016/j.bbadis.2019.03.001" pmid="30876808" label="57" text="Madarampalli et al., 2019"}} Madarampalli, Watts, Panipinto et al. (2019). Interactions between cadherin-11 and platelet-derived growth factor receptor-alpha signaling link cell adhesion and proliferation Biochim Biophys Acta - Mol Basis Dis [Internet]
+- {{cite key="bib0058" doi="10.1371/journal.pone.0034012" pmid="22514613" label="58" text="Wang et al., 2012"}} Wang, Gao, Imsland et al. (2012). The crest phenotype in chicken is associated with ectopic expression of HOXC8 in cranial skin PLoS ONE
+- {{cite key="bib0059" doi="10.3332/ecancer.2014.442" pmid="25075216" label="59" text="Pantziarka et al., 2014"}} Pantziarka, Bouche, Meheus et al. (2014). The repurposing drugs in oncology (ReDO) project Ecancermedicalscience [Internet]
+- {{cite key="bib0060" pmid="8014865" label="60" text="Sato et al., 1994"}} Sato, Koumi, Singer et al. (1994). Amiodarone blocks the inward rectifier potassium channel in isolated guinea pig ventricular cells J Pharmacol Exp Ther
+- {{cite key="bib0061" doi="10.1016/j.bcp.2016.05.013" pmid="27256139" label="61" text="Zhang et al., 2016"}} Zhang, Colenso, El Harchi et al. (2016). Interactions between amiodarone and the hERG potassium channel pore determined with mutagenesis and in silico docking Biochem Pharmacol [Internet]
+- {{cite key="bib0062" doi="10.1007/s00210-016-1232-8" pmid="27030392" label="62" text="Li et al., 2016"}} Li, Kim, Kim et al. (2016). The class III anti-arrhythmic agent, amiodarone, inhibits voltage-dependent K+ channels in rabbit coronary arterial smooth muscle cells Naunyn Schmiedebergs Arch Pharmacol [Internet]
+- {{cite key="bib0063" doi="10.3390/ijms20163978" pmid="31443312" label="63" text="Huang et al., 2019"}} Huang, Hsu, Huang et al. (2019). Improved survival in hepatocellular carcinoma patients with cardiac arrhythmia by amiodarone treatment through autophagy Int J Mol Sci
+- {{cite key="bib0064" doi="10.1159/000217878" pmid="8184256" label="64" text="Marino et al., 1994"}} Marino, Iliev, Schwalke et al. (1994). Association between cell membrane potential and breast cancer Tumor Biol
+- {{cite key="bib0065" doi="10.1159/000217885" pmid="8073228" label="65" text="Marmo et al., 1994"}} Marmo, Morris, Schwalke et al. (1994). Electrical potential measurements in human breast cancer and benign lesions Tumor Biol
+- {{cite key="bib0066" doi="10.4161/cc.8.21.9888" pmid="19823012" label="66" text="Blackiston et al., 2009"}} Blackiston, McLaughlin, Levin (2009). Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle Cell Cycle
+- {{cite key="bib0067" doi="10.1002/(SICI)1097-4652(199809)176:3<456::AID-JCP2>3.0.CO;2-N" pmid="9699498" label="67" text="WSMZWKCCD et al., 1998"}} WSMZWKCCD (1998). Evidence for an early G1 ionic event necessary for cell cycle progression and survival in the MCF-7 human breast carcinoma cell line J Cell Physiol
+- {{cite key="bib0068" doi="10.1098/rstb.2013.0094" pmid="24493742" label="68" text="Urrego et al., 2014"}} Urrego, Tomczak, Zahed et al. (2014). Potassium channels in cell cycle and cell proliferation Philos Trans R Soc B Biol Sci
+- {{cite key="bib0069" doi="10.1002/jcp.29290" pmid="31612502" label="69" text="Yang et al., 2020"}} Yang, James, Suman et al. (2020). Voltage-dependent activation of Rac1 by Nav1. 5 channels promotes cell migration J Cell Physiol
+- {{cite key="bib0070" doi="10.3389/fphar.2020.01111" pmid="32792949" label="70" text="Luo et al., 2020"}} Luo, Wu, Wu et al. (2020). The functional role of voltage-gated sodium channel Nav1.5 in metastatic breast cancer [Internet]. Vol. 11 Front Pharmacol
+- {{cite key="bib0071" doi="10.1016/j.yexcr.2009.07.021" pmid="19646982" label="71" text="Chantome et al., 2009 Dec 10"}} Chantome, Girault, Potier et al. (2009 Dec 10). KCa2.3 channel-dependent hyperpolarization increases melanoma cell motility Exp Cell Res [Internet]
+- {{cite key="bib0072" doi="10.1152/ajpcell.00361.2001" pmid="11880277" label="72" text="Rao et al., 2002"}} Rao, Platoshyn, Li et al. (2002). Activation of K+ channels and increased migration of differentiated intestinal epithelial cells after wounding Am J Physiol Physiol
+- {{cite key="bib0073" doi="10.1021/acsmedchemlett.0c00300" pmid="32832033" label="73" text="Mayorga-Flores et al., 2020"}} Mayorga-Flores, Chantôme, Melchor-Meneses et al. (2020). Novel blocker of onco SK3 channels derived from scorpion toxin tamapin and active against migration of cancer cells ACS Med Chem Lett
+- {{cite key="bib0074" doi="10.1002/cm.20416" pmid="19753628" label="74" text="Nin et al., 2009"}} Nin, Hernández, Chifflet (2009). Hyperpolarization of the plasma membrane potential provokes reorganization of the actin cytoskeleton and increases the stability of adherens junctions in bovine corneal endothelial cells in culture Cell Motil Cytoskeleton
+- {{cite key="bib0075" doi="10.1111/j.1476-5381.1996.tb16713.x" pmid="8882613" label="75" text="Varró et al., 1996 Mar 1"}} Varró, Virág, Papp (1996 Mar 1). Comparison of the chronic and acute effects of amiodarone on the calcium and potassium currents in rabbit isolated cardiac myocytes Br J Pharmacol [Internet]
+- {{cite key="bib0076" doi="10.1046/j.1540-8167.2003.03064.x" pmid="12890054" label="76" text="Lalevée et al., 2003 Aug 1"}} Lalevée, Barrère-lemaire, Gautier et al. (2003 Aug 1). Effects of amiodarone and dronedarone on voltage-dependent sodium current in human cardiomyocytes J Cardiovasc Electrophysiol [Internet]
+- {{cite key="bib0077" doi="10.1016/j.eplepsyres.2018.01.003" pmid="29329017" label="77" text="Banach et al., 2018"}} Banach, Popławska, Borowicz-Reutt (2018). Amiodarone, a multi-channel blocker, enhances anticonvulsive effect of carbamazepine in the mouse maximal electroshock model Epilepsy Res [Internet]
+- {{cite key="bib0078" doi="10.1038/s41598-020-75142-1" pmid="33093573" label="78" text="Steinberg et al., 2020"}} Steinberg, Fluksman, Zemmour et al. (2020). Low dose amiodarone reduces tumor growth and angiogenesis Sci Rep
+- {{cite key="bib0079" doi="10.1007/s40256-020-00401-5" pmid="32166725" label="79" text="Hamilton et al., 2020"}} Hamilton, Nandkeolyar, Lan et al. (2020). Amiodarone: a comprehensive guide for clinicians Am J Cardiovasc Drugs
+- {{cite key="bib0080" doi="10.1016/j.amjmed.2004.11.028" pmid="15989900" label="80" text="Basaria et al., 2005"}} Basaria, Cooper (2005). Amiodarone and the thyroid Am J Med
+- {{cite key="bib0081" doi="10.1210/edrv.22.2.0427" pmid="11294826" label="81" text="Martino et al., 2001"}} Martino, Bartalena, Bogazzi et al. (2001). The effects of amiodarone on the thyroid Endocr Rev
+- {{cite key="bib0082" doi="10.1016/j.bbamem.2015.03.034" pmid="25843679" label="82" text="Kale et al., 2015"}} Kale, Amin, Pandey (2015). Targeting ion channels for cancer therapy by repurposing the approved drugs Biochim Biophys Acta (BBA)-Biomembranes
+- {{cite key="bib0083" doi="10.1016/j.bbamcr.2015.11.032" pmid="26658642" label="83" text="Leanza et al., 2016"}} Leanza, Manago, Zoratti et al. (2016). Pharmacological targeting of ion channels for cancer therapy: in vivo evidences Biochim Biophys Acta (BBA)-Molecular Cell Res
+- {{cite key="bib0084" pmid="3940645" label="84" text="Chauffert et al., 1986"}} Chauffert, Martin, Hammann et al. (1986). Amiodarone-induced enhancement of doxorubicin and 4′-deoxydoxorubicin cytotoxicity to rat colon cancer cells in vitro and in vivo Cancer Res
+- {{cite key="bib0085" pmid="7923167" label="85" text="van et al., 1994"}} van der Graaf, de Vries, Timmer-Bosscha et al. (1994). Effects of amiodarone, cyclosporin A, and PSC 833 on the cytotoxicity of mitoxantrone, doxorubicin, and vincristine in non-P-glycoprotein human small cell lung cancer cell lines Cancer Res
+- {{cite key="bib0086" doi="10.1021/jm800493j" pmid="18783209" label="86" text="Theodossiou et al., 2008"}} Theodossiou, Galanou, Paleos (2008). Novel amiodarone− doxorubicin cocktail liposomes enhance doxorubicin retention and cytotoxicity in du145 human prostate carcinoma cells J Med Chem
+- {{cite key="bib0087" doi="10.1097/00001813-200111000-00003" pmid="11707647" label="87" text="Favoulet et al., 2001"}} Favoulet, Cercueil, Faure et al. (2001). Increased cytotoxicity and stability of lipiodol-pirarubicin emulsion compared to classical doxorubicin-lipiodol: potential advantage for chemoembolization of unresectable hepatocellular carcinoma Anticanc Drugs
+- {{cite key="bib0088" doi="10.1016/j.dld.2011.06.016" pmid="21802381" label="88" text="Boulin et al., 2011"}} Boulin, Ciboulet, Guiu et al. (2011). Randomised controlled trial of lipiodol transarterial chemoembolisation with or without amiodarone for unresectable hepatocellular carcinoma Dig Liver Dis
+- {{cite key="bib0089" doi="10.1002/(SICI)1097-4652(199809)176:3<456::AID-JCP2>3.0.CO;2-N" pmid="9699498" label="89" text="Strobl et al., 2002"}} Strobl, Cather, Wang et al. (2002). Evidence for an early G1 ionic event necessary for cell cycle progression and survival in the MCF-7 human breast carcinoma cell line J Cell Physiol
+- {{cite key="bib0090" doi="10.1002/jcp.1041650121" pmid="7559799" label="90" text="Wonderlin et al., 1995"}} Wonderlin, Woodfork, Strobl (1995). Changes in membrane potential during the progression of MCF-7 human mammary tumor cells through the cell cycle J Cell Physiol
+- {{cite key="bib0091" doi="10.1038/s41598-018-24460-6" pmid="29662080" label="91" text="Zhu et al., 2018"}} Zhu, Yu, Xing et al. (2018). Involvement of AMP-activated protein kinase (AMPK) in regulation of cell membrane potential in a gastric cancer cell Line Sci Rep [Internet]
+- {{cite key="bib0092" doi="10.1038/nn.4088" pmid="26258683" label="92" text="Huang et al., 2015"}} Huang, He, Dubuc (2015). EAG2 potassium channel with evolutionarily conserved function as a brain tumor target Nat Neurosci

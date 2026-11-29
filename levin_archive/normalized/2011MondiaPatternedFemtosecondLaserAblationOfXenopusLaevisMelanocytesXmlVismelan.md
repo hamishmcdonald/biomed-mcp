@@ -92,59 +92,34 @@ Vogel A., Noack J., Hüttman G., Paltauf G., “Mechanisms of femtosecond laser 
 
 ## Bibliography
 
-- {{cite key="r1" doi="10.1007/s00340-005-2036-6" label="1." text="Vogel A., 2005"}}
-- {{cite key="r2" doi="10.1002/jbio.200910053" pmid="19606444" label="2." text="Chung S. H., 2009"}}
-- {{cite key="r3" doi="10.1046/j.1365-2818.2000.00738.x" pmid="11106949" label="3." text="König K., 2000"}}
-- {{cite key="r4" doi="10.1038/432822a" pmid="15602545" label="4." text="Yanik M. F., 2004"}}
-- {{cite key="r5" doi="10.1186/1472-6750-8-7" pmid="18230185" label="5." text="Kohli V., 2008"}}
-- {{cite key="r6" doi="10.1073/pnas.0405316102" pmid="15657140" label="6." text="Supatto W., 2005"}}
-- {{cite key="r7" doi="10.1002/dvdy.10170" pmid="12454918" label="7." text="Green J., 2002"}}
-- {{cite key="r8" doi="10.1186/gb-2001-2-10-reviews1029" pmid="11597339" label="8." text="Beck C. W., 2001"}}
-- {{cite key="r9" doi="10.1016/S0168-9525(99)01800-4" pmid="10498932" label="9." text="Wallingford J. B., 1999"}}
-- {{cite key="r10" doi="10.1177/154405910808700909" pmid="18719206" label="10." text="Tseng A. S., 2008"}}
-- {{cite key="r12" doi="10.1002/dvdy.21890" pmid="19280606" label="12." text="Beck C. W., 2009"}}
-- {{cite key="r13" doi="10.1002/dvdy.10174" pmid="12454917" label="13." text="Klein S. L., 2002"}}
-- {{cite key="r15" doi="10.1111/j.1440-169X.2009.01098.x" pmid="19382936" label="15." text="Ogino H., 2009"}}
-- {{cite key="r16" doi="10.1016/j.chembiol.2008.12.005" pmid="19171309" label="16." text="Tomlinson M. L., 2009"}}
-- {{cite key="r17" doi="10.1242/dmm.005561" pmid="20959630" label="17." text="Blackiston D., 2011"}}
-- {{cite key="r18" doi="10.1016/j.semcdb.2008.09.007" pmid="18950723" label="18." text="O’Reilly-Pol T., 2009"}}
-- {{cite key="r19" label="19." text="19."}}
-- {{cite key="r20" doi="10.1002/dvdy.20019" pmid="15108314" label="20." text="Kumasaka M., 2004"}}
-- {{cite key="r21" doi="10.1111/j.0022-202X.2004.23475.x" pmid="15482481" label="21." text="Yang C.-T., 2004"}}
-- {{cite key="r22" label="22." text="22."}}
-- {{cite key="r23" doi="10.1073/pnas.0808328105" pmid="18931301" label="23." text="Morokuma J., 2008"}}
-- {{cite key="r24" doi="10.1002/aja.1001220103" pmid="5654501" label="24." text="Steinman R. M., 1968"}}
-- {{cite key="r25" doi="10.1063/1.1568154" label="25." text="Wang Z. B., 2003"}}
-- {{cite key="r26" label="26." text="26."}}
-- {{cite key="r27" doi="10.1007/s00018-007-7431-1" pmid="18030419" label="27." text="Slack J. M., 2008"}}
-- {{cite key="r28" doi="10.1111/j.1440-169X.2007.00981.x" pmid="18211586" label="28." text="Taniguchi Y., 2008"}}
-- {{cite key="r29" label="29." text="29."}}
-- {{cite key="r30" doi="10.1364/BOE.1.000587" pmid="21258492" label="30." text="Kuetemeyer K., 2010"}}
-- {{cite key="r31" doi="10.1215/15228517-2009-019" pmid="19304959" label="31." text="Burgoyne A. M., 2009"}}
-- {{cite key="r1" doi="10.1007/s00340-005-2036-6" label="1." text="Vogel et al., 2005"}}
-- {{cite key="r2" doi="10.1002/jbio.200910053" pmid="19606444" label="2." text="Chung et al., 2009"}}
-- {{cite key="r3" doi="10.1046/j.1365-2818.2000.00738.x" pmid="11106949" label="3." text="König et al., 2000"}}
-- {{cite key="r4" doi="10.1038/432822a" pmid="15602545" label="4." text="Yanik et al., 2004"}}
-- {{cite key="r5" doi="10.1186/1472-6750-8-7" pmid="18230185" label="5." text="Kohli et al., 2008"}}
-- {{cite key="r6" doi="10.1073/pnas.0405316102" pmid="15657140" label="6." text="Supatto et al., 2005"}}
-- {{cite key="r7" doi="10.1002/dvdy.10170" pmid="12454918" label="7." text="Green et al., 2002"}}
-- {{cite key="r8" doi="10.1186/gb-2001-2-10-reviews1029" pmid="11597339" label="8." text="Beck et al., 2001"}}
-- {{cite key="r9" doi="10.1016/S0168-9525(99)01800-4" pmid="10498932" label="9." text="Wallingford et al., 1999"}}
-- {{cite key="r10" doi="10.1177/154405910808700909" pmid="18719206" label="10." text="Tseng et al., 2008"}}
-- {{cite key="r11" doi="10.1098/rstb.2004.1463" pmid="15293801" label="11." text="Slack et al., 2004"}}
-- {{cite key="r12" doi="10.1002/dvdy.21890" pmid="19280606" label="12." text="Beck et al., 2009"}}
-- {{cite key="r13" doi="10.1002/dvdy.10174" pmid="12454917" label="13." text="Klein et al., 2002"}}
-- {{cite key="r14" doi="10.1089/ten.tea.2008.0080" pmid="18601591" label="14." text="Adams et al., 2008"}}
-- {{cite key="r15" doi="10.1111/j.1440-169X.2009.01098.x" pmid="19382936" label="15." text="Ogino et al., 2009"}}
-- {{cite key="r16" doi="10.1016/j.chembiol.2008.12.005" pmid="19171309" label="16." text="Tomlinson et al., 2009"}}
-- {{cite key="r17" doi="10.1242/dmm.005561" pmid="20959630" label="17." text="Blackiston et al., 2011"}}
-- {{cite key="r18" doi="10.1016/j.semcdb.2008.09.007" pmid="18950723" label="18." text="O’Reilly-Pol et al., 2009"}}
-- {{cite key="r20" doi="10.1002/dvdy.20019" pmid="15108314" label="20." text="Kumasaka et al., 2004"}}
-- {{cite key="r21" doi="10.1111/j.0022-202X.2004.23475.x" pmid="15482481" label="21." text="Yang et al., 2004"}}
-- {{cite key="r23" doi="10.1073/pnas.0808328105" pmid="18931301" label="23." text="Morokuma et al., 2008"}}
-- {{cite key="r24" doi="10.1002/aja.1001220103" pmid="5654501" label="24." text="Steinman et al., 1968"}}
-- {{cite key="r25" doi="10.1063/1.1568154" label="25." text="Wang et al., 2003"}}
-- {{cite key="r27" doi="10.1007/s00018-007-7431-1" pmid="18030419" label="27." text="Slack et al., 2008"}}
-- {{cite key="r28" doi="10.1111/j.1440-169X.2007.00981.x" pmid="18211586" label="28." text="Taniguchi et al., 2008"}}
-- {{cite key="r30" doi="10.1364/BOE.1.000587" pmid="21258492" label="30." text="Kuetemeyer et al., 2010"}}
-- {{cite key="r31" doi="10.1215/15228517-2009-019" pmid="19304959" label="31." text="Burgoyne et al., 2009"}}
+- {{cite key="r1" doi="10.1007/s00340-005-2036-6" label="1." text="Vogel et al., 2005"}} Vogel A. (2005). Vogel A., Noack J., Hüttman G., Paltauf G., “Mechanisms of femtosecond laser nanosurgery of cells and tissues,” Appl. Phys. B 81(8), 1015–1047 (2005). 10.1007/s00340-005-2036-6
+- {{cite key="r2" doi="10.1002/jbio.200910053" pmid="19606444" label="2." text="Chung et al., 2009"}} Chung S. H. (2009). Chung S. H., Mazur E., “Surgical applications of femtosecond lasers,” J. Biophotonics 2(10), 557–572 (2009). 10.1002/jbio.200910053
+- {{cite key="r3" doi="10.1046/j.1365-2818.2000.00738.x" pmid="11106949" label="3." text="König et al., 2000"}} König K. (2000). König K., “Multiphoton microscopy in life sciences,” J. Microsc. 200(2), 83–104 (2000). 10.1046/j.1365-2818.2000.00738.x
+- {{cite key="r4" doi="10.1038/432822a" pmid="15602545" label="4." text="Yanik et al., 2004"}} Yanik M. F. (2004). Yanik M. F., Cinar H., Cinar H. N., Chisholm A. D., Jin Y., Ben-Yakar A., “Neurosurgery: functional regeneration after laser axotomy,” Nature 432(7019), 822 (2004). 10.1038/432822a
+- {{cite key="r5" doi="10.1186/1472-6750-8-7" pmid="18230185" label="5." text="Kohli et al., 2008"}} Kohli V. (2008). Kohli V., Elezzabi A. Y., “Laser surgery of zebrafish (Danio rerio) embryos using femtosecond laser pulses: optimal parameters for exogenous material delivery, and the laser’s effect on short- and long-term development,” BMC Biotechnol. 8(1
+- {{cite key="r6" doi="10.1073/pnas.0405316102" pmid="15657140" label="6." text="Supatto et al., 2005"}} Supatto W. (2005). Supatto W., Débarre D., Moulia B., Brouzés E., Martin J.-L., Farge E., Beaurepaire E., “In vivo modulation of morphogenetic movements in Drosophila embryos with femtosecond laser pulses,” Proc. Natl. Acad. Sci. U.S.A. 102(4), 1047–1052 (200
+- {{cite key="r7" doi="10.1002/dvdy.10170" pmid="12454918" label="7." text="Green et al., 2002"}} Green J. (2002). Green J., “Morphogen gradients, positional information, and Xenopus: interplay of theory and experiment,” Dev. Dyn. 225(4), 392–408 (2002). 10.1002/dvdy.10170
+- {{cite key="r8" doi="10.1186/gb-2001-2-10-reviews1029" pmid="11597339" label="8." text="Beck et al., 2001"}} Beck C. W. (2001). Beck C. W., Slack J. M., “An amphibian with ambition: a new role for Xenopus in the 21st century,” Genome Biol. 2(10), reviews1029.1–reviews1029.5 (2001). 10.1186/gb-2001-2-10-reviews1029
+- {{cite key="r9" doi="10.1016/S0168-9525(99)01800-4" pmid="10498932" label="9." text="Wallingford et al., 1999"}} Wallingford J. B. (1999). Wallingford J. B., “Tumors in tadpoles: the Xenopus embryo as a model system for the study of tumorigenesis,” Trends Genet. 15(10), 385–388 (1999). 10.1016/S0168-9525(99)01800-4
+- {{cite key="r10" doi="10.1177/154405910808700909" pmid="18719206" label="10." text="Tseng et al., 2008"}} Tseng A. S. (2008). Tseng A. S., Levin M., “Tail regeneration in Xenopus laevis as a model for understanding tissue repair,” J. Dent. Res. 87(9), 806–816 (2008). 10.1177/154405910808700909
+- {{cite key="r11" doi="10.1098/rstb.2004.1463" pmid="15293801" label="11." text="Slack et al., 2004"}} Slack J. M. W. (2004). Slack J. M. W., Beck C. W., Gargioli C., Christen B., “Cellular and molecular mechanisms of regeneration in Xenopus,” Philos. Trans. R. Soc. Lond. B Biol. Sci. 359(1445), 745–751 (2004). 10.1098/rstb.2004.1463
+- {{cite key="r12" doi="10.1002/dvdy.21890" pmid="19280606" label="12." text="Beck et al., 2009"}} Beck C. W. (2009). Beck C. W., Izpisúa Belmonte J. C., Christen B., “Beyond early development: Xenopus as an emerging model for the study of regenerative mechanisms,” Dev. Dyn. 238(6), 1226–1248 (2009). 10.1002/dvdy.21890
+- {{cite key="r13" doi="10.1002/dvdy.10174" pmid="12454917" label="13." text="Klein et al., 2002"}} Klein S. L. (2002). Klein S. L., Strausberg R. L., Wagner L., Pontius J., Clifton S. W., Richardson P., “Genetic and genomic tools for Xenopus research: The NIH Xenopus initiative,” Dev. Dyn. 225(4), 384–391 (2002). 10.1002/dvdy.10174
+- {{cite key="r14" doi="10.1089/ten.tea.2008.0080" pmid="18601591" label="14." text="Adams et al., 2008"}} Adams D. S. (2008). Adams D. S., “A new tool for tissue engineers: ions as regulators of morphogenesis during development and regeneration,” Tissue Eng. Part A 14(9), 1461–1468 (2008). 10.1089/ten.tea.2008.0080
+- {{cite key="r15" doi="10.1111/j.1440-169X.2009.01098.x" pmid="19382936" label="15." text="Ogino et al., 2009"}} Ogino H. (2009). Ogino H., Ochi H., “Resources and transgenesis techniques for functional genomics in Xenopus,” Dev. Growth Differ. 51(4), 387–401 (2009). 10.1111/j.1440-169X.2009.01098.x
+- {{cite key="r16" doi="10.1016/j.chembiol.2008.12.005" pmid="19171309" label="16." text="Tomlinson et al., 2009"}} Tomlinson M. L. (2009). Tomlinson M. L., Guan P., Morris R. J., Fidock M. D., Rejzek M., Garcia-Morales C., Field R. A., Wheeler G. N., “A chemical genomic approach identifies matrix metalloproteinases as playing an essential and specific role in Xenopus melanopho
+- {{cite key="r17" doi="10.1242/dmm.005561" pmid="20959630" label="17." text="Blackiston et al., 2011"}} Blackiston D. (2011). Blackiston D., Adams D. S., Lemire J. M., Lobikin M., Levin M., “Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway,” Dis Model Mech 4(1), 67–85 (2011)
+- {{cite key="r18" doi="10.1016/j.semcdb.2008.09.007" pmid="18950723" label="18." text="O’Reilly-Pol et al., 2009"}} O’Reilly-Pol T. (2009). O’Reilly-Pol T., Johnson S. L., “Melanocyte regeneration reveals mechanisms of adult stem cell regulation,” Semin. Cell Dev. Biol. 20(1), 117–124 (2009). 10.1016/j.semcdb.2008.09.007
+- {{cite key="r19" label="19." text="19."}}  (1956). P. D. Nieuwkoop and J. Faber, Normal Table of Xenopus laevis (Daudin): a Systematical and Chronological Survey of the Development from the Fertilized Egg Till the End of Metamorphosis (North-Holland, Amsterdam, 1956).
+- {{cite key="r20" doi="10.1002/dvdy.20019" pmid="15108314" label="20." text="Kumasaka et al., 2004"}} Kumasaka M. (2004). Kumasaka M., Sato H., Sato S., Yajima I., Yamamoto H., “Isolation and developmental expression of Mitf in Xenopus laevis,” Dev. Dyn. 230(1), 107–113 (2004). 10.1002/dvdy.20019
+- {{cite key="r21" doi="10.1111/j.0022-202X.2004.23475.x" pmid="15482481" label="21." text="Yang et al., 2004"}} Yang C.-T. (2004). Yang C.-T., Sengelmann R. D., Johnson S. L., “Larval melanocyte regeneration following laser ablation in zebrafish,” J. Invest. Dermatol. 123(5), 924–929 (2004). 10.1111/j.0022-202X.2004.23475.x
+- {{cite key="r22" label="22." text="22."}}  (2000). H. L. Sive, R. M. Grainger, and R. M. Harland, Early Development of Xenopus laevis: a Laboratory Manual (Cold Spring Harbor Laboratory Press Cold Spring Harbor, NY, 2000).
+- {{cite key="r23" doi="10.1073/pnas.0808328105" pmid="18931301" label="23." text="Morokuma et al., 2008"}} Morokuma J. (2008). Morokuma J., Blackiston D., Adams D. S., Seebohm G., Trimmer B., Levin M., “Modulation of potassium channel function confers a hyperproliferative invasive phenotype on embryonic stem cells,” Proc. Natl. Acad. Sci. U.S.A. 105(43), 16608–1661
+- {{cite key="r24" doi="10.1002/aja.1001220103" pmid="5654501" label="24." text="Steinman et al., 1968"}} Steinman R. M. (1968). Steinman R. M., “An electron microscopic study of ciliogenesis in developing epidermis and trachea in the embryo of Xenopus laevis,” Am. J. Anat. 122(1), 19–55 (1968). 10.1002/aja.1001220103
+- {{cite key="r25" doi="10.1063/1.1568154" label="25." text="Wang et al., 2003"}} Wang Z. B. (2003). Wang Z. B., Hong M. H., Lu Y. F., Wu D. J., Lan B., Chong T. C., “Femtosecond laser ablation of polytetrafluoroethylene (Teflon) in ambient air,” J. Appl. Phys. 93(10), 6375–6380 (2003). 10.1063/1.1568154
+- {{cite key="r26" label="26." text="26."}}  (1901). T. H. Morgan, Regeneration (The Macmillan Company, 1901).
+- {{cite key="r27" doi="10.1007/s00018-007-7431-1" pmid="18030419" label="27." text="Slack et al., 2008"}} Slack J. M. (2008). Slack J. M., Lin G., Chen Y., “Molecular and cellular basis of regeneration and tissue repair: the Xenopus tadpole: a new model for regeneration research,” Cell. Mol. Life Sci. 65(1), 54–63 (2008). 10.1007/s00018-007-7431-1
+- {{cite key="r28" doi="10.1111/j.1440-169X.2007.00981.x" pmid="18211586" label="28." text="Taniguchi et al., 2008"}} Taniguchi Y. (2008). Taniguchi Y., Sugiura T., Tazaki A., Watanabe K., Mochii M., “Spinal cord is required for proper regeneration of the tail in Xenopus tadpoles,” Dev. Growth Differ. 50(2), 109–120 (2008). 10.1111/j.1440-169X.2007.00981.x
+- {{cite key="r29" label="29." text="29."}} J. P. Mondia (). J. P. Mondia, M. Levin, F. G. Omenetto, R. D. Orendorff, and D. S. Adams, “Long-distance positional signals are required for normal morphogenesis during regeneration of the Xenopus tadpole tail, as revealed by femtosecond-laser cell ablatio
+- {{cite key="r30" doi="10.1364/BOE.1.000587" pmid="21258492" label="30." text="Kuetemeyer et al., 2010"}} Kuetemeyer K. (2010). Kuetemeyer K., Rezgui R., Lubatschowski H., Heisterkamp A., “Influence of laser parameters and staining on femtosecond laser-based intracellular nanosurgery,” Biomed. Opt. Express 1(2), 587–597 (2010). 10.1364/BOE.1.000587
+- {{cite key="r31" doi="10.1215/15228517-2009-019" pmid="19304959" label="31." text="Burgoyne et al., 2009"}} Burgoyne A. M. (2009). Burgoyne A. M., Palomo J. M., Phillips-Mason P. J., Burden-Gulley S. M., Major D. L., Zaremba A., Robinson S., Sloan A. E., Vogelbaum M. A., Miller R. H., Brady-Kalnay S. M., “PTPμ suppresses glioma cell migration and dispersal,” Neuro-onco

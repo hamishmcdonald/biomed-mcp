@@ -155,7 +155,7 @@ M.E.B. was supported by the Arnold and Mabel Beckman Foundation through a Beckma
 - [1]. Levin M. The wisdom of the body: future techniques and approaches to morphogenetic fields in regenerative medicine, developmental biology and cancer. Regenerat Med
 2011; 6:667-73; PMID:22050517; http://dx.doi.org/ 10.2217/rme.11.69 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- [2]. Doursat R, Sayama H, Michel O.
+- [2]. Doursat R, Sayama H, Michel O. 
 Morphogenetic engineering. Berlin: Springer Berlin Heidelberg; 2012. Morphogenetic engineering: Reconciling self-organization and architecture; p. 1–24. [ Google Scholar ]
 
 - [3]. Ingber DE, Levin M. What lies at the interface of regenerative medicine and developmental biology?
@@ -203,7 +203,7 @@ Dev Cell
 - [16]. Raspopovic J, Marcon L, Russo L, Sharpe J. Modeling digits. Digit patterning is controlled by a Bmp-Sox9-Wnt Turing network modulated by morphogen gradients. Science
 2014; 345:566-70; PMID:25082703; http://dx.doi.org/ 10.1126/science.1252960 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- [17]. Rogers KW, Schier AF.
+- [17]. Rogers KW, Schier AF. 
 Morphogen gradients: from generation to interpretation. Ann Rev Cell Dev Biol
 2011; 27:377-407; http://dx.doi.org/ 10.1146/annurev-cellbio-092910-154148 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -286,7 +286,7 @@ Physico-genetics of morphogenesis: the hybrid nature of developmental mechanisms
 - [43]. Theissen G. Evolutionary developmental genetics of floral symmetry: the revealing power of Linnaeus' monstrous flower. Bioessays
 2000; 22:209-13; PMID:10684579; http://dx.doi.org/ 10.1002/(SICI)1521-187820000322:3%3c209::AID-BIES1%3e3.0.CO;2-J [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- [44]. Gao L, Geng Y, Li B, Chen J, Yang J.
+- [44]. Gao L, Geng Y, Li B, Chen J, Yang J. 
 Genome‚Äêwide DNA methylation alterations of Alternanthera philoxeroides in natural and manipulated habitats: implications for epigenetic regulation of rapid responses to environmental fluctuation and phenotypic variation. Plant Cell Environ
 2010; 33:1820-7; http://dx.doi.org/ 10.1111/j.1365-3040.2010.02186.x [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -303,7 +303,7 @@ Epigenetic variations in heredity and evolution. Clin Pharmacol Ther
 - [48]. Jablonka E, Raz G. Transgenerational epigenetic inheritance: prevalence, mechanisms, and implications for the study of heredity and evolution. Q Rev Biol
 2009; 84:131-76; PMID:19606595; http://dx.doi.org/ 10.1086/598822 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- [49]. Rakyan VK, Chong S, Champ ME, Cuthbert PC, Morgan HD, Luu KV, Whitelaw E.
+- [49]. Rakyan VK, Chong S, Champ ME, Cuthbert PC, Morgan HD, Luu KV, Whitelaw E. 
 Transgenerational inheritance of epigenetic states at the murine AxinFu allele occurs after maternal and paternal transmission. Proc Natl Acad Sci
 2003; 100:2538-43; http://dx.doi.org/ 10.1073/pnas.0436776100 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -313,7 +313,7 @@ Transgenerational inheritance of epigenetic states at the murine AxinFu allele o
 - [51]. Jablonka E, Lamb MJ. The inheritance of acquired epigenetic variations. J Theor Biol
 1989; 139:69-83; PMID:2593687; http://dx.doi.org/ 10.1016/S0022-5193(89)80058-X [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- [52]. Feinberg AP, Irizarry RA.
+- [52]. Feinberg AP, Irizarry RA. 
 Stochastic epigenetic variation as a driving force of development, evolutionary adaptation, and disease. Proc Natl Acad Sci
 2010; 107:1757-64; http://dx.doi.org/ 10.1073/pnas.0906183107 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -340,7 +340,7 @@ Ion gradients in tissue and organ biology. Biol Sys
 - [59]. Blackiston DJ, Anderson GM, Rahman N, Bieck C, Levin M. A novel method for inducing nerve growth via modulation of host resting potential: gap junction-mediated and serotonergic signaling mechanisms. Neurotherapeutics
 2015; 12:170-84; PMID:25449797; http://dx.doi.org/ 10.1007/s13311-014-0317-7 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- [60]. Pai VP, Martyniuk CJ, Echeverri K, Sundelacruz S, Kaplan DL, Levin M.
+- [60]. Pai VP, Martyniuk CJ, Echeverri K, Sundelacruz S, Kaplan DL, Levin M. 
 Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation. Regeneration
 2015; 3:3–25 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -386,7 +386,7 @@ Genome-wide analysis reveals conserved transcriptional responses downstream of r
 - [74]. Levin M. Gap junctional communication in morphogenesis. Prog Biophys Mol Biol
 2007; 94:186-206; PMID:17481700; http://dx.doi.org/ 10.1016/j.pbiomolbio.2007.03.005 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- [75]. Mustard J, Levin M.
+- [75]. Mustard J, Levin M. 
 Bioelectrical mechanisms for programming growth and form: taming physiological networks for soft body robotics. Soft Robotics
 2014; 1:169-91; http://dx.doi.org/ 10.1089/soro.2014.0011 [ DOI ] [ Google Scholar ]
 
@@ -411,14 +411,14 @@ Effect of constant electrical current on the regeneration of certain hydroids. P
 Cell Mol Neurobiol
 1996; 16:537-59; PMID:8956008; http://dx.doi.org/ 10.1007/BF02152056 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- [82]. Keijzer F, van Duijn M, Lyon P.
+- [82]. Keijzer F, van Duijn M, Lyon P. 
 What nervous systems do: early evolution, input-output, and the skin brain thesis. Adapt Behav
 2013; 21:67-85; http://dx.doi.org/ 10.1177/1059712312465330 [ DOI ] [ Google Scholar ]
 
 - [83]. Liebeskind BJ, Hillis DM, Zakon HH. Evolution of sodium channels predates the origin of nervous systems in animals. Proc Natl Acad Sci U S A
 2011; 108:9154-9; PMID:21576472; http://dx.doi.org/ 10.1073/pnas.1106363108 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- [84]. Blackiston DJ, McLaughlin KA, Levin M.
+- [84]. Blackiston DJ, McLaughlin KA, Levin M. 
 Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle. Cell Cycle
 2009; 8:3519-28; http://dx.doi.org/ 10.4161/cc.8.21.9888 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -431,7 +431,7 @@ Bioelectric controls of cell proliferation: ion channels, membrane voltage and t
 - [87]. Levin M, Stevenson CG. Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering. Annu Rev Biomed Eng
 2012; 14:295-323; PMID:22809139; http://dx.doi.org/ 10.1146/annurev-bioeng-071811-150114 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- [88]. Tseng A, Levin M.
+- [88]. Tseng A, Levin M. 
 Cracking the bioelectric code: Probing endogenous ionic controls of pattern formation. Comm Integr Biol
 2013; 6:1-8; http://dx.doi.org/ 10.4161/cib.22595 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -466,7 +466,7 @@ Global diversity of land planarians (Platyhelminthes, Tricladida, Terricola): a 
 - [98]. Beane WS, Morokuma J, Lemire JM, Levin M. Bioelectric signaling regulates head and organ size during planarian regeneration. Development
 2013; 140:313-22; ; http://dx.doi.org/ 10.1242/dev.086900 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- [99]. Emmons-Bell M, Durant F, Hammelman J, Bessonov N, Volpert V, Morokuma J, Pinet K, Adams DS, Pietak A, Lobo D, et al..
+- [99]. Emmons-Bell M, Durant F, Hammelman J, Bessonov N, Volpert V, Morokuma J, Pinet K, Adams DS, Pietak A, Lobo D, et al.. 
 Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-type Girardia dorotocephala Flatworms. Int J Mol Sci
 2015; 16:27865-96; PMID:26610482; http://dx.doi.org/ 10.3390/ijms161126065 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -497,7 +497,7 @@ Gap junctional blockade stochastically induces different species-specific head a
 - [108]. Levin M. Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo. Mol Biol Cell
 2014; 25:3835-50; PMID:25425556; http://dx.doi.org/ 10.1091/mbc.E13-12-0708 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- [109]. Friston K, Levin M, Sengupta B, Pezzulo G.
+- [109]. Friston K, Levin M, Sengupta B, Pezzulo G. 
 Knowing one's place: a free-energy approach to pattern regulation. J R Soc Interface
 2015; 12. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -519,7 +519,7 @@ Nat Rev Neurosci
 - [114]. Rasskin-Gutman D, Izpisua-Belmonte JC. Theoretical morphology of developmental asymmetries. Bioessays
 2004; 26:405-12; PMID:15057938; http://dx.doi.org/ 10.1002/bies.10410 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- [115]. Thompson DAW, Whyte LL.
+- [115]. Thompson DAW, Whyte LL. 
 On growth and form. Cambridge Eng: The University Press, 1942. [ Google Scholar ]
 
 - [116]. Stone JR. The spirit of D'arcy Thompson dwells in empirical morphospace. Math Biosci
@@ -531,11 +531,11 @@ On growth and form. Cambridge Eng: The University Press, 1942. [ Google Scholar 
 - [118]. Shi R, Borgens RB. Three-dimensional gradients of voltage during development of the nervous system as invisible coordinates for the establishment of embryonic pattern. Dev Dyn
 1995; 202:101-14; PMID:7734729; http://dx.doi.org/ 10.1002/aja.1002020202 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- [119]. Burr HS, Northrop FSC.
+- [119]. Burr HS, Northrop FSC. 
 The electro-dynamic theory of life. Quart Rev Biol
 1935; 10:322-33; http://dx.doi.org/ 10.1086/394488 [ DOI ] [ Google Scholar ]
 
-- [120]. Kaneko K, Tsuda I.
+- [120]. Kaneko K, Tsuda I. 
 Complex systems: chaos and beyond: a constructive approach with applications in life sciences. Berlin; New York: Springer, 2001. [ Google Scholar ]
 
 - [121]. Furusawa C, Kaneko K. Theory of robustness of irreversible differentiation in a stem cell system: chaos hypothesis. J Theor Biol
@@ -550,7 +550,7 @@ Chaos & noise in biology & medicine. Singapore: World Scientific Publishing Comp
 - [124]. Beane WS, Morokuma J, Lemire JM, Levin M. Bioelectric signaling regulates head and organ size during planarian regeneration. Development
 2013; 140:313-22; PMID:23250205; http://dx.doi.org/ 10.1242/dev.086900 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- [125]. Doursat R, Sayama H, Michel O.
+- [125]. Doursat R, Sayama H, Michel O. 
 A review of morphogenetic engineering. Nat Comput
 2013; 12:517-35; http://dx.doi.org/ 10.1007/s11047-013-9398-1 [ DOI ] [ Google Scholar ]
 
@@ -574,7 +574,7 @@ On the structure and development of the skull of the common Frog (Rana temporari
 Experiments showing the role of migrating neural crest (mesectoderm) in the formation of head skeleton and loose connective tissue in Rana palustris. Wilhelm Roux' Archiv für Entwicklungsmechanik der Organismen
 1929; 118:40-77; http://dx.doi.org/ 10.1007/BF02108871 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- [132]. Pelaz MP, Rougier C.
+- [132]. Pelaz MP, Rougier C. 
 A comparative study of buccal volumes and the branchial skeleton of rana ridibunda and R. dalmatina tadpoles. Copeia
 1990:658–665 [ Google Scholar ]
 
@@ -582,12 +582,12 @@ A comparative study of buccal volumes and the branchial skeleton of rana ridibun
 The larval hyobranchial skeleton of five anuran species and its ecological correlates. The larval hyobranchial skeleton of five anuran species and its ecological correlates. Herpetozoa
 2003; 16:133–140 [ Google Scholar ]
 
-- [134]. Trueb L, Diaz R, Blackburn DC.
+- [134]. Trueb L, Diaz R, Blackburn DC. 
 Osteology and chondrochranial morphology of Gastrophryne carolinensis (Anura: Microhylidae), with a review of the osteological diversity of New World microhylids.
 Phyllomedusa
 2011; 10(2):99–135 [ Google Scholar ]
 
-- [135]. Fabrezi M, Quinzio S, Goldberg J, Sá DRO.
+- [135]. Fabrezi M, Quinzio S, Goldberg J, Sá DRO. 
 The development of dermatonotus muelleri (anura: microhylidae: gastrophryninae). J Herpetol
 2012; 46:363–380 [ Google Scholar ]
 
@@ -657,7 +657,7 @@ The development of dermatonotus muelleri (anura: microhylidae: gastrophryninae).
 - [157]. Adams DS, Masi A, Levin M. H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development
 2007; 134:1323-35; PMID:17329365; http://dx.doi.org/ 10.1242/dev.02812 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- [158]. Schlosser G, Wagner GP.
+- [158]. Schlosser G, Wagner GP. 
 Modularity in development and evolution. Chicago: University of Chicago Press, 2004. [ Google Scholar ]
 
 - [159]. Ravasz E, Somera AL, Mongru DA, Oltvai ZN, Barabasi AL. Hierarchical organization of modularity in metabolic networks. Science
@@ -670,11 +670,11 @@ Modularity in development and why it matters to evo-devo. Am Zool
 - [161]. Hamilton-Kemp T, Newman M, Collins R, Elgaali H, Yu K, Archbold D. Production of the long-chain alcohols octanol, decanol, and dodecanol by Escherichia coli. Curr Microbiol
 2005; 51:82-6; PMID:15991057; http://dx.doi.org/ 10.1007/s00284-005-4469-x [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- [162]. Chavez MN, Schenck TL, Hopfner U, Centeno-Cerdas C, Somlai-Schweiger I, Schwarz C, Machens HG, Heikenwalder M, Bono MR, Allende ML, et al..
+- [162]. Chavez MN, Schenck TL, Hopfner U, Centeno-Cerdas C, Somlai-Schweiger I, Schwarz C, Machens HG, Heikenwalder M, Bono MR, Allende ML, et al.. 
 Towards autotrophic tissue engineering: Photosynthetic gene therapy for regeneration. Biomaterials
 2016; 75:25-36; PMID:26474040; http://dx.doi.org/ 10.1016/j.biomaterials.2015.10.014 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- [163]. Emmons-Bell M, Durant F, Hammelman J, Bessonov N, Volpert V, Morokuma J, Pinet K, Adams DS, Pietak A, Lobo D, et al..
+- [163]. Emmons-Bell M, Durant F, Hammelman J, Bessonov N, Volpert V, Morokuma J, Pinet K, Adams DS, Pietak A, Lobo D, et al.. 
 Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-type girardia dorotocephala flatworms. Int J Mol Sci
 2015; 16:27865-96; PMID:26610482; http://dx.doi.org/ 10.3390/ijms161126065 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -683,7 +683,3 @@ Gap junctional blockade stochastically induces different species-specific head a
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 ### Supplementary Materials
-
-## Bibliography
-
-- {{cite key="10.4172/2329-6577.1000105" doi="10.4172/2329-6577.1000105" text="10.4172/2329-6577.1000105"}}

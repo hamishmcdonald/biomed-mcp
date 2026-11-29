@@ -22,10 +22,7 @@ A $k$-uniform hypergraph $G$ is $C_$-perfect if
 for every induced subhypergraph $G'$ of
 $G$ we have:
  if $X V(G')$ with $|X|<k-1$, then
-there is a proper $((G')-k+2)$-coloring of $G'$ (so $(k-1)$-tuples are
-colored) that
 restricts to a proper $((G')-k+2)$-coloring of $lk_G'(X)$ (so
-$(k-|X|-1)$-tuples are colored).
 Another main definition is the following:
 A $k$-uniform hypergraph $G$ is hereditary perfect (or, briefly, $H$-perfect) if all links of sets of $(k-2)$ vertices
 are perfect graphs.
@@ -70,10 +67,7 @@ A $k$-uniform hypergraph is $C_$-perfect if
 for every induced subhypergraph $G'$ of
 $G$ we have:
  if $X V(G')$ with $|X|<k-1$, then
-there is a proper $((G')-k+2)$-coloring of $G'$ (so $(k-1)$-tuples are
-colored) that
 restricts to a proper $( (G')-k+2)$-coloring of $lk_G'(X)$ (so
-$(k-|X|-1)$-tuples are colored).
 In Section s:coloring
 we show that a weaker coloring
 property which resembles the Berge property for graphs suffices for $C_$-perfectness.
@@ -123,7 +117,6 @@ perfect graphs fits the ‘high-dimensional combinatorics’ programme of Linial
  there exists a proper $2$-coloring of $G$ (so the $(k-1)$-tuples are colored)
  that restricts to a proper $2$-coloring of the complete graph with vertex set
  $ a,b,c $ (so the vertices are colored), a contradiction.
- This proves .
  theorem CFwtetra
  Let $G$ be a clique-friendly $k$-uniform hypergraph with $|V(G)|=k+1$.
  Let $X V(G)$ with $|X|<k-1$, and suppose
@@ -131,7 +124,6 @@ perfect graphs fits the ‘high-dimensional combinatorics’ programme of Linial
  Suppose $G$ is not a clique. Then $|E(G)|<k+1$. Since $lk_G(X)$ is a clique,
  and $|V(G)|-|X| 3$, we have that $|E(G)| 3$, contrary to the fact
  that $G$ is clique friendly.
- This proves .
  If $G$ is clique friendly then for every $X V(G)$ with
  $|X|<k-1$, and every clique $K$ in $lk_G(X)$, we have that
  $K X$ is a clique of $G$. Consequently,
@@ -150,17 +142,13 @@ First we prove the first statement.
  To prove the second statement, let $K$ be a clique in $lk_G(X)$ of size
  $(lk_G(X)$. We have proved that $K X$ is a clique of $G$,
  and consequently $(G) (lk_G(X))+|X|$.
- This proves .
 Now tetra and imply:
  If $G$ is $C_$-perfect then for every $X V(G)$ with $|X|<k-1$, $(lk_G(X)) (G)-|X|$.
  Berge is perfect
 A $k$-uniform hypergraph is Berge if
 for every induced subhypergraph $G'$ of $G$ we have:
  If $X V(G')$ with $|X|=k-2$, then
-there is a proper $((G')-k+2)$-coloring of $G'$ (so $(k-1)$-tuples are
-colored) that
 restricts to a proper $((G')-k+2)$-coloring of $lk_G'(X)$ (so
-$(k-|X|-1)$-tuples are colored).
 A $k$-uniform hypergraph is Berge2 if $G$ and $G^c$ are
 clique friendly, and for every induced subhypergraph $G'$ of $G$ we have:
  If $X V(G')$ with $|X|<k-1$, and
@@ -199,7 +187,6 @@ $(G[X Y])-|X|$-coloring of $G[X Y]$, that
  applied in $G[X Y]$,
  we have that $(lk_G[X Y](X))=(G[X Y])-|X|$,
  and we deduce that $lk_G(X)[Y]$ is $(lk_G(X)[Y])$-colorable.
- This proves .
  t:berge
 A $k$-uniform hypergraph $G$ is Berge iff it is $C_$-perfect.
 Clearly if $G$ is $C_$-perfect, then $G$ is Berge.
@@ -208,9 +195,7 @@ Clearly if $G$ is $C_$-perfect, then $G$ is Berge.
  induced subhypergraphs, it is enough to prove that:
 If $X V(G)$ with $|X| k-2$, then
 there is a proper $((G)-k+2)$-coloring of $G$ (so $(k-1)$-tuples are
-colored) that
 restricts to a proper $((G)-k+2)$-coloring of $lk_G(X)$ (so
-$(k-|X|-1)$-tuples are colored).
 Let $X V(G)$.
 If $|X|=k-2$, the statement follows immediately from the first bullet in the
 definition of Bergeness. So we may assume that $|X|<k-2$.
@@ -223,7 +208,6 @@ and let $i$ be maximum such that
 Then $R(Y)$ is a graph.
  Since $|Y|=k-2$, the first bullet of the definition of Bergeness implies that
 there is a proper $((G)-k+2)$-coloring $c_Y$ of $G$ (so $(k-1)$-tuples are
-colored) that
 restricts to a proper $((G)-k+2)$-coloring of $lk_G(Y)$ (so
 vertices are colored). Since $R(Y)$ is a subgraph of
 $lk_G(Y)$, the coloring $c_Y$ is also a coloring of $R(Y)$.
@@ -252,10 +236,7 @@ An $H_$-perfect hypergraph is $C_$-perfect.
  We need to show that for every induced subhypergraph $G'$ of
 $G$ we have
 If $X V(G')$ with $|X|=k-2$, then
-there is a proper $((G')-k+2)$-coloring of $G'$ (so $(k-1)$-tuples are
-colored) that
 restricts to a proper $((G')-k+2)$-coloring of $lk_G'(X)$ (so
-$(k-|X|-1)$-tuples are colored).
  Let $G'$ be an induced subhypergraph of $G$, and let $X V(G')$ with
  $|X|=k-2$.
  Order the vertices of $V(G)$ as $v_1, , v_n$ so that
@@ -411,7 +392,6 @@ Note that $G^+(v)=lk_co(G)(v)$.
  Let $K$ be a clique in $G^+(v)$. Then by
  $K v $ is a clique in $co(G)$,
 and so $(G^+(v)) (co(G)-1)$.
-This proves .
  Let $G$ be a graph such that $co(G)$ is perfect.
 Then for every $v V(G)$ the graph $G^+(v)$ is
  $(co(G))-1$-colorable.

@@ -132,125 +132,112 @@ In summary, we have presented here the first steps towards a bioinformatics of s
 
 ## Bibliography
 
-- {{cite key="b12" doi="10.1016/j.cell.2008.01.040" pmid="18295584" text="Birnbaum et al., 2008"}}
-- {{cite key="b46" doi="10.2217/rme.11.69" pmid="22050517" text="Levin, 2011"}}
-- {{cite key="b47" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" text="Levin, 2012"}}
-- {{cite key="b81" doi="10.1146/annurev.cellbio.20.010403.095114" pmid="15473858" text="Reddien et al., 2004"}}
-- {{cite key="b70" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" text="Oviedo et al., 2010"}}
-- {{cite key="b9" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="Beane et al., 2011"}}
-- {{cite key="b21" doi="10.1006/dbio.2000.9641" pmid="10753517" text="Endo et al., 2000"}}
-- {{cite key="b107" doi="10.1016/j.semcdb.2008.12.007" pmid="19146968" text="Yakushiji et al., 2009"}}
-- {{cite key="b53" doi="10.1371/journal.pcbi.1002481" pmid="22570595" text="Lobo et al., 2012"}}
-- {{cite key="b45" doi="10.1016/S1535-6108(02)00133-2" pmid="12242150" text="Lazebnik, 2002"}}
-- {{cite key="b43" doi="10.1098/rsif.2011.0029" pmid="21490004" text="King et al., 2011"}}
-- {{cite key="b7" doi="10.1002/bies.10260" pmid="12717820" text="Bard, 2003"}}
-- {{cite key="b97" doi="10.1038/nbt0905-1095" pmid="16151402" text="Soldatova et al., 2005"}}
-- {{cite key="b98" doi="10.1098/rsif.2006.0134" pmid="17015305" text="Soldatova et al., 2006"}}
-- {{cite key="b106" doi="10.1093/bioinformatics/btl005" pmid="16428806" text="Whetzel et al., 2006"}}
-- {{cite key="b40" doi="10.1093/bioinformatics/btr256" pmid="21546398" text="Ivchenko et al., 2011"}}
-- {{cite key="b102" doi="10.1186/1471-2105-12-257" pmid="21702939" text="Visser et al., 2011"}}
-- {{cite key="b94" doi="10.1186/1471-2105-12-32" pmid="21261995" text="Schindelman et al., 2011"}}
-- {{cite key="b96" doi="10.1002/wsbm.44" pmid="20052305" text="Smith et al., 2009"}}
-- {{cite key="b88" doi="10.1111/j.1399-0004.2010.01436.x" pmid="20412080" text="Robinson et al., 2010"}}
-- {{cite key="b109" doi="10.1093/nar/gkr954" pmid="22067452" text="Yook et al., 2012"}}
-- {{cite key="b22" doi="10.1093/nar/gkr974" pmid="22075990" text="Eppig et al., 2012"}}
-- {{cite key="b30" doi="10.1093/nar/gkl662" pmid="16982638" text="Groth et al., 2007"}}
-- {{cite key="b10" doi="10.1186/1471-2105-10-S5-S2" pmid="19426459" text="Beck et al., 2009"}}
-- {{cite key="b105" doi="10.1371/journal.pbio.1000247" pmid="19956802" text="Washington et al., 2009"}}
-- {{cite key="b61" doi="10.1186/gb-2010-11-1-r2" pmid="20064205" text="Mungall et al., 2010"}}
-- {{cite key="b110" text="Zelditch et al., 2004"}}
-- {{cite key="b2" doi="10.1080/11250000409356545" text="Adams et al., 2004"}}
-- {{cite key="b33" doi="10.1016/0031-3203(74)90019-3" text="Hogeweg et al., 1974"}}
-- {{cite key="b50" doi="10.1016/0022-5193(68)90079-9" pmid="5659071" text="Lindenmayer, 1968a"}}
-- {{cite key="b51" doi="10.1016/0022-5193(68)90080-5" pmid="5659072" text="Lindenmayer, 1968b"}}
-- {{cite key="b79" doi="10.1126/science.1140429" pmid="17525303" text="Prusinkiewicz et al., 2007"}}
-- {{cite key="b55" doi="10.1073/pnas.061535198" pmid="11274408" text="Marée et al., 2001"}}
-- {{cite key="b34" doi="10.1109/TRA.2003.814502" text="Hornby et al., 2003"}}
-- {{cite key="b56" doi="10.1049/iet-syb:20060038" pmid="17441552" text="Mason et al., 2007"}}
-- {{cite key="b19" doi="10.1089/10665270252833208" pmid="11911796" text="de Jong, 2002"}}
-- {{cite key="b49" doi="10.1038/nature03204" pmid="15662424" text="Lieberman et al., 2005"}}
-- {{cite key="b62" doi="10.1007/BFb0025715" text="Nagl, 1979"}}
-- {{cite key="b20" doi="10.1111/j.1440-169X.1984.00049.x" pmid="37281748" text="Doi, 1984"}}
-- {{cite key="b8" doi="10.1111/j.1469-7580.2011.01371.x" pmid="21463299" text="Bard, 2011"}}
-- {{cite key="b52" doi="10.1016/j.tcs.2011.07.004" text="Lobo et al., 2011"}}
-- {{cite key="b17" doi="10.1142/S0218001404003228" text="Conte et al., 2004"}}
-- {{cite key="b72" text="Pach et al., 1999"}}
-- {{cite key="b60" doi="10.1007/BF02161491" text="Morgan, 1898"}}
-- {{cite key="b87" doi="10.1093/nar/gkm684" pmid="17881371" text="Robb et al., 2008"}}
-- {{cite key="b4" doi="10.1101/cshperspect.a000505" pmid="20182600" text="Adell et al., 2010"}}
-- {{cite key="b80" doi="10.1016/j.tig.2011.04.004" pmid="21680047" text="Reddien, 2011"}}
-- {{cite key="b73" doi="10.1261/rna.1085008" pmid="18456843" text="Palakodeti et al., 2008"}}
-- {{cite key="b75" doi="10.1126/science.1149943" pmid="18063755" text="Petersen et al., 2008"}}
-- {{cite key="b25" doi="10.1016/j.gde.2009.05.003" pmid="19574035" text="Forsthoefel et al., 2009"}}
-- {{cite key="b76" doi="10.1016/j.cell.2009.11.035" pmid="20005801" text="Petersen et al., 2009"}}
-- {{cite key="b85" doi="10.1126/science.1178712" pmid="19933103" text="Rink et al., 2009"}}
-- {{cite key="b74" doi="10.1242/dev.044297" pmid="20040488" text="Pearson et al., 2010"}}
-- {{cite key="b27" doi="10.1016/j.cub.2011.01.017" pmid="21295483" text="Gaviño et al., 2011"}}
-- {{cite key="b59" doi="10.1016/j.cub.2011.01.016" pmid="21295481" text="Molina et al., 2011"}}
-- {{cite key="b77" doi="10.1126/science.1202143" pmid="21566195" text="Petersen et al., 2011"}}
-- {{cite key="b99" doi="10.1242/dev.060764" pmid="21610023" text="Tasaki et al., 2011a"}}
-- {{cite key="b14" doi="10.1007/s004180050098" pmid="9062799" text="Bueno et al., 1997"}}
-- {{cite key="b92" doi="10.1242/dev.00167" pmid="12421706" text="Sánchez Alvarado et al., 2002"}}
-- {{cite key="b1" doi="10.1101/gr.113779.110" pmid="21536722" text="Adamidi et al., 2011"}}
-- {{cite key="b38" doi="10.2108/zsj.24.31" pmid="17409714" text="Ishizuka et al., 2007"}}
-- {{cite key="b95" doi="10.1371/journal.pcbi.1000974" pmid="21124870" text="Shamir et al., 2010"}}
-- {{cite key="b101" text="Trinh et al., 2007"}}
-- {{cite key="b66" doi="10.1073/pnas.77.3.1516" pmid="6929502" text="Olson et al., 1980"}}
-- {{cite key="b42" doi="10.1007/BF00133570" text="Kass et al., 1988"}}
-- {{cite key="b18" doi="10.1006/cviu.1995.1004" text="Cootes et al., 1995"}}
-- {{cite key="b41" doi="10.1109/TMI.2002.1009389" pmid="12071624" text="Joshi et al., 2002"}}
-- {{cite key="b78" doi="10.1023/A:1026313132218" pmid="23825898" text="Pizer et al., 2003"}}
-- {{cite key="b37" doi="10.1007/s11538-006-9063-2" pmid="16850353" text="Isaeva et al., 2006"}}
-- {{cite key="b32" doi="10.1016/j.media.2009.05.004" pmid="19525140" text="Heimann et al., 2009"}}
-- {{cite key="b6" doi="10.1038/75556" pmid="10802651" text="Ashburner et al., 2000"}}
-- {{cite key="b11" doi="10.1093/nar/gkr1202" pmid="22144687" text="Benson et al., 2012"}}
-- {{cite key="b3" doi="10.1242/dev.033761" pmid="19211673" text="Adell et al., 2009"}}
-- {{cite key="b5" doi="10.1073/pnas.1012090108" pmid="21282632" text="Almuedo-Castillo et al., 2011"}}
-- {{cite key="b7" doi="10.1002/bies.10260" pmid="12717820" text="Bard et al., 2003"}}
-- {{cite key="b8" doi="10.1111/j.1469-7580.2011.01371.x" pmid="21463299" text="Bard et al., 2011"}}
-- {{cite key="b13" text="Brøndsted et al., 1969"}}
-- {{cite key="b15" doi="10.1242/dev.02794" pmid="17251262" text="Cebrià et al., 2007"}}
-- {{cite key="b16" doi="10.1038/nature01042" pmid="12374980" text="Cebrià et al., 2002"}}
-- {{cite key="b19" doi="10.1089/10665270252833208" pmid="11911796" text="de et al., 2002"}}
-- {{cite key="b20" doi="10.1111/j.1440-169X.1984.00049.x" pmid="37281748" text="Doi et al., 1984"}}
-- {{cite key="b23" doi="10.1371/journal.pone.0027927" pmid="22125640" text="Evans et al., 2011"}}
-- {{cite key="b24" doi="10.1371/journal.pgen.1000915" pmid="20422023" text="Felix et al., 2010"}}
-- {{cite key="b26" doi="10.1387/ijdb.113455mg" pmid="22450998" text="Galloni et al., 2012"}}
-- {{cite key="b28" doi="10.1073/pnas.0703588104" pmid="17686979" text="González-Estévez et al., 2007"}}
-- {{cite key="b29" doi="10.1371/journal.pgen.1002619" pmid="22479207" text="González-Estévez et al., 2012"}}
-- {{cite key="b31" doi="10.1126/science.1150029" pmid="18063757" text="Gurley et al., 2008"}}
-- {{cite key="b35" doi="10.1242/dev.020289" pmid="18287199" text="Iglesias et al., 2008"}}
-- {{cite key="b36" doi="10.1016/j.ydbio.2011.07.013" pmid="21806978" text="Iglesias et al., 2011"}}
-- {{cite key="b39" doi="10.1387/ijdb.113432mi" pmid="22451000" text="Isolani et al., 2012"}}
-- {{cite key="b44" doi="10.1016/S0925-4773(99)00192-6" pmid="10559477" text="Kobayashi et al., 1999"}}
-- {{cite key="b45" doi="10.1016/S1535-6108(02)00133-2" pmid="12242150" text="Lazebnik et al., 2002"}}
-- {{cite key="b46" doi="10.2217/rme.11.69" pmid="22050517" text="Levin et al., 2011"}}
-- {{cite key="b47" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" text="Levin et al., 2012"}}
-- {{cite key="b48" doi="10.1038/cr.2011.151" pmid="21894189" text="Li et al., 2011"}}
-- {{cite key="b50" doi="10.1016/0022-5193(68)90079-9" pmid="5659071" text="Lindenmayer et al., 1968a"}}
-- {{cite key="b51" doi="10.1016/0022-5193(68)90080-5" pmid="5659072" text="Lindenmayer et al., 1968b"}}
-- {{cite key="b54" doi="10.1016/j.ydbio.2004.01.042" pmid="15110705" text="Mannini et al., 2004"}}
-- {{cite key="b57" doi="10.1387/ijdb.113443cm" pmid="22252538" text="Miller et al., 2012"}}
-- {{cite key="b58" doi="10.1016/j.ydbio.2007.08.019" pmid="17905225" text="Molina et al., 2007"}}
-- {{cite key="b60" doi="10.1007/BF02161491" text="Morgan et al., 1898"}}
-- {{cite key="b62" doi="10.1007/BFb0025715" text="Nagl et al., 1979"}}
-- {{cite key="b63" doi="10.1016/j.ydbio.2005.09.002" pmid="16243308" text="Nogi et al., 2005"}}
-- {{cite key="b64" doi="10.1080/1357650054200001440" pmid="16028337" text="Nogi et al., 2005"}}
-- {{cite key="b65" doi="10.1371/journal.pntd.0000464" pmid="19554083" text="Nogi et al., 2009"}}
-- {{cite key="b67" doi="10.1111/j.1440-169X.2007.00931.x" pmid="17501910" text="Orii et al., 2007"}}
-- {{cite key="b68" doi="10.1242/dev.006635" pmid="17670787" text="Oviedo et al., 2007"}}
-- {{cite key="b69" doi="10.1242/dmm.000117" pmid="19048075" text="Oviedo et al., 2008"}}
-- {{cite key="b80" doi="10.1016/j.tig.2011.04.004" pmid="21680047" text="Reddien et al., 2011"}}
-- {{cite key="b82" doi="10.1126/science.1116110" pmid="16311336" text="Reddien et al., 2005a"}}
-- {{cite key="b83" doi="10.1016/j.devcel.2005.02.014" pmid="15866156" text="Reddien et al., 2005b"}}
-- {{cite key="b84" doi="10.1242/dev.007138" pmid="17942485" text="Reddien et al., 2007"}}
-- {{cite key="b86" doi="10.1242/dev.066852" pmid="21828097" text="Rink et al., 2011"}}
-- {{cite key="b89" pmid="11461003" text="Romero et al., 2001"}}
-- {{cite key="b90" doi="10.1242/dev.076182" pmid="22318224" text="Rouhana et al., 2012"}}
-- {{cite key="b91" doi="10.1002/dvdy.10246" pmid="12557211" text="Saito et al., 2003"}}
-- {{cite key="b92" doi="10.1242/dev.00167" pmid="12421706" text="Sánchez et al., 2002"}}
-- {{cite key="b93" doi="10.2307/1536781" text="Santos et al., 1929"}}
-- {{cite key="b100" doi="10.1111/j.1440-169X.2011.01254.x" pmid="21447099" text="Tasaki et al., 2011b"}}
-- {{cite key="b103" doi="10.1126/science.1203983" pmid="21566185" text="Wagner et al., 2011"}}
-- {{cite key="b104" doi="10.1016/j.stem.2012.01.016" pmid="22385657" text="Wagner et al., 2012"}}
-- {{cite key="b108" doi="10.1073/pnas.0907464106" pmid="20018728" text="Yazawa et al., 2009"}}
+- {{cite key="b1" doi="10.1101/gr.113779.110" pmid="21536722" text="Adamidi et al., 2011"}} Adamidi, Wang, Gruen et al. (2011). De novo assembly and validation of planaria transcriptome by massive parallel sequencing and shotgun proteomics. Genome Res.
+- {{cite key="b2" doi="10.1080/11250000409356545" text="Adams et al., 2004"}} Adams, Rohlf, Slice (2004). Geometric morphometrics: ten years of progress following the ‘revolution’. Italian Journal of Zoology
+- {{cite key="b3" doi="10.1242/dev.033761" pmid="19211673" text="Adell et al., 2009"}} Adell, Salò, Boutros et al. (2009). Smed-Evi/Wntless is required for β-catenin-dependent and -independent processes during planarian regeneration. Development
+- {{cite key="b4" doi="10.1101/cshperspect.a000505" pmid="20182600" text="Adell et al., 2010"}} Adell, Cebrià, Saló (2010). Gradients in planarian regeneration and homeostasis. Cold Spring Harb. Perspect. Biol.
+- {{cite key="b5" doi="10.1073/pnas.1012090108" pmid="21282632" text="Almuedo-Castillo et al., 2011"}} Almuedo-Castillo, Saló, Adell (2011). Dishevelled is essential for neural connectivity and planar cell polarity in planarians. Proc. Natl. Acad. Sci. USA
+- {{cite key="b6" doi="10.1038/75556" pmid="10802651" text="Ashburner et al., 2000"}} Ashburner, Ball, Blake et al. (2000). Gene ontology: tool for the unification of biology. Nat. Genet.
+- {{cite key="b7" doi="10.1002/bies.10260" pmid="12717820" text="Bard et al., 2003"}} Bard (2003). Ontologies: Formalising biological knowledge for bioinformatics. Bioessays
+- {{cite key="b8" doi="10.1111/j.1469-7580.2011.01371.x" pmid="21463299" text="Bard et al., 2011"}} Bard (2011). A systems biology representation of developmental anatomy. J. Anat.
+- {{cite key="b9" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="Beane et al., 2011"}} Beane, Morokuma, Adams et al. (2011). A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chem. Biol.
+- {{cite key="b10" doi="10.1186/1471-2105-10-S5-S2" pmid="19426459" text="Beck et al., 2009"}} Beck, Morgan, Blake et al. (2009). Practical application of ontologies to annotate and analyse large scale raw mouse phenotype data. BMC Bioinformatics
+- {{cite key="b11" doi="10.1093/nar/gkr1202" pmid="22144687" text="Benson et al., 2012"}} Benson, Karsch-Mizrachi, Clark et al. (2012). GenBank. Nucleic Acids Res.
+- {{cite key="b12" doi="10.1016/j.cell.2008.01.040" pmid="18295584" text="Birnbaum et al., 2008"}} Birnbaum, Sánchez Alvarado (2008). Slicing across kingdoms: regeneration in plants and animals. Cell
+- {{cite key="b13" text="Brøndsted et al., 1969"}} Brøndsted (1969).  Planarian Regeneration
+- {{cite key="b14" doi="10.1007/s004180050098" pmid="9062799" text="Bueno et al., 1997"}} Bueno, Baguñà, Romero (1997). Cell-, tissue-, and position-specific monoclonal antibodies against the planarian Dugesia (Girardia) tigrina. Histochem. Cell Biol.
+- {{cite key="b15" doi="10.1242/dev.02794" pmid="17251262" text="Cebrià et al., 2007"}} Cebrià, Newmark (2007). Morphogenesis defects are associated with abnormal nervous system regeneration following roboA RNAi in planarians. Development
+- {{cite key="b16" doi="10.1038/nature01042" pmid="12374980" text="Cebrià et al., 2002"}} Cebrià, Kobayashi, Umesono et al. (2002). FGFR-related gene nou-darake restricts brain tissues to the head region of planarians. Nature
+- {{cite key="b17" doi="10.1142/S0218001404003228" text="Conte et al., 2004"}} Conte, Foggia, Sansone et al. (2004). Thirty years of graph matching in pattern recognition. Int. J. Patt. Recogn. Artif. Intell.
+- {{cite key="b18" doi="10.1006/cviu.1995.1004" text="Cootes et al., 1995"}} Cootes, Taylor, Cooper et al. (1995). Active shape models – their training and application. Comput. Vis. Image Underst.
+- {{cite key="b19" doi="10.1089/10665270252833208" pmid="11911796" text="de et al., 2002"}} de Jong (2002). Modeling and simulation of genetic regulatory systems: a literature review. J. Comput. Biol.
+- {{cite key="b20" doi="10.1111/j.1440-169X.1984.00049.x" pmid="37281748" text="Doi et al., 1984"}} Doi (1984). Graph-theoretical analysis of cleavage pattern: graph developmental system and its application to cleavage pattern of Ascidian egg. Dev. Growth Differ.
+- {{cite key="b21" doi="10.1006/dbio.2000.9641" pmid="10753517" text="Endo et al., 2000"}} Endo, Tamura, Ide (2000). Analysis of gene expressions during Xenopus forelimb regeneration. Dev. Biol.
+- {{cite key="b22" doi="10.1093/nar/gkr974" pmid="22075990" text="Eppig et al., 2012"}} Eppig, Blake, Bult et al. (2012). The Mouse Genome Database (MGD): comprehensive resource for genetics and genomics of the laboratory mouse. Nucleic Acids Res.
+- {{cite key="b23" doi="10.1371/journal.pone.0027927" pmid="22125640" text="Evans et al., 2011"}} Evans, Owlarn, Tejada Romero et al. (2011). Combining classical and molecular approaches elaborates on the complexity of mechanisms underpinning anterior regeneration. PLoS ONE
+- {{cite key="b24" doi="10.1371/journal.pgen.1000915" pmid="20422023" text="Felix et al., 2010"}} Felix, Aboobaker (2010). The TALE class homeobox gene Smed-prep defines the anterior compartment for head regeneration. PLoS Genet.
+- {{cite key="b25" doi="10.1016/j.gde.2009.05.003" pmid="19574035" text="Forsthoefel et al., 2009"}} Forsthoefel, Newmark (2009). Emerging patterns in planarian regeneration. Curr. Opin. Genet. Dev.
+- {{cite key="b26" doi="10.1387/ijdb.113455mg" pmid="22450998" text="Galloni et al., 2012"}} Galloni (2012). Global irradiation effects, stem cell genes and rare transcripts in the planarian transcriptome. Int. J. Dev. Biol.
+- {{cite key="b27" doi="10.1016/j.cub.2011.01.017" pmid="21295483" text="Gaviño et al., 2011"}} Gaviño, Reddien (2011). A Bmp/Admp regulatory circuit controls maintenance and regeneration of dorsal-ventral polarity in planarians. Curr. Biol.
+- {{cite key="b28" doi="10.1073/pnas.0703588104" pmid="17686979" text="González-Estévez et al., 2007"}} González-Estévez, Felix, Aboobaker et al. (2007). Gtdap-1 promotes autophagy and is required for planarian remodeling during regeneration and starvation. Proc. Natl. Acad. Sci. USA
+- {{cite key="b29" doi="10.1371/journal.pgen.1002619" pmid="22479207" text="González-Estévez et al., 2012"}} González-Estévez, Felix, Smith et al. (2012). SMG-1 and mTORC1 act antagonistically to regulate response to injury and growth in planarians. PLoS Genet.
+- {{cite key="b30" doi="10.1093/nar/gkl662" pmid="16982638" text="Groth et al., 2007"}} Groth, Pavlova, Kalev et al. (2007). PhenomicDB: a new cross-species genotype/phenotype resource. Nucleic Acids Res.
+- {{cite key="b31" doi="10.1126/science.1150029" pmid="18063757" text="Gurley et al., 2008"}} Gurley, Rink, Sánchez Alvarado (2008). β-catenin defines head versus tail identity during planarian regeneration and homeostasis. Science
+- {{cite key="b32" doi="10.1016/j.media.2009.05.004" pmid="19525140" text="Heimann et al., 2009"}} Heimann, Meinzer (2009). Statistical shape models for 3D medical image segmentation: a review. Med. Image Anal.
+- {{cite key="b33" doi="10.1016/0031-3203(74)90019-3" text="Hogeweg et al., 1974"}} Hogeweg, Hesper (1974). A model study on biomorphological description. Pattern Recognit.
+- {{cite key="b34" doi="10.1109/TRA.2003.814502" text="Hornby et al., 2003"}} Hornby, Lipson, Pollack (2003). Generative representations for the automated design of modular physical robots. Robotics and Automation, IEEE Transactions on
+- {{cite key="b35" doi="10.1242/dev.020289" pmid="18287199" text="Iglesias et al., 2008"}} Iglesias, Gomez-Skarmeta, Saló et al. (2008). Silencing of Smed-βcatenin1 generates radial-like hypercephalized planarians. Development
+- {{cite key="b36" doi="10.1016/j.ydbio.2011.07.013" pmid="21806978" text="Iglesias et al., 2011"}} Iglesias, Almuedo-Castillo, Aboobaker et al. (2011). Early planarian brain regeneration is independent of blastema polarity mediated by the Wnt/β-catenin pathway. Dev. Biol.
+- {{cite key="b37" doi="10.1007/s11538-006-9063-2" pmid="16850353" text="Isaeva et al., 2006"}} Isaeva, Presnov, Chernyshev (2006). Topological patterns in metazoan evolution and development. Bull. Math. Biol.
+- {{cite key="b38" doi="10.2108/zsj.24.31" pmid="17409714" text="Ishizuka et al., 2007"}} Ishizuka, Maezawa, Kawauchi et al. (2007). The Dugesia ryukyuensis database as a molecular resource for studying switching of the reproductive system. Zoolog. Sci.
+- {{cite key="b39" doi="10.1387/ijdb.113432mi" pmid="22451000" text="Isolani et al., 2012"}} Isolani, Conte, Deri et al. (2012). Stem cell protection mechanisms in planarians: the role of some heat shock genes. Int. J. Dev. Biol.
+- {{cite key="b40" doi="10.1093/bioinformatics/btr256" pmid="21546398" text="Ivchenko et al., 2011"}} Ivchenko, Younesi, Shahid et al. (2011). PLIO: an ontology for formal description of protein-ligand interactions. Bioinformatics
+- {{cite key="b41" doi="10.1109/TMI.2002.1009389" pmid="12071624" text="Joshi et al., 2002"}} Joshi, Pizer, Fletcher et al. (2002). Multiscale deformable model segmentation and statistical shape analysis using medial descriptions. IEEE Trans. Med. Imaging
+- {{cite key="b42" doi="10.1007/BF00133570" text="Kass et al., 1988"}} Kass, Witkin, Terzopoulos (1988). Snakes: active contour models. Int. J. Comput. Vis.
+- {{cite key="b43" doi="10.1098/rsif.2011.0029" pmid="21490004" text="King et al., 2011"}} King, Liakata, Lu et al. (2011). On the formalization and reuse of scientific research. J. R. Soc. Interface
+- {{cite key="b44" doi="10.1016/S0925-4773(99)00192-6" pmid="10559477" text="Kobayashi et al., 1999"}} Kobayashi, Nogi, Watanabe et al. (1999). Ectopic pharynxes arise by regional reorganization after anterior/posterior chimera in planarians. Mech. Dev.
+- {{cite key="b45" doi="10.1016/S1535-6108(02)00133-2" pmid="12242150" text="Lazebnik et al., 2002"}} Lazebnik (2002). Can a biologist fix a radio?—Or, what I learned while studying apoptosis. Cancer Cell
+- {{cite key="b46" doi="10.2217/rme.11.69" pmid="22050517" text="Levin et al., 2011"}} Levin (2011). The wisdom of the body: future techniques and approaches to morphogenetic fields in regenerative medicine, developmental biology and cancer. Regen. Med.
+- {{cite key="b47" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" text="Levin et al., 2012"}} Levin (2012). Morphogenetic fields in embryogenesis, regeneration, and cancer: non-local control of complex patterning. Biosystems
+- {{cite key="b48" doi="10.1038/cr.2011.151" pmid="21894189" text="Li et al., 2011"}} Li, Zeng, Han et al. (2011). Argonaute-2 regulates the proliferation of adult stem cells in planarian. Cell Res.
+- {{cite key="b49" doi="10.1038/nature03204" pmid="15662424" text="Lieberman et al., 2005"}} Lieberman, Hauert, Nowak (2005). Evolutionary dynamics on graphs. Nature
+- {{cite key="b50" doi="10.1016/0022-5193(68)90079-9" pmid="5659071" text="Lindenmayer et al., 1968a"}} Lindenmayer (1968a). Mathematical models for cellular interactions in development. I. Filaments with one-sided inputs. J. Theor. Biol.
+- {{cite key="b51" doi="10.1016/0022-5193(68)90080-5" pmid="5659072" text="Lindenmayer et al., 1968b"}} Lindenmayer (1968b). Mathematical models for cellular interactions in development. II. Simple and branching filaments with two-sided inputs. J. Theor. Biol.
+- {{cite key="b52" doi="10.1016/j.tcs.2011.07.004" text="Lobo et al., 2011"}} Lobo, Vico, Dassow (2011). Graph grammars with string-regulated rewriting. Theor. Comput. Sci.
+- {{cite key="b53" doi="10.1371/journal.pcbi.1002481" pmid="22570595" text="Lobo et al., 2012"}} Lobo, Beane, Levin (2012). Modeling planarian regeneration: a primer for reverse-engineering the worm. PLOS Comput. Biol.
+- {{cite key="b54" doi="10.1016/j.ydbio.2004.01.042" pmid="15110705" text="Mannini et al., 2004"}} Mannini, Rossi, Deri et al. (2004). Djeyes absent (Djeya) controls prototypic planarian eye regeneration by cooperating with the transcription factor Djsix-1. Dev. Biol.
+- {{cite key="b55" doi="10.1073/pnas.061535198" pmid="11274408" text="Marée et al., 2001"}} Marée, Hogeweg (2001). How amoeboids self-organize into a fruiting body: multicellular coordination in Dictyostelium discoideum. Proc. Natl. Acad. Sci. USA
+- {{cite key="b56" doi="10.1049/iet-syb:20060038" pmid="17441552" text="Mason et al., 2007"}} Mason, Verwoerd (2007). Graph theory and networks in Biology. IET Syst. Biol.
+- {{cite key="b57" doi="10.1387/ijdb.113443cm" pmid="22252538" text="Miller et al., 2012"}} Miller, Newmark (2012). An insulin-like peptide regulates size and adult stem cells in planarians. Int. J. Dev. Biol.
+- {{cite key="b58" doi="10.1016/j.ydbio.2007.08.019" pmid="17905225" text="Molina et al., 2007"}} Molina, Saló, Cebrià (2007). The BMP pathway is essential for re-specification and maintenance of the dorsoventral axis in regenerating and intact planarians. Dev. Biol.
+- {{cite key="b59" doi="10.1016/j.cub.2011.01.016" pmid="21295481" text="Molina et al., 2011"}} Molina, Neto, Maeso et al. (2011). Noggin and noggin-like genes control dorsoventral axis regeneration in planarians. Curr. Biol.
+- {{cite key="b60" doi="10.1007/BF02161491" text="Morgan et al., 1898"}} Morgan (1898). Experimental studies of the regeneration of Planaria maculata. Dev. Genes Evol.
+- {{cite key="b61" doi="10.1186/gb-2010-11-1-r2" pmid="20064205" text="Mungall et al., 2010"}} Mungall, Gkoutos, Smith et al. (2010). Integrating phenotype ontologies across multiple species. Genome Biol.
+- {{cite key="b62" doi="10.1007/BFb0025715" text="Nagl et al., 1979"}} Nagl (1979). A tutorial and bibliographical survey on graph grammars. Lecture Notes in Computer Science
+- {{cite key="b63" doi="10.1016/j.ydbio.2005.09.002" pmid="16243308" text="Nogi et al., 2005"}} Nogi, Levin (2005). Characterization of innexin gene expression and functional roles of gap-junctional communication in planarian regeneration. Dev. Biol.
+- {{cite key="b64" doi="10.1080/1357650054200001440" pmid="16028337" text="Nogi et al., 2005"}} Nogi, Yuan, Sorocco et al. (2005). Eye regeneration assay reveals an invariant functional left-right asymmetry in the early bilaterian, Dugesia japonica. Laterality
+- {{cite key="b65" doi="10.1371/journal.pntd.0000464" pmid="19554083" text="Nogi et al., 2009"}} Nogi, Zhang, Chan et al. (2009). A novel biological activity of praziquantel requiring voltage-operated Ca2+ channel β subunits: subversion of flatworm regenerative polarity. PLoS Negl. Trop. Dis.
+- {{cite key="b66" doi="10.1073/pnas.77.3.1516" pmid="6929502" text="Olson et al., 1980"}} Olson, Larson, Heckman (1980). Classification of cultured mammalian cells by shape analysis and pattern recognition. Proc. Natl. Acad. Sci. USA
+- {{cite key="b67" doi="10.1111/j.1440-169X.2007.00931.x" pmid="17501910" text="Orii et al., 2007"}} Orii, Watanabe (2007). Bone morphogenetic protein is required for dorso-ventral patterning in the planarian Dugesia japonica. Dev. Growth Differ.
+- {{cite key="b68" doi="10.1242/dev.006635" pmid="17670787" text="Oviedo et al., 2007"}} Oviedo, Levin (2007). smedinx-11 is a planarian stem cell gap junction gene required for regeneration and homeostasis. Development
+- {{cite key="b69" doi="10.1242/dmm.000117" pmid="19048075" text="Oviedo et al., 2008"}} Oviedo, Pearson, Levin et al. (2008). Planarian PTEN homologs regulate stem cells and regeneration through TOR signaling. Dis. Model. Mech.
+- {{cite key="b70" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" text="Oviedo et al., 2010"}} Oviedo, Morokuma, Walentek et al. (2010). Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev. Biol.
+- {{cite key="b72" text="Pach et al., 1999"}} Pach, Lamb, Preece (1999). Geometric graph theory. Surveys In Combinatorics (London Mathematical Society Lecture Note Series), Vol. 267
+- {{cite key="b73" doi="10.1261/rna.1085008" pmid="18456843" text="Palakodeti et al., 2008"}} Palakodeti, Smielewska, Lu et al. (2008). The PIWI proteins SMEDWI-2 and SMEDWI-3 are required for stem cell function and piRNA expression in planarians. RNA
+- {{cite key="b74" doi="10.1242/dev.044297" pmid="20040488" text="Pearson et al., 2010"}} Pearson, Sánchez Alvarado (2010). A planarian p53 homolog regulates proliferation and self-renewal in adult stem cell lineages. Development
+- {{cite key="b75" doi="10.1126/science.1149943" pmid="18063755" text="Petersen et al., 2008"}} Petersen, Reddien (2008). Smed-βcatenin-1 is required for anteroposterior blastema polarity in planarian regeneration. Science
+- {{cite key="b76" doi="10.1016/j.cell.2009.11.035" pmid="20005801" text="Petersen et al., 2009"}} Petersen, Reddien (2009). Wnt signaling and the polarity of the primary body axis. Cell
+- {{cite key="b77" doi="10.1126/science.1202143" pmid="21566195" text="Petersen et al., 2011"}} Petersen, Reddien (2011). Polarized notum activation at wounds inhibits Wnt function to promote planarian head regeneration. Science
+- {{cite key="b78" doi="10.1023/A:1026313132218" pmid="23825898" text="Pizer et al., 2003"}} Pizer, Fletcher, Joshi et al. (2003). Deformable m-reps for 3D medical image segmentation. Int. J. Comput. Vis.
+- {{cite key="b79" doi="10.1126/science.1140429" pmid="17525303" text="Prusinkiewicz et al., 2007"}} Prusinkiewicz, Erasmus, Lane et al. (2007). Evolution and development of inflorescence architectures. Science
+- {{cite key="b80" doi="10.1016/j.tig.2011.04.004" pmid="21680047" text="Reddien et al., 2011"}} Reddien (2011). Constitutive gene expression and the specification of tissue identity in adult planarian biology. Trends Genet.
+- {{cite key="b81" doi="10.1146/annurev.cellbio.20.010403.095114" pmid="15473858" text="Reddien et al., 2004"}} Reddien, Sánchez Alvarado (2004). Fundamentals of planarian regeneration. Annu. Rev. Cell Dev. Biol.
+- {{cite key="b82" doi="10.1126/science.1116110" pmid="16311336" text="Reddien et al., 2005a"}} Reddien, Oviedo, Jennings et al. (2005a). SMEDWI-2 is a PIWI-like protein that regulates planarian stem cells. Science
+- {{cite key="b83" doi="10.1016/j.devcel.2005.02.014" pmid="15866156" text="Reddien et al., 2005b"}} Reddien, Bermange, Murfitt et al. (2005b). Identification of genes needed for regeneration, stem cell function, and tissue homeostasis by systematic gene perturbation in planaria. Dev. Cell
+- {{cite key="b84" doi="10.1242/dev.007138" pmid="17942485" text="Reddien et al., 2007"}} Reddien, Bermange, Kicza et al. (2007). BMP signaling regulates the dorsal planarian midline and is needed for asymmetric regeneration. Development
+- {{cite key="b85" doi="10.1126/science.1178712" pmid="19933103" text="Rink et al., 2009"}} Rink, Gurley, Elliott et al. (2009). Planarian Hh signaling regulates regeneration polarity and links Hh pathway evolution to cilia. Science
+- {{cite key="b86" doi="10.1242/dev.066852" pmid="21828097" text="Rink et al., 2011"}} Rink, Vu, Sánchez Alvarado (2011). The maintenance and regeneration of the planarian excretory system are regulated by EGFR signaling. Development
+- {{cite key="b87" doi="10.1093/nar/gkm684" pmid="17881371" text="Robb et al., 2008"}} Robb, Ross, Sánchez Alvarado (2008). SmedGD: the Schmidtea mediterranea genome database. Nucleic Acids Res.
+- {{cite key="b88" doi="10.1111/j.1399-0004.2010.01436.x" pmid="20412080" text="Robinson et al., 2010"}} Robinson, Mundlos (2010). The human phenotype ontology. Clin. Genet.
+- {{cite key="b89" pmid="11461003" text="Romero et al., 2001"}} Romero, Bueno (2001). Disto-proximal regional determination and intercalary regeneration in planarians, revealed by retinoic acid induced disruption of regeneration. Int. J. Dev. Biol.
+- {{cite key="b90" doi="10.1242/dev.076182" pmid="22318224" text="Rouhana et al., 2012"}} Rouhana, Vieira, Roberts-Galbraith et al. (2012). PRMT5 and the role of symmetrical dimethylarginine in chromatoid bodies of planarian stem cells. Development
+- {{cite key="b91" doi="10.1002/dvdy.10246" pmid="12557211" text="Saito et al., 2003"}} Saito, Koinuma, Watanabe et al. (2003). Mediolateral intercalation in planarians revealed by grafting experiments. Dev. Dyn.
+- {{cite key="b92" doi="10.1242/dev.00167" pmid="12421706" text="Sánchez et al., 2002"}} Sánchez Alvarado, Newmark, Robb et al. (2002). The Schmidtea mediterranea database as a molecular resource for studying platyhelminthes, stem cells and regeneration. Development
+- {{cite key="b93" doi="10.2307/1536781" text="Santos et al., 1929"}} Santos (1929). Studies on transplantation in Planaria. Biol. Bull.
+- {{cite key="b94" doi="10.1186/1471-2105-12-32" pmid="21261995" text="Schindelman et al., 2011"}} Schindelman, Fernandes, Bastiani et al. (2011). Worm phenotype ontology: integrating phenotype data within and beyond the C. elegans community. BMC Bioinformatics
+- {{cite key="b95" doi="10.1371/journal.pcbi.1000974" pmid="21124870" text="Shamir et al., 2010"}} Shamir, Delaney, Orlov et al. (2010). Pattern recognition software and techniques for biological image analysis. PLOS Comput. Biol.
+- {{cite key="b96" doi="10.1002/wsbm.44" pmid="20052305" text="Smith et al., 2009"}} Smith, Eppig (2009). The mammalian phenotype ontology: enabling robust annotation and comparative analysis. Wiley Interdiscip. Rev. Syst. Biol. Med.
+- {{cite key="b97" doi="10.1038/nbt0905-1095" pmid="16151402" text="Soldatova et al., 2005"}} Soldatova, King (2005). Are the current ontologies in biology good ontologies? Nat. Biotechnol.
+- {{cite key="b98" doi="10.1098/rsif.2006.0134" pmid="17015305" text="Soldatova et al., 2006"}} Soldatova, King (2006). An ontology of scientific experiments. J. R. Soc. Interface
+- {{cite key="b99" doi="10.1242/dev.060764" pmid="21610023" text="Tasaki et al., 2011a"}} Tasaki, Shibata, Nishimura et al. (2011a). ERK signaling controls blastema cell differentiation during planarian regeneration. Development
+- {{cite key="b100" doi="10.1111/j.1440-169X.2011.01254.x" pmid="21447099" text="Tasaki et al., 2011b"}} Tasaki, Shibata, Sakurai et al. (2011b). Role of c-Jun N-terminal kinase activation in blastema formation during planarian regeneration. Dev. Growth Differ.
+- {{cite key="b101" text="Trinh et al., 2007"}} Trinh, Kimia (2007). A symmetry-based generative model for shape. ICCV 2007: Proceedings Of The Eleventh IEEE International Conference On Computer Vision
+- {{cite key="b102" doi="10.1186/1471-2105-12-257" pmid="21702939" text="Visser et al., 2011"}} Visser, Abeyruwan, Vempati et al. (2011). BioAssay Ontology (BAO): a semantic description of bioassays and high-throughput screening results. BMC Bioinformatics
+- {{cite key="b103" doi="10.1126/science.1203983" pmid="21566185" text="Wagner et al., 2011"}} Wagner, Wang, Reddien (2011). Clonogenic neoblasts are pluripotent adult stem cells that underlie planarian regeneration. Science
+- {{cite key="b104" doi="10.1016/j.stem.2012.01.016" pmid="22385657" text="Wagner et al., 2012"}} Wagner, Ho, Reddien (2012). Genetic regulators of a pluripotent adult stem cell system in planarians identified by RNAi and clonal analysis. Cell Stem Cell
+- {{cite key="b105" doi="10.1371/journal.pbio.1000247" pmid="19956802" text="Washington et al., 2009"}} Washington, Haendel, Mungall et al. (2009). Linking human diseases to animal models using ontology-based phenotype annotation. PLoS Biol.
+- {{cite key="b106" doi="10.1093/bioinformatics/btl005" pmid="16428806" text="Whetzel et al., 2006"}} Whetzel, Parkinson, Causton et al. (2006). The MGED Ontology: a resource for semantics-based description of microarray experiments. Bioinformatics
+- {{cite key="b107" doi="10.1016/j.semcdb.2008.12.007" pmid="19146968" text="Yakushiji et al., 2009"}} Yakushiji, Yokoyama, Tamura (2009). Repatterning in amphibian limb regeneration: a model for study of genetic and epigenetic control of organ regeneration. Semin. Cell Dev. Biol.
+- {{cite key="b108" doi="10.1073/pnas.0907464106" pmid="20018728" text="Yazawa et al., 2009"}} Yazawa, Umesono, Hayashi et al. (2009). Planarian Hedgehog/Patched establishes anterior-posterior polarity by regulating Wnt signaling. Proc. Natl. Acad. Sci. USA
+- {{cite key="b109" doi="10.1093/nar/gkr954" pmid="22067452" text="Yook et al., 2012"}} Yook, Harris, Bieri et al. (2012). WormBase 2012: more genomes, more data, new website. Nucleic Acids Res.
+- {{cite key="b110" text="Zelditch et al., 2004"}} Zelditch, Swiderski, Sheets et al. (2004).  Geometric Morphometrics For Biologists: A Primer

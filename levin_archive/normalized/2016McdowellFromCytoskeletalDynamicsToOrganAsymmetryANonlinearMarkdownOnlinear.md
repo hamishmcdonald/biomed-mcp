@@ -1,5 +1,5 @@
 ---
-title: "From cytoskeletal dynamics to organ asymmetry: a nonlinear, regulative pathway underlies left–right patterning"
+title: "From cytoskeletal dynamics to organ asymmetry: a nonlinear, regulative pathway underlies left-right patterning , Philosophical Transactions of the Royal Society B , 371(1710): 20150409"
 year: "2016"
 doi: ""
 source_format: "markdown"
@@ -8,7 +8,7 @@ quality: "ok"
 quality_reasons: ""
 ---
 
-# From cytoskeletal dynamics to organ asymmetry: a nonlinear, regulative pathway underlies left–right patterning
+# From cytoskeletal dynamics to organ asymmetry: a nonlinear, regulative pathway underlies left-right patterning , Philosophical Transactions of the Royal Society B , 371(1710): 20150409
 
 e-mail: michael.levin@tufts.edu
 
@@ -687,10 +687,3 @@ This section collects any data citations, data availability statements, or suppl
 The datasets supporting this article have been uploaded as part of the electronic supplementary material.
 
 Articles from Philosophical Transactions of the Royal Society B: Biological Sciences are provided here courtesy of The Royal Society
-
-## Bibliography
-
-- {{cite key="10.6084/m9.figshare.c.3515262" doi="10.6084/m9.figshare.c.3515262" text="10.6084/m9.figshare.c.3515262"}}
-- {{cite key="BD__2008" text="BD-, 2008"}}
-- {{cite key="BD__2007" text="BD-, 2007"}}
-- {{cite key="BD__2010" text="BD-, 2010"}}

@@ -35,40 +35,40 @@ We invite workers in all of these fields to use our journal as inspiration and a
 - 2. Burr HS, Northrop FSC. The electro-dynamic theory of life. Q Rev Biol
 1935;10:322–333. DOI: 10.1086/394488 [ DOI ] [ Google Scholar ]
 
-- 3. Ruhl P, Langner JM, Reidel J, et al.
+- 3. Ruhl P, Langner JM, Reidel J, et al. 
 Monitoring of compound resting membrane potentials of cell cultures with ratiometric genetically encoded voltage indicators. Commun Biol
 2021;4:1164. DOI: 10.1038/s42003-021-02675-0 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 4. Benlian BR, Klier PEZ, Martinez KN, et al.
+- 4. Benlian BR, Klier PEZ, Martinez KN, et al. 
 Small molecule-protein hybrid for voltage imaging via quenching of bioluminescence. ACS Sens
 2021;6:1857–1863. DOI: 10.1021/acssensors.1c00058 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 5. Harris JM, Wang AY, Boulanger-Weill J, et al.
+- 5. Harris JM, Wang AY, Boulanger-Weill J, et al. 
 Long-range optogenetic control of axon guidance overcomes developmental boundaries and defects. Dev Cell
 2020;53:577.e577–588.e577. DOI: 10.1016/j.devcel.2020.05.009 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 6. Harris MP. Bioelectric signaling as a unique regulator of development and regeneration. Development
 2021;148:dev180794. DOI: 10.1242/dev.180794 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 7. Spannl S, Buhl T, Nellas I, et al.
+- 7. Spannl S, Buhl T, Nellas I, et al. 
 Glycolysis regulates Hedgehog signalling via the plasma membrane potential. EMBO J
 2021;40:e107925. 10.15252/embj.2021107925 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 8. Silver BB, Zhang SX, Rabie EM, et al.
+- 8. Silver BB, Zhang SX, Rabie EM, et al. 
 Substratum stiffness tunes membrane voltage in mammary epithelial cells. J Cell Sci
 2021;134:jcs256313. 10.1242/jcs.256313 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 9. Silver BB, Wolf AE, Lee J, et al.
+- 9. Silver BB, Wolf AE, Lee J, et al. 
 Epithelial tissue geometry directs emergence of bioelectric field and pattern of proliferation. Mol Biol Cell
 2020;31:1691–1702. DOI: 10.1091/mbc.E19-12-0719 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 10. Cui X, Li X, He Y, et al.
+- 10. Cui X, Li X, He Y, et al. 
 Slight up-regulation of Kir2.1 channel promotes endothelial progenitor cells to transdifferentiate into a pericyte phenotype by Akt/mTOR/Snail pathway. J Cell Mol Med
 2021;25:10088–10100. DOI: 10.1111/jcmm.16944 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 11. Leung HC, Leclerc C, Moreau M, et al. Transmembrane H(+) fluxes and the regulation of neural induction in Xenopus laevis. Zygote 2021:1–12. DOI: 10.1017/S0967199421000630 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 12. Jiang T-X, Li A, Lin C-M, et al.
+- 12. Jiang T-X, Li A, Lin C-M, et al. 
 Global feather orientations changed by electric current. iScience
 2021;24:102671. DOI: 10.1016/j.isci.2021.102671 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -78,25 +78,25 @@ Global feather orientations changed by electric current. iScience
 - 14. Levin M. Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer. Cell
 2021;184:1971–1989. DOI: 10.1016/j.cell.2021.02.034 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 15. Kamm RD, Bashir R, Arora N, et al.
+- 15. Kamm RD, Bashir R, Arora N, et al. 
 Perspective: The promise of multi-cellular engineered living systems. Apl Bioeng
 2018;2:040901. DOI: 10.1063/1.5038337 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 16. Dong X, Kheiri S, Lu Y, et al.
+- 16. Dong X, Kheiri S, Lu Y, et al. 
 Toward a living soft microrobot through optogenetic locomotion control of Caenorhabditis elegans . Sci Robot
 2021;6:eabe3950. DOI: 10.1126/scirobotics.abe3950 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 17. Panoutsopoulos AA. Organoids, assembloids, and novel biotechnology: Steps forward in developmental and disease-related neuroscience. Neuroscientist
 2020;27:463–472. DOI: 10.1177/1073858420960112 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 18. Yang CY, Bialecka-Fornal M, Weatherwax C, et al.
+- 18. Yang CY, Bialecka-Fornal M, Weatherwax C, et al. 
 Encoding membrane-potential-based memory within a microbial community. Cell Syst
 2020;10:417.e3–423.e3. DOI: 10.1016/j.cels.2020.04.002 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 19. Martinez-Corral R, Liu J, Prindle A, et al.
+- 19. Martinez-Corral R, Liu J, Prindle A, et al. 
 Metabolic basis of brain-like electrical signalling in bacterial communities. Philos Trans R Soc Lond B Biol Sci
 2019;374:20180382. DOI: 10.1098/rstb.2018.0382 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 20. Kriegman S, Blackiston D, Levin M, et al.
+- 20. Kriegman S, Blackiston D, Levin M, et al. 
 Kinematic self-replication in reconfigurable organisms. Proc Natl Acad Sci U S A
 2021;118:e2112672118. DOI: 10.1073/pnas.2112672118 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]

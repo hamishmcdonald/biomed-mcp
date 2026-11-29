@@ -403,7 +403,7 @@ No new data was generated in this Perspective article.
 - 56. Levin M., “Darwin's Agential Materials: Evolutionary Implications of Multiscale Competency in Developmental Biology,” Cellular and Molecular Life Sciences
 80 2023: 142. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 57. Watson R. A., Buckley C. L., Mills R., and Davies A.. “Associative Memory in Gene Regulation Networks,” in
+- 57. Watson R. A., Buckley C. L., Mills R., and Davies A.. “Associative Memory in Gene Regulation Networks,” in 
 Proceedings of the Artificial Life Conference XII
 , eds. Fellerman H., Dörr M., Hanczyc M. M., Laursen L. L., Maurer S., Merkle D., Monnard P.‐A., Stoy K., and Rasmussen S., Boston, MA: MIT {{cite key="Press_2010" text="Press, 2010"}}, 194–201. [ Google Scholar ]
 
@@ -1052,29 +1052,3 @@ S1 2013: S1–S2. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 No new data was generated in this Perspective article.
-
-## Bibliography
-
-- {{cite key="Books_2019" text="Books, 2019"}}
-- {{cite key="Norton_1932" text="Norton, 1932"}}
-- {{cite key="Press_1993" text="Press, 1993"}}
-- {{cite key="Press_2010" text="Press, 2010"}}
-- {{cite key="Press_2023" text="Press, 2023"}}
-- {{cite key="University_1978" text="University, 1978"}}
-- {{cite key="Press_1996" text="Press, 1996"}}
-- {{cite key="Washington_1993" text="Washington, 1993"}}
-- {{cite key="Publishing_2017" text="Publishing, 2017"}}
-- {{cite key="CRC_2023" text="CRC, 2023"}}
-- {{cite key="Blackwell_2010" text="Blackwell, 2010"}}
-- {{cite key="Books_1972" text="Books, 1972"}}
-- {{cite key="Springer_2012" text="Springer, 2012"}}
-- {{cite key="Netherlands_1980" text="Netherlands, 1980"}}
-- {{cite key="Press_2017" text="Press, 2017"}}
-- {{cite key="Scientific_1993" text="Scientific, 1993"}}
-- {{cite key="Wiley_1988" text="Wiley, 1988"}}
-- {{cite key="University_1984" text="University, 1984"}}
-- {{cite key="Press_2011" text="Press, 2011"}}
-- {{cite key="Press_2006" text="Press, 2006"}}
-- {{cite key="Sons_1994" text="Sons, 1994"}}
-- {{cite key="Press_1985" text="Press, 1985"}}
-- {{cite key="Co_1980" text="Co, 1980"}}

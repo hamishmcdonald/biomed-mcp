@@ -28,7 +28,7 @@ Regeneration requires the production of large numbers of new cells, and thus cel
 
 The authors have declared no competing interest.
 
-## Supplementary Material
+Supplementary Material
 
 Thank you for your interest in spreading the word about bioRxiv.
 

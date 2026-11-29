@@ -88,200 +88,298 @@ We have gained a great deal of information on the process and mechanisms of home
 
 ## Bibliography
 
-- {{cite key="Preyer_1937" text="Preyer, 1937"}}
-- {{cite key="Voipio_et_al__1999" text="Voipio et al., 1999"}}
-- {{cite key="Farrant_and_Kaila_2007" text="Farrant and Kaila, 2007"}}
-- {{cite key="Chub_et_al__2009" text="Chub et al., 2009"}}
-- {{cite key="Gonzalez_Islas_et_al__2014" text="Gonzalez-Islas et al., 2014"}}
-- {{cite key="Donovan_1998" text="Donovan, 1998"}}
-- {{cite key="Cherubini_et_al__1989" text="Cherubini et al., 1989"}}
-- {{cite key="Gummer_and_Mark_1994" text="Gummer and Mark, 1994"}}
-- {{cite key="Kato_et_al__1995" text="Kato et al., 1995"}}
-- {{cite key="Fortin_et_al__1995" text="Fortin et al., 1995"}}
-- {{cite key="Lippe_1995" text="Lippe, 1995"}}
-- {{cite key="Chub_et_al__1998" text="Chub et al., 1998"}}
-- {{cite key="Wenner_et_al__1999" text="Wenner et al., 1999"}}
-- {{cite key="Feller_1999" text="Feller, 1999"}}
-- {{cite key="Ho_and_Waite_1999" text="Ho and Waite, 1999"}}
-- {{cite key="Wong_1999" text="Wong, 1999"}}
-- {{cite key="Ben_Ari_2001" text="Ben-Ari, 2001"}}
-- {{cite key="Nardi_Vilardaga_et_al__1978" text="Nardi-Vilardaga et al., 1978"}}
-- {{cite key="Toutant_et_al__1979" text="Toutant et al., 1979"}}
-- {{cite key="Hall_and_Herring_1990" text="Hall and Herring, 1990"}}
-- {{cite key="Hanson_and_Landmesser_2004" text="Hanson and Landmesser, 2004"}}
-- {{cite key="Gonzalez_Islas_and_Wenner_2006" text="Gonzalez-Islas and Wenner, 2006"}}
-- {{cite key="Gomperts_et_al__1998" text="Gomperts et al., 1998"}}
-- {{cite key="Kamboj_et_al__1998" text="Kamboj et al., 1998"}}
-- {{cite key="Leslie_et_al__1998" text="Leslie et al., 1998"}}
-- {{cite key="Davis_2006" text="Davis, 2006"}}
-- {{cite key="Rich_and_Wenner_2007" text="Rich and Wenner, 2007"}}
-- {{cite key="Turrigiano_2008" text="Turrigiano, 2008"}}
-- {{cite key="Turrigiano_2012" text="Turrigiano, 2012"}}
-- {{cite key="Gonzalez_Islas_et_al__2013" text="Gonzalez-Islas et al., 2013"}}
-- {{cite key="Lindskog_et_al__2005" text="Lindskog et al., 2005"}}
-- {{cite key="Ito_et_al__2006" text="Ito et al., 2006"}}
-- {{cite key="Nam_et_al__2008" text="Nam et al., 2008"}}
-- {{cite key="Chub_et_al__2010" text="Chub et al., 2010"}}
-- {{cite key="Wilhelm_and_Wenner_2008" text="Wilhelm and Wenner, 2008"}}
-- {{cite key="Gonzalez_Islas_et_al__2016" text="Gonzalez-Islas et al., 2016"}}
-- {{cite key="Garcia_Bereguiain_et_al__2016" text="Garcia-Bereguiain et al., 2016"}}
-- {{cite key="Barik_and_Wonnacott_2009" text="Barik and Wonnacott, 2009"}}
-- {{cite key="Zhang_et_al__2008" text="Zhang et al., 2008"}}
-- {{cite key="Poon_et_al__2008" text="Poon et al., 2008"}}
-- {{cite key="Newman_et_al__2015" text="Newman et al., 2015"}}
-- {{cite key="Rutherford_et_al__1999" text="Rutherford et al., 1999"}}
-- {{cite key="Royston_et_al__2015" text="Royston et al., 2015"}}
-- {{cite key="Rich_et_al__2009" text="Rich et al., 2009"}}
-- {{cite key="Garcia_Bereguiain_et_al__2020" text="Garcia-Bereguiain et al., 2020"}}
-- {{cite key="Donovan_1999" text="Donovan, 1999"}}
-- {{cite key="Zhang_and_Sillar_2012" text="Zhang and Sillar, 2012"}}
-- {{cite key="Nascimento_et_al__2017" text="Nascimento et al., 2017"}}
-- {{cite key="Sillar_et_al__2018" text="Sillar et al., 2018"}}
-- {{cite key="Gonzalez_Islas_et_al__2017" text="Gonzalez-Islas et al., 2017"}}
-- {{cite key="Levine_et_al__2018" text="Levine et al., 2018"}}
-- {{cite key="Clarke_et_al__2019" text="Clarke et al., 2019"}}
-- {{cite key="Wakefield_et_al__2011" text="Wakefield et al., 2011"}}
-- {{cite key="Powell_et_al__2017" text="Powell et al., 2017"}}
-- {{cite key="Liao_et_al__2010" text="Liao et al., 2010"}}
-- {{cite key="Uhler_et_al__2001" text="Uhler et al., 2001"}}
-- {{cite key="Baines_2003" text="Baines, 2003"}}
-- {{cite key="Mee_et_al__2004" text="Mee et al., 2004"}}
-- {{cite key="Pym_et_al__2004" text="Pym et al., 2004"}}
-- {{cite key="Weston_et_al__2008" text="Weston et al., 2008"}}
-- {{cite key="Muraro_et_al__2008" text="Muraro et al., 2008"}}
-- {{cite key="Marley_and_Baines_2011" text="Marley and Baines, 2011"}}
-- {{cite key="Gunay_et_al__2012" text="Gunay et al., 2012"}}
-- {{cite key="Giachello_and_Baines_2015" text="Giachello and Baines, 2015"}}
-- {{cite key="Giachello_and_Baines_2017" text="Giachello and Baines, 2017"}}
-- {{cite key="Davis_and_Goodman_1998" text="Davis and Goodman, 1998"}}
-- {{cite key="Fetter_et_al__1997" text="Fetter et al., 1997"}}
-- {{cite key="Petersen_et_al__1999" text="Petersen et al., 1999"}}
-- {{cite key="Kennedy_et_al__2006" text="Kennedy et al., 2006"}}
-- {{cite key="James_et_al__2020" text="James et al., 2020"}}
-- {{cite key="Goel_and_Dickman_2021" text="Goel and Dickman, 2021"}}
-- {{cite key="McCabe_et_al__2003" text="McCabe et al., 2003"}}
-- {{cite key="Li_et_al__2017" text="Li et al., 2017"}}
-- {{cite key="Goel_et_al__2018" text="Goel et al., 2018"}}
-- {{cite key="Ford_et_al__2018" text="Ford et al., 2018"}}
-- {{cite key="Li_et_al__2019" text="Li et al., 2019"}}
-- {{cite key="Pielage_et_al__2009" text="Pielage et al., 2009"}}
-- {{cite key="Goel_et_al__2019" text="Goel et al., 2019"}}
-- {{cite key="Muller_and_Davis_2012" text="Muller and Davis, 2012"}}
-- {{cite key="Wondolowski_et_al__2017" text="Wondolowski et al., 2017"}}
-- {{cite key="Goel_et_al__2020" text="Goel et al., 2020"}}
-- {{cite key="Muller_et_al__2013" text="Muller et al., 2013"}}
-- {{cite key="Hallermann_et_al__2011" text="Hallermann et al., 2011"}}
-- {{cite key="Liu_et_al__2012" text="Liu et al., 2012"}}
-- {{cite key="Ford_et_al__2015" text="Ford et al., 2015"}}
-- {{cite key="Hoagland_et_al__2017" text="Hoagland et al., 2017"}}
-- {{cite key="Genc_and_Davis_2019" text="Genc and Davis, 2019"}}
-- {{cite key="Collins_et_al__2004" text="Collins et al., 2004"}}
-- {{cite key="Bergeron_et_al__2019" text="Bergeron et al., 2019"}}
-- {{cite key="Dickman_et_al__2010" text="Dickman et al., 2010"}}
-- {{cite key="Vienne_et_al__2017" text="Vienne et al., 2017"}}
-- {{cite key="Zhang_et_al__2003" text="Zhang et al., 2003"}}
-- {{cite key="Root_et_al__2004" text="Root et al., 2004"}}
-- {{cite key="Borodinsky_and_Spitzer_2007" text="Borodinsky and Spitzer, 2007"}}
-- {{cite key="Belgacem_and_Borodinsky_2011" text="Belgacem and Borodinsky, 2011"}}
-- {{cite key="Swapna_and_Borodinsky_2012" text="Swapna and Borodinsky, 2012"}}
-- {{cite key="Rosenberg_and_Spitzer_2011" text="Rosenberg and Spitzer, 2011"}}
-- {{cite key="Borodinsky_and_Belgacem_2016" text="Borodinsky and Belgacem, 2016"}}
 - Aoto J, Nam CI, Poon MM, Ting P and Chen L 2008. “Synaptic signaling by all-trans retinoic acid in homeostatic synaptic plasticity.” Neuron
+60(2): 308–320. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Baines RA 2003. “Postsynaptic protein kinase A reduces neuronal excitability in response to increased synaptic excitation in the Drosophila CNS.” J Neurosci
+23(25): 8664–8672. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Baines RA, Uhler JP, Thompson A, Sweeney ST and Bate M 2001. “Altered electrical properties in Drosophila neurons developing without synaptic transmission.” J Neurosci
+21(5): 1523–1531. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Barik J and Wonnacott S 2009. “Molecular and cellular mechanisms of action of nicotine in the CNS.” Handb Exp Pharmacol(192): 173–207. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Belgacem YH and Borodinsky LN 2011. “Sonic hedgehog signaling is decoded by calcium spike activity in the developing spinal cord.” Proc Natl Acad Sci U S A
+108(11): 4482–4487. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Ben-Ari Y 2001. “Developing networks play a similar melody.” Trends Neurosci
+24(6): 353–360. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Ben-Ari Y, Cherubini E, Corradetti R and Gaiarsa JL 1989. “Giant synaptic potentials in immature rat CA3 hippocampal neurones.” J Physiol (Lond)
+416: 303–325. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Bergquist S, Dickman DK and Davis GW 2010. “A hierarchy of cell intrinsic and target-derived homeostatic signaling.” Neuron
+66(2): 220–234. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Borodinsky LN and Belgacem YH 2016. “Crosstalk among electrical activity, trophic factors and morphogenetic proteins in the regulation of neurotransmitter phenotype specification.” J Chem Neuroanat
+73: 3–8. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Borodinsky LN, Root CM, Cronin JA, Sann SB, Gu X and Spitzer NC 2004. “Activity-dependent homeostatic specification of transmitter expression in embryonic neurons.” Nature
+429(6991): 523–530. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Borodinsky LN and Spitzer NC 2007. “Activity-dependent neurotransmitter-receptor matching at the neuromuscular junction.” Proc Natl Acad Sci U S A
+104(1): 335–340. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Buls Wollman L, Clarke J, DeLucia CM, Levine RB and Fregosi RF 2019. “Developmental Nicotine Exposure Alters Synaptic Input to Hypoglossal Motoneurons and Is Associated with Altered Function of Upper Airway Muscles.” eNeuro
+6(6). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Cholanian M, Powell GL, Levine RB and Fregosi RF 2017. “Influence of developmental nicotine exposure on glutamatergic neurotransmission in rhythmically active hypoglossal motoneurons.” Exp Neurol
+287(Pt 2): 254–260. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Chub N and O’Donovan MJ 1998. “Blockade and recovery of spontaneous rhythmic activity after application of neurotransmitter antagonists to spinal networks of the chick embryo.” J Neurosci
+18(1): 294–306. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Daniels RW, Collins CA, Gelfand MV, Dant J, Brooks ES, Krantz DE and DiAntonio A 2004. “Increased expression of the Drosophila vesicular glutamate transporter leads to excess glutamate release and a compensatory decrease in quantal content.” J Neurosci
+24(46): 10466–10474. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Davis GW 2006. “Homeostatic control of neural activity: from phenomenology to molecular design.” Annu Rev Neurosci
+29: 307–323. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Davis GW and Goodman CS 1998. “Synapse-specific control of synaptic efficacy at the terminals of a single neuron.” Nature
+392(6671): 82–86. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Desai NS, Rutherford LC and Turrigiano GG 1999. “Plasticity in the intrinsic excitability of cortical pyramidal neurons.” Nat Neurosci
+2(6): 515–520. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - DiAntonio A, Petersen SA, Heckmann M and Goodman CS 1999. “Glutamate receptor expression regulates quantal size and quantal content at the Drosophila neuromuscular junction.” J Neurosci
+19(8): 3023–3032. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Farrant M and Kaila K 2007. “The cellular, molecular and ionic basis of GABA(A) receptor signalling.” Prog Brain Res
+160: 59–87. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Fedirchuk B, Wenner P, Whelan PJ, Ho S, Tabak J and O’Donovan MJ 1999. “Spontaneous Network Activity Transiently Depresses Synaptic Transmission in the Embryonic Chick Spinal Cord.” J Neurosci
+19(6): 2102–2112. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Feller MB 1999. “Spontaneous correlated activity in developing neural circuits.” Neuron
+22(4): 653–656. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Fong MF, Newman JP, Potter SM and Wenner P 2015. “Upward synaptic scaling is dependent on neurotransmission rather than spiking.” Nat Commun
+6: 6339. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Fortin G, Kato F, Lumsden A and Champagnat J 1995. “Rhythm generation in the segmented hindbrain of chick embryos.” J Physiol (Lond)
+486(Pt 3): 735–744. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Frank CA, James TD and Muller M 2020. “Homeostatic control of Drosophila neuromuscular junction function.” Synapse
+74(1): e22133. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Frank CA, Kennedy MJ, Goold CP, Marek KW and Davis GW 2006. “Mechanisms underlying the rapid induction and sustained expression of synaptic homeostasis.” Neuron
+52(4): 663–677. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Frank CA, Pielage J and Davis GW 2009. “A presynaptic homeostatic signaling system composed of the Eph receptor, ephexin, Cdc42, and CaV2.1 calcium channels.” Neuron
+61(4): 556–569. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Garcia-Bereguiain MA, Gonzalez-Islas C, Lindsly C, Butler E, Hill AW and Wenner P 2013. “In vivo synaptic scaling is mediated by GluA2-lacking AMPA receptors in the embryonic spinal cord.” J Neurosci
+33(16): 6791–6799. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Garcia-Bereguiain MA, Gonzalez-Islas C, Lindsly C and Wenner P 2016. “Spontaneous Release Regulates Synaptic Scaling in the Embryonic Spinal Network In Vivo.” J Neurosci
+36(27): 7268–7282. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Gavino MA, Ford KJ, Archila S and Davis GW 2015. “Homeostatic synaptic depression is achieved through a regulated decrease in presynaptic calcium channel abundance.” Elife
+4. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Genc O and Davis GW 2019. “Target-wide Induction and Synapse Type-Specific Robustness of Presynaptic Homeostasis.” Curr Biol
+29(22): 3863–3873 e3862. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Giachello CN and Baines RA 2015. “Inappropriate Neural Activity during a Sensitive Period in Embryogenesis Results in Persistent Seizure-like Behavior.” Curr Biol
+25(22): 2964–2968. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Giachello CN and Baines RA 2017. “Regulation of motoneuron excitability and the setting of homeostatic limits.” Curr Opin Neurobiol
+43: 1–6. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Goel P and Dickman D 2021. “Synaptic homeostats: latent plasticity revealed at the Drosophila neuromuscular junction.” Cell Mol Life Sci. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Goel P, Dufour Bergeron D, Bohme MA, Nunnelly L, Lehmann M, Buser C, Walter AM, Sigrist SJ and Dickman D 2019. “Homeostatic scaling of active zone scaffolds maintains global synaptic strength.” J Cell Biol
+218(5): 1706–1724. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Goel P, Li X and Dickman D 2017. “Disparate Postsynaptic Induction Mechanisms Ultimately Converge to Drive the Retrograde Enhancement of Presynaptic Efficacy.” Cell Rep
+21(9): 2339–2347. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Gonzalez-Islas C, Chub N, Garcia-Bereguiain MA and Wenner P 2010. “GABAergic synaptic scaling in embryonic motoneurons is mediated by a shift in the chloride reversal potential.” J Neurosci
+30(39): 13016–13020. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Gonzalez-Islas C, Chub N and Wenner P 2009. “NKCC1 and AE3 appear to accumulate chloride in embryonic motoneurons.” J Neurophysiol
+101(2): 507–518. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Gonzalez-Islas C, Garcia-Bereguiain MA, O’Flaherty B and Wenner P 2016. “Tonic nicotinic transmission enhances spinal GABAergic presynaptic release and the frequency of spontaneous network activity.” Dev Neurobiol
+76(3): 298–312. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Gonzalez-Islas C, Garcia-Bereguiain MA and Wenner P 2020. “Homeostatic Recovery of Embryonic Spinal Activity Initiated by Compensatory Changes in Resting Membrane Potential.” eNeuro
+7(4). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Gonzalez-Islas C and Wenner P 2006. “Spontaneous Network Activity in the Embryonic Spinal Cord Regulates AMPAergic and GABAergic Synaptic Strength.” Neuron
+49(4): 563–575. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Gratz SJ, Goel P, Bruckner JJ, Hernandez RX, Khateeb K, Macleod GT, Dickman D and O’Connor-Giles KM 2019. “Endogenous Tagging Reveals Differential Regulation of Ca(2+) Channels at Single Active Zones during Presynaptic Homeostatic Potentiation and Depression.”
+J Neurosci
+39(13): 2416–2429. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Gummer AW and Mark RF 1994. “Patterned neural activity in brain stem auditory areas of a prehearing mammal, the tammar wallaby (Macropus eugenii).” Neuroreport
+5(6): 685–688. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Haghighi AP, McCabe BD, Fetter RD, Palmer JE, Hom S and Goodman CS 2003. “Retrograde control of synaptic transmission by postsynaptic CaMKII at the Drosophila neuromuscular junction.” Neuron
+39(2): 255–267. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Hall BK and Herring SW 1990. “Paralysis and growth of the musculoskeletal system in the embryonic chick.” J Morphol
+206(1): 45–56. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Hanson MG and Landmesser LT 2004. “Normal patterns of spontaneous activity are required for correct motor axon guidance and the expression of specific guidance molecules.” Neuron
+43(5): 687–701. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Hauswirth AG, Ford KJ, Wang T, Fetter RD, Tong A and Davis GW 2018. “A postsynaptic PI3K-cII dependent signaling controller for presynaptic homeostatic plasticity.” Elife
+7. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Ho SM and Waite PM 1999. “Spontaneous activity in the perinatal trigeminal nucleus of the rat.” Neuroreport
+10(3): 659–664. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Hou Q, Zhang D, Jarzylo L, Huganir RL and Man HY 2008. “Homeostatic regulation of AMPA receptor expression at single hippocampal synapses.” Proc Natl Acad Sci U S A
+105(2): 775–780. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Itaya SK, Fortin S and Molotchnikoff S 1995. “Evolution of spontaneous activity in the developing rat superior colliculus.” Can J Physiol Pharmacol
+73(9): 1372–1377. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Kikuma K, Li X, Perry S, Li Q, Goel P, Chen C, Kim D, Stavropoulos N and Dickman D 2019. “Cul3 and insomniac are required for rapid ubiquitination of postsynaptic targets and retrograde homeostatic signaling.” Nat Commun
+10(1): 2998. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Kim EZ, Vienne J, Rosbash M and Griffith LC 2017. “Nonreciprocal homeostatic compensation in Drosophila potassium channel mutants.” J Neurophysiol
+117(6): 2125–2136. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Kiragasi B, Goel P, Perry S, Han Y, Li X and Dickman D 2020. “The auxiliary glutamate receptor subunit dSol-1 promotes presynaptic neurotransmitter release and homeostatic potentiation.” Proc Natl Acad Sci U S A
+117(41): 25830–25839. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Kiragasi B, Wondolowski J, Li Y and Dickman DK 2017. “A Presynaptic Glutamate Receptor Subunit Confers Robustness to Neurotransmission and Homeostatic Potentiation.” Cell Rep
+19(13): 2694–2706. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Knogler LD, Liao M and Drapeau P 2010. “Synaptic scaling and the development of a motor network.” J Neurosci
+30(26): 8871–8881. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Lee KY, Royston SE, Vest MO, Ley DJ, Lee S, Bolton EC and Chung HJ 2015. “N-methyl-D-aspartate receptors mediate activity-dependent down-regulation of potassium channel genes during the expression of homeostatic intrinsic plasticity.” Mol Brain
+8: 4. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Li X, Goel P, Chen C, Angajala V, Chen X and Dickman DK 2018. “Synapse-specific and compartmentalized expression of presynaptic homeostatic potentiation.” Elife
+7. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Li X, Goel P, Wondolowski J, Paluch J and Dickman D 2018. “A Glutamate Homeostat Controls the Presynaptic Inhibition of Neurotransmitter Release.” Cell Rep
+23(6): 1716–1727. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Lin WH, Gunay C, Marley R, Prinz AA and Baines RA 2012. “Activity-dependent alternative splicing increases persistent sodium current and promotes seizure.” J Neurosci
+32(21): 7267–7277. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Lindsly C, Gonzalez-Islas C and Wenner P 2014. “Activity blockade and GABAA receptor blockade produce synaptic scaling through chloride accumulation in embryonic spinal motoneurons and interneurons.” PLoS One
+9(4): e94559. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Lindsly C, Gonzalez-Islas C and Wenner P 2017. “Elevated intracellular Na(+) concentrations in developing spinal neurons.” J Neurochem
+140(5): 755–765. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Lippe WR 1995. “Relationship between frequency of spontaneous bursting and tonotopic position in the developing avian auditory system.” Brain Res
+703(1–2): 205–213. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Lissin DV, Gomperts SN, Carroll RC, Christine CW, Kalman D, Kitamura M, Hardy S, Nicoll RA, Malenka RC and von Zastrow M 1998. “Activity differentially regulates the surface expression of synaptic AMPA and NMDA glutamate receptors.” Proc Natl Acad Sci U S A
+95(12): 7097–7102. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - MacLean JN, Zhang Y, Johnson BR and Harris-Warrick RM 2003. “Activity-independent homeostasis in rhythmically active neurons.” Neuron
+37(1): 109–120. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Maghsoodi B, Poon MM, Nam CI, Aoto J, Ting P and Chen L 2008. “Retinoic acid regulates RARalpha-mediated control of translation in dendritic RNA granules during homeostatic synaptic plasticity.” Proc Natl Acad Sci U S A
+105(41): 16015–16020. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Marley R and Baines RA 2011. “Increased persistent Na+ current contributes to seizure in the slamdance bang-sensitive Drosophila mutant.” J Neurophysiol
+106(1): 18–29. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Mee CJ, Pym EC, Moffat KG and Baines RA 2004. “Regulation of neuronal excitability through pumilio-dependent control of a sodium channel gene.” J Neurosci
+24(40): 8695–8703. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Muller M and Davis GW 2012. “Transsynaptic control of presynaptic Ca(2)(+) influx achieves homeostatic potentiation of neurotransmitter release.” Curr Biol
+22(12): 1102–1108. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Muller M, Liu KS, Sigrist SJ and Davis GW 2012. “RIM controls homeostatic plasticity through modulation of the readily-releasable vesicle pool.” J Neurosci
+32(47): 16574–16585. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Muraro NI, Weston AJ, Gerber AP, Luschnig S, Moffat KG and Baines RA 2008. “Pumilio binds para mRNA and requires Nanos and Brat to regulate sodium current in Drosophila motoneurons.” J Neurosci
+28(9): 2099–2109. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Newman ZL, Hoagland A, Aghi K, Worden K, Levy SL, Son JH, Lee LP and Isacoff EY 2017. “Input-Specific Plasticity and Homeostasis at the Drosophila Larval Neuromuscular Junction.” Neuron
+93(6): 1388–1404 e1310. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - O’Brien RJ, Kamboj S, Ehlers MD, Rosen KR, Fischbach GD and Huganir RL 1998. “Activity-dependent modulation of synaptic AMPA receptor accumulation.” Neuron
+21(5): 1067–1078. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - O’Donovan MJ, Chub N and Wenner P 1998. “Mechanisms of spontaneous activity in developing spinal networks.” J Neurobiol
+37(1): 131–145. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Petersen SA, Fetter RD, Noordermeer JN, Goodman CS and DiAntonio A 1997. “Genetic analysis of glutamate receptors in Drosophila reveals a retrograde signal regulating presynaptic transmitter release.” Neuron
+19(6): 1237–1248. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Picton LD, Nascimento F, Broadhead MJ, Sillar KT and Miles GB 2017. “Sodium Pumps Mediate Activity-Dependent Changes in Mammalian Motor Networks.” J Neurosci
+37(4): 906–921. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Picton LD, Sillar KT and Zhang HY 2018. “Control of Xenopus Tadpole Locomotion via Selective Expression of Ih in Excitatory Interneurons.” Curr Biol
+28(24): 3911–3923 e3912. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Pilarski JQ, Wakefield HE, Fuglevand AJ, Levine RB and Fregosi RF 2011. “Developmental nicotine exposure alters neurotransmission and excitability in hypoglossal motoneurons.” J Neurophysiol
+105(1): 423–433. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Preyer W 1937. “Embryonic motility and sensitivity.” Monographs of the Society for Research in Child Development
+2(6): 1–115. [ Google Scholar ]
+
 - Rich MM and Wenner P 2007. “Sensing and expressing homeostatic synaptic plasticity.” Trends Neurosci
+30(3): 119–125. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Rivera C, Voipio J, Payne JA, Ruusuvuori E, Lahtinen H, Lamsa K, Pirvola U, Saarma M and Kaila K 1999. “The K+/Cl− co-transporter KCC2 renders GABA hyperpolarizing during neuronal maturation.” Nature
+397(6716): 251–255. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Rosenberg SS and Spitzer NC 2011. “Calcium signaling in neuronal development.” Cold Spring Harb Perspect Biol
+3(10): a004259. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Ruano-Gil D, Nardi-Vilardaga J and Tejedo-Mateu A 1978. “Influence of extrinsic factors on the development of the articular system.” Acta Anat (Basel)
+101(1): 36–44. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Sutton MA, Ito HT, Cressy P, Kempf C, Woo JC and Schuman EM 2006. “Miniature neurotransmission stabilizes synaptic function via tonic suppression of local dendritic protein synthesis.” Cell
+125(4): 785–799. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Swapna I and Borodinsky LN 2012. “Interplay between electrical activity and bone morphogenetic protein signaling regulates spinal neuron differentiation.” Proc Natl Acad Sci U S A
+109(40): 16336–16341. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Thiagarajan TC, Lindskog M and Tsien RW 2005. “Adaptation to synaptic inactivity in hippocampal neurons.” Neuron
+47(5): 725–737. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Toutant JP, Toutant MN, Renaud D and Le Douarin GH 1979. “Enzymatic differentiation of muscle fibre types in embryonic latissimus dorsii of the chick: effects of spinal cord stimulation.” Cell Differ
+8(5): 375–382. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Turrigiano G 2012. “Homeostatic synaptic plasticity: local and global mechanisms for stabilizing neuronal function.” Cold Spring Harb Perspect Biol
+4(1): a005736. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Turrigiano G, Abbott LF and Marder E 1994. “Activity-dependent changes in the intrinsic properties of cultured neurons.” Science
+264(5161): 974–977. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Turrigiano GG 2008. “The self-tuning neuron: synaptic scaling of excitatory synapses.” Cell
+135(3): 422–435. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Turrigiano GG, Leslie KR, Desai NS, Rutherford LC and Nelson SB 1998. “Activity-dependent scaling of quantal amplitude in neocortical neurons.” Nature
+391(6670): 892–896. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Wenner P and O’Donovan MJ 1999. “Identification of an interneuronal population that mediates recurrent inhibition of motoneurons in the developing chick spinal cord.” The Journal of Neuroscience
+19: 7557–7567. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Weyhersmuller A, Hallermann S, Wagner N and Eilers J 2011. “Rapid active zone remodeling during synaptic plasticity.” J Neurosci
+31(16): 6041–6052. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Wilhelm JC, Rich MM and Wenner P 2009. “Compensatory changes in cellular excitability, not synaptic scaling, contribute to homeostatic recovery of embryonic network activity.” Proc Natl Acad Sci U S A
+106(16): 6760–6765. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Wilhelm JC and Wenner P 2008. “GABAA transmission is a critical step in the process of triggering homeostatic increases in quantal amplitude.” Proc Natl Acad Sci U S A
+105(32): 11412–11417. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Wollman LB, Levine RB and Fregosi RF 2018. “Developmental nicotine exposure alters glycinergic neurotransmission to hypoglossal motoneurons in neonatal rats.” J Neurophysiol
+120(3): 1135–1142. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Wollman LB, Levine RB and Fregosi RF 2018. “Developmental plasticity of GABAergic neurotransmission to brainstem motoneurons.” J Physiol
+596(23): 5993–6008. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Wong RO 1999. “Retinal waves and visual system development.” Annu Rev Neurosci
+22: 29–47. [ DOI ] [ PubMed ] [ Google Scholar ]
+
 - Younger MA, Muller M, Tong A, Pym EC and Davis GW 2013. “A presynaptic ENaC channel drives homeostatic plasticity.” Neuron
+79(6): 1183–1196. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
 - Zhang HY and Sillar KT 2012. “Short-term memory of motor network performance via activity-dependent potentiation of Na+/K+ pump function.” Curr Biol
+22(6): 526–531. [ DOI ] [ PubMed ] [ Google Scholar ]

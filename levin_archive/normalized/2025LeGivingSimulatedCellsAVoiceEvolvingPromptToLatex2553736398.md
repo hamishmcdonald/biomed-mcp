@@ -10,9 +10,10 @@ quality_reasons: ""
 
 # Giving Simulated Cells a Voice: Evolving Prompt-to-Intervention Models for Cellular Control.
 
+
 ## Abstract
 
-Guiding biological systems toward desired states, such as morphogenetic outcomes, remains a fundamental challenge with far-reaching implications for medicine and synthetic biology. While large language models (LLMs) have enabled natural language as an interface for interpretable control in AI systems, their use as mediators for steering biological or cellular dynamics remains largely unexplored.
+Guiding biological systems toward desired states, such as morphogenetic outcomes, remains a fundamental challenge with far-reaching implications for medicine and synthetic biology. While large language models (LLMs) have enabled natural language as an interface for interpretable control in AI systems, their use as mediators for steering biological or cellular dynamics remains largely unexplored. 
 In this work, we present a functional pipeline that translates natural language prompts into spatial vector fields capable of directing simulated cellular collectives. Our approach combines a large language model with an evolvable neural controller (Prompt-to-Intervention, or P2I), optimized via evolutionary strategies to generate behaviors such as clustering or scattering in a simulated 2D environment. We show that even with a limited vocabulary and simplified cell models, evolved P2I networks can successfully align cellular dynamics with user-defined goals expressed in plain language. This work offers a complete loop from language input to simulated bioelectric-like intervention to behavioral output, providing a foundation for future systems capable of natural language-driven cellular control.
 
 *Note:** This is the authors’ preprint version. The final version will appear in the ACM GECCO Workshop Proceedings 2025.
@@ -21,9 +22,9 @@ In this work, we present a functional pipeline that translates natural language 
 
 Complex systems remain inherently difficult to predict and control {{cite key="hoel2016can" text="Hoel et al., 2016"}}. Biological systems, despite being notoriously complex and thus hard to control, have an advantage over inorganic complex systems in that their behavior can be modified by a wide range of interventions across physical modalities (electrical, mechanical, chemical, vibrations, thermal, optical) -- applied across multiple scales, from molecular interactions to whole-body and even ecosystem-level influences. However, traditional bottom-up approaches to biological control have predominantly focused on molecular mechanisms at the cellular level, often neglecting the emergent behaviors that arise from the collective interactions of cells. Recent insights from information theory and control systems suggest that higher levels of organization may provide effective control points, where emergent dynamamics serve as interfaces for top-down regulation {{cite key="hoel2020emergence" text="Hoel et al., 2020"}}. For instance, collective behaviors such as those observed in wound healing, morphogenesis, and metastasis are driven by localized interactions yet give rise to robust global patterns essential for life {{cite key="pezzulo2016top" text="Pezzulo et al., 2016"}} {{cite key="levin2013reprogramming" text="Levin et al., 2013"}}. Bridging these hierarchical levels of control remains a key challenge for understanding and influencing emergent biological dynamics.
 
-One way to discover the best angles from which to apply successful interventions to biological targets is to not presuppose the scale and type of intervention. Rather, it could be efficacious to train AI to autonomously discover the appropriate scale and type of intervention free of human investigator bias, as well as which intervention of that type, and at that scale, yield the desired result.
+One way to discover the best angles from which to apply successful interventions to biological targets is to not presuppose the scale and type of intervention. Rather, it could be efficacious to train AI to autonomously discover the appropriate scale and type of intervention free of human investigator bias, as well as which intervention of that type, and at that scale, yield the desired result. 
 
-It is very likely that different desired results will require different interventions of different kind and scale. Thus it would be desirable to (1) develop an interface that allows investigators to rapidly articular and specify desied outcome; (2) employ an AI model that could translate these desired outcomes into interventions likely to bring them about; and (3) provide a complementary interface that renders the resulting system behavior in human-interpretable form.
+It is very likely that different desired results will require different interventions of different kind and scale. Thus it would be desirable to (1) develop an interface that allows investigators to rapidly articular and specify desied outcome; (2) employ an AI model that could translate these desired outcomes into interventions likely to bring them about; and (3) provide a complementary interface that renders the resulting system behavior in human-interpretable form. 
 
 In this paper, we present a framework that embodies these ideas in a simulated environment. Our approach—termed *ZapGPT*—leverages natural language as the medium for interfacing with cellular dynamics. Specifically, natural language prompts (e.g., “Cluster!”) are translated into spatially distributed interventions via a Prompt-to-Intervention (P2I) model, and the ensuing cellular dynamics are interpreted back into natural language using a Dynamics-to-Response (D2R) model based on a video language model. While our experiments focus on a simplified task with a constrained set of interventions and outcomes, they serve as an initial demonstration of a language-guided, evolutionary framework for influencing decentralized behaviors in synthetic systems.
 
@@ -33,12 +34,12 @@ We further explore how evolutionary algorithms can be integrated to optimize the
 
 Recent advances in developmental biology, bioelectricity, and multi-scale physiology suggest that biological systems exhibit collective intelligence, integrating information across multiple scales to make adaptive decisions {{cite key="levin2021bioelectric" text="Levin et al., 2021"}} {{cite key="levin2022collective" text="Levin et al., 2022"}}. Cells communicate through bioelectric, biochemical, and mechanical signals, dynamically shaping morphogenesis, regeneration, and behavior. Understanding and harnessing these properties require a framework that enables high-level communication with cellular collectives rather than micromanaging molecular mechanisms.
 
-It has been shown recently that biological systems process information beyond the molecular scale, suggesting that higher-level interventions can shape collective behavior without requiring direct genetic or molecular manipulations {{cite key="pezzulo2016top" text="Pezzulo et al., 2016"}} {{cite key="fields2020morphological" text="Fields et al., 2020"}}. Bioelectric signaling, for instance, provides a powerful mechanism for influencing cellular decision-making, enabling the reprogramming of anatomical structures and regenerative outcomes {{cite key="levin2019computational" text="Levin et al., 2019"}} {{cite key="levin2021bioelectric" text="Levin et al., 2021"}}. Rather than focusing solely on gene editing or biochemical pathways, researchers have explored methods for modulating bioelectric gradients to guide self-organization and pattern formation in tissues {{cite key="pezzulo2016top" text="Pezzulo et al., 2016"}} {{cite key="levin2013reprogramming" text="Levin et al., 2013"}}.
-This shift from reductionist molecular control to emergent, system-level regulation suggests the need for novel computational frameworks that can translate high-level human intent into biologically meaningful interventions. Rather than prescribing specific molecular changes, such frameworks should enable guided self-organization, allowing tissues to achieve target structures or behaviors based on interpretable external cues.
+It has been shown recently that biological systems process information beyond the molecular scale, suggesting that higher-level interventions can shape collective behavior without requiring direct genetic or molecular manipulations {{cite key="pezzulo2016top" text="Pezzulo et al., 2016"}} {{cite key="fields2020morphological" text="Fields et al., 2020"}}. Bioelectric signaling, for instance, provides a powerful mechanism for influencing cellular decision-making, enabling the reprogramming of anatomical structures and regenerative outcomes {{cite key="levin2019computational" text="Levin et al., 2019"}} {{cite key="levin2021bioelectric" text="Levin et al., 2021"}}. Rather than focusing solely on gene editing or biochemical pathways, researchers have explored methods for modulating bioelectric gradients to guide self-organization and pattern formation in tissues {{cite key="pezzulo2016top" text="Pezzulo et al., 2016"}} {{cite key="levin2013reprogramming" text="Levin et al., 2013"}}. 
+This shift from reductionist molecular control to emergent, system-level regulation suggests the need for novel computational frameworks that can translate high-level human intent into biologically meaningful interventions. Rather than prescribing specific molecular changes, such frameworks should enable guided self-organization, allowing tissues to achieve target structures or behaviors based on interpretable external cues. 
 
 Similar principles have been demonstrated in synthetic systems, where decentralized agents evolve complex behaviors through local interactions and selection. For example, evolving neuronal controllers for Boid-like agents has shown that coordinated group motion and adaptive dynamics can emerge from simple, bottom-up rules, without centralized control or explicit objectives {{cite key="le2024emergent" text="Le et al., 2024"}}. This line of work underscores the potential of evolutionary computation to generate lifelike, adaptive behaviors — offering a synthetic parallel to the self-organizing principles observed in biological morphogenesis.
 
-Advances in artificial intelligence (AI) and machine learning (ML) have enabled new ways to analyze and control complex systems, including biological networks. Deep learning models have been applied to tasks such as protein folding {{cite key="xu2019distance" text="Xu et al., 2019"}}, cellular image analysis {{cite key="moen2019deep" text="Moen et al., 2019"}}, and bioelectric signal interpretation {{cite key="kalaivani2023prediction" text="Kalaivani et al., 2023"}}. However, most AI applications in biology remain focused on data-driven pattern recognition rather than active control.
+Advances in artificial intelligence (AI) and machine learning (ML) have enabled new ways to analyze and control complex systems, including biological networks. Deep learning models have been applied to tasks such as protein folding {{cite key="xu2019distance" text="Xu et al., 2019"}}, cellular image analysis {{cite key="moen2019deep" text="Moen et al., 2019"}}, and bioelectric signal interpretation {{cite key="kalaivani2023prediction" text="Kalaivani et al., 2023"}}. However, most AI applications in biology remain focused on data-driven pattern recognition rather than active control. 
 
 Beyond predictive modeling, evolutionary algorithms (EAs) offer a robust framework for optimizing biologically meaningful interventions, experimental protocols, and control strategies for cellular behaviors {{cite key="stanley2019designing" text="Stanley et al., 2019"}} {{cite key="bongard2006resilient" text="Bongard et al., 2006"}}. EAs have been applied in fields such as synthetic biology {{cite key="ray1993evolutionary" text="Ray et al., 1993"}} {{cite key="cao2010evolving" text="Cao et al., 2010"}} and bioelectric pattern optimization {{cite key="hazan2022exploring" text="Hazan et al., 2022"}}, providing a mechanism for tuning system-level parameters to achieve desired outcomes without requiring explicit mechanistic models.
 
@@ -117,7 +118,7 @@ The fitness evaluation measures the similarity between the original prompt (as p
 
 For each epoch, we assign a binary score (R_i = 1 ) where:
 
- (R_i = 1 ) if the D2R response matches the input prompt, and
+ (R_i = 1 ) if the D2R response matches the input prompt, and 
  (R_i = 0 ) otherwise.
 
 To mitigate randomness and ensure reliable evaluation, we repeat this process over E = 30 epochs and compute the average fitness score as follows:
@@ -160,18 +161,18 @@ The *(1+1)-ES* uses mutation as its sole evolutionary operator. Key parameters a
  (W_ W_ ).
  (R_ R_ ).
  Append (1 ) to ( ) .
-
+ 
  Append (0 ) to ( ) .
-
+ 
  (|| > s )
  Remove oldest entry from ( ).
-
+ 
  Compute success rate (p_ = || ).
  (p_ > p_ )
  ( 0.9 ) .
-
+ 
  ( 1.1 ) .
-
+ 
  Clamp ( ) to ([1, 5.0] ).
 
  (W_ ) as (W^* ).
@@ -202,7 +203,7 @@ The GA iteratively performs selection, crossover, mutation, and fitness evaluati
 
 ### Evaluating (1+1)-ES with Single Criterion (Immediate Reward)
 
-We begin by assessing the simplest setting, where we use *(1+1)-ES* to optimize the P2I model with only an immediate reward--derived from the average distance plot. Each vector field configuration ($2 2$, $3 3$, $5 5$, $10 10$) was evaluated over 30 random seeds, and the results were averaged to mitigate randomness.
+We begin by assessing the simplest setting, where we use *(1+1)-ES* to optimize the P2I model with only an immediate reward--derived from the average distance plot. Each vector field configuration ($2 2$, $3 3$, $5 5$, $10 10$) was evaluated over 30 random seeds, and the results were averaged to mitigate randomness. 
 
 To monitor optimization progress, we report the best fitness values over generations for each configuration. Additionally, we conducted a wilcoxon signed-rank test comparing the fitness at generation 0 with that at the last generation to assess the statistical significance of the improvements.
 
@@ -212,7 +213,7 @@ However, while these results are promising for the immediate reward criterion, t
 
 ### Evaluating (1+1)-ES with Combined Rewards
 
-To better capture both the progression of cellular behavior and the final spatial arrangement, we extended the evaluation to include a combined reward. This combined reward function comprises:
+To better capture both the progression of cellular behavior and the final spatial arrangement, we extended the evaluation to include a combined reward. This combined reward function comprises: 
 
  An *immediate reward* based on the distance plot, which encourages cells to move closer together over time.
  A *final reward* based on the final spatial configuration, ensuring that cells form a single cohesive cluster rather than multiple small groups.
@@ -267,31 +268,32 @@ Together, these directions will advance ZapGPT toward more expressive, generaliz
 
 ## Bibliography
 
-- {{cite key="hoel2016can" text="Hoel et al., 2016"}}
-- {{cite key="hoel2020emergence" text="Hoel et al., 2020"}}
-- {{cite key="pezzulo2016top" text="Pezzulo et al., 2016"}}
-- {{cite key="levin2013reprogramming" text="Levin et al., 2013"}}
-- {{cite key="levin2021bioelectric" text="Levin et al., 2021"}}
-- {{cite key="levin2022collective" text="Levin et al., 2022"}}
-- {{cite key="fields2020morphological" text="Fields et al., 2020"}}
-- {{cite key="levin2019computational" text="Levin et al., 2019"}}
-- {{cite key="le2024emergent" text="Le et al., 2024"}}
-- {{cite key="xu2019distance" text="Xu et al., 2019"}}
-- {{cite key="moen2019deep" text="Moen et al., 2019"}}
-- {{cite key="kalaivani2023prediction" text="Kalaivani et al., 2023"}}
-- {{cite key="stanley2019designing" text="Stanley et al., 2019"}}
-- {{cite key="bongard2006resilient" text="Bongard et al., 2006"}}
-- {{cite key="ray1993evolutionary" text="Ray et al., 1993"}}
-- {{cite key="cao2010evolving" text="Cao et al., 2010"}}
-- {{cite key="hazan2022exploring" text="Hazan et al., 2022"}}
-- {{cite key="openai2024gpt4technicalreport" text="OpenAI, 2024"}}
-- {{cite key="liu2024llavanext" text="Liu et al., 2024"}}
-- {{cite key="tessari2024surpassing" text="Tessari et al., 2024"}}
-- {{cite key="salimans2017evolution" text="Salimans et al., 2017"}}
-- {{cite key="Ostermeier1994" doi="10.1162/evco.1994.2.4.369" text="Ostermeier et al., 1994"}}
-- {{cite key="holland1992genetic" text="Holland et al., 1992"}}
-- {{cite key="subramanian2013ultrasonic" text="Subramanian et al., 2013"}}
-- {{cite key="karoui2022chemical" text="Karoui et al., 2022"}}
-- {{cite key="schranz2020swarm" text="Schranz et al., 2020"}}
-- {{cite key="trianni2003evolving" text="trianni2003evolving, 2003"}}
-- {{cite key="radford2021learning" text="Radford et al., 2021"}}
+- {{cite key="hoel2016can" text="Hoel et al., 2016"}} Hoel, Erik P and Albantakis, Larissa and Marshall, William and Tononi, Giulio (2016). Can the macro beat the micro? Integrated information across spatiotemporal scales Neuroscience of Consciousness
+- {{cite key="hoel2020emergence" text="Hoel et al., 2020"}} Hoel, Erik and Levin, Michael (2020). Emergence of informative higher scales in biological systems: a computational toolkit for optimal prediction and control Communicative \& Integrative Biology
+- {{cite key="pezzulo2016top" text="Pezzulo et al., 2016"}} Pezzulo, Giovanni and Levin, Michael (2016). Top-down models in biology: explanation and control of complex living systems above the molecular level Journal of The Royal Society Interface
+- {{cite key="levin2013reprogramming" text="Levin et al., 2013"}} Levin, Michael (2013). Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities Wiley Interdisciplinary Reviews: Systems Biology and Medicine
+- {{cite key="levin2021bioelectric" text="Levin et al., 2021"}} Levin, Michael (2021). Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer Cell
+- {{cite key="levin2022collective" text="Levin et al., 2022"}} Levin, Michael (2022). Collective intelligence of morphogenesis as a teleonomic process
+- {{cite key="fields2020morphological" text="Fields et al., 2020"}} Fields, Chris and Bischof, Johanna and Levin, Michael (2020). Morphological coordination: a common ancestral function unifying neural and non-neural signaling Physiology
+- {{cite key="levin2019computational" text="Levin et al., 2019"}} Levin, Michael (2019). The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition Frontiers in psychology
+- {{cite key="le2024emergent" text="Le et al., 2024"}} Nam H. Le and Richard Watson and Mike Levin and Chrys Buckley (2024). Emergent Collective Reproduction via Evolving Neuronal Flocks
+- {{cite key="xu2019distance" text="Xu et al., 2019"}} Xu, Jinbo (2019). Distance-based protein folding powered by deep learning Proceedings of the National Academy of Sciences
+- {{cite key="moen2019deep" text="Moen et al., 2019"}} Moen, Erick and Bannon, Dylan and Kudo, Takamasa and Graf, William and Covert, Markus and Van Valen, David (2019). Deep learning for cellular image analysis Nature methods
+- {{cite key="kalaivani2023prediction" text="Kalaivani et al., 2023"}} Kalaivani, K and Kshirsagarr, Pravin R and Sirisha Devi, J and Bandela, Surekha Reddy and Colak, Ilhami and Nageswara Rao, J and Rajaram, A (2023). Prediction of biomedical signals using deep learning techniques Journal of Intelligent \& Fuzzy Systems
+- {{cite key="stanley2019designing" text="Stanley et al., 2019"}} Stanley, Kenneth O and Clune, Jeff and Lehman, Joel and Miikkulainen, Risto (2019). Designing neural networks through neuroevolution Nature Machine Intelligence
+- {{cite key="bongard2006resilient" text="Bongard et al., 2006"}} Bongard, Josh and Zykov, Victor and Lipson, Hod (2006). Resilient machines through continuous self-modeling Science
+- {{cite key="ray1993evolutionary" text="Ray et al., 1993"}} Ray, Thomas S (1993). An evolutionary approach to synthetic biology: Zen and the art of creating life Artificial Life
+- {{cite key="cao2010evolving" text="Cao et al., 2010"}} Cao, Hongqing and Romero-Campero, Francisco J and Heeb, Stephan and C{\'a}mara, Miguel and Krasnogor, Natalio (2010). Evolving cell models for systems and synthetic biology Systems and synthetic biology
+- {{cite key="hazan2022exploring" text="Hazan et al., 2022"}} Hazan, Hananel and Levin, Michael (2022). Exploring The Behavior of Bioelectric Circuits using Evolution Heuristic Search Bioelectricity
+- {{cite key="vik_2024" doi="10.57967/hf/3219" text="{vik}"}} {vik} (). moondream2 (Revision 92d3d73)
+- {{cite key="openai2024gpt4technicalreport" text="OpenAI, 2024"}} OpenAI (2024). GPT-4 Technical Report
+- {{cite key="liu2024llavanext" text="Liu et al., 2024"}} Liu, Haotian and Li, Chunyuan and Li, Yuheng and Li, Bo and Zhang, Yuanhan and Shen, Sheng and Lee, Yong Jae (2024). LLaVA-NeXT: Improved reasoning, OCR, and world knowledge
+- {{cite key="tessari2024surpassing" text="Tessari et al., 2024"}} Tessari, Federico and Hogan, Neville (2024). Surpassing Cosine Similarity for Multidimensional Comparisons: Dimension Insensitive Euclidean Metric (DIEM) arXiv preprint arXiv:2407.08623
+- {{cite key="salimans2017evolution" text="Salimans et al., 2017"}} Salimans, Tim and Ho, Jonathan and Chen, Xi and Sidor, Szymon and Sutskever, Ilya (2017). Evolution strategies as a scalable alternative to reinforcement learning arXiv preprint arXiv:1703.03864
+- {{cite key="Ostermeier1994" doi="10.1162/evco.1994.2.4.369" text="Ostermeier et al., 1994"}} Ostermeier, Andreas and Gawelczyk, Andreas and Hansen, Nikolaus (1994). A Derandomized Approach to Self-Adaptation of Evolution Strategies Evolutionary Computation
+- {{cite key="holland1992genetic" text="Holland et al., 1992"}} Holland, John H (1992). Genetic algorithms Scientific american
+- {{cite key="subramanian2013ultrasonic" text="Subramanian et al., 2013"}} Subramanian, Anuradha and Turner, Joseph A and Budhiraja, Gaurav and Thakurta, Sanjukta Guha and Whitney, Nicholas P and Nudurupati, Sai Siddhartha (2013). Ultrasonic bioreactor as a platform for studying cellular response Tissue Engineering Part C: Methods
+- {{cite key="karoui2022chemical" text="Karoui et al., 2022"}} Karoui, Hedi and Patwal, Pankaj Singh and Pavan Kumar, BVVS and Martin, Nicolas (2022). Chemical communication in artificial cells: basic concepts, design and challenges Frontiers in Molecular Biosciences
+- {{cite key="schranz2020swarm" text="Schranz et al., 2020"}} Schranz, Melanie and Umlauft, Martina and Sende, Micha and Elmenreich, Wilfried (2020). Swarm robotic behaviors and current applications Frontiers in Robotics and AI
+- {{cite key="trianni2003evolving" text="trianni2003evolving, 2003"}}  (2003). Evolving aggregation behaviors in a swarm of robots Advances in Artificial Life: 7th European Conference, ECAL 2003, Dortmund, Germany, September 14-17, 2003. Proceedings 7
+- {{cite key="radford2021learning" text="Radford et al., 2021"}} Radford, Alec and Kim, Jong Wook and Hallacy, Chris and Ramesh, Aditya and Goh, Gabriel and Agarwal, Sandhini and Sastry, Girish and Askell, Amanda and Mishkin, Pamela and Clark, Jack and others (2021). Learning transferable visual models from natural language supervision International conference on machine learning

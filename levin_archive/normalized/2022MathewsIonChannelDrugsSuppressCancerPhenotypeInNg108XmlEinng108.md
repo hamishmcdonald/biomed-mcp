@@ -204,210 +204,195 @@ The use of the NG108-15 cell line in high serum conditions for the initial scree
 
 ## Bibliography
 
-- {{cite key="B1-cancers-14-01499" doi="10.22034/APJCP.2017.18.1.3" pmid="28239999" label="1." text="Hanif et al., 2017"}}
-- {{cite key="B2-cancers-14-01499" doi="10.1188/16.CJON.S1.2-8" pmid="27668386" label="2." text="Davis, 2016"}}
-- {{cite key="B3-cancers-14-01499" doi="10.1007/s11060-014-1695-8" pmid="25559687" label="3." text="Lemee et al., 2015"}}
-- {{cite key="B4-cancers-14-01499" doi="10.1093/neuonc/nos273" pmid="23136223" label="4." text="Weller et al., 2013"}}
-- {{cite key="B5-cancers-14-01499" doi="10.1007/s11684-019-0700-1" pmid="31313083" label="5." text="Fan et al., 2019"}}
-- {{cite key="B6-cancers-14-01499" doi="10.1016/j.cell.2011.06.014" pmid="21737130" label="6." text="Liu et al., 2011"}}
-- {{cite key="B7-cancers-14-01499" doi="10.1016/j.canlet.2019.11.010" pmid="31733287" label="7." text="Alessandrini et al., 2020"}}
-- {{cite key="B8-cancers-14-01499" doi="10.1016/j.ccell.2015.09.007" pmid="26461091" label="8." text="Alcantara Llaguno et al., 2015"}}
-- {{cite key="B9-cancers-14-01499" doi="10.1523/JNEUROSCI.2977-14.2014" pmid="25355217" label="9." text="Lindberg et al., 2014"}}
-- {{cite key="B10-cancers-14-01499" doi="10.1007/s10014-019-00341-2" pmid="30968276" label="10." text="Hide et al., 2019"}}
-- {{cite key="B11-cancers-14-01499" doi="10.1186/s40880-015-0059-x" pmid="26739838" label="11." text="Yan et al., 2016"}}
-- {{cite key="B12-cancers-14-01499" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" label="12." text="Levin et al., 2017"}}
-- {{cite key="B13-cancers-14-01499" doi="10.18632/oncotarget.139" pmid="21304179" label="13." text="Panicker et al., 2010"}}
-- {{cite key="B14-cancers-14-01499" doi="10.1007/s10585-016-9786-x" pmid="26957434" label="14." text="Heo et al., 2016"}}
-- {{cite key="B15-cancers-14-01499" doi="10.1038/srep05546" pmid="24989033" label="15." text="Kang et al., 2014"}}
-- {{cite key="B16-cancers-14-01499" doi="10.1016/j.celrep.2016.12.037" pmid="28076790" label="16." text="Xing et al., 2017"}}
-- {{cite key="B17-cancers-14-01499" doi="10.1038/nature05349" pmid="17151667" label="17." text="Piccirillo et al., 2006"}}
-- {{cite key="B18-cancers-14-01499" doi="10.4161/cc.6.4.3856" pmid="17312396" label="18." text="Park et al., 2007"}}
-- {{cite key="B19-cancers-14-01499" doi="10.1007/s11010-012-1401-0" pmid="22829019" label="19." text="Dong et al., 2012"}}
-- {{cite key="B20-cancers-14-01499" doi="10.3390/ijms19010132" pmid="29301374" label="20." text="Chlapek et al., 2018"}}
-- {{cite key="B21-cancers-14-01499" doi="10.1016/j.copbio.2018.03.008" pmid="29684787" label="21." text="Mathews et al., 2018"}}
-- {{cite key="B22-cancers-14-01499" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="22." text="Bates, 2015"}}
-- {{cite key="B23-cancers-14-01499" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="23." text="Levin, 2021"}}
-- {{cite key="B24-cancers-14-01499" doi="10.1089/bioe.2019.0034" pmid="34476377" label="24." text="Srivastava et al., 2021"}}
-- {{cite key="B25-cancers-14-01499" doi="10.3390/cancers7020813" pmid="26010603" label="25." text="Rao et al., 2015"}}
-- {{cite key="B26-cancers-14-01499" doi="10.3390/ph3041202" pmid="27713296" label="26." text="Arcangeli et al., 2010"}}
-- {{cite key="B27-cancers-14-01499" doi="10.3389/fncel.2015.00086" pmid="25852478" label="27." text="Litan et al., 2015"}}
-- {{cite key="B28-cancers-14-01499" doi="10.3389/fphar.2020.525020" pmid="33117152" label="28." text="Rapetti-Mauss et al., 2020"}}
-- {{cite key="B29-cancers-14-01499" label="29." text="Dowd et al., 2017"}}
-- {{cite key="B30-cancers-14-01499" doi="10.1098/rstb.2013.0108" pmid="24493756" label="30." text="Lang et al., 2014"}}
-- {{cite key="B31-cancers-14-01499" doi="10.3389/fphys.2013.00185" pmid="23882223" label="31." text="Yang et al., 2013"}}
-- {{cite key="B32-cancers-14-01499" doi="10.3892/ijo.2018.4500" pmid="30066845" label="32." text="Cheng et al., 2018"}}
-- {{cite key="B33-cancers-14-01499" doi="10.1016/j.bbamcr.2015.11.032" pmid="26658642" label="33." text="Leanza et al., 2016"}}
-- {{cite key="B34-cancers-14-01499" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" label="34." text="Lobikin et al., 2012"}}
-- {{cite key="B35-cancers-14-01499" doi="10.3389/fphys.2013.00312" pmid="24194722" label="35." text="Becchetti et al., 2013"}}
-- {{cite key="B36-cancers-14-01499" doi="10.3181/0711-MR-308" pmid="18445774" label="36." text="Sontheimer, 2008"}}
-- {{cite key="B37-cancers-14-01499" doi="10.1016/S0022-5193(86)80209-0" pmid="2443763" label="37." text="Binggeli et al., 1986"}}
-- {{cite key="B38-cancers-14-01499" doi="10.1242/dmm.010835" pmid="23471912" label="38." text="Chernet et al., 2013"}}
-- {{cite key="B39-cancers-14-01499" doi="10.1159/000224567" pmid="5148061" label="39." text="Cone et al., 1971"}}
-- {{cite key="B40-cancers-14-01499" doi="10.1038/newbio246110a0" pmid="4518935" label="40." text="Stillwell et al., 1973"}}
-- {{cite key="B41-cancers-14-01499" doi="10.1016/0022-5193(71)90042-7" pmid="5555269" label="41." text="Cone, 1971"}}
-- {{cite key="B42-cancers-14-01499" doi="10.1089/ten.tea.2012.0425.rev" pmid="23738690" label="42." text="Sundelacruz et al., 2013"}}
-- {{cite key="B43-cancers-14-01499" doi="10.1371/journal.pone.0003737" pmid="19011685" label="43." text="Sundelacruz et al., 2008"}}
-- {{cite key="B44-cancers-14-01499" doi="10.1002/jcp.24435" pmid="23881642" label="44." text="Zhang et al., 2014"}}
-- {{cite key="B45-cancers-14-01499" doi="10.1038/s41598-020-63517-3" pmid="32346069" label="45." text="Meszaros et al., 2020"}}
-- {{cite key="B46-cancers-14-01499" doi="10.1155/2012/217910" pmid="22919401" label="46." text="Pillozzi et al., 2012"}}
-- {{cite key="B47-cancers-14-01499" doi="10.4172/2324-9110.S1-002" pmid="25525610" label="47." text="Chernet et al., 2013"}}
-- {{cite key="B48-cancers-14-01499" doi="10.18632/oncotarget.8036" pmid="26988909" label="48." text="Chernet et al., 2016"}}
-- {{cite key="B49-cancers-14-01499" doi="10.4161/cc.8.21.9888" pmid="19823012" label="49." text="Blackiston et al., 2009"}}
-- {{cite key="B50-cancers-14-01499" doi="10.1089/bioe.2019.0013" pmid="32292893" label="50." text="Payne et al., 2019"}}
-- {{cite key="B51-cancers-14-01499" doi="10.1371/journal.pone.0047825" pmid="23110108" label="51." text="Ruggieri et al., 2012"}}
-- {{cite key="B52-cancers-14-01499" doi="10.1016/j.bbamem.2014.12.008" pmid="25517985" label="52." text="Comes et al., 2015"}}
-- {{cite key="B53-cancers-14-01499" doi="10.1371/journal.pone.0172884" pmid="28264064" label="53." text="Pollak et al., 2017"}}
-- {{cite key="B54-cancers-14-01499" doi="10.1038/cddis.2011.77" pmid="21850047" label="54." text="Jehle et al., 2011"}}
-- {{cite key="B55-cancers-14-01499" doi="10.1038/s41419-019-1429-0" pmid="30792401" label="55." text="Breuer et al., 2019"}}
-- {{cite key="B56-cancers-14-01499" doi="10.1016/j.gene.2018.02.055" pmid="29477869" label="56." text="Li et al., 2018"}}
-- {{cite key="B57-cancers-14-01499" doi="10.3389/fnins.2020.595664" pmid="33328867" label="57." text="Brandalise et al., 2020"}}
-- {{cite key="B58-cancers-14-01499" doi="10.1080/09687688.2020.1729428" pmid="32067536" label="58." text="Liu et al., 2019"}}
-- {{cite key="B59-cancers-14-01499" doi="10.1016/j.ebiom.2019.01.052" pmid="30737087" label="59." text="Terrasi et al., 2019"}}
-- {{cite key="B60-cancers-14-01499" doi="10.3389/fimmu.2019.03137" pmid="32038644" label="60." text="Yekula et al., 2019"}}
-- {{cite key="B61-cancers-14-01499" doi="10.3390/ijms20174278" pmid="31480530" label="61." text="Harguindey et al., 2019"}}
-- {{cite key="B62-cancers-14-01499" doi="10.1016/0076-6879(85)09096-6" pmid="2985920" label="62." text="Hamprecht et al., 1985"}}
-- {{cite key="B63-cancers-14-01499" doi="10.1073/pnas.76.6.2580" pmid="288048" label="63." text="Lichtshtein et al., 1979"}}
-- {{cite key="B64-cancers-14-01499" doi="10.1016/j.jneumeth.2007.04.021" pmid="17570533" label="64." text="Mitchell et al., 2007"}}
-- {{cite key="B65-cancers-14-01499" doi="10.1002/(SICI)1097-4695(199903)38:4<466::AID-NEU3>3.0.CO;2-8" pmid="10084682" label="65." text="Pancrazio et al., 1999"}}
-- {{cite key="B66-cancers-14-01499" doi="10.1016/j.ccr.2006.03.030" pmid="16697959" label="66." text="Lee et al., 2006"}}
-- {{cite key="B67-cancers-14-01499" doi="10.18632/oncotarget.20193" pmid="28978189" label="67." text="Ledur et al., 2017"}}
-- {{cite key="B68-cancers-14-01499" doi="10.3892/ijo.2012.1592" pmid="22922964" label="68." text="Hong et al., 2012"}}
-- {{cite key="B69-cancers-14-01499" doi="10.3389/fimmu.2018.01345" pmid="29967607" label="69." text="Haspels et al., 2018"}}
-- {{cite key="B70-cancers-14-01499" doi="10.1371/journal.pone.0124958" pmid="25909630" label="70." text="Sladitschek et al., 2015"}}
-- {{cite key="B71-cancers-14-01499" doi="10.1016/j.stemcr.2016.07.017" pmid="27569063" label="71." text="Cairns et al., 2016"}}
-- {{cite key="B72-cancers-14-01499" doi="10.1038/ncomms1738" pmid="22434194" label="72." text="Goedhart et al., 2012"}}
-- {{cite key="B73-cancers-14-01499" doi="10.1073/pnas.1216473109" pmid="23093669" label="73." text="Marh et al., 2012"}}
-- {{cite key="B74-cancers-14-01499" doi="10.1038/mtna.2013.61" pmid="24326734" label="74." text="Owens et al., 2013"}}
-- {{cite key="B75-cancers-14-01499" doi="10.1093/bioinformatics/btr095" pmid="21349861" label="75." text="Kamentsky et al., 2011"}}
-- {{cite key="B76-cancers-14-01499" doi="10.1016/j.cels.2016.11.015" pmid="28065575" label="76." text="Sero et al., 2017"}}
-- {{cite key="B77-cancers-14-01499" doi="10.1007/978-1-4939-7847-2_18" pmid="29736723" label="77." text="Pan et al., 2018"}}
-- {{cite key="B78-cancers-14-01499" doi="10.3390/cancers12092484" pmid="32887220" label="78." text="Petho et al., 2020"}}
-- {{cite key="B79-cancers-14-01499" doi="10.3389/fphys.2018.01661" pmid="30519193" label="79." text="Abdul Kadir et al., 2018"}}
-- {{cite key="B80-cancers-14-01499" doi="10.1002/jcp.29290" pmid="31612502" label="80." text="Yang et al., 2020"}}
-- {{cite key="B85-cancers-14-01499" doi="10.1124/jpet.114.217703" pmid="25232191" label="85." text="Li et al., 2014"}}
-- {{cite key="B86-cancers-14-01499" doi="10.3892/or.2013.2524" pmid="23754096" label="86." text="Shen et al., 2013"}}
-- {{cite key="B87-cancers-14-01499" doi="10.1111/j.1528-1167.2011.03365.x" pmid="22220513" label="87." text="Gunthorpe et al., 2012"}}
-- {{cite key="B88-cancers-14-01499" doi="10.1111/j.1535-7511.2005.00052.x" pmid="16175213" label="88." text="Lagrange, 2005"}}
-- {{cite key="B89-cancers-14-01499" doi="10.1254/jphs.13116SC" pmid="24096830" label="89." text="Nakatani et al., 2013"}}
-- {{cite key="B90-cancers-14-01499" doi="10.4161/auto.6.8.13564" pmid="20935515" label="90." text="Chin et al., 2010"}}
-- {{cite key="B91-cancers-14-01499" doi="10.3389/fimmu.2016.00123" pmid="27065076" label="91." text="Raker et al., 2016"}}
-- {{cite key="B92-cancers-14-01499" doi="10.1016/j.gendis.2016.04.007" pmid="30258889" label="92." text="Lee, 2016"}}
-- {{cite key="B93-cancers-14-01499" doi="10.1159/000443112" pmid="27160916" label="93." text="Yeh et al., 2016"}}
-- {{cite key="B94-cancers-14-01499" doi="10.1016/S0002-9440(10)62493-5" pmid="15920168" label="94." text="Soltani et al., 2005"}}
-- {{cite key="B95-cancers-14-01499" doi="10.1016/j.celrep.2019.07.071" pmid="31433983" label="95." text="Sabelstrom et al., 2019"}}
-- {{cite key="B96-cancers-14-01499" doi="10.1186/1471-2407-11-524" pmid="22185371" label="96." text="Yan et al., 2011"}}
-- {{cite key="B97-cancers-14-01499" doi="10.1101/cshperspect.a018309" pmid="28373358" label="97." text="Yuan et al., 2017"}}
-- {{cite key="B98-cancers-14-01499" doi="10.1186/s13041-021-00865-9" pmid="34615523" label="98." text="Du et al., 2021"}}
-- {{cite key="B99-cancers-14-01499" doi="10.1016/j.tins.2015.04.003" pmid="25975510" label="99." text="Yang et al., 2015"}}
-- {{cite key="B100-cancers-14-01499" doi="10.1093/cercor/bhw387" pmid="27999124" label="100." text="Landeira et al., 2018"}}
-- {{cite key="B101-cancers-14-01499" doi="10.1073/pnas.0701990104" pmid="17679696" label="101." text="Li et al., 2007"}}
-- {{cite key="B102-cancers-14-01499" doi="10.1002/jnr.20513" pmid="15898102" label="102." text="Shiga et al., 2005"}}
-- {{cite key="B103-cancers-14-01499" doi="10.1046/j.1460-9568.2001.01432.x" pmid="11207803" label="103." text="Bender et al., 2001"}}
-- {{cite key="B104-cancers-14-01499" doi="10.1016/j.celrep.2015.04.021" pmid="25959821" label="104." text="Hitomi et al., 2015"}}
-- {{cite key="B105-cancers-14-01499" doi="10.1111/j.1474-9726.2006.00199.x" pmid="16626397" label="105." text="Lee et al., 2006"}}
-- {{cite key="B106-cancers-14-01499" doi="10.1002/(SICI)1097-4644(20000201)76:2<270::AID-JCB10>3.0.CO;2-6" pmid="10618643" label="106." text="Tang et al., 1999"}}
-- {{cite key="B107-cancers-14-01499" doi="10.1158/1535-7163.MCT-07-2154" pmid="18483304" label="107." text="Schiappacassi et al., 2008"}}
-- {{cite key="B108-cancers-14-01499" doi="10.1016/S0002-9440(10)65277-7" pmid="10027389" label="108." text="Lloyd et al., 1999"}}
-- {{cite key="B109-cancers-14-01499" doi="10.3390/cells10061430" pmid="34201101" label="109." text="McKay et al., 2021"}}
-- {{cite key="B110-cancers-14-01499" doi="10.29245/2578-3009/2018/3.1142" label="110." text="Love, 2018"}}
-- {{cite key="B111-cancers-14-01499" doi="10.1074/jbc.M000759200" pmid="10791951" label="111." text="Collado et al., 2000"}}
-- {{cite key="B112-cancers-14-01499" doi="10.1111/acel.13288" pmid="33336885" label="112." text="Tsai et al., 2021"}}
-- {{cite key="B113-cancers-14-01499" doi="10.1182/blood.V91.2.561" pmid="9427710" label="113." text="Kawamata et al., 1998"}}
-- {{cite key="B114-cancers-14-01499" doi="10.3389/fnana.2020.00031" pmid="32848635" label="114." text="O’Leary et al., 2020"}}
-- {{cite key="B115-cancers-14-01499" doi="10.1074/jbc.M112.418830" pmid="23135265" label="115." text="Deng et al., 2013"}}
-- {{cite key="B116-cancers-14-01499" doi="10.1101/pdb.prot067702" pmid="22474652" label="116." text="Adams et al., 2012"}}
-- {{cite key="B117-cancers-14-01499" doi="10.1101/pdb.top067710" pmid="22474653" label="117." text="Adams et al., 2012"}}
-- {{cite key="B118-cancers-14-01499" doi="10.1016/j.biopha.2019.109478" pmid="31568987" label="118." text="Lu et al., 2019"}}
-- {{cite key="B119-cancers-14-01499" doi="10.1007/s00535-013-0774-5" pmid="23478938" label="119." text="Liu et al., 2013"}}
-- {{cite key="B120-cancers-14-01499" doi="10.1038/s41419-018-0642-6" pmid="29789637" label="120." text="Cao et al., 2018"}}
-- {{cite key="B121-cancers-14-01499" doi="10.1038/s41401-021-00754-w" pmid="34465912" label="121." text="Lu et al., 2021"}}
-- {{cite key="B122-cancers-14-01499" doi="10.1186/s12860-019-0227-y" pmid="31718559" label="122." text="He et al., 2019"}}
-- {{cite key="B123-cancers-14-01499" doi="10.1101/gad.1903310" pmid="20516196" label="123." text="Lian et al., 2010"}}
-- {{cite key="B124-cancers-14-01499" doi="10.1002/cbin.11345" pmid="32190949" label="124." text="Zou et al., 2020"}}
-- {{cite key="B125-cancers-14-01499" doi="10.1016/j.ccell.2016.05.005" pmid="27300434" label="125." text="Zanconato et al., 2016"}}
-- {{cite key="B126-cancers-14-01499" doi="10.1016/j.bmcl.2019.04.045" pmid="31054863" label="126." text="Markowska et al., 2019"}}
-- {{cite key="B127-cancers-14-01499" doi="10.1186/s13046-019-1251-7" pmid="31215501" label="127." text="Jiang et al., 2019"}}
-- {{cite key="B128-cancers-14-01499" doi="10.21873/anticanres.13669" pmid="31519586" label="128." text="Intuyod et al., 2019"}}
-- {{cite key="B129-cancers-14-01499" pmid="29511601" label="129." text="Juarez et al., 2018"}}
-- {{cite key="B130-cancers-14-01499" doi="10.1016/j.cell.2009.06.034" pmid="19682730" label="130." text="Gupta et al., 2009"}}
-- {{cite key="B131-cancers-14-01499" doi="10.18632/oncotarget.22925" pmid="29423049" label="131." text="Fukushiro-Lopes et al., 2018"}}
-- {{cite key="B132-cancers-14-01499" doi="10.1007/s00249-016-1169-3" pmid="27649700" label="132." text="Gentile, 2016"}}
-- {{cite key="B133-cancers-14-01499" doi="10.18632/oncotarget.2829" pmid="25596745" label="133." text="Perez-Neut et al., 2015"}}
-- {{cite key="B134-cancers-14-01499" doi="10.18632/oncotarget.3797" pmid="25945833" label="134." text="Perez-Neut et al., 2015"}}
-- {{cite key="B135-cancers-14-01499" doi="10.1186/1756-9966-29-44" pmid="20459683" label="135." text="Spugnini et al., 2010"}}
-- {{cite key="B136-cancers-14-01499" doi="10.1016/j.bbamem.2015.03.034" pmid="25843679" label="136." text="Kale et al., 2015"}}
-- {{cite key="B137-cancers-14-01499" doi="10.2174/157489207782497181" pmid="18221064" label="137." text="Villalonga et al., 2007"}}
-- {{cite key="B138-cancers-14-01499" doi="10.1152/ajpcell.00047.2011" pmid="21430288" label="138." text="Becchetti, 2011"}}
-- {{cite key="B139-cancers-14-01499" doi="10.2174/092986709787002835" pmid="19149563" label="139." text="Arcangeli et al., 2009"}}
-- {{cite key="B140-cancers-14-01499" doi="10.1016/j.isci.2018.12.003" pmid="30590250" label="140." text="Churchill et al., 2018"}}
-- {{cite key="B141-cancers-14-01499" doi="10.2174/1381612823666170530105837" pmid="28554310" label="141." text="Tuszynski et al., 2017"}}
-- {{cite key="B142-cancers-14-01499" doi="10.3389/fncel.2020.00136" pmid="32528251" label="142." text="Pai et al., 2020"}}
-- {{cite key="B143-cancers-14-01499" doi="10.1038/s41467-018-03334-5" pmid="29519998" label="143." text="Pai et al., 2018"}}
-- {{cite key="B144-cancers-14-01499" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="144." text="Levin, 2021"}}
-- {{cite key="B145-cancers-14-01499" doi="10.1016/S0168-0102(00)00110-3" pmid="10867177" label="145." text="Tojima et al., 2000"}}
-- {{cite key="B146-cancers-14-01499" doi="10.1046/j.1471-4159.1996.66031011.x" pmid="8769861" label="146." text="Seidman et al., 1996"}}
-- {{cite key="B147-cancers-14-01499" doi="10.1016/S0165-3806(97)00208-3" pmid="9554993" label="147." text="Ma et al., 1998"}}
-- {{cite key="B148-cancers-14-01499" doi="10.1016/S0092-8674(00)81684-0" pmid="10647932" label="148." text="Nurse, 2000"}}
-- {{cite key="B149-cancers-14-01499" doi="10.1186/1471-2407-9-54" pmid="19216795" label="149." text="Rieske et al., 2009"}}
-- {{cite key="B150-cancers-14-01499" pmid="20383808" label="150." text="Wolanczyk et al., 2010"}}
-- {{cite key="B151-cancers-14-01499" doi="10.1016/j.expneurol.2011.03.018" pmid="21466805" label="151." text="Zhou et al., 2011"}}
-- {{cite key="B152-cancers-14-01499" doi="10.1371/journal.pone.0050886" pmid="23226420" label="152." text="Bilet et al., 2012"}}
-- {{cite key="B153-cancers-14-01499" doi="10.1038/s41568-019-0168-y" pmid="31270418" label="153." text="Zanconato et al., 2019"}}
-- {{cite key="B154-cancers-14-01499" doi="10.1158/0008-5472.CAN-12-3793" pmid="23576552" label="154." text="Xie et al., 2013"}}
-- {{cite key="B155-cancers-14-01499" doi="10.1177/1087057103257806" pmid="14567780" label="155." text="Wolff et al., 2003"}}
-- {{cite key="B156-cancers-14-01499" doi="10.1254/jjp.86.342" pmid="11488436" label="156." text="Yamada et al., 2001"}}
-- {{cite key="B157-cancers-14-01499" doi="10.18632/oncotarget.7831" pmid="26942884" label="157." text="Perez-Neut et al., 2016"}}
-- {{cite key="B158-cancers-14-01499" doi="10.1073/pnas.161299698" pmid="11493684" label="158." text="Santini et al., 2001"}}
-- {{cite key="B159-cancers-14-01499" doi="10.1155/2021/5572129" pmid="34394828" label="159." text="Moon et al., 2021"}}
-- {{cite key="B160-cancers-14-01499" doi="10.1016/j.celrep.2014.04.030" pmid="24857655" label="160." text="Livnat-Levanon et al., 2014"}}
-- {{cite key="B161-cancers-14-01499" pmid="10741716" label="161." text="Kudo et al., 2000"}}
-- {{cite key="B162-cancers-14-01499" doi="10.1101/gad.321004" pmid="15520280" label="162." text="Kossatz et al., 2004"}}
-- {{cite key="B163-cancers-14-01499" doi="10.1038/cdd.2010.139" pmid="21072054" label="163." text="Lee et al., 2011"}}
-- {{cite key="B83-cancers-14-01499" doi="10.1007/s10571-018-0623-4" pmid="30302629" label="83." text="Geeviman et al., 2018"}}
-- {{cite key="B164-cancers-14-01499" doi="10.1016/j.clinthera.2013.06.012" pmid="23916044" label="164." text="Tompson et al., 2013"}}
-- {{cite key="B165-cancers-14-01499" doi="10.1111/j.1528-1167.2011.03364.x" pmid="22221318" label="165." text="Large et al., 2012"}}
-- {{cite key="B166-cancers-14-01499" doi="10.3233/BSI-170165" label="166." text="Myatt, 2017"}}
-- {{cite key="B167-cancers-14-01499" doi="10.1007/s13318-019-00562-y" pmid="31089971" label="167." text="Basa-Denes et al., 2019"}}
-- {{cite key="B168-cancers-14-01499" doi="10.1371/journal.pmed.0050008" pmid="18215105" label="168." text="Cloughesy et al., 2008"}}
-- {{cite key="B169-cancers-14-01499" doi="10.2165/00003495-200363010-00006" pmid="12487624" label="169." text="Cheer et al., 2003"}}
-- {{cite key="B170-cancers-14-01499" doi="10.1159/000445720" pmid="27104875" label="170." text="Sigaroudi et al., 2016"}}
-- {{cite key="B171-cancers-14-01499" doi="10.1038/s41573-021-00139-y" pmid="33649582" label="171." text="Terstappen et al., 2021"}}
-- {{cite key="B172-cancers-14-01499" doi="10.3109/14756366.2015.1046062" pmid="26018420" label="172." text="Lugini et al., 2016"}}
-- {{cite key="B173-cancers-14-01499" doi="10.1098/rstb.2013.0094" pmid="24493742" label="173." text="Urrego et al., 2014"}}
-- {{cite key="B174-cancers-14-01499" doi="10.1523/JNEUROSCI.19-13-05380.1999" pmid="10377348" label="174." text="Ghiani et al., 1999"}}
-- {{cite key="B175-cancers-14-01499" doi="10.1073/pnas.042698399" pmid="11854528" label="175." text="Chittajallu et al., 2002"}}
-- {{cite key="B2-cancers-14-01499" doi="10.1188/16.CJON.S1.2-8" pmid="27668386" label="2." text="Davis et al., 2016"}}
-- {{cite key="B8-cancers-14-01499" doi="10.1016/j.ccell.2015.09.007" pmid="26461091" label="8." text="Alcantara et al., 2015"}}
-- {{cite key="B22-cancers-14-01499" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="22." text="Bates et al., 2015"}}
-- {{cite key="B23-cancers-14-01499" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="23." text="Levin et al., 2021"}}
-- {{cite key="B36-cancers-14-01499" doi="10.3181/0711-MR-308" pmid="18445774" label="36." text="Sontheimer et al., 2008"}}
-- {{cite key="B41-cancers-14-01499" doi="10.1016/0022-5193(71)90042-7" pmid="5555269" label="41." text="Cone et al., 1971"}}
-- {{cite key="B79-cancers-14-01499" doi="10.3389/fphys.2018.01661" pmid="30519193" label="79." text="Abdul et al., 2018"}}
-- {{cite key="B81-cancers-14-01499" doi="10.1093/neuonc/nox209" pmid="29126203" label="81." text="Chinnaiyan et al., 2018"}}
-- {{cite key="B82-cancers-14-01499" doi="10.1200/JCO.2007.11.4017" pmid="17947729" label="82." text="Fouladi et al., 2007"}}
-- {{cite key="B84-cancers-14-01499" doi="10.1007/s11060-012-0878-4" pmid="22544650" label="84." text="Beier et al., 2012"}}
-- {{cite key="B88-cancers-14-01499" doi="10.1111/j.1535-7511.2005.00052.x" pmid="16175213" label="88." text="Lagrange et al., 2005"}}
-- {{cite key="B92-cancers-14-01499" doi="10.1016/j.gendis.2016.04.007" pmid="30258889" label="92." text="Lee et al., 2016"}}
-- {{cite key="B110-cancers-14-01499" doi="10.29245/2578-3009/2018/3.1142" label="110." text="Love et al., 2018"}}
-- {{cite key="B132-cancers-14-01499" doi="10.1007/s00249-016-1169-3" pmid="27649700" label="132." text="Gentile et al., 2016"}}
-- {{cite key="B138-cancers-14-01499" doi="10.1152/ajpcell.00047.2011" pmid="21430288" label="138." text="Becchetti et al., 2011"}}
-- {{cite key="B144-cancers-14-01499" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="144." text="Levin et al., 2021"}}
-- {{cite key="B148-cancers-14-01499" doi="10.1016/S0092-8674(00)81684-0" pmid="10647932" label="148." text="Nurse et al., 2000"}}
-- {{cite key="B166-cancers-14-01499" doi="10.3233/BSI-170165" label="166." text="Myatt et al., 2017"}}
-- {{cite key="B176-cancers-14-01499" doi="10.1016/j.brainres.2010.09.059" pmid="20869350" label="176." text="Harley et al., 2010"}}
-- {{cite key="B177-cancers-14-01499" doi="10.1007/s11060-016-2258-y" pmid="27613534" label="177." text="Marathe et al., 2016"}}
-- {{cite key="B178-cancers-14-01499" doi="10.4161/cc.20919" pmid="22713238" label="178." text="Gatti et al., 2012"}}
-- {{cite key="B179-cancers-14-01499" doi="10.1126/scitranslmed.aar2238" pmid="29973405" label="179." text="Wu et al., 2018"}}
-- {{cite key="B180-cancers-14-01499" doi="10.2147/OTT.S136821" pmid="28860810" label="180." text="Liu et al., 2017"}}
-- {{cite key="B181-cancers-14-01499" doi="10.18632/oncotarget.25175" pmid="29774132" label="181." text="Vengoji et al., 2018"}}
-- {{cite key="B182-cancers-14-01499" doi="10.3389/fnmol.2019.00065" pmid="30983966" label="182." text="Cenciarini et al., 2019"}}
-- {{cite key="B183-cancers-14-01499" doi="10.1038/s41598-017-07631-9" pmid="28785061" label="183." text="Bernstock et al., 2017"}}
-- {{cite key="B184-cancers-14-01499" doi="10.1007/s00280-010-1242-z" pmid="20107803" label="184." text="Morgan et al., 2010"}}
-- {{cite key="B185-cancers-14-01499" doi="10.1093/oxfordjournals.annonc.a010550" pmid="8777179" label="185." text="Macdonald et al., 1996"}}
-- {{cite key="B186-cancers-14-01499" doi="10.3892/or_00000369" pmid="19424618" label="186." text="Kim et al., 2009"}}
-- {{cite key="B187-cancers-14-01499" doi="10.1093/jnen/nlw071" pmid="27516117" label="187." text="Graham et al., 2016"}}
-- {{cite key="B188-cancers-14-01499" doi="10.1016/j.bbrc.2020.05.057" pmid="32595038" label="188." text="Wan et al., 2020"}}
-- {{cite key="B189-cancers-14-01499" doi="10.1093/carcin/bgt137" pmid="23615398" label="189." text="Yoon et al., 2013"}}
-- {{cite key="B190-cancers-14-01499" doi="10.1038/s41598-019-42001-7" pmid="30948731" label="190." text="Enriquez et al., 2019"}}
-- {{cite key="B191-cancers-14-01499" doi="10.3892/ol.2017.7518" pmid="29434841" label="191." text="Nakagawa et al., 2018"}}
-- {{cite key="B192-cancers-14-01499" doi="10.1097/00006123-200103000-00035" pmid="11270553" label="192." text="Engelhard et al., 2001"}}
+- {{cite key="B1-cancers-14-01499" doi="10.22034/APJCP.2017.18.1.3" pmid="28239999" label="1." text="Hanif et al., 2017"}} Hanif, Muzaffar, Perveen et al. (2017). Glioblastoma Multiforme: A Review of its Epidemiology and Pathogenesis through Clinical Presentation and Treatment Asian Pac. J. Cancer Prev.
+- {{cite key="B2-cancers-14-01499" doi="10.1188/16.CJON.S1.2-8" pmid="27668386" label="2." text="Davis et al., 2016"}} Davis (2016). Glioblastoma: Overview of Disease and Treatment Clin. J. Oncol. Nurs.
+- {{cite key="B3-cancers-14-01499" doi="10.1007/s11060-014-1695-8" pmid="25559687" label="3." text="Lemee et al., 2015"}} Lemee, Clavreul, Aubry et al. (2015). Characterizing the peritumoral brain zone in glioblastoma: A multidisciplinary analysis J. Neurooncol.
+- {{cite key="B4-cancers-14-01499" doi="10.1093/neuonc/nos273" pmid="23136223" label="4." text="Weller et al., 2013"}} Weller, Cloughesy, Perry et al. (2013). Standards of care for treatment of recurrent glioblastoma—Are we there yet? Neuro Oncol.
+- {{cite key="B5-cancers-14-01499" doi="10.1007/s11684-019-0700-1" pmid="31313083" label="5." text="Fan et al., 2019"}} Fan, Xiong, Wang (2019). A reignited debate over the cell(s) of origin for glioblastoma and its clinical implications Front. Med.
+- {{cite key="B6-cancers-14-01499" doi="10.1016/j.cell.2011.06.014" pmid="21737130" label="6." text="Liu et al., 2011"}} Liu, Sage, Miller et al. (2011). Mosaic analysis with double markers reveals tumor cell of origin in glioma Cell
+- {{cite key="B7-cancers-14-01499" doi="10.1016/j.canlet.2019.11.010" pmid="31733287" label="7." text="Alessandrini et al., 2020"}} Alessandrini, Ceresa, Appolloni et al. (2020). Glioblastoma models driven by different mutations converge to the proneural subtype Cancer Lett.
+- {{cite key="B8-cancers-14-01499" doi="10.1016/j.ccell.2015.09.007" pmid="26461091" label="8." text="Alcantara et al., 2015"}} Alcantara Llaguno, Wang, Sun et al. (2015). Adult Lineage-Restricted CNS Progenitors Specify Distinct Glioblastoma Subtypes Cancer Cell
+- {{cite key="B9-cancers-14-01499" doi="10.1523/JNEUROSCI.2977-14.2014" pmid="25355217" label="9." text="Lindberg et al., 2014"}} Lindberg, Jiang, Xie et al. (2014). Oncogenic signaling is dominant to cell of origin and dictates astrocytic or oligodendroglial tumor development from oligodendrocyte precursor cells J. Neurosci.
+- {{cite key="B10-cancers-14-01499" doi="10.1007/s10014-019-00341-2" pmid="30968276" label="10." text="Hide et al., 2019"}} Hide, Shibahara, Kumabe (2019). Novel concept of the border niche: Glioblastoma cells use oligodendrocytes progenitor cells (GAOs) and microglia to acquire stem cell-like features Brain Tumor Pathol.
+- {{cite key="B11-cancers-14-01499" doi="10.1186/s40880-015-0059-x" pmid="26739838" label="11." text="Yan et al., 2016"}} Yan, Liu (2016). Differentiation therapy: A promising strategy for cancer treatment Chin. J. Cancer
+- {{cite key="B12-cancers-14-01499" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" label="12." text="Levin et al., 2017"}} Levin, Pezzulo, Finkelstein (2017). Endogenous Bioelectric Signaling Networks: Exploiting Voltage Gradients for Control of Growth and Form Annu. Rev. Biomed. Eng.
+- {{cite key="B13-cancers-14-01499" doi="10.18632/oncotarget.139" pmid="21304179" label="13." text="Panicker et al., 2010"}} Panicker, Raychaudhuri, Sharma et al. (2010). p300- and Myc-mediated regulation of glioblastoma multiforme cell differentiation Oncotarget
+- {{cite key="B14-cancers-14-01499" doi="10.1007/s10585-016-9786-x" pmid="26957434" label="14." text="Heo et al., 2016"}} Heo, Jung, Lee et al. (2016). Effect of bexarotene on differentiation of glioblastoma multiforme compared with ATRA Clin. Exp. Metastasis
+- {{cite key="B15-cancers-14-01499" doi="10.1038/srep05546" pmid="24989033" label="15." text="Kang et al., 2014"}} Kang, Choi, Yang et al. (2014). Growth arrest and forced differentiation of human primary glioblastoma multiforme by a novel small molecule Sci. Rep.
+- {{cite key="B16-cancers-14-01499" doi="10.1016/j.celrep.2016.12.037" pmid="28076790" label="16." text="Xing et al., 2017"}} Xing, Luan, Cai et al. (2017). The Anti-Warburg Effect Elicited by the cAMP-PGC1alpha Pathway Drives Differentiation of Glioblastoma Cells into Astrocytes Cell Rep.
+- {{cite key="B17-cancers-14-01499" doi="10.1038/nature05349" pmid="17151667" label="17." text="Piccirillo et al., 2006"}} Piccirillo, Reynolds, Zanetti et al. (2006). Bone morphogenetic proteins inhibit the tumorigenic potential of human brain tumour-initiating cells Nature
+- {{cite key="B18-cancers-14-01499" doi="10.4161/cc.6.4.3856" pmid="17312396" label="18." text="Park et al., 2007"}} Park, Li, Okamoto et al. (2007). N-CoR pathway targeting induces glioblastoma derived cancer stem cell differentiation Cell Cycle
+- {{cite key="B19-cancers-14-01499" doi="10.1007/s11010-012-1401-0" pmid="22829019" label="19." text="Dong et al., 2012"}} Dong, Han, Zou et al. (2012). Long-term exposure to imatinib reduced cancer stem cell ability through induction of cell differentiation via activation of MAPK signaling in glioblastoma cells Mol. Cell. Biochem.
+- {{cite key="B20-cancers-14-01499" doi="10.3390/ijms19010132" pmid="29301374" label="20." text="Chlapek et al., 2018"}} Chlapek, Slavikova, Mazanek et al. (2018). Why Differentiation Therapy Sometimes Fails: Molecular Mechanisms of Resistance to Retinoids Int. J. Mol. Sci.
+- {{cite key="B21-cancers-14-01499" doi="10.1016/j.copbio.2018.03.008" pmid="29684787" label="21." text="Mathews et al., 2018"}} Mathews, Levin (2018). The body electric 2.0: Recent advances in developmental bioelectricity for regenerative and synthetic bioengineering Curr. Opin. Biotechnol.
+- {{cite key="B22-cancers-14-01499" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="22." text="Bates et al., 2015"}} Bates (2015). Ion channels in development and cancer Annu. Rev. Cell Dev. Biol.
+- {{cite key="B23-cancers-14-01499" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="23." text="Levin et al., 2021"}} Levin (2021). Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer Cell
+- {{cite key="B24-cancers-14-01499" doi="10.1089/bioe.2019.0034" pmid="34476377" label="24." text="Srivastava et al., 2021"}} Srivastava, Kane, Harrison et al. (2021). A Meta-Analysis of Bioelectric Data in Cancer, Embryogenesis, and Regeneration Bioelectricity
+- {{cite key="B25-cancers-14-01499" doi="10.3390/cancers7020813" pmid="26010603" label="25." text="Rao et al., 2015"}} Rao, Perez-Neut, Kaja et al. (2015). Voltage-gated ion channels in cancer cell proliferation Cancers
+- {{cite key="B26-cancers-14-01499" doi="10.3390/ph3041202" pmid="27713296" label="26." text="Arcangeli et al., 2010"}} Arcangeli, Becchetti (2010). New Trends in Cancer Therapy: Targeting Ion Channels and Transporters Pharmaceuticals
+- {{cite key="B27-cancers-14-01499" doi="10.3389/fncel.2015.00086" pmid="25852478" label="27." text="Litan et al., 2015"}} Litan, Langhans (2015). Cancer as a channelopathy: Ion channels and pumps in tumor development and progression Front. Cell. Neurosci.
+- {{cite key="B28-cancers-14-01499" doi="10.3389/fphar.2020.525020" pmid="33117152" label="28." text="Rapetti-Mauss et al., 2020"}} Rapetti-Mauss, Berenguier, Allegrini et al. (2020). Interplay between Ion Channels and the Wnt/beta-Catenin Signaling Pathway in Cancers Front. Pharmacol.
+- {{cite key="B29-cancers-14-01499" label="29." text="Dowd et al., 2017"}} Dowd, Hendin, Fukushiro-Lopes et al. (2017).  Ion Channels in Breast Cancer: From Signaling to Therapy
+- {{cite key="B30-cancers-14-01499" doi="10.1098/rstb.2013.0108" pmid="24493756" label="30." text="Lang et al., 2014"}} Lang, Stournaras (2014). Ion channels in cancer: Future perspectives and clinical potential Philos. Trans. R. Soc. Lond. B Biol. Sci.
+- {{cite key="B31-cancers-14-01499" doi="10.3389/fphys.2013.00185" pmid="23882223" label="31." text="Yang et al., 2013"}} Yang, Brackenbury (2013). Membrane potential and cancer progression Front. Physiol.
+- {{cite key="B32-cancers-14-01499" doi="10.3892/ijo.2018.4500" pmid="30066845" label="32." text="Cheng et al., 2018"}} Cheng, Chen, Du et al. (2018). Novel insights into ion channels in cancer stem cells (Review) Int. J. Oncol.
+- {{cite key="B33-cancers-14-01499" doi="10.1016/j.bbamcr.2015.11.032" pmid="26658642" label="33." text="Leanza et al., 2016"}} Leanza, Manago, Zoratti et al. (2016). Pharmacological targeting of ion channels for cancer therapy: In Vivo evidences Biochim. Biophys. Acta
+- {{cite key="B34-cancers-14-01499" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" label="34." text="Lobikin et al., 2012"}} Lobikin, Chernet, Lobo et al. (2012). Resting potential, oncogene-induced tumorigenesis, and metastasis: The bioelectric basis of cancer in vivo Phys. Biol.
+- {{cite key="B35-cancers-14-01499" doi="10.3389/fphys.2013.00312" pmid="24194722" label="35." text="Becchetti et al., 2013"}} Becchetti, Munaron, Arcangeli (2013). The role of ion channels and transporters in cell proliferation and cancer Front. Physiol.
+- {{cite key="B36-cancers-14-01499" doi="10.3181/0711-MR-308" pmid="18445774" label="36." text="Sontheimer et al., 2008"}} Sontheimer (2008). An unexpected role for ion channels in brain tumor metastasis Exp. Biol. Med.
+- {{cite key="B37-cancers-14-01499" doi="10.1016/S0022-5193(86)80209-0" pmid="2443763" label="37." text="Binggeli et al., 1986"}} Binggeli, Weinstein (1986). Membrane potentials and sodium channels: Hypotheses for growth regulation and cancer formation based on changes in sodium channels and gap junctions J. Theor. Biol.
+- {{cite key="B38-cancers-14-01499" doi="10.1242/dmm.010835" pmid="23471912" label="38." text="Chernet et al., 2013"}} Chernet, Levin (2013). Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model Dis. Model. Mech.
+- {{cite key="B39-cancers-14-01499" doi="10.1159/000224567" pmid="5148061" label="39." text="Cone et al., 1971"}} Cone, Tongier (1971). Control of somatic cell mitosis by simulated changes in the transmembrane potential level Oncology
+- {{cite key="B40-cancers-14-01499" doi="10.1038/newbio246110a0" pmid="4518935" label="40." text="Stillwell et al., 1973"}} Stillwell, Cone, Cone (1973). Stimulation of DNA synthesis in CNS neurones by sustained depolarisation Nat. New Biol.
+- {{cite key="B41-cancers-14-01499" doi="10.1016/0022-5193(71)90042-7" pmid="5555269" label="41." text="Cone et al., 1971"}} Cone (1971). Unified theory on the basic mechanism of normal mitotic control and oncogenesis J. Theor. Biol.
+- {{cite key="B42-cancers-14-01499" doi="10.1089/ten.tea.2012.0425.rev" pmid="23738690" label="42." text="Sundelacruz et al., 2013"}} Sundelacruz, Levin, Kaplan (2013). Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells Tissue Eng. Part A
+- {{cite key="B43-cancers-14-01499" doi="10.1371/journal.pone.0003737" pmid="19011685" label="43." text="Sundelacruz et al., 2008"}} Sundelacruz, Levin, Kaplan (2008). Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells PLoS ONE
+- {{cite key="B44-cancers-14-01499" doi="10.1002/jcp.24435" pmid="23881642" label="44." text="Zhang et al., 2014"}} Zhang, Yue, Che et al. (2014). BKCa and hEag1 channels regulate cell proliferation and differentiation in human bone marrow-derived mesenchymal stem cells J. Cell. Physiol.
+- {{cite key="B45-cancers-14-01499" doi="10.1038/s41598-020-63517-3" pmid="32346069" label="45." text="Meszaros et al., 2020"}} Meszaros, Papp, Mocsar et al. (2020). The voltage-gated proton channel hHv1 is functionally expressed in human chorion-derived mesenchymal stem cells Sci. Rep.
+- {{cite key="B46-cancers-14-01499" doi="10.1155/2012/217910" pmid="22919401" label="46." text="Pillozzi et al., 2012"}} Pillozzi, Becchetti (2012). Ion Channels in Hematopoietic and Mesenchymal Stem Cells Stem Cells Int.
+- {{cite key="B47-cancers-14-01499" doi="10.4172/2324-9110.S1-002" pmid="25525610" label="47." text="Chernet et al., 2013"}} Chernet, Levin (2013). Endogenous Voltage Potentials and the Microenvironment: Bioelectric Signals that Reveal, Induce and Normalize Cancer J. Clin. Exp. Oncol.
+- {{cite key="B48-cancers-14-01499" doi="10.18632/oncotarget.8036" pmid="26988909" label="48." text="Chernet et al., 2016"}} Chernet, Adams, Lobikin et al. (2016). Use of genetically encoded, light-gated ion translocators to control tumorigenesis Oncotarget
+- {{cite key="B49-cancers-14-01499" doi="10.4161/cc.8.21.9888" pmid="19823012" label="49." text="Blackiston et al., 2009"}} Blackiston, McLaughlin, Levin (2009). Bioelectric controls of cell proliferation: Ion channels, membrane voltage and the cell cycle Cell Cycle
+- {{cite key="B50-cancers-14-01499" doi="10.1089/bioe.2019.0013" pmid="32292893" label="50." text="Payne et al., 2019"}} Payne, Levin, Oudin (2019). Bioelectric Control of Metastasis in Solid Tumors Bioelectricity
+- {{cite key="B51-cancers-14-01499" doi="10.1371/journal.pone.0047825" pmid="23110108" label="51." text="Ruggieri et al., 2012"}} Ruggieri, Mangino, Fioretti et al. (2012). The inhibition of KCa3.1 channels activity reduces cell motility in glioblastoma derived cancer stem cells PLoS ONE
+- {{cite key="B52-cancers-14-01499" doi="10.1016/j.bbamem.2014.12.008" pmid="25517985" label="52." text="Comes et al., 2015"}} Comes, Serrano-Albarras, Capera et al. (2015). Involvement of potassium channels in the progression of cancer to a more malignant phenotype Biochim. Biophys. Acta
+- {{cite key="B53-cancers-14-01499" doi="10.1371/journal.pone.0172884" pmid="28264064" label="53." text="Pollak et al., 2017"}} Pollak, Rai, Funk et al. (2017). Ion channel expression patterns in glioblastoma stem cells with functional and therapeutic implications for malignancy PLoS ONE
+- {{cite key="B54-cancers-14-01499" doi="10.1038/cddis.2011.77" pmid="21850047" label="54." text="Jehle et al., 2011"}} Jehle, Schweizer, Katus et al. (2011). Novel roles for hERG K(+) channels in cell proliferation and apoptosis Cell Death Dis.
+- {{cite key="B55-cancers-14-01499" doi="10.1038/s41419-019-1429-0" pmid="30792401" label="55." text="Breuer et al., 2019"}} Breuer, Fukushiro-Lopes, Dalheim et al. (2019). Potassium channel activity controls breast cancer metastasis by affecting beta-catenin signaling Cell Death Dis.
+- {{cite key="B56-cancers-14-01499" doi="10.1016/j.gene.2018.02.055" pmid="29477869" label="56." text="Li et al., 2018"}} Li, Liu, Li et al. (2018). The role of BKCa in endometrial cancer HEC-1-B cell proliferation and migration Gene
+- {{cite key="B57-cancers-14-01499" doi="10.3389/fnins.2020.595664" pmid="33328867" label="57." text="Brandalise et al., 2020"}} Brandalise, Ratto, Leone et al. (2020). Deeper and Deeper on the Role of BK and Kir4.1 Channels in Glioblastoma Invasiveness: A Novel Summative Mechanism? Front. Neurosci.
+- {{cite key="B58-cancers-14-01499" doi="10.1080/09687688.2020.1729428" pmid="32067536" label="58." text="Liu et al., 2019"}} Liu, Qu, Han et al. (2019). Potassium channels and their role in glioma: A mini review Mol. Membr. Biol.
+- {{cite key="B59-cancers-14-01499" doi="10.1016/j.ebiom.2019.01.052" pmid="30737087" label="59." text="Terrasi et al., 2019"}} Terrasi, Bertolini, Martelli et al. (2019). Specific V-ATPase expression sub-classifies IDHwt lower-grade gliomas and impacts glioma growth in vivo EBioMedicine
+- {{cite key="B60-cancers-14-01499" doi="10.3389/fimmu.2019.03137" pmid="32038644" label="60." text="Yekula et al., 2019"}} Yekula, Yekula, Muralidharan et al. (2019). Extracellular Vesicles in Glioblastoma Tumor Microenvironment Front. Immunol.
+- {{cite key="B61-cancers-14-01499" doi="10.3390/ijms20174278" pmid="31480530" label="61." text="Harguindey et al., 2019"}} Harguindey, Polo Orozco, Alfarouk et al. (2019). Hydrogen Ion Dynamics of Cancer and a New Molecular, Biochemical and Metabolic Approach to the Etiopathogenesis and Treatment of Brain Malignancies Int. J. Mol. Sci.
+- {{cite key="B62-cancers-14-01499" doi="10.1016/0076-6879(85)09096-6" pmid="2985920" label="62." text="Hamprecht et al., 1985"}} Hamprecht, Glaser, Reiser et al. (1985). Culture and characteristics of hormone-responsive neuroblastoma X glioma hybrid cells Methods Enzymol.
+- {{cite key="B63-cancers-14-01499" doi="10.1073/pnas.76.6.2580" pmid="288048" label="63." text="Lichtshtein et al., 1979"}} Lichtshtein, Dunlop, Kaback et al. (1979). Mechanism of monensin-induced hyperpolarization of neuroblastoma-glioma hybrid NG108-15 Proc. Natl. Acad. Sci. USA
+- {{cite key="B64-cancers-14-01499" doi="10.1016/j.jneumeth.2007.04.021" pmid="17570533" label="64." text="Mitchell et al., 2007"}} Mitchell, Hanson, Quets-Nguyen et al. (2007). A quantitative method for analysis of in vitro neurite outgrowth J. Neurosci. Methods
+- {{cite key="B65-cancers-14-01499" doi="10.1002/(SICI)1097-4695(199903)38:4<466::AID-NEU3>3.0.CO;2-8" pmid="10084682" label="65." text="Pancrazio et al., 1999"}} Pancrazio, Ma, Grant et al. (1999). A role for inwardly rectifying K+ channels in differentiation of NG108-15 neuroblastoma glioma cells J. Neurobiol.
+- {{cite key="B66-cancers-14-01499" doi="10.1016/j.ccr.2006.03.030" pmid="16697959" label="66." text="Lee et al., 2006"}} Lee, Kotliarova, Kotliarov et al. (2006). Tumor stem cells derived from glioblastomas cultured in bFGF and EGF more closely mirror the phenotype and genotype of primary tumors than do serum-cultured cell lines Cancer Cell
+- {{cite key="B67-cancers-14-01499" doi="10.18632/oncotarget.20193" pmid="28978189" label="67." text="Ledur et al., 2017"}} Ledur, Onzi, Zong et al. (2017). Culture conditions defining glioblastoma cells behavior: What is the impact for novel discoveries? Oncotarget
+- {{cite key="B68-cancers-14-01499" doi="10.3892/ijo.2012.1592" pmid="22922964" label="68." text="Hong et al., 2012"}} Hong, Chedid, Kalkanis (2012). Glioblastoma cell line-derived spheres in serumcontaining medium versus serum-free medium: A comparison of cancer stem cell properties Int. J. Oncol.
+- {{cite key="B69-cancers-14-01499" doi="10.3389/fimmu.2018.01345" pmid="29967607" label="69." text="Haspels et al., 2018"}} Haspels, Rahman, Joseph et al. (2018). Glioblastoma Stem-Like Cells Are More Susceptible Than Differentiated Cells to Natural Killer Cell Lysis Mediated through Killer Immunoglobulin-Like Receptors-Human Leukocyte Antigen Ligand Mismatch and Activation Receptor-Ligand Interactions Front. Immunol.
+- {{cite key="B70-cancers-14-01499" doi="10.1371/journal.pone.0124958" pmid="25909630" label="70." text="Sladitschek et al., 2015"}} Sladitschek, Neveu (2015). MXS-Chaining: A Highly Efficient Cloning Platform for Imaging and Flow Cytometry Approaches in Mammalian Systems PLoS ONE
+- {{cite key="B71-cancers-14-01499" doi="10.1016/j.stemcr.2016.07.017" pmid="27569063" label="71." text="Cairns et al., 2016"}} Cairns, Chwalek, Moore et al. (2016). Expandable and Rapidly Differentiating Human Induced Neural Stem Cell Lines for Multiple Tissue Engineering Applications Stem Cell Rep.
+- {{cite key="B72-cancers-14-01499" doi="10.1038/ncomms1738" pmid="22434194" label="72." text="Goedhart et al., 2012"}} Goedhart, von Stetten, Noirclerc-Savoye et al. (2012). Structure-guided evolution of cyan fluorescent proteins towards a quantum yield of 93% Nat. Commun.
+- {{cite key="B73-cancers-14-01499" doi="10.1073/pnas.1216473109" pmid="23093669" label="73." text="Marh et al., 2012"}} Marh, Stoytcheva, Urschitz et al. (2012). Hyperactive self-inactivating piggyBac for transposase-enhanced pronuclear microinjection transgenesis Proc. Natl. Acad. Sci. USA
+- {{cite key="B74-cancers-14-01499" doi="10.1038/mtna.2013.61" pmid="24326734" label="74." text="Owens et al., 2013"}} Owens, Mathews, Davy et al. (2013). Effective Targeted Gene Knockdown in Mammalian Cells Using the piggyBac Transposase-based Delivery System Mol. Ther. Nucleic Acids
+- {{cite key="B75-cancers-14-01499" doi="10.1093/bioinformatics/btr095" pmid="21349861" label="75." text="Kamentsky et al., 2011"}} Kamentsky, Jones, Fraser et al. (2011). Improved structure, function and compatibility for CellProfiler: Modular high-throughput image analysis software Bioinformatics
+- {{cite key="B76-cancers-14-01499" doi="10.1016/j.cels.2016.11.015" pmid="28065575" label="76." text="Sero et al., 2017"}} Sero, Bakal (2017). Multiparametric Analysis of Cell Shape Demonstrates that beta-PIX Directly Couples YAP Activation to Extracellular Matrix Adhesion Cell Syst.
+- {{cite key="B77-cancers-14-01499" doi="10.1007/978-1-4939-7847-2_18" pmid="29736723" label="77." text="Pan et al., 2018"}} Pan, Baez-Nieto, Allen et al. (2018). Developing High-Throughput Assays to Analyze and Screen Electrophysiological Phenotypes Methods Mol. Biol.
+- {{cite key="B78-cancers-14-01499" doi="10.3390/cancers12092484" pmid="32887220" label="78." text="Petho et al., 2020"}} Petho, Najder, Carvalho et al. (2020). pH-Channeling in Cancer: How pH-Dependence of Cation Channels Shapes Cancer Pathophysiology Cancers
+- {{cite key="B79-cancers-14-01499" doi="10.3389/fphys.2018.01661" pmid="30519193" label="79." text="Abdul et al., 2018"}} Abdul Kadir, Stacey, Barrett-Jolley (2018). Emerging Roles of the Membrane Potential: Action beyond the Action Potential Front. Physiol.
+- {{cite key="B80-cancers-14-01499" doi="10.1002/jcp.29290" pmid="31612502" label="80." text="Yang et al., 2020"}} Yang, James, Suman et al. (2020). Voltage-dependent activation of Rac1 by Nav 1.5 channels promotes cell migration J. Cell. Physiol.
+- {{cite key="B81-cancers-14-01499" doi="10.1093/neuonc/nox209" pmid="29126203" label="81." text="Chinnaiyan et al., 2018"}} Chinnaiyan, Won, Wen et al. (2018). A randomized phase II study of everolimus in combination with chemoradiation in newly diagnosed glioblastoma: Results of NRG Oncology RTOG 0913 Neuro Oncol.
+- {{cite key="B82-cancers-14-01499" doi="10.1200/JCO.2007.11.4017" pmid="17947729" label="82." text="Fouladi et al., 2007"}} Fouladi, Laningham, Wu et al. (2007). Phase I study of everolimus in pediatric patients with refractory solid tumors J. Clin. Oncol.
+- {{cite key="B83-cancers-14-01499" doi="10.1007/s10571-018-0623-4" pmid="30302629" label="83." text="Geeviman et al., 2018"}} Geeviman, Babu, Prakash Babu (2018). Pantoprazole Induces Mitochondrial Apoptosis and Attenuates NF-kappaB Signaling in Glioma Cells Cell. Mol. Neurobiol.
+- {{cite key="B84-cancers-14-01499" doi="10.1007/s11060-012-0878-4" pmid="22544650" label="84." text="Beier et al., 2012"}} Beier, Schriefer, Brawanski et al. (2012). Efficacy of clinically relevant temozolomide dosing schemes in glioblastoma cancer stem cell lines J. Neurooncol.
+- {{cite key="B85-cancers-14-01499" doi="10.1124/jpet.114.217703" pmid="25232191" label="85." text="Li et al., 2014"}} Li, Chen, Zhang et al. (2014). The human ether-a-go-go-related gene activator NS1643 enhances epilepsy-associated KCNQ channels J. Pharmacol. Exp. Ther.
+- {{cite key="B86-cancers-14-01499" doi="10.3892/or.2013.2524" pmid="23754096" label="86." text="Shen et al., 2013"}} Shen, Zou, Chen et al. (2013). Effect of pantoprazole on human gastric adenocarcinoma SGC7901 cells through regulation of phospho-LRP6 expression in Wnt/β-catenin signaling Oncol. Rep.
+- {{cite key="B87-cancers-14-01499" doi="10.1111/j.1528-1167.2011.03365.x" pmid="22220513" label="87." text="Gunthorpe et al., 2012"}} Gunthorpe, Large, Sankar (2012). The mechanism of action of retigabine (ezogabine), a first-in-class K+ channel opener for the treatment of epilepsy Epilepsia
+- {{cite key="B88-cancers-14-01499" doi="10.1111/j.1535-7511.2005.00052.x" pmid="16175213" label="88." text="Lagrange et al., 2005"}} Lagrange (2005). Retigabine: Bending potassium channels to our will Epilepsy Curr.
+- {{cite key="B89-cancers-14-01499" doi="10.1254/jphs.13116SC" pmid="24096830" label="89." text="Nakatani et al., 2013"}} Nakatani, Masuko, Amano (2013). Effect of lamotrigine on Na(v)1.4 voltage-gated sodium channels J. Pharmacol. Sci.
+- {{cite key="B90-cancers-14-01499" doi="10.4161/auto.6.8.13564" pmid="20935515" label="90." text="Chin et al., 2010"}} Chin, Kao, Wang et al. (2010). Inhibition of the mammalian target of rapamycin promotes cyclic AMP-induced differentiation of NG108-15 cells Autophagy
+- {{cite key="B91-cancers-14-01499" doi="10.3389/fimmu.2016.00123" pmid="27065076" label="91." text="Raker et al., 2016"}} Raker, Becker, Steinbrink (2016). The cAMP Pathway as Therapeutic Target in Autoimmune and Inflammatory Diseases Front. Immunol.
+- {{cite key="B92-cancers-14-01499" doi="10.1016/j.gendis.2016.04.007" pmid="30258889" label="92." text="Lee et al., 2016"}} Lee (2016). Temozolomide resistance in glioblastoma multiforme Genes Dis.
+- {{cite key="B93-cancers-14-01499" doi="10.1159/000443112" pmid="27160916" label="93." text="Yeh et al., 2016"}} Yeh, Wu, Hung et al. (2016). Evidence for the Inhibition by Temozolomide, an Imidazotetrazine Family Alkylator, of Intermediate-Conductance Ca2+-Activated K+ Channels in Glioma Cells Cell. Physiol. Biochem.
+- {{cite key="B94-cancers-14-01499" doi="10.1016/S0002-9440(10)62493-5" pmid="15920168" label="94." text="Soltani et al., 2005"}} Soltani, Pichardo, Song et al. (2005). Microtubule-associated protein 2, a marker of neuronal differentiation, induces mitotic defects, inhibits growth of melanoma cells, and predicts metastatic potential of cutaneous melanoma Am. J. Pathol.
+- {{cite key="B95-cancers-14-01499" doi="10.1016/j.celrep.2019.07.071" pmid="31433983" label="95." text="Sabelstrom et al., 2019"}} Sabelstrom, Petri, Shchors et al. (2019). Driving Neuronal Differentiation through Reversal of an ERK1/2-miR-124-SOX9 Axis Abrogates Glioblastoma Aggressiveness Cell Rep.
+- {{cite key="B96-cancers-14-01499" doi="10.1186/1471-2407-11-524" pmid="22185371" label="96." text="Yan et al., 2011"}} Yan, Skaftnesmo, Leiss et al. (2011). Neuronal markers are expressed in human gliomas and NSE knockdown sensitizes glioblastoma cells to radiotherapy and temozolomide BMC Cancer
+- {{cite key="B97-cancers-14-01499" doi="10.1101/cshperspect.a018309" pmid="28373358" label="97." text="Yuan et al., 2017"}} Yuan, Rao, Veeranna et al. (2017). A. Neurofilaments and Neurofilament Proteins in Health and Disease Cold Spring Harb. Perspect. Biol.
+- {{cite key="B98-cancers-14-01499" doi="10.1186/s13041-021-00865-9" pmid="34615523" label="98." text="Du et al., 2021"}} Du, Yi, Zhou et al. (2021). S100B is selectively expressed by gray matter protoplasmic astrocytes and myelinating oligodendrocytes in the developing CNS Mol. Brain
+- {{cite key="B99-cancers-14-01499" doi="10.1016/j.tins.2015.04.003" pmid="25975510" label="99." text="Yang et al., 2015"}} Yang, Wang (2015). Glial fibrillary acidic protein: From intermediate filament assembly and gliosis to neurobiomarker Trends Neurosci.
+- {{cite key="B100-cancers-14-01499" doi="10.1093/cercor/bhw387" pmid="27999124" label="100." text="Landeira et al., 2018"}} Landeira, Santana, Araujo et al. (2018). Activity-Independent Effects of CREB on Neuronal Survival and Differentiation during Mouse Cerebral Cortex Development Cereb. Cortex.
+- {{cite key="B101-cancers-14-01499" doi="10.1073/pnas.0701990104" pmid="17679696" label="101." text="Li et al., 2007"}} Li, Yin, Wang et al. (2007). Cholera toxin induces malignant glioma cell differentiation via the PKA/CREB pathway Proc. Natl. Acad. Sci. USA
+- {{cite key="B102-cancers-14-01499" doi="10.1002/jnr.20513" pmid="15898102" label="102." text="Shiga et al., 2005"}} Shiga, Yamane, Kubo et al. (2005). Differentiation of immature oligodendrocytes is regulated by phosphorylation of cyclic AMP-response element binding protein by a protein kinase C signaling cascade J. Neurosci. Res.
+- {{cite key="B103-cancers-14-01499" doi="10.1046/j.1460-9568.2001.01432.x" pmid="11207803" label="103." text="Bender et al., 2001"}} Bender, Lauterborn, Gall et al. (2001). Enhanced CREB phosphorylation in immature dentate gyrus granule cells precedes neurotrophin expression and indicates a specific role of CREB in granule cell differentiation Eur. J. Neurosci.
+- {{cite key="B104-cancers-14-01499" doi="10.1016/j.celrep.2015.04.021" pmid="25959821" label="104." text="Hitomi et al., 2015"}} Hitomi, Deleyrolle, Mulkearns-Hubert et al. (2015). Differential connexin function enhances self-renewal in glioblastoma Cell Rep.
+- {{cite key="B105-cancers-14-01499" doi="10.1111/j.1474-9726.2006.00199.x" pmid="16626397" label="105." text="Lee et al., 2006"}} Lee, Han, Im et al. (2006). Senescence-associated beta-galactosidase is lysosomal beta-galactosidase Aging Cell
+- {{cite key="B106-cancers-14-01499" doi="10.1002/(SICI)1097-4644(20000201)76:2<270::AID-JCB10>3.0.CO;2-6" pmid="10618643" label="106." text="Tang et al., 1999"}} Tang, Beesley, Grinspan et al. (1999). Cell Cycle Arrest Induced by Ectopic Expression of p27 Is Not Sufficient to Promote Oligodendrocyte Differentiation J. Cell. Biochem.
+- {{cite key="B107-cancers-14-01499" doi="10.1158/1535-7163.MCT-07-2154" pmid="18483304" label="107." text="Schiappacassi et al., 2008"}} Schiappacassi, Lovat, Canzonieri et al. (2008). p27Kip1 expression inhibits glioblastoma growth, invasion, and tumor-induced neoangiogenesis Mol. Cancer Ther.
+- {{cite key="B108-cancers-14-01499" doi="10.1016/S0002-9440(10)65277-7" pmid="10027389" label="108." text="Lloyd et al., 1999"}} Lloyd, Erickson, Jin et al. (1999). p27kip1: A multifunctional cyclin-dependent kinase inhibitor with prognostic significance in human cancers Am. J. Pathol.
+- {{cite key="B109-cancers-14-01499" doi="10.3390/cells10061430" pmid="34201101" label="109." text="McKay et al., 2021"}} McKay, White (2021). The AMPK/p27(Kip1) Pathway as a Novel Target to Promote Autophagy and Resilience in Aged Cells Cells
+- {{cite key="B110-cancers-14-01499" doi="10.29245/2578-3009/2018/3.1142" label="110." text="Love et al., 2018"}} Love (2018). Cyclin D1 and P27KIP1: The Gatekeepers of Dysplasia J. Immunol. Sci.
+- {{cite key="B111-cancers-14-01499" doi="10.1074/jbc.M000759200" pmid="10791951" label="111." text="Collado et al., 2000"}} Collado, Medema, Garcia-Cao et al. (2000). Inhibition of the phosphoinositide 3-kinase pathway induces a senescence-like arrest mediated by p27Kip1 J. Biol. Chem.
+- {{cite key="B112-cancers-14-01499" doi="10.1111/acel.13288" pmid="33336885" label="112." text="Tsai et al., 2021"}} Tsai, Chang, Lin et al. (2021). Up-regulation of cofilin-1 in cell senescence associates with morphological change and p27(kip1) -mediated growth delay Aging Cell
+- {{cite key="B113-cancers-14-01499" doi="10.1182/blood.V91.2.561" pmid="9427710" label="113." text="Kawamata et al., 1998"}} Kawamata, Sakaida, Hori et al. (1998). The upregulation of p27Kip1 by rapamycin results in G1 arrest in exponentially growing T-cell lines Blood
+- {{cite key="B114-cancers-14-01499" doi="10.3389/fnana.2020.00031" pmid="32848635" label="114." text="O’Leary et al., 2020"}} O’Leary, Davoli, Belliveau et al. (2020). Characterization of Vimentin-Immunoreactive Astrocytes in the Human Brain Front. Neuroanat.
+- {{cite key="B115-cancers-14-01499" doi="10.1074/jbc.M112.418830" pmid="23135265" label="115." text="Deng et al., 2013"}} Deng, Du, Fang et al. (2013). The intermediate filament vimentin mediates microRNA miR-378 function in cellular self-renewal by regulating the expression of the Sox2 transcription factor J. Biol. Chem.
+- {{cite key="B116-cancers-14-01499" doi="10.1101/pdb.prot067702" pmid="22474652" label="116." text="Adams et al., 2012"}} Adams, Levin (2012). Measuring resting membrane potential using the fluorescent voltage reporters DiBAC4(3) and CC2-DMPE Cold Spring Harb. Protoc.
+- {{cite key="B117-cancers-14-01499" doi="10.1101/pdb.top067710" pmid="22474653" label="117." text="Adams et al., 2012"}} Adams, Levin (2012). General principles for measuring resting membrane potential and ion concentration using fluorescent bioelectricity reporters Cold Spring Harb. Protoc.
+- {{cite key="B118-cancers-14-01499" doi="10.1016/j.biopha.2019.109478" pmid="31568987" label="118." text="Lu et al., 2019"}} Lu, Shi, Dang et al. (2019). Pantoprazole pretreatment elevates sensitivity to vincristine in drug-resistant oral epidermoid carcinoma in vitro and in vivo Biomed. Pharmacother.
+- {{cite key="B119-cancers-14-01499" doi="10.1007/s00535-013-0774-5" pmid="23478938" label="119." text="Liu et al., 2013"}} Liu, Baker, Trinidad et al. (2013). Inhibition of lysosomal enzyme activities by proton pump inhibitors J. Gastroenterol.
+- {{cite key="B120-cancers-14-01499" doi="10.1038/s41419-018-0642-6" pmid="29789637" label="120." text="Cao et al., 2018"}} Cao, Chen, Tang et al. (2018). The proton pump inhibitor pantoprazole disrupts protein degradation systems and sensitizes cancer cells to death under various stresses Cell Death Dis.
+- {{cite key="B121-cancers-14-01499" doi="10.1038/s41401-021-00754-w" pmid="34465912" label="121." text="Lu et al., 2021"}} Lu, Niu, Zhang et al. (2021). Pantoprazole ameliorates liver fibrosis and suppresses hepatic stellate cell activation in bile duct ligation rats by promoting YAP degradation Acta Pharmacol. Sin.
+- {{cite key="B122-cancers-14-01499" doi="10.1186/s12860-019-0227-y" pmid="31718559" label="122." text="He et al., 2019"}} He, Shi, Li et al. (2019). Proton pump inhibitors can reverse the YAP mediated paclitaxel resistance in epithelial ovarian cancer BMC Mol. Cell Biol.
+- {{cite key="B123-cancers-14-01499" doi="10.1101/gad.1903310" pmid="20516196" label="123." text="Lian et al., 2010"}} Lian, Kim, Okazawa et al. (2010). The role of YAP transcription coactivator in regulating stem cell self-renewal and differentiation Genes Dev.
+- {{cite key="B124-cancers-14-01499" doi="10.1002/cbin.11345" pmid="32190949" label="124." text="Zou et al., 2020"}} Zou, Xu, Feng et al. (2020). YAP nuclear-cytoplasmic translocation is regulated by mechanical signaling, protein modification, and metabolism Cell Biol. Int.
+- {{cite key="B125-cancers-14-01499" doi="10.1016/j.ccell.2016.05.005" pmid="27300434" label="125." text="Zanconato et al., 2016"}} Zanconato, Cordenonsi, Piccolo (2016). YAP/TAZ at the Roots of Cancer Cancer Cell
+- {{cite key="B126-cancers-14-01499" doi="10.1016/j.bmcl.2019.04.045" pmid="31054863" label="126." text="Markowska et al., 2019"}} Markowska, Kaysiewicz, Markowska et al. (2019). Doxycycline, salinomycin, monensin and ivermectin repositioned as cancer drugs Bioorg. Med. Chem. Lett.
+- {{cite key="B127-cancers-14-01499" doi="10.1186/s13046-019-1251-7" pmid="31215501" label="127." text="Jiang et al., 2019"}} Jiang, Wang, Sun et al. (2019). Ivermectin reverses the drug resistance in cancer cells through EGFR/ERK/Akt/NF-kappaB pathway J. Exp. Clin. Cancer Res.
+- {{cite key="B128-cancers-14-01499" doi="10.21873/anticanres.13669" pmid="31519586" label="128." text="Intuyod et al., 2019"}} Intuyod, Hahnvajanawong, Pinlaor et al. (2019). Anti-parasitic Drug Ivermectin Exhibits Potent Anticancer Activity against Gemcitabine-resistant Cholangiocarcinoma In Vitro Anticancer Res.
+- {{cite key="B129-cancers-14-01499" pmid="29511601" label="129." text="Juarez et al., 2018"}} Juarez, Schcolnik-Cabrera, Duenas-Gonzalez (2018). The multitargeted drug ivermectin: From an antiparasitic agent to a repositioned cancer drug Am. J. Cancer Res.
+- {{cite key="B130-cancers-14-01499" doi="10.1016/j.cell.2009.06.034" pmid="19682730" label="130." text="Gupta et al., 2009"}} Gupta, Onder, Jiang et al. (2009). Identification of selective inhibitors of cancer stem cells by high-throughput screening Cell
+- {{cite key="B131-cancers-14-01499" doi="10.18632/oncotarget.22925" pmid="29423049" label="131." text="Fukushiro-Lopes et al., 2018"}} Fukushiro-Lopes, Hegel, Rao et al. (2018). Preclinical study of a Kv11.1 potassium channel activator as antineoplastic approach for breast cancer Oncotarget
+- {{cite key="B132-cancers-14-01499" doi="10.1007/s00249-016-1169-3" pmid="27649700" label="132." text="Gentile et al., 2016"}} Gentile (2016). hERG1 potassium channel in cancer cells: A tool to reprogram immortality Eur. Biophys. J.
+- {{cite key="B133-cancers-14-01499" doi="10.18632/oncotarget.2829" pmid="25596745" label="133." text="Perez-Neut et al., 2015"}} Perez-Neut, Shum, Cuevas et al. (2015). Stimulation of hERG1 channel activity promotes a calcium-dependent degradation of cyclin E2, but not cyclin E1, in breast cancer cells Oncotarget
+- {{cite key="B134-cancers-14-01499" doi="10.18632/oncotarget.3797" pmid="25945833" label="134." text="Perez-Neut et al., 2015"}} Perez-Neut, Rao, Gentile (2015). hERG1/Kv11.1 activation stimulates transcription of p21waf/cip in breast cancer cells via a calcineurin-dependent mechanism Oncotarget
+- {{cite key="B135-cancers-14-01499" doi="10.1186/1756-9966-29-44" pmid="20459683" label="135." text="Spugnini et al., 2010"}} Spugnini, Citro, Fais (2010). Proton pump inhibitors as anti vacuolar-ATPases drugs: A novel anticancer strategy J. Exp. Clin. Cancer Res.
+- {{cite key="B136-cancers-14-01499" doi="10.1016/j.bbamem.2015.03.034" pmid="25843679" label="136." text="Kale et al., 2015"}} Kale, Amin, Pandey (2015). Targeting ion channels for cancer therapy by repurposing the approved drugs Biochim. Biophys. Acta
+- {{cite key="B137-cancers-14-01499" doi="10.2174/157489207782497181" pmid="18221064" label="137." text="Villalonga et al., 2007"}} Villalonga, Ferreres, Argiles et al. (2007). Potassium channels are a new target field in anticancer drug design Recent Pat. Anti-Cancer Drug Discov.
+- {{cite key="B138-cancers-14-01499" doi="10.1152/ajpcell.00047.2011" pmid="21430288" label="138." text="Becchetti et al., 2011"}} Becchetti (2011). Ion channels and transporters in cancer. 1. Ion channels and cell proliferation in cancer Am. J. Physiol. Cell Physiol.
+- {{cite key="B139-cancers-14-01499" doi="10.2174/092986709787002835" pmid="19149563" label="139." text="Arcangeli et al., 2009"}} Arcangeli, Crociani, Lastraioli et al. (2009). Targeting ion channels in cancer: A novel frontier in antineoplastic therapy Curr. Med. Chem.
+- {{cite key="B140-cancers-14-01499" doi="10.1016/j.isci.2018.12.003" pmid="30590250" label="140." text="Churchill et al., 2018"}} Churchill, Winter, Tuszynski et al. (2018). EDEn—Electroceutical Design Environment: An Ion Channel Database with Small Molecule Modulators and Tissue Expression Information iScience
+- {{cite key="B141-cancers-14-01499" doi="10.2174/1381612823666170530105837" pmid="28554310" label="141." text="Tuszynski et al., 2017"}} Tuszynski, Tilli, Levin (2017). Ion Channel and Neurotransmitter Modulators as Electroceutical Approaches to the Control of Cancer Curr. Pharm. Des.
+- {{cite key="B142-cancers-14-01499" doi="10.3389/fncel.2020.00136" pmid="32528251" label="142." text="Pai et al., 2020"}} Pai, Cervera, Mafe et al. (2020). HCN2 Channel-Induced Rescue of Brain Teratogenesis via Local and Long-Range Bioelectric Repair Front. Cell. Neurosci.
+- {{cite key="B143-cancers-14-01499" doi="10.1038/s41467-018-03334-5" pmid="29519998" label="143." text="Pai et al., 2018"}} Pai, Pietak, Willocq et al. (2018). HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns Nat. Commun.
+- {{cite key="B144-cancers-14-01499" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="144." text="Levin et al., 2021"}} Levin (2021). Bioelectrical approaches to cancer as a problem of the scaling of the cellular self Prog. Biophys. Mol. Biol.
+- {{cite key="B145-cancers-14-01499" doi="10.1016/S0168-0102(00)00110-3" pmid="10867177" label="145." text="Tojima et al., 2000"}} Tojima, Yamane, Takahashi et al. (2000). Acquisition of neuronal proteins during differentiation of NG108-15 cells Neurosci. Res.
+- {{cite key="B146-cancers-14-01499" doi="10.1046/j.1471-4159.1996.66031011.x" pmid="8769861" label="146." text="Seidman et al., 1996"}} Seidman, Barsuk, Johnson et al. (1996). Differentiation of NG108-15 neuroblastoma cells by serum starvation or dimethyl sulfoxide results in marked differences in angiotensin II receptor subtype expression J. Neurochem.
+- {{cite key="B147-cancers-14-01499" doi="10.1016/S0165-3806(97)00208-3" pmid="9554993" label="147." text="Ma et al., 1998"}} Ma, Pancrazio, Coulombe et al. (1998). Neuronal and glial epitopes and transmitter-synthesizing enzymes appear in parallel with membrane excitability during neuroblastoma×glioma hybrid differentiation Dev. Brain Res.
+- {{cite key="B148-cancers-14-01499" doi="10.1016/S0092-8674(00)81684-0" pmid="10647932" label="148." text="Nurse et al., 2000"}} Nurse (2000). A long twentieth century of the cell cycle and beyond Cell
+- {{cite key="B149-cancers-14-01499" doi="10.1186/1471-2407-9-54" pmid="19216795" label="149." text="Rieske et al., 2009"}} Rieske, Golanska, Zakrzewska et al. (2009). Arrested neural and advanced mesenchymal differentiation of glioblastoma cells-comparative study with neural progenitors BMC Cancer
+- {{cite key="B150-cancers-14-01499" pmid="20383808" label="150." text="Wolanczyk et al., 2010"}} Wolanczyk, Hulas-Bigoszewska, Witusik-Perkowska et al. (2010). Imperfect oligodendrocytic and neuronal differentiation of glioblastoma cells Folia Neuropathol.
+- {{cite key="B151-cancers-14-01499" doi="10.1016/j.expneurol.2011.03.018" pmid="21466805" label="151." text="Zhou et al., 2011"}} Zhou, Song, Chen et al. (2011). Potential role of KCNQ/M-channels in regulating neuronal differentiation in mouse hippocampal and embryonic stem cell-derived neuronal cultures Exp. Neurol.
+- {{cite key="B152-cancers-14-01499" doi="10.1371/journal.pone.0050886" pmid="23226420" label="152." text="Bilet et al., 2012"}} Bilet, Bauer (2012). Effects of the small molecule HERG activator NS1643 on Kv11.3 channels PLoS ONE
+- {{cite key="B153-cancers-14-01499" doi="10.1038/s41568-019-0168-y" pmid="31270418" label="153." text="Zanconato et al., 2019"}} Zanconato, Cordenonsi, Piccolo (2019). YAP and TAZ: A signalling hub of the tumour microenvironment Nat. Rev. Cancer
+- {{cite key="B154-cancers-14-01499" doi="10.1158/0008-5472.CAN-12-3793" pmid="23576552" label="154." text="Xie et al., 2013"}} Xie, Chen, Feng et al. (2013). YAP/TEAD-mediated transcription controls cellular senescence Cancer Res.
+- {{cite key="B155-cancers-14-01499" doi="10.1177/1087057103257806" pmid="14567780" label="155." text="Wolff et al., 2003"}} Wolff, Fuks, Chatelain (2003). Comparative study of membrane potential-sensitive fluorescent probes and their use in ion channel screening assays J. Biomol. Screen.
+- {{cite key="B156-cancers-14-01499" doi="10.1254/jjp.86.342" pmid="11488436" label="156." text="Yamada et al., 2001"}} Yamada, Gaja, Ohya et al. (2001). Usefulness and limitation of DiBAC4(3), a voltage-sensitive fluorescent dye, for the measurement of membrane potentials regulated by recombinant large conductance Ca2+-activated K+ channels in HEK293 cells Jpn. J. Pharmacol.
+- {{cite key="B157-cancers-14-01499" doi="10.18632/oncotarget.7831" pmid="26942884" label="157." text="Perez-Neut et al., 2016"}} Perez-Neut, Haar, Rao et al. (2016). Activation of hERG3 channel stimulates autophagy and promotes cellular senescence in melanoma Oncotarget
+- {{cite key="B158-cancers-14-01499" doi="10.1073/pnas.161299698" pmid="11493684" label="158." text="Santini et al., 2001"}} Santini, Talora, Seki et al. (2001). Cross talk among calcineurin, Sp1/Sp3, and NFAT in control of p21(WAF1/CIP1) expression in keratinocyte differentiation Proc. Natl. Acad. Sci. USA
+- {{cite key="B159-cancers-14-01499" doi="10.1155/2021/5572129" pmid="34394828" label="159." text="Moon et al., 2021"}} Moon, Hong, Park (2021). Calcineurin Activation by Prion Protein Induces Neurotoxicity via Mitochondrial Reactive Oxygen Species Oxidative Med. Cell. Longev.
+- {{cite key="B160-cancers-14-01499" doi="10.1016/j.celrep.2014.04.030" pmid="24857655" label="160." text="Livnat-Levanon et al., 2014"}} Livnat-Levanon, Kevei, Kleifeld et al. (2014). Reversible 26S proteasome disassembly upon mitochondrial stress Cell Rep.
+- {{cite key="B161-cancers-14-01499" pmid="10741716" label="161." text="Kudo et al., 2000"}} Kudo, Takata, Ogawa et al. (2000). p27Kip1 accumulation by inhibition of proteasome function induces apoptosis in oral squamous cell carcinoma cells Clin. Cancer Res.
+- {{cite key="B162-cancers-14-01499" doi="10.1101/gad.321004" pmid="15520280" label="162." text="Kossatz et al., 2004"}} Kossatz, Dietrich, Zender et al. (2004). Skp2-dependent degradation of p27kip1 is essential for cell cycle progression Gene Dev.
+- {{cite key="B163-cancers-14-01499" doi="10.1038/cdd.2010.139" pmid="21072054" label="163." text="Lee et al., 2011"}} Lee, Kim, Park et al. (2011). PTEN status switches cell fate between premature senescence and apoptosis in glioma exposed to ionizing radiation Cell Death Differ.
+- {{cite key="B164-cancers-14-01499" doi="10.1016/j.clinthera.2013.06.012" pmid="23916044" label="164." text="Tompson et al., 2013"}} Tompson, Crean, Reeve et al. (2013). Efficacy and tolerability exposure-response relationship of retigabine (ezogabine) immediate-release tablets in patients with partial-onset seizures Clin. Ther.
+- {{cite key="B165-cancers-14-01499" doi="10.1111/j.1528-1167.2011.03364.x" pmid="22221318" label="165." text="Large et al., 2012"}} Large, Sokal, Nehlig et al. (2012). The spectrum of anticonvulsant efficacy of retigabine (ezogabine) in animal models: Implications for clinical use Epilepsia
+- {{cite key="B166-cancers-14-01499" doi="10.3233/BSI-170165" label="166." text="Myatt et al., 2017"}} Myatt (2017). The correlation of plasma proteins binding capacity and flavopiridol cellular and clinical trial studies Biomed. Spectrosc. Imaging
+- {{cite key="B167-cancers-14-01499" doi="10.1007/s13318-019-00562-y" pmid="31089971" label="167." text="Basa-Denes et al., 2019"}} Basa-Denes, Angi, Karpati et al. (2019). Dose Escalation Study to Assess the Pharmacokinetic Parameters of a Nano-amorphous Oral Sirolimus Formulation in Healthy Volunteers Eur. J. Drug Metab. Pharmacokinet.
+- {{cite key="B168-cancers-14-01499" doi="10.1371/journal.pmed.0050008" pmid="18215105" label="168." text="Cloughesy et al., 2008"}} Cloughesy, Yoshimoto, Nghiemphu et al. (2008). Antitumor activity of rapamycin in a Phase I trial for patients with recurrent PTEN-deficient glioblastoma PLoS Med.
+- {{cite key="B169-cancers-14-01499" doi="10.2165/00003495-200363010-00006" pmid="12487624" label="169." text="Cheer et al., 2003"}} Cheer, Prakash, Faulds et al. (2003). Pantoprazole: An update of its pharmacological properties and therapeutic use in the management of acid-related disorders Drugs
+- {{cite key="B170-cancers-14-01499" doi="10.1159/000445720" pmid="27104875" label="170." text="Sigaroudi et al., 2016"}} Sigaroudi, Stelzer, Braun et al. (2016). Comparison of Pantoprazole Concentrations in Simultaneous Cerebrospinal Fluid and Serum Samples Pharmacology
+- {{cite key="B171-cancers-14-01499" doi="10.1038/s41573-021-00139-y" pmid="33649582" label="171." text="Terstappen et al., 2021"}} Terstappen, Meyer, Bell et al. (2021). Strategies for delivering therapeutics across the blood-brain barrier Nat. Rev. Drug Discov.
+- {{cite key="B172-cancers-14-01499" doi="10.3109/14756366.2015.1046062" pmid="26018420" label="172." text="Lugini et al., 2016"}} Lugini, Federici, Borghi et al. (2016). Proton pump inhibitors while belonging to the same family of generic drugs show different anti-tumor effect J. Enzym. Inhib. Med. Chem.
+- {{cite key="B173-cancers-14-01499" doi="10.1098/rstb.2013.0094" pmid="24493742" label="173." text="Urrego et al., 2014"}} Urrego, Tomczak, Zahed et al. (2014). Potassium channels in cell cycle and cell proliferation Philos. Trans. R. Soc. B Biol. Sci.
+- {{cite key="B174-cancers-14-01499" doi="10.1523/JNEUROSCI.19-13-05380.1999" pmid="10377348" label="174." text="Ghiani et al., 1999"}} Ghiani, Yuan, Eisen et al. (1999). Voltage-Activated K+ Channels and Membrane Depolarization Regulate Accumulation of the Cyclin-Dependent Kinase Inhibitors p27Kip1and p21CIP1in Glial Progenitor Cells J. Neurosci.
+- {{cite key="B175-cancers-14-01499" doi="10.1073/pnas.042698399" pmid="11854528" label="175." text="Chittajallu et al., 2002"}} Chittajallu, Chen, Wang et al. (2002). Regulation of Kv1 subunit expression in oligodendrocyte progenitor cells and their role in G1/S phase progression of the cell cycle Proc. Natl. Acad. Sci. USA
+- {{cite key="B176-cancers-14-01499" doi="10.1016/j.brainres.2010.09.059" pmid="20869350" label="176." text="Harley et al., 2010"}} Harley, Floyd, Dunn et al. (2010). Dual inhibition of sodium-mediated proton and calcium efflux triggers non-apoptotic cell death in malignant gliomas Brain Res.
+- {{cite key="B177-cancers-14-01499" doi="10.1007/s11060-016-2258-y" pmid="27613534" label="177." text="Marathe et al., 2016"}} Marathe, McVicar, Li et al. (2016). Topiramate induces acute intracellular acidification in glioblastoma J. Neurooncol.
+- {{cite key="B178-cancers-14-01499" doi="10.4161/cc.20919" pmid="22713238" label="178." text="Gatti et al., 2012"}} Gatti, Pinato, Maspero et al. (2012). A novel ubiquitin mark at the N-terminal tail of histone H2As targeted by RNF168 ubiquitin ligase Cell Cycle
+- {{cite key="B179-cancers-14-01499" doi="10.1126/scitranslmed.aar2238" pmid="29973405" label="179." text="Wu et al., 2018"}} Wu, Bernal, Cahill et al. (2018). BCL3 expression promotes resistance to alkylating chemotherapy in gliomas Sci. Transl. Med.
+- {{cite key="B180-cancers-14-01499" doi="10.2147/OTT.S136821" pmid="28860810" label="180." text="Liu et al., 2017"}} Liu, Tang, Yang et al. (2017). Low concentration of quercetin antagonizes the invasion and angiogenesis of human glioblastoma U251 cells Onco. Targets Ther.
+- {{cite key="B181-cancers-14-01499" doi="10.18632/oncotarget.25175" pmid="29774132" label="181." text="Vengoji et al., 2018"}} Vengoji, Macha, Batra et al. (2018). Natural products: A hope for glioblastoma patients Oncotarget
+- {{cite key="B182-cancers-14-01499" doi="10.3389/fnmol.2019.00065" pmid="30983966" label="182." text="Cenciarini et al., 2019"}} Cenciarini, Valentino, Belia et al. (2019). Dexamethasone in Glioblastoma Multiforme Therapy: Mechanisms and Controversies Front. Mol. Neurosci.
+- {{cite key="B183-cancers-14-01499" doi="10.1038/s41598-017-07631-9" pmid="28785061" label="183." text="Bernstock et al., 2017"}} Bernstock, Ye, Gessler et al. (2017). Topotecan is a potent inhibitor of SUMOylation in glioblastoma multiforme and alters both cellular replication and metabolic programming Sci. Rep.
+- {{cite key="B184-cancers-14-01499" doi="10.1007/s00280-010-1242-z" pmid="20107803" label="184." text="Morgan et al., 2010"}} Morgan, Synold, Mamelak et al. (2010). Plasma and cerebrospinal fluid pharmacokinetics of topotecan in a phase I trial of topotecan, tamoxifen, and carboplatin, in the treatment of recurrent or refractory brain or spinal cord tumors Cancer Chemother. Pharmacol.
+- {{cite key="B185-cancers-14-01499" doi="10.1093/oxfordjournals.annonc.a010550" pmid="8777179" label="185." text="Macdonald et al., 1996"}} Macdonald, Cairncross, Stewart et al. (1996). Phase II study of topotecan in patients with recurrent malignant glioma. National Clinical Institute of Canada Clinical Trials Group Ann. Oncol.
+- {{cite key="B186-cancers-14-01499" doi="10.3892/or_00000369" pmid="19424618" label="186." text="Kim et al., 2009"}} Kim, Park, Kim et al. (2009). CKD-602, a camptothecin derivative, inhibits proliferation and induces apoptosis in glioma cell lines Oncol. Rep.
+- {{cite key="B187-cancers-14-01499" doi="10.1093/jnen/nlw071" pmid="27516117" label="187." text="Graham et al., 2016"}} Graham, Kaza, Klocke et al. (2016). Tamoxifen Induces Cytotoxic Autophagy in Glioblastoma J. Neuropathol. Exp. Neurol.
+- {{cite key="B188-cancers-14-01499" doi="10.1016/j.bbrc.2020.05.057" pmid="32595038" label="188." text="Wan et al., 2020"}} Wan, Zhang, Huang et al. (2020). Monensin inhibits glioblastoma angiogenesis via targeting multiple growth factor receptor signaling Biochem. Biophys. Res. Commun.
+- {{cite key="B189-cancers-14-01499" doi="10.1093/carcin/bgt137" pmid="23615398" label="189." text="Yoon et al., 2013"}} Yoon, Kang, Kim et al. (2013). Monensin, a polyether ionophore antibiotic, overcomes TRAIL resistance in glioma cells via endoplasmic reticulum stress, DR5 upregulation and c-FLIP downregulation Carcinogenesis
+- {{cite key="B190-cancers-14-01499" doi="10.1038/s41598-019-42001-7" pmid="30948731" label="190." text="Enriquez et al., 2019"}} Enriquez Perez, Fritzell, Kopecky et al. (2019). The effect of locally delivered cisplatin is dependent on an intact immune function in an experimental glioma model Sci. Rep.
+- {{cite key="B191-cancers-14-01499" doi="10.3892/ol.2017.7518" pmid="29434841" label="191." text="Nakagawa et al., 2018"}} Nakagawa, Sasagawa, Itoh (2018). Sodium butyrate induces senescence and inhibits the invasiveness of glioblastoma cells Oncol. Lett.
+- {{cite key="B192-cancers-14-01499" doi="10.1097/00006123-200103000-00035" pmid="11270553" label="192." text="Engelhard et al., 2001"}} Engelhard, Duncan, Kim et al. (2001). Therapeutic effects of sodium butyrate on glioma cells in vitro and in the rat C6 glioma model Neurosurgery

@@ -11,7 +11,6 @@ quality_reasons: ""
 # Mind Maps
 
 ## Introduction
-
  Testing is very important for smart card development because failure costs can be very high. Smart card
 manufacturer Giesecke & Devrient GmbH spends significant effort on implementation of tests and the development of
 new testing techniques. This paper presents some of the latest methodological results.
@@ -66,9 +65,7 @@ test selection based on test coverage measurement are introduced in section 4. S
 test generation components and demonstrates our test generation architecture. Our experiences from
 the card development projects using this test generation technique are then reported. The paper ends with a small
 conclusion section.
-
 ## Example: calculation of phone call costs
-
 Let us consider the following specification as an example of a system under test. It specifies software for the
 calculation of phone call costs. The interface consists of two functions:
  setCheapCallOptionActive(isActive)
@@ -86,16 +83,12 @@ by a price table:
  Tariff "On the weekend" applies if the call begins on Saturday or on Sunday.
  Call duration given in seconds is rounded up to units specified in column "Time unit".
  Maximal call duration is limited to 24 hours.
-
 ## Exploration of test case space with test strategies
-
  Tests are developed as a part of the quality assurance process. They should check that software implementation satisfies the user requirements. Each tested requirement should be covered by a sufficient set of test cases checking all relevant aspects. There is an infinite number of possible test cases many of which should be implemented. Hence test development requires good systematics to choose which ones to actually implement.
  We call a model, describing how test case space is systematically explored, a test strategy. It
-defines the number and variance of test cases in a generated test suite. For example, the test strategy could define which combinations of valid and invalid input data should be used. As we explain later, test strategies usually not only guide input data coverage, they also describe other test aspects e.g. test intention (e.g. a good case or a bad case), expected results or a test case name.
+defines the number and variance of test cases in a generated test suite. For example, the test strategy could define which combinations of valid and invalid input data should be used. As we explain later, test strategies usually not only guide input data coverage, they also describe other test aspects e.g. test intention (e.g. a good case or a bad case), expected results or a test case name. 
  The base concept of test strategy definitions is a test case property.
-
 ### Test case properties
-
 The test case property is a key-value pair. Each property describes a test case characteristic such as test
 name, variations of test actions or their input data, other test case related data like expected results, test
 coverage and so on. Test properties can be used to declare what features are tested by a particular test case
@@ -109,16 +102,14 @@ input parameters of the method "calculateCallPrice", the test strategy could def
  failureReason with possible values invalidCountry and invalidNumber, which makes sense only
 if the call is not valid.
  destination with values National, International_1and International_2.
-According to the requirements, if test case property destination is assigned value
+According to the requirements, if test case property destination is assigned value 
 International_1, parameter country can be chosen only from values Greenland, Blueland or
  Neverland.
  A test strategy specifies range and number of the generated test cases by describing combinations of the
 test case property values considering their dependencies. The test case space covered by a test strategy is
 completely defined by the strategy property space. When all required property values are set, a script with the
 test case can be written.
-
 ### Rule-based exploration of property space
-
  Test strategies can be represented by a collection of business rules building an ordered rule set.
 The rules specify variations of the test property values and dependencies between them.
  Each rule defines values of one property called its target property. Because each test case definition depends on values of many properties, the test strategy is given by a set of rules. The values can be defined as
@@ -153,12 +144,12 @@ its WHEN part.
 part of this article.
  Iteration rule 1: WHEN (empty) IF (empty) THEN property isCallValid is
 sequentially assigned values true, false
- Iteration rule 2: WHEN property isCallValid is assigned IF it has value true
-THEN property destination is sequentially assigned values National, International_1 and
+ Iteration rule 2: WHEN property isCallValid is assigned IF it has value true 
+THEN property destination is sequentially assigned values National, International_1 and 
 International_2
- Iteration rule 3: WHEN property isCallValid is assigned IF it has value true
+ Iteration rule 3: WHEN property isCallValid is assigned IF it has value true 
 THEN property callDuration is sequentially assigned values 1 and 60
- Iteration rule 4: WHEN property destination is assigned IF it has value
+ Iteration rule 4: WHEN property destination is assigned IF it has value 
 International_1 THEN property country is sequentially assigned values Greenland, Blueland,
 Neverland
 #### Default rules
@@ -209,9 +200,7 @@ mind map.
  Use of mind maps for test strategy implementation simplifies development, reviewing and improvement of the
 strategy. Mind maps as a representation of generation rules offers good visualization, automatic context
 dependent node formatting, search and filtering of the rule sets.
-
 ## Test coverage controlled by test goals
-
  All possible combinations of input parameters cannot be tested within a reasonable amount of
 time. If test strategies generate too many test cases, the test cases contributing to the achievement of desired coverage criteria must be distinguished from the test
 cases, which can be discarded without negative effects on coverage. Therefore test selection and requirement
@@ -220,7 +209,7 @@ goals.
  Test goals can also be used to check completeness and correctness of test generation. If some goals are
 not achieved, it can indicate an error in test generation components or in the specification.
  We differentiate between finite and infinite test goals. A finite test goal is basically a check
-list which can contain SUT model code coverage, the modified condition/decision coverage or the boundary condition coverage, values of the test input parameters, model predicted results or model interim data separately or in a combination. For instance, in our phone call example, a test goal can require that some calculated call prices are covered by the complete test suite or by its subset, limited to calls to some particular destination.
+list which can contain SUT model code coverage, the modified condition/decision coverage or the boundary condition coverage, values of the test input parameters, model predicted results or model interim data separately or in a combination. For instance, in our phone call example, a test goal can require that some calculated call prices are covered by the complete test suite or by its subset, limited to calls to some particular destination. 
  The finite goal is defined as a pair of the complete check list given as e.g. set of strings and a function mapping test case
 data to the set of values containing the check list values. A test is important for a finite goal, if
 the goal function called with the test related data returns some value contained in the check list for the
@@ -229,22 +218,18 @@ first time since the generation was started.
 of model path coverage, there are also so-called infinite goals. These consist only of their goal
 function and there is no predefined check list. The test is important for an infinite goal if the function returns
 a result not previously returned. The check list is automatically filled with all returned values.
- The test goal functions can be defined as expressions using the test case property values. And every expression defined on test case property values can be used to define a new test case property itself. For instance the goal functions can use SUT model execution results, its intermediate states, collected code coverage and state coverage data. A set of all statements contained in the model can be obtained from the model automatically. It builds a check list for a goal based on the model code coverage. Check lists for state coverage or result coverage related goals can be separately created by test engineer. This way coverage of the test suite based on model code and state coverage is ensured.
+ The test goal functions can be defined as expressions using the test case property values. And every expression defined on test case property values can be used to define a new test case property itself. For instance the goal functions can use SUT model execution results, its intermediate states, collected code coverage and state coverage data. A set of all statements contained in the model can be obtained from the model automatically. It builds a check list for a goal based on the model code coverage. Check lists for state coverage or result coverage related goals can be separately created by test engineer. This way coverage of the test suite based on model code and state coverage is ensured. 
  Given a set of goals, test generation statistics are collected during the test generation. They describe
 how often any particular goal value was returned for the generated test cases.
  Goals related to combinations of test case properties specified in the strategy rules can be defined in the mind maps
 as in our example. The example test goal given in figure 4, requires that all possible combinations
 of country and tariff are tested with a valid call.
-
 ## Test engineering
-
  For the sake of maintainability and changeability of test
 suites they should be generated from modular organized reusable
 components. The complete test generation architecture is
 described in this section.
-
 ### Test components
-
  Previous sections explained test strategies and test goals used for test variant generation,
 selection and test coverage estimation. These, together with a so-called test script writer, call
 functions from the SUT related components model and solver which model the behavior of system under
@@ -264,17 +249,15 @@ order to bring the SUT into a required state and to check its state. For instanc
 verification can be calculated in this component. In our example there is a function
 setCheapCallOptionActive(isActive). To use this function in a precondition the writer can obtain the complete precondition data
 from the solver.
- The solver can be implemented using tools statically analyzing the model. However direct implementation is often easier and more efficient.
+ The solver can be implemented using tools statically analyzing the model. However direct implementation is often easier and more efficient. 
 It is particularly the case for complex systems, where test preconditions require calls to different subsystems not covered by the model.
  If a suitable solver is available, the test strategy can directly define iterations over test output data related or model state
 related test case properties. It is useful for generating a test suite with test cases covering wished output data or
 SUT model states. Implementing such solvers can be difficult. Thus test strategies more often iterate over different
 preconditions and test input data. Then the output data, code and state coverage are controlled by the test goals and
-not by the strategy. This approach makes complex solvers superfluous but requires much more test case property combinations to be tried
-before all goals are achieved.
-
+not by the strategy. This approach makes complex solvers superfluous but requires much more test case property combinations to be tried 
+before all goals are achieved. 
 ### Component reusability
-
  The proposed design simplifies reuse of the same components for different tasks because they can be
 replaced independently in order to create different test suites.
  Different strategies can be used for testing of different features of SUT.
@@ -284,9 +267,7 @@ state after executing the focus or reset it at the end of the test case using di
  Different writers can be used for generating scripts for different script languages.
 Different test goals can be used for variation of test depth, e.g. for smoke tests, regression tests,
 exhaustive tests etc.
-
 ### Test generation framework
-
  The described ideas have been implemented as a test generation framework. The framework allows modular
 development of test suites similar to development of software. The test components are comparable to software
 components in a software development. The test generator produces test scripts and test coverage information
@@ -310,9 +291,7 @@ and functions. The language has support for large integer arithmetic, complex da
 closures and statement blocks as method arguments. The test generator software translates scripts written in
 this language into java code, which is then compiled and executed. Java libraries can be called directly
 from the scripts if it is required.
-
 ## Framework evaluation based on real life experience
-
  The framework is currently used in projects
 testing the newest MasterCard, VISA smart cards and java cards. It demonstrated excellent scalability. In big
 projects it was used to generate tens of thousands of test cases but it was also efficient for generating small
@@ -320,12 +299,12 @@ test suites containing a few hundred of test cases. For example, the test strate
 consists of 1135 iteration rules and 202 default rules, defined in 4007
 nodes contained in 14 mind maps. The model implemented 1467 functional
 requirements. The test goal definitions were based on the complete code coverage, the modified
-condition/decision coverage and boundary coverage of the SUT model. They could be obtained automatically.
+condition/decision coverage and boundary coverage of the SUT model. They could be obtained automatically. 
 The generator reduced the explored property space as described above, generated 90389 property value
-combinations, selected and created 5312 test cases.
+combinations, selected and created 5312 test cases. 
  Our overall positive experience has shown that the described methodology can be effectively used for test generation for different test targets. Test implementation
 effort has been reduced by more than 50 reduction of test adaptation efforts on specification updates because they often caused only minor changes of the
-SUT model and the test generation could be repeated.
+SUT model and the test generation could be repeated. 
  Test development using the proposed methodology fits well
 in existing processes. It is helpful to start with the manual implementation of some test cases which can later be used for
 creating the test templates embedded in a writer component. After they are available, development of all necessary
@@ -333,16 +312,14 @@ components can be started. In a project team, they are implemented by different 
 natural way to divide the work. All components can be developed incrementally. It is possible to have a small
 number of test cases, with a high coverage of the requirements, available quickly. While the first found bugs are
 being fixed, the strategies can be extended. And there is no need to implement a full model of the SUT. Only aspects
-required to define a strategy and test goals or to calculate expected results should be considered.
+required to define a strategy and test goals or to calculate expected results should be considered. 
  The method achieves better test case systematics compared to manual test development we used before. It results from the use of
 formally defined test strategies and the monitoring of test coverage by test goals. Test case input data determined by
 the test strategy with random values and mutually random value combinations for different properties additionally
 increase test coverage and help to discover further bugs. Specification errors can be found earlier with the aid of
 model code coverage information and test goals statistics collected during the test generation. Detailed debugging
 information like the model code coverage is supplied. This also helps to reduce effort for test object debugging.
-
 ## Conclusion
-
  Our methodology identifies different kinds of test generation related models. It offers different
 abstractions and notations for their definition and suggests to implement them in different ways, and just as
 detailed as necessary to achieve the test goals.
@@ -361,10 +338,10 @@ changeability of the created test suites.
 
 ## Bibliography
 
-- {{cite key="CTE" text="CTE"}}
-- {{cite key="Conformiq" text="Conformiq"}}
-- {{cite key="Leirios" text="Leirios"}}
-- {{cite key="Smarttesting" text="Smarttesting"}}
-- {{cite key="Specexplorer" text="Specexplorer"}}
-- {{cite key="MZT" text="MZT"}}
-- {{cite key="Korat" text="Korat"}}
+- {{cite key="CTE" text="CTE"}}  ().
+- {{cite key="Conformiq" text="Conformiq"}}  ().
+- {{cite key="Leirios" text="Leirios"}}  ().
+- {{cite key="Smarttesting" text="Smarttesting"}}  ().
+- {{cite key="Specexplorer" text="Specexplorer"}}  ().
+- {{cite key="MZT" text="MZT"}}  ().
+- {{cite key="Korat" text="Korat"}}  ().

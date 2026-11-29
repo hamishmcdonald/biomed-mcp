@@ -128,97 +128,97 @@ The web server may be accessed at http://eden.pharmamatrix.ca. The source code f
 
 ## Bibliography
 
-- {{cite key="bib27" text="bib27"}}
-- {{cite key="bib67" doi="10.1016/j.ydbio.2017.08.032" pmid="29291972" text="bib67"}}
-- {{cite key="bib48" doi="10.1016/j.biosystems.2017.08.009" pmid="28855098" text="bib48"}}
-- {{cite key="bib49" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" text="bib49"}}
-- {{cite key="bib65" doi="10.1016/j.copbio.2018.03.008" pmid="29684787" text="bib65"}}
-- {{cite key="bib47" doi="10.1091/mbc.E13-12-0708" pmid="25425556" text="bib47"}}
-- {{cite key="bib80" doi="10.1016/j.pbiomolbio.2018.03.008" pmid="29626560" text="bib80"}}
-- {{cite key="bib6" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="bib6"}}
-- {{cite key="bib87" doi="10.1371/journal.pone.0003737" pmid="19011685" text="bib87"}}
-- {{cite key="bib88" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="bib88"}}
-- {{cite key="bib89" doi="10.1089/ten.tea.2012.0425.rev" pmid="23738690" text="bib89"}}
-- {{cite key="bib90" doi="10.1016/j.biomaterials.2013.05.040" pmid="23764116" text="bib90"}}
-- {{cite key="bib51" doi="10.1038/srep21044" pmid="26869018" text="bib51"}}
-- {{cite key="bib75" doi="10.1038/s41536-017-0019-y" pmid="29302351" text="bib75"}}
-- {{cite key="bib21" doi="10.3389/fphys.2014.00519" pmid="25646081" text="bib21"}}
-- {{cite key="bib20" doi="10.18632/oncotarget.8036" pmid="26988909" text="bib20"}}
-- {{cite key="bib19" doi="10.4172/2324-9110.S1-002" pmid="25525610" text="bib19"}}
-- {{cite key="bib22" doi="10.1242/dmm.010835" pmid="23471912" text="bib22"}}
-- {{cite key="bib23" doi="10.18632/oncotarget.1935" pmid="24830454" text="bib23"}}
-- {{cite key="bib8" doi="10.1007/s13311-014-0317-7" pmid="25449797" text="bib8"}}
-- {{cite key="bib9" doi="10.1038/s41536-017-0012-5" pmid="29302344" text="bib9"}}
-- {{cite key="bib71" doi="10.1242/dev.073759" pmid="22159581" text="bib71"}}
-- {{cite key="bib76" doi="10.1039/c5ib00221d" pmid="26571046" text="bib76"}}
-- {{cite key="bib68" doi="10.7717/peerj.2821" pmid="28097053" text="bib68"}}
-- {{cite key="bib45" doi="10.1038/srep18353" pmid="26678416" text="bib45"}}
-- {{cite key="bib82" doi="10.1089/wound.2013.0442" pmid="24761358" text="bib82"}}
-- {{cite key="bib25" doi="10.1016/j.stemcr.2017.05.035" pmid="28669601" text="bib25"}}
-- {{cite key="bib11" doi="10.1038/embor.2012.215" pmid="23328740" text="bib11"}}
-- {{cite key="bib94" doi="10.1016/j.preteyeres.2011.10.001" pmid="22020127" text="bib94"}}
-- {{cite key="bib84" doi="10.1186/s42234-018-0001-z" pmid="32232077" text="bib84"}}
-- {{cite key="bib40" doi="10.1158/0008-5472.can-04-0083" pmid="15126372" text="bib40"}}
-- {{cite key="bib38" doi="10.1073/pnas.0702916104" pmid="17551011" text="bib38"}}
-- {{cite key="bib39" doi="10.1007/s10585-009-9262-y" pmid="19387848" text="bib39"}}
-- {{cite key="bib26" doi="10.18632/oncotarget.22925" pmid="29423049" text="bib26"}}
-- {{cite key="bib44" doi="10.1038/cddis.2013.174" pmid="23744352" text="bib44"}}
-- {{cite key="bib18" doi="10.1016/j.bbabio.2016.03.011" pmid="26970213" text="bib18"}}
-- {{cite key="bib36" doi="10.1016/j.bbamem.2015.03.034" pmid="25843679" text="bib36"}}
-- {{cite key="bib74" doi="10.1038/s41467-018-03334-5" pmid="29519998" text="bib74"}}
-- {{cite key="bib72" doi="10.1387/ijdb.150197ml" pmid="26198142" text="bib72"}}
-- {{cite key="bib73" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" text="bib73"}}
-- {{cite key="bib1" doi="10.1242/dev.02812" pmid="17329365" text="bib1"}}
-- {{cite key="bib92" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" text="bib92"}}
-- {{cite key="bib70" doi="10.1002/brb3.295" pmid="25722947" text="bib70"}}
-- {{cite key="bib91" doi="10.18632/oncotarget.16389" pmid="28415575" text="bib91"}}
-- {{cite key="bib31" doi="10.1101/gad.193789.112" pmid="22855790" text="bib31"}}
-- {{cite key="bib32" doi="10.1038/nn.4088" pmid="26258683" text="bib32"}}
-- {{cite key="bib33" doi="10.1083/jcb.201404136" pmid="25049269" text="bib33"}}
-- {{cite key="bib42" doi="10.1038/nchembio.1183" pmid="23396078" text="bib42"}}
-- {{cite key="bib41" doi="10.3390/ijms17091513" pmid="27618016" text="bib41"}}
-- {{cite key="bib10" doi="10.4161/chan.21910" pmid="22992466" text="bib10"}}
-- {{cite key="bib3" doi="10.2174/092986712798992093" pmid="22204341" text="bib3"}}
-- {{cite key="bib85" doi="10.1186/1475-2867-11-25" pmid="21810252" text="bib85"}}
-- {{cite key="bib2" doi="10.3390/ph3041202" pmid="27713296" text="bib2"}}
-- {{cite key="bib77" doi="10.1098/rsif.2016.0555" pmid="27807271" text="bib77"}}
-- {{cite key="bib30" doi="10.1016/j.celrep.2018.10.010" pmid="30404012" text="bib30"}}
-- {{cite key="bib12" doi="10.1021/jp508304h" pmid="25286866" text="bib12"}}
-- {{cite key="bib13" doi="10.1038/srep20403" pmid="26841954" text="bib13"}}
-- {{cite key="bib15" doi="10.1038/srep35201" pmid="27731412" text="bib15"}}
-- {{cite key="bib16" doi="10.1021/acs.jpcb.7b04774" pmid="28714698" text="bib16"}}
-- {{cite key="bib14" doi="10.1039/C8CP00648B" pmid="29564429" text="bib14"}}
-- {{cite key="bib17" doi="10.1016/j.bioelechem.2018.04.013" pmid="29723806" text="bib17"}}
-- {{cite key="bib28" doi="10.1103/PhysRevE.95.042324" pmid="28505740" text="bib28"}}
-- {{cite key="bib78" doi="10.3389/fbioe.2016.00055" pmid="27458581" text="bib78"}}
-- {{cite key="bib79" doi="10.1098/rsif.2017.0425" pmid="28954851" text="bib79"}}
-- {{cite key="bib50" doi="10.1016/j.semcdb.2018.04.003" pmid="29635019" text="bib50"}}
-- {{cite key="bib5" doi="10.1021/jm3011433" pmid="23121096" text="bib5"}}
-- {{cite key="bib35" doi="10.1085/jgp.200709946" pmid="18411331" text="bib35"}}
-- {{cite key="bib66" doi="10.1517/14728222.11.3.265" pmid="17298286" text="bib66"}}
-- {{cite key="bib93" doi="10.2174/1389450043345227" pmid="15473249" text="bib93"}}
-- {{cite key="bib83" doi="10.1016/j.addr.2017.09.013" pmid="28919029" text="bib83"}}
-- {{cite key="bib64" doi="10.2741/e809" pmid="28930605" text="bib64"}}
-- {{cite key="bib24" doi="10.3390/genes9020103" pmid="29462948" text="bib24"}}
-- {{cite key="bib7" doi="10.1242/dmm.005561" pmid="20959630" text="bib7"}}
-- {{cite key="bib54" doi="10.1387/ijdb.150198ml" pmid="26198143" text="bib54"}}
-- {{cite key="bib29" doi="10.1093/nar/gkq968" pmid="21030441" text="bib29"}}
-- {{cite key="bib4" doi="10.1038/75556" pmid="10802651" text="bib4"}}
-- {{cite key="bib52" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" text="bib52"}}
-- {{cite key="bib86" doi="10.1186/1759-4499-2-1" pmid="20119518" text="bib86"}}
-- {{cite key="bib81" doi="10.2390/biecoll-jib-2010-126" pmid="20375446" text="bib81"}}
-- {{cite key="bib37" doi="10.1126/science.1165620" pmid="19342587" text="bib37"}}
-- {{cite key="bib60" doi="10.1093/bioinformatics/btt088" pmid="23426257" text="bib60"}}
-- {{cite key="bib61" doi="10.1242/bio.20123400" pmid="23429669" text="bib61"}}
-- {{cite key="bib55" doi="10.1002/reg2.13" pmid="25729585" text="bib55"}}
-- {{cite key="bib56" doi="10.1093/bioinformatics/btu582" pmid="25170026" text="bib56"}}
-- {{cite key="bib57" doi="10.1089/cmb.2015.0211" pmid="26950055" text="bib57"}}
-- {{cite key="bib62" doi="10.1093/bioinformatics/btw299" pmid="27166245" text="bib62"}}
-- {{cite key="bib59" doi="10.1038/srep41339" pmid="28128301" text="bib59"}}
-- {{cite key="bib58" doi="10.1371/journal.pcbi.1004295" pmid="26042810" text="bib58"}}
-- {{cite key="bib53" doi="10.1126/scisignal.aac6609" pmid="26443706" text="bib53"}}
-- {{cite key="bib63" doi="10.1038/nature25979" pmid="29555994" text="bib63"}}
-- {{cite key="bib34" pmid="29511601" text="bib34"}}
-- {{cite key="bib69" doi="10.1186/s12943-014-0277-x" pmid="25623198" text="bib69"}}
-- {{cite key="bib43" doi="10.12688/f1000research.6789.1" pmid="27408684" text="bib43"}}
-- {{cite key="bib46" doi="10.2217/rme.11.69" pmid="22050517" text="bib46"}}
+- {{cite key="bib1" doi="10.1242/dev.02812" pmid="17329365" text="bib1"}}  (2007). Adams D.S., Masi A., Levin M. H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development. 2007;134:1323–1335. doi: 10.1242/dev.02812.
+- {{cite key="bib2" doi="10.3390/ph3041202" pmid="27713296" text="bib2"}}  (2010). Arcangeli A., Becchetti A. New trends in cancer therapy: targeting ion channels and transporters. Pharmaceuticals (Basel) 2010;3:1202–1224. doi: 10.3390/ph3041202.
+- {{cite key="bib3" doi="10.2174/092986712798992093" pmid="22204341" text="bib3"}}  (2012). Arcangeli A., Pillozzi S., Becchetti A. Targeting ion channels in leukemias: a new challenge for treatment. Curr. Med. Chem. 2012;19:683–696. doi: 10.2174/092986712798992093.
+- {{cite key="bib4" doi="10.1038/75556" pmid="10802651" text="bib4"}}  (2000). Ashburner M., Ball C.A., Blake J.A., Botstein D., Butler H., Cherry J.M., Davis A.P., Dolinski K., Dwight S.S., Eppig J.T. Gene ontology: tool for the unification of biology. The Gene Ontology Consortium. Nat. Genet. 2000;25:25–29. doi: 10.
+- {{cite key="bib5" doi="10.1021/jm3011433" pmid="23121096" text="bib5"}}  (2013). Bagal S.K., Brown A.D., Cox P.J., Omoto K., Owen R.M., Pryde D.C., Sidders B., Skerratt S.E., Stevens E.B., Storer R.I., Swain N.A. Ion channels as therapeutic targets: a drug discovery perspective. J. Med. Chem. 2013;56:593–624. doi: 10.10
+- {{cite key="bib6" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="bib6"}}  (2015). Bates E. Ion channels in development and cancer. Annu. Rev. Cell Dev. Biol. 2015;31:231–247. doi: 10.1146/annurev-cellbio-100814-125338.
+- {{cite key="bib7" doi="10.1242/dmm.005561" pmid="20959630" text="bib7"}}  (2011). Blackiston D., Adams D.S., Lemire J.M., Lobikin M., Levin M. Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway. Dis. Model. Mech. 2011;4:67–85. doi: 1
+- {{cite key="bib8" doi="10.1007/s13311-014-0317-7" pmid="25449797" text="bib8"}}  (2015). Blackiston D.J., Anderson G.M., Rahman N., Bieck C., Levin M. A novel method for inducing nerve growth via modulation of host resting potential: gap junction-mediated and serotonergic signaling mechanisms. Neurotherapeutics. 2015;12:170–184
+- {{cite key="bib9" doi="10.1038/s41536-017-0012-5" pmid="29302344" text="bib9"}}  (2017). Blackiston D.J., Vien K., Levin M. Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a vertebrate model of induced sensory plasticity. NPJ Regen. Med. 2017;2:8. doi: 10.1038/s41536-017-00
+- {{cite key="bib10" doi="10.4161/chan.21910" pmid="22992466" text="bib10"}}  (2012). Brackenbury W.J. Voltage-gated sodium channels and metastatic disease. Channels (Austin) 2012;6:352–361. doi: 10.4161/chan.21910.
+- {{cite key="bib11" doi="10.1038/embor.2012.215" pmid="23328740" text="bib11"}}  (2013). Cao L., Wei D., Reid B., Zhao S., Pu J., Pan T., Yamoah E., Zhao M. Endogenous electric currents might guide rostral migration of neuroblasts. EMBO Rep. 2013;14:184–190. doi: 10.1038/embor.2012.215.
+- {{cite key="bib12" doi="10.1021/jp508304h" pmid="25286866" text="bib12"}}  (2014). Cervera J., Alcaraz A., Mafe S. Membrane potential bistability in nonexcitable cells as described by inward and outward voltage-gated ion channels. J. Phys. Chem. B. 2014;118:12444–12450. doi: 10.1021/jp508304h.
+- {{cite key="bib13" doi="10.1038/srep20403" pmid="26841954" text="bib13"}}  (2016). Cervera J., Alcaraz A., Mafe S. Bioelectrical signals and ion channels in the modeling of multicellular patterns and cancer biophysics. Sci. Rep. 2016;6:20403. doi: 10.1038/srep20403.
+- {{cite key="bib14" doi="10.1039/C8CP00648B" pmid="29564429" text="bib14"}}  (2018). Cervera J., Manzanares J.A., Mafe S. Cell-cell bioelectrical interactions and local heterogeneities in genetic networks: a model for the stabilization of single-cell states and multicellular oscillations. Phys. Chem. Chem. Phys. 2018;20:934
+- {{cite key="bib15" doi="10.1038/srep35201" pmid="27731412" text="bib15"}}  (2016). Cervera J., Meseguer S., Mafe S. The interplay between genetic and bioelectrical signaling permits a spatial regionalisation of membrane potentials in model multicellular ensembles. Sci. Rep. 2016;6:35201. doi: 10.1038/srep35201.
+- {{cite key="bib16" doi="10.1021/acs.jpcb.7b04774" pmid="28714698" text="bib16"}}  (2017). Cervera J., Meseguer S., Mafe S. MicroRNA intercellular transfer and bioelectrical regulation of model multicellular ensembles by the gap junction connectivity. J. Phys. Chem. B. 2017;121:7602–7613. doi: 10.1021/acs.jpcb.7b04774.
+- {{cite key="bib17" doi="10.1016/j.bioelechem.2018.04.013" pmid="29723806" text="bib17"}}  (2018). Cervera J., Pietak A., Levin M., Mafe S. Bioelectrical coupling in multicellular domains regulated by gap junctions: a conceptual approach. Bioelectrochemistry. 2018;123:45–61. doi: 10.1016/j.bioelechem.2018.04.013.
+- {{cite key="bib18" doi="10.1016/j.bbabio.2016.03.011" pmid="26970213" text="bib18"}}  (2016). Checchetto V., Teardo E., Carraretto L., Leanza L., Szabo I. Physiology of intracellular potassium channels: a unifying role as mediators of counterion fluxes? Biochim. Biophys. Acta. 2016;1857:1258–1266. doi: 10.1016/j.bbabio.2016.03.011.
+- {{cite key="bib19" doi="10.4172/2324-9110.S1-002" pmid="25525610" text="bib19"}}  (2013). Chernet B., Levin M. Endogenous voltage potentials and the microenvironment: bioelectric signals that reveal, induce and normalize cancer. J. Clin. Exp. Oncol. 2013;(Suppl 1) doi: 10.4172/2324-9110.S1-002.
+- {{cite key="bib20" doi="10.18632/oncotarget.8036" pmid="26988909" text="bib20"}}  (2016). Chernet B.T., Adams D.S., Lobikin M., Levin M. Use of genetically encoded, light-gated ion translocators to control tumorigenesis. Oncotarget. 2016;7:19575–19588. doi: 10.18632/oncotarget.8036.
+- {{cite key="bib21" doi="10.3389/fphys.2014.00519" pmid="25646081" text="bib21"}}  (2014). Chernet B.T., Fields C., Levin M. Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos. Front. Physiol. 2014;5:519. doi: 10.3389/fphys.2014.00519.
+- {{cite key="bib22" doi="10.1242/dmm.010835" pmid="23471912" text="bib22"}}  (2013). Chernet B.T., Levin M. Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model. Dis. Model. Mech. 2013;6:595–607. doi: 10.1242/dmm.010835.
+- {{cite key="bib23" doi="10.18632/oncotarget.1935" pmid="24830454" text="bib23"}}  (2014). Chernet B.T., Levin M. Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. Oncotarget. 2014;5:3287–3306. doi: 10.18632/oncotarget.1935.
+- {{cite key="bib24" doi="10.3390/genes9020103" pmid="29462948" text="bib24"}}  (2018). Damiati S., Kompella U.B., Damiati S.A., Kodzius R. Microfluidic devices for drug delivery systems and drug screening. Genes (Basel) 2018;9:103. doi: 10.3390/genes9020103.
+- {{cite key="bib25" doi="10.1016/j.stemcr.2017.05.035" pmid="28669601" text="bib25"}}  (2017). Feng J.F., Liu J., Zhang L., Jiang J.Y., Russell M., Lyeth B.G., Nolta J.A., Zhao M. Electrical guidance of human stem cells in the rat brain. Stem Cell Reports. 2017;9:177–189. doi: 10.1016/j.stemcr.2017.05.035.
+- {{cite key="bib26" doi="10.18632/oncotarget.22925" pmid="29423049" text="bib26"}}  (2018). Fukushiro-Lopes D.F., Hegel A.D., Rao V., Wyatt D., Baker A., Breuer E.K., Osipo C., Zartman J.J., Burnette M., Kaja S. Preclinical study of a Kv11.1 potassium channel activator as antineoplastic approach for breast cancer. Oncotarget. 2018
+- {{cite key="bib27" text="bib27"}}  (2013). Funk R. Ion gradients in tissue and organ biology. Biol. Syst. 2013;2:1.
+- {{cite key="bib28" doi="10.1103/PhysRevE.95.042324" pmid="28505740" text="bib28"}}  (2017). Garcia-Morales V., Manzanares J.A., Mafe S. Weakly coupled map lattice models for multicellular patterning and collective normalization of abnormal single-cell states. Phys. Rev. E. 2017;95:042324. doi: 10.1103/PhysRevE.95.042324.
+- {{cite key="bib29" doi="10.1093/nar/gkq968" pmid="21030441" text="bib29"}}  (2011). Gremse M., Chang A., Schomburg I., Grote A., Scheer M., Ebeling C., Schomburg D. The BRENDA tissue ontology (BTO): the first all-integrating ontology of all organisms for enzyme sources. Nucleic Acids Res. 2011;39:D507–D513. doi: 10.1093/na
+- {{cite key="bib30" doi="10.1016/j.celrep.2018.10.010" pmid="30404012" text="bib30"}}  (2018). Herrera-Rincon C., Golding A.S., Moran K.M., Harrison C., Martyniuk C.J., Guay J.A., Zaltsman J., Carabello H., Kaplan D.L., Levin M. Brief local application of progesterone via a wearable bioreactor induces long-term regenerative response
+- {{cite key="bib31" doi="10.1101/gad.193789.112" pmid="22855790" text="bib31"}}  (2012). Huang X., Dubuc A.M., Hashizume R., Berg J., He Y., Wang J., Chiang C., Cooper M.K., Northcott P.A., Taylor M.D. Voltage-gated potassium channel EAG2 controls mitotic entry and tumor growth in medulloblastoma via regulating cell volume dyna
+- {{cite key="bib32" doi="10.1038/nn.4088" pmid="26258683" text="bib32"}}  (2015). Huang X., He Y., Dubuc A.M., Hashizume R., Zhang W., Reimand J., Yang H., Wang T.A., Stehbens S.J., Younger S. EAG2 potassium channel with evolutionarily conserved function as a brain tumor target. Nat. Neurosci. 2015;18:1236–1246. doi: 10.
+- {{cite key="bib33" doi="10.1083/jcb.201404136" pmid="25049269" text="bib33"}}  (2014). Huang X., Jan L.Y. Targeting potassium channels in cancer. J. Cell Biol. 2014;206:151–162. doi: 10.1083/jcb.201404136.
+- {{cite key="bib34" pmid="29511601" text="bib34"}}  (2018). Juarez M., Schcolnik-Cabrera A., Duenas-Gonzalez A. The multitargeted drug ivermectin: from an antiparasitic agent to a repositioned cancer drug. Am. J. Cancer Res. 2018;8:317–331.
+- {{cite key="bib35" doi="10.1085/jgp.200709946" pmid="18411331" text="bib35"}}  (2008). Kaczorowski G.J., McManus O.B., Priest B.T., Garcia M.L. Ion channels as drug targets: the next GPCRs. J. Gen. Physiol. 2008;131:399–405. doi: 10.1085/jgp.200709946.
+- {{cite key="bib36" doi="10.1016/j.bbamem.2015.03.034" pmid="25843679" text="bib36"}}  (2015). Kale V.P., Amin S.G., Pandey M.K. Targeting ion channels for cancer therapy by repurposing the approved drugs. Biochim. Biophys. Acta. 2015;1848:2747–2755. doi: 10.1016/j.bbamem.2015.03.034.
+- {{cite key="bib37" doi="10.1126/science.1165620" pmid="19342587" text="bib37"}}  (2009). King R.D., Rowland J., Oliver S.G., Young M., Aubrey W., Byrne E., Liakata M., Markham M., Pir P., Soldatova L.N. The automation of science. Science. 2009;324:85–89. doi: 10.1126/science.1165620.
+- {{cite key="bib38" doi="10.1073/pnas.0702916104" pmid="17551011" text="bib38"}}  (2007). Kirson E.D., Dbaly V., Tovarys F., Vymazal J., Soustiel J.F., Itzhaki A., Mordechovich D., Steinberg-Shapira S., Gurvich Z., Schneiderman R. Alternating electric fields arrest cell proliferation in animal tumor models and human brain tumors
+- {{cite key="bib39" doi="10.1007/s10585-009-9262-y" pmid="19387848" text="bib39"}}  (2009). Kirson E.D., Giladi M., Gurvich Z., Itzhaki A., Mordechovich D., Schneiderman R.S., Wasserman Y., Ryffel B., Goldsher D., Palti Y. Alternating electric fields (TTFields) inhibit metastatic spread of solid tumors to the lungs. Clin. Exp. Met
+- {{cite key="bib40" doi="10.1158/0008-5472.can-04-0083" pmid="15126372" text="bib40"}}  (2004). Kirson E.D., Gurvich Z., Schneiderman R., Dekel E., Itzhaki A., Wasserman Y., Schatzberger R., Palti Y. Disruption of cancer cell replication by alternating electric fields. Cancer Res. 2004;64:3288–3295. doi: 10.1158/0008-5472.can-04-0083.
+- {{cite key="bib41" doi="10.3390/ijms17091513" pmid="27618016" text="bib41"}}  (2016). Klumpp L., Sezgin E.C., Eckert F., Huber S.M. Ion channels in brain metastasis. Int. J. Mol. Sci. 2016;17:1513. doi: 10.3390/ijms17091513.
+- {{cite key="bib42" doi="10.1038/nchembio.1183" pmid="23396078" text="bib42"}}  (2013). Kokel D., Cheung C.Y., Mills R., Coutinho-Budd J., Huang L., Setola V., Sprague J., Jin S., Jin Y.N., Huang X.P. Photochemical activation of TRPA1 channels in neurons and animals. Nat. Chem. Biol. 2013;9:257–263. doi: 10.1038/nchembio.1183.
+- {{cite key="bib43" doi="10.12688/f1000research.6789.1" pmid="27408684" text="bib43"}}  (2015). Koltai T. Voltage-gated sodium channel as a target for metastatic risk reduction with re-purposed drugs. F1000Res. 2015;4:297. doi: 10.12688/f1000research.6789.1.
+- {{cite key="bib44" doi="10.1038/cddis.2013.174" pmid="23744352" text="bib44"}}  (2013). Lansu K., Gentile S. Potassium channel activation inhibits proliferation of breast cancer cells by activating a senescence program. Cell Death Dis. 2013;4:e652. doi: 10.1038/cddis.2013.174.
+- {{cite key="bib45" doi="10.1038/srep18353" pmid="26678416" text="bib45"}}  (2015). Leppik L.P., Froemel D., Slavici A., Ovadia Z.N., Hudak L., Henrich D., Marzi I., Barker J.H. Effects of electrical stimulation on rat limb regeneration, a new look at an old model. Sci. Rep. 2015;5:18353. doi: 10.1038/srep18353.
+- {{cite key="bib46" doi="10.2217/rme.11.69" pmid="22050517" text="bib46"}}  (2011). Levin M. The wisdom of the body: future techniques and approaches to morphogenetic fields in regenerative medicine, developmental biology and cancer. Regen. Med. 2011;6:667–673. doi: 10.2217/rme.11.69.
+- {{cite key="bib47" doi="10.1091/mbc.E13-12-0708" pmid="25425556" text="bib47"}}  (2014). Levin M. Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo. Mol. Biol. Cell. 2014;25:3835–3850. doi: 10.1091/mbc.E13-12-0708.
+- {{cite key="bib48" doi="10.1016/j.biosystems.2017.08.009" pmid="28855098" text="bib48"}}  (2018). Levin M., Martyniuk C.J. The bioelectric code: an ancient computational medium for dynamic control of growth and form. Biosystems. 2018;164:76–93. doi: 10.1016/j.biosystems.2017.08.009.
+- {{cite key="bib49" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" text="bib49"}}  (2017). Levin M., Pezzulo G., Finkelstein J.M. Endogenous bioelectric signaling networks: exploiting voltage gradients for control of growth and form. Annu. Rev. Biomed. Eng. 2017;19:353–387. doi: 10.1146/annurev-bioeng-071114-040647.
+- {{cite key="bib50" doi="10.1016/j.semcdb.2018.04.003" pmid="29635019" text="bib50"}}  (2018). Levin M., Pietak A.M., Bischof J. Planarian regeneration as a model of anatomical homeostasis: recent progress in biophysical and computational approaches. Semin. Cell Dev. Biol. 2018 doi: 10.1016/j.semcdb.2018.04.003.
+- {{cite key="bib51" doi="10.1038/srep21044" pmid="26869018" text="bib51"}}  (2016). Li C., Levin M., Kaplan D.L. Bioelectric modulation of macrophage polarization. Sci. Rep. 2016;6:21044. doi: 10.1038/srep21044.
+- {{cite key="bib52" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" text="bib52"}}  (2012). Lobikin M., Chernet B., Lobo D., Levin M. Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo. Phys. Biol. 2012;9:065002. doi: 10.1088/1478-3975/9/6/065002.
+- {{cite key="bib53" doi="10.1126/scisignal.aac6609" pmid="26443706" text="bib53"}}  (2015). Lobikin M., Lobo D., Blackiston D.J., Martyniuk C.J., Tkachenko E., Levin M. Serotonergic regulation of melanocyte conversion: a bioelectrically regulated network for stochastic all-or-none hyperpigmentation. Sci. Signal. 2015;8:ra99. doi:
+- {{cite key="bib54" doi="10.1387/ijdb.150198ml" pmid="26198143" text="bib54"}}  (2015). Lobikin M., Pare J.F., Kaplan D.L., Levin M. Selective depolarization of transmembrane potential alters muscle patterning and muscle cell localization in Xenopus laevis embryos. Int. J. Dev. Biol. 2015;59:303–311. doi: 10.1387/ijdb.150198ml
+- {{cite key="bib55" doi="10.1002/reg2.13" pmid="25729585" text="bib55"}}  (2014). Lobo D., Feldman E.B., Shah M., Malone T.J., Levin M. A bioinformatics expert system linking functional data to anatomical outcomes in limb regeneration. Regeneration (Oxf.) 2014;1:37–56. doi: 10.1002/reg2.13.
+- {{cite key="bib56" doi="10.1093/bioinformatics/btu582" pmid="25170026" text="bib56"}}  (2014). Lobo D., Feldman E.B., Shah M., Malone T.J., Levin M. Limbform: a functional ontology-based database of limb regeneration experiments. Bioinformatics. 2014;30:3598–3600. doi: 10.1093/bioinformatics/btu582.
+- {{cite key="bib57" doi="10.1089/cmb.2015.0211" pmid="26950055" text="bib57"}}  (2016). Lobo D., Hammelman J., Levin M. MoCha: molecular characterization of unknown pathways. J. Comput. Biol. 2016;23:291–297. doi: 10.1089/cmb.2015.0211.
+- {{cite key="bib58" doi="10.1371/journal.pcbi.1004295" pmid="26042810" text="bib58"}}  (2015). Lobo D., Levin M. Inferring regulatory networks from experimental morphological phenotypes: a computational method reverse-engineers planarian regeneration. PLoS Comput. Biol. 2015;11:e1004295. doi: 10.1371/journal.pcbi.1004295.
+- {{cite key="bib59" doi="10.1038/srep41339" pmid="28128301" text="bib59"}}  (2017). Lobo D., Lobikin M., Levin M. Discovering novel phenotypes with automatically inferred dynamic models: a partial melanocyte conversion in Xenopus. Sci. Rep. 2017;7:41339. doi: 10.1038/srep41339.
+- {{cite key="bib60" doi="10.1093/bioinformatics/btt088" pmid="23426257" text="bib60"}}  (2013). Lobo D., Malone T.J., Levin M. Planform: an application and database of graph-encoded planarian regenerative experiments. Bioinformatics. 2013;29:1098–1100. doi: 10.1093/bioinformatics/btt088.
+- {{cite key="bib61" doi="10.1242/bio.20123400" pmid="23429669" text="bib61"}}  (2013). Lobo D., Malone T.J., Levin M. Towards a bioinformatics of patterning: a computational approach to understanding regulative morphogenesis. Biol. Open. 2013;2:156–169. doi: 10.1242/bio.20123400.
+- {{cite key="bib62" doi="10.1093/bioinformatics/btw299" pmid="27166245" text="bib62"}}  (2016). Lobo D., Morokuma J., Levin M. Computational discovery and in vivo validation of hnf4 as a regulatory gene in planarian regeneration. Bioinformatics. 2016;32:2681–2685. doi: 10.1093/bioinformatics/btw299.
+- {{cite key="bib63" doi="10.1038/nature25979" pmid="29555994" text="bib63"}}  (2018). Maier L., Pruteanu M., Kuhn M., Zeller G., Telzerow A., Anderson E.E., Brochado A.R., Fernandez K.C., Dose H., Mori H. Extensive impact of non-antibiotic drugs on human gut bacteria. Nature. 2018;555:623–628. doi: 10.1038/nature25979.
+- {{cite key="bib64" doi="10.2741/e809" pmid="28930605" text="bib64"}}  (2018). Mancera-Andrade E.I., Parsaeimehr A., Arevalo-Gallegos A., Ascencio-Favela G., Parra Saldivar R. Microfluidics technology for drug delivery: a review. Front. Biosci. (Elite Ed.) 2018;10:74–91. doi: 10.2741/e809.
+- {{cite key="bib65" doi="10.1016/j.copbio.2018.03.008" pmid="29684787" text="bib65"}}  (2018). Mathews J., Levin M. The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering. Curr. Opin. Biotechnol. 2018;52:134–144. doi: 10.1016/j.copbio.2018.03.008.
+- {{cite key="bib66" doi="10.1517/14728222.11.3.265" pmid="17298286" text="bib66"}}  (2007). McGivern J.G. Advantages of voltage-gated ion channels as drug targets. Expert Opin. Ther. Targets. 2007;11:265–271. doi: 10.1517/14728222.11.3.265.
+- {{cite key="bib67" doi="10.1016/j.ydbio.2017.08.032" pmid="29291972" text="bib67"}}  (2018). McLaughlin K.A., Levin M. Bioelectric signaling in regeneration: mechanisms of ionic controls of growth and form. Dev. Biol. 2018;433:177–189. doi: 10.1016/j.ydbio.2017.08.032.
+- {{cite key="bib68" doi="10.7717/peerj.2821" pmid="28097053" text="bib68"}}  (2017). Mobini S., Leppik L., Thottakkattumana Parameswaran V., Barker J.H. In vitro effect of direct current electrical stimulation on rat mesenchymal stem cells. PeerJ. 2017;5:e2821. doi: 10.7717/peerj.2821.
+- {{cite key="bib69" doi="10.1186/s12943-014-0277-x" pmid="25623198" text="bib69"}}  (2015). Nelson M., Yang M., Dowle A.A., Thomas J.R., Brackenbury W.J. The sodium channel-blocking antiepileptic drug phenytoin inhibits breast tumour growth and metastasis. Mol. Cancer. 2015;14:13. doi: 10.1186/s12943-014-0277-x.
+- {{cite key="bib70" doi="10.1002/brb3.295" pmid="25722947" text="bib70"}}  (2015). Ozkucur N., Quinn K.P., Pang J.C., Du C., Georgakoudi I., Miller E., Levin M., Kaplan D.L. Membrane potential depolarization causes alterations in neuron arrangement and connectivity in cocultures. Brain Behav. 2015;5:24–38. doi: 10.1002/br
+- {{cite key="bib71" doi="10.1242/dev.073759" pmid="22159581" text="bib71"}}  (2012). Pai V.P., Aw S., Shomrat T., Lemire J.M., Levin M. Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development. 2012;139:313–323. doi: 10.1242/dev.073759.
+- {{cite key="bib72" doi="10.1387/ijdb.150197ml" pmid="26198142" text="bib72"}}  (2015). Pai V.P., Lemire J.M., Chen Y., Lin G., Levin M. Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS. Int. J. Dev. Biol. 2015;59:327–340. doi: 10.1387/ijdb.1
+- {{cite key="bib73" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" text="bib73"}}  (2015). Pai V.P., Lemire J.M., Pare J.F., Lin G., Chen Y., Levin M. Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation. J. Neurosci. 2015;35:4366–4385. doi: 10
+- {{cite key="bib74" doi="10.1038/s41467-018-03334-5" pmid="29519998" text="bib74"}}  (2018). Pai V.P., Pietak A., Willocq V., Ye B., Shi N.Q., Levin M. HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns. Nat. Commun. 2018;9:998. doi: 10.1038/s41467-018-03334-5.
+- {{cite key="bib75" doi="10.1038/s41536-017-0019-y" pmid="29302351" text="bib75"}}  (2017). Pare J.F., Martyniuk C.J., Levin M. Bioelectric regulation of innate immune system function in regenerating and intact Xenopus laevis. NPJ Regen. Med. 2017;2:15. doi: 10.1038/s41536-017-0019-y.
+- {{cite key="bib76" doi="10.1039/c5ib00221d" pmid="26571046" text="bib76"}}  (2015). Pezzulo G., Levin M. Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Integr. Biol. (Camb) 2015;7:1487–1517. doi: 10.1039/c5ib00221d.
+- {{cite key="bib77" doi="10.1098/rsif.2016.0555" pmid="27807271" text="bib77"}}  (2016). Pezzulo G., Levin M. Top-down models in biology: explanation and control of complex living systems above the molecular level. J. R. Soc. Interface. 2016;13:20160555. doi: 10.1098/rsif.2016.0555.
+- {{cite key="bib78" doi="10.3389/fbioe.2016.00055" pmid="27458581" text="bib78"}}  (2016). Pietak A., Levin M. Exploring instructive physiological signaling with the bioelectric tissue simulation engine. Front. Bioeng. Biotechnol. 2016;4:55. doi: 10.3389/fbioe.2016.00055.
+- {{cite key="bib79" doi="10.1098/rsif.2017.0425" pmid="28954851" text="bib79"}}  (2017). Pietak A., Levin M. Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation. J. R. Soc. Interface. 2017;14:20170425. doi: 10.1098/rsif.2017.0425.
+- {{cite key="bib80" doi="10.1016/j.pbiomolbio.2018.03.008" pmid="29626560" text="bib80"}}  (2018). Pietak A., Levin M. Bioelectrical control of positional information in development and regeneration: a review of conceptual and computational advances. Prog. Biophys. Mol. Biol. 2018;137:52–68. doi: 10.1016/j.pbiomolbio.2018.03.008.
+- {{cite key="bib81" doi="10.2390/biecoll-jib-2010-126" pmid="20375446" text="bib81"}}  (2010). Qi D., King R.D., Hopkins A.L., Bickerton G.R., Soldatova L.N. An ontology for description of drug discovery investigations. J. Integr. Bioinform. 2010;7:126. doi: 10.2390/biecoll-jib-2010-126.
+- {{cite key="bib82" doi="10.1089/wound.2013.0442" pmid="24761358" text="bib82"}}  (2014). Reid B., Zhao M. The electrical response to injury: molecular mechanisms and wound healing. Adv. Wound Care (New Rochelle) 2014;3:184–201. doi: 10.1089/wound.2013.0442.
+- {{cite key="bib83" doi="10.1016/j.addr.2017.09.013" pmid="28919029" text="bib83"}}  (2018). Sanjay S.T., Zhou W., Dou M., Tavakoli H., Ma L., Xu F., Li X. Recent advances of controlled drug delivery using microfluidic platforms. Adv. Drug Deliv. Rev. 2018;128:3–28. doi: 10.1016/j.addr.2017.09.013.
+- {{cite key="bib84" doi="10.1186/s42234-018-0001-z" pmid="32232077" text="bib84"}}  (2018). Sanjuan-Alberte P., Alexander M.R., Hague R.J.M., Rawson F.J. Electrochemically stimulating developments in bioelectronic medicine. Bioelectron. Med. 2018;4:1. doi: 10.1186/s42234-018-0001-z.
+- {{cite key="bib85" doi="10.1186/1475-2867-11-25" pmid="21810252" text="bib85"}}  (2011). Schickling B.M., Aykin-Burns N., Leslie K.K., Spitz D.R., Korovkina V.P. An inhibitor of K+ channels modulates human endometrial tumor-initiating cells. Cancer Cell Int. 2011;11:25. doi: 10.1186/1475-2867-11-25.
+- {{cite key="bib86" doi="10.1186/1759-4499-2-1" pmid="20119518" text="bib86"}}  (2010). Sparkes A., Aubrey W., Byrne E., Clare A., Khan M.N., Liakata M., Markham M., Rowland J., Soldatova L.N., Whelan K.E. Towards robot scientists for autonomous scientific discovery. Autom. Exp. 2010;2:1. doi: 10.1186/1759-4499-2-1.
+- {{cite key="bib87" doi="10.1371/journal.pone.0003737" pmid="19011685" text="bib87"}}  (2008). Sundelacruz S., Levin M., Kaplan D.L. Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells. PLoS One. 2008;3:e3737. doi: 10.1371/journal.pone.0003737.
+- {{cite key="bib88" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="bib88"}}  (2009). Sundelacruz S., Levin M., Kaplan D.L. Role of membrane potential in the regulation of cell proliferation and differentiation. Stem Cell Rev. 2009;5:231–246. doi: 10.1007/s12015-009-9080-2.
+- {{cite key="bib89" doi="10.1089/ten.tea.2012.0425.rev" pmid="23738690" text="bib89"}}  (2013). Sundelacruz S., Levin M., Kaplan D.L. Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells. Tissue Eng. Part A. 2013;19:1889–1908. doi: 10.1089/ten.tea.2012.0425.rev.
+- {{cite key="bib90" doi="10.1016/j.biomaterials.2013.05.040" pmid="23764116" text="bib90"}}  (2013). Sundelacruz S., Li C., Choi Y.J., Levin M., Kaplan D.L. Bioelectric modulation of wound healing in a 3D in vitro model of tissue-engineered bone. Biomaterials. 2013;34:6695–6705. doi: 10.1016/j.biomaterials.2013.05.040.
+- {{cite key="bib91" doi="10.18632/oncotarget.16389" pmid="28415575" text="bib91"}}  (2017). Thurber A.E., Nelson M., Frost C.L., Levin M., Brackenbury W.J., Kaplan D.L. IK channel activation increases tumor growth and induces differential behavioral responses in two breast epithelial cell lines. Oncotarget. 2017;8:42382–42397. doi
+- {{cite key="bib92" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" text="bib92"}}  (2010). Tseng A.S., Beane W.S., Lemire J.M., Masi A., Levin M. Induction of vertebrate regeneration by a transient sodium current. J. Neurosci. 2010;30:13192–13200. doi: 10.1523/JNEUROSCI.3315-10.2010.
+- {{cite key="bib93" doi="10.2174/1389450043345227" pmid="15473249" text="bib93"}}  (2004). Yogeeswari P., Ragavendran J.V., Thirumurugan R., Saxena A., Sriram D. Ion channels as important targets for antiepileptic drug design. Curr. Drug Targets. 2004;5:589–602. doi: 10.2174/1389450043345227.
+- {{cite key="bib94" doi="10.1016/j.preteyeres.2011.10.001" pmid="22020127" text="bib94"}}  (2012). Zhao M., Chalmers L., Cao L., Vieira A.C., Mannis M., Reid B. Electrical signaling in control of ocular cell behaviors. Prog. Retin. Eye Res. 2012;31:65–88. doi: 10.1016/j.preteyeres.2011.10.001.

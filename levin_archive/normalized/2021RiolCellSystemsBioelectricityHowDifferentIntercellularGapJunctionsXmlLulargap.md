@@ -102,90 +102,81 @@ Experimentally, the relevance of bioelectrical activity in cell cycle and prolif
 
 ## Bibliography
 
-- {{cite key="B1-cancers-13-05300" doi="10.1016/j.ydbio.2019.10.031" pmid="32008805" label="1." text="Landge et al., 2020"}}
-- {{cite key="B2-cancers-13-05300" doi="10.1098/rsif.2020.0177" pmid="32486953" label="2." text="Leronni et al., 2020"}}
-- {{cite key="B3-cancers-13-05300" doi="10.1016/j.copbio.2018.03.008" pmid="29684787" label="3." text="Mathews et al., 2018"}}
-- {{cite key="B4-cancers-13-05300" doi="10.1016/j.pbiomolbio.2019.06.004" pmid="31255702" label="4." text="Cervera et al., 2019"}}
-- {{cite key="B5-cancers-13-05300" doi="10.1021/acs.jpclett.0c00641" pmid="32243754" label="5." text="Cervera et al., 2020"}}
-- {{cite key="B6-cancers-13-05300" doi="10.1038/s41598-017-15182-2" pmid="29118414" label="6." text="Gatenby et al., 2017"}}
-- {{cite key="B7-cancers-13-05300" doi="10.1387/ijdb.200114jw" pmid="33200809" label="7." text="Sousounis et al., 2020"}}
-- {{cite key="B8-cancers-13-05300" doi="10.1016/j.cell.2018.06.036" pmid="30057116" label="8." text="Vitali et al., 2018"}}
-- {{cite key="B9-cancers-13-05300" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" label="9." text="Levin et al., 2017"}}
-- {{cite key="B10-cancers-13-05300" doi="10.1002/dneu.22405" pmid="27265625" label="10." text="Mathews et al., 2017"}}
-- {{cite key="B11-cancers-13-05300" doi="10.1103/PhysRevX.6.031001" label="11." text="McNamara et al., 2016"}}
-- {{cite key="B12-cancers-13-05300" doi="10.1038/s41567-019-0765-4" pmid="33790984" label="12." text="McNamara et al., 2020"}}
-- {{cite key="B13-cancers-13-05300" doi="10.1021/acssensors.0c02058" pmid="33351601" label="13." text="Shi et al., 2021"}}
-- {{cite key="B14-cancers-13-05300" doi="10.1016/j.celrep.2015.04.021" pmid="25959821" label="14." text="Hitomi et al., 2015"}}
-- {{cite key="B15-cancers-13-05300" doi="10.3389/fncel.2020.00136" pmid="32528251" label="15." text="Pai et al., 2020"}}
-- {{cite key="B16-cancers-13-05300" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="16." text="Bates, 2015"}}
-- {{cite key="B17-cancers-13-05300" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="17." text="Levin, 2021"}}
-- {{cite key="B18-cancers-13-05300" doi="10.1242/dev.180794" pmid="33999994" label="18." text="Harris, 2021"}}
-- {{cite key="B19-cancers-13-05300" doi="10.1002/dvdy.22685" pmid="21761475" label="19." text="Vandenberg et al., 2011"}}
-- {{cite key="B20-cancers-13-05300" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="20." text="Pai et al., 2015"}}
-- {{cite key="B21-cancers-13-05300" doi="10.1186/s12861-019-0192-x" pmid="31226923" label="21." text="Weiß et al., 2019"}}
-- {{cite key="B22-cancers-13-05300" doi="10.1038/s41467-018-03334-5" pmid="29519998" label="22." text="Pai et al., 2018"}}
-- {{cite key="B23-cancers-13-05300" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" label="23." text="Durant et al., 2017"}}
-- {{cite key="B24-cancers-13-05300" doi="10.1073/pnas.0808328105" pmid="18931301" label="24." text="Morokuma et al., 2008"}}
-- {{cite key="B25-cancers-13-05300" doi="10.1242/dmm.010835" pmid="23471912" label="25." text="Chernet et al., 2013"}}
-- {{cite key="B26-cancers-13-05300" doi="10.1098/rsif.2014.0726" pmid="25401181" label="26." text="Sheldon et al., 2014"}}
-- {{cite key="B27-cancers-13-05300" doi="10.1021/acs.jpcb.9b01717" pmid="31003574" label="27." text="Cervera et al., 2019"}}
-- {{cite key="B28-cancers-13-05300" doi="10.1002/glia.22924" pmid="26435164" label="28." text="Ma et al., 2016"}}
-- {{cite key="B29-cancers-13-05300" doi="10.1155/2016/9025905" pmid="27642298" label="29." text="Banerjee, 2016"}}
-- {{cite key="B30-cancers-13-05300" doi="10.1016/j.bbamem.2005.11.004" pmid="16359943" label="30." text="Mesnil et al., 2005"}}
-- {{cite key="B31-cancers-13-05300" doi="10.1002/bies.20326" pmid="16299757" label="31." text="Capp, 2005"}}
-- {{cite key="B32-cancers-13-05300" doi="10.1038/nrc.2016.105" pmid="27782134" label="32." text="Aasen et al., 2016"}}
-- {{cite key="B33-cancers-13-05300" doi="10.3389/fonc.2019.01209" pmid="31781504" label="33." text="Zhang et al., 2019"}}
-- {{cite key="B34-cancers-13-05300" doi="10.3389/fonc.2018.00646" pmid="30622930" label="34." text="Sinyuk et al., 2018"}}
-- {{cite key="B35-cancers-13-05300" doi="10.3892/ijo.2017.4114" pmid="28902343" label="35." text="Phillips et al., 2017"}}
-- {{cite key="B36-cancers-13-05300" doi="10.1103/PhysRevE.102.052412" pmid="33327213" label="36." text="Cervera et al., 2020"}}
-- {{cite key="B37-cancers-13-05300" label="37." text="Hille, 1992"}}
-- {{cite key="B38-cancers-13-05300" doi="10.1038/ncomms1302" pmid="21556054" label="38." text="Kirkton et al., 2011"}}
-- {{cite key="B39-cancers-13-05300" doi="10.1038/srep20403" pmid="26841954" label="39." text="Cervera et al., 2016"}}
-- {{cite key="B40-cancers-13-05300" doi="10.1152/ajpcell.2001.281.5.C1604" pmid="11600424" label="40." text="Chen-Izu et al., 2001"}}
-- {{cite key="B41-cancers-13-05300" doi="10.1007/s00424-004-1250-0" pmid="15048573" label="41." text="Desplantez et al., 2004"}}
-- {{cite key="B42-cancers-13-05300" doi="10.1021/nn900039f" pmid="19222230" label="42." text="Ali et al., 2009"}}
-- {{cite key="B43-cancers-13-05300" doi="10.1021/nn3010119" pmid="22458890" label="43." text="Ali et al., 2012"}}
-- {{cite key="B44-cancers-13-05300" doi="10.1038/srep35201" pmid="27731412" label="44." text="Cervera et al., 2016"}}
-- {{cite key="B45-cancers-13-05300" doi="10.1038/s41467-018-06693-1" pmid="30291250" label="45." text="Glen et al., 2018"}}
-- {{cite key="B46-cancers-13-05300" doi="10.1371/journal.pcbi.1006577" pmid="30921323" label="46." text="Glen et al., 2019"}}
-- {{cite key="B47-cancers-13-05300" doi="10.1021/jp508304h" pmid="25286866" label="47." text="Cervera et al., 2014"}}
-- {{cite key="B48-cancers-13-05300" doi="10.1016/j.isci.2019.07.033" pmid="31430690" label="48." text="Yang et al., 2019"}}
-- {{cite key="B49-cancers-13-05300" doi="10.3390/biom10121654" pmid="33321749" label="49." text="Mulkearns-Hubert et al., 2020"}}
-- {{cite key="B50-cancers-13-05300" label="50." text="Hopperstad et al., 2004"}}
-- {{cite key="B51-cancers-13-05300" doi="10.1529/biophysj.104.039594" pmid="15454438" label="51." text="Tong et al., 2004"}}
-- {{cite key="B52-cancers-13-05300" label="52." text="Spray et al., 2004"}}
-- {{cite key="B53-cancers-13-05300" doi="10.1016/j.cels.2018.08.013" pmid="30292705" label="53." text="McNamara et al., 2018"}}
-- {{cite key="B54-cancers-13-05300" doi="10.1016/j.isci.2021.102505" pmid="34041452" label="54." text="Ebrahimkhani et al., 2021"}}
-- {{cite key="B55-cancers-13-05300" doi="10.1126/science.aad0874" pmid="26293939" label="55." text="Acardi, 2015"}}
-- {{cite key="B56-cancers-13-05300" doi="10.1016/j.isci.2018.12.003" pmid="30590250" label="56." text="Churchill et al., 2019"}}
-- {{cite key="B57-cancers-13-05300" doi="10.1002/bies.201100025" pmid="21503935" label="57." text="Soto et al., 2011"}}
-- {{cite key="B58-cancers-13-05300" doi="10.1038/s41388-019-0741-6" pmid="30814684" label="58." text="Aasen et al., 2019"}}
-- {{cite key="B59-cancers-13-05300" doi="10.3389/fphys.2013.00185" pmid="23882223" label="59." text="Yang et al., 2013"}}
-- {{cite key="B60-cancers-13-05300" doi="10.4161/cc.8.21.9888" pmid="19823012" label="60." text="Blackiston et al., 2009"}}
-- {{cite key="B61-cancers-13-05300" doi="10.1098/rstb.2013.0094" pmid="24493742" label="61." text="Urrego et al., 2014"}}
-- {{cite key="B62-cancers-13-05300" doi="10.1002/adtp.202000248" label="62." text="Robinson et al., 2021"}}
-- {{cite key="B63-cancers-13-05300" doi="10.3390/ijms161126065" pmid="26610482" label="63." text="Emmons-Bell et al., 2015"}}
-- {{cite key="B64-cancers-13-05300" doi="10.1146/annurev-biophys-062920-063555" pmid="33651949" label="64." text="Lazzari-Dean et al., 2021"}}
-- {{cite key="B65-cancers-13-05300" doi="10.1021/acs.jpcb.7b04774" pmid="28714698" label="65." text="Cervera et al., 2017"}}
-- {{cite key="B66-cancers-13-05300" doi="10.3389/fnins.2020.00404" pmid="32425751" label="66." text="Ribeiro et al., 2020"}}
-- {{cite key="B67-cancers-13-05300" doi="10.3390/cancers7020813" pmid="26010603" label="67." text="Rao et al., 2015"}}
-- {{cite key="B68-cancers-13-05300" doi="10.3390/cancers11030287" pmid="30823672" label="68." text="Serrano-Novillo et al., 2019"}}
-- {{cite key="B69-cancers-13-05300" doi="10.3390/cancers12103068" pmid="33096667" label="69." text="Griffin et al., 2020"}}
-- {{cite key="B70-cancers-13-05300" doi="10.1016/j.tcb.2019.07.001" pmid="31358412" label="70." text="Martins-Marques et al., 2019"}}
-- {{cite key="B71-cancers-13-05300" doi="10.3389/fncel.2014.00324" pmid="25360082" label="71." text="Palacios-Prado et al., 2014"}}
-- {{cite key="B72-cancers-13-05300" doi="10.1016/j.cels.2021.04.011" pmid="34139162" label="72." text="Galera-Laporta et al., 2021"}}
-- {{cite key="B73-cancers-13-05300" doi="10.1529/biophysj.108.140863" pmid="18805925" label="73." text="Benninger et al., 2008"}}
-- {{cite key="B74-cancers-13-05300" doi="10.1111/j.1749-6632.1980.tb15966.x" pmid="6249141" label="74." text="Loewenstein, 1980"}}
-- {{cite key="B75-cancers-13-05300" doi="10.1007/s00232-007-9072-6" pmid="17960321" label="75." text="Trosko, 2007"}}
-- {{cite key="B76-cancers-13-05300" doi="10.1016/j.bbamem.2015.03.034" pmid="25843679" label="76." text="Kale et al., 2015"}}
-- {{cite key="B77-cancers-13-05300" doi="10.2174/1381612823666170530105837" pmid="28554310" label="77." text="Tuszynski et al., 2017"}}
-- {{cite key="B78-cancers-13-05300" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="78." text="Tseng et al., 2010"}}
-- {{cite key="B16-cancers-13-05300" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="16." text="Bates et al., 2015"}}
-- {{cite key="B17-cancers-13-05300" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="17." text="Levin et al., 2021"}}
-- {{cite key="B18-cancers-13-05300" doi="10.1242/dev.180794" pmid="33999994" label="18." text="Harris et al., 2021"}}
-- {{cite key="B29-cancers-13-05300" doi="10.1155/2016/9025905" pmid="27642298" label="29." text="Banerjee et al., 2016"}}
-- {{cite key="B31-cancers-13-05300" doi="10.1002/bies.20326" pmid="16299757" label="31." text="Capp et al., 2005"}}
-- {{cite key="B37-cancers-13-05300" label="37." text="Hille et al., 1992"}}
-- {{cite key="B55-cancers-13-05300" doi="10.1126/science.aad0874" pmid="26293939" label="55." text="Acardi et al., 2015"}}
-- {{cite key="B74-cancers-13-05300" doi="10.1111/j.1749-6632.1980.tb15966.x" pmid="6249141" label="74." text="Loewenstein et al., 1980"}}
-- {{cite key="B75-cancers-13-05300" doi="10.1007/s00232-007-9072-6" pmid="17960321" label="75." text="Trosko et al., 2007"}}
+- {{cite key="B1-cancers-13-05300" doi="10.1016/j.ydbio.2019.10.031" pmid="32008805" label="1." text="Landge et al., 2020"}} Landge, Jordan, Diego et al. (2020). Pattern formation mechanisms of self-organizing reaction-diffusion systems Dev. Biol.
+- {{cite key="B2-cancers-13-05300" doi="10.1098/rsif.2020.0177" pmid="32486953" label="2." text="Leronni et al., 2020"}} Leronni, Bardella, Dorfmann et al. (2020). On the coupling of mechanics with bioelectricity and its role in morphogenesis J. R. Soc. Interface
+- {{cite key="B3-cancers-13-05300" doi="10.1016/j.copbio.2018.03.008" pmid="29684787" label="3." text="Mathews et al., 2018"}} Mathews, Levin (2018). The body electric 2.0: Recent advances in developmental bioelectricity for regenerative and synthetic bioengineering Curr. Opin. Biotechnol.
+- {{cite key="B4-cancers-13-05300" doi="10.1016/j.pbiomolbio.2019.06.004" pmid="31255702" label="4." text="Cervera et al., 2019"}} Cervera, Pai, Levin et al. (2019). From non-excitable single-cell to multicellular bioelectrical states supported by ion channels and gap junction proteins: Electrical potentials as distributed controllers Prog. Biophys. Mol. Biol.
+- {{cite key="B5-cancers-13-05300" doi="10.1021/acs.jpclett.0c00641" pmid="32243754" label="5." text="Cervera et al., 2020"}} Cervera, Levin, Mafe (2020). Bioelectrical Coupling of Single-Cell States in Multicellular Systems J. Phys. Chem. Lett.
+- {{cite key="B6-cancers-13-05300" doi="10.1038/s41598-017-15182-2" pmid="29118414" label="6." text="Gatenby et al., 2017"}} Gatenby, Frieden (2017). Cellular information dynamics through transmembrane flow of Ions Sci. Rep.
+- {{cite key="B7-cancers-13-05300" doi="10.1387/ijdb.200114jw" pmid="33200809" label="7." text="Sousounis et al., 2020"}} Sousounis, Erdogan, Levin et al. (2020). Precise control of ion channel and gap junction expression is required for patterning of the regenerating axolotl limb Int. J. Dev. Biol.
+- {{cite key="B8-cancers-13-05300" doi="10.1016/j.cell.2018.06.036" pmid="30057116" label="8." text="Vitali et al., 2018"}} Vitali, Fièvre, Telley et al. (2018). Progenitor Hyperpolarization Regulates the Sequential Generation of Neuronal Subtypes in the Developing Neocortex Cell
+- {{cite key="B9-cancers-13-05300" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" label="9." text="Levin et al., 2017"}} Levin, Pezzulo, Finkelstein (2017). Endogenous Bioelectric Signaling Networks: Exploiting Voltage Gradients for Control of Growth and Form Annu. Rev. Biomed. Eng.
+- {{cite key="B10-cancers-13-05300" doi="10.1002/dneu.22405" pmid="27265625" label="10." text="Mathews et al., 2017"}} Mathews, Levin (2017). Gap junctional signaling in pattern regulation: Physiological network connectivity instructs growth and form Dev. Neurobiol.
+- {{cite key="B11-cancers-13-05300" doi="10.1103/PhysRevX.6.031001" label="11." text="McNamara et al., 2016"}} McNamara, Zhang, Werley et al. (2016). Optically Controlled Oscillators in an Engineered Bioelectric Tissue Phys. Rev. X
+- {{cite key="B12-cancers-13-05300" doi="10.1038/s41567-019-0765-4" pmid="33790984" label="12." text="McNamara et al., 2020"}} McNamara, Salegame, Tanoury et al. (2020). Bioelectrical domain walls in homogeneous tissues Nat. Phys.
+- {{cite key="B13-cancers-13-05300" doi="10.1021/acssensors.0c02058" pmid="33351601" label="13." text="Shi et al., 2021"}} Shi, Yang, Gao et al. (2021). Optical Imaging of Electrical and Mechanical Couplings between Cells ACS Sens.
+- {{cite key="B14-cancers-13-05300" doi="10.1016/j.celrep.2015.04.021" pmid="25959821" label="14." text="Hitomi et al., 2015"}} Hitomi, Deleyrolle, Mulkearns-Hubert et al. (2015). Differential Connexin Function Enhances Self-Renewal in Glioblastoma Cell Rep.
+- {{cite key="B15-cancers-13-05300" doi="10.3389/fncel.2020.00136" pmid="32528251" label="15." text="Pai et al., 2020"}} Pai, Cervera, Mafe et al. (2020). HCN2 channel-induced rescue of brain teratogenesis via local and long-range bioelectric repair Front. Cell. Neurosci.
+- {{cite key="B16-cancers-13-05300" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="16." text="Bates et al., 2015"}} Bates (2015). Ion channels in development and cancer Annu. Rev. Cell Dev. Biol.
+- {{cite key="B17-cancers-13-05300" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="17." text="Levin et al., 2021"}} Levin (2021). Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer Cell
+- {{cite key="B18-cancers-13-05300" doi="10.1242/dev.180794" pmid="33999994" label="18." text="Harris et al., 2021"}} Harris (2021). Bioelectric signaling as a unique regulator of development and regeneration Development
+- {{cite key="B19-cancers-13-05300" doi="10.1002/dvdy.22685" pmid="21761475" label="19." text="Vandenberg et al., 2011"}} Vandenberg, Morrie, Adams (2011). V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis Dev. Dyn.
+- {{cite key="B20-cancers-13-05300" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="20." text="Pai et al., 2015"}} Pai, Lemire, Paré et al. (2015). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation J. Neurosci.
+- {{cite key="B21-cancers-13-05300" doi="10.1186/s12861-019-0192-x" pmid="31226923" label="21." text="Weiß et al., 2019"}} Weiß, Bohrmann (2019). Electrochemical patterns during Drosophila oogenesis: Ion-transport mechanisms generate stage-specific gradients of pH and membrane potential in the follicle-cell epithelium BMC Dev. Biol.
+- {{cite key="B22-cancers-13-05300" doi="10.1038/s41467-018-03334-5" pmid="29519998" label="22." text="Pai et al., 2018"}} Pai, Pietak, Willocq et al. (2018). HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns Nat. Commun.
+- {{cite key="B23-cancers-13-05300" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" label="23." text="Durant et al., 2017"}} Durant, Morokuma, Fields et al. (2017). Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous Bioelectric Gradients Biophys. J.
+- {{cite key="B24-cancers-13-05300" doi="10.1073/pnas.0808328105" pmid="18931301" label="24." text="Morokuma et al., 2008"}} Morokuma, Blackiston, Adams et al. (2008). Modulation of potassium channel function confers a hyperproliferative invasive phenotype on embryonic stem cells Proc. Natl. Acad. Sci. USA.
+- {{cite key="B25-cancers-13-05300" doi="10.1242/dmm.010835" pmid="23471912" label="25." text="Chernet et al., 2013"}} Chernet, Levin (2013). Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model Dis. Model. Mech.
+- {{cite key="B26-cancers-13-05300" doi="10.1098/rsif.2014.0726" pmid="25401181" label="26." text="Sheldon et al., 2014"}} Sheldon, Mashayamombe, Shi et al. (2014). Alterations in gap junction connexin43/connexin45 ratio mediate a transition from quiescence to excitation in a mathematical model of the myometrium J. R. Soc. Interface
+- {{cite key="B27-cancers-13-05300" doi="10.1021/acs.jpcb.9b01717" pmid="31003574" label="27." text="Cervera et al., 2019"}} Cervera, Manzanares, Mafe et al. (2019). Synchronization of Bioelectric Oscillations in Networks of Nonexcitable Cells: From Single-Cell to Multicellular States J. Phys. Chem. B
+- {{cite key="B28-cancers-13-05300" doi="10.1002/glia.22924" pmid="26435164" label="28." text="Ma et al., 2016"}} Ma, Buckalew, Du et al. (2016). Gap Junction Coupling Confers Isopotentiality on Astrocyte Syncytium Glial
+- {{cite key="B29-cancers-13-05300" doi="10.1155/2016/9025905" pmid="27642298" label="29." text="Banerjee et al., 2016"}} Banerjee (2016). Connexin’s connection in breast cancer growth and progression Int. J. Cell Biol.
+- {{cite key="B30-cancers-13-05300" doi="10.1016/j.bbamem.2005.11.004" pmid="16359943" label="30." text="Mesnil et al., 2005"}} Mesnil, Crespin, Avanzo et al. (2005). Defective gap junctional intercellular communication in the carcinogenic process Biochim. Biophys. Acta
+- {{cite key="B31-cancers-13-05300" doi="10.1002/bies.20326" pmid="16299757" label="31." text="Capp et al., 2005"}} Capp (2005). Stochastic gene expression, disruption of tissue averaging effects and cancer as a disease of development BioEssays
+- {{cite key="B32-cancers-13-05300" doi="10.1038/nrc.2016.105" pmid="27782134" label="32." text="Aasen et al., 2016"}} Aasen, Mesnil, Naus et al. (2016). Gap junctions and cancer: Communicating for 50 years Nat. Rev. Cancer
+- {{cite key="B33-cancers-13-05300" doi="10.3389/fonc.2019.01209" pmid="31781504" label="33." text="Zhang et al., 2019"}} Zhang, Liu, Chen et al. (2019). Prognostic and Clinic Pathological Value of Cx43 Expression in Glioma: A Meta-Analysis Front. Oncol.
+- {{cite key="B34-cancers-13-05300" doi="10.3389/fonc.2018.00646" pmid="30622930" label="34." text="Sinyuk et al., 2018"}} Sinyuk, Mulkearns-Hubert, Reizes et al. (2018). Cancer Connectors: Connexins, Gap Junctions, and Communication Front. Oncol.
+- {{cite key="B35-cancers-13-05300" doi="10.3892/ijo.2017.4114" pmid="28902343" label="35." text="Phillips et al., 2017"}} Phillips, Williams, Zambrano et al. (2017). Connexin 43 in the development and progression of breast cancer: What’s the connection? Int. J. Oncol.
+- {{cite key="B36-cancers-13-05300" doi="10.1103/PhysRevE.102.052412" pmid="33327213" label="36." text="Cervera et al., 2020"}} Cervera, Ramirez, Levin et al. (2020). Community effects allow bioelectrical reprogramming of cell membrane potentials in multicellular aggregates: Model simulations Phys. Rev. E
+- {{cite key="B37-cancers-13-05300" label="37." text="Hille et al., 1992"}} Hille (1992).  Ion Channels of Excitable Membranes
+- {{cite key="B38-cancers-13-05300" doi="10.1038/ncomms1302" pmid="21556054" label="38." text="Kirkton et al., 2011"}} Kirkton, Bursac (2011). Engineering biosynthetic excitable tissues from unexcitable cells for electrophysiological and cell therapy studies Nat. Commun.
+- {{cite key="B39-cancers-13-05300" doi="10.1038/srep20403" pmid="26841954" label="39." text="Cervera et al., 2016"}} Cervera, Alcaraz, Mafe (2016). Bioelectrical signals and ion channels in the modeling of multicellular patterns and caner biophysics Sci. Rep.
+- {{cite key="B40-cancers-13-05300" doi="10.1152/ajpcell.2001.281.5.C1604" pmid="11600424" label="40." text="Chen-Izu et al., 2001"}} Chen-Izu, Moreno, Spangler (2001). Opposing gates model for voltage gating of gap junction channels Am. J. Physiol. Cell Physiol.
+- {{cite key="B41-cancers-13-05300" doi="10.1007/s00424-004-1250-0" pmid="15048573" label="41." text="Desplantez et al., 2004"}} Desplantez, Halliday, Dupont et al. (2004). Cardiac connexins Cx43 and Cx45: Formation of diverse gap junction channels with diverse electrical properties Pflugers Arch.
+- {{cite key="B42-cancers-13-05300" doi="10.1021/nn900039f" pmid="19222230" label="42." text="Ali et al., 2009"}} Ali, Ramirez, Mafe et al. (2009). A pH-Tunable Nanofluidic Diode with a Broad Range of Rectifying Properties ACS Nano
+- {{cite key="B43-cancers-13-05300" doi="10.1021/nn3010119" pmid="22458890" label="43." text="Ali et al., 2012"}} Ali, Ramirez, Nguyen et al. (2012). Single cigar-shaped nanopores functionalized with amphoteric amino acid chains: Experimental and theoretical characterization ACS Nano
+- {{cite key="B44-cancers-13-05300" doi="10.1038/srep35201" pmid="27731412" label="44." text="Cervera et al., 2016"}} Cervera, Meseguer, Mafe (2016). The interplay between genetic and bioelectrical signaling permits a spatial regionalisation of membrane potentials in model multicellular ensembles Sci. Rep.
+- {{cite key="B45-cancers-13-05300" doi="10.1038/s41467-018-06693-1" pmid="30291250" label="45." text="Glen et al., 2018"}} Glen, McDevitt, Kemp (2018). Dynamic intercellular transport modulates the spatial patterning of differentiation during early neural commitment Nat. Commun.
+- {{cite key="B46-cancers-13-05300" doi="10.1371/journal.pcbi.1006577" pmid="30921323" label="46." text="Glen et al., 2019"}} Glen, Kemp, Voit (2019). Agent-based modeling of morphogenetic systems: Advantages and challenges PLoS Comput. Biol.
+- {{cite key="B47-cancers-13-05300" doi="10.1021/jp508304h" pmid="25286866" label="47." text="Cervera et al., 2014"}} Cervera, Alcaraz, Mafe (2014). Membrane potential bi-stability in non-excitable cells as described by inward and outward voltage-gated ion channels J. Phys. Chem. B
+- {{cite key="B48-cancers-13-05300" doi="10.1016/j.isci.2019.07.033" pmid="31430690" label="48." text="Yang et al., 2019"}} Yang, Lampe, Kensel-Hammes et al. (2019). Connexin 43 Functions as a Positive Regulator of Stem Cell Differentiation into Definitive Endoderm and Pancreatic Progenitors iScience
+- {{cite key="B49-cancers-13-05300" doi="10.3390/biom10121654" pmid="33321749" label="49." text="Mulkearns-Hubert et al., 2020"}} Mulkearns-Hubert, Reizes, Lathia (2020). Connexins in Cancer: Jekyll or Hyde? Biomolecules
+- {{cite key="B50-cancers-13-05300" label="50." text="Hopperstad et al., 2004"}} Hopperstad, Srinivas, Fort et al. (2004). Gap junction mutations in human disease Adv. Mol. Cell Biol.
+- {{cite key="B51-cancers-13-05300" doi="10.1529/biophysj.104.039594" pmid="15454438" label="51." text="Tong et al., 2004"}} Tong, Liu, Dong et al. (2004). Exchange of gating properties between rat cx46 and chicken cx45.6 Biophys. J.
+- {{cite key="B52-cancers-13-05300" label="52." text="Spray et al., 2004"}} Spray, Schemes, Rozental et al. (2004). Cell-Cell Communication: An Overview Emphasizing Gap Junctions From Molecules to Networks. An Introduction to Cellular and Molecular Neuroscience
+- {{cite key="B53-cancers-13-05300" doi="10.1016/j.cels.2018.08.013" pmid="30292705" label="53." text="McNamara et al., 2018"}} McNamara, Dodson, Huang et al. (2018). Geometry-Dependent Arrhythmias in Electrically Excitable Tissues Cell Syst.
+- {{cite key="B54-cancers-13-05300" doi="10.1016/j.isci.2021.102505" pmid="34041452" label="54." text="Ebrahimkhani et al., 2021"}} Ebrahimkhani, Levin (2021). Synthetic living machines: A new window on life iScience
+- {{cite key="B55-cancers-13-05300" doi="10.1126/science.aad0874" pmid="26293939" label="55." text="Acardi et al., 2015"}} Acardi (2015). Lipids link ion channels and cancer. Membrane voltage connects lipid organization to cell proliferation Science
+- {{cite key="B56-cancers-13-05300" doi="10.1016/j.isci.2018.12.003" pmid="30590250" label="56." text="Churchill et al., 2019"}} Churchill, Winter, Tuszynski et al. (2019). Electroceutical Design Environment: An Ion Channel Database with Small Molecule Modulators and Tissue Expression Information iScience
+- {{cite key="B57-cancers-13-05300" doi="10.1002/bies.201100025" pmid="21503935" label="57." text="Soto et al., 2011"}} Soto, Sonnenschein (2011). The tissue organization field theory of cancer: A testable replacement for the somatic mutation theory Bioessays
+- {{cite key="B58-cancers-13-05300" doi="10.1038/s41388-019-0741-6" pmid="30814684" label="58." text="Aasen et al., 2019"}} Aasen, Leithe, Graham et al. (2019). Connexins in cancer: Bridging the gap to the clinic Oncogene
+- {{cite key="B59-cancers-13-05300" doi="10.3389/fphys.2013.00185" pmid="23882223" label="59." text="Yang et al., 2013"}} Yang, Brackenbury (2013). Membrane potential and cancer progression Front. Physiol.
+- {{cite key="B60-cancers-13-05300" doi="10.4161/cc.8.21.9888" pmid="19823012" label="60." text="Blackiston et al., 2009"}} Blackiston, McLaughlin, Levin (2009). Bioelectric controls of cell proliferation: Ion channels, membrane voltage and the cell cycle Cell Cycle
+- {{cite key="B61-cancers-13-05300" doi="10.1098/rstb.2013.0094" pmid="24493742" label="61." text="Urrego et al., 2014"}} Urrego, Tomczak, Zahed et al. (2014). Potassium channels in cell cycle and cell proliferation Phil. Trans. R. Soc. B
+- {{cite key="B62-cancers-13-05300" doi="10.1002/adtp.202000248" label="62." text="Robinson et al., 2021"}} Robinson, Jain, Sherman et al. (2021). Toward Hijacking Bioelectricity in Cancer to Develop New Bioelectronic Medicine Adv. Therap.
+- {{cite key="B63-cancers-13-05300" doi="10.3390/ijms161126065" pmid="26610482" label="63." text="Emmons-Bell et al., 2015"}} Emmons-Bell, Durant, Hammelman et al. (2015). Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-type Girardia dorotocephala flatworms Int. J. Mol. Sci.
+- {{cite key="B64-cancers-13-05300" doi="10.1146/annurev-biophys-062920-063555" pmid="33651949" label="64." text="Lazzari-Dean et al., 2021"}} Lazzari-Dean, Gest, Miller (2021). Measuring Absolute Membrane Potential across Space and Time Annu. Rev. Biophys.
+- {{cite key="B65-cancers-13-05300" doi="10.1021/acs.jpcb.7b04774" pmid="28714698" label="65." text="Cervera et al., 2017"}} Cervera, Meseguer, Mafe (2017). MicroRNA Intercellular Transfer and Bioelectrical Regulation of Model Multicellular Ensembles by the Gap Junction Connectivity J. Phys. Chem. B
+- {{cite key="B66-cancers-13-05300" doi="10.3389/fnins.2020.00404" pmid="32425751" label="66." text="Ribeiro et al., 2020"}} Ribeiro, Elghajiji, Fraser et al. (2020). Human Breast Cancer Cells Demonstrate Electrical Excitability Front. Neurosci.
+- {{cite key="B67-cancers-13-05300" doi="10.3390/cancers7020813" pmid="26010603" label="67." text="Rao et al., 2015"}} Rao, Perez-Neut, Kaja et al. (2015). Voltage-Gated Ion Channels in Cancer Cell Proliferation Cancers
+- {{cite key="B68-cancers-13-05300" doi="10.3390/cancers11030287" pmid="30823672" label="68." text="Serrano-Novillo et al., 2019"}} Serrano-Novillo, Capera, Colomer-Molera et al. (2019). Implication of Voltage-Gated Potassium Channels in Neoplastic Cell Proliferation Cancers
+- {{cite key="B69-cancers-13-05300" doi="10.3390/cancers12103068" pmid="33096667" label="69." text="Griffin et al., 2020"}} Griffin, Khan, Basu et al. (2020). Ion Channels as Therapeutic Targets in High Grade Gliomas Cancers
+- {{cite key="B70-cancers-13-05300" doi="10.1016/j.tcb.2019.07.001" pmid="31358412" label="70." text="Martins-Marques et al., 2019"}} Martins-Marques, Ribeiro-Rodrigues, Batista-Almeida et al. (2019). Biological Functions of Connexin43 Beyond Intercellular Communication Trends Cell Biol.
+- {{cite key="B71-cancers-13-05300" doi="10.3389/fncel.2014.00324" pmid="25360082" label="71." text="Palacios-Prado et al., 2014"}} Palacios-Prado, Huetteroth, Pereda (2014). Hemichannel composition and electrical synaptic transmission: Molecular diversity and its implications for electrical rectification Front. Cell Neurosci.
+- {{cite key="B72-cancers-13-05300" doi="10.1016/j.cels.2021.04.011" pmid="34139162" label="72." text="Galera-Laporta et al., 2021"}} Galera-Laporta, Comerci, Garcia-Ojalvo et al. (2021). IonoBiology: The functional dynamics of the intracellular metallome, with lessons from bacteria Cell Syst.
+- {{cite key="B73-cancers-13-05300" doi="10.1529/biophysj.108.140863" pmid="18805925" label="73." text="Benninger et al., 2008"}} Benninger, Zhang, Head et al. (2008). Gap junction coupling and calcium waves in the pancreatic islet Biophys. J.
+- {{cite key="B74-cancers-13-05300" doi="10.1111/j.1749-6632.1980.tb15966.x" pmid="6249141" label="74." text="Loewenstein et al., 1980"}} Loewenstein (1980). Junctional cell-to-cell communication and growth control Ann. N. Y. Acad. Sci.
+- {{cite key="B75-cancers-13-05300" doi="10.1007/s00232-007-9072-6" pmid="17960321" label="75." text="Trosko et al., 2007"}} Trosko (2007). Gap junctional intercellular communication as a biological “Rosetta stone” in understanding, in a systems biological manner, stem cell behavior, mechanisms of epigenetic toxicology, chemoprevention and chemotherapy J. Membr. Biol.
+- {{cite key="B76-cancers-13-05300" doi="10.1016/j.bbamem.2015.03.034" pmid="25843679" label="76." text="Kale et al., 2015"}} Kale, Amin, Pandey (2015). Targeting ion channels for cancer therapy by repurposing the approved drugs Biochim. Biophys. Acta.
+- {{cite key="B77-cancers-13-05300" doi="10.2174/1381612823666170530105837" pmid="28554310" label="77." text="Tuszynski et al., 2017"}} Tuszynski, Tilli, Levin (2017). Ion Channel and Neurotransmitter Modulators as Electroceutical Approaches to the Control of Cancer Curr. Pharm. Des.
+- {{cite key="B78-cancers-13-05300" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="78." text="Tseng et al., 2010"}} Tseng, Beane, Lemire et al. (2010). Induction of vertebrate regeneration by a transient sodium current J. Neurosci.

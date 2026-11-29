@@ -115,131 +115,114 @@ In summary, we suggest that internal competition between stem-cell lineages dest
 
 ## Bibliography
 
-- {{cite key="cit0001" doi="10.1016/j.cub.2004.12.016" pmid="15649348" label="[1]" text="Miller et al., 2005"}}
-- {{cite key="cit0002" doi="10.1007/s00427-012-0399-3" pmid="22543423" label="[2]" text="Ereskovsky et al., 2013"}}
-- {{cite key="cit0003" doi="10.1016/j.gde.2016.06.017" pmid="27420173" label="[3]" text="Martindale, 2016"}}
-- {{cite key="cit0004" label="[4]" text="Fautin, 2002"}}
-- {{cite key="cit0005" doi="10.1016/j.cub.2009.02.045" pmid="19368867" label="[5]" text="Bouriat et al., 2009"}}
-- {{cite key="cit0006" doi="10.1007/978-1-4939-7802-1_2" pmid="29916155" label="[6]" text="Rink et al., 2018"}}
-- {{cite key="cit0007" label="[7]" text="Zattara et al., 2016"}}
-- {{cite key="cit0008" doi="10.1086/BBLv221n1p43" pmid="21876110" label="[8]" text="Kürn et al., 2011"}}
-- {{cite key="cit0009" doi="10.1016/j.ydbio.2017.10.010" pmid="29198565" label="[9]" text="Lai et al., 2018"}}
-- {{cite key="cit0011" label="[11]" text="Subramoniam et al., 2018"}}
-- {{cite key="cit0012" doi="10.1016/j.tig.2010.12.002" pmid="21334090" label="[12]" text="Neaves et al., 2011"}}
-- {{cite key="cit0013" label="[13]" text="[13]"}}
-- {{cite key="cit0014" doi="10.1016/0027-5107(64)90047-8" pmid="14195748" label="[14]" text="[14]"}}
-- {{cite key="cit0015" label="[15]" text="Jaenike, 1978"}}
-- {{cite key="cit0016" doi="10.1093/jhered/esq005" pmid="20212007" label="[16]" text="D’Souza et al., 2010"}}
-- {{cite key="cit0019" doi="10.1016/j.tree.2006.10.008" pmid="17056152" label="[19]" text="Harshman et al., 2007"}}
-- {{cite key="cit0020" doi="10.1098/rspb.2016.2226" pmid="28003455" label="[20]" text="Auld et al., 2016"}}
-- {{cite key="cit0023" doi="10.1016/j.tree.2017.06.002" pmid="28651895" label="[23]" text="Burke et al., 2017"}}
-- {{cite key="cit0024" doi="10.1111/jeb.13523" pmid="31424583" label="[24]" text="Burke et al., 2019"}}
-- {{cite key="cit0025" doi="10.1371/journal.pbio.3000275" pmid="31170137" label="[25]" text="Thomas et al., 2019"}}
-- {{cite key="cit0026" doi="10.1098/rstb.2014.0219" pmid="26056363" label="[26]" text="Aktipis et al., 2015"}}
-- {{cite key="cit0027" doi="10.1111/brv.12415" pmid="29663630" label="[27]" text="Albuquerque et al., 2018"}}
-- {{cite key="cit0028" doi="10.1242/dev.047969" pmid="21098563" label="[28]" text="Juliano et al., 2010"}}
-- {{cite key="cit0029" doi="10.1146/annurev-genet-120417-031441" pmid="30476449" label="[29]" text="Czech et al., 2018"}}
-- {{cite key="cit0030" doi="10.1038/nature12987" pmid="24429634" label="[30]" text="Ross et al., 2014"}}
-- {{cite key="cit0031" doi="10.1002/bies.201000001" pmid="20586054" label="[31]" text="Gustafson et al., 2010"}}
-- {{cite key="cit0032" doi="10.1007/s00018-018-2766-3" pmid="29397397" label="[32]" text="De Keuckelaere et al., 2018"}}
-- {{cite key="cit0033" doi="10.1242/dev.073304" pmid="22669818" label="[33]" text="Pek et al., 2012"}}
-- {{cite key="cit0034" doi="10.1007/978-1-4939-7802-1_1" pmid="29916154" label="[34]" text="Sluys et al., 2018"}}
-- {{cite key="cit0035" doi="10.1016/j.stem.2011.10.004" pmid="22056138" label="[35]" text="Biteau et al., 2011"}}
-- {{cite key="cit0036" doi="10.1186/2041-9139-4-2" pmid="23294912" label="[36]" text="Solana, 2013"}}
-- {{cite key="cit0037" doi="10.1111/j.1558-5646.2009.00929.x" pmid="20100213" label="[37]" text="Strassmann et al., 2010"}}
-- {{cite key="cit0038" doi="10.1016/0022-5193(64)90038-4" pmid="5875341" label="[38]" text="Hamilton, 1964"}}
-- {{cite key="cit0039" doi="10.1098/rspb.1996.0121" pmid="8760489" label="[39]" text="Michod, 1996"}}
-- {{cite key="cit0040" doi="10.1093/icb/43.1.64" pmid="21680410" label="[40]" text="Michod et al., 2003"}}
-- {{cite key="cit0041" label="[41]" text="Fields et al., 2018a"}}
-- {{cite key="cit0042" doi="10.1080/19420889.2019.1643666" pmid="31413788" label="[42]" text="Fields et al., 2019"}}
-- {{cite key="cit0043" doi="10.1007/978-1-4939-7802-1_3" pmid="29916156" label="[43]" text="Vila-Farré et al., 2018"}}
-- {{cite key="cit0044" doi="10.1038/270301a0" pmid="593350" label="[44]" text="Kirkwood, 1977"}}
-- {{cite key="cit0045" doi="10.1098/rstb.2014.0220" pmid="26056364" label="[45]" text="Boddy et al., 2015"}}
-- {{cite key="cit0046" doi="10.1111/eva.12444" pmid="28250806" label="[46]" text="Jacqueline et al., 2017"}}
-- {{cite key="cit0047" doi="10.1186/s12943-016-0491-9" pmid="26768585" label="[47]" text="Ng et al., 2016"}}
-- {{cite key="cit0048" doi="10.4172/2324-9110.S1-002" pmid="25525610" label="[48]" text="Chernet et al., 2013"}}
-- {{cite key="cit0049" doi="10.1016/j.semcdb.2009.04.005" pmid="19427247" label="[49]" text="Oviedo et al., 2009"}}
-- {{cite key="cit0050" doi="10.1002/wsbm.1410" pmid="29148257" label="[50]" text="Fields et al., 2018b"}}
-- {{cite key="cit0051" doi="10.1126/science.1065507" pmid="11935015" label="[51]" text="West et al., 2002"}}
-- {{cite key="cit0052" doi="10.1371/journal.pbio.1002226" pmid="26284777" label="[52]" text="Bordenstein et al., 2015"}}
-- {{cite key="cit0053" doi="10.2436/20.1501.01.188" pmid="24568029" label="[53]" text="Guerrero et al., 2013"}}
-- {{cite key="cit0054" doi="10.2217/rme.11.69" pmid="22050517" label="[54]" text="Levin, 2011"}}
-- {{cite key="cit0055" doi="10.1098/rsif.2014.1383" pmid="25788538" label="[55]" text="Friston et al., 2015"}}
-- {{cite key="cit0056" doi="10.7551/978-0-262-33936-0-ch059" label="[56]" text="Ferreira et al., 2016"}}
-- {{cite key="cit0057" label="[57]" text="Ferreira et al., 2018"}}
-- {{cite key="cit0058" label="[58]" text="Ferreira et al., 2018"}}
-- {{cite key="cit0059" doi="10.1016/j.plrev.2019.06.001" pmid="31320316" label="[59]" text="Kuchling et al., 2020"}}
-- {{cite key="cit0060" doi="10.1038/nrn2787" pmid="20068583" label="[60]" text="Friston, 2010"}}
-- {{cite key="cit0061" doi="10.1098/rsif.2013.0475" pmid="23825119" label="[61]" text="Friston, 2013"}}
-- {{cite key="cit0062" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="[62]" text="Baluška et al., 2016"}}
-- {{cite key="cit0063" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="[63]" text="Levin, 2019"}}
-- {{cite key="cit0064" doi="10.1016/0012-1606(83)90201-4" pmid="6684600" label="[64]" text="Sulston et al., 1983"}}
-- {{cite key="cit0065" doi="10.1016/0012-1606(79)90035-6" pmid="478167" label="[65]" text="Kimble et al., 1979"}}
-- {{cite key="cit0066" doi="10.1242/dev.121.6.1815" pmid="7600996" label="[66]" text="Boyle et al., 1995"}}
-- {{cite key="cit0067" doi="10.1146/annurev.cellbio.042308.13350" pmid="19807280" label="[67]" text="DeFalco et al., 2009"}}
-- {{cite key="cit0068" doi="10.1038/nrm4009" pmid="26122616" label="[68]" text="Strome et al., 2015"}}
-- {{cite key="cit0069" doi="10.12688/f1000research.6995.1" pmid="26918157" label="[69]" text="Marlow, 2015"}}
-- {{cite key="cit0070" doi="10.1111/dgd.12415" pmid="29250773" label="[70]" text="Kon, 2018"}}
-- {{cite key="cit0074" doi="10.1126/science.1065768" pmid="11799246" label="[74]" text="Arantes-Oliveira et al., 2002"}}
-- {{cite key="cit0075" doi="10.1038/20694" pmid="10360574" label="[75]" text="Hsin et al., 1999"}}
-- {{cite key="cit0076" doi="10.1093/icb/43.2.242" pmid="21680428" label="[76]" text="Hoshi et al., 2003"}}
-- {{cite key="cit0077" doi="10.1002/mrd.22109" pmid="22968921" label="[77]" text="Nodono et al., 2012"}}
-- {{cite key="cit0078" doi="10.1242/dev.082099" pmid="22899852" label="[78]" text="Guedelhoefer et al., 2012"}}
-- {{cite key="cit0079" doi="10.1038/nature12403" pmid="23883929" label="[79]" text="Sikes et al., 2013"}}
-- {{cite key="cit0080" doi="10.1242/dev.135152" pmid="27737903" label="[80]" text="Sureda-Gómez et al., 2016"}}
-- {{cite key="cit0108" label="[108]" text="Kudikina et al., 2019"}}
-- {{cite key="cit0081" doi="10.1016/j.devcel.2016.08.011" pmid="27676437" label="[81]" text="[81]"}}
-- {{cite key="cit0082" doi="10.1016/j.devcel.2017.08.011" pmid="28919206" label="[82]" text="Díaz-Díaz et al., 2017"}}
-- {{cite key="cit0083" doi="10.1002/bies.201900245" pmid="32608061" label="[83]" text="Gawne et al., 2020"}}
-- {{cite key="cit0084" label="[84]" text="Bond et al., 1988"}}
-- {{cite key="cit0085" doi="10.1093/genetics/104.4.619" pmid="11813735" label="[85]" text="Trent et al., 1983"}}
-- {{cite key="cit0086" doi="10.1158/0008-5472.CAN-14-3652" pmid="26627011" label="[86]" text="Gilbert et al., 2015"}}
-- {{cite key="cit0087" doi="10.1038/onc.2010.13" pmid="20173780" label="[87]" text="Goldschneider et al., 2010"}}
-- {{cite key="cit0088" doi="10.1126/science.1140846" pmid="17446385" label="[88]" text="Strome et al., 2007"}}
-- {{cite key="cit0089" doi="10.1126/science.aax1971" pmid="31488706" label="[89]" text="Packer et al., 2019"}}
-- {{cite key="cit0090" doi="10.1126/science.aan3235" pmid="28860209" label="[90]" text="Karaiskos et al., 2017"}}
-- {{cite key="cit0091" doi="10.1126/science.aar4362" pmid="29700229" label="[91]" text="Wagner et al., 2018"}}
-- {{cite key="cit0092" doi="10.1126/science.aar5780" pmid="29700227" label="[92]" text="Briggs et al., 2018"}}
-- {{cite key="cit0093" doi="10.1101/758276" pmid="34735222" label="[93]" text="Musser et al., 2019"}}
-- {{cite key="cit0094" doi="10.1016/j.cell.2018.05.019" pmid="29856957" label="[94]" text="Sebé-Pedrós et al., 2018"}}
-- {{cite key="cit0095" doi="10.1126/science.aaq1736" pmid="29674431" label="[95]" text="Fincher et al., 2018"}}
-- {{cite key="cit0010" doi="10.15252/embr.201643795" pmid="28747491" label="[10]" text="Slack, 2017"}}
-- {{cite key="cit0096" doi="10.1038/nature07213" pmid="18724358" label="[96]" text="Müller et al., 2008"}}
-- {{cite key="cit0097" doi="10.1073/pnas.90.13.6300" pmid="8101001" label="[97]" text="Pendleton et al., 1993"}}
-- {{cite key="cit0098" doi="10.1016/0012-1606(77)90158-0" pmid="838129" label="[98]" text="Sulston et al., 1977"}}
-- {{cite key="cit0099" label="[99]" text="Bongso et al., 2005"}}
-- {{cite key="cit0100" doi="10.1073/pnas.96.26.14984" pmid="10611324" label="[100]" text="Wakayama et al., 1999"}}
-- {{cite key="cit0101" doi="10.1093/icb/icj041" pmid="21672747" label="[101]" text="Leonard, 2006"}}
-- {{cite key="cit0102" doi="10.1186/s13059-018-1577-z" pmid="30454069" label="[102]" text="Bourque et al., 2018"}}
-- {{cite key="cit0103" doi="10.1016/j.cmet.2016.07.001" pmid="27476975" label="[103]" text="Papagiannakopoulos et al., 2016"}}
-- {{cite key="cit0104" doi="10.1002/bies.201100136" pmid="22237730" label="[104]" text="Levin, 2012"}}
-- {{cite key="cit0105" doi="10.4161/cib.22595" pmid="23802040" label="[105]" text="Tseng et al., 2013"}}
-- {{cite key="cit0106" doi="10.1152/physiol.00027.2019" pmid="31799909" label="[106]" text="Fields et al., 2020"}}
-- {{cite key="cit0107" doi="10.1126/science.1086185" pmid="14500980" label="[107]" text="Thornton et al., 2003"}}
-- {{cite key="cit0109" doi="10.1016/j.ceb.2016.07.007" pmid="27484857" label="[109]" text="Barton et al., 2016"}}
-- {{cite key="cit0110" doi="10.1016/j.mod.2009.09.005" pmid="19770040" label="[110]" text="Takeuchi et al., 2010"}}
-- {{cite key="cit0111" doi="10.1016/j.stem.2013.11.007" pmid="24268695" label="[111]" text="Sandoval-Guzmán et al., 2014"}}
-- {{cite key="cit0003" doi="10.1016/j.gde.2016.06.017" pmid="27420173" label="[3]" text="Martindale et al., 2016"}}
-- {{cite key="cit0004" label="[4]" text="Fautin et al., 2002"}}
-- {{cite key="cit0010" doi="10.15252/embr.201643795" pmid="28747491" label="[10]" text="Slack et al., 2017"}}
-- {{cite key="cit0015" label="[15]" text="Jaenike et al., 1978"}}
-- {{cite key="cit0017" label="[17]" text="Green et al., 1995"}}
-- {{cite key="cit0018" doi="10.1086/706812" pmid="32017623" label="[18]" text="Kokko et al., 2019"}}
-- {{cite key="cit0021" doi="10.1098/rspb.2014.1382" pmid="25355473" label="[21]" text="Brockhurst et al., 2014"}}
-- {{cite key="cit0022" doi="10.1086/676886" pmid="25061675" label="[22]" text="Vergara et al., 2014"}}
-- {{cite key="cit0032" doi="10.1007/s00018-018-2766-3" pmid="29397397" label="[32]" text="De et al., 2018"}}
-- {{cite key="cit0036" doi="10.1186/2041-9139-4-2" pmid="23294912" label="[36]" text="Solana et al., 2013"}}
-- {{cite key="cit0038" doi="10.1016/0022-5193(64)90038-4" pmid="5875341" label="[38]" text="Hamilton et al., 1964"}}
-- {{cite key="cit0039" doi="10.1098/rspb.1996.0121" pmid="8760489" label="[39]" text="Michod et al., 1996"}}
-- {{cite key="cit0044" doi="10.1038/270301a0" pmid="593350" label="[44]" text="Kirkwood et al., 1977"}}
-- {{cite key="cit0054" doi="10.2217/rme.11.69" pmid="22050517" label="[54]" text="Levin et al., 2011"}}
-- {{cite key="cit0060" doi="10.1038/nrn2787" pmid="20068583" label="[60]" text="Friston et al., 2010"}}
-- {{cite key="cit0061" doi="10.1098/rsif.2013.0475" pmid="23825119" label="[61]" text="Friston et al., 2013"}}
-- {{cite key="cit0063" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="[63]" text="Levin et al., 2019"}}
-- {{cite key="cit0069" doi="10.12688/f1000research.6995.1" pmid="26918157" label="[69]" text="Marlow et al., 2015"}}
-- {{cite key="cit0070" doi="10.1111/dgd.12415" pmid="29250773" label="[70]" text="Kon et al., 2018"}}
-- {{cite key="cit0071" doi="10.1016/j.ceb.2018.08.002" pmid="30208354" label="[71]" text="Madan et al., 2018"}}
-- {{cite key="cit0072" doi="10.1016/j.tcb.2016.05.009" pmid="27319281" label="[72]" text="Merino et al., 2016"}}
-- {{cite key="cit0073" doi="10.1016/j.ceb.2014.06.011" pmid="25022356" label="[73]" text="Moreno et al., 2014"}}
-- {{cite key="cit0101" doi="10.1093/icb/icj041" pmid="21672747" label="[101]" text="Leonard et al., 2006"}}
-- {{cite key="cit0104" doi="10.1002/bies.201100136" pmid="22237730" label="[104]" text="Levin et al., 2012"}}
+- {{cite key="cit0001" doi="10.1016/j.cub.2004.12.016" pmid="15649348" label="[1]" text="Miller et al., 2005"}} Miller, Ball (2005). Animal evolution: the enigmatic phylum Placozoa revisited Curr Biol
+- {{cite key="cit0002" doi="10.1007/s00427-012-0399-3" pmid="22543423" label="[2]" text="Ereskovsky et al., 2013"}} Ereskovsky, Renard, Borchiellini (2013). Cellular and molecular processes leading to embryo formation in sponges: evidences for high conservation of processes throughout animal evolution Devel Genes Evol
+- {{cite key="cit0003" doi="10.1016/j.gde.2016.06.017" pmid="27420173" label="[3]" text="Martindale et al., 2016"}} Martindale (2016). The onset of regenerative properties in ctenophores Curr Opin Genet Devel
+- {{cite key="cit0004" label="[4]" text="Fautin et al., 2002"}} Fautin (2002). Reproduction of cnidaria Can J Zool
+- {{cite key="cit0005" doi="10.1016/j.cub.2009.02.045" pmid="19368867" label="[5]" text="Bouriat et al., 2009"}} Bouriat, Hejnol (2009). Acoels Curr Biol
+- {{cite key="cit0006" doi="10.1007/978-1-4939-7802-1_2" pmid="29916155" label="[6]" text="Rink et al., 2018"}} Rink, Rink (2018).  Planarian regeneration: methods and protocols
+- {{cite key="cit0007" label="[7]" text="Zattara et al., 2016"}} Zattara, Bely (2016). Phylogenetic distribution of regeneration and asexual reproduction in Annelida: regeneration is ancestral and fission evolves in regenerative clades Invert Zool
+- {{cite key="cit0008" doi="10.1086/BBLv221n1p43" pmid="21876110" label="[8]" text="Kürn et al., 2011"}} Kürn, Rendulic, Tiozzo (2011). Asexual propagation and regeneration in colonial ascidians Biol Bull
+- {{cite key="cit0009" doi="10.1016/j.ydbio.2017.10.010" pmid="29198565" label="[9]" text="Lai et al., 2018"}} Lai, Aboobaker (2018). EvoRegen in animals: time to uncover deep conservation or convergence of adult stem cell evolution and regenerative processes Devel Biol
+- {{cite key="cit0010" doi="10.15252/embr.201643795" pmid="28747491" label="[10]" text="Slack et al., 2017"}} Slack (2017). Animal regeneration: ancestral character or evolutionary novelty? EMBO Rep
+- {{cite key="cit0011" label="[11]" text="Subramoniam et al., 2018"}} Subramoniam, Skinner (2018).  Encyclopedia of Reproduction
+- {{cite key="cit0012" doi="10.1016/j.tig.2010.12.002" pmid="21334090" label="[12]" text="Neaves et al., 2011"}} Neaves, Baumann (2011). Unisexual reproduction among vertebrates Trends Genet
+- {{cite key="cit0013" label="[13]" text="[13]"}}  (1932). Some genetic aspects of sex. Am Naturalist
+- {{cite key="cit0014" doi="10.1016/0027-5107(64)90047-8" pmid="14195748" label="[14]" text="[14]"}}  (1964). The relation of recombination to mutational advance. Mut Res
+- {{cite key="cit0015" label="[15]" text="Jaenike et al., 1978"}} Jaenike (1978). A hypothesis to account for the maintenance of sex in populations Evol Theory
+- {{cite key="cit0016" doi="10.1093/jhered/esq005" pmid="20212007" label="[16]" text="D’Souza et al., 2010"}} D’Souza, Michiels (2010). The costs and benefits of occasional sex: theoretical predictions and a case study J Hered
+- {{cite key="cit0017" label="[17]" text="Green et al., 1995"}} Green, Noakes (1995). Is a little bit of sex as good as a lot? J Theor Biol
+- {{cite key="cit0018" doi="10.1086/706812" pmid="32017623" label="[18]" text="Kokko et al., 2019"}} Kokko (2019). When synchrony makes the best of both worlds even better: how well do we really understand facultative sex? Am Nat
+- {{cite key="cit0019" doi="10.1016/j.tree.2006.10.008" pmid="17056152" label="[19]" text="Harshman et al., 2007"}} Harshman, Zera (2007). The cost of reproduction: the devil in the details Trends Ecol Evol
+- {{cite key="cit0020" doi="10.1098/rspb.2016.2226" pmid="28003455" label="[20]" text="Auld et al., 2016"}} Auld, Tinkler, Tinsley (2016). Sex as a strategy against rapidly evolving parasites Proc R Soc B
+- {{cite key="cit0021" doi="10.1098/rspb.2014.1382" pmid="25355473" label="[21]" text="Brockhurst et al., 2014"}} Brockhurst, Chapman, King (2014). Running with the Red Queen: the role of biotic conflicts in evolution Proc R Soc B
+- {{cite key="cit0022" doi="10.1086/676886" pmid="25061675" label="[22]" text="Vergara et al., 2014"}} Vergara, Jokela, Lively (2014). Infection dynamics in coexisting sexual and asexual host populations: support for the Red Queen hypothesis Am Nat
+- {{cite key="cit0023" doi="10.1016/j.tree.2017.06.002" pmid="28651895" label="[23]" text="Burke et al., 2017"}} Burke, Bonduriansky (2017). Sexual conflict, facultative asexuality, and the true paradox of sex Trends Ecol Evol
+- {{cite key="cit0024" doi="10.1111/jeb.13523" pmid="31424583" label="[24]" text="Burke et al., 2019"}} Burke, Bonduriansky (2019). The paradox of obligate sex: the roles of sexual conflict and mate scarcity in transitions to facultative and obligate asexuality J Evol Biol
+- {{cite key="cit0025" doi="10.1371/journal.pbio.3000275" pmid="31170137" label="[25]" text="Thomas et al., 2019"}} Thomas, Madsen, Giraudeau (2019). Transmissible cancer and the evolution of sex PLoS Biol
+- {{cite key="cit0026" doi="10.1098/rstb.2014.0219" pmid="26056363" label="[26]" text="Aktipis et al., 2015"}} Aktipis, Boddy, Jansen (2015). Cancer across the tree of life: cooperation and cheating in multicellularity Philos Trans Royal Soc B
+- {{cite key="cit0027" doi="10.1111/brv.12415" pmid="29663630" label="[27]" text="Albuquerque et al., 2018"}} Albuquerque, Do Val, Doherty (2018). From humans to hydra: patterns of cancer across the tree of life Biol Rev
+- {{cite key="cit0028" doi="10.1242/dev.047969" pmid="21098563" label="[28]" text="Juliano et al., 2010"}} Juliano, Swartz, Wessel (2010). A conserved germline multipotency program Development
+- {{cite key="cit0029" doi="10.1146/annurev-genet-120417-031441" pmid="30476449" label="[29]" text="Czech et al., 2018"}} Czech, Munafò, Ciabrelli (2018). piRNA-guided genome defense: from biogenesis to silencing Annu Rev Genet
+- {{cite key="cit0030" doi="10.1038/nature12987" pmid="24429634" label="[30]" text="Ross et al., 2014"}} Ross, Weiner, Lin (2014). PIWI proteins and PIWI–interacting RNAs in the soma Nature
+- {{cite key="cit0031" doi="10.1002/bies.201000001" pmid="20586054" label="[31]" text="Gustafson et al., 2010"}} Gustafson, Wessel (2010). Vasa genes: emerging roles in the germ line and in multipotent cells BioEssays
+- {{cite key="cit0032" doi="10.1007/s00018-018-2766-3" pmid="29397397" label="[32]" text="De et al., 2018"}} De Keuckelaere, Hulpiau, Saeys (2018). Nanos genes and their role in development and beyond Cell Mol Life Sci
+- {{cite key="cit0033" doi="10.1242/dev.073304" pmid="22669818" label="[33]" text="Pek et al., 2012"}} Pek, Anand, Kai (2012). Tudor domain proteins in development Development
+- {{cite key="cit0034" doi="10.1007/978-1-4939-7802-1_1" pmid="29916154" label="[34]" text="Sluys et al., 2018"}} Sluys, Riutort, Rink (2018).  Planarian regeneration: methods and protocols
+- {{cite key="cit0035" doi="10.1016/j.stem.2011.10.004" pmid="22056138" label="[35]" text="Biteau et al., 2011"}} Biteau, Hochmuth, Jasper (2011). Maintaining tissue homeostasis: dynamic control of somatic stem cell activity Cell Stem Cell
+- {{cite key="cit0036" doi="10.1186/2041-9139-4-2" pmid="23294912" label="[36]" text="Solana et al., 2013"}} Solana (2013). Closing the circle of germline and stem cells: the Primordial Stem Cell hypothesis EvoDevo
+- {{cite key="cit0037" doi="10.1111/j.1558-5646.2009.00929.x" pmid="20100213" label="[37]" text="Strassmann et al., 2010"}} Strassmann, Queller (2010). The social organism: congresses, parties and committees Evolution
+- {{cite key="cit0038" doi="10.1016/0022-5193(64)90038-4" pmid="5875341" label="[38]" text="Hamilton et al., 1964"}} Hamilton (1964). The genetical evolution of social behaviour I J Theor Biol
+- {{cite key="cit0039" doi="10.1098/rspb.1996.0121" pmid="8760489" label="[39]" text="Michod et al., 1996"}} Michod (1996). Cooperation and conflict in the evolution of individuality. II. Conflict mediation Proc R Soc
+- {{cite key="cit0040" doi="10.1093/icb/43.1.64" pmid="21680410" label="[40]" text="Michod et al., 2003"}} Michod, Nedelcu (2003). On the reorganization of fitness during evolutionary transitions in individuality Integr Comp Biol
+- {{cite key="cit0041" label="[41]" text="Fields et al., 2018a"}} Fields, Levin (2018a). Are planaria individuals? What regenerative biology is telling us about the nature of multicellularity Evol Biol
+- {{cite key="cit0042" doi="10.1080/19420889.2019.1643666" pmid="31413788" label="[42]" text="Fields et al., 2019"}} Fields, Levin (2019). Somatic multicellularity as a satisficing solution to the prediction-error minimization problem Commun Integr Biol
+- {{cite key="cit0043" doi="10.1007/978-1-4939-7802-1_3" pmid="29916156" label="[43]" text="Vila-Farré et al., 2018"}} Vila-Farré, Rink, Rink (2018).  Planarian regeneration: methods and protocols
+- {{cite key="cit0044" doi="10.1038/270301a0" pmid="593350" label="[44]" text="Kirkwood et al., 1977"}} Kirkwood (1977). Evolution of ageing Nature
+- {{cite key="cit0045" doi="10.1098/rstb.2014.0220" pmid="26056364" label="[45]" text="Boddy et al., 2015"}} Boddy, Kokko, Breden (2015). Cancer susceptibility and reproductive trade-offs: A model of the evolution of cancer defences Philos Trans Royal Soc B
+- {{cite key="cit0046" doi="10.1111/eva.12444" pmid="28250806" label="[46]" text="Jacqueline et al., 2017"}} Jacqueline, Biro, Beckmann (2017).  Evol Appl
+- {{cite key="cit0047" doi="10.1186/s12943-016-0491-9" pmid="26768585" label="[47]" text="Ng et al., 2016"}} Ng, Anderson, Marshall (2016). Piwi-interacting RNAs in cancer: emerging functions and clinical utility Mol Cancer
+- {{cite key="cit0048" doi="10.4172/2324-9110.S1-002" pmid="25525610" label="[48]" text="Chernet et al., 2013"}} Chernet, Levin (2013). Endogenous voltage potentials and the microenvironment: bioelectric signals that reveal, induce and normalize cancer J Clin Exp Oncol
+- {{cite key="cit0049" doi="10.1016/j.semcdb.2009.04.005" pmid="19427247" label="[49]" text="Oviedo et al., 2009"}} Oviedo, Beane (2009). Regeneration: the origin of cancer or a possible cure? Sem Cell Devel Biol
+- {{cite key="cit0050" doi="10.1002/wsbm.1410" pmid="29148257" label="[50]" text="Fields et al., 2018b"}} Fields, Levin (2018b). Multiscale memory and bioelectric error correction in the cytoplasm-cytoskeleton‐membrane system WIRES Syst Biol Med
+- {{cite key="cit0051" doi="10.1126/science.1065507" pmid="11935015" label="[51]" text="West et al., 2002"}} West, Pen, Griffin (2002). Cooperation and competition between relatives Science
+- {{cite key="cit0052" doi="10.1371/journal.pbio.1002226" pmid="26284777" label="[52]" text="Bordenstein et al., 2015"}} Bordenstein, Theis (2015). Host biology in light of the microbiome: ten principles of holobionts and hologenomes PLoS Biol
+- {{cite key="cit0053" doi="10.2436/20.1501.01.188" pmid="24568029" label="[53]" text="Guerrero et al., 2013"}} Guerrero, Margulis, Berlanga (2013). Symbiogenesis: the holobiont as a unit of evolution Int Microbiol
+- {{cite key="cit0054" doi="10.2217/rme.11.69" pmid="22050517" label="[54]" text="Levin et al., 2011"}} Levin (2011). The wisdom of the body: future techniques and approaches to morphogenetic fields in regenerative medicine, developmental biology and cancer Regener Med
+- {{cite key="cit0055" doi="10.1098/rsif.2014.1383" pmid="25788538" label="[55]" text="Friston et al., 2015"}} Friston, Levin, Sengupta (2015). Knowing one’s place: A free-energy approach to pattern regulation J R Soc Interface
+- {{cite key="cit0056" doi="10.7551/978-0-262-33936-0-ch059" label="[56]" text="Ferreira et al., 2016"}} Ferreira, Smiley, Scheutz et al. (2016). Dynamic structure discovery and repair for 3D cell assemblages
+- {{cite key="cit0057" label="[57]" text="Ferreira et al., 2018"}} Ferreira, Scheutz, Levin et al. (2018). Modeling cell migration in a simulated bioelectrical signaling network for anatomical regeneration
+- {{cite key="cit0058" label="[58]" text="Ferreira et al., 2018"}} Ferreira, Scheutz, Levin (2018). Introducing Simulated Stem Cells into a Bio-Inspired Cell-Cell Communication Mechanism for Structure Regeneration, Proceedings of the 2017 IEEE Symposium Series on Computational Intelligence (SSCI), Honolulu, Hawaii, USA
+- {{cite key="cit0059" doi="10.1016/j.plrev.2019.06.001" pmid="31320316" label="[59]" text="Kuchling et al., 2020"}} Kuchling, Friston, Georgiev (2020). Morphogenesis as bayesian inference: A variational approach to pattern formation and control in complex biological systems Phys Life Rev
+- {{cite key="cit0060" doi="10.1038/nrn2787" pmid="20068583" label="[60]" text="Friston et al., 2010"}} Friston (2010). The free-energy principle: a unified brain theory? Nat Rev Neurosci
+- {{cite key="cit0061" doi="10.1098/rsif.2013.0475" pmid="23825119" label="[61]" text="Friston et al., 2013"}} Friston (2013). Life as we know it J R Soc Interface
+- {{cite key="cit0062" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="[62]" text="Baluška et al., 2016"}} Baluška, Levin (2016). On having no head: cognition throughout biological systems Front Psychol
+- {{cite key="cit0063" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="[63]" text="Levin et al., 2019"}} Levin (2019). The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition Front Psychol
+- {{cite key="cit0064" doi="10.1016/0012-1606(83)90201-4" pmid="6684600" label="[64]" text="Sulston et al., 1983"}} Sulston, Schierenberg, White (1983). The embryonic cell lineage of the nematode Caenorhabditis elegans Devel Biol
+- {{cite key="cit0065" doi="10.1016/0012-1606(79)90035-6" pmid="478167" label="[65]" text="Kimble et al., 1979"}} Kimble, Hirsh (1979). The postembryonic cell lineages of the hermaphrodite and male gonads in Caenorhabditis elegans Devel Biol
+- {{cite key="cit0066" doi="10.1242/dev.121.6.1815" pmid="7600996" label="[66]" text="Boyle et al., 1995"}} Boyle, DiNardo (1995). Specification, migration and assembly of the somatic cells of the Drosophila gonad Development
+- {{cite key="cit0067" doi="10.1146/annurev.cellbio.042308.13350" pmid="19807280" label="[67]" text="DeFalco et al., 2009"}} DeFalco, Capel (2009). Gonad morphogenesis in vertebrates: divergent means to a convergent end Ann Rev Cell Dev Biol
+- {{cite key="cit0068" doi="10.1038/nrm4009" pmid="26122616" label="[68]" text="Strome et al., 2015"}} Strome, Updike (2015). Specifying and protecting germ cell fate Nat Rev Mol Cell Biol
+- {{cite key="cit0069" doi="10.12688/f1000research.6995.1" pmid="26918157" label="[69]" text="Marlow et al., 2015"}} Marlow (2015). Primordial germ cell specification and migration F1000Res
+- {{cite key="cit0070" doi="10.1111/dgd.12415" pmid="29250773" label="[70]" text="Kon et al., 2018"}} Kon (2018). Physiological and pathological relevance of cellcompetition in fly to mammals Dev Growth Differ
+- {{cite key="cit0071" doi="10.1016/j.ceb.2018.08.002" pmid="30208354" label="[71]" text="Madan et al., 2018"}} Madan, Gogna, Moreno (2018). Cell competition in development: information from flies and vertebrates Curr Opin Cell Biol
+- {{cite key="cit0072" doi="10.1016/j.tcb.2016.05.009" pmid="27319281" label="[72]" text="Merino et al., 2016"}} Merino, Levayer, Moreno (2016). Survival of the fittest: essential roles of cell competition in development, aging, and cancer Trends Cell Biol
+- {{cite key="cit0073" doi="10.1016/j.ceb.2014.06.011" pmid="25022356" label="[73]" text="Moreno et al., 2014"}} Moreno, Rhiner (2014). Darwin’s multicellularity: from neurotrophic theories and cell competition to fitness fingerprints Curr Opin Cell Biol
+- {{cite key="cit0074" doi="10.1126/science.1065768" pmid="11799246" label="[74]" text="Arantes-Oliveira et al., 2002"}} Arantes-Oliveira, Apfield, Dillon (2002). Regulation of life-span by germ-line stem cells in Caenorhabditis elegans Science
+- {{cite key="cit0075" doi="10.1038/20694" pmid="10360574" label="[75]" text="Hsin et al., 1999"}} Hsin, Kenyon (1999). Signals from the reproductive system regulate the lifespan of C. elegans Nature
+- {{cite key="cit0076" doi="10.1093/icb/43.2.242" pmid="21680428" label="[76]" text="Hoshi et al., 2003"}} Hoshi, Kobayashi, Arioka (2003). Switch from asexual to sexual reproduction in the planarian Dugesia ryukyuensis Integr Comp Biol
+- {{cite key="cit0077" doi="10.1002/mrd.22109" pmid="22968921" label="[77]" text="Nodono et al., 2012"}} Nodono, Ishino, Hoshi (2012). Stem cells from innate sexual but not acquired sexual planarians have the capability to form a sexual individual Mol Reprod Dev
+- {{cite key="cit0078" doi="10.1242/dev.082099" pmid="22899852" label="[78]" text="Guedelhoefer et al., 2012"}} Guedelhoefer, Sánchez Alvarado (2012). Amputation induces stem cell mobilization to sites of injury during planarian regeneration Development
+- {{cite key="cit0079" doi="10.1038/nature12403" pmid="23883929" label="[79]" text="Sikes et al., 2013"}} Sikes, Newmark (2013). Restoration of anterior regeneration in a planarian with limited regenerative ability Nature
+- {{cite key="cit0080" doi="10.1242/dev.135152" pmid="27737903" label="[80]" text="Sureda-Gómez et al., 2016"}} Sureda-Gómez, Martín-Durán, Adell (2016). Localization of planarian β-CATENIN-1 reveals multiple roles during anterior-posterior regeneration and organogenesis Development
+- {{cite key="cit0081" doi="10.1016/j.devcel.2016.08.011" pmid="27676437" label="[81]" text="[81]"}}  (2016).
+- {{cite key="cit0082" doi="10.1016/j.devcel.2017.08.011" pmid="28919206" label="[82]" text="Díaz-Díaz et al., 2017"}} Díaz-Díaz, de Manuel, Jimenez-Carretero (2017). Pluripotency surveillance by Myc-driven competitive elimination of differentiating cells Devel Cell
+- {{cite key="cit0083" doi="10.1002/bies.201900245" pmid="32608061" label="[83]" text="Gawne et al., 2020"}} Gawne, McKenna, Levin (2020). Competitive and coordinative interactions between body parts produce adaptive developmental outcomes BioEssays
+- {{cite key="cit0084" label="[84]" text="Bond et al., 1988"}} Bond, Robinson (1988). The evolution of deception J Nonverbal Behav
+- {{cite key="cit0085" doi="10.1093/genetics/104.4.619" pmid="11813735" label="[85]" text="Trent et al., 1983"}} Trent, Tsung, Horvitz (1983). Egg-laying defective mutants of the nematode Caenorhabditis elegans Genetics
+- {{cite key="cit0086" doi="10.1158/0008-5472.CAN-14-3652" pmid="26627011" label="[86]" text="Gilbert et al., 2015"}} Gilbert, Mehlen (2015). Dependence receptors and cancer: addiction to trophic ligands Cancer Res
+- {{cite key="cit0087" doi="10.1038/onc.2010.13" pmid="20173780" label="[87]" text="Goldschneider et al., 2010"}} Goldschneider, Mehlen (2010). Dependence receptors: A new paradigm in cell signaling and cancer therapy Oncogene
+- {{cite key="cit0088" doi="10.1126/science.1140846" pmid="17446385" label="[88]" text="Strome et al., 2007"}} Strome, Lehmann (2007). Germ versus soma decisions: lessons from flies and worms Science
+- {{cite key="cit0089" doi="10.1126/science.aax1971" pmid="31488706" label="[89]" text="Packer et al., 2019"}} Packer, Zhu, Huynh (2019). A lineage-resolved molecular atlas of C. elegans embryogenesis at single-cell resolution Science
+- {{cite key="cit0090" doi="10.1126/science.aan3235" pmid="28860209" label="[90]" text="Karaiskos et al., 2017"}} Karaiskos, Wahle, Alles (2017). The Drosophila embryo at single-cell transcriptome resolution Science
+- {{cite key="cit0091" doi="10.1126/science.aar4362" pmid="29700229" label="[91]" text="Wagner et al., 2018"}} Wagner, Weinreb, Collins (2018). Single-cell mapping of gene expression landscapes and lineage in the zebrafish embryo Science
+- {{cite key="cit0092" doi="10.1126/science.aar5780" pmid="29700227" label="[92]" text="Briggs et al., 2018"}} Briggs, Weinreb, Wagner (2018). The dynamics of gene expression in vertebrate embryogenesis at single-cell resolution Science
+- {{cite key="cit0093" doi="10.1101/758276" pmid="34735222" label="[93]" text="Musser et al., 2019"}} Musser, Schippers, Nickel (2019). Profiling cellular diversity in sponges informs animal cell type and nervous system evolution Preprint BioRXiv
+- {{cite key="cit0094" doi="10.1016/j.cell.2018.05.019" pmid="29856957" label="[94]" text="Sebé-Pedrós et al., 2018"}} Sebé-Pedrós, Saudemont, Chomsky (2018). Cnidarian cell type diversity and regulation revealed by whole-organism single-cell RNA-seq Cell
+- {{cite key="cit0095" doi="10.1126/science.aaq1736" pmid="29674431" label="[95]" text="Fincher et al., 2018"}} Fincher, Wurtzel, de Hoog (2018). Cell type transcriptome atlas for the planarian Schmidtea mediterranea Science
+- {{cite key="cit0096" doi="10.1038/nature07213" pmid="18724358" label="[96]" text="Müller et al., 2008"}} Müller, Laurent, Kostka (2008). Regulatory networks define phenotypic classes of human stem cell lines Nature
+- {{cite key="cit0097" doi="10.1073/pnas.90.13.6300" pmid="8101001" label="[97]" text="Pendleton et al., 1993"}} Pendleton, Nagai, Murtha (1993). Expansion of the Hox gene family and the evolution of chordates Proc Natl Acad Sci USA
+- {{cite key="cit0098" doi="10.1016/0012-1606(77)90158-0" pmid="838129" label="[98]" text="Sulston et al., 1977"}} Sulston, Horvitz (1977). Post-embryonic cell lineages of the nematode, Caenorhabditis elegans. Devel Biol
+- {{cite key="cit0099" label="[99]" text="Bongso et al., 2005"}} Bongso, Lee, Bongso et al. (2005).  Stem cells: from bench to bedside
+- {{cite key="cit0100" doi="10.1073/pnas.96.26.14984" pmid="10611324" label="[100]" text="Wakayama et al., 1999"}} Wakayama, Rodriguez, Perry (1999). Mice cloned from embryonic stem cells Proc Natl Acad Sci USA
+- {{cite key="cit0101" doi="10.1093/icb/icj041" pmid="21672747" label="[101]" text="Leonard et al., 2006"}} Leonard (2006). Sexual selection: lessons from hermaphrodite mating systems Integr Comp Biol
+- {{cite key="cit0102" doi="10.1186/s13059-018-1577-z" pmid="30454069" label="[102]" text="Bourque et al., 2018"}} Bourque, Burns, Gehring (2018). Ten things you should know about transposable elements BMC Genome Biol
+- {{cite key="cit0103" doi="10.1016/j.cmet.2016.07.001" pmid="27476975" label="[103]" text="Papagiannakopoulos et al., 2016"}} Papagiannakopoulos, Bauer, Davidson (2016). Circadian rhythm disruption promotes lung tumorigenesis Cell Metabol
+- {{cite key="cit0104" doi="10.1002/bies.201100136" pmid="22237730" label="[104]" text="Levin et al., 2012"}} Levin (2012). Molecular bioelectricity in developmental biology: new tools and recent discoveries BioEssays
+- {{cite key="cit0105" doi="10.4161/cib.22595" pmid="23802040" label="[105]" text="Tseng et al., 2013"}} Tseng, Levin (2013). Cracking the bioelectric code: probing endogenous ionic controls of pattern formation Commun Integr Biol
+- {{cite key="cit0106" doi="10.1152/physiol.00027.2019" pmid="31799909" label="[106]" text="Fields et al., 2020"}} Fields, Bischof, Levin (2020). Morphological coordination: a common ancestral function unifying neural and non-neural signaling Physiology
+- {{cite key="cit0107" doi="10.1126/science.1086185" pmid="14500980" label="[107]" text="Thornton et al., 2003"}} Thornton, Need, Crews (2003). Resurrecting the ancestral steroid receptor: ancient origin of estrogen signaling Science
+- {{cite key="cit0108" label="[108]" text="Kudikina et al., 2019"}} Kudikina, Ermakov, Omelnitskaya (2019). The morphogenetic effects of exogenous sex steroid hormones in the planarian Girardia tigrina (Turbellaria, Tricladida) Biophysics
+- {{cite key="cit0109" doi="10.1016/j.ceb.2016.07.007" pmid="27484857" label="[109]" text="Barton et al., 2016"}} Barton, LeBlanc, Lehmann (2016). Finding their way: themes in germ cell migration Curr Opin Cell Biol
+- {{cite key="cit0110" doi="10.1016/j.mod.2009.09.005" pmid="19770040" label="[110]" text="Takeuchi et al., 2010"}} Takeuchi, Tanigawa, Minamide (2010). Analysis of SDF-1/CXCR4 signaling in primordial germ cell migration and survival or differentiation in Xenopus laevis. Mech Dev
+- {{cite key="cit0111" doi="10.1016/j.stem.2013.11.007" pmid="24268695" label="[111]" text="Sandoval-Guzmán et al., 2014"}} Sandoval-Guzmán, Wang, Khattak (2014). Fundamental differences in dedifferentiation and stem cell recruitment during skeletal muscle regeneration in two salamander species Cell Stem Cell

@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2022PioLopezActiveInferenceMorphogenesisAndCo
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Active Inference, Morphogenesis, and Computational Psychiatry , Frontiers in Computational Neuroscience , 16: 988977
 
 - L P Léo Pio-Lopez 1
@@ -346,85 +345,43 @@ The authors declare that the research was conducted in the absence of any commer
 
 Abouchar L. Petkova M. D. Steinhardt C. R. Gregor T. 2014. Fly wing vein patterns have spatial reproducibility of a single cell . J. Roy. Soc. Interface 11 : 20140443 . 10.1098/rsif.2014.0443
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 2 Adams R. A. Perrinet L. U. Friston K. 2012. Smooth pursuit and visual occlusion: active inference and oculomotor control in schizophrenia . PLoS ONE 7 : e47502 . 10.1371/journal.pone.0047502 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Adams R. A. Perrinet L. U. Friston K. 2012. Smooth pursuit and visual occlusion: active inference and oculomotor control in schizophrenia . PLoS ONE 7 : e47502 . 10.1371/journal.pone.0047502
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 3 Adams R. A. Shipp S. Friston K. J. 2013. Predictions not commands: active inference in the motor system . Brain Struct. Funct. 218 , 611 – 643 . 10.1007/s00429-012-0475-5 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Adams R. A. Shipp S. Friston K. J. 2013. Predictions not commands: active inference in the motor system . Brain Struct. Funct. 218 , 611 – 643 . 10.1007/s00429-012-0475-5
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 4 Angela J. Y. Dayan P. 2005. Uncertainty, neuromodulation, and attention . Neuron 46 , 681 – 692 . 10.1016/j.neuron.2005.04.026 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Angela J. Y. Dayan P. 2005. Uncertainty, neuromodulation, and attention . Neuron 46 , 681 – 692 . 10.1016/j.neuron.2005.04.026
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 5 Arthur T. Harris D. Buckingham G. Brosnan M. Wilson M. Williams G. et al . 2021. An examination of active inference in autistic adults using immersive virtual reality . Sci. Rep. 11 : 20377 . 10.1038/s41598-021-99864-y Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Arthur T. Harris D. Buckingham G. Brosnan M. Wilson M. Williams G. et al . 2021. An examination of active inference in autistic adults using immersive virtual reality . Sci. Rep. 11 : 20377 . 10.1038/s41598-021-99864-y
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 6 Baluška F. Levin M. 2016. On having no head: cognition throughout biological systems . Front. Psychol. 7 : 902 . 10.3389/fpsyg.2016.00902 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Baluška F. Levin M. 2016. On having no head: cognition throughout biological systems . Front. Psychol. 7 : 902 . 10.3389/fpsyg.2016.00902
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 7 Barkai N. Shilo B.-Z. 2009. Robust generation and decoding of morphogen gradients . Cold Spring Harb. Perspect. Biol. 1 : a001990 . 10.1101/cshperspect.a001990 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Barkai N. Shilo B.-Z. 2009. Robust generation and decoding of morphogen gradients . Cold Spring Harb. Perspect. Biol. 1 : a001990 . 10.1101/cshperspect.a001990
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 8 Baron-Cohen S. 2000. Theory of mind and autism: a review . Int. Rev. Res. Ment. Retard. 23 , 169 – 184 . 10.1016/S0074-7750(00)80010-5 CrossRef Google Scholar View reference in article
 
@@ -432,21 +389,11 @@ Baron-Cohen S. 2000. Theory of mind and autism: a review . Int. Rev. Res. Ment. 
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 9 Bates E. 2015. Ion channels in development and cancer . Annu. Rev. Cell Dev. Biol. 31 , 231 – 247 . 10.1146/annurev-cellbio-100814-125338 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Bates E. 2015. Ion channels in development and cancer . Annu. Rev. Cell Dev. Biol. 31 , 231 – 247 . 10.1146/annurev-cellbio-100814-125338
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 10 Bolande R. P. 1974. The neurocristopathies: a unifying concept of disease arising in neural crest maldevelopment . Hum. Pathol. 5 , 409 – 429 . 10.1016/S0046-8177(74)80021-3 CrossRef Google Scholar View reference in article
 
@@ -454,33 +401,17 @@ Bolande R. P. 1974. The neurocristopathies: a unifying concept of disease arisin
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 11 Bolande R. P. 1997. Neurocristopathy: its growth and development in 20 years . Pediatr. Pathol. Lab. Med. 17 , 1 – 25 . 10.1080/15513819709168343 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Bolande R. P. 1997. Neurocristopathy: its growth and development in 20 years . Pediatr. Pathol. Lab. Med. 17 , 1 – 25 . 10.1080/15513819709168343
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 12 Brown H. Adams R. A. Parees I. Edwards M. Friston K. 2013. Active inference, sensory attenuation and illusions . Cogn. Process. 14 , 411 – 427 . 10.1007/s10339-013-0571-3 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Brown H. Adams R. A. Parees I. Edwards M. Friston K. 2013. Active inference, sensory attenuation and illusions . Cogn. Process. 14 , 411 – 427 . 10.1007/s10339-013-0571-3
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 13 Buckley C. L. Kim C. S. McGregor S. Seth A. K. 2017. The free energy principle for action and perception: a mathematical review . J. Math. Psychol. 81 , 55 – 79 . 10.1016/j.jmp.2017.09.004 CrossRef Google Scholar
 
@@ -488,297 +419,179 @@ Buckley C. L. Kim C. S. McGregor S. Seth A. K. 2017. The free energy principle f
 
 - CrossRef
 
-- Google Scholar
-
 - 14 Bugaj L. J. O'Donoghue G. P. Lim W. A. 2017. Interrogating cellular perception and decision making with optogenetic tools . J. Cell Biol. 216 , 25 – 28 . 10.1083/jcb.201612094 Pubmed Abstract CrossRef Google Scholar
 
 Bugaj L. J. O'Donoghue G. P. Lim W. A. 2017. Interrogating cellular perception and decision making with optogenetic tools . J. Cell Biol. 216 , 25 – 28 . 10.1083/jcb.201612094
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 15 Buznikov G. A. Shmukler Y. B. 1981. Possible role of “prenervous” neurotransmitters in cellular interactions of early embryogenesis: a hypothesis . Neurochem. Res. 6 , 55 – 68 . 10.1007/BF00963906 Pubmed Abstract CrossRef Google Scholar
 
 Buznikov G. A. Shmukler Y. B. 1981. Possible role of “prenervous” neurotransmitters in cellular interactions of early embryogenesis: a hypothesis . Neurochem. Res. 6 , 55 – 68 . 10.1007/BF00963906
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 16 Cervera J. Pai V. P. Levin M. Mafe S. 2019. From non-excitable single-cell to multicellular bioelectrical states supported by ion channels and gap junction proteins: electrical potentials as distributed controllers . Prog. Biophys. Mol. Biol. , 149 , 39 – 53 . 10.1016/j.pbiomolbio.2019.06.004 Pubmed Abstract CrossRef Google Scholar
 
 Cervera J. Pai V. P. Levin M. Mafe S. 2019. From non-excitable single-cell to multicellular bioelectrical states supported by ion channels and gap junction proteins: electrical potentials as distributed controllers . Prog. Biophys. Mol. Biol. , 149 , 39 – 53 . 10.1016/j.pbiomolbio.2019.06.004
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 17 Ciaunica A. Seth A. Limanowski J. Hesp C. Friston K. J. 2022. I overthink–therefore I am not: an active inference account of altered sense of self and agency in depersonalisation disorder . Conscious. Cogn. 101 : 103320 . 10.1016/j.concog.2022.103320 Pubmed Abstract CrossRef Google Scholar
 
 Ciaunica A. Seth A. Limanowski J. Hesp C. Friston K. J. 2022. I overthink–therefore I am not: an active inference account of altered sense of self and agency in depersonalisation disorder . Conscious. Cogn. 101 : 103320 . 10.1016/j.concog.2022.103320
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 18 Clark A. 2013. The many faces of precision (replies to commentaries on “whatever next? neural prediction, situated agents, and the future of cognitive science”) . Front. Psychol. 4 : 270 . 10.3389/fpsyg.2013.00270 Pubmed Abstract CrossRef Google Scholar
 
 Clark A. 2013. The many faces of precision (replies to commentaries on “whatever next? neural prediction, situated agents, and the future of cognitive science”) . Front. Psychol. 4 : 270 . 10.3389/fpsyg.2013.00270
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 19 Durant F. Lobo D. Hammelman J. Levin M. 2016. Physiological controls of large-scale patterning in planarian regeneration: a molecular and computational perspective on growth and form . Regeneration (Oxf.) 3 , 78 – 102 . 10.1002/reg2.54 Pubmed Abstract CrossRef Google Scholar
 
 Durant F. Lobo D. Hammelman J. Levin M. 2016. Physiological controls of large-scale patterning in planarian regeneration: a molecular and computational perspective on growth and form . Regeneration (Oxf.) 3 , 78 – 102 . 10.1002/reg2.54
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 20 Feldman H. Friston K. 2010. Attention, uncertainty, and free-energy . Front. Hum. Neurosci. 4 : 215 . 10.3389/fnhum.2010.00215 Pubmed Abstract CrossRef Google Scholar
 
 Feldman H. Friston K. 2010. Attention, uncertainty, and free-energy . Front. Hum. Neurosci. 4 : 215 . 10.3389/fnhum.2010.00215
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 21 Fenton M. Rathbone J. Reilly J. 2007. Thioridazine for schizophrenia . Cochrane Database Syst. Rev. 3 : CD001944 . 10.1002/14651858.CD001944.pub2 Pubmed Abstract CrossRef Google Scholar
 
 Fenton M. Rathbone J. Reilly J. 2007. Thioridazine for schizophrenia . Cochrane Database Syst. Rev. 3 : CD001944 . 10.1002/14651858.CD001944.pub2
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 22 Fields C. Bischof J. Levin M. 2020. Morphological coordination: a common ancestral function unifying neural and non-neural signaling . Physiology 35 , 16 – 30 . 10.1152/physiol.00027.2019 Pubmed Abstract CrossRef Google Scholar
 
 Fields C. Bischof J. Levin M. 2020. Morphological coordination: a common ancestral function unifying neural and non-neural signaling . Physiology 35 , 16 – 30 . 10.1152/physiol.00027.2019
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 23 Fields C. Glazebrook J. F. Levin M. 2021. Minimal physicalism as a scale-free substrate for cognition and consciousness . Neurosci. Conscious. 2021 : niab013 . 10.1093/nc/niab013 Pubmed Abstract CrossRef Google Scholar
 
 Fields C. Glazebrook J. F. Levin M. 2021. Minimal physicalism as a scale-free substrate for cognition and consciousness . Neurosci. Conscious. 2021 : niab013 . 10.1093/nc/niab013
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 24 Fields C. Levin M. 2019. Somatic multicellularity as a satisficing solution to the prediction-error minimization problem . Commun. Integr. Biol. 12 , 119 – 132 . 10.1080/19420889.2019.1643666 Pubmed Abstract CrossRef Google Scholar
 
 Fields C. Levin M. 2019. Somatic multicellularity as a satisficing solution to the prediction-error minimization problem . Commun. Integr. Biol. 12 , 119 – 132 . 10.1080/19420889.2019.1643666
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 25 Fields C. Levin M. 2020. Scale-free biology: integrating evolutionary and developmental thinking . Bioessays 42 : e1900228 . 10.1002/bies.201900228 Pubmed Abstract CrossRef Google Scholar
 
 Fields C. Levin M. 2020. Scale-free biology: integrating evolutionary and developmental thinking . Bioessays 42 : e1900228 . 10.1002/bies.201900228
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 26 Fields C. Levin M. 2022. Competency in navigating arbitrary spaces: intelligence as an invariant for analyzing cognition in diverse embodiments . Entropy 24 : 819 . 10.3390/e24060819 Pubmed Abstract CrossRef Google Scholar
 
 Fields C. Levin M. 2022. Competency in navigating arbitrary spaces: intelligence as an invariant for analyzing cognition in diverse embodiments . Entropy 24 : 819 . 10.3390/e24060819
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 27 Fletcher P. C. Frith C. D. 2009. Perceiving is believing: a bayesian approach to explaining the positive symptoms of schizophrenia . Nat. Rev. Neurosci. 10 , 48 – 58 . 10.1038/nrn2536 Pubmed Abstract CrossRef Google Scholar
 
 Fletcher P. C. Frith C. D. 2009. Perceiving is believing: a bayesian approach to explaining the positive symptoms of schizophrenia . Nat. Rev. Neurosci. 10 , 48 – 58 . 10.1038/nrn2536
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 28 Friston K. 2010. The free-energy principle: a unified brain theory? Nat. Rev. Neurosci. 11 , 127 – 138 . 10.1038/nrn2787 Pubmed Abstract CrossRef Google Scholar
 
 Friston K. 2010. The free-energy principle: a unified brain theory? Nat. Rev. Neurosci. 11 , 127 – 138 . 10.1038/nrn2787
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 29 Friston K. 2013. Life as we know it . J. R. Soc. Interface 10 : 20130475 . 10.1098/rsif.2013.0475 Pubmed Abstract CrossRef Google Scholar
 
 Friston K. 2013. Life as we know it . J. R. Soc. Interface 10 : 20130475 . 10.1098/rsif.2013.0475
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 30 Friston K. FitzGerald T. Rigoli F. Schwartenbeck P. Pezzulo G. 2017. Active inference: a process theory . Neural Comput. 29 , 1 – 49 . 10.1162/NECO_a_00912 Pubmed Abstract CrossRef Google Scholar
 
 Friston K. FitzGerald T. Rigoli F. Schwartenbeck P. Pezzulo G. 2017. Active inference: a process theory . Neural Comput. 29 , 1 – 49 . 10.1162/NECO_a_00912
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 31 Friston K. Kilner J. Harrison L. 2006. A free energy principle for the brain . J. Physiol. Paris 100 , 70 – 87 . 10.1016/j.jphysparis.2006.10.001 Pubmed Abstract CrossRef Google Scholar
 
 Friston K. Kilner J. Harrison L. 2006. A free energy principle for the brain . J. Physiol. Paris 100 , 70 – 87 . 10.1016/j.jphysparis.2006.10.001
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 32 Friston K. Levin M. Sengupta B. Pezzulo G. 2015. Knowing one's place: a free-energy approach to pattern regulation . J. Roy. Soc. Interface 12 : 20141383 . 10.1098/rsif.2014.1383 Pubmed Abstract CrossRef Google Scholar
 
 Friston K. Levin M. Sengupta B. Pezzulo G. 2015. Knowing one's place: a free-energy approach to pattern regulation . J. Roy. Soc. Interface 12 : 20141383 . 10.1098/rsif.2014.1383
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 33 Friston K. J. Daunizeau J. Kiebel S. J. 2009. Reinforcement learning or active inference? PLoS ONE 4 : e6421 . 10.1371/journal.pone.0006421 Pubmed Abstract CrossRef Google Scholar
 
 Friston K. J. Daunizeau J. Kiebel S. J. 2009. Reinforcement learning or active inference? PLoS ONE 4 : e6421 . 10.1371/journal.pone.0006421
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 34 Friston K. J. Daunizeau J. Kilner J. Kiebel S. J. 2010. Action and behavior: a free-energy formulation . Biol. Cybern. 102 , 227 – 260 . 10.1007/s00422-010-0364-z Pubmed Abstract CrossRef Google Scholar
 
 Friston K. J. Daunizeau J. Kilner J. Kiebel S. J. 2010. Action and behavior: a free-energy formulation . Biol. Cybern. 102 , 227 – 260 . 10.1007/s00422-010-0364-z
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 35 Friston K. J. Parr T. de Vries B. 2017. The graphical brain: belief propagation and active inference . Netw. Neurosci. 1 , 381 – 414 . 10.1162/NETN_a_00018 Pubmed Abstract CrossRef Google Scholar
 
 Friston K. J. Parr T. de Vries B. 2017. The graphical brain: belief propagation and active inference . Netw. Neurosci. 1 , 381 – 414 . 10.1162/NETN_a_00018
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 36 Friston K. J. Shiner T. FitzGerald T. Galea J. M. Adams R. Brown H. et al . 2012. Dopamine, affordance and active inference . PLoS Comput. Biol. 8 : e1002327 . 10.1371/journal.pcbi.1002327 Pubmed Abstract CrossRef Google Scholar
 
 Friston K. J. Shiner T. FitzGerald T. Galea J. M. Adams R. Brown H. et al . 2012. Dopamine, affordance and active inference . PLoS Comput. Biol. 8 : e1002327 . 10.1371/journal.pcbi.1002327
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 37 Friston K. J. Stephan K. E. Montague R. Dolan R. J. 2014. Computational psychiatry: the brain as a phantastic organ . Lancet Psychiatry 1 , 148 – 158 . 10.1016/S2215-0366(14)70275-5 Pubmed Abstract CrossRef Google Scholar
 
 Friston K. J. Stephan K. E. Montague R. Dolan R. J. 2014. Computational psychiatry: the brain as a phantastic organ . Lancet Psychiatry 1 , 148 – 158 . 10.1016/S2215-0366(14)70275-5
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 38 Frith C. D. Frith U. 1999. Interacting minds–a biological basis . Science 286 , 1692 – 1695 . 10.1126/science.286.5445.1692 Pubmed Abstract CrossRef Google Scholar
 
 Frith C. D. Frith U. 1999. Interacting minds–a biological basis . Science 286 , 1692 – 1695 . 10.1126/science.286.5445.1692
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 39 Fukumoto T. Kema I. P. Levin M. 2005. Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos . Curr. Biol. 15 , 794 – 803 . 10.1016/j.cub.2005.03.044 Pubmed Abstract CrossRef Google Scholar
 
 Fukumoto T. Kema I. P. Levin M. 2005. Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos . Curr. Biol. 15 , 794 – 803 . 10.1016/j.cub.2005.03.044
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 40 Harris M. P. 2021. Bioelectric signaling as a unique regulator of development and regeneration . Development 148 : dev180794 . 10.1242/dev.180794 Pubmed Abstract CrossRef Google Scholar
 
 Harris M. P. 2021. Bioelectric signaling as a unique regulator of development and regeneration . Development 148 : dev180794 . 10.1242/dev.180794
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 41 Idei H. Murata S. Yamashita Y. Ogata T. 2021. Paradoxical sensory reactivity induced by functional disconnection in a robot model of neurodevelopmental disorder . Neural Netw. 138 , 150 – 163 . 10.1016/j.neunet.2021.01.033 Pubmed Abstract CrossRef Google Scholar
 
 Idei H. Murata S. Yamashita Y. Ogata T. 2021. Paradoxical sensory reactivity induced by functional disconnection in a robot model of neurodevelopmental disorder . Neural Netw. 138 , 150 – 163 . 10.1016/j.neunet.2021.01.033
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 42 Iglesias S. Mathys C. Brodersen K. H. Kasper L. Piccirelli M. den Ouden H. E. et al . 2013. Hierarchical prediction errors in midbrain and basal forebrain during sensory learning . Neuron 80 , 519 – 530 . 10.1016/j.neuron.2013.09.009 Pubmed Abstract CrossRef Google Scholar
 
 Iglesias S. Mathys C. Brodersen K. H. Kasper L. Piccirelli M. den Ouden H. E. et al . 2013. Hierarchical prediction errors in midbrain and basal forebrain during sensory learning . Neuron 80 , 519 – 530 . 10.1016/j.neuron.2013.09.009
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 43 James W. ( 1890 ). Principles of Psychology , Vol. 1 . New York, NY : Henry Holt and Co . 10.1037/10538-000 CrossRef Google Scholar
 
@@ -786,77 +599,47 @@ James W. ( 1890 ). Principles of Psychology , Vol. 1 . New York, NY : Henry Holt
 
 - CrossRef
 
-- Google Scholar
-
 - 44 Kirchhoff M. Parr T. Palacios E. Friston K. Kiverstein J. 2018. The Markov blankets of life: autonomy, active inference and the free energy principle . J. Roy. Soc. Interface 15 : 20170792 . 10.1098/rsif.2017.0792 Pubmed Abstract CrossRef Google Scholar
 
 Kirchhoff M. Parr T. Palacios E. Friston K. Kiverstein J. 2018. The Markov blankets of life: autonomy, active inference and the free energy principle . J. Roy. Soc. Interface 15 : 20170792 . 10.1098/rsif.2017.0792
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 45 Kuchling F. Friston K. Georgiev G. Levin M. 2020. Morphogenesis as bayesian inference: a variational approach to pattern formation and control in complex biological systems . Phys. life Rev. 33 , 88 – 108 . 10.1016/j.plrev.2019.06.001 Pubmed Abstract CrossRef Google Scholar
 
 Kuchling F. Friston K. Georgiev G. Levin M. 2020. Morphogenesis as bayesian inference: a variational approach to pattern formation and control in complex biological systems . Phys. life Rev. 33 , 88 – 108 . 10.1016/j.plrev.2019.06.001
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 46 Lawson R. P. Mathys C. Rees G. 2017. Adults with autism overestimate the volatility of the sensory environment . Nat. Neurosci. 20 , 1293 – 1299 . 10.1038/nn.4615 Pubmed Abstract CrossRef Google Scholar
 
 Lawson R. P. Mathys C. Rees G. 2017. Adults with autism overestimate the volatility of the sensory environment . Nat. Neurosci. 20 , 1293 – 1299 . 10.1038/nn.4615
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 47 Lawson R. P. Rees G. Friston K. J. 2014. An aberrant precision account of autism . Front. Hum. Neurosci. 8 : 302 . 10.3389/fnhum.2014.00302 Pubmed Abstract CrossRef Google Scholar
 
 Lawson R. P. Rees G. Friston K. J. 2014. An aberrant precision account of autism . Front. Hum. Neurosci. 8 : 302 . 10.3389/fnhum.2014.00302
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 48 Levin M. 2019. The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition . Front. Psychol. 10 : 2688 . 10.3389/fpsyg.2019.02688 Pubmed Abstract CrossRef Google Scholar
 
 Levin M. 2019. The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition . Front. Psychol. 10 : 2688 . 10.3389/fpsyg.2019.02688
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 49 Levin M. 2021a. Bioelectric signaling: reprogrammable circuits underlying embryogenesis, regeneration, and cancer . Cell 184 , 1971 – 1989 . 10.1016/j.cell.2021.02.034 Pubmed Abstract CrossRef Google Scholar
 
 Levin M. 2021a. Bioelectric signaling: reprogrammable circuits underlying embryogenesis, regeneration, and cancer . Cell 184 , 1971 – 1989 . 10.1016/j.cell.2021.02.034
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 50 Levin M. 2021b. Bioelectrical approaches to cancer as a problem of the scaling of the cellular self . PProg. Biophys. Mol. Biol. 165 , 102 – 113 . 10.1016/j.pbiomolbio.2021.04.007 Pubmed Abstract CrossRef Google Scholar
 
 Levin M. 2021b. Bioelectrical approaches to cancer as a problem of the scaling of the cellular self . PProg. Biophys. Mol. Biol. 165 , 102 – 113 . 10.1016/j.pbiomolbio.2021.04.007
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 51 Levin M. 2022a. Collective intelligence of morphogenesis as a teleonomic process . PsyArXiv . 10.31234/osf.io/5ywqu CrossRef Google Scholar
 
@@ -864,119 +647,73 @@ Levin M. 2022a. Collective intelligence of morphogenesis as a teleonomic process
 
 - CrossRef
 
-- Google Scholar
-
 - 52 Levin M. 2022b. Tame: Technological approach to mind everywhere . PsyArXiv . 10.31234/osf.io/t6e8p Pubmed Abstract CrossRef Google Scholar
 
 Levin M. 2022b. Tame: Technological approach to mind everywhere . PsyArXiv . 10.31234/osf.io/t6e8p
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 53 Levin M. 2022c. Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds . Front. Syst. Neurosci. 16 : 768201 . 10.3389/fnsys.2022.768201 Pubmed Abstract CrossRef Google Scholar
 
 Levin M. 2022c. Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds . Front. Syst. Neurosci. 16 : 768201 . 10.3389/fnsys.2022.768201
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 54 Levin M. Buznikov G. A. Lauder J. M. 2006. Of minds and embryos: left-right asymmetry and the serotonergic controls of pre-neural morphogenesis . Dev. Neurosci. 28 , 171 – 185 . 10.1159/000091915 Pubmed Abstract CrossRef Google Scholar
 
 Levin M. Buznikov G. A. Lauder J. M. 2006. Of minds and embryos: left-right asymmetry and the serotonergic controls of pre-neural morphogenesis . Dev. Neurosci. 28 , 171 – 185 . 10.1159/000091915
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 55 Levin M. Martyniuk C. J. 2018. The bioelectric code: an ancient computational medium for dynamic control of growth and form . Biosystems 164 , 76 – 93 . 10.1016/j.biosystems.2017.08.009 Pubmed Abstract CrossRef Google Scholar
 
 Levin M. Martyniuk C. J. 2018. The bioelectric code: an ancient computational medium for dynamic control of growth and form . Biosystems 164 , 76 – 93 . 10.1016/j.biosystems.2017.08.009
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 56 Levin M. Pietak A. M. Bischof J. 2019. Planarian regeneration as a model of anatomical homeostasis: recent progress in biophysical and computational approaches . Semin. Cell Dev. Biol. 87 , 125 – 144 . 10.1016/j.semcdb.2018.04.003 Pubmed Abstract CrossRef Google Scholar
 
 Levin M. Pietak A. M. Bischof J. 2019. Planarian regeneration as a model of anatomical homeostasis: recent progress in biophysical and computational approaches . Semin. Cell Dev. Biol. 87 , 125 – 144 . 10.1016/j.semcdb.2018.04.003
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 57 Limongi R. Bohaterewicz B. Nowicka M. Plewka A. Friston K. J. 2018. Knowing when to stop: aberrant precision and evidence accumulation in schizophrenia . Schizophr. Res. 197 , 386 – 391 . 10.1016/j.schres.2017.12.018 Pubmed Abstract CrossRef Google Scholar
 
 Limongi R. Bohaterewicz B. Nowicka M. Plewka A. Friston K. J. 2018. Knowing when to stop: aberrant precision and evidence accumulation in schizophrenia . Schizophr. Res. 197 , 386 – 391 . 10.1016/j.schres.2017.12.018
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 58 Lobo D. Solano M. Bubenik G. A. Levin M. 2014. A linear-encoding model explains the variability of the target morphology in regeneration . J. R. Soc. Interface 11 : 20130918 . 10.1098/rsif.2013.0918 Pubmed Abstract CrossRef Google Scholar
 
 Lobo D. Solano M. Bubenik G. A. Levin M. 2014. A linear-encoding model explains the variability of the target morphology in regeneration . J. R. Soc. Interface 11 : 20130918 . 10.1098/rsif.2013.0918
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 59 Mathews J. Levin M. 2018. The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering . Curr. Opin. Biotechnol. 52 , 134 – 144 . 10.1016/j.copbio.2018.03.008 Pubmed Abstract CrossRef Google Scholar
 
 Mathews J. Levin M. 2018. The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering . Curr. Opin. Biotechnol. 52 , 134 – 144 . 10.1016/j.copbio.2018.03.008
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 60 Millikan R. G. 1987. Language, Thought, and Other Biological Categories: New Foundations for Realism . Cambridge, MA : MIT Press . Google Scholar
 
 Millikan R. G. 1987. Language, Thought, and Other Biological Categories: New Foundations for Realism . Cambridge, MA : MIT Press .
 
-- Google Scholar
-
 - 61 Montague P. R. Dolan R. J. Friston K. J. Dayan P. 2012. Computational psychiatry . Trends Cogn. Sci. 16 , 72 – 80 . 10.1016/j.tics.2011.11.018 Pubmed Abstract CrossRef Google Scholar
 
 Montague P. R. Dolan R. J. Friston K. J. Dayan P. 2012. Computational psychiatry . Trends Cogn. Sci. 16 , 72 – 80 . 10.1016/j.tics.2011.11.018
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 62 Moran R. J. Campo P. Symmonds M. Stephan K. E. Dolan R. J. Friston K. J. 2013. Free energy, precision and learning: the role of cholinergic neuromodulation . J. Neurosci. 33 , 8227 – 8236 . 10.1523/JNEUROSCI.4255-12.2013 Pubmed Abstract CrossRef Google Scholar
 
 Moran R. J. Campo P. Symmonds M. Stephan K. E. Dolan R. J. Friston K. J. 2013. Free energy, precision and learning: the role of cholinergic neuromodulation . J. Neurosci. 33 , 8227 – 8236 . 10.1523/JNEUROSCI.4255-12.2013
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 63 Nieuwkoop P. D. Faber J. Gerhart J. Kirschner M. 2020. Normal Table of Xenopus laevis (Daudin): A Systematical and Chronological Survey of the Development From the Fertilized Egg Till the End of Metamorphosis . New York : Garland Science . Google Scholar
 
 Nieuwkoop P. D. Faber J. Gerhart J. Kirschner M. 2020. Normal Table of Xenopus laevis (Daudin): A Systematical and Chronological Survey of the Development From the Fertilized Egg Till the End of Metamorphosis . New York : Garland Science .
-
-- Google Scholar
 
 - 64 Parr T. Pezzulo G. Friston K. J. 2022. Model-based data analysis . in Active Inference: The Free Energy Principle in Mind, Brain, and Behavior , eds T. Parr, G. Pezzulo, and K. J. Friston ( Cambridge : The MIT Press ), 173 – 190 . 10.7551/mitpress/12441.001.0001 CrossRef Google Scholar
 
@@ -984,87 +721,53 @@ Parr T. Pezzulo G. Friston K. J. 2022. Model-based data analysis . in Active Inf
 
 - CrossRef
 
-- Google Scholar
-
 - 65 Paton B. Hohwy J. Enticott P. G. 2012. The rubber hand illusion reveals proprioceptive and sensorimotor differences in autism spectrum disorders . J. Autism Dev. Disord. 42 , 1870 – 1883 . 10.1007/s10803-011-1430-7 Pubmed Abstract CrossRef Google Scholar
 
 Paton B. Hohwy J. Enticott P. G. 2012. The rubber hand illusion reveals proprioceptive and sensorimotor differences in autism spectrum disorders . J. Autism Dev. Disord. 42 , 1870 – 1883 . 10.1007/s10803-011-1430-7
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 66 Paulus M. P. Feinstein J. S. Khalsa S. S. 2019. An active inference approach to interoceptive psychopathology . Annu. Rev. Clin. Psychol. 15 , 97 – 122 . 10.1146/annurev-clinpsy-050718-095617 Pubmed Abstract CrossRef Google Scholar
 
 Paulus M. P. Feinstein J. S. Khalsa S. S. 2019. An active inference approach to interoceptive psychopathology . Annu. Rev. Clin. Psychol. 15 , 97 – 122 . 10.1146/annurev-clinpsy-050718-095617
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 67 Pellicano E. Burr D. 2012. When the world becomes ‘too real': a bayesian explanation of autistic perception . Trends Cogn. Sci. 16 , 504 – 510 . 10.1016/j.tics.2012.08.009 Pubmed Abstract CrossRef Google Scholar
 
 Pellicano E. Burr D. 2012. When the world becomes ‘too real': a bayesian explanation of autistic perception . Trends Cogn. Sci. 16 , 504 – 510 . 10.1016/j.tics.2012.08.009
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 68 Pezzulo G. Cisek P. 2016. Navigating the affordance landscape: feedback control as a process model of behavior and cognition . Trends Cogn. Sci. 20 , 414 – 424 . 10.1016/j.tics.2016.03.013 Pubmed Abstract CrossRef Google Scholar
 
 Pezzulo G. Cisek P. 2016. Navigating the affordance landscape: feedback control as a process model of behavior and cognition . Trends Cogn. Sci. 20 , 414 – 424 . 10.1016/j.tics.2016.03.013
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 69 Pezzulo G. Levin M. 2015. Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs . Integr. Biol. 7 , 1487 – 1517 . 10.1039/C5IB00221D Pubmed Abstract CrossRef Google Scholar
 
 Pezzulo G. Levin M. 2015. Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs . Integr. Biol. 7 , 1487 – 1517 . 10.1039/C5IB00221D
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 70 Pezzulo G. Levin M. 2016. Top-down models in biology: explanation and control of complex living systems above the molecular level . J. R. Soc. Interface 13 : 20160555 . 10.1098/rsif.2016.0555 Pubmed Abstract CrossRef Google Scholar
 
 Pezzulo G. Levin M. 2016. Top-down models in biology: explanation and control of complex living systems above the molecular level . J. R. Soc. Interface 13 : 20160555 . 10.1098/rsif.2016.0555
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 71 Pezzulo G. Rigoli F. Friston K. J. 2018. Hierarchical active inference: a theory of motivated control . Trends Cogn. Sci. 22 , 294 – 306 . 10.1016/j.tics.2018.01.009 Pubmed Abstract CrossRef Google Scholar
 
 Pezzulo G. Rigoli F. Friston K. J. 2018. Hierarchical active inference: a theory of motivated control . Trends Cogn. Sci. 22 , 294 – 306 . 10.1016/j.tics.2018.01.009
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 72 Powers A. R. Mathys C. Corlett P. R. 2017. Pavlovian conditioning–induced hallucinations result from overweighting of perceptual priors . Science 357 , 596 – 600 . 10.1126/science.aan3458 Pubmed Abstract CrossRef Google Scholar
 
 Powers A. R. Mathys C. Corlett P. R. 2017. Pavlovian conditioning–induced hallucinations result from overweighting of perceptual priors . Science 357 , 596 – 600 . 10.1126/science.aan3458
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 73 Robin N. H. Nadeau J. H. 2001. Disorganization in mice and humans . Am. J. Med. Genet. 101 , 334 – 338 . 10.1002/1096-862820010715101:4<334::AID-AJMG1233>3.0.CO;2-7 CrossRef Google Scholar
 
@@ -1072,151 +775,93 @@ Robin N. H. Nadeau J. H. 2001. Disorganization in mice and humans . Am. J. Med. 
 
 - CrossRef
 
-- Google Scholar
-
 - 74 Rosen R. 2012. “Anticipatory systems,” in Anticipatory Systems , ed R. Rosen ( New York, NY : Springer ), 313 – 370 . Google Scholar
 
 Rosen R. 2012. “Anticipatory systems,” in Anticipatory Systems , ed R. Rosen ( New York, NY : Springer ), 313 – 370 .
-
-- Google Scholar
 
 - 75 Schwartenbeck P. Friston K. 2016. Computational phenotyping in psychiatry: a worked example . ENeuro 3:ENEURO.0049-16.2016. 10.1523/ENEURO.0049-16.2016 Pubmed Abstract CrossRef Google Scholar
 
 Schwartenbeck P. Friston K. 2016. Computational phenotyping in psychiatry: a worked example . ENeuro 3:ENEURO.0049-16.2016. 10.1523/ENEURO.0049-16.2016
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 76 Seeman P. Kapur S . 2000. Schizophrenia: more dopamine, more D2 receptors . Proc. Nat. Acad. Sci. U.S.A. 97 , 7673 – 7675 . 10.1073/pnas.97.14.7673 Pubmed Abstract CrossRef Google Scholar
 
 Seeman P. Kapur S . 2000. Schizophrenia: more dopamine, more D2 receptors . Proc. Nat. Acad. Sci. U.S.A. 97 , 7673 – 7675 . 10.1073/pnas.97.14.7673
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 77 Shergill S. S. Samson G. Bays P. M. Frith C. D. Wolpert D. M. 2005. Evidence for sensory prediction deficits in schizophrenia . Am. J. Psychiatry 162 , 2384 – 2386 . 10.1176/appi.ajp.162.12.2384 Pubmed Abstract CrossRef Google Scholar
 
 Shergill S. S. Samson G. Bays P. M. Frith C. D. Wolpert D. M. 2005. Evidence for sensory prediction deficits in schizophrenia . Am. J. Psychiatry 162 , 2384 – 2386 . 10.1176/appi.ajp.162.12.2384
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 78 Shergill S. S. White T. P. Joyce D. W. Bays P. M. Wolpert D. M. Frith C. D. 2014. Functional magnetic resonance imaging of impaired sensory prediction in schizophrenia . JAMA Psychiatry 71 , 28 – 35 . 10.1001/jamapsychiatry.2013.2974 Pubmed Abstract CrossRef Google Scholar
 
 Shergill S. S. White T. P. Joyce D. W. Bays P. M. Wolpert D. M. Frith C. D. 2014. Functional magnetic resonance imaging of impaired sensory prediction in schizophrenia . JAMA Psychiatry 71 , 28 – 35 . 10.1001/jamapsychiatry.2013.2974
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 79 Sonnen K. F. Merten C. A. 2019. Microfluidics as an emerging precision tool in developmental biology . Dev. Cell 48 , 293 – 311 . 10.1016/j.devcel.2019.01.015 Pubmed Abstract CrossRef Google Scholar
 
 Sonnen K. F. Merten C. A. 2019. Microfluidics as an emerging precision tool in developmental biology . Dev. Cell 48 , 293 – 311 . 10.1016/j.devcel.2019.01.015
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 80 Stepnicki P. Kondej M. Kaczor A. A. 2018. Current concepts and treatments of schizophrenia . Molecules 23 : 2087 . 10.3390/molecules23082087 Pubmed Abstract CrossRef Google Scholar
 
 Stepnicki P. Kondej M. Kaczor A. A. 2018. Current concepts and treatments of schizophrenia . Molecules 23 : 2087 . 10.3390/molecules23082087
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 81 Sullivan K. G. Levin M. 2016. Neurotransmitter signaling pathways required for normal development in Xenopus laevis embryos: a pharmacological survey screen . J. Anat. 229 , 483 – 502 . 10.1111/joa.12467 Pubmed Abstract CrossRef Google Scholar
 
 Sullivan K. G. Levin M. 2016. Neurotransmitter signaling pathways required for normal development in Xenopus laevis embryos: a pharmacological survey screen . J. Anat. 229 , 483 – 502 . 10.1111/joa.12467
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 82 Van den Bergh O. Brosschot J. Critchley H. Thayer J. F. Ottaviani C. 2021. Better safe than sorry: a common signature of general vulnerability for psychopathology . Perspect. Psychol. Sci. , 16 , 225 – 246 . 10.1177/1745691620950690 Pubmed Abstract CrossRef Google Scholar
 
 Van den Bergh O. Brosschot J. Critchley H. Thayer J. F. Ottaviani C. 2021. Better safe than sorry: a common signature of general vulnerability for psychopathology . Perspect. Psychol. Sci. , 16 , 225 – 246 . 10.1177/1745691620950690
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 83 Vandenberg L. N. Adams D. S. Levin M. 2012. Normalized shape and location of perturbed craniofacial structures in the xenopus tadpole reveal an innate ability to achieve correct morphology . Dev. Dyn. 241 , 863 – 78 . 10.1002/dvdy.23770 Pubmed Abstract CrossRef Google Scholar
 
 Vandenberg L. N. Adams D. S. Levin M. 2012. Normalized shape and location of perturbed craniofacial structures in the xenopus tadpole reveal an innate ability to achieve correct morphology . Dev. Dyn. 241 , 863 – 78 . 10.1002/dvdy.23770
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 84 Voskoboynik A. Simon-Blecher N. Soen Y. Rinkevich B. De Tomaso A. W. Ishizuka K. J. et al . 2007. Striving for normality: whole body regeneration through a series of abnormal generations . FASEB J. 21 , 1335 – 1344 . 10.1096/fj.06-7337com Pubmed Abstract CrossRef Google Scholar
 
 Voskoboynik A. Simon-Blecher N. Soen Y. Rinkevich B. De Tomaso A. W. Ishizuka K. J. et al . 2007. Striving for normality: whole body regeneration through a series of abnormal generations . FASEB J. 21 , 1335 – 1344 . 10.1096/fj.06-7337com
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 85 Vossel S. Bauer M. Mathys C. Adams R. A. Dolan R. J. Stephan K. E. et al . 2014. Cholinergic stimulation enhances Bayesian belief updating in the deployment of spatial attention . J. Neurosci. 34 , 15735 – 15742 . 10.1523/JNEUROSCI.0091-14.2014 Pubmed Abstract CrossRef Google Scholar
 
 Vossel S. Bauer M. Mathys C. Adams R. A. Dolan R. J. Stephan K. E. et al . 2014. Cholinergic stimulation enhances Bayesian belief updating in the deployment of spatial attention . J. Neurosci. 34 , 15735 – 15742 . 10.1523/JNEUROSCI.0091-14.2014
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 86 Walsh K. S. McGovern D. P. Clark A. O'Connell R. G. 2020. Evaluating the neurophysiological evidence for predictive processing as a model of perception . Ann. N. Y. Acad. Sci. 1464 , 242 – 268 . 10.1111/nyas.14321 Pubmed Abstract CrossRef Google Scholar
 
 Walsh K. S. McGovern D. P. Clark A. O'Connell R. G. 2020. Evaluating the neurophysiological evidence for predictive processing as a model of perception . Ann. N. Y. Acad. Sci. 1464 , 242 – 268 . 10.1111/nyas.14321
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 87 Yang C.-J. Tan H.-P. Du Y.-J. 2014. The developmental disruptions of serotonin signaling may involved in autism during early brain development . Neuroscience 267 , 1 – 10 . 10.1016/j.neuroscience.2014.02.021 Pubmed Abstract CrossRef Google Scholar
 
 Yang C.-J. Tan H.-P. Du Y.-J. 2014. The developmental disruptions of serotonin signaling may involved in autism during early brain development . Neuroscience 267 , 1 – 10 . 10.1016/j.neuroscience.2014.02.021
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 88 Yuan R.-S. Ma Y.-A. Yuan B. Ao P. 2014. Lyapunov function as potential function: a dynamical equivalence . Chin. Phys. B 23 : 010505 . 10.1088/1674-1056/23/1/010505 CrossRef Google Scholar
 
 Yuan R.-S. Ma Y.-A. Yuan B. Ao P. 2014. Lyapunov function as potential function: a dynamical equivalence . Chin. Phys. B 23 : 010505 . 10.1088/1674-1056/23/1/010505
 
 - CrossRef
-
-- Google Scholar
 
 ## Summary
 

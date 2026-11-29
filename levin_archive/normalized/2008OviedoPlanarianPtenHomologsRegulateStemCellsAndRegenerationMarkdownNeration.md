@@ -184,7 +184,7 @@ AUTHOR CONTRIBUTIONS
 
 N.J.O. performed and analyzed all of the experiments with the exception of those reported in Fig. 1A–C , which were executed and interpreted by B.J.P. B.J.P. also optimized the whole-mount in situ hybridization protocol. A.S.A. and N.J.O. conceived the experiments. A.S.A. and M.L. supervised N.J.O. M.L. contributed reagents and participated in manuscript preparation. A.S.A., N.J.O. and B.J.P. wrote the manuscript.
 
-## Supplementary Material
+SUPPLEMENTARY MATERIAL
 
 Supplementary material for this article is available at http://dmm.biologists.org/content/1/2-3/131/suppl/DC1
 
@@ -315,64 +315,3 @@ Supplementary material for this article is available at http://dmm.biologists.or
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 ### Supplementary Materials
-
-## Bibliography
-
-- {{cite key="Clarke_and_Fuller_2006" text="Clarke and Fuller, 2006"}}
-- {{cite key="Reya_and_Clevers_2005" text="Reya and Clevers, 2005"}}
-- {{cite key="Sansal_and_Sellers_2004" text="Sansal and Sellers, 2004"}}
-- {{cite key="Stiles_et_al__2004" text="Stiles et al., 2004"}}
-- {{cite key="Sulis_and_Parsons_2003" text="Sulis and Parsons, 2003"}}
-- {{cite key="Liaw_et_al__1997" text="Liaw et al., 1997"}}
-- {{cite key="Marsh_et_al__1997" text="Marsh et al., 1997"}}
-- {{cite key="Marsh_et_al__1999" text="Marsh et al., 1999"}}
-- {{cite key="Nelen_et_al__1997" text="Nelen et al., 1997"}}
-- {{cite key="Nakahara_et_al__1998" text="Nakahara et al., 1998"}}
-- {{cite key="Li_et_al__1997" text="Li et al., 1997"}}
-- {{cite key="Asano_et_al__2004" text="Asano et al., 2004"}}
-- {{cite key="Kirkegaard_et_al__2005" text="Kirkegaard et al., 2005"}}
-- {{cite key="Marx_2007" text="Marx, 2007"}}
-- {{cite key="Hafen_2004" text="Hafen, 2004"}}
-- {{cite key="Gil_et_al__1999" text="Gil et al., 1999"}}
-- {{cite key="Mihaylova_et_al__1999" text="Mihaylova et al., 1999"}}
-- {{cite key="Ogg_and_Ruvkun_1998" text="Ogg and Ruvkun, 1998"}}
-- {{cite key="Gao_et_al__2000" text="Gao et al., 2000"}}
-- {{cite key="Goberdhan_et_al__1999" text="Goberdhan et al., 1999"}}
-- {{cite key="Huang_et_al__1999" text="Huang et al., 1999"}}
-- {{cite key="Oldham_et_al__2002" text="Oldham et al., 2002"}}
-- {{cite key="Alvarado_2000" text="Alvarado, 2000"}}
-- {{cite key="Alvarado_2002" text="Alvarado, 2002"}}
-- {{cite key="Alvarado_2004" text="Alvarado, 2004"}}
-- {{cite key="Alvarado_2006" text="Alvarado, 2006"}}
-- {{cite key="Yilmaz_et_al__2006" text="Yilmaz et al., 2006"}}
-- {{cite key="Zhang_et_al__2006" text="Zhang et al., 2006"}}
-- {{cite key="Lee_et_al__1999" text="Lee et al., 1999"}}
-- {{cite key="Alvarado_et_al__2002" text="Alvarado et al., 2002"}}
-- {{cite key="Hayashi_et_al__2006" text="Hayashi et al., 2006"}}
-- {{cite key="Reddien_et_al__2005b" text="Reddien et al., 2005b"}}
-- {{cite key="Alvarado_and_Newmark_1999" text="Alvarado and Newmark, 1999"}}
-- {{cite key="Reddien_et_al__2005a" text="Reddien et al., 2005a"}}
-- {{cite key="Guo_et_al__2006" text="Guo et al., 2006"}}
-- {{cite key="Sakai_et_al__2000" text="Sakai et al., 2000"}}
-- {{cite key="Best_and_Morita_1982" text="Best and Morita, 1982"}}
-- {{cite key="Nelson_and_Bissell_2006" text="Nelson and Bissell, 2006"}}
-- {{cite key="Hori_1979a" text="Hori, 1979a"}}
-- {{cite key="Hori_1979b" text="Hori, 1979b"}}
-- {{cite key="Hori_1980" text="Hori, 1980"}}
-- {{cite key="Foster_1963" text="Foster, 1963"}}
-- {{cite key="Guertin_and_Sabatini_2007" text="Guertin and Sabatini, 2007"}}
-- {{cite key="Sabatini_2006" text="Sabatini, 2006"}}
-- {{cite key="Janzen_and_Scadden_2006" text="Janzen and Scadden, 2006"}}
-- {{cite key="Polyak_and_Hahn_2006" text="Polyak and Hahn, 2006"}}
-- {{cite key="Rossi_and_Weissman_2006" text="Rossi and Weissman, 2006"}}
-- {{cite key="Gu_et_al__1998" text="Gu et al., 1998"}}
-- {{cite key="Foster_1969" text="Foster, 1969"}}
-- {{cite key="Schaeffer_1993" text="Schaeffer, 1993"}}
-- {{cite key="Cristofano_et_al__1998" text="Cristofano et al., 1998"}}
-- {{cite key="Chen_et_al__2006" text="Chen et al., 2006"}}
-- {{cite key="Higuchi_et_al__2007" text="Higuchi et al., 2007"}}
-- {{cite key="Oviedo_and_Levin_2007" text="Oviedo and Levin, 2007"}}
-- {{cite key="Newmark_2005" text="Newmark, 2005"}}
-- {{cite key="Notredame_et_al__2000" text="Notredame et al., 2000"}}
-- {{cite key="Ronquist_and_Huelsenbeck_2003" text="Ronquist and Huelsenbeck, 2003"}}
-- {{cite key="Oviedo_et_al__2003" text="Oviedo et al., 2003"}}

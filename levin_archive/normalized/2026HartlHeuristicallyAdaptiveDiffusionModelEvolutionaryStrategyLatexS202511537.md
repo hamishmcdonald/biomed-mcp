@@ -10,6 +10,7 @@ quality_reasons: ""
 
 # Heuristically Adaptive Diffusion-Model Evolutionary Strategy
 
+
 ## Abstract
 
 Diffusion Models represent a significant advancement in generative modeling, employing a dual-phase process that first degrades domain-specific information via Gaussian noise and restores it through a trainable model. This framework enables pure noise-to-data generation and modular reconstruction of, *e.g.*, images or videos. Concurrently, evolutionary algorithms employ optimization methods inspired by biological principles to refine sets of numerical parameters encoding potential solutions to rugged objective functions. Our research reveals a fundamental connection between diffusion models and evolutionary algorithms through their shared underlying generative mechanisms: both methods generate high-quality samples via iterative refinement on random initial distributions. By employing deep learning-based diffusion models as generative models across diverse evolutionary tasks and iteratively refining diffusion models with heuristically acquired databases, we can iteratively sample potentially better-adapted offspring parameters, integrating them into successive generations of the diffusion model. This approach achieves efficient convergence toward high-fitness parameters while maintaining explorative diversity. Diffusion models introduce enhanced memory capabilities into evolutionary algorithms, retaining historical information across generations and leveraging subtle data correlations to generate refined samples. We elevate evolutionary algorithms from procedures with shallow heuristics to frameworks with deep memory. By deploying classifier-free guidance for conditional sampling at the parameter level, we achieve precise control over evolutionary search dynamics to further specific genotypical, phenotypical, or population-wide traits. Our framework marks a major heuristic and algorithmic transition, offering increased flexibility, precision, and control in evolutionary optimization processes.
@@ -18,17 +19,17 @@ Diffusion Models represent a significant advancement in generative modeling, emp
 
 Two fundamental mechanisms in the biosphere are known to drive novelty: evolution and learning. Conventionally, evolution is understood as a gradual, slow variational process adapting organisms or lineages across generations to changing environmental conditions through natural selection {{cite key="darwin1959origin" text="Darwin et al., 1959"}} {{cite key="dawkins2016selfish" text="Dawkins et al., 2016"}}. In contrast, learning is a rapid transformational process enabling individuals to acquire knowledge and generalize based on subjective experiences within their lifetime {{cite key="kandel_principles_2013" text="Kandel et al., 2013"}} {{cite key="courville2006bayesian" text="Courville et al., 2006"}} {{cite key="holland2000emergence" text="Holland et al., 2000"}} {{cite key="dayan_theoretical_2001" text="Dayan et al., 2001"}}. These mechanisms are extensively researched in separate domains of artificial intelligence, and recent studies have begun highlighting similarities between evolution and learning {{cite key="watson2023collective" text="Watson et al., 2023"}} {{cite key="vanchurin2022toward" text="Vanchurin et al., 2022"}} {{cite key="levin2022technological" text="Levin et al., 2022"}} {{cite key="watson2022design" text="Watson et al., 2022"}} {{cite key="kouvaris2017evolution" text="Kouvaris et al., 2017"}} {{cite key="watson2016can" text="Watson et al., 2016"}} {{cite key="watson2016evolutionary" text="Watson et al., 2016"}} {{cite key="power2015can" text="Power et al., 2015"}} {{cite key="hinton1987learning" text="Hinton et al., 1987"}} {{cite key="baldwin2018new" text="Baldwin et al., 2018"}}.
 
-Evolutionary algorithms (EAs) implement a search process using biologically inspired variational principles to iteratively refine sets of numerical parameters that encode potential solutions to often rugged, custom objective functions {{cite key="vikhar2016evolutionary" text="Vikhar et al., 2016"}} {{cite key="goldberg1989genetic" text="Golberg et al., 1989"}} {{cite key="grefenstette1993genetic" text="Grefenstette et al., 1993"}} {{cite key="holland1992adaptation" text="Holland et al., 1992"}}.
+Evolutionary algorithms (EAs) implement a search process using biologically inspired variational principles to iteratively refine sets of numerical parameters that encode potential solutions to often rugged, custom objective functions {{cite key="vikhar2016evolutionary" text="Vikhar et al., 2016"}} {{cite key="goldberg1989genetic" text="Golberg et al., 1989"}} {{cite key="grefenstette1993genetic" text="Grefenstette et al., 1993"}} {{cite key="holland1992adaptation" text="Holland et al., 1992"}}. 
 Traditional black box EAs utilize heuristic population data and associated fitness scores (, evaluations of the objective function reminiscent to the fitness of a phenotype in its environment) to sample new, potentially better adapted candidate solutions (, offspring comprising the next generation).
 Depending on the specific implementation of the EA {{cite key="Katoch2020" doi="10.1007/s11042-020-10139-6" text="Katoch et al., 2020"}}, this sampling process of novel genotypic parameters can be population-based through recombination and mutation operations at the genotypic level of thereby iteratively adapted generations, or even leveraged by sampling novel data-points from successively re-parameterized probabilistic models, , with a Gaussian prior {{cite key="hansen2001completely" text="Hansen et al., 2001"}}.
 
 Evolutionary algorithms incorporating generative processes operate on partial, heuristically-derived knowledge of the fitness landscape. These algorithms iteratively train probabilistic models using progressively refined data to identify and exploit genotypic correlations across generations. Through continuous refinement of the generative model, they aim to increase the probability of sampling high-fitness solutions, potentially accelerating optimization.
 While this approach offers computational advantages, it presents notable challenges. The use of parameterized models to learn the manifold of correlated genotypic parameters introduces an inductive bias that may constrain the evolutionary search. This learned structure could limit exploration of novel solutions and lead to premature convergence, potentially leaving promising regions of the search space unexplored.
 
-Moreover, it has become increasingly recognized that the evolution process does not simply build phenotypes adapted to specific environmental conditions {{cite key="Buckley2024NaturalInduction" doi="10.3390/e26090765" text="Buckley et al., 2024"}} {{cite key="McMillen2024Collective" doi="10.1038/s42003-024-06037-4" text="McMillen et al., 2024"}} {{cite key="levin2023darwin" text="Levin et al., 2023"}} {{cite key="levin2022technological" text="Levin et al., 2022"}}: While this certainly is a by-product, evolution seems to primarily bring forth agential problem solving machines on all scales in the biosphere.
-While selection occurs at the phenotypic scale, most organisms are originally compressed into a single fertile cell.
+Moreover, it has become increasingly recognized that the evolution process does not simply build phenotypes adapted to specific environmental conditions {{cite key="Buckley2024NaturalInduction" doi="10.3390/e26090765" text="Buckley et al., 2024"}} {{cite key="McMillen2024Collective" doi="10.1038/s42003-024-06037-4" text="McMillen et al., 2024"}} {{cite key="levin2023darwin" text="Levin et al., 2023"}} {{cite key="levin2022technological" text="Levin et al., 2022"}}: While this certainly is a by-product, evolution seems to primarily bring forth agential problem solving machines on all scales in the biosphere. 
+While selection occurs at the phenotypic scale, most organisms are originally compressed into a single fertile cell. 
 Following recent insights from developmental evolutionary biology {{cite key="mitchell2024genomic" text="Mitchell et al., 2024"}} {{cite key="levin2023darwin" text="Levin et al., 2023"}} {{cite key="pezzulo_2015_remembering" doi="10.1039/c5ib00221d" text="Pezzulo et al., 2015"}} {{cite key="pezzulo_2016_topdown" doi="10.1098/rsif.2016.0555" text="Pezzulo et al., 2016"}}, the genome does not represent a direct blueprint of all details of the mature organism, it rather instantiates a generative model to construct the latter: genes encode protein sequences molecular hardware that enables cells and cellular collectives to communicate, compute, and navigate the space of anatomical possibilities (morphospace) in ways that can reach their target morphology, or some other functional embodiment, despite novel scenarios and perturbations {{cite key="LevinCollectiveIntelligence" doi="10.7551/mitpress/14642.003.0013" text="Levin et al., 2023"}} .
-Through hierarchical steps of development, cells proliferate and organize into tissue, vessels, organs, bones, etc., until the organism is constructed and refined during morphogenesis.
+Through hierarchical steps of development, cells proliferate and organize into tissue, vessels, organs, bones, etc., until the organism is constructed and refined during morphogenesis. 
 Thus, there is an entire layer of physiological computation, which can perform context-sensitive problem-solving, between an organism's genes and its anatomical (phenotypic) form and function, rendering the relationship between genes and phenotypic traits not only indirect but in principle computationally irreducible {{cite key="Wolfram2002" text="Wolfram et al., 2002"}} and emergent {{cite key="levin2023darwin" text="Levin et al., 2023"}}.
 This self-orchestrated developmental process exhibits fundamental plasticity in both structure and function, enabling the substrate comprising an organism to adapt to novel internal and environmental stressors {{cite key="levin2023darwin" text="Levin et al., 2023"}}. Such adaptive capability can be understood as a form of collective intelligence {{cite key="McMillen2024Collective" doi="10.1038/s42003-024-06037-4" text="McMillen et al., 2024"}} aligning with William James' definition {{cite key="Fields2023Regulative" doi="10.1016/j.biosystems.2023.104927" text="Fields et al., 2023"}}: ``Intelligence is the ability to reach the same goal by different means''.
 Our biosphere is organized as a multi-scale competency architecture {{cite key="levin2023darwin" text="Levin et al., 2023"}}, which in turn has dramatic implications on the underlying evolutionary process {{cite key="hartl2024evolutionary" text="Hartl et al., 2024"}} {{cite key="Shreesha2023" doi="10.3390/e25010131" text="Shreesha et al., 2023"}}, which, however, is hardly aligned with current evolutionary search strategies.
@@ -70,7 +71,7 @@ Additionally, through classifier-free guidance techniques {{cite key="ho2022clas
 
 Consequently, our approach supports biologically inspired multi-objective optimization without the need for complex reward-shaping techniques {{cite key="Andrew1999PolicyInvarianceRewardTrafo" text="Ng et al., 1999"}}. This work establishes intriguing connections between conditional generative deep learning and evolutionary biology, demonstrating how memory and genotypic conditioning can influence evolutionary optimization algorithms to evolve lineages with specific genotypic, phenotypic, or population-wide characteristics.
 
-Our findings suggest that the denoising process inherent in diffusion models can serve not only as a powerful tool for evolutionary optimization but also as a bridge between generative AI, diffusion models, and evolutionary programming—fields that may collectively advance toward more biologically plausible AI frameworks.
+Our findings suggest that the denoising process inherent in diffusion models can serve not only as a powerful tool for evolutionary optimization but also as a bridge between generative AI, diffusion models, and evolutionary programming—fields that may collectively advance toward more biologically plausible AI frameworks. 
 
 ## Methods
 
@@ -94,6 +95,7 @@ Diffusion models consist of two phases: a forward diffusion phase and a reverse 
 Formally, during the forward diffusion phase, the noise-free data sampled from $$ is considered at time zero, i.e., $x_0$. It is blended with noise over time according to:
 
  _t = , _0 + , ,
+ 
 
 where $ (0, I^D)$, and $_t$ decreases monotonically from 1 to 0 as $t$ increases, with $_0 = 1$ and $_T = 0$. As a result, $_T (0, I^D)$ and $_0 $.
 More explicitly, we henceforth use the symbols $$ and $ x_t$ to formally distinguish between genotypic parameters in the evolutionary process and parameters subjected to the diffusion model, respectively.
@@ -101,11 +103,12 @@ Thus, we consider noise-free (or denoised) data points $ x_0$ as genotypic param
 
 To denoise, a neural network $_$ is trained to predict the added noise by minimizing the prediction loss $L$:
 
- = _ L() = _ _t=1^T _ R^n p() | _( , + , , t ) - |^2.
+ = _ L() = _ _t=1^T _ R^n p() | _( , + , , t ) - |^2. 
 
 Given the difficulty in obtaining the exact probability density $p( x)$ for the training data, diffusion models are trained by sampling data points $ x $ and time steps $t [1, T]$. Therefore, the loss function can be reformulated without explicitly using $p( x)$:
 
  L() = _t (0, T), , | _( , + , , t ) - |^2.
+ 
 
 After training the model, the neural network $_$ can be used to sample new data points that follow the distribution of the training data. In the Diffusion Denoising Implicit Model (DDIM) {{cite key="song2020denoising" text="song2020denoising"}} framework, the sampling process is an iterative refinement:
 
@@ -142,34 +145,36 @@ Notably, the latter option of initiating the generative process of the DM with r
 Pseudo-code of (): novel generations are consecutively sampled by a heuristically refined DM. The seeds for this sampling are yet again sampled from crossover and mutation operations of the current population and from Gaussian noise to allow both adaptation of (combinations of) elite solutions and unbiased sampling by the DM. Notably, replacing the DM, $$, with a multivariate Gaussian model, , would essentially recover the CMA-ES {{cite key="hansen2001completely" text="Hansen et al., 2001"}} algorithm.
 
 [1]
- Population size $$,
- parameter dimension $D$,
+ Population size $$, 
+ parameter dimension $D$, 
  initial STD $$,
- fitness function $f$,
- weighting function $h$,
+ fitness function $f$, 
+ weighting function $h$, 
  diffusion model $$,
  crossover ratio $N_c$,
  total evolution steps $N_g$,
  ,
  target condition .
  $N_c<$
-
- $_1 N(0,^ D)$
-
- $ $
-
+ 
+ $_1 N(0,^ D)$ 
+ 
+ $ $ 
+ 
+ 
  $ _1, _2, ..., _ _$
- $ i [1,]:
- f_i h[f(_i; )]$
-
+ $ i [1,]: 
+ f_i h[f(_i; )]$ 
+ 
  $ (_i, f_i, ) $
  Cache associated (data-point, fitness weight, )-tuples
  $_ (, )$
-
+ 
  $_+1 (_ | f_i, f_j)^N_c (0,^(-N_c) D)$
-
+ 
  $_+1 _: p_(_+1 | ^())$
  Sample next generation conditional to traits via refined denoising
+ 
 
 Intriguingly, with DMs, we can apply techniques such as classifier-free guidance {{cite key="ho2022classifier" text="Ho et al., 2022"}} to condition the generation process. This allows us to implement an evolutionary optimizer whose search dynamics can be controlled without relying on additional reward-shaping techniques {{cite key="Andrew1999PolicyInvarianceRewardTrafo" text="Ng et al., 1999"}}. By training the DM with additional information $_i = c(_i)$, which numerically quantifies certain qualities or traits of genotypes $_i$ in their respective environments, the DM learns to associate {{cite key="Ambrogioni2023" text="Ambrogioni, 2023"}} elements in the parameter space with corresponding classifiers $_i _i$.
 
@@ -177,7 +182,7 @@ Technically, this is achieved by extending the input of the DM's ANN as $_(_t, t
 
 During sampling, the DM's generative process can be biased towards novel high-quality data points that exhibit a particular target trait , by conditioning the iterative denoising process of the diffusion model as $_(_t, t, ^()) _0$ such that $c(_0) ^()$. This allows the DM to generate high-quality samples with the desired traits, similar to how Stable Diffusion {{cite key="rombach2022high" text="Rombach et al., 2022"}} and Sora {{cite key="brooks2024video" text="Brooks et al., 2024"}} generate realistic image or video content based on custom text prompts.
 
-In our context, we propose using conditional sampling to gain exceptional control over a heuristic search process with an open, successively refining dataset. While the heuristic nature of the evolutionary process facilitates global optimum exploration, the successively refined DM-based generative process allows for diverse sampling of high-quality genotypic data points that may exhibit target traits defined independently from the fitness score, akin to prompting an image-generative DM with text input.
+In our context, we propose using conditional sampling to gain exceptional control over a heuristic search process with an open, successively refining dataset. While the heuristic nature of the evolutionary process facilitates global optimum exploration, the successively refined DM-based generative process allows for diverse sampling of high-quality genotypic data points that may exhibit target traits defined independently from the fitness score, akin to prompting an image-generative DM with text input. 
 
 We consider this approach a ``Talk to your Optimizer'' application {{cite key="Mathews2018" doi="10.1016/j.copbio.2018.03.008" text="Mathews et al., 2018"}} and refer to this method as *Conditional, Heuristically-Adaptive Regularized Evolutionary Strategy through Diffusion* (). The pseudocode and a visualization are provided in , where deviations of from the method in the and steps are color-coded for clarity.
 
@@ -186,8 +191,8 @@ We consider this approach a ``Talk to your Optimizer'' application {{cite key="M
 ### Diffusion models can efficiently learn, generate, and adapt genotypic representations within heuristic evolutionary processes
 
 In the following section, we demonstrate that probabilistic diffusion models trained ``online'' on generations of heuristically varied parameter sets can be efficiently utilized as generative models in EAs, all based on successive denoising operations.
-We first apply our technique to toy problems, specifically solving the dynamic and the static cases of the *double peak* in and *Rastrigin* problem in , then we focus on Reinforcement Learning (RL) tasks {{cite key="sutton1998reinforcement" text="Sutton et al., 1998"}} in .
-We contrast the performance with other EAs, demonstrating that our method is competitive.
+We first apply our technique to toy problems, specifically solving the dynamic and the static cases of the *double peak* in and *Rastrigin* problem in , then we focus on Reinforcement Learning (RL) tasks {{cite key="sutton1998reinforcement" text="Sutton et al., 1998"}} in . 
+We contrast the performance with other EAs, demonstrating that our method is competitive. 
 Our approach enables the simultaneous identification of multiple optima, emphasizing diversity and exploration, while still furthering optimal solutions with high efficiency.
 Furthermore, we demonstrate in the following that classifier-free guidance techniques {{cite key="ho2022classifier" text="Ho et al., 2022"}} can be effectively utilized to conditionally bias the generative process in EAs. This approach constrains the search dynamics of the underlying heuristic evolutionary processes, even within complex rugged fitness landscapes, without changing the fitness score function. The method is analogous to the use of Lagrange multipliers in differentiable optimization, serving to impose constraints that effectively guide the search even in rugged, non-differentiable fitness landscapes.
 
@@ -202,16 +207,17 @@ To examine the adaptive capabilities of evolutionary processes to changing envir
 Specifically, we define $f(,)$ as
 
  f(,)=( ,) ,e^-(-)^22^2 + ( , + ) ,e^-(-)^22^2,
+ 
 
 with two Gaussian peaks of STD $$ centered at $_=(1,1)$ with amplitudes that oscillate phase-shifted by $$ across generations $$ with angular velocity $$; a static double-peak problem is recovered by setting $=0$ and $=0$.
 
-Thus, we utilize an alternating double-peak function, where one peak has a positive and the other one negative amplitude by setting . Over time, the amplitudes periodically alternate in sign, reverting the target of the maximization objective.
+Thus, we utilize an alternating double-peak function, where one peak has a positive and the other one negative amplitude by setting . Over time, the amplitudes periodically alternate in sign, reverting the target of the maximization objective. 
 We apply our method and CMA-ES {{cite key="hansen2001completely" text="Hansen et al., 2001"}} both with a population size of and an initial population of standard deviation (STD) evaluating each sampled individual $_i$ in every generation $$ against $f(_i,)$; see in for more details.
 The population dynamics are depicted in (B).
 Traditional EAs have very different strategies in updating their generative models across generations due to their inherent inductive biases. Yet, even powerful mainstream approaches such as CMA-ES may fall short in adapting a population to changing environmental conditions after having seemingly converged on a solutions, even for simple problems as the alternating double-peak function discussed here.
 In contrast, consistently identifies the periodically changing maximal fitness peak by adapting its population by sampling new offspring through an ever-refined DM; this is reflected by the respective time-dependent fitness of both approaches depicted in (C).
 
-Thus, our method offers an efficient and model-free approach to generate high-quality genotypic data, particularly excelling in scenarios that require enhanced adaptability capabilities.
+Thus, our method offers an efficient and model-free approach to generate high-quality genotypic data, particularly excelling in scenarios that require enhanced adaptability capabilities. 
 The intrinsic representative power of DMs enables reliable learning of subtle signals and correlations within arbitrary parameter sets, while their versatile sampling capabilities during the generation phase allow for precise control over the output characteristics. This combination of robust correlation learning and a flexible generative process makes particularly well suited to explore complex genotypic landscapes where traditional approaches might struggle to maintain both diversity and quality.
 
 ### Insights from developmental biology: Neutral multi-objective adaptation via conditional diffusion model evolution
@@ -224,11 +230,11 @@ We draw inspiration from developmental biology to propose an alternative approac
 Especially during an organism's development, but also during its life time, this adaptation to environmental constraints manifests through sophisticated response mechanisms across multiple scales, while preserving core functionalities without compromising the organism's fundamental fitness. We can interpret this as a form of physiological conditioning of the multi-scale generative processes of biological systems allowing them to adjust to environmental constraints neutral to their system-level fitness. The universality of this principle suggests its applicability to mechanisms at the level of RNA and DNA.
 
 DMs offer a particularly suitable framework for incorporating external (environmental) cues in their generative process through classifier-free guidance {{cite key="ho2022classifier" text="Ho et al., 2022"}}:
-At their most basic level, DMs are trained to generate, , sample novel data $_0$ from a probability distribution $p()$ that conforms to a training dataset $= _1, , _N $. The true power of DMs, however, lies in their ability to conditionally sample novel data points $_0^(c)$ that exhibit desired target traits or features $$.
+At their most basic level, DMs are trained to generate, , sample novel data $_0$ from a probability distribution $p()$ that conforms to a training dataset $= _1, , _N $. The true power of DMs, however, lies in their ability to conditionally sample novel data points $_0^(c)$ that exhibit desired target traits or features $$. 
 These feature vectors $$ numerically classify selected qualities of the data, which are here formally encoded via a custom, not necessarily differentiable mapping $=c()$.
 Thus, through classifier-free guidance, we can explicitly steer the generative process of DMs to sample biased data points $_0^(c)$ from a conditional probability distribution $_0^(c) p(|)$, where the generated output exhibits specific desired target traits such that $=c(^(c)_0) $, see for details.
 
-This approach forms the foundation of modern text-guided image and video generation systems {{cite key="brooks2024video" text="Brooks et al., 2024"}} {{cite key="rombach2022high" text="Rombach et al., 2022"}}. During training, the DM learns to associate {{cite key="Ambrogioni2023" text="Ambrogioni, 2023"}} data $$ with corresponding numerical conditions $=c()$. When deployed, it can generate data conforming
+This approach forms the foundation of modern text-guided image and video generation systems {{cite key="brooks2024video" text="Brooks et al., 2024"}} {{cite key="rombach2022high" text="Rombach et al., 2022"}}. During training, the DM learns to associate {{cite key="Ambrogioni2023" text="Ambrogioni, 2023"}} data $$ with corresponding numerical conditions $=c()$. When deployed, it can generate data conforming 
 to these learned conditions, effectively translating abstract constraints into concrete output characteristics.
 
 Here, we employ classifier-free guidance to constrain the genotype sampling process in our method, ensuring that resulting phenotypes meet specific target conditions in their environments. Crucially, this process operates independently of fitness scores!
@@ -276,9 +282,9 @@ Next, we investigate the application of fitness conditioning during the DM's gen
 Given that the maximum fitness or reward can not be known *a priori*, we propose sampling the target fitness for conditionally generating the next generation based on Fishers fundamental theorem of natural selection, which states that {{cite key="Fisher1930" doi="10.5962/bhl.title.27468" text="Fisher et al., 1930"}} ``The rate of increase in fitness of any organism at any time is equal to its genetic variance in fitness at that time''.
 This principle on the rate of expected fitness improvement has intriguing links to inverse reinforcement learning (IRL) {{cite key="schmidhuber2020reinforcementlearningupsidedown" text="Schmidhuber, 2020"}} {{cite key="srivastava2021trainingagentsusingupsidedown" text="Srivastava et al., 2021"}}, as it can not be assumed that conditioning the DM on arbitrarily large fitness (, significantly surpassing the training data) will yield reasonable offspring parameters, especially in early stages of the evolutionary search process.
 
-However, to avoid this algorithm to become too greedy, we here introduce two flavors of fitness sampling,
-(i) Fisher-conditioning ,
-and (ii) Greedy-conditioning of target fitness , where $_f$ is the mean, $f_c$ the maximum, and $_f$ the STD of the fitness scores $f_i$ of the current population.
+However, to avoid this algorithm to become too greedy, we here introduce two flavors of fitness sampling, 
+(i) Fisher-conditioning , 
+and (ii) Greedy-conditioning of target fitness , where $_f$ is the mean, $f_c$ the maximum, and $_f$ the STD of the fitness scores $f_i$ of the current population. 
 
 Illustrative examples of sampling parameters conditional to target fitness values by a DM pre-trained {{cite key="krishnamoorthy2023diffusionmodelsblackboxoptimization" text="Krishnamoorthy et al., 2023"}} on the double-peak task are shown in (C).
 In (A-D), we present optimization results for different configurations of and fitness-conditional applied to the inverted and truncated Rastrigin task (see ), a periodically oscillating function in the two-dimensional plane with four optima located at $|x|=|y|=3.5$. For simplicity, we henceforth refer to the inverted and truncated Rastrigin task simply as Rastrigin task.
@@ -289,11 +295,11 @@ However, aiming for greater fitness increases across generations might also lead
 ### Novelty-Conditional Sampling: A Good Regularizer for Exploration and Maintaining Diversity
 
 Typically, EAs aim at identifying solutions with optimal fitness values in rugged parameter landscapes. However, depending on the fitness landscape, this can be highly non-trivial and requires a dedicated balance between exploration and exploitation, see for example {{cite key="HazanLevin" doi="10.1089/bioe.2022.0033" text="Hazan et al., 2022"}}.
-Recent discussions, originating from developmental biology {{cite key="levin2023darwin" text="Levin et al., 2023"}} {{cite key="levin2022technological" text="Levin et al., 2022"}} suggest that biological systems operate under a different paradigm, where agents continuously explore novel situations to maintain their integrity and adapt to changing environments. This inherent drive for novelty leads to the creation of novel challenges, requiring further adaptation, and thus creating a diversification scaffold {{cite key="Levin2024SelfImprovisingMemory" doi="10.3390/e26060481" text="Levin et al., 2024"}}.
+Recent discussions, originating from developmental biology {{cite key="levin2023darwin" text="Levin et al., 2023"}} {{cite key="levin2022technological" text="Levin et al., 2022"}} suggest that biological systems operate under a different paradigm, where agents continuously explore novel situations to maintain their integrity and adapt to changing environments. This inherent drive for novelty leads to the creation of novel challenges, requiring further adaptation, and thus creating a diversification scaffold {{cite key="Levin2024SelfImprovisingMemory" doi="10.3390/e26060481" text="Levin et al., 2024"}}. 
 
-It has recently been argued {{cite key="Levin2024SelfImprovisingMemory" doi="10.3390/e26060481" text="Levin et al., 2024"}}, that the fundamental drive for novelty-biological systems could be rooted in the phenomenon of boredom: biological agents on a variety of scales will seek novel stimuli if their sensory inputs stagnate too long. This is reflected in their intrinsic drive for exploration and discovery, but not necessarily aligns with traditional optimization objectives or search strategies.
-In fact, incorporating novelty {{cite key="lehman2011abandoning" text="Lehman et al., 2011"}} or a bias toward quality-diversity {{cite key="pugh2016qualitydiversity" doi="10.3389/frobt.2016.00040" text="Pugh et al., 2016"}} into optimization processes such as EAs significantly improve their performance.
-These techniques reinforce search directions in novel parameter regions while penalizing (over)exploitation of already experienced solutions.
+It has recently been argued {{cite key="Levin2024SelfImprovisingMemory" doi="10.3390/e26060481" text="Levin et al., 2024"}}, that the fundamental drive for novelty-biological systems could be rooted in the phenomenon of boredom: biological agents on a variety of scales will seek novel stimuli if their sensory inputs stagnate too long. This is reflected in their intrinsic drive for exploration and discovery, but not necessarily aligns with traditional optimization objectives or search strategies. 
+In fact, incorporating novelty {{cite key="lehman2011abandoning" text="Lehman et al., 2011"}} or a bias toward quality-diversity {{cite key="pugh2016qualitydiversity" doi="10.3389/frobt.2016.00040" text="Pugh et al., 2016"}} into optimization processes such as EAs significantly improve their performance. 
+These techniques reinforce search directions in novel parameter regions while penalizing (over)exploitation of already experienced solutions. 
 Instead of directly optimizing for novel and diverse solutions via modified fitness scores, we propose to use novelty-conditional sampling via .
 
 We utilize a metric for diversity in the heuristic data buffer of our method, and condition the DMs generative process to sample diverse genotypes.
@@ -302,7 +308,7 @@ In practice, we use this diversity metric as a novelty condition when conditiona
 
 We demonstrate this approach on the Rastrigin task discussed in , and show the results in (A-D), while a minimal example of the static double-peak environment can be found in . We compare fitness and diversity measures of different parametrizations of and instances, along with mainstream methods such as a simple genetic algorithm {{cite key="Ha2017blog" text="Ha et al., 2017"}} (SimpleGA) and CMA-ES {{cite key="hansen2001completely" text="Hansen et al., 2001"}}. Specifically, we utilize the method as baseline (fitness optimization without diversity condition), and use different combinations of Novelty-based conditioning and Fisher- and greedy fitness-conditioning (see ) in different instances, where we use single or multiple conditions during evolutionary optimization (snapshots of converged populations are presented in (A)).
 
-In our simulations, we start with a narrowly distributed initial condition with , challenging the respective EAs to explore from a central valley of the fitness landscape and find the different peaks located at $|x|, |y|=3.5$ through exploration (simulation details can be found in ).
+In our simulations, we start with a narrowly distributed initial condition with , challenging the respective EAs to explore from a central valley of the fitness landscape and find the different peaks located at $|x|, |y|=3.5$ through exploration (simulation details can be found in ). 
 We observe from (B) that and the Novelty-conditional method excel at this task: both methods quickly and reliably identify optimal solutions in statistically independent optimization runs.
 These approaches demonstrate faster convergence than CMA-ES, while the SimpleGA fails to identify the global optima and resides at the nearest locally-optimal peaks to the center.
 Moreover, our methods intrinsically maintain a high level of diversity evidenced in the constantly high entropy of the parameters in the population (see (C)).
@@ -312,16 +318,16 @@ In contrast, Fisher fitness-conditioning and especially CMA-ES show limited dive
 
 Fisher fitness-conditioning and CMA-ES demonstrate limited diversity and typically converge to a single optimum. Nevertheless, CMA-ES consistently identifies the global optimum in the Rastrigin problem, where the parameter space aligns well with the method's Gaussian generative model {{cite key="hansen2001completely" text="Hansen et al., 2001"}}: The algorithm explores the environment by adapting the covariance matrix of a multivariate Gaussian distribution (matching the search space dimension) to best fit the likelihood of the data. The EA's reproduction step is realized by sampling novel data points from this refined generative model, exploring the parameter space through successive Gaussian model adjustments.
 
-In our Rastrigin example, the directions of the nearest local optima near the centered initial generation align with the global optima. Through expansion of the covariance matrix in a particular principal direction, $(x= y)$, CMA-ES efficiently identifies a global optima very efficiently in few generations.
-However, this search strategy exhibits a strong inductive bias and can be inefficient when the search space requires complex reorientations of search directions.
+In our Rastrigin example, the directions of the nearest local optima near the centered initial generation align with the global optima. Through expansion of the covariance matrix in a particular principal direction, $(x= y)$, CMA-ES efficiently identifies a global optima very efficiently in few generations. 
+However, this search strategy exhibits a strong inductive bias and can be inefficient when the search space requires complex reorientations of search directions. 
 We propose that deep-learning-based diffusion models provide a more flexible approach to understanding the parameter space due to the universal approximation theorem {{cite key="Hornik1989" text="Hornik et al., 1989"}}, reflected in their adaptable search strategy.
 
 To illustrate this, we introduce a ``twisted'' variant of the Rastrigin problem. By transforming the coordinate space $$ non-linearly, we warp the peaks of the Rastrigin function along an outward spiraling pattern, where global maxima are twisted relative to the initial local optima near the center (see (E) and for details).
 This geometric modification of the fitness landscape significantly impacts CMA-ES reliability, while our and methods maintain their performance despite increased complexity (see (E-H)).
 
 In all situations presented in , using the Novelty-condition introduces a repulsive bias between parameter clusters during the DM's generative process.
-As illustrated in (C,G) and (D,H), this leads to two key outcomes: accelerated exploration of high-fitness regions in the parameter space and, simultaneously, to increased population diversity.
-While CMA-ES, SimpleGA, and Fisher-based converge to a single solution with limited diversity, both and particularly the Novelty-conditional (greedy) solvers maintain significantly higher diversity even after fitness convergence. That shows that a single population is capable of exploring multiple solutions at once, and that the population intrinsically explores new parameter space regions if environmental conditions are changing.
+As illustrated in (C,G) and (D,H), this leads to two key outcomes: accelerated exploration of high-fitness regions in the parameter space and, simultaneously, to increased population diversity. 
+While CMA-ES, SimpleGA, and Fisher-based converge to a single solution with limited diversity, both and particularly the Novelty-conditional (greedy) solvers maintain significantly higher diversity even after fitness convergence. That shows that a single population is capable of exploring multiple solutions at once, and that the population intrinsically explores new parameter space regions if environmental conditions are changing. 
 On average, the Novelty-conditional method shows increased diversity compared to corresponding non-novelty-conditional configurations.
 
 Conditioning on novelty effectively applies neutral selection pressure, promoting population diversity while independently optimizing fitness scores.
@@ -333,7 +339,7 @@ So far, we have demonstrated how the method can be applied to constrain (i) the 
 Building upon these results, we explore its application in selectively sample genotypic parameters to achieve desired phenotypic traits.
 Specifically, we explain whether we can conditionally train the DM in using both (i) genotypic representations and (ii) associated phenotypic qualities of agents in Reinforcement Learning (RL) environments {{cite key="sutton1998reinforcement" text="Sutton et al., 1998"}}. The goal is to selectively sample RL agents during an evolutionary process that exhibit specific target behaviors, notably without pretraining the DM.
 
-Traditional RL applications aim to identify policies that enable autonomous agents to effectively navigate their environments: RL agents perceive different aspects of their environment, such as state information and a reward signal, and need to propose actions that maximize reward acquisition. The policy of an agent, , its internal decision-making machinery, is often modeled by Artificial Neural Networks (ANNs) receiving environmental states as input, and outputting high-quality actions that enable the agent to navigate its environment efficiently. The challenge thus is to identify ANN parameters that enable agents to maximize reward acquisition corresponding to high fitness scores.
+Traditional RL applications aim to identify policies that enable autonomous agents to effectively navigate their environments: RL agents perceive different aspects of their environment, such as state information and a reward signal, and need to propose actions that maximize reward acquisition. The policy of an agent, , its internal decision-making machinery, is often modeled by Artificial Neural Networks (ANNs) receiving environmental states as input, and outputting high-quality actions that enable the agent to navigate its environment efficiently. The challenge thus is to identify ANN parameters that enable agents to maximize reward acquisition corresponding to high fitness scores. 
 This is often achieved by gradient-based RL algorithms {{cite key="schulman2017proximalpolicyoptimizationalgorithms" text="Schulman et al., 2017"}} which require careful curation of differentiable reward signals. Especially in multi-objective scenarios either cumbersome reward-shaping {{cite key="Andrew1999PolicyInvarianceRewardTrafo" text="Ng et al., 1999"}} or curriculum learning techniques {{cite key="Bengio2009CurriculumLearning" doi="10.1145/1553374.1553380" text="Bengio et al., 2009"}} are necessary to balance different reward signals, or the environment needs to be extremely general {{cite key="Silver2021" doi="10.1016/j.artint.2021.103535" text="Silver et al., 2021"}} leading to substantial computational overhead and potentially unpredictable behavior {{cite key="Bostrom2013" doi="10.1111/1758-5899.12002" text="Bostrom et al., 2013"}}. In contrast, EAs have proven highly successful to evolve slim and problem-specific ANN-based RL agent policies simply based on cumulative reward measures and often result in much more robust, transferable, and interpretable agent policies {{cite key="hartl2024neuroevolutiondecentralizeddecisionmakingnbead" text="Hartl et al., 2024"}} {{cite key="hartl2024evolutionary" text="Hartl et al., 2024"}} {{cite key="Hartl2021" doi="10.1073/pnas.2019683118" text="Hartl et al., 2021"}} {{cite key="Tang2021" text="Tang et al., 2021"}} {{cite key="Tang2020" doi="10.1145/3377930.3389847" text="Tang et al., 2020"}} {{cite key="Ha2017blog" text="Ha et al., 2017"}} {{cite key="Stanley2002" doi="10.1162/106365602320169811" text="Stanley et al., 2002"}}. As demonstrated in , proves highly effective for this purpose.
 
 The goal of our research extends beyond evolving RL agents with high fitness. We seek to develop agents that exhibit specific target behaviors not encoded in the environment's reward signal, thus remaining neutral to the agent's fitness. Specifically, we apply classifier-free-guidance at the genotypic level of to evolve RL-agents with targeted phenotypic-behavioral traits in their respective environment.
@@ -346,12 +352,12 @@ First, we evolve RL-agents with maximum fitness using , comparing its performanc
 We expanded our comparison to include an analysis of the method, method, specifically when conditioning on producing offspring with high fitness. The results demonstrate that even when operating under Fisher conditional optimization, the performance noticeably exceeds that of the . Notably, every implementation features elitism. The absence of this feature would further widen the performance gap between our methods CMA-ES and SimpleGA would be even more significant.
 
 Next, we focus on controlling the *resting position* $x^(r)=N_s_s=N_s-N_r^N_sx(s)$, which expresses the average position where the cart stabilizes the pole during the final steps of an episode. We conduct independent optimization trials, during which we recorded both the ANN parameters and their corresponding behavioral outcomes $ _i, x_i^(r) $.
-To predict the resting position based on the RL-agent parameters, we train a denoted as $f^(r)$, such that . We aim to minimize the weighted mean-square error $h[f_i]|^(r)_i - x^(r)_i|^2$, where $h[f_i]$ serves as the weighting factor (, and ). As shown in (C), the prediction accuracy is particularly strong for agents with high fitness of $ f_i500$. Notably, these high-fitness agents demonstrate resting positions that span the complete range of $x$.
+To predict the resting position based on the RL-agent parameters, we train a denoted as $f^(r)$, such that . We aim to minimize the weighted mean-square error $h[f_i]|^(r)_i - x^(r)_i|^2$, where $h[f_i]$ serves as the weighting factor (, and ). As shown in (C), the prediction accuracy is particularly strong for agents with high fitness of $ f_i500$. Notably, these high-fitness agents demonstrate resting positions that span the complete range of $x$. 
 To predict the resting position from the RL-agent parameters, we train a deep ANN, $f^(r)$, such that . The training minimizes the mean-square error $h[f_i]|^(r)_i - x^(r)_i|^2$, where $h[f_i]$ serves as the weighting factor (detailed in ). As shown in (C), the prediction accuracy is particularly strong for high-fitness agents with $f_i500$.
 These high-fitness agents demonstrate resting positions spanning the complete range $x$.
 
 Using the joint database of parameters and associated behavioral data $ _i, x_i^(r) $ from earlier evaluations, we ``offline'' on this genetic database, , without utilizing the DM in any further optimization.
-We then use the DM to conditionally sample novel genotypes $_$ that parameterize the behavior of RL-agents to balance the pole at specific target locations $x_c= -2, -1, 0, 1, 2 $. The results in (D) demonstrate, that the conditional sampling achieves good accuracy in biasing the corresponding RL-agents towards exhibiting the desired target behavior.
+We then use the DM to conditionally sample novel genotypes $_$ that parameterize the behavior of RL-agents to balance the pole at specific target locations $x_c= -2, -1, 0, 1, 2 $. The results in (D) demonstrate, that the conditional sampling achieves good accuracy in biasing the corresponding RL-agents towards exhibiting the desired target behavior. 
 
 Finally, we use the method to evolve an initially randomized population of ANN parameters for cart-pole RL-agent controllers toward solutions that exhibit specific target behaviors, namely balancing the pole either at resting positions $x_c= -0.5, 0.5, 1 $.
 This is achieved without modifying the reward signal, but instead using conditional training of the generative DM on the ANN parameters $_i$ and their associated mean resting positions $x_i^(r)$ measured during the evolutionary process. Offspring genotypes are then selectively generated by conditioning the DM on (see for details).
@@ -366,8 +372,8 @@ Through classifier-free-guidance conditioning of the generative process at genot
 
 ## Discussion
 
-Our work, alongside a complementary contribution {{cite key="zhang2024diffevo" text="Zhang et al., 2024"}}, establishes a connection between diffusion models (DMs) and evolutionary algorithms (EAs) through shared underlying conceptual and mathematical foundations: DMs can be viewed as evolutionary processes in disguise.
-In this paper, we demonstrate that deep-learning based DMs can effectively serve as efficient generative models in EAs, enhancing genotypic recombination operations.
+Our work, alongside a complementary contribution {{cite key="zhang2024diffevo" text="Zhang et al., 2024"}}, establishes a connection between diffusion models (DMs) and evolutionary algorithms (EAs) through shared underlying conceptual and mathematical foundations: DMs can be viewed as evolutionary processes in disguise. 
+In this paper, we demonstrate that deep-learning based DMs can effectively serve as efficient generative models in EAs, enhancing genotypic recombination operations. 
 Rather than relying on pretraining DMs with large general datasets, we continuously refine DMs using heuristically acquired, high-quality parameters from evolutionary process. This iterative refinement of the DM's generative process, based on the most recent evolutionary evidence in biology, enables the DM to be adaptive to evolutionary changes.
 
 DMs leverage Artificial Neural Network (ANN) to sample novel data points conforming to a target parameter distributions. Given their status as universal function approximators {{cite key="Hornik1989" text="Hornik et al., 1989"}}, ANNs excel at learning complex correlations within arbitrary datasets, making them ideal for identifying subtle correlations in parameters of evolutionary processes.
@@ -378,13 +384,13 @@ DMs augment evolutionary processes with unconventional (epigenetic) memory {{cit
 This memory capability proves especially crucial when objective functions are computationally expensive. Our findings confirm that maintaining a memory buffer enhances both search result quality and diversity.
 
 Moreover, via classifier-free-guidance techniques {{cite key="ho2022classifier" text="Ho et al., 2022"}}, we can utilize conditional sampling in DMs to directly bias the evolutionary search dynamics, steering it towards regions in the parameter space that exhibit desired target traits. This leverages multi-objective optimization without the need for complex reward shaping {{cite key="Andrew1999PolicyInvarianceRewardTrafo" text="Ng et al., 1999"}} or curricula learning techniques {{cite key="Bengio2009CurriculumLearning" doi="10.1145/1553374.1553380" text="Bengio et al., 2009"}}.
-By conditioning the DM's generative phase across successive generations, we demonstrate control over:
-(i) the search dynamics in the parameter-space,
-(ii) sampling offspring generations with specific fitness distributions similar to inverse reinforcement learning {{cite key="schmidhuber2020reinforcementlearningupsidedown" text="Schmidhuber, 2020"}} and in addition controlling the diversity or greediness of the population,
-(iii) biasing the search towards desired phenotypic traits that are neutral to the problem's fitness score, and
+By conditioning the DM's generative phase across successive generations, we demonstrate control over: 
+(i) the search dynamics in the parameter-space, 
+(ii) sampling offspring generations with specific fitness distributions similar to inverse reinforcement learning {{cite key="schmidhuber2020reinforcementlearningupsidedown" text="Schmidhuber, 2020"}} and in addition controlling the diversity or greediness of the population, 
+(iii) biasing the search towards desired phenotypic traits that are neutral to the problem's fitness score, and 
 (iv) even to explicitly maintain population diversity through novelty- or diversity-conditioning.
 This conditional sampling mirrors image- or video-generation techniques that are controlled by custom text-inputs.
-Our *Conditional, Heuristically-Adaptive ReguLarized Evolutionary Strategy through Diffusion* () method introduces conditional sampling during optimization, effectively constraining search result qualities via custom control parameters defined independently to the task's objective function.
+Our *Conditional, Heuristically-Adaptive ReguLarized Evolutionary Strategy through Diffusion* () method introduces conditional sampling during optimization, effectively constraining search result qualities via custom control parameters defined independently to the task's objective function. 
 Thus, our approach represents, to the best of our knowledge, the first ``Talk to your Optimizer'' {{cite key="Mathews2018" doi="10.1016/j.copbio.2018.03.008" text="Mathews et al., 2018"}} application.
 
 In that way, DMs demonstratively outperform the generative models of mainstream genetic algorithms in flexibility, versatility, and control over the search dynamics:
@@ -403,8 +409,8 @@ Moreover, the ratio of the active population to the total possible solutions in 
 Intriguingly, our methods demonstrate several aspects relevant to the emerging field of Diverse Intelligence {{cite key="levin_technological_2022" doi="10.3389/fnsys.2022.768201" text="Levin et al."}}, in which cognitive and epistemic dynamics are studied in a very wide range of embodiments and spatio-temporal scales. For example, the DM's generative process applies successive denoising steps, transforming initially random input into successively refined highly-correlated, high-quality parameter output conforming to a training dataset.
 This iterative denoising process represents a perception-action cycle of genotypic parameters similar to that studied in the behavior of agents {{cite key="Vernon_EmbodiedCognition" doi="10.3389/fpsyg.2015.01660" text="Vernon et al., 2015"}} {{cite key="GORDON_The_road_towards_understanding" doi="10.1016/j.neubiorev.2021.09.034" text="Gordon et al., 2021"}} and in Neural Cellular Automata {{cite key="Mordvintsev2020" doi="10.23915/distill.00023" text="Mordvintsev et al., 2020"}} {{cite key="Li2002" doi="10.1080/13658810210137004" text="Li et al., 2002"}}, driving (, poorly adapted) genotypes towards statistically more probable (, better adapted) parameter space regions.
 Furthermore, this process can demonstratively learn from experience and, through conditioning, responds to external stimuli that are orthogonal, or neutral to a fitness score.
-This perspective reframes the evolutionary process as an active learning system {{cite key="watson2016can" text="Watson et al., 2016"}}.
-Thus, an evolutionary process's classification as being a variational or transformational depends on the observer's perspective: individuals experience learning as transformational, refining an internal world model while maintaining their ``identity''. From an evolutionary or ecosystem perspective {{cite key="VariationalEcology_and_the_physics" doi="10.1016/j.plrev.2018.12.002" text="Ramstead et al., 2019"}}, individuals represent temporary ``experiments'', while interacting species from a transformational learning system conditional to particular environmental constraints {{cite key="watson2023collective" text="Watson et al., 2023"}} {{cite key="watson2022design" text="Watson et al., 2022"}} {{cite key="kouvaris2017evolution" text="Kouvaris et al., 2017"}} {{cite key="watson2016can" text="Watson et al., 2016"}} {{cite key="watson2016evolutionary" text="Watson et al., 2016"}} {{cite key="power2015can" text="Power et al., 2015"}} {{cite key="Watson2014" doi="10.1111/evo.12337" text="Watson et al., 2014"}}.
+This perspective reframes the evolutionary process as an active learning system {{cite key="watson2016can" text="Watson et al., 2016"}}. 
+Thus, an evolutionary process's classification as being a variational or transformational depends on the observer's perspective: individuals experience learning as transformational, refining an internal world model while maintaining their ``identity''. From an evolutionary or ecosystem perspective {{cite key="VariationalEcology_and_the_physics" doi="10.1016/j.plrev.2018.12.002" text="Ramstead et al., 2019"}}, individuals represent temporary ``experiments'', while interacting species from a transformational learning system conditional to particular environmental constraints {{cite key="watson2023collective" text="Watson et al., 2023"}} {{cite key="watson2022design" text="Watson et al., 2022"}} {{cite key="kouvaris2017evolution" text="Kouvaris et al., 2017"}} {{cite key="watson2016can" text="Watson et al., 2016"}} {{cite key="watson2016evolutionary" text="Watson et al., 2016"}} {{cite key="power2015can" text="Power et al., 2015"}} {{cite key="Watson2014" doi="10.1111/evo.12337" text="Watson et al., 2014"}}. 
 
 ### A paradigm shift: Diffusion Models sample Gene-Expressions rather than Genomic Parameters
 
@@ -422,8 +428,8 @@ Thus, we believe that our model is much closer to biology than previous evolutio
 
 ## Acknowledgements
 
-We thank Sebastian Risi, Léo Pio-Lopez, Patrick Erickson, Josef Kaufmann, and Lukas Rammelmüller for helpful discussions.
-BH acknowledges an APART-MINT Stipend of the Austrian Academy of Sciences.
+We thank Sebastian Risi, Léo Pio-Lopez, Patrick Erickson, Josef Kaufmann, and Lukas Rammelmüller for helpful discussions. 
+BH acknowledges an APART-MINT Stipend of the Austrian Academy of Sciences. 
 The authors acknowledge the Tufts University High Performance Compute Cluster and the Vienna Scientific Cluster which have been utilized for the research reported in this paper.
 ML gratefully acknowledges support via Grant 62212 from the John Templeton Foundation.
 
@@ -433,20 +439,23 @@ The authors have no conflicts to disclose.
 
 ## Data availability statement
 
-Computational protocols and numerical data that support the findings of this study are shown in this article, and the Appendix.
+Computational protocols and numerical data that support the findings of this study are shown in this article, and the Appendix. 
+
+ 
 
 ## Algorithmic Details
 
 ### Fitness re-weighting with the Roulette-Wheel Method
 
-In order to reweigh the importance of parameters $_i$ from the training dataset $= _1,_2,,_i,,_ $ during training of the diffusion models, we rely on a reweighing function $h[f_i]$ of the parameter fitness $f_i=f(_i)$.
+In order to reweigh the importance of parameters $_i$ from the training dataset $= _1,_2,,_i,,_ $ during training of the diffusion models, we rely on a reweighing function $h[f_i]$ of the parameter fitness $f_i=f(_i)$. 
 Inspired by ``roulette-wheel selection'' {{cite key="holland1992adaptation" text="Holland et al., 1992"}}, we define the remapping function $h[f_i]$ assuming sorted fitness scores, $f_i f_i+1$, as
 
  h[f_i; w] = w ,_j=1^i F(f_j)_k=1^_j=1^k F(f_j),
+ 
 
-where we introduced the relative fitness
+where we introduced the relative fitness 
 $F(f_i)=(s(f_i-f_)/(f_i-f_))$, with selection pressure $s$. $f_$ and $f_$ are the minimum and maximum fitness values associated to the elements in current population $_= _,i $.
-The weighting factor $w$ is either set to $w_=1$, leading to a normalized $h[f_i]$, or represents the fitness weights before rescaling $w_f=_i=1^|f_i|$.
+The weighting factor $w$ is either set to $w_=1$, leading to a normalized $h[f_i]$, or represents the fitness weights before rescaling $w_f=_i=1^|f_i|$. 
 
 In practice, we follow two paths: (i) we either reweigh the parameter loss defined in via a reweighing function $h[f_i, w_f]$, or (ii) utilize the reweighing function $h[f_i, w_]$ as a probability for selecting training data points from the dataset buffer $$.
 
@@ -483,7 +492,7 @@ For the results depicted in , we maintain a population-size of , $k=128$, $=10$,
 
 ## Sampling Diversity Conditions
 
-During sampling of the diffusion model in , we need to identify target conditions that bias the generative process to bring forth novel data points $_$ with large diversity measure. These conditions are related to entropy measures {{cite key="Lombardi2016KNNEntropy" doi="10.1103/PhysRevE.93.013310" text="Lombardi et al., 2016"}} of the current population and don't have a well-defined objective target value (the diversity measure is a dynamic property of an individual in a given population rather than an objective trait at the individual level).
+During sampling of the diffusion model in , we need to identify target conditions that bias the generative process to bring forth novel data points $_$ with large diversity measure. These conditions are related to entropy measures {{cite key="Lombardi2016KNNEntropy" doi="10.1103/PhysRevE.93.013310" text="Lombardi et al., 2016"}} of the current population and don't have a well-defined objective target value (the diversity measure is a dynamic property of an individual in a given population rather than an objective trait at the individual level). 
 Thus, we sample the target conditions at every generation from a heuristic Boltzmann distribution $p_N(- E(f, ^(N)))$, with $E(f_i, ^(N)) = ^(N)_i+_0$, where we introduced the rescaled fitness $_i=1-f_i - f_f_-f_$, and transform to positive values by adding $_0=|_i(_i)+|$.
 In that way, target conditions with large $_i$ are sampled with higher probability, which effectively biases the generative process of the diffusion model towards sampling novel offspring genotypes with larger diversity $__i(_i)$ than present in the current population, $_i$.
 
@@ -508,13 +517,13 @@ For both the Rastrigin and twisted-Rastrigin function, we evaluate use the negat
 
 ### Grid-Based Entropy Estimate
 
-Similar to Ref. {{cite key="zhang2024diffevo" text="Zhang et al., 2024"}}, we quantify the diversity of the solutions by
+Similar to Ref. {{cite key="zhang2024diffevo" text="Zhang et al., 2024"}}, we quantify the diversity of the solutions by 
 (i) dividing the 2-D plane into a grid of $101 101$ in the range $x,y$, and
 (ii) counting the frequencies of all solutions of a particular generation falling into different grid cells $i$. The entropy $H$ is then evaluated as
 
  H=_i=1^N P_i_2 P_i,
 
-where $P_i$ is the probability of data points being located in grid $i$. This simple and coarse method allows us to quantify entropy focusing solely on the diversity of solutions across different basins and explicitly avoiding contribution of local diversities.
+where $P_i$ is the probability of data points being located in grid $i$. This simple and coarse method allows us to quantify entropy focusing solely on the diversity of solutions across different basins and explicitly avoiding contribution of local diversities. 
 
 ## Cart-Pole Agents
 
@@ -529,127 +538,128 @@ For the results depicted in (E), we used an RGRN agent architecture with one hid
 
 ## Cart-Pole Conditioning
 
-In practice, we conditionally train the DM during optimization in jointly on the ANN parameters $_i$ and the associated resting position $x^(r)_i$, the resting velocity $ x^(r)_i$, and the associated fitness score $f_i$ averaged over episodes.
+In practice, we conditionally train the DM during optimization in jointly on the ANN parameters $_i$ and the associated resting position $x^(r)_i$, the resting velocity $ x^(r)_i$, and the associated fitness score $f_i$ averaged over episodes. 
 Thus, the vector-valued conditions for given ANN parameters $_i$ comprises .
 
 ## Bibliography
 
-- {{cite key="darwin1959origin" text="Darwin et al., 1959"}}
-- {{cite key="dawkins2016selfish" text="Dawkins et al., 2016"}}
-- {{cite key="kandel_principles_2013" text="Kandel et al., 2013"}}
-- {{cite key="courville2006bayesian" text="Courville et al., 2006"}}
-- {{cite key="holland2000emergence" text="Holland et al., 2000"}}
-- {{cite key="dayan_theoretical_2001" text="Dayan et al., 2001"}}
-- {{cite key="watson2023collective" text="Watson et al., 2023"}}
-- {{cite key="vanchurin2022toward" text="Vanchurin et al., 2022"}}
-- {{cite key="levin2022technological" text="Levin et al., 2022"}}
-- {{cite key="watson2022design" text="Watson et al., 2022"}}
-- {{cite key="kouvaris2017evolution" text="Kouvaris et al., 2017"}}
-- {{cite key="watson2016can" text="Watson et al., 2016"}}
-- {{cite key="watson2016evolutionary" text="Watson et al., 2016"}}
-- {{cite key="power2015can" text="Power et al., 2015"}}
-- {{cite key="hinton1987learning" text="Hinton et al., 1987"}}
-- {{cite key="baldwin2018new" text="Baldwin et al., 2018"}}
-- {{cite key="vikhar2016evolutionary" text="Vikhar et al., 2016"}}
-- {{cite key="goldberg1989genetic" text="Golberg et al., 1989"}}
-- {{cite key="grefenstette1993genetic" text="Grefenstette et al., 1993"}}
-- {{cite key="holland1992adaptation" text="Holland et al., 1992"}}
-- {{cite key="Katoch2020" doi="10.1007/s11042-020-10139-6" text="Katoch et al., 2020"}}
-- {{cite key="hansen2001completely" text="Hansen et al., 2001"}}
-- {{cite key="Buckley2024NaturalInduction" doi="10.3390/e26090765" text="Buckley et al., 2024"}}
-- {{cite key="McMillen2024Collective" doi="10.1038/s42003-024-06037-4" text="McMillen et al., 2024"}}
-- {{cite key="levin2023darwin" text="Levin et al., 2023"}}
-- {{cite key="mitchell2024genomic" text="Mitchell et al., 2024"}}
-- {{cite key="pezzulo_2015_remembering" doi="10.1039/c5ib00221d" text="Pezzulo et al., 2015"}}
-- {{cite key="pezzulo_2016_topdown" doi="10.1098/rsif.2016.0555" text="Pezzulo et al., 2016"}}
-- {{cite key="LevinCollectiveIntelligence" doi="10.7551/mitpress/14642.003.0013" text="Levin et al., 2023"}}
-- {{cite key="Wolfram2002" text="Wolfram et al., 2002"}}
-- {{cite key="Fields2023Regulative" doi="10.1016/j.biosystems.2023.104927" text="Fields et al., 2023"}}
-- {{cite key="hartl2024evolutionary" text="Hartl et al., 2024"}}
-- {{cite key="Shreesha2023" doi="10.3390/e25010131" text="Shreesha et al., 2023"}}
-- {{cite key="Watson2014" doi="10.1111/evo.12337" text="Watson et al., 2014"}}
-- {{cite key="hebb1949organization" text="Hebb et al., 1949"}}
-- {{cite key="Hopfield1982" doi="10.1103/PhysRev.83.34" text="Callen et al., 1951"}}
-- {{cite key="GarciaCastillo2024" doi="10.1126/sciadv.adp2102" text="Garcia Castillo et al., 2024"}}
-- {{cite key="stanley2015greatness" text="Stanley et al., 2015"}}
-- {{cite key="lehman2011abandoning" text="Lehman et al., 2011"}}
-- {{cite key="pugh2016qualitydiversity" doi="10.3389/frobt.2016.00040" text="Pugh et al., 2016"}}
-- {{cite key="kingma2013auto" text="Kingma et al., 2013"}}
-- {{cite key="gaier2020discovering" text="Gaier et al., 2020"}}
-- {{cite key="bentley2022evolving" text="Bentley et al., 2022"}}
-- {{cite key="Caldwell2022DeepOpt" doi="10.1007/s42979-022-01109-w" text="Caldwell et al., 2022"}}
-- {{cite key="Frank2019" doi="10.1016/j.jtbi.2019.02.012" text="Frank et al., 2019"}}
-- {{cite key="Frank2018" doi="10.1073/pnas.1809787115" text="Frank, 2018"}}
-- {{cite key="Frank2013" doi="10.1371/journal.pbio.1001578" text="Frank et al., 2013"}}
-- {{cite key="Frank2007" doi="10.1371/journal.pone.0001021" text="Frank et al., 2007"}}
-- {{cite key="Wagner2014" doi="10.1098/rsif.2013.1190" text="Wagner et al., 2014"}}
-- {{cite key="Wagner2011" doi="10.1016/j.tig.2011.06.002" text="Wagner et al., 2011"}}
-- {{cite key="Tusscher2011" doi="10.1371/journal.pcbi.1002208" text="Ten Tusscher et al., 2011"}}
-- {{cite key="Wagner1996" text="Wagner et al., 1996"}}
-- {{cite key="Mordvintsev2022" doi="10.1162/isal_a_00552" text="Mordvintsev et al., 2022"}}
-- {{cite key="Mordvintsev2020" doi="10.23915/distill.00023" text="Mordvintsev et al., 2020"}}
-- {{cite key="Li2002" doi="10.1080/13658810210137004" text="Li et al., 2002"}}
-- {{cite key="Langton1997" text="Langton et al., 1997"}}
-- {{cite key="Wagner2007" doi="10.1038/nrg2267" text="Wagner et al., 2007"}}
-- {{cite key="Schlosser2004" text="Schlosser2004"}}
-- {{cite key="Calabretta2003" doi="10.1016/S0303-2647(02)00140-5" text="Calabretta et al., 2003"}}
-- {{cite key="Stanley2002" doi="10.1162/106365602320169811" text="Stanley et al., 2002"}}
-- {{cite key="najarro2022hypernca" text="Najarro et al., 2022"}}
-- {{cite key="najarro2023towards" text="Najarro et al., 2023"}}
-- {{cite key="chang2018neural" text="Chang et al., 2018"}}
-- {{cite key="premakumar2024unexpectedbenefitsselfmodelingneural" text="Premakumar et al., 2024"}}
-- {{cite key="zagal2011towards" text="Zagal et al., 2011"}}
-- {{cite key="Dhariwal2021DMBeatGANs" text="Dhariwal et al., 2021"}}
-- {{cite key="ho2020denoising" text="Ho et al., 2020"}}
-- {{cite key="song2020denoising" text="song2020denoising"}}
-- {{cite key="sohl2015deep" text="Sohl-Dickstein et al., 2015"}}
-- {{cite key="rombach2022high" text="Rombach et al., 2022"}}
-- {{cite key="brooks2024video" text="Brooks et al., 2024"}}
-- {{cite key="ho2022classifier" text="Ho et al., 2022"}}
-- {{cite key="Jumper2021" doi="10.1038/s41586-021-03819-2" text="Jumper et al., 2021"}}
-- {{cite key="yan2024EmoDM" text="Yan et al., 2024"}}
-- {{cite key="Higham2023" text="Higham et al., 2023"}}
-- {{cite key="krishnamoorthy2023diffusionmodelsblackboxoptimization" text="Krishnamoorthy et al., 2023"}}
-- {{cite key="peebles2022learninglearngenerativemodels" text="Peebles et al., 2022"}}
-- {{cite key="alonso2024diffusionworldmodelingvisual" text="Alonso et al., 2024"}}
-- {{cite key="zhang2024diffevo" text="Zhang et al., 2024"}}
-- {{cite key="Callen1951" text="Callen1951"}}
-- {{cite key="Ambrogioni2023" text="Ambrogioni, 2023"}}
-- {{cite key="Andrew1999PolicyInvarianceRewardTrafo" text="Ng et al., 1999"}}
-- {{cite key="sehnke2010parameter" text="Sehnke et al., 2010"}}
-- {{cite key="Lugmayr2022RePaint" doi="10.1109/CVPR52688.2022.01117" text="Lugmayr et al., 2022"}}
-- {{cite key="Mathews2018" doi="10.1016/j.copbio.2018.03.008" text="Mathews et al., 2018"}}
-- {{cite key="sutton1998reinforcement" text="Sutton et al., 1998"}}
-- {{cite key="Sutskever2013Momentum" text="Sutskever et al., 2013"}}
-- {{cite key="Bengio2009CurriculumLearning" doi="10.1145/1553374.1553380" text="Bengio et al., 2009"}}
-- {{cite key="Frank2009a" doi="10.1111/j.1420-9101.2009.01775.x" text="Frank et al., 2009"}}
-- {{cite key="Fisher1930" doi="10.5962/bhl.title.27468" text="Fisher et al., 1930"}}
-- {{cite key="schmidhuber2020reinforcementlearningupsidedown" text="Schmidhuber, 2020"}}
-- {{cite key="srivastava2021trainingagentsusingupsidedown" text="Srivastava et al., 2021"}}
-- {{cite key="HazanLevin" doi="10.1089/bioe.2022.0033" text="Hazan et al., 2022"}}
-- {{cite key="Levin2024SelfImprovisingMemory" doi="10.3390/e26060481" text="Levin et al., 2024"}}
-- {{cite key="Lombardi2016KNNEntropy" doi="10.1103/PhysRevE.93.013310" text="Lombardi et al., 2016"}}
-- {{cite key="Ha2017blog" text="Ha et al., 2017"}}
-- {{cite key="Hornik1989" text="Hornik et al., 1989"}}
-- {{cite key="schulman2017proximalpolicyoptimizationalgorithms" text="Schulman et al., 2017"}}
-- {{cite key="Silver2021" doi="10.1016/j.artint.2021.103535" text="Silver et al., 2021"}}
-- {{cite key="Bostrom2013" doi="10.1111/1758-5899.12002" text="Bostrom et al., 2013"}}
-- {{cite key="hartl2024neuroevolutiondecentralizeddecisionmakingnbead" text="Hartl et al., 2024"}}
-- {{cite key="Hartl2021" doi="10.1073/pnas.2019683118" text="Hartl et al., 2021"}}
-- {{cite key="Tang2021" text="Tang et al., 2021"}}
-- {{cite key="Tang2020" doi="10.1145/3377930.3389847" text="Tang et al., 2020"}}
-- {{cite key="barto1983neuronlike" text="Barto et al., 1983"}}
-- {{cite key="jablonka_2009_transgenerational" doi="10.1086/598822" text="Jablonka et al., 2009"}}
-- {{cite key="jablonka_2017_the" doi="10.1098/rsfs.2016.0135" text="Jablonka et al., 2017"}}
-- {{cite key="levin_technological_2022" doi="10.3389/fnsys.2022.768201" text="Levin et al."}}
-- {{cite key="Vernon_EmbodiedCognition" doi="10.3389/fpsyg.2015.01660" text="Vernon et al., 2015"}}
-- {{cite key="GORDON_The_road_towards_understanding" doi="10.1016/j.neubiorev.2021.09.034" text="Gordon et al., 2021"}}
-- {{cite key="VariationalEcology_and_the_physics" doi="10.1016/j.plrev.2018.12.002" text="Ramstead et al., 2019"}}
-- {{cite key="Friston2023Variational" doi="10.3390/e25070964" text="Friston et al., 2023"}}
-- {{cite key="jaeger_bioattractors_2014" doi="10.1113/jphysiol.2014.272385" pmid="24882812" text="Jaeger et al."}}
-- {{cite key="alon_introduction_2006" doi="10.1201/9781420011432" text="Alon et al."}}
-- {{cite key="alon_network_2007" doi="10.1038/nrg2102" pmid="17510665" text="Alon et al."}}
-- {{cite key="davidson_gene_2006" doi="10.1126/science.1113832" pmid="16469913" text="Davidson et al."}}
-- {{cite key="levine_gene_2005" doi="10.1073/pnas.0408031102" text="Levine et al."}}
-- {{cite key="kauffman_metabolic_1969" doi="10.1016/0022-5193(69)90015-0" text="Kauffman et al."}}
-- {{cite key="Rumelhart1986a" text="Rumelhart et al., 1986"}}
+- {{cite key="darwin1959origin" text="Darwin et al., 1959"}} Darwin, Charles (1959). The Origin of Species, 1859-1959 Bios
+- {{cite key="dawkins2016selfish" text="Dawkins et al., 2016"}} Dawkins, Richard (2016). The selfish gene
+- {{cite key="kandel_principles_2013" text="Kandel et al., 2013"}} Kandel, Eric R. (2013). Principles of Neural Science, Fifth Edition
+- {{cite key="courville2006bayesian" text="Courville et al., 2006"}} Courville, Aaron C and Daw, Nathaniel D and Touretzky, David S (2006). Bayesian theories of conditioning in a changing world Trends in cognitive sciences
+- {{cite key="holland2000emergence" text="Holland et al., 2000"}} Holland, John H (2000). Emergence: From chaos to order
+- {{cite key="dayan_theoretical_2001" text="Dayan et al., 2001"}} Dayan, Peter and Abbott, L. F. (2001). Theoretical neuroscience: computational and mathematical modeling of neural systems
+- {{cite key="watson2023collective" text="Watson et al., 2023"}} Watson, Richard and Levin, Michael (2023). The collective intelligence of evolution and development Collective Intelligence
+- {{cite key="vanchurin2022toward" text="Vanchurin et al., 2022"}} Vanchurin, Vitaly and Wolf, Yuri I and Katsnelson, Mikhail I and Koonin, Eugene V (2022). Toward a theory of evolution as multilevel learning Proceedings of the National Academy of Sciences
+- {{cite key="levin2022technological" text="Levin et al., 2022"}} Levin, Michael (2022). Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds Frontiers in systems neuroscience
+- {{cite key="watson2022design" text="Watson et al., 2022"}} Watson, Richard A and Levin, Michael and Buckley, Christopher L (2022). Design for an individual: connectionist approaches to the evolutionary transitions in individuality Frontiers in Ecology and Evolution
+- {{cite key="kouvaris2017evolution" text="Kouvaris et al., 2017"}} Kouvaris, Kostas and Clune, Jeff and Kounios, Loizos and Brede, Markus and Watson, Richard A (2017). How evolution learns to generalise: Using the principles of learning theory to understand the evolution of developmental organisation PLoS computational biology
+- {{cite key="watson2016can" text="Watson et al., 2016"}} Watson, Richard A and Szathm{\'a}ry, E{\"o}rs (2016). How can evolution learn? Trends in ecology \& evolution
+- {{cite key="watson2016evolutionary" text="Watson et al., 2016"}} Watson, Richard A and Mills, Rob and Buckley, CL and Kouvaris, Kostas and Jackson, Adam and Powers, Simon T and Cox, Chris and Tudge, Simon and Davies, Adam and Kounios, Loizos and others (2016). Evolutionary connectionism: algorithmic principles underlying the evolution of biological organisation in evo-devo, evo-eco and evolutionary transitions Evolutionary biology
+- {{cite key="power2015can" text="Power et al., 2015"}} Power, Daniel A and Watson, Richard A and Szathm{\'a}ry, E{\"o}rs and Mills, Rob and Powers, Simon T and Doncaster, C Patrick and Czapp, B{\l}a{\.Z}ej (2015). What can ecosystems learn? Expanding evolutionary ecology with learning theory Biology direct
+- {{cite key="hinton1987learning" text="Hinton et al., 1987"}} Hinton, Geoffrey E and Nowlan, Steven J and others (1987). How learning can guide evolution Complex systems
+- {{cite key="baldwin2018new" text="Baldwin et al., 2018"}} Baldwin, James Mark (2018). A new factor in evolution Diacronia
+- {{cite key="vikhar2016evolutionary" text="Vikhar et al., 2016"}} Vikhar, Pradnya A (2016). Evolutionary algorithms: A critical review and its future prospects 2016 International conference on global trends in signal processing, information computing and communication (ICGTSPICC)
+- {{cite key="goldberg1989genetic" text="Golberg et al., 1989"}} Golberg, David E (1989). Genetic algorithms in search, optimization, and machine learning Addion wesley
+- {{cite key="grefenstette1993genetic" text="Grefenstette et al., 1993"}} Grefenstette, John J (1993). Genetic algorithms and machine learning Proceedings of the sixth annual conference on Computational learning theory
+- {{cite key="holland1992adaptation" text="Holland et al., 1992"}} Holland, John H (1992). Adaptation in natural and artificial systems: an introductory analysis with applications to biology, control, and artificial intelligence
+- {{cite key="Katoch2020" doi="10.1007/s11042-020-10139-6" text="Katoch et al., 2020"}} Katoch, Sourabh and Chauhan, Sumit Singh and Kumar, Vijay (2020). A review on genetic algorithm: past, present, and future Multimedia Tools and Applications
+- {{cite key="hansen2001completely" text="Hansen et al., 2001"}} Hansen, Nikolaus and Ostermeier, Andreas (2001). Completely derandomized self-adaptation in evolution strategies Evolutionary computation
+- {{cite key="Buckley2024NaturalInduction" doi="10.3390/e26090765" text="Buckley et al., 2024"}} Buckley, Christopher L. and Lewens, Tim and Levin, Michael and Millidge, Beren and Tschantz, Alexander and Watson, Richard A. (2024). Natural Induction: Spontaneous Adaptive Organisation without Natural Selection Entropy
+- {{cite key="McMillen2024Collective" doi="10.1038/s42003-024-06037-4" text="McMillen et al., 2024"}} McMillen, Patrick and Levin, Michael (2024). Collective intelligence: A unifying concept for integrating biology across scales and substrates Communications Biology
+- {{cite key="levin2023darwin" text="Levin et al., 2023"}} Levin, Michael (2023). Darwin’s agential materials: evolutionary implications of multiscale competency in developmental biology Cellular and Molecular Life Sciences
+- {{cite key="mitchell2024genomic" text="Mitchell et al., 2024"}} Mitchell, Kevin J and Cheney, Nick (2024). The Genomic Code: The genome instantiates a generative model of the organism arXiv preprint arXiv:2407.15908
+- {{cite key="pezzulo_2015_remembering" doi="10.1039/c5ib00221d" text="Pezzulo et al., 2015"}} Pezzulo, G. and Levin, M. (2015). Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs Integrative Biology
+- {{cite key="pezzulo_2016_topdown" doi="10.1098/rsif.2016.0555" text="Pezzulo et al., 2016"}} Pezzulo, Giovanni and Levin, Michael (2016). Top-down models in biology: explanation and control of complex living systems above the molecular level Journal of The Royal Society Interface
+- {{cite key="LevinCollectiveIntelligence" doi="10.7551/mitpress/14642.003.0013" text="Levin et al., 2023"}} Levin, Michael (2023). {Collective Intelligence of Morphogenesis as a Teleonomic Process} {Evolution 'On Purpose': Teleonomy in Living Systems}
+- {{cite key="Wolfram2002" text="Wolfram et al., 2002"}} Wolfram, Stephen (2002). A New Kind of Science
+- {{cite key="Fields2023Regulative" doi="10.1016/j.biosystems.2023.104927" text="Fields et al., 2023"}} Chris Fields and Michael Levin (2023). Regulative development as a model for origin of life and artificial life studies Biosystems
+- {{cite key="hartl2024evolutionary" text="Hartl et al., 2024"}} Hartl, Benedikt and Risi, Sebastian and Levin, Michael (2024). Evolutionary Implications of Self-Assembling Cybernetic Materials with Collective Problem-Solving Intelligence at Multiple Scales Entropy
+- {{cite key="Shreesha2023" doi="10.3390/e25010131" text="Shreesha et al., 2023"}} Shreesha, Lakshwin and Levin, Michael (2023). Cellular Competency during Development Alters Evolutionary Dynamics in an Artificial Embryogeny Model Entropy
+- {{cite key="Watson2014" doi="10.1111/evo.12337" text="Watson et al., 2014"}} Richard A. Watson and G\"{u}nter P. Wagner and Mihaela Pavlicev and Daniel M. Weinreich and Rob Mills (2014). {THE} {EVOLUTION} {OF} {PHENOTYPIC} {CORRELATIONS} {AND} {\textquotedblleft}{DEVELOPMENTAL} {MEMORY}{\textquotedblright} Evolution
+- {{cite key="hebb1949organization" text="Hebb et al., 1949"}} Hebb, D.O. (1949). The Organization of Behavior
+- {{cite key="Hopfield1982" doi="10.1103/PhysRev.83.34" text="Callen et al., 1951"}} Callen, Herbert B. and Welton, Theodore A. (1951). Irreversibility and Generalized Noise Phys. Rev.
+- {{cite key="szathmary2015toward" text="Szathm{\'a}ry et al., 2015"}} Szathm{\'a}ry, E{\"o}rs (2015). Toward major evolutionary transitions theory 2.0 Proceedings of the National Academy of Sciences
+- {{cite key="GarciaCastillo2024" doi="10.1126/sciadv.adp2102" text="Garcia Castillo et al., 2024"}} Garcia Castillo, Diego and Barton, Nick and Faria, Rui and Larsson, Jenny and Stankowski, Sean and Butlin, Roger and Johannesson, Kerstin and Westram, Anja M. (2024). Predicting rapid adaptation in time from adaptation in space: A 30-year field experiment in marine snails Science Advances
+- {{cite key="stanley2015greatness" text="Stanley et al., 2015"}} Stanley, Kenneth O and Lehman, Joel (2015). Why greatness cannot be planned: The myth of the objective
+- {{cite key="lehman2011abandoning" text="Lehman et al., 2011"}} Lehman, Joel and Stanley, Kenneth O (2011). Abandoning objectives: Evolution through the search for novelty alone Evolutionary computation
+- {{cite key="pugh2016qualitydiversity" doi="10.3389/frobt.2016.00040" text="Pugh et al., 2016"}} Pugh, Justin K. and Soros, Lisa B. and Stanley, Kenneth O. (2016). Quality Diversity: A New Frontier for Evolutionary Computation Frontiers in Robotics and AI
+- {{cite key="kingma2013auto" text="Kingma et al., 2013"}} Kingma, Diederik P (2013). Auto-encoding variational bayes arXiv preprint arXiv:1312.6114
+- {{cite key="gaier2020discovering" text="Gaier et al., 2020"}} Gaier, Adam and Asteroth, Alexander and Mouret, Jean-Baptiste (2020). Discovering representations for black-box optimization Proceedings of the 2020 Genetic and Evolutionary Computation Conference
+- {{cite key="bentley2022evolving" text="Bentley et al., 2022"}} Bentley, Peter J and Lim, Soo Ling and Gaier, Adam and Tran, Linh (2022). Evolving through the looking glass: Learning improved search spaces with variational autoencoders International Conference on Parallel Problem Solving from Nature
+- {{cite key="Caldwell2022DeepOpt" doi="10.1007/s42979-022-01109-w" text="Caldwell et al., 2022"}} Caldwell, Jamie and Knowles, Joshua and Thies, Christoph and Kubacki, Filip and Watson, Richard (2022). Deep Optimisation: Transitioning the Scale of Evolutionary Search by Inducing and Searching in Deep Representations SN Computer Science
+- {{cite key="Frank2019" doi="10.1016/j.jtbi.2019.02.012" text="Frank et al., 2019"}} Frank, Steven A. (2019). Evolutionary design of regulatory control. II. Robust error-correcting feedback increases genetic and phenotypic variability Journal of Theoretical Biology
+- {{cite key="Frank2018" doi="10.1073/pnas.1809787115" text="Frank, 2018"}} Steven A. Frank (2018). Measurement invariance explains the universal law of generalization for psychological perception Proceedings of the National Academy of Sciences
+- {{cite key="Frank2013" doi="10.1371/journal.pbio.1001578" text="Frank et al., 2013"}} Frank, Steven A. (2013). Evolution of Robustness and Cellular Stochasticity of Gene Expression PLoS Biology
+- {{cite key="Frank2007" doi="10.1371/journal.pone.0001021" text="Frank et al., 2007"}} Frank, Steven A. (2007). Maladaptation and the Paradox of Robustness in Evolution PLoS ONE
+- {{cite key="Wagner2014" doi="10.1098/rsif.2013.1190" text="Wagner et al., 2014"}} Wagner, Andreas and Rosen, William (2014). Spaces of the possible: universal Darwinism and the wall between technological and biological innovation Journal of The Royal Society Interface
+- {{cite key="Wagner2011" doi="10.1016/j.tig.2011.06.002" text="Wagner et al., 2011"}} Wagner, Andreas (2011). The molecular origins of evolutionary innovations Trends in Genetics
+- {{cite key="Tusscher2011" doi="10.1371/journal.pcbi.1002208" text="Ten Tusscher et al., 2011"}} Ten Tusscher, Kirsten H. and Hogeweg, Paulien (2011). Evolution of Networks for Body Plan Patterning; Interplay of Modularity, Robustness and Evolvability PLoS Computational Biology
+- {{cite key="Wagner1996" text="Wagner et al., 1996"}} G\"{u}nter P. Wagner and Lee Altenberg (1996). Perspective: Complex Adaptations and the Evolution of Evolvability Evolution
+- {{cite key="Mordvintsev2022" doi="10.1162/isal_a_00552" text="Mordvintsev et al., 2022"}} Mordvintsev, Alexander and Randazzo, Ettore and Fouts, Craig (2022). Growing Isotropic Neural Cellular Automata The 2022 Conference on Artificial Life
+- {{cite key="Mordvintsev2020" doi="10.23915/distill.00023" text="Mordvintsev et al., 2020"}} Alexander Mordvintsev and Ettore Randazzo and Eyvind Niklasson and Michael Levin (2020). Growing Neural Cellular Automata Distill
+- {{cite key="Li2002" doi="10.1080/13658810210137004" text="Li et al., 2002"}} Xia Li and Anthony Gar-On Yeh (2002). Neural-network-based cellular automata for simulating multiple land use changes using GIS Int. J. Geogr. Inf. Sci.
+- {{cite key="Langton1997" text="Langton et al., 1997"}} Langton, Christopher G (1997). Artificial life: An overview
+- {{cite key="Wagner2007" doi="10.1038/nrg2267" text="Wagner et al., 2007"}} Wagner, G\"{u}nter P. and Pavlicev, Mihaela and Cheverud, James M. (2007). The road to modularity Nature Reviews Genetics
+- {{cite key="Schlosser2004" text="Schlosser2004"}}  (). Modularity in Development and Evolution
+- {{cite key="Calabretta2003" doi="10.1016/S0303-2647(02)00140-5" text="Calabretta et al., 2003"}} Raffaele Calabretta and Andrea Di Ferdinando and Günter P Wagner and Domenico Parisi (2003). What does it take to evolve behaviorally complex organisms? Biosystems
+- {{cite key="Stanley2002" doi="10.1162/106365602320169811" text="Stanley et al., 2002"}} Stanley, Kenneth O and Miikkulainen, Risto (2002). {Evolving Neural Networks through Augmenting Topologies} Evol. Comput.
+- {{cite key="najarro2022hypernca" text="Najarro et al., 2022"}} Elias Najarro and Shyam Sudhakaran and Claire Glanois and Sebastian Risi (2022). Hyper{NCA}: Growing Developmental Networks with Neural Cellular Automata From Cells to Societies: Collective Learning across Scales
+- {{cite key="najarro2023towards" text="Najarro et al., 2023"}} Najarro, Elias and Sudhakaran, Shyam and Risi, Sebastian (2023). Towards self-assembling artificial neural networks through neural developmental programs Artificial Life Conference Proceedings 35
+- {{cite key="chang2018neural" text="Chang et al., 2018"}} Chang, Oscar and Lipson, Hod (2018). Neural network quine Artificial life conference proceedings
+- {{cite key="premakumar2024unexpectedbenefitsselfmodelingneural" text="Premakumar et al., 2024"}} Vickram N. Premakumar and Michael Vaiana and Florin Pop and Judd Rosenblatt and Diogo Schwerz de Lucena and Kirsten Ziman and Michael S. A. Graziano (2024). Unexpected Benefits of Self-Modeling in Neural Systems
+- {{cite key="zagal2011towards" text="Zagal et al., 2011"}} Zagal, Juan Cristobal and Lipson, Hod (2011). Towards self-reflecting machines: Two-minds in one robot Advances in Artificial Life. Darwin Meets von Neumann: 10th European Conference, ECAL 2009, Budapest, Hungary, September 13-16, 2009, Revised Selected Papers, Part I 10
+- {{cite key="Dhariwal2021DMBeatGANs" text="Dhariwal et al., 2021"}} Dhariwal, Prafulla and Nichol, Alexander (2021). Diffusion Models Beat GANs on Image Synthesis Advances in Neural Information Processing Systems
+- {{cite key="ho2020denoising" text="Ho et al., 2020"}} Ho, Jonathan and Jain, Ajay and Abbeel, Pieter (2020). Denoising diffusion probabilistic models Advances in neural information processing systems
+- {{cite key="song2020denoising" text="song2020denoising"}}  ().
+- {{cite key="sohl2015deep" text="Sohl-Dickstein et al., 2015"}} Sohl-Dickstein, Jascha and Weiss, Eric and Maheswaranathan, Niru and Ganguli, Surya (2015). Deep unsupervised learning using nonequilibrium thermodynamics International conference on machine learning
+- {{cite key="rombach2022high" text="Rombach et al., 2022"}} Rombach, Robin and Blattmann, Andreas and Lorenz, Dominik and Esser, Patrick and Ommer, Bj{\"o}rn (2022). High-resolution image synthesis with latent diffusion models Proceedings of the IEEE/CVF conference on computer vision and pattern recognition
+- {{cite key="brooks2024video" text="Brooks et al., 2024"}} Brooks, Tim and Peebles, Bill and Holmes, Connor and DePue, Will and Guo, Yufei and Jing, Li and Schnurr, David and Taylor, Joe and Luhman, Troy and Luhman, Eric and others (2024). Video generation models as world simulators 2024-03-03]. https://openai.com/research/video-generation-modelsas-world-simulators
+- {{cite key="ho2022classifier" text="Ho et al., 2022"}} Ho, Jonathan and Salimans, Tim (2022). Classifier-free diffusion guidance arXiv preprint arXiv:2207.12598
+- {{cite key="Jumper2021" doi="10.1038/s41586-021-03819-2" text="Jumper et al., 2021"}} Jumper, John and Evans, Richard and Pritzel, Alexander and Green, Tim and Figurnov, Michael and Ronneberger, Olaf and Tunyasuvunakool, Kathryn and Bates, Russ and Žídek, Augustin and Potapenko, Anna and Bridgland, Alex and Meyer, Clemens and Kohl, Simon A. A. and Ballard, Andrew J. and Cowie, Andrew and Romera-Paredes, Bernardino and Nikolov, Stanislav and Jain, Rishub and Adler, Jonas and Back, Trevor and Petersen, Stig and Reiman, David and Clancy, Ellen and Zielinski, Michal and Steinegger, Martin and Pacholska, Michalina and Berghammer, Tamas and Bodenstein, Sebastian and Silver, David and Vinyals, Oriol and Senior, Andrew W. and Kavukcuoglu, Koray and Kohli, Pushmeet and Hassabis, Demis (2021). Highly accurate protein structure prediction with AlphaFold Nature
+- {{cite key="yan2024EmoDM" text="Yan et al., 2024"}} Xueming Yan and Yaochu Jin (2024). EmoDM: A Diffusion Model for Evolutionary Multi-objective Optimization
+- {{cite key="Higham2023" text="Higham et al., 2023"}} Catherine F. Higham and Desmond J. Higham and Peter Grindrod (2023). Diffusion Models for Generative Artificial Intelligence: An Introduction for Applied Mathematicians
+- {{cite key="krishnamoorthy2023diffusionmodelsblackboxoptimization" text="Krishnamoorthy et al., 2023"}} Krishnamoorthy, Siddarth and Mashkaria, Satvik Mehul and Grover, Aditya (2023). Diffusion Models for Black-Box Optimization Proceedings of the 40th International Conference on Machine Learning
+- {{cite key="peebles2022learninglearngenerativemodels" text="Peebles et al., 2022"}} William Peebles and Ilija Radosavovic and Tim Brooks and Alexei A. Efros and Jitendra Malik (2022). Learning to Learn with Generative Models of Neural Network Checkpoints
+- {{cite key="alonso2024diffusionworldmodelingvisual" text="Alonso et al., 2024"}} Eloi Alonso and Adam Jelley and Vincent Micheli and Anssi Kanervisto and Amos Storkey and Tim Pearce and François Fleuret (2024). Diffusion for World Modeling: Visual Details Matter in Atari
+- {{cite key="zhang2024diffevo" text="Zhang et al., 2024"}} Yanbo Zhang and Benedikt Hartl and Hananel Hazan and Michael Levin (2024). Diffusion Models are Evolutionary Algorithms
+- {{cite key="Callen1951" text="Callen1951"}}  ().
+- {{cite key="Ambrogioni2023" text="Ambrogioni, 2023"}} Luca Ambrogioni (2023). In search of dispersed memories: Generative diffusion models are associative memory networks
+- {{cite key="Andrew1999PolicyInvarianceRewardTrafo" text="Ng et al., 1999"}} Ng, Andrew Y. and Harada, Daishi and Russell, Stuart J. (1999). Policy Invariance Under Reward Transformations: Theory and Application to Reward Shaping Proceedings of the Sixteenth International Conference on Machine Learning
+- {{cite key="sehnke2010parameter" text="Sehnke et al., 2010"}} Sehnke, Frank and Osendorfer, Christian and R{\"u}ckstie{\ss}, Thomas and Graves, Alex and Peters, Jan and Schmidhuber, J{\"u}rgen (2010). Parameter-exploring policy gradients Neural Networks
+- {{cite key="Lugmayr2022RePaint" doi="10.1109/CVPR52688.2022.01117" text="Lugmayr et al., 2022"}} Lugmayr, Andreas and Danelljan, Martin and Romero, Andres and Yu, Fisher and Timofte, Radu and Van Gool, Luc (2022). RePaint: Inpainting using Denoising Diffusion Probabilistic Models 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+- {{cite key="Mathews2018" doi="10.1016/j.copbio.2018.03.008" text="Mathews et al., 2018"}} Mathews, Juanita and Levin, Michael (2018). The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering Current Opinion in Biotechnology
+- {{cite key="sutton1998reinforcement" text="Sutton et al., 1998"}} Sutton, Richard S and Barto, Andrew G (1998). Reinforcement learning: an introduction MIT Press Cambridge, MA
+- {{cite key="Sutskever2013Momentum" text="Sutskever et al., 2013"}} Sutskever, Ilya and Martens, James and Dahl, George and Hinton, Geoffrey (2013). On the importance of initialization and momentum in deep learning Proceedings of the 30th International Conference on Machine Learning
+- {{cite key="Bengio2009CurriculumLearning" doi="10.1145/1553374.1553380" text="Bengio et al., 2009"}} Bengio, Yoshua and Louradour, J\'{e}r\^{o}me and Collobert, Ronan and Weston, Jason (2009). Curriculum learning Proceedings of the 26th Annual International Conference on Machine Learning
+- {{cite key="Frank2009a" doi="10.1111/j.1420-9101.2009.01775.x" text="Frank et al., 2009"}} Frank, S. A. (2009). {The common patterns of nature} Journal of Evolutionary Biology
+- {{cite key="Fisher1930" doi="10.5962/bhl.title.27468" text="Fisher et al., 1930"}} Fisher, Ronald Aylmer (1930). The genetical theory of natural selection
+- {{cite key="schmidhuber2020reinforcementlearningupsidedown" text="Schmidhuber, 2020"}} Juergen Schmidhuber (2020). Reinforcement Learning Upside Down: Don't Predict Rewards -- Just Map Them to Actions
+- {{cite key="srivastava2021trainingagentsusingupsidedown" text="Srivastava et al., 2021"}} Rupesh Kumar Srivastava and Pranav Shyam and Filipe Mutz and Wojciech Jaśkowski and Jürgen Schmidhuber (2021). Training Agents using Upside-Down Reinforcement Learning
+- {{cite key="HazanLevin" doi="10.1089/bioe.2022.0033" text="Hazan et al., 2022"}} Hazan, Hananel and Levin, Michael (2022). Exploring the Behavior of Bioelectric Circuits Using Evolution Heuristic Search Bioelectricity
+- {{cite key="Levin2024SelfImprovisingMemory" doi="10.3390/e26060481" text="Levin et al., 2024"}} Levin, Michael (2024). Self-Improvising Memory: A Perspective on Memories as Agential, Dynamically Reinterpreting Cognitive Glue Entropy
+- {{cite key="Lombardi2016KNNEntropy" doi="10.1103/PhysRevE.93.013310" text="Lombardi et al., 2016"}} Lombardi, Damiano and Pant, Sanjay (2016). Nonparametric $k$-nearest-neighbor entropy estimator Phys. Rev. E
+- {{cite key="Ha2017blog" text="Ha et al., 2017"}} Ha, David (2017). Evolving Stable Strategies blog.otoro.net
+- {{cite key="Hornik1989" text="Hornik et al., 1989"}} Hornik, Kurt and Stinchcombe, Maxwell and White, Halbert (1989). Multilayer feedforward networks are universal approximators Neural networks
+- {{cite key="schulman2017proximalpolicyoptimizationalgorithms" text="Schulman et al., 2017"}} John Schulman and Filip Wolski and Prafulla Dhariwal and Alec Radford and Oleg Klimov (2017). Proximal Policy Optimization Algorithms
+- {{cite key="Silver2021" doi="10.1016/j.artint.2021.103535" text="Silver et al., 2021"}} Silver, David and Singh, Satinder and Precup, Doina and Sutton, Richard S. (2021). Reward is enough Artificial Intelligence
+- {{cite key="Bostrom2013" doi="10.1111/1758-5899.12002" text="Bostrom et al., 2013"}} Bostrom, Nick (2013). Existential Risk Prevention as Global Priority Global Policy
+- {{cite key="hartl2024neuroevolutiondecentralizeddecisionmakingnbead" text="Hartl et al., 2024"}} Benedikt Hartl and Michael Levin and Andreas Zöttl (2024). Neuroevolution of Decentralized Decision-Making in N-Bead Swimmers Leads to Scalable and Robust Collective Locomotion
+- {{cite key="Hartl2021" doi="10.1073/pnas.2019683118" text="Hartl et al., 2021"}} Hartl, Benedikt and H\"{u}bl, Maximilian and Kahl, Gerhard and Z\"{o}ttl, Andreas (2021). Microswimmers learning chemotaxis with genetic algorithms Proceedings of the National Academy of Sciences
+- {{cite key="Tang2021" text="Tang et al., 2021"}} Yujin Tang and David Ha (2021). The Sensory Neuron as a Transformer: Permutation-Invariant Neural Networks for Reinforcement Learning Advances in Neural Information Processing Systems
+- {{cite key="Tang2020" doi="10.1145/3377930.3389847" text="Tang et al., 2020"}} Tang, Yujin and Nguyen, Duong and Ha, David (2020). Neuroevolution of self-interpretable agents Proceedings of the 2020 Genetic and Evolutionary Computation Conference
+- {{cite key="barto1983neuronlike" text="Barto et al., 1983"}} Barto, Andrew G and Sutton, Richard S and Anderson, Charles W (1983). Neuronlike adaptive elements that can solve difficult learning control problems IEEE transactions on systems, man, and cybernetics
+- {{cite key="jablonka_2009_transgenerational" doi="10.1086/598822" text="Jablonka et al., 2009"}} Jablonka, Eva and Raz, Gal (2009). Transgenerational Epigenetic Inheritance: Prevalence, Mechanisms, and Implications for the Study of Heredity and Evolution The Quarterly Review of Biology
+- {{cite key="jablonka_2017_the" doi="10.1098/rsfs.2016.0135" text="Jablonka et al., 2017"}} Jablonka, Eva (2017). The evolutionary implications of epigenetic inheritance Interface Focus
+- {{cite key="levin_technological_2022" doi="10.3389/fnsys.2022.768201" text="Levin et al."}} Levin, Michael (). Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds
+- {{cite key="Vernon_EmbodiedCognition" doi="10.3389/fpsyg.2015.01660" text="Vernon et al., 2015"}} Vernon, David and Lowe, Robert and Thill, Serge and Ziemke, Tom (2015). Embodied cognition and circular causality: on the role of constitutive autonomy in the reciprocal coupling of perception and action Frontiers in Psychology
+- {{cite key="GORDON_The_road_towards_understanding" doi="10.1016/j.neubiorev.2021.09.034" text="Gordon et al., 2021"}} Jeremy Gordon and Antonella Maselli and Gian Luca Lancia and Thomas Thiery and Paul Cisek and Giovanni Pezzulo (2021). The road towards understanding embodied decisions Neuroscience \& Biobehavioral Reviews
+- {{cite key="VariationalEcology_and_the_physics" doi="10.1016/j.plrev.2018.12.002" text="Ramstead et al., 2019"}} Maxwell J.D. Ramstead and Axel Constant and Paul B. Badcock and Karl J. Friston (2019). Variational ecology and the physics of sentient systems Physics of Life Reviews
+- {{cite key="Friston2023Variational" doi="10.3390/e25070964" text="Friston et al., 2023"}} Friston, Karl and Friedman, Daniel A. and Constant, Axel and Knight, V. Bleu and Fields, Chris and Parr, Thomas and Campbell, John O. (2023). A Variational Synthesis of Evolutionary and Developmental Dynamics Entropy
+- {{cite key="jaeger_bioattractors_2014" doi="10.1113/jphysiol.2014.272385" pmid="24882812" text="Jaeger et al."}} Jaeger, Johannes and Monk, Nick (). Bioattractors: dynamical systems theory and the evolution of regulatory processes
+- {{cite key="alon_introduction_2006" doi="10.1201/9781420011432" text="Alon et al."}} Alon, Uri (). An Introduction to Systems Biology: Design Principles of Biological Circuits
+- {{cite key="alon_network_2007" doi="10.1038/nrg2102" pmid="17510665" text="Alon et al."}} Alon, Uri (). Network motifs: theory and experimental approaches
+- {{cite key="davidson_gene_2006" doi="10.1126/science.1113832" pmid="16469913" text="Davidson et al."}} Davidson, Eric H. and Erwin, Douglas H. (). Gene regulatory networks and the evolution of animal body plans
+- {{cite key="levine_gene_2005" doi="10.1073/pnas.0408031102" text="Levine et al."}} Levine, Michael and Davidson, Eric H. (). Gene regulatory networks for development
+- {{cite key="kauffman_metabolic_1969" doi="10.1016/0022-5193(69)90015-0" text="Kauffman et al."}} Kauffman, S. A. (). Metabolic stability and epigenesis in randomly constructed genetic nets
+- {{cite key="Rumelhart1986a" text="Rumelhart et al., 1986"}} Rumelhart, D. E. and Hinton, G. E. and Williams, R. J. (1986). Learning internal representations by error propagation Parallel Distributed Processing: Explorations in the Microstructure of Cognition, Vol. 1: Foundations

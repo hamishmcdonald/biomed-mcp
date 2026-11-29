@@ -116,6 +116,8 @@ PDF (730.71 KB)
 
 ## References
 
+1.
+
 Burdine, R. ∙ Schier, A.
 
 Conserved and divergent mechanisms in left-right axis formation
@@ -123,6 +125,8 @@ Conserved and divergent mechanisms in left-right axis formation
 Genes Dev. 2000; 14:763-776
 
 2. Levin, M. The embryonic origins of left-right asymmetry Crit. Rev. Oral Biol. Med. 2004; 15:197-206
+
+3.
 
 Levin, M. ∙ Mercola, M.
 
@@ -132,11 +136,15 @@ Dev. Biol. 1998; 203:90-105
 
 Crossref Scopus (190) PubMed Google Scholar
 
+4.
+
 Levin, M. ∙ Mercola, M.
 
 Gap junction-mediated transfer of left-right patterning signals in the early chick blastoderm is upstream of Shh asymmetry in the node
 
 Development. 1999; 126:4703-4714
+
+5.
 
 Levin, M. ∙ Thorlin, T. ∙ Robinson, K.R. ...
 
@@ -146,6 +154,8 @@ Cell. 2002; 111:77-89
 
 Full Text Full Text (PDF) Scopus (355) PubMed Google Scholar
 
+6.
+
 Raya, A. ∙ Kawakami, Y. ∙ Rodriguez-Esteban, C. ...
 
 Notch activity acts as a sensor for extracellular calcium during vertebrate left-right determination
@@ -153,6 +163,8 @@ Notch activity acts as a sensor for extracellular calcium during vertebrate left
 Nature. 2004; 427:121-128
 
 7. Lauder, J.M. Neurotransmitters as morphogens Prog. Brain Res. 1988; 73:365-387
+
+8.
 
 Moiseiwitsch, J.R. ∙ Lambert, H.W. ∙ Lauder, J.M.
 
@@ -166,6 +178,8 @@ Kluwer Academic Publishers, Great Britain, 2001; 139-152
 
 Google Scholar
 
+9.
+
 Buznikov, G.A. ∙ Shmukler, Y.B.
 
 Possible role of “prenervous” neurotransmitters in cellular interactions of early embryogenesis: a hypothesis
@@ -174,17 +188,23 @@ Neurochem. Res. 1981; 6:55-68
 
 10. Whitaker-Azmitia, P.M. ∙ Druse, M. ∙ Walker, P. ... Serotonin as a developmental signal Behav. Brain Res. 1996; 73:19-29
 
+11.
+
 Buznikov, G.A. ∙ Lambert, H.W. ∙ Lauder, J.M.
 
 Serotonin and serotonin-like substances as regulators of early embryogenesis and morphogenesis
 
 Cell Tissue Res. 2001; 305:177-186
 
+12.
+
 Gaspar, P. ∙ Cases, O. ∙ Maroteaux, L.
 
 The developmental role of serotonin: news from mouse molecular genetics
 
 Nat. Rev. Neurosci. 2003; 4:1002-1012
+
+13.
 
 Shuey, D.L. ∙ Sadler, T.W. ∙ Lauder, J.M.
 
@@ -194,11 +214,15 @@ Teratology. 1992; 46:367-378
 
 14. Moiseiwitsch, J.R. ∙ Lauder, J.M. Serotonin regulates mouse cranial neural crest migration Proc. Natl. Acad. Sci. USA. 1995; 92:7182-7186
 
+15.
+
 Bunney, T.D. ∙ De Boer, A.H. ∙ Levin, M.
 
 Fusicoccin signaling reveals 14-3-3 protein function as a novel step in left-right patterning during amphibian embryogenesis
 
 Development. 2003; 130:4847-4858
+
+16.
 
 Kramer, K.L. ∙ Yost, H.J.
 
@@ -208,6 +232,8 @@ Dev. Cell. 2002; 2:115-124
 
 Full Text Full Text (PDF) Scopus (113) PubMed Google Scholar
 
+17.
+
 Kramer, K.L. ∙ Barnette, J.E. ∙ Yost, H.J.
 
 PKCgamma regulates syndecan-2 inside-out signaling during Xenopus left-right development
@@ -216,17 +242,23 @@ Cell. 2002; 111:981-990
 
 Full Text Full Text (PDF) Scopus (99) PubMed Google Scholar
 
+18.
+
 Levin, M. ∙ Johnson, R. ∙ Stern, C. ...
 
 A molecular pathway determining left-right asymmetry in chick embryogenesis
 
 Cell. 1995; 82:803-814
 
+19.
+
 Diouf, O. ∙ Depreux, P. ∙ Chavatte, P. ...
 
 Synthesis and preliminary pharmacological results on new naphthalene derivatives as 5-HT(4) receptor ligands
 
 Eur. J. Med. Chem. 2000; 35:699-706
+
+20.
 
 Claeysen, S. ∙ Sebben, M. ∙ Becamel, C. ...
 
@@ -238,11 +270,15 @@ Full Text Full Text (PDF) Scopus (54) PubMed Google Scholar
 
 21. Lohr, J.L. ∙ Danos, M.C. ∙ Groth, T.W. ... Maintenance of asymmetric nodal expression in Xenopus laevis Dev. Genet. 1998; 23:194-202
 
+22.
+
 Cheng, A.M. ∙ Thisse, B. ∙ Thisse, C. ...
 
 The lefty-related factor Xatv acts as a feedback inhibitor of nodal signaling in mesoderm induction and L-R axis development in Xenopus
 
 Dev. Suppl. 2000; 127:1049-1061
+
+23.
 
 Chen, I. ∙ Levin, M.
 
@@ -252,11 +288,15 @@ J. Dent. Res. 2004; 83:A1340
 
 24. Gyermek, L. 5-HT3 receptors: pharmacologic and therapeutic aspects J. Clin. Pharmacol. 1995; 35:845-855
 
+25.
+
 Levin, M.
 
 Hypothesis: motor proteins and ion pumps, not ciliary motion, initiate LR asymmetry
 
 Bioessays. 2003; 25:1002-1010
+
+26.
 
 Andersen, J.F. ∙ Francischetti, I.M. ∙ Valenzuela, J.G. ...
 
@@ -264,11 +304,15 @@ Inhibition of hemostasis by a high affinity biogenic amine-binding protein from 
 
 J. Biol. Chem. 2003; 278:4611-4617
 
+27.
+
 Mialet, J. ∙ Fischmeister, R. ∙ Lezoualc’h, F.
 
 Characterization of human 5-HT4(d) receptor desensitization in CHO cells
 
 Br. J. Pharmacol. 2003; 138:445-452
+
+28.
 
 Whalen, E.J. ∙ Johnson, A.K. ∙ Lewis, S.J.
 
@@ -276,11 +320,15 @@ Functional evidence for the rapid desensitization of 5-HT(3) receptors on vagal 
 
 Brain Res. 2000; 873:302-305
 
+29.
+
 Cornea-Hebert, V. ∙ Riad, M. ∙ Wu, C. ...
 
 Cellular and subcellular distribution of the serotonin 5-HT2A receptor in the central nervous system of adult rat
 
 J. Comp. Neurol. 1999; 409:187-209
+
+30.
 
 Riad, M. ∙ Watkins, K.C. ∙ Doucet, E. ...
 
@@ -288,17 +336,23 @@ Agonist-induced internalization of serotonin-1a receptors in the dorsal raphe nu
 
 J. Neurosci. 2001; 21:8378-8386
 
+31.
+
 Doherty, M.D. ∙ Pickel, V.M.
 
 Ultrastructural localization of the serotonin 2A receptor in dopaminergic neurons in the ventral tegmental area
 
 Brain Res. 2000; 864:176-185
 
+32.
+
 Johnson, D.S. ∙ Heinemann, S.F.
 
 Embryonic expression of the 5-HT3 receptor subunit, 5-HT3R-A, in the rat: an in situ hybridization study
 
 Mol. Cell. Neurosci. 1995; 6:122-138
+
+33.
 
 Levin, M.
 
@@ -308,11 +362,15 @@ J. Biochem. Biophys. Methods. 2004; 58:85-96
 
 34. Yost, H.J. Development of the left-right axis in amphibians Ciba Found. Symp. 1991; 162:165-176
 
+35.
+
 Davidson, J. ∙ Baumgarten, I.
 
 Glycyrrhetinic acid derivatives: a novel class of inhibitors of gap-junctional intercellular communication. Structure-activity relationships
 
 J. Pharmacol. Exp. Ther. 1988; 246:1104-1107
+
+36.
 
 Vagin, O. ∙ Denevich, S. ∙ Munson, K. ...
 
@@ -320,17 +378,23 @@ SCH28080, a K+-competitive inhibitor of the gastric H,K-ATPase, binds near the M
 
 Biochemistry. 2002; 41:12755-12762
 
+37.
+
 Danos, M.C. ∙ Yost, H.J.
 
 Linkage of cardiac left-right asymmetry and dorsal-anterior development in Xenopus
 
 Dev. Suppl. 1995; 121:1467-1474
 
+38.
+
 Tabin, C.J. ∙ Vogan, K.J.
 
 A two-cilia model for vertebrate left-right axis specification
 
 Genes Dev. 2003; 17:1-6
+
+39.
 
 Cooke, J.
 
@@ -340,11 +404,15 @@ Biol. Rev. Camb. Philos. Soc. 2004; 79:377-407
 
 40. McGrath, J. ∙ Brueckner, M. Cilia are at the heart of vertebrate left-right asymmetry Curr. Opin. Genet. Dev. 2003; 13:385-392
 
+41.
+
 Rodriguez, N. ∙ Renaud, F.L.
 
 On the possible role of serotonin in the regulation of regeneration of cilia
 
 J. Cell Biol. 1980; 85:242-247
+
+42.
 
 Brailov, I. ∙ Bancila, M. ∙ Brisorgueil, M.J. ...
 
@@ -352,11 +420,15 @@ Localization of 5-HT(6) receptors at the plasma membrane of neuronal cilia in th
 
 Brain Res. 2000; 872:271-275
 
+43.
+
 Lesch, K.P. ∙ Zeng, Y. ∙ Reif, A. ...
 
 Anxiety-related traits in mice with modified genes of the serotonergic pathway
 
 Eur. J. Pharmacol. 2003; 480:185-204
+
+44.
 
 Holschneider, D.P. ∙ Scremin, O.U. ∙ Chialvo, D.R. ...
 
@@ -364,11 +436,15 @@ Heart rate dynamics in monoamine oxidase-A- and -B-deficient mice
 
 Am. J. Physiol. Heart Circ. Physiol. 2002; 282:H1751-H1759
 
+45.
+
 Walther, D.J. ∙ Peter, J.U. ∙ Bashammakh, S. ...
 
 Synthesis of serotonin by a second tryptophan hydroxylase isoform
 
 Science. 2003; 299:76
+
+46.
 
 Fujinaga, M. ∙ Baden, J.M.
 
@@ -376,11 +452,15 @@ Evidence for an adrenergic mechanism in the control of body asymmetry
 
 Dev. Biol. 1991; 143:203-205
 
+47.
+
 Fischer, A. ∙ Viebahn, C. ∙ Blum, M.
 
 FGF8 acts as a right determinant during establishment of the left-right axis in the rabbit
 
 Curr. Biol. 2002; 12:1807-1816
+
+48.
 
 Wolszon, L. ∙ Gao, W. ∙ Passani, M. ...
 
@@ -388,11 +468,15 @@ Growth cone “collapse” in vivo: are inhibitory interactions mediated by gap 
 
 J. Neurosci. 1994; 14:999-1010
 
+49.
+
 Walther, D.J. ∙ Peter, J.U. ∙ Winter, S. ...
 
 Serotonylation of small GTPases is a signal transduction pathway that triggers platelet alpha-granule release
 
 Cell. 2003; 115:851-862
+
+50.
 
 Tamir, H. ∙ Liu, K. ∙ Hsiung, S. ...
 
@@ -400,11 +484,15 @@ Serotonin binding protein: synthesis, secretion, and recycling
 
 J. Neurochem. 1994; 63:97-107
 
+51.
+
 Rio, M.D. ∙ Velez-Pardo, C. ∙ Ebinger, G. ...
 
 Serotonin binding proteins “SBP”: target proteins and tool for in vitro neurotoxicity studies
 
 Gen. Pharmacol. 1995; 26:1633-1641
+
+52.
 
 Tamir, H. ∙ Gershon, M.
 
@@ -414,11 +502,15 @@ J. Physiol. (Paris). 1981; 77:283-286
 
 53. Jackson, M. ∙ Yakel, J. The 5-HT3 receptor channel Annu. Rev. Physiol. 1995; 57:447-468
 
+54.
+
 Yang, D. ∙ Pan, A. ∙ Swaminathan, A. ...
 
 Expression and localization of the inwardly rectifying potassium channel Kir7.1 in native bovine retinal pigment epithelium
 
 Invest. Ophthalmol. Vis. Sci. 2003; 44:3178-3185
+
+55.
 
 Hyatt, B.A. ∙ Yost, H.J.
 
@@ -428,17 +520,23 @@ Cell. 1998; 93:37-46
 
 56. Bockaert, J. ∙ Claeysen, S. ∙ Compan, V. ... 5-HT4 receptors Curr. Drug Target. CNS Neurol. Disord. 2004; 3:39-51
 
+57.
+
 Kawakami, M. ∙ Nakanishi, N.
 
 The role of an endogenous PKA inhibitor, PKIalpha, in organizing left-right axis formation
 
 Dev. Suppl. 2001; 128:2509-2515
 
+58.
+
 Rodriguez-Esteban, C. ∙ Capdevila, J. ∙ Kawakami, Y. ...
 
 Wnt signaling and PKA control Nodal expression and left-right determination in the chick embryo
 
 Dev. Suppl. 2001; 128:3189-3195
+
+59.
 
 Skalhegg, B.S. ∙ Tasken, K.
 
@@ -449,6 +547,8 @@ Front. Biosci. 2000; 5:D678-D693
 60. Whitman, M. ∙ Mercola, M. TGF-beta superfamily signaling and left-right asymmetry Sci. STKE. 2001; 2001:RE1
 
 61. Nieuwkoop, P.D. ∙ Faber, J. Normal Table of Xenopus laevis (Daudin) North-Holland Publishing Company, Amsterdam, 1967
+
+62.
 
 Kema, I.P. ∙ Meijer, W.G. ∙ Meiborg, G. ...
 

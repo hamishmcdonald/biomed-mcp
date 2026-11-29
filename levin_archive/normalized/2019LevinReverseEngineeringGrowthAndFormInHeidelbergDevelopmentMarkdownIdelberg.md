@@ -73,16 +73,3 @@ We gratefully acknowledge the meeting organizers and Lisa Trinh for their assist
 Funding
 
 M.L. gratefully acknowledges the support of the Allen Discovery Center program through The Paul G. Allen Frontiers Group, and of the Barton Family Foundation. A.M.A. is supported by the Biotechnology and Biological Sciences Research Council, the Medical Research Council and the Leverhulme Trust.
-
-## Bibliography
-
-- {{cite key="Ball_2011" text="Ball, 2011"}}
-- {{cite key="Riskin_2016" text="Riskin, 2016"}}
-- {{cite key="Kamm_et_al__2018" text="Kamm et al., 2018"}}
-- {{cite key="Kicheva_and_Rivron_2017" text="Kicheva and Rivron, 2017"}}
-- {{cite key="Nelsen_et_al__1989" text="Nelsen et al., 1989"}}
-- {{cite key="Hoel_et_al__2013" text="Hoel et al., 2013"}}
-- {{cite key="Kauffman_and_Clayton_2006" text="Kauffman and Clayton, 2006"}}
-- {{cite key="Pezzulo_and_Levin_2016" text="Pezzulo and Levin, 2016"}}
-- {{cite key="Kauffman_1995" text="Kauffman, 1995"}}
-- {{cite key="Langton_1995" text="Langton, 1995"}}

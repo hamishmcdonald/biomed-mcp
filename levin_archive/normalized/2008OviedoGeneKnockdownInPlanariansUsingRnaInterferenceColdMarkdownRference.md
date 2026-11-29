@@ -219,9 +219,3 @@ We thank W. Beane for comments and suggestions on the manuscript. N.J.O. is a Na
 - Oviedo NJ, Nicolas CL, Adams DS, and Levin M 2008c. Live imaging of planarian membrane potential using DiBAC4(3). Cold Spring Harb. Protoc (this issue). doi: 10.1101/pdb.prot5055. [ DOI ] [ PMC free article ] [ PubMed ]
 
 - Sánchez Alvarado A and Newmark PA 1999. Double-stranded RNA specifically disrupts gene expression during planarian regeneration. Proc. Natl. Acad. Sci 96: 5049–5054. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
-
-## Bibliography
-
-- {{cite key="Oviedo_et_al__2008a" text="Oviedo et al., 2008a"}}
-- {{cite key="Oviedo_et_al__2008b" text="Oviedo et al., 2008b"}}
-- {{cite key="Oviedo_et_al__2008c" text="Oviedo et al., 2008c"}}

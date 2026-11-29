@@ -139,7 +139,3 @@ NOTE: Your email address is requested solely to identify you as the sender of th
 - Systems Biology (10536)
 
 - Zoology (2455)
-
-## Bibliography
-
-- {{cite key="US_2021" text="US, 2021"}}

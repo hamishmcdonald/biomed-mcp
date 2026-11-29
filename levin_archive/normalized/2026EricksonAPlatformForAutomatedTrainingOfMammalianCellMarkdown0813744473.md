@@ -48,7 +48,7 @@ https://github.com/douglashazel/closed-loop-cell-imaging
 
 ## Funder Information Declared
 
-## Supplementary Material
+Supplementary Material
 
 Thank you for your interest in spreading the word about bioRxiv.
 

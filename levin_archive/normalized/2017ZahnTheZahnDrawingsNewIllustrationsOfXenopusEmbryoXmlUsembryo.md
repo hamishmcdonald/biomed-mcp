@@ -55,39 +55,37 @@ Our hope is that the Zahn drawings will prove as useful as Prijs' classic illust
 
 ## Bibliography
 
-- {{cite key="DEV151308C19" text="Nieuwkoop et al., 1956"}}
-- {{cite key="DEV151308C14" doi="10.1002/aja.1002030302" pmid="8589427" text="Kimmel et al., 1995"}}
-- {{cite key="DEV151308C1" doi="10.1002/dvg.22007" pmid="22344745" text="Abu-Daya et al., 2012"}}
-- {{cite key="DEV151308C2" doi="10.1089/ten.tea.2008.0080" pmid="18601591" text="Adams, 2008"}}
-- {{cite key="DEV151308C3" doi="10.1387/ijdb.140207ml" pmid="25896279" text="Adams et al., 2014"}}
-- {{cite key="DEV151308C4" doi="10.1242/dmm.002022" pmid="19892884" text="Cross et al., 2009"}}
-- {{cite key="DEV151308C5" doi="10.1016/j.semcdb.2016.02.022" pmid="26910255" text="Duncan et al., 2016"}}
-- {{cite key="DEV151308C6" doi="10.2741/3238" pmid="19273061" text="Goyos et al., 2009"}}
-- {{cite key="DEV151308C7" doi="10.1016/j.ydbio.2015.02.003" pmid="25704511" text="Hardwick et al., 2015"}}
-- {{cite key="DEV151308C8" doi="10.1016/j.biotechadv.2007.03.003" pmid="17459646" text="Heikkila et al., 2007"}}
-- {{cite key="DEV151308C9" text="Henry et al., 2008"}}
-- {{cite key="DEV151308C12" doi="10.1002/bdra.20793" pmid="21538812" text="Kaltenbrun et al., 2011"}}
-- {{cite key="DEV151308C15" doi="10.2741/3233" pmid="19273056" text="Kinney et al., 2009"}}
-- {{cite key="DEV151308C16" doi="10.1073/pnas.0408125102" pmid="15795378" text="Koide et al., 2005"}}
-- {{cite key="DEV151308C17" doi="10.1016/j.neulet.2016.09.054" pmid="27693567" text="Lee-Liu et al., 2016"}}
-- {{cite key="DEV151308C18" doi="10.1002/wsbm.1236" pmid="23897652" text="Levin, 2013"}}
-- {{cite key="DEV151308C21" doi="10.1002/wdev.76" pmid="24009035" text="Pegoraro et al., 2013"}}
-- {{cite key="DEV151308C22" doi="10.1242/dmm.012138" pmid="23929939" text="Pratt et al., 2013"}}
-- {{cite key="DEV151308C23" doi="10.1016/j.dci.2011.01.014" pmid="21277325" text="Robert et al., 2011"}}
-- {{cite key="DEV151308C24" doi="10.1002/dvdy.21891" pmid="19253402" text="Robert et al., 2009"}}
-- {{cite key="DEV151308C25" doi="10.1016/j.addr.2014.02.004" pmid="24576445" text="Schmitt et al., 2014"}}
-- {{cite key="DEV151308C26" doi="10.1007/s00018-007-7431-1" pmid="18030419" text="Slack et al., 2008"}}
-- {{cite key="DEV151308C28" doi="10.1002/dneu.20965" pmid="21834082" text="Straka et al., 2012"}}
-- {{cite key="DEV151308C29" doi="10.1100/tsw.2006.325" pmid="17205185" text="Suzuki et al., 2006"}}
-- {{cite key="DEV151308C30" doi="10.1111/dgd.12042" pmid="23480392" text="Takagi et al., 2013"}}
-- {{cite key="DEV151308C31" doi="10.4161/cib.22595" pmid="23802040" text="Tseng et al., 2013"}}
-- {{cite key="DEV151308C32" doi="10.4161/cib.27155" pmid="24505508" text="Vandenberg et al., 2013"}}
-- {{cite key="DEV151308C33" doi="10.1016/j.semcdb.2006.11.010" pmid="17194606" text="Warkman et al., 2007"}}
-- {{cite key="DEV151308C34" doi="10.1002/dvg.22009" pmid="22344814" text="Wheeler et al., 2012"}}
-- {{cite key="DEV151308C10" doi="10.3791/50697" pmid="24748020" text="Jacox et al., 2014"}}
-- {{cite key="DEV151308C13" doi="10.3791/52062" pmid="25407252" text="Kennedy et al., 2014"}}
-- {{cite key="DEV151308C27" doi="10.1371/journal.pone.0003914" pmid="19156194" text="Slater et al., 2009"}}
-- {{cite key="DEV151308C20" text="Nieuwkoop et al., 1994"}}
-- {{cite key="DEV151308C11" doi="10.1002/dvg.22873" pmid="26150211" text="James-Zorn et al., 2015"}}
-- {{cite key="DEV151308C2" doi="10.1089/ten.tea.2008.0080" pmid="18601591" text="Adams et al., 2008"}}
-- {{cite key="DEV151308C18" doi="10.1002/wsbm.1236" pmid="23897652" text="Levin et al., 2013"}}
+- {{cite key="DEV151308C1" doi="10.1002/dvg.22007" pmid="22344745" text="Abu-Daya et al., 2012"}} Abu-Daya, Khokha, Zimmerman (2012). The Hitchhiker's guide to Xenopus genetics Genesis
+- {{cite key="DEV151308C2" doi="10.1089/ten.tea.2008.0080" pmid="18601591" text="Adams et al., 2008"}} Adams (2008). A new tool for tissue engineers: ions as regulators of morphogenesis during development and regeneration Tissue Eng.
+- {{cite key="DEV151308C3" doi="10.1387/ijdb.140207ml" pmid="25896279" text="Adams et al., 2014"}} Adams, Lemire, Kramer et al. (2014). Optogenetics in Developmental Biology: using light to control ion flux-dependent signals in Xenopus embryos Int. J. Dev. Biol.
+- {{cite key="DEV151308C4" doi="10.1242/dmm.002022" pmid="19892884" text="Cross et al., 2009"}} Cross, Powers (2009). Learning about cancer from frogs: analysis of mitotic spindles in Xenopus egg extracts Dis. Model. Mech.
+- {{cite key="DEV151308C5" doi="10.1016/j.semcdb.2016.02.022" pmid="26910255" text="Duncan et al., 2016"}} Duncan, Khokha (2016). Xenopus as a model organism for birth defects-Congenital heart disease and heterotaxy Semin. Cell Dev. Biol.
+- {{cite key="DEV151308C6" doi="10.2741/3238" pmid="19273061" text="Goyos et al., 2009"}} Goyos, Robert (2009). Tumorigenesis and anti-tumor immune responses in Xenopus Front. Biosci.
+- {{cite key="DEV151308C7" doi="10.1016/j.ydbio.2015.02.003" pmid="25704511" text="Hardwick et al., 2015"}} Hardwick, Philpott (2015). An oncologists friend: how Xenopus contributes to cancer research Dev. Biol.
+- {{cite key="DEV151308C8" doi="10.1016/j.biotechadv.2007.03.003" pmid="17459646" text="Heikkila et al., 2007"}} Heikkila, Kaldis, Morrow et al. (2007). The use of the Xenopus oocyte as a model system to analyze the expression and function of eukaryotic heat shock proteins Biotechnol. Adv.
+- {{cite key="DEV151308C9" text="Henry et al., 2008"}} Henry, Wever, Vergara et al. (2008). Xenopus, an ideal vertebrate system for studies of eye development and regeneration Animal Models for Eye Research
+- {{cite key="DEV151308C10" doi="10.3791/50697" pmid="24748020" text="Jacox et al., 2014"}} Jacox, Dickinson, Sive (2014). Facial transplants in Xenopus laevis embryos J. Vis. Exp.
+- {{cite key="DEV151308C11" doi="10.1002/dvg.22873" pmid="26150211" text="James-Zorn et al., 2015"}} James-Zorn, Ponferrada, Burns et al. (2015). Xenbase: core features, data acquisition, and data processing Genesis
+- {{cite key="DEV151308C12" doi="10.1002/bdra.20793" pmid="21538812" text="Kaltenbrun et al., 2011"}} Kaltenbrun, Tandon, Amin et al. (2011). Xenopus: an emerging model for studying congenital heart disease Birth Defects Res. A Clin. Mol. Teratol.
+- {{cite key="DEV151308C13" doi="10.3791/52062" pmid="25407252" text="Kennedy et al., 2014"}} Kennedy, Dickinson (2014). Quantification of orofacial phenotypes in Xenopus J. Vis. Exp.
+- {{cite key="DEV151308C14" doi="10.1002/aja.1002030302" pmid="8589427" text="Kimmel et al., 1995"}} Kimmel, Ballard, Kimmel et al. (1995). Stages of embryonic development of the zebrafish Dev. Dyn.
+- {{cite key="DEV151308C15" doi="10.2741/3233" pmid="19273056" text="Kinney et al., 2009"}} Kinney, Cohen (2009). Neural-immune system interactions in Xenopus Front. Biosci.
+- {{cite key="DEV151308C16" doi="10.1073/pnas.0408125102" pmid="15795378" text="Koide et al., 2005"}} Koide, Hayata, Cho (2005). Xenopus as a model system to study transcriptional regulatory networks Proc. Natl. Acad. Sci. USA
+- {{cite key="DEV151308C17" doi="10.1016/j.neulet.2016.09.054" pmid="27693567" text="Lee-Liu et al., 2016"}} Lee-Liu, Mendez-Olivos, Munoz et al. (2016). The African clawed frog Xenopus laevis: a model organism to study regeneration of the Central Nervous System Neurosci. Lett.
+- {{cite key="DEV151308C18" doi="10.1002/wsbm.1236" pmid="23897652" text="Levin et al., 2013"}} Levin (2013). Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities Wiley Interdiscipl. Rev. Syst. Biol. Med.
+- {{cite key="DEV151308C19" text="Nieuwkoop et al., 1956"}} Nieuwkoop, Faber (1956).  Normal Table of Xenopus laevis (Daudin)
+- {{cite key="DEV151308C20" text="Nieuwkoop et al., 1994"}} Nieuwkoop, Faber (1994).  Normal Table of Xenopus laevis (Daudin)
+- {{cite key="DEV151308C21" doi="10.1002/wdev.76" pmid="24009035" text="Pegoraro et al., 2013"}} Pegoraro, Monsoro-Burq (2013). Signaling and transcriptional regulation in neural crest specification and migration: lessons from xenopus embryos Wiley Interdiscip. Rev. Dev. Biol.
+- {{cite key="DEV151308C22" doi="10.1242/dmm.012138" pmid="23929939" text="Pratt et al., 2013"}} Pratt, Khakhalin (2013). Modeling human neurodevelopmental disorders in the Xenopus tadpole: from mechanisms to therapeutic targets Dis. Model. Mech.
+- {{cite key="DEV151308C23" doi="10.1016/j.dci.2011.01.014" pmid="21277325" text="Robert et al., 2011"}} Robert, Cohen (2011). The genus Xenopus as a multispecies model for evolutionary and comparative immunobiology of the 21st century Dev. Comp. Immunol.
+- {{cite key="DEV151308C24" doi="10.1002/dvdy.21891" pmid="19253402" text="Robert et al., 2009"}} Robert, Ohta (2009). Comparative and developmental study of the immune system in Xenopus Dev. Dyn.
+- {{cite key="DEV151308C25" doi="10.1016/j.addr.2014.02.004" pmid="24576445" text="Schmitt et al., 2014"}} Schmitt, Gull, Brändli (2014). Engineering Xenopus embryos for phenotypic drug discovery screening Adv. Drug Delivery. Rev.
+- {{cite key="DEV151308C26" doi="10.1007/s00018-007-7431-1" pmid="18030419" text="Slack et al., 2008"}} Slack, Lin, Chen (2008). The Xenopus tadpole: a new model for regeneration research Cell. Mol. Life Sci.
+- {{cite key="DEV151308C27" doi="10.1371/journal.pone.0003914" pmid="19156194" text="Slater et al., 2009"}} Slater, Liu, Kwan et al. (2009). Cranial osteogenesis and suture morphology in Xenopus laevis: a unique model system for studying craniofacial development PLoS ONE
+- {{cite key="DEV151308C28" doi="10.1002/dneu.20965" pmid="21834082" text="Straka et al., 2012"}} Straka, Simmers (2012). Xenopus laevis: an ideal experimental model for studying the developmental dynamics of neural network assembly and sensory-motor computations Dev. Neurobiol.
+- {{cite key="DEV151308C29" doi="10.1100/tsw.2006.325" pmid="17205185" text="Suzuki et al., 2006"}} Suzuki, Yakushiji, Nakada et al. (2006). Limb regeneration in Xenopus laevis froglet TheScientificWorldJOURNAL
+- {{cite key="DEV151308C30" doi="10.1111/dgd.12042" pmid="23480392" text="Takagi et al., 2013"}} Takagi, Sakamaki, Morita et al. (2013). Transgenic Xenopus laevis for live imaging in cell and developmental biology Dev. Growth Differ.
+- {{cite key="DEV151308C31" doi="10.4161/cib.22595" pmid="23802040" text="Tseng et al., 2013"}} Tseng, Levin (2013). Cracking the bioelectric code: probing endogenous ionic controls of pattern formation Commun. Integr. Biol.
+- {{cite key="DEV151308C32" doi="10.4161/cib.27155" pmid="24505508" text="Vandenberg et al., 2013"}} Vandenberg, Lemire, Levin (2013). It's never too early to get it Right: a conserved role for the cytoskeleton in left-right asymmetry Commun. Integr. Biol.
+- {{cite key="DEV151308C33" doi="10.1016/j.semcdb.2006.11.010" pmid="17194606" text="Warkman et al., 2007"}} Warkman, Krieg (2007). Xenopus as a model system for vertebrate heart development Semin. Cell Dev. Biol.
+- {{cite key="DEV151308C34" doi="10.1002/dvg.22009" pmid="22344814" text="Wheeler et al., 2012"}} Wheeler, Liu (2012). Xenopus: an ideal system for chemical genetics Genesis

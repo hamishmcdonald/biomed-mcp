@@ -215,24 +215,23 @@ This protocol outlines a method to measure relative pHi in live planarians, rath
 
 ## Bibliography
 
-- {{cite key="bpz005-B1" doi="10.1093/nar/gky1070" pmid="30496475" label="1" text="Rozanski et al., 2019"}}
-- {{cite key="bpz005-B5" label="5" text="Rink, 2018"}}
-- {{cite key="bpz005-B6" doi="10.1101/pdb.prot5055" pmid="21356693" label="6" text="Oviedo et al., 2008"}}
-- {{cite key="bpz005-B16" doi="10.1101/pdb.prot5053" pmid="21356691" label="16" text="Oviedo et al., 2008"}}
-- {{cite key="bpz005-B17" doi="10.1101/pdb.prot5054" pmid="21356692" label="17" text="Oviedo et al., 2008"}}
-- {{cite key="bpz005-B18" doi="10.1101/pdb.top067710" pmid="22474653" label="18" text="Adams et al., 2012"}}
-- {{cite key="bpz005-B8" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" label="8" text="Beane et al., 2011"}}
-- {{cite key="bpz005-B19" doi="10.1371/journal.pone.0015310" pmid="21179478" label="19" text="Stevenson et al., 2010"}}
-- {{cite key="bpz005-B20" doi="10.1016/s0960-894x(01)00595-9" pmid="11677123" label="20" text="Liu et al., 2001"}}
-- {{cite key="bpz005-B2" doi="10.1242/dmm.006692" pmid="21135057" label="2" text="Gentile et al., 2011"}}
-- {{cite key="bpz005-B3" doi="10.1387/ijdb.180042es" pmid="29938765" label="3" text="Cebria et al., 2018"}}
-- {{cite key="bpz005-B4" doi="10.1387/ijdb.072414es" pmid="19247944" label="4" text="Salo et al., 2009"}}
-- {{cite key="bpz005-B5" label="5" text="Rink et al., 2018"}}
-- {{cite key="bpz005-B7" doi="10.1242/dev.086900" pmid="23250205" label="7" text="Beane et al., 2013"}}
-- {{cite key="bpz005-B9" doi="10.1002/reg2.79" pmid="28616247" label="9" text="Morokuma et al., 2017"}}
-- {{cite key="bpz005-B10" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" label="10" text="Durant et al., 2017"}}
-- {{cite key="bpz005-B11" doi="10.1002/reg2.54" pmid="27499881" label="11" text="Durant et al., 2016"}}
-- {{cite key="bpz005-B12" doi="10.1016/j.bbamcr.2016.10.010" pmid="27771293" label="12" text="Chan et al., 2017"}}
-- {{cite key="bpz005-B13" doi="10.1371/journal.ppat.1003942" pmid="24586156" label="13" text="Chan et al., 2014"}}
-- {{cite key="bpz005-B14" doi="10.1523/JNEUROSCI.3029-11.2011" pmid="22049441" label="14" text="Zhang et al., 2011"}}
-- {{cite key="bpz005-B15" doi="10.1371/journal.pntd.0000464" pmid="19554083" label="15" text="Nogi et al., 2009"}}
+- {{cite key="bpz005-B1" doi="10.1093/nar/gky1070" pmid="30496475" label="1" text="Rozanski et al., 2019"}} Rozanski, Moon, Brandl (2019). PlanMine 3.0-improvements to a mineable resource of flatworm biology and biodiversity Nucleic Acids Res
+- {{cite key="bpz005-B2" doi="10.1242/dmm.006692" pmid="21135057" label="2" text="Gentile et al., 2011"}} Gentile, Cebria, Bartscherer (2011). The planarian flatworm: an in vivo model for stem cell biology and nervous system regeneration Dis Model Mech
+- {{cite key="bpz005-B3" doi="10.1387/ijdb.180042es" pmid="29938765" label="3" text="Cebria et al., 2018"}} Cebria, Adell, Salo (2018). Rebuilding a planarian: from early signaling to final shape Int J Dev Biol
+- {{cite key="bpz005-B4" doi="10.1387/ijdb.072414es" pmid="19247944" label="4" text="Salo et al., 2009"}} Salo, Abril, Adell (2009). Planarian regeneration: achievements and future directions after 20 years of research Int J Dev Biol
+- {{cite key="bpz005-B5" label="5" text="Rink et al., 2018"}} Rink (2018).  Planarian Regeneration
+- {{cite key="bpz005-B6" doi="10.1101/pdb.prot5055" pmid="21356693" label="6" text="Oviedo et al., 2008"}} Oviedo, Nicolas, Adams (2008). Live imaging of planarian membrane potential using DiBAC4(3) CSH Protoc
+- {{cite key="bpz005-B7" doi="10.1242/dev.086900" pmid="23250205" label="7" text="Beane et al., 2013"}} Beane, Morokuma, Lemire (2013). Bioelectric signaling regulates head and organ size during planarian regeneration Development
+- {{cite key="bpz005-B8" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" label="8" text="Beane et al., 2011"}} Beane, Morokuma, Adams (2011). A chemical genetics approach reveals H, K-ATPase-mediated membrane voltage is required for planarian head regeneration Chem Biol
+- {{cite key="bpz005-B9" doi="10.1002/reg2.79" pmid="28616247" label="9" text="Morokuma et al., 2017"}} Morokuma, Durant, Williams (2017). Planarian regeneration in space: persistent anatomical, behavioral, and bacteriological changes induced by space travel Regeneration (Oxf)
+- {{cite key="bpz005-B10" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" label="10" text="Durant et al., 2017"}} Durant, Morokuma, Fields (2017). Long-term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients Biophys J
+- {{cite key="bpz005-B11" doi="10.1002/reg2.54" pmid="27499881" label="11" text="Durant et al., 2016"}} Durant, Lobo, Hammelman (2016). Physiological controls of large-scale patterning in planarian regeneration: a molecular and computational perspective on growth and form Regeneration (Oxf)
+- {{cite key="bpz005-B12" doi="10.1016/j.bbamcr.2016.10.010" pmid="27771293" label="12" text="Chan et al., 2017"}} Chan, Zhang, Liu (2017). Utilizing the planarian voltage-gated ion channel transcriptome to resolve a role for a Ca2+ channel in neuromuscular function and regeneration Biochim Biophys Acta Mol Cell Res
+- {{cite key="bpz005-B13" doi="10.1371/journal.ppat.1003942" pmid="24586156" label="13" text="Chan et al., 2014"}} Chan, Agbedanu, Zamanian (2014). ‘Death and Axes’: unexpected Ca(2+) entry phenologs predict new anti-schistosomal agents PLoS Pathog
+- {{cite key="bpz005-B14" doi="10.1523/JNEUROSCI.3029-11.2011" pmid="22049441" label="14" text="Zhang et al., 2011"}} Zhang, Chan, Nogi (2011). Opposing roles of voltage-gated Ca2+ channels in neuronal control of regenerative patterning J Neurosci
+- {{cite key="bpz005-B15" doi="10.1371/journal.pntd.0000464" pmid="19554083" label="15" text="Nogi et al., 2009"}} Nogi, Zhang, Chan (2009). A novel biological activity of praziquantel requiring voltage-operated ca channel Beta subunits: subversion of flatworm regenerative polarity PLoS Negl Trop Dis
+- {{cite key="bpz005-B16" doi="10.1101/pdb.prot5053" pmid="21356691" label="16" text="Oviedo et al., 2008"}} Oviedo, Nicolas, Adams (2008). Establishing and maintaining a colony of planarians CSH Protoc
+- {{cite key="bpz005-B17" doi="10.1101/pdb.prot5054" pmid="21356692" label="17" text="Oviedo et al., 2008"}} Oviedo, Nicolas, Adams (2008). Gene knockdown in planarians using RNA interference CSH Protoc
+- {{cite key="bpz005-B18" doi="10.1101/pdb.top067710" pmid="22474653" label="18" text="Adams et al., 2012"}} Adams, Levin (2012). General principles for measuring resting membrane potential and ion concentration using fluorescent bioelectricity reporters CSH Protoc
+- {{cite key="bpz005-B19" doi="10.1371/journal.pone.0015310" pmid="21179478" label="19" text="Stevenson et al., 2010"}} Stevenson, Beane (2010). A low percent ethanol method for immobilizing planarians PLoS ONE
+- {{cite key="bpz005-B20" doi="10.1016/s0960-894x(01)00595-9" pmid="11677123" label="20" text="Liu et al., 2001"}} Liu, Diwu, Leung (2001). Synthesis and photophysical properties of new fluorinated benzo[c]xanthene dyes as intracellular pH indicators Bioorg Med Chem Lett

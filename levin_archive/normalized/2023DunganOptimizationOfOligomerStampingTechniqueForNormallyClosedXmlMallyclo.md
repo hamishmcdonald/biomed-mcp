@@ -144,24 +144,24 @@ All data presented will be made available through reasonable request of the corr
 
 ## Bibliography
 
-- {{cite key="B1-micromachines-14-01659" doi="10.3390/bios11080292" pmid="34436094" label="1." text="1."}}
-- {{cite key="B2-micromachines-14-01659" doi="10.1109/JMEMS.2005.844746" label="2." text="2."}}
-- {{cite key="B3-micromachines-14-01659" doi="10.1088/0960-1317/18/6/067001" label="3." text="3."}}
-- {{cite key="B4-micromachines-14-01659" doi="10.3390/mi8080258" pmid="30400448" label="4." text="4."}}
-- {{cite key="B5-micromachines-14-01659" doi="10.1126/science.288.5463.113" pmid="10753110" label="5." text="5."}}
-- {{cite key="B6-micromachines-14-01659" doi="10.3390/mi2020179" label="6." text="6."}}
-- {{cite key="B7-micromachines-14-01659" doi="10.1002/elps.200500171" pmid="16196107" label="7." text="7."}}
-- {{cite key="B8-micromachines-14-01659" doi="10.1016/j.snb.2011.09.051" label="8." text="8."}}
-- {{cite key="B9-micromachines-14-01659" doi="10.1039/b515983k" pmid="16511616" label="9." text="9."}}
-- {{cite key="B10-micromachines-14-01659" doi="10.1088/0960-1317/15/5/017" label="10." text="10."}}
-- {{cite key="B11-micromachines-14-01659" doi="10.1038/s41598-022-16574-9" pmid="35858972" label="11." text="11."}}
-- {{cite key="B12-micromachines-14-01659" doi="10.1039/C0LC00112K" pmid="21132212" label="12." text="12."}}
-- {{cite key="B13-micromachines-14-01659" doi="10.1016/S0001-8686(98)00087-6" label="13." text="13."}}
-- {{cite key="B14-micromachines-14-01659" doi="10.1007/978-3-642-34243-1_1" label="14." text="14."}}
-- {{cite key="B15-micromachines-14-01659" label="15." text="15."}}
-- {{cite key="B16-micromachines-14-01659" doi="10.1109/SENSOR.2007.4300578" label="16." text="16."}}
-- {{cite key="B17-micromachines-14-01659" doi="10.1163/156856194X00942" label="17." text="17."}}
-- {{cite key="B18-micromachines-14-01659" doi="10.1006/jcis.2000.6817" label="18." text="18."}}
-- {{cite key="B19-micromachines-14-01659" doi="10.1021/ac800506n" pmid="18576665" label="19." text="19."}}
-- {{cite key="B20-micromachines-14-01659" label="20." text="20."}}
-- {{cite key="B21-micromachines-14-01659" doi="10.1109/TBME.2005.847523" pmid="16041993" label="21." text="21."}}
+- {{cite key="B1-micromachines-14-01659" doi="10.3390/bios11080292" pmid="34436094" label="1." text="1."}}  (2021). Borók A., Laboda K., Bonyár A. PDMS Bonding Technologies for Microfluidic Applications: A Review. Biosensors. 2021;11:292. doi: 10.3390/bios11080292.
+- {{cite key="B2-micromachines-14-01659" doi="10.1109/JMEMS.2005.844746" label="2." text="2."}}  (2005). Bhattacharya S., Datta A., Berg J., Gangopadhyay S. Studies on Surface Wettability of Poly(Dimethyl) Siloxane (PDMS) and Glass under Oxygen-Plasma Treatment and Correlation with Bond Strength. J. Microelectromech. Syst. 2005;14:590–597. doi
+- {{cite key="B3-micromachines-14-01659" doi="10.1088/0960-1317/18/6/067001" label="3." text="3."}}  (2008). Eddings M.A., Johnson M.A., Gale B.K. Determining the Optimal PDMS–PDMS Bonding Technique for Microfluidic Devices. J. Micromech. Microeng. 2008;18:067001. doi: 10.1088/0960-1317/18/6/067001.
+- {{cite key="B4-micromachines-14-01659" doi="10.3390/mi8080258" pmid="30400448" label="4." text="4."}}  (2017). Yousuff C.M., Danish M., Ho E.T.W., Kamal Basha I.H., Hamid N.H.B. Study on the Optimum Cutting Parameters of an Aluminum Mold for Effective Bonding Strength of a PDMS Microfluidic Device. Micromachines. 2017;8:258. doi: 10.3390/mi8080258.
+- {{cite key="B5-micromachines-14-01659" doi="10.1126/science.288.5463.113" pmid="10753110" label="5." text="5."}}  (2000). Unger M.A., Chou H.P., Thorsen T., Scherer A., Quake S.R. Monolithic Microfabricated Valves and Pumps by Multilayer Soft Lithography. Science. 2000;288:113–116. doi: 10.1126/science.288.5463.113.
+- {{cite key="B6-micromachines-14-01659" doi="10.3390/mi2020179" label="6." text="6."}}  (2011). Au A.K., Lai H., Utela B.R., Folch A. Microvalves and Micropumps for BioMEMS. Micromachines. 2011;2:179–220. doi: 10.3390/mi2020179.
+- {{cite key="B7-micromachines-14-01659" doi="10.1002/elps.200500171" pmid="16196107" label="7." text="7."}}  (2005). Li N., Hsu C.H., Folch A. Parallel Mixing of Photolithographically Defined Nanoliter Volumes Using Elastomeric Microvalve Arrays. Electrophoresis. 2005;26:3758–3764. doi: 10.1002/elps.200500171.
+- {{cite key="B8-micromachines-14-01659" doi="10.1016/j.snb.2011.09.051" label="8." text="8."}}  (2011). Mohan R., Schudel B.R., Desai A.V., Yearsley J.D., Apblett C.A., Kenis P.J.A. Design Considerations for Elastomeric Normally Closed Microfluidic Valves. Sens. Act. Chem. 2011;160:1216–1223. doi: 10.1016/j.snb.2011.09.051.
+- {{cite key="B9-micromachines-14-01659" doi="10.1039/b515983k" pmid="16511616" label="9." text="9."}}  (2006). Irimia D., Toner M. Cell Handling Using Microstructured Membranes. Lab. Chip. 2006;6:345–352. doi: 10.1039/b515983k.
+- {{cite key="B10-micromachines-14-01659" doi="10.1088/0960-1317/15/5/017" label="10." text="10."}}  (2005). Baek J.Y., Park J.Y., Ju J.I., Lee T.S., Lee S.H. A Pneumatically Controllable Flexible and Polymeric Microfluidic Valve Fabricated via in Situ Development. J. Micromech. Microeng. 2005;15:1015. doi: 10.1088/0960-1317/15/5/017.
+- {{cite key="B11-micromachines-14-01659" doi="10.1038/s41598-022-16574-9" pmid="35858972" label="11." text="11."}}  (2022). Estlack Z., Kim J. Microvalve Array Fabrication Using Selective PDMS (Polydimethylsiloxane) Bonding through Perfluorooctyl-trichlorosilane Passivation for Long-Term Space Exploration. Sci. Rep. 2022;12:12398. doi: 10.1038/s41598-022-16574-9
+- {{cite key="B12-micromachines-14-01659" doi="10.1039/C0LC00112K" pmid="21132212" label="12." text="12."}}  (2011). Mosadegh B., Tavana H., Lesher-Perez S.C., Takayama S. High-Density Fabrication of Normally Closed Microfluidic Valves by Patterned Deactivation of Oxidized Polydimethylsiloxane. Lab. Chip. 2011;11:738–742. doi: 10.1039/C0LC00112K.
+- {{cite key="B13-micromachines-14-01659" doi="10.1016/S0001-8686(98)00087-6" label="13." text="13."}}  (1999). Kwok D.Y., Neumann A.W. Contact Angle Measurement and Contact Angle Interpretation. Adv. Colloid Interface Sci. 1999;81:167–249. doi: 10.1016/S0001-8686(98)00087-6.
+- {{cite key="B14-micromachines-14-01659" doi="10.1007/978-3-642-34243-1_1" label="14." text="14."}}  (2013). Yuan Y., Lee T.R. Contact Angle and Wetting Properties. In: Bracco G., Holst B., editors. Surface Science Techniques. Springer; Berlin/Heidelberg, Germany: 2013. pp. 3–34. (Springer Series in Surface Sciences).
+- {{cite key="B15-micromachines-14-01659" label="15." text="15."}}  (2023). van Gorcum M. Drop Analysis. 2023. [(accessed on 31 January 2023)]. Available online: https://drop-analysis.com/
+- {{cite key="B16-micromachines-14-01659" doi="10.1109/SENSOR.2007.4300578" label="16." text="16."}}  (2007). Lu Y.W., Lin P.T., Pai C.S. Polydimethylsiloxane (PDMS) Bonding Strength Characterization by a Line Force Model in Blister Tests; Proceedings of the TRANSDUCERS 2007—2007 International Solid-State Sensors, Actuators and Microsystems Confere
+- {{cite key="B17-micromachines-14-01659" doi="10.1163/156856194X00942" label="17." text="17."}}  (1994). Owen M.J., Smith P.J. Plasma Treatment of Polydimethylsiloxane. J. Adhes. Sci. Technol. 1994;8:1063–1075. doi: 10.1163/156856194X00942.
+- {{cite key="B18-micromachines-14-01659" doi="10.1006/jcis.2000.6817" label="18." text="18."}}  (2000). Kim J., Chaudhury M.K., Owen M.J. Hydrophobic Recovery of Polydimethylsiloxane Elastomer Exposed to Partial Electrical Discharge. J. Colloid Interface Sci. 2000;226:231–236. doi: 10.1006/jcis.2000.6817.
+- {{cite key="B19-micromachines-14-01659" doi="10.1021/ac800506n" pmid="18576665" label="19." text="19."}}  (2008). Chen H., Gu W., Cellar N., Kennedy R., Takayama S., Meiners J.C. Electromechanical Properties of Pressure-Actuated PDMS Microfluidic Push-down Valves. Anal. Chem. 2008;80:6110–6113. doi: 10.1021/ac800506n.
+- {{cite key="B20-micromachines-14-01659" label="20." text="20."}}  (2002). Stojek Z. Electroanalytical Methods: Guide to Experiments and Applications. 1st ed. Springer; Berlin/Heidelberg, Germany: 2002. The Electric Double Layer and Its Structure.
+- {{cite key="B21-micromachines-14-01659" doi="10.1109/TBME.2005.847523" pmid="16041993" label="21." text="21."}}  (2005). Franks W., Schenker I., Schmutz P., Hierlemann A. Impedance Characterization and Modeling of Electrodes for Biomedical Applications. IEEE Trans. Biomed. Eng. 2005;52:1295–1302. doi: 10.1109/TBME.2005.847523.

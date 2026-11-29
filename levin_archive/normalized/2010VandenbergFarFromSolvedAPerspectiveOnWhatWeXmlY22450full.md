@@ -136,221 +136,188 @@ LR asymmetry may be fundamental to most (if not all) cells, evolutionarily ancie
 
 ## Bibliography
 
-- {{cite key="R104" text="McManus, 2002"}}
-- {{cite key="R88" doi="10.1016/j.mod.2004.08.006" pmid="15582774" text="Levin, 2005"}}
-- {{cite key="R145" doi="10.1016/j.gde.2007.05.008" pmid="17643981" text="Speder et al., 2007"}}
-- {{cite key="R112" doi="10.1002/9780470514160.ch14" pmid="1802645" text="Morgan, 1991"}}
-- {{cite key="R120" doi="10.1002/dvdy.21788" pmid="19035360" text="Okumura et al., 2008"}}
-- {{cite key="R165" doi="10.1016/j.semcdb.2008.11.010" pmid="19084609" text="Vandenberg et al., 2009"}}
-- {{cite key="R83" doi="10.1073/pnas.0803578105" pmid="18574143" text="Kurpios et al., 2008"}}
-- {{cite key="R149" doi="10.1038/nrn1930" pmid="16858393" text="Sun et al., 2006"}}
-- {{cite key="R133" doi="10.1016/j.neuron.2007.07.015" pmid="17678849" text="Sagasti, 2007"}}
-- {{cite key="R157" doi="10.1242/dev.038695" pmid="20147373" text="Taylor et al., 2010"}}
-- {{cite key="R89" doi="10.1002/bdrc.20078" pmid="17061264" text="Levin, 2006"}}
-- {{cite key="R129" doi="10.1002/bdrc.20122" pmid="18546333" text="Raya et al., 2008"}}
-- {{cite key="R16" doi="10.1002/dvdy.21560" pmid="18488999" text="Aw et al., 2008"}}
-- {{cite key="R111" doi="10.1002/ajmg.1221" pmid="11471163" text="Morelli et al., 2001"}}
-- {{cite key="R127" doi="10.1016/j.ydbio.2005.07.038" pmid="16289136" text="Ramsdell, 2005"}}
-- {{cite key="R151" doi="10.1007/s10735-005-9000-y" pmid="16228300" text="Tabin, 2005"}}
-- {{cite key="R123" doi="10.1016/j.ejmg.2005.12.003" pmid="16461029" text="Peeters et al., 2006"}}
-- {{cite key="R152" doi="10.1016/j.cell.2006.09.018" pmid="17018270" text="Tabin, 2006"}}
-- {{cite key="R34" doi="10.1073/pnas.0402001101" pmid="15118088" text="Cartwright et al., 2004"}}
-- {{cite key="R118" doi="10.1371/journal.pbio.0030268" pmid="16035921" text="Nonaka et al., 2005"}}
-- {{cite key="R103" doi="10.1016/s0092-8674(03)00511-7" pmid="12859898" text="McGrath et al., 2003"}}
-- {{cite key="R153" doi="10.1101/gad.1053803" pmid="12514094" text="Tabin et al., 2003"}}
-- {{cite key="R31" doi="10.1002/1096-8628(20010715)101:4<339::aid-ajmg1442>3.0.co;2-p" pmid="11471157" text="Brueckner, 2001"}}
-- {{cite key="R20" doi="10.1016/S0070-2153(08)00806-5" pmid="19147005" text="Basu et al., 2008"}}
-- {{cite key="R93" doi="10.1016/s0306-9877(97)90092-x" pmid="9421811" text="Levin et al., 1997"}}
-- {{cite key="R94" doi="10.1002/bies.20545" pmid="17295291" text="Levin et al., 2007"}}
-- {{cite key="R30" doi="10.1242/dev.109.1.1" pmid="2209459" text="Brown et al., 1990"}}
-- {{cite key="R27" text="Bock et al., 1991"}}
-- {{cite key="R179" doi="10.1002/9780470514160.ch10" pmid="1802642" text="Yost, 1991"}}
-- {{cite key="R39" doi="10.1242/dev.02642" pmid="17050623" text="Danilchik et al., 2006"}}
-- {{cite key="R114" doi="10.1159/000129628" pmid="18453744" text="Morokuma et al., 2008"}}
-- {{cite key="R97" doi="10.1016/s0092-8674(02)00939-x" pmid="12372302" text="Levin et al., 2002"}}
-- {{cite key="R4" doi="10.1242/dev.02341" pmid="16554361" text="Adams et al., 2006"}}
-- {{cite key="R46" doi="10.1159/000088451" pmid="16280633" text="Fukumoto et al., 2005a"}}
-- {{cite key="R47" doi="10.1016/j.cub.2005.03.044" pmid="15886096" text="Fukumoto et al., 2005b"}}
-- {{cite key="R121" doi="10.1016/j.cell.2007.05.005" pmid="17512395" text="Oviedo et al., 2007"}}
-- {{cite key="R75" doi="10.1016/0168-9525(94)90055-8" pmid="7809944" text="Klar, 1994"}}
-- {{cite key="R13" doi="10.1126/science.1129429" pmid="17204651" text="Armakolas et al., 2007"}}
-- {{cite key="R14" doi="10.1016/j.ceb.2009.11.006" pmid="20022232" text="Armakolas et al., 2010"}}
-- {{cite key="R109" doi="10.1007/BF00848080" pmid="28304794" text="Meshcheryakov et al., 1975"}}
-- {{cite key="R33" doi="10.1038/nrm1245" pmid="14625535" text="Carmena et al., 2003"}}
-- {{cite key="R154" doi="10.1038/nrm2784" pmid="19851338" text="Tajbakhsh et al., 2009"}}
-- {{cite key="R21" pmid="11419478" text="Beisson et al., 1999"}}
-- {{cite key="R137" doi="10.1016/j.cub.2006.10.067" pmid="17208188" text="Schweickert et al., 2007"}}
-- {{cite key="R117" doi="10.1038/nature00849" pmid="12097914" text="Nonaka et al., 2002"}}
-- {{cite key="R87" doi="10.1002/bies.10339" pmid="14505367" text="Levin, 2003"}}
-- {{cite key="R150" doi="10.1038/40140" pmid="9353118" text="Supp et al., 1997"}}
-- {{cite key="R161" doi="10.1016/j.bbrc.2009.01.111" pmid="19284996" text="Tian et al., 2009"}}
-- {{cite key="R138" doi="10.1242/dev.020735" pmid="19395640" text="Serluca et al., 2009"}}
-- {{cite key="R72" doi="10.1016/j.devcel.2008.03.010" pmid="18539122" text="Kishimoto et al., 2008"}}
-- {{cite key="R185" doi="10.1016/j.mod.2007.04.004" pmid="17576052" text="Zhao et al., 2007"}}
-- {{cite key="R183" doi="10.1016/j.ydbio.2010.01.003" pmid="20067783" text="Zeng et al., 2010"}}
-- {{cite key="R164" doi="10.1038/ng.594" pmid="20512146" text="Valente et al., 2010"}}
-- {{cite key="R44" doi="10.1002/9780470514160.ch6" pmid="1802651" text="Frankel, 1991"}}
-- {{cite key="R139" doi="10.1242/dev.111.2.337" pmid="1909953" text="Shi et al., 1991"}}
-- {{cite key="R41" doi="10.1126/science.199.4336.1465" pmid="17796681" text="Doss, 1978"}}
-- {{cite key="R115" doi="10.1242/dev.105.3.447" pmid="2612360" text="Nelsen et al., 1989"}}
-- {{cite key="R22" doi="10.1016/j.ydbio.2007.11.020" pmid="18164285" text="Bell et al., 2008"}}
-- {{cite key="R173" doi="10.1073/pnas.0703153104" pmid="17517645" text="Xu et al., 2007"}}
-- {{cite key="R9" doi="10.1016/0014-4827(79)90542-1" pmid="571342" text="Albrecht-Buehler et al., 1979"}}
-- {{cite key="R8" doi="10.1002/cm.970010206" pmid="7348602" text="Albrecht-Buehler, 1981"}}
-- {{cite key="R107" doi="10.1073/pnas.73.5.1740" pmid="818642" text="Mendelson, 1976"}}
-- {{cite key="R108" doi="10.1128/jb.151.1.450-454.1982" pmid="6806246" text="Mendelson et al., 1982"}}
-- {{cite key="R140" doi="10.1016/j.cub.2004.08.018" pmid="15324662" text="Shibazaki et al., 2004"}}
-- {{cite key="R74" doi="10.1002/jez.378" pmid="17351911" text="Kitazawa et al., 2007"}}
-- {{cite key="R64" doi="10.1038/nature04625" pmid="16598258" text="Hozumi et al., 2006"}}
-- {{cite key="R38" doi="10.1016/j.semcdb.2008.01.006" pmid="18328746" text="Coutelis et al., 2008"}}
-- {{cite key="R58" doi="10.1098/rstb.2002.1088" pmid="12079675" text="Hashimoto, 2002"}}
-- {{cite key="R160" doi="10.1038/417193a" pmid="12000963" text="Thitamadee et al., 2002"}}
-- {{cite key="R1" doi="10.1093/pcp/pch026" pmid="14988491" text="Abe et al., 2004"}}
-- {{cite key="R124" doi="10.1016/0959-437x(94)90073-c" pmid="7950325" text="Priess, 1994"}}
-- {{cite key="R67" doi="10.1242/dev.121.10.3417" pmid="7588074" text="Hutter et al., 1995"}}
-- {{cite key="R100" doi="10.1007/s004290100183" pmid="11453165" text="Manner, 2001"}}
-- {{cite key="R43" doi="10.1038/418037a" pmid="12097899" text="Essner et al., 2002"}}
-- {{cite key="R54" doi="10.1126/science.1172478" pmid="19359542" text="Gros et al., 2009"}}
-- {{cite key="R177" doi="10.1242/dev.028464" pmid="19144723" text="Yin et al., 2009"}}
-- {{cite key="R48" doi="10.1016/j.modgep.2004.12.001" pmid="15749081" text="Fukumoto et al., 2005"}}
-- {{cite key="R148" doi="10.1006/dbio.1995.0015" pmid="7589799" text="Stern et al., 1995"}}
-- {{cite key="R32" doi="10.1242/dev.00698" pmid="12930777" text="Bunney et al., 2003"}}
-- {{cite key="R126" doi="10.1002/dvdy.20509" pmid="16059906" text="Qiu et al., 2005"}}
-- {{cite key="R10" doi="10.1016/s0248-4900(00)01066-2" pmid="11043415" text="Albrieux et al., 2000"}}
-- {{cite key="R79" doi="10.1016/s1534-5807(01)00107-1" pmid="11782319" text="Kramer et al., 2002"}}
-- {{cite key="R85" text="Lepori, 1969"}}
-- {{cite key="R51" doi="10.1371/journal.pone.0009610" pmid="20224769" text="Gardner, 2010"}}
-- {{cite key="R155" doi="10.1387/ijdb.072270kt" pmid="17554678" text="Takano et al., 2007"}}
-- {{cite key="R86" doi="10.1080/713754338" pmid="15513114" text="Levin, 1999"}}
-- {{cite key="R166" doi="10.1242/dev.041798" pmid="20215347" text="Vandenberg et al., 2010"}}
-- {{cite key="R174" doi="10.1016/j.ydbio.2009.05.568" pmid="19481538" text="Yamauchi et al., 2009"}}
-- {{cite key="R24" doi="10.1016/j.ydbio.2005.08.047" pmid="16216239" text="Bisgrove et al., 2005"}}
-- {{cite key="R122" doi="10.1016/s0092-8674(00)81143-5" pmid="9546389" text="Pagan-Westphal et al., 1998"}}
-- {{cite key="R181" doi="10.1242/dev.125.2.201" pmid="9486794" text="Yuan et al., 1998"}}
-- {{cite key="R92" doi="10.1242/dev.126.21.4703" pmid="10518488" text="Levin et al., 1999"}}
-- {{cite key="R65" doi="10.1038/nature02061" pmid="14603322" text="Huangfu et al., 2003"}}
-- {{cite key="R37" doi="10.1038/nature04117" pmid="16136078" text="Corbit et al., 2005"}}
-- {{cite key="R99" doi="10.1242/dev.01894" pmid="15930098" text="Liu et al., 2005"}}
-- {{cite key="R90" doi="10.1101/gad.12.6.763" pmid="9512510" text="Levin et al., 1998a"}}
-- {{cite key="R159" doi="10.1242/dev.115.4.923" pmid="1451668" text="Theurkauf et al., 1992"}}
-- {{cite key="R146" text="Spemman, 1906"}}
-- {{cite key="R17" doi="10.1242/dev.015974" pmid="19141667" text="Aw et al., 2009"}}
-- {{cite key="R42" doi="10.1016/j.devcel.2005.05.008" pmid="15992548" text="Duboc et al., 2005"}}
-- {{cite key="R62" doi="10.1007/s00427-005-0051-6" pmid="16534626" text="Hibino et al., 2006"}}
-- {{cite key="R141" doi="10.1002/dvdy.20792" pmid="16586445" text="Shimeld et al., 2006"}}
-- {{cite key="R130" doi="10.1038/nature02190" pmid="14712268" text="Raya et al., 2004"}}
-- {{cite key="R36" doi="10.1016/j.cell.2007.02.052" pmid="17512411" text="Chuang et al., 2007"}}
-- {{cite key="R128" doi="10.1038/nrg1830" pmid="16543932" text="Raya et al., 2006"}}
-- {{cite key="R98" doi="10.1159/000091915" pmid="16679764" text="Levin et al., 2006"}}
-- {{cite key="R82" doi="10.1038/nature08597" pmid="19940849" text="Kuroda et al., 2009"}}
-- {{cite key="R168" doi="10.1242/dev.02772" pmid="17259302" text="Wang et al., 2007"}}
-- {{cite key="R182" doi="10.1016/j.cell.2007.05.050" pmid="17574020" text="Zallen, 2007"}}
-- {{cite key="R40" doi="10.1038/ncb1784" pmid="18849982" text="Devenport et al., 2008"}}
-- {{cite key="R11" doi="10.1126/science.1105471" pmid="15662015" text="Amonlirdviman et al., 2005"}}
-- {{cite key="R68" doi="10.1016/s0092-8674(00)81144-7" pmid="9546390" text="Hyatt et al., 1998"}}
-- {{cite key="R180" doi="10.1038/357158a0" pmid="1579165" text="Yost, 1992"}}
-- {{cite key="R131" doi="10.1038/ng1644" pmid="16170314" text="Ross et al., 2005"}}
-- {{cite key="R12" doi="10.1371/journal.pone.0008999" pmid="20126399" text="Antic et al., 2010"}}
-- {{cite key="R144" doi="10.1038/nature09129" pmid="20562861" text="Song et al., 2010"}}
-- {{cite key="R119" doi="10.1016/j.cell.2005.04.008" pmid="15907475" text="Okada et al., 2005"}}
-- {{cite key="R59" doi="10.1038/ncb2020" pmid="20098415" text="Hashimoto et al., 2010"}}
-- {{cite key="R184" doi="10.1002/dvg.20551" pmid="19621439" text="Zhang et al., 2009"}}
-- {{cite key="R26" doi="10.1002/dvdy.21855" pmid="19208433" text="Blum et al., 2009"}}
-- {{cite key="R142" doi="10.1038/ncb1836" pmid="19234454" text="Simons et al., 2009"}}
-- {{cite key="R110" doi="10.1016/j.cub.2010.02.047" pmid="20362451" text="Minc et al., 2010"}}
-- {{cite key="R143" doi="10.1146/annurev.genom.6.080604.162136" pmid="16124862" text="Smukste et al., 2005"}}
-- {{cite key="R2" doi="10.1002/dvg.20246" pmid="17078061" text="Adams et al., 2006a"}}
-- {{cite key="R3" text="Adams et al., 2006b"}}
-- {{cite key="R171" doi="10.1002/dvdy.21967" pmid="19441060" text="Wheeler et al., 2009"}}
-- {{cite key="R91" doi="10.1006/dbio.1998.9024" pmid="9806775" text="Levin et al., 1998b"}}
-- {{cite key="R158" doi="10.1002/mrd.20312" pmid="15858826" text="Teilmann et al., 2005"}}
-- {{cite key="R28" doi="10.1016/s0006-8993(00)02519-1" pmid="10924708" text="Brailov et al., 2000"}}
-- {{cite key="R23" doi="10.1091/mbc.E07-09-0942" pmid="18256283" text="Berbari et al., 2008"}}
-- {{cite key="R136" doi="10.1242/dev.004713" pmid="18045845" text="Schneider et al., 2008"}}
-- {{cite key="R19" doi="10.1016/j.ydbio.2010.07.011" pmid="20643119" text="Aw et al., 2010"}}
-- {{cite key="R167" doi="10.1016/j.ydbio.2009.05.547" pmid="19450574" text="Vick et al., 2009"}}
-- {{cite key="R175" doi="10.1046/j.1440-169x.2001.00604.x" pmid="11737147" text="Yasuhiko et al., 2001"}}
-- {{cite key="R25" doi="10.1111/j.1432-0436.2006.00124.x" pmid="17316383" text="Blum et al., 2007"}}
-- {{cite key="R29" doi="10.1056/NEJM199505183322002" pmid="7715640" text="Britz-Cunningham et al., 1995"}}
-- {{cite key="R35" doi="10.1056/NEJM199510053331415" pmid="7666889" text="Casey et al., 1995"}}
-- {{cite key="R147" pmid="7666890" text="Splitt et al., 1995"}}
-- {{cite key="R52" doi="10.1161/01.cir.94.8.1909" pmid="8873667" text="Gebbia et al., 1996"}}
-- {{cite key="R63" doi="10.1093/hmg/ddm125" pmid="17517692" text="Hilton et al., 2007"}}
-- {{cite key="R134" doi="10.1016/j.devcel.2009.12.023" pmid="20230751" text="Sakano et al., 2010"}}
-- {{cite key="R116" doi="10.1038/ng1321" pmid="15004558" text="Ng et al., 2004"}}
-- {{cite key="R176" doi="10.1038/ng0697-161" pmid="9171827" text="Ye et al., 1997"}}
-- {{cite key="R178" doi="10.1016/s0008-6363(99)00007-3" pmid="10533607" text="Yoshida et al., 1999"}}
-- {{cite key="R70" doi="10.1371/journal.pone.0001945" pmid="18414654" text="Kawakami et al., 2008"}}
-- {{cite key="R71" doi="10.1212/wnl.53.6.1260" pmid="10522882" text="Kennedy et al., 1999"}}
-- {{cite key="R156" doi="10.1016/s0028-3932(98)00144-4" pmid="10408653" text="Tanaka et al., 1999"}}
-- {{cite key="R106" doi="10.1098/rspb.2004.2881" pmid="15615683" text="McManus et al., 2004"}}
-- {{cite key="R5" doi="10.1387/ijdb.052132ba" pmid="16741872" text="Afzelius et al., 2006"}}
-- {{cite key="R56" doi="10.1111/j.1346-8138.2002.tb00204.x" pmid="12484429" text="Happle, 2002"}}
-- {{cite key="R57" doi="10.1111/j.1651-2227.2006.tb02384.x" pmid="16720460" text="Happle, 2006"}}
-- {{cite key="R78" pmid="10710235" text="Konig et al., 2000"}}
-- {{cite key="R66" text="Hutt, 1949"}}
-- {{cite key="R6" doi="10.1073/pnas.0636925100" pmid="12672961" text="Agate et al., 2003"}}
-- {{cite key="R49" doi="10.1242/dev.124.2.289" pmid="9053306" text="Gardner, 1997"}}
-- {{cite key="R50" doi="10.1242/dev.128.6.839" pmid="11222139" text="Gardner, 2001"}}
-- {{cite key="R172" doi="10.1002/9780470514160.ch9" pmid="1802640" text="Wood et al., 1991"}}
-- {{cite key="R113" doi="10.1002/tera.1420440113" pmid="1957268" text="Morishima et al., 1991"}}
-- {{cite key="R73" doi="10.1242/dev.127.22.4787" pmid="11044394" text="Kitaguchi et al., 2000"}}
-- {{cite key="R125" doi="10.1242/dev.129.9.2293" pmid="11959836" text="Purandare et al., 2002"}}
-- {{cite key="R169" doi="10.1002/dvdy.20668" pmid="16397896" text="Ware et al., 2006"}}
-- {{cite key="R61" text="Henley et al., 2009"}}
-- {{cite key="R76" doi="10.3233/bd-2008-29106" pmid="19029624" text="Klar, 2008"}}
-- {{cite key="R15" doi="10.1203/PDR.0b013e31815b6926" pmid="18043505" text="Aune et al., 2008"}}
-- {{cite key="R81" doi="10.1016/j.mod.2008.02.004" pmid="18359204" text="Kreiling et al., 2008"}}
-- {{cite key="R53" doi="10.1038/nature04184" pmid="16355228" text="Gore et al., 2005"}}
-- {{cite key="R95" doi="10.1016/0092-8674(95)90477-8" pmid="7671308" text="Levin et al., 1995"}}
-- {{cite key="R162" doi="10.1016/j.cub.2009.09.057" pmid="19879143" text="Tsiairis et al., 2009"}}
-- {{cite key="R45" doi="10.1007/BF00848443" pmid="28305091" text="Freeman et al., 1982"}}
-- {{cite key="R69" text="Kasinov, 1973"}}
-- {{cite key="R132" doi="10.1016/0012-1606(75)90088-3" pmid="1158028" text="Sabbadin et al., 1975"}}
-- {{cite key="R55" doi="10.1016/S0166-2236(03)00129-2" pmid="12798600" text="Halpern et al., 2003"}}
-- {{cite key="R105" doi="10.1016/j.devcel.2005.05.006" pmid="15935767" text="McManus, 2005"}}
-- {{cite key="R7" doi="10.1016/j.devcel.2006.10.004" pmid="17199043" text="Aizawa et al., 2007"}}
-- {{cite key="R8" doi="10.1002/cm.970010206" pmid="7348602" text="Albrecht-Buehler et al., 1981"}}
-- {{cite key="R18" doi="10.1016/j.mod.2007.10.011" pmid="18160269" text="Aw et al., 2008"}}
-- {{cite key="R31" doi="10.1002/1096-8628(20010715)101:4<339::aid-ajmg1442>3.0.co;2-p" pmid="11471157" text="Brueckner et al., 2001"}}
-- {{cite key="R41" doi="10.1126/science.199.4336.1465" pmid="17796681" text="Doss et al., 1978"}}
-- {{cite key="R44" doi="10.1002/9780470514160.ch6" pmid="1802651" text="Frankel et al., 1991"}}
-- {{cite key="R49" doi="10.1242/dev.124.2.289" pmid="9053306" text="Gardner et al., 1997"}}
-- {{cite key="R50" doi="10.1242/dev.128.6.839" pmid="11222139" text="Gardner et al., 2001"}}
-- {{cite key="R51" doi="10.1371/journal.pone.0009610" pmid="20224769" text="Gardner et al., 2010"}}
-- {{cite key="R56" doi="10.1111/j.1346-8138.2002.tb00204.x" pmid="12484429" text="Happle et al., 2002"}}
-- {{cite key="R57" doi="10.1111/j.1651-2227.2006.tb02384.x" pmid="16720460" text="Happle et al., 2006"}}
-- {{cite key="R58" doi="10.1098/rstb.2002.1088" pmid="12079675" text="Hashimoto et al., 2002"}}
-- {{cite key="R60" doi="10.1126/science.897684" pmid="897684" text="Heacock et al., 1977"}}
-- {{cite key="R66" text="Hutt et al., 1949"}}
-- {{cite key="R69" text="Kasinov et al., 1973"}}
-- {{cite key="R75" doi="10.1016/0168-9525(94)90055-8" pmid="7809944" text="Klar et al., 1994"}}
-- {{cite key="R76" doi="10.3233/bd-2008-29106" pmid="19029624" text="Klar et al., 2008"}}
-- {{cite key="R77" doi="10.1016/0012-1606(87)90127-8" pmid="3817297" text="Klein et al., 1987"}}
-- {{cite key="R80" doi="10.1016/s0092-8674(02)01200-x" pmid="12507425" text="Kramer et al., 2002"}}
-- {{cite key="R84" doi="10.1038/nature01241" pmid="12478296" text="Lambert et al., 2002"}}
-- {{cite key="R85" text="Lepori et al., 1969"}}
-- {{cite key="R86" doi="10.1080/713754338" pmid="15513114" text="Levin et al., 1999"}}
-- {{cite key="R87" doi="10.1002/bies.10339" pmid="14505367" text="Levin et al., 2003"}}
-- {{cite key="R88" doi="10.1016/j.mod.2004.08.006" pmid="15582774" text="Levin et al., 2005"}}
-- {{cite key="R89" doi="10.1002/bdrc.20078" pmid="17061264" text="Levin et al., 2006"}}
-- {{cite key="R96" doi="10.1006/dbio.1997.8662" pmid="9281337" text="Levin et al., 1997"}}
-- {{cite key="R100" doi="10.1007/s004290100183" pmid="11453165" text="Manner et al., 2001"}}
-- {{cite key="R101" doi="10.1016/j.ydbio.2004.03.018" pmid="15196948" text="Marrari et al., 2004"}}
-- {{cite key="R102" doi="10.1111/j.1440-169X.1990.00057.x" pmid="37281370" text="Masho et al., 1990"}}
-- {{cite key="R104" text="McManus et al., 2002"}}
-- {{cite key="R105" doi="10.1016/j.devcel.2005.05.006" pmid="15935767" text="McManus et al., 2005"}}
-- {{cite key="R107" doi="10.1073/pnas.73.5.1740" pmid="818642" text="Mendelson et al., 1976"}}
-- {{cite key="R112" doi="10.1002/9780470514160.ch14" pmid="1802645" text="Morgan et al., 1991"}}
-- {{cite key="R124" doi="10.1016/0959-437x(94)90073-c" pmid="7950325" text="Priess et al., 1994"}}
-- {{cite key="R127" doi="10.1016/j.ydbio.2005.07.038" pmid="16289136" text="Ramsdell et al., 2005"}}
-- {{cite key="R133" doi="10.1016/j.neuron.2007.07.015" pmid="17678849" text="Sagasti et al., 2007"}}
-- {{cite key="R135" doi="10.1016/0012-1606(83)90255-5" pmid="6684607" text="Scharf et al., 1983"}}
-- {{cite key="R146" text="Spemman et al., 1906"}}
-- {{cite key="R151" doi="10.1007/s10735-005-9000-y" pmid="16228300" text="Tabin et al., 2005"}}
-- {{cite key="R152" doi="10.1016/j.cell.2006.09.018" pmid="17018270" text="Tabin et al., 2006"}}
-- {{cite key="R163" pmid="6689175" text="Ubbels et al., 1983"}}
-- {{cite key="R170" doi="10.1007/BF00576984" pmid="28304446" text="R170"}}
-- {{cite key="R179" doi="10.1002/9780470514160.ch10" pmid="1802642" text="Yost et al., 1991"}}
-- {{cite key="R180" doi="10.1038/357158a0" pmid="1579165" text="Yost et al., 1992"}}
-- {{cite key="R182" doi="10.1016/j.cell.2007.05.050" pmid="17574020" text="Zallen et al., 2007"}}
+- {{cite key="R1" doi="10.1093/pcp/pch026" pmid="14988491" text="Abe et al., 2004"}} Abe, Thitamadee, Hashimoto (2004). Microtubule defects and cell morphogenesis in the lefty1lefty2 tubulin mutant of Arabidopsis thaliana Plant Cell Physiol
+- {{cite key="R2" doi="10.1002/dvg.20246" pmid="17078061" text="Adams et al., 2006a"}} Adams, Levin (2006a). Inverse drug screens: a rapid and inexpensive method for implicating molecular targets Genesis
+- {{cite key="R3" text="Adams et al., 2006b"}} Adams, Levin, Whitman et al. (2006b).  Analysis of growth factor signaling in embryos
+- {{cite key="R4" doi="10.1242/dev.02341" pmid="16554361" text="Adams et al., 2006"}} Adams, Robinson, Fukumoto et al. (2006). Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates Development
+- {{cite key="R5" doi="10.1387/ijdb.052132ba" pmid="16741872" text="Afzelius et al., 2006"}} Afzelius, Stenram (2006). Prevalence and genetics of immotile-cilia syndrome and left-handedness Int J Dev Biol
+- {{cite key="R6" doi="10.1073/pnas.0636925100" pmid="12672961" text="Agate et al., 2003"}} Agate, Grisham, Wade et al. (2003). Neural, not gonadal, origin of brain sex differences in a gynandromorphic finch Proc Natl Acad Sci U S A
+- {{cite key="R7" doi="10.1016/j.devcel.2006.10.004" pmid="17199043" text="Aizawa et al., 2007"}} Aizawa, Goto, Sato et al. (2007). Temporally regulated asymmetric neurogenesis causes left-right difference in the zebrafish habenular structures Dev Cell
+- {{cite key="R8" doi="10.1002/cm.970010206" pmid="7348602" text="Albrecht-Buehler et al., 1981"}} Albrecht-Buehler (1981). Does the geometric design of centrioles imply their function? Cell Motility
+- {{cite key="R9" doi="10.1016/0014-4827(79)90542-1" pmid="571342" text="Albrecht-Buehler et al., 1979"}} Albrecht-Buehler, Bushnell (1979). The orientation of centrioles in migrating 3T3 cells Exp Cell Res
+- {{cite key="R10" doi="10.1016/s0248-4900(00)01066-2" pmid="11043415" text="Albrieux et al., 2000"}} Albrieux, Villaz (2000). Bilateral asymmetry of the inositol trisphosphate-mediated calcium signaling in two-cell ascidian embryos Biol Cell
+- {{cite key="R11" doi="10.1126/science.1105471" pmid="15662015" text="Amonlirdviman et al., 2005"}} Amonlirdviman, Khare, Tree et al. (2005). Mathematical modeling of planar cell polarity to understand domineering nonautonomy Science
+- {{cite key="R12" doi="10.1371/journal.pone.0008999" pmid="20126399" text="Antic et al., 2010"}} Antic, Stubbs, Suyama et al. (2010). Planar cell polarity enables posterior localization of nodal cilia and left-right axis determination during mouse and Xenopus embryogenesis PLoS One
+- {{cite key="R13" doi="10.1126/science.1129429" pmid="17204651" text="Armakolas et al., 2007"}} Armakolas, Klar (2007). Left-right dynein motor implicated in selective chromatid segregation in mouse cells Science
+- {{cite key="R14" doi="10.1016/j.ceb.2009.11.006" pmid="20022232" text="Armakolas et al., 2010"}} Armakolas, Koutsilieris, Klar (2010). Discovery of the mitotic selective chromatid segregation phenomenon and its implications for vertebrate development Curr Opin Cell Biol
+- {{cite key="R15" doi="10.1203/PDR.0b013e31815b6926" pmid="18043505" text="Aune et al., 2008"}} Aune, Chatterjee, Zhao et al. (2008). Mouse model of heterotaxy with single ventricle spectrum of cardiac anomalies Pediatr Res
+- {{cite key="R16" doi="10.1002/dvdy.21560" pmid="18488999" text="Aw et al., 2008"}} Aw, Levin (2008). What’s left in asymmetry? Dev Dyn
+- {{cite key="R17" doi="10.1242/dev.015974" pmid="19141667" text="Aw et al., 2009"}} Aw, Levin (2009). Is left-right asymmetry a form of planar cell polarity? Development
+- {{cite key="R18" doi="10.1016/j.mod.2007.10.011" pmid="18160269" text="Aw et al., 2008"}} Aw, Adams, Qiu et al. (2008). H,K-ATPase protein localization and Kir4.1 function reveal concordance of three axes during early determination of left-right asymmetry Mech Dev
+- {{cite key="R19" doi="10.1016/j.ydbio.2010.07.011" pmid="20643119" text="Aw et al., 2010"}} Aw, Koster, Pearson et al. (2010). The ATP-sensitive K(+)-channel (K(ATP)) controls early left-right patterning in Xenopus and chick embryos Dev Biol
+- {{cite key="R20" doi="10.1016/S0070-2153(08)00806-5" pmid="19147005" text="Basu et al., 2008"}} Basu, Brueckner (2008). Cilia: multifunctional organelles at the center of vertebrate left-right asymmetry Curr Top Dev Biol
+- {{cite key="R21" pmid="11419478" text="Beisson et al., 1999"}} Beisson, Jerka-Dziadosz (1999). Polarities of the centriolar structure: morphogenetic consequences Biol Cell
+- {{cite key="R22" doi="10.1016/j.ydbio.2007.11.020" pmid="18164285" text="Bell et al., 2008"}} Bell, Satir, Grimes (2008). Mirror-imaged doublets of Tetmemena pustulata: implications for the development of left-right asymmetry Dev Biol
+- {{cite key="R23" doi="10.1091/mbc.E07-09-0942" pmid="18256283" text="Berbari et al., 2008"}} Berbari, Johnson, Lewis et al. (2008). Identification of ciliary localization sequences within the third intracellular loop of G protein-coupled receptors Mol Biol Cell
+- {{cite key="R24" doi="10.1016/j.ydbio.2005.08.047" pmid="16216239" text="Bisgrove et al., 2005"}} Bisgrove, Snarr, Emrazian et al. (2005). Polaris and Polycystin-2 in dorsal forerunner cells and Kupffer’s vesicle are required for specification of the zebrafish left-right axis Dev Biol
+- {{cite key="R25" doi="10.1111/j.1432-0436.2006.00124.x" pmid="17316383" text="Blum et al., 2007"}} Blum, Andre, Muders et al. (2007). Ciliation and gene expression distinguish between node and posterior notochord in the mammalian embryo Differentiation
+- {{cite key="R26" doi="10.1002/dvdy.21855" pmid="19208433" text="Blum et al., 2009"}} Blum, Beyer, Weber et al. (2009). Xenopus, an ideal model system to study vertebrate left-right asymmetry Dev Dyn
+- {{cite key="R27" text="Bock et al., 1991"}} Bock, Marsh (1991).  Biological asymmetry and handedness
+- {{cite key="R28" doi="10.1016/s0006-8993(00)02519-1" pmid="10924708" text="Brailov et al., 2000"}} Brailov, Bancila, Brisorgueil et al. (2000). Localization of 5-HT(6) receptors at the plasma membrane of neuronal cilia in the rat brain Brain Res
+- {{cite key="R29" doi="10.1056/NEJM199505183322002" pmid="7715640" text="Britz-Cunningham et al., 1995"}} Britz-Cunningham, Shah, Zuppan et al. (1995). Mutations of the connexin-43 gap-junction gene in patients with heart malformations and defects of laterality N Engl J Med
+- {{cite key="R30" doi="10.1242/dev.109.1.1" pmid="2209459" text="Brown et al., 1990"}} Brown, Wolpert (1990). The development of handedness in left/right asymmetry Development
+- {{cite key="R31" doi="10.1002/1096-8628(20010715)101:4<339::aid-ajmg1442>3.0.co;2-p" pmid="11471157" text="Brueckner et al., 2001"}} Brueckner (2001). Cilia propel the embryo in the right direction Am J Med Genet
+- {{cite key="R32" doi="10.1242/dev.00698" pmid="12930777" text="Bunney et al., 2003"}} Bunney, De Boer, Levin (2003). Fusicoccin signaling reveals 14–3-3 protein function as a novel step in left-right patterning during amphibian embryogenesis Development
+- {{cite key="R33" doi="10.1038/nrm1245" pmid="14625535" text="Carmena et al., 2003"}} Carmena, Earnshaw (2003). The cellular geography of aurora kinases Nat Rev Mol Cell Biol
+- {{cite key="R34" doi="10.1073/pnas.0402001101" pmid="15118088" text="Cartwright et al., 2004"}} Cartwright, Piro, Tuval (2004). Fluid-dynamical basis of the embryonic development of left-right asymmetry in vertebrates Proc Natl Acad Sci U S A
+- {{cite key="R35" doi="10.1056/NEJM199510053331415" pmid="7666889" text="Casey et al., 1995"}} Casey, Ballabio (1995). Connexin43 mutations in sporadic and familial defects of laterality N Engl J Med
+- {{cite key="R36" doi="10.1016/j.cell.2007.02.052" pmid="17512411" text="Chuang et al., 2007"}} Chuang, Vanhoven, Fetter et al. (2007). An innexin-dependent cell network establishes left-right neuronal asymmetry in C. elegans Cell
+- {{cite key="R37" doi="10.1038/nature04117" pmid="16136078" text="Corbit et al., 2005"}} Corbit, Aanstad, Singla et al. (2005). Vertebrate Smoothened functions at the primary cilium Nature
+- {{cite key="R38" doi="10.1016/j.semcdb.2008.01.006" pmid="18328746" text="Coutelis et al., 2008"}} Coutelis, Petzoldt, Speder et al. (2008). Left-right asymmetry in Drosophila Semin Cell Dev Biol
+- {{cite key="R39" doi="10.1242/dev.02642" pmid="17050623" text="Danilchik et al., 2006"}} Danilchik, Brown, Riegert (2006). Intrinsic chiral properties of the Xenopus egg cortex: an early indicator of left-right asymmetry? Development
+- {{cite key="R40" doi="10.1038/ncb1784" pmid="18849982" text="Devenport et al., 2008"}} Devenport, Fuchs (2008). Planar polarization in embryonic epidermis orchestrates global asymmetric morphogenesis of hair follicles Nat Cell Biol
+- {{cite key="R41" doi="10.1126/science.199.4336.1465" pmid="17796681" text="Doss et al., 1978"}} Doss (1978). Handedness in duckweed - double flowering fronds produce right-handed and left-handed lineages Science
+- {{cite key="R42" doi="10.1016/j.devcel.2005.05.008" pmid="15992548" text="Duboc et al., 2005"}} Duboc, Rottinger, Lapraz et al. (2005). Left-right asymmetry in the sea urchin embryo is regulated by nodal signaling on the right side Dev Cell
+- {{cite key="R43" doi="10.1038/418037a" pmid="12097899" text="Essner et al., 2002"}} Essner, Vogan, Wagner et al. (2002). Conserved function for embryonic nodal cilia Nature
+- {{cite key="R44" doi="10.1002/9780470514160.ch6" pmid="1802651" text="Frankel et al., 1991"}} Frankel (1991). Intracellular handedness in ciliates CIBA Found Symp
+- {{cite key="R45" doi="10.1007/BF00848443" pmid="28305091" text="Freeman et al., 1982"}} Freeman, Lundelius (1982). The developmental genetics of dextrality and sinistrality in the gastropod lymnaeaperegra Wilhelm Rouxs Arch Dev Biol
+- {{cite key="R46" doi="10.1159/000088451" pmid="16280633" text="Fukumoto et al., 2005a"}} Fukumoto, Blakely, Levin (2005a). Serotonin transporter function is an early step in left-right patterning in chick and frog embryos Dev Neurosci
+- {{cite key="R47" doi="10.1016/j.cub.2005.03.044" pmid="15886096" text="Fukumoto et al., 2005b"}} Fukumoto, Kema, Levin (2005b). Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos Curr Biol
+- {{cite key="R48" doi="10.1016/j.modgep.2004.12.001" pmid="15749081" text="Fukumoto et al., 2005"}} Fukumoto, Levin (2005). Asymmetric expression of Syndecan-2 in early chick embryogenesis Gene Expr Patterns
+- {{cite key="R49" doi="10.1242/dev.124.2.289" pmid="9053306" text="Gardner et al., 1997"}} Gardner (1997). The early blastocyst is bilaterally symmetrical and its axis of symmetry is aligned with the animal-vegetal axis of the zygote in the mouse Development
+- {{cite key="R50" doi="10.1242/dev.128.6.839" pmid="11222139" text="Gardner et al., 2001"}} Gardner (2001). Specification of embryonic axes begins before cleavage in normal mouse development Development
+- {{cite key="R51" doi="10.1371/journal.pone.0009610" pmid="20224769" text="Gardner et al., 2010"}} Gardner (2010). Normal bias in the direction of fetal rotation depends on blastomere composition during early cleavage in the mouse PLoS One
+- {{cite key="R52" doi="10.1161/01.cir.94.8.1909" pmid="8873667" text="Gebbia et al., 1996"}} Gebbia, Towbin, Casey (1996). Failure to detect connexin43 mutations in 38 cases of sporadic and familial heterotaxy Circulation
+- {{cite key="R53" doi="10.1038/nature04184" pmid="16355228" text="Gore et al., 2005"}} Gore, Maegawa, Cheong et al. (2005). The zebrafish dorsal axis is apparent at the four-cell stage Nature
+- {{cite key="R54" doi="10.1126/science.1172478" pmid="19359542" text="Gros et al., 2009"}} Gros, Feistel, Viebahn et al. (2009). Cell movements at Hensen’s node establish left/right asymmetric gene expression in the chick Science
+- {{cite key="R55" doi="10.1016/S0166-2236(03)00129-2" pmid="12798600" text="Halpern et al., 2003"}} Halpern, Liang, Gamse (2003). Leaning to the left: laterality in the zebrafish forebrain Trends Neurosci
+- {{cite key="R56" doi="10.1111/j.1346-8138.2002.tb00204.x" pmid="12484429" text="Happle et al., 2002"}} Happle (2002). Dohi Memorial Lecture. New aspects of cutaneous mosaicism J Dermatol
+- {{cite key="R57" doi="10.1111/j.1651-2227.2006.tb02384.x" pmid="16720460" text="Happle et al., 2006"}} Happle (2006). X-chromosome inactivation: role in skin disease expression Acta Paediatr Suppl
+- {{cite key="R58" doi="10.1098/rstb.2002.1088" pmid="12079675" text="Hashimoto et al., 2002"}} Hashimoto (2002). Molecular genetic analysis of left-right handedness in plants Philos Trans R Soc Lond B Biol Sci
+- {{cite key="R59" doi="10.1038/ncb2020" pmid="20098415" text="Hashimoto et al., 2010"}} Hashimoto, Shinohara, Wang et al. (2010). Planar polarization of node cells determines the rotational axis of node cilia Nat Cell Biol
+- {{cite key="R60" doi="10.1126/science.897684" pmid="897684" text="Heacock et al., 1977"}} Heacock, Agranoff (1977). Clockwise growth of neurites from retinal explants Science
+- {{cite key="R61" text="Henley et al., 2009"}} Henley, Lebedev, Feigelman (2009).  Advances in theoretical physics
+- {{cite key="R62" doi="10.1007/s00427-005-0051-6" pmid="16534626" text="Hibino et al., 2006"}} Hibino, Ishii, Levin et al. (2006). Ion flow regulates left-right asymmetry in sea urchin development Dev Genes Evol
+- {{cite key="R63" doi="10.1093/hmg/ddm125" pmid="17517692" text="Hilton et al., 2007"}} Hilton, Manson, Urquhart et al. (2007). Left-sided embryonic expression of the BCL-6 corepressor, BCOR, is required for vertebrate laterality determination Hum Mol Genet
+- {{cite key="R64" doi="10.1038/nature04625" pmid="16598258" text="Hozumi et al., 2006"}} Hozumi, Maeda, Taniguchi et al. (2006). An unconventional myosin in Drosophila reverses the default handedness in visceral organs Nature
+- {{cite key="R65" doi="10.1038/nature02061" pmid="14603322" text="Huangfu et al., 2003"}} Huangfu, Liu, Rakeman et al. (2003). Hedgehog signalling in the mouse requires intraflagellar transport proteins Nature
+- {{cite key="R66" text="Hutt et al., 1949"}} Hutt (1949).  Genetics of the fowl
+- {{cite key="R67" doi="10.1242/dev.121.10.3417" pmid="7588074" text="Hutter et al., 1995"}} Hutter, Schnabel (1995). Establishment of left-right asymmetry in the Caenorhabditis elegans embryo: a multistep process involving a series of inductive events Development
+- {{cite key="R68" doi="10.1016/s0092-8674(00)81144-7" pmid="9546390" text="Hyatt et al., 1998"}} Hyatt, Yost (1998). The left-right coordinator: the role of Vg1 in organizing left-right axis formation Cell
+- {{cite key="R69" text="Kasinov et al., 1973"}} Kasinov (1973). Handedness in Lemnaceae: on the determination of left and right types of development in Lemna clones and on its alteration by means of external influences Beitr Biol Pflanzen
+- {{cite key="R70" doi="10.1371/journal.pone.0001945" pmid="18414654" text="Kawakami et al., 2008"}} Kawakami, Dobi, Shigemoto et al. (2008). Right isomerism of the brain in inversus viscerum mutant mice PLoS One
+- {{cite key="R71" doi="10.1212/wnl.53.6.1260" pmid="10522882" text="Kennedy et al., 1999"}} Kennedy, O’Craven, Ticho et al. (1999). Structural and functional brain asymmetries in human situs inversus totalis Neurology
+- {{cite key="R72" doi="10.1016/j.devcel.2008.03.010" pmid="18539122" text="Kishimoto et al., 2008"}} Kishimoto, Cao, Park et al. (2008). Cystic kidney gene seahorse regulates cilia-mediated processes and Wnt pathways Dev Cell
+- {{cite key="R73" doi="10.1242/dev.127.22.4787" pmid="11044394" text="Kitaguchi et al., 2000"}} Kitaguchi, Nagai, Nakata et al. (2000). Zic3 is involved in the left-right specification of the Xenopus embryo Development
+- {{cite key="R74" doi="10.1002/jez.378" pmid="17351911" text="Kitazawa et al., 2007"}} Kitazawa, Amemiya (2007). Micromere-derived signal regulates larval left-right polarity during sea urchin development J Exp Zool Part A Ecol Genet Physiol
+- {{cite key="R75" doi="10.1016/0168-9525(94)90055-8" pmid="7809944" text="Klar et al., 1994"}} Klar (1994). A model for specification of the left-right axis in vertebrates Trends Genet
+- {{cite key="R76" doi="10.3233/bd-2008-29106" pmid="19029624" text="Klar et al., 2008"}} Klar (2008). Support for the selective chromatid segregation hypothesis advanced for the mechanism of left-right body axis development in mice Breast Dis
+- {{cite key="R77" doi="10.1016/0012-1606(87)90127-8" pmid="3817297" text="Klein et al., 1987"}} Klein (1987). The first cleavage furrow demarcates the dorsal-ventral axis in Xenopus embryos Dev Biol
+- {{cite key="R78" pmid="10710235" text="Konig et al., 2000"}} Konig, Happle, Bornholdt et al. (2000). Mutations in the NSDHL gene, encoding a 3beta-hydroxysteroid dehydrogenase, cause CHILD syndrome Am J Med Genet
+- {{cite key="R79" doi="10.1016/s1534-5807(01)00107-1" pmid="11782319" text="Kramer et al., 2002"}} Kramer, Yost (2002). Ectodermal syndecan-2 mediates left-right axis formation in migrating mesoderm as a cell-nonautonomous Vg1 cofactor Dev Cell
+- {{cite key="R80" doi="10.1016/s0092-8674(02)01200-x" pmid="12507425" text="Kramer et al., 2002"}} Kramer, Barnette, Yost (2002). PKCgamma regulates syndecan-2 inside-out signaling during xenopus left-right development Cell
+- {{cite key="R81" doi="10.1016/j.mod.2008.02.004" pmid="18359204" text="Kreiling et al., 2008"}} Kreiling, Balantac, Crawford et al. (2008). Suppression of the endoplasmic reticulum calcium pump during zebrafish gastrulation affects left-right asymmetry of the heart and brain Mech Dev
+- {{cite key="R82" doi="10.1038/nature08597" pmid="19940849" text="Kuroda et al., 2009"}} Kuroda, Endo, Abe et al. (2009). Chiral blastomere arrangement dictates zygotic left-right asymmetry pathway in snails Nature
+- {{cite key="R83" doi="10.1073/pnas.0803578105" pmid="18574143" text="Kurpios et al., 2008"}} Kurpios, Ibanes, Davis et al. (2008). The direction of gut looping is established by changes in the extracellular matrix and in cell:cell adhesion Proc Natl Acad Sci U S A
+- {{cite key="R84" doi="10.1038/nature01241" pmid="12478296" text="Lambert et al., 2002"}} Lambert, Nagy (2002). Asymmetric inheritance of centrosomally localized mRNAs during embryonic cleavages Nature
+- {{cite key="R85" text="Lepori et al., 1969"}} Lepori (1969). Sur la genese des structures asymetriques chez l’embryon des oiseaux Monit Zool Ital (NS)
+- {{cite key="R86" doi="10.1080/713754338" pmid="15513114" text="Levin et al., 1999"}} Levin (1999). Twinning and embryonic left-right asymmetry Laterality
+- {{cite key="R87" doi="10.1002/bies.10339" pmid="14505367" text="Levin et al., 2003"}} Levin (2003). Motor protein control of ion flux is an early step in embryonic left-right asymmetry Bioessays
+- {{cite key="R88" doi="10.1016/j.mod.2004.08.006" pmid="15582774" text="Levin et al., 2005"}} Levin (2005). Left-right asymmetry in embryonic development: a comprehensive review Mech Dev
+- {{cite key="R89" doi="10.1002/bdrc.20078" pmid="17061264" text="Levin et al., 2006"}} Levin (2006). Is the early left-right axis like a plant, a kidney, or a neuron? The integration of physiological signals in embryonic asymmetry Birth Defects Res C Embryo Today
+- {{cite key="R90" doi="10.1101/gad.12.6.763" pmid="9512510" text="Levin et al., 1998a"}} Levin, Mercola (1998a). The compulsion of chirality: toward an understanding of left-right asymmetry Genes Dev
+- {{cite key="R91" doi="10.1006/dbio.1998.9024" pmid="9806775" text="Levin et al., 1998b"}} Levin, Mercola (1998b). Gap junctions are involved in the early generation of left-right asymmetry Dev Biol
+- {{cite key="R92" doi="10.1242/dev.126.21.4703" pmid="10518488" text="Levin et al., 1999"}} Levin, Mercola (1999). Gap junction-mediated transfer of left-right patterning signals in the early chick blastoderm is upstream of Shh asymmetry in the node Development
+- {{cite key="R93" doi="10.1016/s0306-9877(97)90092-x" pmid="9421811" text="Levin et al., 1997"}} Levin, Nascone (1997). Two molecular models of initial left-right asymmetry generation Med Hypotheses
+- {{cite key="R94" doi="10.1002/bies.20545" pmid="17295291" text="Levin et al., 2007"}} Levin, Palmer (2007). Left-right patterning from the inside out: widespread evidence for intracellular control Bioessays
+- {{cite key="R95" doi="10.1016/0092-8674(95)90477-8" pmid="7671308" text="Levin et al., 1995"}} Levin, Johnson, Stern et al. (1995). A molecular pathway determining left-right asymmetry in chick embryogenesis Cell
+- {{cite key="R96" doi="10.1006/dbio.1997.8662" pmid="9281337" text="Levin et al., 1997"}} Levin, Pagan, Roberts et al. (1997). Left/right patterning signals and the independent regulation of different aspects of Situs in the chick embryo Dev Biol
+- {{cite key="R97" doi="10.1016/s0092-8674(02)00939-x" pmid="12372302" text="Levin et al., 2002"}} Levin, Thorlin, Robinson et al. (2002). Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning Cell
+- {{cite key="R98" doi="10.1159/000091915" pmid="16679764" text="Levin et al., 2006"}} Levin, Buznikov, Lauder (2006). Of minds and embryos: left-right asymmetry and the serotonergic controls of pre-neural morphogenesis Dev Neurosci
+- {{cite key="R99" doi="10.1242/dev.01894" pmid="15930098" text="Liu et al., 2005"}} Liu, Wang, Niswander (2005). Mouse intraflagellar transport proteins regulate both the activator and repressor functions of Gli transcription factors Development
+- {{cite key="R100" doi="10.1007/s004290100183" pmid="11453165" text="Manner et al., 2001"}} Manner (2001). Does an equivalent of the “ventral node” exist in chick embryos? A scanning electron microscopic study Anat Embryol (Berl)
+- {{cite key="R101" doi="10.1016/j.ydbio.2004.03.018" pmid="15196948" text="Marrari et al., 2004"}} Marrari, Rouviere, Houliston (2004). Complementary roles for dynein and kinesins in the Xenopus egg cortical rotation Dev Biol
+- {{cite key="R102" doi="10.1111/j.1440-169X.1990.00057.x" pmid="37281370" text="Masho et al., 1990"}} Masho (1990). Close correlation between the 1st cleavage plane and the body axis in early Xenopus embryos Dev Growth Differ
+- {{cite key="R103" doi="10.1016/s0092-8674(03)00511-7" pmid="12859898" text="McGrath et al., 2003"}} McGrath, Somlo, Makova et al. (2003). Two populations of node monocilia initiate left-right asymmetry in the mouse Cell
+- {{cite key="R104" text="McManus et al., 2002"}} McManus (2002).  Right hand, left hand: the origins of asymmetry in brains, bodies, atoms, and cultures
+- {{cite key="R105" doi="10.1016/j.devcel.2005.05.006" pmid="15935767" text="McManus et al., 2005"}} McManus (2005). Reversed bodies, reversed brains, and (some) reversed behaviors: of zebrafish and men Dev Cell
+- {{cite key="R106" doi="10.1098/rspb.2004.2881" pmid="15615683" text="McManus et al., 2004"}} McManus, Martin, Stubbings et al. (2004). Handedness and situs inversus in primary ciliary dyskinesia Proc R Soc Lond B Biol Sci
+- {{cite key="R107" doi="10.1073/pnas.73.5.1740" pmid="818642" text="Mendelson et al., 1976"}} Mendelson (1976). Helical growth of Bacillus subtilis: a new model of cell growth Proc Natl Acad Sci U S A
+- {{cite key="R108" doi="10.1128/jb.151.1.450-454.1982" pmid="6806246" text="Mendelson et al., 1982"}} Mendelson, Karamata (1982). Inversion of helix orientation in Bacillus subtilis macrofibers J Bacteriol
+- {{cite key="R109" doi="10.1007/BF00848080" pmid="28304794" text="Meshcheryakov et al., 1975"}} Meshcheryakov, Beloussov (1975). Asymmetrical rotations of blastomeres in early cleavage of gastropoda Wilhelm Roux Arch Entwickl Org
+- {{cite key="R110" doi="10.1016/j.cub.2010.02.047" pmid="20362451" text="Minc et al., 2010"}} Minc, Chang (2010). Electrical control of cell polarization in the fission yeast schizosaccharomyces pombe Curr Biol
+- {{cite key="R111" doi="10.1002/ajmg.1221" pmid="11471163" text="Morelli et al., 2001"}} Morelli, Young, Reid et al. (2001). Clinical analysis of families with heart, midline, and laterality defects Am J Med Genet
+- {{cite key="R112" doi="10.1002/9780470514160.ch14" pmid="1802645" text="Morgan et al., 1991"}} Morgan (1991). The asymmetrical genetic determination of laterality: flatfish, frogs and human handedness CIBA Found Symp
+- {{cite key="R113" doi="10.1002/tera.1420440113" pmid="1957268" text="Morishima et al., 1991"}} Morishima, Ando, Takao (1991). Visceroatrial heterotaxy syndrome in the NOD mouse with special reference to atrial situs Teratology
+- {{cite key="R114" doi="10.1159/000129628" pmid="18453744" text="Morokuma et al., 2008"}} Morokuma, Blackiston, Levin (2008). KCNQ1 and KCNE1 K+ channel components are involved in early left-right patterning in Xenopus laevis embryos Cell Biochem Biophys
+- {{cite key="R115" doi="10.1242/dev.105.3.447" pmid="2612360" text="Nelsen et al., 1989"}} Nelsen, Frankel, Jenkins (1989). Non-genic inheritance of cellular handedness Development
+- {{cite key="R116" doi="10.1038/ng1321" pmid="15004558" text="Ng et al., 2004"}} Ng, Thakker, Corcoran et al. (2004). Oculofaciocardiodental and Lenz microphthalmia syndromes result from distinct classes of mutations in BCOR Nat Genet
+- {{cite key="R117" doi="10.1038/nature00849" pmid="12097914" text="Nonaka et al., 2002"}} Nonaka, Shiratori, Saijoh et al. (2002). Determination of left-right patterning of the mouse embryo by artificial nodal flow Nature
+- {{cite key="R118" doi="10.1371/journal.pbio.0030268" pmid="16035921" text="Nonaka et al., 2005"}} Nonaka, Yoshiba, Watanabe et al. (2005). De novo formation of left-right asymmetry by posterior tilt of nodal cilia PLoS Biol
+- {{cite key="R119" doi="10.1016/j.cell.2005.04.008" pmid="15907475" text="Okada et al., 2005"}} Okada, Takeda, Tanaka et al. (2005). Mechanism of nodal flow: a conserved symmetry breaking event in left-right axis determination Cell
+- {{cite key="R120" doi="10.1002/dvdy.21788" pmid="19035360" text="Okumura et al., 2008"}} Okumura, Utsuno, Kuroda et al. (2008). The development and evolution of left-right asymmetry in invertebrates: lessons from Drosophila and snails Dev Dyn
+- {{cite key="R121" doi="10.1016/j.cell.2007.05.005" pmid="17512395" text="Oviedo et al., 2007"}} Oviedo, Levin (2007). Gap junctions provide new links in left-right patterning Cell
+- {{cite key="R122" doi="10.1016/s0092-8674(00)81143-5" pmid="9546389" text="Pagan-Westphal et al., 1998"}} Pagan-Westphal, Tabin (1998). The transfer of left-right positional information during chick embryogenesis Cell
+- {{cite key="R123" doi="10.1016/j.ejmg.2005.12.003" pmid="16461029" text="Peeters et al., 2006"}} Peeters, Devriendt (2006). Human laterality disorders Eur J Med Genet
+- {{cite key="R124" doi="10.1016/0959-437x(94)90073-c" pmid="7950325" text="Priess et al., 1994"}} Priess (1994). Establishment of initial asymmetry in early Caenorhabditis elegans embryos Curr Opin Genet Dev
+- {{cite key="R125" doi="10.1242/dev.129.9.2293" pmid="11959836" text="Purandare et al., 2002"}} Purandare, Ware, Kwan et al. (2002). A complex syndrome of left-right axis, central nervous system and axial skeleton defects in Zic3 mutant mice Development
+- {{cite key="R126" doi="10.1002/dvdy.20509" pmid="16059906" text="Qiu et al., 2005"}} Qiu, Cheng, Wozniak et al. (2005). Localization and loss-of-function implicates ciliary proteins in early, cytoplasmic roles in left-right asymmetry Dev Dyn
+- {{cite key="R127" doi="10.1016/j.ydbio.2005.07.038" pmid="16289136" text="Ramsdell et al., 2005"}} Ramsdell (2005). Left-right asymmetry and congenital cardiac defects: getting to the heart of the matter in vertebrate left-right axis determination Dev Biol
+- {{cite key="R128" doi="10.1038/nrg1830" pmid="16543932" text="Raya et al., 2006"}} Raya, Belmonte (2006). Left-right asymmetry in the vertebrate embryo: from early information to higher-level integration Nat Rev Genet
+- {{cite key="R129" doi="10.1002/bdrc.20122" pmid="18546333" text="Raya et al., 2008"}} Raya, Izpisua Belmonte (2008). Insights into the establishment of left-right asymmetries in vertebrates Birth Defects Res C Embryo Today
+- {{cite key="R130" doi="10.1038/nature02190" pmid="14712268" text="Raya et al., 2004"}} Raya, Kawakami, Rodriguez-Esteban C Ibanes et al. (2004). Notch activity acts as a sensor for extracellular calcium during vertebrate left-right determination Nature
+- {{cite key="R131" doi="10.1038/ng1644" pmid="16170314" text="Ross et al., 2005"}} Ross, May-Simera, Eichers et al. (2005). Disruption of Bardet-Biedl syndrome ciliary proteins perturbs planar cell polarity in vertebrates Nat Genet
+- {{cite key="R132" doi="10.1016/0012-1606(75)90088-3" pmid="1158028" text="Sabbadin et al., 1975"}} Sabbadin, Zaniolo, Majone (1975). Determination of polarity and bilateral asymmetry in palleal and vascular buds of ascidian Botryllus-schlosseri Dev Biol
+- {{cite key="R133" doi="10.1016/j.neuron.2007.07.015" pmid="17678849" text="Sagasti et al., 2007"}} Sagasti (2007). Three ways to make two sides: genetic models of asymmetric nervous system development Neuron
+- {{cite key="R134" doi="10.1016/j.devcel.2009.12.023" pmid="20230751" text="Sakano et al., 2010"}} Sakano, Kato, Parikh et al. (2010). BCL6 canalizes Notch-dependent transcription, excluding Mastermind-like1 from selected target genes during left-right patterning Dev Cell
+- {{cite key="R135" doi="10.1016/0012-1606(83)90255-5" pmid="6684607" text="Scharf et al., 1983"}} Scharf, Gerhart (1983). Axis determination in eggs of Xenopus laevis: a critical period before first cleavage, identified by the common effects of cold, pressure and ultraviolet irradiation Dev Biol
+- {{cite key="R136" doi="10.1242/dev.004713" pmid="18045845" text="Schneider et al., 2008"}} Schneider, Houston, Rebagliati et al. (2008). Calcium fluxes in dorsal forerunner cells antagonize beta-catenin and alter left-right patterning Development
+- {{cite key="R137" doi="10.1016/j.cub.2006.10.067" pmid="17208188" text="Schweickert et al., 2007"}} Schweickert, Weber, Beyer et al. (2007). Cilia-driven leftward flow determines laterality in Xenopus Curr Biol
+- {{cite key="R138" doi="10.1242/dev.020735" pmid="19395640" text="Serluca et al., 2009"}} Serluca, Xu, Okabe et al. (2009). Mutations in zebrafish leucine-rich repeat-containing six-like affect cilia motility and result in pronephric cysts, but have variable effects on left-right patterning Development
+- {{cite key="R139" doi="10.1242/dev.111.2.337" pmid="1909953" text="Shi et al., 1991"}} Shi, Qiu, He et al. (1991). Microsurgically generated discontinuities provoke heritable changes in cellular handedness of a ciliate, Stylonychia mytilus Development
+- {{cite key="R140" doi="10.1016/j.cub.2004.08.018" pmid="15324662" text="Shibazaki et al., 2004"}} Shibazaki, Shimizu, Kuroda (2004). Body handedness is directed by genetically determined cytoskeletal dynamics in the early embryo Curr Biol
+- {{cite key="R141" doi="10.1002/dvdy.20792" pmid="16586445" text="Shimeld et al., 2006"}} Shimeld, Levin (2006). Evidence for the regulation of left-right asymmetry in Ciona intestinalis by ion flux Dev Dyn
+- {{cite key="R142" doi="10.1038/ncb1836" pmid="19234454" text="Simons et al., 2009"}} Simons, Gault, Gotthardt et al. (2009). Electrochemical cues regulate assembly of the Frizzled/Dishevelled complex at the plasma membrane during planar epithelial polarization Nat Cell Biol
+- {{cite key="R143" doi="10.1146/annurev.genom.6.080604.162136" pmid="16124862" text="Smukste et al., 2005"}} Smukste, Stockwell (2005). Advances in chemical genetics Annu Rev Genomics Hum Genet
+- {{cite key="R144" doi="10.1038/nature09129" pmid="20562861" text="Song et al., 2010"}} Song, Hu, Chen et al. (2010). Planar cell polarity breaks bilateral symmetry by controlling ciliary positioning Nature
+- {{cite key="R145" doi="10.1016/j.gde.2007.05.008" pmid="17643981" text="Speder et al., 2007"}} Speder, Petzoldt, Suzanne et al. (2007). Strategies to establish left/right asymmetry in vertebrates and invertebrates Curr Opin Genet Dev
+- {{cite key="R146" text="Spemman et al., 1906"}} Spemman (1906). Uber eine neue methode der embryonalen transplantation Verh Dtsch Zool Ges
+- {{cite key="R147" pmid="7666890" text="Splitt et al., 1995"}} Splitt, Burn, Goodship (1995). Connexin43 mutations in sporadic and familial defects of laterality N Engl J Med
+- {{cite key="R148" doi="10.1006/dbio.1995.0015" pmid="7589799" text="Stern et al., 1995"}} Stern, Yu, Kakizuka et al. (1995). Activin and its receptors during gastrulation and the later phases of mesoderm development in the chick embryo Dev Biol
+- {{cite key="R149" doi="10.1038/nrn1930" pmid="16858393" text="Sun et al., 2006"}} Sun, Walsh (2006). Molecular approaches to brain asymmetry and handedness Nat Rev Neurosci
+- {{cite key="R150" doi="10.1038/40140" pmid="9353118" text="Supp et al., 1997"}} Supp, Witte, Potter et al. (1997). Mutation of an axonemal dynein affects left-right asymmetry in inversus viscerum mice Nature
+- {{cite key="R151" doi="10.1007/s10735-005-9000-y" pmid="16228300" text="Tabin et al., 2005"}} Tabin (2005). Do we know anything about how left-right asymmetry is first established in the vertebrate embryo? J Mol Histol
+- {{cite key="R152" doi="10.1016/j.cell.2006.09.018" pmid="17018270" text="Tabin et al., 2006"}} Tabin (2006). The key to left-right asymmetry Cell
+- {{cite key="R153" doi="10.1101/gad.1053803" pmid="12514094" text="Tabin et al., 2003"}} Tabin, Vogan (2003). A two-cilia model for vertebrate left-right axis specification Genes Dev
+- {{cite key="R154" doi="10.1038/nrm2784" pmid="19851338" text="Tajbakhsh et al., 2009"}} Tajbakhsh, Gonzalez (2009). Biased segregation of DNA and centrosomes: moving together or drifting apart? Nat Rev Mol Cell Biol
+- {{cite key="R155" doi="10.1387/ijdb.072270kt" pmid="17554678" text="Takano et al., 2007"}} Takano, Ito, Obata et al. (2007). Heart formation and left-right asymmetry in separated right and left embryos of a newt Int J Dev Biol
+- {{cite key="R156" doi="10.1016/s0028-3932(98)00144-4" pmid="10408653" text="Tanaka et al., 1999"}} Tanaka, Kanzaki, Yoshibayashi et al. (1999). Dichotic listening in patients with situs inversus: brain asymmetry and situs asymmetry Neuropsychologia
+- {{cite key="R157" doi="10.1242/dev.038695" pmid="20147373" text="Taylor et al., 2010"}} Taylor, Hsieh, Gamse et al. (2010). Making a difference together: reciprocal interactions in C. elegans and zebrafish asymmetric neural development Development
+- {{cite key="R158" doi="10.1002/mrd.20312" pmid="15858826" text="Teilmann et al., 2005"}} Teilmann, Byskov, Pedersen et al. (2005). Localization of transient receptor potential ion channels in primary and motile cilia of the female murine reproductive organs Mol Reprod Dev
+- {{cite key="R159" doi="10.1242/dev.115.4.923" pmid="1451668" text="Theurkauf et al., 1992"}} Theurkauf, Smiley, Wong et al. (1992). Reorganization of the cytoskeleton during Drosophila oogenesis: implications for axis specification and intercellular transport Development
+- {{cite key="R160" doi="10.1038/417193a" pmid="12000963" text="Thitamadee et al., 2002"}} Thitamadee, Tuchihara, Hashimoto (2002). Microtubule basis for left-handed helical growth in Arabidopsis Nature
+- {{cite key="R161" doi="10.1016/j.bbrc.2009.01.111" pmid="19284996" text="Tian et al., 2009"}} Tian, Zhao, Zhang et al. (2009). Both foxj1a and foxj1b are implicated in left-right asymmetric development in zebrafish embryos Biochem Biophys Res Commun
+- {{cite key="R162" doi="10.1016/j.cub.2009.09.057" pmid="19879143" text="Tsiairis et al., 2009"}} Tsiairis, McMahon (2009). An Hh-dependent pathway in lateral plate mesoderm enables the generation of left/right asymmetry Curr Biol
+- {{cite key="R163" pmid="6689175" text="Ubbels et al., 1983"}} Ubbels, Hara, Koster et al. (1983). Evidence for a functional role of the cytoskeleton in determination of the dorsoventral axis in Xenopus laevis eggs J Embryol Exp Morphol
+- {{cite key="R164" doi="10.1038/ng.594" pmid="20512146" text="Valente et al., 2010"}} Valente, Logan, Mougou-Zerelli et al. (2010). Mutations in TMEM216 perturb ciliogenesis and cause Joubert, Meckel and related syndromes Nat Genet
+- {{cite key="R165" doi="10.1016/j.semcdb.2008.11.010" pmid="19084609" text="Vandenberg et al., 2009"}} Vandenberg, Levin (2009). Perspectives and open problems in the early phases of left-right patterning Semin Cell Dev Biol
+- {{cite key="R166" doi="10.1242/dev.041798" pmid="20215347" text="Vandenberg et al., 2010"}} Vandenberg, Levin (2010). Consistent left-right asymmetry cannot be established by late organizers in Xenopus unless the late organizer is a conjoined twin Development
+- {{cite key="R167" doi="10.1016/j.ydbio.2009.05.547" pmid="19450574" text="Vick et al., 2009"}} Vick, Schweickert, Weber et al. (2009). Flow on the right side of the gastrocoel roof plate is dispensable for symmetry breakage in the frog Xenopus laevis Dev Biol
+- {{cite key="R168" doi="10.1242/dev.02772" pmid="17259302" text="Wang et al., 2007"}} Wang, Nathans (2007). Tissue/planar cell polarity in vertebrates: new insights and new questions Development
+- {{cite key="R169" doi="10.1002/dvdy.20668" pmid="16397896" text="Ware et al., 2006"}} Ware, Harutyunyan, Belmont (2006). Zic3 is critical for early embryonic patterning during gastrulation Dev Dyn
+- {{cite key="R170" doi="10.1007/BF00576984" pmid="28304446" text="R170"}}  (1969). Right-left asymmetry and situs invertus in Triturus alpestria Wilhem Roux Arch
+- {{cite key="R171" doi="10.1002/dvdy.21967" pmid="19441060" text="Wheeler et al., 2009"}} Wheeler, Brandli (2009). Simple vertebrate models for chemical genetics and drug discovery screens: lessons from zebrafish and Xenopus Dev Dyn
+- {{cite key="R172" doi="10.1002/9780470514160.ch9" pmid="1802640" text="Wood et al., 1991"}} Wood, Kershaw (1991). Handed asymmetry, handedness reversal and mechanisms of cell fate determination in nematode embryos CIBA Found Symposium
+- {{cite key="R173" doi="10.1073/pnas.0703153104" pmid="17517645" text="Xu et al., 2007"}} Xu, Van Keymeulen, Wakida et al. (2007). Polarity reveals intrinsic cell chirality Proc Natl Acad Sci U S A
+- {{cite key="R174" doi="10.1016/j.ydbio.2009.05.568" pmid="19481538" text="Yamauchi et al., 2009"}} Yamauchi, Miyakawa, Miyachi et al. (2009). Fgf4 is required for left-right patterning of visceral organs in zebrafish Dev Biol
+- {{cite key="R175" doi="10.1046/j.1440-169x.2001.00604.x" pmid="11737147" text="Yasuhiko et al., 2001"}} Yasuhiko, Imai, Ookubo et al. (2001). Calmodulin binds to inv protein: implication for the regulation of inv function Dev Growth Differ
+- {{cite key="R176" doi="10.1038/ng0697-161" pmid="9171827" text="Ye et al., 1997"}} Ye, Cattoretti, Shen et al. (1997). The BCL-6 proto-oncogene controls germinal-centre formation and Th2-type inflammation Nat Genet
+- {{cite key="R177" doi="10.1242/dev.028464" pmid="19144723" text="Yin et al., 2009"}} Yin, Bangs, Paton et al. (2009). The Taplin3 gene (KIAA0586) encodes a centrosomal protein that is essential for primary cilia formation Development
+- {{cite key="R178" doi="10.1016/s0008-6363(99)00007-3" pmid="10533607" text="Yoshida et al., 1999"}} Yoshida, Fukuda, Hatano et al. (1999). The role of Bcl6 in mature cardiac myocytes Cardiovasc Res
+- {{cite key="R179" doi="10.1002/9780470514160.ch10" pmid="1802642" text="Yost et al., 1991"}} Yost (1991). Development of the left-right axis in amphibians Ciba Found Symp
+- {{cite key="R180" doi="10.1038/357158a0" pmid="1579165" text="Yost et al., 1992"}} Yost (1992). Regulation of vertebrate left–right asymmetries by extracellular matrix Nature
+- {{cite key="R181" doi="10.1242/dev.125.2.201" pmid="9486794" text="Yuan et al., 1998"}} Yuan, Schoenwolf (1998). De novo induction of the organizer and formation of the primitive streak in an experimental model of notochord reconstitution in avian embryos Development
+- {{cite key="R182" doi="10.1016/j.cell.2007.05.050" pmid="17574020" text="Zallen et al., 2007"}} Zallen (2007). Planar polarity and tissue morphogenesis Cell
+- {{cite key="R183" doi="10.1016/j.ydbio.2010.01.003" pmid="20067783" text="Zeng et al., 2010"}} Zeng, Hoover, Liu (2010). PCP effector gene Inturned is an important regulator of cilia formation and embryonic development in mammals Dev Biol
+- {{cite key="R184" doi="10.1002/dvg.20551" pmid="19621439" text="Zhang et al., 2009"}} Zhang, Levin (2009). Left-right asymmetry in the chick embryo requires core planar cell polarity protein Vangl2 Genesis
+- {{cite key="R185" doi="10.1016/j.mod.2007.04.004" pmid="17576052" text="Zhao et al., 2007"}} Zhao, Malicki (2007). Genetic defects of pronephric cilia in zebrafish Mech Dev

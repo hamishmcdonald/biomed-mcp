@@ -36,7 +36,7 @@ M.L. is a co-founder and shareholder of Fauna Systems Inc. Fauna Systems Inc. ha
 
 ## Funder Information Declared
 
-## Supplementary Material
+Supplementary Material
 
 Thank you for your interest in spreading the word about bioRxiv.
 

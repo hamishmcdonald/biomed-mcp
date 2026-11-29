@@ -10,6 +10,7 @@ quality_reasons: ""
 
 # Agnosiophobia in a virtual agent: behavioral and dynamical architecture in Lenia
 
+
 ## Abstract
 
 All embodied agents are fundamentally patterns in physiological or other excitable media, blurring the distinction between objects and processes. Emergent patterns with complex behaviors, such as Gliders in the Game of Life and virtual patterns in Lenia, are powerful model systems in which to understand the properties and origins of behavioral traits in novel agents. To evaluate the behavior of patterns in Lenia, we introduce regions into their environment from which no sensory information is available -- in effect, making creatures blind to parts of their surroundings. Complementing the conventional concept of infotaxis, we find that creatures tend to avoid these regions, a behavior we term *agnosiophobia*. To explain this behavior, we map each test creature's sensitivity to targeted occlusions and interpret the results in the language of dynamical systems. We observe Lenia creatures taking advantage of their freedom to change heading in order to achieve what appears to be a more fundamental goal: the preservation of their morphology. This work illustrates the beginning of an important roadmap to understand how emergent agents’ behavioral propensities interact with the informational, not only tangible, topography of their world.
@@ -18,13 +19,13 @@ All embodied agents are fundamentally patterns in physiological or other excitab
 
 ## Introduction
 
-Conventional biology, as well as cognitive science, tends to make a clear distinction between thoughts and thinkers, data and machines that process it, and real embodied agents vs. dynamic patterns in excitable media. However, this distinction is in the eye of the beholder, depending heavily on the spatial and temporal scales of an observer, as well as their sensory capabilities. Even we humans, the prototypical example of a real embodied being, are, in an important sense, temporary metabolic patterns {{cite key="Levin2019" doi="10.3389/fpsyg.2019.02688" text="Levin et al."}} {{cite key="Levin2022" doi="10.3389/fnsys.2022.768201" text="Levin et al."}} {{cite key="Dennett2020" text="Dennett et al."}}.
+Conventional biology, as well as cognitive science, tends to make a clear distinction between thoughts and thinkers, data and machines that process it, and real embodied agents vs. dynamic patterns in excitable media. However, this distinction is in the eye of the beholder, depending heavily on the spatial and temporal scales of an observer, as well as their sensory capabilities. Even we humans, the prototypical example of a real embodied being, are, in an important sense, temporary metabolic patterns {{cite key="Levin2019" doi="10.3389/fpsyg.2019.02688" text="Levin et al."}} {{cite key="Levin2022" doi="10.3389/fnsys.2022.768201" text="Levin et al."}} {{cite key="Dennett2020" text="Dennett et al."}}. 
 
-Thus, it has been argued that the distinction between patterns and objects is a continuum, not a fundamental category {{cite key="Fields2025" doi="10.1016/j.plrev.2025.01.008" text="Fields et al."}}. This is compatible with the general tenets of Artificial Life, expanding the range of systems that may be studied using the tools of the behavioral, cybernetic, and informational sciences. This also has many implications for the origin of life {{cite key="Küppers1990" text="K{ 'u}ppers et al."}} {{cite key="Mirmomeni2014" doi="10.48550/arXiv.1408.3651" text="Mirmomeni et al."}}, the biomedicine of physiological patterns (which can be causal agents in health and disease, alongside physical patterns such as cellular structures), behavioral science (via the dynamics of information content in cognitive systems), exobiology (the need to recognize highly unconventional forms of life and mind), and robotics/AI {{cite key="Braitenberg2004" text="Braitenberg et al."}} {{cite key="Kriegman2020" doi="10.1073/pnas.1910837117" pmid="31932426" text="Kriegman et al."}}.
+Thus, it has been argued that the distinction between patterns and objects is a continuum, not a fundamental category {{cite key="Fields2025" doi="10.1016/j.plrev.2025.01.008" text="Fields et al."}}. This is compatible with the general tenets of Artificial Life, expanding the range of systems that may be studied using the tools of the behavioral, cybernetic, and informational sciences. This also has many implications for the origin of life {{cite key="Küppers1990" text="K{ 'u}ppers et al."}} {{cite key="Mirmomeni2014" doi="10.48550/arXiv.1408.3651" text="Mirmomeni et al."}}, the biomedicine of physiological patterns (which can be causal agents in health and disease, alongside physical patterns such as cellular structures), behavioral science (via the dynamics of information content in cognitive systems), exobiology (the need to recognize highly unconventional forms of life and mind), and robotics/AI {{cite key="Braitenberg2004" text="Braitenberg et al."}} {{cite key="Kriegman2020" doi="10.1073/pnas.1910837117" pmid="31932426" text="Kriegman et al."}}. 
 
 A key question for any agent is where it fits on the spectrum of agency {{cite key="Dennett1989" text="Dennett et al."}} {{cite key="Barandiaran2009" doi="10.1177/1059712309343819" text="Barandiaran et al."}} {{cite key="Rosenblueth1943" text="Rosenblueth et al."}} {{cite key="Fields2022" doi="10.3390/e24060819" pmid="35741540" text="Fields et al."}}: what is important is the degree of competency it has in forming and pursuing goals -- its creative capacity for dealing with problems and opportunities -- regardless of its implementation and its degree of conventional solidity in the 3D world. This is especially critical for novel beings, whether created by synthetic bioengineering {{cite key="Clawson2023" doi="10.1093/biolinnean/blac073" text="Clawson et al."}} or artificial life efforts {{cite key="Braitenberg2004" text="Braitenberg et al."}} {{cite key="Kriegman2020" doi="10.1073/pnas.1910837117" pmid="31932426" text="Kriegman et al."}}. In this paper, we probe for protocognition in *Lenia* {{cite key="Chan2019" text="Chan et al."}}, a continuous cellular automaton, by subjecting its self-maintaining motile patterns to informational occlusions.
 
-Emergent dynamics in minimal computational media are powerful model systems with which to expand our frameworks for understanding alien minds {{cite key="Sloman1984" text="Sloman et al."}} {{cite key="Shanahan2010" doi="10.1093/acprof:oso/9780199226559.001.0001" text="Shanahan et al."}} {{cite key="Baluška2016" doi="10.3389/fpsyg.2016.00902" text="Balu{ v s}ka et al."}}. A familiar example of such patterns is the Glider in Conway’s Game of Life {{cite key="Conway1970" text="Conway et al."}}. In a classic study, {{cite key="Beer2014" doi="10.1162/ARTL_a_00125" text="Beer et al."}} analyzed its Umwelt -- the world as experienced through its own sensory apparatus -- by exhaustively classifying all $2^24$ perturbations according to the structural transitions they induced, including changes in form, chirality, and direction of motion. Previously, we showed surprising latent competencies in very simple systems -- sorting algorithms -- that found novel ways to complete their task when tangible barriers were placed in their way {{cite key="Zhang2025" doi="10.1177/10597123241269740" text="Zhang et al."}}. Inspired by but not analogous to these approaches, we investigate a more subtle response, indicative of a more sophisticated level of protocognition, in Chan's Lenia {{cite key="Chan2019" text="Chan et al."}}.
+Emergent dynamics in minimal computational media are powerful model systems with which to expand our frameworks for understanding alien minds {{cite key="Sloman1984" text="Sloman et al."}} {{cite key="Shanahan2010" doi="10.1093/acprof:oso/9780199226559.001.0001" text="Shanahan et al."}} {{cite key="Baluška2016" doi="10.3389/fpsyg.2016.00902" text="Balu{ v s}ka et al."}}. A familiar example of such patterns is the Glider in Conway’s Game of Life {{cite key="Conway1970" text="Conway et al."}}. In a classic study, {{cite key="Beer2014" doi="10.1162/ARTL_a_00125" text="Beer et al."}} analyzed its Umwelt -- the world as experienced through its own sensory apparatus -- by exhaustively classifying all $2^24$ perturbations according to the structural transitions they induced, including changes in form, chirality, and direction of motion. Previously, we showed surprising latent competencies in very simple systems -- sorting algorithms -- that found novel ways to complete their task when tangible barriers were placed in their way {{cite key="Zhang2025" doi="10.1177/10597123241269740" text="Zhang et al."}}. Inspired by but not analogous to these approaches, we investigate a more subtle response, indicative of a more sophisticated level of protocognition, in Chan's Lenia {{cite key="Chan2019" text="Chan et al."}}. 
 
 *Lenia* is a continuous cellular automaton whose spatially-uniform update rule produces a slew of emergent dynamics {{cite key="Chan2019" text="Chan et al."}}. From a subset of rulesets and initial conditions arise self-maintaining motile structures that propagate like solitons, localized patterns that travel while preserving their approximate form (Figure ). Though the rules of Lenia are symmetric under translation and rotation, these patterns are often not: each occupies a particular position and travels in a particular direction, breaking the symmetries of the underlying dynamics.
 
@@ -44,7 +45,7 @@ $G$ is a fixed function, specific to each ruleset, that maps neighborhood potent
 
 ### Update Rule with Occlusion
 
-The kernel encodes the cell's sensory field -- what it can `see' and how much it `cares' {{cite key="Chan2019" text="Chan et al."}}. This extends naturally to what the creature can `see': sensory information propagates quickly through cells as a simulation is stepped through time.
+The kernel encodes the cell's sensory field -- what it can `see' and how much it `cares' {{cite key="Chan2019" text="Chan et al."}}. This extends naturally to what the creature can `see': sensory information propagates quickly through cells as a simulation is stepped through time. 
 
 Our intervention targets $U_t$ by modifying what information is observed by the kernel. We occlude regions of the grid, excluding them from the convolution operation. Occluded regions do not take values in $[0,1]$ -- such values would be *observed* and subsequently factored into the cell's next state. We represent them as a binary mask $B$ ($B_ij = 1$ occluded, $0$ visible) matching the dimensions of $A$.
 
@@ -54,7 +55,7 @@ The numerator convolves over all cells but first sets masked cells to $0$. Forma
 
 ### Measuring recovery and its quality
 
-Lenia creatures occupy a continuous region of the state space of a simulation, rather than a single configuration. At finite resolutions, they are not perfectly translationally and rotationally invariant copies of themselves: their pixel-level representations fluctuate slightly at each step, and differently so depending on the creature's angle relative to the axes of grid symmetry. Where a creature begins and ends is not established *a priori*. Hence, there is no `perfect circle' dividing those configurations considered to be a creature from the rest.
+Lenia creatures occupy a continuous region of the state space of a simulation, rather than a single configuration. At finite resolutions, they are not perfectly translationally and rotationally invariant copies of themselves: their pixel-level representations fluctuate slightly at each step, and differently so depending on the creature's angle relative to the axes of grid symmetry. Where a creature begins and ends is not established *a priori*. Hence, there is no `perfect circle' dividing those configurations considered to be a creature from the rest. 
 
 **A Wasserstein distance for comparing Lenia creatures.** To determine whether two grid states contain instances of the `same' creature, we construct a distance metric, invariant to translation and rotation, meant to capture morphology. We compare grid states by distributions of active pixels, what we call their *profile*: we flatten each grid, sort nonzero values in descending order, and trim or zero-pad to a common length $m$. The distance between two states becomes the Wasserstein-1 distance between their profiles:
 
@@ -72,7 +73,9 @@ This is the Wasserstein-1 barycenter, an exemplar of the activation profile of a
 
 **Quantifying recovery.** For each frame $A_t$ of a post-perturbation trajectory, we compute $d(A_t, )$, yielding a time-series of Wasserstein-1 distances. We label a creature morphologically **recovered** at time $t$ if the average distance over the past $k$ (default 5) consecutive frames remains below $d_$, and say that it has `returned to its neighborhood.' A creature is **dead** if its total mass drops below $0.01$ at any frame. Otherwise, we say a creature has **not recovered**, representing explosion and metamorphosis. These three outcomes yield the results presented in Figures , , , and . We characterize those trajectories that result in recovery:
 
+ 
  **Max distortion** -- the maximum $d$ between a creature's $$ and each frame along the recovery trajectory.
+ 
 
  We select four stable, non-oscillating, motile creatures from Chan's catalog (Figure ) for testing, each defined in a $(K, G, t)$ ruleset. These creatures are upscaled to higher resolution than Chan's originals, to allow finer-grained perturbations at a resolution closer to the continuous limit.
 
@@ -92,15 +95,15 @@ Figure illustrates trajectories in the *guidelines* environment, which we chose 
 
 ## Sensitivity to occlusion is spatially structured
 
-A defining feature of agents is how they demarcate the boundary between self and environment, distinguishing their inner components and processes from those of the `outside world' {{cite key="Levin2019" doi="10.3389/fpsyg.2019.02688" text="Levin et al."}}. Our test creatures have a defined structural border that moves in their universe. In our environments (Figure ), creatures sense the dearth of information at a distance: a cell detects occlusion as soon as its kernel -- which extends $R$ pixels radially -- overlaps with an occluded region. Because $R$ varies by creature, so does the distance at which course-corrections begin, well before any of the creature's own `body' is directly occluded (Figure ).
+A defining feature of agents is how they demarcate the boundary between self and environment, distinguishing their inner components and processes from those of the `outside world' {{cite key="Levin2019" doi="10.3389/fpsyg.2019.02688" text="Levin et al."}}. Our test creatures have a defined structural border that moves in their universe. In our environments (Figure ), creatures sense the dearth of information at a distance: a cell detects occlusion as soon as its kernel -- which extends $R$ pixels radially -- overlaps with an occluded region. Because $R$ varies by creature, so does the distance at which course-corrections begin, well before any of the creature's own `body' is directly occluded (Figure ). 
 
 To determine how creatures react to occlusions within their own structure, we place a persistent $3 3$ occluded region at each nonzero pixel of a creature's mass and record the resulting dynamics (Figure ). We observed markedly different sensitivity profiles among our four test creatures.
 
 Across all four creatures, the approximate response is consistent. Perturbations to the right flank cause leftward reorientation, and vice versa. Regions most sensitive to reorientation flank and abut lethal or non-recoverable regions, forming a gradient: perturbations closer to lethal regions have the capacity to provoke larger heading changes via longer, more distorted recovery paths (Figure ). Creatures differ in how this structure is organized.
 
-Perturbations lethal to O2u are concentrated thinly at the center of its leading edge and expand into its core. Preceding them, in the direction of travel, are regions sensitive to reorientation, some that provoke near $180^$ heading change.
+Perturbations lethal to O2u are concentrated thinly at the center of its leading edge and expand into its core. Preceding them, in the direction of travel, are regions sensitive to reorientation, some that provoke near $180^$ heading change. 
 
-S1s, by contrast, is extremely fragile. Interventions are lethal along the majority of its front region, leaving little chance for an environmental occlusion to disturb only the regions that produce reorientation. S1s' poor survival across our environments (Figure ) follows from this fragility.
+S1s, by contrast, is extremely fragile. Interventions are lethal along the majority of its front region, leaving little chance for an environmental occlusion to disturb only the regions that produce reorientation. S1s' poor survival across our environments (Figure ) follows from this fragility. 
 
 The sparse lethal regions along K4s' body exist behind regions that provoke significant reorientation. Its heading change map has a sharp threshold between perturbations that cause soft reorientation and those that invert the creature's direction (Figure ), visible in Figure . Nearby perturbation locations can produce drastically different changes in heading. The core and rear of K4s is robust, recovering quickly with small morphological distortion.
 
@@ -140,7 +143,7 @@ Our environments present obstacles that push creatures close to the basin bounda
 
 ## Discussion
 
-We introduced a principled perturbation environment to Lenia: regions of the grid from which no information is available. In our test creatures (Figure ), we observed species-specific navigational behaviors that resemble avoidance. Creatures tend to redirect away from regions that, if encountered directly, could degrade or kill them, turning away from the perturbed flank in a manner reminiscent of damage-avoidance in amoeba. O2u (the Orbium) circumvents occluded regions, K4s collapses to an intermediate form and re-emits in the opposite direction, K6s skirts along the edges of occluded regions, and S1s dies. This avoidance arises not from an explicit representation of danger but from the same dynamics that maintain the creature's morphology. We call this behavior `agnosiophobia.’
+We introduced a principled perturbation environment to Lenia: regions of the grid from which no information is available. In our test creatures (Figure ), we observed species-specific navigational behaviors that resemble avoidance. Creatures tend to redirect away from regions that, if encountered directly, could degrade or kill them, turning away from the perturbed flank in a manner reminiscent of damage-avoidance in amoeba. O2u (the Orbium) circumvents occluded regions, K4s collapses to an intermediate form and re-emits in the opposite direction, K6s skirts along the edges of occluded regions, and S1s dies. This avoidance arises not from an explicit representation of danger but from the same dynamics that maintain the creature's morphology. We call this behavior `agnosiophobia.’ 
 
 To understand why and how these responses differ, we swept small, persistent occlusions across every pixel on each creature’s body. The resulting sensitivity maps (Figure ) reveal that zones sensitive to reorientation abut lethal ones, forming a gradient. Perturbations closer to lethal regions are those capable of inducing more significant changes in heading, via longer, more morphologically distorted recovery paths (Figure ). Fragility and navigational capacity are in this sense coupled.
 
@@ -152,7 +155,7 @@ Viewing Lenia as a dynamical system, we identify two requirements for agnosiopho
 
 S1s has the free variables but lacks the coupling. O2u, K4s, and K6s satisfy both, though their agnosiophobia differs qualitatively. Hence, free variables do not guarantee competence; they afford the potential for it, realized only through the right basin geometry and environment.
 
-The mechanism underlying these competences is *partial equifinality*. Equifinality is the property that many different initial conditions converge to the same final state {{cite key="Bertalanffy1968" text="von Bertalanffy et al."}}. Our creatures are equifinal with respect to morphology, but the heading they recover to depends on the perturbation, and is hence non-equifinal. For our creatures, this selective equifinality enables a navigation mechanism.
+The mechanism underlying these competences is *partial equifinality*. Equifinality is the property that many different initial conditions converge to the same final state {{cite key="Bertalanffy1968" text="von Bertalanffy et al."}}. Our creatures are equifinal with respect to morphology, but the heading they recover to depends on the perturbation, and is hence non-equifinal. For our creatures, this selective equifinality enables a navigation mechanism. 
 
 This may generalize. Free variables are continuous symmetries of the dynamics -- translation and rotation in Lenia, but in principle, any set of symmetries that a substrate admits. When perturbed, a system can `offload' stress by shifting along these free variables rather than striving to fully `reverse' a perturbation. Any dynamical system whose attractor contains free variables, and whose basin dynamics couple perturbations to transitions along those variables, has the raw material for this kind of latent competence. The more free variables an attractor contains, the more equally-valid states across which a system can distribute the cost of a perturbation. This may widen the range of novel environments in which those recoveries prove adaptive.
 
@@ -162,7 +165,7 @@ We analyzed four non-oscillating motile creatures under one perturbation type at
 
 ### Goal-directedness
 
-{{cite key="Heylighen2023" doi="10.1093/biolinnean/blac060" text="Heylighen et al."}} proposes that goal-directedness can be understood as convergence to an attractor: a system is goal-directed to the extent that perturbations do not push it outside its basin of attraction. He demonstrates that the classical criteria for goal-directedness -- equifinality, persistence, plasticity, and concerted action -- follow naturally from this framework. This formulation is powerful in its grounding of goal-directedness in mathematics, rather than in intuition or biological specifics. Heylighen restricts goal-directed status to far-from-equilibrium systems, motivating this class distinction by arguing that a ball returning to the bottom of a bowl does not demonstrate `what we would intuitively see as goal-directedness' . This provides a separation between `trivial' ball-in-bowl systems and more intuitively goal-directed systems, like human beings.
+{{cite key="Heylighen2023" doi="10.1093/biolinnean/blac060" text="Heylighen et al."}} proposes that goal-directedness can be understood as convergence to an attractor: a system is goal-directed to the extent that perturbations do not push it outside its basin of attraction. He demonstrates that the classical criteria for goal-directedness -- equifinality, persistence, plasticity, and concerted action -- follow naturally from this framework. This formulation is powerful in its grounding of goal-directedness in mathematics, rather than in intuition or biological specifics. Heylighen restricts goal-directed status to far-from-equilibrium systems, motivating this class distinction by arguing that a ball returning to the bottom of a bowl does not demonstrate `what we would intuitively see as goal-directedness' . This provides a separation between `trivial' ball-in-bowl systems and more intuitively goal-directed systems, like human beings. 
 
 This restriction to far-from-equilibrium systems excludes Lenia, which satisfies many of the classic criteria for goal-directedness but lacks an overt `energy' variable. More broadly, it risks excluding any system whose relationship to energy processing is unconventional, obscured, or absent, regardless of the richness of its behavioral repertoire. For our Lenia creatures, the attractor is the self-maintaining morphological pattern and thus, perhaps, the goal: to persist as a recognizable and behaviorally-consistent pattern.
 
@@ -174,40 +177,43 @@ The agnosiophobia documented in this paper is not designed or evolved for. This 
 
 ## Bibliography
 
-- {{cite key="Levin2019" doi="10.3389/fpsyg.2019.02688" text="Levin et al."}}
-- {{cite key="Levin2022" doi="10.3389/fnsys.2022.768201" text="Levin et al."}}
-- {{cite key="Dennett2020" text="Dennett et al."}}
-- {{cite key="Fields2025" doi="10.1016/j.plrev.2025.01.008" text="Fields et al."}}
-- {{cite key="Mirmomeni2014" doi="10.48550/arXiv.1408.3651" text="Mirmomeni et al."}}
-- {{cite key="Braitenberg2004" text="Braitenberg et al."}}
-- {{cite key="Kriegman2020" doi="10.1073/pnas.1910837117" pmid="31932426" text="Kriegman et al."}}
-- {{cite key="Dennett1989" text="Dennett et al."}}
-- {{cite key="Barandiaran2009" doi="10.1177/1059712309343819" text="Barandiaran et al."}}
-- {{cite key="Rosenblueth1943" text="Rosenblueth et al."}}
-- {{cite key="Fields2022" doi="10.3390/e24060819" pmid="35741540" text="Fields et al."}}
-- {{cite key="Clawson2023" doi="10.1093/biolinnean/blac073" text="Clawson et al."}}
-- {{cite key="Chan2019" text="Chan et al."}}
-- {{cite key="Sloman1984" text="Sloman et al."}}
-- {{cite key="Shanahan2010" doi="10.1093/acprof:oso/9780199226559.001.0001" text="Shanahan et al."}}
-- {{cite key="Conway1970" text="Conway et al."}}
-- {{cite key="Beer2014" doi="10.1162/ARTL_a_00125" text="Beer et al."}}
-- {{cite key="Zhang2025" doi="10.1177/10597123241269740" text="Zhang et al."}}
-- {{cite key="Chan2020" doi="10.1162/isal_a_00297" text="Chan et al."}}
-- {{cite key="Davis2024" doi="10.1162/isal_a_00786" text="Davis et al."}}
-- {{cite key="Kawaguchi2021" doi="10.1162/isal_a_00425" text="Kawaguchi et al."}}
-- {{cite key="Reinke2020" text="Reinke et al."}}
-- {{cite key="Faldor2024" text="Faldor et al."}}
-- {{cite key="Kumar2025" text="Kumar et al."}}
-- {{cite key="Hamon2025" doi="10.1126/sciadv.adp0834" text="Hamon et al."}}
-- {{cite key="Cvjetko2025" text="Cvjetko et al."}}
-- {{cite key="Maturana1980" doi="10.1007/978-94-009-8947-4" text="Maturana et al."}}
-- {{cite key="Goldenfeld1992" doi="10.1201/9780429493492" text="Goldenfeld et al."}}
-- {{cite key="Callen1974" doi="10.1007/BF00708519" text="Callen et al."}}
-- {{cite key="Anderson1972" doi="10.1126/science.177.4047.393" text="Anderson et al."}}
-- {{cite key="Scheffer2009" doi="10.1038/nature08227" text="Scheffer et al."}}
-- {{cite key="Bertalanffy1968" text="von Bertalanffy et al."}}
-- {{cite key="Heylighen2023" doi="10.1093/biolinnean/blac060" text="Heylighen et al."}}
-- {{cite key="Kaygisiz2025" doi="10.1002/syst.202400075" text="Kaygisiz et al."}}
-- {{cite key="Reber2021" doi="10.1016/j.bbrc.2020.08.115" pmid="32950231" text="Reber et al."}}
-- {{cite key="Lyon2006" doi="10.1007/s10339-005-0016-8" pmid="16628463" text="Lyon et al."}}
-- {{cite key="Srivastava2014" text="Srivastava et al."}}
+- {{cite key="Levin2019" doi="10.3389/fpsyg.2019.02688" text="Levin et al."}} Levin, Michael ().  Frontiers in Psychology
+- {{cite key="Levin2022" doi="10.3389/fnsys.2022.768201" text="Levin et al."}} Levin, Michael ().  Frontiers in Systems Neuroscience
+- {{cite key="Dennett2020" text="Dennett et al."}} Dennett, Daniel Clement and Levin, Michael (). Cognition All the Way Down: {How} to {Understand Cells}, {Tissues} and {Organisms} as {Agents} with {Agendas} aeon
+- {{cite key="Fields2025" doi="10.1016/j.plrev.2025.01.008" text="Fields et al."}} Fields, Chris and Levin, Michael ().  Physics of Life Reviews
+- {{cite key="Küppers1990" text="K{\'u}ppers et al."}} K{\"u}ppers, Bernd-Olaf ().
+- {{cite key="Mirmomeni2014" doi="10.48550/arXiv.1408.3651" text="Mirmomeni et al."}} Mirmomeni, Masoud and Punch, William F. and Adami, Christoph (). Is Information a Selectable Trait?
+- {{cite key="Braitenberg2004" text="Braitenberg et al."}} Braitenberg, Valentin (). Vehicles: {Experiments} in {Synthetic Psychology}
+- {{cite key="Kriegman2020" doi="10.1073/pnas.1910837117" pmid="31932426" text="Kriegman et al."}} Kriegman, Sam and Blackiston, Douglas and Levin, Michael and Bongard, Josh (). A Scalable Pipeline for Designing Reconfigurable Organisms Proceedings of the National Academy of Sciences of the United States of America
+- {{cite key="Dennett1989" text="Dennett et al."}} Dennett, Daniel Clement (). The Intentional Stance
+- {{cite key="Barandiaran2009" doi="10.1177/1059712309343819" text="Barandiaran et al."}} Barandiaran, Xabier E. and Di Paolo, Ezequiel and Rohde, Marieke ().  Adaptive Behavior
+- {{cite key="Rosenblueth1943" text="Rosenblueth et al."}} Rosenblueth, Arturo and Wiener, Norbert and Bigelow, Julian ().  Philosophy of Science
+- {{cite key="Fields2022" doi="10.3390/e24060819" pmid="35741540" text="Fields et al."}} Fields, Chris and Levin, Michael ().  Entropy
+- {{cite key="Clawson2023" doi="10.1093/biolinnean/blac073" text="Clawson et al."}} Clawson, Wesley P and Levin, Michael (). Endless Forms Most Beautiful 2.0: {Teleonomy} and the {Bioengineering} of {Chimaeric} and {Synthetic Organisms} Biological Journal of the Linnean Society
+- {{cite key="Chan2019" text="Chan et al."}} Chan, Bert Wang-Chak ().  Complex Systems
+- {{cite key="Sloman1984" text="Sloman et al."}} Sloman, Aaron ().
+- {{cite key="Shanahan2010" doi="10.1093/acprof:oso/9780199226559.001.0001" text="Shanahan et al."}} Shanahan, Murray ().
+- {{cite key="Baluška2016" doi="10.3389/fpsyg.2016.00902" text="Balu{\v s}ka et al."}} Balu{\v s}ka, Franti{\v s}ek and Levin, Michael ().  Frontiers in Psychology
+- {{cite key="Conway1970" text="Conway et al."}} Conway, John ().  Scientific American
+- {{cite key="Beer2014" doi="10.1162/ARTL_a_00125" text="Beer et al."}} Beer, Randall D. ().  Artificial Life
+- {{cite key="Zhang2025" doi="10.1177/10597123241269740" text="Zhang et al."}} Zhang, Taining and Goldstein, Adam and Levin, Michael ().  Adaptive Behavior
+- {{cite key="Chan2020" doi="10.1162/isal_a_00297" text="Chan et al."}} Chan, Bert Wang-Chak ().
+- {{cite key="Davis2024" doi="10.1162/isal_a_00786" text="Davis et al."}} Davis, Q. Tyrell ().
+- {{cite key="Kawaguchi2021" doi="10.1162/isal_a_00425" text="Kawaguchi et al."}} Kawaguchi, Takako and Suzuki, Reiji and Arita, Takaya and Chan, Bert ().
+- {{cite key="Reinke2020" text="Reinke et al."}} Reinke, Chris and Etcheverry, Mayalen and Oudeyer, Pierre-Yves ().
+- {{cite key="Faldor2024" text="Faldor et al."}} Faldor, Maxence and Cully, Antoine ().
+- {{cite key="Kumar2025" text="Kumar et al."}} Kumar, Akarsh and Lu, Chris and Kirsch, Louis and Tang, Yujin and Stanley, Kenneth O. and Isola, Phillip and Ha, David ().  Artificial Life
+- {{cite key="Hamon2025" doi="10.1126/sciadv.adp0834" text="Hamon et al."}} Hamon, Gautier and Etcheverry, Mayalen and Chan, Bert Wang-Chak and {Moulin-Frier}, Cl{\'e}ment and Oudeyer, Pierre-Yves (). Discovering Sensorimotor Agency in Cellular Automata Using Diversity Search Science Advances
+- {{cite key="Hudcová2026" doi="10.48550/arXiv.2601.01932" text="Hudcov{\'a} et al."}} Hudcov{\'a}, Barbora and Du{\v s}ek, Franti{\v s}ek and Tuccio, Marco and Hongler, Cl{\'e}ment ().
+- {{cite key="Cvjetko2025" text="Cvjetko et al."}} Cvjetko, Marko and Hamon, Gautier and {Moulin-Frier}, Cl{\'e}ment and Oudeyer, Pierre-Yves ().
+- {{cite key="Srivastava2014" text="Srivastava et al."}} Srivastava, Nitish and Hinton, Geoffrey and Krizhevsky, Alex and Sutskever, Ilya and Salakhutdinov, Ruslan ().  Journal of Machine Learning Research
+- {{cite key="Maturana1980" doi="10.1007/978-94-009-8947-4" text="Maturana et al."}} Maturana, Humberto R. and Varela, Francisco J. ().
+- {{cite key="Goldenfeld1992" doi="10.1201/9780429493492" text="Goldenfeld et al."}} Goldenfeld, Nigel ().
+- {{cite key="Callen1974" doi="10.1007/BF00708519" text="Callen et al."}} Callen, Herbert (). Thermodynamics as a Science of Symmetry Foundations of Physics
+- {{cite key="Anderson1972" doi="10.1126/science.177.4047.393" text="Anderson et al."}} Anderson, P. W. ().  Science
+- {{cite key="Scheffer2009" doi="10.1038/nature08227" text="Scheffer et al."}} Scheffer, Marten and Bascompte, Jordi and Brock, William A. and Brovkin, Victor and Carpenter, Stephen R. and Dakos, Vasilis and Held, Hermann and {van Nes}, Egbert H. and Rietkerk, Max and Sugihara, George (). Early-Warning Signals for Critical Transitions Nature
+- {{cite key="Bertalanffy1968" text="von Bertalanffy et al."}} von Bertalanffy, Ludwig (). General System Theory: {Foundations}, {Development}, {Applications}
+- {{cite key="Heylighen2023" doi="10.1093/biolinnean/blac060" text="Heylighen et al."}} Heylighen, Francis (). The Meaning and Origin of Goal-Directedness: A Dynamical Systems Perspective Biological Journal of the Linnean Society
+- {{cite key="Kaygisiz2025" doi="10.1002/syst.202400075" text="Kaygisiz et al."}} Kaygisiz, K{\"u}bra and Ulijn, Rein V. ().  ChemSystemsChem
+- {{cite key="Reber2021" doi="10.1016/j.bbrc.2020.08.115" pmid="32950231" text="Reber et al."}} Reber, Arthur S. and Balu{\v s}ka, Franti{\v s}ek (). Cognition in Some Surprising Places Biochemical and Biophysical Research Communications
+- {{cite key="Lyon2006" doi="10.1007/s10339-005-0016-8" pmid="16628463" text="Lyon et al."}} Lyon, Pamela (). The Biogenic Approach to Cognition Cognitive Processing

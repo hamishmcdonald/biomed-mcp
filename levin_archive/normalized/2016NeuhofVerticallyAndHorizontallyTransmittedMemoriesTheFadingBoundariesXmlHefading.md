@@ -189,185 +189,383 @@ BiosCold Spring Harb. Protoc.DevelopmentCold Spring Harb. Perspect. Biol.Annu. R
 
 ## Bibliography
 
-- {{cite key="BIO020149C127" text="BIO020149C127"}}
-- {{cite key="BIO020149C141" doi="10.1016/j.ceb.2012.08.006" pmid="22947493" text="BIO020149C141"}}
-- {{cite key="BIO020149C73" doi="10.1093/ije/dyv020" pmid="25855717" text="BIO020149C73"}}
-- {{cite key="BIO020149C177" doi="10.1016/j.cub.2007.10.044" pmid="17997309" text="BIO020149C177"}}
-- {{cite key="BIO020149C49" doi="10.1242/dev.00804" pmid="14597570" text="BIO020149C49"}}
-- {{cite key="BIO020149C48" doi="10.1126/science.1249325" pmid="24723612" text="BIO020149C48"}}
-- {{cite key="BIO020149C142" doi="10.1387/ijdb.072414es" pmid="19247944" text="BIO020149C142"}}
-- {{cite key="BIO020149C137" doi="10.1016/j.gde.2015.01.009" pmid="25703843" text="BIO020149C137"}}
-- {{cite key="BIO020149C57" doi="10.1242/dmm.006692" pmid="21135057" text="BIO020149C57"}}
-- {{cite key="BIO020149C107" text="BIO020149C107"}}
-- {{cite key="BIO020149C147" doi="10.1242/jeb.087809" pmid="23821717" text="BIO020149C147"}}
-- {{cite key="BIO020149C30" doi="10.1007/s00427-006-0094-3" pmid="16932928" text="BIO020149C30"}}
-- {{cite key="BIO020149C22" doi="10.1016/j.cell.2008.01.040" pmid="18295584" text="BIO020149C22"}}
-- {{cite key="BIO020149C18" doi="10.1242/dev.086900" pmid="23250205" text="BIO020149C18"}}
-- {{cite key="BIO020149C115" doi="10.1002/dvdy.10228" pmid="12557210" text="BIO020149C115"}}
-- {{cite key="BIO020149C114" doi="10.1242/dev.006635" pmid="17670787" text="BIO020149C114"}}
-- {{cite key="BIO020149C117" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" text="BIO020149C117"}}
-- {{cite key="BIO020149C167" doi="10.1126/science.1203983" pmid="21566185" text="BIO020149C167"}}
-- {{cite key="BIO020149C172" doi="10.1016/j.celrep.2013.07.022" pmid="23954785" text="BIO020149C172"}}
-- {{cite key="BIO020149C28" doi="10.1186/2046-2395-1-3" pmid="24764509" text="BIO020149C28"}}
-- {{cite key="BIO020149C138" doi="10.1038/sj.jcbfm.9600208" pmid="16136058" text="BIO020149C138"}}
-- {{cite key="BIO020149C21" doi="10.1101/gad.947102" pmid="11782440" text="BIO020149C21"}}
-- {{cite key="BIO020149C46" doi="10.1016/j.tig.2014.04.004" pmid="24780085" text="BIO020149C46"}}
-- {{cite key="BIO020149C72" doi="10.15252/embj.201488883" pmid="25104823" text="BIO020149C72"}}
-- {{cite key="BIO020149C33" doi="10.1021/jp508304h" pmid="25286866" text="BIO020149C33"}}
-- {{cite key="BIO020149C85" doi="10.1186/s12976-015-0019-9" pmid="26472354" text="BIO020149C85"}}
-- {{cite key="BIO020149C11" doi="10.1016/j.brainresrev.2006.01.007" pmid="16545463" text="BIO020149C11"}}
-- {{cite key="BIO020149C41" doi="10.1101/lm.64103" pmid="14657257" text="BIO020149C41"}}
-- {{cite key="BIO020149C66" doi="10.1038/nn.3869" pmid="25413091" text="BIO020149C66"}}
-- {{cite key="BIO020149C97" doi="10.1038/nrn1535" pmid="15496862" text="BIO020149C97"}}
-- {{cite key="BIO020149C178" doi="10.1038/nrn1248" pmid="14595400" text="BIO020149C178"}}
-- {{cite key="BIO020149C149" doi="10.1186/2041-9139-4-2" pmid="23294912" text="BIO020149C149"}}
-- {{cite key="BIO020149C96" doi="10.1186/gb-2002-3-2-reviews1003" pmid="11864375" text="BIO020149C96"}}
-- {{cite key="BIO020149C102" doi="10.1101/gad.234294.113" pmid="24736841" text="BIO020149C102"}}
-- {{cite key="BIO020149C104" doi="10.1093/hmg/ddi114" pmid="15809273" text="BIO020149C104"}}
-- {{cite key="BIO020149C166" doi="10.1210/en.2010-0505" pmid="20685869" text="BIO020149C166"}}
-- {{cite key="BIO020149C61" doi="10.1126/science.1229277" pmid="23223451" text="BIO020149C61"}}
-- {{cite key="BIO020149C110" doi="10.1016/j.ydbio.2005.09.002" pmid="16243308" text="BIO020149C110"}}
-- {{cite key="BIO020149C133" doi="10.1146/annurev.cellbio.20.010403.095114" pmid="15473858" text="BIO020149C133"}}
-- {{cite key="BIO020149C50" doi="10.1007/BF02159624" text="BIO020149C50"}}
-- {{cite key="BIO020149C93" doi="10.1098/rsif.2013.0918" pmid="24402915" text="BIO020149C93"}}
-- {{cite key="BIO020149C109" doi="10.1371/journal.pone.0143525" pmid="26588467" text="BIO020149C109"}}
-- {{cite key="BIO020149C51" doi="10.1073/pnas.0905222106" pmid="19564616" text="BIO020149C51"}}
-- {{cite key="BIO020149C99" doi="10.1038/nrg3462" pmid="23732335" text="BIO020149C99"}}
-- {{cite key="BIO020149C129" doi="10.1016/j.cell.2012.02.057" pmid="22541438" text="BIO020149C129"}}
-- {{cite key="BIO020149C12" doi="10.1126/science.1220952" pmid="22700655" text="BIO020149C12"}}
-- {{cite key="BIO020149C130" doi="10.1016/j.tcb.2013.10.003" pmid="24231398" text="BIO020149C130"}}
-- {{cite key="BIO020149C39" doi="10.1016/j.cub.2014.06.009" pmid="25093565" text="BIO020149C39"}}
-- {{cite key="BIO020149C56" doi="10.1016/j.molcel.2010.01.012" pmid="20116306" text="BIO020149C56"}}
-- {{cite key="BIO020149C132" doi="10.1016/j.cell.2014.06.020" pmid="25018105" text="BIO020149C132"}}
-- {{cite key="BIO020149C165" doi="10.1073/pnas.0911908107" pmid="20133583" text="BIO020149C165"}}
-- {{cite key="BIO020149C38" doi="10.1126/science.aad7977" pmid="26721680" text="BIO020149C38"}}
-- {{cite key="BIO020149C92" doi="10.1073/pnas.1414394111" pmid="25225396" text="BIO020149C92"}}
-- {{cite key="BIO020149C123" doi="10.1038/cr.2012.141" pmid="23044802" text="BIO020149C123"}}
-- {{cite key="BIO020149C145" doi="10.1016/j.cmet.2014.05.015" pmid="24896534" text="BIO020149C145"}}
-- {{cite key="BIO020149C95" doi="10.1016/j.cell.2009.01.045" pmid="19239887" text="BIO020149C95"}}
-- {{cite key="BIO020149C134" doi="10.1126/science.1116110" pmid="16311336" text="BIO020149C134"}}
-- {{cite key="BIO020149C180" doi="10.1261/rna.052456.115" pmid="26323280" text="BIO020149C180"}}
-- {{cite key="BIO020149C10" doi="10.1016/j.ceb.2009.11.006" pmid="20022232" text="BIO020149C10"}}
-- {{cite key="BIO020149C42" doi="10.1016/S0092-8674(00)80115-4" pmid="8756724" text="BIO020149C42"}}
-- {{cite key="BIO020149C75" doi="10.1038/33854" pmid="9572136" text="BIO020149C75"}}
-- {{cite key="BIO020149C81" doi="10.1038/326466a0" pmid="3561486" text="BIO020149C81"}}
-- {{cite key="BIO020149C112" doi="10.1073/pnas.1324035111" pmid="24843142" text="BIO020149C112"}}
-- {{cite key="BIO020149C151" doi="10.1016/j.celrep.2012.08.024" pmid="23022486" text="BIO020149C151"}}
-- {{cite key="BIO020149C17" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="BIO020149C17"}}
-- {{cite key="BIO020149C36" doi="10.1371/journal.ppat.1003942" pmid="24586156" text="Chan J. D., 2014"}}
-- {{cite key="BIO020149C105" doi="10.1038/nature04959" pmid="16810244" text="BIO020149C105"}}
-- {{cite key="BIO020149C4" doi="10.1101/cshperspect.a000505" pmid="20182600" text="BIO020149C4"}}
-- {{cite key="BIO020149C19" doi="10.1016/j.gde.2011.07.011" pmid="21873045" text="BIO020149C19"}}
-- {{cite key="BIO020149C170" doi="10.1103/PhysRevLett.114.138101" pmid="25884138" text="BIO020149C170"}}
-- {{cite key="BIO020149C43" doi="10.1016/j.celrep.2015.11.059" pmid="26711341" text="BIO020149C43"}}
-- {{cite key="BIO020149C69" doi="10.4161/epi.23211" pmid="23235145" text="BIO020149C69"}}
-- {{cite key="BIO020149C136" doi="10.1016/B978-0-12-391498-9.00004-8" pmid="24512706" text="BIO020149C136"}}
-- {{cite key="BIO020149C140" doi="10.1242/dev.101618" pmid="24903754" text="BIO020149C140"}}
-- {{cite key="BIO020149C139" doi="10.1002/dvdy.23950" pmid="23441014" text="BIO020149C139"}}
-- {{cite key="BIO020149C121" doi="10.1073/pnas.0901923106" pmid="19706392" text="BIO020149C121"}}
-- {{cite key="BIO020149C125" doi="10.1016/j.bbamem.2012.05.026" pmid="22659675" text="BIO020149C125"}}
-- {{cite key="BIO020149C86" doi="10.1002/dneu.22405" pmid="27265625" text="BIO020149C86"}}
-- {{cite key="BIO020149C101" doi="10.1016/j.bbamem.2005.11.004" pmid="16359943" text="BIO020149C101"}}
-- {{cite key="BIO020149C161" doi="10.1007/s00232-007-9072-6" pmid="17960321" text="BIO020149C161"}}
-- {{cite key="BIO020149C176" doi="10.1016/s0764-4469(99)80038-9" pmid="10196667" text="BIO020149C176"}}
-- {{cite key="BIO020149C74" doi="10.1073/pnas.0915134107" pmid="20147621" text="BIO020149C74"}}
-- {{cite key="BIO020149C160" doi="10.1002/jcp.21203" pmid="17654515" text="BIO020149C160"}}
-- {{cite key="BIO020149C173" doi="10.1016/j.bbrc.2007.09.035" pmid="17900528" text="BIO020149C173"}}
-- {{cite key="BIO020149C174" doi="10.1007/s12015-008-9038-9" pmid="18704771" text="BIO020149C174"}}
-- {{cite key="BIO020149C89" doi="10.1091/mbc.E13-12-0708" pmid="25425556" text="BIO020149C89"}}
-- {{cite key="BIO020149C6" doi="10.1523/JNEUROSCI.6512-10.2011" pmid="21525295" text="BIO020149C6"}}
-- {{cite key="BIO020149C94" doi="10.1085/jgp.201511488" pmid="26880752" text="BIO020149C94"}}
-- {{cite key="BIO020149C168" doi="10.1016/j.neulet.2011.07.018" pmid="21798314" text="BIO020149C168"}}
-- {{cite key="BIO020149C175" doi="10.1016/j.cub.2011.02.041" pmid="21530256" text="BIO020149C175"}}
-- {{cite key="BIO020149C87" doi="10.1002/bies.201100136" pmid="22237730" text="BIO020149C87"}}
-- {{cite key="BIO020149C15" doi="10.1016/S0079-6123(07)00010-6" pmid="18394474" text="BIO020149C15"}}
-- {{cite key="BIO020149C65" doi="10.1016/j.biosystems.2014.06.005" pmid="24929130" text="BIO020149C65"}}
-- {{cite key="BIO020149C16" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="BIO020149C16"}}
-- {{cite key="BIO020149C52" doi="10.4172/2329-6577.1000105" text="BIO020149C52"}}
-- {{cite key="BIO020149C155" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="BIO020149C155"}}
-- {{cite key="BIO020149C23" doi="10.4161/cc.8.21.9888" pmid="19823012" text="BIO020149C23"}}
-- {{cite key="BIO020149C53" doi="10.3389/fphys.2015.00143" pmid="26029113" text="BIO020149C53"}}
-- {{cite key="BIO020149C3" doi="10.1242/dev.02812" pmid="17329365" text="BIO020149C3"}}
-- {{cite key="BIO020149C76" doi="10.1006/dbio.1996.0216" pmid="8812127" text="BIO020149C76"}}
-- {{cite key="BIO020149C162" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" text="BIO020149C162"}}
-- {{cite key="BIO020149C154" doi="10.1371/journal.pone.0003737" pmid="19011685" text="BIO020149C154"}}
-- {{cite key="BIO020149C156" doi="10.1089/ten.tea.2012.0425.rev" pmid="23738690" text="BIO020149C156"}}
-- {{cite key="BIO020149C124" doi="10.1371/journal.pgen.1004080" pmid="24453984" text="BIO020149C124"}}
-- {{cite key="BIO020149C90" doi="10.1016/S0092-8674(02)00939-X" pmid="12372302" text="BIO020149C90"}}
-- {{cite key="BIO020149C152" text="BIO020149C152"}}
-- {{cite key="BIO020149C119" doi="10.1242/dev.073759" pmid="22159581" text="BIO020149C119"}}
-- {{cite key="BIO020149C7" doi="10.1002/dvdy.1158" pmid="11500976" text="BIO020149C7"}}
-- {{cite key="BIO020149C120" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" text="BIO020149C120"}}
-- {{cite key="BIO020149C35" doi="10.1007/s004220050333" pmid="9151418" text="BIO020149C35"}}
-- {{cite key="BIO020149C181" doi="10.1023/B:JICE.0000048567.18088.a2" pmid="15548883" text="BIO020149C181"}}
-- {{cite key="BIO020149C59" doi="10.1371/journal.pone.0070366" pmid="23936417" text="BIO020149C59"}}
-- {{cite key="BIO020149C150" doi="10.1186/1471-2121-4-9" pmid="12892570" text="BIO020149C150"}}
-- {{cite key="BIO020149C163" doi="10.1007/s00223-001-1024-z" pmid="12149636" text="BIO020149C163"}}
-- {{cite key="BIO020149C88" doi="10.1113/jphysiol.2014.271940" pmid="24882814" text="BIO020149C88"}}
-- {{cite key="BIO020149C171" doi="10.1113/jphysiol.2001.013136" pmid="11882679" text="BIO020149C171"}}
-- {{cite key="BIO020149C122" doi="10.1016/j.bbamem.2011.09.001" pmid="21930112" text="BIO020149C122"}}
-- {{cite key="BIO020149C45" doi="10.1002/reg2.54" pmid="27499881" text="BIO020149C45"}}
-- {{cite key="BIO020149C111" doi="10.1371/journal.pntd.0000464" pmid="19554083" text="BIO020149C111"}}
-- {{cite key="BIO020149C179" doi="10.1523/JNEUROSCI.3029-11.2011" pmid="22049441" text="BIO020149C179"}}
-- {{cite key="BIO020149C126" doi="10.1039/C5IB00221D" pmid="26571046" text="BIO020149C126"}}
-- {{cite key="BIO020149C20" doi="10.1126/science.135.3507.916-a" pmid="13868583" text="BIO020149C20"}}
-- {{cite key="BIO020149C63" doi="10.1037/h0040092" pmid="13952038" text="BIO020149C63"}}
-- {{cite key="BIO020149C159" doi="10.1037/h0041147" pmid="14354075" text="BIO020149C159"}}
-- {{cite key="BIO020149C164" doi="10.1111/j.1440-169X.2009.01099.x" pmid="19379275" text="BIO020149C164"}}
-- {{cite key="BIO020149C106" doi="10.1093/molbev/msg086" pmid="12679532" text="BIO020149C106"}}
-- {{cite key="BIO020149C143" doi="10.1017/s031716710003537x" pmid="4084864" text="BIO020149C143"}}
-- {{cite key="BIO020149C25" doi="10.1080/19420889.2015.1073424" pmid="27066165" text="BIO020149C25"}}
-- {{cite key="BIO020149C40" doi="10.3758/BF03328256" text="BIO020149C40"}}
-- {{cite key="BIO020149C98" doi="10.1037/h0048028" pmid="13641455" text="BIO020149C98"}}
-- {{cite key="BIO020149C80" text="BIO020149C80"}}
-- {{cite key="BIO020149C103" doi="10.1371/journal.pone.0024953" pmid="21949803" text="BIO020149C103"}}
-- {{cite key="BIO020149C148" doi="10.1086/398873" pmid="14949331" text="BIO020149C148"}}
-- {{cite key="BIO020149C47" doi="10.3390/ijms161126065" pmid="26610482" text="BIO020149C47"}}
-- {{cite key="BIO020149C135" doi="10.1037/0003-066X.51.6.589" text="BIO020149C135"}}
-- {{cite key="BIO020149C144" doi="10.1016/0092-8674(84)90275-7" pmid="6149022" text="BIO020149C144"}}
-- {{cite key="BIO020149C54" doi="10.1387/ijdb.120086bg" pmid="22855328" text="BIO020149C54"}}
-- {{cite key="BIO020149C77" doi="10.1073/pnas.1320965111" pmid="24367095" text="BIO020149C77"}}
-- {{cite key="BIO020149C100" doi="10.1016/S0091-679X(08)61582-4" pmid="9648108" text="BIO020149C100"}}
-- {{cite key="BIO020149C108" doi="10.1038/580" pmid="9620783" text="BIO020149C108"}}
-- {{cite key="BIO020149C29" doi="10.1016/j.tcb.2014.08.004" pmid="25242115" text="BIO020149C29"}}
-- {{cite key="BIO020149C169" doi="10.1186/1471-2229-13-77" pmid="23642214" text="BIO020149C169"}}
-- {{cite key="BIO020149C67" doi="10.1016/j.cub.2011.01.005" pmid="21334290" text="BIO020149C67"}}
-- {{cite key="BIO020149C27" doi="10.1186/1756-8935-6-32" pmid="24225278" text="BIO020149C27"}}
-- {{cite key="BIO020149C84" doi="10.1371/journal.pgen.1002370" pmid="22072989" text="BIO020149C84"}}
-- {{cite key="BIO020149C128" doi="10.1038/nrm2640" pmid="19234478" text="BIO020149C128"}}
-- {{cite key="BIO020149C55" doi="10.1126/science.1255023" pmid="25237104" text="BIO020149C55"}}
-- {{cite key="BIO020149C79" doi="10.4161/epi.21568" pmid="22894906" text="BIO020149C79"}}
-- {{cite key="BIO020149C83" doi="10.1371/journal.pgen.1004556" pmid="25255314" text="BIO020149C83"}}
-- {{cite key="BIO020149C5" doi="10.1146/annurev-arplant-042811-105555" pmid="22404469" text="BIO020149C5"}}
-- {{cite key="BIO020149C153" doi="10.1016/j.tcb.2010.12.004" pmid="21236679" text="BIO020149C153"}}
-- {{cite key="BIO020149C26" doi="10.1242/dev.114.3.599" pmid="1352237" text="BIO020149C26"}}
-- {{cite key="BIO020149C68" doi="10.1038/nplants.2015.209" pmid="27250874" text="BIO020149C68"}}
-- {{cite key="BIO020149C70" doi="10.1038/nplants.2015.89" pmid="27250255" text="BIO020149C70"}}
-- {{cite key="BIO020149C91" doi="10.1016/j.tplants.2003.09.008" pmid="14607099" text="BIO020149C91"}}
-- {{cite key="BIO020149C14" doi="10.1016/S0070-2153(00)50004-0" pmid="10948450" text="BIO020149C14"}}
-- {{cite key="BIO020149C64" doi="10.1002/9780470015902.a0002042.pub2" text="BIO020149C64"}}
-- {{cite key="BIO020149C82" doi="10.1093/jxb/erl180" pmid="17077184" text="BIO020149C82"}}
-- {{cite key="BIO020149C13" doi="10.3389/fpls.2015.00011" pmid="25667590" text="BIO020149C13"}}
-- {{cite key="BIO020149C44" doi="10.1126/science.1185880" pmid="20413458" text="BIO020149C44"}}
-- {{cite key="BIO020149C60" doi="10.1016/S0959-437X(00)00182-9" pmid="11250147" text="BIO020149C60"}}
-- {{cite key="BIO020149C78" doi="10.1023/A:1006423110134" pmid="10999403" text="BIO020149C78"}}
-- {{cite key="BIO020149C131" doi="10.1016/j.cell.2011.10.042" pmid="22119442" text="BIO020149C131"}}
-- {{cite key="BIO020149C32" doi="10.1038/nrg3355" pmid="23329111" text="BIO020149C32"}}
-- {{cite key="BIO020149C58" doi="10.1146/annurev.es.26.110195.002231" text="BIO020149C58"}}
-- {{cite key="BIO020149C113" doi="10.1038/nature15365" pmid="26352475" text="BIO020149C113"}}
-- {{cite key="BIO020149C62" doi="10.1098/rstb.2011.0042" pmid="21727132" text="BIO020149C62"}}
-- {{cite key="BIO020149C157" doi="10.1038/35102186" pmid="11689958" text="BIO020149C157"}}
-- {{cite key="BIO020149C8" doi="10.4161/21624054.2014.989798" pmid="26430554" text="BIO020149C8"}}
-- {{cite key="BIO020149C158" doi="10.1242/jeb.059048" pmid="21993779" text="BIO020149C158"}}
-- {{cite key="BIO020149C31" pmid="6828508" text="BIO020149C31"}}
-- {{cite key="BIO020149C37" doi="10.1073/pnas.162488599" pmid="12297622" text="BIO020149C37"}}
-- {{cite key="BIO020149C2" doi="10.1101/pdb.top067710" pmid="22474653" text="BIO020149C2"}}
-- {{cite key="BIO020149C116" doi="10.1101/pdb.prot5055" pmid="21356693" text="BIO020149C116"}}
-- {{cite key="BIO020149C34" doi="10.1021/jp512900x" pmid="25622192" text="BIO020149C34"}}
-- {{cite key="BIO020149C1" doi="10.1893/0005-3155-79.4.160" text="BIO020149C1"}}
-- {{cite key="BIO020149C24" doi="10.1371/journal.pone.0014370" pmid="21179424" text="BIO020149C24"}}
-- {{cite key="BIO020149C71" doi="10.1186/s40851-014-0010-z" pmid="26605052" text="BIO020149C71"}}
-- {{cite key="BIO020149C118" doi="10.1387/ijdb.113486op" pmid="22451007" text="BIO020149C118"}}
-- {{cite key="BIO020149C9" doi="10.1016/j.neuroscience.2008.11.011" pmid="19063945" text="BIO020149C9"}}
-- {{cite key="BIO020149C146" doi="10.1134/s1062360415010075" pmid="25898529" text="BIO020149C146"}}
-- {{cite key="BIO020149C36" doi="10.1371/journal.ppat.1003942" pmid="24586156" text="Chan et al., 2014"}}
+- {{cite key="BIO020149C1" doi="10.1893/0005-3155-79.4.160" text="BIO020149C1"}}  (2008). Abbott S. M. and Wong G. K. (2008). The conditioning and memory retention of planaria (Dugesia tigrina) for directional preferences. Bios
+79, 160-170. 10.1893/0005-3155-79.4.160
+- {{cite key="BIO020149C2" doi="10.1101/pdb.top067710" pmid="22474653" text="BIO020149C2"}}  (2012). Adams D. S. and Levin M. (2012). General principles for measuring resting membrane potential and ion concentration using fluorescent bioelectricity reporters. Cold Spring Harb. Protoc.
+2012, 385-397. 10.1101/pdb.top067710
+- {{cite key="BIO020149C3" doi="10.1242/dev.02812" pmid="17329365" text="BIO020149C3"}}  (2007). Adams D. S., Masi A. and Levin M. (2007). H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development
+134, 1323-1335. 10.1242/dev.02812
+- {{cite key="BIO020149C4" doi="10.1101/cshperspect.a000505" pmid="20182600" text="BIO020149C4"}}  (2010). Adell T., Cebrià F. and Saló E. (2010). Gradients in planarian regeneration and homeostasis. Cold Spring Harb. Perspect. Biol.
+2, a000505
+10.1101/cshperspect.a000505
+- {{cite key="BIO020149C5" doi="10.1146/annurev-arplant-042811-105555" pmid="22404469" text="BIO020149C5"}}  (2012). Aichinger E., Kornet N., Friedrich T. and Laux T. (2012). Plant stem cell niches. Annu. Rev. Plant Biol.
+63, 615-636. 10.1146/annurev-arplant-042811-105555
+- {{cite key="BIO020149C6" doi="10.1523/JNEUROSCI.6512-10.2011" pmid="21525295" text="BIO020149C6"}}  (2011). Allen K., Fuchs E. C., Jaschonek H., Bannerman D. M. and Monyer H. (2011). Gap junctions between interneurons are required for normal spatial coding in the hippocampus and short-term spatial memory. J. Neurosci.
+31, 6542-6552. 10.1523/JNEUR
+- {{cite key="BIO020149C7" doi="10.1002/dvdy.1158" pmid="11500976" text="BIO020149C7"}}  (2001). Altizer A. M., Moriarty L. J., Bell S. M., Schreiner C. M., Scott W. J. and Borgens R. B. (2001). Endogenous electric current is associated with normal development of the vertebrate limb. Dev. Dyn.
+221, 391-401. 10.1002/dvdy.1158
+- {{cite key="BIO020149C8" doi="10.4161/21624054.2014.989798" pmid="26430554" text="BIO020149C8"}}  (2014). Anava S., Posner R. and Rechavi O. (2014). The soft genome. Worm
+3, e989798
+10.4161/21624054.2014.989798
+- {{cite key="BIO020149C9" doi="10.1016/j.neuroscience.2008.11.011" pmid="19063945" text="BIO020149C9"}}  (2009). Aoki R., Wake H., Sasaki H. and Agata K. (2009). Recording and spectrum analysis of the planarian electroencephalogram. Neuroscience
+159, 908-914. 10.1016/j.neuroscience.2008.11.011
+- {{cite key="BIO020149C10" doi="10.1016/j.ceb.2009.11.006" pmid="20022232" text="BIO020149C10"}}  (2010). Armakolas A., Koutsilieris M. and Klar A. J. S. (2010). Discovery of the mitotic selective chromatid segregation phenomenon and its implications for vertebrate development. Curr. Opin. Cell Biol.
+22, 81-87. 10.1016/j.ceb.2009.11.006
+- {{cite key="BIO020149C11" doi="10.1016/j.brainresrev.2006.01.007" pmid="16545463" text="BIO020149C11"}}  (2006). Axmacher N., Mormann F., Fernández G., Elger C. E. and Fell J. (2006). Memory formation by neuronal synchronization. Brain Res. Rev.
+52, 170-182. 10.1016/j.brainresrev.2006.01.007
+- {{cite key="BIO020149C12" doi="10.1126/science.1220952" pmid="22700655" text="BIO020149C12"}}  (2012). Bagijn M. P., Goldstein L. D., Sapetschnig A., Weick E.-M., Bouasker S., Lehrbach N. J., Simard M. J. and Miska E. A. (2012). Function, targets, and evolution of Caenorhabditis elegans piRNAs. Science
+337, 574-578. 10.1126/science.1220952
+- {{cite key="BIO020149C13" doi="10.3389/fpls.2015.00011" pmid="25667590" text="BIO020149C13"}}  (2015). Bai S.-N. (2015). The concept of the sexual reproduction cycle and its evolutionary significance. Front. Plant Sci.
+6, 11
+10.3389/fpls.2015.00011
+- {{cite key="BIO020149C14" doi="10.1016/S0070-2153(00)50004-0" pmid="10948450" text="BIO020149C14"}}  (2000). Bai S., Chen L., Yund M. A. and Sung Z. R. (2000). Mechanisms of plant embryo development. Curr. Top. Dev. Biol.
+50, 61-88. 10.1016/S0070-2153(00)50004-0
+- {{cite key="BIO020149C15" doi="10.1016/S0079-6123(07)00010-6" pmid="18394474" text="BIO020149C15"}}  (2008). Bailey C. H. and Kandel E. R. (2008). Synaptic remodeling, synaptic growth and the storage of long-term memory in Aplysia. Prog. Brain Res.
+169, 179-198. 10.1016/S0079-6123(07)00010-6
+- {{cite key="BIO020149C16" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="BIO020149C16"}}  (2015). Bates E. (2015). Ion channels in development and cancer. Annu. Rev. Cell Dev. Biol.
+31, 231-247. 10.1146/annurev-cellbio-100814-125338
+- {{cite key="BIO020149C17" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="BIO020149C17"}}  (2011). Beane W. S., Morokuma J., Adams D. S. and Levin M. (2011). A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chem. Biol.
+18, 77-89. 10.1016/j.chembiol.2010.11.012
+- {{cite key="BIO020149C18" doi="10.1242/dev.086900" pmid="23250205" text="BIO020149C18"}}  (2013). Beane W. S., Morokuma J., Lemire J. M. and Levin M. (2013). Bioelectric signaling regulates head and organ size during planarian regeneration. Development
+140, 313-322. 10.1242/dev.086900
+- {{cite key="BIO020149C19" doi="10.1016/j.gde.2011.07.011" pmid="21873045" text="BIO020149C19"}}  (2011). Ben-Zvi D. and Shilo B.-Z. (2011). Scaling of morphogen gradients. Curr. Opin. Genet. Dev.
+21, 704-710. 10.1016/j.gde.2011.07.011
+- {{cite key="BIO020149C20" doi="10.1126/science.135.3507.916-a" pmid="13868583" text="BIO020149C20"}}  (1962). Best J. B. and Rubinstein I. (1962). Environmental familiarity and feeding in a planarian. Science
+135, 916-918. 10.1126/science.135.3507.916-a
+- {{cite key="BIO020149C21" doi="10.1101/gad.947102" pmid="11782440" text="BIO020149C21"}}  (2002). Bird A. (2002). DNA methylation patterns and epigenetic memory. Genes Dev.
+16, 6-21. 10.1101/gad.947102
+- {{cite key="BIO020149C22" doi="10.1016/j.cell.2008.01.040" pmid="18295584" text="BIO020149C22"}}  (2008). Birnbaum K. D. and Sánchez Alvarado A. (2008). Slicing across kingdoms: regeneration in plants and animals. Cell
+132, 697-710. 10.1016/j.cell.2008.01.040
+- {{cite key="BIO020149C23" doi="10.4161/cc.8.21.9888" pmid="19823012" text="BIO020149C23"}}  (2009). Blackiston D. J., McLaughlin K. A. and Levin M. (2009). Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle. Cell Cycle
+8, 3527-3536. 10.4161/cc.8.21.9888
+- {{cite key="BIO020149C24" doi="10.1371/journal.pone.0014370" pmid="21179424" text="BIO020149C24"}}  (2010). Blackiston D., Shomrat T., Nicolas C. L., Granata C. and Levin M. (2010). A second-generation device for automated training and quantitative behavior analyses of molecularly-tractable model organisms. PLoS ONE
+5, e14370
+10.1371/journal.pone
+- {{cite key="BIO020149C25" doi="10.1080/19420889.2015.1073424" pmid="27066165" text="BIO020149C25"}}  (2015). Blackiston D. J., Shomrat T. and Levin M. (2015). The stability of memories during brain remodeling: a perspective. Commun. Integr. Biol.
+8, e1073424
+10.1080/19420889.2015.1073424
+- {{cite key="BIO020149C26" doi="10.1242/dev.114.3.599" pmid="1352237" text="BIO020149C26"}}  (1992). Bowman J. L., Sakai H., Jack T., Weigel D., Mayer U. and Meyerowitz E. M. (1992). SUPERMAN, a regulator of floral homeotic genes in Arabidopsis. Development
+114, 599-615.
+- {{cite key="BIO020149C27" doi="10.1186/1756-8935-6-32" pmid="24225278" text="BIO020149C27"}}  (2013). Budhavarapu V. N., Chavez M. and Tyler J. K. (2013). How is epigenetic information maintained through DNA replication?
+Epigenet. Chromatin
+6, 32
+10.1186/1756-8935-6-32
+- {{cite key="BIO020149C28" doi="10.1186/2046-2395-1-3" pmid="24764509" text="BIO020149C28"}}  (2012). Cameron K. M., Miwa S., Walker C. and von Zglinicki T. (2012). Male mice retain a metabolic memory of improved glucose tolerance induced during adult onset, short-term dietary restriction. Longev. Heal.
+1, 3
+10.1186/2046-2395-1-3
+- {{cite key="BIO020149C29" doi="10.1016/j.tcb.2014.08.004" pmid="25242115" text="BIO020149C29"}}  (2014). Campos E. I., Stafford J. M. and Reinberg D. (2014). Epigenetic inheritance: histone bookmarks across generations. Trends Cell Biol.
+24, 664-674. 10.1016/j.tcb.2014.08.004
+- {{cite key="BIO020149C30" doi="10.1007/s00427-006-0094-3" pmid="16932928" text="BIO020149C30"}}  (2006). Cardona A., Hartenstein V. and Romero R. (2006). Early embryogenesis of planaria: a cryptic larva feeding on maternal resources. Dev. Genes Evol.
+216, 667-681. 10.1007/s00427-006-0094-3
+- {{cite key="BIO020149C31" pmid="6828508" text="BIO020149C31"}}  (1983). Carlson B. M. (1983). Positional memory in vertebrate limb development and regeneration. Prog. Clin. Biol. Res.
+110, 433-443.
+- {{cite key="BIO020149C32" doi="10.1038/nrg3355" pmid="23329111" text="BIO020149C32"}}  (2013). Castel S. E. and Martienssen R. A. (2013). RNA interference in the nucleus: roles for small RNAs in transcription, epigenetics and beyond. Nat. Rev. Genet.
+14, 100-112. 10.1038/nrg3355
+- {{cite key="BIO020149C33" doi="10.1021/jp508304h" pmid="25286866" text="BIO020149C33"}}  (2014). Cervera J., Alcaraz A. and Mafe S. (2014). Membrane potential bistability in nonexcitable cells as described by inward and outward voltage-gated ion channels. J. Phys. Chem. B
+118, 12444-12450. 10.1021/jp508304h
+- {{cite key="BIO020149C34" doi="10.1021/jp512900x" pmid="25622192" text="BIO020149C34"}}  (2015). Cervera J., Manzanares J. A. and Mafe S. (2015). Electrical coupling in ensembles of nonexcitable cells: modeling the spatial map of single cell potentials. J. Phys. Chem. B
+119, 2968-2978. 10.1021/jp512900x
+- {{cite key="BIO020149C35" doi="10.1007/s004220050333" pmid="9151418" text="BIO020149C35"}}  (1997). Chakravarthy S. V. and Ghosh J. (1997). On Hebbian-like adaptation in heart muscle: a proposal for “cardiac memory”. Biol. Cybern.
+76, 207-215. 10.1007/s004220050333
+- {{cite key="BIO020149C36" doi="10.1371/journal.ppat.1003942" pmid="24586156" text="Chan et al., 2014"}} Chan J. D. (2014). Chan J. D., Agbedanu P. N., Zamanian M., Gruba S. M., Haynes C. L., Day T. A. and Marchant J. S. (2014). “Death and axes”: unexpected Ca2+ entry phenologs predict new anti-schistosomal agents. PLoS Pathog.
+10, e1003942
+10.1371/journal.ppat.
+- {{cite key="BIO020149C37" doi="10.1073/pnas.162488599" pmid="12297622" text="BIO020149C37"}}  (2002). Chang H. Y., Chi J.-T., Dudoit S., Bondre C., van de Rijn M., Botstein D. and Brown P. O. (2002). Diversity, topographic differentiation, and positional memory in human fibroblasts. Proc. Natl. Acad. Sci. USA
+99, 12877-12882. 10.1073/pnas.1
+- {{cite key="BIO020149C38" doi="10.1126/science.aad7977" pmid="26721680" text="BIO020149C38"}}  (2016). Chen Q., Yan M., Cao Z., Li X., Zhang Y., Shi J., Feng G.-H., Peng H., Zhang X., Zhang Y. et al. (2016). Sperm tsRNAs contribute to intergenerational inheritance of an acquired metabolic disorder. Science
+351, 397-400. 10.1126/science.aad79
+- {{cite key="BIO020149C39" doi="10.1016/j.cub.2014.06.009" pmid="25093565" text="BIO020149C39"}}  (2014). Claycomb J. M. (2014). Ancient endo-siRNA pathways reveal new tricks. Curr. Biol.
+24, R703-R715. 10.1016/j.cub.2014.06.009
+- {{cite key="BIO020149C40" doi="10.3758/BF03328256" text="BIO020149C40"}}  (1966). Corning W. C. (1966). Retention of a position discrimination after regeneration in planarians. Psychon. Sci.
+5, 17-18. 10.3758/BF03328256
+- {{cite key="BIO020149C41" doi="10.1101/lm.64103" pmid="14657257" text="BIO020149C41"}}  (2003). Daoudal G. and Debanne D. (2003). Long-term plasticity of intrinsic excitability: learning rules and mechanisms. Learn. Mem.
+10, 456-465. 10.1101/lm.64103
+- {{cite key="BIO020149C42" doi="10.1016/S0092-8674(00)80115-4" pmid="8756724" text="BIO020149C42"}}  (1996). Di Laurenzio L., Wysocka-Diller J., Malamy J. E., Pysh L., Helariutta Y., Freshour G., Hahn M. G., Feldmann K. A. and Benfey P. N. (1996). The SCARECROW gene regulates an asymmetric cell division that is essential for generating the radial
+- {{cite key="BIO020149C43" doi="10.1016/j.celrep.2015.11.059" pmid="26711341" text="BIO020149C43"}}  (2015). Duncan E. M., Chitsazan A. D., Seidel C. W. and Sánchez Alvarado A. (2015). Set1 and MLL1/2 target distinct sets of functionally different genomic loci in vivo. Cell Rep.
+13, 2741-2755. 10.1016/j.celrep.2015.11.059
+- {{cite key="BIO020149C44" doi="10.1126/science.1185880" pmid="20413458" text="BIO020149C44"}}  (2010). Dunoyer P., Schott G., Himber C., Meyer D., Takeda A., Carrington J. C. and Voinnet O. (2010). Small RNA duplexes function as mobile silencing signals between plant cells. Science
+328, 912-916. 10.1126/science.1185880
+- {{cite key="BIO020149C45" doi="10.1002/reg2.54" pmid="27499881" text="BIO020149C45"}}  (2016). Durant F., Lobo D., Hammelman J. and Levin M. (2016). Physiological controls of large-scale patterning in planarian regeneration: a molecular and computational perspective on growth and form. Regeneration
+3, 78-102. 10.1002/reg2.54
+- {{cite key="BIO020149C46" doi="10.1016/j.tig.2014.04.004" pmid="24780085" text="BIO020149C46"}}  (2014). D'Urso A. and Brickner J. H. (2014). Mechanisms of epigenetic memory. Trends Genet.
+30, 230-236. 10.1016/j.tig.2014.04.004
+- {{cite key="BIO020149C47" doi="10.3390/ijms161126065" pmid="26610482" text="BIO020149C47"}}  (2015). Emmons-Bell M., Durant F., Hammelman J., Bessonov N., Volpert V., Morokuma J., Pinet K., Adams D. S., Pietak A., Lobo D. et al. (2015). Gap junctional blockade stochastically induces different species-specific head anatomies in genetically
+- {{cite key="BIO020149C48" doi="10.1126/science.1249325" pmid="24723612" text="BIO020149C48"}}  (2014). Evans T., Wade C. M., Chapman F. A., Johnson A. D. and Loose M. (2014). Acquisition of germ plasm accelerates vertebrate evolution. Science
+344, 200-203. 10.1126/science.1249325
+- {{cite key="BIO020149C49" doi="10.1242/dev.00804" pmid="14597570" text="BIO020149C49"}}  (2003). Extavour C. G. (2003). Mechanisms of germ cell specification across the metazoans: epigenesis and preformation. Development
+130, 5869-5884. 10.1242/dev.00804
+- {{cite key="BIO020149C50" doi="10.1007/BF02159624" text="BIO020149C50"}}  (1956). Farinella-Ferruzza N. (1956). The transformation of a tail into limb after xenoplastic transplantation. Experientia
+12, 304-305. 10.1007/BF02159624
+- {{cite key="BIO020149C51" doi="10.1073/pnas.0905222106" pmid="19564616" text="BIO020149C51"}}  (2009). Friedländer M. R., Adamidi C., Han T., Lebedeva S., Isenbarger T. A., Hirst M., Marra M., Nusbaum C., Lee W. L., Jenkin J. C. et al. (2009). High-resolution profiling and discovery of planarian small RNAs. Proc. Natl. Acad. Sci. USA
+106, 11
+- {{cite key="BIO020149C52" doi="10.4172/2329-6577.1000105" text="BIO020149C52"}}  (2013). Funk R. H. W. (2013). Ion gradients in tissue and organ biology. Biol. Syst. Open Access
+2, 2
+10.4172/2329-6577.1000105
+- {{cite key="BIO020149C53" doi="10.3389/fphys.2015.00143" pmid="26029113" text="BIO020149C53"}}  (2015). Funk R. H. W. (2015). Endogenous electric fields as guiding cue for cell migration. Front. Physiol.
+6, 143
+10.3389/fphys.2015.00143
+- {{cite key="BIO020149C54" doi="10.1387/ijdb.120086bg" pmid="22855328" text="BIO020149C54"}}  (2012). Galliot B. (2012). Hydra, a fruitful model system for 270 years. Int. J. Dev. Biol.
+56, 411-423. 10.1387/ijdb.120086bg
+- {{cite key="BIO020149C55" doi="10.1126/science.1255023" pmid="25237104" text="BIO020149C55"}}  (2014). Gaydos L. J., Wang W. and Strome S. (2014). H3K27me and PRC2 transmit a memory of repression across generations and during development. Science
+345, 1515-1518. 10.1126/science.1255023
+- {{cite key="BIO020149C56" doi="10.1016/j.molcel.2010.01.012" pmid="20116306" text="BIO020149C56"}}  (2010). Gent J. I., Lamm A. T., Pavelec D. M., Maniar J. M., Parameswaran P., Tao L., Kennedy S. and Fire A. Z. (2010). Distinct phases of siRNA synthesis in an endogenous RNAi pathway in C. elegans soma. Mol. Cell
+37, 679-689. 10.1016/j.molcel.201
+- {{cite key="BIO020149C57" doi="10.1242/dmm.006692" pmid="21135057" text="BIO020149C57"}}  (2011). Gentile L., Cebrià F. and Bartscherer K. (2011). The planarian flatworm: an in vivo model for stem cell biology and nervous system regeneration. Dis. Model. Mech.
+4, 12-19. 10.1242/dmm.006692
+- {{cite key="BIO020149C58" doi="10.1146/annurev.es.26.110195.002231" text="BIO020149C58"}}  (1995). Gill D. E., Chao L., Perkins S. L. and Wolf J. B. (1995). Genetic mosaicism in plants and clonal animals. Annu. Rev. Ecol. Syst.
+26, 423-444. 10.1146/annurev.es.26.110195.002231
+- {{cite key="BIO020149C59" doi="10.1371/journal.pone.0070366" pmid="23936417" text="BIO020149C59"}}  (2013). Goel P. and Mehta A. (2013). Learning theories reveal loss of pancreatic electrical connectivity in diabetes as an adaptive response. PLoS ONE
+8, e70366
+10.1371/journal.pone.0070366
+- {{cite key="BIO020149C60" doi="10.1016/S0959-437X(00)00182-9" pmid="11250147" text="BIO020149C60"}}  (2001). Habu Y., Kakutani T. and Paszkowski J. (2001). Epigenetic developmental mechanisms in plants: molecules and targets of plant epigenetic regulation. Curr. Opin. Genet. Dev.
+11, 215-220. 10.1016/S0959-437X(00)00182-9
+- {{cite key="BIO020149C61" doi="10.1126/science.1229277" pmid="23223451" text="BIO020149C61"}}  (2013). Hackett J. A., Sengupta R., Zylicz J. J., Murakami K., Lee C., Down T. A. and Surani M. A. (2013). Germline DNA demethylation dynamics and imprint erasure through 5-hydroxymethylcytosine. Science
+339, 448-452. 10.1126/science.1229277
+- {{cite key="BIO020149C62" doi="10.1098/rstb.2011.0042" pmid="21727132" text="BIO020149C62"}}  (2011). Hajkova P. (2011). Epigenetic reprogramming in the germline: towards the ground state of the epigenome. Philos. Trans. R. Soc. Lond. B. Biol. Sci.
+366, 2266-2273. 10.1098/rstb.2011.0042
+- {{cite key="BIO020149C63" doi="10.1037/h0040092" pmid="13952038" text="BIO020149C63"}}  (1962). Halas E. S., James R. L. and Knutson C. S. (1962). An attempt at classical conditioning in the planarian. J. Comp. Physiol. Psychol.
+55, 969-971. 10.1037/h0040092
+- {{cite key="BIO020149C64" doi="10.1002/9780470015902.a0002042.pub2" text="BIO020149C64"}}  (2001). Harada J. J., Belmonte M. F. and Kwong R. W. (2001). Plant Embryogenesis (Zygotic and Somatic). In eLS, Chichester: John Wiley and Sons, Ltd; 
+10.1002/9780470015902.a0002042.pub2
+- {{cite key="BIO020149C65" doi="10.1016/j.biosystems.2014.06.005" pmid="24929130" text="BIO020149C65"}}  (2014). He Y., Kulasiri D. and Samarasinghe S. (2014). Systems biology of synaptic plasticity: a review on N-methyl-D-aspartate receptor mediated biochemical pathways and related mathematical models. Biosystems
+122, 7-18. 10.1016/j.biosystems.2014.
+- {{cite key="BIO020149C66" doi="10.1038/nn.3869" pmid="25413091" text="BIO020149C66"}}  (2014). Herry C. and Johansen J. P. (2014). Encoding of fear learning and memory in distributed neuronal circuits. Nat. Neurosci.
+17, 1644-1654. 10.1038/nn.3869
+- {{cite key="BIO020149C67" doi="10.1016/j.cub.2011.01.005" pmid="21334290" text="BIO020149C67"}}  (2011). Hobert O. (2011). Maintaining a memory by transcriptional autoregulation. Curr. Biol.
+21, R146-R147. 10.1016/j.cub.2011.01.005
+- {{cite key="BIO020149C68" doi="10.1038/nplants.2015.209" pmid="27250874" text="BIO020149C68"}}  (2016). Horst N. A., Katz A., Pereman I., Decker E. L., Ohad N. and Reski R. (2016). A single homeobox gene triggers phase transition, embryogenesis and asexual reproduction. Nat. Plants
+2, 15209
+10.1038/nplants.2015.209
+- {{cite key="BIO020149C69" doi="10.4161/epi.23211" pmid="23235145" text="BIO020149C69"}}  (2013). Hubert A., Henderson J. M., Ross K. G., Cowles M. W., Torres J. and Zayas R. M. (2013). Epigenetic regulation of planarian stem cells by the SET1/MLL family of histone methyltransferases. Epigenetics
+8, 79-91. 10.4161/epi.23211
+- {{cite key="BIO020149C70" doi="10.1038/nplants.2015.89" pmid="27250255" text="BIO020149C70"}}  (2015). Ikeuchi M., Iwase A., Rymen B., Harashima H., Shibata M., Ohnuma M., Breuer C., Morao A. K., de Lucas M., De Veylder L. et al. (2015). PRC2 represses dedifferentiation of mature somatic cells in Arabidopsis. Nat. Plants
+1, 15089
+10.1038/npl
+- {{cite key="BIO020149C71" doi="10.1186/s40851-014-0010-z" pmid="26605052" text="BIO020149C71"}}  (2015). Inoue T., Hoshino H., Yamashita T., Shimoyama S. and Agata K. (2015). Planarian shows decision-making behavior in response to multiple stimuli by integrative brain function. Zool. Lett.
+1, 7
+10.1186/s40851-014-0010-z
+- {{cite key="BIO020149C72" doi="10.15252/embj.201488883" pmid="25104823" text="BIO020149C72"}}  (2014). Iwasaki M. and Paszkowski J. (2014). Epigenetic memory in plants. EMBO J.
+33, 1987-1998. 10.15252/embj.201488883
+- {{cite key="BIO020149C73" doi="10.1093/ije/dyv020" pmid="25855717" text="BIO020149C73"}}  (2015). Jablonka E. and Lamb M. J. (2015). The inheritance of acquired epigenetic variations. Int. J. Epidemiol.
+44, 1094-1103. 10.1093/ije/dyv020
+- {{cite key="BIO020149C74" doi="10.1073/pnas.0915134107" pmid="20147621" text="BIO020149C74"}}  (2010). Jäderstad J., Jäderstad L. M., Li J., Chintawar S., Salto C., Pandolfo M., Ourednik V., Teng Y. D., Sidman R. L., Arenas E. et al. (2010). Communication via gap junctions underlies early functional and beneficial interactions between grafte
+- {{cite key="BIO020149C75" doi="10.1038/33854" pmid="9572136" text="BIO020149C75"}}  (1998). Jan Y. N. and Jan L. Y. (1998). Asymmetric cell division. Nature
+392, 775-778. 10.1038/33854
+- {{cite key="BIO020149C76" doi="10.1006/dbio.1996.0216" pmid="8812127" text="BIO020149C76"}}  (1996). Jenkins L. S., Duerstock B. S. and Borgens R. B. (1996). Reduction of the current of injury leaving the amputation inhibits limb regeneration in the red spotted newt. Dev. Biol.
+178, 251-262. 10.1006/dbio.1996.0216
+- {{cite key="BIO020149C77" doi="10.1073/pnas.1320965111" pmid="24367095" text="BIO020149C77"}}  (2013). Juliano C. E., Reich A., Liu N., Gotzfried J., Zhong M., Uman S., Reenan R. A., Wessel G. M., Steele R. E. and Lin H. (2013). PIWI proteins and PIWI-interacting RNAs function in Hydra somatic stem cells. Proc. Natl. Acad. Sci. USA
+111, 337-
+- {{cite key="BIO020149C78" doi="10.1023/A:1006423110134" pmid="10999403" text="BIO020149C78"}}  (2000). Kaeppler S. M., Kaeppler H. F. and Rhee Y. (2000). Epigenetic aspects of somaclonal variation in plants. Plant Mol. Biol.
+43, 179-188. 10.1023/A:1006423110134
+- {{cite key="BIO020149C79" doi="10.4161/epi.21568" pmid="22894906" text="BIO020149C79"}}  (2012). Kar S., Deb M., Sengupta D., Shilpi A., Parbin S., Torrisani J., Pradhan S. and Patra S. K. (2012). An insight into the various regulatory mechanisms modulating human DNA methyltransferase 1 stability and function. Epigenetics
+7, 994-1007.
+- {{cite key="BIO020149C80" text="BIO020149C80"}}  (1965). Kiortsis V. and Moraitou M. (1965) . Factors of regeneration in Spirographis spallanzanii. In: Regeneration in animals and related problems (ed. Kiortsis V. and Trampusch H. A. L.), pp. 250-261. New York: North Holland.
+- {{cite key="BIO020149C81" doi="10.1038/326466a0" pmid="3561486" text="BIO020149C81"}}  (1987). Klar A. J. S. (1987). Differentiated parental DNA strands confer developmental asymmetry on daughter cells in fission yeast. Nature
+326, 466-470. 10.1038/326466a0
+- {{cite key="BIO020149C82" doi="10.1093/jxb/erl180" pmid="17077184" text="BIO020149C82"}}  (2006). Kulka R. G. (2006). Cytokinins inhibit epiphyllous plantlet development on leaves of Bryophyllum (Kalanchoë) marnierianum. J. Exp. Bot.
+57, 4089-4098. 10.1093/jxb/erl180
+- {{cite key="BIO020149C83" doi="10.1371/journal.pgen.1004556" pmid="25255314" text="BIO020149C83"}}  (2014). Lambert G. and Kussell E. (2014). Memory and fitness optimization of bacteria under fluctuating environments. PLoS Genet.
+10, e1004556
+10.1371/journal.pgen.1004556
+- {{cite key="BIO020149C84" doi="10.1371/journal.pgen.1002370" pmid="22072989" text="BIO020149C84"}}  (2011). Lanzuolo C., Lo Sardo F., Diamantini A. and Orlando V. (2011). PcG complexes set the stage for epigenetic inheritance of gene silencing in early S phase before replication. PLoS Genet.
+7, e1002370
+10.1371/journal.pgen.1002370
+- {{cite key="BIO020149C85" doi="10.1186/s12976-015-0019-9" pmid="26472354" text="BIO020149C85"}}  (2015). Law R. and Levin M. (2015). Bioelectric memory: modeling resting potential bistability in amphibian embryos and mammalian cells. Theor. Biol. Med. Model.
+12, 22
+10.1186/s12976-015-0019-9
+- {{cite key="BIO020149C87" doi="10.1002/bies.201100136" pmid="22237730" text="BIO020149C87"}}  (2012). Levin M. (2012). Molecular bioelectricity in developmental biology: new tools and recent discoveries: control of cell behavior and pattern formation by transmembrane potential gradients. Bioessays
+34, 205-217. 10.1002/bies.201100136
+- {{cite key="BIO020149C88" doi="10.1113/jphysiol.2014.271940" pmid="24882814" text="BIO020149C88"}}  (2014). Levin M. (2014a). Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration. J. Physiol.
+592, 2295-2305. 10.1113/jphysiol.2014.271940
+- {{cite key="BIO020149C89" doi="10.1091/mbc.E13-12-0708" pmid="25425556" text="BIO020149C89"}}  (). Levin M. (2014b). Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo. Mol. Biol. Cell
+25, 3835-3850. 10.1091/mbc.E13-12-0708
+- {{cite key="BIO020149C90" doi="10.1016/S0092-8674(02)00939-X" pmid="12372302" text="BIO020149C90"}}  (2002). Levin M., Thorlin T., Robinson K. R., Nogi T. and Mercola M. (2002). Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell
+111, 77-89. 10.1016/S0092-8674(02)00939-X
+- {{cite key="BIO020149C91" doi="10.1016/j.tplants.2003.09.008" pmid="14607099" text="BIO020149C91"}}  (2003). Leyser O. (2003). Regulation of shoot branching by auxin. Trends Plant Sci.
+8, 541-545. 10.1016/j.tplants.2003.09.008
+- {{cite key="BIO020149C92" doi="10.1073/pnas.1414394111" pmid="25225396" text="BIO020149C92"}}  (2014). Liao J.-Y., Guo Y.-H., Zheng L.-L., Li Y., Xu W.-L., Zhang Y.-C., Zhou H., Lun Z.-R., Ayala F. J. and Qu L.-H. (2014). Both endo-siRNAs and tRNA-derived small RNAs are involved in the differentiation of primitive eukaryote Giardia lamblia.
+- {{cite key="BIO020149C93" doi="10.1098/rsif.2013.0918" pmid="24402915" text="BIO020149C93"}}  (2014). Lobo D., Solano M., Bubenik G. A. and Levin M. (2014). A linear-encoding model explains the variability of the target morphology in regeneration. J. R. Soc. Interface
+11, 20130918
+10.1098/rsif.2013.0918
+- {{cite key="BIO020149C94" doi="10.1085/jgp.201511488" pmid="26880752" text="BIO020149C94"}}  (2016). Maciunas K., Snipas M., Paulauskas N. and Bukauskas F. F. (2016). Reverberation of excitation in neuronal networks interconnected through voltage-gated gap junction channels. J. Gen. Physiol.
+147, 273-288. 10.1085/jgp.201511488
+- {{cite key="BIO020149C95" doi="10.1016/j.cell.2009.01.045" pmid="19239887" text="BIO020149C95"}}  (2009). Malone C. D. and Hannon G. J. (2009). Small RNAs as guardians of the genome. Cell
+136, 656-668. 10.1016/j.cell.2009.01.045
+- {{cite key="BIO020149C96" doi="10.1186/gb-2002-3-2-reviews1003" pmid="11864375" text="BIO020149C96"}}  (2002). Mann M. R. W. and Bartolomei M. S. (2002). Epigenetic reprogramming in the mammalian embryo: struggle of the clones. Genome Biol.
+3, reviews1003
+10.1186/gb-2002-3-2-reviews1003
+- {{cite key="BIO020149C97" doi="10.1038/nrn1535" pmid="15496862" text="BIO020149C97"}}  (2004). Maren S. and Quirk G. J. (2004). Neuronal signalling of fear memory. Nat. Rev. Neurosci.
+5, 844-852. 10.1038/nrn1535
+- {{cite key="BIO020149C86" doi="10.1002/dneu.22405" pmid="27265625" text="BIO020149C86"}}  (2016). Mathews J. and Levin M. (2016). Gap Junctional Signaling in Pattern Regulation: physiological network connectivity instructs growth and form. Developmental Neurobiology 10.1002/dneu.22405.
+- {{cite key="BIO020149C98" doi="10.1037/h0048028" pmid="13641455" text="BIO020149C98"}}  (1959). McConnell J. V., Jacobson A. L. and Kimble D. P. (1959). The effects of regeneration upon retention of a conditioned response in the planarian. J. Comp. Physiol. Psychol.
+52, 1-5. 10.1037/h0048028
+- {{cite key="BIO020149C99" doi="10.1038/nrg3462" pmid="23732335" text="BIO020149C99"}}  (2013). Meister G. (2013). Argonaute proteins: functional insights and emerging roles. Nat. Rev. Genet.
+14, 447-459. 10.1038/nrg3462
+- {{cite key="BIO020149C100" doi="10.1016/S0091-679X(08)61582-4" pmid="9648108" text="BIO020149C100"}}  (1998). Merrill G. F. (1998). Cell synchronization. Methods Cell Biol.
+57, 229-249. 10.1016/S0091-679X(08)61582-4
+- {{cite key="BIO020149C101" doi="10.1016/j.bbamem.2005.11.004" pmid="16359943" text="BIO020149C101"}}  (2005). Mesnil M., Crespin S., Avanzo J.-L. and Zaidan-Dagli M.-L. (2005). Defective gap junctional intercellular communication in the carcinogenic process. Biochim. Biophys. Acta
+1719, 125-145. 10.1016/j.bbamem.2005.11.004
+- {{cite key="BIO020149C102" doi="10.1101/gad.234294.113" pmid="24736841" text="BIO020149C102"}}  (2014). Messerschmidt D. M., Knowles B. B. and Solter D. (2014). DNA methylation dynamics during epigenetic reprogramming in the germline and preimplantation embryos. Genes Dev.
+28, 812-828. 10.1101/gad.234294.113
+- {{cite key="BIO020149C103" doi="10.1371/journal.pone.0024953" pmid="21949803" text="BIO020149C103"}}  (2011). Mondia J. P., Levin M., Omenetto F. G., Orendorff R. D., Branch M. R. and Adams D. S. (2011). Long-distance signals are required for morphogenesis of the regenerating Xenopus tadpole tail, as shown by femtosecond-laser ablation. PLoS ONE
+6,
+- {{cite key="BIO020149C104" doi="10.1093/hmg/ddi114" pmid="15809273" text="BIO020149C104"}}  (2005). Morgan H. D., Santos F., Green K., Dean W. and Reik W. (2005). Epigenetic reprogramming in mammals. Hum. Mol. Genet.
+14
+Suppl. 1, R47-R58. 10.1093/hmg/ddi114
+- {{cite key="BIO020149C105" doi="10.1038/nature04959" pmid="16810244" text="BIO020149C105"}}  (2006). Muotri A. R. and Gage F. H. (2006). Generation of neuronal variability and complexity. Nature
+441, 1087-1093. 10.1038/nature04959
+- {{cite key="BIO020149C106" doi="10.1093/molbev/msg086" pmid="12679532" text="BIO020149C106"}}  (2003). Nakazawa M., Cebrià F., Mineta K., Ikeo K., Agata K. and Gojobori T. (2003). Search for the evolutionary origin of a brain: planarian brain characterized by microarray. Mol. Biol. Evol.
+20, 784-791. 10.1093/molbev/msg086
+- {{cite key="BIO020149C107" text="BIO020149C107"}}  (2008). Nicolas C. L., Abramson C. I. and Levin M. (2008). Analysis of Behavior in the Planarian Model. In Planaria: A Model for Drug Action and Abuse (ed. Raffa R. B. and Rawls S. M.), pp. 83-94. Austin: RG Landes Co.
+- {{cite key="BIO020149C108" doi="10.1038/580" pmid="9620783" text="BIO020149C108"}}  (1998). Niida H., Matsumoto T., Satoh H., Shiwa M., Tokutake Y., Furuichi Y. and Shinkai Y. (1998). Severe growth defect in mouse cells lacking the telomerase RNA component. Nat. Genet.
+19, 203-206. 10.1038/580
+- {{cite key="BIO020149C109" doi="10.1371/journal.pone.0143525" pmid="26588467" text="BIO020149C109"}}  (2015). Nishimura O., Hosoda K., Kawaguchi E., Yazawa S., Hayashi T., Inoue T., Umesono Y. and Agata K. (2015). Unusually large number of mutations in asexually reproducing clonal planarian Dugesia japonica. PLoS ONE
+10, e0143525
+10.1371/journal.po
+- {{cite key="BIO020149C110" doi="10.1016/j.ydbio.2005.09.002" pmid="16243308" text="BIO020149C110"}}  (2005). Nogi T. and Levin M. (2005). Characterization of innexin gene expression and functional roles of gap-junctional communication in planarian regeneration. Dev. Biol.
+287, 314-335. 10.1016/j.ydbio.2005.09.002
+- {{cite key="BIO020149C111" doi="10.1371/journal.pntd.0000464" pmid="19554083" text="BIO020149C111"}}  (2009). Nogi T., Zhang D., Chan J. D. and Marchant J. S. (2009). A novel biological activity of praziquantel requiring voltage-operated Ca2+ channel beta subunits: subversion of flatworm regenerative polarity. PLoS Negl. Trop. Dis.
+3, e464
+10.1371/
+- {{cite key="BIO020149C112" doi="10.1073/pnas.1324035111" pmid="24843142" text="BIO020149C112"}}  (2014). Ogrodnik M., Salmonowicz H., Brown R., Turkowska J., Średniawa W., Pattabiraman S., Amen T., Abraham A.-C., Eichler N., Lyakhovetsky R. et al. (2014). Dynamic JUNQ inclusion bodies are asymmetrically inherited in mammalian cell lines throug
+- {{cite key="BIO020149C113" doi="10.1038/nature15365" pmid="26352475" text="BIO020149C113"}}  (2015). Ong-Abdullah M., Ordway J. M., Jiang N., Ooi S.-E., Kok S.-Y., Sarpan N., Azimi N., Hashim A. T., Ishak Z., Rosli S. K. et al. (2015). Loss of Karma transposon methylation underlies the mantled somaclonal variant of oil palm. Nature
+525, 53
+- {{cite key="BIO020149C114" doi="10.1242/dev.006635" pmid="17670787" text="BIO020149C114"}}  (2007). Oviedo N. J. and Levin M. (2007). smedinx-11 is a planarian stem cell gap junction gene required for regeneration and homeostasis. Development
+134, 3121-3131. 10.1242/dev.006635
+- {{cite key="BIO020149C115" doi="10.1002/dvdy.10228" pmid="12557210" text="BIO020149C115"}}  (2003). Oviedo N. J., Newmark P. A. and Sánchez Alvarado A. (2003). Allometric scaling and proportion regulation in the freshwater planarian Schmidtea mediterranea. Dev. Dyn.
+226, 326-333. 10.1002/dvdy.10228
+- {{cite key="BIO020149C116" doi="10.1101/pdb.prot5055" pmid="21356693" text="BIO020149C116"}}  (2008). Oviedo N. J., Nicolas C. L., Adams D. S. and Levin M. (2008). Live imaging of planarian membrane potential using DiBAC4(3). CSH Protoc.
+2008, pdb.prot5055
+10.1101/pdb.prot5055
+- {{cite key="BIO020149C117" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" text="BIO020149C117"}}  (2010). Oviedo N. J., Morokuma J., Walentek P., Kema I. P., Gu M. B., Ahn J.-M., Hwang J. S., Gojobori T. and Levin M. (2010). Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev. Biol.
+339,
+- {{cite key="BIO020149C118" doi="10.1387/ijdb.113486op" pmid="22451007" text="BIO020149C118"}}  (2012). Pagán O. R., Baker D., Deats S., Montgomery E., Tenaglia M., Randolph C., Kotturu D., Tallarida C., Bach D., Wilk G. et al. (2012). Planarians in pharmacology: parthenolide is a specific behavioral antagonist of cocaine in the planarian Gir
+- {{cite key="BIO020149C119" doi="10.1242/dev.073759" pmid="22159581" text="BIO020149C119"}}  (2012). Pai V. P., Aw S., Shomrat T., Lemire J. M. and Levin M. (2012). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development
+139, 313-323. 10.1242/dev.073759
+- {{cite key="BIO020149C120" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" text="BIO020149C120"}}  (2015). Pai V. P., Lemire J. M., Paré J.-F., Lin G., Chen Y. and Levin M. (2015). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation. J. Neurosci.
+35, 4366-438
+- {{cite key="BIO020149C121" doi="10.1073/pnas.0901923106" pmid="19706392" text="BIO020149C121"}}  (2009). Palacios-Prado N. and Bukauskas F. F. (2009). Heterotypic gap junction channels as voltage-sensitive valves for intercellular signaling. Proc. Natl. Acad. Sci. USA
+106, 14855-14860. 10.1073/pnas.0901923106
+- {{cite key="BIO020149C122" doi="10.1016/j.bbamem.2011.09.001" pmid="21930112" text="BIO020149C122"}}  (2012). Palacios-Prado N. and Bukauskas F. F. (2012). Modulation of metabolic communication through gap junction channels by transjunctional voltage; synergistic and antagonistic effects of gating and ionophoresis. Biochim. Biophys. Acta
+1818, 1884
+- {{cite key="BIO020149C123" doi="10.1038/cr.2012.141" pmid="23044802" text="BIO020149C123"}}  (2012). Peng H., Shi J., Zhang Y., Zhang H., Liao S., Li W., Lei L., Han C., Ning L., Cao Y. et al. (2012). A novel class of tRNA-derived small RNAs extremely enriched in mature mouse sperm. Cell Res.
+22, 1609-1612. 10.1038/cr.2012.141
+- {{cite key="BIO020149C124" doi="10.1371/journal.pgen.1004080" pmid="24453984" text="BIO020149C124"}}  (2014). Perathoner S., Daane J. M., Henrion U., Seebohm G., Higdon C. W., Johnson S. L., Nüsslein-Volhard C. and Harris M. P. (2014). Bioelectric signaling regulates size in zebrafish fins. PLoS Genet.
+10, e1004080
+10.1371/journal.pgen.1004080
+- {{cite key="BIO020149C125" doi="10.1016/j.bbamem.2012.05.026" pmid="22659675" text="BIO020149C125"}}  (2013). Pereda A. E., Curti S., Hoge G., Cachope R., Flores C. E. and Rash J. E. (2013). Gap junction-mediated electrical transmission: regulatory mechanisms and plasticity. Biochim. Biophys. Acta
+1828, 134-146. 10.1016/j.bbamem.2012.05.026
+- {{cite key="BIO020149C126" doi="10.1039/C5IB00221D" pmid="26571046" text="BIO020149C126"}}  (2015). Pezzulo G. and Levin M. (2015). Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Integr. Biol.
+7, 1487-1517. 10.1039/C5IB00221D
+- {{cite key="BIO020149C127" text="BIO020149C127"}}  (). Poulton E. B., Schönland S., Shipley A. E. and Weismann A. (1889). Essays upon Heredity and Kindred Biological Problems. Authorised Translation (ed. Poulton E. B., Schönland S. and Shipley A. E.), pp. 48-411. Oxford: Clarendon Press.
+- {{cite key="BIO020149C128" doi="10.1038/nrm2640" pmid="19234478" text="BIO020149C128"}}  (2009). Probst A. V., Dunleavy E. and Almouzni G. (2009). Epigenetic inheritance during the cell cycle. Nat. Rev. Mol. Cell Biol.
+10, 192-206. 10.1038/nrm2640
+- {{cite key="BIO020149C129" doi="10.1016/j.cell.2012.02.057" pmid="22541438" text="BIO020149C129"}}  (2012). Rajasethupathy P., Antonov I., Sheridan R., Frey S., Sander C., Tuschl T. and Kandel E. R. (2012). A role for neuronal piRNAs in the epigenetic control of memory-related synaptic plasticity. Cell
+149, 693-707. 10.1016/j.cell.2012.02.057
+- {{cite key="BIO020149C130" doi="10.1016/j.tcb.2013.10.003" pmid="24231398" text="BIO020149C130"}}  (2014). Rechavi O. (2014). Guest list or black list: heritable small RNAs as immunogenic memories. Trends Cell Biol.
+24, 212-220. 10.1016/j.tcb.2013.10.003
+- {{cite key="BIO020149C131" doi="10.1016/j.cell.2011.10.042" pmid="22119442" text="BIO020149C131"}}  (2011). Rechavi O., Minevich G. and Hobert O. (2011). Transgenerational inheritance of an acquired small RNA-based antiviral response in C. elegans. Cell
+147, 1248-1256. 10.1016/j.cell.2011.10.042
+- {{cite key="BIO020149C132" doi="10.1016/j.cell.2014.06.020" pmid="25018105" text="BIO020149C132"}}  (2014). Rechavi O., Houri-Ze'evi L., Anava S., Goh W. S. S., Kerk S. Y., Hannon G. J. and Hobert O. (2014). Starvation-induced transgenerational inheritance of small RNAs in C. elegans. Cell
+158, 277-287. 10.1016/j.cell.2014.06.020
+- {{cite key="BIO020149C133" doi="10.1146/annurev.cellbio.20.010403.095114" pmid="15473858" text="BIO020149C133"}}  (2004). Reddien P. W. and Sánchez Alvarado A. (2004). Fundamentals of planarian regeneration. Annu. Rev. Cell Dev. Biol.
+20, 725-757. 10.1146/annurev.cellbio.20.010403.095114
+- {{cite key="BIO020149C134" doi="10.1126/science.1116110" pmid="16311336" text="BIO020149C134"}}  (2005). Reddien P. W., Oviedo N. J., Jennings J. R., Jenkin J. C. and Sánchez Alvarado A. (2005). SMEDWI-2 is a PIWI-like protein that regulates planarian stem cells. Science
+310, 1327-1330. 10.1126/science.1116110
+- {{cite key="BIO020149C135" doi="10.1037/0003-066X.51.6.589" text="BIO020149C135"}}  (1996). Rilling M. (1996). The mystery of the vanished citations: James McConnell's forgotten 1960s quest for planarian learning, a biochemical engram, and celebrity. Am. Psychol.
+51, 589-598. 10.1037/0003-066X.51.6.589
+- {{cite key="BIO020149C136" doi="10.1016/B978-0-12-391498-9.00004-8" pmid="24512706" text="BIO020149C136"}}  (2014). Robb S. M. C. and Sánchez Alvarado A. (2014). Histone modifications and regeneration in the planarian Schmidtea mediterranea. Curr. Top. Dev. Biol.
+108, 71-93. 10.1016/B978-0-12-391498-9.00004-8
+- {{cite key="BIO020149C137" doi="10.1016/j.gde.2015.01.009" pmid="25703843" text="BIO020149C137"}}  (2015). Roberts-Galbraith R. H. and Newmark P. A. (2015). On the organ trail: insights into organ regeneration in the planarian. Curr. Opin. Genet. Dev.
+32, 37-46. 10.1016/j.gde.2015.01.009
+- {{cite key="BIO020149C138" doi="10.1038/sj.jcbfm.9600208" pmid="16136058" text="BIO020149C138"}}  (2006). Ros J., Pellerin L., Magara F., Dauguet J., Schenk F. and Magistretti P. J. (2006). Metabolic activation pattern of distinct hippocampal subregions during spatial learning and memory retrieval. J. Cereb. Blood Flow Metab.
+26, 468-477. 10.10
+- {{cite key="BIO020149C139" doi="10.1002/dvdy.23950" pmid="23441014" text="BIO020149C139"}}  (2013). Rouhana L., Weiss J. A., Forsthoefel D. J., Lee H., King R. S., Inoue T., Shibata N., Agata K. and Newmark P. A. (2013). RNA interference by feeding in vitro-synthesized double-stranded RNA to planarians: methodology and dynamics. Dev. Dyn.
+- {{cite key="BIO020149C140" doi="10.1242/dev.101618" pmid="24903754" text="BIO020149C140"}}  (2014). Rouhana L., Weiss J. A., King R. S. and Newmark P. A. (2014). PIWI homologs mediate histone H4 mRNA localization to planarian chromatoid bodies. Development
+141, 2592-2601. 10.1242/dev.101618
+- {{cite key="BIO020149C141" doi="10.1016/j.ceb.2012.08.006" pmid="22947493" text="BIO020149C141"}}  (2012). Sabour D. and Schöler H. R. (2012). Reprogramming and the mammalian germline: the Weismann barrier revisited. Curr. Opin. Cell Biol.
+24, 716-723. 10.1016/j.ceb.2012.08.006
+- {{cite key="BIO020149C142" doi="10.1387/ijdb.072414es" pmid="19247944" text="BIO020149C142"}}  (2009). Saló E., Abril J. F., Adell T., Cebrià F., Eckelt K., Fernandez-Taboada E., Handberg-Thorsager M., Iglesias M., Molina M. D. and Rodríguez-Esteban G. (2009). Planarian regeneration: achievements and future directions after 20 years of resea
+- {{cite key="BIO020149C143" doi="10.1017/s031716710003537x" pmid="4084864" text="BIO020149C143"}}  (1985). Sarnat H. B. and Netsky M. G. (1985). The brain of the planarian as the ancestor of the human brain. Can. J. Neurol. Sci.
+12, 296-302.
+- {{cite key="BIO020149C144" doi="10.1016/0092-8674(84)90275-7" pmid="6149022" text="BIO020149C144"}}  (1984). Schmid V. and Alder H. (1984). Isolated, mononucleated, striated muscle can undergo pluripotent transdifferentiation and form a complex regenerate. Cell
+38, 801-809. 10.1016/0092-8674(84)90275-7
+- {{cite key="BIO020149C145" doi="10.1016/j.cmet.2014.05.015" pmid="24896534" text="BIO020149C145"}}  (2014). Sharma U. and Rando O. J. (2014). Father-son chats: inheriting stress through sperm RNA. Cell Metab.
+19, 894-895. 10.1016/j.cmet.2014.05.015
+- {{cite key="BIO020149C146" doi="10.1134/s1062360415010075" pmid="25898529" text="BIO020149C146"}}  (2015). Sheı˘man I. M. and Kreshchenko N. D. (2015). [Regeneration of planarians: experimental object]. Ontogenez
+46, 1-9. 10.1134/s1062360415010075
+- {{cite key="BIO020149C147" doi="10.1242/jeb.087809" pmid="23821717" text="BIO020149C147"}}  (2013). Shomrat T. and Levin M. (2013). An automated training paradigm reveals long-term memory in planarians and its persistence through head regeneration. J. Exp. Biol.
+216, 3799-3810. 10.1242/jeb.087809
+- {{cite key="BIO020149C148" doi="10.1086/398873" pmid="14949331" text="BIO020149C148"}}  (1952). Singer M. (1952). The influence of the nerve in regeneration of the amphibian extremity. Q. Rev. Biol.
+27, 169-200. 10.1086/398873
+- {{cite key="BIO020149C149" doi="10.1186/2041-9139-4-2" pmid="23294912" text="BIO020149C149"}}  (2013). Solana J. (2013). Closing the circle of germline and stem cells: the Primordial Stem Cell hypothesis. Evodevo
+4, 2
+10.1186/2041-9139-4-2
+- {{cite key="BIO020149C150" doi="10.1186/1471-2121-4-9" pmid="12892570" text="BIO020149C150"}}  (2003). Spencer G. J. and Genever P. G. (2003). Long-term potentiation in bone--a role for glutamate in strain-induced cellular memory?
+BMC Cell Biol.
+4, 9
+10.1186/1471-2121-4-9
+- {{cite key="BIO020149C151" doi="10.1016/j.celrep.2012.08.024" pmid="23022486" text="BIO020149C151"}}  (2012). Spokoini R., Moldavski O., Nahmias Y., England J. L., Schuldiner M. and Kaganovich D. (2012). Confinement to organelle-associated inclusion structures mediates asymmetric inheritance of aggregated protein in budding yeast. Cell Rep.
+2, 738-
+- {{cite key="BIO020149C152" text="BIO020149C152"}}  (1987). Stern C. D. (1987). Control of epithelial polarity and induction in the early chick embryo. In Mesenchymal-Epithelial Interactions in Neural Development (ed. Wolff J. R., Sievers J. and Berry M.), pp. 91-100. Berlin: Springer-Verlag.
+- {{cite key="BIO020149C153" doi="10.1016/j.tcb.2010.12.004" pmid="21236679" text="BIO020149C153"}}  (2011). Sugimoto K., Gordon S. P. and Meyerowitz E. M. (2011). Regeneration in plants and animals: dedifferentiation, transdifferentiation, or just differentiation?
+Trends Cell Biol.
+21, 212-218. 10.1016/j.tcb.2010.12.004
+- {{cite key="BIO020149C154" doi="10.1371/journal.pone.0003737" pmid="19011685" text="BIO020149C154"}}  (2008). Sundelacruz S., Levin M. and Kaplan D. L. (2008). Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells. PLoS ONE
+3, e3737
+10.1371/journal.pone.0003737
+- {{cite key="BIO020149C155" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="BIO020149C155"}}  (2009). Sundelacruz S., Levin M. and Kaplan D. L. (2009). Role of membrane potential in the regulation of cell proliferation and differentiation. Stem Cell Rev.
+5, 231-246. 10.1007/s12015-009-9080-2
+- {{cite key="BIO020149C156" doi="10.1089/ten.tea.2012.0425.rev" pmid="23738690" text="BIO020149C156"}}  (2013). Sundelacruz S., Levin M. and Kaplan D. L. (2013). Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells. Tissue Eng. Part A
+19, 1889-1908. 10.1089/ten.tea.2012.0425.rev
+- {{cite key="BIO020149C157" doi="10.1038/35102186" pmid="11689958" text="BIO020149C157"}}  (2001). Surani M. A. (2001). Reprogramming of genome function through epigenetic inheritance. Nature
+414, 122-128. 10.1038/35102186
+- {{cite key="BIO020149C158" doi="10.1242/jeb.059048" pmid="21993779" text="BIO020149C158"}}  (2011). Thomas M. A. and Schötz E.-M. (2011). SAPling: a Scan-Add-Print barcoding database system to label and track asexual organisms. J. Exp. Biol.
+214, 3518-3523. 10.1242/jeb.059048
+- {{cite key="BIO020149C159" doi="10.1037/h0041147" pmid="14354075" text="BIO020149C159"}}  (1955). Thompson R. and McConnell J. (1955). Classical conditioning in the planarian, Dugesia dorotocephala. J. Comp. Physiol. Psychol.
+48, 65-68. 10.1037/h0041147
+- {{cite key="BIO020149C160" doi="10.1002/jcp.21203" pmid="17654515" text="BIO020149C160"}}  (2008). Todorova M. G., Soria B. and Quesada I. (2008). Gap junctional intercellular communication is required to maintain embryonic stem cells in a non-differentiated and proliferative state. J. Cell. Physiol.
+214, 354-362. 10.1002/jcp.21203
+- {{cite key="BIO020149C161" doi="10.1007/s00232-007-9072-6" pmid="17960321" text="BIO020149C161"}}  (2007). Trosko J. E. (2007). Gap junctional intercellular communication as a biological “Rosetta stone” in understanding, in a systems biological manner, stem cell behavior, mechanisms of epigenetic toxicology, chemoprevention and chemotherapy. J.
+- {{cite key="BIO020149C162" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" text="BIO020149C162"}}  (2010). Tseng A.-S., Beane W. S., Lemire J. M., Masi A. and Levin M. (2010). Induction of vertebrate regeneration by a transient sodium current. J. Neurosci.
+30, 13192-13200. 10.1523/JNEUROSCI.3315-10.2010
+- {{cite key="BIO020149C163" doi="10.1007/s00223-001-1024-z" pmid="12149636" text="BIO020149C163"}}  (2002). Turner C. H., Robling A. G., Duncan R. L. and Burr D. B. (2002). Do bone cells behave like a neuronal network?
+Calcif. Tissue Int.
+70, 435-442. 10.1007/s00223-001-1024-z
+- {{cite key="BIO020149C164" doi="10.1111/j.1440-169X.2009.01099.x" pmid="19379275" text="BIO020149C164"}}  (2009). Umesono Y. and Agata K. (2009). Evolution and regeneration of the planarian central nervous system. Dev. Growth Differ.
+51, 185-195. 10.1111/j.1440-169X.2009.01099.x
+- {{cite key="BIO020149C165" doi="10.1073/pnas.0911908107" pmid="20133583" text="BIO020149C165"}}  (2010). Vasale J. J., Gu W., Thivierge C., Batista P. J., Claycomb J. M., Youngman E. M., Duchaine T. F., Mello C. C. and Conte D. (2010). Sequential rounds of RNA-dependent RNA transcription drive endogenous small-RNA biogenesis in the ERGO-1/Argo
+- {{cite key="BIO020149C166" doi="10.1210/en.2010-0505" pmid="20685869" text="BIO020149C166"}}  (2010). Vucetic Z., Kimmel J., Totoki K., Hollenbeck E. and Reyes T. M. (2010). Maternal high-fat diet alters methylation and gene expression of dopamine and opioid-related genes. Endocrinology
+151, 4756-4764. 10.1210/en.2010-0505
+- {{cite key="BIO020149C167" doi="10.1126/science.1203983" pmid="21566185" text="BIO020149C167"}}  (2011). Wagner D. E., Wang I. E. and Reddien P. W. (2011). Clonogenic neoblasts are pluripotent adult stem cells that underlie planarian regeneration. Science
+332, 811-816. 10.1126/science.1203983
+- {{cite key="BIO020149C168" doi="10.1016/j.neulet.2011.07.018" pmid="21798314" text="BIO020149C168"}}  (2011). Wang Y. and Belousov A. B. (2011). Deletion of neuronal gap junction protein connexin 36 impairs hippocampal LTP. Neurosci. Lett.
+502, 30-32. 10.1016/j.neulet.2011.07.018
+- {{cite key="BIO020149C169" doi="10.1186/1471-2229-13-77" pmid="23642214" text="BIO020149C169"}}  (2013). Wang X., Wu R., Lin X., Bai Y., Song C., Yu X., Xu C., Zhao N., Dong Y. and Liu B. (2013). Tissue culture-induced genetic and epigenetic alterations in rice pure-lines, F1 hybrids and polyploids. BMC Plant Biol.
+13, 77
+10.1186/1471-2229-13-
+- {{cite key="BIO020149C170" doi="10.1103/PhysRevLett.114.138101" pmid="25884138" text="BIO020149C170"}}  (2015). Werner S., Stückemann T., Beirán Amigo M., Rink J. C., Jülicher F. and Friedrich B. M. (2015). Scaling and regeneration of self-organized patterns. Phys. Rev. Lett.
+114, 138101
+10.1103/PhysRevLett.114.138101
+- {{cite key="BIO020149C171" doi="10.1113/jphysiol.2001.013136" pmid="11882679" text="BIO020149C171"}}  (2002). Williams S. R., Christensen S. R., Stuart G. J. and Häusser M. (2002). Membrane potential bistability is controlled by the hyperpolarization-activated current I(H) in rat cerebellar Purkinje neurons in vitro. J. Physiol.
+539, 469-483. 10.11
+- {{cite key="BIO020149C172" doi="10.1016/j.celrep.2013.07.022" pmid="23954785" text="BIO020149C172"}}  (2013). Witchley J. N., Mayer M., Wagner D. E., Owen J. H. and Reddien P. W. (2013). Muscle cells provide instructions for planarian regeneration. Cell Rep.
+4, 633-641. 10.1016/j.celrep.2013.07.022
+- {{cite key="BIO020149C173" doi="10.1016/j.bbrc.2007.09.035" pmid="17900528" text="BIO020149C173"}}  (2007). Wolvetang E. J., Pera M. F. and Zuckerman K. S. (2007). Gap junction mediated transport of shRNA between human embryonic stem cells. Biochem. Biophys. Res. Commun.
+363, 610-615. 10.1016/j.bbrc.2007.09.035
+- {{cite key="BIO020149C174" doi="10.1007/s12015-008-9038-9" pmid="18704771" text="BIO020149C174"}}  (2008). Wong R. C. B., Pera M. F. and Pébay A. (2008). Role of gap junctions in embryonic and somatic stem cells. Stem Cell Rev.
+4, 283-292. 10.1007/s12015-008-9038-9
+- {{cite key="BIO020149C175" doi="10.1016/j.cub.2011.02.041" pmid="21530256" text="BIO020149C175"}}  (2011). Wu C.-L., Shih M.-F. M., Lai J. S.-Y., Yang H.-T., Turner G. C., Chen L. and Chiang A.-S. (2011). Heterotypic gap junctions between two neurons in the drosophila brain are critical for memory. Curr. Biol.
+21, 848-854. 10.1016/j.cub.2011.02.
+- {{cite key="BIO020149C176" doi="10.1016/s0764-4469(99)80038-9" pmid="10196667" text="BIO020149C176"}}  (1999). Yamasaki H., Krutovskikh V., Mesnil M., Tanaka T., Zaidan-Dagli M. L. and Omori Y. (1999). Role of connexin (gap junction) genes in cell growth control and carcinogenesis. C. R. Acad. Sci. III
+322, 151-159. 10.1016/s0764-4469(99)80038-9
+- {{cite key="BIO020149C177" doi="10.1016/j.cub.2007.10.044" pmid="17997309" text="BIO020149C177"}}  (2007). Zacharioudakis I., Gligoris T. and Tzamarias D. (2007). A yeast catabolic enzyme controls transcriptional memory. Curr. Biol.
+17, 2041-2046.  10.1016/j.cub.2007.10.044
+- {{cite key="BIO020149C178" doi="10.1038/nrn1248" pmid="14595400" text="BIO020149C178"}}  (2003). Zhang W. and Linden D. J. (2003). The other side of the engram: experience-driven changes in neuronal intrinsic excitability. Nat. Rev. Neurosci.
+4, 885-900. 10.1038/nrn1248
+- {{cite key="BIO020149C179" doi="10.1523/JNEUROSCI.3029-11.2011" pmid="22049441" text="BIO020149C179"}}  (2011). Zhang D., Chan J. D., Nogi T. and Marchant J. S. (2011). Opposing roles of voltage-gated Ca2+ channels in neuronal control of regenerative patterning. J. Neurosci.
+31, 15983-15995. 10.1523/JNEUROSCI.3029-11.2011
+- {{cite key="BIO020149C180" doi="10.1261/rna.052456.115" pmid="26323280" text="BIO020149C180"}}  (2015). Zhou X., Battistoni G., El Demerdash O., Gurtowski J., Wunderer J., Falciatori I., Ladurner P., Schatz M. C., Hannon G. J. and Wasik K. A. (2015). Dual functions of Macpiwi1 in transposon silencing and stem cell maintenance in the flatworm
+- {{cite key="BIO020149C181" doi="10.1023/B:JICE.0000048567.18088.a2" pmid="15548883" text="BIO020149C181"}}  (2004). Zoghi M. (2004). Cardiac memory: do the heart and the brain remember the same?
+J. Interv. Card. Electrophysiol.
+11, 177-182. 10.1023/B:JICE.0000048567.18088.a2

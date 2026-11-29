@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2025PioLopezAtavisticGeneticExpressionDissoci
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Atavistic Genetic Expression Dissociation (AGED) During Aging: Meta‐Phylostratigraphic Evidence of Cellular and Tissue‐Level Phylogenetic Dissociation
 
 Correspondence: Michael Levin ( michael.levin@tufts.edu )
@@ -335,19 +334,15 @@ Suppl 1: S1‐002. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 2024. “The Multiscale Wisdom of the Body: Collective Intelligence as a Tractable Interface for Next‐Generation Biomedicine.” BioEssays
 47: e202400196. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Lidsky, P. V.
 , and Andino R.. 2020. “Epidemics as an Adaptive Driving Force Determining Lifespan Setpoints.” Proceedings of the National Academy of Sciences of the United States of America
 117, no. 30: 17937–17948. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Lidsky, P. V.
 , and Andino R.. 2022. “Could Aging Evolve as a Pathogen Control Strategy?” Trends in Ecology & Evolution
 37, no. 12: 1046–1057. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Lidsky, P. V.
 , Yuan J., and Andino R.. 2023. “Reconsidering Life History Theory Amid Infectious Diseases.” Trends in Ecology & Evolution
 38, no. 8: 699–700. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Lidsky, P. V.
 , Yuan J., Rulison J. M., and Andino‐Pavlovsky R.. 2022. “Is Aging an Inevitable Characteristic of Organic Life or an Evolutionary Adaptation?” Biochemistry (Moscow)
 87, no. 12: 1413–1445. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 

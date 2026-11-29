@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2022MuruganAcuteMultidrugDeliveryViaAWearable
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Acute multidrug delivery via a wearable bioreactor facilitates long-term limb regeneration and functional recovery in adult Xenopus laevis
 
 ## Abstract
@@ -102,7 +101,7 @@ A total of 1.1 μg of RNA was sent to the Tufts Genomic Core. RNA quality was as
 
 ## NGS analysis
 
-The reference genome for *X. laevis* was downloaded from the National Center for Biotechnology Information (NCBI) Genome database, assembly GCA_001663975.1. Reads were aligned using STAR aligner ({{cite key="R38" doi="10.1093/bioinformatics/bts635" pmid="23104886" label="38." text="38."}}), and aligned reads were counted using featureCounts ({{cite key="R39" doi="10.1093/bioinformatics/btt656" pmid="24227677" label="39." text="39."}}). Genes with expression counts more than 1 count per million (CPM) in at least three samples were included in the analysis, and counts were normalized by weighted trimmed mean of *M* values ({{cite key="R40" doi="10.1186/gb-2010-11-3-r25" pmid="20196867" label="40." text="40."}}). Voom transformation was performed ({{cite key="R41" doi="10.1186/gb-2014-15-2-r29" pmid="24485249" label="41." text="41."}}) to transform counts into logCPM, where CPM = 1 × 10+6 * count of a gene/(total counts of the sample * normalization factor of the sample). Voom transformation also estimates the mean-variance relationship and uses it to compute appropriate observational-level weights so that more read depth gives more weights. To further down-weight the outliers, sample-specific quality weights ({{cite key="R42" doi="10.1186/1471-2105-7-261" pmid="16712727" label="42." text="42."}}) were collected and combined with the observational-level weights. Differentially expressed genes were identified using limma ({{cite key="R43" doi="10.1093/nar/gkv007" pmid="25605792" label="43." text="43."}}). Moderated *t* tests were performed to detect genes that were differentially expressed between two groups. Genes with false discovery rate (FDR) < 0.25 were considered significantly changed. Gene sets for pathway analysis were obtained from MSigDB Collections (www.gsea-msigdb.org/gsea/msigdb/collections.jsp), and gene sets that belong to canonical pathways or Gene Ontology (GO) were selected. Analysis was performed with the Fry function in the rotation gene set test (Roast) in the limma R package ({{cite key="R44" doi="10.1093/bioinformatics/btq401" pmid="20610611" label="44." text="44."}}). Gene sets that are coordinately up, coordinately down, and mixed all were considered significant if *P* < 0.05 and FDR < 0.05.
+The reference genome for *X. laevis* was 104886" label="38." text="38."}}), and aligned reads were counted using featureCounts ({{cite key="R39" doi="10.1093/bioinformatics/btt656" pmid="24227677" label="39." text="39."}}). Genes with expression counts more than 1 count per million (CPM) in at least three samples were included in the analysis, and counts were normalized by weighted trimmed mean of *M* values ({{cite key="R40" doi="10.1186/gb-2010-11-3-r25" pmid="20196867" label="40." text="40."}}). Voom transformation was performed ({{cite key="R41" doi="10.1186/gb-2014-15-2-r29" pmid="24485249" label="41." text="41."}}) to transform counts into logCPM, where CPM = 1 × 10+6 * count of a gene/(total counts of the sample * normalization factor of the sample). Voom transformation also estimates the mean-variance relationship and uses it to compute appropriate observational-level weights so that more read depth gives more weights. To further down-weight the outliers, sample-specific quality weights ({{cite key="R42" doi="10.1186/1471-2105-7-261" pmid="16712727" label="42." text="42."}}) were collected and combined with the observational-level weights. Differentially expressed genes were identified using limma ({{cite key="R43" doi="10.1093/nar/gkv007" pmid="25605792" label="43." text="43."}}). Moderated *t* tests were performed to detect genes that were differentially expressed between two groups. Genes with false discovery rate (FDR) < 0.25 were considered significantly changed. Gene sets for pathway analysis were obtained from MSigDB Collections (www.gsea-msigdb.org/gsea/msigdb/collections.jsp), and gene sets that belong to canonical pathways or Gene Ontology (GO) were selected. Analysis was performed with the Fry function in the rotation gene set test (Roast) in the limma R package ({{cite key="R44" doi="10.1093/bioinformatics/btq401" pmid="20610611" label="44." text="44."}}). Gene sets that are coordinately up, coordinately down, and mixed all were considered significant if *P* < 0.05 and FDR < 0.05.
 
 ## Gene network analysis
 
@@ -206,209 +205,205 @@ Figs. S1 to S3
 
 Legends for movies S1 and S2
 
-Click here for additional data file.
-
 ## Other Supplementary Material for this manuscript includes the following:
 
 Movies S1 and S2
-
-Click here for additional data file.
 
 View/request a protocol for this paper from *Bio-protocol*.
 
 ## REFERENCES AND NOTES
 
-Ziegler-Graham K., MacKenzie E. J., Ephraim P. L., Travison T. G., Brookmeyer R., 
+Ziegler-Graham K., MacKenzie E. J., Ephraim P. L., Travison T. G., Brookmeyer R.,
 Estimating the prevalence of limb loss in the United States: 2005 to 2050. Arch. Phys. Med. Rehabil.
-89, 
-422–429 (2008).2.Borgens R. B., 
+89,
+422–429 (2008).2.Borgens R. B.,
 What is the role of naturally produced electric current in vertebrate regeneration and healing. Int. Rev. Cytol.
-76, 
-245–298 (1982).3.Leppik L., Zhihua H., Mobini S., Thottakkattumana Parameswaran V., Eischen-Loges M., Slavici A., Helbing J., Pindur L., Oliveira K. M. C., Bhavsar M. B., Hudak L., Henrich D., Barker J. H., 
+76,
+245–298 (1982).3.Leppik L., Zhihua H., Mobini S., Thottakkattumana Parameswaran V., Eischen-Loges M., Slavici A., Helbing J., Pindur L., Oliveira K. M. C., Bhavsar M. B., Hudak L., Henrich D., Barker J. H.,
 Combining electrical stimulation and tissue engineering to treat large bone defects in a rat model. Sci. Rep.
-8, 
-6307 (2018).4.Leppik L. P., Froemel D., Slavici A., Ovadia Z. N., Hudak L., Henrich D., Marzi I., Barker J. H., 
+8,
+6307 (2018).4.Leppik L. P., Froemel D., Slavici A., Ovadia Z. N., Hudak L., Henrich D., Marzi I., Barker J. H.,
 Effects of electrical stimulation on rat limb regeneration, a new look at an old model. Sci. Rep.
-5, 
-18353 (2015).5.Oliveira K. M. C., Barker J. H., Berezikov E., Pindur L., Kynigopoulos S., Eischen-Loges M., Han Z., Bhavsar M. B., Henrich D., Leppik L., 
+5,
+18353 (2015).5.Oliveira K. M. C., Barker J. H., Berezikov E., Pindur L., Kynigopoulos S., Eischen-Loges M., Han Z., Bhavsar M. B., Henrich D., Leppik L.,
 Electrical stimulation shifts healing/scarring towards regeneration in a rat limb amputation model. Sci. Rep.
-9, 
-11433 (2019).6.Smith S. D., 
+9,
+11433 (2019).6.Smith S. D.,
 476—The role of electrode position in the electrical induction of limb regeneration in subadult rats. Bioelectrochem. Bioenerg.
-8, 
-661–670 (1981).7.Suckow M. A., Voytik-Harbin S. L., Terril L. A., Badylak S. F., 
+8,
+661–670 (1981).7.Suckow M. A., Voytik-Harbin S. L., Terril L. A., Badylak S. F.,
 Enhanced bone regeneration using porcine small intestinal submucosa. J. Invest. Surg.
-12, 
-277–287 (1999).8.Cho S. J., Kim S. Y., Jeong H. C., Cheong H., Kim D., Park S. J., Choi J. J., Kim H., Chung H. M., Moon S. H., Cha H. J., 
+12,
+277–287 (1999).8.Cho S. J., Kim S. Y., Jeong H. C., Cheong H., Kim D., Park S. J., Choi J. J., Kim H., Chung H. M., Moon S. H., Cha H. J.,
 Repair of ischemic injury by pluripotent stem cell based cell therapy without teratoma through selective photosensitivity. Stem Cell Rep.
-5, 
-1067–1080 (2015).9.Lawall H., Bramlage P., Amann B., 
+5,
+1067–1080 (2015).9.Lawall H., Bramlage P., Amann B.,
 Stem cell and progenitor cell therapy in peripheral artery disease. A critical appraisal. Thromb. Haemost.
-103, 
-696–709 (2010).10.Lin G., Chen Y., Slack J. M. W., 
+103,
+696–709 (2010).10.Lin G., Chen Y., Slack J. M. W.,
 Imparting regenerative capacity to limbs by progenitor cell transplantation. Dev. Cell
-24, 
-41–51 (2013).11.Kawakami Y., Rodriguez Esteban C., Raya M., Kawakami H., Martí M., Dubova I., Izpisúa Belmonte J. C., 
+24,
+41–51 (2013).11.Kawakami Y., Rodriguez Esteban C., Raya M., Kawakami H., Martí M., Dubova I., Izpisúa Belmonte J. C.,
 Wnt/beta-catenin signaling regulates vertebrate limb regeneration. Genes Dev.
-20, 
-3232–3237 (2006).12.Xenopus laevis13.Cox B. D., Yun M. H., Poss K. D., 
+20,
+3232–3237 (2006).12.Xenopus laevis13.Cox B. D., Yun M. H., Poss K. D.,
 Can laboratory model systems instruct human limb regeneration?
 Development
-146, 
-dev181016 (2019).14.Joven A., Elewa A., Simon A., 
+146,
+dev181016 (2019).14.Joven A., Elewa A., Simon A.,
 Model systems for regeneration: Salamanders. Development
-146, 
-dev167700 (2019).15.Xenopus laevis16.Xenopus laevis17.Johnson G. L., Masias E. J., Lehoczky J. A., 
+146,
+dev167700 (2019).15.Xenopus laevis16.Xenopus laevis17.Johnson G. L., Masias E. J., Lehoczky J. A.,
 Cellular heterogeneity and lineage restriction during mouse digit tip regeneration at single-cell resolution. Dev. Cell
-52, 
-525–540 e525 (2020).18.Whited J. L., Levin M., 
+52,
+525–540 e525 (2020).18.Whited J. L., Levin M.,
 Bioelectrical controls of morphogenesis: From ancient mechanisms of cell coordination to biomedical opportunities. Curr. Opin. Genet. Dev.
-57, 
-61–69 (2019).19.Payzin-Dogru D., Whited J. L., 
+57,
+61–69 (2019).19.Payzin-Dogru D., Whited J. L.,
 An integrative framework for salamander and mouse limb regeneration. Int. J. Dev. Biol.
-62, 
-393–402 (2018).20.Xenopus21.Xenopus laevis22.Illingworth C. M., 
+62,
+393–402 (2018).20.Xenopus21.Xenopus laevis22.Illingworth C. M.,
 Trapped fingers and amputated finger tips in children. J. Pediatr. Surg.
-9, 
-853–858 (1974).23.Dent J. N., 
+9,
+853–858 (1974).23.Dent J. N.,
 Limb regeneration in larvae and metamorphosing individuals of the South African clawed toad. J. Morphol.
-110, 
-61–77 (1962).24.Xenopus laevis25.Saito N., Nishimura K., Makanae A., Satoh A., 
+110,
+61–77 (1962).24.Xenopus laevis25.Saito N., Nishimura K., Makanae A., Satoh A.,
 Fgf- and Bmp-signaling regulate gill regeneration in Ambystoma mexicanum. Dev. Biol.
-452, 
-104–113 (2019).26.Xenopus27.Satoh A., Makanae A., Hirata A., Satou Y., 
+452,
+104–113 (2019).26.Xenopus27.Satoh A., Makanae A., Hirata A., Satou Y.,
 Blastema induction in aneurogenic state and Prrx-1 regulation by MMPs and FGFs in Ambystoma mexicanum limb regeneration. Dev. Biol.
-355, 
-263–274 (2011).28.Xenopus29.Xenopus30.Xenopus31.Xenopus32.Xenopus laevis33.Xenopus34.Xenopus laevis35.Hechavarria D., Dewilde A., Braunhut S., Levin M., Kaplan D. L., 
+355,
+263–274 (2011).28.Xenopus29.Xenopus30.Xenopus31.Xenopus32.Xenopus laevis33.Xenopus34.Xenopus laevis35.Hechavarria D., Dewilde A., Braunhut S., Levin M., Kaplan D. L.,
 BioDome regenerative sleeve for biochemical and biophysical stimulation of tissue regeneration. Med. Eng. Phys.
-32, 
-1065–1073 (2010).36.Rockwood D. N., Preda R. C., Yücel T., Wang X., Lovett M. L., Kaplan D. L., 
+32,
+1065–1073 (2010).36.Rockwood D. N., Preda R. C., Yücel T., Wang X., Lovett M. L., Kaplan D. L.,
 Materials fabrication from Bombyx mori silk fibroin. Nat. Protoc.
-6, 
-1612–1631 (2011).37.Partlow B. P., Hanna C. W., Rnjak-Kovacina J., Moreau J. E., Applegate M. B., Burke K. A., Marelli B., Mitropoulos A. N., Omenetto F. G., Kaplan D. L., 
+6,
+1612–1631 (2011).37.Partlow B. P., Hanna C. W., Rnjak-Kovacina J., Moreau J. E., Applegate M. B., Burke K. A., Marelli B., Mitropoulos A. N., Omenetto F. G., Kaplan D. L.,
 Highly tunable elastomeric silk biomaterials. Adv. Funct. Mater.
-24, 
-4615–4624 (2014).38.Dobin A., Davis C. A., Schlesinger F., Drenkow J., Zaleski C., Jha S., Batut P., Chaisson M., Gingeras T. R., 
+24,
+4615–4624 (2014).38.Dobin A., Davis C. A., Schlesinger F., Drenkow J., Zaleski C., Jha S., Batut P., Chaisson M., Gingeras T. R.,
 STAR: Ultrafast universal RNA-seq aligner. Bioinformatics
-29, 
-15–21 (2013).39.Liao Y., Smyth G. K., Shi W., 
+29,
+15–21 (2013).39.Liao Y., Smyth G. K., Shi W.,
 featureCounts: An efficient general purpose program for assigning sequence reads to genomic features. Bioinformatics
-30, 
-923–930 (2014).40.Robinson M. D., Oshlack A., 
+30,
+923–930 (2014).40.Robinson M. D., Oshlack A.,
 A scaling normalization method for differential expression analysis of RNA-seq data. Genome Biol.
-11, 
-R25 (2010).41.Law C. W., Chen Y., Shi W., Smyth G. K., 
+11,
+R25 (2010).41.Law C. W., Chen Y., Shi W., Smyth G. K.,
 voom: Precision weights unlock linear model analysis tools for RNA-seq read counts. Genome Biol.
-15, 
-R29 (2014).42.Ritchie M. E., Diyagama D., Neilson J., van Laar R., Dobrovic A., Holloway A., Smyth G. K., 
+15,
+R29 (2014).42.Ritchie M. E., Diyagama D., Neilson J., van Laar R., Dobrovic A., Holloway A., Smyth G. K.,
 Empirical array quality weights in the analysis of microarray data. BMC Bioinformatics
-7, 
-261 (2006).43.Ritchie M. E., Phipson B., Wu D., Hu Y., Law C. W., Shi W., Smyth G. K., 
+7,
+261 (2006).43.Ritchie M. E., Phipson B., Wu D., Hu Y., Law C. W., Shi W., Smyth G. K.,
 limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Res.
-43, 
-e47 (2015).44.Wu D., Lim E., Vaillant F., Asselin-Labat M. L., Visvader J. E., Smyth G. K., 
+43,
+e47 (2015).44.Wu D., Lim E., Vaillant F., Asselin-Labat M. L., Visvader J. E., Smyth G. K.,
 ROAST: Rotation gene set tests for complex microarray experiments. Bioinformatics
-26, 
-2176–2182 (2010).45.Alibardi L., 
+26,
+2176–2182 (2010).45.Alibardi L.,
 Review: Limb regeneration in humans: Dream or reality?
 Ann. Anat.
-217, 
-1–6 (2018).46.Muneoka K., Fox W. F., Bryant S. V., 
+217,
+1–6 (2018).46.Muneoka K., Fox W. F., Bryant S. V.,
 Cellular contribution from dermis and cartilage to the regenerating limb blastema in axolotls. Dev. Biol.
-116, 
-256–260 (1986).47.White R. M., Zon L. I., 
+116,
+256–260 (1986).47.White R. M., Zon L. I.,
 Melanocytes in development, regeneration, and cancer. Cell Stem Cell
-3, 
-242–252 (2008).48.Maki N., Suetsugu-Maki R., Tarui H., Agata K., del Rio-Tsonis K., Tsonis P. A., 
+3,
+242–252 (2008).48.Maki N., Suetsugu-Maki R., Tarui H., Agata K., del Rio-Tsonis K., Tsonis P. A.,
 Expression of stem cell pluripotency factors during regeneration in newts. Dev. Dyn.
-238, 
-1613–1616 (2009).49.Atanasoski S., Notterpek L., Lee H. Y., Castagner F., Young P., Ehrengruber M. U., Meijer D., Sommer L., Stavnezer E., Colmenares C., Suter U., 
+238,
+1613–1616 (2009).49.Atanasoski S., Notterpek L., Lee H. Y., Castagner F., Young P., Ehrengruber M. U., Meijer D., Sommer L., Stavnezer E., Colmenares C., Suter U.,
 The protooncogene Ski controls Schwann cell proliferation and myelination. Neuron
-43, 
-499–511 (2004).50.Fleming M. S., Li J. J., Ramos D., Li T., Talmage D. A., Abe S. I., Arber S., Luo W., 
+43,
+499–511 (2004).50.Fleming M. S., Li J. J., Ramos D., Li T., Talmage D. A., Abe S. I., Arber S., Luo W.,
 A RET-ER81-NRG1 signaling pathway drives the development of pacinian corpuscles. J. Neurosci.
-36, 
-10337–10355 (2016).51.A. Balakrishnan, L. Belfiore, L. Vasan, Y. Touahri, M. Stykel, T. Fleming, R. Midha, J. Biernaskie, C. Schuurmans, Etv5 is not required for Schwann cell development but is required to regulate the Schwann cell response to peripheral nerve injury. bioRxiv 2020.09.23.309815 [Preprint]. 24 September 2020; 10.1101/2020.09.23.309815.52.McGregor C. E., English A. W., 
+36,
+10337–10355 (2016).51.A. Balakrishnan, L. Belfiore, L. Vasan, Y. Touahri, M. Stykel, T. Fleming, R. Midha, J. Biernaskie, C. Schuurmans, Etv5 is not required for Schwann cell development but is required to regulate the Schwann cell response to peripheral nerve injury. bioRxiv 2020.09.23.309815 [Preprint]. 24 September 2020; 10.1101/2020.09.23.309815.52.McGregor C. E., English A. W.,
 The role of BDNF in peripheral nerve regeneration: Activity-dependent treatments and Val66Met. Front. Cell. Neurosci.
-12, 
-522 (2019).53.Song X. Y., Li F., Zhang F. H., Zhong J. H., Zhou X. F., 
+12,
+522 (2019).53.Song X. Y., Li F., Zhang F. H., Zhong J. H., Zhou X. F.,
 Peripherally-derived BDNF promotes regeneration of ascending sensory neurons after spinal cord injury. PLOS ONE
-3, 
-e1707 (2008).54.Sato N. L., Inoue S., 
+3,
+e1707 (2008).54.Sato N. L., Inoue S.,
 Effects of growth hormone and nutrient on limb regeneration in hypophysectomized adult newts. J. Morphol.
-140, 
-477–485 (1973).55.Love R. J., Jones K. S., 
+140,
+477–485 (1973).55.Love R. J., Jones K. S.,
 Transient inhibition of connective tissue infiltration and collagen deposition into porous poly(lactic-co-glycolic acid) discs. J. Biomed. Mater. Res. A
-101, 
-3599–3606 (2013).56.Zhang Y., Strehin I., Bedelbaeva K., Gourevitch D., Clark L., Leferovich J., Messersmith P. B., Heber-Katz E., 
+101,
+3599–3606 (2013).56.Zhang Y., Strehin I., Bedelbaeva K., Gourevitch D., Clark L., Leferovich J., Messersmith P. B., Heber-Katz E.,
 Drug-induced regeneration in adult mice. Sci. Transl. Med.
-7, 
-290ra92 (2015).57.Yang X., Yang S., Wang C., Kuang S., 
+7,
+290ra92 (2015).57.Yang X., Yang S., Wang C., Kuang S.,
 The hypoxia-inducible factors HIF1α and HIF2α are dispensable for embryonic muscle development but essential for postnatal muscle regeneration. J. Biol. Chem.
-292, 
-5981–5991 (2017).58.Ariel A., Serhan C. N., 
+292,
+5981–5991 (2017).58.Ariel A., Serhan C. N.,
 Resolvins and protectins in the termination program of acute inflammation. Trends Immunol.
-28, 
-176–183 (2007).59.Monaghan J. R., Maden M., 
+28,
+176–183 (2007).59.Monaghan J. R., Maden M.,
 Visualization of retinoic acid signaling in transgenic axolotls during limb development and regeneration. Dev. Biol.
-368, 
-63–75 (2012).60.Ffrench-Constant C., Van de Water L., Dvorak H. F., Hynes R. O., 
+368,
+63–75 (2012).60.Ffrench-Constant C., Van de Water L., Dvorak H. F., Hynes R. O.,
 Reappearance of an embryonic pattern of fibronectin splicing during wound healing in the adult rat. J. Cell Biol.
-109, 
-903–914 (1989).61.Altizer A., Moriarty L. J., Bell S. M., Schreiner C. M., Scott W. J., Borgens R. B., 
+109,
+903–914 (1989).61.Altizer A., Moriarty L. J., Bell S. M., Schreiner C. M., Scott W. J., Borgens R. B.,
 Endogenous electric current is associated with normal development of the vertebrate limb. Dev. Dyn.
-221, 
-391–401 (2001).62.Petrosky N. S., Tassava R. A., Olsen C. L., 
+221,
+391–401 (2001).62.Petrosky N. S., Tassava R. A., Olsen C. L.,
 Cellular events in denervated limb stumps of Ambystoma larvae during re-innervation and subsequent regeneration. Experientia
-36, 
-601–603 (1980).63.Iismaa S. E., Kaidonis X., Nicks A. M., Bogush N., Kikuchi K., Naqvi N., Harvey R. P., Husain A., Graham R. M., 
+36,
+601–603 (1980).63.Iismaa S. E., Kaidonis X., Nicks A. M., Bogush N., Kikuchi K., Naqvi N., Harvey R. P., Husain A., Graham R. M.,
 Comparative regenerative mechanisms across different mammalian tissues. NPJ Regen. Med.
-3, 
-6 (2018).64.Xie Y., Su N., Yang J., Tan Q., Huang S., Jin M., Ni Z., Zhang B., Zhang D., Luo F., Chen H., Sun X., Feng J. Q., Qi H., Chen L., 
+3,
+6 (2018).64.Xie Y., Su N., Yang J., Tan Q., Huang S., Jin M., Ni Z., Zhang B., Zhang D., Luo F., Chen H., Sun X., Feng J. Q., Qi H., Chen L.,
 FGF/FGFR signaling in health and disease. Signal Transduct. Target. Ther.
-5, 
-181 (2020).65.Xenopus66.Zhang R., Li X., Liu Y., Gao X., Zhu T., Lu L., 
+5,
+181 (2020).65.Xenopus66.Zhang R., Li X., Liu Y., Gao X., Zhu T., Lu L.,
 Acceleration of bone regeneration in critical-size defect using BMP-9-loaded nHA/ColI/MWCNTs scaffolds seeded with bone marrow mesenchymal stem cells. Biomed. Res. Int.
-2019, 
-7343957 (2019).67.Vieira W. A., Wells K. M., Raymond M. J., de Souza L., Garcia E., McCusker C. D., 
+2019,
+7343957 (2019).67.Vieira W. A., Wells K. M., Raymond M. J., de Souza L., Garcia E., McCusker C. D.,
 FGF, BMP, and RA signaling are sufficient for the induction of complete limb regeneration from non-regenerating wounds on Ambystoma mexicanum limbs. Dev. Biol.
-451, 
-146–157 (2019).68.Zhou P., Wu J., Xia Y., Yuan Y., Zhang H., Xu S., Lin K., 
+451,
+146–157 (2019).68.Zhou P., Wu J., Xia Y., Yuan Y., Zhang H., Xu S., Lin K.,
 Loading BMP-2 on nanostructured hydroxyapatite microspheres for rapid bone regeneration. Int. J. Nanomedicine
-13, 
-4083–4092 (2018).69.Satoh A., Makanae A., Nishimoto Y., Mitogawa K., 
+13,
+4083–4092 (2018).69.Satoh A., Makanae A., Nishimoto Y., Mitogawa K.,
 FGF and BMP derived from dorsal root ganglia regulate blastema induction in limb regeneration in Ambystoma mexicanum. Dev. Biol.
-417, 
-114–125 (2016).70.Choi J. W., Jeong W. S., Yang S. J., Park E. J., Oh T. S., Koh K. S., 
+417,
+114–125 (2016).70.Choi J. W., Jeong W. S., Yang S. J., Park E. J., Oh T. S., Koh K. S.,
 Appropriate and effective dosage of BMP-2 for the Ideal regeneration of calvarial bone defects in beagles. Plast. Reconstr. Surg.
-138, 
-64e–72e (2016).71.Yu L., Han M., Yan M., Lee E. C., Lee J., Muneoka K., 
+138,
+64e–72e (2016).71.Yu L., Han M., Yan M., Lee E. C., Lee J., Muneoka K.,
 BMP signaling induces digit regeneration in neonatal mice. Development
-137, 
-551–559 (2010).72.Yu L., Dawson L. A., Yan M., Zimmel K., Lin Y. L., Dolan C. P., Han M., Muneoka K., 
+137,
+551–559 (2010).72.Yu L., Dawson L. A., Yan M., Zimmel K., Lin Y. L., Dolan C. P., Han M., Muneoka K.,
 BMP9 stimulates joint regeneration at digit amputation wounds in mice. Nat. Commun.
-10, 
-424 (2019).73.Lehoczky J. A., Tabin C. J., 
+10,
+424 (2019).73.Lehoczky J. A., Tabin C. J.,
 Lgr6 marks nail stem cells and is required for digit tip regeneration. Proc. Natl. Acad. Sci. U.S.A.
-112, 
-13249–13254 (2015).74.Dolan C. P., Dawson L. A., Muneoka K., 
+112,
+13249–13254 (2015).74.Dolan C. P., Dawson L. A., Muneoka K.,
 Digit tip regeneration: Merging regeneration biology with regenerative medicine. Stem Cells Transl. Med.
-7, 
-262–270 (2018).75.Tseng A. S., Beane W. S., Lemire J. M., Masi A., Levin M., 
+7,
+262–270 (2018).75.Tseng A. S., Beane W. S., Lemire J. M., Masi A., Levin M.,
 Induction of vertebrate regeneration by a transient sodium current. J. Neurosci.
-30, 
-13192–13200 (2010).76.Tseng A., Levin M., 
+30,
+13192–13200 (2010).76.Tseng A., Levin M.,
 Cracking the bioelectric code: Probing endogenous ionic controls of pattern formation. Commun. Integr. Biol.
-6, 
-e22595 (2013).77.Han M., Yang X., Taylor G., Burdsal C. A., Anderson R. A., Muneoka K., 
+6,
+e22595 (2013).77.Han M., Yang X., Taylor G., Burdsal C. A., Anderson R. A., Muneoka K.,
 Limb regeneration in higher vertebrates: Developing a roadmap. Anat. Rec. B New Anat.
-287B, 
-14–24 (2005).78.Storer M. A., Mahmud N., Karamboulas K., Borrett M. J., Yuzwa S. A., Gont A., Androschuk A., Sefton M. V., Kaplan D. R., Miller F. D., 
+287B,
+14–24 (2005).78.Storer M. A., Mahmud N., Karamboulas K., Borrett M. J., Yuzwa S. A., Gont A., Androschuk A., Sefton M. V., Kaplan D. R., Miller F. D.,
 Acquisition of a unique mesenchymal precursor-like blastema state underlies successful adult mammalian digit tip regeneration. Dev. Cell
-52, 
-509–524.e9 (2020).79.Muneoka K., Allan C. H., Yang X., Lee J., Han M., 
+52,
+509–524.e9 (2020).79.Muneoka K., Allan C. H., Yang X., Lee J., Han M.,
 Mammalian regeneration and regenerative medicine. Birth Defects Res. C Embryo Today
-84, 
+84,
 265–280 (2008).
 
 ## Associated Data
@@ -419,311 +414,86 @@ Figs. S1 to S3
 
 Legends for movies S1 and S2
 
-Click here for additional data file.
-
 Movies S1 and S2
-
-Click here for additional data file.
 
 ## Bibliography
 
-- {{cite key="R1" doi="10.1016/j.apmr.2007.11.005" pmid="18295618" label="1." text="1."}}  (2005). Ziegler-Graham K., MacKenzie E. J., Ephraim P. L., Travison T. G., Brookmeyer R., 
-Estimating the prevalence of limb loss in the United States: 2005 to 2050. Arch. Phys. Med. Rehabil.
-89, 
-422–429 (2008).
-- {{cite key="R2" doi="10.1016/s0074-7696(08)61793-3" pmid="6749746" label="2." text="2."}}  (1982). Borgens R. B., 
-What is the role of naturally produced electric current in vertebrate regeneration and healing. Int. Rev. Cytol.
-76, 
-245–298 (1982).
-- {{cite key="R3" doi="10.1038/s41598-018-24892-0" pmid="29679025" label="3." text="3."}}  (2018). Leppik L., Zhihua H., Mobini S., Thottakkattumana Parameswaran V., Eischen-Loges M., Slavici A., Helbing J., Pindur L., Oliveira K. M. C., Bhavsar M. B., Hudak L., Henrich D., Barker J. H., 
-Combining electrical stimulation and tissue engin
-- {{cite key="R4" doi="10.1038/srep18353" pmid="26678416" label="4." text="4."}}  (2015). Leppik L. P., Froemel D., Slavici A., Ovadia Z. N., Hudak L., Henrich D., Marzi I., Barker J. H., 
-Effects of electrical stimulation on rat limb regeneration, a new look at an old model. Sci. Rep.
-5, 
-18353 (2015).
-- {{cite key="R5" doi="10.1038/s41598-019-47389-w" pmid="31391536" label="5." text="5."}}  (2019). Oliveira K. M. C., Barker J. H., Berezikov E., Pindur L., Kynigopoulos S., Eischen-Loges M., Han Z., Bhavsar M. B., Henrich D., Leppik L., 
-Electrical stimulation shifts healing/scarring towards regeneration in a rat limb amputation model.
-- {{cite key="R6" label="6." text="6."}}  (1981). Smith S. D., 
-476—The role of electrode position in the electrical induction of limb regeneration in subadult rats. Bioelectrochem. Bioenerg.
-8, 
-661–670 (1981).
-- {{cite key="R7" doi="10.1080/089419399272395" pmid="10599003" label="7." text="7."}}  (1999). Suckow M. A., Voytik-Harbin S. L., Terril L. A., Badylak S. F., 
-Enhanced bone regeneration using porcine small intestinal submucosa. J. Invest. Surg.
-12, 
-277–287 (1999).
-- {{cite key="R8" doi="10.1016/j.stemcr.2015.10.004" pmid="26584542" label="8." text="8."}}  (2015). Cho S. J., Kim S. Y., Jeong H. C., Cheong H., Kim D., Park S. J., Choi J. J., Kim H., Chung H. M., Moon S. H., Cha H. J., 
-Repair of ischemic injury by pluripotent stem cell based cell therapy without teratoma through selective photosensiti
-- {{cite key="R9" doi="10.1160/TH09-10-0688" pmid="20174766" label="9." text="9."}}  (2010). Lawall H., Bramlage P., Amann B., 
-Stem cell and progenitor cell therapy in peripheral artery disease. A critical appraisal. Thromb. Haemost.
-103, 
-696–709 (2010).
-- {{cite key="R10" doi="10.1016/j.devcel.2012.11.017" pmid="23273877" label="10." text="10."}}  (2013). Lin G., Chen Y., Slack J. M. W., 
-Imparting regenerative capacity to limbs by progenitor cell transplantation. Dev. Cell
-24, 
-41–51 (2013).
-- {{cite key="R11" doi="10.1101/gad.1475106" pmid="17114576" label="11." text="11."}}  (2006). Kawakami Y., Rodriguez Esteban C., Raya M., Kawakami H., Martí M., Dubova I., Izpisúa Belmonte J. C., 
-Wnt/beta-catenin signaling regulates vertebrate limb regeneration. Genes Dev.
-20, 
-3232–3237 (2006).
-- {{cite key="R12" doi="10.1006/dbio.2001.0180" pmid="11319858" label="12." text="12."}}  (2001). Yokoyama H., Ide H., Tamura K., 
-FGF-10 stimulates limb regeneration ability in Xenopus laevis. Dev. Biol.
-233, 
-72–79 (2001).
-- {{cite key="R13" doi="10.1242/dev.181016" pmid="31578190" label="13." text="13."}}  (2019). Cox B. D., Yun M. H., Poss K. D., 
-Can laboratory model systems instruct human limb regeneration?
-Development
-146, 
-dev181016 (2019).
-- {{cite key="R14" doi="10.1242/dev.167700" pmid="31332037" label="14." text="14."}}  (2019). Joven A., Elewa A., Simon A., 
-Model systems for regeneration: Salamanders. Development
-146, 
-dev167700 (2019).
-- {{cite key="R15" doi="10.1186/1749-8104-9-12" pmid="24885550" label="15." text="15."}}  (2014). Lee-Liu D., Moreno M., Almonacid L. I., Tapia V. S., Muñoz R., von Marées J., Gaete M., Melo F., Larraín J., 
-Genome-wide expression profile of the response to spinal cord injury in Xenopus laevis reveals extensive differences between regen
-- {{cite key="R16" doi="10.1186/1471-213X-14-32" pmid="25063185" label="16." text="16."}}  (2014). Rao N., Song F., Jhamb D., Wang M., Milner D. J., Price N. M., Belecky-Adams T. L., Palakal M. J., Cameron J. A., Li B., Chen X., Stocum D. L., 
-Proteomic analysis of fibroblastema formation in regenerating hind limbs of Xenopus laevis frog
-- {{cite key="R17" doi="10.1016/j.devcel.2020.01.026" pmid="32097654" label="17." text="17."}}  (2020). Johnson G. L., Masias E. J., Lehoczky J. A., 
-Cellular heterogeneity and lineage restriction during mouse digit tip regeneration at single-cell resolution. Dev. Cell
-52, 
-525–540 e525 (2020).
-- {{cite key="R18" doi="10.1016/j.gde.2019.06.014" pmid="31442749" label="18." text="18."}}  (2019). Whited J. L., Levin M., 
-Bioelectrical controls of morphogenesis: From ancient mechanisms of cell coordination to biomedical opportunities. Curr. Opin. Genet. Dev.
-57, 
-61–69 (2019).
-- {{cite key="R19" doi="10.1387/ijdb.180002jw" pmid="29943379" label="19." text="19."}}  (2018). Payzin-Dogru D., Whited J. L., 
-An integrative framework for salamander and mouse limb regeneration. Int. J. Dev. Biol.
-62, 
-393–402 (2018).
-- {{cite key="R20" doi="10.1016/j.ydbio.2016.04.009" pmid="27109192" label="20." text="20."}}  (2017). Tandon P., Conlon F., Furlow J. D., Horb M. E., 
-Expanding the genetic toolkit in Xenopus: Approaches and opportunities for human disease modeling. Dev. Biol.
-426, 
-325–335 (2017).
-- {{cite key="R21" doi="10.1177/154405910808700909" pmid="18719206" label="21." text="21."}}  (2008). Tseng A. S., Levin M., 
-Tail regeneration in Xenopus laevis as a model for understanding tissue repair. J. Dent. Res.
-87, 
-806–816 (2008).
-- {{cite key="R22" doi="10.1016/s0022-3468(74)80220-4" pmid="4473530" label="22." text="22."}}  (1974). Illingworth C. M., 
-Trapped fingers and amputated finger tips in children. J. Pediatr. Surg.
-9, 
-853–858 (1974).
-- {{cite key="R23" doi="10.1002/jmor.1051100105" pmid="13885494" label="23." text="23."}}  (1962). Dent J. N., 
-Limb regeneration in larvae and metamorphosing individuals of the South African clawed toad. J. Morphol.
-110, 
-61–77 (1962).
-- {{cite key="R24" doi="10.1002/jez.1402400107" pmid="3772329" label="24." text="24."}}  (1986). Muneoka K., Holler-Dinsmore G., Bryant S. V., 
-Intrinsic control of regenerative loss in Xenopus laevis limbs. J. Exp. Zool.
-240, 
-47–54 (1986).
-- {{cite key="R25" doi="10.1016/j.ydbio.2019.04.011" pmid="31034835" label="25." text="25."}}  (2019). Saito N., Nishimura K., Makanae A., Satoh A., 
-Fgf- and Bmp-signaling regulate gill regeneration in Ambystoma mexicanum. Dev. Biol.
-452, 
-104–113 (2019).
-- {{cite key="R26" doi="10.1016/j.ydbio.2008.01.032" pmid="18329638" label="26." text="26."}}  (2008). Lin G., Slack J. M. W., 
-Requirement for Wnt and FGF signaling in Xenopus tadpole tail regeneration. Dev. Biol.
-316, 
-323–335 (2008).
-- {{cite key="R27" doi="10.1016/j.ydbio.2011.04.017" pmid="21539833" label="27." text="27."}}  (2011). Satoh A., Makanae A., Hirata A., Satou Y., 
-Blastema induction in aneurogenic state and Prrx-1 regulation by MMPs and FGFs in Ambystoma mexicanum limb regeneration. Dev. Biol.
-355, 
-263–274 (2011).
-- {{cite key="R28" doi="10.1186/1471-213X-14-27" pmid="24941877" label="28." text="28."}}  (2014). Taniguchi Y., Watanabe K., Mochii M., 
-Notochord-derived hedgehog is essential for tail regeneration in Xenopus tadpole. BMC Dev. Biol.
-14, 
-27 (2014).
-- {{cite key="R29" doi="10.1016/j.ydbio.2007.12.031" pmid="18234181" label="29." text="29."}}  (2008). Ho D. M., Whitman M., 
-TGF-β signaling is required for multiple processes during Xenopus tail regeneration. Dev. Biol.
-315, 
-203–216 (2008).
-- {{cite key="R30" doi="10.1038/ncb2659" pmid="23314862" label="30." text="30."}}  (2013). Love N. R., Chen Y., Ishibashi S., Kritsiligkou P., Lea R., Koh Y., Gallop J. L., Dorey K., Amaya E., 
-Amputation-induced reactive oxygen species are required for successful Xenopus tadpole tail regeneration. Nat. Cell Biol.
-15, 
-222–228 (2
-- {{cite key="R31" doi="10.1002/dvdy.22011" pmid="19544583" label="31." text="31."}}  (2009). Yakushiji N., Suzuki M., Satoh A., Ide H., Tamura K., 
-Effects of activation of hedgehog signaling on patterning, growth, and differentiation in Xenopus froglet limb regeneration. Dev. Dyn.
-238, 
-1887–1896 (2009).
-- {{cite key="R32" doi="10.1100/tsw.2006.325" pmid="17205185" label="32." text="32."}}  (2006). Suzuki M., Yakushiji N., Nakada Y., Satoh A., Ide H., Tamura K., 
-Limb regeneration in Xenopus laevis froglet. ScientificWorldJournal
-6 (
-suppl. 1), 
-26–37 (2006).
-- {{cite key="R33" doi="10.1016/j.celrep.2018.10.010" pmid="30404012" label="33." text="33."}}  (2018). Herrera-Rincon C., Golding A. S., Moran K. M., Harrison C., Martyniuk C. J., Guay J. A., Zaltsman J., Carabello H., Kaplan D. L., Levin M., 
-Brief local application of progesterone via a wearable bioreactor induces long-term regenerative re
-- {{cite key="R34" doi="10.1371/journal.pone.0155618" pmid="27257960" label="34." text="34."}}  (2016). Golding A., Guay J. A., Herrera-Rincon C., Levin M., Kaplan D. L., 
-A tunable silk hydrogel device for studying limb regeneration in adult Xenopus laevis. PLOS ONE
-11, 
-e0155618 (2016).
-- {{cite key="R35" doi="10.1016/j.medengphy.2010.07.010" pmid="20708956" label="35." text="35."}}  (2010). Hechavarria D., Dewilde A., Braunhut S., Levin M., Kaplan D. L., 
-BioDome regenerative sleeve for biochemical and biophysical stimulation of tissue regeneration. Med. Eng. Phys.
-32, 
-1065–1073 (2010).
-- {{cite key="R36" doi="10.1038/nprot.2011.379" pmid="21959241" label="36." text="36."}}  (2011). Rockwood D. N., Preda R. C., Yücel T., Wang X., Lovett M. L., Kaplan D. L., 
-Materials fabrication from Bombyx mori silk fibroin. Nat. Protoc.
-6, 
-1612–1631 (2011).
-- {{cite key="R37" doi="10.1002/adfm.201400526" pmid="25395921" label="37." text="37."}}  (2014). Partlow B. P., Hanna C. W., Rnjak-Kovacina J., Moreau J. E., Applegate M. B., Burke K. A., Marelli B., Mitropoulos A. N., Omenetto F. G., Kaplan D. L., 
-Highly tunable elastomeric silk biomaterials. Adv. Funct. Mater.
-24, 
-4615–4624 (2014).
-- {{cite key="R38" doi="10.1093/bioinformatics/bts635" pmid="23104886" label="38." text="38."}}  (2013). Dobin A., Davis C. A., Schlesinger F., Drenkow J., Zaleski C., Jha S., Batut P., Chaisson M., Gingeras T. R., 
-STAR: Ultrafast universal RNA-seq aligner. Bioinformatics
-29, 
-15–21 (2013).
-- {{cite key="R39" doi="10.1093/bioinformatics/btt656" pmid="24227677" label="39." text="39."}}  (2014). Liao Y., Smyth G. K., Shi W., 
-featureCounts: An efficient general purpose program for assigning sequence reads to genomic features. Bioinformatics
-30, 
-923–930 (2014).
-- {{cite key="R40" doi="10.1186/gb-2010-11-3-r25" pmid="20196867" label="40." text="40."}}  (2010). Robinson M. D., Oshlack A., 
-A scaling normalization method for differential expression analysis of RNA-seq data. Genome Biol.
-11, 
-R25 (2010).
-- {{cite key="R41" doi="10.1186/gb-2014-15-2-r29" pmid="24485249" label="41." text="41."}}  (2014). Law C. W., Chen Y., Shi W., Smyth G. K., 
-voom: Precision weights unlock linear model analysis tools for RNA-seq read counts. Genome Biol.
-15, 
-R29 (2014).
-- {{cite key="R42" doi="10.1186/1471-2105-7-261" pmid="16712727" label="42." text="42."}}  (2006). Ritchie M. E., Diyagama D., Neilson J., van Laar R., Dobrovic A., Holloway A., Smyth G. K., 
-Empirical array quality weights in the analysis of microarray data. BMC Bioinformatics
-7, 
-261 (2006).
-- {{cite key="R43" doi="10.1093/nar/gkv007" pmid="25605792" label="43." text="43."}}  (2015). Ritchie M. E., Phipson B., Wu D., Hu Y., Law C. W., Shi W., Smyth G. K., 
-limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Res.
-43, 
-e47 (2015).
-- {{cite key="R44" doi="10.1093/bioinformatics/btq401" pmid="20610611" label="44." text="44."}}  (2010). Wu D., Lim E., Vaillant F., Asselin-Labat M. L., Visvader J. E., Smyth G. K., 
-ROAST: Rotation gene set tests for complex microarray experiments. Bioinformatics
-26, 
-2176–2182 (2010).
-- {{cite key="R45" doi="10.1016/j.aanat.2017.12.008" pmid="29408367" label="45." text="45."}}  (2018). Alibardi L., 
-Review: Limb regeneration in humans: Dream or reality?
-Ann. Anat.
-217, 
-1–6 (2018).
-- {{cite key="R46" doi="10.1016/0012-1606(86)90062-x" pmid="3732605" label="46." text="46."}}  (1986). Muneoka K., Fox W. F., Bryant S. V., 
-Cellular contribution from dermis and cartilage to the regenerating limb blastema in axolotls. Dev. Biol.
-116, 
-256–260 (1986).
-- {{cite key="R47" doi="10.1016/j.stem.2008.08.005" pmid="18786412" label="47." text="47."}}  (2008). White R. M., Zon L. I., 
-Melanocytes in development, regeneration, and cancer. Cell Stem Cell
-3, 
-242–252 (2008).
-- {{cite key="R48" doi="10.1002/dvdy.21959" pmid="19384853" label="48." text="48."}}  (2009). Maki N., Suetsugu-Maki R., Tarui H., Agata K., del Rio-Tsonis K., Tsonis P. A., 
-Expression of stem cell pluripotency factors during regeneration in newts. Dev. Dyn.
-238, 
-1613–1616 (2009).
-- {{cite key="R49" doi="10.1016/j.neuron.2004.08.001" pmid="15312649" label="49." text="49."}}  (2004). Atanasoski S., Notterpek L., Lee H. Y., Castagner F., Young P., Ehrengruber M. U., Meijer D., Sommer L., Stavnezer E., Colmenares C., Suter U., 
-The protooncogene Ski controls Schwann cell proliferation and myelination. Neuron
-43, 
-499–511
-- {{cite key="R50" doi="10.1523/JNEUROSCI.2160-16.2016" pmid="27707970" label="50." text="50."}}  (2016). Fleming M. S., Li J. J., Ramos D., Li T., Talmage D. A., Abe S. I., Arber S., Luo W., 
-A RET-ER81-NRG1 signaling pathway drives the development of pacinian corpuscles. J. Neurosci.
-36, 
-10337–10355 (2016).
-- {{cite key="R51" doi="10.1101/2020.09.23.309815" label="51." text="51."}}  (2020). A. Balakrishnan, L. Belfiore, L. Vasan, Y. Touahri, M. Stykel, T. Fleming, R. Midha, J. Biernaskie, C. Schuurmans, Etv5 is not required for Schwann cell development but is required to regulate the Schwann cell response to peripheral nerve i
-- {{cite key="R52" doi="10.3389/fncel.2018.00522" pmid="30687012" label="52." text="52."}}  (2019). McGregor C. E., English A. W., 
-The role of BDNF in peripheral nerve regeneration: Activity-dependent treatments and Val66Met. Front. Cell. Neurosci.
-12, 
-522 (2019).
-- {{cite key="R53" doi="10.1371/journal.pone.0001707" pmid="18320028" label="53." text="53."}}  (2008). Song X. Y., Li F., Zhang F. H., Zhong J. H., Zhou X. F., 
-Peripherally-derived BDNF promotes regeneration of ascending sensory neurons after spinal cord injury. PLOS ONE
-3, 
-e1707 (2008).
-- {{cite key="R54" doi="10.1002/jmor.1051400408" pmid="30332863" label="54." text="54."}}  (1973). Sato N. L., Inoue S., 
-Effects of growth hormone and nutrient on limb regeneration in hypophysectomized adult newts. J. Morphol.
-140, 
-477–485 (1973).
-- {{cite key="R55" doi="10.1002/jbm.a.34648" pmid="23766241" label="55." text="55."}}  (2013). Love R. J., Jones K. S., 
-Transient inhibition of connective tissue infiltration and collagen deposition into porous poly(lactic-co-glycolic acid) discs. J. Biomed. Mater. Res. A
-101, 
-3599–3606 (2013).
-- {{cite key="R56" doi="10.1126/scitranslmed.3010228" pmid="26041709" label="56." text="56."}}  (2015). Zhang Y., Strehin I., Bedelbaeva K., Gourevitch D., Clark L., Leferovich J., Messersmith P. B., Heber-Katz E., 
-Drug-induced regeneration in adult mice. Sci. Transl. Med.
-7, 
-290ra92 (2015).
-- {{cite key="R57" doi="10.1074/jbc.M116.756312" pmid="28232488" label="57." text="57."}}  (2017). Yang X., Yang S., Wang C., Kuang S., 
-The hypoxia-inducible factors HIF1α and HIF2α are dispensable for embryonic muscle development but essential for postnatal muscle regeneration. J. Biol. Chem.
-292, 
-5981–5991 (2017).
-- {{cite key="R58" doi="10.1016/j.it.2007.02.007" pmid="17337246" label="58." text="58."}}  (2007). Ariel A., Serhan C. N., 
-Resolvins and protectins in the termination program of acute inflammation. Trends Immunol.
-28, 
-176–183 (2007).
-- {{cite key="R59" doi="10.1016/j.ydbio.2012.05.015" pmid="22627291" label="59." text="59."}}  (2012). Monaghan J. R., Maden M., 
-Visualization of retinoic acid signaling in transgenic axolotls during limb development and regeneration. Dev. Biol.
-368, 
-63–75 (2012).
-- {{cite key="R60" doi="10.1083/jcb.109.2.903" pmid="2760116" label="60." text="60."}}  (1989). Ffrench-Constant C., Van de Water L., Dvorak H. F., Hynes R. O., 
-Reappearance of an embryonic pattern of fibronectin splicing during wound healing in the adult rat. J. Cell Biol.
-109, 
-903–914 (1989).
-- {{cite key="R61" doi="10.1002/dvdy.1158" pmid="11500976" label="61." text="61."}}  (2001). Altizer A., Moriarty L. J., Bell S. M., Schreiner C. M., Scott W. J., Borgens R. B., 
-Endogenous electric current is associated with normal development of the vertebrate limb. Dev. Dyn.
-221, 
-391–401 (2001).
-- {{cite key="R62" doi="10.1007/BF01965826" pmid="7379971" label="62." text="62."}}  (1980). Petrosky N. S., Tassava R. A., Olsen C. L., 
-Cellular events in denervated limb stumps of Ambystoma larvae during re-innervation and subsequent regeneration. Experientia
-36, 
-601–603 (1980).
-- {{cite key="R63" doi="10.1038/s41536-018-0044-5" pmid="29507774" label="63." text="63."}}  (2018). Iismaa S. E., Kaidonis X., Nicks A. M., Bogush N., Kikuchi K., Naqvi N., Harvey R. P., Husain A., Graham R. M., 
-Comparative regenerative mechanisms across different mammalian tissues. NPJ Regen. Med.
-3, 
-6 (2018).
-- {{cite key="R64" doi="10.1038/s41392-020-00222-7" pmid="32879300" label="64." text="64."}}  (2020). Xie Y., Su N., Yang J., Tan Q., Huang S., Jin M., Ni Z., Zhang B., Zhang D., Luo F., Chen H., Sun X., Feng J. Q., Qi H., Chen L., 
-FGF/FGFR signaling in health and disease. Signal Transduct. Target. Ther.
-5, 
-181 (2020).
-- {{cite key="R65" doi="10.1006/dbio.2000.9641" pmid="10753517" label="65." text="65."}}  (2000). Endo T., Tamura K., Ide H., 
-Analysis of gene expressions during Xenopus forelimb regeneration. Dev. Biol.
-220, 
-296–306 (2000).
-- {{cite key="R66" doi="10.1155/2019/7343957" pmid="31111065" label="66." text="66."}}  (2019). Zhang R., Li X., Liu Y., Gao X., Zhu T., Lu L., 
-Acceleration of bone regeneration in critical-size defect using BMP-9-loaded nHA/ColI/MWCNTs scaffolds seeded with bone marrow mesenchymal stem cells. Biomed. Res. Int.
-2019, 
-7343957 (2019).
-- {{cite key="R67" doi="10.1016/j.ydbio.2019.04.008" pmid="31026439" label="67." text="67."}}  (2019). Vieira W. A., Wells K. M., Raymond M. J., de Souza L., Garcia E., McCusker C. D., 
-FGF, BMP, and RA signaling are sufficient for the induction of complete limb regeneration from non-regenerating wounds on Ambystoma mexicanum limbs. Dev. Bio
-- {{cite key="R68" doi="10.2147/IJN.S158280" pmid="30034234" label="68." text="68."}}  (2018). Zhou P., Wu J., Xia Y., Yuan Y., Zhang H., Xu S., Lin K., 
-Loading BMP-2 on nanostructured hydroxyapatite microspheres for rapid bone regeneration. Int. J. Nanomedicine
-13, 
-4083–4092 (2018).
-- {{cite key="R69" doi="10.1016/j.ydbio.2016.07.005" pmid="27432514" label="69." text="69."}}  (2016). Satoh A., Makanae A., Nishimoto Y., Mitogawa K., 
-FGF and BMP derived from dorsal root ganglia regulate blastema induction in limb regeneration in Ambystoma mexicanum. Dev. Biol.
-417, 
-114–125 (2016).
-- {{cite key="R70" doi="10.1097/PRS.0000000000002290" pmid="27348687" label="70." text="70."}}  (2016). Choi J. W., Jeong W. S., Yang S. J., Park E. J., Oh T. S., Koh K. S., 
-Appropriate and effective dosage of BMP-2 for the Ideal regeneration of calvarial bone defects in beagles. Plast. Reconstr. Surg.
-138, 
-64e–72e (2016).
-- {{cite key="R71" doi="10.1242/dev.042424" pmid="20110320" label="71." text="71."}}  (2010). Yu L., Han M., Yan M., Lee E. C., Lee J., Muneoka K., 
-BMP signaling induces digit regeneration in neonatal mice. Development
-137, 
-551–559 (2010).
-- {{cite key="R72" doi="10.1038/s41467-018-08278-4" pmid="30723209" label="72." text="72."}}  (2019). Yu L., Dawson L. A., Yan M., Zimmel K., Lin Y. L., Dolan C. P., Han M., Muneoka K., 
-BMP9 stimulates joint regeneration at digit amputation wounds in mice. Nat. Commun.
-10, 
-424 (2019).
-- {{cite key="R73" doi="10.1073/pnas.1518874112" pmid="26460010" label="73." text="73."}}  (2015). Lehoczky J. A., Tabin C. J., 
-Lgr6 marks nail stem cells and is required for digit tip regeneration. Proc. Natl. Acad. Sci. U.S.A.
-112, 
-13249–13254 (2015).
-- {{cite key="R74" doi="10.1002/sctm.17-0236" pmid="29405625" label="74." text="74."}}  (2018). Dolan C. P., Dawson L. A., Muneoka K., 
-Digit tip regeneration: Merging regeneration biology with regenerative medicine. Stem Cells Transl. Med.
-7, 
-262–270 (2018).
-- {{cite key="R75" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="75." text="75."}}  (2010). Tseng A. S., Beane W. S., Lemire J. M., Masi A., Levin M., 
-Induction of vertebrate regeneration by a transient sodium current. J. Neurosci.
-30, 
-13192–13200 (2010).
-- {{cite key="R76" doi="10.4161/cib.22595" pmid="23802040" label="76." text="76."}}  (2013). Tseng A., Levin M., 
-Cracking the bioelectric code: Probing endogenous ionic controls of pattern formation. Commun. Integr. Biol.
-6, 
-e22595 (2013).
-- {{cite key="R77" doi="10.1002/ar.b.20082" pmid="16308860" label="77." text="77."}}  (2005). Han M., Yang X., Taylor G., Burdsal C. A., Anderson R. A., Muneoka K., 
-Limb regeneration in higher vertebrates: Developing a roadmap. Anat. Rec. B New Anat.
-287B, 
-14–24 (2005).
-- {{cite key="R78" doi="10.1016/j.devcel.2019.12.004" pmid="31902657" label="78." text="78."}}  (2020). Storer M. A., Mahmud N., Karamboulas K., Borrett M. J., Yuzwa S. A., Gont A., Androschuk A., Sefton M. V., Kaplan D. R., Miller F. D., 
-Acquisition of a unique mesenchymal precursor-like blastema state underlies successful adult mammalian d
-- {{cite key="R79" doi="10.1002/bdrc.20137" pmid="19067422" label="79." text="79."}}  (2008). Muneoka K., Allan C. H., Yang X., Lee J., Han M., 
-Mammalian regeneration and regenerative medicine. Birth Defects Res. C Embryo Today
-84, 
-265–280 (2008).
+- {{cite key="R1" doi="10.1016/j.apmr.2007.11.005" pmid="18295618" label="1." text="1."}}
+- {{cite key="R2" doi="10.1016/s0074-7696(08)61793-3" pmid="6749746" label="2." text="2."}}
+- {{cite key="R6" label="6." text="6."}}
+- {{cite key="R7" doi="10.1080/089419399272395" pmid="10599003" label="7." text="7."}}
+- {{cite key="R8" doi="10.1016/j.stemcr.2015.10.004" pmid="26584542" label="8." text="8."}}
+- {{cite key="R10" doi="10.1016/j.devcel.2012.11.017" pmid="23273877" label="10." text="10."}}
+- {{cite key="R11" doi="10.1101/gad.1475106" pmid="17114576" label="11." text="11."}}
+- {{cite key="R12" doi="10.1006/dbio.2001.0180" pmid="11319858" label="12." text="12."}}
+- {{cite key="R13" doi="10.1242/dev.181016" pmid="31578190" label="13." text="13."}}
+- {{cite key="R16" doi="10.1186/1471-213X-14-32" pmid="25063185" label="16." text="16."}}
+- {{cite key="R17" doi="10.1016/j.devcel.2020.01.026" pmid="32097654" label="17." text="17."}}
+- {{cite key="R18" doi="10.1016/j.gde.2019.06.014" pmid="31442749" label="18." text="18."}}
+- {{cite key="R19" doi="10.1387/ijdb.180002jw" pmid="29943379" label="19." text="19."}}
+- {{cite key="R20" doi="10.1016/j.ydbio.2016.04.009" pmid="27109192" label="20." text="20."}}
+- {{cite key="R21" doi="10.1177/154405910808700909" pmid="18719206" label="21." text="21."}}
+- {{cite key="R22" doi="10.1016/s0022-3468(74)80220-4" pmid="4473530" label="22." text="22."}}
+- {{cite key="R23" doi="10.1002/jmor.1051100105" pmid="13885494" label="23." text="23."}}
+- {{cite key="R24" doi="10.1002/jez.1402400107" pmid="3772329" label="24." text="24."}}
+- {{cite key="R25" doi="10.1016/j.ydbio.2019.04.011" pmid="31034835" label="25." text="25."}}
+- {{cite key="R26" doi="10.1016/j.ydbio.2008.01.032" pmid="18329638" label="26." text="26."}}
+- {{cite key="R27" doi="10.1016/j.ydbio.2011.04.017" pmid="21539833" label="27." text="27."}}
+- {{cite key="R28" doi="10.1186/1471-213X-14-27" pmid="24941877" label="28." text="28."}}
+- {{cite key="R29" doi="10.1016/j.ydbio.2007.12.031" pmid="18234181" label="29." text="29."}}
+- {{cite key="R30" doi="10.1038/ncb2659" pmid="23314862" label="30." text="30."}}
+- {{cite key="R14" doi="10.1242/dev.167700" pmid="31332037" label="14." text="14."}}
+- {{cite key="R31" doi="10.1002/dvdy.22011" pmid="19544583" label="31." text="31."}}
+- {{cite key="R32" doi="10.1100/tsw.2006.325" pmid="17205185" label="32." text="32."}}
+- {{cite key="R33" doi="10.1016/j.celrep.2018.10.010" pmid="30404012" label="33." text="33."}}
+- {{cite key="R34" doi="10.1371/journal.pone.0155618" pmid="27257960" label="34." text="34."}}
+- {{cite key="R35" doi="10.1016/j.medengphy.2010.07.010" pmid="20708956" label="35." text="35."}}
+- {{cite key="R36" doi="10.1038/nprot.2011.379" pmid="21959241" label="36." text="36."}}
+- {{cite key="R37" doi="10.1002/adfm.201400526" pmid="25395921" label="37." text="37."}}
+- {{cite key="R39" doi="10.1093/bioinformatics/btt656" pmid="24227677" label="39." text="39."}}
+- {{cite key="R40" doi="10.1186/gb-2010-11-3-r25" pmid="20196867" label="40." text="40."}}
+- {{cite key="R41" doi="10.1186/gb-2014-15-2-r29" pmid="24485249" label="41." text="41."}}
+- {{cite key="R42" doi="10.1186/1471-2105-7-261" pmid="16712727" label="42." text="42."}}
+- {{cite key="R43" doi="10.1093/nar/gkv007" pmid="25605792" label="43." text="43."}}
+- {{cite key="R44" doi="10.1093/bioinformatics/btq401" pmid="20610611" label="44." text="44."}}
+- {{cite key="R45" doi="10.1016/j.aanat.2017.12.008" pmid="29408367" label="45." text="45."}}
+- {{cite key="R46" doi="10.1016/0012-1606(86)90062-x" pmid="3732605" label="46." text="46."}}
+- {{cite key="R47" doi="10.1016/j.stem.2008.08.005" pmid="18786412" label="47." text="47."}}
+- {{cite key="R48" doi="10.1002/dvdy.21959" pmid="19384853" label="48." text="48."}}
+- {{cite key="R49" doi="10.1016/j.neuron.2004.08.001" pmid="15312649" label="49." text="49."}}
+- {{cite key="R50" doi="10.1523/JNEUROSCI.2160-16.2016" pmid="27707970" label="50." text="50."}}
+- {{cite key="R51" doi="10.1101/2020.09.23.309815" label="51." text="51."}}
+- {{cite key="R52" doi="10.3389/fncel.2018.00522" pmid="30687012" label="52." text="52."}}
+- {{cite key="R53" doi="10.1371/journal.pone.0001707" pmid="18320028" label="53." text="53."}}
+- {{cite key="R54" doi="10.1002/jmor.1051400408" pmid="30332863" label="54." text="54."}}
+- {{cite key="R55" doi="10.1002/jbm.a.34648" pmid="23766241" label="55." text="55."}}
+- {{cite key="R56" doi="10.1126/scitranslmed.3010228" pmid="26041709" label="56." text="56."}}
+- {{cite key="R57" doi="10.1074/jbc.M116.756312" pmid="28232488" label="57." text="57."}}
+- {{cite key="R58" doi="10.1016/j.it.2007.02.007" pmid="17337246" label="58." text="58."}}
+- {{cite key="R59" doi="10.1016/j.ydbio.2012.05.015" pmid="22627291" label="59." text="59."}}
+- {{cite key="R60" doi="10.1083/jcb.109.2.903" pmid="2760116" label="60." text="60."}}
+- {{cite key="R61" doi="10.1002/dvdy.1158" pmid="11500976" label="61." text="61."}}
+- {{cite key="R62" doi="10.1007/BF01965826" pmid="7379971" label="62." text="62."}}
+- {{cite key="R63" doi="10.1038/s41536-018-0044-5" pmid="29507774" label="63." text="63."}}
+- {{cite key="R64" doi="10.1038/s41392-020-00222-7" pmid="32879300" label="64." text="64."}}
+- {{cite key="R65" doi="10.1006/dbio.2000.9641" pmid="10753517" label="65." text="65."}}
+- {{cite key="R66" doi="10.1155/2019/7343957" pmid="31111065" label="66." text="66."}}
+- {{cite key="R72" doi="10.1038/s41467-018-08278-4" pmid="30723209" label="72." text="72."}}
+- {{cite key="R73" doi="10.1073/pnas.1518874112" pmid="26460010" label="73." text="73."}}
+- {{cite key="R74" doi="10.1002/sctm.17-0236" pmid="29405625" label="74." text="74."}}
+- {{cite key="R4" doi="10.1038/srep18353" pmid="26678416" label="4." text="4."}}
+- {{cite key="R75" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="75." text="75."}}
+- {{cite key="R76" doi="10.4161/cib.22595" pmid="23802040" label="76." text="76."}}
+- {{cite key="R77" doi="10.1002/ar.b.20082" pmid="16308860" label="77." text="77."}}
+- {{cite key="R79" doi="10.1002/bdrc.20137" pmid="19067422" label="79." text="79."}}
+- {{cite key="R3" doi="10.1038/s41598-018-24892-0" pmid="29679025" label="3." text="3."}}
+- {{cite key="R5" doi="10.1038/s41598-019-47389-w" pmid="31391536" label="5." text="5."}}
+- {{cite key="R9" doi="10.1160/TH09-10-0688" pmid="20174766" label="9." text="9."}}
+- {{cite key="R15" doi="10.1186/1749-8104-9-12" pmid="24885550" label="15." text="15."}}
+- {{cite key="R38" doi="10.1093/bioinformatics/bts635" pmid="23104886" label="38." text="38."}}
+- {{cite key="R67" doi="10.1016/j.ydbio.2019.04.008" pmid="31026439" label="67." text="67."}}
+- {{cite key="R68" doi="10.2147/IJN.S158280" pmid="30034234" label="68." text="68."}}
+- {{cite key="R69" doi="10.1016/j.ydbio.2016.07.005" pmid="27432514" label="69." text="69."}}
+- {{cite key="R70" doi="10.1097/PRS.0000000000002290" pmid="27348687" label="70." text="70."}}
+- {{cite key="R71" doi="10.1242/dev.042424" pmid="20110320" label="71." text="71."}}
+- {{cite key="R78" doi="10.1016/j.devcel.2019.12.004" pmid="31902657" label="78." text="78."}}

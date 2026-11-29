@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2013TsengCrackingTheBioelectricCodeProbingEnd
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Cracking the bioelectric code: probing endogenous ionic controls of pattern formation , Communicative & Integrative Biology , 6(1): e22595
 
 ## Abstract
@@ -56,10 +55,6 @@ As is beginning to be appreciated for astrocyte and glial networks,{{cite key="R
 
 ## Supplementary Material
 
-Additional materialClick here for additional data file.
-
-Additional materialClick here for additional data file.
-
 ## Acknowledgments
 
 We thank Anne Rajnicek, Colin McCaig and other members of the bioelectricity community, Daniel C. Dennett, and the Levin Lab for many useful discussions. This work is supported by National Institutes of Health (EY018168, AR061988, GM078484, AR055993), the G. Harold and Leila Y. Mathers Charitable Foundation and the Telemedicine and Advanced Technology Research Center at the US Army Medical Research and Materiel Command through awardW81XWH-10–2-0058.
@@ -89,10 +84,6 @@ Lund E. Bioelectric fields and growth. Austin: Univ. of Texas Press, 1947.2.Levi
 ## Associated Data
 
 ## Supplementary Materials
-
-Additional materialClick here for additional data file.
-
-Additional materialClick here for additional data file.
 
 ## Bibliography
 

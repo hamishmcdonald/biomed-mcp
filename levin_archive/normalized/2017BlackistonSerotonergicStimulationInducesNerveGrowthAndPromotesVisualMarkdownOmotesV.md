@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2017BlackistonSerotonergicStimulationInducesN
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a vertebrate model of induced sensory plasticity , npj Regenerative Medicine , 2: 8
 
 ## Abstract
@@ -128,8 +127,6 @@ Statistical analyses were performed using Prism v.5 (GraphPad Software, La Jolla
 
 Bach-y-Rita, P. & S, W. K. Sensory substitution and the human-machine interface. Trends Cogn. Sci. 7 , 541–546 2003.
 
-Article PubMed Google Scholar
-
 - Bach-y-Rita, P. Brain Plasticity . 113-118 {{cite key="Mosby_1988" text="Mosby, 1988"}}.
 
 Bach-y-Rita, P. Brain Plasticity . 113-118 {{cite key="Mosby_1988" text="Mosby, 1988"}}.
@@ -138,13 +135,9 @@ Bach-y-Rita, P. Brain Plasticity . 113-118 {{cite key="Mosby_1988" text="Mosby, 
 
 Arno, P. et al. Occipital activation by pattern recognition in the early blind using auditory substitution for vision. Neuroimage 13 , 632–645, doi: 10.1006/nimg.2000.0731 2001.
 
-Article CAS PubMed Google Scholar
-
 - De Volder, A. G. et al. Changes in occipital cortex activity in early blind humans using a sensory substitution device. Brain Res. 826 , 128–134, doi: 10.1016/S0006-8993(99)01275-5 1999. Article PubMed Google Scholar
 
 De Volder, A. G. et al. Changes in occipital cortex activity in early blind humans using a sensory substitution device. Brain Res. 826 , 128–134, doi: 10.1016/S0006-8993(99)01275-5 1999.
-
-Article PubMed Google Scholar
 
 - Bach-y-Rita, P. Nonsynapctic Diffusion Neurotransmission and Late Brain Reorganization {{cite key="Demos_Vermande_1995" text="Demos-Vermande, 1995"}}.
 
@@ -154,49 +147,33 @@ Bach-y-Rita, P. Nonsynapctic Diffusion Neurotransmission and Late Brain Reorgani
 
 De Volder, A. G. et al. Auditory triggered mental imagery of shape involves visual association areas in early blind humans. Neuroimage 14 , 129–139, doi: 10.1006/nimg.2001.0782 2001.
 
-Article PubMed Google Scholar
-
 - Meijer, P. B. An experimental system for auditory image representations. IEEE Trans. Biomed. Eng. 39 , 112–121, doi: 10.1109/10.121642 1992. Article CAS PubMed Google Scholar
 
 Meijer, P. B. An experimental system for auditory image representations. IEEE Trans. Biomed. Eng. 39 , 112–121, doi: 10.1109/10.121642 1992.
-
-Article CAS PubMed Google Scholar
 
 - Tyler, M., Danilov, Y. & Bach, Y. R. P. Closing an open-loop control system: vestibular substitution through the tongue. J. Integr. Neurosci. 2 , 159–164 2003. Article PubMed Google Scholar
 
 Tyler, M., Danilov, Y. & Bach, Y. R. P. Closing an open-loop control system: vestibular substitution through the tongue. J. Integr. Neurosci. 2 , 159–164 2003.
 
-Article PubMed Google Scholar
-
 - Karcher, S. M., Fenzlaff, S., Hartmann, D., Nagel, S. K. & Konig, P. Sensory augmentation for the blind. Front. Hum. Neurosci. 6 , 37, doi: 10.3389/fnhum.2012.00037 2012. Article PubMed PubMed Central Google Scholar
 
 Karcher, S. M., Fenzlaff, S., Hartmann, D., Nagel, S. K. & Konig, P. Sensory augmentation for the blind. Front. Hum. Neurosci. 6 , 37, doi: 10.3389/fnhum.2012.00037 2012.
-
-Article PubMed PubMed Central Google Scholar
 
 - Nakano, T. et al. Self-formation of optic cups and storable stratified neural retina from human ESCs. Cell Stem Cell 10 , 771–785, doi: 10.1016/j.stem.2012.05.009 2012. Article CAS PubMed Google Scholar
 
 Nakano, T. et al. Self-formation of optic cups and storable stratified neural retina from human ESCs. Cell Stem Cell 10 , 771–785, doi: 10.1016/j.stem.2012.05.009 2012.
 
-Article CAS PubMed Google Scholar
-
 - Eiraku, M. et al. Self-organizing optic-cup morphogenesis in three-dimensional culture. Nature 472 , 51–56, doi: 10.1038/nature09941 2011. Article CAS PubMed Google Scholar
 
 Eiraku, M. et al. Self-organizing optic-cup morphogenesis in three-dimensional culture. Nature 472 , 51–56, doi: 10.1038/nature09941 2011.
-
-Article CAS PubMed Google Scholar
 
 - Haydon, P. G., McCobb, D. P. & Kater, S. B. The regulation of neurite outgrowth, growth cone motility, and electrical synaptogenesis by serotonin. J. Neurobiol. 18 , 197–215, doi: 10.1002/neu.480180206 1987. Article CAS PubMed Google Scholar
 
 Haydon, P. G., McCobb, D. P. & Kater, S. B. The regulation of neurite outgrowth, growth cone motility, and electrical synaptogenesis by serotonin. J. Neurobiol. 18 , 197–215, doi: 10.1002/neu.480180206 1987.
 
-Article CAS PubMed Google Scholar
-
 - Bonnin, A., Torii, M., Wang, L., Rakic, P. & Levitt, P. Serotonin modulates the response of embryonic thalamocortical axons to netrin-1. Nat. Neurosci. 10 , 588–597, doi: 10.1038/nn1896 2007. Article CAS PubMed Google Scholar
 
 Bonnin, A., Torii, M., Wang, L., Rakic, P. & Levitt, P. Serotonin modulates the response of embryonic thalamocortical axons to netrin-1. Nat. Neurosci. 10 , 588–597, doi: 10.1038/nn1896 2007.
-
-Article CAS PubMed Google Scholar
 
 - Upton, A. L. et al. Excess of serotonin (5-HT) alters the segregation of ispilateral and contralateral retinal projections in monoamine oxidase A knock-out mice: possible role of 5-HT uptake in retinal ganglion cells during development. J. Neurosci. 19 , 7007–7024 1999. CAS PubMed Google Scholar
 
@@ -208,8 +185,6 @@ CAS PubMed Google Scholar
 
 Elliott, K. L. & Fritzsch, B. Transplantation of Xenopus laevis ears reveals the ability to form afferent and efferent connections with the spinal cord. Int. J. Dev. Biol. 54 , 1443–1451, doi: 10.1387/ijdb.103061ke 2010.
 
-Article PubMed Google Scholar
-
 - Elliott, K. L., Houston, D. W. & Fritzsch, B. Transplantation of Xenopus laevis tissues to determine the ability of motor neurons to acquire a novel target. PLoS ONE 8 , e55541, doi: 10.1371/journal.pone.0055541 2013. Article CAS PubMed PubMed Central Google Scholar
 
 Elliott, K. L., Houston, D. W. & Fritzsch, B. Transplantation of Xenopus laevis tissues to determine the ability of motor neurons to acquire a novel target. PLoS ONE 8 , e55541, doi: 10.1371/journal.pone.0055541 2013.
@@ -220,37 +195,25 @@ Article CAS PubMed PubMed Central Google Scholar
 
 Elliott, K. L., Houston, D. W. & Fritzsch, B. Sensory afferent segregation in three-eared frogs resemble the dominance columns observed in three-eyed frogs. Sci. Rep. 5 , 8338, doi: 10.1038/srep08338 2015.
 
-Article PubMed PubMed Central Google Scholar
-
 - Constantine-Paton, M. & Capranica, R. R. Axonal guidance of developing optic nerves in the frog. II. Electrophysiological studies of the projection from transplanted eye primordia. J. Comp. Neurol. 170 , 33–51, doi: 10.1002/cne.901700104 1976. Article CAS PubMed Google Scholar
 
 Constantine-Paton, M. & Capranica, R. R. Axonal guidance of developing optic nerves in the frog. II. Electrophysiological studies of the projection from transplanted eye primordia. J. Comp. Neurol. 170 , 33–51, doi: 10.1002/cne.901700104 1976.
-
-Article CAS PubMed Google Scholar
 
 - Constantine-Paton, M. & Capranica, R. R. Axonal guidance of developing optic nerves in the frog. I. Anatomy of the projection from transplanted eye primordia. J. Comp. Neurol. 170 , 17–31, doi: 10.1002/cne.901700103 1976. Article CAS PubMed Google Scholar
 
 Constantine-Paton, M. & Capranica, R. R. Axonal guidance of developing optic nerves in the frog. I. Anatomy of the projection from transplanted eye primordia. J. Comp. Neurol. 170 , 17–31, doi: 10.1002/cne.901700103 1976.
 
-Article CAS PubMed Google Scholar
-
 - Constantine-Paton, M. & Caprianica, R. R. Central projection of optic tract from translocated eyes in the leopard frog ( Rana pipiens ). Science 189 , 480–482 1975. Article CAS PubMed Google Scholar
 
 Constantine-Paton, M. & Caprianica, R. R. Central projection of optic tract from translocated eyes in the leopard frog ( Rana pipiens ). Science 189 , 480–482 1975.
-
-Article CAS PubMed Google Scholar
 
 - Blackiston, D. J. & Levin, M. Ectopic eyes outside the head in Xenopus tadpoles provide sensory data for light-mediated learning. J. Exp. Biol. 216 , 1031–1040, doi: 10.1242/jeb.074963 2013. Article PubMed PubMed Central Google Scholar
 
 Blackiston, D. J. & Levin, M. Ectopic eyes outside the head in Xenopus tadpoles provide sensory data for light-mediated learning. J. Exp. Biol. 216 , 1031–1040, doi: 10.1242/jeb.074963 2013.
 
-Article PubMed PubMed Central Google Scholar
-
 - Levin, M. Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo. Mol. Biol. Cell 25 , 3835–3850, doi: 10.1091/mbc.E13-12-0708 2014. Article PubMed PubMed Central Google Scholar
 
 Levin, M. Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo. Mol. Biol. Cell 25 , 3835–3850, doi: 10.1091/mbc.E13-12-0708 2014.
-
-Article PubMed PubMed Central Google Scholar
 
 - Levin, M. Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities. Wiley Interdiscip. Rev. Syst. Biol. Med. 5 , 657–676, doi: 10.1002/wsbm.1236 2013. Article CAS PubMed PubMed Central Google Scholar
 
@@ -262,13 +225,9 @@ Article CAS PubMed PubMed Central Google Scholar
 
 Blackiston, D. J., Anderson, G. M., Rahman, N., Bieck, C. & Levin, M. A novel method for inducing nerve growth via modulation of host resting potential: gap junction-mediated and serotonergic signaling mechanisms. Neurotherapeutics 12 , 170–184, doi: 10.1007/s13311-014-0317-7 2015.
 
-Article CAS PubMed Google Scholar
-
 - Blackiston, D., Adams, D. S., Lemire, J. M., Lobikin, M. & Levin, M. Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway. Dis. Model Mech. 4 , 67–85, doi: 10.1242/dmm.005561 2011. Article CAS PubMed Google Scholar
 
 Blackiston, D., Adams, D. S., Lemire, J. M., Lobikin, M. & Levin, M. Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway. Dis. Model Mech. 4 , 67–85, doi: 10.1242/dmm.005561 2011.
-
-Article CAS PubMed Google Scholar
 
 - Blackiston, D. J. & Levin, M. Aversive training methods in Xenopus laevis : general principles. Cold Spring Harb. Protoc. 2012 , doi: 10.1101/pdb.top068338 2012.
 
@@ -277,8 +236,6 @@ Blackiston, D. J. & Levin, M. Aversive training methods in Xenopus laevis : gene
 - Blackiston, D. J. & Levin, M. Inversion of left-right asymmetry alters performance of Xenopus tadpoles in nonlateralized cognitive tasks. Anim. Behav. 86 , 459–466, doi: 10.1016/j.anbehav.2013.05.043 2013. Article PubMed PubMed Central Google Scholar
 
 Blackiston, D. J. & Levin, M. Inversion of left-right asymmetry alters performance of Xenopus tadpoles in nonlateralized cognitive tasks. Anim. Behav. 86 , 459–466, doi: 10.1016/j.anbehav.2013.05.043 2013.
-
-Article PubMed PubMed Central Google Scholar
 
 - Salichon, N. et al. Excessive activation of serotonin (5-HT) 1B receptors disrupts the formation of sensory maps in monoamine oxidase a and 5-HT transporter knock-out mice. J. Neurosci. 21 , 884–896 2001. CAS PubMed Google Scholar
 
@@ -290,49 +247,33 @@ CAS PubMed Google Scholar
 
 Upton, A. L. et al. Lack of 5-HT(1B) receptor and of serotonin transporter have different effects on the segregation of retinal axons in the lateral geniculate nucleus compared to the superior colliculus. Neuroscience 111 , 597–610 2002.
 
-Article CAS PubMed Google Scholar
-
 - Piper, M., van Horck, F. & Holt, C. The role of cyclic nucleotides in axon guidance. Adv. Exp. Med. Biol. 621 , 134–143, doi: 10.1007/978-0-387-76715-4_10 2007. Article PubMed PubMed Central Google Scholar
 
 Piper, M., van Horck, F. & Holt, C. The role of cyclic nucleotides in axon guidance. Adv. Exp. Med. Biol. 621 , 134–143, doi: 10.1007/978-0-387-76715-4_10 2007.
-
-Article PubMed PubMed Central Google Scholar
 
 - Gorshkov, K. & Zhang, J. Visualization of cyclic nucleotide dynamics in neurons. Front. Cell. Neurosci. 8 , 395, doi: 10.3389/fncel.2014.00395 2014. Article PubMed PubMed Central Google Scholar
 
 Gorshkov, K. & Zhang, J. Visualization of cyclic nucleotide dynamics in neurons. Front. Cell. Neurosci. 8 , 395, doi: 10.3389/fncel.2014.00395 2014.
 
-Article PubMed PubMed Central Google Scholar
-
 - De Volder, A. G. et al. Changes in occipital cortex activity in early blind humans using a sensory substitution device. Brain Res. 826 , 128–134 1999. Article PubMed Google Scholar
 
 De Volder, A. G. et al. Changes in occipital cortex activity in early blind humans using a sensory substitution device. Brain Res. 826 , 128–134 1999.
-
-Article PubMed Google Scholar
 
 - Dobelle, W. H. Artificial vision for the blind by connecting a television camera to the visual cortex. ASAIO J. 46 , 3–9 2000. Article CAS PubMed Google Scholar
 
 Dobelle, W. H. Artificial vision for the blind by connecting a television camera to the visual cortex. ASAIO J. 46 , 3–9 2000.
 
-Article CAS PubMed Google Scholar
-
 - Humayun, M. S. et al. Visual perception in a blind subject with a chronic microelectronic retinal prosthesis. Vision Res. 43 , 2573–2581 2003. Article PubMed Google Scholar
 
 Humayun, M. S. et al. Visual perception in a blind subject with a chronic microelectronic retinal prosthesis. Vision Res. 43 , 2573–2581 2003.
-
-Article PubMed Google Scholar
 
 - Ptito, M., Moesgaard, S. M., Gjedde, A. & Kupers, R. Cross-modal plasticity revealed by electrotactile stimulation of the tongue in the congenitally blind. Brain 128 , 606–614, doi: 10.1093/brain/awh380 2005. Article PubMed Google Scholar
 
 Ptito, M., Moesgaard, S. M., Gjedde, A. & Kupers, R. Cross-modal plasticity revealed by electrotactile stimulation of the tongue in the congenitally blind. Brain 128 , 606–614, doi: 10.1093/brain/awh380 2005.
 
-Article PubMed Google Scholar
-
 - Wassersug, R. J. & Hessler, C. M. Tadpole behaviour: aggregation in larval Xenopus laevis . Anim. Behav. 19 , 386–389 1971. Article CAS PubMed Google Scholar
 
 Wassersug, R. J. & Hessler, C. M. Tadpole behaviour: aggregation in larval Xenopus laevis . Anim. Behav. 19 , 386–389 1971.
-
-Article CAS PubMed Google Scholar
 
 - Sive, H. L., Grainger, R. M. & Harland, R. M. Early Development of Xenopus laevis Cold Spring Harbor Laboratory {{cite key="Press_2000" text="Press, 2000"}}.
 
@@ -350,13 +291,9 @@ Blackiston, D., Vandenberg, L. N. & Levin, M. High-throughput Xenopus laevis imm
 
 Blackiston, D., Shomrat, T., Nicolas, C. L., Granata, C. & Levin, M. A second-generation device for automated training and quantitative behavior analyses of molecularly-tractable model organisms. PLoS ONE 5 , e14370, doi: 10.1371/journal.pone.0014370 2010.
 
-Article PubMed PubMed Central Google Scholar
-
 - Rohlich, P. & Szel, A. Photoreceptor cells in the Xenopus retina. Microsc. Res. Tech. 50 , 327–337 2000. doi:10.1002/1097-00292000090150:5<327::AID-JEMT2>3.0.CO;2-P. Article CAS PubMed Google Scholar
 
 Rohlich, P. & Szel, A. Photoreceptor cells in the Xenopus retina. Microsc. Res. Tech. 50 , 327–337 2000. doi:10.1002/1097-00292000090150:5<327::AID-JEMT2>3.0.CO;2-P.
-
-Article CAS PubMed Google Scholar
 
 Download references
 

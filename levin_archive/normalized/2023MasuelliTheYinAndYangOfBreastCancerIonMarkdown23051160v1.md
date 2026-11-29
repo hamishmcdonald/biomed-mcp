@@ -52,7 +52,7 @@ This suggests that the L and R glands generate a difference in the bioelectric s
 
 ### 2.2. Bioinformatic Approach: ICH Gene Signature Involved in L-R Bioelectric Differences
 
-Ion channels play a major role in regulating the bioelectrical properties of tumors. To further investigate which ICH may play a relevant role, we switched to a bioinformatic approach. We obtained a list of human ICH genes from the HGNC database. The list contained 330 genes, of which the expression levels of 319 were
+Ion channels play a major role in regulating the bioelectrical properties of tumors. To further investigate which ICH may play a relevant role, we switched to a bioinformatic approach. We obtained a list of human ICH genes from the HGNC database. The list contained 330 genes, of which the expression levels of 319 were downloaded from 781 invasive breast tumors in The Cancer Genome Atlas (TCGA) dataset, comprising 393 L-sided and 388 R-sided tumors.
 
 To determine whether a set of ICH genes contributed in a relevant way to the L-R differences, we used the computational method Gene Set Enrichment Analysis (GSEA). We selected the four gene sets that showed significant difference, particularly a consistent decrease of their expression in L-sided tumors ( p < 0.05; FDR < 0.1): WP-ENERGY-METABOLISM (collection: C2), REACTOME-PHASE-0-RAPID-DEPOLARISATION (collection: C2), REACTOME_CARDIAC-CONDUCTION (collection: C2), and CANCER-MODULES (collection: C4). By combining these gene sets, we identified the leading genes that were associated with the tumor laterality: CACNA1C , CACNA2D2 , CACNB2 , KCNJ11 , SCN3A , and SCN3B , signature that we called: 6-ICH signature.
 
@@ -160,7 +160,7 @@ One µg of total RNA was used for the synthesis of cDNA using M-MLV retro-transc
 
 Human ICH genes were obtained from the HUGO Gene Nomenclature Committee (HGNC) database https://www.genenames.org/data/genegroup/#!/group/177 , accessed on 10 {{cite key="February_2023" text="February, 2023"}}.
 
-Gene expression and laterality data of primary breast tumors were tools for differential gene expression (DGE), enrichment analyses, and Kaplan-Meier curves were used.
+Gene expression and laterality data of primary breast tumors were downloaded from The Cancer Genome Atlas (TCGA)-Xena Functional Genomics Explorer-UCSC https://xenabrowser.net/ , accessed on 16 {{cite key="June_2023" text="June, 2023"}} (TCGA-Breast Cancer dataset) and exploration tools for differential gene expression (DGE), enrichment analyses, and Kaplan-Meier curves were used.
 
 Dataset enrichment score analyses to compare L-R tumors were performed using the computational method gene set enrichment analysis (GSEA). GSEA allows it to be determined whether pre-defined gene sets show significant differences between two phenotypes (in this case, L- and R-sided tumors). Based on gene expression data from these two biological states, GSEA calculates and ranks the DGE, searches for the gene sets in the Human Molecular Signature Database (MSigDB) containing 33,591 gene sets and identifies the top ones that significantly contribute to the differences between the phenotypes. Leading-edge analysis using the GSEA tool, was used to find associated gene signatures.
 
@@ -329,10 +329,3 @@ Disclaimer/Publisher’s Note: The statements, opinions and data contained in al
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 No new data were created in this study. Data sharing is not applicable to this article.
-
-## Bibliography
-
-- {{cite key="June_2023" text="June, 2023"}}
-- {{cite key="May_2023" text="May, 2023"}}
-- {{cite key="September_2016" text="September, 2016"}}
-- {{cite key="February_2023" text="February, 2023"}}

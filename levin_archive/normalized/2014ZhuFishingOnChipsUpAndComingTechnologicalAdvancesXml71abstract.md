@@ -96,82 +96,81 @@ Conventional methods for screening small vertebrate model organisms, such as fis
 
 ## Bibliography
 
-- {{cite key="R1" doi="10.1002/cyto.a.21070" pmid="21548078" label="1." text="Wlodkowic et al., 2011"}}
-- {{cite key="R2" doi="10.1111/j.1476-5381.2010.00725.x" pmid="20423335" label="2." text="Giacomotto et al., 2010"}}
-- {{cite key="R3" doi="10.1002/dvdy.21967" pmid="19441060" label="3." text="Wheeler et al., 2009"}}
-- {{cite key="R4" doi="10.1002/bdrc.20206" pmid="21671352" label="4." text="Ali et al., 2011"}}
-- {{cite key="R5" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="5." text="Tseng et al., 2010"}}
-- {{cite key="R9" doi="10.1242/dev.073759" pmid="22159581" label="9." text="Pai et al., 2012"}}
-- {{cite key="R10" doi="10.1038/nrd1606" pmid="15688071" label="10." text="Zon et al., 2005"}}
-- {{cite key="R13" doi="10.1242/dmm.012138" pmid="23929939" label="13." text="Pratt et al., 2013"}}
-- {{cite key="R14" doi="10.2174/138920009787522197" pmid="19275547" label="14." text="Chakraborty et al., 2009"}}
-- {{cite key="R15" doi="10.1126/science.1183090" pmid="20075256" label="15." text="Rihel et al., 2010"}}
-- {{cite key="R16" doi="10.1007/s10529-008-9868-1" pmid="18931972" label="16." text="Mandrekar et al., 2009"}}
-- {{cite key="R20" doi="10.1016/j.reprotox.2009.05.004" pmid="19447169" label="20." text="Selderslaghs et al., 2009"}}
-- {{cite key="R21" label="21." text="Ahmad et al., 2012"}}
-- {{cite key="R24" doi="10.1517/17425250902882128" pmid="19368493" label="24." text="Eimon et al., 2009"}}
-- {{cite key="R25" doi="10.1096/fj.10-161018" pmid="20601526" label="25." text="van Ham et al., 2010"}}
-- {{cite key="R30" doi="10.1016/j.bbrc.2012.04.110" pmid="22560901" label="30." text="Li et al., 2012"}}
-- {{cite key="R31" doi="10.1111/j.1749-6632.2000.tb06875.x" pmid="11083105" label="31." text="Carvan et al., 2000"}}
-- {{cite key="R34" doi="10.1007/s11356-008-0018-z" pmid="18575912" label="34." text="Scholz et al., 2008"}}
-- {{cite key="R35" doi="10.1016/j.cbpc.2008.11.006" pmid="19095081" label="35." text="Lammer et al., 2009"}}
-- {{cite key="R36" doi="10.1385/0-89603-282-5:311" pmid="7550662" label="36." text="Davies et al., 1995"}}
-- {{cite key="R39" doi="10.1007/s10646-006-0102-4" pmid="17077997" label="39." text="Richards et al., 2006"}}
-- {{cite key="R40" doi="10.1039/b506103b" pmid="16880986" label="40." text="Tomlinson et al., 2005"}}
-- {{cite key="R41" doi="10.1039/b818695b" pmid="19396374" label="41." text="Tomlinson et al., 2009"}}
-- {{cite key="R12" doi="10.1242/bio.20133665" pmid="23519324" label="12." text="Adams et al., 2013"}}
-- {{cite key="R42" doi="10.1002/biot.201200129" pmid="23161817" label="42." text="Hwang et al., 2013"}}
-- {{cite key="R43" doi="10.1146/annurev-bioeng-071910-124703" pmid="21756142" label="43." text="Yanik et al., 2011"}}
-- {{cite key="R44" doi="10.1016/j.tiv.2009.05.014" pmid="19486937" label="44." text="Lammer et al., 2009"}}
-- {{cite key="R45" doi="10.1039/b701116d" pmid="17713611" label="45." text="Funfak et al., 2007"}}
-- {{cite key="R46" doi="10.1039/b906257b" pmid="19636473" label="46." text="Son et al., 2009"}}
-- {{cite key="R47" doi="10.1039/b210825a" pmid="15100802" label="47." text="Paik et al., 2003"}}
-- {{cite key="R48" doi="10.1039/b307628h" pmid="15007455" label="48." text="Paik et al., 2003"}}
-- {{cite key="R49" doi="10.1089/zeb.2008.0572" pmid="19292670" label="49." text="Shen et al., 2009"}}
-- {{cite key="R50" doi="10.1039/c0lc00443j" pmid="21491052" label="50." text="Wielhouwer et al., 2011"}}
-- {{cite key="R51" doi="10.1063/1.3605509" pmid="21799721" label="51." text="Yang et al., 2011"}}
-- {{cite key="R52" doi="10.1039/c1lc20351g" pmid="22146879" label="52." text="Choudhury et al., 2012"}}
-- {{cite key="R53" doi="10.1039/c3lc50099c" pmid="23503983" label="53." text="Bischel et al., 2013"}}
-- {{cite key="R54" doi="10.1371/journal.pone.0036630" pmid="22606275" label="54." text="Akagi et al., 2012"}}
-- {{cite key="R55" doi="10.1063/1.3699971" pmid="22655014" label="55." text="Khoshmanesh et al., 2012"}}
-- {{cite key="R56" doi="10.1073/pnas.0606625104" pmid="17227861" label="56." text="Tan et al., 2007"}}
-- {{cite key="R57" label="57." text="Wang et al., 2012"}}
-- {{cite key="R58" label="58." text="Zhu et al., 2013"}}
-- {{cite key="R59" label="59." text="Akagi et al., 2012"}}
-- {{cite key="R60" label="60." text="Akagi et al., 2013"}}
-- {{cite key="R61" doi="10.1039/c3cc47285j" pmid="24305733" label="61." text="Zheng et al., 2014"}}
-- {{cite key="R62" doi="10.1016/j.bios.2013.04.033" pmid="23685315" label="62." text="Wang et al., 2013"}}
-- {{cite key="R63" label="63." text="Akagi et al., 2013"}}
-- {{cite key="R64" label="64." text="Zhu et al., 2013"}}
-- {{cite key="R65" doi="10.1039/b806404k" pmid="18941679" label="65." text="Dahan et al., 2008"}}
-- {{cite key="R66" doi="10.1039/c0lc00729c" pmid="21870012" label="66." text="Schaffhauser et al., 2011"}}
-- {{cite key="R67" label="67." text="Akagi et al., 2013"}}
-- {{cite key="R68" doi="10.1016/j.jala.2010.11.002" pmid="21609691" label="68." text="Graf et al., 2011"}}
-- {{cite key="R69" doi="10.1371/journal.pone.0036690" pmid="22615792" label="69." text="Letamendia et al., 2012"}}
-- {{cite key="R70" doi="10.1002/cyto.a.20351" pmid="17089372" label="70." text="Johnson et al., 2006"}}
-- {{cite key="R71" doi="10.1111/j.1365-2672.2007.03307.x" pmid="17714404" label="71." text="Johnson et al., 2007"}}
-- {{cite key="R72" doi="10.1021/es9008954" pmid="19943663" label="72." text="Fini et al., 2009"}}
-- {{cite key="R73" doi="10.1038/nmeth.1481" pmid="20639868" label="73." text="Pardo-Martin et al., 2010"}}
-- {{cite key="R74" doi="10.1039/c1lc20849g" pmid="22159032" label="74." text="Chang et al., 2012"}}
-- {{cite key="R75" doi="10.1038/nchembio.307" pmid="20081854" label="75." text="Kokel et al., 2010"}}
-- {{cite key="R78" doi="10.1177/1087057110379155" pmid="20930217" label="78." text="Xu et al., 2010"}}
-- {{cite key="R76" doi="10.1002/dvdy.21892" pmid="19235725" label="76." text="Vogt et al., 2009"}}
-- {{cite key="R6" doi="10.1242/dmm.005561" pmid="20959630" label="6." text="Blackiston et al., 2011"}}
-- {{cite key="R7" doi="10.1101/pdb.prot067702" pmid="22474652" label="7." text="Adams et al., 2012"}}
-- {{cite key="R8" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" label="8." text="Lobikin et al., 2012"}}
-- {{cite key="R11" doi="10.1016/j.dci.2011.01.014" pmid="21277325" label="11." text="Robert et al., 2011"}}
-- {{cite key="R17" doi="10.1371/journal.pone.0014694" pmid="21379387" label="17." text="Crawford et al., 2011"}}
-- {{cite key="R18" doi="10.1021/cb100029t" pmid="20166761" label="18." text="Bowman et al., 2010"}}
-- {{cite key="R19" doi="10.1186/1478-811X-8-11" pmid="20540792" label="19." text="Taylor et al., 2010"}}
-- {{cite key="R22" doi="10.1517/17425255.2.2.231" pmid="16866609" label="22." text="Rubinstein et al., 2006"}}
-- {{cite key="R23" doi="10.1089/154065802761001293" pmid="15090155" label="23." text="Parng et al., 2002"}}
-- {{cite key="R25" doi="10.1096/fj.10-161018" pmid="20601526" label="25." text="van et al., 2010"}}
-- {{cite key="R26" doi="10.1371/journal.pone.0031281" pmid="22347456" label="26." text="Ghotra et al., 2012"}}
-- {{cite key="R27" doi="10.1158/0008-5472.CAN-07-3126" pmid="18056466" label="27." text="Tran et al., 2007"}}
-- {{cite key="R28" doi="10.1023/a:1026598300052" pmid="14517415" label="28." text="Serbedzija et al., 1999"}}
-- {{cite key="R29" doi="10.1006/dbio.2002.0711" pmid="12167406" label="29." text="Lawson et al., 2002"}}
-- {{cite key="R32" doi="10.1289/ehp.110-1240712" pmid="11813700" label="32." text="Nerbert et al., 2002"}}
-- {{cite key="R33" doi="10.1007/s10126-008-9113-x" pmid="18537037" label="33." text="Kusik et al., 2008"}}
-- {{cite key="R37" doi="10.3109/01480548908999144" pmid="2714209" label="37." text="Dawson et al., 1989"}}
-- {{cite key="R38" doi="10.1002/jat.848" pmid="12015799" label="38." text="Fort et al., 2002"}}
-- {{cite key="R77" doi="10.3791/1900" pmid="20613708" label="77." text="Vogt et al., 2010"}}
+- {{cite key="R1" doi="10.1002/cyto.a.21070" pmid="21548078" label="1." text="Wlodkowic et al., 2011"}} Wlodkowic, Khoshmanesh, Akagi et al. (2011). Wormometry-on-a-chip: Innovative technologies for in situ analysis of small multicellular organisms Cytometry Part A
+- {{cite key="R2" doi="10.1111/j.1476-5381.2010.00725.x" pmid="20423335" label="2." text="Giacomotto et al., 2010"}} Giacomotto, Ségalat (2010). High-throughput screening and small animal models, where are we? Br J Pharmacol
+- {{cite key="R3" doi="10.1002/dvdy.21967" pmid="19441060" label="3." text="Wheeler et al., 2009"}} Wheeler, Brändli (2009). Simple vertebrate models for chemical genetics and drug discovery screens: Lessons from zebrafish and Xenopus Dev Dyn
+- {{cite key="R4" doi="10.1002/bdrc.20206" pmid="21671352" label="4." text="Ali et al., 2011"}} Ali, Champagne, Spaink et al. (2011). Zebrafish embryos and larvae: A new generation of disease models and drug screens Birth Defects Res C Embryo Today
+- {{cite key="R5" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="5." text="Tseng et al., 2010"}} Tseng, Beane, Lemire et al. (2010). Induction of vertebrate regeneration by a transient sodium current J Neurosci
+- {{cite key="R6" doi="10.1242/dmm.005561" pmid="20959630" label="6." text="Blackiston et al., 2011"}} Blackiston, Adams, Lemire et al. (2011). Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway Dis Model Mech
+- {{cite key="R7" doi="10.1101/pdb.prot067702" pmid="22474652" label="7." text="Adams et al., 2012"}} Adams, Levin (2012). Measuring resting membrane potential using the fluorescent voltage reporters DiBAC4(3) and CC2-DMPE Cold Spring Harbor Protoc
+- {{cite key="R8" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" label="8." text="Lobikin et al., 2012"}} Lobikin, Chernet, Lobo et al. (2012). Resting potential, oncogene-induced tumorigenesis, and metastasis: The bioelectric basis of cancer in vivo Phys Biol
+- {{cite key="R9" doi="10.1242/dev.073759" pmid="22159581" label="9." text="Pai et al., 2012"}} Pai, Aw, Shomrat et al. (2012). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis Development
+- {{cite key="R10" doi="10.1038/nrd1606" pmid="15688071" label="10." text="Zon et al., 2005"}} Zon, Peterson (2005). In vivo drug discovery in the zebrafish Nat Rev Drug Discov
+- {{cite key="R11" doi="10.1016/j.dci.2011.01.014" pmid="21277325" label="11." text="Robert et al., 2011"}} Robert, Cohen (2011). The genus Xenopus as a multispecies model for evolutionary and comparative immunobiology of the 21st century Dev Comp Immunol
+- {{cite key="R12" doi="10.1242/bio.20133665" pmid="23519324" label="12." text="Adams et al., 2013"}} Adams, Tseng, Levin (2013). Light-activation of the Archaerhodopsin H(1)-pump reverses age-dependent loss of vertebrate regeneration: Sparking system-level controls in vivo Biol Open
+- {{cite key="R13" doi="10.1242/dmm.012138" pmid="23929939" label="13." text="Pratt et al., 2013"}} Pratt, Khakhalin (2013). Modeling human neurodevelopmental disorders in the Xenopus tadpole: From mechanisms to therapeutic targets Dis Model Mech
+- {{cite key="R14" doi="10.2174/138920009787522197" pmid="19275547" label="14." text="Chakraborty et al., 2009"}} Chakraborty, Hsu, Wen et al. (2009). Zebrafish: A complete animal model for in vivo drug discovery and development Curr Drug Metab
+- {{cite key="R15" doi="10.1126/science.1183090" pmid="20075256" label="15." text="Rihel et al., 2010"}} Rihel, Prober, Arvanites et al. (2010). Zebrafish behavioral profiling links drugs to biological targets and rest/wake regulation Science
+- {{cite key="R16" doi="10.1007/s10529-008-9868-1" pmid="18931972" label="16." text="Mandrekar et al., 2009"}} Mandrekar, Thakur (2009). Significance of the zebrafish model in the discovery of bioactive molecules from nature Biotechnol Lett
+- {{cite key="R17" doi="10.1371/journal.pone.0014694" pmid="21379387" label="17." text="Crawford et al., 2011"}} Crawford, Liekens, Kamuhabwa et al. (2011). Zebrafish bioassay-guided natural product discovery: isolation of angiogenesis inhibitors from East African medicinal plants PloS One
+- {{cite key="R18" doi="10.1021/cb100029t" pmid="20166761" label="18." text="Bowman et al., 2010"}} Bowman, Zon (2010). Swimming into the future of drug discovery: In vivo chemical screens in zebrafish ACS Chem Biol
+- {{cite key="R19" doi="10.1186/1478-811X-8-11" pmid="20540792" label="19." text="Taylor et al., 2010"}} Taylor, Grant, Temperley et al. (2010). Small molecule screening in zebrafish: An in vivo approach to identifying new chemical tools and drug leads Cell Commun Signal
+- {{cite key="R20" doi="10.1016/j.reprotox.2009.05.004" pmid="19447169" label="20." text="Selderslaghs et al., 2009"}} Selderslaghs, Van Rompay, De Coen et al. (2009). Development of a screening assay to identify teratogenic and embryotoxic chemicals using the zebrafish embryo Reprod Toxicol
+- {{cite key="R21" label="21." text="Ahmad et al., 2012"}} Ahmad, Noldus, Tegelenbosch et al. (2012). Zebrafish embryos and larvae in behavioural assays Behaviour
+- {{cite key="R22" doi="10.1517/17425255.2.2.231" pmid="16866609" label="22." text="Rubinstein et al., 2006"}} Rubinstein (2006). Zebrafish assays for drug toxicity screening Expert Opin Drug Metab Toxicol
+- {{cite key="R23" doi="10.1089/154065802761001293" pmid="15090155" label="23." text="Parng et al., 2002"}} Parng, Seng, Semino et al. (2002). Zebrafish: A preclinical model for drug screening Assay Drug Dev Technol
+- {{cite key="R24" doi="10.1517/17425250902882128" pmid="19368493" label="24." text="Eimon et al., 2009"}} Eimon, Rubinstein (2009). The use of in vivo zebrafish assays in drug toxicity screening Expert Opin Drug Metab Toxicol
+- {{cite key="R25" doi="10.1096/fj.10-161018" pmid="20601526" label="25." text="van et al., 2010"}} van Ham, Mapes, Kokel et al. (2010). Live imaging of apoptotic cells in zebrafish FASEB J
+- {{cite key="R26" doi="10.1371/journal.pone.0031281" pmid="22347456" label="26." text="Ghotra et al., 2012"}} Ghotra, He, de Bont et al. (2012). Automated whole animal bio-imaging assay for human cancer dissemination PloS One
+- {{cite key="R27" doi="10.1158/0008-5472.CAN-07-3126" pmid="18056466" label="27." text="Tran et al., 2007"}} Tran, Sneed, Haider et al. (2007). Automated, quantitative screening assay for antiangiogenic compounds using transgenic zebrafish Cancer Res
+- {{cite key="R28" doi="10.1023/a:1026598300052" pmid="14517415" label="28." text="Serbedzija et al., 1999"}} Serbedzija, Flynn, Willett (1999). Zebrafish angiogenesis: a new model for drug screening Angiogenesis
+- {{cite key="R29" doi="10.1006/dbio.2002.0711" pmid="12167406" label="29." text="Lawson et al., 2002"}} Lawson, Weinstein (2002). In vivo imaging of embryonic vascular development using transgenic zebrafish Dev Biol
+- {{cite key="R30" doi="10.1016/j.bbrc.2012.04.110" pmid="22560901" label="30." text="Li et al., 2012"}} Li, Huang, Huang et al. (2012). Screening of anti-cancer agent using zebrafish: Comparison with the MTTassay Biochem Biophys Res Commun
+- {{cite key="R31" doi="10.1111/j.1749-6632.2000.tb06875.x" pmid="11083105" label="31." text="Carvan et al., 2000"}} Carvan, Dalton, Stuart et al. (2000). Transgenic zebrafish as sentinels for aquatic pollution Ann N Y Acad Sci
+- {{cite key="R32" doi="10.1289/ehp.110-1240712" pmid="11813700" label="32." text="Nerbert et al., 2002"}} Nerbert (2002). Use of reporter genes and vertebrate DNA motifs in transgenic zebrafish as sentinels for assessing aquatic pollution Environ Health Perspect
+- {{cite key="R33" doi="10.1007/s10126-008-9113-x" pmid="18537037" label="33." text="Kusik et al., 2008"}} Kusik, Carvan MJ, Udvadia (2008). Detection of mercury in aquatic environments using EPRE reporter zebrafish Mar Biotechnol
+- {{cite key="R34" doi="10.1007/s11356-008-0018-z" pmid="18575912" label="34." text="Scholz et al., 2008"}} Scholz, Fischer, Gündel et al. (2008). The zebrafish embryo model in environmental risk assessment—applications beyond acute toxicity testing Environ Sci Pollut Res
+- {{cite key="R35" doi="10.1016/j.cbpc.2008.11.006" pmid="19095081" label="35." text="Lammer et al., 2009"}} Lammer, Carr, Wendler et al. (2009). Is the fish embryo toxicity test (FET) with the zebrafish (Danio rerio) a potential alternative for the fish acute toxicity test? Comp Biochem Physiol C Toxicol Pharmacol
+- {{cite key="R36" doi="10.1385/0-89603-282-5:311" pmid="7550662" label="36." text="Davies et al., 1995"}} Davies, Freeman (1995). Frog embryo teratogenesis assay Methods Mol Biol
+- {{cite key="R37" doi="10.3109/01480548908999144" pmid="2714209" label="37." text="Dawson et al., 1989"}} Dawson, Fort, Newell et al. (1989). Developmental toxicity testing with FETAX: Evaluation of five compounds Drug Chem Toxicol
+- {{cite key="R38" doi="10.1002/jat.848" pmid="12015799" label="38." text="Fort et al., 2002"}} Fort, Paul (2002). Enhancing the predictive validity of frog embryo teratogenesis assay—xenopus (FETAX) J Appl Toxicol
+- {{cite key="R39" doi="10.1007/s10646-006-0102-4" pmid="17077997" label="39." text="Richards et al., 2006"}} Richards, Cole (2006). A toxicity and hazard assessment of fourteen pharmaceuticals to Xenopus laevis larvae Ecotoxicology
+- {{cite key="R40" doi="10.1039/b506103b" pmid="16880986" label="40." text="Tomlinson et al., 2005"}} Tomlinson, Field, Wheeler (2005). Xenopus as a model organism in developmental chemical genetic screens Mol Biosyst
+- {{cite key="R41" doi="10.1039/b818695b" pmid="19396374" label="41." text="Tomlinson et al., 2009"}} Tomlinson, Rejzek, Fidock et al. (2009). Chemical genomics identifies compounds affecting Xenopus laevis pigment cell development Mol Biosyst
+- {{cite key="R42" doi="10.1002/biot.201200129" pmid="23161817" label="42." text="Hwang et al., 2013"}} Hwang, Lu (2013). Microfluidic tools for developmental studies of small model organisms–nematodes, fruit flies, and zebrafish Biotechnol J
+- {{cite key="R43" doi="10.1146/annurev-bioeng-071910-124703" pmid="21756142" label="43." text="Yanik et al., 2011"}} Yanik, Rohde, Pardo-Martin (2011). Technologies for micromanipulating, imaging, and phenotyping small invertebrates and vertebrates Annu Rev Biomed Eng
+- {{cite key="R44" doi="10.1016/j.tiv.2009.05.014" pmid="19486937" label="44." text="Lammer et al., 2009"}} Lammer, Kamp, Hisgen et al. (2009). Development of a flow-through system for the fish embryo toxicity test (FET) with the zebrafish (Danio rerio) Toxicol In Vitro
+- {{cite key="R45" doi="10.1039/b701116d" pmid="17713611" label="45." text="Funfak et al., 2007"}} Funfak, Brösing, Brand et al. (2007). Micro fluid segment technique for screening and development studies on Danio rerio embryos Lab Chip
+- {{cite key="R46" doi="10.1039/b906257b" pmid="19636473" label="46." text="Son et al., 2009"}} Son, Garrell (2009). Transport of live yeast and zebrafish embryo on a droplet (“digital”) microfluidic platform Lab Chip
+- {{cite key="R47" doi="10.1039/b210825a" pmid="15100802" label="47." text="Paik et al., 2003"}} Paik, Pamula, Pollack et al. (2003). Electrowetting-based droplet mixers for microfluidic systems Lab Chip
+- {{cite key="R48" doi="10.1039/b307628h" pmid="15007455" label="48." text="Paik et al., 2003"}} Paik, Pamula, Fair (2003). Rapid droplet mixers for digital microfluidic systems Lab Chip
+- {{cite key="R49" doi="10.1089/zeb.2008.0572" pmid="19292670" label="49." text="Shen et al., 2009"}} Shen, Li, Al-Shoaibi et al. (2009). A student team in a University of Michigan biomedical engineering design course constructs a microfluidic bioreactor for studies of zebrafish development Zebrafish
+- {{cite key="R50" doi="10.1039/c0lc00443j" pmid="21491052" label="50." text="Wielhouwer et al., 2011"}} Wielhouwer, Ali, Al-Afandi et al. (2011). Zebrafish embryo development in a microfluidic flow-through system Lab Chip
+- {{cite key="R51" doi="10.1063/1.3605509" pmid="21799721" label="51." text="Yang et al., 2011"}} Yang, Chen, Pan et al. (2011). An integrated microfluidic array system for evaluating toxicity and teratogenicity of drugs on embryonic zebrafish developmental dynamics Biomicrofluidics
+- {{cite key="R52" doi="10.1039/c1lc20351g" pmid="22146879" label="52." text="Choudhury et al., 2012"}} Choudhury, van Noort, Iliescu et al. (2012). Fish and Chips: A microfluidic perfusion platform for monitoring zebrafish development Lab Chip
+- {{cite key="R53" doi="10.1039/c3lc50099c" pmid="23503983" label="53." text="Bischel et al., 2013"}} Bischel, Mader, Green et al. (2013). Zebrafish entrapment by restriction array (ZEBRA) device: A low-cost, agarose-free zebrafish mounting technique for automated imaging Lab Chip
+- {{cite key="R54" doi="10.1371/journal.pone.0036630" pmid="22606275" label="54." text="Akagi et al., 2012"}} Akagi, Khoshmanesh, Evans et al. (2012). Miniaturized embryo array for automated trapping, immobilization and microperfusion of zebrafish embryos PLoS One
+- {{cite key="R55" doi="10.1063/1.3699971" pmid="22655014" label="55." text="Khoshmanesh et al., 2012"}} Khoshmanesh, Akagi, Hall et al. (2012). New rationale for large metazoan embryo manipulations on chip-based devices Biomicrofluidics
+- {{cite key="R56" doi="10.1073/pnas.0606625104" pmid="17227861" label="56." text="Tan et al., 2007"}} Tan, Takeuchi (2007). A trap-and-release integrated microfluidic system for dynamic microarray applications Proc Natl Acad Sci
+- {{cite key="R57" label="57." text="Wang et al., 2012"}} Wang, Bonnetat, Andrews et al. (2012). Automatic image analysis of zebrafish embryo development for lab-on-a-chip Mechatronics and Machine Vision in Practice (M2VIP), 19th International Conference
+- {{cite key="R58" label="58." text="Zhu et al., 2013"}} Zhu, Macdonald, Cooper et al. (2013). Additive manufacturing of Lab-on-a-Chip devices: Promises and Challenges Int Soc Opt Photonics
+- {{cite key="R59" label="59." text="Akagi et al., 2012"}} Akagi, Khoshmanesh, Hall et al. (2012). Fish on chips: Automated microfluidic living embryo arrays Proc Eng
+- {{cite key="R60" label="60." text="Akagi et al., 2013"}} Akagi, Khoshmanesh, Hall et al. (2013). Fish on chips: Microfluidic living embryo array for accelerated in vivo angiogenesis assays Sens Actuators B
+- {{cite key="R61" doi="10.1039/c3cc47285j" pmid="24305733" label="61." text="Zheng et al., 2014"}} Zheng, Zhou, Liu et al. (2014). Fish in chips: an automated microfluidic device to study drug dynamics in vivo using zebrafish embryos Chem Commun
+- {{cite key="R62" doi="10.1016/j.bios.2013.04.033" pmid="23685315" label="62." text="Wang et al., 2013"}} Wang, Salcic, Yeh et al. (2013). Toward embedded laboratory automation for smart lab-on-a-chip embryo arrays Biosens Bioelectron
+- {{cite key="R63" label="63." text="Akagi et al., 2013"}} Akagi, Zhu, Hall et al. (2013). Dynamic analysis of angiogenesis in transgenic zebrafish embryos using a 3D multilayer chip-based technology. 2013 Int Soc Optics Photon
+- {{cite key="R64" label="64." text="Zhu et al., 2013"}} Zhu, Akagi, Hall et al. (2013). A highthroughput lab-on-a-chip interface for zebrafish embryo tests in drug discovery and ecotoxicology. 2013 Int Soc Opt Photon
+- {{cite key="R65" doi="10.1039/b806404k" pmid="18941679" label="65." text="Dahan et al., 2008"}} Dahan, Bize, Lehnert et al. (2008). Rapid fluidic exchange microsystem for recording of fast ion channel kinetics in Xenopus oocytes Lab Chip
+- {{cite key="R66" doi="10.1039/c0lc00729c" pmid="21870012" label="66." text="Schaffhauser et al., 2011"}} Schaffhauser, Andrini, Ghezzi et al. (2011). Microfluidic platform for electrophysiological studies on Xenopus laevis oocytes under varying gravity levels Lab Chip
+- {{cite key="R67" label="67." text="Akagi et al., 2013"}} Akagi, Hall, Crosier et al. (2013). Immobilization of zebrafish larvae on a chip-based device for environmental scanning electron microscopy (ESEM) imaging. 2013 Int Soc Opt Photon
+- {{cite key="R68" doi="10.1016/j.jala.2010.11.002" pmid="21609691" label="68." text="Graf et al., 2011"}} Graf, Hötzel, Liebel et al. (2011). Image-based fluidic sorting system for automated Zebrafish egg sorting into multiwell plates J Lab Autom
+- {{cite key="R69" doi="10.1371/journal.pone.0036690" pmid="22615792" label="69." text="Letamendia et al., 2012"}} Letamendia, Quevedo, Ibarbia et al. (2012). Development and validation of an automated high-throughput system for zebrafish in vivo screenings PloS One
+- {{cite key="R70" doi="10.1002/cyto.a.20351" pmid="17089372" label="70." text="Johnson et al., 2006"}} Johnson, Deromedi, Lebaron et al. (2006). Fountain Flow™ cytometry, a new technique for the rapid detection and enumeration of microorganisms in aqueous samples Cytometry Part A
+- {{cite key="R71" doi="10.1111/j.1365-2672.2007.03307.x" pmid="17714404" label="71." text="Johnson et al., 2007"}} Johnson, Deromedi, Lebaron et al. (2007). High throughput, real-time detection of Naegleria lovaniensis in natural river water using LED-illuminated Fountain FlowTM Cytometry J Appl Microbiol
+- {{cite key="R72" doi="10.1021/es9008954" pmid="19943663" label="72." text="Fini et al., 2009"}} Fini, Pallud-Mothre, Le Me vel et al. (2009). An innovative continuous flow system for monitoring heavy metal pollution in water using transgenic Xenopus laevis tadpoles Environ Sci Technol
+- {{cite key="R73" doi="10.1038/nmeth.1481" pmid="20639868" label="73." text="Pardo-Martin et al., 2010"}} Pardo-Martin, Chang, Koo et al. (2010). Highthroughput in vivo vertebrate screening Nat Methods
+- {{cite key="R74" doi="10.1039/c1lc20849g" pmid="22159032" label="74." text="Chang et al., 2012"}} Chang, Pardo-Martin, Allalou et al. (2012). Fully automated cellular-resolution vertebrate screening platform with parallel animal processing Lab Chip
+- {{cite key="R75" doi="10.1038/nchembio.307" pmid="20081854" label="75." text="Kokel et al., 2010"}} Kokel, Bryan, Laggner et al. (2010). Rapid behavior-based identification of neuroactive small molecules in the zebrafish Nat Chem Biol
+- {{cite key="R76" doi="10.1002/dvdy.21892" pmid="19235725" label="76." text="Vogt et al., 2009"}} Vogt, Cholewinski, Shen et al. (2009). Automated image-based phenotypic analysis in zebrafish embryos Dev Dyn
+- {{cite key="R77" doi="10.3791/1900" pmid="20613708" label="77." text="Vogt et al., 2010"}} Vogt, Codore, Day et al. (2010). Development of automated imaging and analysis for zebrafish chemical screens J Vis Exp
+- {{cite key="R78" doi="10.1177/1087057110379155" pmid="20930217" label="78." text="Xu et al., 2010"}} Xu, Xu, Huang et al. (2010). A high-throughput analysis method to detect regions of interest and quantify zebrafish embryo images J Biomol Screen

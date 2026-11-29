@@ -78,38 +78,33 @@ KR’s ability to induce apoptosis in a variety of organisms has been well demon
 
 ## Bibliography
 
-- {{cite key="b1-jcd-7-2014-025" doi="10.1038/nmeth.f.324" pmid="21191368" label="1" text="Deisseroth, 2011"}}
-- {{cite key="b2-jcd-7-2014-025" doi="10.1038/nbt1175" pmid="16369538" label="2" text="Bulina et al., 2005"}}
-- {{cite key="b3-jcd-7-2014-025" doi="10.1371/journal.pbio.1001041" pmid="21483721" label="3" text="Shu et al., 2011"}}
-- {{cite key="b4-jcd-7-2014-025" doi="10.1073/pnas.0904140106" pmid="19458251" label="4" text="Serebrovskaya et al., 2009"}}
-- {{cite key="b7-jcd-7-2014-025" doi="10.1002/jbio.201200056" pmid="22696211" label="7" text="Shirmanova et al., 2012"}}
-- {{cite key="b8-jcd-7-2014-025" doi="10.1111/j.1469-185x.1951.tb00774.x" pmid="24540363" label="8" text="Glücksmann, 1951"}}
-- {{cite key="b9-jcd-7-2014-025" doi="10.1016/s0092-8674(00)81873-5" pmid="9039261" label="9" text="Jacobson et al., 1997"}}
-- {{cite key="b10-jcd-7-2014-025" doi="10.1046/j.1432-0436.1995.5940207.x" pmid="8575642" label="10" text="Nishikawa et al., 1995"}}
-- {{cite key="b11-jcd-7-2014-025" doi="10.1006/dbio.1998.9028" pmid="9806771" label="11" text="Hensey et al., 1998"}}
-- {{cite key="b12-jcd-7-2014-025" doi="10.1016/j.cell.2008.01.040" pmid="18295584" label="12" text="Birnbaum et al., 2008"}}
-- {{cite key="b13-jcd-7-2014-025" doi="10.1002/dvdy.21890" pmid="19280606" label="13" text="Beck et al., 2009"}}
-- {{cite key="b14-jcd-7-2014-025" doi="10.1002/jez.1401540105" pmid="14066571" label="14" text="Freeman, 1963"}}
-- {{cite key="b15-jcd-7-2014-025" pmid="19461929" label="15" text="Vergara et al., 2009"}}
-- {{cite key="b16-jcd-7-2014-025" doi="10.1002/dvdy.23916" pmid="23233460" label="16" text="Caine et al., 2013"}}
-- {{cite key="b17-jcd-7-2014-025" doi="10.1016/j.ydbio.2006.10.048" pmid="17150209" label="17" text="Tseng et al., 2007"}}
-- {{cite key="b18-jcd-7-2014-025" doi="10.1002/jmor.1051100105" pmid="13885494" label="18" text="Dent, 1962"}}
-- {{cite key="b19-jcd-7-2014-025" doi="10.1161/01.CIR.0000101920.72665.58" pmid="14638549" label="19" text="Hayakawa et al., 2003"}}
-- {{cite key="b21-jcd-7-2014-025" doi="10.1152/ajpheart.2001.280.6.H2726" pmid="11356629" label="21" text="Palojoki et al., 2001"}}
-- {{cite key="b22-jcd-7-2014-025" doi="10.1039/c0cc05713d" pmid="21359336" label="22" text="Bernard, 2011"}}
-- {{cite key="b23-jcd-7-2014-025" doi="10.1038/nprot.2006.89" pmid="17406328" label="23" text="Bulina et al., 2006"}}
-- {{cite key="b5-jcd-7-2014-025" doi="10.1042/BJ20101217" pmid="21214518" label="5" text="Serebrovskaya et al., 2011"}}
-- {{cite key="b24-jcd-7-2014-025" doi="10.7150/ijms.8.97" pmid="21278894" label="24" text="Waldeck et al., 2011"}}
-- {{cite key="b25-jcd-7-2014-025" doi="10.1016/j.jphotobiol.2012.08.005" pmid="23000754" label="25" text="Shibuya et al., 2012"}}
-- {{cite key="b26-jcd-7-2014-025" doi="10.1186/1471-213X-10-110" pmid="21040591" label="26" text="Teh et al., 2010"}}
-- {{cite key="b27-jcd-7-2014-025" label="27" text="Nieuwkoop et al., 1967"}}
-- {{cite key="b28-jcd-7-2014-025" doi="10.1007/BF02433495" pmid="2252221" label="28" text="Moody et al., 1990"}}
-- {{cite key="b29-jcd-7-2014-025" doi="10.1038/nprot.2008.23" label="29" text="Owusu-Ansah et al., 2008"}}
-- {{cite key="b30-jcd-7-2014-025" doi="10.1073/pnas.1204096109" pmid="22532663" label="30" text="Qi et al., 2012"}}
-- {{cite key="b1-jcd-7-2014-025" doi="10.1038/nmeth.f.324" pmid="21191368" label="1" text="Deisseroth et al., 2011"}}
-- {{cite key="b6-jcd-7-2014-025" label="6" text="Shirmanova et al., 2013"}}
-- {{cite key="b8-jcd-7-2014-025" doi="10.1111/j.1469-185x.1951.tb00774.x" pmid="24540363" label="8" text="Glücksmann et al., 1951"}}
-- {{cite key="b14-jcd-7-2014-025" doi="10.1002/jez.1401540105" pmid="14066571" label="14" text="Freeman et al., 1963"}}
-- {{cite key="b18-jcd-7-2014-025" doi="10.1002/jmor.1051100105" pmid="13885494" label="18" text="Dent et al., 1962"}}
-- {{cite key="b20-jcd-7-2014-025" doi="10.1038/labinvest.3700322" pmid="16056242" label="20" text="Matsushita et al., 2005"}}
-- {{cite key="b22-jcd-7-2014-025" doi="10.1039/c0cc05713d" pmid="21359336" label="22" text="Bernard et al., 2011"}}
+- {{cite key="b1-jcd-7-2014-025" doi="10.1038/nmeth.f.324" pmid="21191368" label="1" text="Deisseroth et al., 2011"}} Deisseroth (2011). Optogenetics Nat Methods
+- {{cite key="b2-jcd-7-2014-025" doi="10.1038/nbt1175" pmid="16369538" label="2" text="Bulina et al., 2005"}} Bulina, Chudakov, Britanova (2005). A genetically encoded photosensitizer Nat Biotechnol
+- {{cite key="b3-jcd-7-2014-025" doi="10.1371/journal.pbio.1001041" pmid="21483721" label="3" text="Shu et al., 2011"}} Shu, Lev-Ram, Deerinck (2011). A genetically encoded tag for correlated light and electron microscopy of intact cells, tissues, and organisms PLoS Biol
+- {{cite key="b4-jcd-7-2014-025" doi="10.1073/pnas.0904140106" pmid="19458251" label="4" text="Serebrovskaya et al., 2009"}} Serebrovskaya, Edelweiss, Stremovskiy et al. (2009). Targeting cancer cells by using an antireceptor antibody-photosensitizer fusion protein Proc Natl Acad Sci U S A
+- {{cite key="b5-jcd-7-2014-025" doi="10.1042/BJ20101217" pmid="21214518" label="5" text="Serebrovskaya et al., 2011"}} Serebrovskaya, Gorodnicheva, Ermakova (2011). Light-induced blockage of cell division with a chromatin-targeted phototoxic fluorescent protein Biochem J
+- {{cite key="b6-jcd-7-2014-025" label="6" text="Shirmanova et al., 2013"}} Shirmanova, Serebrovskaya, Snopova (2013).  KillerRed and miniSOG as genetically encoded photosensitizers for photodynamic therapy of cancer
+- {{cite key="b7-jcd-7-2014-025" doi="10.1002/jbio.201200056" pmid="22696211" label="7" text="Shirmanova et al., 2012"}} Shirmanova, Serebrovskaya, Lukyanov (2012). Phototoxic effects of fluorescent protein KillerRed on tumor cells in mice J Biophotonics
+- {{cite key="b8-jcd-7-2014-025" doi="10.1111/j.1469-185x.1951.tb00774.x" pmid="24540363" label="8" text="Glücksmann et al., 1951"}} Glücksmann (1951). Cell deaths in normal vertebrate ontogeny Biol Rev
+- {{cite key="b9-jcd-7-2014-025" doi="10.1016/s0092-8674(00)81873-5" pmid="9039261" label="9" text="Jacobson et al., 1997"}} Jacobson, Weil, Raff (1997). Programmed cell death in animal development Cell
+- {{cite key="b10-jcd-7-2014-025" doi="10.1046/j.1432-0436.1995.5940207.x" pmid="8575642" label="10" text="Nishikawa et al., 1995"}} Nishikawa, Hayashi (1995). Spatial, temporal and hormonal regulation of programmed muscle cell death during metamorphosis of the frog Xenopus laevis Differentiation
+- {{cite key="b11-jcd-7-2014-025" doi="10.1006/dbio.1998.9028" pmid="9806771" label="11" text="Hensey et al., 1998"}} Hensey, Gautier (1998). Programmed cell death during Xenopus development: a spatio-temporal analysis Dev Biol
+- {{cite key="b12-jcd-7-2014-025" doi="10.1016/j.cell.2008.01.040" pmid="18295584" label="12" text="Birnbaum et al., 2008"}} Birnbaum, Alvarado (2008). Slicing across kingdoms: regeneration in plants and animals Cell
+- {{cite key="b13-jcd-7-2014-025" doi="10.1002/dvdy.21890" pmid="19280606" label="13" text="Beck et al., 2009"}} Beck, Izpisúa Belmonte, Christen (2009). Beyond early development: Xenopus as an emerging model for the study of regenerative mechanisms Dev Dyn
+- {{cite key="b14-jcd-7-2014-025" doi="10.1002/jez.1401540105" pmid="14066571" label="14" text="Freeman et al., 1963"}} Freeman (1963). Lens regeneration from the cornea in Xenopus laevis J Exp Zool
+- {{cite key="b15-jcd-7-2014-025" pmid="19461929" label="15" text="Vergara et al., 2009"}} Vergara, Del Rio-Tsonis (2009). Retinal regeneration in the Xenopus laevis tadpole: a new model system Mol Vis
+- {{cite key="b16-jcd-7-2014-025" doi="10.1002/dvdy.23916" pmid="23233460" label="16" text="Caine et al., 2013"}} Caine, McLaughlin (2013). Regeneration of functional pronephric proximal tubules after partial nephrectomy in Xenopus laevis Dev Dyn
+- {{cite key="b17-jcd-7-2014-025" doi="10.1016/j.ydbio.2006.10.048" pmid="17150209" label="17" text="Tseng et al., 2007"}} Tseng, Adams, Qiu et al. (2007). Apoptosis is required during early stages of tail regeneration in Xenopus laevis Dev Biol
+- {{cite key="b18-jcd-7-2014-025" doi="10.1002/jmor.1051100105" pmid="13885494" label="18" text="Dent et al., 1962"}} Dent (1962). Limb regeneration in larvae and metamorphosing individuals of the South African clawed toad J Morphol
+- {{cite key="b19-jcd-7-2014-025" doi="10.1161/01.CIR.0000101920.72665.58" pmid="14638549" label="19" text="Hayakawa et al., 2003"}} Hayakawa, Chandra, Miao (2003). Inhibition of cardiac myocyte apoptosis improves cardiac function and abolishes mortality in the peripartum cardiomyopathy of gαq transgenic mice Circulation
+- {{cite key="b20-jcd-7-2014-025" doi="10.1038/labinvest.3700322" pmid="16056242" label="20" text="Matsushita et al., 2005"}} Matsushita, Iwanaga, Oda (2005). Interleukin-6/soluble interleukin-6 receptor complex reduces infarct size via inhibiting myocardial apoptosis Lab Invest
+- {{cite key="b21-jcd-7-2014-025" doi="10.1152/ajpheart.2001.280.6.H2726" pmid="11356629" label="21" text="Palojoki et al., 2001"}} Palojoki, Saraste, Eriksson (2001). Cardiomyocyte apoptosis and ventricular remodeling after myocardial infarction in rats Am J Physiol—Heart Circ Physiol
+- {{cite key="b22-jcd-7-2014-025" doi="10.1039/c0cc05713d" pmid="21359336" label="22" text="Bernard et al., 2011"}} Bernard (2011). Reactive oxygen species in photochemistry of the red fluorescent protein “Killer red” Chem Commun
+- {{cite key="b23-jcd-7-2014-025" doi="10.1038/nprot.2006.89" pmid="17406328" label="23" text="Bulina et al., 2006"}} Bulina, Lukyanov, Britanova et al. (2006). Chromophore-assisted light inactivation (CALI) using the phototoxic fluorescent protein KillerRed Nat Protoc
+- {{cite key="b24-jcd-7-2014-025" doi="10.7150/ijms.8.97" pmid="21278894" label="24" text="Waldeck et al., 2011"}} Waldeck, Mueller, Wiessler et al. (2011). Positioning effects of KillerRed inside of cells correlate with DNA strand breaks after activation with visible light Int J Med Sci
+- {{cite key="b25-jcd-7-2014-025" doi="10.1016/j.jphotobiol.2012.08.005" pmid="23000754" label="25" text="Shibuya et al., 2012"}} Shibuya, Tsujimoto (2012). Deleterious effects of mitochondrial ROS generated by KillerRed photodynamic action in human cell lines and C. elegans J Photochem Photobiol B: Biol
+- {{cite key="b26-jcd-7-2014-025" doi="10.1186/1471-213X-10-110" pmid="21040591" label="26" text="Teh et al., 2010"}} Teh, Chudakov, Poon (2010). Optogenetic in vivo cell manipulation in KillerRed-expressing zebrafish transgenics BMC Dev Biol
+- {{cite key="b27-jcd-7-2014-025" label="27" text="Nieuwkoop et al., 1967"}} Nieuwkoop, Faber (1967).  Normal table of Xenopus laevis (daudin)
+- {{cite key="b28-jcd-7-2014-025" doi="10.1007/BF02433495" pmid="2252221" label="28" text="Moody et al., 1990"}} Moody, Kline (1990). Segregation of fate during cleavage of frog (Xenopus laevis) blastomeres Anat Embryol
+- {{cite key="b29-jcd-7-2014-025" doi="10.1038/nprot.2008.23" label="29" text="Owusu-Ansah et al., 2008"}} Owusu-Ansah, Yavari, Banerjee (2008). A protocol for in vivo detection of reactive oxygen species Protoc Exchange
+- {{cite key="b30-jcd-7-2014-025" doi="10.1073/pnas.1204096109" pmid="22532663" label="30" text="Qi et al., 2012"}} Qi, Garren, Shu et al. (2012). Photo-inducible cell ablation in Caenorhabditis elegans using the genetically encoded singlet oxygen generating protein miniSOG Proc Natl Acad Sci U S A

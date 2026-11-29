@@ -66,7 +66,7 @@ Quantification of error introduced by manual determination of cell center. Five 
 
 (Z = 9.2 for the Left cells and 10.2 for the Right cells). To test the significance of polarity, the one sample critical ratio test for proportions {{cite key="Fleiss_1981" text="Fleiss, 1981"}} was performed with expectation probability P E = 0.5 for cells with random polarity. The experimental ratio is P O = N tw /N total. For sample size n , the Z value is calculated as: Z = P 0 − P E P E ( 1 − P E ) n . When Z > 2, p < 0.05, the result (the distribution of angle point towards or away from the streak) is significant. The polarities of Vangl2 in cells towards or away from the primitive streak of four embryos at st. 3 were evaluated individually and together.
 
-## References
+References
 
 Fleiss, J. 1981 . Statistical Methods for Rates and Proportions: Wiley.
 
@@ -285,66 +285,3 @@ We thank Claudio D. Stern and Octavian Voiculescu for advice on electroporation 
 - Xu J, Van Keymeulen A, Wakida NM, Carlton P, Berns MW, Bourne HR. Polarity reveals intrinsic cell chirality. Proc Natl Acad Sci U S A. 2007;104:9296–9300. doi: 10.1073/pnas.0703153104. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Zallen JA. Planar polarity and tissue morphogenesis. Cell. 2007;129:1051–1063. doi: 10.1016/j.cell.2007.05.050. [ DOI ] [ PubMed ] [ Google Scholar ]
-
-## Bibliography
-
-- {{cite key="Burn_1991" text="Burn, 1991"}}
-- {{cite key="Peeters_and_Devriendt_2006" text="Peeters and Devriendt, 2006"}}
-- {{cite key="Ramsdell_2005" text="Ramsdell, 2005"}}
-- {{cite key="Levin_2006" text="Levin, 2006"}}
-- {{cite key="Speder_et_al__2007" text="Speder et al., 2007"}}
-- {{cite key="Brown_and_Wolpert_1990" text="Brown and Wolpert, 1990"}}
-- {{cite key="Levin_and_Palmer_2007" text="Levin and Palmer, 2007"}}
-- {{cite key="Tabin_2005" text="Tabin, 2005"}}
-- {{cite key="Esser_et_al__2006" text="Esser et al., 2006"}}
-- {{cite key="Fukumoto_et_al__2005b" text="Fukumoto et al., 2005b"}}
-- {{cite key="Levin_et_al__2006" text="Levin et al., 2006"}}
-- {{cite key="Adams_et_al__2006" text="Adams et al., 2006"}}
-- {{cite key="Fukumoto_et_al__2005a" text="Fukumoto et al., 2005a"}}
-- {{cite key="Levin_et_al__2002" text="Levin et al., 2002"}}
-- {{cite key="Qiu_et_al__2005" text="Qiu et al., 2005"}}
-- {{cite key="Manner_2001" text="Manner, 2001"}}
-- {{cite key="Levin_and_Mercola_1998" text="Levin and Mercola, 1998"}}
-- {{cite key="Tree_et_al__2002" text="Tree et al., 2002"}}
-- {{cite key="Seifert_and_Mlodzik_2007" text="Seifert and Mlodzik, 2007"}}
-- {{cite key="Wang_and_Nathans_2007" text="Wang and Nathans, 2007"}}
-- {{cite key="Aw_and_Levin_2008a" text="Aw and Levin, 2008a"}}
-- {{cite key="Bisgrove_et_al__2005" text="Bisgrove et al., 2005"}}
-- {{cite key="Coutelis_et_al__2008" text="Coutelis et al., 2008"}}
-- {{cite key="Bodenstein_and_Stern_2005" text="Bodenstein and Stern, 2005"}}
-- {{cite key="Gong_et_al__2004" text="Gong et al., 2004"}}
-- {{cite key="Muller_and_Hausen_1995" text="Muller and Hausen, 1995"}}
-- {{cite key="Oteiza_et_al__2008" text="Oteiza et al., 2008"}}
-- {{cite key="Ross_et_al__2005" text="Ross et al., 2005"}}
-- {{cite key="Schwarz_Romond_et_al__2002" text="Schwarz-Romond et al., 2002"}}
-- {{cite key="Stern_1982" text="Stern, 1982"}}
-- {{cite key="Voiculescu_et_al__2007" text="Voiculescu et al., 2007"}}
-- {{cite key="Wei_and_Mikawa_2000" text="Wei and Mikawa, 2000"}}
-- {{cite key="Katoh_2005" text="Katoh, 2005"}}
-- {{cite key="Wolff_and_Rubin_1998" text="Wolff and Rubin, 1998"}}
-- {{cite key="Bastock_et_al__2003" text="Bastock et al., 2003"}}
-- {{cite key="Rawls_and_Wolff_2003" text="Rawls and Wolff, 2003"}}
-- {{cite key="Jessen_et_al__2002" text="Jessen et al., 2002"}}
-- {{cite key="Goto_and_Keller_2002" text="Goto and Keller, 2002"}}
-- {{cite key="Fleiss_1981" text="Fleiss, 1981"}}
-- {{cite key="Pagan_Westphal_and_Tabin_1998b" text="Pagan-Westphal and Tabin, 1998b"}}
-- {{cite key="Meyers_and_Martin_1999" text="Meyers and Martin, 1999"}}
-- {{cite key="Levin_1998" text="Levin, 1998"}}
-- {{cite key="Pagan_Westphal_and_Tabin_1998a" text="Pagan-Westphal and Tabin, 1998a"}}
-- {{cite key="Aw_and_Levin_2009" text="Aw and Levin, 2009"}}
-- {{cite key="Schlueter_and_Brand_2007" text="Schlueter and Brand, 2007"}}
-- {{cite key="Basu_and_Brueckner_2008" text="Basu and Brueckner, 2008"}}
-- {{cite key="Aw_and_Levin_2008b" text="Aw and Levin, 2008b"}}
-- {{cite key="Frankel_1991" text="Frankel, 1991"}}
-- {{cite key="Aw_et_al__2008" text="Aw et al., 2008"}}
-- {{cite key="Xu_et_al__2007" text="Xu et al., 2007"}}
-- {{cite key="Agate_et_al__2003" text="Agate et al., 2003"}}
-- {{cite key="Lillie_1931" text="Lillie, 1931"}}
-- {{cite key="Chalmers_et_al__2003" text="Chalmers et al., 2003"}}
-- {{cite key="Lewis_and_Davies_2002" text="Lewis and Davies, 2002"}}
-- {{cite key="Zallen_2007" text="Zallen, 2007"}}
-- {{cite key="Hamburger_and_Hamilton_1992" text="Hamburger and Hamilton, 1992"}}
-- {{cite key="Montcouquiol_et_al__2006" text="Montcouquiol et al., 2006"}}
-- {{cite key="Voiculescu_et_al__2008" text="Voiculescu et al., 2008"}}
-- {{cite key="Chapman_et_al__2001" text="Chapman et al., 2001"}}
-- {{cite key="Nieto_et_al__1996" text="Nieto et al., 1996"}}

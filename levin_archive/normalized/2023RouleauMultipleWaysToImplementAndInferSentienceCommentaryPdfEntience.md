@@ -40,20 +40,9 @@ and by many different biological substrates – a hypothesis that is already ser
 
 ## References
 
-- Bickle, J., 2006. Multiple realizability. In: Zalta, E. N., Nodelman, U., Allen, C., & Anderson, R. L. (2002). Stanford Encyclopedia of Philosophy.
-- Bostrom, N., 2003. Are we living in a computer simulation? The Philosophical Quarterly 53(211), 243255.
-- Brosnan, J.T., Brosnan, M.E., 2013. Glutamate: a truly functional amino acid. Amino Acids 45(3), 413418.
-- Clawson, W.P., Levin, M., 2022. Endless forms most beautiful 2.0: teleonomy and the bioengineering of chimaeric and synthetic organisms. Biological Journal of the Linnean Society.
-- Cowey, A., 2010. Visual system: how does blindsight arise? Curr Biol 20, R702-704.
-- Davies, J., Levin, M., 2023. Synthetic morphology via active and agential matter. Nature Reviews Bioengineering 1, 46-59 Levin, M., 2022. Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds. Frontiers Systems Neurosciience 16(768201).
-- Loeffler, A., Diaz-Alvarez, A., Zhu, R., Ganesh, N., Shine, J.M., Nakayama, T., Kuncic, Z., 2023. Neuromorphic learning, working memory, and metaplasticity in nanowire networks. Sci Adv. 9(16), eadg3289.
-- Mason, P.H., 2015. Degeneracy: Demystifying and destigmatizing a core concept in systems biology. Complexity 20, 12-21 Mathews, J., Chang, A.J., Devlin, L., Levin, M., 2023. Cellular signaling pathways as plastic, protocognitive systems: Implications for biomedicine. Patterns (N Y). 4(5), 100737.
-- Premack, D., & Woodruff, G. (1978). Does the chimpanzee have a theory of mind? Behavioral and Brain Sciences, 4, 515–526.
-- Ramstead, M.J.D., Constant, A., Badcock, P.B., Friston, K.J., 2019. Variational ecology and the physics of sentient systems. Physics of Life Reviews, 31, 188-205. https://www.ncbi.nlm.nih.gov/pubmed/30655223 Rosenblueth, A., Wiener, N., Bigelow, J., 1943.
-- Behavior, purpose, and teleology. Philos. Sci. 10, 1824.
-- Segundo-Ortin, M., & Calvo, P. 2023. Plant sentience? Between romanticism and denial: Science. Animal Sentience, 8(33)
+Bickle, J., 2006. Multiple realizability. In: Zalta, E. N., Nodelman, U., Allen, C., & Anderson, R. L. (2002). Stanford Encyclopedia of Philosophy. Bostrom, N., 2003. Are we living in a computer simulation? The Philosophical Quarterly 53(211), 243255. Brosnan, J.T., Brosnan, M.E., 2013. Glutamate: a truly functional amino acid. Amino Acids 45(3), 413418. Clawson, W.P., Levin, M., 2022. Endless forms most beautiful 2.0: teleonomy and the bioengineering of chimaeric and synthetic organisms. Biological Journal of the Linnean Society. Cowey, A., 2010. Visual system: how does blindsight arise? Curr Biol 20, R702-704. Davies, J., Levin, M., 2023. Synthetic morphology via active and agential matter. Nature Reviews Bioengineering 1, 46-59 Levin, M., 2022. Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds. Frontiers Systems Neurosciience 16(768201). Loeffler, A., Diaz-Alvarez, A., Zhu, R., Ganesh, N., Shine, J.M., Nakayama, T., Kuncic, Z., 2023. Neuromorphic learning, working memory, and metaplasticity in nanowire networks. Sci Adv. 9(16), eadg3289. Mason, P.H., 2015. Degeneracy: Demystifying and destigmatizing a core concept in systems biology. Complexity 20, 12-21 Mathews, J., Chang, A.J., Devlin, L., Levin, M., 2023. Cellular signaling pathways as plastic, protocognitive systems: Implications for biomedicine. Patterns (N Y). 4(5), 100737. Premack, D., & Woodruff, G. (1978). Does the chimpanzee have a theory of mind? Behavioral and Brain Sciences, 4, 515–526. Ramstead, M.J.D., Constant, A., Badcock, P.B., Friston, K.J., 2019. Variational ecology and the physics of sentient systems. Physics of Life Reviews, 31, 188-205. https://www.ncbi.nlm.nih.gov/pubmed/30655223 Rosenblueth, A., Wiener, N., Bigelow, J., 1943. Behavior, purpose, and teleology. Philos. Sci. 10, 1824. Segundo-Ortin, M., & Calvo, P. 2023. Plant sentience? Between romanticism and denial: Science. Animal Sentience, 8(33)
 
-## Bibliography
+## Extracted citation anchors
 
 - {{cite key="10.51291/2377-7478.1817" doi="10.51291/2377-7478.1817" text="10.51291/2377-7478.1817"}}
 - {{cite key="Loeffler_et_al_2023" text="Loeffler et al., 2023"}}

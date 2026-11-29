@@ -465,7 +465,3 @@ M.L. gratefully acknowledges support of an Allen Discovery Center award from The
 - 151. Levin M, Pezzulo G, Finkelstein JM. In press Endogenous bioelectric signaling networks: exploiting voltage gradients for control of growth and form. Ann. Rev. Biomed. Eng. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 Articles from Journal of the Royal Society Interface are provided here courtesy of The Royal Society
-
-## Bibliography
-
-- {{cite key="April_2016" text="April, 2016"}}

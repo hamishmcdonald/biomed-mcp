@@ -158,9 +158,9 @@ The time series stacks were collapsed at maximum intensity to visualize the over
 
 To generate a ROI mask, channels acquired in one z-stack were split and the maximum intensity projection of a ‘control’ channel was taken. In the case for assessing *α*aT expression mouse GI tract and bronchiole, the *β*III-tubulin channel was used, and for assessing *MeCP2* expression, the \documentclass[12pt]{minimal}
  \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
  \usepackage{amsbsy}
  \usepackage{mathrsfs}
  \usepackage{upgreek}
@@ -217,9 +217,9 @@ To understand the protein targets of both drugs, we adapted thermal proteome pro
 
 As these observations initially aligned with results of prior studies of HDAC6 acetylation of tubulin in cells of Rett patients{{cite key="CR71" doi="10.1016/j.brainres.2021.147670" pmid="34582789" label="71." text="71."}},{{cite key="CR72" doi="10.1007/s00109-014-1202-x" pmid="25209898" label="72." text="Gold et al., 2015"}} and microtubule modulation in closely-related CDKL5 deficiency disorder{{cite key="CR73" doi="10.3390/ijms20174075" pmid="31438497" label="73." text="Barbiero et al., 2019"}}, we analyzed tadpole tissues for α-tubulin acetylation and observed surprising bidirectional shifts in acetylation patterns depending on the tissue type. For example, a-tubulin was hypoacetylated in neurons in sections of the midbrain (Supplementary Fig. 5a) and hindbrain (Fig. 3f) and increased in GI tract (Fig. 3g) and olfactory multi-ciliated cells (Supplementary Fig. 5b) and following knockdown, resulting in more sparse but dense tangles. Higher resolution imaging revealed that the cilia were longer and misaligned on multiciliated cells compared to controls (Fig. 3a), and both length (Fig. 3b) and orientation (Fig. 3c) were restored by vorinostat treatment. We did not observe a significant effect on cilia morphology in wild-type control tadpoles, which suggests that vorinostat’s impact is disease specific. We then evaluated the impact of ciliary morphology and organization on ciliary function using fluorescent microparticles (Supplementary Fig. 6). The disruption of ciliary beating-induced flow on the surface of skin (Fig. 3d) and olfactory multiciliated cells (Fig. 3e) due to *MeCP2* knockdown is reversed by vorinostat treatment, suggesting that ciliary function restoration is linked to ciliary function.Fig. 3Vorinostat treatment of Rett tadpoles restores ciliary function, normalizes hypo- and hyperacetylated tubulin across tissues, and reduces GI tract inflammation.**a** Olfactory cilia abnormalities due to *MeCP2* knockdown were restored by treatment with vorinostat (magenta-yellow colormap of fluorescence intensity relative to z-position, cilia stained for tubulin using mouse anti-α acetylated tubulin and goat anti-mouse Alexa Fluor 594, scale bar = 10 µm), significantly restoring their **b** length (total number of cilium per condition: *N* = 43 Rett-Vor and *N* = 92 Rett-Vehicle, *N* = 89 Control-Vor, *N* = 69 Control-Vehicle). and **c** orientation (total number of multiciliated cells counted per condition: *N* = 60 Rett-Vor and *N* = 49 Rett-Vehicle, *N* = 50 Control-Vehicle). Functional rescue of cilia was also observed in both epithelial, **d** (*N* = 3 tadpoles per condition), and olfactory multiciliated cells, **e** in a microbead clearance assay (total number of tadpoles per condition: *N* = 4 Rett-Vor and *N* = 5 Rett-Vehicle, *N* = 5 Control-Vehicle). Despite the canonical HDACi activity of vorinostat, both hypoacetylated tubulin in the hindbrain (*N* = 10 Rett-Vor and *N* = 9 Rett-Vehicle, *N* = 9 Control-Vehicle tadpoles), **f** as well as hyperacetylated tubulin in the GI tract (distances from the adventitia epithelium: 26 in 1 µm increments), **g** was normalized. **h** Representative immunofluorescent cross-sectional views of the *Xenopus* gastrointestinal tract stained for ib4 and acetyl-\documentclass[12pt]{minimal}
  \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
  \usepackage{amsbsy}
  \usepackage{mathrsfs}
  \usepackage{upgreek}
@@ -278,153 +278,108 @@ Reporting Summary
 
 ## Bibliography
 
-- {{cite key="CR1" doi="10.1016/j.neuron.2007.10.001" pmid="17988628" label="1." text="Chahrour et al., 2007"}}
-- {{cite key="CR2" doi="10.1038/s41593-018-0270-6" pmid="30455458" label="2." text="Renthal, 2018"}}
-- {{cite key="CR3" doi="10.1038/nature14319" pmid="25762136" label="3." text="Gabel, 2015"}}
-- {{cite key="CR4" doi="10.1136/adc.88.1.38" pmid="12495959" label="4." text="Colvin, 2003"}}
-- {{cite key="CR5" doi="10.1016/s0387-7604(01)00193-0" pmid="11376997" label="5." text="Kerr, 2001"}}
-- {{cite key="CR6" doi="10.1002/mrdd.10020" pmid="12112728" label="6." text="Hagberg, 2002"}}
-- {{cite key="CR7" doi="10.1007/s00335-019-09793-5" pmid="30820643" label="7." text="7."}}
-- {{cite key="CR8" doi="10.1073/pnas.1803792115" pmid="30012595" label="8." text="Przanowski, 2018"}}
-- {{cite key="CR9" doi="10.1073/pnas.0610593104" pmid="17267601" label="9." text="Giacometti et al., 2007"}}
-- {{cite key="CR10" doi="10.1126/science.1138389" pmid="17289941" label="10." text="Guy et al., 2007"}}
-- {{cite key="CR11" doi="10.1073/pnas.0401626101" pmid="15069197" label="11." text="Luikenhuis et al., 2004"}}
-- {{cite key="CR12" doi="10.1093/hmg/ddh282" pmid="15351775" label="12." text="Collins, 2004"}}
-- {{cite key="CR13" doi="10.1016/j.pediatrneurol.2017.07.002" pmid="28964591" label="13." text="Glaze, 2017"}}
-- {{cite key="CR14" doi="10.1165/rcmb.2013-0372OC" pmid="24351104" label="14." text="Abdala, 2014"}}
-- {{cite key="CR15" doi="10.1371/journal.pcbi.1011050" pmid="37146076" label="15." text="Sperry, 2023"}}
-- {{cite key="CR16" doi="10.1016/j.diff.2018.02.004" pmid="29518581" label="16." text="Piprek et al., 2018"}}
-- {{cite key="CR17" doi="10.3389/fphys.2019.00154" pmid="30863320" label="17." text="17."}}
-- {{cite key="CR18" doi="10.1093/nar/gkw398" pmid="27185894" label="18." text="Labun et al., 2016"}}
-- {{cite key="CR19" doi="10.1242/dev.152967" pmid="28694259" label="19." text="Aslan et al., 2017"}}
-- {{cite key="CR20" doi="10.1093/nar/gkv126" pmid="25753669" label="20." text="Yang, 2015"}}
-- {{cite key="CR21" doi="10.1038/nprot.2016.165" pmid="28207001" label="21." text="Lonowski, 2017"}}
-- {{cite key="CR22" doi="10.1016/j.cell.2017.10.049" pmid="29195078" label="22." text="Subramanian, 2017"}}
-- {{cite key="CR23" label="23." text="23."}}
-- {{cite key="CR24" label="24." text="24."}}
-- {{cite key="CR25" doi="10.1371/journal.pone.0012776" pmid="20927193" label="25." text="Huynh-Thu et al., 2010"}}
-- {{cite key="CR26" doi="10.1371/journal.pone.0061005" pmid="23637782" label="26." text="Sekhon, 2013"}}
-- {{cite key="CR27" doi="10.1186/s12859-018-2053-1" pmid="29458351" label="27." text="Russo, 2018"}}
-- {{cite key="CR28" doi="10.7554/eLife.93796" pmid="39316042" label="28." text="Sperry, 2024"}}
-- {{cite key="CR29" doi="10.1101/pdb.prot105635" pmid="33827967" label="29." text="Willsey, 2021"}}
-- {{cite key="CR30" doi="10.1021/acs.jproteome.9b00500" pmid="31545609" label="30." text="Gaetani, 2019"}}
-- {{cite key="CR31" doi="10.1093/conphys/coy059" pmid="30464840" label="31." text="31."}}
-- {{cite key="CR32" doi="10.1038/85899" pmid="11242117" label="32." text="Guy et al., 2001"}}
-- {{cite key="CR33" doi="10.1038/npp.2014.136" pmid="24917201" label="33." text="Szczesna, 2014"}}
-- {{cite key="CR34" doi="10.1073/pnas.0437870100" pmid="12576549" label="34." text="Hockly, 2003"}}
-- {{cite key="CR35" doi="10.1038/s41598-019-41744-7" pmid="30918308" label="35." text="Basu, 2019"}}
-- {{cite key="CR36" doi="10.1016/j.neubiorev.2005.04.017" pmid="16084592" label="36." text="Carobrez et al., 2005"}}
-- {{cite key="CR37" doi="10.1006/nlme.1999.3919" pmid="10686122" label="37." text="Dellu et al., 2000"}}
-- {{cite key="CR38" doi="10.1016/j.chom.2017.05.009" pmid="28618266" label="38." text="Tsai, 2017"}}
-- {{cite key="CR40" doi="10.1080/20010001.2017.1313676" pmid="28515862" label="40." text="Morton et al., 2017"}}
-- {{cite key="CR41" doi="10.3791/61622" pmid="32925894" label="41." text="41."}}
-- {{cite key="CR42" doi="10.1016/j.devcel.2018.04.007" pmid="29738711" label="42." text="Chien et al., 2018"}}
-- {{cite key="CR43" doi="10.1016/j.devcel.2018.08.009" pmid="30205038" label="43." text="Kulkarni et al., 2018"}}
-- {{cite key="CR44" doi="10.1242/dmm.012138" pmid="23929939" label="44." text="Pratt et al., 2013"}}
-- {{cite key="CR45" doi="10.1002/dvg.23405" pmid="33369095" label="45." text="Exner et al., 2021"}}
-- {{cite key="CR46" doi="10.1016/j.expneurol.2008.02.012" pmid="18402939" label="46." text="Hewapathirane et al., 2008"}}
-- {{cite key="CR47" doi="10.3389/fpsyt.2019.00278" pmid="31110484" label="47." text="Sanfeliu et al., 2019"}}
-- {{cite key="CR48" doi="10.1093/hmg/ddaa226" pmid="33084871" label="48." text="Arsenault, 2021"}}
-- {{cite key="CR49" doi="10.4161/epi.2.4.5212" pmid="18075316" label="49." text="Abuhatzira et al., 2007"}}
-- {{cite key="CR50" doi="10.1016/j.neuropharm.2013.03.024" pmid="23597512" label="50." text="Li et al., 2014"}}
-- {{cite key="CR51" doi="10.1016/j.neuron.2005.12.027" pmid="16446138" label="51." text="Chang et al., 2006"}}
-- {{cite key="CR52" doi="10.1371/journal.pone.0123693" pmid="25875630" label="52." text="52."}}
-- {{cite key="CR53" doi="10.3389/fgene.2019.00059" pmid="30847002" label="53." text="Miller, 2019"}}
-- {{cite key="CR54" doi="10.1242/dev.101790" pmid="24917504" label="54." text="Aguiar et al., 2014"}}
-- {{cite key="CR55" doi="10.1111/j.1749-6632.2012.06611.x" pmid="22758644" label="55." text="De Felice, 2012"}}
-- {{cite key="CR56" doi="10.1186/s13229-020-00344-3" pmid="32460858" label="56." text="Varderidou-Minasian, 2020"}}
-- {{cite key="CR57" label="57." text="57."}}
-- {{cite key="CR58" doi="10.1126/science.1132939" pmid="17008526" label="58." text="Lamb, 2006"}}
-- {{cite key="CR59" doi="10.1038/s41592-019-0667-5" pmid="31819264" label="59." text="Browaeys et al., 2020"}}
-- {{cite key="CR60" doi="10.1038/s41467-019-10744-6" pmid="31375661" label="60." text="Cheng, 2019"}}
-- {{cite key="CR61" doi="10.1093/bib/bbx023" pmid="28334173" label="61." text="61."}}
-- {{cite key="CR62" doi="10.1096/fj.202201683R" pmid="36468661" label="62." text="62."}}
-- {{cite key="CR63" doi="10.3390/biology11121827" pmid="36552336" label="63." text="63."}}
-- {{cite key="CR64" doi="10.1073/pnas.2025581118" pmid="33906951" label="64." text="64."}}
-- {{cite key="CR65" label="65." text="65."}}
-- {{cite key="CR66" doi="10.1093/nar/28.1.27" pmid="10592173" label="66." text="Kanehisa et al., 2000"}}
-- {{cite key="CR67" doi="10.1093/nar/gkx1013" pmid="29087512" label="67." text="Han, 2018"}}
-- {{cite key="CR68" doi="10.1038/nprot.2015.101" pmid="26379230" label="68." text="Franken, 2015"}}
-- {{cite key="CR70" doi="10.1186/s12953-017-0122-4" pmid="28652855" label="70." text="Mateus et al., 2017"}}
-- {{cite key="CR71" doi="10.1016/j.brainres.2021.147670" pmid="34582789" label="71." text="71."}}
-- {{cite key="CR72" doi="10.1007/s00109-014-1202-x" pmid="25209898" label="72." text="Gold et al., 2015"}}
-- {{cite key="CR73" doi="10.3390/ijms20174075" pmid="31438497" label="73." text="Barbiero et al., 2019"}}
-- {{cite key="CR74" doi="10.1002/ajmg.a.33314" pmid="20425824" label="74." text="Downs, 2010"}}
-- {{cite key="CR75" doi="10.1097/MPG.0000000000000200" pmid="24121144" label="75." text="Baikie, 2014"}}
-- {{cite key="CR105" doi="10.1016/j.jneuroim.2015.04.005" pmid="26004152" label="105." text="O’Driscoll, 2015"}}
-- {{cite key="CR76" doi="10.7554/eLife.15224" pmid="27458802" label="76." text="Schafer, 2016"}}
-- {{cite key="CR78" doi="10.1038/nature10907" pmid="22425995" label="78." text="Derecki, 2012"}}
-- {{cite key="CR79" doi="10.3389/fncel.2018.00242" pmid="30127723" label="79." text="79."}}
-- {{cite key="CR80" doi="10.1073/pnas.2320383121" pmid="38289948" label="80." text="80."}}
-- {{cite key="CR81" doi="10.1073/pnas.1311685111" pmid="24958891" label="81." text="Castro, 2014"}}
-- {{cite key="CR82" doi="10.1016/j.pediatrneurol.2015.02.007" pmid="25801175" label="82." text="Tarquinio, 2015"}}
-- {{cite key="CR83" doi="10.1097/MPG.0b013e31824b6159" pmid="22331013" label="83." text="Motil, 2012"}}
-- {{cite key="CR84" doi="10.1085/jgp.202012743" pmid="33740038" label="84." text="Coleman et al., 2021"}}
-- {{cite key="CR85" doi="10.1186/s40348-016-0065-3" pmid="27868160" label="85." text="85."}}
-- {{cite key="CR86" doi="10.1093/ijnp/pyab081" pmid="34791268" label="86." text="86."}}
-- {{cite key="CR87" doi="10.1007/s40263-024-01106-y" pmid="39251501" label="87." text="Percy et al., 2024"}}
-- {{cite key="CR88" doi="10.1086/320109" pmid="11309679" label="88." text="Trappe, 2001"}}
-- {{cite key="CR89" doi="10.1242/dev.200356" pmid="35833709" label="89." text="89."}}
-- {{cite key="CR90" doi="10.3389/fgene.2021.620859" pmid="33552148" label="90." text="Good et al., 2021"}}
-- {{cite key="CR91" doi="10.1093/bib/bbae461" pmid="39325460" label="91." text="91."}}
-- {{cite key="CR92" doi="10.3389/frai.2022.932665" pmid="36034595" label="92." text="Zhu, 2022"}}
-- {{cite key="CR93" doi="10.1016/bs.apha.2025.02.002" pmid="40175052" label="93." text="93."}}
-- {{cite key="CR94" doi="10.1186/s12987-020-00234-z" pmid="33308296" label="94." text="94."}}
-- {{cite key="CR97" doi="10.1126/sciadv.add5745" pmid="37027470" label="97." text="97."}}
-- {{cite key="CR98" doi="10.1007/s00280-013-2220-z" pmid="23820962" label="98." text="Iwamoto, 2013"}}
-- {{cite key="CR99" doi="10.1073/pnas.0812394106" pmid="19208815" label="99." text="Tropea, 2009"}}
-- {{cite key="CR100" doi="10.1186/s40035-023-00354-0" pmid="37150812" label="100." text="100."}}
-- {{cite key="CR101" doi="10.1016/j.neuron.2024.11.006" pmid="39689710" label="101." text="Bajikar, 2025"}}
-- {{cite key="CR102" doi="10.1080/17474124.2024.2368014" pmid="38869952" label="102." text="Motil, 2024"}}
-- {{cite key="CR103" doi="10.1080/21678707.2023.2217328" label="103." text="Marsh, 2023"}}
-- {{cite key="CR2" doi="10.1038/s41593-018-0270-6" pmid="30455458" label="2." text="Renthal et al., 2018"}}
-- {{cite key="CR3" doi="10.1038/nature14319" pmid="25762136" label="3." text="Gabel et al., 2015"}}
-- {{cite key="CR4" doi="10.1136/adc.88.1.38" pmid="12495959" label="4." text="Colvin et al., 2003"}}
-- {{cite key="CR5" doi="10.1016/s0387-7604(01)00193-0" pmid="11376997" label="5." text="Kerr et al., 2001"}}
-- {{cite key="CR6" doi="10.1002/mrdd.10020" pmid="12112728" label="6." text="Hagberg et al., 2002"}}
-- {{cite key="CR8" doi="10.1073/pnas.1803792115" pmid="30012595" label="8." text="Przanowski et al., 2018"}}
-- {{cite key="CR12" doi="10.1093/hmg/ddh282" pmid="15351775" label="12." text="Collins et al., 2004"}}
-- {{cite key="CR13" doi="10.1016/j.pediatrneurol.2017.07.002" pmid="28964591" label="13." text="Glaze et al., 2017"}}
-- {{cite key="CR14" doi="10.1165/rcmb.2013-0372OC" pmid="24351104" label="14." text="Abdala et al., 2014"}}
-- {{cite key="CR15" doi="10.1371/journal.pcbi.1011050" pmid="37146076" label="15." text="Sperry et al., 2023"}}
-- {{cite key="CR20" doi="10.1093/nar/gkv126" pmid="25753669" label="20." text="Yang et al., 2015"}}
-- {{cite key="CR21" doi="10.1038/nprot.2016.165" pmid="28207001" label="21." text="Lonowski et al., 2017"}}
-- {{cite key="CR22" doi="10.1016/j.cell.2017.10.049" pmid="29195078" label="22." text="Subramanian et al., 2017"}}
-- {{cite key="CR26" doi="10.1371/journal.pone.0061005" pmid="23637782" label="26." text="Sekhon et al., 2013"}}
-- {{cite key="CR27" doi="10.1186/s12859-018-2053-1" pmid="29458351" label="27." text="Russo et al., 2018"}}
-- {{cite key="CR28" doi="10.7554/eLife.93796" pmid="39316042" label="28." text="Sperry et al., 2024"}}
-- {{cite key="CR29" doi="10.1101/pdb.prot105635" pmid="33827967" label="29." text="Willsey et al., 2021"}}
-- {{cite key="CR30" doi="10.1021/acs.jproteome.9b00500" pmid="31545609" label="30." text="Gaetani et al., 2019"}}
-- {{cite key="CR33" doi="10.1038/npp.2014.136" pmid="24917201" label="33." text="Szczesna et al., 2014"}}
-- {{cite key="CR34" doi="10.1073/pnas.0437870100" pmid="12576549" label="34." text="Hockly et al., 2003"}}
-- {{cite key="CR35" doi="10.1038/s41598-019-41744-7" pmid="30918308" label="35." text="Basu et al., 2019"}}
-- {{cite key="CR38" doi="10.1016/j.chom.2017.05.009" pmid="28618266" label="38." text="Tsai et al., 2017"}}
-- {{cite key="CR39" doi="10.1172/JCI98554" pmid="30667372" label="39." text="Nalle et al., 2019"}}
-- {{cite key="CR48" doi="10.1093/hmg/ddaa226" pmid="33084871" label="48." text="Arsenault et al., 2021"}}
-- {{cite key="CR53" doi="10.3389/fgene.2019.00059" pmid="30847002" label="53." text="Miller et al., 2019"}}
-- {{cite key="CR55" doi="10.1111/j.1749-6632.2012.06611.x" pmid="22758644" label="55." text="De et al., 2012"}}
-- {{cite key="CR56" doi="10.1186/s13229-020-00344-3" pmid="32460858" label="56." text="Varderidou-Minasian et al., 2020"}}
-- {{cite key="CR58" doi="10.1126/science.1132939" pmid="17008526" label="58." text="Lamb et al., 2006"}}
-- {{cite key="CR60" doi="10.1038/s41467-019-10744-6" pmid="31375661" label="60." text="Cheng et al., 2019"}}
-- {{cite key="CR67" doi="10.1093/nar/gkx1013" pmid="29087512" label="67." text="Han et al., 2018"}}
-- {{cite key="CR68" doi="10.1038/nprot.2015.101" pmid="26379230" label="68." text="Franken et al., 2015"}}
-- {{cite key="CR69" doi="10.1038/nmeth.3590" pmid="26389571" label="69." text="Huber et al., 2015"}}
-- {{cite key="CR74" doi="10.1002/ajmg.a.33314" pmid="20425824" label="74." text="Downs et al., 2010"}}
-- {{cite key="CR75" doi="10.1097/MPG.0000000000000200" pmid="24121144" label="75." text="Baikie et al., 2014"}}
-- {{cite key="CR76" doi="10.7554/eLife.15224" pmid="27458802" label="76." text="Schafer et al., 2016"}}
-- {{cite key="CR77" doi="10.1016/j.immuni.2015.03.013" pmid="25902482" label="77." text="Cronk et al., 2015"}}
-- {{cite key="CR78" doi="10.1038/nature10907" pmid="22425995" label="78." text="Derecki et al., 2012"}}
-- {{cite key="CR81" doi="10.1073/pnas.1311685111" pmid="24958891" label="81." text="Castro et al., 2014"}}
-- {{cite key="CR82" doi="10.1016/j.pediatrneurol.2015.02.007" pmid="25801175" label="82." text="Tarquinio et al., 2015"}}
-- {{cite key="CR83" doi="10.1097/MPG.0b013e31824b6159" pmid="22331013" label="83." text="Motil et al., 2012"}}
-- {{cite key="CR88" doi="10.1086/320109" pmid="11309679" label="88." text="Trappe et al., 2001"}}
-- {{cite key="CR92" doi="10.3389/frai.2022.932665" pmid="36034595" label="92." text="Zhu et al., 2022"}}
-- {{cite key="CR95" doi="10.1242/dev.102343" pmid="24598162" label="95." text="Walentek et al., 2014"}}
-- {{cite key="CR96" doi="10.1016/j.dib.2015.04.003" pmid="26217756" label="96." text="Walentek et al., 2015"}}
-- {{cite key="CR98" doi="10.1007/s00280-013-2220-z" pmid="23820962" label="98." text="Iwamoto et al., 2013"}}
-- {{cite key="CR99" doi="10.1073/pnas.0812394106" pmid="19208815" label="99." text="Tropea et al., 2009"}}
-- {{cite key="CR101" doi="10.1016/j.neuron.2024.11.006" pmid="39689710" label="101." text="Bajikar et al., 2025"}}
-- {{cite key="CR102" doi="10.1080/17474124.2024.2368014" pmid="38869952" label="102." text="Motil et al., 2024"}}
-- {{cite key="CR103" doi="10.1080/21678707.2023.2217328" label="103." text="Marsh et al., 2023"}}
-- {{cite key="CR104" label="104." text="104."}}
-- {{cite key="CR105" doi="10.1016/j.jneuroim.2015.04.005" pmid="26004152" label="105." text="O’Driscoll et al., 2015"}}
+- {{cite key="CR1" doi="10.1016/j.neuron.2007.10.001" pmid="17988628" label="1." text="Chahrour et al., 2007"}} Chahrour, Zoghbi (2007). The story of Rett syndrome: from clinic to neurobiology Neuron.
+- {{cite key="CR2" doi="10.1038/s41593-018-0270-6" pmid="30455458" label="2." text="Renthal et al., 2018"}} Renthal (2018). Characterization of human mosaic Rett syndrome brain tissue by single-nucleus RNA sequencing Nat. Neurosci.
+- {{cite key="CR3" doi="10.1038/nature14319" pmid="25762136" label="3." text="Gabel et al., 2015"}} Gabel (2015). Disruption of DNA-methylation-dependent long gene repression in Rett syndrome Nature
+- {{cite key="CR4" doi="10.1136/adc.88.1.38" pmid="12495959" label="4." text="Colvin et al., 2003"}} Colvin (2003). Describing the phenotype in Rett syndrome using a population database Arch. Dis. Child.
+- {{cite key="CR5" doi="10.1016/s0387-7604(01)00193-0" pmid="11376997" label="5." text="Kerr et al., 2001"}} Kerr (2001). Guidelines for reporting clinical features in cases with MECP2 mutations Brain Dev.
+- {{cite key="CR6" doi="10.1002/mrdd.10020" pmid="12112728" label="6." text="Hagberg et al., 2002"}} Hagberg (2002). Clinical manifestations and stages of rett syndrome Ment. Retard. Dev. Disabil. Res. Rev.
+- {{cite key="CR7" doi="10.1007/s00335-019-09793-5" pmid="30820643" label="7." text="7."}}  ().
+- {{cite key="CR8" doi="10.1073/pnas.1803792115" pmid="30012595" label="8." text="Przanowski et al., 2018"}} Przanowski (2018). Pharmacological reactivation of inactive X-linked Mecp2 in cerebral cortical neurons of living mice Proc. Natl. Acad. Sci. USA
+- {{cite key="CR9" doi="10.1073/pnas.0610593104" pmid="17267601" label="9." text="Giacometti et al., 2007"}} Giacometti, Luikenhuis, Beard et al. (2007). Partial rescue of MeCP2 deficiency by postnatal activation of MeCP2 Proc. Natl. Acad. Sci. USA
+- {{cite key="CR10" doi="10.1126/science.1138389" pmid="17289941" label="10." text="Guy et al., 2007"}} Guy, Gan, Selfridge et al. (2007). Reversal of neurological defects in a mouse model of Rett syndrome Science
+- {{cite key="CR11" doi="10.1073/pnas.0401626101" pmid="15069197" label="11." text="Luikenhuis et al., 2004"}} Luikenhuis, Giacometti, Beard et al. (2004). Expression of MeCP2 in postmitotic neurons rescues Rett syndrome in mice Proc. Natl. Acad. Sci. USA
+- {{cite key="CR12" doi="10.1093/hmg/ddh282" pmid="15351775" label="12." text="Collins et al., 2004"}} Collins (2004). Mild overexpression of MeCP2 causes a progressive neurological disorder in mice Hum. Mol. Genet.
+- {{cite key="CR13" doi="10.1016/j.pediatrneurol.2017.07.002" pmid="28964591" label="13." text="Glaze et al., 2017"}} Glaze (2017). A double-blind, randomized, placebo-controlled clinical study of trofinetide in the treatment of Rett syndrome Pediatr. Neurol.
+- {{cite key="CR14" doi="10.1165/rcmb.2013-0372OC" pmid="24351104" label="14." text="Abdala et al., 2014"}} Abdala (2014). Effect of sarizotan, a 5-HT1a and D2-like receptor agonist, on respiration in three mouse models of Rett syndrome Am. J. Respir. Cell Mol. Biol.
+- {{cite key="CR15" doi="10.1371/journal.pcbi.1011050" pmid="37146076" label="15." text="Sperry et al., 2023"}} Sperry (2023). Target-agnostic drug prediction integrated with medical record analysis uncovers differential associations of statins with increased survival in COVID-19 patients PLOS Comput. Biol.
+- {{cite key="CR16" doi="10.1016/j.diff.2018.02.004" pmid="29518581" label="16." text="Piprek et al., 2018"}} Piprek, Damulewicz, Kloc et al. (2018). Transcriptome analysis identifies genes involved in sex determination and development of Xenopus laevis gonads Sci. Direct
+- {{cite key="CR17" doi="10.3389/fphys.2019.00154" pmid="30863320" label="17." text="17."}}  ().
+- {{cite key="CR18" doi="10.1093/nar/gkw398" pmid="27185894" label="18." text="Labun et al., 2016"}} Labun, Montague, Gagnon et al. (2016). CHOPCHOP v2: a web tool for the next generation of CRISPR genome engineering Nucleic Acids Res.
+- {{cite key="CR19" doi="10.1242/dev.152967" pmid="28694259" label="19." text="Aslan et al., 2017"}} Aslan, Tadjuidje, Zorn et al. (2017). High-efficiency non-mosaic CRISPR-mediated knock-in and indel mutation in F0 Xenopus Development
+- {{cite key="CR20" doi="10.1093/nar/gkv126" pmid="25753669" label="20." text="Yang et al., 2015"}} Yang (2015). Fast and sensitive detection of indels induced by precise gene targeting Nucleic Acids Res.
+- {{cite key="CR21" doi="10.1038/nprot.2016.165" pmid="28207001" label="21." text="Lonowski et al., 2017"}} Lonowski (2017). Genome editing using FACS enrichment of nuclease-expressing cells and indel detection by amplicon analysis Nat. Protoc.
+- {{cite key="CR22" doi="10.1016/j.cell.2017.10.049" pmid="29195078" label="22." text="Subramanian et al., 2017"}} Subramanian (2017). A next generation connectivity map: L1000 platform and the first 1,000,000 Profiles Cell
+- {{cite key="CR23" label="23." text="23."}}  ().
+- {{cite key="CR24" label="24." text="24."}}  ().
+- {{cite key="CR25" doi="10.1371/journal.pone.0012776" pmid="20927193" label="25." text="Huynh-Thu et al., 2010"}} Huynh-Thu, Irrthum, Wehenkel et al. (2010). Inferring regulatory networks from expression data using tree-based methods PLoS ONE
+- {{cite key="CR26" doi="10.1371/journal.pone.0061005" pmid="23637782" label="26." text="Sekhon et al., 2013"}} Sekhon (2013). Maize gene atlas developed by RNA sequencing and comparative evaluation of transcriptomes based on RNA sequencing and microarrays PLoS ONE
+- {{cite key="CR27" doi="10.1186/s12859-018-2053-1" pmid="29458351" label="27." text="Russo et al., 2018"}} Russo (2018). CEMiTool: a Bioconductor package for performing comprehensive modular co-expression analyses BMC Bioinform.
+- {{cite key="CR28" doi="10.7554/eLife.93796" pmid="39316042" label="28." text="Sperry et al., 2024"}} Sperry (2024). Identification of pharmacological inducers of a reversible hypometabolic state for whole organ preservation eLife
+- {{cite key="CR29" doi="10.1101/pdb.prot105635" pmid="33827967" label="29." text="Willsey et al., 2021"}} Willsey (2021). Whole-mount RNA in situ hybridization and immunofluorescence of xenopus embryos and tadpoles Cold Spring Harb. Protoc.
+- {{cite key="CR30" doi="10.1021/acs.jproteome.9b00500" pmid="31545609" label="30." text="Gaetani et al., 2019"}} Gaetani (2019). Proteome integral solubility alteration: a high-throughput proteomics assay for target deconvolution J. Proteome Res.
+- {{cite key="CR31" doi="10.1093/conphys/coy059" pmid="30464840" label="31." text="31."}}  ().
+- {{cite key="CR32" doi="10.1038/85899" pmid="11242117" label="32." text="Guy et al., 2001"}} Guy, Hendrich, Holmes et al. (2001). A mouse Mecp2-null mutation causes neurological symptoms that mimic Rett syndrome Nat. Genet.
+- {{cite key="CR33" doi="10.1038/npp.2014.136" pmid="24917201" label="33." text="Szczesna et al., 2014"}} Szczesna (2014). Improvement of the Rett syndrome phenotype in a Mecp2 mouse model upon treatment with levodopa and a dopa-decarboxylase inhibitor Neuropsychopharmacology
+- {{cite key="CR34" doi="10.1073/pnas.0437870100" pmid="12576549" label="34." text="Hockly et al., 2003"}} Hockly (2003). Suberoylanilide hydroxamic acid, a histone deacetylase inhibitor, ameliorates motor deficits in a mouse model of Huntington’s disease Proc. Natl. Acad. Sci. USA
+- {{cite key="CR35" doi="10.1038/s41598-019-41744-7" pmid="30918308" label="35." text="Basu et al., 2019"}} Basu (2019). Histone deacetylase inhibitors restore normal hippocampal synaptic plasticity and seizure threshold in a mouse model of Tuberous Sclerosis Complex Sci. Rep.
+- {{cite key="CR36" doi="10.1016/j.neubiorev.2005.04.017" pmid="16084592" label="36." text="Carobrez et al., 2005"}} Carobrez, Bertoglio (2005). Ethological and temporal analyses of anxiety-like behavior: the elevated plus-maze model 20 years on Neurosci. Biobehav. Rev.
+- {{cite key="CR37" doi="10.1006/nlme.1999.3919" pmid="10686122" label="37." text="Dellu et al., 2000"}} Dellu, Contarino, Simon et al. (2000). Genetic differences in response to novelty and spatial memory using a two-trial recognition task in mice Neurobiol. Learn. Mem.
+- {{cite key="CR38" doi="10.1016/j.chom.2017.05.009" pmid="28618266" label="38." text="Tsai et al., 2017"}} Tsai (2017). IL-22 upregulates epithelial claudin-2 to drive diarrhea and enteric pathogen clearance Cell Host Microbe
+- {{cite key="CR39" doi="10.1172/JCI98554" pmid="30667372" label="39." text="Nalle et al., 2019"}} Nalle (2019). Graft-versus-host disease propagation depends on increased intestinal epithelial tight junction permeability J. Clin. Invest.
+- {{cite key="CR40" doi="10.1080/20010001.2017.1313676" pmid="28515862" label="40." text="Morton et al., 2017"}} Morton, Snider (2017). Guidelines for collection and processing of lungs from aged mice for histological studies Pathobiol. Aging Age Relat. Dis.
+- {{cite key="CR41" doi="10.3791/61622" pmid="32925894" label="41." text="41."}}  ().
+- {{cite key="CR42" doi="10.1016/j.devcel.2018.04.007" pmid="29738711" label="42." text="Chien et al., 2018"}} Chien, Srinivasan, Keller et al. (2018). Mechanical strain determines cilia length, motility, and planar position in the left-right organizer Dev. Cell
+- {{cite key="CR43" doi="10.1016/j.devcel.2018.08.009" pmid="30205038" label="43." text="Kulkarni et al., 2018"}} Kulkarni, Griffin, Date et al. (2018). WDR5 stabilizes actin architecture to promote multiciliated cell formation Dev. Cell
+- {{cite key="CR44" doi="10.1242/dmm.012138" pmid="23929939" label="44." text="Pratt et al., 2013"}} Pratt, Khakhalin (2013). Modeling human neurodevelopmental disorders in the Xenopus tadpole: from mechanisms to therapeutic targets Dis. Model. Mech.
+- {{cite key="CR45" doi="10.1002/dvg.23405" pmid="33369095" label="45." text="Exner et al., 2021"}} Exner, Willsey (2021). Xenopus leads the way: frogs as a pioneering model to understand the human brain Genesis
+- {{cite key="CR46" doi="10.1016/j.expneurol.2008.02.012" pmid="18402939" label="46." text="Hewapathirane et al., 2008"}} Hewapathirane, Dunfield, Yen et al. (2008). In vivo imaging of seizure activity in a novel developmental seizure model Exp. Neurol.
+- {{cite key="CR47" doi="10.3389/fpsyt.2019.00278" pmid="31110484" label="47." text="Sanfeliu et al., 2019"}} Sanfeliu, Hokamp, Gill et al. (2019). Transcriptomic analysis of Mecp2 mutant mice reveals differentially expressed genes and altered mechanisms in both blood and brain Front. Psychiatry
+- {{cite key="CR48" doi="10.1093/hmg/ddaa226" pmid="33084871" label="48." text="Arsenault et al., 2021"}} Arsenault (2021). Interregulation between fragile X mental retardation protein and methyl CpG binding protein 2 in the mouse posterior cerebral cortex Hum. Mol. Genet.
+- {{cite key="CR49" doi="10.4161/epi.2.4.5212" pmid="18075316" label="49." text="Abuhatzira et al., 2007"}} Abuhatzira, Makedonski, Kaufman et al. (2007). MeCP2 deficiency in the brain decreases BDNF levels by REST/CoREST-mediated repression and increases TRKB production Epigenetics
+- {{cite key="CR50" doi="10.1016/j.neuropharm.2013.03.024" pmid="23597512" label="50." text="Li et al., 2014"}} Li, Pozzo-Miller (2014). BDNF deregulation in Rett syndrome Neuropharmacology
+- {{cite key="CR51" doi="10.1016/j.neuron.2005.12.027" pmid="16446138" label="51." text="Chang et al., 2006"}} Chang, Khare, Dani et al. (2006). The disease progression of Mecp2 mutant mice is affected by the level of BDNF expression Neuron
+- {{cite key="CR52" doi="10.1371/journal.pone.0123693" pmid="25875630" label="52." text="52."}}  ().
+- {{cite key="CR53" doi="10.3389/fgene.2019.00059" pmid="30847002" label="53." text="Miller et al., 2019"}} Miller (2019). Beyond pathway analysis: identification of active subnetworks in Rett syndrome Front. Genet.
+- {{cite key="CR54" doi="10.1242/dev.101790" pmid="24917504" label="54." text="Aguiar et al., 2014"}} Aguiar, Sghari, Creuzet (2014). The facial neural crest controls fore- and midbrain patterning by regulating Foxg1 expression through Smad1 activity Development
+- {{cite key="CR55" doi="10.1111/j.1749-6632.2012.06611.x" pmid="22758644" label="55." text="De et al., 2012"}} De Felice (2012). The role of oxidative stress in Rett syndrome: an overview Ann. N. Y. Acad. Sci.
+- {{cite key="CR56" doi="10.1186/s13229-020-00344-3" pmid="32460858" label="56." text="Varderidou-Minasian et al., 2020"}} Varderidou-Minasian (2020). Quantitative proteomic analysis of Rett iPSC-derived neuronal progenitors Mol. Autism
+- {{cite key="CR57" label="57." text="57."}}  ().
+- {{cite key="CR58" doi="10.1126/science.1132939" pmid="17008526" label="58." text="Lamb et al., 2006"}} Lamb (2006). The Connectivity Map: using gene-expression signatures to connect small molecules, genes, and disease Science
+- {{cite key="CR59" doi="10.1038/s41592-019-0667-5" pmid="31819264" label="59." text="Browaeys et al., 2020"}} Browaeys, Saelens, Saeys (2020). NicheNet: modeling intercellular communication by linking ligands to target genes Nat. Methods
+- {{cite key="CR60" doi="10.1038/s41467-019-10744-6" pmid="31375661" label="60." text="Cheng et al., 2019"}} Cheng (2019). A genome-wide positioning systems network algorithm for in silico drug repurposing Nat. Commun.
+- {{cite key="CR61" doi="10.1093/bib/bbx023" pmid="28334173" label="61." text="61."}}  ().
+- {{cite key="CR62" doi="10.1096/fj.202201683R" pmid="36468661" label="62." text="62."}}  ().
+- {{cite key="CR63" doi="10.3390/biology11121827" pmid="36552336" label="63." text="63."}}  ().
+- {{cite key="CR64" doi="10.1073/pnas.2025581118" pmid="33906951" label="64." text="64."}}  ().
+- {{cite key="CR65" label="65." text="65."}}  ().
+- {{cite key="CR66" doi="10.1093/nar/28.1.27" pmid="10592173" label="66." text="Kanehisa et al., 2000"}} Kanehisa, Goto (2000). KEGG: kyoto encyclopedia of genes and genomes Nucleic Acids Res.
+- {{cite key="CR67" doi="10.1093/nar/gkx1013" pmid="29087512" label="67." text="Han et al., 2018"}} Han (2018). TRRUST v2: an expanded reference database of human and mouse transcriptional regulatory interactions Nucleic Acids Res.
+- {{cite key="CR68" doi="10.1038/nprot.2015.101" pmid="26379230" label="68." text="Franken et al., 2015"}} Franken (2015). Thermal proteome profiling for unbiased identification of direct and indirect drug targets using multiplexed quantitative mass spectrometry Nat. Protoc.
+- {{cite key="CR69" doi="10.1038/nmeth.3590" pmid="26389571" label="69." text="Huber et al., 2015"}} Huber (2015). Proteome-wide drug and metabolite interaction mapping by thermal-stability profiling Nat. Methods
+- {{cite key="CR70" doi="10.1186/s12953-017-0122-4" pmid="28652855" label="70." text="Mateus et al., 2017"}} Mateus, Määttä, Savitski (2017). Thermal proteome profiling: unbiased assessment of protein state through heat-induced stability changes Proteome Sci.
+- {{cite key="CR71" doi="10.1016/j.brainres.2021.147670" pmid="34582789" label="71." text="71."}}  ().
+- {{cite key="CR72" doi="10.1007/s00109-014-1202-x" pmid="25209898" label="72." text="Gold et al., 2015"}} Gold, Lacina, Cantrill et al. (2015). MeCP2 deficiency is associated with reduced levels of tubulin acetylation and can be restored using HDAC6 inhibitors J. Mol. Med. Berl. Ger.
+- {{cite key="CR73" doi="10.3390/ijms20174075" pmid="31438497" label="73." text="Barbiero et al., 2019"}} Barbiero, De Rosa, Kilstrup-Nielsen (2019). Microtubules: a key to understand and correct neuronal defects in CDKL5 deficiency disorder? Int. J. Mol. Sci.
+- {{cite key="CR74" doi="10.1002/ajmg.a.33314" pmid="20425824" label="74." text="Downs et al., 2010"}} Downs (2010). Linking MECP2 and pain sensitivity: the example of Rett syndrome Am. J. Med. Genet. A
+- {{cite key="CR75" doi="10.1097/MPG.0000000000000200" pmid="24121144" label="75." text="Baikie et al., 2014"}} Baikie (2014). Gastrointestinal dysmotility in Rett syndrome J. Pediatr. Gastroenterol. Nutr.
+- {{cite key="CR76" doi="10.7554/eLife.15224" pmid="27458802" label="76." text="Schafer et al., 2016"}} Schafer (2016). Microglia contribute to circuit defects in Mecp2 null mice independent of microglia-specific loss of Mecp2 expression eLife
+- {{cite key="CR77" doi="10.1016/j.immuni.2015.03.013" pmid="25902482" label="77." text="Cronk et al., 2015"}} Cronk (2015). Methyl-CpG binding protein 2 regulates microglia and macrophage gene expression in response to inflammatory stimuli Immunity
+- {{cite key="CR78" doi="10.1038/nature10907" pmid="22425995" label="78." text="Derecki et al., 2012"}} Derecki (2012). Wild-type microglia arrest pathology in a mouse model of Rett syndrome Nature
+- {{cite key="CR79" doi="10.3389/fncel.2018.00242" pmid="30127723" label="79." text="79."}}  ().
+- {{cite key="CR80" doi="10.1073/pnas.2320383121" pmid="38289948" label="80." text="80."}}  ().
+- {{cite key="CR81" doi="10.1073/pnas.1311685111" pmid="24958891" label="81." text="Castro et al., 2014"}} Castro (2014). Functional recovery with recombinant human IGF1 treatment in a mouse model of Rett Syndrome Proc. Natl. Acad. Sci. USA
+- {{cite key="CR82" doi="10.1016/j.pediatrneurol.2015.02.007" pmid="25801175" label="82." text="Tarquinio et al., 2015"}} Tarquinio (2015). Age of diagnosis in Rett syndrome: patterns of recognition among diagnosticians and risk factors for late diagnosis Pediatr. Neurol.
+- {{cite key="CR83" doi="10.1097/MPG.0b013e31824b6159" pmid="22331013" label="83." text="Motil et al., 2012"}} Motil (2012). Gastrointestinal and nutritional problems occur frequently throughout life in girls and women with Rett syndrome J. Pediatr. Gastroenterol. Nutr.
+- {{cite key="CR84" doi="10.1085/jgp.202012743" pmid="33740038" label="84." text="Coleman et al., 2021"}} Coleman, Joca, Shi et al. (2021). Tubulin acetylation increases cytoskeletal stiffness to regulate mechanotransduction in striated muscle J. Gen. Physiol.
+- {{cite key="CR85" doi="10.1186/s40348-016-0065-3" pmid="27868160" label="85." text="85."}}  ().
+- {{cite key="CR86" doi="10.1093/ijnp/pyab081" pmid="34791268" label="86." text="86."}}  ().
+- {{cite key="CR87" doi="10.1007/s40263-024-01106-y" pmid="39251501" label="87." text="Percy et al., 2024"}} Percy, Ananth, Neul (2024). Rett syndrome: the emerging landscape of treatment strategies CNS Drugs
+- {{cite key="CR88" doi="10.1086/320109" pmid="11309679" label="88." text="Trappe et al., 2001"}} Trappe (2001). MECP2 mutations in sporadic cases of Rett syndrome are almost exclusively of paternal origin Am. J. Hum. Genet.
+- {{cite key="CR89" doi="10.1242/dev.200356" pmid="35833709" label="89." text="89."}}  ().
+- {{cite key="CR90" doi="10.3389/fgene.2021.620859" pmid="33552148" label="90." text="Good et al., 2021"}} Good, Vincent, Ausió (2021). MeCP2: the genetic driver of Rett syndrome epigenetics Front. Genet.
+- {{cite key="CR91" doi="10.1093/bib/bbae461" pmid="39325460" label="91." text="91."}}  ().
+- {{cite key="CR92" doi="10.3389/frai.2022.932665" pmid="36034595" label="92." text="Zhu et al., 2022"}} Zhu (2022). Rare disease-based scientific annotation knowledge graph Front Artif. Intell.
+- {{cite key="CR93" doi="10.1016/bs.apha.2025.02.002" pmid="40175052" label="93." text="93."}}  ().
+- {{cite key="CR94" doi="10.1186/s12987-020-00234-z" pmid="33308296" label="94." text="94."}}  ().
+- {{cite key="CR95" doi="10.1242/dev.102343" pmid="24598162" label="95." text="Walentek et al., 2014"}} Walentek (2014). A novel serotonin-secreting cell type regulates ciliary motility in the mucociliary epidermis of Xenopus tadpoles Development
+- {{cite key="CR96" doi="10.1016/j.dib.2015.04.003" pmid="26217756" label="96." text="Walentek et al., 2015"}} Walentek (2015). ATP4 and ciliation in the neuroectoderm and endoderm of Xenopus embryos and tadpoles Data Brief.
+- {{cite key="CR97" doi="10.1126/sciadv.add5745" pmid="37027470" label="97." text="97."}}  ().
+- {{cite key="CR98" doi="10.1007/s00280-013-2220-z" pmid="23820962" label="98." text="Iwamoto et al., 2013"}} Iwamoto (2013). Clinical pharmacology profile of vorinostat, a histone deacetylase inhibitor Cancer Chemother. Pharm.
+- {{cite key="CR99" doi="10.1073/pnas.0812394106" pmid="19208815" label="99." text="Tropea et al., 2009"}} Tropea (2009). Partial reversal of Rett Syndrome-like symptoms in MeCP2 mutant mice Proc. Natl Acad. Sci. Usa.
+- {{cite key="CR100" doi="10.1186/s40035-023-00354-0" pmid="37150812" label="100." text="100."}}  ().
+- {{cite key="CR101" doi="10.1016/j.neuron.2024.11.006" pmid="39689710" label="101." text="Bajikar et al., 2025"}} Bajikar (2025). Acute MeCP2 loss in adult mice reveals transcriptional and chromatin changes that precede neurological dysfunction and inform pathogenesis Neuron
+- {{cite key="CR102" doi="10.1080/17474124.2024.2368014" pmid="38869952" label="102." text="Motil et al., 2024"}} Motil (2024). Recommendations for the management of gastrointestinal comorbidities with or without trofinetide use in Rett syndrome Expert Rev. Gastroenterol. Hepatol.
+- {{cite key="CR103" doi="10.1080/21678707.2023.2217328" label="103." text="Marsh et al., 2023"}} Marsh (2023). Recommendations for the management of diarrhea with trofinetide use in Rett syndrome Expert Opin. Orphan Drugs
+- {{cite key="CR104" label="104." text="104."}}  ().
+- {{cite key="CR105" doi="10.1016/j.jneuroim.2015.04.005" pmid="26004152" label="105." text="O’Driscoll et al., 2015"}} O’Driscoll (2015). Methyl CpG binding protein 2 deficiency enhances expression of inflammatory cytokines by sustaining NF-κB signaling in myeloid derived cells J. Neuroimmunol.

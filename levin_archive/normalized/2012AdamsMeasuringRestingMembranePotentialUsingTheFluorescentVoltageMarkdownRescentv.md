@@ -199,9 +199,3 @@ We thank Punita Koustubhan and Amber Currier for Xenopus husbandry, William Baga
 - 3. Maher MP, Wu N-T, Ao H. pH-Insensitive FRET voltage dyes. J Biomol Screen. 2007;12:656–667. doi: 10.1177/1087057107302113. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 4. Vandenberg LN, Morrie RD, Adams DS. V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev Dyn. 2011;240:1889–1904. doi: 10.1002/dvdy.22685. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
-
-## Bibliography
-
-- {{cite key="Kuznetsov_et_al__2005" text="Kuznetsov et al., 2005"}}
-- {{cite key="Maher_et_al__2007" text="Maher et al., 2007"}}
-- {{cite key="Adams_and_Levin_2012" text="Adams and Levin, 2012"}}

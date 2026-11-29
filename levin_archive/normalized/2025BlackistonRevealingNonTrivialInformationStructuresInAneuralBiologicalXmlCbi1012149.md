@@ -224,102 +224,160 @@ Code and videos for the analyses described herein is publicly available at: http
 
 ## Bibliography
 
-- {{cite key="pcbi.1012149.ref001" doi="10.1088/0034-4885/79/10/102601" pmid="27608530" label="1." text="1."}}
-- {{cite key="pcbi.1012149.ref005" doi="10.1016/j.cell.2011.01.030" pmid="21414483" label="5." text="5."}}
-- {{cite key="pcbi.1012149.ref006" doi="10.1523/ENEURO.0052-18.2018" pmid="30211307" label="6." text="6."}}
-- {{cite key="pcbi.1012149.ref007" doi="10.3389/fnins.2017.00313" pmid="28634436" label="7." text="7."}}
-- {{cite key="pcbi.1012149.ref010" doi="10.1371/journal.pcbi.1006957" pmid="31613882" label="10." text="10."}}
-- {{cite key="pcbi.1012149.ref011" doi="10.1098/rstb.2019.0750" pmid="33487107" label="11." text="11."}}
-- {{cite key="pcbi.1012149.ref012" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="12." text="12."}}
-- {{cite key="pcbi.1012149.ref013" doi="10.1088/2057-1739/aa8548" label="13." text="13."}}
-- {{cite key="pcbi.1012149.ref016" doi="10.1098/rsta.2015.0057" pmid="26857675" label="16." text="16."}}
-- {{cite key="pcbi.1012149.ref017" doi="10.1038/s41551-023-01071-9" pmid="37550423" label="17." text="17."}}
-- {{cite key="pcbi.1012149.ref018" doi="10.1038/nnano.2012.265" pmid="23380931" label="18." text="18."}}
-- {{cite key="pcbi.1012149.ref019" doi="10.1146/annurev.genet.42.110807.091432" pmid="18710302" label="19." text="19."}}
-- {{cite key="pcbi.1012149.ref020" doi="10.1038/nrm.2017.11" pmid="28293032" label="20." text="20."}}
-- {{cite key="pcbi.1012149.ref021" doi="10.1021/acssensors.6b00834" pmid="28723197" label="21." text="21."}}
-- {{cite key="pcbi.1012149.ref022" doi="10.1038/ng.2007.54" pmid="18066062" label="22." text="22."}}
-- {{cite key="pcbi.1012149.ref023" doi="10.1038/s41467-020-18789-8" pmid="33037211" label="23." text="23."}}
-- {{cite key="pcbi.1012149.ref024" doi="10.1038/s41467-020-20063-w" pmid="33311464" label="24." text="24."}}
-- {{cite key="pcbi.1012149.ref025" doi="10.1038/s41467-021-21246-9" pmid="33597522" label="25." text="25."}}
-- {{cite key="pcbi.1012149.ref026" doi="10.1016/j.neuroimage.2009.10.003" pmid="19819337" label="26." text="26."}}
-- {{cite key="pcbi.1012149.ref027" doi="10.1089/brain.2011.0008" pmid="22432952" label="27." text="27."}}
-- {{cite key="pcbi.1012149.ref028" label="28." text="28."}}
-- {{cite key="pcbi.1012149.ref029" label="29." text="29."}}
-- {{cite key="pcbi.1012149.ref030" doi="10.1103/PhysRevLett.85.461" pmid="10991308" label="30." text="30."}}
-- {{cite key="pcbi.1012149.ref031" doi="10.1088/1478-3975/aabb18" pmid="29611534" label="31." text="31."}}
-- {{cite key="pcbi.1012149.ref032" doi="10.1146/annurev-arplant-070109-104628" pmid="20192754" label="32." text="32."}}
-- {{cite key="pcbi.1012149.ref033" doi="10.3390/ijms23179580" pmid="36076979" label="33." text="33."}}
-- {{cite key="pcbi.1012149.ref034" doi="10.1046/j.1524-475x.2002.10502.x" pmid="12406163" label="34." text="34."}}
-- {{cite key="pcbi.1012149.ref035" doi="10.1124/mi.5.2.8" pmid="15821159" label="35." text="35."}}
-- {{cite key="pcbi.1012149.ref036" doi="10.1007/s11655-023-3692-2" pmid="36795265" label="36." text="36."}}
-- {{cite key="pcbi.1012149.ref037" doi="10.3390/ijms22126486" pmid="34204292" label="37." text="37."}}
-- {{cite key="pcbi.1012149.ref040" doi="10.1083/jcb.201203154" pmid="23045550" label="40." text="40."}}
-- {{cite key="pcbi.1012149.ref041" doi="10.1016/0092-8674(86)90769-5" pmid="3943127" label="41." text="41."}}
-- {{cite key="pcbi.1012149.ref042" label="42." text="42."}}
-- {{cite key="pcbi.1012149.ref043" doi="10.1126/sciadv.add5745" pmid="37027470" label="43." text="43."}}
-- {{cite key="pcbi.1012149.ref050" doi="10.1089/soro.2022.0142" pmid="37083430" label="50." text="50."}}
-- {{cite key="pcbi.1012149.ref051" doi="10.1016/B978-0-12-397944-5.00010-9" pmid="23522471" label="51." text="51."}}
-- {{cite key="pcbi.1012149.ref054" doi="10.1016/bs.ctdb.2020.08.001" pmid="34074533" label="54." text="54."}}
-- {{cite key="pcbi.1012149.ref044" doi="10.1242/dev.102343" pmid="24598162" label="44." text="44."}}
-- {{cite key="pcbi.1012149.ref055" doi="10.1007/978-1-4939-8784-9_18" pmid="30151772" label="55." text="55."}}
-- {{cite key="pcbi.1012149.ref056" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="56." text="56."}}
-- {{cite key="pcbi.1012149.ref058" doi="10.54294/uvnhin" label="58." text="58."}}
-- {{cite key="pcbi.1012149.ref059" doi="10.1038/s41592-020-01018-x" pmid="33318659" label="59." text="59."}}
-- {{cite key="pcbi.1012149.ref057" label="57." text="57."}}
-- {{cite key="pcbi.1012149.ref060" label="60." text="60."}}
-- {{cite key="pcbi.1012149.ref061" doi="10.1016/j.neuroimage.2017.02.036" pmid="28213118" label="61." text="61."}}
-- {{cite key="pcbi.1012149.ref062" doi="10.1073/pnas.2005531117" pmid="33093200" label="62." text="62."}}
-- {{cite key="pcbi.1012149.ref063" doi="10.1073/pnas.2109380118" pmid="34750261" label="63." text="63."}}
-- {{cite key="pcbi.1012149.ref064" doi="10.1016/j.semcdb.2017.06.010" pmid="28630027" label="64." text="64."}}
-- {{cite key="pcbi.1012149.ref065" doi="10.1007/s00441-012-1485-6" pmid="22940728" label="65." text="65."}}
-- {{cite key="pcbi.1012149.ref066" doi="10.1038/s41598-018-21352-7" pmid="29459635" label="66." text="66."}}
-- {{cite key="pcbi.1012149.ref067" doi="10.1088/1742-5468/2008/10/p10008" label="67." text="67."}}
-- {{cite key="pcbi.1012149.ref068" doi="10.7554/eLife.79559" pmid="38014843" label="68." text="68."}}
-- {{cite key="pcbi.1012149.ref069" doi="10.1016/j.neuron.2013.07.035" pmid="23972601" label="69." text="69."}}
-- {{cite key="pcbi.1012149.ref070" doi="10.1038/s41567-022-01548-5" label="70." text="70."}}
-- {{cite key="pcbi.1012149.ref071" doi="10.1016/j.physrep.2020.05.004." label="71." text="71."}}
-- {{cite key="pcbi.1012149.ref072" doi="10.3390/e24070930" pmid="35885153" label="72." text="72."}}
-- {{cite key="pcbi.1012149.ref074" doi="10.1038/s42003-023-04843-w" pmid="37095282" label="74." text="74."}}
-- {{cite key="pcbi.1012149.ref075" label="75." text="75."}}
-- {{cite key="pcbi.1012149.ref076" doi="10.1103/PhysRevLett.123.128301" pmid="31633974" label="76." text="76."}}
-- {{cite key="pcbi.1012149.ref077" label="77." text="77."}}
-- {{cite key="pcbi.1012149.ref078" doi="10.1093/comnet/cnaa046" label="78." text="78."}}
-- {{cite key="pcbi.1012149.ref079" doi="10.1038/s41467-022-34714-7" pmid="36433942" label="79." text="79."}}
-- {{cite key="pcbi.1012149.ref080" label="80." text="80."}}
-- {{cite key="pcbi.1012149.ref081" doi="10.1038/nphys3040" pmid="27340423" label="81." text="81."}}
-- {{cite key="pcbi.1012149.ref082" label="82." text="82."}}
-- {{cite key="pcbi.1012149.ref083" doi="10.1016/j.ydbio.2017.03.010" pmid="28322738" label="83." text="83."}}
-- {{cite key="pcbi.1012149.ref084" doi="10.1101/pdb.prot106815" pmid="33037078" label="84." text="84."}}
-- {{cite key="pcbi.1012149.ref053" doi="10.1242/dev.126.21.4715" pmid="10518489" label="53." text="53."}}
-- {{cite key="pcbi.1012149.ref085" doi="10.1002/dvg.20824" pmid="22083727" label="85." text="85."}}
-- {{cite key="pcbi.1012149.ref086" doi="10.1038/nrm.2017.21" pmid="28400610" label="86." text="86."}}
-- {{cite key="pcbi.1012149.ref087" doi="10.1002/1097-0169(200010)47" pmid="11013395" label="87." text="87."}}
-- {{cite key="pcbi.1012149.ref089" doi="10.3791/61604" pmid="32804169" label="89." text="89."}}
-- {{cite key="pcbi.1012149.ref088" doi="10.1093/nar/gky771" pmid="30165493" label="88." text="88."}}
-- {{cite key="pcbi.1012149.ref090" doi="10.1101/pdb.prot4744" pmid="21357092" label="90." text="90."}}
-- {{cite key="pcbi.1012149.ref091" doi="10.1038/nmeth.2019" pmid="22743772" label="91." text="91."}}
-- {{cite key="pcbi.1012149.ref092" label="92." text="92."}}
-- {{cite key="pcbi.1012149.ref093" doi="10.1007/978-3-642-32952-4" label="93." text="93."}}
-- {{cite key="pcbi.1012149.ref094" doi="10.3389/fninf.2014.00001" pmid="24501593" label="94." text="94."}}
-- {{cite key="pcbi.1012149.ref095" doi="10.3389/frobt.2014.00011" label="95." text="95."}}
-- {{cite key="pcbi.1012149.ref096" doi="10.21105/joss.01081" label="96." text="96."}}
-- {{cite key="pcbi.1012149.ref097" label="97." text="97."}}
-- {{cite key="pcbi.1012149.ref098" doi="10.1103/PhysRevE.101.062302" pmid="32688475" label="98." text="98."}}
-- {{cite key="pcbi.1012149.ref099" doi="10.1088/2632-072X/adbaa9" pmid="40843113" label="99." text="99."}}
-- {{cite key="pcbi.1012149.ref002" label="2." text="2."}}
-- {{cite key="pcbi.1012149.ref003" doi="10.1105/tpc.109.072686" pmid="20354197" label="3." text="3."}}
-- {{cite key="pcbi.1012149.ref004" doi="10.1242/jcs.00360" pmid="12640025" label="4." text="4."}}
-- {{cite key="pcbi.1012149.ref008" label="8." text="8."}}
-- {{cite key="pcbi.1012149.ref009" doi="10.1073/pnas.1506855112" pmid="26038544" label="9." text="9."}}
-- {{cite key="pcbi.1012149.ref014" doi="10.1080/19420889.2020.1802914" pmid="33014263" label="14." text="14."}}
-- {{cite key="pcbi.1012149.ref015" doi="10.1038/s42256-022-00452-0" label="15." text="15."}}
-- {{cite key="pcbi.1012149.ref038" doi="10.1074/jbc.M113.488098" pmid="24121509" label="38." text="38."}}
-- {{cite key="pcbi.1012149.ref039" doi="10.1016/j.mod.2016.11.004" pmid="27989746" label="39." text="39."}}
-- {{cite key="pcbi.1012149.ref045" doi="10.1002/dvg.23001" pmid="28095645" label="45." text="45."}}
-- {{cite key="pcbi.1012149.ref046" doi="10.1002/dvg.23406" pmid="33400364" label="46." text="46."}}
-- {{cite key="pcbi.1012149.ref047" doi="10.1242/dmm.006494" pmid="21183475" label="47." text="47."}}
-- {{cite key="pcbi.1012149.ref048" doi="10.1002/cm.10070" pmid="12211099" label="48." text="48."}}
-- {{cite key="pcbi.1012149.ref049" doi="10.1073/pnas.1910837117" pmid="31932426" label="49." text="49."}}
-- {{cite key="pcbi.1012149.ref052" doi="10.1016/j.cub.2009.04.018" pmid="19427216" label="52." text="52."}}
-- {{cite key="pcbi.1012149.ref073" doi="10.1073/pnas.2300888120" pmid="37467265" label="73." text="73."}}
+- {{cite key="pcbi.1012149.ref001" doi="10.1088/0034-4885/79/10/102601" pmid="27608530" label="1." text="1."}}  (2016). Davies PCW, Walker SI. The hidden simplicity of biology. Rep Prog Phys
+2016;79(10):102601. doi: 10.1088/0034-4885/79/10/102601
+- {{cite key="pcbi.1012149.ref002" label="2." text="2."}}  (2003). Larsen AZ, Kummer U. In: Information processing in calcium signal transduction. Berlin, Heidelberg: Springer; 2003. p. 153–78.
+- {{cite key="pcbi.1012149.ref003" doi="10.1105/tpc.109.072686" pmid="20354197" label="3." text="3."}}  (2010). Kudla J, Batistic O, Hashimoto K. Calcium signals: the lead currency of plant information processing. Plant Cell
+2010;22(3):541–63. doi: 10.1105/tpc.109.072686
+- {{cite key="pcbi.1012149.ref004" doi="10.1242/jcs.00360" pmid="12640025" label="4." text="4."}}  (2003). Ingber DE. Tensegrity II. How structural networks influence cellular information processing networks. J Cell Sci. 2003;116(Pt 8):1397–408. doi: 10.1242/jcs.00360
+- {{cite key="pcbi.1012149.ref005" doi="10.1016/j.cell.2011.01.030" pmid="21414483" label="5." text="5."}}  (2011). Balázsi G, van Oudenaarden A, Collins JJ. Cellular decision making and biological noise: from microbes to mammals. Cell
+2011;144(6):910–25. doi: 10.1016/j.cell.2011.01.030
+- {{cite key="pcbi.1012149.ref006" doi="10.1523/ENEURO.0052-18.2018" pmid="30211307" label="6." text="6."}}  (2018). Timme NM, Lapish C. A tutorial for information theory in neuroscience. eNeuro. 2018;5(3):ENEURO.0052-18.2018. doi: 10.1523/ENEURO.0052-18.2018
+- {{cite key="pcbi.1012149.ref007" doi="10.3389/fnins.2017.00313" pmid="28634436" label="7." text="7."}}  (2017). Daniels BC, Flack JC, Krakauer DC. Dual coding theory explains biphasic collective computation in neural decision-making. Front Neurosci. 2017;11:313. doi: 10.3389/fnins.2017.00313
+- {{cite key="pcbi.1012149.ref008" label="8." text="8."}}  (2002). Schneidman E, Bialek W, Berry M. An information theoretic approach to the functional classification of neurons. arXiv preprint 2002
+- {{cite key="pcbi.1012149.ref009" doi="10.1073/pnas.1506855112" pmid="26038544" label="9." text="9."}}  (2015). Palmer SE, Marre O, Berry MJ 2nd, Bialek W. Predictive information in a sensory population. Proc Natl Acad Sci U S A
+2015;112(22):6908–13. doi: 10.1073/pnas.1506855112
+- {{cite key="pcbi.1012149.ref010" doi="10.1371/journal.pcbi.1006957" pmid="31613882" label="10." text="10."}}  (2019). Li M, Han Y, Aburn MJ, Breakspear M, Poldrack RA, Shine JM, et al. Transitions in information processing dynamics at the whole-brain network level are driven by alterations in neural gain. PLoS Comput Biol
+2019;15(10):e1006957. doi: 10.1371
+- {{cite key="pcbi.1012149.ref011" doi="10.1098/rstb.2019.0750" pmid="33487107" label="11." text="11."}}  (2021). Lyon P, Keijzer F, Arendt D, Levin M. Reframing cognition: getting down to biological basics. Philos Trans R Soc Lond B Biol Sci
+2021;376(1820):20190750. doi: 10.1098/rstb.2019.0750
+- {{cite key="pcbi.1012149.ref012" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="12." text="12."}}  (2016). Baluška F, Levin M. On having no head: cognition throughout biological systems. Front Psychol. 2016;7:902. doi: 10.3389/fpsyg.2016.00902
+- {{cite key="pcbi.1012149.ref013" doi="10.1088/2057-1739/aa8548" label="13." text="13."}}  (2017). Moore D, Walker SI, Levin M. Cancer as a disorder of patterning information: computational and biophysical perspectives on the cancer problem. Converg Sci Phys Oncol
+2017;3(4):043001. doi: 10.1088/2057-1739/aa8548
+- {{cite key="pcbi.1012149.ref014" doi="10.1080/19420889.2020.1802914" pmid="33014263" label="14." text="14."}}  (2020). Hoel E, Levin M. Emergence of informative higher scales in biological systems: a computational toolkit for optimal prediction and control. Commun Integr Biol
+2020;13(1):108–18. doi: 10.1080/19420889.2020.1802914
+- {{cite key="pcbi.1012149.ref015" doi="10.1038/s42256-022-00452-0" label="15." text="15."}}  (2022). Kudithipudi D, Aguilar-Simon M, Babb J, Bazhenov M, Blackiston D, Bongard J, et al. Biological underpinnings for lifelong learning machines. Nat Mach Intell
+2022;4(3):196–210. doi: 10.1038/s42256-022-00452-0
+- {{cite key="pcbi.1012149.ref016" doi="10.1098/rsta.2015.0057" pmid="26857675" label="16." text="16."}}  (2016). Walker SI, Kim H, Davies PCW. The informational architecture of the cell. Philos Trans A Math Phys Eng Sci
+2016;374(2063):20150057. doi: 10.1098/rsta.2015.0057
+- {{cite key="pcbi.1012149.ref017" doi="10.1038/s41551-023-01071-9" pmid="37550423" label="17." text="17."}}  (2023). Ghosheh M, Ehrlich A, Ioannidis K, Ayyash M, Goldfracht I, Cohen M, et al. Electro-metabolic coupling in multi-chambered vascularized human cardiac organoids. Nat Biomed Eng
+2023;7(11):1493–513. doi: 10.1038/s41551-023-01071-9
+- {{cite key="pcbi.1012149.ref018" doi="10.1038/nnano.2012.265" pmid="23380931" label="18." text="18."}}  (2013). Spira ME, Hai A. Multi-electrode array technologies for neuroscience and cardiology. Nat Nanotechnol
+2013;8(2):83–94. doi: 10.1038/nnano.2012.265
+- {{cite key="pcbi.1012149.ref019" doi="10.1146/annurev.genet.42.110807.091432" pmid="18710302" label="19." text="19."}}  (2008). Simons M, Mlodzik M. Planar cell polarity signaling: from fly development to human disease. Annu Rev Genet. 2008;42:517–40. doi: 10.1146/annurev.genet.42.110807.091432
+- {{cite key="pcbi.1012149.ref020" doi="10.1038/nrm.2017.11" pmid="28293032" label="20." text="20."}}  (2017). Butler MT, Wallingford JB. Planar cell polarity in development and disease. Nat Rev Mol Cell Biol
+2017;18(6):375–88. doi: 10.1038/nrm.2017.11
+- {{cite key="pcbi.1012149.ref021" doi="10.1021/acssensors.6b00834" pmid="28723197" label="21." text="21."}}  (2017). Rong G, Corrie SR, Clark HA. In vivo biosensing: progress and perspectives. ACS Sens
+2017;2(3):327–38. doi: 10.1021/acssensors.6b00834
+- {{cite key="pcbi.1012149.ref022" doi="10.1038/ng.2007.54" pmid="18066062" label="22." text="22."}}  (2008). Jones C, Roper VC, Foucher I, Qian D, Banizs B, Petit C, et al. Ciliary proteins link basal body polarization to planar cell polarity regulation. Nat Genet
+2008;40(1):69–77. doi: 10.1038/ng.2007.54
+- {{cite key="pcbi.1012149.ref023" doi="10.1038/s41467-020-18789-8" pmid="33037211" label="23." text="23."}}  (2020). Dos Santos M, Backer S, Saintpierre B, Izac B, Andrieu M, Letourneur F, et al. Single-nucleus RNA-seq and FISH identify coordinated transcriptional activity in mammalian myofibers. Nat Commun
+2020;11(1):5102. doi: 10.1038/s41467-020-18789-8
+- {{cite key="pcbi.1012149.ref024" doi="10.1038/s41467-020-20063-w" pmid="33311464" label="24." text="24."}}  (2020). Petrany MJ, Swoboda CO, Sun C, Chetal K, Chen X, Weirauch MT, et al. Single-nucleus RNA-seq identifies transcriptional heterogeneity in multinucleated skeletal myofibers. Nat Commun
+2020;11(1):6374. doi: 10.1038/s41467-020-20063-w
+- {{cite key="pcbi.1012149.ref025" doi="10.1038/s41467-021-21246-9" pmid="33597522" label="25." text="25."}}  (2021). Jin S, Guerrero-Juarez CF, Zhang L, Chang I, Ramos R, Kuan C-H, et al. Inference and analysis of cell-cell communication using CellChat. Nat Commun
+2021;12(1):1088. doi: 10.1038/s41467-021-21246-9
+- {{cite key="pcbi.1012149.ref026" doi="10.1016/j.neuroimage.2009.10.003" pmid="19819337" label="26." text="26."}}  (2010). Rubinov M, Sporns O. Complex network measures of brain connectivity: uses and interpretations. Neuroimage
+2010;52(3):1059–69. doi: 10.1016/j.neuroimage.2009.10.003
+- {{cite key="pcbi.1012149.ref027" doi="10.1089/brain.2011.0008" pmid="22432952" label="27." text="27."}}  (2011). Friston KJ. Functional and effective connectivity: a review. Brain Connect
+2011;1(1):13–36. doi: 10.1089/brain.2011.0008
+- {{cite key="pcbi.1012149.ref028" label="28." text="28."}}  (2011). Sporns O. Networks of the brain. Cambridge, Mass: MIT Press; 2011.
+- {{cite key="pcbi.1012149.ref029" label="29." text="29."}}  (1948). Shannon CE. A mathematical theory of communication. Bell Syst Tech J.
+1948;27(3):379–423.
+- {{cite key="pcbi.1012149.ref030" doi="10.1103/PhysRevLett.85.461" pmid="10991308" label="30." text="30."}}  (2000). Schreiber T. Measuring information transfer. Phys Rev Lett
+2000;85(2):461–4. doi: 10.1103/PhysRevLett.85.461
+- {{cite key="pcbi.1012149.ref031" doi="10.1088/1478-3975/aabb18" pmid="29611534" label="31." text="31."}}  (2018). Brodskiy PA, Zartman JJ. Calcium as a signal integrator in developing epithelial tissues. Phys Biol
+2018;15(5):051001. doi: 10.1088/1478-3975/aabb18
+- {{cite key="pcbi.1012149.ref032" doi="10.1146/annurev-arplant-070109-104628" pmid="20192754" label="32." text="32."}}  (2010). Dodd AN, Kudla J, Sanders D. The language of calcium signaling. Annu Rev Plant Biol. 2010;61:593–620. doi: 10.1146/annurev-arplant-070109-104628
+- {{cite key="pcbi.1012149.ref033" doi="10.3390/ijms23179580" pmid="36076979" label="33." text="33."}}  (2022). McMillen P, Walker SI, Levin M. Information theory as an experimental tool for integrating disparate biophysical signaling modules. Int J Mol Sci
+2022;23(17):9580. doi: 10.3390/ijms23179580
+- {{cite key="pcbi.1012149.ref034" doi="10.1046/j.1524-475x.2002.10502.x" pmid="12406163" label="34." text="34."}}  (2002). Lansdown ABG. Calcium: a potential central regulator in wound healing in the skin. Wound Repair Regen
+2002;10(5):271–85. doi: 10.1046/j.1524-475x.2002.10502.x
+- {{cite key="pcbi.1012149.ref035" doi="10.1124/mi.5.2.8" pmid="15821159" label="35." text="35."}}  (2005). Knot HJ, Laher I, Sobie EA, Guatimosim S, Gomez-Viquez L, Hartmann H, et al. Twenty years of calcium imaging: cell physiology to dye for. Mol Interv
+2005;5(2):112–27. doi: 10.1124/mi.5.2.8
+- {{cite key="pcbi.1012149.ref036" doi="10.1007/s11655-023-3692-2" pmid="36795265" label="36." text="36."}}  (2024). Li S, Liu Y, Zhang N, Li W, Xu W-J, Xu Y-Q, et al. Perspective of calcium imaging technology applied to acupuncture research. Chin J Integr Med
+2024;30(1):3–9. doi: 10.1007/s11655-023-3692-2
+- {{cite key="pcbi.1012149.ref037" doi="10.3390/ijms22126486" pmid="34204292" label="37." text="37."}}  (2021). Subramaniam T, Fauzi MB, Lokanathan Y, Law JX. The role of calcium in wound healing. Int J Mol Sci
+2021;22(12):6486. doi: 10.3390/ijms22126486
+- {{cite key="pcbi.1012149.ref038" doi="10.1074/jbc.M113.488098" pmid="24121509" label="38." text="38."}}  (2013). Aihara E, Hentz CL, Korman AM, Perry NPJ, Prasad V, Shull GE, et al. In vivo epithelial wound repair requires mobilization of endogenous intracellular and extracellular calcium. J Biol Chem
+2013;288(47):33585–97. doi: 10.1074/jbc.M113.48809
+- {{cite key="pcbi.1012149.ref039" doi="10.1016/j.mod.2016.11.004" pmid="27989746" label="39." text="39."}}  (2017). Zulueta-Coarasa T, Fernandez-Gonzalez R. Tension (re)builds: biophysical mechanisms of embryonic wound repair. Mech Dev. 2017;144(Pt A):43–52. doi: 10.1016/j.mod.2016.11.004
+- {{cite key="pcbi.1012149.ref040" doi="10.1083/jcb.201203154" pmid="23045550" label="40." text="40."}}  (2012). Yoo SK, Freisinger CM, LeBert DC, Huttenlocher A. Early redox, Src family kinase, and calcium signaling integrate wound responses and tissue regeneration in zebrafish. J Cell Biol
+2012;199(2):225–34. doi: 10.1083/jcb.201203154
+- {{cite key="pcbi.1012149.ref041" doi="10.1016/0092-8674(86)90769-5" pmid="3943127" label="41." text="41."}}  (1986). Jones EA, Woodland HR. Development of the ectoderm in Xenopus: tissue specification and the role of cell association and division. Cell
+1986;44(2):345–55. doi: 10.1016/0092-8674(86)90769-5
+- {{cite key="pcbi.1012149.ref042" label="42." text="42."}}  (). Green J. In: The animal cap assay. Humana Press;. p. 1–14.
+- {{cite key="pcbi.1012149.ref043" doi="10.1126/sciadv.add5745" pmid="37027470" label="43." text="43."}}  (2023). Lee J, Møller AF, Chae S, Bussek A, Park TJ, Kim Y, et al. A single-cell, time-resolved profiling of Xenopus mucociliary epithelium reveals nonhierarchical model of development. Sci Adv. 2023;9(14):eadd5745. doi: 10.1126/sciadv.add5745
+- {{cite key="pcbi.1012149.ref044" doi="10.1242/dev.102343" pmid="24598162" label="44." text="44."}}  (2014). Walentek P, Bogusch S, Thumberger T, Vick P, Dubaissi E, Beyer T, et al. A novel serotonin-secreting cell type regulates ciliary motility in the mucociliary epidermis of Xenopus tadpoles. Development
+2014;141(7):1526–33. doi: 10.1242/dev.10
+- {{cite key="pcbi.1012149.ref045" doi="10.1002/dvg.23001" pmid="28095645" label="45." text="45."}}  (2017). Walentek P, Quigley IK. What we can learn from a tadpole about ciliopathies and airway diseases: using systems biology in Xenopus to study cilia and mucociliary epithelia. Genesis. 2017;55(1–2). doi: 10.1002/dvg.23001
+- {{cite key="pcbi.1012149.ref046" doi="10.1002/dvg.23406" pmid="33400364" label="46." text="46."}}  (2021). Walentek P. Xenopus epidermal and endodermal epithelia as models for mucociliary epithelial evolution, disease, and metaplasia. Genesis. 2021;59(1–2):e23406. doi: 10.1002/dvg.23406
+- {{cite key="pcbi.1012149.ref047" doi="10.1242/dmm.006494" pmid="21183475" label="47." text="47."}}  (2011). Dubaissi E, Papalopulu N. Embryonic frog epidermis: a model for the study of cell-cell interactions in the development of mucociliary disease. Dis Model Mech
+2011;4(2):179–92. doi: 10.1242/dmm.006494
+- {{cite key="pcbi.1012149.ref048" doi="10.1002/cm.10070" pmid="12211099" label="48." text="48."}}  (2002). Davidson LA, Ezin AM, Keller R. Embryonic wound healing by apical contraction and ingression in Xenopus laevis. Cell Motil Cytoskeleton
+2002;53(3):163–76. doi: 10.1002/cm.10070
+- {{cite key="pcbi.1012149.ref049" doi="10.1073/pnas.1910837117" pmid="31932426" label="49." text="49."}}  (2020). Kriegman S, Blackiston D, Levin M, Bongard J. A scalable pipeline for designing reconfigurable organisms. Proc Natl Acad Sci U S A
+2020;117(4):1853–9. doi: 10.1073/pnas.1910837117
+- {{cite key="pcbi.1012149.ref050" doi="10.1089/soro.2022.0142" pmid="37083430" label="50." text="50."}}  (2023). Blackiston D, Kriegman S, Bongard J, Levin M. Biological robots: perspectives on an emerging interdisciplinary field. Soft Robot
+2023;10(4):674–86. doi: 10.1089/soro.2022.0142
+- {{cite key="pcbi.1012149.ref051" doi="10.1016/B978-0-12-397944-5.00010-9" pmid="23522471" label="51." text="51."}}  (2013). Werner ME, Mitchell BJ. In: Using xenopus skin to study cilia development and function. Elsevier; 2013. p. 191–217
+- {{cite key="pcbi.1012149.ref052" doi="10.1016/j.cub.2009.04.018" pmid="19427216" label="52." text="52."}}  (2009). Mitchell B, Stubbs JL, Huisman F, Taborek P, Yu C, Kintner C. The PCP pathway instructs the planar orientation of ciliated cells in the Xenopus larval skin. Curr Biol
+2009;19(11):924–9. doi: 10.1016/j.cub.2009.04.018
+- {{cite key="pcbi.1012149.ref053" doi="10.1242/dev.126.21.4715" pmid="10518489" label="53." text="53."}}  (1999). Deblandre GA, Wettstein DA, Koyano-Nakagawa N, Kintner C. A two-step mechanism generates the spacing pattern of the ciliated cells in the skin of Xenopus embryos. Development
+1999;126(21):4715–28. doi: 10.1242/dev.126.21.4715
+- {{cite key="pcbi.1012149.ref054" doi="10.1016/bs.ctdb.2020.08.001" pmid="34074533" label="54." text="54."}}  (2021). Collins C, Ventrella R, Mitchell BJ. In: Building a ciliated epithelium: Transcriptional regulation and radial intercalation of multiciliated cells. Elsevier; 2021. p. 3–39.
+- {{cite key="pcbi.1012149.ref055" doi="10.1007/978-1-4939-8784-9_18" pmid="30151772" label="55." text="55."}}  (2018). Walentek P. In: Manipulating and analyzing cell type composition of the xenopus mucociliary epidermis. New York: Springer; 2018. p. 251–63.
+- {{cite key="pcbi.1012149.ref056" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="56." text="56."}}  (2021). Blackiston D, Lederer E, Kriegman S, Garnier S, Bongard J, Levin M. A cellular platform for the development of synthetic living machines. Sci Robot. 2021;6(52):eabf1571. doi: 10.1126/scirobotics.abf1571
+- {{cite key="pcbi.1012149.ref057" label="57." text="57."}}  (2024). Nguyen A, McMullin O, Lizier JT, Fulcher BD. A feature-based information-theoretic approach for detecting interpretable, long-timescale pairwise interactions from time series; 2024. Available from: https://arxiv.org/abs/2404.05929v1
+- {{cite key="pcbi.1012149.ref058" doi="10.54294/uvnhin" label="58." text="58."}}  (2009). Avants B, Tustison NJ, Song G. Advanced normalization tools: V1.0. The Insight J. 2009. doi: 10.54294/uvnhin
+- {{cite key="pcbi.1012149.ref059" doi="10.1038/s41592-020-01018-x" pmid="33318659" label="59." text="59."}}  (2021). Stringer C, Wang T, Michaelos M, Pachitariu M. Cellpose: a generalist algorithm for cellular segmentation. Nat Methods
+2021;18(1):100–6. doi: 10.1038/s41592-020-01018-x
+- {{cite key="pcbi.1012149.ref060" label="60." text="60."}}  (2022). Daube C, Gross J, Ince R. A whitening approach for Transfer Entropy permits the application to narrow-band signals. arXiv prepint 2022. arXiv:2201.02461
+- {{cite key="pcbi.1012149.ref061" doi="10.1016/j.neuroimage.2017.02.036" pmid="28213118" label="61." text="61."}}  (2017). Liu TT, Nalci A, Falahpour M. The global signal in fMRI: nuisance or information?. Neuroimage. 2017;150:213–29. doi: 10.1016/j.neuroimage.2017.02.036
+- {{cite key="pcbi.1012149.ref062" doi="10.1073/pnas.2005531117" pmid="33093200" label="62." text="62."}}  (2020). Zamani Esfahlani F, Jo Y, Faskowitz J, Byrge L, Kennedy DP, Sporns O, et al. High-amplitude cofluctuations in cortical activity drive functional connectivity. Proc Natl Acad Sci U S A
+2020;117(45):28393–401. doi: 10.1073/pnas.2005531117
+- {{cite key="pcbi.1012149.ref063" doi="10.1073/pnas.2109380118" pmid="34750261" label="63." text="63."}}  (2021). Pope M, Fukushima M, Betzel RF, Sporns O. Modular origins of high-amplitude cofluctuations in fine-scale functional connectivity dynamics. Proc Natl Acad Sci U S A
+2021;118(46):e2109380118. doi: 10.1073/pnas.2109380118
+- {{cite key="pcbi.1012149.ref064" doi="10.1016/j.semcdb.2017.06.010" pmid="28630027" label="64." text="64."}}  (2017). Sapir L, Tzlil S. Talking over the extracellular matrix: How do cells communicate mechanically?. Semin Cell Dev Biol. 2017;71:99–105. doi: 10.1016/j.semcdb.2017.06.010
+- {{cite key="pcbi.1012149.ref065" doi="10.1007/s00441-012-1485-6" pmid="22940728" label="65." text="65."}}  (2013). Hervé J-C, Derangeon M. Gap-junction-mediated cell-to-cell communication. Cell Tissue Res
+2013;352(1):21–31. doi: 10.1007/s00441-012-1485-6
+- {{cite key="pcbi.1012149.ref066" doi="10.1038/s41598-018-21352-7" pmid="29459635" label="66." text="66."}}  (2018). Jeub LGS, Sporns O, Fortunato S. Multiresolution Consensus Clustering in Networks. Sci Rep
+2018;8(1):3259. doi: 10.1038/s41598-018-21352-7
+- {{cite key="pcbi.1012149.ref067" doi="10.1088/1742-5468/2008/10/p10008" label="67." text="67."}}  (2008). Blondel VD, Guillaume J-L, Lambiotte R, Lefebvre E. Fast unfolding of communities in large networks. J Stat Mech. 2008;2008(10):P10008. doi: 10.1088/1742-5468/2008/10/p10008
+- {{cite key="pcbi.1012149.ref068" doi="10.7554/eLife.79559" pmid="38014843" label="68." text="68."}}  (2023). Rubinov M. Circular and unified analysis in network neuroscience. Elife. 2023;12:e79559. doi: 10.7554/eLife.79559
+- {{cite key="pcbi.1012149.ref069" doi="10.1016/j.neuron.2013.07.035" pmid="23972601" label="69." text="69."}}  (2013). Power JD, Schlaggar BL, Lessov-Schlaggar CN, Petersen SE. Evidence for hubs in human functional brain networks. Neuron
+2013;79(4):798–813. doi: 10.1016/j.neuron.2013.07.035
+- {{cite key="pcbi.1012149.ref070" doi="10.1038/s41567-022-01548-5" label="70." text="70."}}  (2022). Rosas FE, Mediano PAM, Luppi AI, Varley TF, Lizier JT, Stramaglia S, et al. Disentangling high-order mechanisms and high-order behaviours in complex systems. Nat Phys
+2022;18(5):476–7. doi: 10.1038/s41567-022-01548-5
+- {{cite key="pcbi.1012149.ref071" doi="10.1016/j.physrep.2020.05.004." label="71." text="71."}}  (2020). Battiston F, Cencetti G, Iacopini I, Latora V, Lucas M, Patania A, et al. Networks beyond pairwise interactions: structure and dynamics. Physics Reports. 2020;874:1–92. doi: 10.1016/j.physrep.2020.05.004.
+- {{cite key="pcbi.1012149.ref072" doi="10.3390/e24070930" pmid="35885153" label="72." text="72."}}  (2022). Newman EL, Varley TF, Parakkattu VK, Sherrill SP, Beggs JM. Revealing the dynamics of neural information processing with multivariate information decomposition. Entropy (Basel)
+2022;24(7):930. doi: 10.3390/e24070930
+- {{cite key="pcbi.1012149.ref073" doi="10.1073/pnas.2300888120" pmid="37467265" label="73." text="73."}}  (2023). Varley TF, Pope M, Puxeddu MG, Faskowitz J, Sporns O. Partial entropy decomposition reveals higher-order information structures in human brain activity. Proc Natl Acad Sci U S A
+2023;120(30):e2300888120. doi: 10.1073/pnas.2300888120
+- {{cite key="pcbi.1012149.ref074" doi="10.1038/s42003-023-04843-w" pmid="37095282" label="74." text="74."}}  (2023). Varley TF, Pope M, Faskowitz J, Sporns O. Multivariate information theory uncovers synergistic subsystems of the human cerebral cortex. Commun Biol
+2023;6(1):451. doi: 10.1038/s42003-023-04843-w
+- {{cite key="pcbi.1012149.ref075" label="75." text="75."}}  (2020). Menczer F, Fortunato S, Davis CA. A first course in network science. Cambridge University Press; 2020.
+- {{cite key="pcbi.1012149.ref076" doi="10.1103/PhysRevLett.123.128301" pmid="31633974" label="76." text="76."}}  (2019). Peixoto TP. Network reconstruction and community detection from dynamics. Phys Rev Lett
+2019;123(12):128301. doi: 10.1103/PhysRevLett.123.128301
+- {{cite key="pcbi.1012149.ref077" label="77." text="77."}}  (2024). Peixoto T. Network reconstruction via the minimum description length principle. arXiv preprint 2024.
+- {{cite key="pcbi.1012149.ref078" doi="10.1093/comnet/cnaa046" label="78." text="78."}}  (2020). Young J-G, Cantwell GT, Newman MEJ. Bayesian inference of network structure from unreliable data. J Complex Netw. 2020;8(6): cnaa046. doi: 10.1093/comnet/cnaa046
+- {{cite key="pcbi.1012149.ref079" doi="10.1038/s41467-022-34714-7" pmid="36433942" label="79." text="79."}}  (2022). Contisciani M, Battiston F, De Bacco C. Inference of hyperedges and overlapping communities in hypergraphs. Nat Commun
+2022;13(1):7229. doi: 10.1038/s41467-022-34714-7
+- {{cite key="pcbi.1012149.ref080" label="80." text="80."}}  (2021). Peixoto T. Descriptive vs. inferential community detection: pitfalls, myths and half-truths. arXiv prerpint 2021;arXIv:2112.00183.
+- {{cite key="pcbi.1012149.ref081" doi="10.1038/nphys3040" pmid="27340423" label="81." text="81."}}  (2014). Brugués A, Anon E, Conte V, Veldhuis JH, Gupta M, Colombelli J, et al. Forces driving epithelial wound healing. Nat Phys
+2014;10(9):683–90. doi: 10.1038/nphys3040
+- {{cite key="pcbi.1012149.ref082" label="82." text="82."}}  (1994). Faber J. Normal table of xenopus laevis (Daudin). Nieuwkoop PD, editor. Milton: CRC Press LLC; 1994.
+- {{cite key="pcbi.1012149.ref083" doi="10.1016/j.ydbio.2017.03.010" pmid="28322738" label="83." text="83."}}  (2017). Chen J, Xia L, Bruchas MR, Solnica-Krezel L. Imaging early embryonic calcium activity with GCaMP6s transgenic zebrafish. Dev Biol
+2017;430(2):385–96. doi: 10.1016/j.ydbio.2017.03.010
+- {{cite key="pcbi.1012149.ref084" doi="10.1101/pdb.prot106815" pmid="33037078" label="84." text="84."}}  (2020). Offner T, Daume D, Weiss L, Hassenklöver T, Manzini I. Whole-brain calcium imaging in larval xenopus. Cold Spring Harb Protoc. 2020;2020(12):10.1101/pdb.prot106815. doi: 10.1101/pdb.prot106815
+- {{cite key="pcbi.1012149.ref085" doi="10.1002/dvg.20824" pmid="22083727" label="85." text="85."}}  (2012). Werner ME, Mitchell BJ. Understanding ciliated epithelia: the power of Xenopus. Genesis
+2012;50(3):176–85. doi: 10.1002/dvg.20824
+- {{cite key="pcbi.1012149.ref086" doi="10.1038/nrm.2017.21" pmid="28400610" label="86." text="86."}}  (2017). Spassky N, Meunier A. The development and functions of multiciliated epithelia. Nat Rev Mol Cell Biol
+2017;18(7):423–36. doi: 10.1038/nrm.2017.21
+- {{cite key="pcbi.1012149.ref087" doi="10.1002/1097-0169(200010)47" pmid="11013395" label="87." text="87."}}  (2000). Huynh MH, Hong H, Delovitch S, Desser S, Ringuette M. Association of SPARC (osteonectin, BM-40) with extracellular and intracellular components of the ciliated surface ectoderm of Xenopus embryos. Cell Motil Cytoskeleton
+2000;47(2):154–62.
+- {{cite key="pcbi.1012149.ref088" doi="10.1093/nar/gky771" pmid="30165493" label="88." text="88."}}  (2018). Angerilli A, Smialowski P, Rupp RA. The Xenopus animal cap transcriptome: building a mucociliary epithelium. Nucleic Acids Res
+2018;46(17):8772–87. doi: 10.1093/nar/gky771
+- {{cite key="pcbi.1012149.ref089" doi="10.3791/61604" pmid="32804169" label="89." text="89."}}  (2020). Kang HJ, Kim HY. Mucociliary epithelial organoids from xenopus embryonic cells: generation, culture and high-resolution live imaging. J Vis Exp. 2020;(161):10.3791/61604. doi: 10.3791/61604
+- {{cite key="pcbi.1012149.ref090" doi="10.1101/pdb.prot4744" pmid="21357092" label="90." text="90."}}  (2007). Sive HL, Grainger RM, Harland RM. Animal cap isolation from Xenopus laevis. CSH Protoc. 2007;2007:pdb.prot4744. doi: 10.1101/pdb.prot4744
+- {{cite key="pcbi.1012149.ref091" doi="10.1038/nmeth.2019" pmid="22743772" label="91." text="91."}}  (2012). Schindelin J, Arganda-Carreras I, Frise E, Kaynig V, Longair M, Pietzsch T, et al. Fiji: an open-source platform for biological-image analysis. Nat Methods
+2012;9(7):676–82. doi: 10.1038/nmeth.2019
+- {{cite key="pcbi.1012149.ref092" label="92." text="92."}}  (2016). Bossomaier T, Barnett L, Harr´e M, Lizier JT. An Introduction to Transfer Entropy: Information Flow in Complex Systems. Springer; 2016.
+- {{cite key="pcbi.1012149.ref093" doi="10.1007/978-3-642-32952-4" label="93." text="93."}}  (2013). Lizier JT. The local information dynamics of distributed computation in complex systems. Springer Theses. Berlin, Heidelberg: Springer Berlin Heidelberg; 2013. Available from: http://link.springer.com/10.1007/978-3-642-32952-4
+- {{cite key="pcbi.1012149.ref094" doi="10.3389/fninf.2014.00001" pmid="24501593" label="94." text="94."}}  (2014). Wibral M, Lizier JT, Vögler S, Priesemann V, Galuske R. Local active information storage as a tool to understand distributed neural information processing. Front Neuroinform. 2014;8:1. doi: 10.3389/fninf.2014.00001
+- {{cite key="pcbi.1012149.ref095" doi="10.3389/frobt.2014.00011" label="95." text="95."}}  (2014). Lizier JT. JIDT: an information-theoretic toolkit for studying the dynamics of complex systems. Front Robot AI. 2014;1. doi: 10.3389/frobt.2014.00011
+- {{cite key="pcbi.1012149.ref096" doi="10.21105/joss.01081" label="96." text="96."}}  (2019). Wollstadt P, Lizier J, Vicente R, Finn C, Martinez-Zarzuela M, Mediano P, et al. IDTxl: the information dynamics toolkit xl: a Python package for the efficient analysis of multivariate information dynamics in networks. JOSS
+2019;4(34):1081.
+- {{cite key="pcbi.1012149.ref097" label="97." text="97."}}  (2012). Cover TM, Thomas JA. Elements of information theory. John Wiley & Sons; 2012.
+- {{cite key="pcbi.1012149.ref098" doi="10.1103/PhysRevE.101.062302" pmid="32688475" label="98." text="98."}}  (2020). Cantwell GT, Liu Y, Maier BF, Schwarze AC, Serván CA, Snyder J, et al. Thresholding normally distributed data creates complex networks. Phys Rev E. 2020;101(6–1):062302. doi: 10.1103/PhysRevE.101.062302
+- {{cite key="pcbi.1012149.ref099" doi="10.1088/2632-072X/adbaa9" pmid="40843113" label="99." text="99."}}  (2024). Pope M, Varley TF, Sporns O. Time-varying synergy/redundancy dominance in the human cerebral cortex. 2024

@@ -331,18 +331,18 @@ We gratefully acknowledge support of The Guy Foundation and the John Templeton F
 - 8. Lobo D, Beane WS, Levin M. Modeling planarian regeneration: A primer for reverse-engineering the worm. PLoS Comput Biol
 2012;8:e1002481. DOI: 10.1371/journal.pcbi.1002481. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 9. Saló E, Abril JF, Adell T, et al. 
+- 9. Saló E, Abril JF, Adell T, et al.
 Planarian regeneration: Achievements and future directions after 20years of research. Int J Dev Biol
 2009;53:1317–1327. DOI: 10.1387/ijdb.072414es. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 10. Reddien PW. The cellular and molecular basis for planarian regeneration. Cell
 2018;175:327–345. DOI: 10.1016/j.cell.2018.09.021. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 11. Prindle A, Liu J, Asally M, et al. 
+- 11. Prindle A, Liu J, Asally M, et al.
 Ion channels enable electrical communication in bacterial communities. Nature
 2015;527:59–63. DOI: 10.1038/nature15709. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 12. Yang CY, Bialecka-Fornal M, Weatherwax C, et al. 
+- 12. Yang CY, Bialecka-Fornal M, Weatherwax C, et al.
 Encoding membrane-potential-based memory within a microbial community. Cell Syst
 2020;10:417.e3–423.e3. DOI: 10.1016/j.cels.2020.04.002. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -355,33 +355,33 @@ Encoding membrane-potential-based memory within a microbial community. Cell Syst
 - 15. Fields C, Bischof J, Levin M. Morphological coordination: A common ancestral function unifying neural and non-neural signaling. Physiology (Bethesda)
 2020;35:16–30. DOI: 10.1152/physiol.00027.2019. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 16. Levin M, Thorlin T, Robinson KR, et al. 
+- 16. Levin M, Thorlin T, Robinson KR, et al.
 Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell
 2002;111:77–89. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 17. Aw S, Koster J, Pearson W, et al. 
+- 17. Aw S, Koster J, Pearson W, et al.
 The ATP-sensitive K(+)-channel (K(ATP)) controls early left-right patterning in Xenopus and chick embryos. Dev Biol
 2010;346:39–53. DOI: 10.1016/j.ydbio.2010.07.011. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 18. Morokuma J, Blackiston D, Levin M. KCNQ1 and KCNE1 K+ channel components are involved in early left-right patterning in Xenopus laevis embryos. Cell Physiol Biochem
 2008;21:357–372. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 19. Aw S, Adams DS, Qiu D, et al. 
+- 19. Aw S, Adams DS, Qiu D, et al.
 H,K-ATPase protein localization and Kir4.1 function reveal concordance of three axes during early determination of left-right asymmetry. Mech Dev
 2008;125:353–372. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 20. Vandenberg LN, Morrie RD, Adams DS. V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev Dyn
 2011;240:1889–1904. DOI: 10.1002/dvdy.22685. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 21. Pai VP, Cervera J, Mafe S, et al. 
+- 21. Pai VP, Cervera J, Mafe S, et al.
 HCN2 channel-induced rescue of brain teratogenesis via local and long-range bioelectric repair. Front Cell Neurosci
 2020;14. DOI: 10.3389/fncel.2020.00136. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 22. Pai VP, Lemire JM, Pare JF, et al. 
+- 22. Pai VP, Lemire JM, Pare JF, et al.
 Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation. J Neurosci
 2015;35:4366–4385. DOI: 10.1523/JNEUROSCI.1877-14.2015. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 23. Pai VP, Lemire JM, Chen Y, et al. 
+- 23. Pai VP, Lemire JM, Chen Y, et al.
 Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS. Int J Dev Biol
 2015;59:327–340. DOI: 10.1387/ijdb.150197ml. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -397,29 +397,29 @@ Local and long-range endogenous resting potential gradients antagonistically reg
 - 27. Mathews J, Levin M. Gap junctional signaling in pattern regulation: Physiological network connectivity instructs growth and form. Dev Neurobiol
 2017;77:643–673. DOI: 10.1002/dneu.22405. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 28. Durant F, Lobo D, Hammelman J, et al. 
+- 28. Durant F, Lobo D, Hammelman J, et al.
 Physiological controls of large-scale patterning in planarian regeneration: A molecular and computational perspective on growth and form. Regeneration (Oxf)
 2016;3:78–102. DOI: 10.1002/reg2.54. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 29. Levin M, Pietak AM, Bischof J. Planarian regeneration as a model of anatomical homeostasis: Recent progress in biophysical and computational approaches. Semin Cell Dev Biol
 2018;87:125–144. DOI: 10.1016/j.semcdb.2018.04.003. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 30. Oviedo NJ, Morokuma J, Walentek P, et al. 
+- 30. Oviedo NJ, Morokuma J, Walentek P, et al.
 Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev Biol
 2010;339:188–199. DOI: 10.1016/j.ydbio.2009.12.012. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 31. Nogi T, Levin M. Characterization of innexin gene expression and functional roles of gap-junctional communication in planarian regeneration. Dev Biol
 2005;287:314–335. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 32. Beane WS, Morokuma J, Adams DS, et al. 
+- 32. Beane WS, Morokuma J, Adams DS, et al.
 A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chem Biol
 2011;18:77–89. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 33. Durant F, Bischof J, Fields C, et al. 
+- 33. Durant F, Bischof J, Fields C, et al.
 The role of early bioelectric signals in the regeneration of planarian anterior/posterior polarity. Biophys J
 2019;116:948–961. DOI: 10.1016/j.bpj.2019.01.029. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 34. Durant F, Morokuma J, Fields C, et al. 
+- 34. Durant F, Morokuma J, Fields C, et al.
 Long-term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients. Biophys J
 2017;112:2231–2243. DOI: 10.1016/j.bpj.2017.04.011. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -452,11 +452,11 @@ Long-term, stochastic editing of regenerative anatomy via targeting endogenous b
 
 - 45. Kiortsis V, Moraitou M. Factors of regeneration in Spirographis spallanzanii . In: Kiortsis V, Trampusch HAL, eds. Regeneration in Animals and Related Problems. Amsterdam: North Holland Publ. Co., 1965: 250–261. [ Google Scholar ]
 
-- 46. Bischof J, Day ME, Miller KA, et al. 
+- 46. Bischof J, Day ME, Miller KA, et al.
 Nervous system and tissue polarity dynamically adapt to new morphologies in planaria. Dev Biol
 2020;467:51–65. DOI: 10.1016/j.ydbio.2020.08.009. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 47. Pietak A, Bischof J, LaPalme J, et al. 
+- 47. Pietak A, Bischof J, LaPalme J, et al.
 Neural control of body-plan axis in regenerating planaria. PLoS Comput Biol
 2019;15:e1006904. DOI: 10.1371/journal.pcbi.1006904. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -468,57 +468,57 @@ Neural control of body-plan axis in regenerating planaria. PLoS Comput Biol
 - 50. Miller AC, Pereda AE. The electrical synapse—Molecular complexities at the gap and beyond. Dev Neurobiol
 2017;77:562–574. DOI: 10.1002/dneu.22484. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 51. Pereda AE, Curti S, Hoge G, et al. 
+- 51. Pereda AE, Curti S, Hoge G, et al.
 Gap junction-mediated electrical transmission: Regulatory mechanisms and plasticity. Biochim Biophys Acta
 2013;1828:134–146. DOI: 10.1016/j.bbamem.2012.05.026. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 52. Pietak A, Levin M. Bioelectrical control of positional information in development and regeneration: A review of conceptual and computational advances. Prog Biophys Mol Biol
 2018;137:52–68. DOI: 10.1016/j.pbiomolbio.2018.03.008. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 53. Zhou J, Qin L, Tien JC, et al. 
+- 53. Zhou J, Qin L, Tien JC, et al.
 Nkx3.1 functions as para-transcription factor to regulate gene expression and cell proliferation in non-cell autonomous manner. J Biol Chem
 2012;287:17248–17256. DOI: 10.1074/jbc.M111.336909. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 54. Lesaffre B, Joliot A, Prochiantz A, et al. 
+- 54. Lesaffre B, Joliot A, Prochiantz A, et al.
 Direct non-cell autonomous Pax6 activity regulates eye development in the zebrafish. Neural Dev
 2007;2:2. DOI: 10.1186/1749-8104-2-2. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 55. Vincent C, Gilabert-Juan J, Gibel-Russo R, et al. 
+- 55. Vincent C, Gilabert-Juan J, Gibel-Russo R, et al.
 Non-cell-autonomous OTX2 transcription factor regulates anxiety-related behavior in the mouse. Mol Psychiatry
 2021;26:6469–6480. DOI: 10.1038/s41380-021-01132-y. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 56. Torero Ibad R, Mazhar B, Vincent C, et al. 
+- 56. Torero Ibad R, Mazhar B, Vincent C, et al.
 OTX2 non-cell autonomous activity regulates inner retinal function. eNeuro
 2020;7:1–11. DOI: 10.1523/ENEURO.0012-19.2020. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 57. Planques A, Oliveira Moreira V, Dubreuil C, et al. 
+- 57. Planques A, Oliveira Moreira V, Dubreuil C, et al.
 OTX2 signals from the choroid plexus to regulate adult neurogenesis. eNeuro
 2019;6:1–11. DOI: 10.1523/ENEURO.0262-18.2019. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 58. Apulei J, Kim N, Testa D, et al. 
+- 58. Apulei J, Kim N, Testa D, et al.
 Non-cell autonomous OTX2 homeoprotein regulates visual cortex plasticity through Gadd45b/g. Cereb Cortex
 2019;29:2384–2395. DOI: 10.1093/cercor/bhy108. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 59. Bernard C, Vincent C, Testa D, et al. 
+- 59. Bernard C, Vincent C, Testa D, et al.
 A mouse model for conditional secretion of specific single-chain antibodies provides genetic evidence for regulation of cortical plasticity by a non-cell autonomous homeoprotein transcription factor. PLoS Genet
 2016;12:e1006035. DOI: 10.1371/journal.pgen.1006035. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 60. Pastuzyn ED, Day CE, Kearns RB, et al. 
+- 60. Pastuzyn ED, Day CE, Kearns RB, et al.
 The neuronal gene arc encodes a repurposed retrotransposon gag protein that mediates intercellular RNA transfer. Cell
 2018;172:275.e18–288.e18. DOI: 10.1016/j.cell.2017.12.024. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 61. Ashley J, Cordy B, Lucia D, et al. 
+- 61. Ashley J, Cordy B, Lucia D, et al.
 Retrovirus-like Gag protein Arc1 binds RNA and traffics across synaptic boutons. Cell
 2018;172:262.e11–274.e11. DOI: 10.1016/j.cell.2017.12.022. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 62. Oviedo NJ, Nicolas CL, Adams DS, et al. 
+- 62. Oviedo NJ, Nicolas CL, Adams DS, et al.
 Live imaging of planarian membrane potential using DiBAC4(3). CSH Protoc
 2008;2008:pdb.prot5055. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 63. Adams DS, Levin M. Measuring resting membrane potential using the fluorescent voltage reporters DiBAC4(3) and CC2-DMPE. Cold Spring Harbor protocols
 2012;2012:459–464. DOI: 10.1101/pdb.prot067702. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 64. Emmons-Bell M, Durant F, Hammelman J, et al. 
+- 64. Emmons-Bell M, Durant F, Hammelman J, et al.
 Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-type Girardia dorotocephala flatworms. Int J Mol Sci
 2015;16:27865–27896. DOI: 10.3390/ijms161126065. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -531,7 +531,7 @@ Gap junctional blockade stochastically induces different species-specific head a
 - 67. McAdams HH, Arkin A. It's a noisy business! Genetic regulation at the nanomolar scale. Trends Genet
 1999;15:65–69. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 68. Vu HT, Mansour S, Kucken M, et al. 
+- 68. Vu HT, Mansour S, Kucken M, et al.
 Dynamic polarization of the multiciliated planarian epidermis between body plan landmarks. Dev Cell
 2019;51:526.e6–542.e6. DOI: 10.1016/j.devcel.2019.10.022. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -541,7 +541,7 @@ Dynamic polarization of the multiciliated planarian epidermis between body plan 
 - 70. Lobo D, Lobikin M, Levin M. Discovering novel phenotypes with automatically inferred dynamic models: A partial melanocyte conversion in Xenopus. Sci Rep
 2017;7:41339. DOI: 10.1038/srep41339. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 71. Lobikin M, Lobo D, Blackiston DJ, et al. 
+- 71. Lobikin M, Lobo D, Blackiston DJ, et al.
 Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochastic all-or-none hyperpigmentation. Sci Signal
 2015;8:ra99. DOI: 10.1126/scisignal.aac6609. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -551,20 +551,20 @@ Serotonergic regulation of melanocyte conversion: A bioelectrically regulated ne
 - 73. Newman SA, Bhat R. Dynamical patterning modules: A “pattern language” for development and evolution of multicellular form. The International journal of developmental biology
 2009;53:693–705. DOI: 10.1387/ijdb.072481sn. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 74. Borodinsky LN, Belgacem YH, Swapna I, et al. 
+- 74. Borodinsky LN, Belgacem YH, Swapna I, et al.
 Spatiotemporal integration of developmental cues in neural development. Dev Neurobiol
 2015;75:349–359. DOI: 10.1002/dneu.22254. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 75. Belgacem YH, Borodinsky LN. Inversion of Sonic hedgehog action on its canonical pathway by electrical activity. Proc Natl Acad Sci U S A
 2015;112:4140–4145. DOI: 10.1073/pnas.1419690112. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 76. Atsuta Y, Tomizawa RR, Levin M, et al. 
+- 76. Atsuta Y, Tomizawa RR, Levin M, et al.
 L-type voltage-gated Ca 2+ channel CaV1.2 regulates chondrogenesis during limb development. Proc Natl Acad Sci U S A
 2019;116:21592–21601. DOI: 10.1073/pnas.1908981116. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 77. McLaughlin KA, Levin M. Bioelectric signaling in regeneration: Mechanisms of ionic controls of growth and form. Dev Biol
 2018;433:177–189. DOI: 10.1016/j.ydbio.2017.08.032. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 78. Zhou Y, Wong CO, Cho KJ, et al. 
+- 78. Zhou Y, Wong CO, Cho KJ, et al.
 Signal transduction. Membrane potential modulates plasma membrane phospholipid dynamics and K-Ras signaling. Science
 2015;349:873–876. DOI: 10.1126/science.aaa5619. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]

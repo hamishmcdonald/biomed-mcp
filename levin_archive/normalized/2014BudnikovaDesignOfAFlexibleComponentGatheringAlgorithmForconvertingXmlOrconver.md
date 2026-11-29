@@ -148,29 +148,29 @@ Pallas PS. Spicilegia zoologica quibus novae imprimis et obscurae animalium spec
 
 ## Bibliography
 
-- {{cite key="B1" text="B1"}}
-- {{cite key="B2" doi="10.1016/j.tcb.2011.01.005" pmid="21353778" text="B2"}}
-- {{cite key="B3" doi="10.1017/s031716710003537x" pmid="4084864" text="B3"}}
-- {{cite key="B4" doi="10.1146/annurev.cellbio.20.010403.095114" pmid="15473858" text="B4"}}
-- {{cite key="B5" doi="10.1007/BF02161491" text="B5"}}
-- {{cite key="B6" doi="10.1101/cshperspect.a000505" pmid="20182600" text="B6"}}
-- {{cite key="B7" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" text="B7"}}
-- {{cite key="B8" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="B8"}}
-- {{cite key="B9" doi="10.1126/science.1149943" pmid="18063755" text="B9"}}
-- {{cite key="B13" doi="10.1038/nature12403" pmid="23883929" text="B13"}}
-- {{cite key="B14" doi="10.1371/journal.pcbi.1002481" pmid="22570595" text="B14"}}
-- {{cite key="B15" doi="10.1093/bioinformatics/btt088" pmid="23426257" text="B15"}}
-- {{cite key="B16" doi="10.1242/bio.20123400" pmid="23429669" text="B16"}}
-- {{cite key="B17" doi="10.1162/artl.2009.15.2.15201" pmid="19199386" text="B17"}}
-- {{cite key="B18" text="B18"}}
-- {{cite key="B19" doi="10.1016/j.tcs.2011.07.004" text="B19"}}
-- {{cite key="B21" doi="10.1049/iet-syb:20060038" pmid="17441552" text="B21"}}
-- {{cite key="B22" doi="10.1142/S0218001404003228" text="B22"}}
-- {{cite key="B23" text="B23"}}
-- {{cite key="B24" text="B24"}}
-- {{cite key="B25" doi="10.1145/321356.321357" text="B25"}}
-- {{cite key="B26" text="B26"}}
-- {{cite key="B10" doi="10.1126/science.1178712" pmid="19933103" text="B10"}}
-- {{cite key="B11" doi="10.1126/science.1202143" pmid="21566195" text="B11"}}
-- {{cite key="B12" doi="10.1038/nature12359" pmid="23883928" text="B12"}}
-- {{cite key="B20" text="B20"}}
+- {{cite key="B1" text="B1"}}  (). Pallas PS. Spicilegia zoologica quibus novae imprimis et obscurae animalium species iconibus, descriptionibus atque commentariis illustrantur. Berolini, Prostant, Apud Gottl. 1774;8(4):23.
+- {{cite key="B2" doi="10.1016/j.tcb.2011.01.005" pmid="21353778" text="B2"}}  (2011). Aboobaker AA. Planarian stem cells: a simple paradigm for regeneration. Trends Cell Biol. 2011;21(5):304–311. doi: 10.1016/j.tcb.2011.01.005. [ http://www.sciencedirect.com/science/article/pii/S0962892411000158]
+- {{cite key="B3" doi="10.1017/s031716710003537x" pmid="4084864" text="B3"}}  (1985). Sarnat HB, Netsky MG. The brain of the planarian as the ancestor of the human brain. Can J Neurol Sci. 1985;12(4):296–302. doi: 10.1017/s031716710003537x. [ http://view.ncbi.nlm.nih.gov/pubmed/4084864]
+- {{cite key="B4" doi="10.1146/annurev.cellbio.20.010403.095114" pmid="15473858" text="B4"}}  (2004). Reddien PW, Alvarado AS. Fundamentals of planarian regeneration. Annu Rev Cell Dev Biol. 2004;20:725–757. doi: 10.1146/annurev.cellbio.20.010403.095114. [ http://www.annualreviews.org/doi/abs/10.1146/annurev.cellbio.20.010403.095114] [PMID1
+- {{cite key="B5" doi="10.1007/BF02161491" text="B5"}}  (). Morgan TH. Experimental studies of the regeneration of Planaria Maculata. Arch Entwickelungsmech Org. 1898;7:364–397. doi: 10.1007/BF02161491.
+- {{cite key="B6" doi="10.1101/cshperspect.a000505" pmid="20182600" text="B6"}}  (2010). Adell T. Cebrià F. Gradients in planarian regeneration and homeostasis. Cold Spring Harb Perspect Biol. 2010;2 doi: 10.1101/cshperspect.a000505. [ http://dx.doi.org/10.1101/cshperspect.a000505]
+- {{cite key="B7" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" text="B7"}}  (2010). Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB, Ahn JM, Hwang JS, Gojobori T, Levin M. Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev Biol. 2010;339:188–199. doi: 10.1016/j.yd
+- {{cite key="B8" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="B8"}}  (2011). Beane WS, Morokuma J, Adams DS, Levin M. A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chem Biol. 2011;18:77–89. doi: 10.1016/j.chembiol.2010.11.012. [ http://www.scie
+- {{cite key="B9" doi="10.1126/science.1149943" pmid="18063755" text="B9"}}  (2008). Petersen CP, Reddien PW. Smed-βcatenin-1 is required for anteroposterior blastema polarity in planarian regeneration. Science. 2008;319(5861):327–330. doi: 10.1126/science.1149943. [ http://www.sciencemag.org/content/319/5861/327.abstract]
+- {{cite key="B10" doi="10.1126/science.1178712" pmid="19933103" text="B10"}}  (2009). Rink JC, Gurley KA, Elliott SA, Alvarado AS. Planarian Hh signaling regulates regeneration polarity and links Hh pathway evolution to cilia. Science. 2009;326(5958):1406–1410. doi: 10.1126/science.1178712. [ http://www.sciencemag.org/conten
+- {{cite key="B11" doi="10.1126/science.1202143" pmid="21566195" text="B11"}}  (2011). Petersen CP, Reddien PW. Polarized notum activation at wounds inhibits wnt function to promote planarian head regeneration. Science. 2011;332(6031):852–855. doi: 10.1126/science.1202143. [ http://www.sciencemag.org/content/332/6031/852.abst
+- {{cite key="B12" doi="10.1038/nature12359" pmid="23883928" text="B12"}}  (2013). Umesono Y, Tasaki J, Nishimura Y, Hrouda M, Kawaguchi E, Yazawa S, Nishimura O, Hosoda K, Inoue T, Agata K. The molecular logic for planarian regeneration along the anterior-posterior axis. Nature. 2013. [ http://dx.doi.org/10.1038/nature12
+- {{cite key="B13" doi="10.1038/nature12403" pmid="23883929" text="B13"}}  (2013). Sikes JM, Newmark PA. Restoration of anterior regeneration in a planarian with limited regenerative ability. Nature. 2013. [ http://dx.doi.org/10.1038/nature12403]
+- {{cite key="B14" doi="10.1371/journal.pcbi.1002481" pmid="22570595" text="B14"}}  (2012). Lobo D, Beane WS, Levin M. Modeling planarian regeneration: a primer for reverse-engineering the worm. PLoS Comput Biol. 2012;8(4) doi: 10.1371/journal.pcbi.1002481. [ http://dx.doi.org/10.1371/journal.pcbi.1002481]
+- {{cite key="B15" doi="10.1093/bioinformatics/btt088" pmid="23426257" text="B15"}}  (2013). Lobo D, Malone TJ, Levin M. Planform: an application and database of graph-encoded planarian regenerative experiments. Bioinformatics. 2013;29(8):1098–1100. doi: 10.1093/bioinformatics/btt088.
+- {{cite key="B16" doi="10.1242/bio.20123400" pmid="23429669" text="B16"}}  (2013). Lobo D, Malone TJ, Levin M. Towards a bioinformatics of patterning: a computational approach to understanding regulative morphogensis. Biol Open. 2013;2(2):156–169. doi: 10.1242/bio.20123400.
+- {{cite key="B17" doi="10.1162/artl.2009.15.2.15201" pmid="19199386" text="B17"}}  (2009). Andersen T, Newman R, Otter T. Shape homeostasis in virtual embryos. Artif Life. 2009;15(2):161–183. doi: 10.1162/artl.2009.15.2.15201.
+- {{cite key="B18" text="B18"}}  (2010). Grandstrand O. Agent Based Evolutionary Search. Berlin, Heidelberg: Springer-Verlag; 2010. chap. Agent Based Evolutionary Approach: An Introduction.
+- {{cite key="B19" doi="10.1016/j.tcs.2011.07.004" text="B19"}}  (2011). Lobo D, Vico V, Dassow J. Graph grammars with string-regulated rewriting. Theor Comput Sci. 2011;412:6101–6111. doi: 10.1016/j.tcs.2011.07.004.
+- {{cite key="B20" text="B20"}}  (2008). Bandelt H, Chepoi V. Metric graph tehory and geometry: a survey. Contemp Math. 2008;453:49–86.
+- {{cite key="B21" doi="10.1049/iet-syb:20060038" pmid="17441552" text="B21"}}  (2007). Mason O, Verwoerd M. Graph theory and networks in biology. IET Syst Biol. 2007;1:89–119. doi: 10.1049/iet-syb:20060038.
+- {{cite key="B22" doi="10.1142/S0218001404003228" text="B22"}}  (2004). Conte D, Foggia P, Sansone C. Thirty years of graph matching in pattern recognition. Int J Pattern Recogn Artif Intell. 2004;18:265–298. doi: 10.1142/S0218001404003228.
+- {{cite key="B23" text="B23"}}  (2007). Neuhaus M, Bunke H. Bridging the Gap Between Graph Edit Distance and Kernel Machines. Singapore: World Scientific; 2007.
+- {{cite key="B24" text="B24"}}  (1983). Sanfeliu A, Fu K. A distance measure between attributed relational graphs for pattern recognition. IEEE Trans Syst Man Cybern. 1983;13:353–362.
+- {{cite key="B25" doi="10.1145/321356.321357" text="B25"}}  (1966). Rosenfeld A, Pfaltz J. Sequential operations in digital image processing. J ACM. 1966;13:471–494. doi: 10.1145/321356.321357.
+- {{cite key="B26" text="B26"}}  (1968). Hart P. A formal basis for the heuristic determination of minimum cost paths. IEEE Trans Syst Man Cybern. 1968;4:100–107.

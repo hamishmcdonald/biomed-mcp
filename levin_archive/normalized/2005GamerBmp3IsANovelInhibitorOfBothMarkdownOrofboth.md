@@ -280,618 +280,618 @@ Additional Perspectives on The Biology of the TGF-β Family available at www.csh
 
 ## REFERENCES
 
-- Abreu JG, Ketpura NI, Reversade B, De Robertis EM. 2002.
+- Abreu JG, Ketpura NI, Reversade B, De Robertis EM. 2002. 
 Connective-tissue growth factor (CTGF) modulates cell signalling by BMP and TGF-β. Nat Cell Biol
 4: 599–604. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Acharya C, Yik JHN, Kishore A, Van Dinh V, Di Cesare PE, Haudenschild DR. 2014.
+- Acharya C, Yik JHN, Kishore A, Van Dinh V, Di Cesare PE, Haudenschild DR. 2014. 
 Cartilage oligomeric matrix protein and its binding partners in the cartilage extracellular matrix: Interaction, regulation and role in chondrogenesis. Matrix Biol
 37: 102–111. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Agathon A, Thisse B, Thisse C. 2001.
+- Agathon A, Thisse B, Thisse C. 2001. 
 Morpholino knock-down of antivin1 and antivin 2 upregulates nodal signaling. Genesis
 30: 178–182. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ahn Y, Sanderson BW, Klein OD, Krumlauf R. 2010.
+- Ahn Y, Sanderson BW, Klein OD, Krumlauf R. 2010. 
 Inhibition of Wnt signaling by Wise (Sostdc1) and negative feedback from Shh controls tooth number and patterning. Development
 137: 3221–3231. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Ahn Y, Sims C, Logue JM, Weatherbee SD, Krumlauf R. 2013.
+- Ahn Y, Sims C, Logue JM, Weatherbee SD, Krumlauf R. 2013. 
 Lrp4 and Wise interplay controls the formation and patterning of mammary and other skin appendage placodes by modulating Wnt signaling. Development
 140: 583–593. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Akiyama T, Kamimura K, Firkus C, Takeo S, Shimmi O, Nakato H. 2008.
+- Akiyama T, Kamimura K, Firkus C, Takeo S, Shimmi O, Nakato H. 2008. 
 Dally regulates Dpp morphogen gradient formation by stabilizing Dpp on the cell surface. Dev Biol
 313: 408–419. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Alborzinia H, Schmidt-Glenewinkel H, Ilkavets I, Breitkopf-Heinlein K, Cheng X, Hortschansky P, Dooley S, Wolfl S. 2012.
+- Alborzinia H, Schmidt-Glenewinkel H, Ilkavets I, Breitkopf-Heinlein K, Cheng X, Hortschansky P, Dooley S, Wolfl S. 2012. 
 Quantitative kinetics analysis of BMP2 uptake into cells and its modulation by BMP antagonists. J Cell Sci
 126: 117–127. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Alcaraz LB, Exposito JY, Chuvin N, Pommier RM, Cluzel C, Martel S, Sentis S, Bartholin L, Lethias C, Valcourt U. 2014.
+- Alcaraz LB, Exposito JY, Chuvin N, Pommier RM, Cluzel C, Martel S, Sentis S, Bartholin L, Lethias C, Valcourt U. 2014. 
 Tenascin-X promotes epithelial-to-mesenchymal transition by activating latent TGF-β. J Cell Biol
 205: 409–428. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Allen JM, McGlinn E, Hill A, Warman ML. 2013.
+- Allen JM, McGlinn E, Hill A, Warman ML. 2013. 
 Autopodial development is selectively impaired by misexpression of chordin-like 1 in the chick limb. Dev Biol
 381: 159–169. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ambrosio AL, Taelman VF, Lee HX, Metzinger CA, Coffinier C, De Robertis EM. 2008.
+- Ambrosio AL, Taelman VF, Lee HX, Metzinger CA, Coffinier C, De Robertis EM. 2008. 
 Crossveinless-2 is a BMP feedback inhibitor that binds Chordin/BMP to regulate Xenopus embryonic patterning. Dev Cell
 15: 248–260. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Amthor H, Christ B, Patel K. 1999.
+- Amthor H, Christ B, Patel K. 1999. 
 A molecular mechanism enabling continuous embryonic growth: A balance between proliferation and differentiation. Development
 126: 1041–1053. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Amthor H, Christ B, Rashid-Doubell F, Kemp CF, Lang E, Patel K. 2002.
+- Amthor H, Christ B, Rashid-Doubell F, Kemp CF, Lang E, Patel K. 2002. 
 Follistatin regulates bone morphogenetic protein-7 (BMP-7) activity to stimulate embryonic muscle growth. Dev Biol
 243: 115–127. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Amthor H, Nicholas G, McKinnell I, Kemp CF, Sharma M, Kambadur R, Patel K. 2004.
+- Amthor H, Nicholas G, McKinnell I, Kemp CF, Sharma M, Kambadur R, Patel K. 2004. 
 Follistatin complexes Myostatin and antagonizes Myostatin-mediated inhibition of myogenesis. Dev Biol
 270: 19–30. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Anderson RM, Lawrence AR, Stottmann RW, Bachiller D, Klingensmith J. 2002.
+- Anderson RM, Lawrence AR, Stottmann RW, Bachiller D, Klingensmith J. 2002. 
 Chordin and noggin promote organizing centers of forebrain development in the mouse. Development
 129: 4975–4987. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Andersson O, Bertolino P, Ibanez CF. 2007.
+- Andersson O, Bertolino P, Ibanez CF. 2007. 
 Distinct and cooperative roles of mammalian Vg1 homologs GDF1 and GDF3 during early embryonic development. Dev Biol
 311: 500–511. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Andersson O, Korach-Andre M, Reissmann E, Ibanez CF, Bertolino P. 2008.
+- Andersson O, Korach-Andre M, Reissmann E, Ibanez CF, Bertolino P. 2008. 
 Growth/differentiation factor 3 signals through ALK7 and regulates accumulation of adipose tissue and diet-induced obesity. Proc Natl Acad Sci
 105: 7252–7256. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Aono A, Hazama M, Notoya K, Taketomi S, Yamasaki H, Tsukuda R, Sasaki S, Fujisawa Y. 1995.
+- Aono A, Hazama M, Notoya K, Taketomi S, Yamasaki H, Tsukuda R, Sasaki S, Fujisawa Y. 1995. 
 Potent ectopic bone-inducing activity of bone morphogenetic protein-4/7 heterodimer. Biochem Biophys Res Commun
 210: 670–677. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Arandjelovic S, Freed TA, Gonias SL. 2003.
+- Arandjelovic S, Freed TA, Gonias SL. 2003. 
 Growth factor-binding sequence in human α2-macroglobulin targets the receptor-binding site in transforming growth factor-β. Biochemistry
 42: 6121–6127. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Araujo H, Negreiros E, Bier E. 2003.
+- Araujo H, Negreiros E, Bier E. 2003. 
 Integrins modulate Sog activity in the Drosophila wing. Development
 130: 3851–3864. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Araujo AC, Marques S, Belo JA. 2014.
+- Araujo AC, Marques S, Belo JA. 2014. 
 Targeted inactivation of Cerberus like-2 leads to left ventricular cardiac hyperplasia and systolic dysfunction in the mouse. PLoS ONE
 9: e102716. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Ashe HL, Levine M. 1999.
+- Ashe HL, Levine M. 1999. 
 Local inhibition and long-range enhancement of Dpp signal transduction by Sog. Nature
 398: 427–431. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Aspenberg P, Jeppsson C, Economides AN. 2001.
+- Aspenberg P, Jeppsson C, Economides AN. 2001. 
 The bone morphogenetic proteins antagonist noggin inhibits membranous ossification. J Bone Miner Res
 16: 497–500. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Avsian-Kretchmer O, Hsueh AJW. 2004.
+- Avsian-Kretchmer O, Hsueh AJW. 2004. 
 Comparative genomic analysis of the eight-membered ring cystine knot-containing bone morphogenetic protein antagonists. Mol Endocrin
 18: 1–12. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Aykul S, Ni W, Mutatu W, Martinez-Hackert E. 2015.
+- Aykul S, Ni W, Mutatu W, Martinez-Hackert E. 2015. 
 Human Cerberus prevents nodal-receptor binding, inhibits nodal signaling, and suppresses nodal-mediated phenotypes. PLoS ONE
 10: e0114954. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Babic AM, Chen CC, Lau LF. 1999.
+- Babic AM, Chen CC, Lau LF. 1999. 
 Fisp12/mouse connective tissue growth factor mediates endothelial cell adhesion and migration through integrin α v β 3 , promotes endothelial cell survival, and induces angiogenesis in vivo. Mol Cell Biol
 19: 2958–2966. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Bachiller D, Klingensmith J, Kemp C, Belo JA, Anderson RM, May SR, McMahon JA, McMahon AP, Harland RM, Rossant J, et al.
-
+- Bachiller D, Klingensmith J, Kemp C, Belo JA, Anderson RM, May SR, McMahon JA, McMahon AP, Harland RM, Rossant J, et al. 
+2000. 
 The organizer factors Chordin and Noggin are required for mouse forebrain development. Nature
 403: 658–661. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Bachiller D, Klingensmith J, Shneyder N, Tran U, Anderson R, Rossant J, De Robertis EM. 2003.
+- Bachiller D, Klingensmith J, Shneyder N, Tran U, Anderson R, Rossant J, De Robertis EM. 2003. 
 The role of chordin/Bmp signals in mammalian pharyngeal development and DiGeorge syndrome. Development
 130: 3567–3578. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Balemans W, Van Hul W. 2002.
+- Balemans W, Van Hul W. 2002. 
 Extracellular regulation of BMP signaling in vertebrates: A cocktail of modulators. Dev Biol
 250: 231–250. [ PubMed ] [ Google Scholar ]
 
-- Balemans W, Ebeling M, Patel N, Van Hul E, Olson P, Dioszegi M, Lacza C, Wuyts W, Van Den Ende J, Willems P, et al.
-
+- Balemans W, Ebeling M, Patel N, Van Hul E, Olson P, Dioszegi M, Lacza C, Wuyts W, Van Den Ende J, Willems P, et al. 
+2001. 
 Increased bone density in sclerosteosis is due to the deficiency of a novel secreted protein (SOST). Hum Mol Genet
 10: 537–543. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Baxter RC. 2014.
+- Baxter RC. 2014. 
 IGF binding proteins in cancer: Mechanistic and clinical insights. Nat Rev Cancer
 14: 329–341. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Bayramov AV, Eroshkin FM, Martynova NY, Ermakova GV, Solovieva EA, Zaraisky AG. 2011.
+- Bayramov AV, Eroshkin FM, Martynova NY, Ermakova GV, Solovieva EA, Zaraisky AG. 2011. 
 Novel functions of Noggin proteins: Inhibition of Activin/Nodal and Wnt signaling. Development
 138: 5345–5356. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Beck HN, Drahushuk K, Jacoby DB, Higgins D, Lein PJ. 2001.
+- Beck HN, Drahushuk K, Jacoby DB, Higgins D, Lein PJ. 2001. 
 Bone morphogenetic protein-5 (BMP-5) promotes dendritic growth in cultured sympathetic neurons. BMC Neurosci
 2: 12. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Beck S, Le Good JA, Guzman M, Haim NB, Roy K, Beermann F, Constam DB. 2002.
+- Beck S, Le Good JA, Guzman M, Haim NB, Roy K, Beermann F, Constam DB. 2002. 
 Extraembryonic proteases regulate nodal signaling during gastrulation. Nat Cell Biol
 25: 981–985. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Belenkaya T, Han C, Yan D, Opoka RJ, Khodoun M, Liu H, Lin X. 2004. Drosophila Dpp morphogen movement is independent of dynamin-mediated endocytosis but regulated by the glypican members of heparan sulfate proteoglycans. Cell
 119: 231–244. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Bell E, Munoz-Sanjuan I, Altmann CR, Vonica A, Brivanlou AH. 2003.
+- Bell E, Munoz-Sanjuan I, Altmann CR, Vonica A, Brivanlou AH. 2003. 
 Cell fate specification and competence by Coco, a maternal BMP, TGFβ and Wnt inhibitor. Development
 130: 1381–1389. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Belo JA, Bouwmeester T, Leyns L, Kertesz N, Gallo M, Follettie M, De Robertis EM. 1997.
+- Belo JA, Bouwmeester T, Leyns L, Kertesz N, Gallo M, Follettie M, De Robertis EM. 1997. 
 Cerberus-like is a secreted factor with neutralizing activity expressed in the anterior primitive endoderm of the mouse gastrula. Mech Dev
 68: 45–57. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Belo JA, Bachiller D, Agius E, Kemp C, Borges AC, Marques S, Piccolo S, De Robertis EM. 2000.
+- Belo JA, Bachiller D, Agius E, Kemp C, Borges AC, Marques S, Piccolo S, De Robertis EM. 2000. 
 Cerberus-like is a secreted BMP and nodal antagonist not essential for mouse development. Genesis
 26: 265–270. [ PubMed ] [ Google Scholar ]
 
-- Ben-Neriah Z, Michaelson-Cohen R, Inbar-Feigenberg M, Nadjari M, Zeligson S, Shaag A, Zenvirt S, Elpeleg O, Levy-Lahad E. 2011.
+- Ben-Neriah Z, Michaelson-Cohen R, Inbar-Feigenberg M, Nadjari M, Zeligson S, Shaag A, Zenvirt S, Elpeleg O, Levy-Lahad E. 2011. 
 A deleterious founder mutation in the BMPER gene causes diaphanospondylodysostosis (DSD). Am J Med Genet A
 155A: 2801–2806. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Berger W, Meindl A, van de Pol TJR, Cremers FPM, Ropers HH, Doerner C, Monaco A, Bergen AAB, Lebo R, Warburg M, et al.
-
+- Berger W, Meindl A, van de Pol TJR, Cremers FPM, Ropers HH, Doerner C, Monaco A, Bergen AAB, Lebo R, Warburg M, et al. 
+1992. 
 Isolation of a candidate gene for Norrie disease by positional cloning. Nat Genet
 1: 199–203. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Bernfield M, Gotte M, Park PW, Reizes O, Fitzgerald ML, Lincecum J, Zako M. 1999.
+- Bernfield M, Gotte M, Park PW, Reizes O, Fitzgerald ML, Lincecum J, Zako M. 1999. 
 Functions of cell surface heparan sulfate proteoglycans. Annu Rev Biochem
 68: 729–777. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Berry R, Jowitt TA, Garrigue-Antar L, Kadler KE, Baldock C. 2010.
+- Berry R, Jowitt TA, Garrigue-Antar L, Kadler KE, Baldock C. 2010. 
 Structural and functional evidence for a substrate exclusion mechanism in mammalian tolloid like-1 (TLL-1) proteinase. FEBS Lett
 584: 657–661. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Bertocchini F, Stern CD. 2002.
+- Bertocchini F, Stern CD. 2002. 
 The hypoblast of the chick embryo positions the primitive streak by antagonizing nodal signaling. Dev Cell
 3: 735–744. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Bi X, Xia X, Fan D, Mu T, Zhang Q, Iozzo RD, Yang W. 2015.
+- Bi X, Xia X, Fan D, Mu T, Zhang Q, Iozzo RD, Yang W. 2015. 
 Oncogenic activin C interacts with decorin in colorectal cancer in vivo and in vitro. Mol Carcinog
 10.1002/mc.22427. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Biben C, Stanley E, Fabri L, Kotecha S, Rhinn M, Drinkwater C, Lah M, Wang CC, Nash A, Hilton D, 1998, et al.
+- Biben C, Stanley E, Fabri L, Kotecha S, Rhinn M, Drinkwater C, Lah M, Wang CC, Nash A, Hilton D, 1998, et al. 
 Murine cerberus homologue mCer-1: A candidate anterior patterning molecule. Dev Biol
 194: 135–151. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Biehs B, Francois V, Bier E. 1996.
+- Biehs B, Francois V, Bier E. 1996. 
 The Drosophila short gastrulation gene prevents Dpp from autoactivating and suppressing neurogenesis in the neuroectoderm. Genes Dev
 10: 2922–2934. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Bijakowski C, Vadon-Le Goff S, Delolme F, Bourhis JM, Lecorche P, Ruggiero F, Becker-Pauly C, Yiallouros I, Stocker W, Dive C, et al.
-
+- Bijakowski C, Vadon-Le Goff S, Delolme F, Bourhis JM, Lecorche P, Ruggiero F, Becker-Pauly C, Yiallouros I, Stocker W, Dive C, et al. 
+2012. 
 Sizzled is unique among secreted frizzled-related proteins for its ability to specifically inhibit bone morphogenetic protein-1 (BMP-1)/tolloid-like proteinases. J Biol Chem
 287: 33581–33593. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Bilezikjian LM, Justice NJ, Blackler AN, Wiater E, Vale WW. 2012.
+- Bilezikjian LM, Justice NJ, Blackler AN, Wiater E, Vale WW. 2012. 
 Cell-type specific modulation of pituitary cells by activin, inhibin and follistatin. Mol Cell Endocrinol
 359: 43–52. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Binnerts ME, Wen X, Cante-Barrett K, Bright J, Chen HT, Asundi V, Sattari P, Tang T, Boyle B, Funk W, et al.
-
+- Binnerts ME, Wen X, Cante-Barrett K, Bright J, Chen HT, Asundi V, Sattari P, Tang T, Boyle B, Funk W, et al. 
+2004. 
 Human Crossveinless-2 is a novel inhibitor of bone morphogenetic proteins. Biochem Biophys Res Commun
 315: 272–280. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Birsoy B, Berg L, Williams PH, Smith JC, Wylie CC, Christian JL, Heasman J. 2005.
+- Birsoy B, Berg L, Williams PH, Smith JC, Wylie CC, Christian JL, Heasman J. 2005. 
 XPACE4 is a localized pro-protein convertase required for mesoderm induction and the cleavage of specific TGFβ proteins in Xenopus development. Development
 132: 591–602. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Bisgrove BW, Essner JJ, Yost HJ. 1999.
+- Bisgrove BW, Essner JJ, Yost HJ. 1999. 
 Regulation of midline development by antagonism of lefty and nodal signaling. Development
 126: 3253–3262. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Blader P, Rastegar S, Fischer N, Strahle U. 1997.
+- Blader P, Rastegar S, Fischer N, Strahle U. 1997. 
 Cleavage of the BMP-4 antagonist chordin by zebrafish tolloid. Science
 278: 1937–1940. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Blish KR, Wang W, Willingham MC, Du W, Birse CE, Krishnan SR, Brown JC, Hawkins GA, Garvin AJ, D’Agostino RB Jr, et al.
-
+- Blish KR, Wang W, Willingham MC, Du W, Birse CE, Krishnan SR, Brown JC, Hawkins GA, Garvin AJ, D’Agostino RB Jr, et al. 
+2008. 
 A human bone morphogenetic protein antagonist is down-regulated in renal cancer. Mol Biol Cell
 19: 457–464. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Blitz IL, Shimmi O, Wunnenberg-Stapleton K, O’Connor MB, Cho KWY. 2000.
+- Blitz IL, Shimmi O, Wunnenberg-Stapleton K, O’Connor MB, Cho KWY. 2000. 
 Is chordin a long-range- or short-range-acting factor? Roles for BMP1-related metalloproteases in chordin and BMP4 autofeedback loop regulation. Dev Biol
 223: 120–138. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Blitz IL, Cho KWY, Chang C. 2003.
+- Blitz IL, Cho KWY, Chang C. 2003. 
 Twisted gastrulation loss-of-function analyses support its role as a BMP inhibitor during early Xenopus embryogenesis. Development
 130: 4975–4988. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Bonds M, Sands J, Poulson W, Harvey C, Von Ohlen T. 2007.
+- Bonds M, Sands J, Poulson W, Harvey C, Von Ohlen T. 2007. 
 Genetic screen for regulators of ind expression identifies shrew as encoding a novel twisted gastrulation-like protein involved in Dpp signaling. Dev Dyn
 236: 3524–3531. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Border WA, Noble NA, Yamamoto T, Harper JR, Yamaguchi Y, Pierschbacher MD, Ruoslahti E. 1992.
+- Border WA, Noble NA, Yamamoto T, Harper JR, Yamaguchi Y, Pierschbacher MD, Ruoslahti E. 1992. 
 Natural inhibitor of transforming growth factor-β protects against scarring in experimental kidney disease. Nature
 360: 361–364. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Bornemann DJ, Duncan JE, Staatz W, Selleck S, Warrior R. 2004.
+- Bornemann DJ, Duncan JE, Staatz W, Selleck S, Warrior R. 2004. 
 Abrogation of heparan sulfate synthesis in Drosophila disrupts the Wingless, Hedgehog and Decapentaplegic signaling pathways. Development
 131: 1927–1938. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Bostrom K, Tsao D, Shen S, Wang Y, Demer LL. 2001.
+- Bostrom K, Tsao D, Shen S, Wang Y, Demer LL. 2001. 
 Matrix GLA protein modulates differentiation induced by bone morphogenetic protein-2 in C3H10T1/2 cells. J Biol Chem
 276: 14044–14052. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Bostrom K, Zebboudj AF, Yao Y, Lin TS, Torres A. 2004.
+- Bostrom K, Zebboudj AF, Yao Y, Lin TS, Torres A. 2004. 
 Matrix GLA protein stimulates VGEF expression through increased transforming growth factor-β activity in endothelial cells. J Biol Chem
 279: 52904–52913. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Botchkarev VA, Botchkareva NV, Roth W, Nakamura M, Chen LH, Herzog W, Lindner G, McMahon JA, Peters C, Lauster R, et al.
-
+- Botchkarev VA, Botchkareva NV, Roth W, Nakamura M, Chen LH, Herzog W, Lindner G, McMahon JA, Peters C, Lauster R, et al. 
+1999. 
 Noggin is a mesenchymally derived stimulator of hair-follicle induction. Nat Cell Biol
 1: 158–164. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Bouwmeester T, Kim SH, Sasai Y, Lu B, De Robertis EM. 1996.
+- Bouwmeester T, Kim SH, Sasai Y, Lu B, De Robertis EM. 1996. 
 Cerberus is a head-inducing secreted factor expressed in the anterior endoderm of Spemann’s organizer. Nature
 382: 595–601. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Bradley L, Sun B, Collins-Racie L, LaVallie E, McCoy J, Sive H. 2000.
+- Bradley L, Sun B, Collins-Racie L, LaVallie E, McCoy J, Sive H. 2000. 
 Different activities of the frizzled-related proteins frzb2 and sizzled2 during Xenopus anteroposterior patterning. Dev Biol
 227: 118–132. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Branam AM, Hoffman GG, Pelegri F, Greenspan DS. 2010.
+- Branam AM, Hoffman GG, Pelegri F, Greenspan DS. 2010. 
 Zebrafish chordin-like and chordin are functionally redundant in regulating patterning of the dorsoventral axis. Dev Biol
 341: 444–458. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Branford WW, Yost HJ. 2002.
+- Branford WW, Yost HJ. 2002. 
 Lefty-dependent inhibition of nodal- and Wnt-responsive organizer gene expression is essential for normal gastrulation. Curr Biol
 12: 2136–2141. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Branford WW, Essner JJ, Yost HJ. 2000.
+- Branford WW, Essner JJ, Yost HJ. 2000. 
 Regulation of gut and heart left–right asymmetry by context-dependent interactions between Xenopus lefty and BMP4 signaling. Dev Biol
 223: 291–306. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Bressan GM, Castellani I, Colombatti A, Volpin D. 1983.
+- Bressan GM, Castellani I, Colombatti A, Volpin D. 1983. 
 Isolation and characterization of a 115,000-dalton matrix-associated glycoprotein from chick aorta. J Biol Chem
 258: 13262–13267. [ PubMed ] [ Google Scholar ]
 
-- Brigstock DR. 2003.
+- Brigstock DR. 2003. 
 The CCN family: A new stimulus package. J Endocrin
 178: 169–175. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Brunet LJ, McMahon JA, McMahon AP, Harland RM. 1998.
+- Brunet LJ, McMahon JA, McMahon AP, Harland RM. 1998. 
 Noggin, cartilage morphogenesis, and joint formation in the mammalian skeleton. Science
 280: 1455–1457. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Brunkow ME, Gardner JC, Van Ness J, Paeper BW, Kovacevich BR, Proll S, Skonier JE, Zhao L, Sabo PJ, Fu Y, et al.
-
+- Brunkow ME, Gardner JC, Van Ness J, Paeper BW, Kovacevich BR, Proll S, Skonier JE, Zhao L, Sabo PJ, Fu Y, et al. 
+2001. 
 Bone dysplasia sclerosteosis results from loss of the SOST gene product, a novel cystine knot-containing protein. Am J Hum Genet
 68: 577–589. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Bunt S, Hooley C, Hu N, Scahill C, Weavers H, Skare H. 2010.
+- Bunt S, Hooley C, Hu N, Scahill C, Weavers H, Skare H. 2010. 
 Hemocyte-secreted type IC collagen enhances BMP signaling to guide renal tubule morphogenesis in Drosophila . Dev Cell
 19: 296–306. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Butler SJ, Dodd J. 2003.
+- Butler SJ, Dodd J. 2003. 
 A role for BMP heterodimers in roof plate-mediated repulsion of commissural axons. Neuron
 38: 389–401. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Cahill E, Costello CM, Rowan SC, Harkin S, Howell K, Leonard MO, Southwood M, Cummins EP, Fitzpatrick SF, Taylor CT, et al.
-
+- Cahill E, Costello CM, Rowan SC, Harkin S, Howell K, Leonard MO, Southwood M, Cummins EP, Fitzpatrick SF, Taylor CT, et al. 
+2012. 
 Gremlin plays a key role in the pathogenesis of pulmonary hypertension. Circulation
 125: 920–930. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Canalis E, Parker K, Zanotti S. 2012.
+- Canalis E, Parker K, Zanotti S. 2012. 
 Gremlin1 is required for skeletal development and postnatal skeletal homeostasis. J Cell Physiol
 227: 269–277. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Capdevila J, Tsukui T, Rodriquez Esteban C, Zappavigna V, Izpisua Belmonte JC. 1999.
+- Capdevila J, Tsukui T, Rodriquez Esteban C, Zappavigna V, Izpisua Belmonte JC. 1999. 
 Control of vertebrate limb outgrowth by the proximal factor Meis2 and distal antagonism of BMPs by Gremlin. Mol Cell
 4: 839–849. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Cash JN, Angerman EB, Kattamuri C, Nolan K, Zhao H, Sidis Y, Keutmann HT, Thompson TB. 2012.
+- Cash JN, Angerman EB, Kattamuri C, Nolan K, Zhao H, Sidis Y, Keutmann HT, Thompson TB. 2012. 
 Structure of Myostatin • Follistain-like 3: N-terminal domains of follistatin-type molecules exhibit alternative modes of binding. J Biol Chem
 287: 1043–1053. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Cha YR, Takahashi S, Wright CV. 2006.
+- Cha YR, Takahashi S, Wright CV. 2006. 
 Cooperative non-cell and cell autonomous regulation of Nodal gene expression and signaling by Lefty/Antivin and Brachyury in Xenopus . Dev Biol
 290: 246–264. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Chandramore K, Ito Y, Takahashi S, Asashima M, Ghaskadbi S. 2010.
+- Chandramore K, Ito Y, Takahashi S, Asashima M, Ghaskadbi S. 2010. 
 Cloning of noggin gene from hydra and analysis of its functional conservation using Xenopus laevis embryos. Evol Dev
 12: 267–274. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Chang C, Hemmati-Brivanlou. 1999. Xenopus GDF6, a new antagonist of noggin and a partner of BMPs. Development
 126: 3347–3357. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Chang C, Holtzman DA, Chau S, Chickering T, Woolf EA, Holmgren LM, Bodorova J, Gearing DP, Holmes WE, Brivanlou AH. 2001.
+- Chang C, Holtzman DA, Chau S, Chickering T, Woolf EA, Holmgren LM, Bodorova J, Gearing DP, Holmes WE, Brivanlou AH. 2001. 
 Twisted gastrulation can function as a BMP antagonist. Nature
 410: 483–487. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Chang C, Eggen BJL, Weinstein DC, Brivanlou AH. 2003.
+- Chang C, Eggen BJL, Weinstein DC, Brivanlou AH. 2003. 
 Regulation of nodal and BMP signaling by tomoregulin-1 (X7365) through novel mechanisms. Dev Biol
 255: 1–11. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Chapman SC, Schubert FR, Schoenwolf GC, Lumsden A. 2002.
+- Chapman SC, Schubert FR, Schoenwolf GC, Lumsden A. 2002. 
 Analysis of spatial and temporal gene expression patterns in blastula and gastrula stage chick embryos. Dev Biol
 245: 187–199. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Chaudhry SS, Cain SA, Morgan A, Dallas SL, Shuttleworth CA, Kielty CM. 2007.
+- Chaudhry SS, Cain SA, Morgan A, Dallas SL, Shuttleworth CA, Kielty CM. 2007. 
 Fibrillin-1 regulates the bioavailability of TGFβ1. J Cell Biol
 176: 355–367. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Chen Y, Schier AF. 2001.
+- Chen Y, Schier AF. 2001. 
 The zebrafish Nodal signal Squint functions as a morphogen. Nature
 411: 607–610. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Chen Y, Schier AF. 2002.
+- Chen Y, Schier AF. 2002. 
 Lefty proteins are long-range inhibitors of Squint-mediated Nodal signaling. Curr Biol
 12: 2124–2128. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Chen C, Shen MM. 2004.
+- Chen C, Shen MM. 2004. 
 Two modes by which Lefty proteins inhibit nodal signaling. Curr Biol
 14: 618–624. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Chen ZY, Battinelli EM, Fielder A, Bundey S, Sims K, Breakefield XO, Craig IW. 1993.
+- Chen ZY, Battinelli EM, Fielder A, Bundey S, Sims K, Breakefield XO, Craig IW. 1993. 
 A mutation in the Norrie disease gene (NDP) associated with X-linked familial exudative vitreoretinopathy. Nat Genet
 5: 180–183. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Chen L, Klass C, Woods A. 2004a.
+- Chen L, Klass C, Woods A. 2004a. 
 Syndecan-2 regulates transforming growth factor-β signaling. J Biol Chem
 279: 15715–15718. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Chen XD, Fisher LW, Robey PG, Young MF. 2004b.
+- Chen XD, Fisher LW, Robey PG, Young MF. 2004b. 
 The small leucine-rich proteoglycan biglycan modulates BMP-4-induced osteoblast differentiation. FASEB J
 18: 948–958. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Chen Y, Shi-Wen X, van Beek J, Kennedy L, McLeod M, Renzoni EA, Bou-Gharios G, Wilcox-Adelman S, Goetinck PF, Eastwood M, et al.
-
+- Chen Y, Shi-Wen X, van Beek J, Kennedy L, McLeod M, Renzoni EA, Bou-Gharios G, Wilcox-Adelman S, Goetinck PF, Eastwood M, et al. 
+2005. 
 Matrix contraction by dermal fibroblasts requires transforming growth factor-β/activin-linked kinase 5, heparan sulfate-containing proteoglycans, and MEK/ERK: Insights into pathological scarring in chronic fibrotic disease. Am J Pathol
 167: 1699–1711. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Chen C, Ware SM, Sato A, Houston-Hawkins DE, Habas R, Matzuk MM, Shen MM, Brown CW. 2006.
+- Chen C, Ware SM, Sato A, Houston-Hawkins DE, Habas R, Matzuk MM, Shen MM, Brown CW. 2006. 
 The Vg1-related protein Gdf3 acts in a Nodal signaling pathway in the pre-gastrulation mouse embryo. Development
 133: 319–329. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Cheng AM, Thisse B, Thisse C, Wright CV. 2000.
+- Cheng AM, Thisse B, Thisse C, Wright CV. 2000. 
 The lefty-related factor Xatv acts as a feedback inhibitor of nodal signaling in mesoderm induction and L-R axis development in Xenopus . Development
 127: 1049–1061. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Cheng SK, Olale F, Brivanlou AH, Schier AF. 2004.
+- Cheng SK, Olale F, Brivanlou AH, Schier AF. 2004. 
 Lefty blocks a subset of TGFβ signals by antagonizing EGF–CFC coreceptors. PLoS Biol
 2: 215–226. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Chung JS, Shiue LH, Duvic M, Pandya A, Cruz PD Jr, Ariizumi K. 2011.
+- Chung JS, Shiue LH, Duvic M, Pandya A, Cruz PD Jr, Ariizumi K. 2011. 
 Sezary syndrome cells overexpress syndecan-4 bearing distinct heparan sulfate moieties that suppress T-cell activation by binding DC-HIL and trapping TGF-β on the cell surface. Blood
 117: 3382–3390. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Church RH, Krishnakumar A, Urbanek A, Geschwindner S, Meneely J, Bianchi A, Basta B, Monaghan S, Elliot C, Stromstedt M, et al.
-
+- Church RH, Krishnakumar A, Urbanek A, Geschwindner S, Meneely J, Bianchi A, Basta B, Monaghan S, Elliot C, Stromstedt M, et al. 
+2015. 
 Gremlins preferentially binds to bone morphogenetic protein-2 (BMP-2) and BMP-4 over BMP-7. Biochem J
 466: 55–68. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Clausen KA, Blish KR, Birse CE, Triplette MA, Kute TE, Russell GB, D’Agostino RB Jr, Miller LD, Torti FM, Torti SV. 2011.
+- Clausen KA, Blish KR, Birse CE, Triplette MA, Kute TE, Russell GB, D’Agostino RB Jr, Miller LD, Torti FM, Torti SV. 2011. 
 SOSTDC1 differentially modulates Smad and β-catenin activation and is down-regulated in breast cancer. Breast Cancer Res Treat
 129: 737–746. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Coffinier C, Tran U, Larrain J, De Robertis EM. 2001.
+- Coffinier C, Tran U, Larrain J, De Robertis EM. 2001. 
 Neuralin-1 is a novel Chordin-related molecule expressed in the mouse neural plate. Mech Dev
 100: 119–122. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Coffinier C, Ketpura N, Tran U, Geissert D, De Robertis EM. 2002.
+- Coffinier C, Ketpura N, Tran U, Geissert D, De Robertis EM. 2002. 
 Mouse Crossveinless-2 is the vertebrate homolog of a Drosophila extracellular regulator of BMP signaling. Mech Dev
 119S: S179–S184. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Coles E, Christiansen J, Economou A, Bronner-Fraser M, Wilkinson DG. 2004.
+- Coles E, Christiansen J, Economou A, Bronner-Fraser M, Wilkinson DG. 2004. 
 A vertebrate crossveinless 2 homologue modulates BMP activity and neural crest cell migration. Development
 131: 5309–5317. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Collavin L, Kirschner MW. 2003.
+- Collavin L, Kirschner MW. 2003. 
 The secreted Frizzled-related protein Sizzled functions as a negative feedback regulator of extreme ventral mesoderm. Development
 130: 805–816. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Conley CA, Silburn R, Singer MA, Ralston A, Rohwer-Nutter D, Olson DJ, Gelbart W, Blair SS. 2000.
+- Conley CA, Silburn R, Singer MA, Ralston A, Rohwer-Nutter D, Olson DJ, Gelbart W, Blair SS. 2000. 
 Crossveinless 2 contains cysteine-rich domains and is required for high levels of BMP-like activity during the formation of the cross veins in Drosophila . Development
 127: 3947–3959. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Connors SA, Trout J, Ekker M, Mullins MC. 1999.
+- Connors SA, Trout J, Ekker M, Mullins MC. 1999. 
 The role of tolloid/mini fin in dorsoventral pattern formation of the zebrafish embryo. Development
 126: 3119–3130. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Connors SA, Tucker JA, Mullins MC. 2006.
+- Connors SA, Tucker JA, Mullins MC. 2006. 
 Temporal and spatial action of tolloid (mini fin) and chordin to pattern tail tissues. Dev Biol
 293: 191–202. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Constam DB. 2014.
+- Constam DB. 2014. 
 Regulation of TGFβ and related signals by precursor processing. Semin Cell Dev Biol
 32: 85–97. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Constam DB, Robertson EJ. 1999.
+- Constam DB, Robertson EJ. 1999. 
 Regulation of bone morphogenetic protein activity by pro domain and proprotein convertases. J Cell Biol
 144: 139–149. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Cooley MA, Harikrishnan K, Oppel JA, Miler SF, Barth JL, Haycraft CJ, Reddy SV, Argraves WS. 2014.
+- Cooley MA, Harikrishnan K, Oppel JA, Miler SF, Barth JL, Haycraft CJ, Reddy SV, Argraves WS. 2014. 
 Fibulin-1 is required for bone formation and Bmp-2-medidated induction of Osterix. Bone
 69: 30–38. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Cui Y, Hackenmiller R, Berg L, Jean F, Nakayama T, Thomas G, Christian JL. 2001.
+- Cui Y, Hackenmiller R, Berg L, Jean F, Nakayama T, Thomas G, Christian JL. 2001. 
 The activity and signaling range of mature BMP-4 is regulated by sequential cleavage at two sites within the prodomain of the precursor. Genes Dev
 15: 2797–2802. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Daluiski A, Engstrand T, Bahamonde ME, Gamer LW, Agius E, Stevenson SL, Cox K, Rosen V, Lyons KM. 2001.
+- Daluiski A, Engstrand T, Bahamonde ME, Gamer LW, Agius E, Stevenson SL, Cox K, Rosen V, Lyons KM. 2001. 
 Bone morphogenetic protein-3 is a negative regulator of bone density. Nat Genet
 27: 84–88. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Danielpour D, Sporn MB. 1990.
+- Danielpour D, Sporn MB. 1990. 
 Differential inhibition of transforming growth factor β1 and β2 activity by α2-macroglobulin. J Biol Chem
 265: 6973–6977. [ PubMed ] [ Google Scholar ]
 
-- Darras S, Nishida H. 2001.
+- Darras S, Nishida H. 2001. 
 The BMP/CHORDIN antagonism controls sensory pigment cell specification and differentiation in the ascidian embryo. Dev Biol
 236: 271–288. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Davis MR, Summers KM. 2012.
+- Davis MR, Summers KM. 2012. 
 Structure and function of the mammalian fibrillin gene family: Implications for human connective tissue diseases. Mol Genet Metab
 107: 635–647. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Deak F, Wagener R, Kiss I, Paulsson M. 1999.
+- Deak F, Wagener R, Kiss I, Paulsson M. 1999. 
 The matrilins: A novel family of oligomeric extracellular matrix proteins. Matrix Biol
 18: 55–64. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Decotto E, Ferguson EL. 2001.
+- Decotto E, Ferguson EL. 2001. 
 A positive role for Short gastrulation in modulating BMP signaling during dorsoventral patterning in the Drosophila embryo. Development
 128: 3831–3841. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Degnin C, Jean F, Thomas G, Christian JL. 2004.
+- Degnin C, Jean F, Thomas G, Christian JL. 2004. 
 Cleavage within the prodomain direct intracellular trafficking and degradation of mature bone morphogenetic protein-4. Mol Biol Cell
 15: 5012–5020. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Dejima K, Kanai MI, Akiyama T, Levings DC, Nakato H. 2011.
+- Dejima K, Kanai MI, Akiyama T, Levings DC, Nakato H. 2011. 
 Novel contact-dependent bone morphogenetic protein (BMP) signaling mediated by heparan sulfate proteoglycans. J Biol Chem
 286: 17103–17111. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Deng C, Reddy P, Cheng Y, Luo CW, Hsiao CL, Hsueh AJW. 2013.
+- Deng C, Reddy P, Cheng Y, Luo CW, Hsiao CL, Hsueh AJW. 2013. 
 Multi-functional norrie is a ligand for the LGR4 receptor. J Cell Sci
 126: 2060–2068. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- De Robertis EM. 2009.
+- De Robertis EM. 2009. 
 Spemann’s organizer and the self-regulation of embryonic fields. Mech Dev
 126: 925–941. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- De Robertis EM, Kuroda H. 2004.
+- De Robertis EM, Kuroda H. 2004. 
 Dorsal–ventral patterning and neural induction in Xenopus embryos. Annu Rev Cell Dev Biol
 20: 285–308. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- de Vega D, Iwamoto T, Yamada Y. 2009.
+- de Vega D, Iwamoto T, Yamada Y. 2009. 
 Fibulins: Multiple roles in matrix structures and tissue functions. Cell Mol Life Sci
 66: 1890–1902. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- de Winter JP, ten Dijke P, de Vries CJM, van Achterberg TAE, Sugino H, de Waele P, Huylebroeck D, Verschueren K, van den Eijnden-van Raaij AJM. 1996.
+- de Winter JP, ten Dijke P, de Vries CJM, van Achterberg TAE, Sugino H, de Waele P, Huylebroeck D, Verschueren K, van den Eijnden-van Raaij AJM. 1996. 
 Follistatins neutralize activin bioactivity by inhibition of activin binding to its type II receptors. Mol Cell Endocrinol
 116: 105–114. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Dick A, Hild M, Bauer H, Imai Y, Maifeld H, Schier AF, Talbot WS, Bouwmeester T, Hammerschmidt M. 2000.
+- Dick A, Hild M, Bauer H, Imai Y, Maifeld H, Schier AF, Talbot WS, Bouwmeester T, Hammerschmidt M. 2000. 
 Essential role of Bmp7 (snailhouse) and its prodomain in dorsoventral patterning of the zebrafish embryo. Development
 127: 343–354. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Dionne MS, Skarnes WC, Harland RM. 2001.
+- Dionne MS, Skarnes WC, Harland RM. 2001. 
 Mutation and analysis of Dan , the founding member of the Dan family of transforming growth factor β antagonists. Mol Cell Biol
 21: 636–643. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Dionne MS, Brunet LJ, Eimon PM, Harland RM. 2002.
+- Dionne MS, Brunet LJ, Eimon PM, Harland RM. 2002. 
 Noggin is required for correct guidance of dorsal root ganglion axons. Dev Biol
 251: 283–293. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Doliana R, Mongiat M, Bucciotti F, Giacomello E, Deutzmann R, Volpin D, Bressan GM, Colombatti A. 1999.
+- Doliana R, Mongiat M, Bucciotti F, Giacomello E, Deutzmann R, Volpin D, Bressan GM, Colombatti A. 1999. 
 EMILIN, a component of the elastic fiber and a new member of the C1q/tumor necrosis factor superfamily of proteins. J Biol Chem
 274: 16773–16781. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Dosch R, Niehrs C. 2000.
+- Dosch R, Niehrs C. 2000. 
 Requirement for anti-dorsalizing morphogenetic protein organizer patterning. Mech Dev
 90: 195–203. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Droguett R, Cabello-Verrugio C, Requelme C, Brandan E. 2006.
+- Droguett R, Cabello-Verrugio C, Requelme C, Brandan E. 2006. 
 Extracellular proteoglycans modify TGF-β bio-availability attenuating its signaling during skeletal muscle differentiation. Matrix Biol
 25: 332–341. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Du Y, Wang Y, Wang L, Liu B, Tian Q, Liu CJ, Zhang T, Xu Q, Zhu Y, Ake O, et al.
-
+- Du Y, Wang Y, Wang L, Liu B, Tian Q, Liu CJ, Zhang T, Xu Q, Zhu Y, Ake O, et al. 
+2011. 
 Cartilage oligomeric matrix protein inhibits vascular smooth muscle calcification by interacting with bone morphogenetic protein-2. Circ Res
 108: 917–928. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Dwivedi PP, Grose RH, Filmus J, Hii CS, Xian CJ, Anderson PJ, Powell BC. 2013.
+- Dwivedi PP, Grose RH, Filmus J, Hii CS, Xian CJ, Anderson PJ, Powell BC. 2013. 
 Regulation of bone morphogenetic protein signalling and cranial osteogenesis by Gpc1 and Gpc3. Bone
 55: 367–376. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Dyer L, Wu Y, Moser M, Patterson C. 2014.
+- Dyer L, Wu Y, Moser M, Patterson C. 2014. 
 BMPER-induced BMP signaling promotes coronary artery remodeling. Dev Biol
 386: 385–394. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Eib DW, Martens GJM. 1996.
+- Eib DW, Martens GJM. 1996. 
 A novel transmembrane protein with epidermal growth factor and follistatin domains expressed in the hypothalamo-hypophysial axis of Xenopus laevis . J Neurochem
 67: 1047–1055. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Eimon PM, Harland RM. 2001. Xenopus Dan , a member of the Dan gene family of BMP antagonists, is expressed in derivatives of the cranial and trunk neural crest. Mech Dev
 107: 187–189. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Eimon PM, Harland RM. 2002.
+- Eimon PM, Harland RM. 2002. 
 Effects of heterodimerization and proteolytic processing on Derriere and nodal activity: Implications for mesoderm induction in Xenopus . Development
 129: 3089–3103. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Eldar A, Dorfman R, Weiss D, Ashe H, Shilo BZ, Barkai N. 2002.
+- Eldar A, Dorfman R, Weiss D, Ashe H, Shilo BZ, Barkai N. 2002. 
 Robustness of the BMP morphogen gradient in Drosophila embryonic patterning. Nature
 419: 304–308. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Ellies DL, Economou A, Viviano B, Rey JP, Paine-Saunders S, Krumlauf R, Saunders S. 2014. Wise regulates bone deposition through genetic interactions with Lrp5 . PLoS ONE
 9: e96257. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Embree MC, Kilts TM, Ono M, Inkson CA, Syed-Picard F, Karsdal MA, Oldberg A, Bi Y, Young MF. 2010.
+- Embree MC, Kilts TM, Ono M, Inkson CA, Syed-Picard F, Karsdal MA, Oldberg A, Bi Y, Young MF. 2010. 
 Biglycan and fibromodulin have essential roles in regulating chondrogenesis and extracellular matrix turnover in temporomandibular joint osteoarthritis. Am J Pathol
 176: 812–826. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Eroshkin FM, Ermakova GV, Bayramov AV, Zaraisky AG. 2006.
+- Eroshkin FM, Ermakova GV, Bayramov AV, Zaraisky AG. 2006. 
 Multiple noggins in vertebrate genome: Cloning and expression of noggin2 and noggin4 in Xenopus laevis . Gene Expr Patterns
 6: 180–186. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Evdokimova V, Tognon CE, Benatar T, Yang W, Krutikov K, Pollak M, Sorensen PHB, Seth A. 2012.
+- Evdokimova V, Tognon CE, Benatar T, Yang W, Krutikov K, Pollak M, Sorensen PHB, Seth A. 2012. 
 IGFBP7 binds to the IGF-1 receptor and blocks its activation by insulin-like growth factors. Sci Signal
 5: ra92. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ezal CH, Marion CD, Smith WC. 2000.
+- Ezal CH, Marion CD, Smith WC. 2000. 
 Primary structure requirements for Xenopus nodal-related 3 and a comparison with regions required by Xenopus nodal-related 2. J Biol Chem
 275: 14124–14131. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Fainsod A, Deiβler K, Yelin R, Marom K, Epstein M, Pillemer G, Steinbeisser H, Blum M. 1997.
+- Fainsod A, Deiβler K, Yelin R, Marom K, Epstein M, Pillemer G, Steinbeisser H, Blum M. 1997. 
 The dorsalizing and neural inducing gene follistatin is an antagonist of BMP-4. Mech Dev
 63: 39–50. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Fan J, Ponferrada VG, Sato T, Vemaraju S, Fruttiger M, Gerhardt H, Ferrara N, Lang RA. 2014.
+- Fan J, Ponferrada VG, Sato T, Vemaraju S, Fruttiger M, Gerhardt H, Ferrara N, Lang RA. 2014. 
 Crim1 maintains renal vascular stability during development by regulating endothelial cell Vegfa autocrine signaling. Development
 141: 448–459. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Faucheux C, Ulysse F, Bareille R, Reddi AH, Amedee J. 1997.
+- Faucheux C, Ulysse F, Bareille R, Reddi AH, Amedee J. 1997. 
 Opposing actions of BMP3 and TGFβ1 in human bone marrow stromal cell growth and differentiation. Biochem Biophys Res Commun
 241: 787–793. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Feldman B, Concha ML, Saude L, Parsons MJ, Adams RJ, Wilson SW, Stemple DL. 2002.
+- Feldman B, Concha ML, Saude L, Parsons MJ, Adams RJ, Wilson SW, Stemple DL. 2002. 
 Lefty antagonism of Squint is essential for normal gastrulation. Curr Biol
 12: 2129–2135. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Fico A, Maina F, Dono R. 2011.
+- Fico A, Maina F, Dono R. 2011. 
 Fine-tuning of cell signaling by glypicans. Cell Mol Life Sci
 68: 923–929. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Fiebig JE, Weidauer SE, Qiu LY, Bauer M, Schmieder P, Beerbaum M, Zhang JL, Oschkinat H, Sablad W, Mueller TD. 2013.
+- Fiebig JE, Weidauer SE, Qiu LY, Bauer M, Schmieder P, Beerbaum M, Zhang JL, Oschkinat H, Sablad W, Mueller TD. 2013. 
 The clip-segment of the von Willebrand domain 1 of the BMP modulator protein Crossveinless 2 is preformed. Molecules
 18: 11658–11682. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Finelli AL, Xie T, Bossie CA, Blackman RK, Padgett RW. 1995.
+- Finelli AL, Xie T, Bossie CA, Blackman RK, Padgett RW. 1995. 
 The tolkin gene is a tolloid /BMP-1 homologue that is essential for Drosophila development. Genetics
 141: 271–281. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Fisher MC, Li Y, Seghatoleslami MR, Dealy CN, Kosher RA. 2006.
+- Fisher MC, Li Y, Seghatoleslami MR, Dealy CN, Kosher RA. 2006. 
 Heparan sulfate proteoglycans including syndecan-3 modulate BMP activity during limb cartilage differentiation. Matrix Biol
 25: 27–39. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Fletcher RB, Watson AL, Harland RM. 2004.
+- Fletcher RB, Watson AL, Harland RM. 2004. 
 Expression of Xenopus tropicalis noggin1 and noggin2 in early development: Two noggin genes in a tetrapod. Gene Expr Patterns
 5: 225–230. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Foley AC, Korol O, Timmer AM, Mercola M. 2007.
+- Foley AC, Korol O, Timmer AM, Mercola M. 2007. 
 Multiple functions of Cerberus cooperate to induce heart downstream of Nodal. Dev Biol
 303: 57–65. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Forsman CL, Ng BC, Heinze RK, Kuo C, Sergi C, Gopalakrishnan R, Yee D, Graf D, Schwertfeger KL, Petryk A. 2013.
+- Forsman CL, Ng BC, Heinze RK, Kuo C, Sergi C, Gopalakrishnan R, Yee D, Graf D, Schwertfeger KL, Petryk A. 2013. 
 BMO-binding protein twisted gastrulation is required in mammary gland epithelium for normal ductal elongation and myoepithelial compartmentalization. Dev Biol
 373: 95–106. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Francois V, Bier E. 1995. Xenopus chordin and Drosophila short gastrulation genes encode homologous proteins functioning in dorsal–ventral axis formation. Cell
 80: 19–20. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Francois V, Solloway M, O’Neill JW, Emery J, Bier E. 1994.
+- Francois V, Solloway M, O’Neill JW, Emery J, Bier E. 1994. 
 Dorsal-ventral patterning of the Drosophila embryo depends on a putative negative growth factor encoded by the short gastrulation gene. Genes Dev
 8: 2602–2616. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Fuerer C, Nostro MC, Constam DB. 2014.
+- Fuerer C, Nostro MC, Constam DB. 2014. 
 Nodal • Gdf1 heterodimers with bound prodomains enable serum-independent Nodal signaling and endoderm differentiation. J Biol Chem
 289: 17854–17871. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Fujise M, Takeo S, Kamimura K, Matsuo T, Aigaki T, Izumi S, Nakato H. 2003.
+- Fujise M, Takeo S, Kamimura K, Matsuo T, Aigaki T, Izumi S, Nakato H. 2003. 
 Dally regulates Dpp morphogen gradient formation in the Drosophila wing. Development
 130: 1515–1522. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -901,1810 +901,1677 @@ Dally regulates Dpp morphogen gradient formation in the Drosophila wing. Develop
 - Fung WY, Fat KF, Eng CK, Lau CK. 2007. crm-1 facilitates BMP signaling to control body size in Caenorhabditis elegans . Dev Biol
 311: 95–105. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Furthauer M, Thisse B, Thisse C. 1999.
+- Furthauer M, Thisse B, Thisse C. 1999. 
 Three different noggin genes antagonize the activity of bone morphogenetic proteins in the zebrafish embryo. Dev Biol
 214: 181–196. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Gamer LW, Wolfman NM, Celeste AJ, Hattersley G, Hewick R, Rosen V. 1999.
+- Gamer LW, Wolfman NM, Celeste AJ, Hattersley G, Hewick R, Rosen V. 1999. 
 A novel BMP expressed in developing mouse limb, spinal cord, and tail bud is a potent mesoderm inducer in Xenopus embryos. Dev Biol
 208: 222–232. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Gamer LW, Cox KA, Small C, Rosen V. 2001. Gdf11 is a negative regulator of chondrogenesis and myogenesis in the developing chick limb. Dev Biol
 229: 407–420. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Gamer LW, Nove J, Levin M, Rosen V. 2005.
+- Gamer LW, Nove J, Levin M, Rosen V. 2005. 
 BMP-3 is a novel inhibitor of both activin and BMP-4 signaling in Xenopus embryos. Dev Biol
 285: 156–168. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Gao WL, Zhang SQ, Zhang H, Wan B, Yin ZS. 2013.
+- Gao WL, Zhang SQ, Zhang H, Wan B, Yin ZS. 2013. 
 Chordin-like protein 1 promotes neuronal differentiation by inhibiting bone morphogenetic protein-4 in neural stem cells. Mol Med Rep
 7: 1143–1148. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Garcia Abreu J, Coffinier C, Larrain J, Oelgeschlager M, De Robertis EM. 2002.
+- Garcia Abreu J, Coffinier C, Larrain J, Oelgeschlager M, De Robertis EM. 2002. 
 Chordin-like CR domains and the regulation of evolutionarily conserved extracellular signaling systems. Gene
 287: 39–47. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Gavin-Smyth J, Wang YC, Butler I, Ferguson EL. 2013.
+- Gavin-Smyth J, Wang YC, Butler I, Ferguson EL. 2013. 
 A genetic network conferring canalization to a bistable patterning system in Drosophila . Curr Biol
 23: 2296–2302. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Gazzerro E, Gangji V, Canalis E. 1998.
+- Gazzerro E, Gangji V, Canalis E. 1998. 
 Bone morphogenetic proteins induce the expression of noggin, which limits their activity in cultured rat osteoblasts. J Clin Invest
 102: 2106–2114. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Gazzerro E, Deregowski V, Vaira S, Canalis E. 2005.
+- Gazzerro E, Deregowski V, Vaira S, Canalis E. 2005. 
 Overexpression of Twisted Gastrulation inhibits bone morphogenetic protein action and prevents osteoblast cell differentiation in vitro. Endocrinology
 146: 3875–3882. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Gazzerro E, Smerdel-Ramoya A, Zanotti S, Stadmeyer L, Durant D, Economides AN, Canalis E. 2007.
+- Gazzerro E, Smerdel-Ramoya A, Zanotti S, Stadmeyer L, Durant D, Economides AN, Canalis E. 2007. 
 Conditional deletion of gremlin causes a transient increase in bone formation bone mass. J Biol Chem
 282: 31549–31557. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ge G, Greenspan DS. 2006a.
+- Ge G, Greenspan DS. 2006a. 
 BMP1 controls TGFβ1 activation via cleavage of latent TGFβ-binding protein. J Cell Biol
 175: 111–120. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Ge G, Greenspan DS. 2006b.
+- Ge G, Greenspan DS. 2006b. 
 Developmental roles of the BMP1/TLD metalloproteinases. Birth Defects Res C Embryo Today
 78: 47–68. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ge G, Hopkins DR, Ho WB, Greenspan DS. 2005.
+- Ge G, Hopkins DR, Ho WB, Greenspan DS. 2005. 
 GDF11 forms a bone morphogenetic protein 1- activated latent complex that can modulate nerve growth factor-induced differentiation of PC12 cells. Mol Cell Biol
 25: 5846–5858. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Geiger M, Li RH, Friess W. 2003.
+- Geiger M, Li RH, Friess W. 2003. 
 Collagen sponges for bone regeneration with rhBMP-2. Adv Drug Deliv Rev
 55: 1613–1629. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Geng Y, Dong Y, Yu M, Zhang L, Yan X, Sun J, Qiao L, Geng H, Nakajima M, Furuichi T, et al.
-
+- Geng Y, Dong Y, Yu M, Zhang L, Yan X, Sun J, Qiao L, Geng H, Nakajima M, Furuichi T, et al. 
+2011. 
 Follistatin-like 1 (Fstl1) is a bone morphogenetic protein (BMP) 4 signaling antagonist in controlling mouse lung development. Proc Natl Acad Sci
 108: 7058–7063. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Gerlach-Bank LM, Ellis AD, Noonen B, Barald KF. 2002.
+- Gerlach-Bank LM, Ellis AD, Noonen B, Barald KF. 2002. 
 Cloning and expression analysis of the chick DAN gene, an antagonist of the BMP family of growth factors. Dev Dyn
 224: 109–115. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Glienke J, Sturz A, Menrad A, Thierauch KH. 2002.
+- Glienke J, Sturz A, Menrad A, Thierauch KH. 2002. 
 CRIM1 is involved in endothelial cell capillary formation in vitro and is expressed in blood vessels in vivo. Mech Dev
 119: 165–175. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Glinka A, Delius H, Blumenstock C, Niehrs C. 1996.
+- Glinka A, Delius H, Blumenstock C, Niehrs C. 1996. 
 Combinatorial signalling by Xwnt-11 and Xnr3 in the organizer epithelium. Mech Dev
 60: 221–231. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Glinka A, Wu W, Onichtchock D, Blumenstock C, Niehrs C. 1997.
+- Glinka A, Wu W, Onichtchock D, Blumenstock C, Niehrs C. 1997. 
 Head induction by simultaneous repression of Bmp and Wnt signalling in Xenopus . Nature
 389: 517–519. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Goodman SA, Albano R, Wardle FC, Matthews G, Tannahill D, Dale L. 1998.
+- Goodman SA, Albano R, Wardle FC, Matthews G, Tannahill D, Dale L. 1998. 
 BMP1-related metalloproteases promote the development of ventral mesoderm in early Xenopus embryos. Dev Biol
 195: 144–157. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Graf D, Timmons PM, Hitchins M, Episkopou V, Moore G, Ito T, Fujiyama A, Fisher AG, Merkenschlager M. 2001.
+- Graf D, Timmons PM, Hitchins M, Episkopou V, Moore G, Ito T, Fujiyama A, Fisher AG, Merkenschlager M. 2001. 
 Evolutionary conservation, developmental expression, and genomic mapping of mammalian Twisted gastrulation . Mamm Genome
 12: 554–560. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Graf D, Nethisinghe S, Palmer DB, Fisher AG, Merkenschlager M. 2002.
+- Graf D, Nethisinghe S, Palmer DB, Fisher AG, Merkenschlager M. 2002. 
 The developmentally regulated expression of Twisted gastrulation reveals a role for bone morphogenetic proteins in the control of T cell development. J Exp Med
 196: 163–171. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Gregory KE, Ono RN, Charbonneau NL, Kuo CL, Keene DR, Bachinger HP, Sakai LY. 2005.
+- Gregory KE, Ono RN, Charbonneau NL, Kuo CL, Keene DR, Bachinger HP, Sakai LY. 2005. 
 The prodomain of BMP-7 targets the BMP-7 complex to the extracellular matrix. J Biol Chem
 280: 27970–27980. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Grisaru S, Cano-Gauci D, Tee J, Filmus J, Rosenblum ND. 2001.
+- Grisaru S, Cano-Gauci D, Tee J, Filmus J, Rosenblum ND. 2001. 
 Glypican-3 modulates BMP- and FGF-mediated effects during renal branching morphogenesis. Dev Biol
 231: 31–46. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Groppe J, Greenwald J, Wiater E, Rodriguez-Leon J, Economides AN, Kwiatkowski W, Affolter M, Vale WW, Belmonte JCI, Choe S. 2002.
+- Groppe J, Greenwald J, Wiater E, Rodriguez-Leon J, Economides AN, Kwiatkowski W, Affolter M, Vale WW, Belmonte JCI, Choe S. 2002. 
 Structural basis of BMP signalling inhibition by the cystine knot protein Noggin. Nature
 420: 636–642. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Gumienny TL, MacNeil LT, Wang H, de Bono M, Wrana JL, Padgett RW. 2007.
+- Gumienny TL, MacNeil LT, Wang H, de Bono M, Wrana JL, Padgett RW. 2007. 
 Glypican LON-2 is a conserved negative regulator of BMP-like signaling in Caenorhabditis elegans . Curr Biol
 17: 159–164. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Guo Z, Wang Z. 2009.
+- Guo Z, Wang Z. 2009. 
 The glypican Dally is required in the niche for the maintenance of germline stem cells and short-range BMP signaling in the Drosophila ovary. Development
 136: 3627–3635. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Guo J, Wu G. 2012.
+- Guo J, Wu G. 2012. 
 The signaling and functions of heterodimeric bone morphogenetic proteins. Cytokine Growth Factor Rev
 23: 61–67. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Hammerschmidt M, Serbedzija GN, McMahon AP. 1996a.
+- Hammerschmidt M, Serbedzija GN, McMahon AP. 1996a. 
 Genetic analysis of dorsoventral pattern formation in the zebrafish: Requirement of a BMP-like ventralizing activity and its dorsal repressor. Genes Dev
 10: 2452–2461. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Hammerschmidt M, Pelegri F, Mullins MC, Kane DA, van Eeden FJ, Granato M, Brand M, Furutani-Seiki M, Haffter P, Heisenberg CP, et al.
+- Hammerschmidt M, Pelegri F, Mullins MC, Kane DA, van Eeden FJ, Granato M, Brand M, Furutani-Seiki M, Haffter P, Heisenberg CP, et al. 
 1996b. dino and mercedes , two genes regulating dorsal development in the zebrafish embryo. Development
 123: 95–102. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Han C, Belenkaya TY, Khodoun M, Tauchi M, Lin X, Lin X. 2004.
+- Han C, Belenkaya TY, Khodoun M, Tauchi M, Lin X, Lin X. 2004. 
 Distinct and collaborative roles of Drosophila EXT family proteins in morphogen signaling and gradient formation. Development
 131: 1563–1575. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Hansen CS, Marion CD, Steele K, George S, Smith WC. 1997.
+- Hansen CS, Marion CD, Steele K, George S, Smith WC. 1997. 
 Direct neural induction and selective inhibition of mesoderm and epidermis inducers by Xnr3. Development
 124: 483–492. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Haramoto Y, Tanegashima K, Onuma Y, Takahashi S, Sekizaki H, Asashima M. 2004. Xenopus tropicalis nodal -related gene 3 regulates BMP signaling: An essential role for the pro-region. Dev Biol
 265: 155–168. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Haramoto Y, Takahashi S, Asashima M. 2006.
+- Haramoto Y, Takahashi S, Asashima M. 2006. 
 Two distinct domains in pro-region of Nodal-related 3 are essential for BMP inhibition. Biochem Biophys Res Commun
 346: 470–478. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Haramoto Y, Takahashi S, Asashima M. 2007.
+- Haramoto Y, Takahashi S, Asashima M. 2007. 
 Monomeric mature protein of Nodal-related 3 activates Xbra expression. Dev Genes Evol
 217: 29–37. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Harms PW, Chang C. 2003.
+- Harms PW, Chang C. 2003. 
 Tomoregulin-1 (TMEFF1) inhibits nodal signaling through direct binding to the nodal coreceptor Cripto. Genes Dev
 17: 2624–2629. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Harrington AE, Morris-Triggs SA, Ruotolo BT, Robinson CV, Ohnuma S, Hyvonen M. 2006.
+- Harrington AE, Morris-Triggs SA, Ruotolo BT, Robinson CV, Ohnuma S, Hyvonen M. 2006. 
 Structural basis for the inhibition of activin signalling by follistatin. EMBO J
 25: 1035–1045. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Harrison CA, Al-Musawi SL, Walton KL. 2011.
+- Harrison CA, Al-Musawi SL, Walton KL. 2011. 
 Prodomains regulate the synthesis, extracellular localisation and activity of TGF-β superfamily ligands. Growth Factors
 29: 174–186. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Hashimoto O, Nakamura T, Shoji H, Shimasaki S, Hayashi Y, Sugino H. 1997.
+- Hashimoto O, Nakamura T, Shoji H, Shimasaki S, Hayashi Y, Sugino H. 1997. 
 A novel role of follistatin, an activin-binding protein, in the inhibition of activin action in rat pituitary cells. Endocytotic degradation of activin and its acceleration by follistatin associated with cell-surface heparan sulfate. J Biol Chem
 272: 13835–13842. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Hashimoto O, Kawasaki N, Tsuchida K, Shimasaki S, Hayakawa T, Sugino H. 2000.
+- Hashimoto O, Kawasaki N, Tsuchida K, Shimasaki S, Hayakawa T, Sugino H. 2000. 
 Difference between follistatin isoforms in the inhibition of activin signalling: Activin neutralizing activity of follistatin isoforms is dependent on their affinity for activin. Cell Signal
 12: 565–571. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Hashimoto H, Rebagliati M, Ahmad N, Muraoka O, Kurokawa T, Hibi M, Suzuki T. 2004.
+- Hashimoto H, Rebagliati M, Ahmad N, Muraoka O, Kurokawa T, Hibi M, Suzuki T. 2004. 
 The Cerberus/Dan-family protein Charon is a negative regulator of Nodal signaling during left–right patterning in zebrafish. Development
 131: 1741–1753. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Haudenschild DR, Palmer SM, Moseley TA, You Z, Reddi AH. 2004.
+- Haudenschild DR, Palmer SM, Moseley TA, You Z, Reddi AH. 2004. 
 Bone morphogenetic protein (BMP)-6 signaling and BMP antagonist noggin in prostate cancer. Cancer Res
 64: 8276–8284. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Haudenschild DR, Hong E, Yik JHN, Chromy B, Morgelin M, Snow KD, Acharya C, Takada Y, Di Cesare PE. 2011.
+- Haudenschild DR, Hong E, Yik JHN, Chromy B, Morgelin M, Snow KD, Acharya C, Takada Y, Di Cesare PE. 2011. 
 Enhanced activity of transforming growth factor β1 (TGF-β1) bound to cartilage oligomeric matrix protein. J Biol Chem
 286: 43250–43258. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Hawley SH, Wunnenberg-Stapleton K, Hashimoto C, Laurent MN, Watabe T, Blumberg BW, Cho KW. 1995.
+- Hawley SH, Wunnenberg-Stapleton K, Hashimoto C, Laurent MN, Watabe T, Blumberg BW, Cho KW. 1995. 
 Disruption of BMP signals in embryonic Xenopus ectoderm leads to direct neural induction. Genes Dev
 9: 2923–2935. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Hayashi Y, Kobayashi S, Nakato H. 2009. Drosophila glypicans regulate the germline stem cell niche. J Cell Biol
 187: 473–480. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Heath E, Tahri D, Andermarcher E, Schofield P, Fleming S, Boulter CA. 2008.
+- Heath E, Tahri D, Andermarcher E, Schofield P, Fleming S, Boulter CA. 2008. 
 Abnormal skeletal and cardiac development, cardiomyopathy, muscle atrophy and cataracts in mice with a targeted disruption of the Nov ( Ccn3 ) gene. BMC Dev Biol
 8: 18. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Heimer R, Bashey RI, Kyle J, Jimenez SA. 1995.
+- Heimer R, Bashey RI, Kyle J, Jimenez SA. 1995. 
 TGF-β modulates the synthesis of proteoglycans by myocardial fibroblasts in culture. J Mol Cell Cardiol
 27: 2191–2198. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Hemmati-Brivanlou A, Kelley OG, Melton DA. 1994.
+- Hemmati-Brivanlou A, Kelley OG, Melton DA. 1994. 
 Follistatin, an antagonist of activin, is expressed in the Spemann organizer and displays direct neuralizing activity. Cell
 77: 283–295. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Hildebrand A, Romaris M, Rasmussen LM, Heinegard D, Twardzik DR, Border WA, Ruoslahti E. 1994.
+- Hildebrand A, Romaris M, Rasmussen LM, Heinegard D, Twardzik DR, Border WA, Ruoslahti E. 1994. 
 Interaction of the small interstitial proteoglycans biglycan, decorin and fibromodulin with transforming growth factor-β. Biochem J
 302: 527–534. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Hill JJ, Davies MV, Pearson AA, Wang JH, Hewick RM, Wolfman NM, Qiu Y. 2002.
+- Hill JJ, Davies MV, Pearson AA, Wang JH, Hewick RM, Wolfman NM, Qiu Y. 2002. 
 The myostatin propeptide and the follistatin-related gene are inhibitory binding proteins of myosattin in normal serum. J Biol Chem
 277: 40735–40741. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Hill JJ, Qiu Y, Hewick RM, Wolfman NM. 2003.
+- Hill JJ, Qiu Y, Hewick RM, Wolfman NM. 2003. 
 Regulation of myostatin in vivo by growth and differentiation factor-associated serum protein-1: A novel protein with protease inhibitor and follistatin domains. Mol Endocrinol
 17: 1144–1154. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Hino J, Nishimatsu S, Nagai T, Matsuo H, Kangawa K, Nohno T. 2003.
+- Hino J, Nishimatsu S, Nagai T, Matsuo H, Kangawa K, Nohno T. 2003. 
 Coordination of BMP-3b and cerberus is required for head formation of Xenopus embryos. Dev Biol
 260: 138–157. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Hocking AM, Shinomura T, McQuillan DJ. 1998.
+- Hocking AM, Shinomura T, McQuillan DJ. 1998. 
 Leucine-rich repeat glycoproteins of the extracellular matrix. Matrix Biol
 17: 1–19. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Holley SA, Jackson PD, Sasai Y, Lu B, De Robertis EM, Hoffmann FM, Ferguson EL. 1995.
+- Holley SA, Jackson PD, Sasai Y, Lu B, De Robertis EM, Hoffmann FM, Ferguson EL. 1995. 
 A conserved system for dorsal-ventral patterning in insects and vertebrates involving sog and chordin . Nature
 376: 249–253. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Horie M, Mitsumoto Y, Kyushiki H, Kanemoto N, Watanabe A, Taniguchi Y, Nishino N, Okamoto T, Kondo M, Mori T, et al.
-
+- Horie M, Mitsumoto Y, Kyushiki H, Kanemoto N, Watanabe A, Taniguchi Y, Nishino N, Okamoto T, Kondo M, Mori T, et al. 
+2000. 
 Identification and characterization of TMEFF2, a novel survival factor for hippocampal and mesencephalic neurons. Genomics
 67: 146–152. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Hsu DR, Economides AN, Wang X, Eimon PM, Harland RM. 1998.
+- Hsu DR, Economides AN, Wang X, Eimon PM, Harland RM. 1998. 
 The Xenopus dorsalizing factor Gremlin identifies a novel family of secreted proteins that antagonize BMP activities. Mol Cell
 1: 673–683. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Huang SS, O’Grady P, Huang JS. 1988.
+- Huang SS, O’Grady P, Huang JS. 1988. 
 Human transforming growth factor-β: α2 macroglobulin complex is a latent form of transforming growth factor-β. J Biol Chem
 263: 1535–1541. [ PubMed ] [ Google Scholar ]
 
-- Huang G, Zhang Y, Kim B, Ge G, Annis DS, Mosher DF, Greenspan DS. 2009.
+- Huang G, Zhang Y, Kim B, Ge G, Annis DS, Mosher DF, Greenspan DS. 2009. 
 Fibronectin binds and enhances the activity of bone morphogenetic protein 1. J Biol Chem
 284: 25879–25888. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Huntley R, Davydova J, Petryk A, Billington CJ Jr, Jensen ED, Mansky KC, Gopalakrishnan R. 2015.
+- Huntley R, Davydova J, Petryk A, Billington CJ Jr, Jensen ED, Mansky KC, Gopalakrishnan R. 2015. 
 The function of Twisted Gastrulation in regulating osteoclast differentiation is dependent on BMP binding. J Cell Biochem
 116: 2239–2246. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Ideno H, Takanabe R, Shimada A, Imaizumi K, Araki R, Abe M, Nifuji A. 2009.
+- Ideno H, Takanabe R, Shimada A, Imaizumi K, Araki R, Abe M, Nifuji A. 2009. 
 Protein related to DAN and Cerberus (PRDC) inhibits osteoblastic differentiation and its suppression promotes osteogenesis in vitro. Exp Cell Res
 315: 474–484. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Iemura S, Yamamoto TS, Takagi C, Uchiyama H, Natsume T, Shimasaki S, Sugino H, Ueno N. 1998.
+- Iemura S, Yamamoto TS, Takagi C, Uchiyama H, Natsume T, Shimasaki S, Sugino H, Ueno N. 1998. 
 Direct binding of follistatin to a complex of bone-morphogenetic protein and its receptor inhibits ventral and epidermal cell fates in early Xenopus embryos. Proc Natl Acad Sci
 95: 9337–9342. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Ikeya M, Kawada M, Kiyonari H, Sasai N, Nakao K, Furuta Y, Sasai Y. 2006.
+- Ikeya M, Kawada M, Kiyonari H, Sasai N, Nakao K, Furuta Y, Sasai Y. 2006. 
 Essential pro-Bmp roles of crossveinless 2 in mouse organogenesis. Development
 133: 4463–4473. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Ikeya M, Nosaka T, Fukushima K, Kawada M, Furuta Y, Kitamura T, Sasai T. 2008. Twisted gastrulation mutation suppresses skeletal defect phenotypes in Crossveinless 2 mutant mice. Mech Dev
 125: 832–842. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ikeya M, Fukushima K, Kawada M, Onishi S, Furuta Y, Yonemura S, Kitamura T, Nosaka T, Sasai Y. 2010.
+- Ikeya M, Fukushima K, Kawada M, Onishi S, Furuta Y, Yonemura S, Kitamura T, Nosaka T, Sasai Y. 2010. 
 Cv2, functioning as a pro-BMP factor via twisted gastrulation, is required for early development of nephron precursors. Dev Biol
 337: 405–414. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Inomata H, Haraguchi T, Sasai Y. 2008.
+- Inomata H, Haraguchi T, Sasai Y. 2008. 
 Robust stability of the embryonic axial pattern requires a secreted scaffold for chordin degradation. Cell
 134: 854–865. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Inomata H, Shibata T, Haraguchi T, Sasai Y. 2013.
+- Inomata H, Shibata T, Haraguchi T, Sasai Y. 2013. 
 Scaling of dorsal-ventral patterning by embryo size-dependent degradation of Spemann’s organizer signals. Cell
 153: 1296–1311. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Inouye S, Guo Y, DePaolo L, Shimonaka M, Ling N, Shimasaki S. 1991.
+- Inouye S, Guo Y, DePaolo L, Shimonaka M, Ling N, Shimasaki S. 1991. 
 Recombinant expression of human follistatin with 315 and 288 amino acids: Chemical and biological comparison with native porcine follistatin. Endocrinology
 129: 815–822. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Iozzo R. 1999.
+- Iozzo R. 1999. 
 The biology of the small leucine-rich proteoglycans. J Biol Chem
 274: 18843–18846. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ishida K, Acharya C, Christiansen BA, Yik JHN, DiCesare PE, Haudenschild DR. 2013.
+- Ishida K, Acharya C, Christiansen BA, Yik JHN, DiCesare PE, Haudenschild DR. 2013. 
 Cartilage oligomeric matrix protein enhances osteogenesis by directly binding and activating bone morphogenetic protein-2. Bone
 55: 23–35. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ishiguro K, Kadomatsu K, Kojima T, Muramatsu H, Iwase M, Yoshikai Y, Yanada M, Yamamoto K, Matsushita T, Nishimura M, et al.
-
+- Ishiguro K, Kadomatsu K, Kojima T, Muramatsu H, Iwase M, Yoshikai Y, Yanada M, Yamamoto K, Matsushita T, Nishimura M, et al. 
+2001. 
 Syndecan-4 deficiency leads to high mortality of lipopolysaccharide-injected mice. J Biol Chem
 276: 47483–47488. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ishimaru Y, Yoshioka H, Tao H, Thisse B, Thisse C, Wright CVE, Hamada H, Ohuchi H, Noji S. 2000.
+- Ishimaru Y, Yoshioka H, Tao H, Thisse B, Thisse C, Wright CVE, Hamada H, Ohuchi H, Noji S. 2000. 
 Asymmetric expression of antivin/lefty1 in the early chick embryo. Mech Dev
 90: 115–118. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Israel DI, Nove J, Kerns KM, Kaufman RJ, Rosen V, Cox KA, Wozney JM. 1996.
+- Israel DI, Nove J, Kerns KM, Kaufman RJ, Rosen V, Cox KA, Wozney JM. 1996. 
 Heterodimeric bone morphogenetic proteins show enhanced activity in vitro and in vivo. Growth Factors
 13: 291–300. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Itasaki N, Jones CM, Mercurio S, Rowe A, Domingos PM, Smith JC, Krumlauf R. 2003.
+- Itasaki N, Jones CM, Mercurio S, Rowe A, Domingos PM, Smith JC, Krumlauf R. 2003. 
 Wise, a context-dependent activator and inhibitor of Wnt signaling. Development
 130: 4295–4305. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ito A, Shinmyo Y, Abe T, Oshima N, Tanaka H, Ohta K. 2010.
+- Ito A, Shinmyo Y, Abe T, Oshima N, Tanaka H, Ohta K. 2010. 
 Tsukushi is required for anterior commissure formation in mouse brain. Biochem Biophys Res Commun
 402: 813–818. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ivkovic S, Yoon BS, Popoff SN, Safadi FF, Libuda DE, Stephenson RC, Daluiski A, Lyons KM. 2003.
+- Ivkovic S, Yoon BS, Popoff SN, Safadi FF, Libuda DE, Stephenson RC, Daluiski A, Lyons KM. 2003. 
 Connective tissue growth factor coordinates chondrogenesis and angiogenesis during skeletal development. Development
 130: 2779–2791. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Jackson SM, Nakato H, Sugiura M, Jannuzi A, Oakes R, Kaluza V, Golden C, Selleck SB. 1997. dally , a Drosophila glypican, controls cellular responses to the TGF-β-related morphogen, Dpp. Development
 124: 4113–4120. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- James RE, Briohier HT. 2011.
+- James RE, Briohier HT. 2011. 
 Crimpy inhibits the BMP homolog Gbb in motoneurons to enable proper growth control at the Drosophila neuromuscular junction. Development
 138: 3273–3286. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Jasuja R, Allen BL, Pappano WN, Rapraeger AC, Greenspan DS. 2004.
+- Jasuja R, Allen BL, Pappano WN, Rapraeger AC, Greenspan DS. 2004. 
 Cell-surface heparan sulfate proteoglycan potentiate chordin antagonism of bone morphogenetic protein signaling and are necessary for cellular uptake of chordin. J Biol Chem
 279: 51289–51297. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Jasuja R, Voss N, Ge G, Hoffman GG, Lyman-Gingerich J, Pelegri F, Greenspan DS. 2006. bmp1 and mini fin are functional redundant in regulating formation of the zebrafish dorsoventral axis. Mech Dev
 123: 548–558. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Joseph EM, Melton DA. 1998.
+- Joseph EM, Melton DA. 1998. 
 Mutant Vg1 ligands disrupt endoderm and mesoderm formation in Xenopus embryos. Development
 125: 2677–2685. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Joubin K, Stern CD. 1999.
+- Joubin K, Stern CD. 1999. 
 Molecular interactions continuously define the organizer during the cell movements of gastrulation. Cell
 98: 559–571. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Kalantry S, Manning S, Haub O, Tomihara-Newberger C, Lee HG, Fangman J, Disteche CM, Manova K, Lacy E. 2001.
+- Kalantry S, Manning S, Haub O, Tomihara-Newberger C, Lee HG, Fangman J, Disteche CM, Manova K, Lacy E. 2001. 
 The amnionless gene, essential for mouse gastrulation, encodes a visceral-endoderm-specific protein with an extracellular cysteine-rich domain. Nat Genet
 27: 412–416. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Kamimura M, Matsumoto K, Koshiba-Takeuchi K, Ogura T. 2004.
+- Kamimura M, Matsumoto K, Koshiba-Takeuchi K, Ogura T. 2004. 
 Vertebrate crossveinless 2 is secreted and acts as an extracellular modulator of the BMP signaling cascade. Dev Dyn
 230: 434–445. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Kamiya N, Ye L, Kobayashi T, Mochida Y, Yamauchi M, Kronenberg HM, Feng JQ, Mishina Y. 2008.
+- Kamiya N, Ye L, Kobayashi T, Mochida Y, Yamauchi M, Kronenberg HM, Feng JQ, Mishina Y. 2008. 
 BMP signaling negatively regulates bone mass through sclerostin by inhibiting the canonical Wnt pathway. Development
 135: 3801–3811. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Karagiannis GS, Musrap N, Saraon P, Treacy A, Schaeffer DF, Kirsch R, Riddell RH, Diamandis EP. 2015.
+- Karagiannis GS, Musrap N, Saraon P, Treacy A, Schaeffer DF, Kirsch R, Riddell RH, Diamandis EP. 2015. 
 Bone morphogenetic protein antagonist gremlin-1 regulates colon cancer progression. Biol Chem
 396: 163–183. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Kassai Y, Munne P, Hotta Y, Penttila E, Kavanagh K, Ohbayashi N, Takada S, Thesleff I, Jernvall J, Itoh N. 2005.
+- Kassai Y, Munne P, Hotta Y, Penttila E, Kavanagh K, Ohbayashi N, Takada S, Thesleff I, Jernvall J, Itoh N. 2005. 
 Regulation of mammalian tooth cusp patterning by ectodin. Science
 309: 2067–2070. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Katsu K, Tokumori D, Tatsumi N, Suzuki A, Yokouchi Y. 2012.
+- Katsu K, Tokumori D, Tatsumi N, Suzuki A, Yokouchi Y. 2012. 
 BMP inhibition by DAN in Hensen’s node is a critical step for the establishment of left–right asymmetry in the chick embryo. Dev Biol
 363: 15–26. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Katsube K, Sakamoto K, Tamamura Y, Yamaguchi A. 2009.
+- Katsube K, Sakamoto K, Tamamura Y, Yamaguchi A. 2009. 
 Role of CCN, a vertebrate specific gene family, in development. Dev Growth Differ
 51: 55–67. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Kattamuri C, Luedeke DM, Nolan K, Rankin SA, Greis KD, Zorn AM, Thompson TB. 2012.
+- Kattamuri C, Luedeke DM, Nolan K, Rankin SA, Greis KD, Zorn AM, Thompson TB. 2012. 
 Members of the DAN family are BMP antagonists that form highly stable noncovalent dimers. J Mol Biol
 424: 313–327. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Kelley R, Ren R, Pi X, Wu Y, Moreno I, Willis M, Moser M, Ross M, Podkowa M, Attisano L, et al.
-
+- Kelley R, Ren R, Pi X, Wu Y, Moreno I, Willis M, Moser M, Ross M, Podkowa M, Attisano L, et al. 
+2009. 
 A concentration-dependent endocytic trap and sink mechanism converts Bmper from an activator to an inhibitor of Bmp signaling. J Cell Biol
 184: 597–609. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Keutmann HT, Schneyer AL, Sidis Y. 2004.
+- Keutmann HT, Schneyer AL, Sidis Y. 2004. 
 The role of follistatin domains in follistatin biological action. Mol Endocrinol
 18: 228–240. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Khokha MK, Hsu D, Brunet LJ, Dionne MS, Harland RM. 2003.
+- Khokha MK, Hsu D, Brunet LJ, Dionne MS, Harland RM. 2003. 
 Gremlin is the BMP antagonist required for maintenance of Shh and Fgf signals during limb patterning. Nat Genet
 34: 303–307. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Khokha MK, Yeh J, Grammer TC, Harland RM. 2005.
+- Khokha MK, Yeh J, Grammer TC, Harland RM. 2005. 
 Depletion of three BMP antagonists from Spemann’s organizer leads to a catastrophic loss of dorsal structures. Dev Cell
 8: 401–411. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Kinna G, Kolle G, Carter A, Key B, Lieschke GJ, Perkins A, Little MH. 2006.
+- Kinna G, Kolle G, Carter A, Key B, Lieschke GJ, Perkins A, Little MH. 2006. 
 Knockdown of zebrafish crim1 results in a bent tail phenotype with defects in somite and vascular development. Mech Dev
 123: 277–287. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Kiso H, Takahashi K, Saito K, Togo Y, Tsukamoto H, Huang B, Sugai M, Shimizu A, Tabata Y, Economides AN, et al.
-
+- Kiso H, Takahashi K, Saito K, Togo Y, Tsukamoto H, Huang B, Sugai M, Shimizu A, Tabata Y, Economides AN, et al. 
+2014. 
 Interactions between BMP-7 and USAG-1 (uterine sensitization-associated gene 1) regulate supernumerary organ formations. PLoS ONE
 9: e96938. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Kobayashi K, Luo M, Zhang Y, Wilkes DC, Ge G, Grieskamp T, Yamada C, Liu TC, Huang G, Basson CT, et al.
-
+- Kobayashi K, Luo M, Zhang Y, Wilkes DC, Ge G, Grieskamp T, Yamada C, Liu TC, Huang G, Basson CT, et al. 
+2009. 
 Secreted Frizzled-related protein 2 is a procollagen C proteinase enhancer with a role in fibrosis associated with myocardial infarction. Nat Cell Biol
 11: 46–55. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Koike N, Kassai Y, Kouta Y, Miwa H, Konishi M, Itoh N. 2007.
+- Koike N, Kassai Y, Kouta Y, Miwa H, Konishi M, Itoh N. 2007. 
 Brorin, a novel secreted bone morphogenetic protein antagonist, promotes neurogenesis in mouse neural precursor cells. J Biol Chem
 282: 15843–15850. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Kokabu S, Gamer L, Cox K, Lowery J, Tsuji K, Raz R, Economides A, Katagiri T, Rosen V. 2012.
+- Kokabu S, Gamer L, Cox K, Lowery J, Tsuji K, Raz R, Economides A, Katagiri T, Rosen V. 2012. 
 BMP3 suppresses osteoblast differentiation of bone marrow stromal cells via interaction with Acvr2b. Mol Endocrinol
 26: 87–94. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Kolle G, Georgas K, Holmes GP, Little MH, Yamada T. 2000. CRIM1 , a novel gene encoding a cysteine-rich repeat protein, is developmentally regulated and implicated in vertebrate CNS development and organogenesis. Mech Dev
 90: 181–193. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Kolle G, Jansen A, Yamada T, Little M. 2003.
+- Kolle G, Jansen A, Yamada T, Little M. 2003. 
 In ovo electroporation of Crim1 in the developing chick spinal cord. Dev Dyn
 226: 107–111. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Kondas K, Szlama G, Trexler M, Patthy L. 2008.
+- Kondas K, Szlama G, Trexler M, Patthy L. 2008. 
 Both WFIKKN1 and WFIKKN2 have high affinity for growth and differentiation factors 8 and 11. J Biol Chem
 283: 23677–23684. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Kramer KL, Yost HJ. 2002.
+- Kramer KL, Yost HJ. 2002. 
 Ectodermal syndecan-2 mediates left–right axis formation in migrating mesoderm as a cell-nonautonomous Vg1 cofactor. Dev Cell
 2: 115–124. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Krause C, Korchynskyi O, de Rooij K, Weidauer SE, de Gorter DJ, van Benzooijen RL, Hatsell S, Economides AN, Mueller TD, Lowik CW, et al.
-
+- Krause C, Korchynskyi O, de Rooij K, Weidauer SE, de Gorter DJ, van Benzooijen RL, Hatsell S, Economides AN, Mueller TD, Lowik CW, et al. 
+2010. 
 Distinct modes of inhibition by sclerostin on bone morphogenetic protein and Wnt signaling pathways. J Biol Chem
 285: 41614–41626. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Kresse H, Schonherr E. 2001.
+- Kresse H, Schonherr E. 2001. 
 Proteoglycans of the extracellular matrix and growth control. J Cell Physiol
 189: 266–274. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Kreuger J, Perez L, Giraldez AJ, Cohen SM. 2004.
+- Kreuger J, Perez L, Giraldez AJ, Cohen SM. 2004. 
 Opposing activities of Dally-like glypican at high and low levels of wingless morphogen activity. Dev Cell
 7: 503–512. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Kriebitz NN, Kiecker C, McCormick L, Lumsden A, Graham A, Bell E. 2009.
+- Kriebitz NN, Kiecker C, McCormick L, Lumsden A, Graham A, Bell E. 2009. 
 PRDC regulates placode neurogenesis in chick by modulating BMP signalling. Dev Biol
 336: 280–292. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Kuriyama S, Lupo G, Ohta K, Ohnuma S, Harris WA, Tanaka H. 2006. Tsukushi controls ectodermal patterning and neural crest specification in Xenopus by direct regulation of BMP4 and X-delta-1 activity. Development
 133: 75–88. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Kuroda H, Wessely O, De Robertis EM. 2004.
+- Kuroda H, Wessely O, De Robertis EM. 2004. 
 Neural induction in Xenopus : Requirement for ectodermal and endodermal signals via chordin, noggin, β-catenin, and Cerberus. PLoS Biol
 2: 623–634. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Kusu N, Laurikkala J, Imanishi M, Usui H, Konishi M, Miyake A, Thesleff I, Itoh N. 2003.
+- Kusu N, Laurikkala J, Imanishi M, Usui H, Konishi M, Miyake A, Thesleff I, Itoh N. 2003. 
 Sclerostin is a novel secreted osteoclast-derived bone morphogenetic protein antagonist with unique ligand specificity. J Biol Chem
 278: 24113–24117. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- LaMarre J, Wollenberg GK, Gonias SL, Hayes MA. 1991.
+- LaMarre J, Wollenberg GK, Gonias SL, Hayes MA. 1991. 
 Reaction of α 2 -macroglobulinwith plasmin increases binding of transforming growth factor-β1 and β2. Biochim Biophys Acta
 1091: 197–204. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Lamb TM, Knecht AK, Smith WC, Stachel SE, Economides AN, Stahl N, Yancopolous GD, Harland RM. 1993.
+- Lamb TM, Knecht AK, Smith WC, Stachel SE, Economides AN, Stahl N, Yancopolous GD, Harland RM. 1993. 
 Neural induction by the secreted polypeptide noggin. Science
 262: 713–718. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Lapraz F, Rottinger E, Duboc V, Range R, Duloquin L, Walton K, Wu SY, Bradham C, Loza MA, Hibino T, et al.
-
+- Lapraz F, Rottinger E, Duboc V, Range R, Duloquin L, Walton K, Wu SY, Bradham C, Loza MA, Hibino T, et al. 
+2006. 
 RTK and TGF-β signaling pathways genes in the sea urchin genome. Dev Biol
 300: 132–152. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Larman BW, Karolak MJ, Adams DC, Oxburgh L. 2009.
+- Larman BW, Karolak MJ, Adams DC, Oxburgh L. 2009. 
 Chordin-like 1 and twisted gastrulation 1 regulate BMP signaling following kidney injury. J Am Soc Nephrol
 20: 1020–1031. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Larrain J, Bachiller D, Lu B, Agius E, Piccolo S, De Robertis EM. 2000.
+- Larrain J, Bachiller D, Lu B, Agius E, Piccolo S, De Robertis EM. 2000. 
 BMP-binding modules in chordin: A model for signalling regulation in the extracellular space. Development
 127: 821–830. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Larrain J, Oelgeschlager M, Ketpura NI, Reversade B, Zakin L, De Robertis EM. 2001.
+- Larrain J, Oelgeschlager M, Ketpura NI, Reversade B, Zakin L, De Robertis EM. 2001. 
 Proteolytic cleavage of Chordin as a switch for the dual activities of Twisted gastrulation in BMP signaling. Development
 128: 4439–4447. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Larrain J, Brown C, De Robertis EM. 2003.
+- Larrain J, Brown C, De Robertis EM. 2003. 
 Integrin-α3 mediates binding of Chordin to the cell surface and promotes its endocytosis. EMBO Rep
 4: 813–818. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Laurikkala J, Kassai Y, Pakkasjarvi L, Thesleff I, Itoh N. 2003.
+- Laurikkala J, Kassai Y, Pakkasjarvi L, Thesleff I, Itoh N. 2003. 
 Identification of a secreted BMP antagonist, ectodin, integrating BMP, FGF, and SHH signals from the tooth enamel knot. Dev Biol
 264: 91–105. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Lee SJ, McPherron AC. 2001.
+- Lee SJ, McPherron AC. 2001. 
 Regulation of myostatin activity and muscle growth. Proc Natl Acad Sci
 98: 9306–9311. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Lee HX, Ambrosio AL, Reversade B, De Robertis EM. 2006.
+- Lee HX, Ambrosio AL, Reversade B, De Robertis EM. 2006. 
 Embryonic dorsal-ventral signaling: Secreted Frizzled-related proteins as inhibitors of Tolloid proteinases. Cell
 124: 147–159. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Lee HX, Mendes FA, Plouhinec JL, De Robertis EM. 2009.
+- Lee HX, Mendes FA, Plouhinec JL, De Robertis EM. 2009. 
 Enzymatic regulation of pattern: BMP4 binds CUB domains of Ttolloids and inhibits proteinase activity. Genes Dev
 23: 2551–2562. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Le Good JA, Joubin K, Giraldez AJ, Ben-Haim N, Beck S, Chen Y, Schier AF, Constam DB. 2005.
+- Le Good JA, Joubin K, Giraldez AJ, Ben-Haim N, Beck S, Chen Y, Schier AF, Constam DB. 2005. 
 Nodal stability determines signaling range. Curr Biol
 15: 31–36. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Levine AJ, Brivanlou AH. 2006.
+- Levine AJ, Brivanlou AH. 2006. 
 GDF3, a BMP inhibitor, regulates cell fate in stem cells and early embryos. Development
 133: 209–216. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Levine AJ, Levine ZJ, Brivanlou AH. 2009.
+- Levine AJ, Levine ZJ, Brivanlou AH. 2009. 
 GDF3 is a BMP inhibitor that can activate Nodal signaling only at very high doses. Dev Biol
 325: 43–48. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Li J, Kleeff J, Kayed H, Felix K, Penzel R, Buchler MW, Korc M, Friess H. 2004.
+- Li J, Kleeff J, Kayed H, Felix K, Penzel R, Buchler MW, Korc M, Friess H. 2004. 
 Glypican-1 antisense transfection modulates TGF-β-dependent signaling in Colo-357 pancreatic cancer cells. Biochem Biophys Res Commun
 320: 1148–1155. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Li X, Zhang Y, Kang H, Liu W, Liu P, Zhang J, Harris SE, Wu D. 2005.
+- Li X, Zhang Y, Kang H, Liu W, Liu P, Zhang J, Harris SE, Wu D. 2005. 
 Sclerostin binds to LRP5/6 and antagonizes canonical Wnt signaling. J Biol Chem
 280: 19883–19887. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Liem KF, Tremml G, Jessell TM. 1997.
+- Liem KF, Tremml G, Jessell TM. 1997. 
 A role for the roof plate and its resident TGFβ-related proteins in neuronal patterning in the dorsal spinal cord. Cell
 91: 127–138. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Lin X, Perrimon N. 2000.
+- Lin X, Perrimon N. 2000. 
 Role of heparin sulfate proteoglycans in cell–cell signaling in Drosophila . Matrix Biol
 19: 303–307. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Lin J, Patel SR, Cheng X, Cho EA, Levitan I, Ullenbruch M, Phan SH, Park JM, Dressler GR. 2005.
+- Lin J, Patel SR, Cheng X, Cho EA, Levitan I, Ullenbruch M, Phan SH, Park JM, Dressler GR. 2005. 
 Kielin/chordin-like protein, a novel enhancer of BMP signaling, attenuates renal fibrotic disease. Nat Med
 11: 387–393. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Lin J, Patel SR, Wang M, Dressler GR. 2006.
+- Lin J, Patel SR, Wang M, Dressler GR. 2006. 
 The cysteine-rich domain protein KCP is a suppressor of transforming growth factor β/activin signaling in renal epithelia. Mol Cell Biol
 26: 4577–4585. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Lintern KB, Guidato S, Rowe A, Saldanha JW, Itasaki N. 2009.
+- Lintern KB, Guidato S, Rowe A, Saldanha JW, Itasaki N. 2009. 
 Characterization of wise protein and its modular mechanism to interact with both Wnt and BMP signals. J Biol Chem
 284: 23159–23168. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Little SC, Mullins MC. 2004.
+- Little SC, Mullins MC. 2004. 
 Twisted gastrulation promotes BMP signaling in zebrafish dorsal-ventral axial patterning. Development
 131: 5825–5835. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Little SC, Mullins MC. 2009.
+- Little SC, Mullins MC. 2009. 
 Bone morphogenetic protein heterodimers assemble heteromeric type I receptor complexes to pattern the dorsoventral axis. Nat Cell Biol
 11: 637–643. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Liu Q, Ling TY, Shieh HS, Johnson FE, Huang JS, Huang SS. 2001.
+- Liu Q, Ling TY, Shieh HS, Johnson FE, Huang JS, Huang SS. 2001. 
 Identification of the high affinity binding site in transforming growth factor-β involved in complex formation with α2-macroglobulin. Implications regarding the molecular mechanisms of complex formation between α2-macroglobulin and growth factors, cytokines, and hormones. J Biol Chem
 276: 46212–46218. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Lu MM, Yang H, Zhang L, Shu W, Blai DG, Morrisey EE. 2001.
+- Lu MM, Yang H, Zhang L, Shu W, Blai DG, Morrisey EE. 2001. 
 The bone morphogenetic protein antagonist gremlin regulates proximal-distal patterning of the lung. Dev Dyn
 222: 667–680. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Lyon M, Rushton G, Gallagher JT. 1997.
+- Lyon M, Rushton G, Gallagher JT. 1997. 
 The interaction of the transforming growth factor-βs with heparin/heparan sulfate is isoform-specific. J Biol Chem
 272: 18000–18006. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Maeda A, Nishida T, Aoyama E, Kubota S, Lyons KM, Kuboki T, Takigawa M. 2009.
+- Maeda A, Nishida T, Aoyama E, Kubota S, Lyons KM, Kuboki T, Takigawa M. 2009. 
 CCN family 2/connective tissue growth factor modulates BMP signalling as a signal conductor, which action regulates the proliferation and differentiation of chondrocytes. J Biochem
 145: 207–216. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Maeno M, Xue Y, Wood TI, Ong RC, Kung HF. 1993.
+- Maeno M, Xue Y, Wood TI, Ong RC, Kung HF. 1993. 
 Cloning and expression of cDNA encoding Xenopus laevis bone morphogenetic protein-1 during early embryonic development. Gene
 134: 257–261. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Marjoram L, Wright C. 2011.
+- Marjoram L, Wright C. 2011. 
 Rapid differential transport of Nodal and Lefty on sulfated proteoglycan-rich extracellular matrix regulates left–right asymmetry in Xenopus . Development
 138: 475–485. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Markmann A, Hausser H, Schonherr E, Kresse H. 2000.
+- Markmann A, Hausser H, Schonherr E, Kresse H. 2000. 
 Influence of decorin expression on transforming growth factor-β-mediated collagen gel retraction and biglycan induction. Matrix Biol
 19: 631–636. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Marques G, Musacchio M, Shimell MJ, Wunnenberg-Stapleton K, Cho KWY, O’Connor MB. 1997.
+- Marques G, Musacchio M, Shimell MJ, Wunnenberg-Stapleton K, Cho KWY, O’Connor MB. 1997. 
 Production of a DPP activity gradient in the early Drosophila embryo through the opposing actions of the SOG and TLD proteins. Cell
 91: 417–426. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Marques S, Borges AC, Silva AC, Freitas S, Cordenonsi M, Belo JA. 2004.
+- Marques S, Borges AC, Silva AC, Freitas S, Cordenonsi M, Belo JA. 2004. 
 The activity of the Nodal antagonist Cerl-2 in the mouse node is required for correct L/R body axis. Genes Dev
 18: 2342–2347. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Martyn U, Schulte-Merker S. 2003.
+- Martyn U, Schulte-Merker S. 2003. 
 The ventralized ogon mutant phenotype is caused by a mutation in the zebrafish homologue of Sizzled, a secreted Frizzled-related protein. Dev Biol
 260: 58–67. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Mason ED, Konrad KD, Webb CD, Marsh JL. 1994.
+- Mason ED, Konrad KD, Webb CD, Marsh JL. 1994. 
 Dorsal midline fate in Drosophila embryos requires twisted gastrulation , a gene encoding a secrete protein related to human connective tissue growth factor. Genes Dev
 8: 1489–1501. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Mason ED, Williams S, Grotendorst GR, Marsh JL. 1997.
+- Mason ED, Williams S, Grotendorst GR, Marsh JL. 1997. 
 Combinatorial signaling by twisted gastrulation and decapentaplegic. Mech Dev
 64: 61–75. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Massam-Wu T, Chiu M, Choudhury R, Chaudhry SS, Baldwin AK, McGovern A, Baldock C, Shuttleworth CA, Kielty CM. 2010.
+- Massam-Wu T, Chiu M, Choudhury R, Chaudhry SS, Baldwin AK, McGovern A, Baldock C, Shuttleworth CA, Kielty CM. 2010. 
 Assembly of fibrillin microfibrils governs extracellular deposition of latent TGFβ. J Cell Sci
 123: 3006–3018. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Matsui M, Mizuseki K, Nakatani J, Nakanishi S, Sasai Y. 2000. Xenopus kielin: A dorsalizing factor containing multiple chordin-type repeats secreted from the embryonic midline. Proc Natl Acad Sci
 97: 5291–5296. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Matsumoto Y, Otsuka F, Hino J, Miyoshi T, Takano M, Miyazato M, Makino H, Kangawa K. 2012.
+- Matsumoto Y, Otsuka F, Hino J, Miyoshi T, Takano M, Miyazato M, Makino H, Kangawa K. 2012. 
 Bone morphogentic protein-3b (BMP-3b) inhibits osteoblast differentiation via Smad2/3 pathway by counteracting Smad1/5/8 signaling. Mol Cell Endocrinol
 350: 78–86. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Matsushita Y, Sakamoto K, Tamamura Y, Shibata Y, Minamizato T, Kihara T, Ito M, Katsube K, Hiraoka S, Koseki H, et al.
-
+- Matsushita Y, Sakamoto K, Tamamura Y, Shibata Y, Minamizato T, Kihara T, Ito M, Katsube K, Hiraoka S, Koseki H, et al. 
+2013. 
 CCN3 protein participates in bone regeneration as an inhibitory factor. J Biol Chem
 288: 19973–19985. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Matus DQ, Thomsen GH, Martindale MQ. 2006.
+- Matus DQ, Thomsen GH, Martindale MQ. 2006. 
 Dorso/ventral genes are asymmetrically expressed and involved in germ-layer demarcation during cnidarian gastrulation. Curr Biol
 16: 499–505. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- McCaffrey TA, Falcone DJ, Brayton CF, Agarwal LA, Welt FG, Weksler BB. 1989.
+- McCaffrey TA, Falcone DJ, Brayton CF, Agarwal LA, Welt FG, Weksler BB. 1989. 
 Transforming growth factor-β activity is potentiated by heparin via dissociation of the transforming growth factor-β/α2-macroglobulin inactive complex. J Cell Biol
 109: 441–448. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- McMahon JA, Takada S, Zimmerman LB, Fan CM, Harland RM, McMahon AP. 1998.
+- McMahon JA, Takada S, Zimmerman LB, Fan CM, Harland RM, McMahon AP. 1998. 
 Noggin-mediated antagonism of BMP signaling is required for growth and patterning of the neural tube and somite. Genes Dev
 12: 1438–1452. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- McPherron AC, Lee SJ. 1993.
+- McPherron AC, Lee SJ. 1993. 
 GDF-3 and GDF-9: Two new members of the transforming growth factor-β superfamily containing a novel pattern of cysteines. J Biol Chem
 268: 3444–3449. [ PubMed ] [ Google Scholar ]
 
-- Meinhardt H, Gierer A. 2000.
+- Meinhardt H, Gierer A. 2000. 
 Pattern formation by local self-activation and lateral inhibition. BioEssays
 22: 753–760. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Meno C, Saijoh Y, Fujii H, Ikeda M, Yokoyama T, Yokoyama M, Toyoda Y, Hamada H. 1996.
+- Meno C, Saijoh Y, Fujii H, Ikeda M, Yokoyama T, Yokoyama M, Toyoda Y, Hamada H. 1996. 
 Left–right asymmetric expression of the TGFβ-family member lefty in mouse embryos. Nature
 381: 151–155. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Meno C, Ito Y, Saijoh Y, Matsuda Y, Tashiro K, Kuhara S, Hamada H. 1997.
+- Meno C, Ito Y, Saijoh Y, Matsuda Y, Tashiro K, Kuhara S, Hamada H. 1997. 
 Two closely related left–right asymmetrically expressed genes, lefty-1 and lefty-2 : Their distinct expression domains, chromosomal linkage and direct neuralizing activity in Xenopus embryos. Genes Cells
 2: 513–524. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Meno C, Shimono A, Saijoh Y, Yashiro K, Mochida K, Ohishi S, Noji S, Kondoh H, Hamada H. 1998. lefty-1 is required for left–right determination as a regulator of lefty-2 and nodal. Cell
 94: 287–297. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Meno C, Gritsman K, Ohishi S, Ohfuji Y, Heckscher E, Mochida K, Shimono A, Kondoh H, Talbot WS, Robertson EJ, et al.
-
+- Meno C, Gritsman K, Ohishi S, Ohfuji Y, Heckscher E, Mochida K, Shimono A, Kondoh H, Talbot WS, Robertson EJ, et al. 
+1999. 
 Mouse Lefty2 and zebrafish antivin are feedback inhibitors of nodal signaling during vertebrate gastrulation. Mol Cell
 4: 287–298. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Mercurio S, Latinkic B, Itasaki N, Krumlauf R, Smith JC. 2004.
+- Mercurio S, Latinkic B, Itasaki N, Krumlauf R, Smith JC. 2004. 
 Connective-tissue growth factor modulates WNT signalling and interacts with the WNT receptor complex. Development
 131: 2137–2147. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Merino R, Macias D, Ganan Y, Economides AN, Wang X, Wu Q, Stahl N, Sampath KT, Varona P, Hurle JM. 1999a.
+- Merino R, Macias D, Ganan Y, Economides AN, Wang X, Wu Q, Stahl N, Sampath KT, Varona P, Hurle JM. 1999a. 
 Expression and function of Gdf-5 during digit skeletogenesis in the embryonic chick leg bud. Dev Biol
 206: 33–45. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Merino R, Rodriguez-Leon J, Macias D, Ganan Y, Economides AN, Hurle JM. 1999b.
+- Merino R, Rodriguez-Leon J, Macias D, Ganan Y, Economides AN, Hurle JM. 1999b. 
 The BMP antagonist Gremlin regulates outgrowth, chondrogenesis and programmed cell death in the developing limb. Development
 126: 5515–5522. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Michos O, Panman L, Vintersten K, Beier K, Zeller R, Zuniga A. 2004.
+- Michos O, Panman L, Vintersten K, Beier K, Zeller R, Zuniga A. 2004. 
 Gremlin-mediated BMP antagonism induces the epithelial-mesenchymal feedback signaling controlling metanephric kidney and limb organogenesis. Development
 131: 3401–3410. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Michos O, Goncalves A, Lopez-Rios J, Tiecke E, Naillat F, Beier K, Galli A, Vainio S, Zeller R. 2007.
+- Michos O, Goncalves A, Lopez-Rios J, Tiecke E, Naillat F, Beier K, Galli A, Vainio S, Zeller R. 2007. 
 Reduction of BMP4 activity by gremlin1 enables ureteric bud outgrowth and GDNF/WNT11 feedback signalling during kidney branching morphogenesis. Development
 134: 2397–2405. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Midorikawa Y, Ishikawa S, Iwanari H, Imamura T, Sakamoto H, Miyazono K, Kodama T, Makuuchi M, Aburatani H. 2003.
+- Midorikawa Y, Ishikawa S, Iwanari H, Imamura T, Sakamoto H, Miyazono K, Kodama T, Makuuchi M, Aburatani H. 2003. 
 Glypican-3, overexpressed in hepatocellular carcinoma modulates FGF2 and BMP-7 signaling. Int J Cancer
 103: 455–465. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Miguez PA, Terajima M, Nagaoka H, Mochida Y, Yamauchi M. 2011.
+- Miguez PA, Terajima M, Nagaoka H, Mochida Y, Yamauchi M. 2011. 
 Role of glycosaminoglycans of biglycan in BMP-2 signaling. Biochem Biophys Res Commun
 405: 262–266. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Miller-Bertoglio V, Carmany-Rampey A, Furthauer M, Gonzalez EM, Thisse C, Thisse B, Halpern ME, Solnica-Krezel L. 1999.
+- Miller-Bertoglio V, Carmany-Rampey A, Furthauer M, Gonzalez EM, Thisse C, Thisse B, Halpern ME, Solnica-Krezel L. 1999. 
 Maternal and zygotic activity of the zebrafish ogon locus antagonizes BMP signaling. Dev Biol
 214: 72–86. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Millet C, Lemaire P, Orsetti B, Guglielmi P, Francois V. 2001.
+- Millet C, Lemaire P, Orsetti B, Guglielmi P, Francois V. 2001. 
 The human chordin genge encodes several differentially expressed spliced variants with distinct BMP opposing activities. Mech Dev
 106: 85–96. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Minabe-Saegusa C, Saegusa H, Tsukahara M, Noguchi S. 1998.
+- Minabe-Saegusa C, Saegusa H, Tsukahara M, Noguchi S. 1998. 
 Sequence and expression of a novel mouse gene PRDC (protein related to DAN and cerberus) identified by a gene trap approach. Dev Growth Differ
 40: 343–353. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Minamizato T, Sakamoto K, Liu T, Kokubo H, Katsube K, Perbal B, Nakamura S, Yamaguchi A. 2007.
+- Minamizato T, Sakamoto K, Liu T, Kokubo H, Katsube K, Perbal B, Nakamura S, Yamaguchi A. 2007. 
 CCN3/NOV inhibits BMP-2-induced osteoblast differentiation by interacting with BMP and Notch signaling pathways. Biochem Biophys Res Commun
 354: 567–573. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Mitola S, Ravelli C, Moroni E, Salvi V, Leali D, Ballmer-Hofer K, Zammataro L, Presta M. 2010.
+- Mitola S, Ravelli C, Moroni E, Salvi V, Leali D, Ballmer-Hofer K, Zammataro L, Presta M. 2010. 
 Gremlin is a novel agonist of the major proangiogenic receptor VEGFR2. Blood
 116: 3677–3680. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Miura T, Kishioka Y, Wakamatsu J, Hattori A, Hennebry A, Berry CJ, Sharma M, Kambadur R, Nishimura T. 2006.
+- Miura T, Kishioka Y, Wakamatsu J, Hattori A, Hennebry A, Berry CJ, Sharma M, Kambadur R, Nishimura T. 2006. 
 Decorin binds myostatin and modulates its activity to muscle cells. Biochem Biophys Res Commun
 340: 675–680. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Miwa H, Miyake A, Kouta Y, Shimada A, Yamashita Y, Nakayama Y, Yamauchi H, Konishi M, Itoh N. 2009.
+- Miwa H, Miyake A, Kouta Y, Shimada A, Yamashita Y, Nakayama Y, Yamauchi H, Konishi M, Itoh N. 2009. 
 A novel neural-specific BMP antagonist, Brorin-like, of the Chordin family. FEBS Lett
 583: 3643–3648. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Molina MD, Salo E, Cebria F. 2009.
+- Molina MD, Salo E, Cebria F. 2009. 
 Expression pattern of the expanded noggin gene family in the planarian Schmidtea mediterranea . Gene Expr Patterns
 9: 246–253. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Molina MD, Neto A, Maeso I, Gomez-Skarmeta JL, Salo E, Cebria F. 2011. Noggin and noggin-like genes control dorsoventral axis regeneration in planarians. Curr Biol
 21: 300–305. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Moon JI, Birren SJ. 2008.
+- Moon JI, Birren SJ. 2008. 
 Target-dependent inhibition of sympathetic neuron growth via modulation of a BMP signaling pathway. Dev Biol
 315: 404–417. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Moreno M, Munoz R, Aroca F, Labarca M, Brandan E, Larrain J. 2005.
+- Moreno M, Munoz R, Aroca F, Labarca M, Brandan E, Larrain J. 2005. 
 Biglycan is a new extracellular component of the Chordin-BMP4 signaling pathway. EMBO J
 24: 1397–1405. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Morris SA, Almeida AD, Tanaka H, Ohta K, Ohnuma S. 2007. Tsukushi modulates Xnr2, FGF and BMP signaling: Regulation of Xenopus germ layer formation. PLoS ONE
 2: e1004. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Moser M, Binder O, Wu Y, Aitsebaomo J, Ren R, Bode C, Bautch VL, Conlon FL, Patterson C. 2003.
+- Moser M, Binder O, Wu Y, Aitsebaomo J, Ren R, Bode C, Bautch VL, Conlon FL, Patterson C. 2003. 
 BMPER, a novel endothelial cell precursor-derived protein, antagonizes bone morphogenetic protein signaling and endothelial cell differentiation. Mol Cell Biol
 23: 5664–5679. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Moser M, Yu Q, Bode C, Xiong JW, Patterson C. 2007.
+- Moser M, Yu Q, Bode C, Xiong JW, Patterson C. 2007. 
 BMPER is a conserved regulator of hematopoietic and vascular development in zebrafish. J Mol Cell Cardiol
 43: 243–253. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Mostert AK, Dijkstra PF, Jansen BRH, van Horn JR, de Graaf B, Heutink P, Lindhout D. 2003.
+- Mostert AK, Dijkstra PF, Jansen BRH, van Horn JR, de Graaf B, Heutink P, Lindhout D. 2003. 
 Familial multiple epiphyseal dysplasia due to a matrilin-3 mutation: Further delineation of the phenotype including a 40 years follow up. Am J Med Genet Part A
 120A: 490–497. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Mottershead DG, Sugimura S, Al-Musawi SL, Li JJ, Richani D, White MA, Martin GA, Trotta AP, Ritter LJ, Shi J, et al.
-
+- Mottershead DG, Sugimura S, Al-Musawi SL, Li JJ, Richani D, White MA, Martin GA, Trotta AP, Ritter LJ, Shi J, et al. 
+2015. 
 Cumulin, an oocyte-secreted heterodimer of the transforming growth factor-β family, is a potent activator of granulosa cells and improve oocyte quality. J Biol Chem
 290: 24007–24020. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Mukherjee A, Sidis Y, Mahan A, Raher MJ, Xia Y, Rosen ED, Bloch KD, Thomas MK, Schneyer AL. 2007.
+- Mukherjee A, Sidis Y, Mahan A, Raher MJ, Xia Y, Rosen ED, Bloch KD, Thomas MK, Schneyer AL. 2007. 
 FSTL3 deletion reveals roles for TGF-β family ligands in glucose and fat homeostasis in adults. Proc Natl Acad Sci
 104: 1348–1353. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Muller WE, Korzhev M, Le Pennec G, Muller IM, Schroder HC. 2003.
+- Muller WE, Korzhev M, Le Pennec G, Muller IM, Schroder HC. 2003. 
 Origin of metazoan stem cell system in sponges: First approach to establish the model ( Suberites domuncula ). Biomol Eng
 20: 369–379. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Muller P, Rogers KW, Jordan BM, Lee JS, Robson D, Ramanathan S, Schier AF. 2012.
+- Muller P, Rogers KW, Jordan BM, Lee JS, Robson D, Ramanathan S, Schier AF. 2012. 
 Differential diffusivity of Nodal and Lefty underlies a reaction-diffusion patterning system. Science
 336: 721–724. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Muller I, Schonberger T, Schneider M, Borst O, Ziegler M, Seizer P, Leder C, Muller K, Lang M, Appenzeller F, et al.
-
+- Muller I, Schonberger T, Schneider M, Borst O, Ziegler M, Seizer P, Leder C, Muller K, Lang M, Appenzeller F, et al. 
+2013. 
 Gremlin-1 is an inhibitor of macrophage migration inhibitory factor and attenuates atherosclerotic plaque growth in ApoE –/– mice. J Biol Chem
 288: 31635–31645. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Mundy C, Gannon M, Popoff SN. 2014.
+- Mundy C, Gannon M, Popoff SN. 2014. 
 Connective tissue growth factor (CTGF/CCN2) negatively regulates BMP-2 induced osteoblast differentiation and signaling. J Cell Physiol
 229: 672–681. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Muraoka O, Shimizu T, Yabe T, Nojima H, Bae YK, Hashimoto H, Hibi M. 2006.
+- Muraoka O, Shimizu T, Yabe T, Nojima H, Bae YK, Hashimoto H, Hibi M. 2006. 
 Sizzled controls dorso-ventral polarity by repressing cleavage of the Chordin protein. Nat Cell Biol
 8: 329–338. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Murashima-Suginami A, Takahashi K, Sakata T, Tsukamoto H, Sugai M, Yanagita M, Shimizu A, Sakurai T, Slavkin HC, Bessho K. 2008.
+- Murashima-Suginami A, Takahashi K, Sakata T, Tsukamoto H, Sugai M, Yanagita M, Shimizu A, Sakurai T, Slavkin HC, Bessho K. 2008. 
 Enhanced BMP signaling results in supernumerary tooth formation in USAG-1 deficient mouse. Biochem Biophy Res Commun
 369: 1012–1016. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Mytilinaiou M, Bano A, Nikitovic D, Berdiaki A, Voudouri K, Karamanos NK, Tzanakakis GN. 2013.
+- Mytilinaiou M, Bano A, Nikitovic D, Berdiaki A, Voudouri K, Karamanos NK, Tzanakakis GN. 2013. 
 Syndecan-2 is a key regulator of transforming growth factor β2/Smad2-mediated adhesion in fibrosarcoma cells. IUBMB Life
 65: 134–143. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Nakamura T, Takio K, Eto Y, Shibai H, Titani K, Sugino H. 1990.
+- Nakamura T, Takio K, Eto Y, Shibai H, Titani K, Sugino H. 1990. 
 Activin-binding protein from rat ovary is follistatin. Sci
 247: 836–838. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Nakamura T, Sugino K, Titani K, Sugino H. 1991.
+- Nakamura T, Sugino K, Titani K, Sugino H. 1991. 
 Follistatin, an activin-binding protein, associates with heparan sulfate chains of proteoglycans on follicular granulosa cells. J Biol Chem
 266: 19432–19437. [ PubMed ] [ Google Scholar ]
 
-- Nakayama K. 1997.
+- Nakayama K. 1997. 
 Furin: A mammalian subtilisin/Kex2p-like endoprotease involved in processing of a wide variety of precursor proteins. Biochem J
 327: 625–635. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Nakayama N, Han CE, Scully S, Nishinakamura R, He C, Zeni L, Yamane H, Chang D, Yu D, Yokota T, et al.
-
+- Nakayama N, Han CE, Scully S, Nishinakamura R, He C, Zeni L, Yamane H, Chang D, Yu D, Yokota T, et al. 
+2001. 
 A novel chordin-like protein inhibitor for bone morphogenetic proteins expressed preferentially in mesenchymal cell lineages. Dev Biol
 232: 372–387. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Nakayama N, Han CY, Cam L, Lee JI, Pretorius J, Fisher S, Rosenfeld R, Scully S, Nishinakamura R, Duryea D, et al.
-
+- Nakayama N, Han CY, Cam L, Lee JI, Pretorius J, Fisher S, Rosenfeld R, Scully S, Nishinakamura R, Duryea D, et al. 
+2004. 
 A novel chordin-like BMP inhibitor, CHL2, expressed preferentially in chondrocytes of developing cartilage and osteoarthritic joint cartilage. Development
 131: 229–240. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Neptune ER, Frischmeyer PA, Arking DE, Myers L, Bunton TE, Gayraud B, Ramirez F, Sakai LY, Dietz HC. 2003.
+- Neptune ER, Frischmeyer PA, Arking DE, Myers L, Bunton TE, Gayraud B, Ramirez F, Sakai LY, Dietz HC. 2003. 
 Dysregulation of TGF-β activation contributes to pathogenesis in Marfan syndrome. Nat Genet
 33: 407–411. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Neul JL, Ferguson EL. 1998.
+- Neul JL, Ferguson EL. 1998. 
 Spatially restricted activation of the SAX receptor by SCW modulates DPP/TKV signaling in Drosophila dorsal-ventral patterning. Cell
 95: 483–494. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Nguyen T, Jamal J, Shimell MJ, Arora K, O’Connor MB. 1994.
+- Nguyen T, Jamal J, Shimell MJ, Arora K, O’Connor MB. 1994. 
 Characterization of tolloid-related-1: A BMP-1 like product that is required during larval and pupal stages of Drosophila development. Dev Biol
 166: 569–586. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Nguyen M, Park S, Marques G, Arora K. 1998.
+- Nguyen M, Park S, Marques G, Arora K. 1998. 
 Interpretation of a BMP activity gradient in Drosophila embryos depends on synergistic signaling by two type I receptors, SAX and TKV. Cell
 95: 495–506. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Nguyen TQ, Roestenberg P, van Nieuwenhoven FA, Bovenschen N, Li Z, Xu L, Oliver N, Aten J, Joles JA, Vial C, et al.
-
+- Nguyen TQ, Roestenberg P, van Nieuwenhoven FA, Bovenschen N, Li Z, Xu L, Oliver N, Aten J, Joles JA, Vial C, et al. 
+2008. 
 CTGF inhibits BMP-7 signaling in diabetic nephropathy. J Am Soc Nephrol
 19: 2098–2107. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Nikitovic D, Chalkiadaki G, Berdidaki A, Aggelidakis J, Katonis P, Karamanos NK, Tzanakakis GN. 2011.
+- Nikitovic D, Chalkiadaki G, Berdidaki A, Aggelidakis J, Katonis P, Karamanos NK, Tzanakakis GN. 2011. 
 Lumican regulates osteosarcoma cell adhesion by modulating TGFβ2 activity. Int J Biochem Cell Biol
 43: 928–935. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Nishimatsu S, Thomsen GH. 1998.
+- Nishimatsu S, Thomsen GH. 1998. 
 Ventral mesoderm induction and patterning by bone morphogenetic protein heterodimers in Xenopus embryos. Mech Dev
 74: 75–88. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Nistala H, Lee-Arteaga S, Smaldone S, Siciliano G, Carta L, Ono RN, Sengle G, Arteaga-Solis E, Levasseur R, Ducy P, et al.
-
+- Nistala H, Lee-Arteaga S, Smaldone S, Siciliano G, Carta L, Ono RN, Sengle G, Arteaga-Solis E, Levasseur R, Ducy P, et al. 
+2010. 
 Fibrillin-1 and -2 differentially modulate endogenous TGF-β and BMP bioavailability during bone formation. J Cell Biol
 190: 1107–1121. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Nolan K, Kattamuri C, Luedeke DM, Deng X, Jagpal A, Zhang F, Linhardt RJ, Kenny AP, Zorn AM, Thompson TB. 2013.
+- Nolan K, Kattamuri C, Luedeke DM, Deng X, Jagpal A, Zhang F, Linhardt RJ, Kenny AP, Zorn AM, Thompson TB. 2013. 
 Structure of protein related to DAN and Cerberus: Insights into the mechanism of bone morphogenetic protein antagonism. Structure
 21: 1417–1429. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Nolan K, Kattamuri C, Luedeke DM, Angerman EB, Rankin SA, Stevens ML, Zorn AM, Thompson TB. 2015.
+- Nolan K, Kattamuri C, Luedeke DM, Angerman EB, Rankin SA, Stevens ML, Zorn AM, Thompson TB. 2015. 
 Structure of neuroblastoma suppressor of tumorigenicity 1 (NBL1): Insights for the functional variability across bone morphogenetic protein (BMP) antagonists. J Biol Chem
 290: 4750–4771. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Nosaka T, Morita S, Kitamura H, Nakajima H, Shibata F, Morikawa Y, Kataoka Y, Ebihara Y, Kawashima T, Itoh T, et al.
-
+- Nosaka T, Morita S, Kitamura H, Nakajima H, Shibata F, Morikawa Y, Kataoka Y, Ebihara Y, Kawashima T, Itoh T, et al. 
+2003. 
 Mammalian twisted gastrulation is essential for skeleto-lymphogenesis. Mol Cell Biol
 23: 2969–2980. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- O’Connell MP, Billings PC, Fiori JL, Deirmengian G, Roach HI, Shore EM, Kaplan FS. 2007.
+- O’Connell MP, Billings PC, Fiori JL, Deirmengian G, Roach HI, Shore EM, Kaplan FS. 2007. 
 HSPG modulation of BMP signaling in fibrodysplasia ossificans progressiva cells. J Cell Biochem
 102: 1493–1503. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- O’Connor-McCourt MD, Wakefield LM. 1987.
+- O’Connor-McCourt MD, Wakefield LM. 1987. 
 Latent transforming growth factor-β in serum. J Biol Chem
 262: 14090–14099. [ PubMed ] [ Google Scholar ]
 
-- Oelgeschlager M, Larrain J, Geissert D, De Robertis EM. 2000.
+- Oelgeschlager M, Larrain J, Geissert D, De Robertis EM. 2000. 
 The evolutionarily conserved BMP-binding protein Twisted gastrulation promotes BMP signalling. Nature
 405: 757–763. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Oelgeschlager M, Kuroda H, Reversade B, De Robertis EM. 2003a.
+- Oelgeschlager M, Kuroda H, Reversade B, De Robertis EM. 2003a. 
 Chordin is required for the Spemann organizer transplantation phenomenon in Xenopus embryos. Dev Cell
 4: 219–230. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Oelgeschlager M, Reversade B, Larrain J, Little S, Mullins MC, De Robertis EM. 2003b.
+- Oelgeschlager M, Reversade B, Larrain J, Little S, Mullins MC, De Robertis EM. 2003b. 
 The pro-BMP activity of Twosted gastrulation is independent of BMP binding. Development
 130: 4047–4056. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Oelgeschlager M, Tran U, Grubisic K, De Robertis EM. 2004.
+- Oelgeschlager M, Tran U, Grubisic K, De Robertis EM. 2004. 
 Identification of a second Xenopus Twisted Gastrulation gene. Int J Dev Biol
 48: 57–61. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Ogita J, Isogai E, Sudo H, Sakiyama S, Nakagawara A, Koseki H. 2001.
+- Ogita J, Isogai E, Sudo H, Sakiyama S, Nakagawara A, Koseki H. 2001. 
 Expression of the Dan gene during chicken embryonic development. Mech Dev
 109: 363–365. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ohta K, Lupo G, Kuriyama S, Keynes R, Holt CE, Harris WA, Tanaka H, Ohnuma S. 2004.
+- Ohta K, Lupo G, Kuriyama S, Keynes R, Holt CE, Harris WA, Tanaka H, Ohnuma S. 2004. 
 Tsukushi functions as an organizer inducer by inhibition of BMP activity in cooperation with chordin. Dev Cell
 7: 347–358. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Ohta K, Kuriyama S, Okafuji T, Gejima R, Ohnuma S, Tanaka H. 2006.
+- Ohta K, Kuriyama S, Okafuji T, Gejima R, Ohnuma S, Tanaka H. 2006. 
 Tsukushi cooperates with VG1 to induce primitive streak and Hensen’s node formation in the chick embryo. Development
 133: 3777–3786. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ohta K, Ito A, Kuriyama S, Lupo G, Kosaka M, Ohnuma S, Nakagawa S, Tanaka H. 2011.
+- Ohta K, Ito A, Kuriyama S, Lupo G, Kosaka M, Ohnuma S, Nakagawa S, Tanaka H. 2011. 
 Tsukushi functions as a Wnt signaling inhibitor by competing with Wnt2b for binding to transmembrane protein Frizzled 4. Proc Natl Acad Sci
 108: 14962–14967. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Okamoto O, Fujiwara S, Abe M, Sato Y. 1999.
+- Okamoto O, Fujiwara S, Abe M, Sato Y. 1999. 
 Dermatopontin interacts with transforming growth factor β and enhances its biological activity. Biochem J
 337: 537–541. [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Olivares GH, Carrasco H, Aroca F, Carvallo L, Segovia F, Larrain J. 2009.
+- Olivares GH, Carrasco H, Aroca F, Carvallo L, Segovia F, Larrain J. 2009. 
 Syndecan-1 regulates BMP signaling and dorso-ventral patterning of the ectoderm during early Xenopus development. Dev Biol
 329: 338–349. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Olivieri J, Smaldone S, Ramirez F. 2010.
+- Olivieri J, Smaldone S, Ramirez F. 2010. 
 Fibrillin assemblies: Extracellular determinants of tissue formation and fibrosis. Fibrogenesis Tissue Repair
 3: 24. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Ono M, Inkson CA, Kilts TM, Young MF. 2011.
+- Ono M, Inkson CA, Kilts TM, Young MF. 2011. 
 WISP-1/CCN4 regulates osteogenesis by enhancing BMP-2 activity. J Bone Miner Res
 26: 193–208. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Oren A, Toporik A, Biton S, Almogy N, Eshel D, Bernstein J, Savitsky K, Rotman G. 2004. hCHL2 , a novel chordin-related gene, displays differential expression and complex alternative splicing in human tissues and during myoblast and osteoblast maturation. Gene
 331: 17–31. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Otsuka F, Moore RK, Iemura S, Ueno N, Shimasaki S. 2001.
+- Otsuka F, Moore RK, Iemura S, Ueno N, Shimasaki S. 2001. 
 Follistatin inhibits the function of the oocyte-derived factor BMP-15. Biochem Biophys Res Commun
 289: 961–966. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ozaki T, Sakiyama S. 1993.
+- Ozaki T, Sakiyama S. 1993. 
 Molecular cloning and characterization of a cDNA showing negative regulation in v- src -transformed 3Y1 rat fibroblasts. Proc Natl Acad Sci
 90: 2593–2597. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Paine-Saunders S, Viviano BL, Zupicich J, Skarnes WC, Saunders S. 2000. glypican-3 controls cellular responses to Bmp4 in limb patterning and skeletal development. Dev Biol
 225: 179–187. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Paine-Saunders S, Viviano BL, Economides AN, Saunders S. 2002.
+- Paine-Saunders S, Viviano BL, Economides AN, Saunders S. 2002. 
 Heparan sulfate proteoglycans retain Noggin at the cell surface. J Biol Chem
 277: 2089–2096. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Pang K, Ryan JF, Baxevanis AD, Martindale MQ. 2011.
+- Pang K, Ryan JF, Baxevanis AD, Martindale MQ. 2011. 
 Evolution of the TGF-β signaling pathway and its potential role in the ctenophore, Mnemiposis Leidyi . PLoS ONE
 6: e24152. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Pappano WN, Steiglitz BM, Scott IC, Keene DR, Greenspan DS. 2003.
+- Pappano WN, Steiglitz BM, Scott IC, Keene DR, Greenspan DS. 2003. 
 Use of Bmp1 / Tll1 doubly homozygous null mice and proteomics to identify and validate in vivo substrates of bone morphogenetic protein 1/Tolloid-like metalloproteases. Mol Cell Biol
 23: 4428–4438. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Paralkar VM, Weeks BS, Yu YM, Kleinman HK, Reddi AH. 1992.
+- Paralkar VM, Weeks BS, Yu YM, Kleinman HK, Reddi AH. 1992. 
 Recombinant human bone morphogenetic protein 2B stimulates PC12 cell differentiation: Potentiation and binding to type IV collagen. J Cell Biol
 119: 1721–1728. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Pearce JJ, Penny G, Rossant J. 1999.
+- Pearce JJ, Penny G, Rossant J. 1999. 
 A mouse cerberus/Dan-related gene family. Dev Biol
 209: 98–110. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Pedersen GA, Charkraborty S, Steinhauser AL, Traub LM, Madsen M. 2010.
+- Pedersen GA, Charkraborty S, Steinhauser AL, Traub LM, Madsen M. 2010. 
 AMN directs endocytosis of the intrinsic-factor vitamin B 12 receptor cubam by engaging ARH or Dab2. Traffic
 11: 706–720. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Peerani R, Rao BM, Bauwens C, Yin T, Wood GA, Nagy A, Kumacheva E, Zandstra PW. 2007.
+- Peerani R, Rao BM, Bauwens C, Yin T, Wood GA, Nagy A, Kumacheva E, Zandstra PW. 2007. 
 Niche-mediated control of human embryonic stem cell self-renewal and differentiation. EMBO J
 26: 4744–4755. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Peluso CE, Umulis D, Kim YJ, O’Connor MB, Serpe M. 2011.
+- Peluso CE, Umulis D, Kim YJ, O’Connor MB, Serpe M. 2011. 
 Shaping BMP morphogen gradients through enzyme–substrate interactions. Dev Cell
 21: 375–383. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Peng J, Li Q, Wigglesworth K, Rangarajan A, Kattamuri C, Peterson RT, Eppig JJ, Thompson TB, Matzuk MM. 2013.
+- Peng J, Li Q, Wigglesworth K, Rangarajan A, Kattamuri C, Peterson RT, Eppig JJ, Thompson TB, Matzuk MM. 2013. 
 Growth differentiation factor 9:bone morphogenetic protein 15 heterodimers are potent regulators of ovarian functions. Proc Natl Acad Sci
 110: E776–E785. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Pennisi DJ, Wilkinson L, Kolle J, Sohaskey ML, Gillinder K, Piper MJ, McAvoy JW, Lovicu FJ, Little MH. 2007. Crim1 KST264/KST264 mice display a disruption of the Crim1 gene resulting in perinatal lethality with defects in multiple organ systems. Dev Dyn
 236: 502–511. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Pera E, De Robertis EM. 2000.
+- Pera E, De Robertis EM. 2000. 
 A direct screen for secreted proteins in Xenopus embryos identifies distinct activities for the Wnt antagonists Crescent and Frzb-1. Mech Dev
 96: 183–195. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Perbal B. 2004.
+- Perbal B. 2004. 
 CCN proteins: Multifunctional signalling regulators. Lancet
 363: 62–64. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Perbal B. 2013.
+- Perbal B. 2013. 
 CCN proteins: A centralized communication network. J Cell Commun Signal
 7: 169–177. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Perea-Gomez A, Vella FD, Shawlot W, Oulad-Abdelghani M, Chazaud C, Meno C, Pfister V, Chen L, Robertson E, Hamada H, et al.
-
+- Perea-Gomez A, Vella FD, Shawlot W, Oulad-Abdelghani M, Chazaud C, Meno C, Pfister V, Chen L, Robertson E, Hamada H, et al. 
+2002. 
 Nodal antagonists in the anterior visceral endoderm prevent the formation of multiple primitive streaks. Dev Cell
 3: 745–756. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Pereira RC, Economides AN, Canalis E. 2000.
+- Pereira RC, Economides AN, Canalis E. 2000. 
 Bone morphogenetic proteins induce gremlin, a protein that limits their activity in osteoblasts. Endocrinology
 141: 4559–4563. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Peters I, Tossidou I, Achenbach J, Woroniecki R, Mengel M, Park JK, Paschy M, de Groot K, Haller H, Schiffer M. 2006.
+- Peters I, Tossidou I, Achenbach J, Woroniecki R, Mengel M, Park JK, Paschy M, de Groot K, Haller H, Schiffer M. 2006. 
 IGF-binding protein-3 modulates TGF-β/BMP-signaling in glomerular podocytes. J Am Soc Nephrol
 17: 1644–1656. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Petryk A, Anderson RM, Jarcho MP, Leaf I, Carlson CS, Klingensmith J, Shawlot W, O’Connor MB. 2004.
+- Petryk A, Anderson RM, Jarcho MP, Leaf I, Carlson CS, Klingensmith J, Shawlot W, O’Connor MB. 2004. 
 The mammalian twisted gastrulation gene functions in foregut and craniofacial development. Dev Biol
 267: 374–386. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Petryk A, Shimmi O, Jia X, Carlson AE, Tervonen L, Jarcho MP, O’Connor MB, Gopalakrishnan R. 2005.
+- Petryk A, Shimmi O, Jia X, Carlson AE, Tervonen L, Jarcho MP, O’Connor MB, Gopalakrishnan R. 2005. 
 Twisted gastrulation and chordin inhibit differentiation and mineralization in MC3T3-E1 osteoblast-like cells. Bone
 36: 617–626. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Pham L, Beyer K, Jensen ED, Rodriguez JS, Davydova J, Yamamoto M, Petryk A, Gopalakrishnan R, Mansky KC. 2011.
+- Pham L, Beyer K, Jensen ED, Rodriguez JS, Davydova J, Yamamoto M, Petryk A, Gopalakrishnan R, Mansky KC. 2011. 
 Bone morphogenetic protein 2 signaling in osteoclasts is negatively regulated by the BMP antagonist, twisted gastrulation. J Cell Biochem
 112: 793–803. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Phillips DJ, de Kretser DM. 1998.
+- Phillips DJ, de Kretser DM. 1998. 
 Follistatin: A multifunctional regulatory protein. Front Neuroendocrinol
 19: 287–322. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Pi X, Schmitt CE, Xie L, Portbury AL, Wu Y, Lockyer P, Dyer LA, Moser M, Bu G, Flynn EJ III, et al.
-
+- Pi X, Schmitt CE, Xie L, Portbury AL, Wu Y, Lockyer P, Dyer LA, Moser M, Bu G, Flynn EJ III, et al. 
+2012. 
 LRP1-dependent endocytic mechanism governs the signaling output of the Bmp system in endothelial cells and in angiogenesis. Circ Res
 111: 564–574. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Piccolo S, Sasai Y, Lu B, De Robertis EM. 1996.
+- Piccolo S, Sasai Y, Lu B, De Robertis EM. 1996. 
 Dorsoventral patterning in Xenopus : Inhibition of ventral signals by direct binding of chordin to BMP-4. Cell
 86: 589–598. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Piccolo S, Agius E, Lu B, Goodman S, Dale L, De Robertis EM. 1997.
+- Piccolo S, Agius E, Lu B, Goodman S, Dale L, De Robertis EM. 1997. 
 Cleavage of chordin by Xolloid metalloprotease suggests a role for proteolytic processing in the regulation of Spemann organizer activity. Cell
 91: 407–416. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Piccolo S, Agius E, Leyns L, Bhattacharyya S, Grunz H, Bouwmeester T, De Robertis EM. 1999.
+- Piccolo S, Agius E, Leyns L, Bhattacharyya S, Grunz H, Bouwmeester T, De Robertis EM. 1999. 
 The head inducer Cerberus is a multifunctional antagonist of Nodal, BMP and Wnt signals. Nature
 397: 707–710. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Ploper D, Lee HX, De Robertis EM. 2011.
+- Ploper D, Lee HX, De Robertis EM. 2011. 
 Dorsal-ventral patterning: Crescent is a dorsally secreted Frizzled-related protein that competitively inhibits Tolloid proteases. Dev Biol
 352: 317–328. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Plouhinec JL, Zakin L, Moriyama Y, De Robertis EM. 2013.
+- Plouhinec JL, Zakin L, Moriyama Y, De Robertis EM. 2013. 
 Chordin forms a self-organizing morphogen gradient in the extracellular space between ectoderm and mesoderm in the Xenopus embryo. Proc Natl Acad Sci
 110: 20372–20379. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Ponferrada VG, Fan J, Vallance JE, Hu S, Mamedova A, Rankin SA, Kofron M, Zorn AM, Hegde RS, Lang RA. 2012.
+- Ponferrada VG, Fan J, Vallance JE, Hu S, Mamedova A, Rankin SA, Kofron M, Zorn AM, Hegde RS, Lang RA. 2012. 
 CRIM1 complexes with β-catenin and cadherins, stabilizes cell-cell junctions and is critical for neural morphogenesis. PLoS ONE
 7: e32635. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Radice PD, Mathieu P, Leal MC, Farias MI, Ferrari C, Puntel M, Salibe M, Chernomoretz A, Pitossi FJ. 2015.
+- Radice PD, Mathieu P, Leal MC, Farias MI, Ferrari C, Puntel M, Salibe M, Chernomoretz A, Pitossi FJ. 2015. 
 Fibulin-2 is a key mediator of the pro-neurogenic effect of TGF-β1on adult neural stem cells. Mol Cell Neurosci
 67: 75–83. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Reichert S, Randall RA, Hill CS. 2013.
+- Reichert S, Randall RA, Hill CS. 2013. 
 A BMP regulatory network controls ectodermal cell fate decisions at the neural plate border. Development
 140: 4435–4444. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Renard M, Holm T, Veith R, Callewaert BL, Ades LC, Baspinar O, Pickart A, Dasouki M, Hoyer J, Rauch A, et al.
-
+- Renard M, Holm T, Veith R, Callewaert BL, Ades LC, Baspinar O, Pickart A, Dasouki M, Hoyer J, Rauch A, et al. 
+2010. 
 Altered TGFβ signaling and cardiovascular manifestations in patients with autosomal recessive cutis laxa type I caused by fibulin-4 deficiency. Eur J Hum Genet
 18: 895–901. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Rentzsch F, Zhang J, Kramer C, Sebald W, Hammerschmitdt M. 2006.
+- Rentzsch F, Zhang J, Kramer C, Sebald W, Hammerschmitdt M. 2006. 
 Crossveinless 2 is an essential positive feedback regulator of Bmp signaling during zebrafish gastrulation. Development
 133: 801–811. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Rentzsch F, Guder C, Vocke D, Hobmayer B, Holstein TW. 2007.
+- Rentzsch F, Guder C, Vocke D, Hobmayer B, Holstein TW. 2007. 
 An ancient chordin-like gene in organizer formation of Hydra . Proc Natl Acad Sci
 104: 3249–3254. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Reversade B, De Robertis EM. 2005.
+- Reversade B, De Robertis EM. 2005. 
 Regulation of ADMP and BMP2/4/7 at opposite embryonic poles generates a self-regulating morphogenetic field. Cell
 123: 1147–1160. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Riquelme C, Larrain J, Schonherr E, Henriquez JP, Kresse H, Brandan E. 2001.
+- Riquelme C, Larrain J, Schonherr E, Henriquez JP, Kresse H, Brandan E. 2001. 
 Antisense inhibition of decorin expression in myoblasts decreases cell responsiveness to transforming growth factor β and accelerates skeletal muscle differentiation. J Biol Chem
 276: 3589–3596. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Robertson IB, Horiguchi M, Zilberberg L, Dabovic B, Hadjiolova K, Rifkin DB. 2015.
+- Robertson IB, Horiguchi M, Zilberberg L, Dabovic B, Hadjiolova K, Rifkin DB. 2015. 
 Latent-TGF-β-binding proteins. Matrix Biol
 47: 44–53. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Rodriguez Esteban C, Capdevila J, Economides AN, Pascual J, Ortiz A, Izpisua Belmonte JC. 1999.
+- Rodriguez Esteban C, Capdevila J, Economides AN, Pascual J, Ortiz A, Izpisua Belmonte JC. 1999. 
 The novel Cer-like protein Caronte mediates the establishment of embryonic left–right asymmetry. Nature
 401: 243–251. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ross JJ, Shimmi O, Vilmos P, Petryk A, Kim H, Gaudenz K, Hermanson S, Ekker SC, O’Connor MB, Marsh JL. 2001.
+- Ross JJ, Shimmi O, Vilmos P, Petryk A, Kim H, Gaudenz K, Hermanson S, Ekker SC, O’Connor MB, Marsh JL. 2001. 
 Twisted gastrulation is a conserved extracellular BMP antagonist. Nature
 410: 479–483. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Rydziel S, Stadmeyer L, Zanotti S, Durant D, Smerdel-Ramoya A, Canalis E. 2007.
+- Rydziel S, Stadmeyer L, Zanotti S, Durant D, Smerdel-Ramoya A, Canalis E. 2007. 
 Nephroblastoma overexpressed (Nov) inhibits osteoblastogenesis and causes osteopenia. J Biol Chem
 282: 19762–19772. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Sakuta H, Suzuki R, Takahashi H, Kato A, Shintani T, Iemura S, Yamamoto TS, Ueno N, Noda M. 2001.
+- Sakuta H, Suzuki R, Takahashi H, Kato A, Shintani T, Iemura S, Yamamoto TS, Ueno N, Noda M. 2001. 
 Ventroptin: A BMP-4 antagonist expressed in a double-gradient pattern in the retina. Science
 293: 111–115. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Sasai Y, Lu B, Steinbeisser H, Geissert D, Gont LK, De Robertis EM. 1994. Xenopus chordin : A novel dorsalizing factor activated by organizer-specific homeobox genes. Cell
 79: 779–790. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Sasai Y, Lu B, Steinbeisser H, De Robertis EM. 1995.
+- Sasai Y, Lu B, Steinbeisser H, De Robertis EM. 1995. 
 Regulation of neural induction by the Chd and Bmp-4 antagonistic patterning signals in Xenopus . Nature
 376: 333–336. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Sawala A, Sutcliffe C, Ashe HL. 2012.
+- Sawala A, Sutcliffe C, Ashe HL. 2012. 
 Multistep molecular mechanism for Bone morphogenetic protein extracellular transport in the Drosophila embryo. Proc Natl Acad Sci
 109: 11222–11227. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Schaefer L, Iozzo RV. 2008.
+- Schaefer L, Iozzo RV. 2008. 
 Biological functions of the small leucine-rich proteoglycans: From genetics to signal transduction. J Biol Chem
 283: 21305–21309. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Schmidt J, Francois V, Bier E, Kimelman D. 1995. Drosophila short gastrulation induces an ectopic axis in Xenopus : Evidence for conserved mechanisms of dorsal-ventral patterning. Development
 121: 4319–4328. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Schneider VA, Mercola M. 1999.
+- Schneider VA, Mercola M. 1999. 
 Spatially distinct head and heart inducers withinin the Xenopus organizer region. Curr Biol
 9: 800–809. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Schneider VA, Mercola M. 2001.
+- Schneider VA, Mercola M. 2001. 
 Wnt antagonism initiates cardiogenesis in Xenopus laevis . Genes Dev
 15: 304–315. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Schneyer AL, Rzucidlo DA, Sluss PM, Crowley WF Jr. 1994.
+- Schneyer AL, Rzucidlo DA, Sluss PM, Crowley WF Jr. 1994. 
 Characterization of unique binding kinetics of follistatin and activin or inhibin in serum. Endocrinology
 135: 667–674. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Schneyer A, Tortoriello D, Sidis Y, Keutmann H, Matsuzaki T, Holmes W. 2001.
+- Schneyer A, Tortoriello D, Sidis Y, Keutmann H, Matsuzaki T, Holmes W. 2001. 
 Follistatin-related protein (FSRP): A new member of the follistatin gene family. Mol Cell Endocrinol
 180: 33–38. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Schulte-Merker S, Lee KJ, McMahon AP, Hammerschmidt M. 1997.
+- Schulte-Merker S, Lee KJ, McMahon AP, Hammerschmidt M. 1997. 
 The zebrafish organizer requires chordino. Nature
 387: 862–863. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Scott IC, Blitz IL, Pappano WN, Imamura Y, Clark TG, Steiglitz BM, Thomas CL, Maas SA, Takahara K, Cho KWY, et al.
-
+- Scott IC, Blitz IL, Pappano WN, Imamura Y, Clark TG, Steiglitz BM, Thomas CL, Maas SA, Takahara K, Cho KWY, et al. 
+1999. 
 Mammalian BMP-1/Tolloid-related metalloproteases, including novel family member mammalian Tolloid-like 1 have differential enzymatic activities and distributions of expression relevant to patterning and skeletogenesis. Dev Biol
 213: 283–300. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Scott IC, Blitz IL, Pappano WN, Maas SA, Cho KWY, Greenspan DS. 2001.
+- Scott IC, Blitz IL, Pappano WN, Maas SA, Cho KWY, Greenspan DS. 2001. 
 Homologues of Twisted gastrulation are extracellular cofactors in antagonism of BMP signalling. Nature
 410: 475–478. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Seemann P, Brehm A, Konig J, Reissner C, Stricker S, Kuss P, Haupt J, Renninger S, Nickel J, Sebald W, et al.
-
+- Seemann P, Brehm A, Konig J, Reissner C, Stricker S, Kuss P, Haupt J, Renninger S, Nickel J, Sebald W, et al. 
+2009. 
 Mutations in GDF5 reveal a key residue mediating BMP inhibition by NOGGIN. PLoS Genet
 5: e1000747. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Segarini PR, Nesbitt JE, Li D, Hays LG, Yates JR III, Carmichael DF. 2001.
+- Segarini PR, Nesbitt JE, Li D, Hays LG, Yates JR III, Carmichael DF. 2001. 
 The low density lipoprotein receptor-related protein/α2-macroglobulin receptor is a receptor for connective tissue growth factor. J Biol Chem
 276: 40659–40667. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Semenov M, Tamai K, He X. 2005.
+- Semenov M, Tamai K, He X. 2005. 
 SOST is a ligand for LRP5/LRP6 and a Wnt signaling inhibitor. J Biol Chem
 280: 26770–26775. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Sengle G, Charbonneau NL, Ono RN, Sasaki T, Alvarez J, Keene DR, Bachinger HP, Sakai LY. 2008.
+- Sengle G, Charbonneau NL, Ono RN, Sasaki T, Alvarez J, Keene DR, Bachinger HP, Sakai LY. 2008. 
 Targeting of bone morphogenetic protein growth factor complexes to fibrillin. J Biol Chem
 283: 13874–13888. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Sengle G, Ono RN, Sasaki T, Sakai LY. 2011.
+- Sengle G, Ono RN, Sasaki T, Sakai LY. 2011. 
 Prodomains of transforming growth factor β (TGFβ) superfamily members specify different functions: Extracellular matrix interactions and growth factor bioavailability. J Biol Chem
 286: 5087–5099. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Serpe M, Ralston A, Blair SS, O’Connor MB. 2005.
+- Serpe M, Ralston A, Blair SS, O’Connor MB. 2005. 
 Matching catalytic activity to developmental function: Tolloid-related processes Sog in order to help specify the posterior crossvein in the Drosophila wing. Development
 132: 2645–2656. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Serpe M, Umulis D, Ralston A, Chen J, Olson DJ, Avanesov A, Othmer H, O'Connor MB, Blair SS. 2008.
+- Serpe M, Umulis D, Ralston A, Chen J, Olson DJ, Avanesov A, Othmer H, O'Connor MB, Blair SS. 2008. 
 The BMP-binding protein Crossveinless 2 is a short-range, concentration-dependent, biphasic modulator of BMP signaling in Drosophila . Dev Cell
 14: 940–953. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Shawlot W, Deng JM, Behringer RR. 1998.
+- Shawlot W, Deng JM, Behringer RR. 1998. 
 Expression of the mouse cerberus -related gene, Cerr1 , suggests a role in anterior neural induction and somitogenesis. Proc Natl Acad Sci
 95: 6198–6203. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Shawlot W, Deng JM, Wakamiya M, Behringer RR. 2000.
+- Shawlot W, Deng JM, Wakamiya M, Behringer RR. 2000. 
 The cerberus -related gene, Cerr1 , is not essential for mouse head formation. Genesis
 26: 253–258. [ PubMed ] [ Google Scholar ]
 
-- Shi DL, Savona C, Gagnon J, Cochet C, Chambaz EM, Feige JJ. 1990.
+- Shi DL, Savona C, Gagnon J, Cochet C, Chambaz EM, Feige JJ. 1990. 
 Transforming growth factor-β stimulates the expression of α2-macroglobulin by cultured bovine adrenocortical cells. J Biol Chem
 265: 2881–2887. [ PubMed ] [ Google Scholar ]
 
-- Shibata M, Itoh M, Hikasa H, Taira S, Taira M. 2005.
+- Shibata M, Itoh M, Hikasa H, Taira S, Taira M. 2005. 
 Role of crescent in convergent extension movements by modulating Wnt signaling in early Xenopus embryogenesis. Mech Dev
 122: 1322–1339. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Shimell MJ, Ferguson EL, Childs SR, O’Connor MB. 1991.
+- Shimell MJ, Ferguson EL, Childs SR, O’Connor MB. 1991. 
 The Drosophila dorsal-ventral patterning gene tolloid is related to human bone morphogenetic protein 1. Cell
 67: 469–481. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Shimmi O, O’Connor MB. 2003.
+- Shimmi O, O’Connor MB. 2003. 
 Physical properties of Tld, Sog, Tsg, and Dpp protein interactions are predicted to help create a sharp boundary in Bmp signals during dorsoventral patterning of the Drosophila embryo. Development
 130: 4673–4682. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Shimmi O, Umulis D, Othmer H, O’Connor MB. 2005a.
+- Shimmi O, Umulis D, Othmer H, O’Connor MB. 2005a. 
 Facilitated transport of a Dpp/Scw heterodimer by Sog/Tsg leads to robust patterning of the Drosophila blastoderm embryo. Cell
 120: 873–886. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Shimmi O, Ralston A, Blair SS, O’Connor MB. 2005b.
+- Shimmi O, Ralston A, Blair SS, O’Connor MB. 2005b. 
 The crossveinless gene encodes a new member of the Twisted gastrulation family of BMP-binding proteins which, with Short gastrulation, promotes BMP signaling in the crossveins of the Drosophila wing. Dev Biol
 282: 70–83. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Sidis Y, Schneyer AL, Sluss PM, Johnson LN, Keutmann HT. 2001.
+- Sidis Y, Schneyer AL, Sluss PM, Johnson LN, Keutmann HT. 2001. 
 Follistatin: Essential role for the N-terminal domain in activin binding and neutralization. J Biol Chem
 276: 17718–17726. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Sidis Y, Tortoriello DV, Holmes WE, Pan Y, Keutmann HT, Schneyer AL. 2002.
+- Sidis Y, Tortoriello DV, Holmes WE, Pan Y, Keutmann HT, Schneyer AL. 2002. 
 Follistatin-relatd protein and follistatin differentially neutralize endogenous vs. exogenous activin. Endocrinology
 143: 1613–1624. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Sidis Y, Mukherjee A, Keutmann H, Delbaere A, Sadatsuki M, Schneyer A. 2006.
+- Sidis Y, Mukherjee A, Keutmann H, Delbaere A, Sadatsuki M, Schneyer A. 2006. 
 Biological activities of follistatin isoforms and Follistatin-like 3 is dependent on differential cell surface binding and specificity for activin, myostatin, and bone morphogenetic proteins. Endocrinology
 147: 3586–3597. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Silva AC, Filipe M, Kuerner KM, Steinbeisser H, Belo JA. 2003.
+- Silva AC, Filipe M, Kuerner KM, Steinbeisser H, Belo JA. 2003. 
 Endogenous Cerberus activity is required for anterior head specification in Xenopus . Development
 130: 4943–4953. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Simmons DG, Kennedy TG. 2002.
+- Simmons DG, Kennedy TG. 2002. 
 Uterine sensitization-associated gene-1: A novel gene induced within the rat endometrium at the time of uterine receptivity/sensitization for the decidual cell reaction. Biol Reprod
 67: 1638–1645. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Simpson EH, Johnson DK, Hunsicker P, Suffolk R, Jordan SA, Jackson IJ. 1999.
+- Simpson EH, Johnson DK, Hunsicker P, Suffolk R, Jordan SA, Jackson IJ. 1999. 
 The mouse Cer1 (Cerberus related or homologue) gene is not required for anterior pattern formation. Dev Biol
 213: 202–206. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Smith WC, Harland RM. 1992.
+- Smith WC, Harland RM. 1992. 
 Expression cloning of noggin, a new dorsalizing factor localized to the Spemann organizer in Xenopus embryos. Cell
 70: 829–840. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Smith WC, Knecht AK, Wu M, Harland RM. 1993.
+- Smith WC, Knecht AK, Wu M, Harland RM. 1993. 
 Secreted noggin protein mimics the Spemann organizer in dorsalizing Xenopus mesoderm. Nature
 361: 547–549. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Smith WC, McKendry R, Ribisi S Jr, Harland RM. 1995.
+- Smith WC, McKendry R, Ribisi S Jr, Harland RM. 1995. 
 A nodal-related gene defines a physical and functional domain within the Spemann organizer. Cell
 82: 37–46. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Song K, Krause C, Shi S, Patterson M, Suto R, Grgurevic L, Vukicevic S, van Dinther M, Falb D, ten Dijke P, et al.
-
+- Song K, Krause C, Shi S, Patterson M, Suto R, Grgurevic L, Vukicevic S, van Dinther M, Falb D, ten Dijke P, et al. 
+2010. 
 Identification of a key residue mediating bone morphogenetic protein (BMP)-6 resistance to noggin inhibition allows for engineered BMPs with superior agonist activity. J Biol Chem
 285: 12169–12180. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Soofi A, Zhang P, Dressler GR. 2013.
+- Soofi A, Zhang P, Dressler GR. 2013. 
 Kielin/chordin-like protein attenuates both acute and chronic renal injury. J Am Soc Nephrol
 24: 897–905. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Srinivasan S, Rashka KE, Bier E. 2002.
+- Srinivasan S, Rashka KE, Bier E. 2002. 
 Creation of a Sog morphogen gradient in the Drosophila embryo. Dev Cell
 2: 91–101. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Stabile H, Mitola S, Moroni E, Belleri M, Nicoli S, Coltrini D, Peri F, Pessi A, Orsatti L, Talamo F, et al.
-
+- Stabile H, Mitola S, Moroni E, Belleri M, Nicoli S, Coltrini D, Peri F, Pessi A, Orsatti L, Talamo F, et al. 
+2007. 
 Bone morphogenic protein antagonist Drm/gremlin is a novel proangiogenic factor. Blood
 109: 1834–1840. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Stafford DA, Brunet LJ, Khokha MK, Economides AN, Harland RM. 2011.
+- Stafford DA, Brunet LJ, Khokha MK, Economides AN, Harland RM. 2011. 
 Cooperative activity of Noggin and Gremlin 1 in axial skeletal development. Development
 138: 1005–1014. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Stanley E, Biben C, Kotecha S, Fabri L, Tajbakhsh S, Wang CC, Hatzistavrou T, Roberts B, Drinkwater C, Lah M, et al.
-
+- Stanley E, Biben C, Kotecha S, Fabri L, Tajbakhsh S, Wang CC, Hatzistavrou T, Roberts B, Drinkwater C, Lah M, et al. 
+1998. 
 DAN is a secreted glycoprotein related to Xenopus cerberus. Mech Dev
 77: 173–184. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Stanley EG, Biben C, Allison J, Hartley L, Wicks IP, Campbell IK, McKinley M, Barnett L, Koentgen F, Robb L, et al.
-
+- Stanley EG, Biben C, Allison J, Hartley L, Wicks IP, Campbell IK, McKinley M, Barnett L, Koentgen F, Robb L, et al. 
+2000. 
 Targeted insertion of a lacZ reporter gene into the mouse Cer1 locus reveals complex and dynamic expression during embryogenesis. Genesis
 26: 259–264. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Stefansson SE, Jonsson H, Ingvarsson T, Manolescu I, Jonsson HH, Olafsdottir G, Palsdottir E, Stefansdottire G, Sveinbjornsdottir G, Frigge ML, et al.
-
+- Stefansson SE, Jonsson H, Ingvarsson T, Manolescu I, Jonsson HH, Olafsdottir G, Palsdottir E, Stefansdottire G, Sveinbjornsdottir G, Frigge ML, et al. 
+2003. 
 Genome-wide scan for hand osteoarthritis: A novel mutation in matrilin-3. Am J Hum Genet
 72: 1448–1459. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Stottmann RW, Anderson RM, Klingensmith J. 2001.
+- Stottmann RW, Anderson RM, Klingensmith J. 2001. 
 The BMP antagonists chordin and noggin have essential but redundant roles in mouse mandibular outgrowth. Dev Biol
 240: 457–473. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Stouffer GA, LaMarre J, Gonias SL, Owens GK. 1993.
+- Stouffer GA, LaMarre J, Gonias SL, Owens GK. 1993. 
 Activated α 2 -macroglobulin and transforming growth factor-β1 induce a synergistic smooth muscle cell proliferative response. J Biol Chem
 268: 18340–18344. [ PubMed ] [ Google Scholar ]
 
-- Strate I, Tessadori F, Bakkers J. 2015.
+- Strate I, Tessadori F, Bakkers J. 2015. 
 Glypican4 promotes cardiac specification and differentiation by attenuating canonical Wnt and Bmp signaling. Development
 142: 1767–1776. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Streit A, Stern CD. 1999.
+- Streit A, Stern CD. 1999. 
 Mesoderm patterning and somite formation during node regression: Differential effects of chordin and noggin. Mech Dev
 85: 85–96. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Streit A, Lee KJ, Woo I, Roberts C, Jessell TM, Stern CD. 1998.
+- Streit A, Lee KJ, Woo I, Roberts C, Jessell TM, Stern CD. 1998. 
 Chordin regulates primitive streak development and the stability of induced neural cells, but is not sufficient for neural induction in the chick embryo. Development
 125: 507–519. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Strope S, Rivi R, Metzger T, Manova K, Lacy E. 2004.
+- Strope S, Rivi R, Metzger T, Manova K, Lacy E. 2004. 
 Mouse amnionless, which is required for primitive streak assembly, mediates cell-surface localization and endocytic function of cubilin on visceral endoderm and kidney proximal tubules. Development
 131: 4787–4795. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Stuckenholz C, Lu L, Thakur PC, Choi TY, Shin D, Bahary N. 2013.
+- Stuckenholz C, Lu L, Thakur PC, Choi TY, Shin D, Bahary N. 2013. 
 Sfrp5 modulates both Wnt and BMP signaling and regulates gastrointestinal organogenesis in the zebrafish, Danio rerio . PLoS ONE
 8: e62470. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Sudo S, Avsian-Kretchmer O, Wang LS, Hsueh AJ. 2004.
+- Sudo S, Avsian-Kretchmer O, Wang LS, Hsueh AJ. 2004. 
 Protein related to DAN and cerberus is a bone morphogenetic protein antagonist that participates in ovarian paracrine regulation. J Biol Chem
 279: 23134–23141. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Sugino K, Kurosawa N, Nakamura T, Takio K, Shimasaki S, Ling N, Titani K, Sugino H. 1993.
+- Sugino K, Kurosawa N, Nakamura T, Takio K, Shimasaki S, Ling N, Titani K, Sugino H. 1993. 
 Molecular heterogeneity of follistatin, an activin-binding protein. Higher affinity of the carboxyl-terminal truncated forms for heparan sulfate proteoglycans on the ovarian granulosa cell. J Biol Chem
 268: 15579–15587. [ PubMed ] [ Google Scholar ]
 
 - Sun BI, Bush SM, Collins-Racie LA, LaVallie ER, DiBlasio-Smith EA, Wolfman NM, McCoy JM, Sive HL. 1999. derriere : A TGF-β family member required for posterior development in Xenopus . Development
 126: 1467–1482. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Sun J, Zhuang FF, Mullersman JE, Chen H, Robertson EJ, Warburton D, Liu YH, Shi W. 2006.
+- Sun J, Zhuang FF, Mullersman JE, Chen H, Robertson EJ, Warburton D, Liu YH, Shi W. 2006. 
 BMP4 activation and secretion are negatively regulated by an intracellular gremlin-BMP4 interaction. J Biol Chem
 281: 29349–29356. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Suzuki A, Kaneko E, Maeda J, Ueno N. 1997.
+- Suzuki A, Kaneko E, Maeda J, Ueno N. 1997. 
 Mesoderm induction by BMP-4 and -7 heterodimers. Biochem Biophys Res Commun
 232: 153–156. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Sylva M, Moorman AFM, van den Hoff MJB. 2013.
+- Sylva M, Moorman AFM, van den Hoff MJB. 2013. 
 Follistatin-like 1 in vertebrate development. Birth Defects Res C Embryo Today
 99: 61–69. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Szlama G, Kondas K, Trexler M, Patthy L. 2010.
+- Szlama G, Kondas K, Trexler M, Patthy L. 2010. 
 WFIKKN1 and WFIKKN2 bind growth factors TGFβ1, BMP2 and BMP4 but do not inhibit their signalling activity. FEBS J
 277: 5040–5050. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Szlama G, Trexler M, Patthy L. 2013.
+- Szlama G, Trexler M, Patthy L. 2013. 
 Latent myostatin has significant activity and this activity is controlled more efficiently by WFIKKN1 than by WFIKKN2. FEBS J
 280: 3822–3839. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Takei Y, Ozawa Y, Sato M, Watanabe A, Tabata T. 2004.
+- Takei Y, Ozawa Y, Sato M, Watanabe A, Tabata T. 2004. 
 Three Drosophila EXT genes shape morphogen gradients through synthesis of heparan sulfate proteoglycans. Development
 131: 73–82. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Takeuchi Y, Kodama Y, Matsumoto T. 1994.
+- Takeuchi Y, Kodama Y, Matsumoto T. 1994. 
 Bone matrix decorin binds transforming growth factor-β and enhances its bioactivity. J Biol Chem
 269: 32634–32638. [ PubMed ] [ Google Scholar ]
 
-- Tanaka M, Murakami K, Ozaki S, Imura Y, Tong XP, Watanabe T, Sawaki T, Kawanami T, Kawabata D, Fujii T, et al.
-
+- Tanaka M, Murakami K, Ozaki S, Imura Y, Tong XP, Watanabe T, Sawaki T, Kawanami T, Kawabata D, Fujii T, et al. 
+2010. 
 DIP2 disco-interacting protein 2 homolog A ( Drosophila ) is a candidate receptor for follistatin-related protein/follistatin-like 1—Analysis of their binding with TGF-β superfamily proteins. FEBS J
 277: 4278–4289. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Tanegashima K, Yokota C, Takahashi S, Asashima M. 2000.
+- Tanegashima K, Yokota C, Takahashi S, Asashima M. 2000. 
 Expression cloning of Xantivin , a Xenopus lefty/antivin-related gene, involved in the regulation of activin signaling during mesoderm induction. Mech Dev
 99: 3–14. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Tanegashima K, Haramoto Y, Yokota C, Takahashi S, Asashima M. 2004. Xantivin suppresses the activity of EGF-CFC genes to regulate nodal signaling. Int J Dev Biol
 48: 275–283. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Taneja-Bageshwar S, Gumienny TL. 2012.
+- Taneja-Bageshwar S, Gumienny TL. 2012. 
 Two functional domains in C. elegans glypican LON-2 can independently inhibit BMP-like signaling. Dev Biol
 371: 66–76. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Tavares AT, Andrade S, Silva AC, Belo JA. 2007.
+- Tavares AT, Andrade S, Silva AC, Belo JA. 2007. 
 Cerberus is a feedback inhibitor of Nodal asymmetric signaling in the chick embryo. Development
 134: 2051–2060. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Taylor NA, Van de Ven WJM, Creemers JWM. 2003.
+- Taylor NA, Van de Ven WJM, Creemers JWM. 2003. 
 Curbing activation: Proprotein convertases in homeostasis pathology. FASEB J
 17: 1215–1227. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Thisse C, Thisse B. 1999.
+- Thisse C, Thisse B. 1999. 
 Antivin, a novel and divergent member of the TGFβ superfamily, negatively regulates mesoderm induction. Development
 126: 229–240. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Thompson TB, Lerch TF, Cook RW, Woodruff TK, Jardetzky TS. 2005.
+- Thompson TB, Lerch TF, Cook RW, Woodruff TK, Jardetzky TS. 2005. 
 The structure of the follistatin:activin complex reveals antagonism of both type I and type II receptor binding. Dev Cell
 9: 535–543. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Tian H, Liu J, Chen J, Gatza ML, Blobe GC. 2015.
+- Tian H, Liu J, Chen J, Gatza ML, Blobe GC. 2015. 
 Fibulin-3 is a novel TGF-β pathway inhibitor in the breast cancer microenvironment. Oncogene
 34: 5635–5647. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Timpl R, Sasaki T, Kostka G, Chu ML. 2003.
+- Timpl R, Sasaki T, Kostka G, Chu ML. 2003. 
 Fibulins: A versatile family of extracellular matrix proteins. Nat Rev Mol Cell Biol
 4: 479–489. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Topol LZ, Marx M, Laugier D, Bogdanova NN, Boubnov NV, Clausen PA, Calothy G, Blair DG. 1997.
+- Topol LZ, Marx M, Laugier D, Bogdanova NN, Boubnov NV, Clausen PA, Calothy G, Blair DG. 1997. 
 Identification of drm , a novel gene whose expression is suppressed in transformed cells and which can inhibit growth of normal but not transformed cells in culture. Mol Cell Biol
 17: 4801–4810. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Topol LZ, Bardot B, Zhang Q, Resau J, Huillard E, Marx M, Calothy G, Blair DG. 2000.
+- Topol LZ, Bardot B, Zhang Q, Resau J, Huillard E, Marx M, Calothy G, Blair DG. 2000. 
 Biosynthesis, post-translation modification, and functional characterization of Drm/Gremlin. J Biol Chem
 275: 8785–8793. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Troilo H, Zuk AV, Tunnicliffe RB, Wohl AP, Berry R, Collins RF, Jowitt TA, Sengle G, Baldock C. 2014.
+- Troilo H, Zuk AV, Tunnicliffe RB, Wohl AP, Berry R, Collins RF, Jowitt TA, Sengle G, Baldock C. 2014. 
 Nanosclae structure of the BMP antagonist chordin supports cooperative BMP binding. Proc Natl Acad Sci
 111: 13063–13068. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Troilo H, Barrett AL, Wohl AP, Jowitt TA, Collins RF, Bayley CP, Zuk AV, Sengle G, Baldock C. 2015.
+- Troilo H, Barrett AL, Wohl AP, Jowitt TA, Collins RF, Bayley CP, Zuk AV, Sengle G, Baldock C. 2015. 
 The role of chordin fragments generated by partial tolloid cleavage in regulating BMP activity. Biochem Soc Trans
 43: 795–800. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Tsuchida K, Arai KY, Kuramoto Y, Yamakawa N, Hasegawa Y, Sugino H. 2000.
+- Tsuchida K, Arai KY, Kuramoto Y, Yamakawa N, Hasegawa Y, Sugino H. 2000. 
 Identification and characterization of a novel follistatin-like protein as a binding protein for the TGF-β family. J Biol Chem
 275: 40788–40796. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Tsuda M, Kamimura K, Nakato H, Archer M, Staatz W, Fox B, Humphrey M, Olson S, Futch T, Kaluza V, et al.
-
+- Tsuda M, Kamimura K, Nakato H, Archer M, Staatz W, Fox B, Humphrey M, Olson S, Futch T, Kaluza V, et al. 
+1999. 
 The cell-surface proteoglycan Dally regulates Wingless signalling in Drosophila . Nature
 400: 276–280. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Turing A. 1952.
+- Turing A. 1952. 
 The chemical basis of morphogenesis. Phil Trans B
 237: 37–72. [ Google Scholar ]
 
-- Tzachanis D, Li L, Lafuente EM, Berezovskaya A, Freeman GJ, Boussiotis VA. 2007.
+- Tzachanis D, Li L, Lafuente EM, Berezovskaya A, Freeman GJ, Boussiotis VA. 2007. 
 Twisted gastrulation ( Tsg ) is regulated by Tob and enhances TGF-β signaling in activated T lymphocytes. Blood
 109: 2944–2952. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Tzahor E, Kempf H, Mootoosamy RC, Poon AC, Abzhanov A, Tabin CJ, Dietrich S, Lassar AB. 2003.
+- Tzahor E, Kempf H, Mootoosamy RC, Poon AC, Abzhanov A, Tabin CJ, Dietrich S, Lassar AB. 2003. 
 Antagonists of Wnt and BMP signaling promote the formation of vertebrate head muscle. Genes Dev
 17: 3087–3099. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Ulloa L, Tabibzadeh S. 2001.
+- Ulloa L, Tabibzadeh S. 2001. 
 Lefty inhibits receptor-regulated Smad phosphorylation induced by the activated transforming growth factor-β receptor. J Biol Chem
 276: 21397–21404. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Valera E, Isaacs MJ, Kawakami Y, Izpisua Belmonte JC, Choe S. 2010.
+- Valera E, Isaacs MJ, Kawakami Y, Izpisua Belmonte JC, Choe S. 2010. 
 BMP-2/6 heterodimer is more effective than BMP-2 or BMP-6 homodimers as inductor of differentiation of human embryonic stem cells. PLoS ONE
 5: e11167. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- van Bezooijen RL, Roelen BA, Visser A, van der Wee-Pals L, de Wilt E, Karperien M, Hamersma H, Papapoulos SE, ten Dijke P, Lowik CW. 2004.
+- van Bezooijen RL, Roelen BA, Visser A, van der Wee-Pals L, de Wilt E, Karperien M, Hamersma H, Papapoulos SE, ten Dijke P, Lowik CW. 2004. 
 Sclerostin is an osteocyte-expressed negative regulator of bone formation, but not a classical BMP antagonist. J Exp Med
 199: 805–814. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- van Benzooijen RL, Svensson JP, Eefting D, Visser A, van der Horst G, Karperine M, Quax PH, Vrieling H, Papapoulos SE, ten Dijke P, et al.
-
+- van Benzooijen RL, Svensson JP, Eefting D, Visser A, van der Horst G, Karperine M, Quax PH, Vrieling H, Papapoulos SE, ten Dijke P, et al. 
+2007. 
 Wnt but not BMP signaling is involved in the inhibitory action of sclerostin on BMP-stimulated bone formation. J Bone Miner Res
 22: 19–28. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- van Boxtel AL, Chesebro JE, Heliot C, Ramel MC, Stone RK, Hill CS. 2015.
+- van Boxtel AL, Chesebro JE, Heliot C, Ramel MC, Stone RK, Hill CS. 2015. 
 A temporal window for signal activation dictates the dimensions of a nodal signaling domain. Dev Cell
 35: 175–185. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Verheyden JM, Sun X. 2008.
+- Verheyden JM, Sun X. 2008. 
 An Fgf/Gremlin inhibitory feedback loop triggers termination of limb bud outgrowth. Nature
 454: 638–641. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Vilmos P, Sousa-Neves R, Lukacsovich T, Marsh JL. 2005. crossveinless defines a new family of Twisted-gastrulation-like modulators of bone morphogenetic protein signalling. EMBO Rep
 6: 262–267. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Viviano BL, Paine-Saunders S, Gasiunas N, Gallagher J, Saunders S. 2004.
+- Viviano BL, Paine-Saunders S, Gasiunas N, Gallagher J, Saunders S. 2004. 
 Domain-specific modification of heparan sulfate by Qsulf1 modulates the binding of the bone morphogenetic protein antagonist Noggin. J Biol Chem
 279: 5604–5611. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Vogel P, Liu J, Platt KA, Read RW, Thiel M, Vance RB, Brommage R. 2015.
+- Vogel P, Liu J, Platt KA, Read RW, Thiel M, Vance RB, Brommage R. 2015. 
 Malformation of incisor teeth in Grem2 –/– mice. Vet Pathol
 52: 224–229. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Vonica A, Brivanlou AH. 2006.
+- Vonica A, Brivanlou AH. 2006. 
 An obligatory caravanserai stop on the silk road to neural induction: Inhibition of BMP/GDF signaling. Sem Cell Dev Biol
 17: 117–132. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Vuilleumier R, Springhorn A, Patterson L, Koidl S, Hammerschmidt M, Affolter M, Pyrowalakis G. 2010.
+- Vuilleumier R, Springhorn A, Patterson L, Koidl S, Hammerschmidt M, Affolter M, Pyrowalakis G. 2010. 
 Control of Dpp morphogen signalling by a secreted feedback regulator. Nat Cell Biol
 12: 611–617. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Wadhwa S, Embree MC, Bi Y, Young MF. 2004.
+- Wadhwa S, Embree MC, Bi Y, Young MF. 2004. 
 Regulation, regulatory activities, and function of biglycan. Crit Rev Eukaryot Gene Expr
 14: 301–315. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Wagner DS, Mullins MC. 2002.
+- Wagner DS, Mullins MC. 2002. 
 Modulation of BMP activity in dorsal-ventral pattern formation by the chordin and ogon antagonists. Dev Biol
 245: 109–123. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Wakefield LM, Smith DM, Flanders KC, Sporn MB. 1988.
+- Wakefield LM, Smith DM, Flanders KC, Sporn MB. 1988. 
 Latent transforming growth factor-β from human platelets. J Biol Chem
 263: 7646–7654. [ PubMed ] [ Google Scholar ]
 
-- Wang YC, Ferguson EL. 2005.
+- Wang YC, Ferguson EL. 2005. 
 Spatial bistability of Dpp-receptor interactions during Drosophila dorsal-ventral patterning. Nature
 434: 229–234. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Wang X, Bornslaeger EA, Haub O, Tomihara-Newberger C, Lonberg N, Dinulos MB, Disteche CM, Copeland N, Gilbert DJ, Jenkins NA, et al.
-
+- Wang X, Bornslaeger EA, Haub O, Tomihara-Newberger C, Lonberg N, Dinulos MB, Disteche CM, Copeland N, Gilbert DJ, Jenkins NA, et al. 
+1996. 
 A candidate gene for the amnionless gastrulation stage mouse mutation encodes a TRAF-related protein. Dev Biol
 177: 274–290. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Wang X, Harris RE, Bayston LJ, Ashe HL. 2008.
+- Wang X, Harris RE, Bayston LJ, Ashe HL. 2008. 
 Type IV collagens regulate BMP signalling in Drosophila . Nature
 455: 72–77. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Wardle FC, Welch JV, Dale L. 1999.
+- Wardle FC, Welch JV, Dale L. 1999. 
 Bone morphogenetic protein 1 regulates dorsal-ventral patterning in early Xenopus embryos by degrading chordin, a BMP4 antagonist. Mech Dev
 86: 75–85. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Warren SM, Brunet LJ, Harland RM, Economides AN, Longaker MT. 2003.
+- Warren SM, Brunet LJ, Harland RM, Economides AN, Longaker MT. 2003. 
 The BMP antagonist noggin regulates cranial suture fusion. Nature
 422: 625–629. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Webb DJ, Weaver AM, Atkins-Brady TL, Gonias SL. 1996.
+- Webb DJ, Weaver AM, Atkins-Brady TL, Gonias SL. 1996. 
 Proteinases are isoform-specific regulators of the binding of transforming growth factor β to α2-macroglobulin. Biochem J
 320: 551–555. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Webb TR, Matarin M, Gardner JC, Kelberman D, Hassan H, Ang W, Michaelides M, Ruddle JB, Pennell CE, Yazar S, et al.
-
+- Webb TR, Matarin M, Gardner JC, Kelberman D, Hassan H, Ang W, Michaelides M, Ruddle JB, Pennell CE, Yazar S, et al. 
+2012. 
 X-linked megalocornea caused by mutations in CHRDL1 identifies an essential role for Ventroptin in anterior segment development. Am J Hum Genet
 90: 247–259. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Wilkinson L, Kolle G, Wen D, Piper M, Scott J, Little M. 2003.
+- Wilkinson L, Kolle G, Wen D, Piper M, Scott J, Little M. 2003. 
 CRIM1 regulates the rate of processing and delivery of bone morphogenetic proteins to the cell surface. J Biol Chem
 278: 34181–34188. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Wills A, Harland RM, Khokha MK. 2006.
+- Wills A, Harland RM, Khokha MK. 2006. 
 Twisted gastrulation is required for forebrain specification and cooperates with Chordin to inhibit BMP signaling during X . tropicalis gastrulation. Dev Biol
 289: 166–178. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Winkler DG, Sutherland MK, Geoghegan JC, Yu C, Hayes T, Skonier JE, Shpektor D, Jonas M, Kovacevich BR, Staehling-Hampton K, et al.
-
+- Winkler DG, Sutherland MK, Geoghegan JC, Yu C, Hayes T, Skonier JE, Shpektor D, Jonas M, Kovacevich BR, Staehling-Hampton K, et al. 
+2003. 
 Osteocyte control of bone formation via sclerostin, a novel BMP antagonist. EMBO J
 22: 6267–6276. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Winkler DG, Yu C, Geoghegan JC, Ojala EW, Skonier JE, Shpektor D, Sutherland MK, Latham JA. 2004.
+- Winkler DG, Yu C, Geoghegan JC, Ojala EW, Skonier JE, Shpektor D, Sutherland MK, Latham JA. 2004. 
 Noggin and sclerostin bone morphogenetic protein antagonists form a mutually inhibitory complex. J Biol Chem
 279: 36293–36298. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Winstanley J, Sawala A, Baldock C, Ashe HL. 2015.
+- Winstanley J, Sawala A, Baldock C, Ashe HL. 2015. 
 Synthetic enzyme-substrate tethering obviates the Tolloid–ECM interaction during Drosophila BMP gradient formation. eLife
 4: 05508. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Wolfman NM, McPherron AC, Nappano WN, Davies MV, Song K, Tomkinson KN, Wright JF, Zhao L, Sebald SM, Greenspan DS, et al.
-
+- Wolfman NM, McPherron AC, Nappano WN, Davies MV, Song K, Tomkinson KN, Wright JF, Zhao L, Sebald SM, Greenspan DS, et al. 
+2003. 
 Activation of latent myostatin by the BMP-1/tolloid family of metalloproteases. Proc Natl Acad Sci
 100: 15842–15846. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Wu Z, Horgan CE, Carr O, Owens RT, Iozzo RV, Lechner BE. 2014.
+- Wu Z, Horgan CE, Carr O, Owens RT, Iozzo RV, Lechner BE. 2014. 
 Biglycan and decorin differentially regulate signaling in the fetal membranes. Matrix Biol
 35: 266–275. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Xie J, Fisher S. 2005.
+- Xie J, Fisher S. 2005. 
 Twisted gastrulation enhances BMP signaling through chordin dependent and independent mechanisms. Development
 132: 383–391. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Xu T, Bianco P, Fisher LW, Longenecker G, Smith E, Goldstein S, Bonadio J, Boskey A, Heegaard AM, Sommer B, et al.
-
+- Xu T, Bianco P, Fisher LW, Longenecker G, Smith E, Goldstein S, Bonadio J, Boskey A, Heegaard AM, Sommer B, et al. 
+1998. 
 Targeted disruption of the biglycan gene leads to an osteoporosis-like phenotype in mice. Nature Genet
 20: 78–82. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Xu Q, Wang Y, Dabdoub A, Smallwood PM, Williams J, Woods C, Kelley MW, Jiang L, Tasman W, Zhang K, et al.
-
+- Xu Q, Wang Y, Dabdoub A, Smallwood PM, Williams J, Woods C, Kelley MW, Jiang L, Tasman W, Zhang K, et al. 
+2004. 
 Vascular development in the retina and inner ear: Control by Norrie and frizzled-4, a high-affinity ligand-receptor pair. Cell
 116: 883–895. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Xu J, Qi X, Gong J, Yu M, Zhang F, Sha H, Gao X. 2012a.
+- Xu J, Qi X, Gong J, Yu M, Zhang F, Sha H, Gao X. 2012a. 
 Fstl1 antagonizes BMP signaling and regulates ureter development. PLoS ONE
 7: e32554. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Xu S, Cheng F, Liang J, Wu W, Zhang J. 2012b.
+- Xu S, Cheng F, Liang J, Wu W, Zhang J. 2012b. 
 Maternal xNorrie, a canonical Wnt signaling agonist and a TGF-β antagonist, control early neuroectoderm specification in Xenopus . PLoS Biol
 10: e1001286. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Yabe T, Shimizu T, Muraoka O, Bae YK, Hirata T, Nojima H, Kawakami A, Hirano T, Hibi M. 2003.
+- Yabe T, Shimizu T, Muraoka O, Bae YK, Hirata T, Nojima H, Kawakami A, Hirano T, Hibi M. 2003. 
 Ogon/Secreted Frizzled functions as a negative feedback regulator of Bmp signaling. Development
 130: 2705–2716. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Yamada S, Nakamura J, Asada M, Takase M, Matsusaka T, Iguchi T, Yamada R, Tanaka M, Higashi AY, Okuda T, et al.
-
+- Yamada S, Nakamura J, Asada M, Takase M, Matsusaka T, Iguchi T, Yamada R, Tanaka M, Higashi AY, Okuda T, et al. 
+2014. 
 Twisted gastrulation, a BMP antagonist, exacerbates podocyte injury. PLoS ONE
 9: e89135. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Yamaguchi Y, Mann DM, Ruoslahti E. 1990.
+- Yamaguchi Y, Mann DM, Ruoslahti E. 1990. 
 Negative regulation of transforming growth factor-β by the proteoglycan decorin. Nature
 346: 281–284. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Yamamoto TS, Iemura S, Takagi C, Shimasaki S, Ueno N. 2000.
+- Yamamoto TS, Iemura S, Takagi C, Shimasaki S, Ueno N. 2000. 
 Characterization of follistatin isoforms in early Xenopus embryogenesis. Int J Dev Biol
 44: 341–348. [ PubMed ] [ Google Scholar ]
 
-- Yamanaka O, Yuan Y, Coulson-Thomas VJ, Gesteira TF, Call MK, Zhang Y, Zhang J, Chang SH, Xie C, Liu CY, et al.
-
+- Yamanaka O, Yuan Y, Coulson-Thomas VJ, Gesteira TF, Call MK, Zhang Y, Zhang J, Chang SH, Xie C, Liu CY, et al. 
+2013. 
 Lumican binds ALK5 to promote epithelium wound healing. PLoS ONE
 8: e82730. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Yamanishi T, Katsu K, Funahashi J, Yumoto E, Yokoucchi Y. 2007. Dan is required for normal morphogenesis and patterning in the developing chick inner ear. Dev Growth Differ
 49: 13–26. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Yamashita H, ten Dijke P, Huylebroeck D, Sampath TK, Andries M, Smith JC, Heldin CH, Miyazono K. 1995.
+- Yamashita H, ten Dijke P, Huylebroeck D, Sampath TK, Andries M, Smith JC, Heldin CH, Miyazono K. 1995. 
 Osteogenic protein-1 binds to activin type II receptors and induces certain activin-like effects. J Cell Biol
 130: 217–226. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Yanagita M, Oka M, Watabe T, Iguchi H, Niida A, Takahashi S, Akiyama T, Miyazono K, Yanagisawa M, Sakurai T. 2004.
+- Yanagita M, Oka M, Watabe T, Iguchi H, Niida A, Takahashi S, Akiyama T, Miyazono K, Yanagisawa M, Sakurai T. 2004. 
 USAG-1: A bone morphogenetic protein antagonist abundantly expressed in the kidney. Biochem Biophys Res Commun
 316: 490–500. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Yanagita M, Okuda T, Endo S, Tanaka M, Takahashi K, Sugiyama F, Kunita S, Takahashi S, Fukatsu A, Yanagisawa M, et al.
-
+- Yanagita M, Okuda T, Endo S, Tanaka M, Takahashi K, Sugiyama F, Kunita S, Takahashi S, Fukatsu A, Yanagisawa M, et al. 
+2006. 
 Uterine sensitization-associated gene-1 (USAG-1), a novel BMP antagonist expressed in the kidney, accelerates tubular injury. J Clin Invest
 116: 70–79. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Yang X, Trehan SK, Guan Y, Sun C, Moore DC, Jayasuriya CT, Chen Q. 2014.
+- Yang X, Trehan SK, Guan Y, Sun C, Moore DC, Jayasuriya CT, Chen Q. 2014. 
 Matrilin-3 inhibits chondrocyte hypertrophy asa a bone morphogenetic protein-2 antagonist. J Biol Chem
 289: 34768–34779. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Yao Y, Bennett BJ, Wang X, Rosenfeld ME, Giachelli C, Lusis AJ, Bostrom KI. 2010.
+- Yao Y, Bennett BJ, Wang X, Rosenfeld ME, Giachelli C, Lusis AJ, Bostrom KI. 2010. 
 Inhibition of bone morphogenetic proteins against atherosclerosis and vascular calcification. Circ Res
 107: 485–494. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Yao Y, Jumabay M, Wang A, Bostrom KI. 2011.
+- Yao Y, Jumabay M, Wang A, Bostrom KI. 2011. 
 Matrix Gla protein deficiency causes arteriovenous malformations in mice. J Clin Invest
 121: 2993–3004. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Yao Y, Jumabay M, Ly A, Radparvar M, Wang AH, Abdmaulen R, Bostrom KI. 2012.
+- Yao Y, Jumabay M, Ly A, Radparvar M, Wang AH, Abdmaulen R, Bostrom KI. 2012. 
 Crossveinless 2 regulates bone morphogenetic protein 9 in human and mouse vascular endothelium. Blood
 119: 5037–5047. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Ye Y, Hu W, Guo F, Zhang W, Wang J, Chen A. 2012.
+- Ye Y, Hu W, Guo F, Zhang W, Wang J, Chen A. 2012. 
 Glycosaminoglycan chains of biglycan promote bone morphogenetic protein-4-induced osteoblast differentiation. Int J Mol Med
 30: 1075–1080. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Yeo CY, Whitman M. 2001.
+- Yeo CY, Whitman M. 2001. 
 Nodal signals to Smads through Cripto-dependent and Cripto-independent mechanisms. Mol Cell
 7: 949–957. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Yokota C, Kofron M, Zuck M, Houston DW, Isaacs H, Asashima M, Wylie CC, Heasman J. 2003.
+- Yokota C, Kofron M, Zuck M, Houston DW, Isaacs H, Asashima M, Wylie CC, Heasman J. 2003. 
 A novel role for a nodal-related protein; Xnr3 regulates convergent extension movements via the FGF receptor. Development
 130: 2199–2212. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Yokouchi Y, Vogan KJ, Pearse RV II, Tabin CJ. 1999.
+- Yokouchi Y, Vogan KJ, Pearse RV II, Tabin CJ. 1999. 
 Antagonistic signaling by Caronte , a novel Cerberus -related gene, establishes left–right asymmetric gene expression. Cell
 98: 573–583. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Young MF, Bi Y, Ameye L, Chen X. 2003.
+- Young MF, Bi Y, Ameye L, Chen X. 2003. 
 Biglycan knockout mice: New models for musculoskeletal diseases. Glycoconj J
 19: 257–262. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Yu K, Srinivasan S, Shimmi O, Biehs B, Rashka KE, Kimelman D, O’Connor MB, Bier E. 2000.
+- Yu K, Srinivasan S, Shimmi O, Biehs B, Rashka KE, Kimelman D, O’Connor MB, Bier E. 2000. 
 Processing of the Drosophila Sog protein creates a novel BMP inhibitory activity. Development
 127: 2143–2154. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Zacchigna L, Vecchione C, Notte A, Cordenonsi M, Dupont S, Maretto S, Cifelli G, Ferrari A, Maffei A, Fabbro C, et al.
-
+- Zacchigna L, Vecchione C, Notte A, Cordenonsi M, Dupont S, Maretto S, Cifelli G, Ferrari A, Maffei A, Fabbro C, et al. 
+2006. 
 Emilin1 links TGF-β maturation to blood pressue homeostasis. Cell
 124: 929–942. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Zakin L, De Robertis EM. 2004.
+- Zakin L, De Robertis EM. 2004. 
 Inactivation of mouse Twisted gastrulation reveals its role in promoting Bmp4 activity during forebrain development. Development
 131: 413–424. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Zakin L, Reversade B, Kuroda H, Lyons KM, De Robertis EM. 2005.
+- Zakin L, Reversade B, Kuroda H, Lyons KM, De Robertis EM. 2005. 
 Sirenomelia in Bmp7 and Tsg compound mutant mice: Requirement for Bmp signaling in the development of ventral posterior mesoderm. Development
 132: 2489–2499. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Zakin L, Metzinger CA, Chang EY, Coffinier C, De Robertis EM. 2008.
+- Zakin L, Metzinger CA, Chang EY, Coffinier C, De Robertis EM. 2008. 
 Development of the vertebral morphogenetic field in the mouse: Interactions between Crossveinless-2 and Twisted Gastrulation. Dev Biol
 323: 6–18. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Zakin L, Chang EY, Plouhinec JL, De Robertis EM. 2010.
+- Zakin L, Chang EY, Plouhinec JL, De Robertis EM. 2010. 
 Crossveinless-2 is required for the relocalization of Chordin protein within the vertebral field in mouse embryos. Dev Biol
 347: 204–215. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Zanetti M, Braghetta P, Sabatelli P, Mura I, Doliana R, Colombatti A, Volpin D, Bonaldo P, Bressan GM. 2004.
+- Zanetti M, Braghetta P, Sabatelli P, Mura I, Doliana R, Colombatti A, Volpin D, Bonaldo P, Bressan GM. 2004. 
 EMILIN-1 deficiency induces elastogenesis and vascular cell defects. Mol Cell Biol
 24: 638–650. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Zebboudj AF, Imura M, Bostrom K. 2002.
+- Zebboudj AF, Imura M, Bostrom K. 2002. 
 Matrix GLA protein, a regulatory protein for bone morphogenetic protein-2. J Biol Chem
 277: 4388–4394. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Zhang Y, Zhang Q. 2009.
+- Zhang Y, Zhang Q. 2009. 
 Bone morphogenetic protein-7 and gremlin: New emerging therapeutic targets for diabetic nephropathy. Biochem Biophys Res Commun
 383: 1–3. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Zhang D, Ferguson CM, O’Keefe RJ, Puzas JE, Rosier RN, Reynolds PR. 2002.
+- Zhang D, Ferguson CM, O’Keefe RJ, Puzas JE, Rosier RN, Reynolds PR. 2002. 
 A role for the BMP antagonist chordin in endochondral ossification. J Bone Miner Res
 17: 293–300. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Zhang JL, Huang Y, Qiu LY, Nickel J, Sebald W. 2007.
+- Zhang JL, Huang Y, Qiu LY, Nickel J, Sebald W. 2007. 
 von Willebrand factor type C domain-containing proteins regulate bone morphogenetic protein signaling through different recognition mechanisms. J Biol Chem
 282: 20002–20014. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Zhang JL, Qiu LY, Kotzsch A, Weidauer S, Patterson L, Hammerschmidt M, Sebald W, Mueller TD. 2008.
+- Zhang JL, Qiu LY, Kotzsch A, Weidauer S, Patterson L, Hammerschmidt M, Sebald W, Mueller TD. 2008. 
 Crystal structure analysis reveals how the chordin family member crossveinless 2 blocks BMP-2 receptor binding. Dev Cell
 14: 739–750. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Zhang JL, Patterson LJ, Qiu LY, Graziussi D, Sebald W, Hammerschmidt M. 2010.
+- Zhang JL, Patterson LJ, Qiu LY, Graziussi D, Sebald W, Hammerschmidt M. 2010. 
 Binding between crossveinless-2 and chordin von Willebrand factor type C domains promotes BMP signaling by blocking chordin activity. PLoS ONE
 5: e12846. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Zhang F, Zhao Y, Chao Y, Muir K, Han Z. 2013.
+- Zhang F, Zhao Y, Chao Y, Muir K, Han Z. 2013. 
 Cubilin and amnionless mediate protein reabsorption in Drosophila nephrocytes. J Am Soc Nephrol
 24: 209–216. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Zhong Y, Lu L, Zhou J, Li Y, Liu Y, Clemmons DR, Duan C. 2011.
+- Zhong Y, Lu L, Zhou J, Li Y, Liu Y, Clemmons DR, Duan C. 2011. 
 IGF binding protein 3 exerts its ligand-independent action by antagonizing BMP in zebrafish embryos. J Cell Sci
 124: 1925–1935. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Zhu L, Marvin MJ, Gardiner A, Lassar AB, Mercola M, Stern CD, Levin M. 1999a. Cerberus regulates left–right asymmetry of the embryonic head and heart. Curr Biol
 9: 931–938. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Zhu Y, Oganesian A, Keene DR, Sandell LJ. 1999b.
+- Zhu Y, Oganesian A, Keene DR, Sandell LJ. 1999b. 
 Type IIA procollagen containing the cysteine-rich amino propeptide is deposited in the extracellular matrix of prechondrogenic tissue and binds to TGF-β1 and BMP-2. J Cell Biol
 144: 1069–1080. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Zimmerman LB, De Jesus-Escobar JM, Harland RM. 1996.
+- Zimmerman LB, De Jesus-Escobar JM, Harland RM. 1996. 
 The Spemann organizer signal noggin binds and inactivates bone morphogenetic protein 4. Cell
 86: 599–606. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Zimmers TA, Davies MV, Koniaris LG, Haynes P, Esquela AF, Tomkinson KN, McPherron AC, Wolfman NM, Lee SJ. 2002.
+- Zimmers TA, Davies MV, Koniaris LG, Haynes P, Esquela AF, Tomkinson KN, McPherron AC, Wolfman NM, Lee SJ. 2002. 
 Induction of cachexia in mice by systemically administered myostatin. Science
 29: 1486–1488. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Zong Z, Tees S, Miyanji F, Fauth C, Reilly C, Lopez E, Tredwell S, Goldberg YP, Delaney A, Eydoux P, et al.
-
+- Zong Z, Tees S, Miyanji F, Fauth C, Reilly C, Lopez E, Tredwell S, Goldberg YP, Delaney A, Eydoux P, et al. 
+2015. 
 BMPER variants associated with a novel, attenuated subtype of diaphanospondylodysostosis. J Hum Genet
 60: 743–747. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Zuniga A, Haramis AP, McMahon AP, Zeller R. 1999.
+- Zuniga A, Haramis AP, McMahon AP, Zeller R. 1999. 
 Signal relay by BMP antagonism controls the SHH/FGF4 feedback loop in vertebrate limb buds. Nature
 401: 598–602. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Zusman S, Wieschaus E. 1985.
+- Zusman S, Wieschaus E. 1985. 
 Requirement for zygotic gene activity during gastrulation in Drosophila melanogaster . Dev Biol
 111: 359–371. [ DOI ] [ PubMed ] [ Google Scholar ]
-
-## Bibliography
-
-- {{cite key="Nakamura_et_al__1990" text="Nakamura et al., 1990"}}
-- {{cite key="Sugino_et_al__1993" text="Sugino et al., 1993"}}
-- {{cite key="Schneyer_et_al__1994" text="Schneyer et al., 1994"}}
-- {{cite key="Hashimoto_et_al__2000" text="Hashimoto et al., 2000"}}
-- {{cite key="Sidis_et_al__2001" text="Sidis et al., 2001"}}
-- {{cite key="Keutmann_et_al__2004" text="Keutmann et al., 2004"}}
-- {{cite key="Winter_et_al__1996" text="Winter et al., 1996"}}
-- {{cite key="Thompson_et_al__2005" text="Thompson et al., 2005"}}
-- {{cite key="Harrington_et_al__2006" text="Harrington et al., 2006"}}
-- {{cite key="Inouye_et_al__1991" text="Inouye et al., 1991"}}
-- {{cite key="Nakamura_et_al__1991" text="Nakamura et al., 1991"}}
-- {{cite key="Hashimoto_et_al__1997" text="Hashimoto et al., 1997"}}
-- {{cite key="Kretser_1998" text="Kretser, 1998"}}
-- {{cite key="Bilezikjian_et_al__2012" text="Bilezikjian et al., 2012"}}
-- {{cite key="Fainsod_et_al__1997" text="Fainsod et al., 1997"}}
-- {{cite key="Iemura_et_al__1998" text="Iemura et al., 1998"}}
-- {{cite key="Amthor_et_al__2002" text="Amthor et al., 2002"}}
-- {{cite key="Hemmati_Brivanlou_et_al__1994" text="Hemmati-Brivanlou et al., 1994"}}
-- {{cite key="Yamamoto_et_al__2000" text="Yamamoto et al., 2000"}}
-- {{cite key="Yamashita_et_al__1995" text="Yamashita et al., 1995"}}
-- {{cite key="Liem_et_al__1997" text="Liem et al., 1997"}}
-- {{cite key="Amthor_et_al__2004" text="Amthor et al., 2004"}}
-- {{cite key="Lee_and_McPherron_2001" text="Lee and McPherron, 2001"}}
-- {{cite key="Zimmers_et_al__2002" text="Zimmers et al., 2002"}}
-- {{cite key="Otsuka_et_al__2001" text="Otsuka et al., 2001"}}
-- {{cite key="Gamer_et_al__1999" text="Gamer et al., 1999"}}
-- {{cite key="Dosch_and_Niehrs_2000" text="Dosch and Niehrs, 2000"}}
-- {{cite key="Tanaka_et_al__2010" text="Tanaka et al., 2010"}}
-- {{cite key="Geng_et_al__2011" text="Geng et al., 2011"}}
-- {{cite key="Xu_et_al__2012a" text="Xu et al., 2012a"}}
-- {{cite key="Sylva_et_al__2013" text="Sylva et al., 2013"}}
-- {{cite key="Tsuchida_et_al__2000" text="Tsuchida et al., 2000"}}
-- {{cite key="Schneyer_et_al__2001" text="Schneyer et al., 2001"}}
-- {{cite key="Sidis_et_al__2002" text="Sidis et al., 2002"}}
-- {{cite key="Hill_et_al__2002" text="Hill et al., 2002"}}
-- {{cite key="Cash_et_al__2012" text="Cash et al., 2012"}}
-- {{cite key="Mukherjee_et_al__2007" text="Mukherjee et al., 2007"}}
-- {{cite key="Evdokimova_et_al__2012" text="Evdokimova et al., 2012"}}
-- {{cite key="Hill_et_al__2003" text="Hill et al., 2003"}}
-- {{cite key="Kondas_et_al__2008" text="Kondas et al., 2008"}}
-- {{cite key="Szlama_et_al__2013" text="Szlama et al., 2013"}}
-- {{cite key="Szlama_et_al__2010" text="Szlama et al., 2010"}}
-- {{cite key="Eib_and_Martens_1996" text="Eib and Martens, 1996"}}
-- {{cite key="Horie_et_al__2000" text="Horie et al., 2000"}}
-- {{cite key="Chang_et_al__2003" text="Chang et al., 2003"}}
-- {{cite key="Harms_and_Chang_2003" text="Harms and Chang, 2003"}}
-- {{cite key="Smith_and_Harland_1992" text="Smith and Harland, 1992"}}
-- {{cite key="Lamb_et_al__1993" text="Lamb et al., 1993"}}
-- {{cite key="Smith_et_al__1993" text="Smith et al., 1993"}}
-- {{cite key="Furthauer_et_al__1999" text="Furthauer et al., 1999"}}
-- {{cite key="Fletcher_et_al__2004" text="Fletcher et al., 2004"}}
-- {{cite key="Eroshkin_et_al__2006" text="Eroshkin et al., 2006"}}
-- {{cite key="Zimmerman_et_al__1996" text="Zimmerman et al., 1996"}}
-- {{cite key="Merino_et_al__1999a" text="Merino et al., 1999a"}}
-- {{cite key="Chang_and_Hemmati_Brivanlou_1999" text="Chang and Hemmati-Brivanlou, 1999"}}
-- {{cite key="Aspenberg_et_al__2001" text="Aspenberg et al., 2001"}}
-- {{cite key="Beck_et_al__2001" text="Beck et al., 2001"}}
-- {{cite key="Haudenschild_et_al__2004" text="Haudenschild et al., 2004"}}
-- {{cite key="Bayramov_et_al__2011" text="Bayramov et al., 2011"}}
-- {{cite key="Seemann_et_al__2009" text="Seemann et al., 2009"}}
-- {{cite key="Song_et_al__2010" text="Song et al., 2010"}}
-- {{cite key="Groppe_et_al__2002" text="Groppe et al., 2002"}}
-- {{cite key="Paine_Saunders_et_al__2002" text="Paine-Saunders et al., 2002"}}
-- {{cite key="Alborzinia_et_al__2012" text="Alborzinia et al., 2012"}}
-- {{cite key="Viviano_et_al__2004" text="Viviano et al., 2004"}}
-- {{cite key="Brunet_et_al__1998" text="Brunet et al., 1998"}}
-- {{cite key="McMahon_et_al__1998" text="McMahon et al., 1998"}}
-- {{cite key="Botchkarev_et_al__1999" text="Botchkarev et al., 1999"}}
-- {{cite key="Bachiller_et_al__2000" text="Bachiller et al., 2000"}}
-- {{cite key="Anderson_et_al__2002" text="Anderson et al., 2002"}}
-- {{cite key="Dionne_et_al__2002" text="Dionne et al., 2002"}}
-- {{cite key="Warren_et_al__2003" text="Warren et al., 2003"}}
-- {{cite key="Khokha_et_al__2005" text="Khokha et al., 2005"}}
-- {{cite key="Hul_2002" text="Hul, 2002"}}
-- {{cite key="Molina_et_al__2009" text="Molina et al., 2009"}}
-- {{cite key="Chandramore_et_al__2010" text="Chandramore et al., 2010"}}
-- {{cite key="Sasai_et_al__1994" text="Sasai et al., 1994"}}
-- {{cite key="Piccolo_et_al__1996" text="Piccolo et al., 1996"}}
-- {{cite key="Larrain_et_al__2000" text="Larrain et al., 2000"}}
-- {{cite key="Millet_et_al__2001" text="Millet et al., 2001"}}
-- {{cite key="Joubin_and_Stern_1999" text="Joubin and Stern, 1999"}}
-- {{cite key="Robertis_2005" text="Robertis, 2005"}}
-- {{cite key="Hammerschmidt_et_al__1996a" text="Hammerschmidt et al., 1996a"}}
-- {{cite key="Schulte_Merker_et_al__1997" text="Schulte-Merker et al., 1997"}}
-- {{cite key="Streit_et_al__1998" text="Streit et al., 1998"}}
-- {{cite key="Streit_and_Stern_1999" text="Streit and Stern, 1999"}}
-- {{cite key="Stottmann_et_al__2001" text="Stottmann et al., 2001"}}
-- {{cite key="Zhang_et_al__2002" text="Zhang et al., 2002"}}
-- {{cite key="Oelgeschlager_et_al__2003a" text="Oelgeschlager et al., 2003a"}}
-- {{cite key="Bachiller_et_al__2003" text="Bachiller et al., 2003"}}
-- {{cite key="Rentzsch_et_al__2007" text="Rentzsch et al., 2007"}}
-- {{cite key="Francois_et_al__1994" text="Francois et al., 1994"}}
-- {{cite key="Francois_and_Bier_1995" text="Francois and Bier, 1995"}}
-- {{cite key="Holley_et_al__1995" text="Holley et al., 1995"}}
-- {{cite key="Schmidt_et_al__1995" text="Schmidt et al., 1995"}}
-- {{cite key="Biehs_et_al__1996" text="Biehs et al., 1996"}}
-- {{cite key="Neul_and_Ferguson_1998" text="Neul and Ferguson, 1998"}}
-- {{cite key="Nguyen_et_al__1998" text="Nguyen et al., 1998"}}
-- {{cite key="Ashe_and_Levine_1999" text="Ashe and Levine, 1999"}}
-- {{cite key="Decotto_and_Ferguson_2001" text="Decotto and Ferguson, 2001"}}
-- {{cite key="Eldar_et_al__2002" text="Eldar et al., 2002"}}
-- {{cite key="Connor_2003" text="Connor, 2003"}}
-- {{cite key="Shimmi_et_al__2005a" text="Shimmi et al., 2005a"}}
-- {{cite key="Wang_and_Ferguson_2005" text="Wang and Ferguson, 2005"}}
-- {{cite key="DeCotto_and_Ferguson_2001" text="DeCotto and Ferguson, 2001"}}
-- {{cite key="Wagner_and_Mullins_2002" text="Wagner and Mullins, 2002"}}
-- {{cite key="Zakin_et_al__2010" text="Zakin et al., 2010"}}
-- {{cite key="Shimell_et_al__1991" text="Shimell et al., 1991"}}
-- {{cite key="Maeno_et_al__1993" text="Maeno et al., 1993"}}
-- {{cite key="Nguyen_et_al__1994" text="Nguyen et al., 1994"}}
-- {{cite key="Finelli_et_al__1995" text="Finelli et al., 1995"}}
-- {{cite key="Scott_et_al__1999" text="Scott et al., 1999"}}
-- {{cite key="Blader_et_al__1997" text="Blader et al., 1997"}}
-- {{cite key="Marques_et_al__1997" text="Marques et al., 1997"}}
-- {{cite key="Piccolo_et_al__1997" text="Piccolo et al., 1997"}}
-- {{cite key="Serpe_et_al__2005" text="Serpe et al., 2005"}}
-- {{cite key="Yu_et_al__2000" text="Yu et al., 2000"}}
-- {{cite key="Troilo_et_al__2014" text="Troilo et al., 2014"}}
-- {{cite key="Peluso_et_al__2011" text="Peluso et al., 2011"}}
-- {{cite key="Lee_et_al__2009" text="Lee et al., 2009"}}
-- {{cite key="Pappano_et_al__2003" text="Pappano et al., 2003"}}
-- {{cite key="Berry_et_al__2010" text="Berry et al., 2010"}}
-- {{cite key="Srinivasan_et_al__2002" text="Srinivasan et al., 2002"}}
-- {{cite key="Goodman_et_al__1998" text="Goodman et al., 1998"}}
-- {{cite key="Connors_et_al__1999" text="Connors et al., 1999"}}
-- {{cite key="Wardle_et_al__1999" text="Wardle et al., 1999"}}
-- {{cite key="Blitz_et_al__2000" text="Blitz et al., 2000"}}
-- {{cite key="Jasuja_et_al__2006" text="Jasuja et al., 2006"}}
-- {{cite key="Plouhinec_et_al__2013" text="Plouhinec et al., 2013"}}
-- {{cite key="Huang_et_al__2009" text="Huang et al., 2009"}}

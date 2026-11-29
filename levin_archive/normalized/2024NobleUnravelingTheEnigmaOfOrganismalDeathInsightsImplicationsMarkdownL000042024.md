@@ -269,7 +269,7 @@ A novel approach to high-quality postmortem tissue procurement: the GTEx Project
 - 20. Larson J, Drew KL, Folkow LP, Milton SL, Park TJ. No oxygen? No problem! Intrinsic brain tolerance to hypoxia in vertebrates. J Exp Biol
 217: 1024–1039, 2014. doi: 10.1242/jeb.085381. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 21. Parnia S, Keshavarz Shirazi T, Patel J, Tran L, Sinha N, O’Neill C, , et al.
+- 21. Parnia S, Keshavarz Shirazi T, Patel J, Tran L, Sinha N, O’Neill C, , et al. 
 AWAreness during REsuscitation—II: a multi-center study of consciousness and awareness in cardiac arrest. Resuscitation
 191: 109903, 2023. doi: 10.1016/j.resuscitation.2023.109903. [ DOI ] [ PubMed ] [ Google Scholar ]
 

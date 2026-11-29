@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\0000UnknownFrogLatex"
 quality: "ok"
 quality_reasons: ""
 ---
-
 # frog
 
 the EPSRC grant EP/L018896/1.
@@ -590,7 +589,6 @@ Using network reductions it is not hard to verify that for SRW on $_d,n$ we have
 
 Using the Markov property $-1$ times in conjunction with Markov's inequality we get that (for SRW on $_d,n$) $_x[T_y >2 _a,b _a[T_b] ] 2^- $ for all $ $ and hence for all $x,y$ such that $ |x y |$ we have that $_x[T_y^2] _a,b (_a[T_b])^2$ and so $_x[T_y^2] (_x[T_y])^2$. It follows from the Paley-Zygmund inequality that $_x[T_y> c_0 d^n n] c_1>0 $ for some absolute constants $c_0,c_1>0$. It is easy to see that this implies that starting from $x$ for some $c_0',c_1'>0$ the probability that the number of returns to the leaf set prior to $T_y$ is at least $c_0' d^n n$ is at least $c_1'$. In particular, (using $s nd^n$ and the aforementioned coupling) the walk $( X_i)_i 0 $ satisfies that started from $x$ the probability that $ T_y $ is bounded from below (uniformly in all $x,y $ with $ |x y | n/2$).
 
-We now prove .
  As we later verify, since $$ is independent of $(X_i)_i 0 $ (in the aforementioned coupling) it suffices to show that for all $t 1$ we have that
 
  M(t):= _y[ t] _d (dt)+d^-nt.
@@ -729,7 +727,6 @@ while for all $C_2>0$ there exists some $c_1>0$, depending only on $C_2$, such t
  _v[T_ = t] c_1d^-(n-1) .
 
 We first prove . By $_v _d,n_v[T_] 8d^n-1 $. Hence by Markov's inequality $_v _d,n_v[T_ 16d^n-1] 1/2 $. Averaging over $(X_16jd^n-1)_j=1^i $ and applying the Markov property $i$ times yields [_v _d,n_v[T_ 16id^n-1] ( _v _d,n_v[T_ 16d^n-1] )^i 2^-i. ]
-We now prove .
 First, observe that it suffices to consider the case that $v=o $ (by symmetry, any leaf achieves the minimum). Consider the aforementioned birth and death chain $(Y_s)_s=0^$ started from state $n$. The excursions from $n$ to itself can be partitioned into ones during which the chain does not visit 0 and ones in which it does. Let $_i$ be the length of the $i$th excursion of the former type and let [ Z:=T_0- s<T_0:Y_s=n ] be the length of the journey from $n$ to 0 in the first excursion of the latter type. Denote the number of excursions of the former type prior to $T_0$ by [U:=| 0<s<T_0 :Y_s=n |. ] By , [_n^]n[[Z>4n] _0^]n[[T_n>4n] e^-c_3n. ] Let $t 16n$ and $:= t/8 $. Let $S_:=_i=1^ _i $. Using the fact that for all $i$ we have that $_n^]n[[_i] d-1 4$ (cf. ) and $_n^]n[[e^ _i]< $ for some $>0$ we get that [_n^]n[ _n^]n[ e^-c_4 e^-c_4t/8. ] By , Bonferroni inequality and the fact that $= t/8 d^n-1/8$ we have that [_n^]n[[U ] q_n-1-2q_n-1^2 0.5 q_n-1 c_5 t d^-(n-1). ] Finally,
  [_o[T_ t] _n^]n[ ] [ =_n^]n[[U ]_n^]n[_n^]n[[Z 4n] ctd^-(n-1). ]
 Conversely, as $_i 2$ for all $i$, if we write $m:= 2 $ we have that [_o[T_ t] _n^]n[ mq_n-1 td^-(n-1). ] The proof of is similar to that of , using the fact that the law of $U $ under $_n^]n[ $ is Geometric with parameter $q_n-1$. It is left as an exercise.
@@ -827,7 +824,6 @@ Using and the fact that $d^k-1 t d^k $ we get that for $j k + C _d t $ we have [
  & (4+o(1)) _|x| ( _j = |x | ^k-2 2^- 16d^j d^ |x |-j+_j=k-1^ k+ C _d t , n _x[M_t=j]d^ |x |-j ) & C' _|x| _x[M_t=k-1] d^ |x |-k+1, d^ |x |-k & C (x) d^-(k-1)(-c td^-(k-1) ),d^-k .
 
 This concludes the proof of .
-We now prove .
 
 Fix some $u _d,n , v $.
 Now fix some $ | u v | k n $ and some $ d^k-1 t d^k$. For simplicity, we assume that $t$, $ |u |$ and $n$ are even. Using it is not hard to show that there exist some $,'>0$ such that [_u[M_t/2=k=M_t ] ' _u[M_t/2 =k] . ]
@@ -858,7 +854,6 @@ We begin with the proof of . Fix $k,t,A$ and $y$ as in . We first argue that the
  [1+_d t a(t) p_v(t) a(t) 1+_d t , ]
  Using the fact that $_v e_v(s)=_y[| i:i s, , X_i |]= ( s)$ (as it is at most $s$ and by the paragraph following is at least $s _n s/4 $, where as before $$ is the stationary distribution of $(|X_j|)_j=0^$) summing over $v $ concludes the proof of .
 
-We now prove .
 Again, it suffices to consider the case that $z (_y)$. Let $z (_y)$. We argue that
  [ s_1,s_2 1, _z[|R_t | s_1+s_2] _z[|R_t | s_1]_z[|R_t | s_2]. ]
 To see this, let $(j):= i:|R_i |=j $. Then given that $(s_1) t $, in order that also $(s_1+s_2) t $ the walk, which at time $(s_1)$ is at some leaf, has to visit $s_2$ new leafs in $t-(s_1) t $ steps.
@@ -874,7 +869,6 @@ inequality (e.g. ).
 For the first inequality in we argue that the walk conditioned on $X_t _y(d^k)$, denoted by $( X_)_=0^$, can be coupled with the unconditional walk $( X_)_=0^$, both started from $z ( _y)$, such that (1) $| X_| | X_| $ for all $$ and (2) whenever $| X_| = | X_| $ and $X_ _y(d^k) $ we have that $X_= X_ $. In fact, the same remains true when the walk conditioned on $ |X_t | k $ takes the role of either $(X_)_=0^t$ or of $( X_)_=0^t$ in the previous statement (and the other walk playing the same role it previously had). We leave this as an exercise. Hence in order to prove it remains to verify that indeed $_z[|R_t A |] g(t)$.
 
  By Lemma with probability at least $c_6>0$ the walk reaches the root of $_y(d^k)$ and then by time $t/2$ returns to $(_y(d^k)) $ before escaping $_y(d^k)$. On this event, the expected number of visits to $(_y(d^k)) $ between time $t/2$ and time $t$ is at least $c_7 t$. By symmetry, on the aforementioned event, every $v (_y(d^k)) $ has the same contribution to the aforementioned mean. Using the same reasoning as in the proof of , it follows that $_z[T_v t] d^k_d (dt) $ for every $v (_y(d^k))$. This concludes the proof of by summing over all $v A$.
-We now prove .
 
 In the setup of part (ii), by Lemma for all $z _x $ and $32i t d^i-1 $ we have
 

@@ -116,77 +116,71 @@ Supplementary Tables 1 and 2**Supplementary Table 1. Forelimb morphological outc
 
 ## Bibliography
 
-- {{cite key="R8" doi="10.1073/pnas.74.10.4528" pmid="270701" text="BORGENS et al., 1977"}}
-- {{cite key="R9" doi="10.1002/jez.1402090304" pmid="490133" text="BORGENS et al., 1979b"}}
-- {{cite key="R10" doi="10.1002/jez.1402090106" pmid="314968" text="BORGENS et al., 1979c"}}
-- {{cite key="R67" doi="10.1016/j.gde.2019.06.014" pmid="31442749" text="WHITED et al., 2019"}}
-- {{cite key="R42" doi="10.1016/j.ydbio.2017.08.032" pmid="29291972" text="MCLAUGHLIN et al., 2018"}}
-- {{cite key="R4" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="BATES, 2015"}}
-- {{cite key="R34" doi="10.1016/j.biosystems.2017.08.009" pmid="28855098" text="LEVIN et al., 2018"}}
-- {{cite key="R24" doi="10.4172/2329-6577.1000105" text="FUNK, 2013"}}
-- {{cite key="R1" doi="10.1242/dev.02812" pmid="17329365" text="ADAMS et al., 2007"}}
-- {{cite key="R64" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" text="TSENG et al., 2010"}}
-- {{cite key="R2" doi="10.1242/bio.20133665" pmid="23519324" text="ADAMS et al., 2013"}}
-- {{cite key="R7" text="BORGENS et al., 1979a"}}
-- {{cite key="R58" text="SMITH, 1981"}}
-- {{cite key="R33" doi="10.1038/srep18353" pmid="26678416" text="LEPPIK et al., 2015"}}
-- {{cite key="R48" doi="10.1073/pnas.0901923106" pmid="19706392" text="PALACIOS-PRADO et al., 2009"}}
-- {{cite key="R37" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" text="LEVIN et al., 2017"}}
-- {{cite key="R25" doi="10.3389/fphys.2015.00143" pmid="26029113" text="FUNK, 2015"}}
-- {{cite key="R41" doi="10.1016/j.copbio.2018.03.008" pmid="29684787" text="MATHEWS et al., 2018"}}
-- {{cite key="R49" doi="10.1371/journal.pgen.1004080" pmid="24453984" text="PERATHONER et al., 2014"}}
-- {{cite key="R29" doi="10.1016/j.ydbio.2008.02.051" pmid="18406403" text="HOPTAK-SOLGA et al., 2008"}}
-- {{cite key="R18" doi="10.1242/dev.146647" pmid="28684627" text="DAHAL et al., 2017"}}
-- {{cite key="R38" doi="10.1038/s41467-018-07661-5" pmid="30560870" text="LI et al., 2018"}}
-- {{cite key="R5" doi="10.1242/dev.086900" pmid="23250205" text="BEANE et al., 2013"}}
-- {{cite key="R21" doi="10.1016/j.bpj.2019.01.029" pmid="30799071" text="DURANT et al., 2019"}}
-- {{cite key="R53" doi="10.1016/s0092-8674(01)00342-7" pmid="11371347" text="PLASTER et al., 2001"}}
-- {{cite key="R59" doi="10.1016/j.cell.2004.09.011" pmid="15454078" text="SPLAWSKI et al., 2004"}}
-- {{cite key="R30" doi="10.1016/j.ajhg.2015.01.003" pmid="25683120" text="CHONG et al., 2015"}}
-- {{cite key="R57" doi="10.1038/ng.3153" pmid="25420144" text="SIMONS et al., 2015"}}
-- {{cite key="R61" doi="10.1371/journal.pcbi.1002936" pmid="23505351" text="STEWART et al., 2013"}}
-- {{cite key="R6" doi="10.1242/dmm.005561" pmid="20959630" text="BLACKISTON et al., 2011"}}
-- {{cite key="R28" doi="10.1242/dev.011387" pmid="18216177" text="HINARD et al., 2008"}}
-- {{cite key="R35" doi="10.1006/dbio.1998.9024" pmid="9806775" text="LEVIN et al., 1998"}}
-- {{cite key="R43" doi="10.1172/JCI17959" pmid="12750402" text="MIAKE et al., 2003"}}
-- {{cite key="R45" doi="10.1002/jcp.21451" pmid="18393272" text="ONKAL et al., 2008"}}
-- {{cite key="R23" doi="10.1158/1078-0432.CCR-05-0327" pmid="16061851" text="FRASER, 2005"}}
-- {{cite key="R65" doi="10.1038/29202" pmid="9716127" text="WHITE et al., 1998"}}
-- {{cite key="R55" doi="10.1007/s004390050839" pmid="9856479" text="RICHARD et al., 1998"}}
-- {{cite key="R27" doi="10.1006/taap.1995.1011" pmid="7530866" text="GUAN, 1995"}}
-- {{cite key="R17" doi="10.1006/taap.1995.1215" pmid="7482532" text="CRISWELL et al., 1995"}}
-- {{cite key="R39" doi="10.1210/endo.138.10.5567" pmid="9322966" text="LI et al., 1997"}}
-- {{cite key="R36" doi="10.1242/dev.126.21.4703" pmid="10518488" text="LEVIN et al., 1999"}}
-- {{cite key="R15" doi="10.1016/j.bioelechem.2018.04.013" pmid="29723806" text="CERVERA et al., 2018"}}
-- {{cite key="R63" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="SUNDELACRUZ et al., 2009"}}
-- {{cite key="R51" doi="10.1016/j.pbiomolbio.2018.03.008" pmid="29626560" text="PIETAK et al., 2018"}}
-- {{cite key="R50" doi="10.1098/rsif.2017.0425" pmid="28954851" text="PIETAK et al., 2017"}}
-- {{cite key="R12" doi="10.1021/acs.jpclett.0c00641" pmid="32243754" text="CERVERA et al., 2020a"}}
-- {{cite key="R14" doi="10.1016/j.pbiomolbio.2019.06.004" pmid="31255702" text="CERVERA et al., 2019"}}
-- {{cite key="R13" doi="10.1016/j.bioelechem.2019.107410" pmid="31821903" text="CERVERA et al., 2020b"}}
-- {{cite key="R20" doi="10.1111/joa.12150" pmid="24325444" text="DIOGO et al., 2014"}}
-- {{cite key="R32" pmid="12376111" text="KHAN et al., 2002"}}
-- {{cite key="R54" doi="10.1126/science.1252960" pmid="25082703" text="RASPOPOVIC et al., 2014"}}
-- {{cite key="R56" doi="10.1126/science.1226804" pmid="23239739" text="SHETH et al., 2012"}}
-- {{cite key="R19" doi="10.1242/dev.078592" pmid="22949619" text="DAHAL et al., 2012"}}
-- {{cite key="R52" doi="10.1002/jbmr.3474" pmid="29813186" text="PINI et al., 2018"}}
-- {{cite key="R26" doi="10.1089/bioe.2019.0003" pmid="34471808" text="GEORGE et al., 2019"}}
-- {{cite key="R40" doi="10.1083/jcb.138.5.1125" pmid="9281589" text="MAKARENKOVA et al., 1997"}}
-- {{cite key="R44" doi="10.1146/annurev-cellbio-092910-154115" pmid="21801016" text="NACU et al., 2011"}}
-- {{cite key="R60" doi="10.1016/j.cbpa.2015.05.003" pmid="26079047" text="ST-PIERRE et al., 2015"}}
-- {{cite key="R31" doi="10.1016/j.neuron.2012.06.040" pmid="22958819" text="JIN et al., 2012"}}
-- {{cite key="R22" doi="10.1126/science.1260922" pmid="25678659" text="FOSQUE et al., 2015"}}
-- {{cite key="R11" doi="10.1016/j.celrep.2016.12.063" pmid="28099853" text="BRYANT et al., 2017"}}
-- {{cite key="R68" doi="10.1242/dev.087734" pmid="23344705" text="WHITED et al., 2013"}}
-- {{cite key="R62" doi="10.1159/000110439" pmid="17982261" text="STRUTZ-SEEBOHM et al., 2007"}}
-- {{cite key="R16" doi="10.1016/j.jneumeth.2005.03.010" pmid="16111763" text="CHIONI et al., 2005"}}
-- {{cite key="R66" doi="10.1073/pnas.1211816109" pmid="22869739" text="WHITED et al., 2012"}}
-- {{cite key="R3" doi="10.1113/JP271930" pmid="26864374" text="ADAMS et al., 2016"}}
-- {{cite key="R4" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="BATES et al., 2015"}}
-- {{cite key="R23" doi="10.1158/1078-0432.CCR-05-0327" pmid="16061851" text="FRASER et al., 2005"}}
-- {{cite key="R24" doi="10.4172/2329-6577.1000105" text="FUNK et al., 2013"}}
-- {{cite key="R25" doi="10.3389/fphys.2015.00143" pmid="26029113" text="FUNK et al., 2015"}}
-- {{cite key="R27" doi="10.1006/taap.1995.1011" pmid="7530866" text="GUAN et al., 1995"}}
-- {{cite key="R46" doi="10.1242/dev.073759" pmid="22159581" text="PAI et al., 2012"}}
-- {{cite key="R47" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" text="PAI et al., 2015"}}
-- {{cite key="R58" text="SMITH et al., 1981"}}
+- {{cite key="R1" doi="10.1242/dev.02812" pmid="17329365" text="ADAMS et al., 2007"}} ADAMS, MASI, LEVIN (2007). H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration Development
+- {{cite key="R2" doi="10.1242/bio.20133665" pmid="23519324" text="ADAMS et al., 2013"}} ADAMS, TSENG, LEVIN (2013). Light-activation of the Archaerhodopsin H(+)-pump reverses age-dependent loss of vertebrate regeneration: sparking system-level controls in vivo Biology open
+- {{cite key="R3" doi="10.1113/JP271930" pmid="26864374" text="ADAMS et al., 2016"}} ADAMS, UZEL, AKAGI et al. (2016). Bioelectric signalling via potassium channels: a mechanism for craniofacial dysmorphogenesis in KCNJ2-associated Andersen-Tawil Syndrome J Physiol
+- {{cite key="R4" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="BATES et al., 2015"}} BATES (2015). Ion Channels in Development and Cancer Annu Rev Cell Dev Biol
+- {{cite key="R5" doi="10.1242/dev.086900" pmid="23250205" text="BEANE et al., 2013"}} BEANE, MOROKUMA, LEMIRE et al. (2013). Bioelectric signaling regulates head and organ size during planarian regeneration Development
+- {{cite key="R6" doi="10.1242/dmm.005561" pmid="20959630" text="BLACKISTON et al., 2011"}} BLACKISTON, ADAMS, LEMIRE et al. (2011). Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway Disease Mod. Mech
+- {{cite key="R7" text="BORGENS et al., 1979a"}} BORGENS, VANABLE, JAFFE (1979a). Small artificial currents enhance Xenopus limb regeneration J. Exp. Zool
+- {{cite key="R8" doi="10.1073/pnas.74.10.4528" pmid="270701" text="BORGENS et al., 1977"}} BORGENS, VANABLE, JAFFE (1977).  Bioelectricity and regeneration: large currents leave the stumps of regenerating newt limbs
+- {{cite key="R9" doi="10.1002/jez.1402090304" pmid="490133" text="BORGENS et al., 1979b"}} BORGENS, VANABLE, JAFFE (1979b). Reduction of sodium dependent stump currents disturbs urodele limb regeneration J. Exp. Zool
+- {{cite key="R10" doi="10.1002/jez.1402090106" pmid="314968" text="BORGENS et al., 1979c"}} BORGENS, VANABLE, JAFFE (1979c). Role of subdermal current shunts in the failure of frogs to regenerate J. Exp. Zool
+- {{cite key="R11" doi="10.1016/j.celrep.2016.12.063" pmid="28099853" text="BRYANT et al., 2017"}} BRYANT, JOHNSON, DITOMMASO et al. (2017). A Tissue-Mapped Axolotl De Novo Transcriptome Enables Identification of Limb Regeneration Factors Cell Rep
+- {{cite key="R12" doi="10.1021/acs.jpclett.0c00641" pmid="32243754" text="CERVERA et al., 2020a"}} CERVERA, LEVIN, MAFE (2020a). Bioelectrical Coupling of Single-Cell States in Multicellular Systems J. Phys. Chem. Lett
+- {{cite key="R13" doi="10.1016/j.bioelechem.2019.107410" pmid="31821903" text="CERVERA et al., 2020b"}} CERVERA, MESEGUER, LEVIN et al. (2020b). Bioelectrical model of head-tail patterning based on cell ion channels and intercellular gap junctions Bioelectrochem
+- {{cite key="R14" doi="10.1016/j.pbiomolbio.2019.06.004" pmid="31255702" text="CERVERA et al., 2019"}} CERVERA, PAI, LEVIN et al. (2019). From non-excitable single-cell to multicellular bioelectrical states supported by ion channels and gap junction proteins: Electrical potentials as distributed controllers Prog Biophys Mol Biol
+- {{cite key="R15" doi="10.1016/j.bioelechem.2018.04.013" pmid="29723806" text="CERVERA et al., 2018"}} CERVERA, PIETAK, LEVIN et al. (2018). Bioelectrical coupling in multicellular domains regulated by gap junctions: A conceptual approach Bioelectrochem
+- {{cite key="R16" doi="10.1016/j.jneumeth.2005.03.010" pmid="16111763" text="CHIONI et al., 2005"}} CHIONI, FRASER, PANI et al. (2005). A novel polyclonal antibody specific for the Na(v)1.5 voltage-gated Na(+) channel ‘neonatal’ splice form J Neurosci Methods
+- {{cite key="R17" doi="10.1006/taap.1995.1215" pmid="7482532" text="CRISWELL et al., 1995"}} CRISWELL, LOCHCARUSO (1995). Lindane-Induced Elimination of Gap Junctional Communication in Rat Uterine Myocytes Is Mediated by an Arachidonic Acid-Sensitive cAMP-Independent Mechanism Toxicol Appl Pharmacol
+- {{cite key="R18" doi="10.1242/dev.146647" pmid="28684627" text="DAHAL et al., 2017"}} DAHAL, PRADHAN, BATES (2017). Inwardly rectifying potassium channels influenceDrosophilawingmorphogenesis by regulating Dpp release Development
+- {{cite key="R19" doi="10.1242/dev.078592" pmid="22949619" text="DAHAL et al., 2012"}} DAHAL, RAWSON, GASSAWAY et al. (2012). An inwardly rectifying K+ channel is required for patterning Development
+- {{cite key="R20" doi="10.1111/joa.12150" pmid="24325444" text="DIOGO et al., 2014"}} DIOGO, MURAWALA, TANAKA (2014). Is salamander hindlimb regeneration similar to that of the forelimb? Anatomical and morphogenetic analysis of hindlimb muscle regeneration in GFP-transgenic axolotls as a basis for regenerative and developmental studies J Anat
+- {{cite key="R21" doi="10.1016/j.bpj.2019.01.029" pmid="30799071" text="DURANT et al., 2019"}} DURANT, BISCHOF, FIELDS et al. (2019). The Role of Early Bioelectric Signals in the Regeneration of Planarian Anterior/Posterior Polarity Biophys J
+- {{cite key="R22" doi="10.1126/science.1260922" pmid="25678659" text="FOSQUE et al., 2015"}} FOSQUE, SUN, DANA et al. (2015). Labeling of active neural circuits in vivo with designed calcium integrators Science
+- {{cite key="R23" doi="10.1158/1078-0432.CCR-05-0327" pmid="16061851" text="FRASER et al., 2005"}} FRASER (2005). Voltage-Gated Sodium Channel Expression and Potentiation of Human Breast Cancer Metastasis Clin Cancer Res
+- {{cite key="R24" doi="10.4172/2329-6577.1000105" text="FUNK et al., 2013"}} FUNK (2013). Ion gradients in tissue and organ biology Biol Syst
+- {{cite key="R25" doi="10.3389/fphys.2015.00143" pmid="26029113" text="FUNK et al., 2015"}} FUNK (2015). Endogenous electric fields as guiding cue for cell migration Front Physiol
+- {{cite key="R26" doi="10.1089/bioe.2019.0003" pmid="34471808" text="GEORGE et al., 2019"}} GEORGE, ISNER, BATES (2019). Ion Channels in Bone Morphogenetic Protein Signaling Bioelectricity
+- {{cite key="R27" doi="10.1006/taap.1995.1011" pmid="7530866" text="GUAN et al., 1995"}} GUAN (1995). Changes in Gap Junction Permeability, Gap Junction Number, and Connexin43 Expression in Lindane-Treated Rat Liver Epithelial Cells Toxicol Appl Pharmacol
+- {{cite key="R28" doi="10.1242/dev.011387" pmid="18216177" text="HINARD et al., 2008"}} HINARD, BELIN, KONIG et al. (2008). Initiation of human myoblast differentiation via dephosphorylation of Kir2.1 K+ channels at tyrosine 242 Development
+- {{cite key="R29" doi="10.1016/j.ydbio.2008.02.051" pmid="18406403" text="HOPTAK-SOLGA et al., 2008"}} HOPTAK-SOLGA, NIELSEN, JAIN et al. (2008). Connexin43 (GJA1) is required in the population of dividing cells during fin regeneration Dev Biol
+- {{cite key="R30" doi="10.1016/j.ajhg.2015.01.003" pmid="25683120" text="CHONG et al., 2015"}} CHONG, MCMILLIN, SHIVELY et al. (2015). De Novo Mutations in NALCN Cause a Syndrome Characterized by Congenital Contractures of the Limbs and Face, Hypotonia, and Developmental Delay Am. J. Hum. Genet
+- {{cite key="R31" doi="10.1016/j.neuron.2012.06.040" pmid="22958819" text="JIN et al., 2012"}} JIN, HAN, PLATISA et al. (2012). Single Action Potentials and Subthreshold Electrical Events Imaged in Neurons with a Fluorescent Protein Voltage Probe Neuron
+- {{cite key="R32" pmid="12376111" text="KHAN et al., 2002"}} KHAN, LINKHART, SIMON (2002). Different regulation of T-box genes Tbx4 and Tbx5 during limb development and limb regeneration Dev. Biol
+- {{cite key="R33" doi="10.1038/srep18353" pmid="26678416" text="LEPPIK et al., 2015"}} LEPPIK, FROEMEL, SLAVICI et al. (2015). Effects of electrical stimulation on rat limb regeneration, a new look at an old model Sci Rep
+- {{cite key="R34" doi="10.1016/j.biosystems.2017.08.009" pmid="28855098" text="LEVIN et al., 2018"}} LEVIN, MARTYNIUK (2018). The bioelectric code: An ancient computational medium for dynamic control of growth and form Biosystems
+- {{cite key="R35" doi="10.1006/dbio.1998.9024" pmid="9806775" text="LEVIN et al., 1998"}} LEVIN, MERCOLA (1998). Gap Junctions Are Involved in the Early Generation of Left–Right Asymmetry Dev Biol
+- {{cite key="R36" doi="10.1242/dev.126.21.4703" pmid="10518488" text="LEVIN et al., 1999"}} LEVIN, MERCOLA (1999). Gap junction-mediated transfer of left-right patterning signals in the earlychick blastoderm is upstream of Shh asymmetry in the node Development
+- {{cite key="R37" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" text="LEVIN et al., 2017"}} LEVIN, PEZZULO, FINKELSTEIN (2017). Endogenous Bioelectric Signaling Networks: Exploiting Voltage Gradients for Control of Growth and Form Ann. Rev. Biomed. Engin
+- {{cite key="R38" doi="10.1038/s41467-018-07661-5" pmid="30560870" text="LI et al., 2018"}} LI, CHO, REID et al. (2018). Calcium oscillations coordinate feather mesenchymal cell movement by SHH dependent modulation of gap junction networks Nature Comm
+- {{cite key="R39" doi="10.1210/endo.138.10.5567" pmid="9322966" text="LI et al., 1997"}} LI, MATHER (1997). Lindane, an inhibitor of gap junction formation, abolishes oocyte directed follicle organizing activity in vitro Endocrinol
+- {{cite key="R40" doi="10.1083/jcb.138.5.1125" pmid="9281589" text="MAKARENKOVA et al., 1997"}} MAKARENKOVA, BECKER, TICKLE et al. (1997). Fibroblast Growth Factor 4 Directs Gap Junction Expression in the Mesenchyme of the Vertebrate Limb Bud J. Cell Biol
+- {{cite key="R41" doi="10.1016/j.copbio.2018.03.008" pmid="29684787" text="MATHEWS et al., 2018"}} MATHEWS, LEVIN (2018). The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering Curr Opin Biotechnol
+- {{cite key="R42" doi="10.1016/j.ydbio.2017.08.032" pmid="29291972" text="MCLAUGHLIN et al., 2018"}} MCLAUGHLIN, LEVIN (2018). Bioelectric signaling in regeneration: Mechanisms of ionic controls of growth and form Dev Biol
+- {{cite key="R43" doi="10.1172/JCI17959" pmid="12750402" text="MIAKE et al., 2003"}} MIAKE, MARBÁN, NUSS (2003). Functional role of inward rectifier current in heart probed by Kir2.1 overexpression and dominant-negative suppression J Clin Invest
+- {{cite key="R44" doi="10.1146/annurev-cellbio-092910-154115" pmid="21801016" text="NACU et al., 2011"}} NACU, TANAKA (2011). Limb Regeneration: A New Development? Annu Rev Cell Dev Biol
+- {{cite key="R45" doi="10.1002/jcp.21451" pmid="18393272" text="ONKAL et al., 2008"}} ONKAL, MATTIS, FRASER et al. (2008). Alternative splicing of Nav1.5: An electrophysiological comparison of ‘neonatal’ and ‘adult’ isoforms and critical involvement of a lysine residue J Cell Physiol
+- {{cite key="R46" doi="10.1242/dev.073759" pmid="22159581" text="PAI et al., 2012"}} PAI, AW, SHOMRAT et al. (2012). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis Development
+- {{cite key="R47" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" text="PAI et al., 2015"}} PAI, LEMIRE, PARE et al. (2015). Endogenous Gradients of Resting Potential Instructively Pattern Embryonic Neural Tissue via Notch Signaling and Regulation of Proliferation J Neurosci
+- {{cite key="R48" doi="10.1073/pnas.0901923106" pmid="19706392" text="PALACIOS-PRADO et al., 2009"}} PALACIOS-PRADO, BUKAUSKAS (2009). Heterotypic gap junction channels as voltage-sensitive valves for intercellular signaling Proc Natl Acad Sci USA
+- {{cite key="R49" doi="10.1371/journal.pgen.1004080" pmid="24453984" text="PERATHONER et al., 2014"}} PERATHONER, DAANE, HENRION et al. (2014). Bioelectric Signaling Regulates Size in Zebrafish Fins PLoS Genet
+- {{cite key="R50" doi="10.1098/rsif.2017.0425" pmid="28954851" text="PIETAK et al., 2017"}} PIETAK, LEVIN (2017). Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation J R Soc Interface
+- {{cite key="R51" doi="10.1016/j.pbiomolbio.2018.03.008" pmid="29626560" text="PIETAK et al., 2018"}} PIETAK, LEVIN (2018). Bioelectrical control of positional information in development and regeneration: A review of conceptual and computational advances Prog Biophys Mol Biol
+- {{cite key="R52" doi="10.1002/jbmr.3474" pmid="29813186" text="PINI et al., 2018"}} PINI, GIULIANO, MATONTI et al. (2018). Osteogenic and chondrogenic master genes expression is dependent on the Kir2.1 potassium channel through the bone morphogenetic protein pathway J Bone Miner Res
+- {{cite key="R53" doi="10.1016/s0092-8674(01)00342-7" pmid="11371347" text="PLASTER et al., 2001"}} PLASTER, TAWIL, TRISTANI-FIROUZI et al. (2001). Mutations in Kir2.1 Cause the Developmental and Episodic Electrical Phenotypes of Andersen’s Syndrome Cell
+- {{cite key="R54" doi="10.1126/science.1252960" pmid="25082703" text="RASPOPOVIC et al., 2014"}} RASPOPOVIC, MARCON, RUSSO et al. (2014). Digit patterning is controlled by a Bmp-Sox9-Wnt Turing network modulated by morphogen gradients Science
+- {{cite key="R55" doi="10.1007/s004390050839" pmid="9856479" text="RICHARD et al., 1998"}} RICHARD, WHITE, SMITH et al. (1998). Functional defects of Cx26 resulting from a heterozygous missense mutation in a family with dominant deaf-mutism and palmoplantar keratoderma Hum Genet
+- {{cite key="R56" doi="10.1126/science.1226804" pmid="23239739" text="SHETH et al., 2012"}} SHETH, MARCON, BASTIDA et al. (2012). Hox Genes Regulate Digit Patterning by Controlling the Wavelength of a Turing-Type Mechanism Science
+- {{cite key="R57" doi="10.1038/ng.3153" pmid="25420144" text="SIMONS et al., 2015"}} SIMONS, RASH, CRAWFORD et al. (2015). Mutations in the voltage-gated potassium channel gene KCNH1 cause Temple-Baraitser syndrome and epilepsy Nature Genet
+- {{cite key="R58" text="SMITH et al., 1981"}} SMITH (1981). The role of electrode position in the electrical induction of limb regeneration in subadult rats Bioelectrochem. Bioenerg
+- {{cite key="R59" doi="10.1016/j.cell.2004.09.011" pmid="15454078" text="SPLAWSKI et al., 2004"}} SPLAWSKI, TIMOTHY, SHARPE et al. (2004). CaV1.2 Calcium Channel Dysfunction Causes a Multisystem Disorder Including Arrhythmia and Autism Cell
+- {{cite key="R60" doi="10.1016/j.cbpa.2015.05.003" pmid="26079047" text="ST-PIERRE et al., 2015"}} ST-PIERRE, CHAVARHA, LIN (2015). Designs and sensing mechanisms of genetically encoded fluorescent voltage indicators Curr. Opin. Chem. Biol
+- {{cite key="R61" doi="10.1371/journal.pcbi.1002936" pmid="23505351" text="STEWART et al., 2013"}} STEWART, RASCÓN, TIAN et al. (2013). Comparative RNA-seq Analysis in the Unsequenced Axolotl: The Oncogene Burst Highlights Early Gene Expression in the Blastema PLoS Comput Biol
+- {{cite key="R62" doi="10.1159/000110439" pmid="17982261" text="STRUTZ-SEEBOHM et al., 2007"}} STRUTZ-SEEBOHM, GUTCHER, DECHER et al. (2007). Comparison of Potent Kv1.5 Potassium Channel Inhibitors Reveals the Molecular Basis for Blocking Kinetics and Binding Mode Cell Physiol Biochem
+- {{cite key="R63" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="SUNDELACRUZ et al., 2009"}} SUNDELACRUZ, LEVIN, KAPLAN (2009). Role of membrane potential in the regulation of cell proliferation and differentiation Stem cell rev. report
+- {{cite key="R64" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" text="TSENG et al., 2010"}} TSENG, BEANE, LEMIRE et al. (2010). Induction of vertebrate regeneration by a transient sodium current J Neurosci
+- {{cite key="R65" doi="10.1038/29202" pmid="9716127" text="WHITE et al., 1998"}} WHITE, DEANS, KELSELL et al. (1998). Connexin mutations in deafness Nature
+- {{cite key="R66" doi="10.1073/pnas.1211816109" pmid="22869739" text="WHITED et al., 2012"}} WHITED, LEHOCZKY, TABIN (2012). Inducible genetic system for the axolotl Proc. Natl. Acad. Sci. USA
+- {{cite key="R67" doi="10.1016/j.gde.2019.06.014" pmid="31442749" text="WHITED et al., 2019"}} WHITED, LEVIN (2019). Bioelectrical controls of morphogenesis: from ancient mechanisms of cell coordination to biomedical opportunities Curr Opin Genet Dev
+- {{cite key="R68" doi="10.1242/dev.087734" pmid="23344705" text="WHITED et al., 2013"}} WHITED, TSAI, BEIER et al. (2013). Pseudotyped retroviruses for infecting axolotl in vivo and in vitro Development

@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2022DechirajuOnChipOnDemandDeliveryOfKFor.md"
 quality: "ok"
 quality_reasons: ""
 ---
-
 # On-chip on-demand delivery of K + for in vitro bioelectronics Open Access
 
 Harika Dechiraju
@@ -112,13 +111,9 @@ Close author information for Marco Rolandi
 
 Department of Electrical and Computer Engineering, University of California Santa Cruz
 
-, Santa Cruz, California 95060,
-
 USA
 
 Department of Applied Mathematics and Statistics, University of California Santa Cruz
-
-, Santa Cruz, California 95060,
 
 USA
 
@@ -130,13 +125,9 @@ USA
 
 Genomics Institute, University of California Santa Cruz
 
-, Santa Cruz, California 95060,
-
 USA
 
 Institute for the Biology of Stem Cells, University of California Santa Cruz
-
-, Santa Cruz, California 95060,
 
 USA
 

@@ -134,7 +134,7 @@ The authors declare that no conflict of interest exists.
 
 ## References
 
-- 1. Fields C, Levin M..
+- 1. Fields C, Levin M.. 
 Competency in navigating arbitrary spaces as an invariant for analyzing cognition in diverse embodiments. Entropy (Basel)
 2022;24:819. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -142,35 +142,35 @@ Competency in navigating arbitrary spaces as an invariant for analyzing cognitio
 Sociological perspectives on life transitions. Ann Rev Sociol
 1993;19:353–73. [ Google Scholar ]
 
-- 3. Lyons CE, Razzoli M, Bartolomucci A..
+- 3. Lyons CE, Razzoli M, Bartolomucci A.. 
 The impact of life stress on hallmarks of aging and accelerated senescence: connections in sickness and in health. Neurosci Biobehav Rev
 2023;153:105359. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 4. Picard M, McEwen BS, Epel ESet al. An energetic view of stress: focus on mitochondria. Front Neuroendocrinol
 2018;49:72–85. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 5. Pontzer H, Yamada Y, Sagayama Het al.
+- 5. Pontzer H, Yamada Y, Sagayama Het al. 
 Daily energy expenditure through the human life course. Science
 2021;373:808–12. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 6. Han S, Lee M, Shin Yet al. Mitochondrial integrated stress response controls lung epithelial cell fate. Nature
 2023;620:890–7. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 7. McGrath JJ, Al-Hamzawi A, Alonso Jet al.
+- 7. McGrath JJ, Al-Hamzawi A, Alonso Jet al. 
 Age of onset and cumulative risk of mental disorders: a cross-national analysis of population surveys from 29 countries. Lancet Psychiatry
 2023;10:668–81. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 8. Ellis BJ, Sheridan MA, Belsky Jet al. Why and how does early adversity influence development? Toward an integrated model of dimensions of environmental experience. Dev Psychopathol
 2022;34:447–71. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 9. Fields C, Levin M..
+- 9. Fields C, Levin M.. 
 Regulative development as a model for origin of life and artificial life studies. Biosystems
 2023;229:104927. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 10. Friston K, Levin M, Sengupta Bet al. Knowing one’s place: a free-energy approach to pattern regulation. J R Soc Interface
 2015;12:20141383. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 11. Pezzulo G, Levin M..
+- 11. Pezzulo G, Levin M.. 
 Top-down models in biology: explanation and control of complex living systems above the molecular level. J R Soc Interface
 2016;13:20160555. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -182,19 +182,19 @@ The need for a concept of shape homeostasis. Biosystems
 Ion gradients in tissue and organ biology. Biol Syst
 2013; 2:105
 
-- 14. Funk RHW, Scholkmann F..
+- 14. Funk RHW, Scholkmann F.. 
 The significance of bioelectricity on all levels of organization of an organism Part 1: from the subcellular level to cells. Prog Biophys Mol Biol
 2023;177:185–201. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 15. Clawson WP, Levin M..
+- 15. Clawson WP, Levin M.. 
 Endless forms most beautiful 20: teleonomy and the bioengineering of chimaeric and synthetic organisms. Biol J Linn Soc
 2022;139:141. [ Google Scholar ]
 
-- 16. Davies J, Levin M..
+- 16. Davies J, Levin M.. 
 Synthetic morphology via active and agential matter. Nat Bioeng
 2022;1:46–59. [ Google Scholar ]
 
-- 17. Bongard J, Levin M..
+- 17. Bongard J, Levin M.. 
 Living things are not (20th Century) machines: updating mechanism metaphors in light of the modern science of machine behavior. Front Ecol Evolut
 2021;9:650726. [ Google Scholar ]
 
@@ -212,7 +212,7 @@ Inherency of form and function in animal development and evolution. Front Physio
 - 21. Davidson LA. Epithelial machines that shape the embryo. Trends Cell Biol
 2012;22:82–7. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 22. Mammoto T, Ingber DE..
+- 22. Mammoto T, Ingber DE.. 
 Mechanical control of tissue and organ development. Development
 2010;137:1407–20. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -234,14 +234,14 @@ Bioelectric signaling as a unique regulator of development and regeneration. Dev
 - 27. Graudenzi A, Serra R, Villani Met al. Dynamical properties of a boolean model of gene regulatory network with memory. J Comput Biol
 2011;18:1291–303. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 28. Huang S, Ernberg I, Kauffman S..
+- 28. Huang S, Ernberg I, Kauffman S.. 
 Cancer attractors: a systems view of tumors from a gene network dynamics and developmental perspective. Semin Cell Dev Biol
 2009;20:869–76. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 29. Pai VP, Martyniuk CJ, Echeverri Ket al. Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation. Regeneration (Oxf)
 2016;3:3–25. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 30. Biswas S, Clawson W, Levin M..
+- 30. Biswas S, Clawson W, Levin M.. 
 Learning in transcriptional network models: computational discovery of pathway-level memory and effective interventions. Int J Mol Sci
 2022;24:285. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -251,18 +251,18 @@ Learning in transcriptional network models: computational discovery of pathway-l
 - 32. Mathews J, Chang AJ, Devlin Let al. Cellular signaling pathways as plastic, proto-cognitive systems: implications for biomedicine. Patterns (N Y)
 2023;4:100737. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 33. Lagasse E, Levin M..
+- 33. Lagasse E, Levin M.. 
 Future medicine: from molecular pathways to the collective intelligence of the body. Trends Mol Med
 2023;29:687–710. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 34. Lynch M, Marinov GK..
+- 34. Lynch M, Marinov GK.. 
 The bioenergetic costs of a gene. Proc Natl Acad Sci USA
 2015;112:15690–5. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 35. Jewett MC, Miller ML, Chen Yet al. Continued protein synthesis at low [ATP] and [GTP] enables cell adaptation during energy limitation. J Bacteriol
 2009;191:1083–91. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 36. Brackston RD, Lakatos E, Stumpf MPH..
+- 36. Brackston RD, Lakatos E, Stumpf MPH.. 
 Transition state characteristics during cell differentiation. PLoS Comput Biol
 2018;14:e1006405. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -272,11 +272,11 @@ Transition state characteristics during cell differentiation. PLoS Comput Biol
 - 38. Poganik JR, Zhang B, Baht GSet al. Biological age is increased by stress and restored upon recovery. Cell Metab
 2023;35:807–20.e5. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 39. Bobba-Alves N, Juster RP, Picard M..
+- 39. Bobba-Alves N, Juster RP, Picard M.. 
 The energetic cost of allostasis and allostatic load. Psychoneuroendocrinology
 2022;146:105951. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 40. Niebel B, Leupold S, Heinemann M..
+- 40. Niebel B, Leupold S, Heinemann M.. 
 An upper limit on Gibbs energy dissipation governs cellular metabolism. Nat Metab
 2019;1:125–32. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -287,7 +287,7 @@ An upper limit on Gibbs energy dissipation governs cellular metabolism. Nat Meta
 Energy constraint as a novel mechanism linking exercise and health. Physiology (Bethesda)
 2018;33:384–93. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 43. Buttgereit F, Brand MD..
+- 43. Buttgereit F, Brand MD.. 
 A hierarchy of ATP-consuming processes in mammalian cells. Biochem J
 1995;312 ( Pt 1):163–7. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -298,7 +298,7 @@ Energy transduction and the mind–mitochondria connection. The Biochemist
 - 45. Yang J, Liu X, Bhalla Ket al. Prevention of apoptosis by Bcl-2: release of cytochrome c from mitochondria blocked. Science
 1997;275:1129–32. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 46. Monzel AS, Enríquez JA, Picard M..
+- 46. Monzel AS, Enríquez JA, Picard M.. 
 Multifaceted mitochondria: moving mitochondrial science beyond function and dysfunction. Nat Metab
 2023;5:546–62. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -308,7 +308,7 @@ Multifaceted mitochondria: moving mitochondrial science beyond function and dysf
 - 48. Coelho P, Fão L, Mota Set al. Mitochondrial function and dynamics in neural stem cells and neurogenesis: implications for neurodegenerative diseases. Ageing Res Rev
 2022;80:101667. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 49. Chakrabarty RP, Chandel NS..
+- 49. Chakrabarty RP, Chandel NS.. 
 Mitochondria as signaling organelles control mammalian stem cell fate. Cell Stem Cell
 2021;28:394–408. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -343,11 +343,11 @@ Mitochondria as signaling organelles control mammalian stem cell fate. Cell Stem
 - 60. Inak G, Rybak-Wolf A, Lisowski Pet al. Defective metabolic programming impairs early neuronal morphogenesis in neural cultures and an organoid model of Leigh syndrome. Nat Commun
 2021;12:1929. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 61. Costa-Mattioli M, Walter P..
+- 61. Costa-Mattioli M, Walter P.. 
 The integrated stress response: from mechanism to disease. Science
 2020;368:eaat5314. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 62. Keipert S, Ost M..
+- 62. Keipert S, Ost M.. 
 Stress-induced FGF21 and GDF15 in obesity and obesity resistance. Trends Endocrinol Metab
 2021;32:904–15. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -360,7 +360,7 @@ Stress-induced FGF21 and GDF15 in obesity and obesity resistance. Trends Endocri
 - 65. Guo X, Aviles G, Liu Yet al. Mitochondrial stress is relayed to the cytosol by an OMA1–DELE1–HRI pathway. Nature
 2020;579:427–32. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 66. Lockhart SM, Saudek V, O’Rahilly S..
+- 66. Lockhart SM, Saudek V, O’Rahilly S.. 
 GDF15: a hormone conveying somatic distress to the brain. Endocr Rev
 2020;41:bnaa007. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -388,7 +388,7 @@ GDF15: a hormone conveying somatic distress to the brain. Endocr Rev
 - 74. Replogle JM, Saunders RA, Pogson ANet al. Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq. Cell
 2022;185:2559–75.e28. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 75. Münch C, Harper JW..
+- 75. Münch C, Harper JW.. 
 Mitochondrial unfolded protein response controls matrix pre-RNA processing and translation. Nature
 2016;534:710–3. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -401,7 +401,7 @@ Mitochondrial unfolded protein response controls matrix pre-RNA processing and t
 - 78. Pan X, Heacock ML, Abdulaziz ENet al. A genetically encoded tool to increase cellular NADH/NAD + ratio in living cells. Nat Chem Biol
 2023. Doi: 10.1038/s41589-023-01460-w. [ DOI ] [ PMC free article ] [ PubMed ]
 
-- 79. Jones DP, Sies H..
+- 79. Jones DP, Sies H.. 
 The redox code. Antioxid Redox Signal
 2015;23:734–46. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -414,7 +414,7 @@ The redox code. Antioxid Redox Signal
 - 82. Scheu S, Stetson DB, Reinhardt RLet al. Activation of the integrated stress response during T helper cell differentiation. Nat Immunol
 2006;7:644–51. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 83. Chen JJ, Zhang S..
+- 83. Chen JJ, Zhang S.. 
 Heme-regulated eIF2α kinase in erythropoiesis and hemoglobinopathies. Blood
 2019;134:1697–707. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -427,7 +427,7 @@ Heme-regulated eIF2α kinase in erythropoiesis and hemoglobinopathies. Blood
 - 86. Choi MJ, Jung SB, Lee SEet al. An adipocyte-specific defect in oxidative phosphorylation increases systemic energy expenditure and protects against diet-induced obesity in mouse models. Diabetologia
 2020;63:837–52. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 87. Taivassalo T, Ayyad K, Haller RG..
+- 87. Taivassalo T, Ayyad K, Haller RG.. 
 Increased capillaries in mitochondrial myopathy: implications for the regulation of oxygen delivery. Brain
 2012;135:53–61. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -443,6 +443,6 @@ Increased capillaries in mitochondrial myopathy: implications for the regulation
 - 91. Yang H, Pegoraro AF, Han Yet al. Configurational fingerprints of multicellular living systems. Proc Natl Acad Sci USA
 2021;118:e2109168118. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 92. Picard M, Shirihai OS..
+- 92. Picard M, Shirihai OS.. 
 Mitochondrial signal transduction. Cell Metab
 2022;34:1620–53. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]

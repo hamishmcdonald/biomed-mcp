@@ -741,7 +741,3 @@ Supplementary Table S1
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 ### Supplementary Materials
-
-## Bibliography
-
-- {{cite key="GSE_1986" text="GSE, 1986"}}

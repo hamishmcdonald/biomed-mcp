@@ -24,7 +24,7 @@ connections between cone-cocone diagrams (CCCD) as models of quantum
 reference frames on the one hand, and between CCCDs and
 topological quantum field theories on the other, allow the
 representation of such computations in the fully-general quantum-
-computational framework of topological quantum neural networks. 
+computational framework of topological quantum neural networks.
 
 **Keywords:** Bayesian active inference; Generative model; Quantum reference frame; Tomographic measurement; Topological quantum neural network ## Introduction
 
@@ -47,13 +47,9 @@ In what follows, we first review, in , the basic ideas underlying the FEP, inclu
 
 ## The FEP as a general physical principle
 
- 
-
 Since its application to brain function {{cite key="friston:05" text="friston:05"}} {{cite key="friston:06" text="friston:06"}} {{cite key="friston:07" text="friston:07"}} {{cite key="friston:10a" text="friston:10a"}}, the variational Free Energy Principle (FEP) has been extended into an explanatory framework for living systems at all scales {{cite key="friston:13a" text="friston:13a"}} {{cite key="friston:17" text="friston:17"}} {{cite key="ramstead:18" text="ramstead:18"}} {{cite key="ramstead:19" text="ramstead:19"}} {{cite key="kuchling:20" text="kuchling:20"}}. When formulated as a general principle of classical physics, it characterizes the behavior of all random dynamical systems that remain measurable, and hence identifiable as distinct, persistent entities, over macroscopic times {{cite key="friston:19" text="friston:19"}}. To summarize, it is shown in {{cite key="friston:19" text="friston:19"}} that any system that has a non-equilibrium steady state (NESS) solution to its density dynamics i) possesses an internal dynamics that is conditionally independent of the dynamics of its environment, and ii) will continuously ``self-evidence'' by returning its state to (the vicinity of) its NESS. Condition i) can be thought of as a precondition for any system to have a ``state'' that is clearly distinct from the state of its environment; it is effectively the requirement that system and environment are weakly coupled. Given weak coupling and local interactions, the joint system--environment state space can be partitioned into internal (i.e., system), external (i.e., environment) and intermediary MB states. The MB states can, in turn, be partitioned into sensory states that mediate the influence of external states on internal states and active states that mediate the influence of internal states on external states. In the language of perceptual psychology, the MB functions as an ``interface'' {{cite key="hoffman:15" text="hoffman:15"}} that encodes perceptions and actions. It is worth emphasizing that the MB states are elements of the joint system-environment state space; while the MB states are embedded in a physically-continuous spatial boundary in canonical examples such as biological cells, this is not a requirement in general. With this partitioning, Condition ii) then requires that the system behaves so as to preserve the functional integrity of its MB, i.e. that its dynamics does not diverge following a perturbation. The FEP is the statement that any measurable, i.e. bounded and macroscopically persistent, system will behave so as to satisfy these requirements.
 
 More formally, the FEP is a variational or least-action principle stating that a system enclosed by an MB, and therefore having internal states $(t)$ that are conditionally independent of the states $(t)$ of its environment, will evolve in a way that tends to minimize a variational free energy (VFE) that is an upper bound on (Bayesian) surprisal. This free energy is effectively the divergence between the variational density encoded by internal states and the density over external states conditioned on the MB states. If $$ is a ``particular'' state $ = (b, )$, where $b(t)$ is the state of the MB, the VFE $F()$ can be written ,
-
- 
 
 F( ) & = _q( )[ q_ ( )- p(, b)]_ & =_q[- p(b| )- p( )]_ ! ! ! !-_q[- q_ ()]_ & =D_KL[q_ ( )|p( )]_-_q[ p(b| )]_ & =D_KL[q_ ( )||p( |b)]__ - p(b)
 
@@ -69,8 +65,6 @@ This reading of self organisation -- sometimes referred to as self evidencing {{
 
 ## Defining the MB defines the environment
 
- 
-
 ### Informative versus uninformative sectors
 
 The partitioning of ``everything'' into ``system'' and ``environment'' (where in Eq. the MB is considered part of the system) built into the FEP formalism has the immediate consequence that every system, by definition, interacts with exactly one other system, its environment. The formalism is, moreover, completely symmetric: the system maintains a well-defined, conditionally-independent state if and only if its environment does as well. We can, indeed, think of system and environment as comprising a generative adversarial network (GAN), with each side adapting, as its resources allow, to the other's actions {{cite key="kfl:22" text="kfl:22"}}. This symmetry is particularly manifest in the quantum formalism, which is a completely general representation of two systems (i.e. components of a bipartite Hilbert-space decomposition) open to interaction exclusively with each other.
@@ -80,8 +74,6 @@ This exclusive coupling of system to environment has two consequences, both of w
 The second consequence of the system--environment decomposition is that the system of interest $S$ has no access to the decompositional, or in quantum terms entanglement, structure of its environment $E$. Any `objects'' detected by $S$ in $E$ are in fact sectors of mutually correlated components of the state of the MB, or in the quantum formulation, sectors of mutually correlated bits encoded on the screen $$ {{cite key="ffgl:21" text="ffgl:21"}} {{cite key="fm:20" text="fm:20"}} {{cite key="fg:20a" text="fg:20a"}} {{cite key="fgm:21" text="fgm:21"}}. The informative sector of the MB can, therefore, be thought of as implementing an applications programming interface (API) between $S$ and $E$. Read and write operations to this API are implemented by the internal dynamics of $S$ (respectively, $E$). In the quantum formulation, these are implemented by QRFs that effectively define the ``data structures'' encoded on each face of $$.
 
 ### Learning is learning a message-passing structure
-
- 
 
 On the classical view of the Bayesian mechanics entailed by the FEP, the minimization of VFE can be usefully considered at different timescales. For example, optimizing the states or activities of a biological or artificial neural network (BNN or ANN) is distinct from optimizing the connections or weights; which is distinct from optimising the structure of the neural network per se. These three aspects of VFE minimization map neatly to the distinction between inference, learning and model selection (a.k.a., structure learning), respectively. We start with this observation because, to anticipate the discussion in below, the structure just is the computational architecture in question and thereby specifies the nature of the message-passing entailed by inference and learning. Morphology in three-dimensional (3d) physical space is an implementation resource for computational architecture, as 3d layout in VLSI exemplifies.
 
@@ -116,8 +108,6 @@ In a quantum theoretic formulation, measurement and its dual, state preparation,
 where the $_i$ are Barwise-Seligman classifiers and $$, also a classifier, is the category-theoretic limit of the outgoing maps $h_i$ and the colimit of the incoming maps $f_i$. The diagram shown in Eq. is required to commute, i.e. all directed sequences of maps from any node to any other node are equivalent. The construction developed in {{cite key="fgm:22" text="fgm:22"}} further places these diagrams within the context of general graph (e.g. ANN) networks; in particular, the form of Diagram clearly suggests a variational auto-encoder (VAE).
 
 Structures of the form of Diagram , provided that they all mutually commute, can be assembled into hierarchies of the form:
-
- 
 
  at (0,0) $_1$;
  at (-2,-2) $_11$;
@@ -177,13 +167,9 @@ Diagram clearly resembles a dendritic tree. It is this generic functional form t
 
 ### The environment in practice: ANNs and neurons
 
- 
-
 The idea that any system interacts with ``its environment'' as a whole follows immediately from the concept of an MB or a holographic screen, which renders the environment a ``black box'' of indeterminate internal structure {{cite key="ashby:56" text="ashby:56"}} {{cite key="moore:56" text="moore:56"}}. This is counter-intuitive, as we tend to regard our own interactions as interactions with specific, identified objects. In fact, our interactions are with, or more properly via, QRF-identified sectors of our MBs as described above. To see this in a simpler case, it is useful to consider the ``environments'' of two relevant systems, a node in a conventional ANN and a biological neuron.
 
 It is commonplace to think of an ANN as interacting with training and test sets of, for example, images that have a spatial (here 2d) structure. This, however, is an anthropomorphism; the ANN in fact interacts with sets of finitely-encoded and therefore rational numbers. We can consider a node in a layered, feedforward ANN to have the following structure:
-
- 
 
  [thick] (0,0) circle [radius=0.7];
  [thick] (-0.3,-0.3) to [out=0,in=180] (0.3,0.3);
@@ -228,8 +214,6 @@ Both inputs to and outputs from a neuron are organized spatially by its morpholo
 
 ## MBs with morphological degrees of freedom
 
- 
-
 The state $b$ of the MB, or of the screen $$, and in particular the state $(s, a)$ of its informative sector, has thus far been considered a state in some arbitrary (e.g. Hilbert) state space. In particular, no positional (e.g. ordinary Euclidean 3d spatial) degrees of freedom have been assumed. We now add to the MB states, as a parameter, an ancillary ``morphological'' degree of freedom $$ that, as we will see, in naturally interpretable as a spatial degree of freedom. This ancillary degree of freedom is ancillary in the sense of having no effect on the total system--environment information exchange across the boundary $$; in the purely-topological notation of Fig. , the interaction $H_SE$ does not depend on $$. As we show below, however, $S$'s QRFs partition $$ into sectors that are ``localized'' in the space defined by $$. Hence $$ usefully parameterizes $H_SE$ in a way that a neuron can take advantage of by varying its morphology to selectively deploy its QRFs to specific sectors of $$. We can, therefore, regard $H_SE$ as depending locally on $$; this will be made explicit in below when we assign spatial coordinates to the input states of a TQNN.
 
 We further assume that the states $| $ of $$ (here adopting the Dirac notation for states) are vectors and hence provide a distance measure $ | ^ $. This effectively ``geometrizes'' the states $b$ by assigning to each a ``location'' $$ and allowing ``distances' between states to be calculated. In this way $$ plays the role of the 2d geometry of the page in Diagram ; it allows the states $b$ to be placed in an ordered array with the dimension of $$. From a physical perspective, the simplest geometrization of $$ represents the space of MB states $b$ as a 2d array of qubits (it hence considers a minimal binary encoding of the states $b$ and implements each bit with a quantum bit, e.g. a spin degree of freedom), and positions each qubit in a voxel of volume $2 x 2 x 2 c t$ as shown in Fig. , where $ x$ is the minimal ``grain size'' of space, $ t$ is the minimal time to encode one bit, and $c$ is the minimal speed of ``causal'' classical information transfer. If $ x$ and $ t$ are the Planck length and time, respectively, this reproduces the idea of a ``stretched horizon'' subject to the original, geometric holographic principle, which encodes information at the maximum density given by the Bekenstein bound {{cite key="hooft:83" text="hooft:83"}} {{cite key="susskind:95" text="susskind:95"}} {{cite key="bousso:02" text="bousso:02"}}. For biological systems at temperature $T 310$K, $ t 50$ fs and $ x 1$ , and $c$ is the speed of bond-vibration waves in macromolecules {{cite key="fl:21" text="fl:21"}}, a scale roughly 25 orders of magnitude larger than the minimum set by quantum theory.
@@ -255,8 +239,6 @@ We can now develop our main result, showing in below that given limited free ene
 
 ## Tomographic measurements minimize VFE
 
- 
-
 ### ``Objects'' as sectors in $E$
 
 We have previously demonstrated the converse of our desired result: that if the bits encoded on a sector $X = RP$ of $$ have sufficient mutual information to satisfy the logical criteria (e.g. as encoded by a CCCD) implemented by some QRF $ = $ over some macroscopic time interval $$ -- and in partcular, if the measured state density $_R$ of $R$ remains fixed throughout $$ -- then $X$ will appear to the observer $S$ to be an ``object'' or ``persistent thing'' during $$. In particular, the state $|RP $ (or density $_RP$) will appear to be decoherent from (i.e. not entangled with and hence conditionally independent from) the remainder of $$ {{cite key="ffgl:21" text="ffgl:21"}} {{cite key="fm:20" text="fm:20"}} {{cite key="fg:20a" text="fg:20a"}} {{cite key="fgm:21" text="fgm:21"}}. Decoherence corresponds, classically, to conditional independence {{cite key="zurek:03" text="zurek:03"}} {{cite key="schloss:07" text="schloss:07"}}. It is what makes ``thingness'' and behavioral predictability possible.
@@ -265,8 +247,8 @@ Assumption 1 above states that $E$ contains potentially-detectable objects; stat
 
 ### Hierarchical measurements optimize the accuracy/complexity cost tradeoff
 
-While pure quantum (i.e. unitary) computation costs no free energy, Landauer's Principle imposes a cost of $ k_B T$, with $ >$ ln2 and $k_B$ and $T$ Boltzmann's constant and temperature, respectively, on classical bit erasure and hence on classical memory updating {{cite key="landauer:61" text="landauer:61"}} {{cite key="landauer:99" text="landauer:99"}} {{cite key="bennett:82" text="bennett:82"}}. Assumption 2, therefore, effectively limits the writing of classical memories. Recording previous measurement outcomes for comparison with future ones is, therefore, the energetically-limited step in computing predictions. Markov kernels with rational matrix elements provide, for a given (finite) measurement resolution, the most efficient representation of prior measurement outcomes and hence of prior probability distributions {{cite key="ffgl:21" text="ffgl:21"}}. Hence the fundamental energetic tradeoff faced by any VFE-minimizing system -- that is, any system compliant with the FEP -- is a tradeoff between the resolution with which both prior and posterior probabilities are encoded and the predictive power that they provideBasically, for any sector $X$ defined by a QRF $$, a generic ($k$-)time-stamped quantum system $A$ confronts the task 
-of minimizing prediction error $Er_X(k)$ given by 
+While pure quantum (i.e. unitary) computation costs no free energy, Landauer's Principle imposes a cost of $ k_B T$, with $ >$ ln2 and $k_B$ and $T$ Boltzmann's constant and temperature, respectively, on classical bit erasure and hence on classical memory updating {{cite key="landauer:61" text="landauer:61"}} {{cite key="landauer:99" text="landauer:99"}} {{cite key="bennett:82" text="bennett:82"}}. Assumption 2, therefore, effectively limits the writing of classical memories. Recording previous measurement outcomes for comparison with future ones is, therefore, the energetically-limited step in computing predictions. Markov kernels with rational matrix elements provide, for a given (finite) measurement resolution, the most efficient representation of prior measurement outcomes and hence of prior probability distributions {{cite key="ffgl:21" text="ffgl:21"}}. Hence the fundamental energetic tradeoff faced by any VFE-minimizing system -- that is, any system compliant with the FEP -- is a tradeoff between the resolution with which both prior and posterior probabilities are encoded and the predictive power that they provideBasically, for any sector $X$ defined by a QRF $$, a generic ($k$-)time-stamped quantum system $A$ confronts the task
+of minimizing prediction error $Er_X(k)$ given by
 $$
 Er_X(k) = d(^A_X(k), _X(k))
 $$
@@ -301,8 +283,6 @@ from the very beginning of the evolution of life.
 Biological spiking (e.g., mammalian cortical) neurons are canonical examples of such hierarchical, coarse-graining measurement/preparation systems, with dendritic trees implementing hierarchical measurement and axonal branches implementing hierarchical preparation, namely, action on the surrounding environment {{cite key="fgl:22" text="fgl:22"}}. Convolution of post-synaptic potentials at dendritic branch points implement nonlinearities including logical AND and XOR {{cite key="gidon:20" text="gidon:20"}}. Gating of action potentials implements similar nonlinearities. These functions are, indeed, precisely the features that most distinguish neurons from simplified models such as Diagram , and precisely the features that most neuromorphic computing models seek to replicate or at least emulate {{cite key="schuman:17" text="schuman:17"}} {{cite key="tang:19" text="tang:19"}}.
 
 ### Hierarchical QRFs as tomographic computers
-
- 
 
 As discussed in above, the relationship between computational structure and morphology examplified by neurons should characterize any system subject to the FEP. We are now in a position to see why. When the morphological degree of freedom $$ is given the structure of a vector space, it provides a distance measure $ | ^ $ as discussed in above; however, we have given no interpretation of this distance. Hierarchical decomposition provides such an interpretation: if sectors of high mutual information are regarded as ``locations'' on $$ -- and hence open sets in the connection topology are regarded as simply-connected ``areas'' in the induced geometry -- then mutual information between sectors provides a natural distance measure. A hierarchy of QRFs, in this case, induces a hierarchy of distances on $$ that are encoded by the values of the morphological degree of freedom $$.
 
@@ -340,8 +320,6 @@ What we have said so far here suggests a rather consequential hypothesis: that t
 
 ## TQNNs as general neuromorphic systems
 
- 
-
 We show in {{cite key="fgm:22" text="fgm:22"}} how any sequence of measurements by some fixed QRF on some fixed sector(s) of a boundary $$ induces a TQFT on that sector (or those sectors). A TQFT on a boundary $$ can be thought of as encoding all possible smooth transformations (e.g. all possible Feynman paths) from some initial configuration $_ in$ of $$ to some final configuration $_ out$. With a suitable choice of basis, such TQFTs can be implemented by TQNNs {{cite key="marciano:21" text="marciano:21"}} {{cite key="fgm:22" text="fgm:22"}}. These generalize conventional quantum ANNs {{cite key="farhi:18" text="farhi:18"}} {{cite key="beer:20" text="beer:20"}} by allowing the number and organization of ``layers'' to be indeterminate. We start by clarifying this peculiar, novel quantum feature of TQNNs, which stands at the forefront of the implementation of TQFTs in machine learning.
 
 TQNNs implement computations on quantum states of the Hilbert space associated to the boundary sectors $$, and can be expanded on the spin-network basis {{cite key="marciano:21" text="marciano:21"}} {{cite key="fgm:22" text="fgm:22"}}. Spin-networks are in turn supported on 1-complexes (graphs or loops) embedded on the boundary sectors $$, and are colored by certain irreducible representations (irreps) of whatever symmetry describes the system. Note that this embedding requires $$ to have, or be extended to have, spatial (i.e., $$) degrees of freedom. The relevant symmetry is then either individuated by some Lie group or by some quantum group, namely a non-trivial Hopf-algebra {{cite key="baianu:09" text="baianu:09"}}. TQNNs are then represented as superpositions of the basis elements on the boundary sector $$. Spin-networks provide an orthonormal basis, but is worth reminding that loop states as well span the Hilbert space of quantum states over $$, and that a unitary transform exists {{cite key="RS" text="RS"}} that connects the two classes of states. The dynamical evolution of the TQNN is then described by TQFT transition amplitudes between $_ in$ and $_ out$, which are supported on $2$-complexes interpolating the TQNN's $1$-complexes {{cite key="marciano:21" text="marciano:21"}} {{cite key="fgm:22" text="fgm:22"}}. The role of symmetry, as customary in any (effective) quantum field theory, is crucial in recovering the dynamics, as it dictates the interaction among different TQNNs/quantum states embedded on the boundary sectors $_ in$ and $_ out$. The superposition principle induces a summation over an infinite set of interpolating $2$-complexes, supporting virtually fluctuating TQNNs, namely the sum over all the possible evolutions of colored quantum states. The superposition principle also forces to sum over all the possible colours, i.e., all possible assignments of irreps of the symmetry group appropriate to describe a certain physical data set. Topological changes in the graph's connectivity can be induced, starting from a maximal graph, by solely considering the sum over the irreps. This is due to the fact that assigning a vanishing irrep to a link of a graph corresponds to removing that link from the graph. Then all the interpolating topologies can be obtained summing over all the compatible irreps and intertwiner quantum numbers assigned respectively to the graph nodes and links.
@@ -350,17 +328,15 @@ The minimal number of spatial (i.e., $$) dimensions required to embed $1$-comple
 
 Inspecting the dynamics within the framework of the $BF$ formalism, just taking into account $BF$ Lagrangians, we can easily convince ourselves that topological $BF$ theory can be accomplished: in $(1+1)$-dimensions resorting to the Jackiw-Teitelboim gravity {{cite key="ja:85" text="ja:85"}} {{cite key="tei:83" text="tei:83"}}, either for a $SO(2,1)$ or for a $SO(3)$ gauge symmetry, in $(2+1)$-dimensions, considering either the topological Einstein-Hilbert action, without accounting for the cosmological constant, or a double Chern-Simons theory, the quantization of which has been proved in {{cite key="gre:22" text="gre:22"}} to be equivalent to the Turaev-Viro {{cite key="tu:92" text="tu:92"}} {{cite key="tu:94" text="tu:94"}} quantization of the Einstein-Hilbert action with cosmological constant, and in $(3+1)$-dimensions, producing the topological Ooguri {{cite key="o:92" text="o:92"}} and Crane-Yetter {{cite key="cra:93" text="cra:93"}} {{cite key="cra:97" text="cra:97"}} models. That different realizations that can be recovered shows that dynamics is affected by the number of dimensions, even when considering simplified topological theories described by kinetic $BF$ actions.
 
-Having considered a mathematical framework in which functorial evolutions of graphs are supported on $2$-complexes, of which graphs are slices of co-dimension $1$, and having embedded both the structures respectively in boundary space sectors $$ and bulk spaces, of which $$ are slices, it is natural to be convinced that ``spatially'' organized data, localized on the $$ sectors, are analyzed hierarchically, in the space or parameter (respectively, in the Euclidean and Lorentzian signature case) flow that induces the slicing of the bulk. This simple consideration has profound consequences since it ensures that TQNNs are ``neuromorphic'' in a relevant sense. In general, boundary states can be thought as holographic states embedded in lower dimensional projections of the bulk. Boundary states may then encode information about the local curvature when quantum group irreps are considered. For instance, if the irreps that are considered participate in the evaluation of the partition function of the double Chern-Simons theory in $3$-dimensions, i.e., the Turaev-Viro model endowed with $SU_q(2)$ irreps, the cosmological constant provides the curvature of the faces that belong to the polyhedra dual to the lattice structure. 
+Having considered a mathematical framework in which functorial evolutions of graphs are supported on $2$-complexes, of which graphs are slices of co-dimension $1$, and having embedded both the structures respectively in boundary space sectors $$ and bulk spaces, of which $$ are slices, it is natural to be convinced that ``spatially'' organized data, localized on the $$ sectors, are analyzed hierarchically, in the space or parameter (respectively, in the Euclidean and Lorentzian signature case) flow that induces the slicing of the bulk. This simple consideration has profound consequences since it ensures that TQNNs are ``neuromorphic'' in a relevant sense. In general, boundary states can be thought as holographic states embedded in lower dimensional projections of the bulk. Boundary states may then encode information about the local curvature when quantum group irreps are considered. For instance, if the irreps that are considered participate in the evaluation of the partition function of the double Chern-Simons theory in $3$-dimensions, i.e., the Turaev-Viro model endowed with $SU_q(2)$ irreps, the cosmological constant provides the curvature of the faces that belong to the polyhedra dual to the lattice structure.
 
-We can cast the previous framework in terms of CCCDs, as models of QRFs. Since data are organized spatially, as quantum boundary states/TQNNs are embedded in auxiliary spaces, the boundary sectors $$, CCCDs automatically turn out to be hierarchical in their representations. This implies an orientation for the convolution of CCCD, the inputs of which, thus, are not all processed by one only combinatoric criterion extended to the whole system. The auxiliary spatial degree of freedom participates in the coarse-graining. Because of the proven hierarchical structure, local correlations turn out to be more informative than distant ones, as correlations are suppressed spatially, in inverse powers of the distances involved in the auxiliary spaces. This is a relevant feature for this framework, and involves a confrontation among possible alternative scenarios for coarse-graining: the renormalization group flow `a la Wilson versus the Kadanov group --- see e.g. {{cite key="LMZ" text="LMZ"}}. Within the TQNN framework accounted for here, an invariance under coarse-graining of the simplicial tessellation of the space slices of the manifolds emerges, unless one involves a more refined and theoretically challenging extra geometrical renormalization group flow construction --- see e.g. the Ricci flow renormalization group approach of {{cite key="LuMa" text="LuMa"}}. A paradigmatic example is once again provided by the Turaev-Viro model, which is invariant under refinement of the triangulations. This is not true, for instance, for the Ponzano-Regge model {{cite key="po:68" text="po:68"}}, which instantiates the spin-foam/$BF$ like quantization of the Einstein Hilbert action. 
+We can cast the previous framework in terms of CCCDs, as models of QRFs. Since data are organized spatially, as quantum boundary states/TQNNs are embedded in auxiliary spaces, the boundary sectors $$, CCCDs automatically turn out to be hierarchical in their representations. This implies an orientation for the convolution of CCCD, the inputs of which, thus, are not all processed by one only combinatoric criterion extended to the whole system. The auxiliary spatial degree of freedom participates in the coarse-graining. Because of the proven hierarchical structure, local correlations turn out to be more informative than distant ones, as correlations are suppressed spatially, in inverse powers of the distances involved in the auxiliary spaces. This is a relevant feature for this framework, and involves a confrontation among possible alternative scenarios for coarse-graining: the renormalization group flow `a la Wilson versus the Kadanov group --- see e.g. {{cite key="LMZ" text="LMZ"}}. Within the TQNN framework accounted for here, an invariance under coarse-graining of the simplicial tessellation of the space slices of the manifolds emerges, unless one involves a more refined and theoretically challenging extra geometrical renormalization group flow construction --- see e.g. the Ricci flow renormalization group approach of {{cite key="LuMa" text="LuMa"}}. A paradigmatic example is once again provided by the Turaev-Viro model, which is invariant under refinement of the triangulations. This is not true, for instance, for the Ponzano-Regge model {{cite key="po:68" text="po:68"}}, which instantiates the spin-foam/$BF$ like quantization of the Einstein Hilbert action.
 
 It is crucial to notice, in order to make our considerations in this paper sharper, that the dynamics of TQNNs is instantiated by quantum curvature constraints proper of TQFTs in a way that is equivalent to imposing the FEP on the system. The imposition at the quantum level of the curvature constraints amounts indeed to an extremization of the classical action of either the TQFTs or the effective QFTs describing the specific systems at hand. Indeed, within the semiclassical limit, a constraint that imposes the limitation of the free energy in computational tasks is automatically recovered, imposing tight requirements to the efficiency of TQNN algorithms. Efficiency, which can be modeled as a cost per link in either the TQNN or the CCCD picture, then corresponds to a path minimization for the $2$-complexes structures intertwining among the boundary states. A detailed analysis of the link between the FEP and the semiclassical limit of TQNNs, which is relevant to unveil generalization in deep-learning systems (DNNs), will be addressed elsewhere.
 
 Finally, in concluding this section we emphasize that we have established TQNNs as a general framework for neuromorphic computation. Notoriously, this is not the case for standard classical DNNs, which rather constitute a less general framework, corresponding to a specific (semi-classical) limit of TQNNs.
 
 ## Conclusion
-
- 
 
 The results reviewed here show how any system with morphological degrees of freedom and locally limited free energy will, under the constraints imposed by the FEP, evolve toward a neuromorphic morphology that supports hierarchical computations in which each ``level'' of the hierarchy enacts a coarse-graining of its inputs, and dually a fine-graining of its outputs. Such hierarchies occur throughout biology, from the architectures of intracellular signal-transduction pathways to the large-scale organization of perception and action processing in the mammalian brain. The close formal connections between CCCDs as models of QRFs on the one hand, and between CCCDs and TQFTs on the other, allow the representation of such computations in the fully-general quantum-computational framework of TQNNs.
 
@@ -404,8 +380,6 @@ Grant Agreement No. 945539 (Human Brain Project SGA3). M.L. gratefully acknowled
 ## Conflict of interest
 
 The authors declare no competing, financial, or commercial interests in this research.
-
-999
 
 Mead, C. 1990 Neuromorphic electronic systems. Proc. IEEE 78(10), 169--1636.
 
@@ -724,7 +698,7 @@ Beer, K., Bondarenko, D., Farrelly, T., Osborne, T. J., Salzmann, R., Scheierman
 
 Baianu, I.; Glazebrook, J. F.; Brown, R. 2009 Algebraic topology foundations of supersymmetry and symmetry breaking in quantum field theory and quantum gravity: A review. Symmet. Integra. Geom. Meth. Applic. (SIGMA) 5, 051.
 
-Rovelli, C.; Smolin, L. 1995 Spin networks and quantum gravity. Phys. Rev. D 52, 5743--5759. 
+Rovelli, C.; Smolin, L. 1995 Spin networks and quantum gravity. Phys. Rev. D 52, 5743--5759.
 
 Jackiw, R. 1985 Lower dimensional gravity. Nucl. Phys. B 252, 343--356.
 
@@ -738,9 +712,9 @@ Turaev, V.G. 1994 Quantum Invariants of Knots and $3$-manifolds. de Gruyer, New 
 
 Ooguri, H. 1992 Topological lattice models in four dimensions. Mod. Phys. Lett. A 7, 2799--2810.
 
-Crane, L.; Yetter, D. 1993 A Categorial construction of $4-D$ topological quantum field theories. In: Quantum Topology, L. Kauffman and R. Baadhio (Eds.) World Scientific, Singapore, pp. 120--123. 
+Crane, L.; Yetter, D. 1993 A Categorial construction of $4-D$ topological quantum field theories. In: Quantum Topology, L. Kauffman and R. Baadhio (Eds.) World Scientific, Singapore, pp. 120--123.
 
-Crane, L.; Kauffman, L.; Yetter, D. 1997 State-sum Invariants of $4$-Manifolds I. J. Knot Theor. Ramifications 6, 177--234. 
+Crane, L.; Kauffman, L.; Yetter, D. 1997 State-sum Invariants of $4$-Manifolds I. J. Knot Theor. Ramifications 6, 177--234.
 
 Lulli, M.; Marciano, A.; Zappala, E. 2022 In preparation.
 
@@ -789,188 +763,188 @@ Kriegman, S.; Blackiston, D.; Levin, M.; Bongard, J. 2020 A scalable pipeline fo
 
 ## Bibliography
 
-- {{cite key="mead:90" text="mead:90"}}  ().
-- {{cite key="dff:92" text="dff:92"}}  ().
-- {{cite key="schuman:17" text="schuman:17"}}  ().
-- {{cite key="tang:19" text="tang:19"}}  ().
-- {{cite key="butz:09" text="butz:09"}}  ().
-- {{cite key="carulli:11" text="carulli:11"}}  ().
-- {{cite key="hogan:20" text="hogan:20"}}  ().
-- {{cite key="runge:20" text="runge:20"}}  ().
-- {{cite key="indiveri:15" text="indiveri:15"}}  ().
-- {{cite key="shatz:90" text="shatz:90"}}  ().
-- {{cite key="rakic:94" text="rakic:94"}}  ().
-- {{cite key="petanjik:11" text="petanjik:11"}}  ().
-- {{cite key="sandin:14" text="sandin:14"}}  ().
-- {{cite key="howard:22" text="howard:22"}}  ().
-- {{cite key="aertsen:89" text="aertsen:89"}}  ().
-- {{cite key="parr:20" text="parr:20"}}  ().
-- {{cite key="nakagaki:00" text="nakagaki:00"}}  ().
-- {{cite key="blackison:08" text="blackison:08"}}  ().
-- {{cite key="baluska:10" text="baluska:10"}}  ().
-- {{cite key="stal:12" text="stal:12"}}  ().
-- {{cite key="vandenberg:12" text="vandenberg:12"}}  ().
-- {{cite key="muller:17" text="muller:17"}}  ().
-- {{cite key="yokawa:18" text="yokawa:18"}}  ().
-- {{cite key="murugan:21" text="murugan:21"}}  ().
-- {{cite key="friston:10a" text="friston:10a"}}  ().
-- {{cite key="friston:13a" text="friston:13a"}}  ().
-- {{cite key="friston:19" text="friston:19"}}  ().
-- {{cite key="pearl:88" text="pearl:88"}}  ().
-- {{cite key="clark:17" text="clark:17"}}  ().
-- {{cite key="marciano:21" text="marciano:21"}}  ().
-- {{cite key="friston:05" text="friston:05"}}  ().
-- {{cite key="friston:06" text="friston:06"}}  ().
-- {{cite key="friston:07" text="friston:07"}}  ().
-- {{cite key="friston:17" text="friston:17"}}  ().
-- {{cite key="ramstead:18" text="ramstead:18"}}  ().
-- {{cite key="ramstead:19" text="ramstead:19"}}  ().
-- {{cite key="kuchling:20" text="kuchling:20"}}  ().
-- {{cite key="hoffman:15" text="hoffman:15"}}  ().
-- {{cite key="ramstead:22" text="ramstead:22"}}  ().
-- {{cite key="ffgl:21" text="ffgl:21"}}  ().
-- {{cite key="fm:20" text="fm:20"}}  ().
-- {{cite key="addazi:21" text="addazi:21"}}  ().
-- {{cite key="hooft:83" text="hooft:83"}}  ().
-- {{cite key="susskind:95" text="susskind:95"}}  ().
-- {{cite key="bousso:02" text="bousso:02"}}  ().
-- {{cite key="aharonov:84" text="aharonov:84"}}  ().
-- {{cite key="bartlett:07" text="bartlett:07"}}  ().
-- {{cite key="barwise:97" text="barwise:97"}}  ().
-- {{cite key="fg:19a" text="fg:19a"}}  ().
-- {{cite key="fgm:22" text="fgm:22"}}  ().
-- {{cite key="fgl:22" text="fgl:22"}}  ().
-- {{cite key="hohwy:16" text="hohwy:16"}}  ().
-- {{cite key="kfl:22" text="kfl:22"}}  ().
-- {{cite key="fg:20a" text="fg:20a"}}  ().
-- {{cite key="fgm:21" text="fgm:21"}}  ().
-- {{cite key="landauer:61" text="landauer:61"}}  ().
-- {{cite key="landauer:99" text="landauer:99"}}  ().
-- {{cite key="bennett:82" text="bennett:82"}}  ().
-- {{cite key="tenenbaum:11" text="tenenbaum:11"}}  ().
-- {{cite key="salakhutdinov:13" text="salakhutdinov:13"}}  ().
-- {{cite key="tervo:16" text="tervo:16"}}  ().
-- {{cite key="friston:11" text="friston:11"}}  ().
-- {{cite key="conant:70" text="conant:70"}}  ().
-- {{cite key="seth:14" text="seth:14"}}  ().
-- {{cite key="jaynes:57" text="jaynes:57"}}  ().
-- {{cite key="sakthivadivel:22" text="sakthivadivel:22"}}  ().
-- {{cite key="schmidhuber:10" text="schmidhuber:10"}}  ().
-- {{cite key="ungerleider:94" text="ungerleider:94"}}  ().
-- {{cite key="winn:05" text="winn:05"}}  ().
-- {{cite key="friston:16" text="friston:16"}}  ().
-- {{cite key="yedida:05" text="yedida:05"}}  ().
-- {{cite key="dauwels:07" text="dauwels:07"}}  ().
-- {{cite key="zhang:18" text="zhang:18"}}  ().
-- {{cite key="parr:19" text="parr:19"}}  ().
-- {{cite key="beal:03" text="beal:03"}}  ().
-- {{cite key="mathews:17" text="mathews:17"}}  ().
-- {{cite key="yamashita:18" text="yamashita:18"}}  ().
-- {{cite key="naphade:15" text="naphade:15"}}  ().
-- {{cite key="wang:10" text="wang:10"}}  ().
-- {{cite key="turner:11" text="turner:11"}}  ().
-- {{cite key="deisboeck:09" text="deisboeck:09"}}  ().
-- {{cite key="couzin:09" text="couzin:09"}}  ().
-- {{cite key="shapiro:95" text="shapiro:95"}}  ().
-- {{cite key="shapiro:98" text="shapiro:98"}}  ().
-- {{cite key="friston:15" text="friston:15"}}  ().
-- {{cite key="pezzulo:15" text="pezzulo:15"}}  ().
-- {{cite key="pezzulo:16" text="pezzulo:16"}}  ().
-- {{cite key="palacios:20" text="palacios:20"}}  ().
-- {{cite key="barrat:08" text="barrat:08"}}  ().
-- {{cite key="sporns:10" text="sporns:10"}}  ().
-- {{cite key="latham:05" text="latham:05"}}  ().
-- {{cite key="parr:20a" text="parr:20a"}}  ().
-- {{cite key="dacosta:21" text="dacosta:21"}}  ().
-- {{cite key="fgl:21" text="fgl:21"}}  ().
-- {{cite key="levin:19" text="levin:19"}}  ().
-- {{cite key="fields:18" text="fields:18"}}  ().
-- {{cite key="fg:21" text="fg:21"}}  ().
-- {{cite key="ashby:56" text="ashby:56"}}  ().
-- {{cite key="moore:56" text="moore:56"}}  ().
-- {{cite key="weber:00" text="weber:00"}}  ().
-- {{cite key="kiebel:11" text="kiebel:11"}}  ().
-- {{cite key="branco:10" text="branco:10"}}  ().
-- {{cite key="fl:21" text="fl:21"}}  ().
-- {{cite key="sengupta:18" text="sengupta:18"}}  ().
-- {{cite key="zurek:03" text="zurek:03"}}  ().
-- {{cite key="schloss:07" text="schloss:07"}}  ().
-- {{cite key="fl:20a" text="fl:20a"}}  ().
-- {{cite key="fl:20b" text="fl:20b"}}  ().
-- {{cite key="campbell:16" text="campbell:16"}}  ().
-- {{cite key="ramirez:17" text="ramirez:17"}}  ().
-- {{cite key="daCosta:20" text="daCosta:20"}}  ().
-- {{cite key="vanchurin:22" text="vanchurin:22"}}  ().
-- {{cite key="frank:12" text="frank:12"}}  ().
-- {{cite key="sella:05" text="sella:05"}}  ().
-- {{cite key="atiyah:88" text="atiyah:88"}}  ().
-- {{cite key="hoel:13" text="hoel:13"}}  ().
-- {{cite key="hoel:17" text="hoel:17"}}  ().
-- {{cite key="hoel:20" text="hoel:20"}}  ().
-- {{cite key="hoel:18" text="hoel:18"}}  ().
-- {{cite key="albantakis:17" text="albantakis:17"}}  ().
-- {{cite key="hoel:16" text="hoel:16"}}  ().
-- {{cite key="cliff:17" text="cliff:17"}}  ().
-- {{cite key="wibral:14" text="wibral:14"}}  ().
-- {{cite key="wang:12" text="wang:12"}}  ().
-- {{cite key="lizier:11" text="lizier:11"}}  ().
-- {{cite key="gidon:20" text="gidon:20"}}  ().
-- {{cite key="milner:68" text="milner:68"}}  ().
-- {{cite key="oKeefe:71" text="oKeefe:71"}}  ().
-- {{cite key="buzsaki:90" text="buzsaki:90"}}  ().
-- {{cite key="oKeefe:93" text="oKeefe:93"}}  ().
-- {{cite key="buzsaki:98" text="buzsaki:98"}}  ().
-- {{cite key="burgess:00" text="burgess:00"}}  ().
-- {{cite key="burgess:02" text="burgess:02"}}  ().
-- {{cite key="davis:03" text="davis:03"}}  ().
-- {{cite key="dragoi:06" text="dragoi:06"}}  ().
-- {{cite key="sejnowski:06" text="sejnowski:06"}}  ().
-- {{cite key="burgess:07" text="burgess:07"}}  ().
-- {{cite key="wittner:07" text="wittner:07"}}  ().
-- {{cite key="moser:08" text="moser:08"}}  ().
-- {{cite key="buzsaki:13" text="buzsaki:13"}}  ().
-- {{cite key="bush:15" text="bush:15"}}  ().
-- {{cite key="stachenfeld:17" text="stachenfeld:17"}}  ().
-- {{cite key="barron:20" text="barron:20"}}  ().
-- {{cite key="garrido:07" text="garrido:07"}}  ().
-- {{cite key="hasson:08" text="hasson:08"}}  ().
-- {{cite key="kiebel:08" text="kiebel:08"}}  ().
-- {{cite key="cocchi:16" text="cocchi:16"}}  ().
-- {{cite key="wang:16" text="wang:16"}}  ().
-- {{cite key="pezzulo:14" text="pezzulo:14"}}  ().
-- {{cite key="kaplan:18" text="kaplan:18"}}  ().
-- {{cite key="friston-buz:16" text="friston-buz:16"}}  ().
-- {{cite key="farhi:18" text="farhi:18"}}  ().
-- {{cite key="beer:20" text="beer:20"}}  ().
-- {{cite key="baianu:09" text="baianu:09"}}  ().
-- {{cite key="RS" text="RS"}}  ().
-- {{cite key="ja:85" text="ja:85"}}  ().
-- {{cite key="tei:83" text="tei:83"}}  ().
-- {{cite key="gre:22" text="gre:22"}}  ().
-- {{cite key="tu:92" text="tu:92"}}  ().
-- {{cite key="tu:94" text="tu:94"}}  ().
-- {{cite key="o:92" text="o:92"}}  ().
-- {{cite key="cra:93" text="cra:93"}}  ().
-- {{cite key="cra:97" text="cra:97"}}  ().
-- {{cite key="LMZ" text="LMZ"}}  ().
-- {{cite key="LuMa" text="LuMa"}}  ().
-- {{cite key="po:68" text="po:68"}}  ().
-- {{cite key="bennett:03" text="bennett:03"}}  ().
-- {{cite key="jarzynski:97" text="jarzynski:97"}}  ().
-- {{cite key="crooks:07" text="crooks:07"}}  ().
-- {{cite key="still:12" text="still:12"}}  ().
-- {{cite key="scellier17" text="scellier17"}}  ().
-- {{cite key="millidge:20" text="millidge:20"}}  ().
-- {{cite key="marino:21" text="marino:21"}}  ().
-- {{cite key="salvatori:21" text="salvatori:21"}}  ().
-- {{cite key="friston:08hier" text="friston:08hier"}}  ().
-- {{cite key="randel:15" text="randel:15"}}  ().
-- {{cite key="jekely:15" text="jekely:15"}}  ().
-- {{cite key="keijzer:13" text="keijzer:13"}}  ().
-- {{cite key="clawson:22" text="clawson:22"}}  ().
-- {{cite key="sole:19" text="sole:19"}}  ().
-- {{cite key="macia:17" text="macia:17"}}  ().
-- {{cite key="kriegman:21" text="kriegman:21"}}  ().
-- {{cite key="blackiston:21" text="blackiston:21"}}  ().
-- {{cite key="levin:21c" text="levin:21c"}}  ().
-- {{cite key="kriegman:20" text="kriegman:20"}}  ().
+- {{cite key="mead:90" text="mead:90"}}
+- {{cite key="dff:92" text="dff:92"}}
+- {{cite key="schuman:17" text="schuman:17"}}
+- {{cite key="tang:19" text="tang:19"}}
+- {{cite key="butz:09" text="butz:09"}}
+- {{cite key="carulli:11" text="carulli:11"}}
+- {{cite key="hogan:20" text="hogan:20"}}
+- {{cite key="runge:20" text="runge:20"}}
+- {{cite key="indiveri:15" text="indiveri:15"}}
+- {{cite key="shatz:90" text="shatz:90"}}
+- {{cite key="rakic:94" text="rakic:94"}}
+- {{cite key="petanjik:11" text="petanjik:11"}}
+- {{cite key="sandin:14" text="sandin:14"}}
+- {{cite key="howard:22" text="howard:22"}}
+- {{cite key="aertsen:89" text="aertsen:89"}}
+- {{cite key="parr:20" text="parr:20"}}
+- {{cite key="nakagaki:00" text="nakagaki:00"}}
+- {{cite key="blackison:08" text="blackison:08"}}
+- {{cite key="baluska:10" text="baluska:10"}}
+- {{cite key="stal:12" text="stal:12"}}
+- {{cite key="vandenberg:12" text="vandenberg:12"}}
+- {{cite key="muller:17" text="muller:17"}}
+- {{cite key="yokawa:18" text="yokawa:18"}}
+- {{cite key="murugan:21" text="murugan:21"}}
+- {{cite key="friston:10a" text="friston:10a"}}
+- {{cite key="friston:13a" text="friston:13a"}}
+- {{cite key="friston:19" text="friston:19"}}
+- {{cite key="pearl:88" text="pearl:88"}}
+- {{cite key="clark:17" text="clark:17"}}
+- {{cite key="marciano:21" text="marciano:21"}}
+- {{cite key="friston:05" text="friston:05"}}
+- {{cite key="friston:06" text="friston:06"}}
+- {{cite key="friston:07" text="friston:07"}}
+- {{cite key="friston:17" text="friston:17"}}
+- {{cite key="ramstead:18" text="ramstead:18"}}
+- {{cite key="ramstead:19" text="ramstead:19"}}
+- {{cite key="kuchling:20" text="kuchling:20"}}
+- {{cite key="hoffman:15" text="hoffman:15"}}
+- {{cite key="ramstead:22" text="ramstead:22"}}
+- {{cite key="ffgl:21" text="ffgl:21"}}
+- {{cite key="fm:20" text="fm:20"}}
+- {{cite key="addazi:21" text="addazi:21"}}
+- {{cite key="hooft:83" text="hooft:83"}}
+- {{cite key="susskind:95" text="susskind:95"}}
+- {{cite key="bousso:02" text="bousso:02"}}
+- {{cite key="aharonov:84" text="aharonov:84"}}
+- {{cite key="bartlett:07" text="bartlett:07"}}
+- {{cite key="barwise:97" text="barwise:97"}}
+- {{cite key="fg:19a" text="fg:19a"}}
+- {{cite key="fgm:22" text="fgm:22"}}
+- {{cite key="fgl:22" text="fgl:22"}}
+- {{cite key="hohwy:16" text="hohwy:16"}}
+- {{cite key="kfl:22" text="kfl:22"}}
+- {{cite key="fg:20a" text="fg:20a"}}
+- {{cite key="fgm:21" text="fgm:21"}}
+- {{cite key="landauer:61" text="landauer:61"}}
+- {{cite key="landauer:99" text="landauer:99"}}
+- {{cite key="bennett:82" text="bennett:82"}}
+- {{cite key="tenenbaum:11" text="tenenbaum:11"}}
+- {{cite key="salakhutdinov:13" text="salakhutdinov:13"}}
+- {{cite key="tervo:16" text="tervo:16"}}
+- {{cite key="friston:11" text="friston:11"}}
+- {{cite key="conant:70" text="conant:70"}}
+- {{cite key="seth:14" text="seth:14"}}
+- {{cite key="jaynes:57" text="jaynes:57"}}
+- {{cite key="sakthivadivel:22" text="sakthivadivel:22"}}
+- {{cite key="schmidhuber:10" text="schmidhuber:10"}}
+- {{cite key="ungerleider:94" text="ungerleider:94"}}
+- {{cite key="winn:05" text="winn:05"}}
+- {{cite key="friston:16" text="friston:16"}}
+- {{cite key="yedida:05" text="yedida:05"}}
+- {{cite key="dauwels:07" text="dauwels:07"}}
+- {{cite key="zhang:18" text="zhang:18"}}
+- {{cite key="parr:19" text="parr:19"}}
+- {{cite key="beal:03" text="beal:03"}}
+- {{cite key="mathews:17" text="mathews:17"}}
+- {{cite key="yamashita:18" text="yamashita:18"}}
+- {{cite key="naphade:15" text="naphade:15"}}
+- {{cite key="wang:10" text="wang:10"}}
+- {{cite key="turner:11" text="turner:11"}}
+- {{cite key="deisboeck:09" text="deisboeck:09"}}
+- {{cite key="couzin:09" text="couzin:09"}}
+- {{cite key="shapiro:95" text="shapiro:95"}}
+- {{cite key="shapiro:98" text="shapiro:98"}}
+- {{cite key="friston:15" text="friston:15"}}
+- {{cite key="pezzulo:15" text="pezzulo:15"}}
+- {{cite key="pezzulo:16" text="pezzulo:16"}}
+- {{cite key="palacios:20" text="palacios:20"}}
+- {{cite key="barrat:08" text="barrat:08"}}
+- {{cite key="sporns:10" text="sporns:10"}}
+- {{cite key="latham:05" text="latham:05"}}
+- {{cite key="parr:20a" text="parr:20a"}}
+- {{cite key="dacosta:21" text="dacosta:21"}}
+- {{cite key="fgl:21" text="fgl:21"}}
+- {{cite key="levin:19" text="levin:19"}}
+- {{cite key="fields:18" text="fields:18"}}
+- {{cite key="fg:21" text="fg:21"}}
+- {{cite key="ashby:56" text="ashby:56"}}
+- {{cite key="moore:56" text="moore:56"}}
+- {{cite key="weber:00" text="weber:00"}}
+- {{cite key="kiebel:11" text="kiebel:11"}}
+- {{cite key="branco:10" text="branco:10"}}
+- {{cite key="fl:21" text="fl:21"}}
+- {{cite key="sengupta:18" text="sengupta:18"}}
+- {{cite key="zurek:03" text="zurek:03"}}
+- {{cite key="schloss:07" text="schloss:07"}}
+- {{cite key="fl:20a" text="fl:20a"}}
+- {{cite key="fl:20b" text="fl:20b"}}
+- {{cite key="campbell:16" text="campbell:16"}}
+- {{cite key="ramirez:17" text="ramirez:17"}}
+- {{cite key="daCosta:20" text="daCosta:20"}}
+- {{cite key="vanchurin:22" text="vanchurin:22"}}
+- {{cite key="frank:12" text="frank:12"}}
+- {{cite key="sella:05" text="sella:05"}}
+- {{cite key="atiyah:88" text="atiyah:88"}}
+- {{cite key="hoel:13" text="hoel:13"}}
+- {{cite key="hoel:17" text="hoel:17"}}
+- {{cite key="hoel:20" text="hoel:20"}}
+- {{cite key="hoel:18" text="hoel:18"}}
+- {{cite key="albantakis:17" text="albantakis:17"}}
+- {{cite key="hoel:16" text="hoel:16"}}
+- {{cite key="cliff:17" text="cliff:17"}}
+- {{cite key="wibral:14" text="wibral:14"}}
+- {{cite key="wang:12" text="wang:12"}}
+- {{cite key="lizier:11" text="lizier:11"}}
+- {{cite key="gidon:20" text="gidon:20"}}
+- {{cite key="milner:68" text="milner:68"}}
+- {{cite key="oKeefe:71" text="oKeefe:71"}}
+- {{cite key="buzsaki:90" text="buzsaki:90"}}
+- {{cite key="oKeefe:93" text="oKeefe:93"}}
+- {{cite key="buzsaki:98" text="buzsaki:98"}}
+- {{cite key="burgess:00" text="burgess:00"}}
+- {{cite key="burgess:02" text="burgess:02"}}
+- {{cite key="davis:03" text="davis:03"}}
+- {{cite key="dragoi:06" text="dragoi:06"}}
+- {{cite key="sejnowski:06" text="sejnowski:06"}}
+- {{cite key="burgess:07" text="burgess:07"}}
+- {{cite key="wittner:07" text="wittner:07"}}
+- {{cite key="moser:08" text="moser:08"}}
+- {{cite key="buzsaki:13" text="buzsaki:13"}}
+- {{cite key="bush:15" text="bush:15"}}
+- {{cite key="stachenfeld:17" text="stachenfeld:17"}}
+- {{cite key="barron:20" text="barron:20"}}
+- {{cite key="garrido:07" text="garrido:07"}}
+- {{cite key="hasson:08" text="hasson:08"}}
+- {{cite key="kiebel:08" text="kiebel:08"}}
+- {{cite key="cocchi:16" text="cocchi:16"}}
+- {{cite key="wang:16" text="wang:16"}}
+- {{cite key="pezzulo:14" text="pezzulo:14"}}
+- {{cite key="kaplan:18" text="kaplan:18"}}
+- {{cite key="friston-buz:16" text="friston-buz:16"}}
+- {{cite key="farhi:18" text="farhi:18"}}
+- {{cite key="beer:20" text="beer:20"}}
+- {{cite key="baianu:09" text="baianu:09"}}
+- {{cite key="RS" text="RS"}}
+- {{cite key="ja:85" text="ja:85"}}
+- {{cite key="tei:83" text="tei:83"}}
+- {{cite key="gre:22" text="gre:22"}}
+- {{cite key="tu:92" text="tu:92"}}
+- {{cite key="tu:94" text="tu:94"}}
+- {{cite key="o:92" text="o:92"}}
+- {{cite key="cra:93" text="cra:93"}}
+- {{cite key="cra:97" text="cra:97"}}
+- {{cite key="LMZ" text="LMZ"}}
+- {{cite key="LuMa" text="LuMa"}}
+- {{cite key="po:68" text="po:68"}}
+- {{cite key="bennett:03" text="bennett:03"}}
+- {{cite key="jarzynski:97" text="jarzynski:97"}}
+- {{cite key="crooks:07" text="crooks:07"}}
+- {{cite key="still:12" text="still:12"}}
+- {{cite key="scellier17" text="scellier17"}}
+- {{cite key="millidge:20" text="millidge:20"}}
+- {{cite key="marino:21" text="marino:21"}}
+- {{cite key="salvatori:21" text="salvatori:21"}}
+- {{cite key="friston:08hier" text="friston:08hier"}}
+- {{cite key="randel:15" text="randel:15"}}
+- {{cite key="jekely:15" text="jekely:15"}}
+- {{cite key="keijzer:13" text="keijzer:13"}}
+- {{cite key="clawson:22" text="clawson:22"}}
+- {{cite key="sole:19" text="sole:19"}}
+- {{cite key="macia:17" text="macia:17"}}
+- {{cite key="kriegman:21" text="kriegman:21"}}
+- {{cite key="blackiston:21" text="blackiston:21"}}
+- {{cite key="levin:21c" text="levin:21c"}}
+- {{cite key="kriegman:20" text="kriegman:20"}}

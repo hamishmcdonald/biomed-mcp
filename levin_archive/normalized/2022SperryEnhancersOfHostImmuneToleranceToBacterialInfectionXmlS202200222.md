@@ -50,6 +50,8 @@ Despite increasing knowledge about the complex network of mechanisms driving tol
 
 ## Results
 
+2
+
 ## Xenopus Embryos Demonstrate Natural Tolerance to Multiple Bacterial Infections
 
 2.1Similar to humans and other organisms,[
@@ -212,6 +214,8 @@ A unique aspect of Xenopus embryos is the lack of adaptive immunity development,
 
 ## Experimental Section
 
+4
+
 ## Xenopus Husbandry
 
 All experimental procedures involving *Xenopus* embryos were approved by the Institutional Animal Care and Use Committees (IACUC) and Tufts University Department of Laboratory Animal Medicine under protocol M2014‐79 and by the Office of the IACUC at Harvard Medical School under protocol IS00000658‐3. *Xenopus laevis* embryos were fertilized in vitro according to standard protocols in 0.1X Marc's Modified Ringer's solution (MMR; 10 × 10−3
@@ -285,57 +289,56 @@ Click here for additional data file.
 
 ## Bibliography
 
-- {{cite key="advs3717-bib-0001" doi="10.1038/nri.2016.136" pmid="28044057" label="1" text="Soares et al., 2017"}}
-- {{cite key="advs3717-bib-0002" doi="10.1146/annurev-immunol-020711-075030" pmid="22224770" label="2" text="Ayres et al., 2012"}}
-- {{cite key="advs3717-bib-0003" doi="10.1086/649557" pmid="20001600" label="3" text="Warren et al., 2010"}}
-- {{cite key="advs3717-bib-0004" doi="10.1038/nrd4368" pmid="25190187" label="4" text="Fink et al., 2014"}}
-- {{cite key="advs3717-bib-0005" label="5" text="Seok et al., 2013"}}
-- {{cite key="advs3717-bib-0006" doi="10.1073/pnas.2010428117" pmid="33318198" label="6" text="D'Mello et al., 2020"}}
-- {{cite key="advs3717-bib-0007" doi="10.1073/pnas.2015855118" pmid="33771921" label="7" text="Hawash et al., 2021"}}
-- {{cite key="advs3717-bib-0008" doi="10.3389/fcimb.2013.00090" pmid="24367764" label="8" text="Porcheron et al., 2013"}}
-- {{cite key="advs3717-bib-0009" doi="10.1073/pnas.1814273116" pmid="30808756" label="9" text="Napier et al., 2019"}}
-- {{cite key="advs3717-bib-0010" doi="10.1016/j.cell.2011.07.033" pmid="21871655" label="10" text="Dang et al., 2011"}}
-- {{cite key="advs3717-bib-0011" doi="10.1016/j.immuni.2016.02.016" pmid="26982356" label="11" text="Soares et al., 2016"}}
-- {{cite key="advs3717-bib-0012" pmid="33886183" label="12" text="Rehder et al., 2015"}}
-- {{cite key="advs3717-bib-0013" doi="10.1038/s41551-021-00718-9" pmid="33941899" label="13" text="Si et al., 2021"}}
-- {{cite key="advs3717-bib-0014" doi="10.1016/j.molcel.2019.04.001" pmid="31047795" label="14" text="Campos et al., 2019"}}
-- {{cite key="advs3717-bib-0015" doi="10.1038/s41467-018-05116-5" pmid="30002366" label="15" text="Cheng et al., 2018"}}
-- {{cite key="advs3717-bib-0016" doi="10.3389/fphys.2019.00154" pmid="30863320" label="16" text="Nenni et al., 2019"}}
-- {{cite key="advs3717-bib-0017" doi="10.4049/jimmunol.1900459" pmid="31591148" label="17" text="Rhoo et al., 2019"}}
-- {{cite key="advs3717-bib-0018" doi="10.1093/nar/28.1.27" pmid="10592173" label="18" text="Kanehisa et al., 2000"}}
-- {{cite key="advs3717-bib-0019" doi="10.1038/srep11432" pmid="26066708" label="19" text="Han et al., 2015"}}
-- {{cite key="advs3717-bib-0020" doi="10.1093/nar/gkx1013" pmid="29087512" label="20" text="Han et al., 2018"}}
-- {{cite key="advs3717-bib-0021" doi="10.1073/pnas.1414536112" pmid="25540417" label="21" text="Patel et al., 2015"}}
-- {{cite key="advs3717-bib-0022" doi="10.1126/science.aay8085" pmid="33060333" label="22" text="Bosch et al., 2020"}}
-- {{cite key="advs3717-bib-0023" doi="10.1016/j.cell.2016.07.026" pmid="27610573" label="23" text="Wang et al., 2016"}}
-- {{cite key="advs3717-bib-0024" doi="10.1073/pnas.1816411115" pmid="30530698" label="24" text="Qu et al., 2018"}}
-- {{cite key="advs3717-bib-0025" doi="10.1038/s41467-019-11400-9" pmid="31511530" label="25" text="Sengupta et al., 2019"}}
-- {{cite key="advs3717-bib-0026" doi="10.1038/nprot.2013.092" pmid="23868073" label="26" text="Mi et al., 2013"}}
-- {{cite key="advs3717-bib-0027" doi="10.1038/75556" pmid="10802651" label="27" text="27"}}
-- {{cite key="advs3717-bib-0028" doi="10.1093/nar/gkaa1113" pmid="33290552" label="28" text="28"}}
-- {{cite key="advs3717-bib-0029" doi="10.1186/s12859-017-1559-2" pmid="28249561" label="29" text="Fabregat et al., 2017"}}
-- {{cite key="advs3717-bib-0030" doi="10.1073/pnas.1015379107" pmid="21115824" label="30" text="Avivi et al., 2010"}}
-- {{cite key="advs3717-bib-0031" doi="10.1016/0092-8674(90)90347-h" pmid="2180580" label="31" text="Ohno et al., 1990"}}
-- {{cite key="advs3717-bib-0032" doi="10.1146/annurev-immunol-042718-041739" pmid="30673535" label="32" text="Martins et al., 2019"}}
-- {{cite key="advs3717-bib-0033" doi="10.1016/j.cell.2018.05.009" pmid="29861175" label="33" text="Walton et al., 2018"}}
-- {{cite key="advs3717-bib-0034" doi="10.1016/j.celrep.2020.01.026" pmid="32049004" label="34" text="Price et al., 2020"}}
-- {{cite key="advs3717-bib-0035" doi="10.1126/science.1081315" pmid="12702806" label="35" text="Sharma et al., 2003"}}
-- {{cite key="advs3717-bib-0036" doi="10.1038/nri3787" pmid="25614319" label="36" text="McNab et al., 2015"}}
-- {{cite key="advs3717-bib-0037" doi="10.1038/nature19840" pmid="27762356" label="37" text="Session et al., 2016"}}
-- {{cite key="advs3717-bib-0038" doi="10.1126/science.1183670" pmid="20431018" label="38" text="Hellsten et al., 2010"}}
-- {{cite key="advs3717-bib-0039" doi="10.1016/j.addr.2014.02.004" pmid="24576445" label="39" text="Schmitt et al., 2014"}}
-- {{cite key="advs3717-bib-0040" doi="10.1101/pdb.prot099937" pmid="29437995" label="40" text="Sullivan et al., 2018"}}
-- {{cite key="advs3717-bib-0041" doi="10.1016/j.yexcr.2009.03.019" pmid="19332053" label="41" text="Dehne et al., 2009"}}
-- {{cite key="advs3717-bib-0042" doi="10.1126/science.1150179" pmid="18006707" label="42" text="Yin et al., 2007"}}
-- {{cite key="advs3717-bib-0043" doi="10.1038/s41580-018-0096-9" pmid="30635659" label="43" text="Reinke et al., 2019"}}
-- {{cite key="advs3717-bib-0044" doi="10.1016/j.cell.2021.07.001" pmid="34324837" label="44" text="Brooks et al., 2021"}}
-- {{cite key="advs3717-bib-0045" doi="10.7554/eLife.63838" pmid="33752799" label="45" text="Nahrendorf et al., 2021"}}
-- {{cite key="advs3717-bib-0046" doi="10.1016/j.redox.2018.04.011" pmid="29698924" label="46" text="Gardinassi et al., 2018"}}
-- {{cite key="advs3717-bib-0047" doi="10.1073/pnas.1409968111" pmid="25331868" label="47" text="Gopinath et al., 2014"}}
-- {{cite key="advs3717-bib-0048" label="48" text="Faber et al., 1994"}}
-- {{cite key="advs3717-bib-0049" doi="10.1093/biostatistics/4.2.249" pmid="12925520" label="49" text="Irizarry et al., 2003"}}
-- {{cite key="advs3717-bib-0050" label="50" text="Bolstad, 2017"}}
-- {{cite key="advs3717-bib-0051" doi="10.1093/nar/gkv007" pmid="25605792" label="51" text="Ritchie et al., 2015"}}
-- {{cite key="advs3717-bib-0052" label="52" text="Benjamini et al., 2001"}}
-- {{cite key="advs3717-bib-0053" label="53" text="Warnes et al., 2019"}}
-- {{cite key="advs3717-bib-0050" label="50" text="Bolstad et al., 2017"}}
+- {{cite key="advs3717-bib-0001" doi="10.1038/nri.2016.136" pmid="28044057" label="1" text="Soares et al., 2017"}} Soares, Teixeira, Moita (2017).  Nat. Rev. Immunol.
+- {{cite key="advs3717-bib-0002" doi="10.1146/annurev-immunol-020711-075030" pmid="22224770" label="2" text="Ayres et al., 2012"}} Ayres, Schneider (2012).  Annu. Rev. Immunol.
+- {{cite key="advs3717-bib-0003" doi="10.1086/649557" pmid="20001600" label="3" text="Warren et al., 2010"}} Warren, Fitting, Hoff et al. (2010).  J. Infect. Dis.
+- {{cite key="advs3717-bib-0004" doi="10.1038/nrd4368" pmid="25190187" label="4" text="Fink et al., 2014"}} Fink, Warren (2014).  Nat. Rev. Drug Discovery
+- {{cite key="advs3717-bib-0005" label="5" text="Seok et al., 2013"}} Seok, Warren, Alex et al. (2013).  Proc. Natl. Acad. Sci. USA
+- {{cite key="advs3717-bib-0006" doi="10.1073/pnas.2010428117" pmid="33318198" label="6" text="D'Mello et al., 2020"}} D'Mello, Riegler, Martínez et al. (2020).  Proc. Natl. Acad. Sci. USA
+- {{cite key="advs3717-bib-0007" doi="10.1073/pnas.2015855118" pmid="33771921" label="7" text="Hawash et al., 2021"}} Hawash, Sanz‐Remón, Grenier et al. (2021).  Proc. Natl. Acad. Sci. USA
+- {{cite key="advs3717-bib-0008" doi="10.3389/fcimb.2013.00090" pmid="24367764" label="8" text="Porcheron et al., 2013"}} Porcheron, Garénaux, Proulx et al. (2013).  Front. Cell. Infect. Microbiol.
+- {{cite key="advs3717-bib-0009" doi="10.1073/pnas.1814273116" pmid="30808756" label="9" text="Napier et al., 2019"}} Napier, Andres‐Terre, Massis et al. (2019).  Proc. Natl. Acad. Sci. USA
+- {{cite key="advs3717-bib-0010" doi="10.1016/j.cell.2011.07.033" pmid="21871655" label="10" text="Dang et al., 2011"}} Dang, Barbi, Yang et al. (2011).  Cell
+- {{cite key="advs3717-bib-0011" doi="10.1016/j.immuni.2016.02.016" pmid="26982356" label="11" text="Soares et al., 2016"}} Soares, Hamza (2016).  Immunity
+- {{cite key="advs3717-bib-0012" pmid="33886183" label="12" text="Rehder et al., 2015"}} Rehder, Black, Bornhorst et al. (2015).  Metals in Host‐Microbe Interaction: The Host Perspective
+- {{cite key="advs3717-bib-0013" doi="10.1038/s41551-021-00718-9" pmid="33941899" label="13" text="Si et al., 2021"}} Si, Bai, Rodas et al. (2021).  Nat. Biomed. Eng.
+- {{cite key="advs3717-bib-0014" doi="10.1016/j.molcel.2019.04.001" pmid="31047795" label="14" text="Campos et al., 2019"}} Campos, Zampieri (2019).  Mol. Cell
+- {{cite key="advs3717-bib-0015" doi="10.1038/s41467-018-05116-5" pmid="30002366" label="15" text="Cheng et al., 2018"}} Cheng, Desai, Handy et al. (2018).  Nat. Commun.
+- {{cite key="advs3717-bib-0016" doi="10.3389/fphys.2019.00154" pmid="30863320" label="16" text="Nenni et al., 2019"}} Nenni, Fisher, James‐Zorn et al. (2019).  Front. Physiol.
+- {{cite key="advs3717-bib-0017" doi="10.4049/jimmunol.1900459" pmid="31591148" label="17" text="Rhoo et al., 2019"}} Rhoo, Edholm, Forzán et al. (2019).  J. Immunol.
+- {{cite key="advs3717-bib-0018" doi="10.1093/nar/28.1.27" pmid="10592173" label="18" text="Kanehisa et al., 2000"}} Kanehisa, Goto (2000).  Nucleic Acids Res.
+- {{cite key="advs3717-bib-0019" doi="10.1038/srep11432" pmid="26066708" label="19" text="Han et al., 2015"}} Han, Shim, Shin et al. (2015).  Sci. Rep.
+- {{cite key="advs3717-bib-0020" doi="10.1093/nar/gkx1013" pmid="29087512" label="20" text="Han et al., 2018"}} Han, Cho, Lee et al. (2018).  Nucleic Acids Res.
+- {{cite key="advs3717-bib-0021" doi="10.1073/pnas.1414536112" pmid="25540417" label="21" text="Patel et al., 2015"}} Patel, Bernard, Milev et al. (2015).  Proc. Natl. Acad. Sci. USA
+- {{cite key="advs3717-bib-0022" doi="10.1126/science.aay8085" pmid="33060333" label="22" text="Bosch et al., 2020"}} Bosch, Sánchez‐Álvarez, Fajardo et al. (2020).  Science
+- {{cite key="advs3717-bib-0023" doi="10.1016/j.cell.2016.07.026" pmid="27610573" label="23" text="Wang et al., 2016"}} Wang, Huen, Luan et al. (2016).  Cell
+- {{cite key="advs3717-bib-0024" doi="10.1073/pnas.1816411115" pmid="30530698" label="24" text="Qu et al., 2018"}} Qu, Duffy, Hirota et al. (2018).  Proc. Natl. Acad. Sci. USA
+- {{cite key="advs3717-bib-0025" doi="10.1038/s41467-019-11400-9" pmid="31511530" label="25" text="Sengupta et al., 2019"}} Sengupta, Tang, Devine et al. (2019).  Nat. Commun.
+- {{cite key="advs3717-bib-0026" doi="10.1038/nprot.2013.092" pmid="23868073" label="26" text="Mi et al., 2013"}} Mi, Muruganujan, Casagrande et al. (2013).  Nat. Protoc.
+- {{cite key="advs3717-bib-0027" doi="10.1038/75556" pmid="10802651" label="27" text="27"}}  (2000).  Nat. Genet.
+- {{cite key="advs3717-bib-0028" doi="10.1093/nar/gkaa1113" pmid="33290552" label="28" text="28"}}  (2021).  Nucleic Acids Res.
+- {{cite key="advs3717-bib-0029" doi="10.1186/s12859-017-1559-2" pmid="28249561" label="29" text="Fabregat et al., 2017"}} Fabregat, Sidiropoulos, Viteri et al. (2017).  BMC Bioinf.
+- {{cite key="advs3717-bib-0030" doi="10.1073/pnas.1015379107" pmid="21115824" label="30" text="Avivi et al., 2010"}} Avivi, Gerlach, Joel et al. (2010).  Proc. Natl. Acad. Sci. USA
+- {{cite key="advs3717-bib-0031" doi="10.1016/0092-8674(90)90347-h" pmid="2180580" label="31" text="Ohno et al., 1990"}} Ohno, Takimoto, McKeithan (1990).  Cell
+- {{cite key="advs3717-bib-0032" doi="10.1146/annurev-immunol-042718-041739" pmid="30673535" label="32" text="Martins et al., 2019"}} Martins, Carlos, Braza et al. (2019).  Annu. Rev. Immunol.
+- {{cite key="advs3717-bib-0033" doi="10.1016/j.cell.2018.05.009" pmid="29861175" label="33" text="Walton et al., 2018"}} Walton, Patel, Brooks et al. (2018).  Cell
+- {{cite key="advs3717-bib-0034" doi="10.1016/j.celrep.2020.01.026" pmid="32049004" label="34" text="Price et al., 2020"}} Price, Okumura, Haddock et al. (2020).  Cell Rep.
+- {{cite key="advs3717-bib-0035" doi="10.1126/science.1081315" pmid="12702806" label="35" text="Sharma et al., 2003"}} Sharma, TenOever, Grandvaux et al. (2003).  Science
+- {{cite key="advs3717-bib-0036" doi="10.1038/nri3787" pmid="25614319" label="36" text="McNab et al., 2015"}} McNab, Mayer‐Barber, Sher et al. (2015).  Nat. Rev. Immunol.
+- {{cite key="advs3717-bib-0037" doi="10.1038/nature19840" pmid="27762356" label="37" text="Session et al., 2016"}} Session, Uno, Kwon et al. (2016).  Nature
+- {{cite key="advs3717-bib-0038" doi="10.1126/science.1183670" pmid="20431018" label="38" text="Hellsten et al., 2010"}} Hellsten, Harland, Gilchrist et al. (2010).  Science
+- {{cite key="advs3717-bib-0039" doi="10.1016/j.addr.2014.02.004" pmid="24576445" label="39" text="Schmitt et al., 2014"}} Schmitt, Gull, Brändli (2014).  Adv. Drug Delivery Rev.
+- {{cite key="advs3717-bib-0040" doi="10.1101/pdb.prot099937" pmid="29437995" label="40" text="Sullivan et al., 2018"}} Sullivan, Levin (2018).  Cold Spring Harbor Protoc.
+- {{cite key="advs3717-bib-0041" doi="10.1016/j.yexcr.2009.03.019" pmid="19332053" label="41" text="Dehne et al., 2009"}} Dehne, Brüne (2009).  Exp. Cell Res.
+- {{cite key="advs3717-bib-0042" doi="10.1126/science.1150179" pmid="18006707" label="42" text="Yin et al., 2007"}} Yin, Wu, Curtin et al. (2007).  Science
+- {{cite key="advs3717-bib-0043" doi="10.1038/s41580-018-0096-9" pmid="30635659" label="43" text="Reinke et al., 2019"}} Reinke, Asher (2019).  Nat. Rev. Mol. Cell Biol.
+- {{cite key="advs3717-bib-0044" doi="10.1016/j.cell.2021.07.001" pmid="34324837" label="44" text="Brooks et al., 2021"}} Brooks, Behrendt, Ruhn et al. (2021).  Cell
+- {{cite key="advs3717-bib-0045" doi="10.7554/eLife.63838" pmid="33752799" label="45" text="Nahrendorf et al., 2021"}} Nahrendorf, Ivens, Spence (2021).  Elife
+- {{cite key="advs3717-bib-0046" doi="10.1016/j.redox.2018.04.011" pmid="29698924" label="46" text="Gardinassi et al., 2018"}} Gardinassi, Arévalo‐Herrera, Herrera et al. (2018).  Redox Biol..
+- {{cite key="advs3717-bib-0047" doi="10.1073/pnas.1409968111" pmid="25331868" label="47" text="Gopinath et al., 2014"}} Gopinath, Lichtman, Bouley et al. (2014).  Proc. Natl. Acad. Sci. USA
+- {{cite key="advs3717-bib-0048" label="48" text="Faber et al., 1994"}} Faber, Nieuwkoop (1994).  Normal Table of Xenopus Laevis (Daudin): A Systematical & Chronological Survey of the Development from the Fertilized Egg till the End of Metamorphosis
+- {{cite key="advs3717-bib-0049" doi="10.1093/biostatistics/4.2.249" pmid="12925520" label="49" text="Irizarry et al., 2003"}} Irizarry, Hobbs, Collin et al. (2003).  Biostatistics
+- {{cite key="advs3717-bib-0050" label="50" text="Bolstad et al., 2017"}} Bolstad (2017).
+- {{cite key="advs3717-bib-0051" doi="10.1093/nar/gkv007" pmid="25605792" label="51" text="Ritchie et al., 2015"}} Ritchie, Phipson, Wu et al. (2015).  Nucleic Acids Res..
+- {{cite key="advs3717-bib-0052" label="52" text="Benjamini et al., 2001"}} Benjamini, Yekutieli (2001).  Ann. Stat.
+- {{cite key="advs3717-bib-0053" label="53" text="Warnes et al., 2019"}} Warnes, Bolker, Bonebakker et al. (2019).

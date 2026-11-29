@@ -126,234 +126,207 @@ No data and codes were newly generated for this paper.
 
 ## Bibliography
 
-- {{cite key="bib14" doi="10.1387/ijdb.052056lb" pmid="16479477" text="Beloussov et al., 2006"}}
-- {{cite key="bib93" doi="10.1242/dev.177261" pmid="31324672" text="Levin et al., 2019"}}
-- {{cite key="bib77" doi="10.1063/1.5038337" pmid="31069321" text="Kamm et al., 2018"}}
-- {{cite key="bib144" doi="10.1088/1758-5090/ab268c" pmid="31158828" text="Sample et al., 2019"}}
-- {{cite key="bib24" doi="10.1038/nmeth.2926" pmid="24781324" text="Brophy et al., 2014"}}
-- {{cite key="bib172" doi="10.1126/science.abc0033" pmid="33060357" text="Toda et al., 2020"}}
-- {{cite key="bib44" doi="10.1038/ncomms13929" pmid="28112150" text="Delile et al., 2017"}}
-- {{cite key="bib56" doi="10.1038/ncomms9674" pmid="26912388" text="Faure et al., 2016"}}
-- {{cite key="bib129" doi="10.1021/acssynbio.5b00246" pmid="27244532" text="Pascalie et al., 2016"}}
-- {{cite key="bib179" doi="10.1007/s10441-015-9262-z" pmid="26024971" text="Varenne et al., 2015"}}
-- {{cite key="bib183" doi="10.1038/srep37438" pmid="27910875" text="Villoutreix et al., 2016"}}
-- {{cite key="bib21" text="Brambilla et al., 2013"}}
-- {{cite key="bib89" doi="10.3389/fpsyg.2019.02688" pmid="31920779" text="Levin, 2019"}}
-- {{cite key="bib37" doi="10.1038/445715a" pmid="17301775" text="Couzin, 2007"}}
-- {{cite key="bib178" text="Valentini et al., 2018"}}
-- {{cite key="bib130" doi="10.1039/c5ib00221d" pmid="26571046" text="Pezzulo et al., 2015"}}
-- {{cite key="bib42" doi="10.1002/bies.200800084" pmid="19204991" text="Deisboeck et al., 2009"}}
-- {{cite key="bib155" doi="10.1126/scirobotics.aau9178" pmid="33141694" text="Slavkov et al., 2018"}}
-- {{cite key="bib46" text="bib46"}}
-- {{cite key="bib47" text="Doursat et al., 2014"}}
-- {{cite key="bib48" text="Doursat et al., 2012"}}
-- {{cite key="bib49" text="Doursat et al., 2013"}}
-- {{cite key="bib58" doi="10.1162/artl_a_00059" pmid="22356151" text="Fernandez et al., 2012"}}
-- {{cite key="bib125" doi="10.1039/c5ib00324e" pmid="27032985" text="Olle-Vila et al., 2016"}}
-- {{cite key="bib99" doi="10.1016/j.tibtech.2012.03.006" pmid="22516742" text="Macia et al., 2012"}}
-- {{cite key="bib158" doi="10.1016/j.biosystems.2016.01.002" pmid="26868302" text="Sole et al., 2016"}}
-- {{cite key="bib161" text="Sole et al., 2013"}}
-- {{cite key="bib159" doi="10.1038/nature13224" pmid="24717436" text="Sole et al., 2014"}}
-- {{cite key="bib177" doi="10.1021/acssynbio.5b00252" pmid="27439436" text="Urrios et al., 2016"}}
-- {{cite key="bib13" doi="10.1162/1064546053278928" pmid="15811216" text="Bedau, 2005"}}
-- {{cite key="bib54" doi="10.1038/468889a" pmid="21164460" text="Elowitz et al., 2010"}}
-- {{cite key="bib136" doi="10.1126/science.1252960" pmid="25082703" text="Raspopovic et al., 2014"}}
-- {{cite key="bib148" doi="10.1038/ncomms5905" pmid="25247316" text="Schaerli et al., 2014"}}
-- {{cite key="bib41" doi="10.1042/BST20200013" pmid="32510150" text="Davies et al., 2020"}}
-- {{cite key="bib160" text="Sole et al., 2018"}}
-- {{cite key="bib116" doi="10.1126/science.1222003" pmid="23066074" text="Newman, 2012"}}
-- {{cite key="bib117" text="Newman et al., 2014"}}
-- {{cite key="bib118" doi="10.3389/fphys.2019.00702" pmid="31275153" text="Newman, 2019"}}
-- {{cite key="bib10" doi="10.1038/nature03461" pmid="15858574" text="Basu et al., 2005"}}
-- {{cite key="bib64" doi="10.1242/dev.114991" pmid="25804733" text="Green et al., 2015"}}
-- {{cite key="bib104" doi="10.1126/scisignal.2002764" pmid="22510469" text="Matsuda et al., 2012"}}
-- {{cite key="bib192" doi="10.1073/pnas.0701382104" pmid="17551014" text="Weber et al., 2007"}}
-- {{cite key="bib199" doi="10.1038/nature02491" pmid="15064770" text="You et al., 2004"}}
-- {{cite key="bib166" doi="10.1126/science.141.3579.401" pmid="13983728" text="Steinberg, 1963"}}
-- {{cite key="bib26" doi="10.1038/srep20664" pmid="26857385" text="Cachat et al., 2016"}}
-- {{cite key="bib171" doi="10.1126/science.aat0271" pmid="29853554" text="Toda et al., 2018"}}
-- {{cite key="bib149" doi="10.1038/s41467-018-07847-x" pmid="30575724" text="Sekine et al., 2018"}}
-- {{cite key="bib25" doi="10.1186/1754-1611-8-26" pmid="25478005" text="Cachat et al., 2014"}}
-- {{cite key="bib61" doi="10.1038/s41563-020-00829-9" pmid="33199861" text="Fu et al., 2020"}}
-- {{cite key="bib138" doi="10.1038/s41586-018-0051-0" pmid="29720634" text="Rivron et al., 2018"}}
-- {{cite key="bib69" doi="10.1126/science.aal1810" pmid="28254784" text="Harrison et al., 2017"}}
-- {{cite key="bib12" doi="10.1038/s41586-018-0578-0" pmid="30283134" text="Beccari et al., 2018"}}
-- {{cite key="bib191" doi="10.1038/nmeth.3016" pmid="24973948" text="Warmflash et al., 2014"}}
-- {{cite key="bib32" doi="10.1161/CIRCRESAHA.111.255927" pmid="22223355" text="Chen et al., 2012"}}
-- {{cite key="bib189" doi="10.1073/pnas.1103834108" pmid="21709270" text="Wan et al., 2011"}}
-- {{cite key="bib188" doi="10.1098/rstb.2015.0413" pmid="27821525" text="Wan et al., 2016"}}
-- {{cite key="bib190" doi="10.4161/cib.17649" pmid="22446544" text="Wan et al., 2011"}}
-- {{cite key="bib162" doi="10.1038/s41556-018-0147-7" pmid="30038254" text="Sozen et al., 2018"}}
-- {{cite key="bib163" doi="10.1016/j.devcel.2019.11.014" pmid="31846649" text="Sozen et al., 2019"}}
-- {{cite key="bib201" doi="10.1038/s41467-019-08378-9" pmid="30700702" text="Zhang et al., 2019"}}
-- {{cite key="bib202" doi="10.1038/s41586-019-1535-2" pmid="31511693" text="Zheng et al., 2019"}}
-- {{cite key="bib146" doi="10.1038/nature11859" pmid="23325214" text="Sasai, 2013"}}
-- {{cite key="bib203" doi="10.1016/j.ceb.2020.07.004" pmid="32889170" text="Zinner et al., 2020"}}
-- {{cite key="bib53" doi="10.1016/j.stem.2008.09.002" pmid="18983967" text="Eiraku et al., 2008"}}
-- {{cite key="bib113" doi="10.1016/j.stem.2012.05.009" pmid="22704518" text="Nakano et al., 2012"}}
-- {{cite key="bib35" doi="10.1016/j.cell.2013.07.004" pmid="23870119" text="Clevers, 2013"}}
-- {{cite key="bib147" doi="10.1038/nature07935" pmid="19329995" text="Sato et al., 2009"}}
-- {{cite key="bib84" doi="10.1038/nature12517" pmid="23995685" text="Lancaster et al., 2013"}}
-- {{cite key="bib43" doi="10.1016/j.neuron.2020.08.029" pmid="32970996" text="Del Dosso et al., 2020"}}
-- {{cite key="bib51" doi="10.1016/j.molmed.2017.02.007" pmid="28341301" text="Dutta et al., 2017"}}
-- {{cite key="bib79" doi="10.1038/s41580-020-0259-3" pmid="32636524" text="Kim et al., 2020"}}
-- {{cite key="bib82" doi="10.1242/dmm.039347" pmid="31383635" text="Lancaster et al., 2019"}}
-- {{cite key="bib83" doi="10.1126/science.1247125" pmid="25035496" text="Lancaster et al., 2014"}}
-- {{cite key="bib152" doi="10.1083/jcb.201610056" pmid="28031422" text="Simian et al., 2017"}}
-- {{cite key="bib169" doi="10.1126/science.aaw7567" pmid="31171692" text="Takebe et al., 2019"}}
-- {{cite key="bib45" doi="10.1038/s41586-019-1885-9" pmid="31915384" text="Diaz-Cuadros et al., 2020"}}
-- {{cite key="bib105" doi="10.1038/s41586-020-2144-9" pmid="32238941" text="Matsuda et al., 2020"}}
-- {{cite key="bib78" doi="10.1038/s41586-019-1654-9" pmid="31619793" text="Kanton et al., 2019"}}
-- {{cite key="bib103" doi="10.1126/science.aba7668" pmid="32943519" text="Matsuda et al., 2020"}}
-- {{cite key="bib65" doi="10.1038/ncomms10243" pmid="26732624" text="Guye et al., 2016"}}
-- {{cite key="bib22" doi="10.1016/j.stem.2019.05.005" pmid="31173716" text="Brassard et al., 2019"}}
-- {{cite key="bib52" doi="10.1016/j.cbpa.2019.04.006" pmid="31102790" text="Ebrahimkhani et al., 2019"}}
-- {{cite key="bib62" doi="10.1038/s41563-020-00804-4" pmid="33199860" text="Garreta et al., 2020"}}
-- {{cite key="bib76" doi="10.1016/j.cobme.2017.10.008" pmid="29308442" text="Johnson et al., 2017"}}
-- {{cite key="bib181" doi="10.1016/j.tibtech.2017.11.003" pmid="29229492" text="Velazquez et al., 2018"}}
-- {{cite key="bib184" doi="10.1002/adma.202002195" pmid="32578300" text="Viola et al., 2020"}}
-- {{cite key="bib123" doi="10.1038/s41586-020-2724-8" pmid="32939089" text="Nikolaev et al., 2020"}}
-- {{cite key="bib145" doi="10.1016/j.copbio.2019.03.016" pmid="31128430" text="Santorelli et al., 2019"}}
-- {{cite key="bib28" doi="10.1038/s41587-019-0085-3" pmid="30936566" text="Cederquist et al., 2019"}}
-- {{cite key="bib180" doi="10.1016/j.cels.2020.11.002" pmid="33290741" text="Velazquez et al., 2020"}}
-- {{cite key="bib154" doi="10.1101/2020.07.11.198671" text="Skylar-Scott et al., 2020"}}
-- {{cite key="bib106" doi="10.1016/j.cell.2020.10.018" pmid="33152263" text="McDonald et al., 2020"}}
-- {{cite key="bib197" doi="10.1126/science.1205527" pmid="21885784" text="Xie et al., 2011"}}
-- {{cite key="bib124" doi="10.1126/sciadv.abd9858" pmid="33571125" text="Nims et al., 2021"}}
-- {{cite key="bib75" doi="10.1016/j.cub.2020.06.059" pmid="32707057" text="Johnson et al., 2020"}}
-- {{cite key="bib36" doi="10.1126/sciadv.abb9062" pmid="32998880" text="Corbett et al., 2020"}}
-- {{cite key="bib135" doi="10.1088/1748-3190/11/3/031001" pmid="27073001" text="Raj et al., 2016"}}
-- {{cite key="bib142" doi="10.1088/1748-3190/10/4/046002" pmid="26079094" text="Russo et al., 2015"}}
-- {{cite key="bib115" doi="10.1038/nbt.2269" pmid="22820316" text="Nawroth et al., 2012"}}
-- {{cite key="bib128" doi="10.1126/science.aaf4292" pmid="27387948" text="Park et al., 2016"}}
-- {{cite key="bib6" doi="10.1073/pnas.1907051116" pmid="31527266" text="Aydin et al., 2019"}}
-- {{cite key="bib30" doi="10.1038/srep00857" pmid="23155480" text="Chan et al., 2012"}}
-- {{cite key="bib57" doi="10.1126/science.1146885" pmid="17823347" text="Feinberg et al., 2007"}}
-- {{cite key="bib196" doi="10.1038/nmat1308" pmid="15654345" text="Xi et al., 2005"}}
-- {{cite key="bib127" text="Pagan-Diaz et al., 2018"}}
-- {{cite key="bib88" doi="10.1113/jphysiol.2014.271940" pmid="24882814" text="Levin, 2014"}}
-- {{cite key="bib167" doi="10.1080/19420889.2016.1192733" pmid="27574538" text="Sullivan et al., 2016"}}
-- {{cite key="bib108" doi="10.1016/j.gde.2018.06.006" pmid="29957587" text="Metzger et al., 2018"}}
-- {{cite key="bib126" doi="10.1016/j.chembiol.2010.04.013" pmid="20609409" text="Ouyang et al., 2010"}}
-- {{cite key="bib140" doi="10.1016/j.ydbio.2021.01.004" pmid="33476596" text="Rosado-Olivieri et al., 2021"}}
-- {{cite key="bib150" doi="10.1016/j.gde.2020.02.013" pmid="32172182" text="Shao et al., 2020"}}
-- {{cite key="bib173" doi="10.1111/dgd.12713" pmid="33540477" text="Tomoda et al., 2021"}}
-- {{cite key="bib80" doi="10.1073/pnas.1910837117" pmid="31932426" text="Kriegman et al., 2020"}}
-- {{cite key="bib153" doi="10.1101/pdb.prot4744" pmid="21357092" text="Sive et al., 2007"}}
-- {{cite key="bib16" doi="10.1126/scirobotics.abf1571" pmid="34043553" text="Blackiston et al., 2021"}}
-- {{cite key="bib17" doi="10.3389/fevo.2021.650726" text="Bongard et al., 2021"}}
-- {{cite key="bib114" doi="10.1016/j.cell.2018.01.002" pmid="29398116" text="Nandagopal et al., 2018"}}
-- {{cite key="bib156" doi="10.1126/scisignal.2003092" pmid="22510466" text="Slusarczyk et al., 2012"}}
-- {{cite key="bib40" doi="10.1111/j.1469-7580.2008.00896.x" pmid="18510501" text="Davies, 2008"}}
-- {{cite key="bib71" doi="10.1371/journal.pbio.0030064" pmid="15736977" text="Isalan et al., 2005"}}
-- {{cite key="bib170" doi="10.1101/cshperspect.a023929" pmid="27270296" text="Teague et al., 2016"}}
-- {{cite key="bib74" doi="10.15252/msb.20167347" pmid="28455348" text="Jimenez et al., 2017"}}
-- {{cite key="bib98" text="Lowell et al., 2016"}}
-- {{cite key="bib182" doi="10.7554/eLife.42832" pmid="31169494" text="Verd et al., 2019"}}
-- {{cite key="bib186" doi="10.1038/nrg2267" pmid="18007649" text="Wagner et al., 2007"}}
-- {{cite key="bib38" doi="10.1126/science.1069883" pmid="11872831" text="Davidson et al., 2002"}}
-- {{cite key="bib143" doi="10.1242/dev.182154" pmid="31767567" text="Sagner et al., 2019"}}
-- {{cite key="bib200" doi="10.1126/science.aam5887" pmid="28663499" text="Zagorski et al., 2017"}}
-- {{cite key="bib94" doi="10.1016/j.biosystems.2017.08.009" pmid="28855098" text="Levin et al., 2018"}}
-- {{cite key="bib95" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" text="Levin et al., 2017"}}
-- {{cite key="bib39" doi="10.1016/j.tcb.2011.10.005" pmid="22130222" text="Davidson, 2012"}}
-- {{cite key="bib110" doi="10.1038/nrg3513" pmid="24045690" text="Miller et al., 2013"}}
-- {{cite key="bib29" doi="10.1016/j.cub.2017.07.010" pmid="28950087" text="Chan et al., 2017"}}
-- {{cite key="bib68" doi="10.1016/j.cell.2019.05.052" pmid="31251912" text="Hannezo et al., 2019"}}
-- {{cite key="bib81" doi="10.1371/journal.pcbi.1004814" pmid="26989903" text="Kunche et al., 2016"}}
-- {{cite key="bib157" doi="10.1016/j.gde.2018.08.004" pmid="30278289" text="Smith et al., 2018"}}
-- {{cite key="bib131" doi="10.1098/rsif.2016.0555" pmid="27807271" text="Pezzulo et al., 2016"}}
-- {{cite key="bib55" doi="10.1002/jez.1401000310" pmid="21010861" text="Fankhauser, 1945"}}
-- {{cite key="bib50" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" text="Durant et al., 2017"}}
-- {{cite key="bib2" doi="10.1387/ijdb.140207ml" pmid="25896279" text="Adams et al., 2014"}}
-- {{cite key="bib7" doi="10.1038/s41598-018-32929-7" pmid="30301909" text="Baaske et al., 2018"}}
-- {{cite key="bib18" doi="10.1371/journal.pone.0227230" pmid="31951626" text="Bonzanni et al., 2020"}}
-- {{cite key="bib34" doi="10.18632/oncotarget.8036" pmid="26988909" text="Chernet et al., 2016"}}
-- {{cite key="bib72" doi="10.1038/s41467-018-04754-z" pmid="29915285" text="Izquierdo et al., 2018"}}
-- {{cite key="bib73" doi="10.4137/JCD.S18368" pmid="25374461" text="Jewhurst et al., 2014"}}
-- {{cite key="bib109" doi="10.1038/ncomms12546" pmid="27562138" text="Milias-Argeitis et al., 2016"}}
-- {{cite key="bib193" doi="10.1098/rsif.2019.0295" pmid="31480921" text="Wiltschko et al., 2019"}}
-- {{cite key="bib60" doi="10.1111/jfb.13998" pmid="31054161" text="Formicki et al., 2019"}}
-- {{cite key="bib97" doi="10.1007/s11434-015-0902-0" pmid="26740890" text="Long et al., 2015"}}
-- {{cite key="bib5" doi="10.1038/nature11525" pmid="23051751" text="Antonica et al., 2012"}}
-- {{cite key="bib27" doi="10.1016/j.cell.2014.07.020" pmid="25126793" text="Cahan et al., 2014"}}
-- {{cite key="bib139" doi="10.1016/j.stemcr.2015.05.002" pmid="26028532" text="Roost et al., 2015"}}
-- {{cite key="bib9" doi="10.1146/annurev.biophys.050708.133652" pmid="20192780" text="Bashor et al., 2010"}}
-- {{cite key="bib31" doi="10.1016/j.cell.2012.08.040" pmid="23039994" text="Chau et al., 2012"}}
-- {{cite key="bib195" doi="10.1093/nar/gkw1226" pmid="28007941" text="Woodruff et al., 2017"}}
-- {{cite key="bib91" doi="10.1016/j.cell.2021.02.034" pmid="33826908" text="Levin, 2021"}}
-- {{cite key="bib96" doi="10.1016/j.isci.2019.11.023" pmid="31837520" text="Levin et al., 2019"}}
-- {{cite key="bib11" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="Bates, 2015"}}
-- {{cite key="bib133" doi="10.1038/nature15709" pmid="26503040" text="Prindle et al., 2015"}}
-- {{cite key="bib198" doi="10.1016/j.cels.2020.04.002" pmid="32343961" text="Yang et al., 2020"}}
-- {{cite key="bib107" doi="10.1016/j.ydbio.2017.08.032" pmid="29291972" text="McLaughlin et al., 2018"}}
-- {{cite key="bib151" doi="10.3389/fcell.2018.00021" pmid="29560350" text="Silver et al., 2018"}}
-- {{cite key="bib59" doi="10.1152/physiol.00027.2019" pmid="31799909" text="Fields et al., 2020"}}
-- {{cite key="bib3" doi="10.1101/pdb.top067710" pmid="22474653" text="Adams et al., 2012"}}
-- {{cite key="bib4" doi="10.1101/pdb.prot067702" pmid="22474652" text="Adams et al., 2012"}}
-- {{cite key="bib1" doi="10.1523/JNEUROSCI.3484-15.2016" pmid="26911693" text="Abdelfattah et al., 2016"}}
-- {{cite key="bib164" doi="10.1016/j.cbpa.2015.05.003" pmid="26079047" text="St-Pierre et al., 2015"}}
-- {{cite key="bib174" doi="10.7554/eLife.10482" pmid="26599732" text="Treger et al., 2015"}}
-- {{cite key="bib87" doi="10.1002/wsbm.1236" pmid="23897652" text="Levin, 2013"}}
-- {{cite key="bib112" text="Mustard et al., 2014"}}
-- {{cite key="bib70" doi="10.1242/dev.011387" pmid="18216177" text="Hinard et al., 2008"}}
-- {{cite key="bib168" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="Sundelacruz et al., 2009"}}
-- {{cite key="bib102" doi="10.1038/s41598-019-54859-8" pmid="31819119" text="Manicka et al., 2019"}}
-- {{cite key="bib33" text="Cheney et al., 2014"}}
-- {{cite key="bib137" doi="10.1098/rsif.2009.0240" pmid="19776146" text="Rieffel et al., 2010"}}
-- {{cite key="bib8" doi="10.3389/fpsyg.2016.00902" pmid="27445884" text="Baluška et al., 2016"}}
-- {{cite key="bib100" doi="10.1098/rsif.2017.0158" pmid="28404872" text="Macia et al., 2017"}}
-- {{cite key="bib204" doi="10.1002/dvdy.22685" pmid="21761475" text="Vandenberg et al., 2011"}}
-- {{cite key="bib141" doi="10.1016/0022-5193(72)90014-8" pmid="5080453" text="Rosen, 1972"}}
-- {{cite key="bib19" doi="10.1016/j.shpsc.2013.05.013" pmid="23790452" text="Boudry et al., 2013"}}
-- {{cite key="bib119" doi="10.1016/j.shpsc.2011.05.014" pmid="22326084" text="Nicholson, 2012"}}
-- {{cite key="bib120" doi="10.1016/j.shpsc.2013.05.014" pmid="23810470" text="Nicholson, 2013"}}
-- {{cite key="bib121" doi="10.1016/j.shpsc.2014.08.003" pmid="25220402" text="Nicholson, 2014"}}
-- {{cite key="bib122" doi="10.1016/j.jtbi.2019.06.002" pmid="31173758" text="Nicholson, 2019"}}
-- {{cite key="bib194" doi="10.1038/embor.2012.166" pmid="23146891" text="Witzany et al., 2012"}}
-- {{cite key="bib101" text="Man et al., 2019"}}
-- {{cite key="bib20" text="Braitenberg, 1984"}}
-- {{cite key="bib86" doi="10.1162/artl_a_00319" pmid="32271631" text="Lehman et al., 2020"}}
-- {{cite key="bib134" doi="10.1038/s41586-019-1138-y" pmid="31019318" text="Rahwan et al., 2019"}}
-- {{cite key="bib111" text="Miller, 2004"}}
-- {{cite key="bib165" doi="10.1162/106454603322221487" pmid="12906725" text="Stanley et al., 2003"}}
-- {{cite key="bib90" doi="10.1016/j.bbrc.2020.10.077" pmid="33162026" text="Levin, 2020"}}
-- {{cite key="bib15" doi="10.1016/j.biosystems.2006.09.015" pmid="17030084" text="Beloussov et al., 2007"}}
-- {{cite key="bib23" doi="10.1016/j.mod.2017.03.005" pmid="28366718" text="Briscoe et al., 2017"}}
-- {{cite key="bib63" doi="10.1242/dev.151233" pmid="29183936" text="Graner et al., 2017"}}
-- {{cite key="bib132" doi="10.1126/science.160.3834.1308" pmid="5651890" text="Polanyi, 1968"}}
-- {{cite key="bib66" doi="10.1242/dev.188573" pmid="32366376" text="Haase et al., 2020"}}
-- {{cite key="bib85" doi="10.1042/ETLS20180069" pmid="32915216" text="Lawrence, 2019"}}
-- {{cite key="bib92" doi="10.1038/s41580-020-00284-z" pmid="32782340" text="Levin et al., 2020"}}
-- {{cite key="bib67" text="Hamann et al., 2015"}}
-- {{cite key="bib175" text="Tsuda et al., 2009"}}
-- {{cite key="bib176" doi="10.1016/j.biosystems.2006.09.016" pmid="17188804" text="Tsuda et al., 2007"}}
-- {{cite key="bib185" text="von Mammen et al., 2016"}}
-- {{cite key="bib187" text="Wahby et al., 2016"}}
-- {{cite key="bib11" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="Bates et al., 2015"}}
-- {{cite key="bib13" doi="10.1162/1064546053278928" pmid="15811216" text="Bedau et al., 2005"}}
-- {{cite key="bib20" text="Braitenberg et al., 1984"}}
-- {{cite key="bib35" doi="10.1016/j.cell.2013.07.004" pmid="23870119" text="Clevers et al., 2013"}}
-- {{cite key="bib37" doi="10.1038/445715a" pmid="17301775" text="Couzin et al., 2007"}}
-- {{cite key="bib39" doi="10.1016/j.tcb.2011.10.005" pmid="22130222" text="Davidson et al., 2012"}}
-- {{cite key="bib40" doi="10.1111/j.1469-7580.2008.00896.x" pmid="18510501" text="Davies et al., 2008"}}
-- {{cite key="bib43" doi="10.1016/j.neuron.2020.08.029" pmid="32970996" text="Del et al., 2020"}}
-- {{cite key="bib55" doi="10.1002/jez.1401000310" pmid="21010861" text="Fankhauser et al., 1945"}}
-- {{cite key="bib85" doi="10.1042/ETLS20180069" pmid="32915216" text="Lawrence et al., 2019"}}
-- {{cite key="bib87" doi="10.1002/wsbm.1236" pmid="23897652" text="Levin et al., 2013"}}
-- {{cite key="bib88" doi="10.1113/jphysiol.2014.271940" pmid="24882814" text="Levin et al., 2014"}}
-- {{cite key="bib89" doi="10.3389/fpsyg.2019.02688" pmid="31920779" text="Levin et al., 2019"}}
-- {{cite key="bib90" doi="10.1016/j.bbrc.2020.10.077" pmid="33162026" text="Levin et al., 2020"}}
-- {{cite key="bib91" doi="10.1016/j.cell.2021.02.034" pmid="33826908" text="Levin et al., 2021"}}
-- {{cite key="bib111" text="Miller et al., 2004"}}
-- {{cite key="bib116" doi="10.1126/science.1222003" pmid="23066074" text="Newman et al., 2012"}}
-- {{cite key="bib118" doi="10.3389/fphys.2019.00702" pmid="31275153" text="Newman et al., 2019"}}
-- {{cite key="bib119" doi="10.1016/j.shpsc.2011.05.014" pmid="22326084" text="Nicholson et al., 2012"}}
-- {{cite key="bib120" doi="10.1016/j.shpsc.2013.05.014" pmid="23810470" text="Nicholson et al., 2013"}}
-- {{cite key="bib121" doi="10.1016/j.shpsc.2014.08.003" pmid="25220402" text="Nicholson et al., 2014"}}
-- {{cite key="bib122" doi="10.1016/j.jtbi.2019.06.002" pmid="31173758" text="Nicholson et al., 2019"}}
-- {{cite key="bib132" doi="10.1126/science.160.3834.1308" pmid="5651890" text="Polanyi et al., 1968"}}
-- {{cite key="bib141" doi="10.1016/0022-5193(72)90014-8" pmid="5080453" text="Rosen et al., 1972"}}
-- {{cite key="bib146" doi="10.1038/nature11859" pmid="23325214" text="Sasai et al., 2013"}}
-- {{cite key="bib166" doi="10.1126/science.141.3579.401" pmid="13983728" text="Steinberg et al., 1963"}}
-- {{cite key="bib185" text="von et al., 2016"}}
+- {{cite key="bib1" doi="10.1523/JNEUROSCI.3484-15.2016" pmid="26911693" text="Abdelfattah et al., 2016"}} Abdelfattah, Farhi, Zhao et al. (2016). A Bright and fast red fluorescent protein voltage indicator that reports neuronal activity in organotypic brain slices J. Neurosci.
+- {{cite key="bib2" doi="10.1387/ijdb.140207ml" pmid="25896279" text="Adams et al., 2014"}} Adams, Lemire, Kramer et al. (2014). Optogenetics in Developmental Biology: using light to control ion flux-dependent signals in Xenopus embryos Int. J. Dev. Biol.
+- {{cite key="bib3" doi="10.1101/pdb.top067710" pmid="22474653" text="Adams et al., 2012"}} Adams, Levin (2012). General principles for measuring resting membrane potential and ion concentration using fluorescent bioelectricity reporters Cold Spring Harb. Protoc.
+- {{cite key="bib4" doi="10.1101/pdb.prot067702" pmid="22474652" text="Adams et al., 2012"}} Adams, Levin (2012). Measuring resting membrane potential using the fluorescent voltage reporters DiBAC4(3) and CC2-DMPE Cold Spring Harb. Protoc.
+- {{cite key="bib5" doi="10.1038/nature11525" pmid="23051751" text="Antonica et al., 2012"}} Antonica, Kasprzyk, Opitz et al. (2012). Generation of functional thyroid from embryonic stem cells Nature
+- {{cite key="bib6" doi="10.1073/pnas.1907051116" pmid="31527266" text="Aydin et al., 2019"}} Aydin, Zhang, Nuethong et al. (2019). Neuromuscular actuation of biohybrid motile bots Proc. Natl. Acad. Sci. U S A
+- {{cite key="bib7" doi="10.1038/s41598-018-32929-7" pmid="30301909" text="Baaske et al., 2018"}} Baaske, Gonschorek, Engesser et al. (2018). Dual-controlled optogenetic system for the rapid down-regulation of protein levels in mammalian cells Sci. Rep.
+- {{cite key="bib8" doi="10.3389/fpsyg.2016.00902" pmid="27445884" text="Baluška et al., 2016"}} Baluška, Levin (2016). On having No head: cognition throughout biological systems Front. Psychol.
+- {{cite key="bib9" doi="10.1146/annurev.biophys.050708.133652" pmid="20192780" text="Bashor et al., 2010"}} Bashor, Horwitz, Peisajovich et al. (2010). Rewiring cells: synthetic biology as a tool to interrogate the organizational principles of living systems Annu. Rev. Biophys.
+- {{cite key="bib10" doi="10.1038/nature03461" pmid="15858574" text="Basu et al., 2005"}} Basu, Gerchman, Collins et al. (2005). A synthetic multicellular system for programmed pattern formation Nature
+- {{cite key="bib11" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="Bates et al., 2015"}} Bates (2015). Ion channels in development and cancer Annu. Rev. Cell Dev. Biol.
+- {{cite key="bib12" doi="10.1038/s41586-018-0578-0" pmid="30283134" text="Beccari et al., 2018"}} Beccari, Moris, Girgin et al. (2018). Multi-axial self-organization properties of mouse embryonic stem cells into gastruloids Nature
+- {{cite key="bib13" doi="10.1162/1064546053278928" pmid="15811216" text="Bedau et al., 2005"}} Bedau (2005). Artificial life: more than just building and studying computational systems Artif. Life
+- {{cite key="bib14" doi="10.1387/ijdb.052056lb" pmid="16479477" text="Beloussov et al., 2006"}} Beloussov, Grabovsky (2006). Morphomechanics: goals, basic experiments and models Int. J. Dev. Biol.
+- {{cite key="bib15" doi="10.1016/j.biosystems.2006.09.015" pmid="17030084" text="Beloussov et al., 2007"}} Beloussov, Grabovsky (2007). Information about a form (on the dynamic laws of morphogenesis) Biosystems
+- {{cite key="bib16" doi="10.1126/scirobotics.abf1571" pmid="34043553" text="Blackiston et al., 2021"}} Blackiston, Lederer, Kriegman et al. (2021). A cellular platform for the development of synthetic living machines Sci. Robot.
+- {{cite key="bib17" doi="10.3389/fevo.2021.650726" text="Bongard et al., 2021"}} Bongard, Levin (2021). Living things are not (20th Century) machines: updating mechanism metaphors in light of the modern science of machine behavior Front. Ecol. Evol.
+- {{cite key="bib18" doi="10.1371/journal.pone.0227230" pmid="31951626" text="Bonzanni et al., 2020"}} Bonzanni, Rouleau, Levin et al. (2020). Optogenetically induced cellular habituation in non-neuronal cells PLoS One
+- {{cite key="bib19" doi="10.1016/j.shpsc.2013.05.013" pmid="23790452" text="Boudry et al., 2013"}} Boudry, Pigliucci (2013). The mismeasure of machine: synthetic biology and the trouble with engineering metaphors Stud. Hist. Philos. Biol. Biomed. Sci.
+- {{cite key="bib20" text="Braitenberg et al., 1984"}} Braitenberg (1984).
+- {{cite key="bib21" text="Brambilla et al., 2013"}} Brambilla, Ferrante, Birattari et al. (2013). Swarm robotics: a review from the swarm engineering perspective Swarm Intell.
+- {{cite key="bib22" doi="10.1016/j.stem.2019.05.005" pmid="31173716" text="Brassard et al., 2019"}} Brassard, Lutolf (2019). Engineering stem cell self-organization to build better organoids Cell Stem Cell
+- {{cite key="bib23" doi="10.1016/j.mod.2017.03.005" pmid="28366718" text="Briscoe et al., 2017"}} Briscoe, Kicheva (2017). The physics of development 100years after D'arcy thompson's "on growth and form Mech. Dev.
+- {{cite key="bib24" doi="10.1038/nmeth.2926" pmid="24781324" text="Brophy et al., 2014"}} Brophy, Voigt (2014). Principles of genetic circuit design Nat. Methods
+- {{cite key="bib25" doi="10.1186/1754-1611-8-26" pmid="25478005" text="Cachat et al., 2014"}} Cachat, Liu, Hohenstein et al. (2014). A library of mammalian effector modules for synthetic morphology J. Biol. Eng.
+- {{cite key="bib26" doi="10.1038/srep20664" pmid="26857385" text="Cachat et al., 2016"}} Cachat, Liu, Martin et al. (2016). 2- and 3-dimensional synthetic large-scale de novo patterning by mammalian cells through phase separation Sci. Rep.
+- {{cite key="bib27" doi="10.1016/j.cell.2014.07.020" pmid="25126793" text="Cahan et al., 2014"}} Cahan, Li, Morris et al. (2014). CellNet: network biology applied to stem cell engineering Cell
+- {{cite key="bib28" doi="10.1038/s41587-019-0085-3" pmid="30936566" text="Cederquist et al., 2019"}} Cederquist, Asciolla, Tchieu et al. (2019). Specification of positional identity in forebrain organoids Nat. Biotechnol.
+- {{cite key="bib29" doi="10.1016/j.cub.2017.07.010" pmid="28950087" text="Chan et al., 2017"}} Chan, Heisenberg, Hiiragi (2017). Coordination of morphogenesis and cell-fate specification in development Curr. Biol.
+- {{cite key="bib30" doi="10.1038/srep00857" pmid="23155480" text="Chan et al., 2012"}} Chan, Park, Collens et al. (2012). Development of miniaturized walking biological machines Sci. Rep.
+- {{cite key="bib31" doi="10.1016/j.cell.2012.08.040" pmid="23039994" text="Chau et al., 2012"}} Chau, Walter, Gerardin et al. (2012). Designing synthetic regulatory networks capable of self-organizing cell polarization Cell
+- {{cite key="bib32" doi="10.1161/CIRCRESAHA.111.255927" pmid="22223355" text="Chen et al., 2012"}} Chen, Hsu, Zhao et al. (2012). Left-right symmetry breaking in tissue morphogenesis via cytoskeletal mechanics Circ. Res.
+- {{cite key="bib33" text="Cheney et al., 2014"}} Cheney, Clune, Lipson (2014). Evolved electrophysiological soft robots ALIFE
+- {{cite key="bib34" doi="10.18632/oncotarget.8036" pmid="26988909" text="Chernet et al., 2016"}} Chernet, Adams, Lobikin et al. (2016). Use of genetically encoded, light-gated ion translocators to control tumorigenesis Oncotarget
+- {{cite key="bib35" doi="10.1016/j.cell.2013.07.004" pmid="23870119" text="Clevers et al., 2013"}} Clevers (2013). The intestinal crypt, a prototype stem cell compartment Cell
+- {{cite key="bib36" doi="10.1126/sciadv.abb9062" pmid="32998880" text="Corbett et al., 2020"}} Corbett, Fabyan, Grigoryan et al. (2020). Thermofluidic heat exchangers for actuation of transcription in artificial tissues Sci. Adv.
+- {{cite key="bib37" doi="10.1038/445715a" pmid="17301775" text="Couzin et al., 2007"}} Couzin (2007). Collective minds Nature
+- {{cite key="bib38" doi="10.1126/science.1069883" pmid="11872831" text="Davidson et al., 2002"}} Davidson, Rast, Oliveri et al. (2002). A genomic regulatory network for development Science
+- {{cite key="bib39" doi="10.1016/j.tcb.2011.10.005" pmid="22130222" text="Davidson et al., 2012"}} Davidson (2012). Epithelial machines that shape the embryo Trends Cell Biol.
+- {{cite key="bib40" doi="10.1111/j.1469-7580.2008.00896.x" pmid="18510501" text="Davies et al., 2008"}} Davies (2008). Synthetic morphology: prospects for engineered, self-constructing anatomies J. Anat.
+- {{cite key="bib41" doi="10.1042/BST20200013" pmid="32510150" text="Davies et al., 2020"}} Davies, Glykofrydis (2020). Engineering pattern formation and morphogenesis Biochem. Soc. Trans.
+- {{cite key="bib42" doi="10.1002/bies.200800084" pmid="19204991" text="Deisboeck et al., 2009"}} Deisboeck, Couzin (2009). Collective behavior in cancer cell populations Bioessays
+- {{cite key="bib43" doi="10.1016/j.neuron.2020.08.029" pmid="32970996" text="Del et al., 2020"}} Del Dosso, Urenda, Nguyen et al. (2020). Upgrading the physiological relevance of human brain organoids Neuron
+- {{cite key="bib44" doi="10.1038/ncomms13929" pmid="28112150" text="Delile et al., 2017"}} Delile, Herrmann, Peyrieras et al. (2017). A cell-based computational model of early embryogenesis coupling mechanical behaviour and gene regulation Nat. Commun.
+- {{cite key="bib45" doi="10.1038/s41586-019-1885-9" pmid="31915384" text="Diaz-Cuadros et al., 2020"}} Diaz-Cuadros, Wagner, Budjan et al. (2020). In vitro characterization of the human segmentation clock Nature
+- {{cite key="bib46" text="bib46"}}  ().
+- {{cite key="bib47" text="Doursat et al., 2014"}} Doursat, Sanchez (2014). Growing fine-grained multicellular robots Soft Robot.
+- {{cite key="bib48" text="Doursat et al., 2012"}} Doursat, Sayama, Michel (2012). Morphogenetic engineering: reconciling self-organization and architecture Underst. Complex Syst.
+- {{cite key="bib49" text="Doursat et al., 2013"}} Doursat, Sayama, Michel (2013). A review of morphogenetic engineering Nat. Comput.
+- {{cite key="bib50" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" text="Durant et al., 2017"}} Durant, Morokuma, Fields et al. (2017). Long-term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients Biophys. J.
+- {{cite key="bib51" doi="10.1016/j.molmed.2017.02.007" pmid="28341301" text="Dutta et al., 2017"}} Dutta, Heo, Clevers (2017). Disease modeling in stem cell-derived 3D organoid systems Trends Mol. Med.
+- {{cite key="bib52" doi="10.1016/j.cbpa.2019.04.006" pmid="31102790" text="Ebrahimkhani et al., 2019"}} Ebrahimkhani, Ebisuya (2019). Synthetic developmental biology: build and control multicellular systems Curr. Opin. Chem. Biol.
+- {{cite key="bib53" doi="10.1016/j.stem.2008.09.002" pmid="18983967" text="Eiraku et al., 2008"}} Eiraku, Watanabe, Matsuo-Takasaki et al. (2008). Self-organized formation of polarized cortical tissues from ESCs and its active manipulation by extrinsic signals Cell Stem Cell
+- {{cite key="bib54" doi="10.1038/468889a" pmid="21164460" text="Elowitz et al., 2010"}} Elowitz, Lim (2010). Build life to understand it Nature
+- {{cite key="bib55" doi="10.1002/jez.1401000310" pmid="21010861" text="Fankhauser et al., 1945"}} Fankhauser (1945). Maintenance of normal structure in heteroploid salamander larvae, through compensation of changes in cell size by adjustment of cell number and cell shape J. Exp. Zool.
+- {{cite key="bib56" doi="10.1038/ncomms9674" pmid="26912388" text="Faure et al., 2016"}} Faure, Savy, Rizzi et al. (2016). A workflow to process 3D+time microscopy images of developing organisms and reconstruct their cell lineage Nat. Commun.
+- {{cite key="bib57" doi="10.1126/science.1146885" pmid="17823347" text="Feinberg et al., 2007"}} Feinberg, Feigel, Shevkoplyas et al. (2007). Muscular thin films for building actuators and powering devices Science
+- {{cite key="bib58" doi="10.1162/artl_a_00059" pmid="22356151" text="Fernandez et al., 2012"}} Fernandez, Lobo, Martin et al. (2012). Emergent diversity in an open-ended evolving virtual community Artif. Life
+- {{cite key="bib59" doi="10.1152/physiol.00027.2019" pmid="31799909" text="Fields et al., 2020"}} Fields, Bischof, Levin (2020). Morphological coordination: a common ancestral function unifying neural and non-neural signaling Physiology (Bethesda)
+- {{cite key="bib60" doi="10.1111/jfb.13998" pmid="31054161" text="Formicki et al., 2019"}} Formicki, Korzelecka-Orkisz, Tanski (2019). Magnetoreception in fish J. Fish. Biol.
+- {{cite key="bib61" doi="10.1038/s41563-020-00829-9" pmid="33199861" text="Fu et al., 2020"}} Fu, Warmflash, Lutolf (2020). Stem-cell-based embryo models for fundamental research and translation Nat. Mater.
+- {{cite key="bib62" doi="10.1038/s41563-020-00804-4" pmid="33199860" text="Garreta et al., 2020"}} Garreta, Kamm, Chuva de Sousa Lopes et al. (2020). Rethinking organoid technology through bioengineering Nat. Mater.
+- {{cite key="bib63" doi="10.1242/dev.151233" pmid="29183936" text="Graner et al., 2017"}} Graner, Riveline (2017). The forms of tissues, or cell-aggregates': D'arcy thompson's influence and its limits Development
+- {{cite key="bib64" doi="10.1242/dev.114991" pmid="25804733" text="Green et al., 2015"}} Green, Sharpe (2015). Positional information and reaction-diffusion: two big ideas in developmental biology combine Development
+- {{cite key="bib65" doi="10.1038/ncomms10243" pmid="26732624" text="Guye et al., 2016"}} Guye, Ebrahimkhani, Kipniss et al. (2016). Genetically engineering self-organization of human pluripotent stem cells into a liver bud-like tissue using Gata6 Nat. Commun.
+- {{cite key="bib66" doi="10.1242/dev.188573" pmid="32366376" text="Haase et al., 2020"}} Haase, Freedman (2020). Once upon a dish: engineering multicellular systems Development
+- {{cite key="bib67" text="Hamann et al., 2015"}} Hamann, Wahby, Schmickl et al. (2015).
+- {{cite key="bib68" doi="10.1016/j.cell.2019.05.052" pmid="31251912" text="Hannezo et al., 2019"}} Hannezo, Heisenberg (2019). Mechanochemical feedback loops in development and disease Cell
+- {{cite key="bib69" doi="10.1126/science.aal1810" pmid="28254784" text="Harrison et al., 2017"}} Harrison, Sozen, Christodoulou et al. (2017). Assembly of embryonic and extraembryonic stem cells to mimic embryogenesis in vitro Science
+- {{cite key="bib70" doi="10.1242/dev.011387" pmid="18216177" text="Hinard et al., 2008"}} Hinard, Belin, Konig et al. (2008). Initiation of human myoblast differentiation via dephosphorylation of Kir2.1 K+ channels at tyrosine 242 Development
+- {{cite key="bib71" doi="10.1371/journal.pbio.0030064" pmid="15736977" text="Isalan et al., 2005"}} Isalan, Lemerle, Serrano (2005). Engineering gene networks to emulate Drosophila embryonic pattern formation PLoS Biol.
+- {{cite key="bib72" doi="10.1038/s41467-018-04754-z" pmid="29915285" text="Izquierdo et al., 2018"}} Izquierdo, Quinkler, De Renzis (2018). Guided morphogenesis through optogenetic activation of Rho signalling during early Drosophila embryogenesis Nat. Commun.
+- {{cite key="bib73" doi="10.4137/JCD.S18368" pmid="25374461" text="Jewhurst et al., 2014"}} Jewhurst, Levin, McLaughlin (2014). Optogenetic control of apoptosis in targeted tissues of Xenopus laevis embryos J. Cell Death
+- {{cite key="bib74" doi="10.15252/msb.20167347" pmid="28455348" text="Jimenez et al., 2017"}} Jimenez, Cotterell, Munteanu et al. (2017). A spectrum of modularity in multi-functional gene circuits Mol. Syst. Biol.
+- {{cite key="bib75" doi="10.1016/j.cub.2020.06.059" pmid="32707057" text="Johnson et al., 2020"}} Johnson, Djabrayan, Shvartsman et al. (2020). Optogenetic rescue of a patterning mutant Curr. Biol.
+- {{cite key="bib76" doi="10.1016/j.cobme.2017.10.008" pmid="29308442" text="Johnson et al., 2017"}} Johnson, March, Morsut (2017). Engineering multicellular systems: using synthetic biology to control tissue self-organization Curr. Opin. Biomed. Eng.
+- {{cite key="bib77" doi="10.1063/1.5038337" pmid="31069321" text="Kamm et al., 2018"}} Kamm, Bashir, Arora et al. (2018). Perspective: the promise of multi-cellular engineered living systems APL Bioeng.
+- {{cite key="bib78" doi="10.1038/s41586-019-1654-9" pmid="31619793" text="Kanton et al., 2019"}} Kanton, Boyle, He et al. (2019). Organoid single-cell genomic atlas uncovers human-specific features of brain development Nature
+- {{cite key="bib79" doi="10.1038/s41580-020-0259-3" pmid="32636524" text="Kim et al., 2020"}} Kim, Koo, Knoblich (2020). Human organoids: model systems for human biology and medicine Nat. Rev. Mol. Cell Biol
+- {{cite key="bib80" doi="10.1073/pnas.1910837117" pmid="31932426" text="Kriegman et al., 2020"}} Kriegman, Blackiston, Levin et al. (2020). A scalable pipeline for designing reconfigurable organisms Proc. Natl. Acad. Sci. U S A
+- {{cite key="bib81" doi="10.1371/journal.pcbi.1004814" pmid="26989903" text="Kunche et al., 2016"}} Kunche, Yan, Calof et al. (2016). Feedback, lineages and self-organizing morphogenesis PLoS Comput. Biol.
+- {{cite key="bib82" doi="10.1242/dmm.039347" pmid="31383635" text="Lancaster et al., 2019"}} Lancaster, Huch (2019). Disease modelling in human organoids Dis. Model. Mech.
+- {{cite key="bib83" doi="10.1126/science.1247125" pmid="25035496" text="Lancaster et al., 2014"}} Lancaster, Knoblich (2014). Organogenesis in a dish: modeling development and disease using organoid technologies Science
+- {{cite key="bib84" doi="10.1038/nature12517" pmid="23995685" text="Lancaster et al., 2013"}} Lancaster, Renner, Martin et al. (2013). Cerebral organoids model human brain development and microcephaly Nature
+- {{cite key="bib85" doi="10.1042/ETLS20180069" pmid="32915216" text="Lawrence et al., 2019"}} Lawrence (2019). Advanced bioscience and AI: debugging the future of life Emerg. Top. Life Sci.
+- {{cite key="bib86" doi="10.1162/artl_a_00319" pmid="32271631" text="Lehman et al., 2020"}} Lehman, Clune, Misevic et al. (2020). The surprising creativity of digital evolution: a collection of anecdotes from the evolutionary computation and artificial life research communities Artif. Life
+- {{cite key="bib87" doi="10.1002/wsbm.1236" pmid="23897652" text="Levin et al., 2013"}} Levin (2013). Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities Wiley Interdiscip. Rev. Syst. Biol. Med.
+- {{cite key="bib88" doi="10.1113/jphysiol.2014.271940" pmid="24882814" text="Levin et al., 2014"}} Levin (2014). Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration J. Physiol.
+- {{cite key="bib89" doi="10.3389/fpsyg.2019.02688" pmid="31920779" text="Levin et al., 2019"}} Levin (2019). The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition Front. Psychol.
+- {{cite key="bib90" doi="10.1016/j.bbrc.2020.10.077" pmid="33162026" text="Levin et al., 2020"}} Levin (2020). Life, death, and self: fundamental questions of primitive cognition viewed through the lens of body plasticity and synthetic organisms Biochem. Biophysical Res. Commun.
+- {{cite key="bib91" doi="10.1016/j.cell.2021.02.034" pmid="33826908" text="Levin et al., 2021"}} Levin (2021). Bioelectric signaling: reprogrammable circuits underlying embryogenesis, regeneration, and cancer Cell
+- {{cite key="bib92" doi="10.1038/s41580-020-00284-z" pmid="32782340" text="Levin et al., 2020"}} Levin, Bongard, Lunshof (2020). Applications and ethics of computer-designed organisms Nat. Rev. Mol. Cell Biol
+- {{cite key="bib93" doi="10.1242/dev.177261" pmid="31324672" text="Levin et al., 2019"}} Levin, Martinez Arias (2019). Reverse-engineering Growth and Form in Heidelberg Development
+- {{cite key="bib94" doi="10.1016/j.biosystems.2017.08.009" pmid="28855098" text="Levin et al., 2018"}} Levin, Martyniuk (2018). The bioelectric code: an ancient computational medium for dynamic control of growth and form Biosystems
+- {{cite key="bib95" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" text="Levin et al., 2017"}} Levin, Pezzulo, Finkelstein (2017). Endogenous bioelectric signaling networks: exploiting voltage gradients for control of growth and form Annu. Rev. Biomed. Eng.
+- {{cite key="bib96" doi="10.1016/j.isci.2019.11.023" pmid="31837520" text="Levin et al., 2019"}} Levin, Selberg, Rolandi (2019). Endogenous bioelectrics in development, cancer, and regeneration: drugs and bioelectronic devices as electroceuticals for regenerative medicine iScience
+- {{cite key="bib97" doi="10.1007/s11434-015-0902-0" pmid="26740890" text="Long et al., 2015"}} Long, Ye, Zhao et al. (2015). Magnetogenetics: remote non-invasive magnetic activation of neuronal activity with a magnetoreceptor Sci. Bull.
+- {{cite key="bib98" text="Lowell et al., 2016"}} Lowell, Pollack (2016).  Proceedings of the Artificial Life Conference 2016
+- {{cite key="bib99" doi="10.1016/j.tibtech.2012.03.006" pmid="22516742" text="Macia et al., 2012"}} Macia, Posas, Sole (2012). Distributed computation: the new wave of synthetic biology devices Trends Biotechnol.
+- {{cite key="bib100" doi="10.1098/rsif.2017.0158" pmid="28404872" text="Macia et al., 2017"}} Macia, Vidiella, Sole (2017). Synthetic associative learning in engineered multicellular consortia J. R. Soc. Interf.
+- {{cite key="bib101" text="Man et al., 2019"}} Man, Damasio (2019). Homeostasis and soft robotics in the design of feeling machines Nat. Mach. Intell.
+- {{cite key="bib102" doi="10.1038/s41598-019-54859-8" pmid="31819119" text="Manicka et al., 2019"}} Manicka, Levin (2019). Modeling somatic computation with non-neural bioelectric networks Sci. Rep.
+- {{cite key="bib103" doi="10.1126/science.aba7668" pmid="32943519" text="Matsuda et al., 2020"}} Matsuda, Hayashi, Garcia-Ojalvo et al. (2020). Species-specific segmentation clock periods are due to differential biochemical reaction speeds Science
+- {{cite key="bib104" doi="10.1126/scisignal.2002764" pmid="22510469" text="Matsuda et al., 2012"}} Matsuda, Koga, Nishida et al. (2012). Synthetic signal propagation through direct cell-cell interaction Sci. Signal.
+- {{cite key="bib105" doi="10.1038/s41586-020-2144-9" pmid="32238941" text="Matsuda et al., 2020"}} Matsuda, Yamanaka, Uemura et al. (2020). Recapitulating the human segmentation clock with pluripotent stem cells Nature
+- {{cite key="bib106" doi="10.1016/j.cell.2020.10.018" pmid="33152263" text="McDonald et al., 2020"}} McDonald, Wu, Dailamy et al. (2020). Defining the teratoma as a model for multi-lineage human development Cell
+- {{cite key="bib107" doi="10.1016/j.ydbio.2017.08.032" pmid="29291972" text="McLaughlin et al., 2018"}} McLaughlin, Levin (2018). Bioelectric signaling in regeneration: mechanisms of ionic controls of growth and form Dev. Biol.
+- {{cite key="bib108" doi="10.1016/j.gde.2018.06.006" pmid="29957587" text="Metzger et al., 2018"}} Metzger, Simunovic, Brivanlou (2018). Synthetic embryology: controlling geometry to model early mammalian development Curr. Opin. Genet. Dev.
+- {{cite key="bib109" doi="10.1038/ncomms12546" pmid="27562138" text="Milias-Argeitis et al., 2016"}} Milias-Argeitis, Rullan, Aoki et al. (2016). Automated optogenetic feedback control for precise and robust regulation of gene expression and cell growth Nat. Commun.
+- {{cite key="bib110" doi="10.1038/nrg3513" pmid="24045690" text="Miller et al., 2013"}} Miller, Davidson (2013). The interplay between cell signalling and mechanics in developmental processes Nat. Rev. Genet.
+- {{cite key="bib111" text="Miller et al., 2004"}} Miller (2004).
+- {{cite key="bib112" text="Mustard et al., 2014"}} Mustard, Levin (2014). Bioelectrical mechanisms for programming growth and form: taming physiological networks for soft body robotics Soft Robot.
+- {{cite key="bib113" doi="10.1016/j.stem.2012.05.009" pmid="22704518" text="Nakano et al., 2012"}} Nakano, Ando, Takata et al. (2012). Self-formation of optic cups and storable stratified neural retina from human ESCs Cell Stem Cell
+- {{cite key="bib114" doi="10.1016/j.cell.2018.01.002" pmid="29398116" text="Nandagopal et al., 2018"}} Nandagopal, Santat, LeBon et al. (2018). Dynamic ligand discrimination in the notch signaling pathway Cell
+- {{cite key="bib115" doi="10.1038/nbt.2269" pmid="22820316" text="Nawroth et al., 2012"}} Nawroth, Lee, Feinberg et al. (2012). A tissue-engineered jellyfish with biomimetic propulsion Nat. Biotechnol.
+- {{cite key="bib116" doi="10.1126/science.1222003" pmid="23066074" text="Newman et al., 2012"}} Newman (2012). Physico-genetic determinants in the evolution of development Science
+- {{cite key="bib117" text="Newman et al., 2014"}} Newman, Minelli, Pradeu (2014).  Towards a Theory of Development
+- {{cite key="bib118" doi="10.3389/fphys.2019.00702" pmid="31275153" text="Newman et al., 2019"}} Newman (2019). Inherency of form and function in animal development and evolution Front. Physiol.
+- {{cite key="bib119" doi="10.1016/j.shpsc.2011.05.014" pmid="22326084" text="Nicholson et al., 2012"}} Nicholson (2012). The concept of mechanism in biology Stud. Hist. Philos. Biol. Biomed. Sci.
+- {{cite key="bib120" doi="10.1016/j.shpsc.2013.05.014" pmid="23810470" text="Nicholson et al., 2013"}} Nicholson (2013). Organisms not equal Machines Stud. Hist. Philos. Biol. Biomed. Sci.
+- {{cite key="bib121" doi="10.1016/j.shpsc.2014.08.003" pmid="25220402" text="Nicholson et al., 2014"}} Nicholson (2014). The machine conception of the organism in development and evolution: a critical analysis Stud. Hist. Philos. Biol. Biomed. Sci.
+- {{cite key="bib122" doi="10.1016/j.jtbi.2019.06.002" pmid="31173758" text="Nicholson et al., 2019"}} Nicholson (2019). Is the cell really a machine? J. Theor. Biol.
+- {{cite key="bib123" doi="10.1038/s41586-020-2724-8" pmid="32939089" text="Nikolaev et al., 2020"}} Nikolaev, Mitrofanova, Broguiere et al. (2020). Homeostatic mini-intestines through scaffold-guided organoid morphogenesis Nature
+- {{cite key="bib124" doi="10.1126/sciadv.abd9858" pmid="33571125" text="Nims et al., 2021"}} Nims, Pferdehirt, Ho et al. (2021). A synthetic mechanogenetic gene circuit for autonomous drug delivery in engineered tissues Sci Adv
+- {{cite key="bib125" doi="10.1039/c5ib00324e" pmid="27032985" text="Olle-Vila et al., 2016"}} Olle-Vila, Duran-Nebreda, Conde-Pueyo et al. (2016). A morphospace for synthetic organs and organoids: the possible and the actual Integr. Biol.
+- {{cite key="bib126" doi="10.1016/j.chembiol.2010.04.013" pmid="20609409" text="Ouyang et al., 2010"}} Ouyang, Chen (2010). Synthetic strategies for studying embryonic development Chem. Biol.
+- {{cite key="bib127" text="Pagan-Diaz et al., 2018"}} Pagan-Diaz, Zhang, Grant et al. (2018). Simulation and fabrication of stronger, larger, and faster walking biohybrid machines Adv. Funct. Mater.
+- {{cite key="bib128" doi="10.1126/science.aaf4292" pmid="27387948" text="Park et al., 2016"}} Park, Gazzola, Park et al. (2016). Phototactic guidance of a tissue-engineered soft-robotic ray Science
+- {{cite key="bib129" doi="10.1021/acssynbio.5b00246" pmid="27244532" text="Pascalie et al., 2016"}} Pascalie, Potier, Kowaliw et al. (2016). Developmental design of synthetic bacterial architectures by morphogenetic engineering ACS Synth. Biol.
+- {{cite key="bib130" doi="10.1039/c5ib00221d" pmid="26571046" text="Pezzulo et al., 2015"}} Pezzulo, Levin (2015). Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs Integr. Biol.
+- {{cite key="bib131" doi="10.1098/rsif.2016.0555" pmid="27807271" text="Pezzulo et al., 2016"}} Pezzulo, Levin (2016). Top-down models in biology: explanation and control of complex living systems above the molecular level J. R. Soc. Interf.
+- {{cite key="bib132" doi="10.1126/science.160.3834.1308" pmid="5651890" text="Polanyi et al., 1968"}} Polanyi (1968). Life's irreducible structure. Live mechanisms and information in DNA are boundary conditions with a sequence of boundaries above them Science
+- {{cite key="bib133" doi="10.1038/nature15709" pmid="26503040" text="Prindle et al., 2015"}} Prindle, Liu, Asally et al. (2015). Ion channels enable electrical communication in bacterial communities Nature
+- {{cite key="bib134" doi="10.1038/s41586-019-1138-y" pmid="31019318" text="Rahwan et al., 2019"}} Rahwan, Cebrian, Obradovich et al. (2019). Machine behaviour Nature
+- {{cite key="bib135" doi="10.1088/1748-3190/11/3/031001" pmid="27073001" text="Raj et al., 2016"}} Raj, Thakur (2016). Fish-inspired robots: design, sensing, actuation, and autonomy--a review of research Bioinspir. Biomim.
+- {{cite key="bib136" doi="10.1126/science.1252960" pmid="25082703" text="Raspopovic et al., 2014"}} Raspopovic, Marcon, Russo et al. (2014). Modeling digits. Digit patterning is controlled by a Bmp-Sox9-Wnt Turing network modulated by morphogen gradients Science
+- {{cite key="bib137" doi="10.1098/rsif.2009.0240" pmid="19776146" text="Rieffel et al., 2010"}} Rieffel, Valero-Cuevas, Lipson (2010). Morphological communication: exploiting coupled dynamics in a complex mechanical structure to achieve locomotion J. R. Soc. Interf.
+- {{cite key="bib138" doi="10.1038/s41586-018-0051-0" pmid="29720634" text="Rivron et al., 2018"}} Rivron, Frias-Aldeguer, Vrij et al. (2018). Blastocyst-like structures generated solely from stem cells Nature
+- {{cite key="bib139" doi="10.1016/j.stemcr.2015.05.002" pmid="26028532" text="Roost et al., 2015"}} Roost, van Iperen, Ariyurek et al. (2015). KeyGenes, a tool to probe tissue differentiation using a human fetal transcriptional atlas Stem Cell Rep.
+- {{cite key="bib140" doi="10.1016/j.ydbio.2021.01.004" pmid="33476596" text="Rosado-Olivieri et al., 2021"}} Rosado-Olivieri, Brivanlou (2021). Synthetic by design: exploiting tissue self-organization to explore early human embryology Dev. Biol.
+- {{cite key="bib141" doi="10.1016/0022-5193(72)90014-8" pmid="5080453" text="Rosen et al., 1972"}} Rosen (1972). Are dynamics of a system operationally determinable J. Theor. Biol.
+- {{cite key="bib142" doi="10.1088/1748-3190/10/4/046002" pmid="26079094" text="Russo et al., 2015"}} Russo, Blemker, Fish et al. (2015). Biomechanical model of batoid (skates and rays) pectoral fins predicts the influence of skeletal structure on fin kinematics: implications for bio-inspired design Bioinspir. Biomim.
+- {{cite key="bib143" doi="10.1242/dev.182154" pmid="31767567" text="Sagner et al., 2019"}} Sagner, Briscoe (2019). Establishing neuronal diversity in the spinal cord: a time and a place Development
+- {{cite key="bib144" doi="10.1088/1758-5090/ab268c" pmid="31158828" text="Sample et al., 2019"}} Sample, Boulicault, Allen et al. (2019). Multi-cellular engineered living systems: building a community around responsible research on emergence Biofabrication
+- {{cite key="bib145" doi="10.1016/j.copbio.2019.03.016" pmid="31128430" text="Santorelli et al., 2019"}} Santorelli, Lam, Morsut (2019). Synthetic development: building mammalian multicellular structures with artificial genetic programs Curr. Opin. Biotechnol.
+- {{cite key="bib146" doi="10.1038/nature11859" pmid="23325214" text="Sasai et al., 2013"}} Sasai (2013). Cytosystems dynamics in self-organization of tissue architecture Nature
+- {{cite key="bib147" doi="10.1038/nature07935" pmid="19329995" text="Sato et al., 2009"}} Sato, Vries, Snippert et al. (2009). Single Lgr5 stem cells build crypt-villus structures in vitro without a mesenchymal niche Nature
+- {{cite key="bib148" doi="10.1038/ncomms5905" pmid="25247316" text="Schaerli et al., 2014"}} Schaerli, Munteanu, Gili et al. (2014). A unified design space of synthetic stripe-forming networks Nat. Commun.
+- {{cite key="bib149" doi="10.1038/s41467-018-07847-x" pmid="30575724" text="Sekine et al., 2018"}} Sekine, Shibata, Ebisuya (2018). Synthetic mammalian pattern formation driven by differential diffusivity of Nodal and Lefty Nat. Commun.
+- {{cite key="bib150" doi="10.1016/j.gde.2020.02.013" pmid="32172182" text="Shao et al., 2020"}} Shao, Fu (2020). Synthetic human embryology: towards a quantitative future Curr. Opin. Genet. Dev.
+- {{cite key="bib151" doi="10.3389/fcell.2018.00021" pmid="29560350" text="Silver et al., 2018"}} Silver, Nelson (2018). The bioelectric code: reprogramming cancer and aging from the interface of mechanical and chemical microenvironments Front. Cell Dev. Biol.
+- {{cite key="bib152" doi="10.1083/jcb.201610056" pmid="28031422" text="Simian et al., 2017"}} Simian, Bissell (2017). Organoids: a historical perspective of thinking in three dimensions J. Cell Biol.
+- {{cite key="bib153" doi="10.1101/pdb.prot4744" pmid="21357092" text="Sive et al., 2007"}} Sive, Grainger, Harland (2007). Animal cap isolation from Xenopus laevis CSH Protoc.
+- {{cite key="bib154" doi="10.1101/2020.07.11.198671" text="Skylar-Scott et al., 2020"}} Skylar-Scott, Huang, Lu et al. (2020). An orthogonal differentiation platform for genomically programming stem cells, organoids, and bioprinted tissues bioRxiv
+- {{cite key="bib155" doi="10.1126/scirobotics.aau9178" pmid="33141694" text="Slavkov et al., 2018"}} Slavkov, Carrillo-Zapata, Carranza et al. (2018). Morphogenesis in robot swarms Sci. Robot.
+- {{cite key="bib156" doi="10.1126/scisignal.2003092" pmid="22510466" text="Slusarczyk et al., 2012"}} Slusarczyk, Weiss (2012). Understanding signaling dynamics through synthesis Sci. Signal.
+- {{cite key="bib157" doi="10.1016/j.gde.2018.08.004" pmid="30278289" text="Smith et al., 2018"}} Smith, Rebeiz, Davidson (2018). From pattern to process: studies at the interface of gene regulatory networks, morphogenesis, and evolution Curr. Opin. Genet. Dev.
+- {{cite key="bib158" doi="10.1016/j.biosystems.2016.01.002" pmid="26868302" text="Sole et al., 2016"}} Sole, Amor, Duran-Nebreda et al. (2016). Synthetic collective intelligence Biosystems
+- {{cite key="bib159" doi="10.1038/nature13224" pmid="24717436" text="Sole et al., 2014"}} Sole, Macia (2014). Synthetic biology: biocircuits in synchrony Nature
+- {{cite key="bib160" text="Sole et al., 2018"}} Sole, Ollé-Vila, Vidiella Rocamora et al. (2018). The road to synthetic multicellularity Curr. Opin. Syst. Biol.
+- {{cite key="bib161" text="Sole et al., 2013"}} Sole, Macia (2013). Expanding the landscape of biological computation with synthetic multicellular consortia Nat. Comput.
+- {{cite key="bib162" doi="10.1038/s41556-018-0147-7" pmid="30038254" text="Sozen et al., 2018"}} Sozen, Amadei, Cox et al. (2018). Self-assembly of embryonic and two extra-embryonic stem cell types into gastrulating embryo-like structures Nat. Cell Biol.
+- {{cite key="bib163" doi="10.1016/j.devcel.2019.11.014" pmid="31846649" text="Sozen et al., 2019"}} Sozen, Cox, De Jonghe et al. (2019). Self-organization of mouse stem cells into an extended potential blastoid Dev. Cell
+- {{cite key="bib164" doi="10.1016/j.cbpa.2015.05.003" pmid="26079047" text="St-Pierre et al., 2015"}} St-Pierre, Chavarha, Lin (2015). Designs and sensing mechanisms of genetically encoded fluorescent voltage indicators Curr. Opin. Chem. Biol.
+- {{cite key="bib165" doi="10.1162/106454603322221487" pmid="12906725" text="Stanley et al., 2003"}} Stanley, Miikkulainen (2003). A taxonomy for artificial embryogeny Artif. Life
+- {{cite key="bib166" doi="10.1126/science.141.3579.401" pmid="13983728" text="Steinberg et al., 1963"}} Steinberg (1963). Reconstruction of tissues by dissociated cells. Some morphogenetic tissue movements and the sorting out of embryonic cells may have a common explanation Science
+- {{cite key="bib167" doi="10.1080/19420889.2016.1192733" pmid="27574538" text="Sullivan et al., 2016"}} Sullivan, Emmons-Bell, Levin (2016). Physiological inputs regulate species-specific anatomy during embryogenesis and regeneration Commun. Integr. Biol.
+- {{cite key="bib168" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="Sundelacruz et al., 2009"}} Sundelacruz, Levin, Kaplan (2009). Role of membrane potential in the regulation of cell proliferation and differentiation Stem Cell Rev. Rep.
+- {{cite key="bib169" doi="10.1126/science.aaw7567" pmid="31171692" text="Takebe et al., 2019"}} Takebe, Wells (2019). Organoids by design Science
+- {{cite key="bib170" doi="10.1101/cshperspect.a023929" pmid="27270296" text="Teague et al., 2016"}} Teague, Guye, Weiss (2016). Synthetic morphogenesis Cold Spring Harb. Perspect. Biol.
+- {{cite key="bib171" doi="10.1126/science.aat0271" pmid="29853554" text="Toda et al., 2018"}} Toda, Blauch, Tang et al. (2018). Programming self-organizing multicellular structures with synthetic cell-cell signaling Science
+- {{cite key="bib172" doi="10.1126/science.abc0033" pmid="33060357" text="Toda et al., 2020"}} Toda, McKeithan, Hakkinen et al. (2020). Engineering synthetic morphogen systems that can program multicellular patterning Science
+- {{cite key="bib173" doi="10.1111/dgd.12713" pmid="33540477" text="Tomoda et al., 2021"}} Tomoda, Kime (2021). Synthetic embryology: early mammalian embryo modeling systems from cell cultures Dev. Growth Differ.
+- {{cite key="bib174" doi="10.7554/eLife.10482" pmid="26599732" text="Treger et al., 2015"}} Treger, Priest, Bezanilla (2015). Single-molecule fluorimetry and gating currents inspire an improved optical voltage indicator Elife
+- {{cite key="bib175" text="Tsuda et al., 2009"}} Tsuda, Artmann, Zauner et al. (2009).  Artificial Life Models in Hardware
+- {{cite key="bib176" doi="10.1016/j.biosystems.2006.09.016" pmid="17188804" text="Tsuda et al., 2007"}} Tsuda, Zauner, Gunji (2007). Robot control with biological cells Bio Syst.
+- {{cite key="bib177" doi="10.1021/acssynbio.5b00252" pmid="27439436" text="Urrios et al., 2016"}} Urrios, Macia, Manzoni et al. (2016). A synthetic multicellular memory device ACS Synth. Biol.
+- {{cite key="bib178" text="Valentini et al., 2018"}} Valentini, Moore, Hanson et al. (2018).  2018 Conference on Artificial Life (Alife 2018)
+- {{cite key="bib204" doi="10.1002/dvdy.22685" pmid="21761475" text="Vandenberg et al., 2011"}} Vandenberg, Morrie, Adams (2011). V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis Dev Dyn
+- {{cite key="bib179" doi="10.1007/s10441-015-9262-z" pmid="26024971" text="Varenne et al., 2015"}} Varenne, Chaigneau, Petitot et al. (2015). Programming the emergence in morphogenetically architected complex systems Acta Biotheor.
+- {{cite key="bib180" doi="10.1016/j.cels.2020.11.002" pmid="33290741" text="Velazquez et al., 2020"}} Velazquez, LeGraw, Moghadam et al. (2020). Gene regulatory network analysis and engineering directs development and vascularization of multilineage human liver organoids Cell Syst.
+- {{cite key="bib181" doi="10.1016/j.tibtech.2017.11.003" pmid="29229492" text="Velazquez et al., 2018"}} Velazquez, Su, Cahan et al. (2018). Programming morphogenesis through systems and synthetic biology Trends Biotechnol.
+- {{cite key="bib182" doi="10.7554/eLife.42832" pmid="31169494" text="Verd et al., 2019"}} Verd, Monk, Jaeger (2019). Modularity, criticality, and evolvability of a developmental gene regulatory network Elife
+- {{cite key="bib183" doi="10.1038/srep37438" pmid="27910875" text="Villoutreix et al., 2016"}} Villoutreix, Delile, Rizzi et al. (2016). An integrated modelling framework from cells to organism based on a cohort of digital embryos Sci. Rep.
+- {{cite key="bib184" doi="10.1002/adma.202002195" pmid="32578300" text="Viola et al., 2020"}} Viola, Porter, Gupta et al. (2020). Guiding cell network assembly using shape-morphing hydrogels Adv. Mater.
+- {{cite key="bib185" text="von et al., 2016"}} von Mammen, Hamann, Heider (2016).  22nd Acm Conference on Virtual Reality Software and Technology (Vrst 2016
+- {{cite key="bib186" doi="10.1038/nrg2267" pmid="18007649" text="Wagner et al., 2007"}} Wagner, Pavlicev, Cheverud (2007). The road to modularity Nat. Rev. Genet.
+- {{cite key="bib187" text="Wahby et al., 2016"}} Wahby, Hofstadler, Heinrich et al. (2016).  10th IEEE International Conference on Self-Adaptive and Self-Organizing Systems
+- {{cite key="bib188" doi="10.1098/rstb.2015.0413" pmid="27821525" text="Wan et al., 2016"}} Wan, Chin, Worley et al. (2016). Cell chirality: emergence of asymmetry from cell culture Philos. Trans. R. Soc. Lond. B Biol. Sci.
+- {{cite key="bib189" doi="10.1073/pnas.1103834108" pmid="21709270" text="Wan et al., 2011"}} Wan, Ronaldson, Park et al. (2011). Micropatterned mammalian cells exhibit phenotype-specific left-right asymmetry Proc. Natl. Acad. Sci. U S A
+- {{cite key="bib190" doi="10.4161/cib.17649" pmid="22446544" text="Wan et al., 2011"}} Wan, Vunjak-Novakovic (2011). Micropatterning chiral morphogenesis Commun. Integr. Biol.
+- {{cite key="bib191" doi="10.1038/nmeth.3016" pmid="24973948" text="Warmflash et al., 2014"}} Warmflash, Sorre, Etoc et al. (2014). A method to recapitulate early embryonic spatial patterning in human embryonic stem cells Nat. Methods
+- {{cite key="bib192" doi="10.1073/pnas.0701382104" pmid="17551014" text="Weber et al., 2007"}} Weber, Daoud-El Baba, Fussenegger (2007). Synthetic ecosystems based on airborne inter- and intrakingdom communication Proc. Natl. Acad. Sci. U S A
+- {{cite key="bib193" doi="10.1098/rsif.2019.0295" pmid="31480921" text="Wiltschko et al., 2019"}} Wiltschko, Wiltschko (2019). Magnetoreception in birds J. R. Soc. Interf.
+- {{cite key="bib194" doi="10.1038/embor.2012.166" pmid="23146891" text="Witzany et al., 2012"}} Witzany, Baluska (2012). Life's code script does not code itself. The machine metaphor for living organisms is outdated EMBO Rep.
+- {{cite key="bib195" doi="10.1093/nar/gkw1226" pmid="28007941" text="Woodruff et al., 2017"}} Woodruff, Gorochowski, Roehner et al. (2017). Registry in a tube: multiplexed pools of retrievable parts for genetic design space exploration Nucleic Acids Res.
+- {{cite key="bib196" doi="10.1038/nmat1308" pmid="15654345" text="Xi et al., 2005"}} Xi, Schmidt, Montemagno (2005). Self-assembled microdevices driven by muscle Nat. Mater.
+- {{cite key="bib197" doi="10.1126/science.1205527" pmid="21885784" text="Xie et al., 2011"}} Xie, Wroblewska, Prochazka et al. (2011). Multi-input RNAi-based logic circuit for identification of specific cancer cells Science
+- {{cite key="bib198" doi="10.1016/j.cels.2020.04.002" pmid="32343961" text="Yang et al., 2020"}} Yang, Bialecka-Fornal, Weatherwax et al. (2020). Encoding membrane-potential-based memory within a microbial community Cell Syst
+- {{cite key="bib199" doi="10.1038/nature02491" pmid="15064770" text="You et al., 2004"}} You, Cox, Weiss et al. (2004). Programmed population control by cell-cell communication and regulated killing Nature
+- {{cite key="bib200" doi="10.1126/science.aam5887" pmid="28663499" text="Zagorski et al., 2017"}} Zagorski, Tabata, Brandenberg et al. (2017). Decoding of position in the developing neural tube from antiparallel morphogen gradients Science
+- {{cite key="bib201" doi="10.1038/s41467-019-08378-9" pmid="30700702" text="Zhang et al., 2019"}} Zhang, Chen, Chen et al. (2019). Implantation initiation of self-assembled embryo-like structures generated using three types of mouse blastocyst-derived stem cells Nat. Commun.
+- {{cite key="bib202" doi="10.1038/s41586-019-1535-2" pmid="31511693" text="Zheng et al., 2019"}} Zheng, Xue, Shao et al. (2019). Controlled modelling of human epiblast and amnion development using stem cells Nature
+- {{cite key="bib203" doi="10.1016/j.ceb.2020.07.004" pmid="32889170" text="Zinner et al., 2020"}} Zinner, Lukonin, Liberali (2020). Design principles of tissue organisation: how single cells coordinate across scales Curr. Opin. Cell Biol.

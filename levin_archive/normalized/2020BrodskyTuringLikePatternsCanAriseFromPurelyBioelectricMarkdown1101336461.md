@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2020BrodskyTuringLikePatternsCanAriseFromPure
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Turing-like patterns can arise from purely bioelectric mechanisms
 
 - Full Text
@@ -44,10 +43,6 @@ We first derive the model and demonstrate its close parallels with chemotaxis. S
 
 To begin with, we need a simplified model of a cell. Electrically, we can model each cell as a simple circuit fragment, along the lines of the classic Hodgkin-Huxley models. We assume approximately fixed extracellular and intracellular ion concentrations, represented as constant reversal potentials, and allow these to affect V mem through variable resistances representing channel permeability. Thus, each cell is modeled as follows:
 
-- Download figure
-
-- Open in new tab
-
 Where cells are arranged one after another in a line representing a one-dimensional tissue. We ignore the effects of lateral cell-to-cell capacitance, which should be minimal for slow phenomena like auto-electrophoresis. One or both of the two transmembrane resistances, R K and R Na , is modeled a function of ligand concentration, representing ligand gating. We ignore voltage gating and voltage-dependent GHK transport for now, as their effects on the slow, small-amplitude variations present during early pattern formation can be approximated through modifications to the ion potentials and transmembrane resistances (adjusting them to produce a linearized approximation to the nonlinear channel’s local behavior, which is perfectly adequate for the linear stability analysis employed below). This diagram also illustrates only Na and K affecting membrane potential, but it can capture other ungated ions equally well, lumped together as a Thevenin equivalent resistance. Applied to this system, Kirchoff’s current law gives
 
 Where G Na = 1 / R Na is the sodium conductance and G K = 1 / R K is the potassium conductance. Without loss of generality we can assume it is G Na that is gated, leaving G K a constant. (The results remain the same if reversed, except the sign the voltage is inverted.) If we restrict our attention to patterns larger than a single cell, we can simplify things further by taking the continuum limit, yielding a partial differential equation:
@@ -80,10 +75,6 @@ We can gain some basic, physically-motivated insight into phenomenology of auto-
 
 The electrostatic energy is, of course, not the fundamental electrostatic interaction between charged ligand particles, but rather, an effective, attractive interaction due to their influence on membrane potential. From this perspective, ligand auto-electrophoresis is the competition between a short-range attractive force and entropic dispersal. When the “temperature” 1/ Z is low enough, we may expect to see spontaneous condensation. If we omit chemical kinetics f ( ρ ), the analogy can be illustrated by plotting “isotherms” of the chemical potential – curves of μ vs. specific volume (1/ ρ ) at fixed Z for uniform, steady state solutions:
 
-- Download figure
-
-- Open in new tab
-
 For sufficiently large Z , there appears a region of positive slope (dotted region) – where free energy per particle decreases with decreasing volume. Just as in the classical Van der Waals model of the vapor/liquid transition, this represents a regime of thermodynamic instability – where the ligand will spontaneously collapse and separate into two distinct phases, one of high density, one of low density. This region in fact corresponds precisely to the conditions for spontaneous pattern formation derived in subsequent sections. In the simplified case here, with linear channel gating and no chemical kinetics, one can show that the region of instability is which is plotted as the dotted line above. The smallest possible value of Z crit in this case is 2, approached at large g and ρ 0 . A more general formula is derived in a later section. Immediately surrounding this instability region, one can also predict the existence of a “coexistence region” using the Maxwell equal-area construction, where the two distinct phases will persist if present but will not spontaneously nucleate from a homogeneous mixture – i.e. where a long-wavelength pattern will persist or perhaps nucleate from a finite-amplitude disturbance but will not spontaneously form.
 
 Within the region of thermodynamic instability, a homogeneous, well-mixed solution as plotted above is not actually stable. Instead, we can expect spontaneous condensation of “droplets”, existing in a rough chemical equilibrium with the surrounding “vapor”. The overall ligand density, and hence the relative proportions of the two phases, determines the character of the resulting pattern. Mostly vapor produces a droplet-like spot pattern, while mostly liquid produces a pattern of bubble-like holes, and intermediate concentrations can produce stripe-like, labyrinthine configurations. The characteristic size of these spontaneously condensing pattern features can be determined from linear stability theory (see below).
@@ -106,10 +97,6 @@ This leads to a simple test for pattern-forming instability:
 
 For Z values above the critical value, there exists at least one wavelength that is unstable. For a singly charged ligand, typical Z values will be in the range of 1.5 to 3 (at the lower end for a nonselective gated channel), and for a doubly charged ligand, 3 to 6. Interestingly, Z crit depends only on g, ρ 0 , and H ; the particulars of diffusion, capacitance, and gap junction interconnectivity are irrelevant. They affect the time and length scales of the pattern, but not its presence or absence. For a simple linear gating model ( H ( ρ ) = ρ ), the smallest possible value of Z crit is 2, achieved at large g and ρ 0 – i.e. when ungated conductance of the gated ion (sodium, we’ve assumed) is comparatively small. The plot below illustrates Z crit as a function of g and ρ 0 . For channels with cooperative binding, large Hill exponents n can drive Z crit even smaller, by a factor approaching n when far from saturation. (This can be shown by scaling ρ such that H ( ρ 0 ) = ρ 0 , in which case 0 < H ’( ρ 0 ) < n.) Nonzero chemical kinetics inevitably weakens the instability, although it can foster interesting long-term patterning behavior when moderate enough so as not to destroy the instability entirely.
 
-- Download figure
-
-- Open in new tab
-
 Noting that the length and time scales have no impact whatsoever on the presence of spontaneous patterning (aside from setting the relevant scale for the effect of chemical kinetics via the D parameter), we can make a further approximation. In typical tissues, the electrical timescale τ E is many orders of magnitude faster than the diffusive timescale τ D . This large timescale separation means we can approximate the electrical phenomena as instantaneously reaching steady state. The system equations then read, and the linearized equations for small perturbations,
 
 These can be solved to give an expression for the rate of exponential growth as a function of wavelength 2π/ k :
@@ -117,10 +104,6 @@ These can be solved to give an expression for the rate of exponential growth as 
 We can use this to derive for any given set of parameters the most unstable wavelength, which will tend to dominate the pattern (assuming it is not already smaller than the physical size of a cell):
 
 The example of a simple linear gating model with Z = 4 is plotted below:
-
-- Download figure
-
-- Open in new tab
 
 We can see that the dominant feature size of the spontaneously generated pattern should be comparable to the length scale x 0 , although it becomes shorter with stronger instability and stretches out longer at the very margin of instability, before the pattern disappears entirely. In the important limit of small leakage conductance G 0Na (i.e. the simultaneous limit of large g and ρ 0 ), k max grows with ( ρ 0 g ) 1/4 – which will eventually shrink to the size of a single cell regardless of x 0 .
 
@@ -152,33 +135,17 @@ We now explore some numerical demonstrations of the auto-electrophoresis model, 
 
 Above the critical threshold for instability, uniformly distributed ligand will spontaneously form a rippled pattern at the characteristic wavelength. In the absence of chemical kinetics, this will condense into droplet-like aggregates. These aggregates will “coarsen” over long periods of time, smaller aggregates disappearing or merging into larger ones. This is illustrated below for a 100×100 hexagonal mesh:
 
-- Download figure
-
-- Open in new tab
-
 In development, these sort of aggregation dynamics could be especially useful for spontaneous polarization. In a small, elongated domain, there will be only two stable steady states: an aggregate adhering to the left wall and an aggregate adhering to the right wall. Multiple aggregates will not be stable, because the larger will eventually subsume the smaller. An aggregate in the middle will also not be stable, because closed boundaries act mathematically like a mirror: the “largest” possible clump is actually a half clump up against the wall, which then appears twice as big. Progressive coarsening thus provides a robust failsafe for spontaneous polarization, able to resolve twinned and malformed states even if the natural wavelength of the initial instability isn’t perfectly matched to the system size.
 
 In the presence of chemical kinetics, one typically finds stable patterns emerging with a definite scale. A wide spectrum of patterns form even with simple linear kinetics – zeroth order production, first order decay. Below shows the formation of a striped pattern (also using a longer length scale):
-
-- Download figure
-
-- Open in new tab
 
 The variety of patterns appears somewhat richer with longer length scales relative to cell size (x 0 / Δx), although the time required grows dramatically. With more complex chemical kinetics, patterns of similar characters are seen, but sometimes with nontrivial temporal dynamics, including chaos. D again has little impact on the spatial character of the patterns, although larger D may sometimes be necessary for complex temporal dynamics.
 
 By varying the parameters of the chemical kinetics across space, one can produce a qualitative map of the differing steady-state pattern characteristics available at different parameters. The variety of patterns nearby the above example are illustrated in the map below.
 
-- Download figure
-
-- Open in new tab
-
 D = 10 −5 , Δx / x 0 = 0.1, g = 10, Z = 4. 0 ≤ k P ≤ 1.5·10 −4 on the vertical axis, 0 ≤ k D ≤ 8·10 −6 on the horizontal axis.
 
 A similar map for the coarser but faster length scale in first example is shown below:
-
-- Download figure
-
-- Open in new tab
 
 D = 10 −4 , Δx / x 0 = 0.25, g = 10, Z = 4. 0 ≤ k P ≤ 7.5·10 −4 on the vertical axis, 0 ≤ k D ≤ 4·10 −5 on the horizontal axis.
 

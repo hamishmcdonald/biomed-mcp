@@ -40,7 +40,7 @@ https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE341203
 
 ## Funder Information Declared
 
-## Supplementary Material
+Supplementary Material
 
 Thank you for your interest in spreading the word about bioRxiv.
 

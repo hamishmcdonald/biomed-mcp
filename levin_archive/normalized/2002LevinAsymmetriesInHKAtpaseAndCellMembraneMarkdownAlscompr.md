@@ -20,6 +20,8 @@ Affiliations & Notes
 
 4 Department of Biological Sciences, Purdue University, West Lafayette, IN 47907 USA
 
+6
+
 Present address: The Burnham Institute, 10901 North Torrey Pines Road, La Jolla, California 92037.
 
 ## Abstract
@@ -158,100 +160,642 @@ This paper is dedicated to Lionel Jaffe, whose research inspired these studies. 
 
 ## References
 
-- Altizer, A. ∙ Moriarty, L. ∙ Bell, S. ... Endogenous electric current is associated with normal development of the vertebrate limb Dev. Dyn. 2001; 221:391-401 Bashirullah, A. ∙ Halsell, S.R. ∙ Cooperstock, R.L. ... Joint action of two RNA degradation pathways controls the timing of maternal transcript elimination at the midblastula transition in Drosophila melanogaster EMBO J. 1999; 18:2610-2620 Beach, D.L. ∙ Thibodeaux, J. ∙ Maddox, P. ... The role of the proteins Kar9 and Myo2 in orienting the mitotic spindle of budding yeast Curr. Biol. 2000; 10:1497-1506 Boettger, T. ∙ Wittler, L. ∙ Kessel, M. FGF8 functions in the specification of the right body side of the chick Curr. Biol. 1999; 9:277-280 Borgens, R. ∙ Shi, R. Uncoupling histogenesis from morphogenesis in the vertebrate embryo by collapse of the transneural tube potential Dev. Dyn. 1995; 203:456-467 Brauner, T. ∙ Hulser, D. ∙ Strasser, R. Comparative measurements of membrane potentials with microelectrodes and voltage-sensitive dyes Biochim. Biophys. Acta. 1984; 771:208-216 7.
-- Brink, P. Gap junction voltage dependence a clear picture emerges J. Gen. Physiol. 2000; 116:11-12 8.
-- Brown, N. ∙ Wolpert, L. The development of handedness in left/right asymmetry Development. 1990; 109:1-9 Burdine, R. ∙ Schier, A. Conserved and divergent mechanisms in left-right axis formation Genes Dev. 2000; 14:763-776 10.
-- Capdevila, J. ∙ Vogan, K. ∙ Tabin, C. ... Mechanisms of left-right determination in vertebrates Cell. 2000; 101:9-21 Full Text Full Text (PDF) Scopus (288) PubMed Google Scholar 11.
-- Casey, B. Two rights make a wrong human left-right malformations Hum. Mol. Genet. 1998; 7:1565-1571 12.
-- Casey, B. ∙ Hackett, B.P. Left-right axis malformations in man and mouse Curr. Opin. Genet. Dev. 2000; 10:257-261 Cooper, M.S. ∙ Miller, J.P. ∙ Fraser, S.E. Electrophoretic repatterning of charged cytoplasmic molecules within tissues coupled by gap junctions by externally applied electric fields Dev. Biol. 1989; 132:179-188 Croyle, M.L. ∙ Woo, A.L. ∙ Lingrel, J.B. Extensive random mutagenesis analysis of the Na+/K+-ATPase alpha subunit identifies known and previously unidentified amino acid residues that alter ouabain sensitivity—implications for ouabain binding Eur. J. Biochem. 1997; 248:488-495 Danos, M. ∙ Yost, H. Linkage of cardiac left-right asymmetry and dorsal-anterior development in Xenopus Development. 1995; 121:1467-1474 Diehl-Jones, W. Ionic basis of bioelectric currents during oogenesis in an insect Dev. Biol. 1993; 158:301-316 Elinson, R.P. Site of sperm entry and a cortical contraction associated with egg activation in the frog Rana pipiens Dev. Biol. 1975; 47:257-268 Epps, D. ∙ Wolfe, M. ∙ Groppi, V. Characterization of the steady-state and dynamic fluorescence properties of the potential-sensitive dye bis-(1,3-dibutylbarbituric acid)trimethine oxonol(Dibac4(3)) in model systems and cells Chem. Phys. Lipids. 1994; 69:137-150 Fujita, A. ∙ Horio, Y. ∙ Higashi, K. ... Specific localization of an inwardly rectifying K+ channel, Kir4.1, at the apical membrane of rat gastric parietal cells; its possible involvement in K+ recycling for the H+-K+ pump J. Physiol. 2002; 540:85-92 Gerhart, J. ∙ Ubbels, G. ∙ Black, S. ... A reinvestigation of the role of the grey crescent in axis formation in Xenopus laevis Nature. 1981; 292:511-516 Gottardi, C.J. ∙ Caplan, M.J. An ion-transporting ATPase encodes multiple apical localization signals J. Cell Biol. 1993; 121:283-293 Gottardi, C.J. ∙ Caplan, M.J. Molecular requirements for the cell-surface expression of multisubunit ion-transporting ATPases. Identification of protein domains that participate in Na,K-ATPase and H,K-ATPase subunit assembly J. Biol. Chem. 1993; 268:14342-14347 Hamburger, V. ∙ Hamilton, H. A series of normal stages in the development of the chick embryo Dev. Dyn. 1992; 195:231-272 Harland, R.M. In situ hybridization an improved whole mount method for Xenopus embryos Kay, B.K. ∙ Peng, H.B. (Editors) Xenopus laevis: Practical Uses in Cell and Molecular Biology Academic Press, San Diego, 1991 685–695.pp Harris, C. ∙ Fliegel, L. Amiloride and the Na(+)/H(+) exchanger protein mechanism and significance of inhibition of the Na(+)/H(+) exchanger (review) Int. J. Mol. Med. 1999; 3:315-321 Hotary, K. ∙ Robinson, K. Evidence of a role for endogenous electric fields in chick embryo development Development. 1992; 114:985-996 Hotary, K.B. ∙ Robinson, K.R. Endogenous electrical currents and voltage gradients in Xenopus embryos and the consequences of their disruption Dev. Biol. 1994; 166:789-800 Hyatt, B. ∙ Yost, H. The left-right coordinator the role of Vg1 in organizing left-right axis Cell. 1998; 93:37-46 Ikuma, M. ∙ Binder, H. ∙ Geibel, J. Role of apical H-K exchange and basolateral K channel in the regulation of intracellular pH in rat distal colon crypt cells J. Membr. Biol. 1998; 166:205-212 Jaffe, L. The role of ionic currents in establishing developmental pattern Philos. Trans. R. Soc. Lond. B. Biol. Sci. 1981; 295:553-566 Jiang, Y. ∙ MacKinnon, R. The barium site in a potassium channel by x-ray crystallography J. Gen. Physiol. 2000; 115:269-272 Lange, C.S. ∙ Steele, V.E. The mechanism of anterior-posterior polarity control in planarians Differentiation. 1978; 11:1-12 33.
-- Levin, M. Left-right asymmetry and the chick embryo Semin. Cell Dev. Biol. 1998; 9:67-76 Levin, M. ∙ Mercola, M. Gap junctions are involved in the early generation of left right asymmetry Dev. Biol. 1998; 203:90-105 Levin, M. ∙ Mercola, M. Gap junction-mediated transfer of left-right patterning signals in the early chick blastoderm is upstream of Shh asymmetry in the node Development. 1999; 126:4703-4714 Levin, M. ∙ Johnson, R. ∙ Stern, C. ... A molecular pathway determining left-right asymmetry in chick embryogenesis Cell. 1995; 82:803-814 Linask, K. ∙ Han, M. ∙ Artman, M. ... Sodium-calcium exchanger (NCX-1) and calcium modulation NCX protein expression patterns and regulation of early heart development Dev. Dyn. 2001; 221:249-264 Logan, M. ∙ Pagan-Westphal, S. ∙ Smith, D. ... The transcription factor Pitx2 mediates situs-specific morphogenesis in response to left-right asymmetric signals Cell. 1998; 94:307-317 Full Text Full Text (PDF) Scopus (398) PubMed Google Scholar Lohr, J. ∙ Danos, M. ∙ Yost, H. Left-right asymmetry of a nodal-related gene is regulated by dorsoanterior midline structures during Xenopus development Development. 1997; 124:1465-1472 Marinos, E. Observations on the mitochondrial distribution in normal, rotated and cold-treated 2-cell stage embryos of Xenopus laevis Cell Differ. 1986; 18:163-171 Mathews, P.M. ∙ Claeys, D. ∙ Jaisser, F. ... Primary structure and functional expression of the mouse and frog alpha-subunit of the gastric H(+)-K(+)-ATPase Am. J. Physiol. 1995; 268:C1207-C1214 Mathur, S. ∙ Karmazyn, M. Interaction between anesthetics and the sodium-hydrogen exchange inhibitor HOE 642 (cariporide) in ischemic and reperfused rat hearts Anesthesiology. 1997; 87:1460-1469 Meneton, P. ∙ Schultheis, P.J. ∙ Greeb, J. ... Increased sensitivity to K+ deprivation in colonic H,K-ATPase-deficient mice J. Clin. Invest. 1998; 101:536-542 44.
-- Meneton, P. ∙ Lesage, F. ∙ Barhanin, J. Potassium ATPases, channels, and transporters an overview Semin. Nephrol. 1999; 19:438-457 45.
-- Mercola, M. ∙ Levin, M. Left-right asymmetry determination in vertebrates Annu. Rev. Cell Dev. Biol. 2001; 17:779-805 Micklem, D.R. ∙ Adams, J. ∙ Grunert, S. ... Distinct roles of two conserved Staufen domains in oskar mRNA localization and translation EMBO J. 2000; 19:1366-1377 Mizunashi, K. ∙ Furukawa, Y. ∙ Katano, K. ... Effect of omeprazole, an inhibitor of H+,K(+)-ATPase, on bone resorption in humans Calcif. Tissue Int. 1993; 53:21-25 Morley, G.E. ∙ Ek-Vitorin, J.F. ∙ Taffet, S.M. ... Structure of connexin43 and its regulation by pHi J. Cardiovasc. Electrophysiol. 1997; 8:939-951 Munchow, S. ∙ Sauter, C. ∙ Jansen, R.P. Association of the class V myosin Myo4p with a localised messenger RNA in budding yeast depends on She proteins J. Cell Sci. 1999; 112:1511-1518 Munson, K.B. ∙ Lambrecht, N. ∙ Sachs, G. Effects of mutations in M4 of the gastric H+,K+-ATPase on inhibition kinetics of SCH28080 Biochemistry. 2000; 39:2997-3004 Nieuwkoop, P.D., and Faber, J. 1967. Normal Table of Xenopus laevis (Daudin), Second Edition (Amsterdam: North-Holland Publishing Company).
-- Nonaka, S. ∙ Tanaka, Y. ∙ Okada, Y. ... Randomization of left-right asymmetry due to loss of nodal cilia generating leftward flow of extraembryonic fluid in mice lacking KIF3B motor protein Cell. 1998; 95:829-837 Nonaka, S. ∙ Shiratori, H. ∙ Saijoh, Y. ... Determination of left-right patterning of the mouse embryo by artificial nodal flow Nature. 2002; 418:96-99 Ohuchi, H. ∙ Kimura, S. ∙ Watamoto, M. ... Involvement of fibroblast growth factor (FGF)18–FGF8 signaling in specification of left-right asymmetry and brain and limb development of the chick embryo Mech. Dev. 2000; 95:55-66 Pagan-Westphal, S. ∙ Tabin, C. The transfer of left-right positional information during chick embryogenesis Cell. 1998; 93:25-35 Pennekamp, P. ∙ Karcher, C. ∙ Fischer, A. ... The ion channel polycystin-2 is required for left-right axis determination in mice Curr. Biol. 2002; 12:938-943 Pizzonia, J.H. ∙ Ransom, B.R. ∙ Pappas, C.A. Characterization of Na+/H+ exchange activity in cultured rat hippocampal astrocytes J. Neurosci. Res. 1996; 44:191-198 Psychoyos, D. ∙ Stern, C. Restoration of the organizer after radical ablation of Hensen's node and the anterior primitive streak in the chick embryo Development. 1996; 122:3263-3273 Robinson, K. ∙ Messerli, M. Electric embryos the embryonic epithelium as a generator of developmental information McCaig, C. (Editor) Nerve Growth and Guidance Portland Press, Portland, 1996 Rodriguez-Esteban, C. ∙ Capdevila, J. ∙ Kawakami, Y. ... Wnt signaling and PKA control Nodal expression and left-right determination in the chick embryo Dev. Suppl. 2001; 128:3189-3195 Rose, S.M. Differentiation during regeneration caused by migration of repressors in bioelectric fields Am. Zool. 1970; 10:91-99 Sachs, G. ∙ Shin, J.M. ∙ Briving, C. ... The pharmacology of the gastric acid pump the H+,K+ ATPase Annu. Rev. Pharmacol. Toxicol. 1995; 35:277-305 Sanders, S.W. ∙ Tolman, K.G. ∙ Greski, P.A. ... The effects of lansoprazole, a new H+,K(+)-ATPase inhibitor, on gastric pH and serum gastrin Aliment. Pharmacol. Ther. 1992; 6:359-372 Scharf, S.R. ∙ Gerhart, J.C. Determination of the dorsal-ventral axis in eggs of Xenopus laevis complete rescue of uv-impaired eggs by oblique orientation before first cleavage Dev. Biol. 1980; 79:181-198 Schnorrer, F. ∙ Bohmann, K. ∙ Nusslein-Volhard, C. The molecular motor dynein is involved in targeting swallow and bicoid RNA to the anterior pole of Drosophila oocytes Nat. Cell Biol. 2000; 2:185-190 Shi, R. ∙ Borgens, R. Embryonic neuroepithelial sodium transport, the resulting physiological potential, and cranial development Dev. Biol. 1994; 165:105-116 Shi, R. ∙ Borgens, R.B. Three-dimensional gradients of voltage during development of the nervous system as invisible coordinates for the establishment of embryonic pattern Dev. Dyn. 1995; 202:101-114 Spemann, H. Embryonic Development and Induction. Yale University Press, New Haven, CT, 1938 Spicer, Z. ∙ Miller, M.L. ∙ Andringa, A. ... Stomachs of mice lacking the gastric H,K-ATPase alpha-subunit have achlorhydria, abnormal parietal cells, and ciliated metaplasia J. Biol. Chem. 2000; 275:21555-21565 Supp, D. ∙ Witte, D. ∙ Potter, S. ... Mutation of an axonemal dynein affects left-right asymmetry in inversus viscerum mice Nature. 1997; 389:963-966 Supp, D. ∙ Brueckner, M. ∙ Kuehn, M. ... Targeted deletion of the ATP binding domain of left-right dynein confirms its role in specifying development of left-right asymmetries Development. 1999; 126:5495-5504 72.
-- Takeda, S. ∙ Yonekawa, Y. ∙ Tanaka, Y. ... Left-right asymmetry and kinesin superfamily protein KIF3A J. Cell Biol. 1999; 145:825-836 Takeda, S. ∙ Yamazaki, H. ∙ Seog, D. ... Kinesin superfamily protein 3 (KIF3) motor transports fodrin-associating vesicles important for neurite building J. Cell Biol. 2000; 148:1255-1265 Takizawa, P.A. ∙ Vale, R.D. The myosin motor, Myo4p, binds Ash1 mRNA via the adapter protein, She3p Proc. Natl. Acad. Sci. USA. 2000; 97:5273-5278 Turin, L. ∙ Warner, A.E. Intracellular pH in early Xenopus embryos its effect on current flow between blastomeres J. Physiol. 1980; 300:489-504 Waddington, C. The dependence of head curvature on the development of the heart in the chick embryo J. Exp. Biol. 1937; 14:229-231 Weber, J. ∙ Senior, A.E. Effects of the inhibitors azide, dicyclohexylcarbodiimide, and aurovertin on nucleotide binding to the three F1-ATPase catalytic sites measured using specific tryptophan probes J. Biol. Chem. 1998; 273:33210-33215 78.
-- White, T.W. ∙ Bruzzone, R. ∙ Goodenough, D.A. ... Voltage gating of connexins Nature. 1994; 371:208-209 Wilhelm, J.E. ∙ Mansfield, J. ∙ Hom-Booher, N. ... Isolation of a ribonucleoprotein complex involved in mRNA localization in Drosophila oocytes J. Cell Biol. 2000; 148:427-440 80.
-- Woodruff, R. ∙ Telfer, W. Electrophoresis of proteins in intercellular bridges Nature. 1980; 286:84-86 Woodruff, R. ∙ Kulp, J. ∙ LaGaccia, E. Electrically mediated protein movement in Drosophila follicles Roux's Archives of Dev. Biol. 1988; 197:231-238 82.
-- Yost, H.J. Establishment of left-right asymmetry Int. Rev. Cytol. 2001; 203:357-381 83.
-- Yu, H. ∙ Ishii, T. ∙ Pearson, W.R. ... Primary structure of avian H+/K(+)-ATPase β-subunit Biochim. Biophys. Acta. 1994; 1190:189-192 Yuan, S. ∙ Schoenwolf, G. De novo induction of the organizer and formation of the primitive streak in an experimental model of notochord reconstitution in avian embryos Development. 1998; 125:201-213 Zhu, L. ∙ Marvin, M. ∙ Gardiner, A. ... Cerberus regulates left-right asymmetry of the embryonic head and heart Curr. Biol. 1999; 9:931-938 Department of Cell Biology, Harvard Medical School, 240 Longwood Avenue, Boston, MA 02115 USA Cytokine Biology Department, The Forsyth Institute, 140 The Fenway, Boston, MA 02115 USA Thorleif Thorlin Sahlgrens University Hospital, Institute for Clinical Neuroscience, Bla Straket 7, SE 413 45 Gothenburg, Sweden Department of Biological Sciences, Purdue University, West Lafayette, IN 47907 USA Kenneth R. Robinson Department of Biological Sciences, Purdue University, West Lafayette, IN 47907 USA Taisaku Nogi Cytokine Biology Department, The Forsyth Institute, 140 The Fenway, Boston, MA 02115 USA Mark Mercola Correspondence: Mark Mercola, 858-646-3100 (phone), 858-713-6268 (fax) Send email to [email protected] (mmercola@burnham.org) Footnotes Present address: The Burnham Institute, 10901 North Torrey Pines Road, La Jolla, California 92037. Department of Cell Biology, Harvard Medical School, 240 Longwood Avenue, Boston, MA 02115 USA
+1.
 
-## Bibliography
+Altizer, A. ∙ Moriarty, L. ∙ Bell, S. ...
 
-- {{cite key="Burdine_and_Schier_2000" text="Burdine and Schier, 2000"}}
-- {{cite key="Capdevila_et_al__2000" text="Capdevila et al., 2000"}}
-- {{cite key="Mercola_and_Levin_2001" text="Mercola and Levin, 2001"}}
-- {{cite key="Yost_2001" text="Yost, 2001"}}
-- {{cite key="Nonaka_et_al__1998" text="Nonaka et al., 1998"}}
-- {{cite key="Supp_et_al__1999" text="Supp et al., 1999"}}
-- {{cite key="Takeda_et_al__2000" text="Takeda et al., 2000"}}
-- {{cite key="Levin_and_Mercola_1999" text="Levin and Mercola, 1999"}}
-- {{cite key="Pagan_Westphal_and_Tabin_1998" text="Pagan-Westphal and Tabin, 1998"}}
-- {{cite key="Psychoyos_and_Stern_1996" text="Psychoyos and Stern, 1996"}}
-- {{cite key="Yuan_and_Schoenwolf_1998" text="Yuan and Schoenwolf, 1998"}}
-- {{cite key="Hyatt_and_Yost_1998" text="Hyatt and Yost, 1998"}}
-- {{cite key="Lohr_et_al__1997" text="Lohr et al., 1997"}}
-- {{cite key="Levin_and_Mercola_1998" text="Levin and Mercola, 1998"}}
-- {{cite key="Altizer_et_al__2001" text="Altizer et al., 2001"}}
-- {{cite key="Borgens_and_Shi_1995" text="Borgens and Shi, 1995"}}
-- {{cite key="Hotary_and_Robinson_1992" text="Hotary and Robinson, 1992"}}
-- {{cite key="Jaffe_1981" text="Jaffe, 1981"}}
-- {{cite key="Shi_and_Borgens_1994" text="Shi and Borgens, 1994"}}
-- {{cite key="Casey_1998" text="Casey, 1998"}}
-- {{cite key="Jiang_and_MacKinnon_2000" text="Jiang and MacKinnon, 2000"}}
-- {{cite key="Sanders_et_al__1992" text="Sanders et al., 1992"}}
-- {{cite key="Gottardi_and_Caplan_1993a" text="Gottardi and Caplan, 1993a"}}
-- {{cite key="Sachs_et_al__1995" text="Sachs et al., 1995"}}
-- {{cite key="Mizunashi_et_al__1993" text="Mizunashi et al., 1993"}}
-- {{cite key="Munson_et_al__2000" text="Munson et al., 2000"}}
-- {{cite key="Harris_and_Fliegel_1999" text="Harris and Fliegel, 1999"}}
-- {{cite key="Pizzonia_et_al__1996" text="Pizzonia et al., 1996"}}
-- {{cite key="Mathur_and_Karmazyn_1997" text="Mathur and Karmazyn, 1997"}}
-- {{cite key="Croyle_et_al__1997" text="Croyle et al., 1997"}}
-- {{cite key="Weber_and_Senior_1998" text="Weber and Senior, 1998"}}
-- {{cite key="Waddington_1937" text="Waddington, 1937"}}
-- {{cite key="Zhu_et_al__1999" text="Zhu et al., 1999"}}
-- {{cite key="Fujita_et_al__2002" text="Fujita et al., 2002"}}
-- {{cite key="Ikuma_et_al__1998" text="Ikuma et al., 1998"}}
-- {{cite key="Meneton_et_al__1999" text="Meneton et al., 1999"}}
-- {{cite key="Brauner_et_al__1984" text="Brauner et al., 1984"}}
-- {{cite key="Danos_and_Yost_1995" text="Danos and Yost, 1995"}}
-- {{cite key="Casey_and_Hackett_2000" text="Casey and Hackett, 2000"}}
-- {{cite key="Meneton_et_al__1998" text="Meneton et al., 1998"}}
-- {{cite key="Spicer_et_al__2000" text="Spicer et al., 2000"}}
-- {{cite key="Linask_et_al__2001" text="Linask et al., 2001"}}
-- {{cite key="Elinson_1975" text="Elinson, 1975"}}
-- {{cite key="Gerhart_et_al__1981" text="Gerhart et al., 1981"}}
-- {{cite key="Scharf_and_Gerhart_1980" text="Scharf and Gerhart, 1980"}}
-- {{cite key="Nonaka_et_al__2002" text="Nonaka et al., 2002"}}
-- {{cite key="Takeda_et_al__1999" text="Takeda et al., 1999"}}
-- {{cite key="Spemann_1938" text="Spemann, 1938"}}
-- {{cite key="Marinos_1986" text="Marinos, 1986"}}
-- {{cite key="Bashirullah_et_al__1999" text="Bashirullah et al., 1999"}}
-- {{cite key="Micklem_et_al__2000" text="Micklem et al., 2000"}}
-- {{cite key="Schnorrer_et_al__2000" text="Schnorrer et al., 2000"}}
-- {{cite key="Wilhelm_et_al__2000" text="Wilhelm et al., 2000"}}
-- {{cite key="Beach_et_al__2000" text="Beach et al., 2000"}}
-- {{cite key="Munchow_et_al__1999" text="Munchow et al., 1999"}}
-- {{cite key="Takizawa_and_Vale_2000" text="Takizawa and Vale, 2000"}}
-- {{cite key="Supp_et_al__1997" text="Supp et al., 1997"}}
-- {{cite key="Cooper_et_al__1989" text="Cooper et al., 1989"}}
-- {{cite key="Lange_and_Steele_1978" text="Lange and Steele, 1978"}}
-- {{cite key="Robinson_and_Messerli_1996" text="Robinson and Messerli, 1996"}}
-- {{cite key="Rose_1970" text="Rose, 1970"}}
-- {{cite key="Diehl_Jones_1993" text="Diehl-Jones, 1993"}}
-- {{cite key="Woodruff_et_al__1988" text="Woodruff et al., 1988"}}
-- {{cite key="Woodruff_and_Telfer_1980" text="Woodruff and Telfer, 1980"}}
-- {{cite key="Brink_2000" text="Brink, 2000"}}
-- {{cite key="Morley_et_al__1997" text="Morley et al., 1997"}}
-- {{cite key="White_et_al__1994" text="White et al., 1994"}}
-- {{cite key="Turin_and_Warner_1980" text="Turin and Warner, 1980"}}
-- {{cite key="Nieuwkoop_and_Faber_1967" text="Nieuwkoop and Faber, 1967"}}
-- {{cite key="Harland_1991" text="Harland, 1991"}}
-- {{cite key="Levin_et_al__1995" text="Levin et al., 1995"}}
-- {{cite key="Logan_et_al__1998" text="Logan et al., 1998"}}
-- {{cite key="Boettger_et_al__1999" text="Boettger et al., 1999"}}
-- {{cite key="Ohuchi_et_al__2000" text="Ohuchi et al., 2000"}}
-- {{cite key="Levin_1998" text="Levin, 1998"}}
-- {{cite key="Rodriguez_Esteban_et_al__2001" text="Rodriguez-Esteban et al., 2001"}}
-- {{cite key="Yu_et_al__1994" text="Yu et al., 1994"}}
-- {{cite key="Mathews_et_al__1995" text="Mathews et al., 1995"}}
-- {{cite key="Epps_et_al__1994" text="Epps et al., 1994"}}
+Endogenous electric current is associated with normal development of the vertebrate limb
+
+Dev. Dyn. 2001; 221:391-401
+
+2.
+
+Bashirullah, A. ∙ Halsell, S.R. ∙ Cooperstock, R.L. ...
+
+Joint action of two RNA degradation pathways controls the timing of maternal transcript elimination at the midblastula transition in Drosophila melanogaster
+
+EMBO J. 1999; 18:2610-2620
+
+3.
+
+Beach, D.L. ∙ Thibodeaux, J. ∙ Maddox, P. ...
+
+The role of the proteins Kar9 and Myo2 in orienting the mitotic spindle of budding yeast
+
+Curr. Biol. 2000; 10:1497-1506
+
+4.
+
+Boettger, T. ∙ Wittler, L. ∙ Kessel, M.
+
+FGF8 functions in the specification of the right body side of the chick
+
+Curr. Biol. 1999; 9:277-280
+
+5.
+
+Borgens, R. ∙ Shi, R.
+
+Uncoupling histogenesis from morphogenesis in the vertebrate embryo by collapse of the transneural tube potential
+
+Dev. Dyn. 1995; 203:456-467
+
+6.
+
+Brauner, T. ∙ Hulser, D. ∙ Strasser, R.
+
+Comparative measurements of membrane potentials with microelectrodes and voltage-sensitive dyes
+
+Biochim. Biophys. Acta. 1984; 771:208-216
+
+7. Brink, P. Gap junction voltage dependence a clear picture emerges J. Gen. Physiol. 2000; 116:11-12
+
+8. Brown, N. ∙ Wolpert, L. The development of handedness in left/right asymmetry Development. 1990; 109:1-9
+
+9.
+
+Burdine, R. ∙ Schier, A.
+
+Conserved and divergent mechanisms in left-right axis formation
+
+Genes Dev. 2000; 14:763-776
+
+10. Capdevila, J. ∙ Vogan, K. ∙ Tabin, C. ... Mechanisms of left-right determination in vertebrates Cell. 2000; 101:9-21
+
+Full Text Full Text (PDF) Scopus (288) PubMed Google Scholar
+
+11. Casey, B. Two rights make a wrong human left-right malformations Hum. Mol. Genet. 1998; 7:1565-1571
+
+12. Casey, B. ∙ Hackett, B.P. Left-right axis malformations in man and mouse Curr. Opin. Genet. Dev. 2000; 10:257-261
+
+13.
+
+Cooper, M.S. ∙ Miller, J.P. ∙ Fraser, S.E.
+
+Electrophoretic repatterning of charged cytoplasmic molecules within tissues coupled by gap junctions by externally applied electric fields
+
+Dev. Biol. 1989; 132:179-188
+
+14.
+
+Croyle, M.L. ∙ Woo, A.L. ∙ Lingrel, J.B.
+
+Extensive random mutagenesis analysis of the Na+/K+-ATPase alpha subunit identifies known and previously unidentified amino acid residues that alter ouabain sensitivity—implications for ouabain binding
+
+Eur. J. Biochem. 1997; 248:488-495
+
+15.
+
+Danos, M. ∙ Yost, H.
+
+Linkage of cardiac left-right asymmetry and dorsal-anterior development in Xenopus
+
+Development. 1995; 121:1467-1474
+
+16.
+
+Diehl-Jones, W.
+
+Ionic basis of bioelectric currents during oogenesis in an insect
+
+Dev. Biol. 1993; 158:301-316
+
+17.
+
+Elinson, R.P.
+
+Site of sperm entry and a cortical contraction associated with egg activation in the frog Rana pipiens
+
+Dev. Biol. 1975; 47:257-268
+
+18.
+
+Epps, D. ∙ Wolfe, M. ∙ Groppi, V.
+
+Characterization of the steady-state and dynamic fluorescence properties of the potential-sensitive dye bis-(1,3-dibutylbarbituric acid)trimethine oxonol(Dibac4(3)) in model systems and cells
+
+Chem. Phys. Lipids. 1994; 69:137-150
+
+19.
+
+Fujita, A. ∙ Horio, Y. ∙ Higashi, K. ...
+
+Specific localization of an inwardly rectifying K+ channel, Kir4.1, at the apical membrane of rat gastric parietal cells; its possible involvement in K+ recycling for the H+-K+ pump
+
+J. Physiol. 2002; 540:85-92
+
+20.
+
+Gerhart, J. ∙ Ubbels, G. ∙ Black, S. ...
+
+A reinvestigation of the role of the grey crescent in axis formation in Xenopus laevis
+
+Nature. 1981; 292:511-516
+
+21.
+
+Gottardi, C.J. ∙ Caplan, M.J.
+
+An ion-transporting ATPase encodes multiple apical localization signals
+
+J. Cell Biol. 1993; 121:283-293
+
+22.
+
+Gottardi, C.J. ∙ Caplan, M.J.
+
+Molecular requirements for the cell-surface expression of multisubunit ion-transporting ATPases. Identification of protein domains that participate in Na,K-ATPase and H,K-ATPase subunit assembly
+
+J. Biol. Chem. 1993; 268:14342-14347
+
+23.
+
+Hamburger, V. ∙ Hamilton, H.
+
+A series of normal stages in the development of the chick embryo
+
+Dev. Dyn. 1992; 195:231-272
+
+24.
+
+Harland, R.M.
+
+In situ hybridization an improved whole mount method for Xenopus embryos
+
+Kay, B.K. ∙ Peng, H.B. (Editors)
+
+Xenopus laevis: Practical Uses in Cell and Molecular Biology
+
+Academic Press, San Diego, 1991
+
+685–695.pp
+
+25.
+
+Harris, C. ∙ Fliegel, L.
+
+Amiloride and the Na(+)/H(+) exchanger protein mechanism and significance of inhibition of the Na(+)/H(+) exchanger (review)
+
+Int. J. Mol. Med. 1999; 3:315-321
+
+26.
+
+Hotary, K. ∙ Robinson, K.
+
+Evidence of a role for endogenous electric fields in chick embryo development
+
+Development. 1992; 114:985-996
+
+27.
+
+Hotary, K.B. ∙ Robinson, K.R.
+
+Endogenous electrical currents and voltage gradients in Xenopus embryos and the consequences of their disruption
+
+Dev. Biol. 1994; 166:789-800
+
+28.
+
+Hyatt, B. ∙ Yost, H.
+
+The left-right coordinator the role of Vg1 in organizing left-right axis
+
+Cell. 1998; 93:37-46
+
+29.
+
+Ikuma, M. ∙ Binder, H. ∙ Geibel, J.
+
+Role of apical H-K exchange and basolateral K channel in the regulation of intracellular pH in rat distal colon crypt cells
+
+J. Membr. Biol. 1998; 166:205-212
+
+30.
+
+Jaffe, L.
+
+The role of ionic currents in establishing developmental pattern
+
+Philos. Trans. R. Soc. Lond. B. Biol. Sci. 1981; 295:553-566
+
+31.
+
+Jiang, Y. ∙ MacKinnon, R.
+
+The barium site in a potassium channel by x-ray crystallography
+
+J. Gen. Physiol. 2000; 115:269-272
+
+32.
+
+Lange, C.S. ∙ Steele, V.E.
+
+The mechanism of anterior-posterior polarity control in planarians
+
+Differentiation. 1978; 11:1-12
+
+33. Levin, M. Left-right asymmetry and the chick embryo Semin. Cell Dev. Biol. 1998; 9:67-76
+
+34.
+
+Levin, M. ∙ Mercola, M.
+
+Gap junctions are involved in the early generation of left right asymmetry
+
+Dev. Biol. 1998; 203:90-105
+
+35.
+
+Levin, M. ∙ Mercola, M.
+
+Gap junction-mediated transfer of left-right patterning signals in the early chick blastoderm is upstream of Shh asymmetry in the node
+
+Development. 1999; 126:4703-4714
+
+36.
+
+Levin, M. ∙ Johnson, R. ∙ Stern, C. ...
+
+A molecular pathway determining left-right asymmetry in chick embryogenesis
+
+Cell. 1995; 82:803-814
+
+37.
+
+Linask, K. ∙ Han, M. ∙ Artman, M. ...
+
+Sodium-calcium exchanger (NCX-1) and calcium modulation NCX protein expression patterns and regulation of early heart development
+
+Dev. Dyn. 2001; 221:249-264
+
+38.
+
+Logan, M. ∙ Pagan-Westphal, S. ∙ Smith, D. ...
+
+The transcription factor Pitx2 mediates situs-specific morphogenesis in response to left-right asymmetric signals
+
+Cell. 1998; 94:307-317
+
+Full Text Full Text (PDF) Scopus (398) PubMed Google Scholar
+
+39.
+
+Lohr, J. ∙ Danos, M. ∙ Yost, H.
+
+Left-right asymmetry of a nodal-related gene is regulated by dorsoanterior midline structures during Xenopus development
+
+Development. 1997; 124:1465-1472
+
+40.
+
+Marinos, E.
+
+Observations on the mitochondrial distribution in normal, rotated and cold-treated 2-cell stage embryos of Xenopus laevis
+
+Cell Differ. 1986; 18:163-171
+
+41.
+
+Mathews, P.M. ∙ Claeys, D. ∙ Jaisser, F. ...
+
+Primary structure and functional expression of the mouse and frog alpha-subunit of the gastric H(+)-K(+)-ATPase
+
+Am. J. Physiol. 1995; 268:C1207-C1214
+
+42.
+
+Mathur, S. ∙ Karmazyn, M.
+
+Interaction between anesthetics and the sodium-hydrogen exchange inhibitor HOE 642 (cariporide) in ischemic and reperfused rat hearts
+
+Anesthesiology. 1997; 87:1460-1469
+
+43.
+
+Meneton, P. ∙ Schultheis, P.J. ∙ Greeb, J. ...
+
+Increased sensitivity to K+ deprivation in colonic H,K-ATPase-deficient mice
+
+J. Clin. Invest. 1998; 101:536-542
+
+44. Meneton, P. ∙ Lesage, F. ∙ Barhanin, J. Potassium ATPases, channels, and transporters an overview Semin. Nephrol. 1999; 19:438-457
+
+45. Mercola, M. ∙ Levin, M. Left-right asymmetry determination in vertebrates Annu. Rev. Cell Dev. Biol. 2001; 17:779-805
+
+46.
+
+Micklem, D.R. ∙ Adams, J. ∙ Grunert, S. ...
+
+Distinct roles of two conserved Staufen domains in oskar mRNA localization and translation
+
+EMBO J. 2000; 19:1366-1377
+
+47.
+
+Mizunashi, K. ∙ Furukawa, Y. ∙ Katano, K. ...
+
+Effect of omeprazole, an inhibitor of H+,K(+)-ATPase, on bone resorption in humans
+
+Calcif. Tissue Int. 1993; 53:21-25
+
+48.
+
+Morley, G.E. ∙ Ek-Vitorin, J.F. ∙ Taffet, S.M. ...
+
+Structure of connexin43 and its regulation by pHi
+
+J. Cardiovasc. Electrophysiol. 1997; 8:939-951
+
+49.
+
+Munchow, S. ∙ Sauter, C. ∙ Jansen, R.P.
+
+Association of the class V myosin Myo4p with a localised messenger RNA in budding yeast depends on She proteins
+
+J. Cell Sci. 1999; 112:1511-1518
+
+50.
+
+Munson, K.B. ∙ Lambrecht, N. ∙ Sachs, G.
+
+Effects of mutations in M4 of the gastric H+,K+-ATPase on inhibition kinetics of SCH28080
+
+Biochemistry. 2000; 39:2997-3004
+
+51.
+
+Nieuwkoop, P.D., and Faber, J. 1967. Normal Table of Xenopus laevis (Daudin), Second Edition (Amsterdam: North-Holland Publishing Company).
+
+52.
+
+Nonaka, S. ∙ Tanaka, Y. ∙ Okada, Y. ...
+
+Randomization of left-right asymmetry due to loss of nodal cilia generating leftward flow of extraembryonic fluid in mice lacking KIF3B motor protein
+
+Cell. 1998; 95:829-837
+
+53.
+
+Nonaka, S. ∙ Shiratori, H. ∙ Saijoh, Y. ...
+
+Determination of left-right patterning of the mouse embryo by artificial nodal flow
+
+Nature. 2002; 418:96-99
+
+54.
+
+Ohuchi, H. ∙ Kimura, S. ∙ Watamoto, M. ...
+
+Involvement of fibroblast growth factor (FGF)18–FGF8 signaling in specification of left-right asymmetry and brain and limb development of the chick embryo
+
+Mech. Dev. 2000; 95:55-66
+
+55.
+
+Pagan-Westphal, S. ∙ Tabin, C.
+
+The transfer of left-right positional information during chick embryogenesis
+
+Cell. 1998; 93:25-35
+
+56.
+
+Pennekamp, P. ∙ Karcher, C. ∙ Fischer, A. ...
+
+The ion channel polycystin-2 is required for left-right axis determination in mice
+
+Curr. Biol. 2002; 12:938-943
+
+57.
+
+Pizzonia, J.H. ∙ Ransom, B.R. ∙ Pappas, C.A.
+
+Characterization of Na+/H+ exchange activity in cultured rat hippocampal astrocytes
+
+J. Neurosci. Res. 1996; 44:191-198
+
+58.
+
+Psychoyos, D. ∙ Stern, C.
+
+Restoration of the organizer after radical ablation of Hensen's node and the anterior primitive streak in the chick embryo
+
+Development. 1996; 122:3263-3273
+
+59.
+
+Robinson, K. ∙ Messerli, M.
+
+Electric embryos the embryonic epithelium as a generator of developmental information
+
+McCaig, C. (Editor)
+
+Nerve Growth and Guidance
+
+Portland Press, Portland, 1996
+
+60.
+
+Rodriguez-Esteban, C. ∙ Capdevila, J. ∙ Kawakami, Y. ...
+
+Wnt signaling and PKA control Nodal expression and left-right determination in the chick embryo
+
+Dev. Suppl. 2001; 128:3189-3195
+
+61.
+
+Rose, S.M.
+
+Differentiation during regeneration caused by migration of repressors in bioelectric fields
+
+Am. Zool. 1970; 10:91-99
+
+62.
+
+Sachs, G. ∙ Shin, J.M. ∙ Briving, C. ...
+
+The pharmacology of the gastric acid pump the H+,K+ ATPase
+
+Annu. Rev. Pharmacol. Toxicol. 1995; 35:277-305
+
+63.
+
+Sanders, S.W. ∙ Tolman, K.G. ∙ Greski, P.A. ...
+
+The effects of lansoprazole, a new H+,K(+)-ATPase inhibitor, on gastric pH and serum gastrin
+
+Aliment. Pharmacol. Ther. 1992; 6:359-372
+
+64.
+
+Scharf, S.R. ∙ Gerhart, J.C.
+
+Determination of the dorsal-ventral axis in eggs of Xenopus laevis complete rescue of uv-impaired eggs by oblique orientation before first cleavage
+
+Dev. Biol. 1980; 79:181-198
+
+65.
+
+Schnorrer, F. ∙ Bohmann, K. ∙ Nusslein-Volhard, C.
+
+The molecular motor dynein is involved in targeting swallow and bicoid RNA to the anterior pole of Drosophila oocytes
+
+Nat. Cell Biol. 2000; 2:185-190
+
+66.
+
+Shi, R. ∙ Borgens, R.
+
+Embryonic neuroepithelial sodium transport, the resulting physiological potential, and cranial development
+
+Dev. Biol. 1994; 165:105-116
+
+67.
+
+Shi, R. ∙ Borgens, R.B.
+
+Three-dimensional gradients of voltage during development of the nervous system as invisible coordinates for the establishment of embryonic pattern
+
+Dev. Dyn. 1995; 202:101-114
+
+68.
+
+Spemann, H.
+
+Embryonic Development and Induction. Yale University Press, New Haven, CT, 1938
+
+69.
+
+Spicer, Z. ∙ Miller, M.L. ∙ Andringa, A. ...
+
+Stomachs of mice lacking the gastric H,K-ATPase alpha-subunit have achlorhydria, abnormal parietal cells, and ciliated metaplasia
+
+J. Biol. Chem. 2000; 275:21555-21565
+
+70.
+
+Supp, D. ∙ Witte, D. ∙ Potter, S. ...
+
+Mutation of an axonemal dynein affects left-right asymmetry in inversus viscerum mice
+
+Nature. 1997; 389:963-966
+
+71.
+
+Supp, D. ∙ Brueckner, M. ∙ Kuehn, M. ...
+
+Targeted deletion of the ATP binding domain of left-right dynein confirms its role in specifying development of left-right asymmetries
+
+Development. 1999; 126:5495-5504
+
+72. Takeda, S. ∙ Yonekawa, Y. ∙ Tanaka, Y. ... Left-right asymmetry and kinesin superfamily protein KIF3A J. Cell Biol. 1999; 145:825-836
+
+73.
+
+Takeda, S. ∙ Yamazaki, H. ∙ Seog, D. ...
+
+Kinesin superfamily protein 3 (KIF3) motor transports fodrin-associating vesicles important for neurite building
+
+J. Cell Biol. 2000; 148:1255-1265
+
+74.
+
+Takizawa, P.A. ∙ Vale, R.D.
+
+The myosin motor, Myo4p, binds Ash1 mRNA via the adapter protein, She3p
+
+Proc. Natl. Acad. Sci. USA. 2000; 97:5273-5278
+
+75.
+
+Turin, L. ∙ Warner, A.E.
+
+Intracellular pH in early Xenopus embryos its effect on current flow between blastomeres
+
+J. Physiol. 1980; 300:489-504
+
+76.
+
+Waddington, C.
+
+The dependence of head curvature on the development of the heart in the chick embryo
+
+J. Exp. Biol. 1937; 14:229-231
+
+77.
+
+Weber, J. ∙ Senior, A.E.
+
+Effects of the inhibitors azide, dicyclohexylcarbodiimide, and aurovertin on nucleotide binding to the three F1-ATPase catalytic sites measured using specific tryptophan probes
+
+J. Biol. Chem. 1998; 273:33210-33215
+
+78. White, T.W. ∙ Bruzzone, R. ∙ Goodenough, D.A. ... Voltage gating of connexins Nature. 1994; 371:208-209
+
+79.
+
+Wilhelm, J.E. ∙ Mansfield, J. ∙ Hom-Booher, N. ...
+
+Isolation of a ribonucleoprotein complex involved in mRNA localization in Drosophila oocytes
+
+J. Cell Biol. 2000; 148:427-440
+
+80. Woodruff, R. ∙ Telfer, W. Electrophoresis of proteins in intercellular bridges Nature. 1980; 286:84-86
+
+81.
+
+Woodruff, R. ∙ Kulp, J. ∙ LaGaccia, E.
+
+Electrically mediated protein movement in Drosophila follicles
+
+Roux's Archives of Dev. Biol. 1988; 197:231-238
+
+82. Yost, H.J. Establishment of left-right asymmetry Int. Rev. Cytol. 2001; 203:357-381
+
+83. Yu, H. ∙ Ishii, T. ∙ Pearson, W.R. ... Primary structure of avian H+/K(+)-ATPase β-subunit Biochim. Biophys. Acta. 1994; 1190:189-192
+
+84.
+
+Yuan, S. ∙ Schoenwolf, G.
+
+De novo induction of the organizer and formation of the primitive streak in an experimental model of notochord reconstitution in avian embryos
+
+Development. 1998; 125:201-213
+
+85.
+
+Zhu, L. ∙ Marvin, M. ∙ Gardiner, A. ...
+
+Cerberus regulates left-right asymmetry of the embryonic head and heart
+
+Curr. Biol. 1999; 9:931-938
+
+Department of Cell Biology, Harvard Medical School, 240 Longwood Avenue, Boston, MA 02115 USA
+
+Cytokine Biology Department, The Forsyth Institute, 140 The Fenway, Boston, MA 02115 USA
+
+Thorleif Thorlin
+
+Sahlgrens University Hospital, Institute for Clinical Neuroscience, Bla Straket 7, SE 413 45 Gothenburg, Sweden
+
+Department of Biological Sciences, Purdue University, West Lafayette, IN 47907 USA
+
+Kenneth R. Robinson
+
+Department of Biological Sciences, Purdue University, West Lafayette, IN 47907 USA
+
+Taisaku Nogi
+
+Cytokine Biology Department, The Forsyth Institute, 140 The Fenway, Boston, MA 02115 USA
+
+Mark Mercola
+
+Correspondence: Mark Mercola, 858-646-3100 (phone), 858-713-6268 (fax)
+
+Send email to [email protected] (mmercola@burnham.org)
+
+Footnotes
+
+Present address: The Burnham Institute, 10901 North Torrey Pines Road, La Jolla, California 92037.
+
+Department of Cell Biology, Harvard Medical School, 240 Longwood Avenue, Boston, MA 02115 USA

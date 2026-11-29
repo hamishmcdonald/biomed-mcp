@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2025TolchinskyTemporalDepthInACoherentSelfAnd
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Temporal depth in a coherent self and in depersonalization: theoretical model
 
 - A T Alexey Tolchinsky 1 † *
@@ -512,23 +511,15 @@ Multistability is a system that has multiple coexisting attractors and in which 
 
 American Psychiatric Association . 2022. What Are Dissociative Disorders? https://www.psychiatry.org/patients-families/dissociative-disorders/what-are-dissociative-disorders accessed July 31, 2025.
 
-- Google Scholar
-
 - 2 Baddeley A. Eysenck M. W. Anderson M. C. 2020. Memory . London, UK: Routledge . Google Scholar
 
 Baddeley A. Eysenck M. W. Anderson M. C. 2020. Memory . London, UK: Routledge .
-
-- Google Scholar
 
 - 3 Baluška F. Levin M. 2016. On having no head: cognition throughout biological systems . Front. Psychol. 7 : 902 . doi: 10.3389/fpsyg.2016.00902 Pubmed Abstract CrossRef Google Scholar
 
 Baluška F. Levin M. 2016. On having no head: cognition throughout biological systems . Front. Psychol. 7 : 902 . doi: 10.3389/fpsyg.2016.00902
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 4 Bernstein E. M. Putnam F. W. 1986. Development, reliability, and validity of a dissociation scale . J. Nerv. Ment. Dis. 174 , 727 – 735 . doi: 10.1097/00005053-198612000-00004 CrossRef Google Scholar
 
@@ -536,67 +527,41 @@ Bernstein E. M. Putnam F. W. 1986. Development, reliability, and validity of a d
 
 - CrossRef
 
-- Google Scholar
-
 - 5 Blackiston D. Lederer E. Kriegman S. Garnier S. Bongard J. Levin M. 2021. A cellular platform for the development of synthetic living machines . Sci. Robot. 6 : eabf1571 . doi: 10.1126/scirobotics.abf1571 Pubmed Abstract CrossRef Google Scholar
 
 Blackiston D. Lederer E. Kriegman S. Garnier S. Bongard J. Levin M. 2021. A cellular platform for the development of synthetic living machines . Sci. Robot. 6 : eabf1571 . doi: 10.1126/scirobotics.abf1571
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 6 Boyer S. M. Caplan J. E. Edwards L. K. 2022. Trauma-related dissociation and the dissociative disorders . Del. J. Public Health 8 , 78 – 84 . doi: 10.32481/djph.2022.05.010 Pubmed Abstract CrossRef Google Scholar
 
 Boyer S. M. Caplan J. E. Edwards L. K. 2022. Trauma-related dissociation and the dissociative disorders . Del. J. Public Health 8 , 78 – 84 . doi: 10.32481/djph.2022.05.010
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 7 Brand B. L. Schielke H. Schiavone F. Lanius R. A. 2022. Finding solid ground: Overcoming obstacles in trauma treatment . New York, NY: Oxford University Press . Google Scholar
 
 Brand B. L. Schielke H. Schiavone F. Lanius R. A. 2022. Finding solid ground: Overcoming obstacles in trauma treatment . New York, NY: Oxford University Press .
 
-- Google Scholar
-
 - 8 Chan J. L. Koval M. J. Womelsdorf T. Lomber S. G. Everling S. 2015. Dorsolateral prefrontal cortex deactivation in monkeys reduces preparatory beta and gamma power in the superior colliculus . Cereb. Cortex 25 , 4704 – 4714 . doi: 10.1093/cercor/bhu154 Pubmed Abstract CrossRef Google Scholar
 
 Chan J. L. Koval M. J. Womelsdorf T. Lomber S. G. Everling S. 2015. Dorsolateral prefrontal cortex deactivation in monkeys reduces preparatory beta and gamma power in the superior colliculus . Cereb. Cortex 25 , 4704 – 4714 . doi: 10.1093/cercor/bhu154
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 9 Chang Y. Huang C. H. Wen Y. R. Chen J. Y. Wu G. J. 2002. Dissociative amnesia after general anesthesia--a case report . Acta Anaesthesiol. Sin. 40 , 101 – 104 Pubmed Abstract Google Scholar
 
 Chang Y. Huang C. H. Wen Y. R. Chen J. Y. Wu G. J. 2002. Dissociative amnesia after general anesthesia--a case report . Acta Anaesthesiol. Sin. 40 , 101 – 104
 
-- Pubmed Abstract
-
-- Google Scholar
-
 - 10 Chefetz R. A. 2015. Intensive psychotherapy for persistent dissociative processes: The fear of feeling real (Norton series on interpersonal neurobiology). . New York, NY: WW Norton & Company . Google Scholar
 
 Chefetz R. A. 2015. Intensive psychotherapy for persistent dissociative processes: The fear of feeling real (Norton series on interpersonal neurobiology). . New York, NY: WW Norton & Company .
-
-- Google Scholar
 
 - 11 Ciaunica A. Seth A. Limanowski J. Hesp C. Friston K. J. 2022. I overthink—therefore I am not: an active inference account of altered sense of self and agency in depersonalisation disorder . Conscious. Cogn. 101 : 103320 . doi: 10.1016/j.concog.2022.103320 Pubmed Abstract CrossRef Google Scholar
 
 Ciaunica A. Seth A. Limanowski J. Hesp C. Friston K. J. 2022. I overthink—therefore I am not: an active inference account of altered sense of self and agency in depersonalisation disorder . Conscious. Cogn. 101 : 103320 . doi: 10.1016/j.concog.2022.103320
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 12 Clawson W. P. Levin M. 2022. Endless forms most beautiful 2.0: teleonomy and the bioengineering of chimaeric and synthetic organisms . Biol. J. Linn. Soc. 139 , 457 – 486 . doi: 10.1093/biolinnean/blac073 CrossRef Google Scholar
 
@@ -604,97 +569,59 @@ Clawson W. P. Levin M. 2022. Endless forms most beautiful 2.0: teleonomy and the
 
 - CrossRef
 
-- Google Scholar
-
 - 13 Coull J. T. Morgan H. Cambridge V. C. Moore J. W. Giorlando F. Adapa R. et al . 2011. Ketamine perturbs perception of the flow of time in healthy volunteers . Psychopharmacology 218 , 543 – 556 . doi: 10.1007/s00213-011-2346-9 Pubmed Abstract CrossRef Google Scholar
 
 Coull J. T. Morgan H. Cambridge V. C. Moore J. W. Giorlando F. Adapa R. et al . 2011. Ketamine perturbs perception of the flow of time in healthy volunteers . Psychopharmacology 218 , 543 – 556 . doi: 10.1007/s00213-011-2346-9
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 14 Craig A. D. 2002. How do you feel? Interoception: the sense of the physiological condition of the body . Nat. Rev. Neurosci. 3 , 655 – 666 . doi: 10.1038/nrn894 Pubmed Abstract CrossRef Google Scholar
 
 Craig A. D. 2002. How do you feel? Interoception: the sense of the physiological condition of the body . Nat. Rev. Neurosci. 3 , 655 – 666 . doi: 10.1038/nrn894
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 15 Da Costa L. Friston K. Heins C. Pavliotis G. A. 2021. Bayesian mechanics for stationary processes . Proceed. R. Soc. Math. Physical Engin. Sci. , 477 (2256) 477 : 20210518 . doi: 10.1098/rspa.2021.0518 Pubmed Abstract CrossRef Google Scholar
 
 Da Costa L. Friston K. Heins C. Pavliotis G. A. 2021. Bayesian mechanics for stationary processes . Proceed. R. Soc. Math. Physical Engin. Sci. , 477 (2256) 477 : 20210518 . doi: 10.1098/rspa.2021.0518
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 16 Darby R. R. Laganiere S. Pascual-Leone A. Prasad S. Fox M. D. 2016. Finding the imposter: brain connectivity of lesions causing delusional misidentifications . Brain 140 , 497 – 507 . doi: 10.1093/brain/aww288 Pubmed Abstract CrossRef Google Scholar
 
 Darby R. R. Laganiere S. Pascual-Leone A. Prasad S. Fox M. D. 2016. Finding the imposter: brain connectivity of lesions causing delusional misidentifications . Brain 140 , 497 – 507 . doi: 10.1093/brain/aww288
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 17 Deane G. Miller M. Wilkinson S. 2020. Losing ourselves: active inference, depersonalization, and meditation . Front. Psychol. 11 : 539726 . doi: 10.3389/fpsyg.2020.539726 Pubmed Abstract CrossRef Google Scholar
 
 Deane G. Miller M. Wilkinson S. 2020. Losing ourselves: active inference, depersonalization, and meditation . Front. Psychol. 11 : 539726 . doi: 10.3389/fpsyg.2020.539726
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 18 Felmingham K. Kemp A. H. Williams L. Falconer E. Olivieri G. Peduto A. et al . 2008. Dissociative responses to conscious and non-conscious fear impact underlying brain function in post-traumatic stress disorder . Psychol. Med. 38 , 1771 – 1780 . doi: 10.1017/s0033291708002742 Pubmed Abstract CrossRef Google Scholar
 
 Felmingham K. Kemp A. H. Williams L. Falconer E. Olivieri G. Peduto A. et al . 2008. Dissociative responses to conscious and non-conscious fear impact underlying brain function in post-traumatic stress disorder . Psychol. Med. 38 , 1771 – 1780 . doi: 10.1017/s0033291708002742
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 19 Fischer D. Boes A. Demertzi A. Fischer D. B. Boes A. D. Evrard H. C. et al . 2016. A human brain network derived from coma-causing brainstem lesions . Neurology 87 , 2427 – 2434 . doi: 10.1212/wnl.0000000000003404 Pubmed Abstract CrossRef Google Scholar
 
 Fischer D. Boes A. Demertzi A. Fischer D. B. Boes A. D. Evrard H. C. et al . 2016. A human brain network derived from coma-causing brainstem lesions . Neurology 87 , 2427 – 2434 . doi: 10.1212/wnl.0000000000003404
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 20 Friston K. 2013. Life as we know it . J. R. Soc. Interface 10 : 20130475 . doi: 10.1098/rsif.2013.0475 Pubmed Abstract CrossRef Google Scholar
 
 Friston K. 2013. Life as we know it . J. R. Soc. Interface 10 : 20130475 . doi: 10.1098/rsif.2013.0475
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 21 Friston K. 2018. Am I self-conscious? (or does self-organization entail self-consciousness?) . Front. Psychol. 9 : 579 . doi: 10.3389/fpsyg.2018.00579 Pubmed Abstract CrossRef Google Scholar
 
 Friston K. 2018. Am I self-conscious? (or does self-organization entail self-consciousness?) . Front. Psychol. 9 : 579 . doi: 10.3389/fpsyg.2018.00579
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 22 Friston K. Da Costa L. Sajid N. Heins C. Ueltzhöffer K. Pavliotis G. A. et al . 2023. The free energy principle made simpler but not too simple . Phys. Rep. 1024 , 1 – 29 . doi: 10.1016/j.physrep.2023.07.001 CrossRef Google Scholar
 
@@ -702,27 +629,17 @@ Friston K. Da Costa L. Sajid N. Heins C. Ueltzhöffer K. Pavliotis G. A. et al .
 
 - CrossRef
 
-- Google Scholar
-
 - 23 Friston K. Kiebel S. 2009. Predictive coding under the free-energy principle . Philos. Transact. R. Soc. B Biol. Sci. 364 , 1211 – 1221 . doi: 10.1098/rstb.2008.0300 Pubmed Abstract CrossRef Google Scholar
 
 Friston K. Kiebel S. 2009. Predictive coding under the free-energy principle . Philos. Transact. R. Soc. B Biol. Sci. 364 , 1211 – 1221 . doi: 10.1098/rstb.2008.0300
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 24 Friston K. Rigoli F. Ognibene D. Mathys C. Fitzgerald T. Pezzulo G. 2015. Active inference and epistemic value . Cogn. Neurosci. 6 , 187 – 214 . doi: 10.1080/17588928.2015.1020053 Pubmed Abstract CrossRef Google Scholar
 
 Friston K. Rigoli F. Ognibene D. Mathys C. Fitzgerald T. Pezzulo G. 2015. Active inference and epistemic value . Cogn. Neurosci. 6 , 187 – 214 . doi: 10.1080/17588928.2015.1020053
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 25 Frith C. D. 2021. The neural basis of consciousness . Psychol. Med. 51 , 550 – 562 . doi: 10.1017/s0033291719002204 CrossRef Google Scholar
 
@@ -730,17 +647,11 @@ Frith C. D. 2021. The neural basis of consciousness . Psychol. Med. 51 , 550 –
 
 - CrossRef
 
-- Google Scholar
-
 - 26 Graziano M. S. A. Webb T. W. 2015. The attention schema theory: a mechanistic account of subjective awareness . Front. Psychol. 6 : 500 . doi: 10.3389/fpsyg.2015.00500 Pubmed Abstract CrossRef Google Scholar
 
 Graziano M. S. A. Webb T. W. 2015. The attention schema theory: a mechanistic account of subjective awareness . Front. Psychol. 6 : 500 . doi: 10.3389/fpsyg.2015.00500
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 27 Guastello S. J. Hyde T. Odak M. 1998. Symbolic dynamic patterns of verbal exchange in a creative problem solving group . Nonlinear Dynamics Psychol. Life Sci. 2 , 35 – 58 . doi: 10.1023/a:1022324210882 CrossRef Google Scholar
 
@@ -748,33 +659,21 @@ Guastello S. J. Hyde T. Odak M. 1998. Symbolic dynamic patterns of verbal exchan
 
 - CrossRef
 
-- Google Scholar
-
 - 28 Herman J. L. 2015. Trauma and recovery: The aftermath of violence--from domestic abuse to political terror . New York, NY: Hachette UK . Google Scholar
 
 Herman J. L. 2015. Trauma and recovery: The aftermath of violence--from domestic abuse to political terror . New York, NY: Hachette UK .
-
-- Google Scholar
 
 - 29 International Society for the Study of Trauma and Dissociation 2011. Guidelines for treating dissociative identity disorder in adults, third revision . J. Trauma Dissociation 12 , 115 – 187 . doi: 10.1080/15299732.2011.537247 Pubmed Abstract CrossRef Google Scholar
 
 International Society for the Study of Trauma and Dissociation 2011. Guidelines for treating dissociative identity disorder in adults, third revision . J. Trauma Dissociation 12 , 115 – 187 . doi: 10.1080/15299732.2011.537247
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 30 Kelso J. A. S. 2012. Multistability and metastability: understanding dynamic coordination in the brain . Philos. Transact. R. Soc B Biol. Sci. 367 , 906 – 918 . doi: 10.1098/rstb.2011.0351 Pubmed Abstract CrossRef Google Scholar
 
 Kelso J. A. S. 2012. Multistability and metastability: understanding dynamic coordination in the brain . Philos. Transact. R. Soc B Biol. Sci. 367 , 906 – 918 . doi: 10.1098/rstb.2011.0351
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 31 Kotekar N. Shenkar A. Nagaraj R. 2018. Postoperative cognitive dysfunction &ndash; current preventive strategies . Clin. Interv. Aging 13 , 2267 – 2273 . doi: 10.2147/cia.s133896 CrossRef Google Scholar
 
@@ -782,149 +681,91 @@ Kotekar N. Shenkar A. Nagaraj R. 2018. Postoperative cognitive dysfunction &ndas
 
 - CrossRef
 
-- Google Scholar
-
 - 32 Lanius R. A. Boyd J. E. McKinnon M. C. Nicholson A. A. Frewen P. Vermetten E. et al . 2018. A review of the neurobiological basis of trauma-related dissociation and its relation to cannabinoid-and opioid-mediated stress response: a Transdiagnostic, translational approach . Curr. Psychiatry Rep. 20 : 118 . doi: 10.1007/s11920-018-0983-y Pubmed Abstract CrossRef Google Scholar
 
 Lanius R. A. Boyd J. E. McKinnon M. C. Nicholson A. A. Frewen P. Vermetten E. et al . 2018. A review of the neurobiological basis of trauma-related dissociation and its relation to cannabinoid-and opioid-mediated stress response: a Transdiagnostic, translational approach . Curr. Psychiatry Rep. 20 : 118 . doi: 10.1007/s11920-018-0983-y
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 33 Levin M. 2019. The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition . Front. Psychol. 10 : 2688 . doi: 10.3389/fpsyg.2019.02688 Pubmed Abstract CrossRef Google Scholar
 
 Levin M. 2019. The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition . Front. Psychol. 10 : 2688 . doi: 10.3389/fpsyg.2019.02688
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 34 Levin M. 2021. Bioelectrical approaches to cancer as a problem of the scaling of the cellular self . Prog. Biophys. Mol. Biol. 165 , 102 – 113 . doi: 10.1016/j.pbiomolbio.2021.04.007 Pubmed Abstract CrossRef Google Scholar
 
 Levin M. 2021. Bioelectrical approaches to cancer as a problem of the scaling of the cellular self . Prog. Biophys. Mol. Biol. 165 , 102 – 113 . doi: 10.1016/j.pbiomolbio.2021.04.007
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 35 Levin M. 2022. Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds . Front. Syst. Neurosci. 16 : 768201 . doi: 10.3389/fnsys.2022.768201 Pubmed Abstract CrossRef Google Scholar
 
 Levin M. 2022. Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds . Front. Syst. Neurosci. 16 : 768201 . doi: 10.3389/fnsys.2022.768201
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 36 Loewenstein R. J. 2018. Dissociation debates: everything you know is wrong . Dialogues Clin. Neurosci. 20 , 229 – 242 . doi: 10.31887/dcns.2018.20.3/rloewenstein Pubmed Abstract CrossRef Google Scholar
 
 Loewenstein R. J. 2018. Dissociation debates: everything you know is wrong . Dialogues Clin. Neurosci. 20 , 229 – 242 . doi: 10.31887/dcns.2018.20.3/rloewenstein
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 37 Mathew R. J. Wilson W. H. Humphreys D. Lowe J. V. Weithe K. E. 1993. Depersonalization after marijuana smoking . Biol. Psychiatry 33 , 431 – 441 . doi: 10.1016/0006-3223(93)90171-9 Pubmed Abstract CrossRef Google Scholar
 
 Mathew R. J. Wilson W. H. Humphreys D. Lowe J. V. Weithe K. E. 1993. Depersonalization after marijuana smoking . Biol. Psychiatry 33 , 431 – 441 . doi: 10.1016/0006-3223(93)90171-9
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 38 Medford N. Sierra M. Stringaris A. Giampietro V. Brammer M. J. David A. S. 2016. Emotional experience and awareness of self: functional MRI studies of depersonalization disorder . Front. Psychol. 7 : 432 . doi: 10.3389/fpsyg.2016.00432 Pubmed Abstract CrossRef Google Scholar
 
 Medford N. Sierra M. Stringaris A. Giampietro V. Brammer M. J. David A. S. 2016. Emotional experience and awareness of self: functional MRI studies of depersonalization disorder . Front. Psychol. 7 : 432 . doi: 10.3389/fpsyg.2016.00432
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 39 Melges F. T. Tinklenberg J. R. Hollister L. E. Gillespie H. K. 1970. Temporal disintegration and depersonalization during marihuana intoxication . Arch. Gen. Psychiatry 23 , 204 – 210 . doi: 10.1001/archpsyc.1970.01750030012003 Pubmed Abstract CrossRef Google Scholar
 
 Melges F. T. Tinklenberg J. R. Hollister L. E. Gillespie H. K. 1970. Temporal disintegration and depersonalization during marihuana intoxication . Arch. Gen. Psychiatry 23 , 204 – 210 . doi: 10.1001/archpsyc.1970.01750030012003
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 40 Metzinger T. 2004. Being No One . Cambridge, MA, USA : MIT/Bradford . Google Scholar
 
 Metzinger T. 2004. Being No One . Cambridge, MA, USA : MIT/Bradford .
 
-- Google Scholar
-
 - 41 Meyer T. Rust N. C. 2018. Single-exposure visual memory judgments are reflected in inferotemporal cortex . eLife 7 : e32259 . doi: 10.7554/elife.32259 Pubmed Abstract CrossRef Google Scholar
 
 Meyer T. Rust N. C. 2018. Single-exposure visual memory judgments are reflected in inferotemporal cortex . eLife 7 : e32259 . doi: 10.7554/elife.32259
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 42 Mitchell K. J. 2023. Free Agents . Princeton, NJ: Princeton University Press. Google Scholar
 
 Mitchell K. J. 2023. Free Agents . Princeton, NJ: Princeton University Press.
 
-- Google Scholar
-
 - 43 Murphy R. J. 2023. Depersonalization/derealization disorder and neural correlates of trauma-related pathology: a critical review . Innov. Clin. Neurosci. 20 , 53 – 59 Pubmed Abstract Google Scholar
 
 Murphy R. J. 2023. Depersonalization/derealization disorder and neural correlates of trauma-related pathology: a critical review . Innov. Clin. Neurosci. 20 , 53 – 59
-
-- Pubmed Abstract
-
-- Google Scholar
 
 - 44 Orive G. Taebnia N. Dolatshahi-Pirouz A. 2019. A new era for cyborg science is emerging: the promise of cyborganic beings . Adv. Healthc. Mater. 9 : e1901023 . doi: 10.1002/adhm.201901023 Pubmed Abstract CrossRef Google Scholar
 
 Orive G. Taebnia N. Dolatshahi-Pirouz A. 2019. A new era for cyborg science is emerging: the promise of cyborganic beings . Adv. Healthc. Mater. 9 : e1901023 . doi: 10.1002/adhm.201901023
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 45 Panksepp J. Biven L. 2012. The archaeology of mind: Neural origins of human emotion . New York, NY: WW Norton & Company . Google Scholar
 
 Panksepp J. Biven L. 2012. The archaeology of mind: Neural origins of human emotion . New York, NY: WW Norton & Company .
 
-- Google Scholar
-
 - 46 Parr T. Pezzulo G. Friston K. J. 2022. Active inference: The free energy principle in mind, brain, and behavior . Cambridge, MA MIT Press . Google Scholar
 
 Parr T. Pezzulo G. Friston K. J. 2022. Active inference: The free energy principle in mind, brain, and behavior . Cambridge, MA MIT Press .
-
-- Google Scholar
 
 - 47 Peracchia C. 1991. Effects of the anesthetics heptanol, halothane and isoflurane on gap junction conductance in crayfish septate axons: a calcium-and hydrogen-independent phenomenon potentiated by caffeine and theophylline, and inhibited by 4-aminopyridine . J. Membr. Biol. 121 , 67 – 78 . doi: 10.1007/bf01870652 Pubmed Abstract CrossRef Google Scholar
 
 Peracchia C. 1991. Effects of the anesthetics heptanol, halothane and isoflurane on gap junction conductance in crayfish septate axons: a calcium-and hydrogen-independent phenomenon potentiated by caffeine and theophylline, and inhibited by 4-aminopyridine . J. Membr. Biol. 121 , 67 – 78 . doi: 10.1007/bf01870652
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 48 Pio-Lopez L. 2021. The rise of the biocyborg: synthetic biology, artificial chimerism and human enhancement . New Genetics and Society 40 , 599 – 619 . doi: 10.1080/14636778.2021.2007064 CrossRef Google Scholar
 
@@ -932,125 +773,79 @@ Pio-Lopez L. 2021. The rise of the biocyborg: synthetic biology, artificial chim
 
 - CrossRef
 
-- Google Scholar
-
 - 49 Putnam F. 2016. The way we are: How states of mind influence our identities, personality, and potential for change . New York, NY: International Psychoanalytic Books . Google Scholar
 
 Putnam F. 2016. The way we are: How states of mind influence our identities, personality, and potential for change . New York, NY: International Psychoanalytic Books .
-
-- Google Scholar
 
 - 50 Ramstead M. J. D. 2023 The free energy principle—a Precis. Dialectical Systems. Retrieved from . https://www.dialecticalsystems.eu/contributions/the-free-energy-principle-a-precis/ accessed July 31, 2025 Google Scholar
 
 Ramstead M. J. D. 2023 The free energy principle—a Precis. Dialectical Systems. Retrieved from . https://www.dialecticalsystems.eu/contributions/the-free-energy-principle-a-precis/ accessed July 31, 2025
 
-- Google Scholar
-
 - 51 Rengel K. F. Pandharipande P. P. Hughes C. G. 2018. Postoperative delirium . Presse Med. 47 , e53 – e64 . doi: 10.1016/j.lpm.2018.03.012 Pubmed Abstract CrossRef Google Scholar
 
 Rengel K. F. Pandharipande P. P. Hughes C. G. 2018. Postoperative delirium . Presse Med. 47 , e53 – e64 . doi: 10.1016/j.lpm.2018.03.012
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 52 Rosas F. E. Geiger B. C. Luppi A. I. Seth A. K. Polani D. Gastpar M. et al . 2024. Software in the natural world: a computational approach to hierarchical emergence. Preprint arxiv:2402.09090v2 Google Scholar
 
 Rosas F. E. Geiger B. C. Luppi A. I. Seth A. K. Polani D. Gastpar M. et al . 2024. Software in the natural world: a computational approach to hierarchical emergence. Preprint arxiv:2402.09090v2
 
-- Google Scholar
-
 - 53 Rouleau N. Levin M. 2023. The multiple Realizability of sentience in living systems and beyond . Eneuro 10 : ENEURO.0375-23.2023 . doi: 10.1523/eneuro.0375-23.2023 Pubmed Abstract CrossRef Google Scholar
 
 Rouleau N. Levin M. 2023. The multiple Realizability of sentience in living systems and beyond . Eneuro 10 : ENEURO.0375-23.2023 . doi: 10.1523/eneuro.0375-23.2023
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 54 Seth A. 2021. Being you: A new science of consciousness . New York, NY: Penguin . Google Scholar
 
 Seth A. 2021. Being you: A new science of consciousness . New York, NY: Penguin .
 
-- Google Scholar
-
 - 55 Shedler J. 2006. Why the scientist–practitioner schism won’t go away . Gen. Psychol. 41 , 9 – 10 . Google Scholar
 
 Shedler J. 2006. Why the scientist–practitioner schism won’t go away . Gen. Psychol. 41 , 9 – 10 .
-
-- Google Scholar
 
 - 56 Sierra M. 2009. “ A history of depersonalization ” in In Depersonalization: A New Look at a Neglected Syndrome ( Cambridge : Cambridge University Press ). Google Scholar
 
 Sierra M. 2009. “ A history of depersonalization ” in In Depersonalization: A New Look at a Neglected Syndrome ( Cambridge : Cambridge University Press ).
 
-- Google Scholar
-
 - 57 Sierra M. Berrios G. E. 1997. Depersonalization: a conceptual history . Hist. Psychiatry 8 , 213 – 229 . doi: 10.1177/0957154x9700803002 Pubmed Abstract CrossRef Google Scholar
 
 Sierra M. Berrios G. E. 1997. Depersonalization: a conceptual history . Hist. Psychiatry 8 , 213 – 229 . doi: 10.1177/0957154x9700803002
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 58 Sierra M. Berrios G. E. 1998. Depersonalization: neurobiological perspectives . Biol. Psychiatry 44 , 898 – 908 . doi: 10.1016/s0006-3223(98)00015-8 Pubmed Abstract CrossRef Google Scholar
 
 Sierra M. Berrios G. E. 1998. Depersonalization: neurobiological perspectives . Biol. Psychiatry 44 , 898 – 908 . doi: 10.1016/s0006-3223(98)00015-8
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 59 Simeon D. Hwu R. Knutelska M. 2007. Temporal disintegration in depersonalization disorder . J. Trauma Dissociation 8 , 11 – 24 . doi: 10.1300/j229v08n01_02 Pubmed Abstract CrossRef Google Scholar
 
 Simeon D. Hwu R. Knutelska M. 2007. Temporal disintegration in depersonalization disorder . J. Trauma Dissociation 8 , 11 – 24 . doi: 10.1300/j229v08n01_02
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 60 Solms M. 2019. The hard problem of consciousness and the free energy principle . Front. Psychol. 9 : 2714 . doi: 10.3389/fpsyg.2018.02714 Pubmed Abstract CrossRef Google Scholar
 
 Solms M. 2019. The hard problem of consciousness and the free energy principle . Front. Psychol. 9 : 2714 . doi: 10.3389/fpsyg.2018.02714
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 61 Solms M. 2021. The hidden spring: A journey to the source of consciousness . Kindle Edn. New York, NY: W.W. Norton & Company . Google Scholar
 
 Solms M. 2021. The hidden spring: A journey to the source of consciousness . Kindle Edn. New York, NY: W.W. Norton & Company .
 
-- Google Scholar
-
 - 62 Solms M. Turnbull O. 2018. The brain and the inner world: An introduction to the neuroscience of subjective experience . Abingdon, Oxfordshire, United Kingdom: Routledge . Google Scholar
 
 Solms M. Turnbull O. 2018. The brain and the inner world: An introduction to the neuroscience of subjective experience . Abingdon, Oxfordshire, United Kingdom: Routledge .
-
-- Google Scholar
 
 - 63 Storrs C. 2014. Hidden Dangers of Going Under . Sci. Am. 310 , 34 – 35 . doi: 10.1038/scientificamerican0414-34 Pubmed Abstract CrossRef Google Scholar
 
 Storrs C. 2014. Hidden Dangers of Going Under . Sci. Am. 310 , 34 – 35 . doi: 10.1038/scientificamerican0414-34
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 64 Sulis W. 1997. Collective intelligence as a model for the unconscious . Psychol. Perspect. 35 , 64 – 91 . doi: 10.1080/00332929708403312 CrossRef Google Scholar
 
@@ -1058,17 +853,11 @@ Sulis W. 1997. Collective intelligence as a model for the unconscious . Psychol.
 
 - CrossRef
 
-- Google Scholar
-
 - 65 Tellegen A. Atkinson G. 1974. Openness to absorbing and self-altering experiences (“absorption”), a trait related to hypnotic susceptibility . J. Abnorm. Psychol. 83 , 268 – 277 . doi: 10.1037/h0036681 Pubmed Abstract CrossRef Google Scholar
 
 Tellegen A. Atkinson G. 1974. Openness to absorbing and self-altering experiences (“absorption”), a trait related to hypnotic susceptibility . J. Abnorm. Psychol. 83 , 268 – 277 . doi: 10.1037/h0036681
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 66 Tognoli E. Kelso J. S. 2014. The metastable brain . Neuron 81 , 35 – 48 . doi: 10.1016/j.neuron.2013.12.022 CrossRef Google Scholar
 
@@ -1076,15 +865,11 @@ Tognoli E. Kelso J. S. 2014. The metastable brain . Neuron 81 , 35 – 48 . doi:
 
 - CrossRef
 
-- Google Scholar
-
 - 67 Tolchinsky A. 2023. A case for chaos theory inclusion in neuropsychoanalytic modeling . Neuropsychoanalysis 25 , 43 – 52 . doi: 10.1080/15294145.2023.2191983 CrossRef Google Scholar
 
 Tolchinsky A. 2023. A case for chaos theory inclusion in neuropsychoanalytic modeling . Neuropsychoanalysis 25 , 43 – 52 . doi: 10.1080/15294145.2023.2191983
 
 - CrossRef
-
-- Google Scholar
 
 - 68 Vallacher R. R. Van Geert P. Nowak A. 2015. The intrinsic dynamics of psychological process . Curr. Dir. Psychol. Sci. 24 , 58 – 64 . doi: 10.1177/0963721414551571 CrossRef Google Scholar
 
@@ -1092,53 +877,33 @@ Vallacher R. R. Van Geert P. Nowak A. 2015. The intrinsic dynamics of psychologi
 
 - CrossRef
 
-- Google Scholar
-
 - 69 van der Kloet D. Merckelbach H. Giesbrecht T. Lynn S. J. 2012. Fragmented Sleep, Fragmented Mind . Perspect. Psychol. Sci. 7 , 159 – 175 . doi: 10.1177/1745691612437597 Pubmed Abstract CrossRef Google Scholar
 
 van der Kloet D. Merckelbach H. Giesbrecht T. Lynn S. J. 2012. Fragmented Sleep, Fragmented Mind . Perspect. Psychol. Sci. 7 , 159 – 175 . doi: 10.1177/1745691612437597
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 70 van Heugten-van der Kloet D. Lynn S. J. 2020. Dreams and dissociation—commonalities as a basis for future research and clinical innovations . Front. Psychol. 11 : 745 . doi: 10.3389/fpsyg.2020.00745 Pubmed Abstract CrossRef Google Scholar
 
 van Heugten-van der Kloet D. Lynn S. J. 2020. Dreams and dissociation—commonalities as a basis for future research and clinical innovations . Front. Psychol. 11 : 745 . doi: 10.3389/fpsyg.2020.00745
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 71 Vonderlin R. Kleindienst N. Alpers G. W. Bohus M. Lyssenko L. Schmahl C. 2018. Dissociation in victims of childhood abuse or neglect: a meta-analytic review . Psychol. Med. 48 , 2467 – 2476 . doi: 10.1017/s0033291718000740 Pubmed Abstract CrossRef Google Scholar
 
 Vonderlin R. Kleindienst N. Alpers G. W. Bohus M. Lyssenko L. Schmahl C. 2018. Dissociation in victims of childhood abuse or neglect: a meta-analytic review . Psychol. Med. 48 , 2467 – 2476 . doi: 10.1017/s0033291718000740
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 72 Wentlandt K. Samoilova M. Carlen P. L. Beheiry H. E. 2006. General anesthetics inhibit gap junction communication in cultured organotypic hippocampal slices . Anesth. Analg. 102 , 1692 – 1698 . doi: 10.1213/01.ane.0000202472.41103.78 Pubmed Abstract CrossRef Google Scholar
 
 Wentlandt K. Samoilova M. Carlen P. L. Beheiry H. E. 2006. General anesthetics inhibit gap junction communication in cultured organotypic hippocampal slices . Anesth. Analg. 102 , 1692 – 1698 . doi: 10.1213/01.ane.0000202472.41103.78
 
-- Pubmed Abstract
-
 - CrossRef
-
-- Google Scholar
 
 - 73 Yonelinas A. P. Ramey M. M. Riddell C. Kahana M. J. Wagner A. D. 2022. “ Recognition memory: The role of recollection and familiarity ” in The Oxford handbook of human memory . Oxford, UK: Oxford University Press. Google Scholar
 
 Yonelinas A. P. Ramey M. M. Riddell C. Kahana M. J. Wagner A. D. 2022. “ Recognition memory: The role of recollection and familiarity ” in The Oxford handbook of human memory . Oxford, UK: Oxford University Press.
-
-- Google Scholar
 
 ## Summary
 

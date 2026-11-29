@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2024SolOpenProblemsInSyntheticMulticellularit
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Open problems in synthetic multicellularity , npj Systems Biology and Applications 10, 151
 
 ## Abstract
@@ -53,104 +52,16 @@ How can we build MC systems with a spatial organization that can be predicted fr
 Adhesion dynamic and the associated cell displacements occur via energy minimisation{{cite key="CR46" doi="10.1016/j.gde.2007.05.002" pmid="17624758" label="46." text="Steinberg, 2007"}},{{cite key="CR74" label="74." text="74."}}. A model can be easily defined by a cell population on a discrete lattice. Cell states (cell types or engineered strains) are indicated as *σ**n* ∈ {0, 1, 2, . . . } and cells can move to neighbouring sites. To illustrate how the model works, consider a three-state example: two cell types plus empty space, to be indicated as *σ*1, *σ*2 and *σ*0, respectively.
 
 Different cells have different adhesion strengths. These are defined by means of an adhesion matrix \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  {\bf{{\mathcal{W}}}}W:3\documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  {\bf{{\mathcal{W}}}}=\left(\begin{array}{ccc}\omega ({\sigma }_{0},{\sigma }_{0})&\omega ({\sigma }_{0},{\sigma }_{1})&\omega ({\sigma }_{0},{\sigma }_{2})\\ \omega ({\sigma }_{1},{\sigma }_{0})&\omega ({\sigma }_{1},{\sigma }_{1})&\omega ({\sigma }_{1},{\sigma }_{2})\\ \omega ({\sigma }_{2},{\sigma }_{0})&\omega ({\sigma }_{2},{\sigma }_{1})&\omega ({\sigma }_{2},{\sigma }_{2})\end{array}\right).W=ω(σ0,σ0)ω(σ0,σ1)ω(σ0,σ2)ω(σ1,σ0)ω(σ1,σ1)ω(σ1,σ2)ω(σ2,σ0)ω(σ2,σ1)ω(σ2,σ2).As defined, we have: *ω*(*a*, *b*) = *ω*(*b*, *a*), and *ω*(*σ*0, *σ*0) = 0. An energy function \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  {\mathcal{H}}H that is defined for each lattice site *μ* i. e.:4\documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  {{\mathcal{H}}}_{\mu }=\sum _{{\sigma }_{\eta }\in {\Gamma }_{\mu }}\omega ({\sigma }_{\mu },{\sigma }_{\eta })Hμ=∑ση∈Γμω(σμ,ση)where *Γ**μ* is the set defined by the nearest neighbours of a cell in position *μ* each of which occupies a position *η*, and has a defined state *σ**η*. If we try to swap one cell to one of its nearest locations, we first determine the new energy \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  {\mathcal{H}}^{\prime}H′ using the same expression. The energy difference between the original and the chosen location is \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  \Delta {\mathcal{H}}={\mathcal{H}}^{\prime} -{{\mathcal{H}}}^{* }ΔH=H′−H*. The probability associated to this is given by the so-called Boltzmann rule:5\documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  P({\sigma }_{\mu }\to {\sigma }_{\eta })=\dfrac{1}{1+{e}^{\Delta {\mathcal{H}}/T}}P(σμ→ση)=11+eΔH/Twhere the parameter *T* is a noise factor tuning the degree of randomness associated to our model. The Boltzmann factor \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  {e}^{\Delta {\mathcal{H}}/T}eΔH/T acts in such a way that if \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  \Delta {\mathcal{H}}=0ΔH=0, the probability of swapping is 1/2. For small *T*, the probability of swapping rapidly increases when \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  \Delta {\mathcal{H}} \,>\, 0ΔH>0, whereas is very small when \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  \Delta {\mathcal{H}} \,<\, 0ΔH<0. The relative weights of the matrix elements induce a hierarchy that allows to predict the kinds of patterns that can result from a given engineering design associated to adhesion properties (see{{cite key="CR75" doi="10.1039/c5ib00324e" pmid="27032985" label="75." text="Ollé-Vila et al., 2016"}} for details).
 
 This simple microscopic set of rules provides the causal framework that explains re-aggregation experiments, as shown in the sequence of Fig. 3a–c displaying a set of dissociated cells (two types of retinal cells) evolves to a segregated structure{{cite key="CR76" doi="10.1103/PhysRevLett.75.2244" pmid="10059250" label="76." text="Mombach et al., 1995"}}. Following these basic principles, orthogonal cell adhesion toolboxes have been designed to exploit the weight hierarchy, leading to synthetic programmable morphologies{{cite key="CR77" doi="10.1016/j.cell.2018.06.041" pmid="30033369" label="77." text="Glass et al., 2018"}},{{cite key="CR78" doi="10.1038/s41586-022-05622-z" pmid="36509107" label="78." text="Stevens, 2023"}}. Furthermore, using a stochastic recombinase genetic switch allows programmable symmetry breaking and commitment to downstream cell fates{{cite key="CR79" doi="10.1016/j.cels.2023.08.001" pmid="37689062" label="79." text="Wauford, 2023"}}. This synthetic induction of SB could be an important step towards inducing differentiation in organoids.Fig. 3A space for synthetic embodied MC.Spatial self-organization (SO) rules associated with cell-cell nonlinear interactions are responsible for SO phenomena such as re-aggregation of tissues (**a**–**c**) due to differential adhesion (image adapted from ref. {{cite key="CR76" doi="10.1103/PhysRevLett.75.2244" pmid="10059250" label="76." text="Mombach et al., 1995"}}). This SO rule is part of the processes shaping MC embodied complexity, captured in (**d**) using a 3D space for natural (dark spheres) and engineered or artificially evolved multicellular systems (light spheres). Each system is located in terms of its relative positions, not in quantitative terms. Here, the three axes include (**a**) spatial complexity (how different cells are distributed over space), (**b**) developmental complexity (the relative relevance of self-organization and hierarchy participates in the building of the agent) and (**c**) computational complexity axis. The latter aims to capture the complexity of the computational decision-making actions displayed by each system. The current synthetic MC designs occupy the left corner, where synthetic circuits (dark grey) and embodied systems (light grey) are highlighted. A large void on the right reminds us of the large gap between current achievements and the natural counterparts of MC complexity.
@@ -160,23 +71,7 @@ The predictable nature of these designs faces challenges when dealing with the r
 ## Synthetic morphology and agential materials
 
 The predictable nature of the previous examples becomes less reliable as we move towards complex MC systems, from organs to full organisms. The lack of predictability is due to the nonlinear nature of the genotype-phenotype mapping (see Box 2). In a formal fashion, it is a mapping *Ω* between the space of genotypes \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  {\mathcal{G}}G and the space of (possible) phenotypes *Φ*:10\documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  \Omega :{\mathcal{G}}\longrightarrow \Phi.Ω:G⟶Φ.In a nutshell, while the nature of adhesion rules allows programmable designs, living agents are the result of developmental programs that require growth and self-organisation, as well as regeneration, reproduction and behaviour. The information at the level of genes and gene-gene interactions will typically be incomplete in explaining the next complexity layers because the phenotype is not only the result of open-loop emergent complexity, but of directed navigation of anatomical morphospace guided by perception-action loops and setpoints encoded in bioelectrical, biochemical, and biomechanical properties. One crucial but traditionally ignored aspect is the presence of agency, i.e., the capacity for goal-directed changes to one’s self and the environment{{cite key="CR27" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="27." text="27."}},{{cite key="CR80" label="80." text="80."}}. Agency itself is not only a general feature of life but also a multiscale property, because living organisms are composed of numerous layers of overlapping cooperating and competing agents which distort the option landscape for their parts and provide abstraction layers of competent subroutines for the systems they in turn comprise (?). Two synthetic counterparts to these MC agents are discussed here: organoids and living robots.
 
 One successful implementation of embodied MC systems is provided by organoids, representing the last part of a timeline starting from re-aggregation experiments{{cite key="CR81" doi="10.1152/ajpcell.00120.2020" pmid="32459504" label="81." text="Corrò et al., 2020"}},{{cite key="CR82" doi="10.1126/science.1247125" pmid="25035496" label="82." text="Lancaster et al., 2014"}}. In a nutshell, organoids are in vitro tissue-engineered cell models that can behave as miniature versions of the full-fledged organs they represent. Along with the self-organised component of their development{{cite key="CR83" doi="10.1038/nature11859" pmid="23325214" label="83." text="Sasai, 2013"}}, we need to use adult stem cells or pluripotent stem cells. The latter, in particular, have been exploited to generate different organoids, bringing the right conditions for a given set of cell types to emerge and get together. Afterwards, cell-cell interactions, both in signalling and mechanic forces, take control of morphodynamics.

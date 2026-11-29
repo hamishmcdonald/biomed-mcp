@@ -12,6 +12,8 @@ quality_reasons: "stub_or_too_short"
 
 # Planarian care
 
+Planarian Care
+
 - Use only some kinds of spring water (‘Poland Spring’ or ‘STOP & SHOP Natural SPRING WATER’ is best one), not distilled water or tap water. Another possibility is this artificial water recipe: Stock = 8.77g NaCl + 0.45g KCl + 11.1g CaCl2 or 12.65 CaCl2·2H2O + 1 Liter distilled water; use 10ml of this for every 1L of distilled water.
 
 - Keep the worms at 21-25°C. Appropriate cycle of light (9:00 am – 6:00 pm) and dark (6:00 pm – 9:00 am) in a day prompts smooth expansion of the worm population.

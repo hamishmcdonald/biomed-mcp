@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2019PunjiyaAFlowThroughDeviceForSimultaneousD
 quality: "ok"
 quality_reasons: ""
 ---
-
 # A flow through device for simultaneous dielectrophoretic cell trapping and AC electroporation , Scientific Reports , 9: 11988
 
 ## Abstract
@@ -128,103 +127,69 @@ All images were processed in ImageJ through separation of the red, green and blu
 
 Wang, M., Orwar, O., Olofsson, J. & Weber, S. G. Single-cell electroporation. Anal. bioanalytical chemistry 397 , 3235–3248 2010.
 
-Article CAS Google Scholar
-
 - Liu, Z. et al . Rapid isolation of cancer cells using microfluidic deterministic lateral displacement structure. Biomicrofluidics 7 , 011801 2013. Article Google Scholar
 
 Liu, Z. et al . Rapid isolation of cancer cells using microfluidic deterministic lateral displacement structure. Biomicrofluidics 7 , 011801 2013.
-
-Article Google Scholar
 
 - Hou, H. W. et al . Deformability based cell margination—a simple microfluidic design for malaria-infected erythrocyte separation. Lab on a Chip 10 , 2605–2613 2010. Article CAS Google Scholar
 
 Hou, H. W. et al . Deformability based cell margination—a simple microfluidic design for malaria-infected erythrocyte separation. Lab on a Chip 10 , 2605–2613 2010.
 
-Article CAS Google Scholar
-
 - McFaul, S. M., Lin, B. K. & Ma, H. Cell separation based on size and deformability using microfluidic funnel ratchets. Lab on a chip 12 , 2369–2376 2012. Article CAS Google Scholar
 
 McFaul, S. M., Lin, B. K. & Ma, H. Cell separation based on size and deformability using microfluidic funnel ratchets. Lab on a chip 12 , 2369–2376 2012.
-
-Article CAS Google Scholar
 
 - Bhagat, A. A. S., Hou, H. W., Li, L. D., Lim, C. T. & Han, J. Pinched flow coupled shear-modulated inertial microfluidics for high-throughput rare blood cell separation. Lab on a Chip 11 , 1870–1878 2011. Article CAS Google Scholar
 
 Bhagat, A. A. S., Hou, H. W., Li, L. D., Lim, C. T. & Han, J. Pinched flow coupled shear-modulated inertial microfluidics for high-throughput rare blood cell separation. Lab on a Chip 11 , 1870–1878 2011.
 
-Article CAS Google Scholar
-
 - Petersson, F., Ǻberg, L., Swärd-Nilsson, A.-M. & Laurell, T. Free flow acoustophoresis: microfluidic-based mode of particle and cell separation. Anal. chemistry 79 , 5117–5123 2007. Article CAS Google Scholar
 
 Petersson, F., Ǻberg, L., Swärd-Nilsson, A.-M. & Laurell, T. Free flow acoustophoresis: microfluidic-based mode of particle and cell separation. Anal. chemistry 79 , 5117–5123 2007.
-
-Article CAS Google Scholar
 
 - Novotny, L., Bian, R. X. & Xie, X. S. Theory of nanometric optical tweezers. Phys. Rev. Lett. 79 , 645 1997. Article ADS CAS Google Scholar
 
 Novotny, L., Bian, R. X. & Xie, X. S. Theory of nanometric optical tweezers. Phys. Rev. Lett. 79 , 645 1997.
 
-Article ADS CAS Google Scholar
-
 - Khoshmanesh, K., Nahavandi, S., Baratchi, S., Mitchell, A. & Kalantar-zadeh, K. Dielectrophoretic platforms for bio-microfluidic systems. Biosens. Bioelectron. 26 , 1800–1814 2011. Article CAS Google Scholar
 
 Khoshmanesh, K., Nahavandi, S., Baratchi, S., Mitchell, A. & Kalantar-zadeh, K. Dielectrophoretic platforms for bio-microfluidic systems. Biosens. Bioelectron. 26 , 1800–1814 2011.
-
-Article CAS Google Scholar
 
 - Shields, C. W. IV., Reyes, C. D. & López, G. P. Microfluidic cell sorting: a review of the advances in the separation of cells from debulking to rare cell isolation. Lab on a Chip 15 , 1230–1249 2015. Article Google Scholar
 
 Shields, C. W. IV., Reyes, C. D. & López, G. P. Microfluidic cell sorting: a review of the advances in the separation of cells from debulking to rare cell isolation. Lab on a Chip 15 , 1230–1249 2015.
 
-Article Google Scholar
-
 - Neuman, K. C. & Nagy, A. Single-molecule force spectroscopy: optical tweezers, magnetic tweezers and atomic force microscopy. Nat. methods 5 , 491 2008. Article CAS Google Scholar
 
 Neuman, K. C. & Nagy, A. Single-molecule force spectroscopy: optical tweezers, magnetic tweezers and atomic force microscopy. Nat. methods 5 , 491 2008.
-
-Article CAS Google Scholar
 
 - Gascoyne, P. R., Wang, X.-B., Huang, Y. & Becker, F. F. Dielectrophoretic separation of cancer cells from blood. IEEE transactions on industry applications 33 , 670–678 1997. Article Google Scholar
 
 Gascoyne, P. R., Wang, X.-B., Huang, Y. & Becker, F. F. Dielectrophoretic separation of cancer cells from blood. IEEE transactions on industry applications 33 , 670–678 1997.
 
-Article Google Scholar
-
 - Wang, X.-B. et al . Cell separation by dielectrophoretic field-flow-fractionation. Anal. chemistry 72 , 832–839 2000. Article CAS Google Scholar
 
 Wang, X.-B. et al . Cell separation by dielectrophoretic field-flow-fractionation. Anal. chemistry 72 , 832–839 2000.
-
-Article CAS Google Scholar
 
 - Yang, F. et al . Dielectrophoretic separation of colorectal cancer cells. Biomicrofluidics 4 , 013204 2010. Article Google Scholar
 
 Yang, F. et al . Dielectrophoretic separation of colorectal cancer cells. Biomicrofluidics 4 , 013204 2010.
 
-Article Google Scholar
-
 - Mittal, N., Rosenthal, A. & Voldman, J. ndep microwells for single-cell patterning in physiological media. Lab on a Chip 7 , 1146–1153 2007. Article CAS Google Scholar
 
 Mittal, N., Rosenthal, A. & Voldman, J. ndep microwells for single-cell patterning in physiological media. Lab on a Chip 7 , 1146–1153 2007.
-
-Article CAS Google Scholar
 
 - Ameri, S. K. et al . All electronic approach for high-throughput cell trapping and lysis with electrical impedance monitoring. Biosens. Bioelectron. 54 , 462–467 2014. Article CAS Google Scholar
 
 Ameri, S. K. et al . All electronic approach for high-throughput cell trapping and lysis with electrical impedance monitoring. Biosens. Bioelectron. 54 , 462–467 2014.
 
-Article CAS Google Scholar
-
 - Hu, N. et al . A high-throughput dielectrophoresis-based cell electrofusion microfluidic device. Electrophor. 32 , 2488–2495 2011. Article CAS Google Scholar
 
 Hu, N. et al . A high-throughput dielectrophoresis-based cell electrofusion microfluidic device. Electrophor. 32 , 2488–2495 2011.
 
-Article CAS Google Scholar
-
 - Thomas, R. S., Morgan, H. & Green, N. G. Negative dep traps for single cell immobilisation. Lab on a Chip 9 , 1534–1540 2009. Article CAS Google Scholar
 
 Thomas, R. S., Morgan, H. & Green, N. G. Negative dep traps for single cell immobilisation. Lab on a Chip 9 , 1534–1540 2009.
-
-Article CAS Google Scholar
 
 - Menachery, A. & Pethig, R. Controlling cell destruction using dielectrophoretic forces. In IEE Proceedings- Nanobiotechnology , vol. 152, 145–149 {{cite key="IET_2005" text="IET, 2005"}}.
 
@@ -242,25 +207,17 @@ Neu, W. K. & Neu, J. C. Theory of electroporation. In Cardiac Bioelectric Therap
 
 Zhan, Y. et al . Low-frequency ac electroporation shows strong frequency dependence and yields comparable transfection results to dc electroporation. J. controlled release 160 , 570–576 2012.
 
-Article CAS Google Scholar
-
 - Li, Y. et al . Electroporation on microchips: the harmful effects of ph changes and scaling down. Sci. reports 5 , 17817 2015. Article ADS CAS Google Scholar
 
 Li, Y. et al . Electroporation on microchips: the harmful effects of ph changes and scaling down. Sci. reports 5 , 17817 2015.
-
-Article ADS CAS Google Scholar
 
 - Lee, W. G., Demirci, U. & Khademhosseini, A. Microscale electroporation: challenges and perspectives for clinical applications. Integr. Biol. 1 , 242–251 2009. Article CAS Google Scholar
 
 Lee, W. G., Demirci, U. & Khademhosseini, A. Microscale electroporation: challenges and perspectives for clinical applications. Integr. Biol. 1 , 242–251 2009.
 
-Article CAS Google Scholar
-
 - Saulis, G., Lapė, R., Pranevičiūtė, R. & Mickevičius, D. Changes of the solution ph due to exposure by high-voltage electric pulses. Bioelectrochemistry 67 , 101–108 2005. Article CAS Google Scholar
 
 Saulis, G., Lapė, R., Pranevičiūtė, R. & Mickevičius, D. Changes of the solution ph due to exposure by high-voltage electric pulses. Bioelectrochemistry 67 , 101–108 2005.
-
-Article CAS Google Scholar
 
 - Kaiee, G., Mostafalu, P., Samandari, M. & Sonkusale, S. A ph-mediated electronic wound dressing for controlled drug delivery. Adv. Healthc. Mater. 1 , 1 2018. Google Scholar
 
@@ -282,13 +239,9 @@ Article ADS Google Scholar
 
 Wei, Z. et al . Flow-through cell electroporation microchip integrating dielectrophoretic viable cell sorting. Anal. chemistry 86 , 10215–10222 2014.
 
-Article CAS Google Scholar
-
 - Guo, X. & Zhu, R. Controllable in-situ cell electroporation with cell positioning and impedance monitoring using micro electrode array. Sci. reports 6 , 31392 2016. Article ADS CAS Google Scholar
 
 Guo, X. & Zhu, R. Controllable in-situ cell electroporation with cell positioning and impedance monitoring using micro electrode array. Sci. reports 6 , 31392 2016.
-
-Article ADS CAS Google Scholar
 
 - Sherif, S., Ghallab, Y. H. & Ismail, Y. Electroporation improvement of leukemic cells using dielectrophoresis technique. In Circuits and Systems (ISCAS), 2018 IEEE International Symposium on , 1–4 {{cite key="IEEE_2018" text="IEEE, 2018"}}.
 
@@ -298,79 +251,53 @@ Sherif, S., Ghallab, Y. H. & Ismail, Y. Electroporation improvement of leukemic 
 
 Chang, L. et al . Dielectrophoresis-assisted 3d nanoelectroporation for non-viral cell transfection in adoptive immunotherapy. Lab on a Chip 15 , 3147–3153 2015.
 
-Article CAS Google Scholar
-
 - MacQueen, L. A., Buschmann, M. D. & Wertheimer, M. R. Gene delivery by electroporation after dielectrophoretic positioning of cells in a non-uniform electric field. Bioelectrochemistry 72 , 141–148 2008. Article CAS Google Scholar
 
 MacQueen, L. A., Buschmann, M. D. & Wertheimer, M. R. Gene delivery by electroporation after dielectrophoretic positioning of cells in a non-uniform electric field. Bioelectrochemistry 72 , 141–148 2008.
-
-Article CAS Google Scholar
 
 - Chang, L. et al . 3d nanochannel electroporation for high-throughput cell transfection with high uniformity and dosage control. Nanoscale 8 , 243–252 2016. Article ADS CAS Google Scholar
 
 Chang, L. et al . 3d nanochannel electroporation for high-throughput cell transfection with high uniformity and dosage control. Nanoscale 8 , 243–252 2016.
 
-Article ADS CAS Google Scholar
-
 - Rosenthal, A. & Voldman, J. Dielectrophoretic traps for single-particle patterning. Biophys. journal 88 , 2193–2205 2005. Article ADS CAS Google Scholar
 
 Rosenthal, A. & Voldman, J. Dielectrophoretic traps for single-particle patterning. Biophys. journal 88 , 2193–2205 2005.
-
-Article ADS CAS Google Scholar
 
 - Nejad, H. R., Chowdhury, O. Z., Buat, M. D. & Hoorfar, M. Characterization of the geometry of negative dielectrophoresis traps for particle immobilization in digital microfluidic platforms. Lab on a Chip 13 , 1823–1830 2013. Article CAS Google Scholar
 
 Nejad, H. R., Chowdhury, O. Z., Buat, M. D. & Hoorfar, M. Characterization of the geometry of negative dielectrophoresis traps for particle immobilization in digital microfluidic platforms. Lab on a Chip 13 , 1823–1830 2013.
 
-Article CAS Google Scholar
-
 - Cetin, B., Öner, S. D. & Baranoğlu, B. Modeling of dielectrophoretic particle motion: Point particle versus finite-sized particle. Electrophor. 38 , 1407–1418 2017. Article CAS Google Scholar
 
 Cetin, B., Öner, S. D. & Baranoğlu, B. Modeling of dielectrophoretic particle motion: Point particle versus finite-sized particle. Electrophor. 38 , 1407–1418 2017.
-
-Article CAS Google Scholar
 
 - Camarda, M., Scalese, S. & La Magna, A. Analysis of the role of the particle–wall interaction on the separation efficiencies of field flow fractionation dielectrophoretic devices. Electrophor. 36 , 1396–1404 2015. Article CAS Google Scholar
 
 Camarda, M., Scalese, S. & La Magna, A. Analysis of the role of the particle–wall interaction on the separation efficiencies of field flow fractionation dielectrophoretic devices. Electrophor. 36 , 1396–1404 2015.
 
-Article CAS Google Scholar
-
 - Kim, J. A. et al . A multi-channel electroporation microchip for gene transfection in mammalian cells. Biosens. Bioelectron. 22 , 3273–3277 2007. Article Google Scholar
 
 Kim, J. A. et al . A multi-channel electroporation microchip for gene transfection in mammalian cells. Biosens. Bioelectron. 22 , 3273–3277 2007.
-
-Article Google Scholar
 
 - Wang, L. et al . Dual frequency dielectrophoresis with interdigitated sidewall electrodes for microfluidic flow-through separation of beads and cells. Electrophor. 30 , 782–791 2009. Article Google Scholar
 
 Wang, L. et al . Dual frequency dielectrophoresis with interdigitated sidewall electrodes for microfluidic flow-through separation of beads and cells. Electrophor. 30 , 782–791 2009.
 
-Article Google Scholar
-
 - Nestor, B. et al . Digital microfluidic platform for dielectrophoretic patterning of cells encapsulated in hydrogel droplets. RSC Adv. 6 , 57409–57416 2016. Article CAS Google Scholar
 
 Nestor, B. et al . Digital microfluidic platform for dielectrophoretic patterning of cells encapsulated in hydrogel droplets. RSC Adv. 6 , 57409–57416 2016.
-
-Article CAS Google Scholar
 
 - Soffe, R. et al . Analysing calcium signalling of cells under high shear flows using discontinuous dielectrophoresis. Sci. reports 5 , 11973 2015. Article ADS CAS Google Scholar
 
 Soffe, R. et al . Analysing calcium signalling of cells under high shear flows using discontinuous dielectrophoresis. Sci. reports 5 , 11973 2015.
 
-Article ADS CAS Google Scholar
-
 - Menad, S. et al . From bipolar to quadrupolar electrode structures: an application of bond-detach lithography for dielectrophoretic particle assembly. Langmuir 30 , 5686–5693 2014. Article CAS Google Scholar
 
 Menad, S. et al . From bipolar to quadrupolar electrode structures: an application of bond-detach lithography for dielectrophoretic particle assembly. Langmuir 30 , 5686–5693 2014.
 
-Article CAS Google Scholar
-
 - Hibino, M., Itoh, H. & Kinosita, K. Jr. Time courses of cell electroporation as revealed by submicrosecond imaging of transmembrane potential. Biophys. journal 64 , 1789–1800 1993. Article ADS CAS Google Scholar
 
 Hibino, M., Itoh, H. & Kinosita, K. Jr. Time courses of cell electroporation as revealed by submicrosecond imaging of transmembrane potential. Biophys. journal 64 , 1789–1800 1993.
-
-Article ADS CAS Google Scholar
 
 - Braeken, D. et al . Single-cell stimulation and electroporation using a novel 0.18 μ cmos chip with subcellular-sized electrodes. In Engineering in Medicine and Biology Society (EMBC), 2010 Annual International Conference of the IEEE , 6473–6476 {{cite key="IEEE_2010" text="IEEE, 2010"}}.
 
@@ -380,8 +307,6 @@ Braeken, D. et al . Single-cell stimulation and electroporation using a novel 0.
 
 Goldman, A. J., Cox, R. G. & Brenner, H. Slow viscous motion of a sphere parallel to a plane wall—i motion through a quiescent fluid. Chem. engineering science 22 , 637–651 1967.
 
-Article CAS Google Scholar
-
 - Darby, R., Chhabra, R. P. & Darby, R. Chemical engineering fluid mechanics, revised and expanded CRC {{cite key="Press_2001" text="Press, 2001"}}.
 
 Darby, R., Chhabra, R. P. & Darby, R. Chemical engineering fluid mechanics, revised and expanded CRC {{cite key="Press_2001" text="Press, 2001"}}.
@@ -389,8 +314,6 @@ Darby, R., Chhabra, R. P. & Darby, R. Chemical engineering fluid mechanics, revi
 - Lee, P.-S. & Garimella, S. V. Thermally developing flow and heat transfer in rectangular microchannels of different aspect ratios. International journal heat mass transfer 49 , 3060–3067 2006. Article Google Scholar
 
 Lee, P.-S. & Garimella, S. V. Thermally developing flow and heat transfer in rectangular microchannels of different aspect ratios. International journal heat mass transfer 49 , 3060–3067 2006.
-
-Article Google Scholar
 
 Download references
 
@@ -420,23 +343,13 @@ Juanita Mathews & Michael Levin
 
 - Meera Punjiya View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Hojatollah Rezaei Nejad View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 - Juanita Mathews View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Michael Levin View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Sameer Sonkusale View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 M.P., H.R.N. and S.S. conceived the experiment(s), M.P. and H.R.N. conducted the experiment(s), J.M. and M.L. designed the transfected plasmid and provided care of the HEK-293 cells. S.S. conceived the original idea, and supervised the project. All authors reviewed the manuscript.
 

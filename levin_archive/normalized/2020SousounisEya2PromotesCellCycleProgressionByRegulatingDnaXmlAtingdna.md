@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2020SousounisEya2PromotesCellCycleProgression
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Eya2 promotes cell cycle progression by regulating DNA damage response during vertebrate limb regeneration
 
 ## Abstract
@@ -311,17 +310,9 @@ Conceptualization, Data curation, Formal analysis, Funding acquisition, Investig
 
 Conceptualization, Data curation, Formal analysis, Investigation, Methodology.
 
-Formal analysis, Investigation.
-
-Formal analysis, Investigation.
-
 Formal analysis, Investigation, Writing - review and editing.
 
 Formal analysis, Investigation, Writing - review and editing.
-
-Formal analysis, Investigation.
-
-Formal analysis, Investigation.
 
 Conceptualization, Funding acquisition.
 

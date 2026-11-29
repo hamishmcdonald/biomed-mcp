@@ -211,120 +211,131 @@ Neurobiol Learn Mem. 2020;169:107164.[108]Gallistel CR. The physical basis of me
 
 ## Bibliography
 
-- {{cite key="cit0001" label="[1]" text="[1]"}}
-- {{cite key="cit0019" doi="10.1098/rstb.2019.0750" pmid="33487107" label="[19]" text="[19]"}}
-- {{cite key="cit0025" doi="10.1063/1.5038337" pmid="31069321" label="[25]" text="[25]"}}
-- {{cite key="cit0028" doi="10.3389/fncir.2012.00098" pmid="23346047" label="[28]" text="[28]"}}
-- {{cite key="cit0031" doi="10.1002/advs.202001384" pmid="32999844" label="[31]" text="[31]"}}
-- {{cite key="cit0032" doi="10.1002/adma.202002882" pmid="32954582" label="[32]" text="[32]"}}
-- {{cite key="cit0036" label="[36]" text="[36]"}}
-- {{cite key="cit0042" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="[42]" text="[42]"}}
-- {{cite key="cit0043" doi="10.1073/pnas.1910837117" pmid="31932426" label="[43]" text="[43]"}}
-- {{cite key="cit0044" label="[44]" text="[44]"}}
-- {{cite key="cit0023" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="[23]" text="[23]"}}
-- {{cite key="cit0045" doi="10.1111/pce.13065" pmid="28875517" label="[45]" text="[45]"}}
-- {{cite key="cit0048" doi="10.3390/bs3010133" pmid="25379230" label="[48]" text="[48]"}}
-- {{cite key="cit0059" label="[59]" text="[59]"}}
-- {{cite key="cit0064" label="[64]" text="[64]"}}
-- {{cite key="cit0065" doi="10.1016/j.neuroscience.2021.01.008" pmid="33465416" label="[65]" text="[65]"}}
-- {{cite key="cit0069" label="[69]" text="[69]"}}
-- {{cite key="cit0070" label="[70]" text="[70]"}}
-- {{cite key="cit0071" doi="10.1016/0031-9384(90)90311-q" pmid="2255730" label="[71]" text="[71]"}}
-- {{cite key="cit0072" doi="10.3390/insects10110412" pmid="31752087" label="[72]" text="[72]"}}
-- {{cite key="cit0073" doi="10.1016/j.nlm.2008.09.012" pmid="18854219" label="[73]" text="[73]"}}
-- {{cite key="cit0074" doi="10.1098/rstb.2019.0752" pmid="33487109" label="[74]" text="[74]"}}
-- {{cite key="cit0075" label="[75]" text="[75]"}}
-- {{cite key="cit0076" doi="10.3389/neuro.12.006.2007" pmid="18958277" label="[76]" text="[76]"}}
-- {{cite key="cit0077" label="[77]" text="[77]"}}
-- {{cite key="cit0078" label="[78]" text="[78]"}}
-- {{cite key="cit0079" label="[79]" text="[79]"}}
-- {{cite key="cit0080" label="[80]" text="[80]"}}
-- {{cite key="cit0081" label="[81]" text="[81]"}}
-- {{cite key="cit0082" doi="10.3390/bs2010001" pmid="25379212" label="[82]" text="[82]"}}
-- {{cite key="cit0083" label="[83]" text="[83]"}}
-- {{cite key="cit0055" label="[55]" text="[55]"}}
-- {{cite key="cit0049" doi="10.3390/bs3010055" pmid="25379226" label="[49]" text="[49]"}}
-- {{cite key="cit0084" doi="10.1037/h0044431" pmid="13869553" label="[84]" text="[84]"}}
-- {{cite key="cit0087" label="[87]" text="[87]"}}
-- {{cite key="cit0060" label="[60]" text="[60]"}}
-- {{cite key="cit0088" doi="10.1037/0735-7036.105.4.345" pmid="1778067" label="[88]" text="[88]"}}
-- {{cite key="cit0089" label="[89]" text="[89]"}}
-- {{cite key="cit0090" label="[90]" text="[90]"}}
-- {{cite key="cit0091" label="[91]" text="[91]"}}
-- {{cite key="cit0092" label="[92]" text="[92]"}}
-- {{cite key="cit0097" label="[97]" text="[97]"}}
-- {{cite key="cit0037" doi="10.1098/rstb.2016.0175" pmid="27431528" label="[37]" text="[37]"}}
-- {{cite key="cit0038" doi="10.1098/rstb.2015.0438" pmid="27431516" label="[38]" text="[38]"}}
-- {{cite key="cit0103" doi="10.1101/gad.1586107" pmid="17875664" label="[103]" text="[103]"}}
-- {{cite key="cit0107" doi="10.1016/j.nlm.2020.107164" pmid="31945459" label="[107]" text="[107]"}}
-- {{cite key="cit0110" doi="10.1039/c5ib00221d" pmid="26571046" label="[110]" text="[110]"}}
-- {{cite key="cit0002" label="[2]" text="[2]"}}
-- {{cite key="cit0003" doi="10.1016/s0923-2508(01)01259-1" pmid="11763236" label="[3]" text="[3]"}}
-- {{cite key="cit0004" doi="10.1016/j.biosystems.2017.12.011" pmid="29326068" label="[4]" text="[4]"}}
-- {{cite key="cit0005" doi="10.1098/rspb.2016.2382" pmid="28003457" label="[5]" text="[5]"}}
-- {{cite key="cit0006" doi="10.1098/rsif.2017.0096" pmid="28637913" label="[6]" text="[6]"}}
-- {{cite key="cit0007" doi="10.4161/psb.21954" pmid="22951403" label="[7]" text="[7]"}}
-- {{cite key="cit0008" label="[8]" text="[8]"}}
-- {{cite key="cit0009" doi="10.4161/psb.4.5.8276" pmid="19816094" label="[9]" text="[9]"}}
-- {{cite key="cit0010" doi="10.1016/j.pbiomolbio.2017.08.012" pmid="28847611" label="[10]" text="[10]"}}
-- {{cite key="cit0011" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="[11]" text="[11]"}}
-- {{cite key="cit0012" doi="10.3389/fpsyg.2015.01329" pmid="26388822" label="[12]" text="[12]"}}
-- {{cite key="cit0013" doi="10.1038/embor.2011.218" pmid="22094270" label="[13]" text="[13]"}}
-- {{cite key="cit0014" doi="10.1016/j.tree.2010.09.003" pmid="20952090" label="[14]" text="[14]"}}
-- {{cite key="cit0015" doi="10.1098/rsif.2016.0030" pmid="27278359" label="[15]" text="[15]"}}
-- {{cite key="cit0016" label="[16]" text="[16]"}}
-- {{cite key="cit0017" doi="10.1242/jeb.116533" pmid="25722006" label="[17]" text="[17]"}}
-- {{cite key="cit0018" doi="10.1016/j.jmb.2015.07.007" pmid="26189159" label="[18]" text="[18]"}}
-- {{cite key="cit0020" doi="10.1098/rstb.2020.0458" pmid="33550950" label="[20]" text="[20]"}}
-- {{cite key="cit0021" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="[21]" text="[21]"}}
-- {{cite key="cit0022" label="[22]" text="[22]"}}
-- {{cite key="cit0024" doi="10.1038/s41586-019-1138-y" pmid="31019318" label="[24]" text="[24]"}}
-- {{cite key="cit0026" doi="10.1007/s10439-013-0902-7" pmid="24006130" label="[26]" text="[26]"}}
-- {{cite key="cit0027" doi="10.1016/j.isci.2021.102505" pmid="34041452" label="[27]" text="[27]"}}
-- {{cite key="cit0029" doi="10.3389/neuro.12.005.2007" pmid="18958276" label="[29]" text="[29]"}}
-- {{cite key="cit0030" doi="10.1109/IEMBS.2007.4352959" pmid="18002625" label="[30]" text="[30]"}}
-- {{cite key="cit0033" pmid="32831534" label="[33]" text="[33]"}}
-- {{cite key="cit0034" doi="10.1002/adma.201707028" pmid="30256463" label="[34]" text="[34]"}}
-- {{cite key="cit0035" doi="10.1039/c9sm01806a" pmid="31976998" label="[35]" text="[35]"}}
-- {{cite key="cit0039" label="[39]" text="[39]"}}
-- {{cite key="cit0040" doi="10.1162/ARTL_a_00101" pmid="23373976" label="[40]" text="[40]"}}
-- {{cite key="cit0041" label="[41]" text="[41]"}}
-- {{cite key="cit0046" doi="10.1186/1744-9081-7-47" pmid="22098673" label="[46]" text="[46]"}}
-- {{cite key="cit0047" label="[47]" text="[47]"}}
-- {{cite key="cit0050" doi="10.1080/00221300209602102" pmid="12494989" label="[50]" text="[50]"}}
-- {{cite key="cit0051" doi="10.1037//0003-066x.55.2.273" pmid="10717986" label="[51]" text="[51]"}}
-- {{cite key="cit0052" doi="10.1037/0033-2909.126.6.925" pmid="11107883" label="[52]" text="[52]"}}
-- {{cite key="cit0053" doi="10.1037//0003-066x.47.11.1371" pmid="1482004" label="[53]" text="[53]"}}
-- {{cite key="cit0054" label="[54]" text="[54]"}}
-- {{cite key="cit0056" doi="10.1016/j.neubiorev.2011.02.008" pmid="21345347" label="[56]" text="[56]"}}
-- {{cite key="cit0057" label="[57]" text="[57]"}}
-- {{cite key="cit0058" doi="10.3389/fpsyg.2015.01500" pmid="26483743" label="[58]" text="[58]"}}
-- {{cite key="cit0061" doi="10.3389/fpsyg.2016.00417" pmid="27065905" label="[61]" text="[61]"}}
-- {{cite key="cit0062" label="[62]" text="[62]"}}
-- {{cite key="cit0063" doi="10.1007/s40614-018-00178-8" pmid="31976402" label="[63]" text="[63]"}}
-- {{cite key="cit0066" doi="10.1111/j.1600-0404.1967.tb05747.x" pmid="5583047" label="[66]" text="[66]"}}
-- {{cite key="cit0067" doi="10.1142/s0219635205000914" pmid="16385646" label="[67]" text="[67]"}}
-- {{cite key="cit0068" doi="10.1109/TOH.2011.57" pmid="26964133" label="[68]" text="[68]"}}
-- {{cite key="cit0085" label="[85]" text="[85]"}}
-- {{cite key="cit0086" label="[86]" text="[86]"}}
-- {{cite key="cit0093" doi="10.1007/s00223-001-1024-z" pmid="12149636" label="[93]" text="[93]"}}
-- {{cite key="cit0094" doi="10.1007/s004220050333" pmid="9151418" label="[94]" text="[94]"}}
-- {{cite key="cit0095" doi="10.1023/B:JICE.0000048567.18088.a2" pmid="15548883" label="[95]" text="[95]"}}
-- {{cite key="cit0096" doi="10.1016/j.cub.2019.10.059" pmid="31813604" label="[96]" text="[96]"}}
-- {{cite key="cit0098" doi="10.1016/j.isci.2021.102131" pmid="33748699" label="[98]" text="[98]"}}
-- {{cite key="cit0099" label="[99]" text="[99]"}}
-- {{cite key="cit0100" doi="10.1007/s12064-016-0224-z" pmid="27048512" label="[100]" text="[100]"}}
-- {{cite key="cit0101" label="[101]" text="[101]"}}
-- {{cite key="cit0102" label="[102]" text="[102]"}}
-- {{cite key="cit0104" doi="10.1098/rsif.2017.0158" pmid="28404872" label="[104]" text="[104]"}}
-- {{cite key="cit0105" doi="10.1021/acssynbio.5b00252" pmid="27439436" label="[105]" text="[105]"}}
-- {{cite key="cit0106" doi="10.1016/j.biosystems.2016.01.002" pmid="26868302" label="[106]" text="[106]"}}
-- {{cite key="cit0108" doi="10.1016/j.cognition.2020.104533" pmid="33375954" label="[108]" text="[108]"}}
-- {{cite key="cit0109" doi="10.1111/nyas.13348" pmid="28548457" label="[109]" text="[109]"}}
-- {{cite key="cit0111" doi="10.1088/1741-2552/ac15e4" pmid="34280903" label="[111]" text="[111]"}}
-- {{cite key="cit0112" label="[112]" text="[112]"}}
-- {{cite key="cit0113" doi="10.1152/physrev.00034.2020" pmid="34541898" label="[113]" text="[113]"}}
-- {{cite key="cit0114" label="[114]" text="[114]"}}
-- {{cite key="cit0115" doi="10.1007/s12064-015-0217-3" pmid="26650201" label="[115]" text="[115]"}}
-- {{cite key="cit0116" label="[116]" text="[116]"}}
-- {{cite key="cit0117" label="[117]" text="[117]"}}
+- {{cite key="cit0001" label="[1]" text="[1]"}}  (2014). Yokawa K, Derrien-Maze N, Mancuso S, et al. Binary Decisions in Maize Root Behavior: y-Maze System as Tool for Unconventional Computation in Plants. Int J Unconv Comput. 2014;10:381–390.
+- {{cite key="cit0002" label="[2]" text="[2]"}}  (2013). Reid CR, Beekman M, Latty T, et al. Amoeboid organism uses extracellular secretions to make smart foraging decisions. Behav Ecol. 2013;24(4):812–818.
+- {{cite key="cit0003" doi="10.1016/s0923-2508(01)01259-1" pmid="11763236" label="[3]" text="[3]"}}  (2001). Nakagaki T.
+Smart behavior of true slime mold in a labyrinth [Review]. Res Microbiol. 2001;152(9):767–770.
+- {{cite key="cit0004" doi="10.1016/j.biosystems.2017.12.011" pmid="29326068" label="[4]" text="[4]"}}  (2018). Vallverdu J, Castro O, Mayne R, et al. Slime mould: the fundamental mechanisms of biological cognition. Biosystems. 2018;165:57–70.
+- {{cite key="cit0005" doi="10.1098/rspb.2016.2382" pmid="28003457" label="[5]" text="[5]"}}  (2016). Vogel D, and Dussutour A. Direct transfer of learned behaviour via cell fusion in non-neural organisms. Proc R Soc B. 2016; 283:20162382.
+- {{cite key="cit0006" doi="10.1098/rsif.2017.0096" pmid="28637913" label="[6]" text="[6]"}}  (2017). Calvo P, and Friston K. Predicting green: really radical (plant) predictive processing. J R Soc Interface. 2017; 14:20170096.
+- {{cite key="cit0007" doi="10.4161/psb.21954" pmid="22951403" label="[7]" text="[7]"}}  (2012). Marder M. Plant intentionality and the phenomenological framework of plant intelligence. Plant Signal Behav. 2012;7(11):1365–1372.
+- {{cite key="cit0008" label="[8]" text="[8]"}}  (2011). Garzon PC, Keijzer F. Plants: adaptive behavior, root-brains, and minimal cognition. Adapt Behav. 2011;19(3):155–171.
+- {{cite key="cit0009" doi="10.4161/psb.4.5.8276" pmid="19816094" label="[9]" text="[9]"}}  (2009). Cvrckova F, Lipavska H, Zarsky V. Plant intelligence: why, why not or where?
+Plant Signal Behav. 2009;4(5):394–399.
+- {{cite key="cit0010" doi="10.1016/j.pbiomolbio.2017.08.012" pmid="28847611" label="[10]" text="[10]"}}  (2017). Ford BJ. Cellular intelligence: microphenomenology and the realities of being. Prog Biophys Mol Biol. 2017;131:273–287.
+- {{cite key="cit0011" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="[11]" text="[11]"}}  (2016). Baluška F, Levin M. On having no head: cognition throughout biological systems. Front Psychol. 2016;7:902.
+- {{cite key="cit0012" doi="10.3389/fpsyg.2015.01329" pmid="26388822" label="[12]" text="[12]"}}  (2015). Calvo P, Baluska F. Conditions for minimal intelligence across eukaryota: a cognitive science perspective. Front Psychol. 2015;6:1329.
+- {{cite key="cit0013" doi="10.1038/embor.2011.218" pmid="22094270" label="[13]" text="[13]"}}  (2011). Trewavas AJ, Baluska F. The ubiquity of consciousness. EMBO Rep. 2011;12(12):1221–1225.
+- {{cite key="cit0014" doi="10.1016/j.tree.2010.09.003" pmid="20952090" label="[14]" text="[14]"}}  (2010). Baluska F, Lev-Yadun S, Mancuso S. Swarm intelligence in plant roots. Trends Ecol Evol. 2010;25(12):682–683.
+- {{cite key="cit0015" doi="10.1098/rsif.2016.0030" pmid="27278359" label="[15]" text="[15]"}}  (2016). Reid CR, MacDonald H, Mann RP, et al. Decision-making without a brain: how an amoeboid organism solves the two-armed bandit. J R Soc Interface. 2016;13(119):20160030.
+- {{cite key="cit0016" label="[16]" text="[16]"}}  (2015). Reid CR, Garnier S, Beekman M, et al. Information integration and multiattribute decision making in non-neuronal organisms. Animal Behav. 2015;100:44–50.
+- {{cite key="cit0017" doi="10.1242/jeb.116533" pmid="25722006" label="[17]" text="[17]"}}  (2015). Latty T, Beekman M. Slime moulds use heuristics based on within-patch experience to decide when to leave. J Exp Biol. 2015;218(Pt 8):1175–1179.
+- {{cite key="cit0018" doi="10.1016/j.jmb.2015.07.007" pmid="26189159" label="[18]" text="[18]"}}  (2015). Beekman M, Latty T. Brainless but multi-headed: decision making by the acellular slime mould physarum polycephalum. J Mol Biol. 2015;427(23):3734–3743.
+- {{cite key="cit0019" doi="10.1098/rstb.2019.0750" pmid="33487107" label="[19]" text="[19]"}}  (2021). Lyon P, Keijzer F, Arendt D, et al. Reframing cognition: getting down to biological basics. Philos Trans R Soc Lond B Biol Sci. 2021;376(1820):20190750.
+- {{cite key="cit0020" doi="10.1098/rstb.2020.0458" pmid="33550950" label="[20]" text="[20]"}}  (2021). Levin M, Keijzer F, Lyon P, et al. Uncovering cognitive similarities and differences, conservation and innovation. Philos Trans R Soc Lond B Biol Sci. 2021;376(1821):20200458.
+- {{cite key="cit0021" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="[21]" text="[21]"}}  (2015). Lyon P. The cognitive cell: bacterial behavior reconsidered. Front Microbiol. 2015;6:264.
+- {{cite key="cit0022" label="[22]" text="[22]"}}  (2013). Keijzer F, van Duijn M, Lyon P. What nervous systems do: early evolution, input-output, and the skin brain thesis. Adapt Behav. 2013;21(2):67–85.
+- {{cite key="cit0023" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="[23]" text="[23]"}}  (2006). Lyon P. The biogenic approach to cognition. Cogn Process. 2006;7(1):11–29.
+- {{cite key="cit0024" doi="10.1038/s41586-019-1138-y" pmid="31019318" label="[24]" text="[24]"}}  (2019). Rahwan I, Cebrian M, Obradovich N, et al. Machine behaviour. Nature. 2019;568(7753):477–486.
+- {{cite key="cit0025" doi="10.1063/1.5038337" pmid="31069321" label="[25]" text="[25]"}}  (2018). Kamm RD, Bashir R, Arora N, et al. Perspective: the promise of multi-cellular engineered living systems. Apl Bioeng. 2018;2(4):040901.
+- {{cite key="cit0026" doi="10.1007/s10439-013-0902-7" pmid="24006130" label="[26]" text="[26]"}}  (2014). Kamm RD, Bashir R. Creating living cellular machines. Ann Biomed Eng. 2014;42(2):445–459.
+- {{cite key="cit0027" doi="10.1016/j.isci.2021.102505" pmid="34041452" label="[27]" text="[27]"}}  (2021). Ebrahimkhani MR, Levin M. Synthetic living machines: a new window on life. iScience. 2021;24(5):102505.
+- {{cite key="cit0028" doi="10.3389/fncir.2012.00098" pmid="23346047" label="[28]" text="[28]"}}  (2012). Newman JP, Zeller-Townson R, Fong MF, et al. Closed-Loop, multichannel experimentation using the open-source neurorighter electrophysiology platform. Front Neural Circuits. 2012;6:98.
+- {{cite key="cit0029" doi="10.3389/neuro.12.005.2007" pmid="18958276" label="[29]" text="[29]"}}  (2007). Bakkum DJ, Gamblen PM, Ben-Ary G, et al. MEART: the semi-living artist. Front Neurorobot. 2007;1:5.
+- {{cite key="cit0030" doi="10.1109/IEMBS.2007.4352959" pmid="18002625" label="[30]" text="[30]"}}  (2007). Bakkum DJ, Chao ZC, and Gamblen P, et al. Embodying cultured networks with a robotic drawing arm. Conference proceedings: Annual International Conference of the IEEE Engineering in Medicine and Biology Society IEEE Engineering in Medicine a
+- {{cite key="cit0031" doi="10.1002/advs.202001384" pmid="32999844" label="[31]" text="[31]"}}  (2020). Pishvar M, Harne RL. Foundations for soft, smart matter by active mechanical metamaterials. Adv Sci (Weinh). 2020;7(18):2001384.
+- {{cite key="cit0032" doi="10.1002/adma.202002882" pmid="32954582" label="[32]" text="[32]"}}  (2020). Shah D, Yang BL, and Kriegman S, et al. Shape changing robots: bioinspiration, simulation, and physical realization. Adv Mater. 2020; 2002882.
+- {{cite key="cit0033" pmid="32831534" label="[33]" text="[33]"}}  (2019). McGivern P, Kirchhoff MD, Friston KJ. Active materials: minimal models of cognition?
+Adapt Behav. 2019;28(4):225–239.
+- {{cite key="cit0034" doi="10.1002/adma.201707028" pmid="30256463" label="[34]" text="[34]"}}  (2018). Bernheim-Groswasser A, Gov NS, Safran SA, et al. Living matter: mesoscopic active materials. Adv Mater. 2018;30(41):e1707028.
+- {{cite key="cit0035" doi="10.1039/c9sm01806a" pmid="31976998" label="[35]" text="[35]"}}  (2020). Adamatzky A, Chiolerio A, Szacilowski K. Liquid metal droplet solves maze. Soft Matter. 2020;16(6):1455–1462.
+- {{cite key="cit0036" label="[36]" text="[36]"}}  (2020). Kriegman S, Nasab AM, and Shah D, et al. Scalable sim-to-real transfer of soft robot designs. 2020 3rd Ieee International Conference on Soft Robotics (Robosoft), New Haven, CT, USA. 2020:359–366.
+- {{cite key="cit0037" doi="10.1098/rstb.2016.0175" pmid="27431528" label="[37]" text="[37]"}}  (2016). Sole R. The major synthetic evolutionary transitions. Philos Trans R Soc Lond B Biol Sci. 2016; 371:20160175.
+- {{cite key="cit0038" doi="10.1098/rstb.2015.0438" pmid="27431516" label="[38]" text="[38]"}}  (2016). Sole R. Synthetic transitions: towards a new synthesis. Philos Trans R Soc Lond B Biol Sci. 2016; 371:20150438.
+- {{cite key="cit0039" label="[39]" text="[39]"}}  (2015). Cheney N, Bongard JC, and Lipson H. Evolving soft robots in tight spaces. Gecco’15: Proceedings of the 2015 Genetic and Evolutionary Computation Conference, Madrid, Spain. 2015:935–942.
+- {{cite key="cit0040" doi="10.1162/ARTL_a_00101" pmid="23373976" label="[40]" text="[40]"}}  (2014). Rieffel J, Knox D, Smith S, et al. Growing and evolving soft robots. Artif Life. 2014;20(1):143–162.
+- {{cite key="cit0041" label="[41]" text="[41]"}}  (2013). Doursat R, Sayama H, Michel O. A review of morphogenetic engineering. Nat Comput. 2013;12(4):517–535.
+- {{cite key="cit0042" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="[42]" text="[42]"}}  (2021). Blackiston D, Lederer E, Kriegman S, et al. A cellular platform for the development of synthetic living machines. Sci Rob. 2021;6(52):eab f1571.
+- {{cite key="cit0043" doi="10.1073/pnas.1910837117" pmid="31932426" label="[43]" text="[43]"}}  (2020). Kriegman S, Blackiston D, Levin M, et al. A scalable pipeline for designing reconfigurable organisms. Proc Natl Acad Sci U S A. 2020;117(4):1853–1859.
+- {{cite key="cit0044" label="[44]" text="[44]"}}  (1943). Rosenblueth A, Wiener N, Bigelow J. Behavior, Purpose and Teleology. Philos Sci. 1943;10(1):18–24.
+- {{cite key="cit0045" doi="10.1111/pce.13065" pmid="28875517" label="[45]" text="[45]"}}  (2017). Calvo P, Sahi VP, Trewavas A. Are plants sentient?
+Plant Cell Environ. 2017;40(11):2858–2869.
+- {{cite key="cit0046" doi="10.1186/1744-9081-7-47" pmid="22098673" label="[46]" text="[46]"}}  (2011). Nilsonne G, Appelgren A, Axelsson J, et al. Learning in a simple biological system: a pilot study of classical conditioning of human macrophages in vitro. Behav Brain Funct. 2011;7(1):47.
+- {{cite key="cit0047" label="[47]" text="[47]"}}  (2009). Teuscher C. Cellular computing. In: Meyers RA, editor. Encyclopedia of complexity and systems science. New York: Springer New York; 2009. p. 922–936.
+- {{cite key="cit0048" doi="10.3390/bs3010133" pmid="25379230" label="[48]" text="[48]"}}  (2013). Whissell C, Abramson CI, Barber KR. The search for cognitive terminology: an analysis of comparative psychology journal titles. Behav Sci (Basel). 2013;3(1):133–142.
+- {{cite key="cit0049" doi="10.3390/bs3010055" pmid="25379226" label="[49]" text="[49]"}}  (2013). Abramson CI. Problems of teaching the behaviorist perspective in the cognitive revolution. Behav Sci (Basel). 2013;3(1):55–71.
+- {{cite key="cit0050" doi="10.1080/00221300209602102" pmid="12494989" label="[50]" text="[50]"}}  (2002). Zentall TR. A cognitive behaviorist approach to the study of animal behavior. J Gen Psychol. 2002;129(4):328–363.
+- {{cite key="cit0051" doi="10.1037//0003-066x.55.2.273" pmid="10717986" label="[51]" text="[51]"}}  (2000). Leigland S. On cognitivism and behaviorism. Am Psychol. 2000;55(2):273–274.
+- {{cite key="cit0052" doi="10.1037/0033-2909.126.6.925" pmid="11107883" label="[52]" text="[52]"}}  (2000). Bargh JA, Ferguson MJ. Beyond behaviorism: on the automaticity of higher mental processes. Psychol Bull. 2000;126(6):925–945.
+- {{cite key="cit0053" doi="10.1037//0003-066x.47.11.1371" pmid="1482004" label="[53]" text="[53]"}}  (1992). Rachlin H. Teleological behaviorism. Am Psychol. 1992;47(11):1371–1382.
+- {{cite key="cit0054" label="[54]" text="[54]"}}  (2010). Adams F. Why we still need a mark of the cognitive. Cogn Syst Res. 2010;11(4):324–331.
+- {{cite key="cit0055" label="[55]" text="[55]"}}  (2008). Adams F, Aizawa K. The bounds of cognition. Oxford (U.K.): Wiley-Blackwell; 2008.
+- {{cite key="cit0056" doi="10.1016/j.neubiorev.2011.02.008" pmid="21345347" label="[56]" text="[56]"}}  (2011). Cromwell HC, Panksepp J. Rethinking the cognitive revolution from a neural perspective: how overuse/misuse of the term ‘cognition’ and the neglect of affective controls in behavioral neuroscience could be delaying progress in understanding
+- {{cite key="cit0057" label="[57]" text="[57]"}}  (2008). Overskeid G. They should have thought about the consequences: the crisis of cognitivism and a second chance for behavior analysis. Psychol Rec. 2008;58(1):131–151.
+- {{cite key="cit0058" doi="10.3389/fpsyg.2015.01500" pmid="26483743" label="[58]" text="[58]"}}  (2015). Abramson CI. A crisis in comparative psychology: where have all the undergraduates gone?
+Front Psychol. 2015;6:1500.
+- {{cite key="cit0059" label="[59]" text="[59]"}}  (1994). Abramson CI. A primer of invertebrate learning: the behavioral perspective. Washington (DC): American Psychological Association; 1994.
+- {{cite key="cit0060" label="[60]" text="[60]"}}  (1997). Abramson CI. Where have I heard it all before: some neglected issues of invertebrate learning. In: Greenberg G, Tobach E, editors. Comparative psychology of invertebrates: the field and laboratory study of insect behavior. New York (NY): Ga
+- {{cite key="cit0061" doi="10.3389/fpsyg.2016.00417" pmid="27065905" label="[61]" text="[61]"}}  (2016). Abramson CI, Chicas-Mosier AM. Learning in plants: lessons from mimosa pudica. Front Psychol. 2016;7:417.
+- {{cite key="cit0062" label="[62]" text="[62]"}}  (2018). Abramson CI, Calvo P. General issues in the cognitive analysis of plant learning and intelligence. In: Baluska F, Gagliano M, Witzany G, editors. Memory and learning in plants. New York (NY): Springer; 2018. p. 35–49.
+- {{cite key="cit0063" doi="10.1007/s40614-018-00178-8" pmid="31976402" label="[63]" text="[63]"}}  (2018). Abramson CI, Wells H. An inconvenient truth: some neglected issues in invertebrate learning. Perspect Behav Sci. 2018;41(2):395–416.
+- {{cite key="cit0064" label="[64]" text="[64]"}}  (1960). Logan FA. Incentive: how the conditions of reinforcement affect the performance of rats. New Haven (CT): Yale University Press; 1960.
+- {{cite key="cit0065" doi="10.1016/j.neuroscience.2021.01.008" pmid="33465416" label="[65]" text="[65]"}}  (2021). Perrotta MV, Asgeirsdottir T, Eagleman DM. Deciphering sounds through patterns of vibration on the skin. Neuroscience. 2021;458:77–86.
+- {{cite key="cit0066" doi="10.1111/j.1600-0404.1967.tb05747.x" pmid="5583047" label="[66]" text="[66]"}}  (1967). Bach-y-rita P. Sensory plasticity. Applications to a vision substitution system. Acta Neurol Scand. 1967;43(4):417–426.
+- {{cite key="cit0067" doi="10.1142/s0219635205000914" pmid="16385646" label="[67]" text="[67]"}}  (2005). Danilov Y, Tyler M. Brainport: an alternative input to the brain. J Integr Neurosci. 2005;4(4):537–550.
+- {{cite key="cit0068" doi="10.1109/TOH.2011.57" pmid="26964133" label="[68]" text="[68]"}}  (2012). Froese T, McGann M, Bigge W, et al. The enactive torch: a new tool for the science of perception. Ieee T Haptics. 2012;5(4):365–375.
+- {{cite key="cit0069" label="[69]" text="[69]"}}  (1967). Bitterman ME. Learning in animals. In: Helson H, Bevan W, editors. Contemporary approaches to psychology. Princeton (NJ): D. Van Nostrand and Co; 1967. p. 139–179.
+- {{cite key="cit0070" label="[70]" text="[70]"}}  (2018). Abramson CI. Let us bring comparative psychology back. Int J Comp Psychol. 2018;31. https://escholarship.org/uc/item/81j662cd.
+- {{cite key="cit0071" doi="10.1016/0031-9384(90)90311-q" pmid="2255730" label="[71]" text="[71]"}}  (1990). Abramson CI, Feinman RD. Lever-press conditioning in the crab. Physiol Behav. 1990;48(2):267–272.
+- {{cite key="cit0072" doi="10.3390/insects10110412" pmid="31752087" label="[72]" text="[72]"}}  (2019). Amaya-Marquez M, Tusso S, Hernandez J, et al. Learning in the Stingless Bee Melipona eburnea Friese (Apidae: meliponini). Insects. 2019;10(11):412.
+- {{cite key="cit0073" doi="10.1016/j.nlm.2008.09.012" pmid="18854219" label="[73]" text="[73]"}}  (2009). Rankin CH, Abrams T, Barry RJ, et al. Habituation revisited: an updated and revised description of the behavioral characteristics of habituation. Neurobiol Learn Mem. 2009;92(2):135–138.
+- {{cite key="cit0074" doi="10.1098/rstb.2019.0752" pmid="33487109" label="[74]" text="[74]"}}  (2021). Lyon P, Kuchling F. Valuing what happens: a biogenic approach to valence and (potentially) affect. Philos Trans R Soc Lond B Biol Sci. 2021;376(1820):20190752.
+- {{cite key="cit0075" label="[75]" text="[75]"}}  (2013). Oudeyer P-Y, Kaplan F. How can we define intrinsic motivation?
+2013.
+- {{cite key="cit0076" doi="10.3389/neuro.12.006.2007" pmid="18958277" label="[76]" text="[76]"}}  (2007). Oudeyer PY, Kaplan F. What is intrinsic motivation? A Typology of computational approaches. Front Neurorobot. 2007;1:6.
+- {{cite key="cit0077" label="[77]" text="[77]"}}  (2011). Abramson CI, Sokolowski MBC, Wells H. Issues in the study of proboscis conditioning. In: Columbus F, editor. Social insects: structure, function, and behavior. Hauppaug (NY): Nova Science Publishers; 2011. p. 25–49.
+- {{cite key="cit0078" label="[78]" text="[78]"}}  (2013). Varnon CA, Abramson CI. The propeller experiment controller: low-cost automation for classroom experiments in learning and behavior. Comprehensive Psychol. 2013;2:2.
+- {{cite key="cit0079" label="[79]" text="[79]"}}  (2018). Varnon CA, Abramson CI. The propeller experiment controller: automation for the comparative analysis of behavior in research and teaching. J Mind Behav. 2018;39:1–153.
+- {{cite key="cit0080" label="[80]" text="[80]"}}  (2020). Vora HD, and Abramson CI. The use of 3D printing in comparative research and teaching. Int J Comp Psychol. 2020;33. https://escholarship.org/uc/item/0qm0k0h1.
+- {{cite key="cit0081" label="[81]" text="[81]"}}  (2011). Grice JW. Observation oriented modeling: analysis of cause in the behavioral sciences. San Diego (CA): Academic Press; 2011.
+- {{cite key="cit0082" doi="10.3390/bs2010001" pmid="25379212" label="[82]" text="[82]"}}  (2012). Grice JW, Barrett PT, Schlimgen LA, et al. Toward a brighter future for psychology as an observation oriented science. Behav Sci (Basel). 2012;2(1):1–22.
+- {{cite key="cit0083" label="[83]" text="[83]"}}  (1975). Gormezano I, Kehoe EJ. Classical conditioning: some methodological-conceptual issues. In: Estes WK, editor. Handbook of learning and cognitive processes: vol 2 conditioning and behavior theory. Hillsdale (NJ): LEA; 1975. p. 143–179.
+- {{cite key="cit0084" doi="10.1037/h0044431" pmid="13869553" label="[84]" text="[84]"}}  (1962). Bitterman ME. Techniques for the study of learning in animals: analysis and classification. Psychol Bull. 1962;59(2):81–93.
+- {{cite key="cit0085" label="[85]" text="[85]"}}  (1973). Dyal JA, Corning WC. Invertebrate learning and behavior taxonomies. In: Corning WC, Dyal JA, Willows AOD, editors. Invertebrate learning, Vol 1 Protozoans through annelids. New York (NY): Plenum; 1973. p. 1–48.
+- {{cite key="cit0086" label="[86]" text="[86]"}}  (1974). Woods PJ. A taxonomy of instrumental conditioning. Am Psychologist. 1974;29(8):584–597.
+- {{cite key="cit0087" label="[87]" text="[87]"}}  (1957). Ferster CB, Skinner BF. Schedules of reinforcement. Englewood Cliffs (NJ): Prentice-Hall; 1957.
+- {{cite key="cit0088" doi="10.1037/0735-7036.105.4.345" pmid="1778067" label="[88]" text="[88]"}}  (1991). Smith BH, Abramson CI, Tobin TR. Conditional withholding of proboscis extension in honeybees (Apis mellifera) during discriminative punishment. J Comp Psychol. 1991;105(4):345–356.
+- {{cite key="cit0089" label="[89]" text="[89]"}}  (1981). Sigurdson JE. Measurement of consummatory behavior in honey bees. Behav Res Meth Instrum. 1981;13(3):308–310.
+- {{cite key="cit0090" label="[90]" text="[90]"}}  (2013). Crain BJ, Giray T, Abramson CI. A tool for every job: assessing the need for a universal definition of tool use. Int J Comp Psychol. 2013;26(4):281–303.
+- {{cite key="cit0091" label="[91]" text="[91]"}}  (2019). Ginsburg S, Jablonka E, Zeligowski A. The evolution of the sensitive soul: learning and the origins of consciousness. Cambridge (Mass): The MIT Press; 2019.
+- {{cite key="cit0092" label="[92]" text="[92]"}}  (2000). Di Primio F, Muller BS, and Lengeler JW. Minimal cognition in unicellular organisms. In: Meyer J-A, Berthoz A, and Dario Floreano HL, et al., eds. SAB 2000 Sixth International Conference on Simulation of Adaptive Behavior: FROM ANIMALS TO A
+- {{cite key="cit0093" doi="10.1007/s00223-001-1024-z" pmid="12149636" label="[93]" text="[93]"}}  (2002). Turner CH, Robling AG, Duncan RL, et al. Do bone cells behave like a neuronal network?
+Calcif Tissue Int. 2002;70(6):435–442.
+- {{cite key="cit0094" doi="10.1007/s004220050333" pmid="9151418" label="[94]" text="[94]"}}  (1997). Chakravarthy SV, Ghosh J. On Hebbian-like adaptation in heart muscle: a proposal for ‘cardiac memory’. Biol Cybern. 1997;76(3):207–215.
+- {{cite key="cit0095" doi="10.1023/B:JICE.0000048567.18088.a2" pmid="15548883" label="[95]" text="[95]"}}  (2004). Zoghi M. Cardiac memory: do the heart and the brain remember the same?
+J Interv Card Electrophysiol. 2004;11(3):177–182.
+- {{cite key="cit0096" doi="10.1016/j.cub.2019.10.059" pmid="31813604" label="[96]" text="[96]"}}  (2019). Dexter JP, Prabakaran S, Gunawardena J, et al. Hierarchy of Avoidance Behaviors in a Single-Cell Eukaryote. Curr Biol. 2019;29(24):4323–9 e2.
+- {{cite key="cit0097" label="[97]" text="[97]"}}  (2018). Katz Y. Embodying probabilistic inference in biochemical circuits. ArXiv
+2018.
+- {{cite key="cit0098" doi="10.1016/j.isci.2021.102131" pmid="33748699" label="[98]" text="[98]"}}  (2021). Biswas S, Manicka S, Hoel E, et al. Gene regulatory networks exhibit several kinds of memory: quantification of memory in biological and random transcriptional networks. iScience. 2021;24(3):102131.
+- {{cite key="cit0099" label="[99]" text="[99]"}}  (2019). Tareen A, Kinney JB. Biophysical models of cis-regulation as interpretable neural networks. bioRxiv. 2019;835942.
+- {{cite key="cit0100" doi="10.1007/s12064-016-0224-z" pmid="27048512" label="[100]" text="[100]"}}  (2016). Biswas S, Acharyya S. Neural model of gene regulatory network: a survey on supportive meta-heuristics. Theor Biosci. 2016;135(1–2):1–19.
+- {{cite key="cit0101" label="[101]" text="[101]"}}  (2015). Santra N, Biswas S, and Acharyya S. Neural modeling of gene regulatory network using firefly algorithm. 2015 Ieee up Section Conference on Electrical Computer and Electronics (Upcon), Allahabad, India, 2015.
+- {{cite key="cit0102" label="[102]" text="[102]"}}  (2012). Szabó Á, Vattay G, Kondor D. A cell signaling model as a trainable neural nanonetwork. Nano Commun Netw. 2012;3(1):57–64.
+- {{cite key="cit0103" doi="10.1101/gad.1586107" pmid="17875664" label="[103]" text="[103]"}}  (2007). Ajo-Franklin CM, Drubin DA, Eskin JA, et al. Rational design of memory in eukaryotic cells. Genes Dev. 2007;21(18):2271–2276.
+- {{cite key="cit0104" doi="10.1098/rsif.2017.0158" pmid="28404872" label="[104]" text="[104]"}}  (2017). Macia J, Vidiella B, and Sole RV. Synthetic associative learning in engineered multicellular consortia. J R Soc Interface. 2017; 14:20170158.
+- {{cite key="cit0105" doi="10.1021/acssynbio.5b00252" pmid="27439436" label="[105]" text="[105]"}}  (2016). Urrios A, Macia J, Manzoni R, et al. A synthetic multicellular memory device. Acs Synth Biol. 2016;5(8):862–873.
+- {{cite key="cit0106" doi="10.1016/j.biosystems.2016.01.002" pmid="26868302" label="[106]" text="[106]"}}  (2016). Sole R, Amor DR, Duran-Nebreda S, et al. Synthetic collective intelligence. Biosystems. 2016;148:47–61.
+- {{cite key="cit0107" doi="10.1016/j.nlm.2020.107164" pmid="31945459" label="[107]" text="[107]"}}  (2020). Langille JJ, Gallistel CR. Locating the engram: should we look for plastic synapses or information-storing molecules?
+Neurobiol Learn Mem. 2020;169:107164.
+- {{cite key="cit0108" doi="10.1016/j.cognition.2020.104533" pmid="33375954" label="[108]" text="[108]"}}  (2020). Gallistel CR. The physical basis of memory. Cognition. 2020;213:104533.
+- {{cite key="cit0109" doi="10.1111/nyas.13348" pmid="28548457" label="[109]" text="[109]"}}  (2017). Queenan BN, Ryan TJ, Gazzaniga MS, et al. On the research of time past: the hunt for the substrate of memory. Ann N Y Acad Sci. 2017;1396(1):108–125.
+- {{cite key="cit0110" doi="10.1039/c5ib00221d" pmid="26571046" label="[110]" text="[110]"}}  (2015). Pezzulo G, Levin M. Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Integr Biol (Camb). 2015;7(12):1487–1517.
+- {{cite key="cit0111" doi="10.1088/1741-2552/ac15e4" pmid="34280903" label="[111]" text="[111]"}}  (2021). Brofiga M, Pisano M, and Raiteri R, et al. On the road to the brain-on-a-chip: a review on strategies, methods, and applications. J Neural Eng. 2021; 181:041005.
+- {{cite key="cit0112" label="[112]" text="[112]"}}  (2005). DeMarse TB, and Dockendorf KP. Adaptive flight control with living neuronal networks on microelectrode trays
+2005 IEEE International Joint Conference on Neural Networks, Montreal, QC, Canada:1548–1551.
+- {{cite key="cit0113" doi="10.1152/physrev.00034.2020" pmid="34541898" label="[113]" text="[113]"}}  (2021). Pandarinath C, Bensmaia SJ. The science and engineering behind sensitized brain-controlled bionic hands. Physiol Rev. 2021. DOI: 10.1152/physrev.00034.2020
+- {{cite key="cit0114" label="[114]" text="[114]"}}  (2004). Potter SM, DeMarse TB, Bakkum DJ, et al. HYBROTS: HYBRIDS OF LIVING NEURONS AND ROBOTS FOR STUDYING NEURAL COMPUTATION. Stirling Scotland: Brain-inspired cognitive systems; 2004.
+- {{cite key="cit0115" doi="10.1007/s12064-015-0217-3" pmid="26650201" label="[115]" text="[115]"}}  (2015). Ay N, Lohr W. The Umwelt of an embodied agent–a measure-theoretic definition. Theory Biosci. 2015;134(3–4):105–116.
+- {{cite key="cit0116" label="[116]" text="[116]"}}  (2014). Salthe SN. Creating the Umwelt: from chance to choice. Biosemiotics-Neth. 2014;7(3):351–359.
+- {{cite key="cit0117" label="[117]" text="[117]"}}  (2010). Uexküll J, Uexküll J. A foray into the worlds of animals and humans with A theory of meaning. Posthumanities 12. Minneapolis: University of Minnesota Press; 2010. 1 online resource (272 p., 4 p.).

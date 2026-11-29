@@ -184,101 +184,101 @@ Data sharing not applicable.
 
 ## Bibliography
 
-- {{cite key="B1-entropy-24-00107" label="1." text="1."}}
-- {{cite key="B2-entropy-24-00107" label="2." text="2."}}
-- {{cite key="B3-entropy-24-00107" doi="10.1016/j.biosystems.2018.07.003" pmid="30005999" label="3." text="3."}}
-- {{cite key="B4-entropy-24-00107" doi="10.1016/j.biosystems.2018.07.002" pmid="30009873" label="4." text="4."}}
-- {{cite key="B5-entropy-24-00107" doi="10.1126/science.1215478" pmid="22499940" label="5." text="5."}}
-- {{cite key="B6-entropy-24-00107" doi="10.1016/S0303-2647(01)00178-2" pmid="11755492" label="6." text="6."}}
-- {{cite key="B7-entropy-24-00107" pmid="1088943" label="7." text="7."}}
-- {{cite key="B8-entropy-24-00107" doi="10.1016/0022-5193(80)90092-2" pmid="7401653" label="8." text="8."}}
-- {{cite key="B9-entropy-24-00107" label="9." text="9."}}
-- {{cite key="B10-entropy-24-00107" doi="10.1007/s11229-016-1288-5" pmid="29887647" label="10." text="10."}}
-- {{cite key="B11-entropy-24-00107" doi="10.1098/rsfs.2016.0123" pmid="28479983" label="11." text="11."}}
-- {{cite key="B12-entropy-24-00107" doi="10.1016/j.biosystems.2016.08.005" pmid="27543133" label="12." text="12."}}
-- {{cite key="B13-entropy-24-00107" doi="10.1098/rsif.2016.0555" pmid="27807271" label="13." text="13."}}
-- {{cite key="B14-entropy-24-00107" doi="10.1016/j.ydbio.2019.04.001" pmid="30974103" label="14." text="14."}}
-- {{cite key="B15-entropy-24-00107" doi="10.1016/j.biosystems.2018.09.012" pmid="30268925" label="15." text="15."}}
-- {{cite key="B16-entropy-24-00107" doi="10.1089/soro.2014.0011" label="16." text="16."}}
-- {{cite key="B17-entropy-24-00107" doi="10.1242/dev.151274" pmid="29183935" label="17." text="17."}}
-- {{cite key="B18-entropy-24-00107" doi="10.3389/fphy.2020.00031" label="18." text="18."}}
-- {{cite key="B19-entropy-24-00107" doi="10.1016/B978-0-12-391498-9.00011-5" pmid="24512713" label="19." text="19."}}
-- {{cite key="B20-entropy-24-00107" doi="10.1088/0034-4885/55/6/003" label="20." text="20."}}
-- {{cite key="B21-entropy-24-00107" doi="10.1007/s11538-014-0019-7" pmid="25280665" label="21." text="21."}}
-- {{cite key="B22-entropy-24-00107" doi="10.1007/BF00289234" pmid="4663624" label="22." text="22."}}
-- {{cite key="B23-entropy-24-00107" doi="10.1089/cmb.2019.0090" pmid="31140837" label="23." text="23."}}
-- {{cite key="B24-entropy-24-00107" doi="10.1016/j.crvi.2003.05.006" pmid="15127893" label="24." text="24."}}
-- {{cite key="B25-entropy-24-00107" doi="10.1016/S0022-5193(69)80016-0" pmid="4390734" label="25." text="25."}}
-- {{cite key="B26-entropy-24-00107" label="26." text="26."}}
-- {{cite key="B27-entropy-24-00107" doi="10.1242/dev.185967" pmid="31862794" label="27." text="27."}}
-- {{cite key="B28-entropy-24-00107" doi="10.1038/scientificamerican0777-66" pmid="897657" label="28." text="28."}}
-- {{cite key="B29-entropy-24-00107" doi="10.1111/j.1440-169X.2007.00919.x" pmid="17335428" label="29." text="29."}}
-- {{cite key="B30-entropy-24-00107" doi="10.1242/dev.159525" pmid="29523654" label="30." text="30."}}
-- {{cite key="B31-entropy-24-00107" doi="10.1016/S0022-5193(76)80131-2" pmid="940335" label="31." text="31."}}
-- {{cite key="B32-entropy-24-00107" doi="10.1016/S0092-8240(05)80008-4" pmid="2185858" label="32." text="32."}}
-- {{cite key="B33-entropy-24-00107" doi="10.1093/bib/bbq017" pmid="20513669" label="33." text="33."}}
-- {{cite key="B34-entropy-24-00107" label="34." text="34."}}
-- {{cite key="B35-entropy-24-00107" doi="10.1080/17445760.2016.1185521" label="35." text="35."}}
-- {{cite key="B36-entropy-24-00107" doi="10.1007/s10441-015-9249-9" pmid="25822060" label="36." text="36."}}
-- {{cite key="B37-entropy-24-00107" doi="10.1371/journal.pone.0118091" pmid="25695252" label="37." text="37."}}
-- {{cite key="B38-entropy-24-00107" doi="10.4103/1673-5374.165216" pmid="26889161" label="38." text="38."}}
-- {{cite key="B39-entropy-24-00107" doi="10.1098/rsif.2013.0918" pmid="24402915" label="39." text="39."}}
-- {{cite key="B40-entropy-24-00107" doi="10.1016/j.tcs.2015.07.002" label="40." text="40."}}
-- {{cite key="B41-entropy-24-00107" doi="10.1126/science.357.6346.22" pmid="28684483" label="41." text="41."}}
-- {{cite key="B42-entropy-24-00107" doi="10.1111/cogs.12142" pmid="25039535" label="42." text="42."}}
-- {{cite key="B43-entropy-24-00107" doi="10.1146/annurev-conmatphys-031214-014803" label="43." text="43."}}
-- {{cite key="B44-entropy-24-00107" doi="10.1007/s11538-006-9141-5" pmid="17083004" label="44." text="44."}}
-- {{cite key="B45-entropy-24-00107" doi="10.1016/j.plrev.2015.09.002" pmid="26429630" label="45." text="45."}}
-- {{cite key="B46-entropy-24-00107" doi="10.1371/journal.pone.0032466" pmid="22438878" label="46." text="46."}}
-- {{cite key="B47-entropy-24-00107" doi="10.1016/S1053-8119(03)00202-7" pmid="12948688" label="47." text="47."}}
-- {{cite key="B48-entropy-24-00107" doi="10.3390/e23010018" pmid="33375658" label="48." text="48."}}
-- {{cite key="B49-entropy-24-00107" label="49." text="49."}}
-- {{cite key="B50-entropy-24-00107" label="50." text="50."}}
-- {{cite key="B51-entropy-24-00107" label="51." text="51."}}
-- {{cite key="B52-entropy-24-00107" doi="10.1016/j.semcdb.2015.06.001" pmid="26051324" label="52." text="52."}}
-- {{cite key="B53-entropy-24-00107" doi="10.1016/j.ygeno.2009.11.002" pmid="19944143" label="53." text="53."}}
-- {{cite key="B54-entropy-24-00107" doi="10.1007/978-3-319-46095-6_6" pmid="27975274" label="54." text="54."}}
-- {{cite key="B55-entropy-24-00107" doi="10.1016/j.ydbio.2017.03.006" pmid="28283405" label="55." text="55."}}
-- {{cite key="B56-entropy-24-00107" doi="10.1101/cshperspect.a000463" pmid="20066073" label="56." text="56."}}
-- {{cite key="B57-entropy-24-00107" doi="10.1387/ijdb.072380tw" pmid="17891713" label="57." text="57."}}
-- {{cite key="B58-entropy-24-00107" doi="10.1002/dvdy.21286" pmid="17685480" label="58." text="58."}}
-- {{cite key="B59-entropy-24-00107" doi="10.1016/S0959-437X(00)00103-9" pmid="10889056" label="59." text="59."}}
-- {{cite key="B60-entropy-24-00107" pmid="8877451" label="60." text="60."}}
-- {{cite key="B61-entropy-24-00107" doi="10.1002/dneu.22405" pmid="27265625" label="61." text="61."}}
-- {{cite key="B62-entropy-24-00107" label="62." text="62."}}
-- {{cite key="B63-entropy-24-00107" doi="10.1073/pnas.0901923106" pmid="19706392" label="63." text="63."}}
-- {{cite key="B64-entropy-24-00107" label="64." text="64."}}
-- {{cite key="B65-entropy-24-00107" doi="10.1016/j.ydbio.2020.08.009" pmid="32882234" label="65." text="65."}}
-- {{cite key="B66-entropy-24-00107" doi="10.1371/journal.pcbi.1006904" pmid="30990801" label="66." text="66."}}
-- {{cite key="B67-entropy-24-00107" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="67." text="67."}}
-- {{cite key="B68-entropy-24-00107" label="68." text="68."}}
-- {{cite key="B69-entropy-24-00107" doi="10.1038/nature10011" pmid="21562557" label="69." text="69."}}
-- {{cite key="B70-entropy-24-00107" doi="10.1371/journal.pcbi.1003109" pmid="23874167" label="70." text="70."}}
-- {{cite key="B71-entropy-24-00107" label="71." text="71."}}
-- {{cite key="B72-entropy-24-00107" label="72." text="72."}}
-- {{cite key="B73-entropy-24-00107" doi="10.1242/dev.02772" pmid="17259302" label="73." text="73."}}
-- {{cite key="B74-entropy-24-00107" doi="10.1016/S0047-6374(03)00089-7" pmid="12782415" label="74." text="74."}}
-- {{cite key="B75-entropy-24-00107" doi="10.1242/jeb.089698" pmid="24353202" label="75." text="75."}}
-- {{cite key="B76-entropy-24-00107" doi="10.1038/290775a0" pmid="7219562" label="76." text="76."}}
-- {{cite key="B77-entropy-24-00107" doi="10.1002/jez.1401000310" pmid="21010861" label="77." text="77."}}
-- {{cite key="B78-entropy-24-00107" doi="10.1073/pnas.2112672118" pmid="34845026" label="78." text="78."}}
-- {{cite key="B79-entropy-24-00107" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="79." text="79."}}
-- {{cite key="B80-entropy-24-00107" doi="10.1111/evo.12337" pmid="24351058" label="80." text="80."}}
-- {{cite key="B81-entropy-24-00107" doi="10.1371/journal.pcbi.1000206" pmid="18989390" label="81." text="81."}}
-- {{cite key="B82-entropy-24-00107" doi="10.1073/pnas.0701035104" pmid="17494755" label="82." text="82."}}
-- {{cite key="B83-entropy-24-00107" doi="10.1146/annurev-ecolsys-121415-032409" pmid="28966564" label="83." text="83."}}
-- {{cite key="B84-entropy-24-00107" doi="10.1145/1940721.1944826" label="84." text="84."}}
-- {{cite key="B85-entropy-24-00107" doi="10.1016/j.ydbio.2020.01.010" pmid="31981561" label="85." text="85."}}
-- {{cite key="B86-entropy-24-00107" doi="10.1038/35011540" pmid="10591225" label="86." text="86."}}
-- {{cite key="B87-entropy-24-00107" label="87." text="87."}}
-- {{cite key="B88-entropy-24-00107" doi="10.1371/journal.pone.0055946" pmid="23520449" label="88." text="88."}}
-- {{cite key="B89-entropy-24-00107" doi="10.1098/rsfs.2021.0011" pmid="34055307" label="89." text="89."}}
-- {{cite key="B90-entropy-24-00107" doi="10.1016/j.isci.2021.102131" pmid="33748699" label="90." text="90."}}
-- {{cite key="B91-entropy-24-00107" doi="10.3390/info5030424" label="91." text="91."}}
-- {{cite key="B92-entropy-24-00107" doi="10.1073/pnas.2022598118" pmid="33737396" label="92." text="92."}}
-- {{cite key="B93-entropy-24-00107" doi="10.1016/j.conb.2016.01.012" pmid="26874472" label="93." text="93."}}
-- {{cite key="B94-entropy-24-00107" doi="10.1098/rsta.2016.0338" pmid="29133440" label="94." text="94."}}
-- {{cite key="B95-entropy-24-00107" doi="10.3390/e19050188" label="95." text="95."}}
-- {{cite key="B96-entropy-24-00107" doi="10.1155/2020/8932526" label="96." text="96."}}
-- {{cite key="B97-entropy-24-00107" doi="10.1109/TCDS.2018.2876090" label="97." text="97."}}
-- {{cite key="B98-entropy-24-00107" doi="10.1103/PhysRevLett.121.138102" pmid="30312104" label="98." text="98."}}
+- {{cite key="B1-entropy-24-00107" label="1." text="1."}}  (1991). Slack J.M.W. From Egg to Embryo: Regional Specification in Early Development. Cambridge University Press; Cambridge UK: 1991.
+- {{cite key="B2-entropy-24-00107" label="2." text="2."}}  (1941). Child C.M. Patterns and Problems of Development. The University of Chicago Press; Chicago, IL, USA: 1941.
+- {{cite key="B3-entropy-24-00107" doi="10.1016/j.biosystems.2018.07.003" pmid="30005999" label="3." text="3."}}  (2018). Siregar P., Julen N., Hufnagl P., Mutter G. A general framework dedicated to computational morphogenesis Part I—Constitutive equations. Biosystems. 2018;173:298–313. doi: 10.1016/j.biosystems.2018.07.003.
+- {{cite key="B4-entropy-24-00107" doi="10.1016/j.biosystems.2018.07.002" pmid="30009873" label="4." text="4."}}  (2018). Siregar P., Julen N., Hufnagl P., Mutter G. A general framework dedicated to computational morphogenesis Part II—Knowledge representation and architecture. Biosystems. 2018;173:314–334. doi: 10.1016/j.biosystems.2018.07.002.
+- {{cite key="B5-entropy-24-00107" doi="10.1126/science.1215478" pmid="22499940" label="5." text="5."}}  (2012). Morelli L.G., Uriu K., Ares S., Oates A.C. Computational approaches to developmental patterning. Science. 2012;336:187–191. doi: 10.1126/science.1215478.
+- {{cite key="B6-entropy-24-00107" doi="10.1016/S0303-2647(01)00178-2" pmid="11755492" label="6." text="6."}}  (2002). Hogeweg P. Computing an organism: On the interface between informatic and dynamic processes. BioSystems. 2002;64:97–109. doi: 10.1016/S0303-2647(01)00178-2.
+- {{cite key="B7-entropy-24-00107" pmid="1088943" label="7." text="7."}}  (1975). Wolpert L., Lewis J.H. Towards a theory of development. Fed. Proc. 1975;34:14–20.
+- {{cite key="B8-entropy-24-00107" doi="10.1016/0022-5193(80)90092-2" pmid="7401653" label="8." text="8."}}  (1980). Slack J.M. A serial threshold theory of regeneration. J. Theor. Biol. 1980;82:105–140. doi: 10.1016/0022-5193(80)90092-2.
+- {{cite key="B9-entropy-24-00107" label="9." text="9."}}  (1979). Slack J.M.W. Serial Thresholds and Homeotic Variation. In: Thomas R., editor. Kinetic Logic: A Boolean Approach to the Analysis of Complex Regulatory Systems. Volume 29 Springer; Berlin/Heidelberg, Germany: 1979.
+- {{cite key="B10-entropy-24-00107" doi="10.1007/s11229-016-1288-5" pmid="29887647" label="10." text="10."}}  (2018). Allen M., Friston K.J. From cognitivism to autopoiesis: Towards a computational framework for the embodied mind. Synthese. 2018;195:2459–2482. doi: 10.1007/s11229-016-1288-5.
+- {{cite key="B11-entropy-24-00107" doi="10.1098/rsfs.2016.0123" pmid="28479983" label="11." text="11."}}  (2017). Keijzer F.A. Evolutionary convergence and biologically embodied cognition. Interface Focus. 2017;7:20160123. doi: 10.1098/rsfs.2016.0123.
+- {{cite key="B12-entropy-24-00107" doi="10.1016/j.biosystems.2016.08.005" pmid="27543133" label="12." text="12."}}  (2016). Ziemke T. The body of knowledge: On the role of the living body in grounding embodied cognition. Biosystems. 2016;148:4–11. doi: 10.1016/j.biosystems.2016.08.005.
+- {{cite key="B13-entropy-24-00107" doi="10.1098/rsif.2016.0555" pmid="27807271" label="13." text="13."}}  (2016). Pezzulo G., Levin M. Top-down models in biology: Explanation and control of complex living systems above the molecular level. J. R. Soc. Interface. 2016;13:20160555. doi: 10.1098/rsif.2016.0555.
+- {{cite key="B14-entropy-24-00107" doi="10.1016/j.ydbio.2019.04.001" pmid="30974103" label="14." text="14."}}  (2019). Pinet K., McLaughlin K.A. Mechanisms of physiological tissue remodeling in animals: Manipulating tissue, organ, and organism morphology. Dev. Biol. 2019;451:134–145. doi: 10.1016/j.ydbio.2019.04.001.
+- {{cite key="B15-entropy-24-00107" doi="10.1016/j.biosystems.2018.09.012" pmid="30268925" label="15." text="15."}}  (2018). Harris A.K. The need for a concept of shape homeostasis. Biosystems. 2018;173:65–72. doi: 10.1016/j.biosystems.2018.09.012.
+- {{cite key="B16-entropy-24-00107" doi="10.1089/soro.2014.0011" label="16." text="16."}}  (2014). Mustard J., Levin M. Bioelectrical Mechanisms for Programming Growth and Form: Taming Physiological Networks for Soft Body Robotics. Soft Robot. 2014;1:169–191. doi: 10.1089/soro.2014.0011.
+- {{cite key="B17-entropy-24-00107" doi="10.1242/dev.151274" pmid="29183935" label="17." text="17."}}  (2017). Sharpe J. Computer modeling in developmental biology: Growing today, essential tomorrow. Development. 2017;144:4214–4225. doi: 10.1242/dev.151274.
+- {{cite key="B18-entropy-24-00107" doi="10.3389/fphy.2020.00031" label="18." text="18."}}  (2020). Pastor-Escuredo D., del Álamo J.C. How Computation Is Helping Unravel the Dynamics of Morphogenesis. Front. Phys. 2020;8:31. doi: 10.3389/fphy.2020.00031.
+- {{cite key="B19-entropy-24-00107" doi="10.1016/B978-0-12-391498-9.00011-5" pmid="24512713" label="19." text="19."}}  (2014). Chara O., Tanaka E.M., Brusch L. Mathematical modeling of regenerative processes. Curr. Top. Dev. Biol. 2014;108:283–317. doi: 10.1016/B978-0-12-391498-9.00011-5.
+- {{cite key="B20-entropy-24-00107" doi="10.1088/0034-4885/55/6/003" label="20." text="20."}}  (1992). Meinhardt H. Pattern formation in biology: A comparison of models and experiments. Rep. Prog. Phys. 1992;55:797–849. doi: 10.1088/0034-4885/55/6/003.
+- {{cite key="B21-entropy-24-00107" doi="10.1007/s11538-014-0019-7" pmid="25280665" label="21." text="21."}}  (2015). Umulis D.M., Othmer H.G. The role of mathematical models in understanding pattern formation in developmental biology. Bull. Math. Biol. 2015;77:817–845. doi: 10.1007/s11538-014-0019-7.
+- {{cite key="B22-entropy-24-00107" doi="10.1007/BF00289234" pmid="4663624" label="22." text="22."}}  (1972). Gierer A., Meinhardt H. A theory of biological pattern formation. Kybernetik. 1972;12:30–39. doi: 10.1007/BF00289234.
+- {{cite key="B23-entropy-24-00107" doi="10.1089/cmb.2019.0090" pmid="31140837" label="23." text="23."}}  (2019). Briscoe J. Understanding Pattern Formation in Embryos: Experiment, Theory, and Simulation. J. Comput. Biol. 2019;26:696–702. doi: 10.1089/cmb.2019.0090.
+- {{cite key="B24-entropy-24-00107" doi="10.1016/j.crvi.2003.05.006" pmid="15127893" label="24." text="24."}}  (2004). Maini P.K. Using mathematical models to help understand biological pattern formation. Comptes Rendus Biol. 2004;327:225–234. doi: 10.1016/j.crvi.2003.05.006.
+- {{cite key="B25-entropy-24-00107" doi="10.1016/S0022-5193(69)80016-0" pmid="4390734" label="25." text="25."}}  (1969). Wolpert L. Positional information and the spatial pattern of cellular differentiation. J. Theor. Biol. 1969;25:1–47. doi: 10.1016/S0022-5193(69)80016-0.
+- {{cite key="B26-entropy-24-00107" label="26." text="26."}}  (1968). Wolpert L. In: The French Flag Problem: A Contribution to the Discussion on Pattern Deve Lopment and Regulation, towards a Theoretical Biology. Waddington C.H., editor. Volume 1 Edinburgh University Press; Edinburgh, UK: 1968.
+- {{cite key="B27-entropy-24-00107" doi="10.1242/dev.185967" pmid="31862794" label="27." text="27."}}  (2019). Sharpe J. Wolpert’s French Flag: What’s the problem? Development. 2019;146:dev185967. doi: 10.1242/dev.185967.
+- {{cite key="B28-entropy-24-00107" doi="10.1038/scientificamerican0777-66" pmid="897657" label="28." text="28."}}  (1977). Bryant P.J., Bryant S.V., French V. Biological regeneration and pattern formation. Sci. Am. 1977;237:66–81. doi: 10.1038/scientificamerican0777-66.
+- {{cite key="B29-entropy-24-00107" doi="10.1111/j.1440-169X.2007.00919.x" pmid="17335428" label="29." text="29."}}  (2007). Agata K., Saito Y., Nakajima E. Unifying principles of regeneration I: Epimorphosis versus morphallaxis. Dev. Growth Differ. 2007;49:73–78. doi: 10.1111/j.1440-169X.2007.00919.x.
+- {{cite key="B30-entropy-24-00107" doi="10.1242/dev.159525" pmid="29523654" label="30." text="30."}}  (2018). Martinez Arias A., Steventon B. On the nature and function of organizers. Development. 2018;145:dev159525. doi: 10.1242/dev.159525.
+- {{cite key="B31-entropy-24-00107" doi="10.1016/S0022-5193(76)80131-2" pmid="940335" label="31." text="31."}}  (1976). Cooke J., Zeeman E.C. A Clock and Wavefront Model for Control of the Number of Repeated Structures during Animal Morphogenesis. J. Theor. Biol. 1976;58:455–476. doi: 10.1016/S0022-5193(76)80131-2.
+- {{cite key="B32-entropy-24-00107" doi="10.1016/S0092-8240(05)80008-4" pmid="2185858" label="32." text="32."}}  (1990). Turing A.M. The chemical basis of morphogenesis. Bull. Math. Biol. 1990;52:153–197. doi: 10.1016/S0092-8240(05)80008-4.
+- {{cite key="B33-entropy-24-00107" doi="10.1093/bib/bbq017" pmid="20513669" label="33." text="33."}}  (2011). Azuaje F. Computational discrete models of tissue growth and regeneration. Brief. Bioinform. 2011;12:64–77. doi: 10.1093/bib/bbq017.
+- {{cite key="B34-entropy-24-00107" label="34." text="34."}}  (2018). Minh-Thai T.N., Aryal J., Samarasinghe S., Levin M. AI 2018: Advances in Artificial Intelligence. Springer; New York, NY, USA: 2018. A Computational Framework for Autonomous Self-repair Systems; pp. 153–159.
+- {{cite key="B35-entropy-24-00107" doi="10.1080/17445760.2016.1185521" label="35." text="35."}}  (2016). De A., Chakravarthy V.S., Levin M. A computational model of planarian regeneration. Int. J. Parallel Emergent Distrib. Syst. 2016;32:331–347. doi: 10.1080/17445760.2016.1185521.
+- {{cite key="B36-entropy-24-00107" doi="10.1007/s10441-015-9249-9" pmid="25822060" label="36." text="36."}}  (2015). Tosenberger A., Bessonov N., Levin M., Reinberg N., Volpert V., Morozova N. A conceptual model of morphogenesis and regeneration. Acta Biotheor. 2015;63:283–294. doi: 10.1007/s10441-015-9249-9.
+- {{cite key="B37-entropy-24-00107" doi="10.1371/journal.pone.0118091" pmid="25695252" label="37." text="37."}}  (2015). Bessonov N., Levin M., Morozova N., Reinberg N., Tosenberger A., Volpert V. On a Model of Pattern Regeneration Based on Cell Memory. PLoS ONE. 2015;10:e0118091. doi: 10.1371/journal.pone.0118091.
+- {{cite key="B38-entropy-24-00107" doi="10.4103/1673-5374.165216" pmid="26889161" label="38." text="38."}}  (2015). Bessonov N., Levin M., Morozova N., Reinberg N., Tosenberger A., Volpert V. Target morphology and cell memory: A model of regenerative pattern formation. Neural Regen. Res. 2015;10:1901–1905. doi: 10.4103/1673-5374.165216.
+- {{cite key="B39-entropy-24-00107" doi="10.1098/rsif.2013.0918" pmid="24402915" label="39." text="39."}}  (2014). Lobo D., Solano M., Bubenik G.A., Levin M. A linear-encoding model explains the variability of the target morphology in regeneration. J. R. Soc. Interface. 2014;11:20130918. doi: 10.1098/rsif.2013.0918.
+- {{cite key="B40-entropy-24-00107" doi="10.1016/j.tcs.2015.07.002" label="40." text="40."}}  (2016). Harrington K.I.S. A circuit basis for morphogenesis. Theor. Comput. Sci. 2016;633:28–36. doi: 10.1016/j.tcs.2015.07.002.
+- {{cite key="B41-entropy-24-00107" doi="10.1126/science.357.6346.22" pmid="28684483" label="41." text="41."}}  (2017). Voosen P. The AI Detectives. Science. 2017;357:22–27. doi: 10.1126/science.357.6346.22.
+- {{cite key="B42-entropy-24-00107" doi="10.1111/cogs.12142" pmid="25039535" label="42." text="42."}}  (2015). Beer R.D., Williams P.L. Information processing and dynamics in minimally cognitive agents. Cogn. Sci. 2015;39:1–38. doi: 10.1111/cogs.12142.
+- {{cite key="B43-entropy-24-00107" doi="10.1146/annurev-conmatphys-031214-014803" label="43." text="43."}}  (2016). Tkačik G., Bialek W. Information processing in living systems. Annu. Rev. Condens. Matter Phys. 2016;7:89–117. doi: 10.1146/annurev-conmatphys-031214-014803.
+- {{cite key="B44-entropy-24-00107" doi="10.1007/s11538-006-9141-5" pmid="17083004" label="44." text="44."}}  (2007). Gatenby R.A., Frieden B.R. Information theory in living systems, methods, applications, and challenges. Bull. Math. Biol. 2007;69:635–657. doi: 10.1007/s11538-006-9141-5.
+- {{cite key="B45-entropy-24-00107" doi="10.1016/j.plrev.2015.09.002" pmid="26429630" label="45." text="45."}}  (2015). Mannino M., Bressler S.L. Foundational perspectives on causality in large-scale brain networks. Phys. Life Rev. 2015;15:107–123. doi: 10.1016/j.plrev.2015.09.002.
+- {{cite key="B46-entropy-24-00107" doi="10.1371/journal.pone.0032466" pmid="22438878" label="46." text="46."}}  (2012). Chicharro D., Ledberg A. When two become one: The limits of causality analysis of brain dynamics. PLoS ONE. 2012;7:e32466. doi: 10.1371/journal.pone.0032466.
+- {{cite key="B47-entropy-24-00107" doi="10.1016/S1053-8119(03)00202-7" pmid="12948688" label="47." text="47."}}  (2003). Friston K.J., Harrison L., Penny W. Dynamic causal modelling. Neuroimage. 2003;19:1273–1302. doi: 10.1016/S1053-8119(03)00202-7.
+- {{cite key="B48-entropy-24-00107" doi="10.3390/e23010018" pmid="33375658" label="48." text="48."}}  (2021). Linardatos P., Papastefanopoulos V., Kotsiantis S. Explainable ai: A review of machine learning interpretability methods. Entropy. 2021;23:18. doi: 10.3390/e23010018.
+- {{cite key="B49-entropy-24-00107" label="49." text="49."}}  (). Simonyan K., Vedaldi A., Zisserman A. Deep inside convolutional networks: Visualising image classification models and saliency maps. arXiv. 20131312.6034
+- {{cite key="B50-entropy-24-00107" label="50." text="50."}}  (2019). Fong R., Patrick M., Vedaldi A. Understanding Deep Networks Via Extremal Perturbations and Smooth Masks; Proceedings of the IEEE/CVF International Conference on Computer Vision; Seoul, Korea. 27 October–2 November 2019; pp. 2950–2958.
+- {{cite key="B51-entropy-24-00107" label="51." text="51."}}  (). Hernández A., Amigó J.M. Differentiable programming and its applications to dynamical systems. arXiv. 20191912.08168
+- {{cite key="B52-entropy-24-00107" doi="10.1016/j.semcdb.2015.06.001" pmid="26051324" label="52." text="52."}}  (2015). Durston A.J., Zhu K. A time space translation hypothesis for vertebrate axial patterning. Semin. Cell Dev. Biol. 2015;42:86–93. doi: 10.1016/j.semcdb.2015.06.001.
+- {{cite key="B53-entropy-24-00107" doi="10.1016/j.ygeno.2009.11.002" pmid="19944143" label="53." text="53."}}  (2010). Durston A.J., Jansen H.J., Wacker S.A. Review: Time-space translation regulates trunk axial patterning in the early vertebrate embryo. Genomics. 2010;95:250–255. doi: 10.1016/j.ygeno.2009.11.002.
+- {{cite key="B54-entropy-24-00107" doi="10.1007/978-3-319-46095-6_6" pmid="27975274" label="54." text="54."}}  (2017). Houston D.W. Vertebrate Axial Patterning: From Egg to Asymmetry. Adv. Exp. Med. Biol. 2017;953:209–306. doi: 10.1007/978-3-319-46095-6_6.
+- {{cite key="B55-entropy-24-00107" doi="10.1016/j.ydbio.2017.03.006" pmid="28283405" label="55." text="55."}}  (2017). Delgado I., Torres M. Coordination of limb development by crosstalk among axial patterning pathways. Dev. Biol. 2017;429:382–386. doi: 10.1016/j.ydbio.2017.03.006.
+- {{cite key="B56-entropy-24-00107" doi="10.1101/cshperspect.a000463" pmid="20066073" label="56." text="56."}}  (2009). Bode H.R. Axial patterning in hydra. Cold Spring Harb. Perspect. Biol. 2009;1:a000463. doi: 10.1101/cshperspect.a000463.
+- {{cite key="B57-entropy-24-00107" doi="10.1387/ijdb.072380tw" pmid="17891713" label="57." text="57."}}  (2007). Whitfield T.T., Hammond K.L. Axial patterning in the developing vertebrate inner ear. Int. J. Dev. Biol. 2007;51:507–520. doi: 10.1387/ijdb.072380tw.
+- {{cite key="B58-entropy-24-00107" doi="10.1002/dvdy.21286" pmid="17685480" label="58." text="58."}}  (2007). Wellik D.M. Hox patterning of the vertebrate axial skeleton. Dev. Dyn. 2007;236:2454–2463. doi: 10.1002/dvdy.21286.
+- {{cite key="B59-entropy-24-00107" doi="10.1016/S0959-437X(00)00103-9" pmid="10889056" label="59." text="59."}}  (2000). Bowman J.L. Axial patterning in leaves and other lateral organs. Curr. Opin. Genet. Dev. 2000;10:399–404. doi: 10.1016/S0959-437X(00)00103-9.
+- {{cite key="B60-entropy-24-00107" pmid="8877451" label="60." text="60."}}  (1996). Stocum D.L. A conceptual framework for analyzing axial patterning in regenerating urodele limbs. Int. J. Dev. Biol. 1996;40:773–783.
+- {{cite key="B61-entropy-24-00107" doi="10.1002/dneu.22405" pmid="27265625" label="61." text="61."}}  (2017). Mathews J., Levin M. Gap junctional signaling in pattern regulation: Physiological network connectivity instructs growth and form. Dev. Neurobiol. 2017;77:643–673. doi: 10.1002/dneu.22405.
+- {{cite key="B62-entropy-24-00107" label="62." text="62."}}  (2007). Pandit N.K. Introduction to the Pharmaceutical Sciences. Lippincott Williams & Wilkins; Philadelphia, PA, USA: 2007.
+- {{cite key="B63-entropy-24-00107" doi="10.1073/pnas.0901923106" pmid="19706392" label="63." text="63."}}  (2009). Palacios-Prado N., Bukauskas F.F. Heterotypic gap junction channels as voltage-sensitive valves for intercellular signaling. Proc. Natl. Acad. Sci. USA. 2009;106:14855–14860. doi: 10.1073/pnas.0901923106.
+- {{cite key="B64-entropy-24-00107" label="64." text="64."}}  (2002). Roberts K., Alberts B., Johnson A., Walter P., Hunt T. Molecular Biology of the Cell. Garland Science; New York, NY, USA: 2002.
+- {{cite key="B65-entropy-24-00107" doi="10.1016/j.ydbio.2020.08.009" pmid="32882234" label="65." text="65."}}  (2020). Bischof J., Day M.E., Miller K.A., LaPalme J.V., Levin M. Nervous system and tissue polarity dynamically adapt to new morphologies in planaria. Dev. Biol. 2020;467:51–65. doi: 10.1016/j.ydbio.2020.08.009.
+- {{cite key="B66-entropy-24-00107" doi="10.1371/journal.pcbi.1006904" pmid="30990801" label="66." text="66."}}  (2019). Pietak A., Bischof J., LaPalme J., Morokuma J., Levin M. Neural control of body-plan axis in regenerating planaria. PLoS Comput. Biol. 2019;15:e1006904. doi: 10.1371/journal.pcbi.1006904.
+- {{cite key="B67-entropy-24-00107" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="67." text="67."}}  (2021). Levin M. Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer. Cell. 2021;184:1971–1989. doi: 10.1016/j.cell.2021.02.034.
+- {{cite key="B68-entropy-24-00107" label="68." text="68."}}  (2019). Paszke A., Gross S., Massa F., Lerer A., Bradbury J., Chanan G., Killeen T., Lin Z., Gimelshein N., Antiga L. Pytorch: An imperative style, high-performance deep learning library. Adv. Neural Inf. Processing Syst. 2019;32:8026–8037.
+- {{cite key="B69-entropy-24-00107" doi="10.1038/nature10011" pmid="21562557" label="69." text="69."}}  (2011). Liu Y.-Y., Slotine J.-J., Barabási A.-L. Controllability of complex networks. Nature. 2011;473:167–173. doi: 10.1038/nature10011.
+- {{cite key="B70-entropy-24-00107" doi="10.1371/journal.pcbi.1003109" pmid="23874167" label="70." text="70."}}  (2013). Brush E.R., Krakauer D.C., Flack J.C. A family of algorithms for computing consensus about node state from network data. PLoS Comput. Biol. 2013;9:e1003109. doi: 10.1371/journal.pcbi.1003109.
+- {{cite key="B71-entropy-24-00107" label="71." text="71."}}  (2017). Manicka S.V.S. The Role of Canalization in the Spreading of Perturbations in Boolean Networks. Indiana University; Bloomington, IN, USA: 2017.
+- {{cite key="B72-entropy-24-00107" label="72." text="72."}}  (2014). Lizier J.T., Prokopenko M., Zomaya A.Y. Guided Self-Organization: Inception. Springer; New York, NY, USA: 2014. A framework for the local information dynamics of distributed computation in complex systems; pp. 115–158.
+- {{cite key="B73-entropy-24-00107" doi="10.1242/dev.02772" pmid="17259302" label="73." text="73."}}  (2007). Wang Y., Nathans J. Tissue/planar cell polarity in vertebrates: New insights and new questions. Development. 2007;134:647–658. doi: 10.1242/dev.02772.
+- {{cite key="B74-entropy-24-00107" doi="10.1016/S0047-6374(03)00089-7" pmid="12782415" label="74." text="74."}}  (2003). Aranda-Anzaldo A., Dent M.A. Developmental noise, ageing and cancer. Mech. Ageing Dev. 2003;124:711–720. doi: 10.1016/S0047-6374(03)00089-7.
+- {{cite key="B75-entropy-24-00107" doi="10.1242/jeb.089698" pmid="24353202" label="75." text="75."}}  (2014). Woods H.A. Mosaic physiology from developmental noise: Within-organism physiological diversity as an alternative to phenotypic plasticity and phenotypic flexibility. Pt 1J. Exp. Biol. 2014;217:35–45. doi: 10.1242/jeb.089698.
+- {{cite key="B76-entropy-24-00107" doi="10.1038/290775a0" pmid="7219562" label="76." text="76."}}  (1981). Cooke J. Scale of body pattern adjusts to available cell number in amphibian embryos. Nature. 1981;290:775–778. doi: 10.1038/290775a0.
+- {{cite key="B77-entropy-24-00107" doi="10.1002/jez.1401000310" pmid="21010861" label="77." text="77."}}  (1945). Fankhauser G. Maintenance of normal structure in heteroploid salamander larvae, through compensation of changes in cell size by adjustment of cell number and cell shape. J. Exp. Zool. 1945;100:445–455. doi: 10.1002/jez.1401000310.
+- {{cite key="B78-entropy-24-00107" doi="10.1073/pnas.2112672118" pmid="34845026" label="78." text="78."}}  (2021). Kriegman S., Blackiston D., Levin M., Bongard J. Kinematic self-replication in reconfigurable organisms. Proc. Natl. Acad. Sci. USA. 2021;118:e2112672118. doi: 10.1073/pnas.2112672118.
+- {{cite key="B79-entropy-24-00107" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="79." text="79."}}  (2021). Blackiston D., Lederer E., Kriegman S., Garnier S., Bongard J., Levin M. A cellular platform for the development of synthetic living machines. Sci. Robot. 2021;6:eabf1571. doi: 10.1126/scirobotics.abf1571.
+- {{cite key="B80-entropy-24-00107" doi="10.1111/evo.12337" pmid="24351058" label="80." text="80."}}  (2014). Watson R.A., Wagner G.P., Pavlicev M., Weinreich D.M., Mills R. The evolution of phenotypic correlations and “developmental memory”. Evolution. 2014;68:1124–1138. doi: 10.1111/evo.12337.
+- {{cite key="B81-entropy-24-00107" doi="10.1371/journal.pcbi.1000206" pmid="18989390" label="81." text="81."}}  (2008). Parter M., Kashtan N., Alon U. Facilitated variation: How evolution learns from past environments to generalize to new environments. PLoS Comput. Biol. 2008;4:e1000206. doi: 10.1371/journal.pcbi.1000206.
+- {{cite key="B82-entropy-24-00107" doi="10.1073/pnas.0701035104" pmid="17494755" label="82." text="82."}}  (2007). Gerhart J., Kirschner M. The theory of facilitated variation. Proc. Natl. Acad. Sci. USA. 2007;104((Suppl. S1)):8582–8589. doi: 10.1073/pnas.0701035104.
+- {{cite key="B83-entropy-24-00107" doi="10.1146/annurev-ecolsys-121415-032409" pmid="28966564" label="83." text="83."}}  (2016). Melo D., Porto A., Cheverud J.M., Marroig G. Modularity: Genes, development, and evolution. Annu. Rev. Ecol. Evol. Syst. 2016;47:463–486. doi: 10.1146/annurev-ecolsys-121415-032409.
+- {{cite key="B84-entropy-24-00107" doi="10.1145/1940721.1944826" label="84." text="84."}}  (2011). Mitchell M. Ubiquity symposium: Biological computation. Ubiquity. 2011;2011:1–7. doi: 10.1145/1940721.1944826.
+- {{cite key="B85-entropy-24-00107" doi="10.1016/j.ydbio.2020.01.010" pmid="31981561" label="85." text="85."}}  (2020). Tung A., Levin M. Extra-genomic instructive influences in morphogenesis: A review of external signals that regulate growth and form. Dev. Biol. 2020;461:1–12. doi: 10.1016/j.ydbio.2020.01.010.
+- {{cite key="B86-entropy-24-00107" doi="10.1038/35011540" pmid="10591225" label="86." text="86."}}  (1999). Hartwell L.H., Hopfield J.J., Leibler S., Murray A.W. From molecular to modular cell biology. Nature. 1999;402:C47–C52. doi: 10.1038/35011540.
+- {{cite key="B87-entropy-24-00107" label="87." text="87."}}  (). Kolchinsky A., Rocha L.M. Prediction and modularity in dynamical systems. arXiv. 20111106.3703
+- {{cite key="B88-entropy-24-00107" doi="10.1371/journal.pone.0055946" pmid="23520449" label="88." text="88."}}  (2013). Marques-Pita M., Rocha L.M. Canalization and control in automata networks: Body segmentation in Drosophila melanogaster. PLoS ONE. 2013;8:e55946. doi: 10.1371/journal.pone.0055946.
+- {{cite key="B89-entropy-24-00107" doi="10.1098/rsfs.2021.0011" pmid="34055307" label="89." text="89."}}  (2021). Jaeger J., Monk N. Dynamical modules in metabolism, cell and developmental biology. Interface Focus. 2021;11:20210011. doi: 10.1098/rsfs.2021.0011.
+- {{cite key="B90-entropy-24-00107" doi="10.1016/j.isci.2021.102131" pmid="33748699" label="90." text="90."}}  (2021). Biswas S., Manicka S., Hoel E., Levin M. Gene regulatory networks exhibit several kinds of memory: Quantification of memory in biological and random transcriptional networks. Iscience. 2021;24:102131. doi: 10.1016/j.isci.2021.102131.
+- {{cite key="B91-entropy-24-00107" doi="10.3390/info5030424" label="91." text="91."}}  (2014). Walker S.I. Top-down causation and the rise of information in the emergence of life. Information. 2014;5:424–439. doi: 10.3390/info5030424.
+- {{cite key="B92-entropy-24-00107" doi="10.1073/pnas.2022598118" pmid="33737396" label="92." text="92."}}  (2021). Gates A.J., Correia R.B., Wang X., Rocha L.M. The effective graph reveals redundancy, canalization, and control pathways in biochemical regulation and signaling. Proc. Natl. Acad. Sci. USA. 2021;118:e2022598118. doi: 10.1073/pnas.2022598118
+- {{cite key="B93-entropy-24-00107" doi="10.1016/j.conb.2016.01.012" pmid="26874472" label="93." text="93."}}  (2016). Daniels B.C., Ellison C.J., Krakauer D.C., Flack J.C. Quantifying collectivity. Curr. Opin. Neurobiol. 2016;37:106–113. doi: 10.1016/j.conb.2016.01.012.
+- {{cite key="B94-entropy-24-00107" doi="10.1098/rsta.2016.0338" pmid="29133440" label="94." text="94."}}  (2017). Flack J.C. Coarse-graining as a downward causation mechanism. Philos. Trans. A Math. Phys. Eng. Sci. 2017;375:20160338. doi: 10.1098/rsta.2016.0338.
+- {{cite key="B95-entropy-24-00107" doi="10.3390/e19050188" label="95." text="95."}}  (2017). Hoel E. When the Map Is Better Than the Territory. Entropy. 2017;19:188. doi: 10.3390/e19050188.
+- {{cite key="B96-entropy-24-00107" doi="10.1155/2020/8932526" label="96." text="96."}}  (2020). Klein B., Hoel E. The Emergence of Informative Higher Scales in Complex Networks. Complexity. 2020;2020:1–12. doi: 10.1155/2020/8932526.
+- {{cite key="B97-entropy-24-00107" doi="10.1109/TCDS.2018.2876090" label="97." text="97."}}  (2018). Kim H., Sayama H. The role of criticality of gene regulatory networks in morphogenesis. IEEE Trans. Cogn. Dev. Syst. 2018;12:390–400. doi: 10.1109/TCDS.2018.2876090.
+- {{cite key="B98-entropy-24-00107" doi="10.1103/PhysRevLett.121.138102" pmid="30312104" label="98." text="98."}}  (2018). Daniels B.C., Kim H., Moore D., Zhou S., Smith H.B., Karas B., Kauffman S.A., Walker S.I. Criticality Distinguishes the Ensemble of Biological Regulatory Networks. Phys. Rev. Lett. 2018;121:138102. doi: 10.1103/PhysRevLett.121.138102.

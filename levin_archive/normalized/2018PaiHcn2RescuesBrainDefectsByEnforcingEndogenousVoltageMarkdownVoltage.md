@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2018PaiHcn2RescuesBrainDefectsByEnforcingEndo
 quality: "ok"
 quality_reasons: ""
 ---
-
 # HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns
 
 ## Abstract
@@ -166,25 +165,17 @@ CAS PubMed PubMed Central Google Scholar
 
 Parrini, E., Conti, V., Dobyns, W. B. & Guerrini, R. Genetic basis of brain malformations. Mol. Syndromol. 7 , 220–233 2016.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Doganli, C., Beck, H. C., Ribera, A. B., Oxvig, C. & Lykke-Hartmann, K. alpha3Na+/K+-ATPase deficiency causes brain ventricle dilation and abrupt embryonic motility in zebrafish. J. Biol. Chem. 288 , 8862–8874 2013. M112.421529 [pii]. Article CAS PubMed PubMed Central Google Scholar
 
 Doganli, C., Beck, H. C., Ribera, A. B., Oxvig, C. & Lykke-Hartmann, K. alpha3Na+/K+-ATPase deficiency causes brain ventricle dilation and abrupt embryonic motility in zebrafish. J. Biol. Chem. 288 , 8862–8874 2013. M112.421529 [pii].
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Goldman, S., O’Brien, L. M., Filipek, P. A., Rapin, I. & Herbert, M. R. Motor stereotypies and volumetric brain alterations in children with Autistic Disorder. Res. Autism Spectr. Disord. 7 , 82–92 2013. Article PubMed PubMed Central Google Scholar
 
 Goldman, S., O’Brien, L. M., Filipek, P. A., Rapin, I. & Herbert, M. R. Motor stereotypies and volumetric brain alterations in children with Autistic Disorder. Res. Autism Spectr. Disord. 7 , 82–92 2013.
 
-Article PubMed PubMed Central Google Scholar
-
 - Pratt, K. G. & Khakhalin, A. S. Modeling human neurodevelopmental disorders in the Xenopus tadpole: from mechanisms to therapeutic targets. Dis. Model Mech. 6 , 1057–1065 2013. Article PubMed PubMed Central Google Scholar
 
 Pratt, K. G. & Khakhalin, A. S. Modeling human neurodevelopmental disorders in the Xenopus tadpole: from mechanisms to therapeutic targets. Dis. Model Mech. 6 , 1057–1065 2013.
-
-Article PubMed PubMed Central Google Scholar
 
 - Nuccitelli, R. Endogenous electric fields in embryos during development, regeneration and wound healing. Radiat. Prot. Dosim. 106 , 375–383 2003. Article CAS Google Scholar
 
@@ -196,13 +187,9 @@ Article CAS Google Scholar
 
 Jaffe, L. F. Control of development by steady ionic currents. Fed. Proc. 40 , 125–127 1981.
 
-CAS PubMed Google Scholar
-
 - McCaig, C. D., Rajnicek, A. M., Song, B. & Zhao, M. Controlling cell behavior electrically: current views and future potential. Physiol. Rev. 85 , 943–978 2005. Article PubMed Google Scholar
 
 McCaig, C. D., Rajnicek, A. M., Song, B. & Zhao, M. Controlling cell behavior electrically: current views and future potential. Physiol. Rev. 85 , 943–978 2005.
-
-Article PubMed Google Scholar
 
 - Levin, M. Molecular bioelectricity in developmental biology: New tools and recent discoveries: Control of cell behavior and pattern formation by transmembrane potential gradients. Bioessays , {{cite key="10.1002/bies.201100136" doi="10.1002/bies.201100136" text="10.1002/bies.201100136"}} 2012.
 
@@ -212,13 +199,9 @@ Levin, M. Molecular bioelectricity in developmental biology: New tools and recen
 
 Levin, M. Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration. J. Physiol. 592 , 2295–2305 2014.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Levin, M. Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities. Wiley Interdiscip. Rev. Syst. Biol. Med 5 , 657–676 2013. Article CAS PubMed PubMed Central Google Scholar
 
 Levin, M. Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities. Wiley Interdiscip. Rev. Syst. Biol. Med 5 , 657–676 2013.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Pai, V. P. et al. Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation. Regen. (Oxf.) 3 , 3–25 2016. CAS Google Scholar
 
@@ -234,199 +217,133 @@ Pai, V. P. & Levin, M. in Stem Cells: From Basic Research to Therapy , Vol. 1 (F
 
 Bates, E. Ion channels in development and cancer. Annu. Rev. Cell Dev. Biol. 31 , 231–247 2015.
 
-Article CAS PubMed Google Scholar
-
 - Levin, M., Pezzulo, G. & Finkelstein, J. M. Endogenous bioelectric signaling networks: exploiting voltage gradients for control of growth and form. Annu. Rev. Biomed. Eng. 19 , 353–387 2017. Article CAS PubMed Google Scholar
 
 Levin, M., Pezzulo, G. & Finkelstein, J. M. Endogenous bioelectric signaling networks: exploiting voltage gradients for control of growth and form. Annu. Rev. Biomed. Eng. 19 , 353–387 2017.
-
-Article CAS PubMed Google Scholar
 
 - Adams, D. S., Masi, A. & Levin, M. H+pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development 134 , 1323–1335 2007. Article CAS PubMed Google Scholar
 
 Adams, D. S., Masi, A. & Levin, M. H+pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development 134 , 1323–1335 2007.
 
-Article CAS PubMed Google Scholar
-
 - Tseng, A. S., Beane, W. S., Lemire, J. M., Masi, A. & Levin, M. Induction of vertebrate regeneration by a transient sodium current. J. Neurosci. 30 , 13192–13200 2010. Article CAS PubMed PubMed Central Google Scholar
 
 Tseng, A. S., Beane, W. S., Lemire, J. M., Masi, A. & Levin, M. Induction of vertebrate regeneration by a transient sodium current. J. Neurosci. 30 , 13192–13200 2010.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Perathoner, S. et al. Bioelectric signaling regulates size in zebrafish fins. PLoS Genet. 10 , e1004080 2014. Article PubMed PubMed Central Google Scholar
 
 Perathoner, S. et al. Bioelectric signaling regulates size in zebrafish fins. PLoS Genet. 10 , e1004080 2014.
 
-Article PubMed PubMed Central Google Scholar
-
 - Vandenberg, L. N., Morrie, R. D. & Adams, D. S. V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev. Dyn. 240 , 1889–1904 2011. Article CAS PubMed Google Scholar
 
 Vandenberg, L. N., Morrie, R. D. & Adams, D. S. V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev. Dyn. 240 , 1889–1904 2011.
-
-Article CAS PubMed Google Scholar
 
 - Adams, D. S. et al. Bioelectric signalling via potassium channels: a mechanism for craniofacial dysmorphogenesis in KCNJ2-associated Andersen-Tawil Syndrome. J. Physiol. 594 , 3245–3270 2016. Article CAS PubMed PubMed Central Google Scholar
 
 Adams, D. S. et al. Bioelectric signalling via potassium channels: a mechanism for craniofacial dysmorphogenesis in KCNJ2-associated Andersen-Tawil Syndrome. J. Physiol. 594 , 3245–3270 2016.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Aw, S. et al. The ATP-sensitive K(+)-channel (K(ATP)) controls early left-right patterning in Xenopus and chick embryos. Dev. Biol. 346 , 39–53 2010. Article CAS PubMed PubMed Central Google Scholar
 
 Aw, S. et al. The ATP-sensitive K(+)-channel (K(ATP)) controls early left-right patterning in Xenopus and chick embryos. Dev. Biol. 346 , 39–53 2010.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Levin, M., Thorlin, T., Robinson, K. R., Nogi, T. & Mercola, M. Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell 111 , 77–89 2002. Article CAS PubMed Google Scholar
 
 Levin, M., Thorlin, T., Robinson, K. R., Nogi, T. & Mercola, M. Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell 111 , 77–89 2002.
 
-Article CAS PubMed Google Scholar
-
 - Chernet, B. T. & Levin, M. Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. Oncotarget 5 , 3287–3306 2014. Article PubMed PubMed Central Google Scholar
 
 Chernet, B. T. & Levin, M. Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. Oncotarget 5 , 3287–3306 2014.
-
-Article PubMed PubMed Central Google Scholar
 
 - Pitcairn, E. et al. Coordinating heart morphogenesis: a novel role for hyperpolarization-activated cycleic neucleotide-gated (HCN) channels during cardiogenesis in Xenopus laevis . Commun. Integr. Biol. 10 , e1309488 2017. Article PubMed PubMed Central Google Scholar
 
 Pitcairn, E. et al. Coordinating heart morphogenesis: a novel role for hyperpolarization-activated cycleic neucleotide-gated (HCN) channels during cardiogenesis in Xenopus laevis . Commun. Integr. Biol. 10 , e1309488 2017.
 
-Article PubMed PubMed Central Google Scholar
-
 - Lobikin, M., Pare, J. F., Kaplan, D. L. & Levin, M. Selective depolarization of transmembrane potential alters muscle patterning and muscle cell localization in Xenopus laevis embryos. Int. J. Dev. Biol. 59 , 303–311 2015. Article CAS PubMed Google Scholar
 
 Lobikin, M., Pare, J. F., Kaplan, D. L. & Levin, M. Selective depolarization of transmembrane potential alters muscle patterning and muscle cell localization in Xenopus laevis embryos. Int. J. Dev. Biol. 59 , 303–311 2015.
-
-Article CAS PubMed Google Scholar
 
 - Beane, W. S., Morokuma, J., Lemire, J. M. & Levin, M. Bioelectric signaling regulates head and organ size during planarian regeneration. Development 140 , 313–322 2013. Article CAS PubMed PubMed Central Google Scholar
 
 Beane, W. S., Morokuma, J., Lemire, J. M. & Levin, M. Bioelectric signaling regulates head and organ size during planarian regeneration. Development 140 , 313–322 2013.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Pai, V. P., Aw, S., Shomrat, T., Lemire, J. M. & Levin, M. Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development 139 , 313–323 2012. Article CAS PubMed PubMed Central Google Scholar
 
 Pai, V. P., Aw, S., Shomrat, T., Lemire, J. M. & Levin, M. Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development 139 , 313–323 2012.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Pai, V. P. et al. Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation. J. Neurosci. 35 , 4366–4385 2015. Article CAS PubMed PubMed Central Google Scholar
 
 Pai, V. P. et al. Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation. J. Neurosci. 35 , 4366–4385 2015.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Slotkin, T. A. If nicotine is a developmental neurotoxicant in animal studies, dare we recommend nicotine replacement therapy in pregnant women and adolescents? Neurotoxicol. Teratol. 30 , 1–19 2008. Article CAS PubMed Google Scholar
 
 Slotkin, T. A. If nicotine is a developmental neurotoxicant in animal studies, dare we recommend nicotine replacement therapy in pregnant women and adolescents? Neurotoxicol. Teratol. 30 , 1–19 2008.
-
-Article CAS PubMed Google Scholar
 
 - Huizink, A. C. & Mulder, E. J. Maternal smoking, drinking or cannabis use during pregnancy and neurobehavioral and cognitive functioning in human offspring. Neurosci. Biobehav. Rev. 30 , 24–41 2006. Article CAS PubMed Google Scholar
 
 Huizink, A. C. & Mulder, E. J. Maternal smoking, drinking or cannabis use during pregnancy and neurobehavioral and cognitive functioning in human offspring. Neurosci. Biobehav. Rev. 30 , 24–41 2006.
 
-Article CAS PubMed Google Scholar
-
 - Slotkin, T. A. et al. Effects of prenatal nicotine exposure on primate brain development and attempted amelioration with supplemental choline or vitamin C: neurotransmitter receptors, cell signaling and cell development biomarkers in fetal brain regions of rhesus monkeys. Neuropsychopharmacology 30 , 129–144 2005. Article CAS PubMed Google Scholar
 
 Slotkin, T. A. et al. Effects of prenatal nicotine exposure on primate brain development and attempted amelioration with supplemental choline or vitamin C: neurotransmitter receptors, cell signaling and cell development biomarkers in fetal brain regions of rhesus monkeys. Neuropsychopharmacology 30 , 129–144 2005.
-
-Article CAS PubMed Google Scholar
 
 - Velazquez-Ulloa, N. A. A Drosophila model for developmental nicotine exposure. PLoS ONE 12 , e0177710 2017. Article PubMed PubMed Central Google Scholar
 
 Velazquez-Ulloa, N. A. A Drosophila model for developmental nicotine exposure. PLoS ONE 12 , e0177710 2017.
 
-Article PubMed PubMed Central Google Scholar
-
 - Biel, M., Wahl-Schott, C., Michalakis, S. & Zong, X. Hyperpolarization-activated cation channels: from genes to function. Physiol. Rev. 89 , 847–885 2009. Article CAS PubMed Google Scholar
 
 Biel, M., Wahl-Schott, C., Michalakis, S. & Zong, X. Hyperpolarization-activated cation channels: from genes to function. Physiol. Rev. 89 , 847–885 2009.
-
-Article CAS PubMed Google Scholar
 
 - Qu, Y., Whitaker, G. M., Hove-Madsen, L., Tibbits, G. F. & Accili, E. A. Hyperpolarization-activated cyclic nucleotide-modulated ‘HCN’ channels confer regular and faster rhythmicity to beating mouse embryonic stem cells. J. Physiol. 586 , 701–716 2008. Article CAS PubMed Google Scholar
 
 Qu, Y., Whitaker, G. M., Hove-Madsen, L., Tibbits, G. F. & Accili, E. A. Hyperpolarization-activated cyclic nucleotide-modulated ‘HCN’ channels confer regular and faster rhythmicity to beating mouse embryonic stem cells. J. Physiol. 586 , 701–716 2008.
 
-Article CAS PubMed Google Scholar
-
 - Spater, D. et al. A HCN4 + cardiomyogenic progenitor derived from the first heart field and human pluripotent stem cells. Nat. Cell Biol. 15 , 1098–1106 2013. Article PubMed Google Scholar
 
 Spater, D. et al. A HCN4 + cardiomyogenic progenitor derived from the first heart field and human pluripotent stem cells. Nat. Cell Biol. 15 , 1098–1106 2013.
-
-Article PubMed Google Scholar
 
 - Yasui, K. et al. I f current and spontaneous activity in mouse embryonic ventricular myocytes. Circ. Res. 88 , 536–542 2001. Article CAS PubMed Google Scholar
 
 Yasui, K. et al. I f current and spontaneous activity in mouse embryonic ventricular myocytes. Circ. Res. 88 , 536–542 2001.
 
-Article CAS PubMed Google Scholar
-
 - Vicente-Steijn, R. et al. Funny current channel HCN4 delineates the developing cardiac conduction system in chicken heart. Heart Rhythm 8 , 1254–1263 2011. Article PubMed Google Scholar
 
 Vicente-Steijn, R. et al. Funny current channel HCN4 delineates the developing cardiac conduction system in chicken heart. Heart Rhythm 8 , 1254–1263 2011.
-
-Article PubMed Google Scholar
 
 - Zuber, M. E. Eye field specification in Xenopus laevis. Curr. Top. Dev. Biol. 93 , 29–60 2010. Article PubMed Google Scholar
 
 Zuber, M. E. Eye field specification in Xenopus laevis. Curr. Top. Dev. Biol. 93 , 29–60 2010.
 
-Article PubMed Google Scholar
-
 - Fuhrmann, S. Eye morphogenesis and patterning of the optic vesicle. Curr. Top. Dev. Biol. 93 , 61–84 2010. Article PubMed PubMed Central Google Scholar
 
 Fuhrmann, S. Eye morphogenesis and patterning of the optic vesicle. Curr. Top. Dev. Biol. 93 , 61–84 2010.
-
-Article PubMed PubMed Central Google Scholar
 
 - Burger, C. & Ribera, A. B. Xenopus spinal neurons express Kv2 potassium channel transcripts during embryonic development. J. Neurosci. 16 , 1412–1421 1996. CAS PubMed Google Scholar
 
 Burger, C. & Ribera, A. B. Xenopus spinal neurons express Kv2 potassium channel transcripts during embryonic development. J. Neurosci. 16 , 1412–1421 1996.
 
-CAS PubMed Google Scholar
-
 - Pietak, A. & Levin, M. Exploring instructive physiological signaling with the bioelectric tissue simulation engine. Front Bioeng. Biotechnol. 4 , 55 2016. Article PubMed PubMed Central Google Scholar
 
 Pietak, A. & Levin, M. Exploring instructive physiological signaling with the bioelectric tissue simulation engine. Front Bioeng. Biotechnol. 4 , 55 2016.
-
-Article PubMed PubMed Central Google Scholar
 
 - Harris, A. L., Spray, D. C. & Bennett, M. V. Control of intercellular communication by voltage dependence of gap junctional conductance. J. Neurosci. 3 , 79–100 1983. CAS PubMed Google Scholar
 
 Harris, A. L., Spray, D. C. & Bennett, M. V. Control of intercellular communication by voltage dependence of gap junctional conductance. J. Neurosci. 3 , 79–100 1983.
 
-CAS PubMed Google Scholar
-
 - Charbonnier, F. et al. Specific activation of the acetylcholine receptor subunit genes by MyoD family proteins. J. Biol. Chem. 278 , 33169–33174 2003. Article CAS PubMed Google Scholar
 
 Charbonnier, F. et al. Specific activation of the acetylcholine receptor subunit genes by MyoD family proteins. J. Biol. Chem. 278 , 33169–33174 2003.
-
-Article CAS PubMed Google Scholar
 
 - Papke, R. L., Dwoskin, L. P. & Crooks, P. A. The pharmacological activity of nicotine and nornicotine on nAChRs subtypes: relevance to nicotine dependence and drug discovery. J. Neurochem. 101 , 160–167 2007. Article CAS PubMed Google Scholar
 
 Papke, R. L., Dwoskin, L. P. & Crooks, P. A. The pharmacological activity of nicotine and nornicotine on nAChRs subtypes: relevance to nicotine dependence and drug discovery. J. Neurochem. 101 , 160–167 2007.
 
-Article CAS PubMed Google Scholar
-
 - Wang, H., Yang, B., Zhang, L., Xu, D. & Wang, Z. Direct block of inward rectifier potassium channels by nicotine. Toxicol. Appl. Pharmacol. 164 , 97–101 2000. Article CAS PubMed Google Scholar
 
 Wang, H., Yang, B., Zhang, L., Xu, D. & Wang, Z. Direct block of inward rectifier potassium channels by nicotine. Toxicol. Appl. Pharmacol. 164 , 97–101 2000.
 
-Article CAS PubMed Google Scholar
-
 - Kodirov, S. A., Wehrmeister, M. & Colom, L. V. Modulation of HCN channels in lateral septum by nicotine. Neuropharmacology 81 , 274–282 2014. Article CAS PubMed PubMed Central Google Scholar
 
 Kodirov, S. A., Wehrmeister, M. & Colom, L. V. Modulation of HCN channels in lateral septum by nicotine. Neuropharmacology 81 , 274–282 2014.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Adams, D. S. & Levin, M. Measuring resting membrane potential using the fluorescent voltage reporters DiBAC4(3) and CC2-DMPE. Cold Spring Harb. Protoc. 2012 , 459–464 2012. PubMed PubMed Central Google Scholar
 
@@ -438,25 +355,17 @@ PubMed PubMed Central Google Scholar
 
 Pai, V. P., Lemire, J. M., Chen, Y., Lin, G. & Levin, M. Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS. Int. J. Dev. Biol. 59 , 327–340 2015.
 
-Article CAS PubMed Google Scholar
-
 - Xu, X., Vysotskaya, Z. V., Liu, Q. & Zhou, L. Structural basis for the cAMP-dependent gating in the human HCN4 channel. J. Biol. Chem. 285 , 37082–37091 2010. Article CAS PubMed PubMed Central Google Scholar
 
 Xu, X., Vysotskaya, Z. V., Liu, Q. & Zhou, L. Structural basis for the cAMP-dependent gating in the human HCN4 channel. J. Biol. Chem. 285 , 37082–37091 2010.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Moosmang, S. et al. Cellular expression and functional characterization of four hyperpolarization-activated pacemaker channels in cardiac and neuronal tissues. Eur. J. Biochem. 268 , 1646–1652 2001. Article CAS PubMed Google Scholar
 
 Moosmang, S. et al. Cellular expression and functional characterization of four hyperpolarization-activated pacemaker channels in cardiac and neuronal tissues. Eur. J. Biochem. 268 , 1646–1652 2001.
 
-Article CAS PubMed Google Scholar
-
 - Xue, T., Marban, E. & Li, R. A. Dominant-negative suppression of HCN1- and HCN2-encoded pacemaker currents by an engineered HCN1 construct: insights into structure-function relationships and multimerization. Circ. Res. 90 , 1267–1273 2002. Article CAS PubMed Google Scholar
 
 Xue, T., Marban, E. & Li, R. A. Dominant-negative suppression of HCN1- and HCN2-encoded pacemaker currents by an engineered HCN1 construct: insights into structure-function relationships and multimerization. Circ. Res. 90 , 1267–1273 2002.
-
-Article CAS PubMed Google Scholar
 
 - Werner, S., Rink, J. C., Riedel-Kruse, I. H. & Friedrich, B. M. Shape mode analysis exposes movement patterns in biology: flagella and flatworms as case studies. PLoS. One. 9 , e113083 2014. Article ADS PubMed PubMed Central Google Scholar
 
@@ -480,8 +389,6 @@ Article ADS PubMed PubMed Central Google Scholar
 
 Rothman, G. R., Blackiston, D. J. & Levin, M. Color and intensity discrimination in Xenopus laevis tadpoles. Anim. Cogn. 19 , 911–919 2016.
 
-Article PubMed PubMed Central Google Scholar
-
 - Blackiston, D. J. & Levin, M. Aversive training methods in Xenopus laevis: general principles. Cold Spring Harb Protoc . {{cite key="10.1101/pdb.top068338" doi="10.1101/pdb.top068338" text="10.1101/pdb.top068338"}} 2012.
 
 Blackiston, D. J. & Levin, M. Aversive training methods in Xenopus laevis: general principles. Cold Spring Harb Protoc . {{cite key="10.1101/pdb.top068338" doi="10.1101/pdb.top068338" text="10.1101/pdb.top068338"}} 2012.
@@ -489,8 +396,6 @@ Blackiston, D. J. & Levin, M. Aversive training methods in Xenopus laevis: gener
 - Blackiston, D. J. & Levin, M. Ectopic eyes outside the head in Xenopus tadpoles provide sensory data for light-mediated learning. J. Exp. Biol. 216 , 1031–1040 2013. Article PubMed PubMed Central Google Scholar
 
 Blackiston, D. J. & Levin, M. Ectopic eyes outside the head in Xenopus tadpoles provide sensory data for light-mediated learning. J. Exp. Biol. 216 , 1031–1040 2013.
-
-Article PubMed PubMed Central Google Scholar
 
 - Blackiston, D., Khanh, V. & Levin, M. Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a vertebrate model of induced sensory plasticity. NPJ Regen. Med. 2 10.1038/s41536-017-0012-5 2017.
 
@@ -500,73 +405,49 @@ Blackiston, D., Khanh, V. & Levin, M. Serotonergic stimulation induces nerve gro
 
 Acampora, D. et al. Forebrain and midbrain regions are deleted in Otx2-/- mutants due to a defective anterior neuroectoderm specification during gastrulation. Development 121 , 3279–3290 1995.
 
-CAS PubMed Google Scholar
-
 - Bourguignon, C., Li, J. & Papalopulu, N. XBF-1, a winged helix transcription factor with dual activity, has a role in positioning neurogenesis in Xenopus competent ectoderm. Development 125 , 4889–4900 1998. CAS PubMed Google Scholar
 
 Bourguignon, C., Li, J. & Papalopulu, N. XBF-1, a winged helix transcription factor with dual activity, has a role in positioning neurogenesis in Xenopus competent ectoderm. Development 125 , 4889–4900 1998.
-
-CAS PubMed Google Scholar
 
 - Georgala, P. A., Carr, C. B. & Price, D. J. The role of Pax6 in forebrain development. Dev. Neurobiol. 71 , 690–709 2011. Article CAS PubMed Google Scholar
 
 Georgala, P. A., Carr, C. B. & Price, D. J. The role of Pax6 in forebrain development. Dev. Neurobiol. 71 , 690–709 2011.
 
-Article CAS PubMed Google Scholar
-
 - Muzio, L. & Mallamaci, A. Emx1, emx2 and pax6 in specification, regionalization and arealization of the cerebral cortex. Cereb. Cortex 13 , 641–647 2003. Article PubMed Google Scholar
 
 Muzio, L. & Mallamaci, A. Emx1, emx2 and pax6 in specification, regionalization and arealization of the cerebral cortex. Cereb. Cortex 13 , 641–647 2003.
-
-Article PubMed Google Scholar
 
 - Adams, D. S. & Levin, M. Endogenous voltage gradients as mediators of cell-cell communication: strategies for investigating bioelectrical signals during pattern formation. Cell. Tissue Res. 352 , 95–122 2013. Article CAS PubMed Google Scholar
 
 Adams, D. S. & Levin, M. Endogenous voltage gradients as mediators of cell-cell communication: strategies for investigating bioelectrical signals during pattern formation. Cell. Tissue Res. 352 , 95–122 2013.
 
-Article CAS PubMed Google Scholar
-
 - Wolpert, L. Positional information and pattern formation. Curr. Top. Dev. Biol. 117 , 597–608 2016. Article PubMed Google Scholar
 
 Wolpert, L. Positional information and pattern formation. Curr. Top. Dev. Biol. 117 , 597–608 2016.
-
-Article PubMed Google Scholar
 
 - Tsikolia, N. The role and limits of a gradient based explanation of morphogenesis: a theoretical consideration. Int. J. Dev. Biol. 50 , 333–340 2006. Article CAS PubMed Google Scholar
 
 Tsikolia, N. The role and limits of a gradient based explanation of morphogenesis: a theoretical consideration. Int. J. Dev. Biol. 50 , 333–340 2006.
 
-Article CAS PubMed Google Scholar
-
 - Briscoe, J. & Small, S. Morphogen rules: design principles of gradient-mediated embryo patterning. Development 142 , 3996–4009 2015. Article CAS PubMed PubMed Central Google Scholar
 
 Briscoe, J. & Small, S. Morphogen rules: design principles of gradient-mediated embryo patterning. Development 142 , 3996–4009 2015.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Hernandez-Diaz, S. & Levin, M. Alteration of bioelectrically-controlled processes in the embryo: a teratogenic mechanism for anticonvulsants. Reprod. Toxicol. 47 , 111–114 2014. Article CAS PubMed PubMed Central Google Scholar
 
 Hernandez-Diaz, S. & Levin, M. Alteration of bioelectrically-controlled processes in the embryo: a teratogenic mechanism for anticonvulsants. Reprod. Toxicol. 47 , 111–114 2014.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Masotti, A. et al. Keppen-Lubinsky syndrome is caused by mutations in the inwardly rectifying K + channel encoded by KCNJ6. Am. J. Hum. Genet. 96 , 295–300 2015. Article CAS PubMed PubMed Central Google Scholar
 
 Masotti, A. et al. Keppen-Lubinsky syndrome is caused by mutations in the inwardly rectifying K + channel encoded by KCNJ6. Am. J. Hum. Genet. 96 , 295–300 2015.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Kortum, F. et al. Mutations in KCNH1 and ATP6V1B2 cause Zimmermann-Laband syndrome. Nat. Genet. 47 , 661–667 2015. Article PubMed Google Scholar
 
 Kortum, F. et al. Mutations in KCNH1 and ATP6V1B2 cause Zimmermann-Laband syndrome. Nat. Genet. 47 , 661–667 2015.
 
-Article PubMed Google Scholar
-
 - Veale, E. L., Hassan, M., Walsh, Y., Al-Moubarak, E. & Mathie, A. Recovery of current through mutated TASK3 potassium channels underlying Birk Barel syndrome. Mol. Pharmacol. 85 , 397–407 2014. Article PubMed Google Scholar
 
 Veale, E. L., Hassan, M., Walsh, Y., Al-Moubarak, E. & Mathie, A. Recovery of current through mutated TASK3 potassium channels underlying Birk Barel syndrome. Mol. Pharmacol. 85 , 397–407 2014.
-
-Article PubMed Google Scholar
 
 - Sive, H., Grainger, R. M. and Harland, R. Early development of Xenopus laevis. Cold Spring Harbor Laboratory Press, New {{cite key="York_2000" text="York, 2000"}}.
 
@@ -580,37 +461,25 @@ Nieuwkoop, P.D. & Faber, J. Normal table of Xenopus laevis (Daudin), Ed 2. Amste
 
 Schneider, C. A., Rasband, W. S. & Eliceiri, K. W. NIH Image to ImageJ: 25 years of image analysis. Nat. Methods 9 , 671–675 2012.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Klingenberg, C. P. MorphoJ: an integrated software package for geometric morphometrics. Mol. Ecol. Resour. 11 , 353–357 2011. Article PubMed Google Scholar
 
 Klingenberg, C. P. MorphoJ: an integrated software package for geometric morphometrics. Mol. Ecol. Resour. 11 , 353–357 2011.
-
-Article PubMed Google Scholar
 
 - Rohlich, P. & Szel, A. Photoreceptor cells in the Xenopus retina. Microsc. Res. Tech. 50 , 327–337 2000. Article CAS PubMed Google Scholar
 
 Rohlich, P. & Szel, A. Photoreceptor cells in the Xenopus retina. Microsc. Res. Tech. 50 , 327–337 2000.
 
-Article CAS PubMed Google Scholar
-
 - Pannese, M. et al. The Xenopus homologue of Otx2 is a maternal homeobox gene that demarcates and specifies anterior body regions. Development 121 , 707–720 1995. CAS PubMed Google Scholar
 
 Pannese, M. et al. The Xenopus homologue of Otx2 is a maternal homeobox gene that demarcates and specifies anterior body regions. Development 121 , 707–720 1995.
-
-CAS PubMed Google Scholar
 
 - Eagleson, G. W., Johnson-Meeter, L. J. & Frideres, J. Effects of retinoic acid upon eye field morphogenesis and differentiation. Dev. Dyn. 221 , 350–364 2001. Article CAS PubMed Google Scholar
 
 Eagleson, G. W., Johnson-Meeter, L. J. & Frideres, J. Effects of retinoic acid upon eye field morphogenesis and differentiation. Dev. Dyn. 221 , 350–364 2001.
 
-Article CAS PubMed Google Scholar
-
 - Eagleson, G. W. & Theisen, S. Stage-specific effects of retinoic acid on gene expression during forebrain development. Brain. Res. Bull. 75 , 281–288 2008. Article CAS PubMed Google Scholar
 
 Eagleson, G. W. & Theisen, S. Stage-specific effects of retinoic acid on gene expression during forebrain development. Brain. Res. Bull. 75 , 281–288 2008.
-
-Article CAS PubMed Google Scholar
 
 - Herrera-Rincon, C., Pai, V. P., Moran, K. M., Lemire, J. M. & Levin, M. The brain is required for normal muscle and nerve patterning during early Xenopus development. Nature . Communications 8 , 587 2017. Google Scholar
 
@@ -646,27 +515,15 @@ Nian-Qing Shi
 
 - Vaibhav P. Pai View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Alexis Pietak View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 - Valerie Willocq View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Bin Ye View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 - Nian-Qing Shi View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Michael Levin View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 V.P.P. performed experiments and V.P.P. and M.L. designed the experiments and interpreted data. A.P. designed all models and executed the BETSE computational model, analysis, and interpretation. V.W. assisted with the geometric morphometric analysis. B.Y. performed the HCN2 electrophysiology experiments. N.Q.S. analyzed the HCN2 electrophysiology data and wrote the corresponding manuscript sections. V.P.P. and M.L. wrote the manuscript together, with contributions from A.P.
 

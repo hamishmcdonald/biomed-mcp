@@ -881,8 +881,3 @@ Springer Nature remains neutral with regard to jurisdictional claims in publishe
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 N/A.
-
-## Bibliography
-
-- {{cite key="RoboSoft_2020" text="RoboSoft, 2020"}}
-- {{cite key="RSS_2021" text="RSS, 2021"}}

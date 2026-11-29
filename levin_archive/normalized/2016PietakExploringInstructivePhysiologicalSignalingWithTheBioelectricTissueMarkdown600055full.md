@@ -556,6 +556,8 @@ Barel O. Shalev S. A. Ofir R. Cohen A. Zlotogora J. Shorer Z. et al ( 2008 ). Ma
 
 - 10 Bazant M. Squires T. ( 2004 ). Induced-charge electrokinetic phenomena: theory and microfluidic applications . Phys. Rev. Lett. 92 , 066101 . 10.1103/PhysRevLett.92.066101 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+10
+
 Bazant M. Squires T. ( 2004 ). Induced-charge electrokinetic phenomena: theory and microfluidic applications . Phys. Rev. Lett. 92 , 066101 . 10.1103/PhysRevLett.92.066101
 
 - Pubmed Abstract
@@ -567,6 +569,8 @@ Bazant M. Squires T. ( 2004 ). Induced-charge electrokinetic phenomena: theory a
 - View reference in article
 
 - 11 Beane W. Morokuma J. Lemire J. Levin M. ( 2013 ). Bioelectric signaling regulates head and organ size during planarian regeneration . Development 140 , 313 – 322 . 10.1242/dev.086900 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+11
 
 Beane W. Morokuma J. Lemire J. Levin M. ( 2013 ). Bioelectric signaling regulates head and organ size during planarian regeneration . Development 140 , 313 – 322 . 10.1242/dev.086900
 
@@ -580,6 +584,8 @@ Beane W. Morokuma J. Lemire J. Levin M. ( 2013 ). Bioelectric signaling regulate
 
 - 12 Beane W. S. Morokuma J. Adams D. S. Levin M. ( 2011 ). A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration . Chem. Biol. 18 , 77 – 89 . 10.1016/j.chembiol.2010.11.012 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+12
+
 Beane W. S. Morokuma J. Adams D. S. Levin M. ( 2011 ). A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration . Chem. Biol. 18 , 77 – 89 . 10.1016/j.chembiol.2010.11.012
 
 - Pubmed Abstract
@@ -592,6 +598,8 @@ Beane W. S. Morokuma J. Adams D. S. Levin M. ( 2011 ). A chemical genetics appro
 
 - 13 Beard D. Qian H. ( 2007 ). Relarelation between thermodynamic driving force and one-way fluxes in reversible processes . PLoS ONE 2 : e144 . 10.1371/journal.pone.0000144 CrossRef Google Scholar View reference in article
 
+13
+
 Beard D. Qian H. ( 2007 ). Relarelation between thermodynamic driving force and one-way fluxes in reversible processes . PLoS ONE 2 : e144 . 10.1371/journal.pone.0000144
 
 - CrossRef
@@ -601,6 +609,8 @@ Beard D. Qian H. ( 2007 ). Relarelation between thermodynamic driving force and 
 - View reference in article
 
 - 14 Bendahhou S. Donaldson M. R. Plaster N. M. Tristani-Firouzi M. Fu Y. H. Ptacek L. J. ( 2003 ). Defective potassium channel Kir2.1 trafficking underlies Andersen-Tawil syndrome . J. Biol. Chem. 278 , 51779 – 51785 . 10.1074/jbc.M310278200 Pubmed Abstract CrossRef Google Scholar
+
+14
 
 Bendahhou S. Donaldson M. R. Plaster N. M. Tristani-Firouzi M. Fu Y. H. Ptacek L. J. ( 2003 ). Defective potassium channel Kir2.1 trafficking underlies Andersen-Tawil syndrome . J. Biol. Chem. 278 , 51779 – 51785 . 10.1074/jbc.M310278200
 
@@ -612,6 +622,8 @@ Bendahhou S. Donaldson M. R. Plaster N. M. Tristani-Firouzi M. Fu Y. H. Ptacek L
 
 - 15 Berridge M. ( 2014 ). Ion channels . Cell Signal. Biol. 3 , 1 – 72 . Google Scholar View reference in article
 
+15
+
 Berridge M. ( 2014 ). Ion channels . Cell Signal. Biol. 3 , 1 – 72 .
 
 - Google Scholar
@@ -619,6 +631,8 @@ Berridge M. ( 2014 ). Ion channels . Cell Signal. Biol. 3 , 1 – 72 .
 - View reference in article
 
 - 16 Binggeli R. Weinstein R. ( 1986 ). Membrane potentials and sodium channels: hypotheses for growth regulation and cancer formation based on changes in sodium channels and gap junctions . J. Theor. Biol. 123 , 377 – 401 . 10.1016/S0022-5193(86)80209-0 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+16
 
 Binggeli R. Weinstein R. ( 1986 ). Membrane potentials and sodium channels: hypotheses for growth regulation and cancer formation based on changes in sodium channels and gap junctions . J. Theor. Biol. 123 , 377 – 401 . 10.1016/S0022-5193(86)80209-0
 
@@ -632,6 +646,8 @@ Binggeli R. Weinstein R. ( 1986 ). Membrane potentials and sodium channels: hypo
 
 - 17 Blackiston D. Adams D. S. Lemire J. M. Lobikin M. Levin M. ( 2011 ). Transmembrane potential of glycl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway . Dis. Model Mech. 4 , 67 – 85 . 10.1242/dmm.005561 Pubmed Abstract CrossRef Google Scholar
 
+17
+
 Blackiston D. Adams D. S. Lemire J. M. Lobikin M. Levin M. ( 2011 ). Transmembrane potential of glycl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway . Dis. Model Mech. 4 , 67 – 85 . 10.1242/dmm.005561
 
 - Pubmed Abstract
@@ -641,6 +657,8 @@ Blackiston D. Adams D. S. Lemire J. M. Lobikin M. Levin M. ( 2011 ). Transmembra
 - Google Scholar
 
 - 18 Blackiston D. McLaughlin K. Levin M. ( 2009 ). Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle . Cell Cycle 8 , 3527 – 3536 . 10.4161/cc.8.21.9888 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+18
 
 Blackiston D. McLaughlin K. Levin M. ( 2009 ). Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle . Cell Cycle 8 , 3527 – 3536 . 10.4161/cc.8.21.9888
 
@@ -654,6 +672,8 @@ Blackiston D. McLaughlin K. Levin M. ( 2009 ). Bioelectric controls of cell prol
 
 - 19 Borgens R. Callahan L. Rouleau M. ( 1987 ). Anatomy of axolotl flank integument during limb bud development with special reference to a transcutaneous current predicting limb formation . J. Exp. Zool. 244 , 203 – 214 . 10.1002/jez.1402440204 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+19
+
 Borgens R. Callahan L. Rouleau M. ( 1987 ). Anatomy of axolotl flank integument during limb bud development with special reference to a transcutaneous current predicting limb formation . J. Exp. Zool. 244 , 203 – 214 . 10.1002/jez.1402440204
 
 - Pubmed Abstract
@@ -665,6 +685,8 @@ Borgens R. Callahan L. Rouleau M. ( 1987 ). Anatomy of axolotl flank integument 
 - View reference in article
 
 - 20 Borgens R. B. ( 1984 ). Are limb development and limb regeneration both initiated by an integumentary wounding? A hypothesis . Differentiation 28 , 87 – 93 . 10.1111/j.1432-0436.1984.tb00270.x Pubmed Abstract CrossRef Google Scholar View reference in article
+
+20
 
 Borgens R. B. ( 1984 ). Are limb development and limb regeneration both initiated by an integumentary wounding? A hypothesis . Differentiation 28 , 87 – 93 . 10.1111/j.1432-0436.1984.tb00270.x
 
@@ -678,6 +700,8 @@ Borgens R. B. ( 1984 ). Are limb development and limb regeneration both initiate
 
 - 21 Boutillier A. L. Kienlen-Campard P. Loeffler J. P. ( 1999 ). Depolarization regulates cyclin d1 degradation and neuronal apoptosis: a hypothesis about the role of the ubiquitin/proteasome signalling pathway . Eur. J. Neurosci. 11 , 441 – 448 . 10.1046/j.1460-9568.1999.00451.x Pubmed Abstract CrossRef Google Scholar View reference in article
 
+21
+
 Boutillier A. L. Kienlen-Campard P. Loeffler J. P. ( 1999 ). Depolarization regulates cyclin d1 degradation and neuronal apoptosis: a hypothesis about the role of the ubiquitin/proteasome signalling pathway . Eur. J. Neurosci. 11 , 441 – 448 . 10.1046/j.1460-9568.1999.00451.x
 
 - Pubmed Abstract
@@ -690,6 +714,8 @@ Boutillier A. L. Kienlen-Campard P. Loeffler J. P. ( 1999 ). Depolarization regu
 
 - 22 Bower J. M. Beeman D. ( 2007 ). Constructing realistic neural simulations with genesis . Methods Mol. Biol. 401 , 103 – 125 . 10.1007/978-1-59745-520-6_7 Pubmed Abstract CrossRef Google Scholar
 
+22
+
 Bower J. M. Beeman D. ( 2007 ). Constructing realistic neural simulations with genesis . Methods Mol. Biol. 401 , 103 – 125 . 10.1007/978-1-59745-520-6_7
 
 - Pubmed Abstract
@@ -699,6 +725,8 @@ Bower J. M. Beeman D. ( 2007 ). Constructing realistic neural simulations with g
 - Google Scholar
 
 - 23 Bowman C. Baglioni A. ( 1984 ). Application of the Goldman-Hodgkin-Katz current equation to membrane current-voltage data . J. Theor. Biol. 108 , 1 – 29 . 10.1016/S0022-5193(84)80165-4 Pubmed Abstract CrossRef Google Scholar
+
+23
 
 Bowman C. Baglioni A. ( 1984 ). Application of the Goldman-Hodgkin-Katz current equation to membrane current-voltage data . J. Theor. Biol. 108 , 1 – 29 . 10.1016/S0022-5193(84)80165-4
 
@@ -710,6 +738,8 @@ Bowman C. Baglioni A. ( 1984 ). Application of the Goldman-Hodgkin-Katz current 
 
 - 24 Bronstein-Sitton N. ( 2004 ). Regulating the immune response: the unexpected role of ion channels . Modulator 18 , 1 – 5 . Google Scholar View reference in article
 
+24
+
 Bronstein-Sitton N. ( 2004 ). Regulating the immune response: the unexpected role of ion channels . Modulator 18 , 1 – 5 .
 
 - Google Scholar
@@ -717,6 +747,8 @@ Bronstein-Sitton N. ( 2004 ). Regulating the immune response: the unexpected rol
 - View reference in article
 
 - 25 Cervera J. Alcaraz A. Mafe S. ( 2014 ). Membrane potential bistability in nonexcitable cells as described by inward and outward voltage-gated ion channels . J. Phys. Chem. B 118 , 12444 – 12450 . 10.1021/jp508304h Pubmed Abstract CrossRef Google Scholar View reference in article
+
+25
 
 Cervera J. Alcaraz A. Mafe S. ( 2014 ). Membrane potential bistability in nonexcitable cells as described by inward and outward voltage-gated ion channels . J. Phys. Chem. B 118 , 12444 – 12450 . 10.1021/jp508304h
 
@@ -730,6 +762,8 @@ Cervera J. Alcaraz A. Mafe S. ( 2014 ). Membrane potential bistability in nonexc
 
 - 26 Cervera J. Alcaraz A. Mafe S. ( 2016 ). Bioelectrical signals and ion channels in the modeling of multicellular patterns and cancer biophysics . Sci. Rep. 6 , 20403 . 10.1038/srep20403 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+26
+
 Cervera J. Alcaraz A. Mafe S. ( 2016 ). Bioelectrical signals and ion channels in the modeling of multicellular patterns and cancer biophysics . Sci. Rep. 6 , 20403 . 10.1038/srep20403
 
 - Pubmed Abstract
@@ -741,6 +775,8 @@ Cervera J. Alcaraz A. Mafe S. ( 2016 ). Bioelectrical signals and ion channels i
 - View reference in article
 
 - 27 Cervera J. Manzanares J. A. Mafe S. ( 2015 ). Electrical coupling in ensembles of nonexcitable cells: modeling the spatial map of single cell potentials . J. Phys. Chem. B 119 , 2968 – 2978 . 10.1021/jp512900x Pubmed Abstract CrossRef Google Scholar View reference in article
+
+27
 
 Cervera J. Manzanares J. A. Mafe S. ( 2015 ). Electrical coupling in ensembles of nonexcitable cells: modeling the spatial map of single cell potentials . J. Phys. Chem. B 119 , 2968 – 2978 . 10.1021/jp512900x
 
@@ -754,6 +790,8 @@ Cervera J. Manzanares J. A. Mafe S. ( 2015 ). Electrical coupling in ensembles o
 
 - 28 Chernet B. Levin M. ( 2013 ). Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model . Dis. Model. Mech. 6 , 595 – 607 . 10.1242/dmm.010835 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+28
+
 Chernet B. Levin M. ( 2013 ). Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model . Dis. Model. Mech. 6 , 595 – 607 . 10.1242/dmm.010835
 
 - Pubmed Abstract
@@ -765,6 +803,8 @@ Chernet B. Levin M. ( 2013 ). Transmembrane voltage potential is an essential ce
 - View reference in article
 
 - 29 Chernet B. Levin M. ( 2014 ). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range . Oncotarget 5 , 3287 – 3306 . 10.18632/oncotarget.1935 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+29
 
 Chernet B. Levin M. ( 2014 ). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range . Oncotarget 5 , 3287 – 3306 . 10.18632/oncotarget.1935
 
@@ -778,6 +818,8 @@ Chernet B. Levin M. ( 2014 ). Transmembrane voltage potential of somatic cells c
 
 - 30 Chernet B. T. Fields C. Levin M. ( 2015 ). Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos . Front. Physiol. 5 : 519 . 10.3389/fphys.2014.00519 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+30
+
 Chernet B. T. Fields C. Levin M. ( 2015 ). Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos . Front. Physiol. 5 : 519 . 10.3389/fphys.2014.00519
 
 - Pubmed Abstract
@@ -790,6 +832,8 @@ Chernet B. T. Fields C. Levin M. ( 2015 ). Long-range gap junctional signaling c
 
 - 31 Clements J. Clayton R. Arlon T. ( 1975 ). Computation of the capacitance matrix for systems of dielectric-coated cylindrical conductors . IEEE Trans. Electromagn. Compat. ECM-17 , 238 – 249 . 10.1109/TEMC.1975.303430 CrossRef Google Scholar View reference in article
 
+31
+
 Clements J. Clayton R. Arlon T. ( 1975 ). Computation of the capacitance matrix for systems of dielectric-coated cylindrical conductors . IEEE Trans. Electromagn. Compat. ECM-17 , 238 – 249 . 10.1109/TEMC.1975.303430
 
 - CrossRef
@@ -799,6 +843,8 @@ Clements J. Clayton R. Arlon T. ( 1975 ). Computation of the capacitance matrix 
 - View reference in article
 
 - 32 Costa F. Emilio M. Fernandes P. Gil Ferreira H. Ferreira K. G. ( 1989 ). Determination of ionic permeability coefficients of the plasma membrane of Xenopus laevis oocytes under voltage clamp . J. Physiol. 413 , 199 – 211 . 10.1113/jphysiol.1989.sp017649 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+32
 
 Costa F. Emilio M. Fernandes P. Gil Ferreira H. Ferreira K. G. ( 1989 ). Determination of ionic permeability coefficients of the plasma membrane of Xenopus laevis oocytes under voltage clamp . J. Physiol. 413 , 199 – 211 . 10.1113/jphysiol.1989.sp017649
 
@@ -812,6 +858,8 @@ Costa F. Emilio M. Fernandes P. Gil Ferreira H. Ferreira K. G. ( 1989 ). Determi
 
 - 33 Cross M. Hohenberg P. ( 1993 ). Pattern formation outside of equilibrium . Rev. Mod. Phys. 65 , 851 . 10.1103/RevModPhys.65.851 CrossRef Google Scholar View reference in article
 
+33
+
 Cross M. Hohenberg P. ( 1993 ). Pattern formation outside of equilibrium . Rev. Mod. Phys. 65 , 851 . 10.1103/RevModPhys.65.851
 
 - CrossRef
@@ -822,6 +870,8 @@ Cross M. Hohenberg P. ( 1993 ). Pattern formation outside of equilibrium . Rev. 
 
 - 34 De Loof A. ( 1985 ). The cell as a miniature electrophoresis chamber . Comp. Biochem. Physiol. 80A , 453 – 459 . 10.1016/0300-9629(85)90397-4 CrossRef Google Scholar View reference in article
 
+34
+
 De Loof A. ( 1985 ). The cell as a miniature electrophoresis chamber . Comp. Biochem. Physiol. 80A , 453 – 459 . 10.1016/0300-9629(85)90397-4
 
 - CrossRef
@@ -831,6 +881,8 @@ De Loof A. ( 1985 ). The cell as a miniature electrophoresis chamber . Comp. Bio
 - View reference in article
 
 - 35 Delamere N. Duncan G. ( 1977 ). A comparison of ion concentrations, potentials and conductances of amphibian, bovine and cephalopod lenses . J. Physiol. 272 , 167 – 186 . 10.1113/jphysiol.1977.sp012039 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+35
 
 Delamere N. Duncan G. ( 1977 ). A comparison of ion concentrations, potentials and conductances of amphibian, bovine and cephalopod lenses . J. Physiol. 272 , 167 – 186 . 10.1113/jphysiol.1977.sp012039
 
@@ -844,6 +896,8 @@ Delamere N. Duncan G. ( 1977 ). A comparison of ion concentrations, potentials a
 
 - 36 Djamgoz M. ( 2014 ). Biophysics of cancer: cellular excitability (“celex”) hypothesis of metastasis . J. Clin. Exp. Oncol. S1 , 005 . 10.4172/2324-9110.S1-005 CrossRef Google Scholar View reference in article
 
+36
+
 Djamgoz M. ( 2014 ). Biophysics of cancer: cellular excitability (“celex”) hypothesis of metastasis . J. Clin. Exp. Oncol. S1 , 005 . 10.4172/2324-9110.S1-005
 
 - CrossRef
@@ -854,6 +908,8 @@ Djamgoz M. ( 2014 ). Biophysics of cancer: cellular excitability (“celex”) h
 
 - 37 Doursat R. Sanchez C. ( 2014 ). Growing fine-grained multicellular robots . Soft Rob. 1 , 110 – 121 . 10.1089/soro.2014.0014 CrossRef Google Scholar
 
+37
+
 Doursat R. Sanchez C. ( 2014 ). Growing fine-grained multicellular robots . Soft Rob. 1 , 110 – 121 . 10.1089/soro.2014.0014
 
 - CrossRef
@@ -861,6 +917,8 @@ Doursat R. Sanchez C. ( 2014 ). Growing fine-grained multicellular robots . Soft
 - Google Scholar
 
 - 38 Emmons-Bell M. Durant F. Hammelman J. Bessonov N. Volpert V. Morokuma J. et al ( 2015 ). Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-type girardia dorotocephala flatworms . Int. J. Mol. Sci. 16 , 27865 – 27896 . 10.3390/ijms161126065 Pubmed Abstract CrossRef Google Scholar
+
+38
 
 Emmons-Bell M. Durant F. Hammelman J. Bessonov N. Volpert V. Morokuma J. et al ( 2015 ). Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-type girardia dorotocephala flatworms . Int. J. Mol. Sci. 16 , 27865 – 27896 . 10.3390/ijms161126065
 
@@ -871,6 +929,8 @@ Emmons-Bell M. Durant F. Hammelman J. Bessonov N. Volpert V. Morokuma J. et al (
 - Google Scholar
 
 - 39 Gao J. Sun X. Moore L. White T. Brink P. Mathia R. ( 2011 ). Lens intracellular hydrostatic pressure is generated by the circulation of sodium and modulated by gap junction coupling . J. Gen. Physiol. 137 , 507 – 520 . 10.1085/jgp.201010538 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+39
 
 Gao J. Sun X. Moore L. White T. Brink P. Mathia R. ( 2011 ). Lens intracellular hydrostatic pressure is generated by the circulation of sodium and modulated by gap junction coupling . J. Gen. Physiol. 137 , 507 – 520 . 10.1085/jgp.201010538
 
@@ -884,6 +944,8 @@ Gao J. Sun X. Moore L. White T. Brink P. Mathia R. ( 2011 ). Lens intracellular 
 
 - 40 Geard N. Willadsen K. ( 2009 ). Dynamical approaches to modeling developmental gene regulatory networks . Birth Defects Res. C Embryo Today 87 , 131 – 142 . 10.1002/bdrc.20150 Pubmed Abstract CrossRef Google Scholar
 
+40
+
 Geard N. Willadsen K. ( 2009 ). Dynamical approaches to modeling developmental gene regulatory networks . Birth Defects Res. C Embryo Today 87 , 131 – 142 . 10.1002/bdrc.20150
 
 - Pubmed Abstract
@@ -893,6 +955,8 @@ Geard N. Willadsen K. ( 2009 ). Dynamical approaches to modeling developmental g
 - Google Scholar
 
 - 41 Goodenough D. Paul D. ( 2009 ). Gap junctions . Cold Spring Harb. Perspect. Biol. 1 , a002576 . 10.1101/cshperspect.a002576 Pubmed Abstract CrossRef Google Scholar
+
+41
 
 Goodenough D. Paul D. ( 2009 ). Gap junctions . Cold Spring Harb. Perspect. Biol. 1 , a002576 . 10.1101/cshperspect.a002576
 
@@ -904,6 +968,8 @@ Goodenough D. Paul D. ( 2009 ). Gap junctions . Cold Spring Harb. Perspect. Biol
 
 - 42 Gow N. A. Morris B. M. ( 1995 ). The electric fungus . Bot. J. Scotl. 47 , 263 – 277 . 10.1080/03746609508684833 CrossRef Google Scholar
 
+42
+
 Gow N. A. Morris B. M. ( 1995 ). The electric fungus . Bot. J. Scotl. 47 , 263 – 277 . 10.1080/03746609508684833
 
 - CrossRef
@@ -911,6 +977,8 @@ Gow N. A. Morris B. M. ( 1995 ). The electric fungus . Bot. J. Scotl. 47 , 263 �
 - Google Scholar
 
 - 43 Hamill O. Huguenard J. Prince D. ( 1991 ). Patch-clamp studies of voltage-gated currents in identified neurons of the rat cerebral cortex . Cereb. Cortex 1 , 48 – 61 . 10.1093/cercor/1.1.48 Pubmed Abstract CrossRef Google Scholar
+
+43
 
 Hamill O. Huguenard J. Prince D. ( 1991 ). Patch-clamp studies of voltage-gated currents in identified neurons of the rat cerebral cortex . Cereb. Cortex 1 , 48 – 61 . 10.1093/cercor/1.1.48
 
@@ -922,6 +990,8 @@ Hamill O. Huguenard J. Prince D. ( 1991 ). Patch-clamp studies of voltage-gated 
 
 - 44 Harris A. Spray D. Bennett M. ( 1983 ). Control of intercellular communication by voltage dependence of gap junctional conductance . J. Neurosci. 3 , 79 – 100 . Pubmed Abstract Google Scholar
 
+44
+
 Harris A. Spray D. Bennett M. ( 1983 ). Control of intercellular communication by voltage dependence of gap junctional conductance . J. Neurosci. 3 , 79 – 100 .
 
 - Pubmed Abstract
@@ -929,6 +999,8 @@ Harris A. Spray D. Bennett M. ( 1983 ). Control of intercellular communication b
 - Google Scholar
 
 - 45 Hay J. Geddes D. ( 1985 ). Transepithelial potential difference in cystic fibrosis . Thorax 40 , 493 – 496 . 10.1136/thx.40.7.493 Pubmed Abstract CrossRef Google Scholar
+
+45
 
 Hay J. Geddes D. ( 1985 ). Transepithelial potential difference in cystic fibrosis . Thorax 40 , 493 – 496 . 10.1136/thx.40.7.493
 
@@ -940,11 +1012,15 @@ Hay J. Geddes D. ( 1985 ). Transepithelial potential difference in cystic fibros
 
 - 46 Heinzel T. ( 2008 ). “Chapter C: capacitance matrix and electrostatic energy,” in Mesoscopic Electronics in Solid State Nanostructures, Second Edition ( Weinheim : Wiley ), 349 – 352 . Google Scholar
 
+46
+
 Heinzel T. ( 2008 ). “Chapter C: capacitance matrix and electrostatic energy,” in Mesoscopic Electronics in Solid State Nanostructures, Second Edition ( Weinheim : Wiley ), 349 – 352 .
 
 - Google Scholar
 
 - 47 Hotary K. Robertson F. ( 1994 ). Endogenous electric currents and voltage gradients in Xenopus embryos and the consequences of their disruption . Dev. Biol. 166 , 789 – 800 . 10.1006/dbio.1994.1357 CrossRef Google Scholar
+
+47
 
 Hotary K. Robertson F. ( 1994 ). Endogenous electric currents and voltage gradients in Xenopus embryos and the consequences of their disruption . Dev. Biol. 166 , 789 – 800 . 10.1006/dbio.1994.1357
 
@@ -953,6 +1029,8 @@ Hotary K. Robertson F. ( 1994 ). Endogenous electric currents and voltage gradie
 - Google Scholar
 
 - 48 Hotary K. Robinson K. ( 1990 ). Endogenous electrical currents and the resultant voltage gradients in the chick embryo . Dev. Biol. 140 , 149 – 160 . 10.1016/0012-1606(90)90062-N Pubmed Abstract CrossRef Google Scholar
+
+48
 
 Hotary K. Robinson K. ( 1990 ). Endogenous electrical currents and the resultant voltage gradients in the chick embryo . Dev. Biol. 140 , 149 – 160 . 10.1016/0012-1606(90)90062-N
 
@@ -964,6 +1042,8 @@ Hotary K. Robinson K. ( 1990 ). Endogenous electrical currents and the resultant
 
 - 49 Jaffe L. ( 1981 ). The role of ionic currents in establishing developmental pattern . Philos. Trans. R. Soc. Lond. B Biol. Sci. 295 , 553 – 566 . 10.1098/rstb.1981.0160 Pubmed Abstract CrossRef Google Scholar
 
+49
+
 Jaffe L. ( 1981 ). The role of ionic currents in establishing developmental pattern . Philos. Trans. R. Soc. Lond. B Biol. Sci. 295 , 553 – 566 . 10.1098/rstb.1981.0160
 
 - Pubmed Abstract
@@ -973,6 +1053,8 @@ Jaffe L. ( 1981 ). The role of ionic currents in establishing developmental patt
 - Google Scholar
 
 - 50 Kamm R. D. Bashir R. ( 2014 ). Creating living cellular machines . Ann. Biomed. Eng. 42 , 445 – 459 . 10.1007/s10439-013-0902-7 Pubmed Abstract CrossRef Google Scholar
+
+50
 
 Kamm R. D. Bashir R. ( 2014 ). Creating living cellular machines . Ann. Biomed. Eng. 42 , 445 – 459 . 10.1007/s10439-013-0902-7
 
@@ -984,6 +1066,8 @@ Kamm R. D. Bashir R. ( 2014 ). Creating living cellular machines . Ann. Biomed. 
 
 - 51 Law R. Levin M. ( 2015 ). Bioelectric memory: modeling resting potential bistability in amphibian embryos and mammalian cells . Theor. Biol. Med. Model. 12 , 22 . 10.1186/s12976-015-0019-9 Pubmed Abstract CrossRef Google Scholar
 
+51
+
 Law R. Levin M. ( 2015 ). Bioelectric memory: modeling resting potential bistability in amphibian embryos and mammalian cells . Theor. Biol. Med. Model. 12 , 22 . 10.1186/s12976-015-0019-9
 
 - Pubmed Abstract
@@ -993,6 +1077,8 @@ Law R. Levin M. ( 2015 ). Bioelectric memory: modeling resting potential bistabi
 - Google Scholar
 
 - 52 Leithe E. Sirnes S. Omori Y. Rivedal E. ( 2006 ). Downregulation of gap junctions in cancer cells . Crit. Rev. Oncog. 12 , 225 – 256 . 10.1615/CritRevOncog.v12.i3-4.30 Pubmed Abstract CrossRef Google Scholar
+
+52
 
 Leithe E. Sirnes S. Omori Y. Rivedal E. ( 2006 ). Downregulation of gap junctions in cancer cells . Crit. Rev. Oncog. 12 , 225 – 256 . 10.1615/CritRevOncog.v12.i3-4.30
 
@@ -1004,6 +1090,8 @@ Leithe E. Sirnes S. Omori Y. Rivedal E. ( 2006 ). Downregulation of gap junction
 
 - 53 Levin M. ( 2012 ). Morphogenetic fields in embryogenesis, regeneration, and cancer: non-local control of complex patterning . BioSystems 109 , 243 – 261 . 10.1016/j.biosystems.2012.04.005 Pubmed Abstract CrossRef Google Scholar
 
+53
+
 Levin M. ( 2012 ). Morphogenetic fields in embryogenesis, regeneration, and cancer: non-local control of complex patterning . BioSystems 109 , 243 – 261 . 10.1016/j.biosystems.2012.04.005
 
 - Pubmed Abstract
@@ -1013,6 +1101,8 @@ Levin M. ( 2012 ). Morphogenetic fields in embryogenesis, regeneration, and canc
 - Google Scholar
 
 - 54 Levin M. ( 2014 ). Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo . Mol. Biol. Cell 25 , 3835 – 3850 . 10.1091/mbc.E13-12-0708 Pubmed Abstract CrossRef Google Scholar
+
+54
 
 Levin M. ( 2014 ). Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo . Mol. Biol. Cell 25 , 3835 – 3850 . 10.1091/mbc.E13-12-0708
 
@@ -1024,6 +1114,8 @@ Levin M. ( 2014 ). Molecular bioelectricity: how endogenous voltage potentials c
 
 - 55 Levin M. Buznikov G. Lauder J. ( 2006 ). Of minds and embryos: left-right asymmetry and the serotonergic controls of pre-neural morphogenesis . Dev. Neurosci. 28 , 171 – 185 . 10.1159/000091915 Pubmed Abstract CrossRef Google Scholar
 
+55
+
 Levin M. Buznikov G. Lauder J. ( 2006 ). Of minds and embryos: left-right asymmetry and the serotonergic controls of pre-neural morphogenesis . Dev. Neurosci. 28 , 171 – 185 . 10.1159/000091915
 
 - Pubmed Abstract
@@ -1033,6 +1125,8 @@ Levin M. Buznikov G. Lauder J. ( 2006 ). Of minds and embryos: left-right asymme
 - Google Scholar
 
 - 56 Levin M. Stephenson C. ( 2012 ). Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering . Annu. Rev. Biomed. Eng. 14 , 295 – 323 . 10.1146/annurev-bioeng-071811-150114 Pubmed Abstract CrossRef Google Scholar
+
+56
 
 Levin M. Stephenson C. ( 2012 ). Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering . Annu. Rev. Biomed. Eng. 14 , 295 – 323 . 10.1146/annurev-bioeng-071811-150114
 
@@ -1044,6 +1138,8 @@ Levin M. Stephenson C. ( 2012 ). Regulation of cell behavior and tissue patterni
 
 - 57 Lobikin M. Chernet B. Lobo D. Levin M. ( 2012 ). Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo . Phys. Biol. 9 , 065002 . 10.1088/1478-3975/9/6/065002 Pubmed Abstract CrossRef Google Scholar
 
+57
+
 Lobikin M. Chernet B. Lobo D. Levin M. ( 2012 ). Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo . Phys. Biol. 9 , 065002 . 10.1088/1478-3975/9/6/065002
 
 - Pubmed Abstract
@@ -1053,6 +1149,8 @@ Lobikin M. Chernet B. Lobo D. Levin M. ( 2012 ). Resting potential, oncogene-ind
 - Google Scholar
 
 - 58 Lobo D. Levin M. ( 2015 ). Inferring regulatory networks from experimental morphological phenotypes: a computational method reverse-engineers planarian regeneration . PLoS Comput. Biol. 4 : e1004295 . 10.1371/journal.pcbi.1004295 Pubmed Abstract CrossRef Google Scholar
+
+58
 
 Lobo D. Levin M. ( 2015 ). Inferring regulatory networks from experimental morphological phenotypes: a computational method reverse-engineers planarian regeneration . PLoS Comput. Biol. 4 : e1004295 . 10.1371/journal.pcbi.1004295
 
@@ -1064,11 +1162,15 @@ Lobo D. Levin M. ( 2015 ). Inferring regulatory networks from experimental morph
 
 - 59 Lodish H. Berk A. Zipursky S. Matsudaira P. Baltimore D. Darnell J. ( 2000 ). “Section 15.4: intracellular ion environment and membrane electric potential,” in Molecular Cell Biology 4th Edition ( New York : W.H. Freeman and Co ). Google Scholar
 
+59
+
 Lodish H. Berk A. Zipursky S. Matsudaira P. Baltimore D. Darnell J. ( 2000 ). “Section 15.4: intracellular ion environment and membrane electric potential,” in Molecular Cell Biology 4th Edition ( New York : W.H. Freeman and Co ).
 
 - Google Scholar
 
 - 60 Marsh G. Beams H. W. ( 1952 ). Electrical control of morphogenesis in regenerating Dugesia tigrina . I. Relation of axial polarity to field strength . J. Cell. Comp. Physiol. 39 , 191 – 213 . 10.1002/jcp.1030390203 CrossRef Google Scholar
+
+60
 
 Marsh G. Beams H. W. ( 1952 ). Electrical control of morphogenesis in regenerating Dugesia tigrina . I. Relation of axial polarity to field strength . J. Cell. Comp. Physiol. 39 , 191 – 213 . 10.1002/jcp.1030390203
 
@@ -1078,17 +1180,23 @@ Marsh G. Beams H. W. ( 1952 ). Electrical control of morphogenesis in regenerati
 
 - 61 Matthews G. ( 2013a ). “Appendix A: derivation of the Nernst equation,” in Cellular Physiology of Nerve and Muscle, Fourth Edition ( Berlin : Wiley ), 208 – 211 . Google Scholar
 
+61
+
 Matthews G. ( 2013a ). “Appendix A: derivation of the Nernst equation,” in Cellular Physiology of Nerve and Muscle, Fourth Edition ( Berlin : Wiley ), 208 – 211 .
 
 - Google Scholar
 
 - 62 Matthews G. ( 2013b ). “Appendix B: derivation of the Goldman equation,” in Cellular Physiology of Nerve and Muscle, Fourth Edition ( Berlin : Wiley ), 212 – 215 . Google Scholar
 
+62
+
 Matthews G. ( 2013b ). “Appendix B: derivation of the Goldman equation,” in Cellular Physiology of Nerve and Muscle, Fourth Edition ( Berlin : Wiley ), 212 – 215 .
 
 - Google Scholar
 
 - 63 Mazzanti M. Bustamante J. Oberleithner H. ( 2001 ). Electrical dimension of the nuclear envelope . Physiol. Rev. 81 , 1 – 19 . Pubmed Abstract Google Scholar
+
+63
 
 Mazzanti M. Bustamante J. Oberleithner H. ( 2001 ). Electrical dimension of the nuclear envelope . Physiol. Rev. 81 , 1 – 19 .
 
@@ -1097,6 +1205,8 @@ Mazzanti M. Bustamante J. Oberleithner H. ( 2001 ). Electrical dimension of the 
 - Google Scholar
 
 - 64 McCaig C. Rajnicek A. Song B. Zhao M. ( 2005 ). Controlling cell behavior electrically: current views and future potential . Physiol. Rev. 85 , 943 – 978 . 10.1152/physrev.00020.2004 Pubmed Abstract CrossRef Google Scholar
+
+64
 
 McCaig C. Rajnicek A. Song B. Zhao M. ( 2005 ). Controlling cell behavior electrically: current views and future potential . Physiol. Rev. 85 , 943 – 978 . 10.1152/physrev.00020.2004
 
@@ -1108,6 +1218,8 @@ McCaig C. Rajnicek A. Song B. Zhao M. ( 2005 ). Controlling cell behavior electr
 
 - 65 McCaig C. D. ( 1990 ). Nerve branching is induced and oriented by a small applied electric field . J. Cell. Sci. 95 ( Pt 4 ), 605 – 615 . Pubmed Abstract Google Scholar
 
+65
+
 McCaig C. D. ( 1990 ). Nerve branching is induced and oriented by a small applied electric field . J. Cell. Sci. 95 ( Pt 4 ), 605 – 615 .
 
 - Pubmed Abstract
@@ -1115,6 +1227,8 @@ McCaig C. D. ( 1990 ). Nerve branching is induced and oriented by a small applie
 - Google Scholar
 
 - 66 McLaughlin S. Poo M. ( 1981 ). The role of electroosmosis in the electric-field induced movement of charged macromolecules on the surfaces of cells . Biophys. J. 34 , 85 – 93 . 10.1016/S0006-3495(81)84838-2 CrossRef Google Scholar
+
+66
 
 McLaughlin S. Poo M. ( 1981 ). The role of electroosmosis in the electric-field induced movement of charged macromolecules on the surfaces of cells . Biophys. J. 34 , 85 – 93 . 10.1016/S0006-3495(81)84838-2
 
@@ -1124,6 +1238,8 @@ McLaughlin S. Poo M. ( 1981 ). The role of electroosmosis in the electric-field 
 
 - 67 Millman J. K. Aivazis M. ( 2011 ). Python for scientists and engineers . Comput. Sci. Eng. 13 , 9 – 12 . 10.1109/MCSE.2011.36 CrossRef Google Scholar
 
+67
+
 Millman J. K. Aivazis M. ( 2011 ). Python for scientists and engineers . Comput. Sci. Eng. 13 , 9 – 12 . 10.1109/MCSE.2011.36
 
 - CrossRef
@@ -1132,6 +1248,8 @@ Millman J. K. Aivazis M. ( 2011 ). Python for scientists and engineers . Comput.
 
 - 68 Milnor J. ( 1985 ). On the concept of attractor . Commun. Math. Phys. 99 , 177 – 195 . 10.1007/BF01212280 CrossRef Google Scholar
 
+68
+
 Milnor J. ( 1985 ). On the concept of attractor . Commun. Math. Phys. 99 , 177 – 195 . 10.1007/BF01212280
 
 - CrossRef
@@ -1139,6 +1257,8 @@ Milnor J. ( 1985 ). On the concept of attractor . Commun. Math. Phys. 99 , 177 �
 - Google Scholar
 
 - 69 Morokuma J. Blackiston D. Adams D. S. Seebohm G. Trimmer B. Levin M. ( 2008 ). Modulation of potassium channel function confers a hyperproliferative invasive phenotype on embryonic stem cells . Proc. Natl. Acad. Sci. U.S.A. 105 , 16608 – 16613 . 10.1073/pnas.0808328105 Pubmed Abstract CrossRef Google Scholar
+
+69
 
 Morokuma J. Blackiston D. Adams D. S. Seebohm G. Trimmer B. Levin M. ( 2008 ). Modulation of potassium channel function confers a hyperproliferative invasive phenotype on embryonic stem cells . Proc. Natl. Acad. Sci. U.S.A. 105 , 16608 – 16613 . 10.1073/pnas.0808328105
 
@@ -1150,6 +1270,8 @@ Morokuma J. Blackiston D. Adams D. S. Seebohm G. Trimmer B. Levin M. ( 2008 ). M
 
 - 70 Munzer J. Daly S. Jewell-Motz E. Lingrel J. Blostein R. ( 1994 ). Tissue- and isoform-specific kinetic behavior of the Na,K-ATPase . J. Biol. Chem. 269 , 16668 – 16676 . Pubmed Abstract Google Scholar
 
+70
+
 Munzer J. Daly S. Jewell-Motz E. Lingrel J. Blostein R. ( 1994 ). Tissue- and isoform-specific kinetic behavior of the Na,K-ATPase . J. Biol. Chem. 269 , 16668 – 16676 .
 
 - Pubmed Abstract
@@ -1157,6 +1279,8 @@ Munzer J. Daly S. Jewell-Motz E. Lingrel J. Blostein R. ( 1994 ). Tissue- and is
 - Google Scholar
 
 - 71 Mustard J. Levin M. ( 2014 ). Bioelectrical mechanisms for programming growth and form: taming physiological networks for soft body robotics . Soft Rob. 1 , 169 – 191 . 10.1089/soro.2014.0011 CrossRef Google Scholar
+
+71
 
 Mustard J. Levin M. ( 2014 ). Bioelectrical mechanisms for programming growth and form: taming physiological networks for soft body robotics . Soft Rob. 1 , 169 – 191 . 10.1089/soro.2014.0011
 
@@ -1166,6 +1290,8 @@ Mustard J. Levin M. ( 2014 ). Bioelectrical mechanisms for programming growth an
 
 - 72 Nau C. ( 2008 ). Voltage-gated ion channels . Handb. Exp. Pharmacol. 182 , 85 – 92 . 10.1007/978-3-540-74806-9_4 CrossRef Google Scholar
 
+72
+
 Nau C. ( 2008 ). Voltage-gated ion channels . Handb. Exp. Pharmacol. 182 , 85 – 92 . 10.1007/978-3-540-74806-9_4
 
 - CrossRef
@@ -1174,11 +1300,15 @@ Nau C. ( 2008 ). Voltage-gated ion channels . Handb. Exp. Pharmacol. 182 , 85 �
 
 - 73 Nelson M. ( 2004 ). “Electrophysiological models,” in Databasing the Brain: From Data to Knowledge , ed. Koslow S. H. ( New York : Wiley ), 285 – 301 . Google Scholar
 
+73
+
 Nelson M. ( 2004 ). “Electrophysiological models,” in Databasing the Brain: From Data to Knowledge , ed. Koslow S. H. ( New York : Wiley ), 285 – 301 .
 
 - Google Scholar
 
 - 74 Ng S. Chin C. Lau Y. Luo J. Wong C. Bian Z. et al ( 2010 ). Role of voltage-gated potassium channels in the fate determination of embryonic stem cells . J. Cell. Physiol. 224 , 165 – 177 . 10.1002/jcp.22113 Pubmed Abstract CrossRef Google Scholar
+
+74
 
 Ng S. Chin C. Lau Y. Luo J. Wong C. Bian Z. et al ( 2010 ). Role of voltage-gated potassium channels in the fate determination of embryonic stem cells . J. Cell. Physiol. 224 , 165 – 177 . 10.1002/jcp.22113
 
@@ -1190,6 +1320,8 @@ Ng S. Chin C. Lau Y. Luo J. Wong C. Bian Z. et al ( 2010 ). Role of voltage-gate
 
 - 75 Nuccitelli R. ( 1992 ). Endogenous ionic currents and DC electric fields in multicellular animal tissues . Bioelectromagnetics S1 , 147 – 157 . 10.1002/bem.2250130714 Pubmed Abstract CrossRef Google Scholar
 
+75
+
 Nuccitelli R. ( 1992 ). Endogenous ionic currents and DC electric fields in multicellular animal tissues . Bioelectromagnetics S1 , 147 – 157 . 10.1002/bem.2250130714
 
 - Pubmed Abstract
@@ -1200,6 +1332,8 @@ Nuccitelli R. ( 1992 ). Endogenous ionic currents and DC electric fields in mult
 
 - 76 Nuccitelli R. ( 2003a ). Endogenous electric fields in embryos during development, regeneration and wound healing . Radiat. Prot. Dosimetry 106 , 375 – 383 . 10.1093/oxfordjournals.rpd.a006375 CrossRef Google Scholar
 
+76
+
 Nuccitelli R. ( 2003a ). Endogenous electric fields in embryos during development, regeneration and wound healing . Radiat. Prot. Dosimetry 106 , 375 – 383 . 10.1093/oxfordjournals.rpd.a006375
 
 - CrossRef
@@ -1208,6 +1342,8 @@ Nuccitelli R. ( 2003a ). Endogenous electric fields in embryos during developmen
 
 - 77 Nuccitelli R. ( 2003b ). A role for endogenous electric fields in wound healing . Curr. Top. Dev. Biol. 58 , 1 – 26 . 10.1016/S0070-2153(03)58001-2 CrossRef Google Scholar
 
+77
+
 Nuccitelli R. ( 2003b ). A role for endogenous electric fields in wound healing . Curr. Top. Dev. Biol. 58 , 1 – 26 . 10.1016/S0070-2153(03)58001-2
 
 - CrossRef
@@ -1215,6 +1351,8 @@ Nuccitelli R. ( 2003b ). A role for endogenous electric fields in wound healing 
 - Google Scholar
 
 - 78 Onganer P. Seckl M. Djamgoz M. ( 2005 ). Neuronal characteristics of small-cell lung cancer . Br. J. Cancer 93 , 1197 – 1201 . 10.1038/sj.bjc.6602857 Pubmed Abstract CrossRef Google Scholar
+
+78
 
 Onganer P. Seckl M. Djamgoz M. ( 2005 ). Neuronal characteristics of small-cell lung cancer . Br. J. Cancer 93 , 1197 – 1201 . 10.1038/sj.bjc.6602857
 
@@ -1226,6 +1364,8 @@ Onganer P. Seckl M. Djamgoz M. ( 2005 ). Neuronal characteristics of small-cell 
 
 - 79 Oviedo N. Morokuma J. Walentek P. Kema I. Gu M. Ahn J. et al ( 2010 ). Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration . Dev. Biol. 339 , 188 – 199 . 10.1016/j.ydbio.2009.12.012 Pubmed Abstract CrossRef Google Scholar
 
+79
+
 Oviedo N. Morokuma J. Walentek P. Kema I. Gu M. Ahn J. et al ( 2010 ). Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration . Dev. Biol. 339 , 188 – 199 . 10.1016/j.ydbio.2009.12.012
 
 - Pubmed Abstract
@@ -1235,6 +1375,8 @@ Oviedo N. Morokuma J. Walentek P. Kema I. Gu M. Ahn J. et al ( 2010 ). Long-rang
 - Google Scholar
 
 - 80 Pai V. Aw S. Shomrat T. Lemire J. Levin M. ( 2012 ). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis . Development 139 , 313 – 323 . 10.1242/dev.073759 Pubmed Abstract CrossRef Google Scholar
+
+80
 
 Pai V. Aw S. Shomrat T. Lemire J. Levin M. ( 2012 ). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis . Development 139 , 313 – 323 . 10.1242/dev.073759
 
@@ -1246,6 +1388,8 @@ Pai V. Aw S. Shomrat T. Lemire J. Levin M. ( 2012 ). Transmembrane voltage poten
 
 - 81 Pai V. Lemire J. Paré J. Lin G. Chen Y. Levin M. ( 2015 ). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation . J. Neurosci. 35 , 4366 – 4385 . 10.1523/JNEUROSCI.1877-14.2015 Pubmed Abstract CrossRef Google Scholar
 
+81
+
 Pai V. Lemire J. Paré J. Lin G. Chen Y. Levin M. ( 2015 ). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation . J. Neurosci. 35 , 4366 – 4385 . 10.1523/JNEUROSCI.1877-14.2015
 
 - Pubmed Abstract
@@ -1255,6 +1399,8 @@ Pai V. Lemire J. Paré J. Lin G. Chen Y. Levin M. ( 2015 ). Endogenous gradients
 - Google Scholar
 
 - 82 Palacios-Prado N. Bukauskas F. F. ( 2009 ). Heterotypic gap junction channels as voltage-sensitive valves for intercellular signaling . Proc. Natl. Acad. Sci. U.S.A. 106 , 14855 – 14860 . 10.1073/pnas.0901923106 Pubmed Abstract CrossRef Google Scholar
+
+82
 
 Palacios-Prado N. Bukauskas F. F. ( 2009 ). Heterotypic gap junction channels as voltage-sensitive valves for intercellular signaling . Proc. Natl. Acad. Sci. U.S.A. 106 , 14855 – 14860 . 10.1073/pnas.0901923106
 
@@ -1266,6 +1412,8 @@ Palacios-Prado N. Bukauskas F. F. ( 2009 ). Heterotypic gap junction channels as
 
 - 83 Pekar M. ( 2015 ). The thermodynamic driving force for kinetics in general and enzyme kinetics in particular . Chemphyschem 16 , 884 – 885 . 10.1002/cphc.201402778 Pubmed Abstract CrossRef Google Scholar
 
+83
+
 Pekar M. ( 2015 ). The thermodynamic driving force for kinetics in general and enzyme kinetics in particular . Chemphyschem 16 , 884 – 885 . 10.1002/cphc.201402778
 
 - Pubmed Abstract
@@ -1275,6 +1423,8 @@ Pekar M. ( 2015 ). The thermodynamic driving force for kinetics in general and e
 - Google Scholar
 
 - 84 Perathoner S. Daane J. M. Henrion U. Seebohm G. Higdon C. W. Johnson S. L. et al ( 2014 ). Bioelectric signaling regulates size in zebrafish fins . PLoS Genet. 10 : e1004080 . 10.1371/journal.pgen.1004080 Pubmed Abstract CrossRef Google Scholar
+
+84
 
 Perathoner S. Daane J. M. Henrion U. Seebohm G. Higdon C. W. Johnson S. L. et al ( 2014 ). Bioelectric signaling regulates size in zebrafish fins . PLoS Genet. 10 : e1004080 . 10.1371/journal.pgen.1004080
 
@@ -1286,6 +1436,8 @@ Perathoner S. Daane J. M. Henrion U. Seebohm G. Higdon C. W. Johnson S. L. et al
 
 - 85 Ranjan R. Khazen G. Gambazzi L. Ramaswamy S. Hill S. Schürmann F. et al ( 2011 ). Channelpedia: an integrative and interactive database for ion channels . Front. Neuroinform. 5 : 1 – 8 . 10.3389/fninf.2011.00036 Pubmed Abstract CrossRef Google Scholar
 
+85
+
 Ranjan R. Khazen G. Gambazzi L. Ramaswamy S. Hill S. Schürmann F. et al ( 2011 ). Channelpedia: an integrative and interactive database for ion channels . Front. Neuroinform. 5 : 1 – 8 . 10.3389/fninf.2011.00036
 
 - Pubmed Abstract
@@ -1295,6 +1447,8 @@ Ranjan R. Khazen G. Gambazzi L. Ramaswamy S. Hill S. Schürmann F. et al ( 2011 
 - Google Scholar
 
 - 86 Raspopovic J. Marcon L. Russo L. Sharpe J. ( 2014 ). Modeling digits. Digit patterning is controlled by a bmp-sox9-Wnt turing network modulated by morphogen gradients . Science 345 , 566 – 570 . 10.1126/science.1252960 Pubmed Abstract CrossRef Google Scholar
+
+86
 
 Raspopovic J. Marcon L. Russo L. Sharpe J. ( 2014 ). Modeling digits. Digit patterning is controlled by a bmp-sox9-Wnt turing network modulated by morphogen gradients . Science 345 , 566 – 570 . 10.1126/science.1252960
 
@@ -1306,6 +1460,8 @@ Raspopovic J. Marcon L. Russo L. Sharpe J. ( 2014 ). Modeling digits. Digit patt
 
 - 87 Reingruber J. Holcman D. ( 2014 ). Computational and mathematical methods for morphogenetic gradient analysis, boundary formation and axonal targeting . Semin. Cell Dev. Biol. 35 , 189 – 202 . 10.1016/j.semcdb.2014.08.015 Pubmed Abstract CrossRef Google Scholar
 
+87
+
 Reingruber J. Holcman D. ( 2014 ). Computational and mathematical methods for morphogenetic gradient analysis, boundary formation and axonal targeting . Semin. Cell Dev. Biol. 35 , 189 – 202 . 10.1016/j.semcdb.2014.08.015
 
 - Pubmed Abstract
@@ -1316,6 +1472,8 @@ Reingruber J. Holcman D. ( 2014 ). Computational and mathematical methods for mo
 
 - 88 Roberts A. Stirling C. ( 1971 ). The properties and propagation of a cardiac-like impulse in the skin of young tadpoles . Z. Vgl. Physiol. 71 , 295 – 310 . 10.1007/BF00298141 CrossRef Google Scholar
 
+88
+
 Roberts A. Stirling C. ( 1971 ). The properties and propagation of a cardiac-like impulse in the skin of young tadpoles . Z. Vgl. Physiol. 71 , 295 – 310 . 10.1007/BF00298141
 
 - CrossRef
@@ -1324,11 +1482,15 @@ Roberts A. Stirling C. ( 1971 ). The properties and propagation of a cardiac-lik
 
 - 89 Schafer M. ( 2006 ). “Chapter 4: finite volume methods,” in Computational Engineering – Introduction to Numerical Methods ( Berlin; Heidelberg : Springer ), 77 – 105 . Google Scholar
 
+89
+
 Schafer M. ( 2006 ). “Chapter 4: finite volume methods,” in Computational Engineering – Introduction to Numerical Methods ( Berlin; Heidelberg : Springer ), 77 – 105 .
 
 - Google Scholar
 
 - 90 Shi R. Borgens R. ( 1995 ). Three-dimensional gradients of voltage during development of the nervous system as invisible coordinates for the establishment of embryonic pattern . Dev. Dyn. 202 , 101 – 114 . 10.1002/aja.1002020202 Pubmed Abstract CrossRef Google Scholar
+
+90
 
 Shi R. Borgens R. ( 1995 ). Three-dimensional gradients of voltage during development of the nervous system as invisible coordinates for the establishment of embryonic pattern . Dev. Dyn. 202 , 101 – 114 . 10.1002/aja.1002020202
 
@@ -1340,6 +1502,8 @@ Shi R. Borgens R. ( 1995 ). Three-dimensional gradients of voltage during develo
 
 - 91 Slack J. ( 2014 ). Establishment of spatial pattern . Wiley Interdiscip. Rev. Dev. Biol. 3 , 379 – 388 . 10.1002/wdev.144 Pubmed Abstract CrossRef Google Scholar
 
+91
+
 Slack J. ( 2014 ). Establishment of spatial pattern . Wiley Interdiscip. Rev. Dev. Biol. 3 , 379 – 388 . 10.1002/wdev.144
 
 - Pubmed Abstract
@@ -1349,6 +1513,8 @@ Slack J. ( 2014 ). Establishment of spatial pattern . Wiley Interdiscip. Rev. De
 - Google Scholar
 
 - 92 Smith N. Crampin E. ( 2004 ). Development of models of active ion transport for whole-cell modelling: cardiac sodium-potassium pump as a case study . Prog. Biophys. Mol. Biol. 85 , 387 – 405 . 10.1016/j.pbiomolbio.2004.01.010 Pubmed Abstract CrossRef Google Scholar
+
+92
 
 Smith N. Crampin E. ( 2004 ). Development of models of active ion transport for whole-cell modelling: cardiac sodium-potassium pump as a case study . Prog. Biophys. Mol. Biol. 85 , 387 – 405 . 10.1016/j.pbiomolbio.2004.01.010
 
@@ -1360,6 +1526,8 @@ Smith N. Crampin E. ( 2004 ). Development of models of active ion transport for 
 
 - 93 Soler A. Miller R. Laughlin K. NZ C. Klurfeld D. Mullin J. ( 1999 ). Increased tight junctional permeability is associated with the development of colon cancer . Carcinogenesis 20 , 1425 – 1431 . 10.1093/carcin/20.8.1425 Pubmed Abstract CrossRef Google Scholar
 
+93
+
 Soler A. Miller R. Laughlin K. NZ C. Klurfeld D. Mullin J. ( 1999 ). Increased tight junctional permeability is associated with the development of colon cancer . Carcinogenesis 20 , 1425 – 1431 . 10.1093/carcin/20.8.1425
 
 - Pubmed Abstract
@@ -1369,6 +1537,8 @@ Soler A. Miller R. Laughlin K. NZ C. Klurfeld D. Mullin J. ( 1999 ). Increased t
 - Google Scholar
 
 - 94 Sprunger L. Stewig N. O’Grady S. ( 1996 ). Effects of charybdotoxin on K+ channel (KV1.2) deactivation and inactivation kinetics . Eur. J. Pharmacol. 314 , 357 – 364 . 10.1016/S0014-2999(96)00556-0 Pubmed Abstract CrossRef Google Scholar
+
+94
 
 Sprunger L. Stewig N. O’Grady S. ( 1996 ). Effects of charybdotoxin on K+ channel (KV1.2) deactivation and inactivation kinetics . Eur. J. Pharmacol. 314 , 357 – 364 . 10.1016/S0014-2999(96)00556-0
 
@@ -1380,6 +1550,8 @@ Sprunger L. Stewig N. O’Grady S. ( 1996 ). Effects of charybdotoxin on K+ chan
 
 - 95 Sundelacruz S. Levin M. Kaplan D. ( 2008 ). Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells . PLoS ONE 3 : e3737 . 10.1371/journal.pone.0003737 Pubmed Abstract CrossRef Google Scholar
 
+95
+
 Sundelacruz S. Levin M. Kaplan D. ( 2008 ). Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells . PLoS ONE 3 : e3737 . 10.1371/journal.pone.0003737
 
 - Pubmed Abstract
@@ -1389,6 +1561,8 @@ Sundelacruz S. Levin M. Kaplan D. ( 2008 ). Membrane potential controls adipogen
 - Google Scholar
 
 - 96 Trosko J. E. ( 2007 ). Gap junctional intercellular communication as a biological “rosetta stone” in understanding, in a systems biological manner, stem cell behavior, mechanisms of epigenetic toxicology, chemoprevention and chemotherapy . J. Membr. Biol. 218 , 93 – 100 . 10.1007/s00232-007-9072-6 Pubmed Abstract CrossRef Google Scholar
+
+96
 
 Trosko J. E. ( 2007 ). Gap junctional intercellular communication as a biological “rosetta stone” in understanding, in a systems biological manner, stem cell behavior, mechanisms of epigenetic toxicology, chemoprevention and chemotherapy . J. Membr. Biol. 218 , 93 – 100 . 10.1007/s00232-007-9072-6
 
@@ -1400,6 +1574,8 @@ Trosko J. E. ( 2007 ). Gap junctional intercellular communication as a biologica
 
 - 97 Tseng A. Levin M. ( 2013 ). Cracking the bioelectric code: probing endogenous ionic controls of pattern formation . Commun. Integr. Biol. 6 , 1 – 8 . 10.4161/cib.22595 Pubmed Abstract CrossRef Google Scholar
 
+97
+
 Tseng A. Levin M. ( 2013 ). Cracking the bioelectric code: probing endogenous ionic controls of pattern formation . Commun. Integr. Biol. 6 , 1 – 8 . 10.4161/cib.22595
 
 - Pubmed Abstract
@@ -1409,6 +1585,8 @@ Tseng A. Levin M. ( 2013 ). Cracking the bioelectric code: probing endogenous io
 - Google Scholar
 
 - 98 Tseng A. S. Beane W. S. Lemire J. M. Masi A. Levin M. ( 2010 ). Induction of vertebrate regeneration by a transient sodium current . J. Neurosci. 30 , 13192 – 13200 . 10.1523/JNEUROSCI.3315-10.2010 Pubmed Abstract CrossRef Google Scholar
+
+98
 
 Tseng A. S. Beane W. S. Lemire J. M. Masi A. Levin M. ( 2010 ). Induction of vertebrate regeneration by a transient sodium current . J. Neurosci. 30 , 13192 – 13200 . 10.1523/JNEUROSCI.3315-10.2010
 
@@ -1420,6 +1598,8 @@ Tseng A. S. Beane W. S. Lemire J. M. Masi A. Levin M. ( 2010 ). Induction of ver
 
 - 99 Tseng A. S. Carneiro K. Lemire J. M. Levin M. ( 2011 ). HDAC activity is required during Xenopus tail regeneration . PLoS ONE 6 : e26382 . 10.1371/journal.pone.0026382 Pubmed Abstract CrossRef Google Scholar
 
+99
+
 Tseng A. S. Carneiro K. Lemire J. M. Levin M. ( 2011 ). HDAC activity is required during Xenopus tail regeneration . PLoS ONE 6 : e26382 . 10.1371/journal.pone.0026382
 
 - Pubmed Abstract
@@ -1430,6 +1610,8 @@ Tseng A. S. Carneiro K. Lemire J. M. Levin M. ( 2011 ). HDAC activity is require
 
 - 100 Turing A. ( 1952 ). The chemical basis of morphogenesis . Philos. Trans. R. Soc. Lond. B Biol. Sci. 237 , 37 – 72 . 10.1098/rstb.1952.0012 CrossRef Google Scholar
 
+100
+
 Turing A. ( 1952 ). The chemical basis of morphogenesis . Philos. Trans. R. Soc. Lond. B Biol. Sci. 237 , 37 – 72 . 10.1098/rstb.1952.0012
 
 - CrossRef
@@ -1437,6 +1619,8 @@ Turing A. ( 1952 ). The chemical basis of morphogenesis . Philos. Trans. R. Soc.
 - Google Scholar
 
 - 101 Vandenberg L. Morrie R. Adams D. ( 2011 ). V-ATPase-dependent ectodermal voltage and ph regionalization are required for craniofacial morphogenesis . Dev. Dyn. 240 , 1889 – 1904 . 10.1002/dvdy.22685 Pubmed Abstract CrossRef Google Scholar
+
+101
 
 Vandenberg L. Morrie R. Adams D. ( 2011 ). V-ATPase-dependent ectodermal voltage and ph regionalization are required for craniofacial morphogenesis . Dev. Dyn. 240 , 1889 – 1904 . 10.1002/dvdy.22685
 
@@ -1448,6 +1632,8 @@ Vandenberg L. Morrie R. Adams D. ( 2011 ). V-ATPase-dependent ectodermal voltage
 
 - 102 Veech R. Kashiwaya Y. King T. ( 1995 ). The resting membrane potential of cells are measures of electrical work, not of ionic currents . Integr. Physiol. Behav. Sci. 30 , 283 – 306 . 10.1007/BF02691602 Pubmed Abstract CrossRef Google Scholar
 
+102
+
 Veech R. Kashiwaya Y. King T. ( 1995 ). The resting membrane potential of cells are measures of electrical work, not of ionic currents . Integr. Physiol. Behav. Sci. 30 , 283 – 306 . 10.1007/BF02691602
 
 - Pubmed Abstract
@@ -1458,11 +1644,15 @@ Veech R. Kashiwaya Y. King T. ( 1995 ). The resting membrane potential of cells 
 
 - 103 Vrbjar N. Dzurba A. Ziegelhoffer A. ( 1994 ). Enzyme kinetics and the activation energy of Na/K-ATPase in ischaemic hearts: influence of the duration of ischaemia . Gen. Physiol. Biophys. 13 , 405 – 411 . Google Scholar
 
+103
+
 Vrbjar N. Dzurba A. Ziegelhoffer A. ( 1994 ). Enzyme kinetics and the activation energy of Na/K-ATPase in ischaemic hearts: influence of the duration of ischaemia . Gen. Physiol. Biophys. 13 , 405 – 411 .
 
 - Google Scholar
 
 - 104 Wang L. Zhou P. Craig R. W. Lu L. ( 1999 ). Protection from cell death by mcl-1 is mediated by membrane hyperpolarization induced by K(+) channel activation . J. Membr. Biol. 172 , 113 – 120 . 10.1007/s002329900589 Pubmed Abstract CrossRef Google Scholar
+
+104
 
 Wang L. Zhou P. Craig R. W. Lu L. ( 1999 ). Protection from cell death by mcl-1 is mediated by membrane hyperpolarization induced by K(+) channel activation . J. Membr. Biol. 172 , 113 – 120 . 10.1007/s002329900589
 
@@ -1474,6 +1664,8 @@ Wang L. Zhou P. Craig R. W. Lu L. ( 1999 ). Protection from cell death by mcl-1 
 
 - 105 Watanabe M. Kondo S. ( 2015 ). Is pigment patterning in fish skin determined by the turing mechanism? Trends Genet. 31 , 88 – 96 . 10.1016/j.tig.2014.11.005 Pubmed Abstract CrossRef Google Scholar
 
+105
+
 Watanabe M. Kondo S. ( 2015 ). Is pigment patterning in fish skin determined by the turing mechanism? Trends Genet. 31 , 88 – 96 . 10.1016/j.tig.2014.11.005
 
 - Pubmed Abstract
@@ -1483,6 +1675,8 @@ Watanabe M. Kondo S. ( 2015 ). Is pigment patterning in fish skin determined by 
 - Google Scholar
 
 - 106 Werner S. Stückemann T. Beirá Amigo M. Rink J. C. Jucher F. Friedrich B. M. ( 2015 ). Scaling and regeneration of self-organized patterns . Phys. Rev. Lett. 114 , 138101 . 10.1103/PhysRevLett.114.138101 Pubmed Abstract CrossRef Google Scholar
+
+106
 
 Werner S. Stückemann T. Beirá Amigo M. Rink J. C. Jucher F. Friedrich B. M. ( 2015 ). Scaling and regeneration of self-organized patterns . Phys. Rev. Lett. 114 , 138101 . 10.1103/PhysRevLett.114.138101
 
@@ -1494,6 +1688,8 @@ Werner S. Stückemann T. Beirá Amigo M. Rink J. C. Jucher F. Friedrich B. M. ( 
 
 - 107 Wright S. ( 2004 ). Generation of resting membrane potential . Adv. Physiol. Educ. 28 , 139 – 142 . 10.1152/advan.00029.2004 Pubmed Abstract CrossRef Google Scholar
 
+107
+
 Wright S. ( 2004 ). Generation of resting membrane potential . Adv. Physiol. Educ. 28 , 139 – 142 . 10.1152/advan.00029.2004
 
 - Pubmed Abstract
@@ -1503,6 +1699,8 @@ Wright S. ( 2004 ). Generation of resting membrane potential . Adv. Physiol. Edu
 - Google Scholar
 
 - 108 Yamashita M. ( 2013 ). Electric axon guidance in embryonic retina: galvanotropism revisited . Biochem. Biophys. Res. Commun. 431 , 280 – 283 . 10.1016/j.bbrc.2012.12.115 Pubmed Abstract CrossRef Google Scholar
+
+108
 
 Yamashita M. ( 2013 ). Electric axon guidance in embryonic retina: galvanotropism revisited . Biochem. Biophys. Res. Commun. 431 , 280 – 283 . 10.1016/j.bbrc.2012.12.115
 
@@ -1514,6 +1712,8 @@ Yamashita M. ( 2013 ). Electric axon guidance in embryonic retina: galvanotropis
 
 - 109 Zhao M. ( 2009 ). Electrical fields in wound healing: an overriding signal that directs cell migration . Semin. Cell Dev. Biol. 20 , 674 – 682 . 10.1016/j.semcdb.2008.12.009 CrossRef Google Scholar
 
+109
+
 Zhao M. ( 2009 ). Electrical fields in wound healing: an overriding signal that directs cell migration . Semin. Cell Dev. Biol. 20 , 674 – 682 . 10.1016/j.semcdb.2008.12.009
 
 - CrossRef
@@ -1521,6 +1721,8 @@ Zhao M. ( 2009 ). Electrical fields in wound healing: an overriding signal that 
 - Google Scholar
 
 - 110 Zhou Y. Wei X. Lu M. Deng B. Wang J. Che Y. ( 2012 ). “A model of the endogenous electrical field effect: can ephaptic transmission cause neural synchrony independently?,” in Proceedings of the 31st Chinese Control Conference , Hefei . Google Scholar
+
+110
 
 Zhou Y. Wei X. Lu M. Deng B. Wang J. Che Y. ( 2012 ). “A model of the endogenous electrical field effect: can ephaptic transmission cause neural synchrony independently?,” in Proceedings of the 31st Chinese Control Conference , Hefei .
 
@@ -1607,107 +1809,3 @@ Share on WeChat
 Scan with WeChat to share this article
 
 ## Article metrics
-
-## Bibliography
-
-- {{cite key="Reingruber_and_Holcman_2014" text="Reingruber and Holcman, 2014"}}
-- {{cite key="Slack_2014" text="Slack, 2014"}}
-- {{cite key="Werner_et_al__2015" text="Werner et al., 2015"}}
-- {{cite key="Vandenberg_et_al__2011" text="Vandenberg et al., 2011"}}
-- {{cite key="Adams_et_al__2016" text="Adams et al., 2016"}}
-- {{cite key="Pai_et_al__2015" text="Pai et al., 2015"}}
-- {{cite key="Pai_et_al__2012" text="Pai et al., 2012"}}
-- {{cite key="Beane_et_al__2011" text="Beane et al., 2011"}}
-- {{cite key="Blackiston_et_al__2009" text="Blackiston et al., 2009"}}
-- {{cite key="Boutillier_et_al__1999" text="Boutillier et al., 1999"}}
-- {{cite key="Wang_et_al__1999" text="Wang et al., 1999"}}
-- {{cite key="Ng_et_al__2010" text="Ng et al., 2010"}}
-- {{cite key="Bronstein_Sitton_2004" text="Bronstein-Sitton, 2004"}}
-- {{cite key="Sundelacruz_et_al__2008" text="Sundelacruz et al., 2008"}}
-- {{cite key="Lodish_et_al__2000" text="Lodish et al., 2000"}}
-- {{cite key="Wright_2004" text="Wright, 2004"}}
-- {{cite key="Marsh_and_Beams_1952" text="Marsh and Beams, 1952"}}
-- {{cite key="Perathoner_et_al__2014" text="Perathoner et al., 2014"}}
-- {{cite key="Beane_et_al__2013" text="Beane et al., 2013"}}
-- {{cite key="Adams_et_al__2007" text="Adams et al., 2007"}}
-- {{cite key="Tseng_et_al__2010" text="Tseng et al., 2010"}}
-- {{cite key="Morokuma_et_al__2008" text="Morokuma et al., 2008"}}
-- {{cite key="Blackiston_et_al__2011" text="Blackiston et al., 2011"}}
-- {{cite key="Lobikin_et_al__2012" text="Lobikin et al., 2012"}}
-- {{cite key="Chernet_and_Levin_2014" text="Chernet and Levin, 2014"}}
-- {{cite key="Chernet_et_al__2015" text="Chernet et al., 2015"}}
-- {{cite key="Goodenough_and_Paul_2009" text="Goodenough and Paul, 2009"}}
-- {{cite key="Zhou_et_al__2012" text="Zhou et al., 2012"}}
-- {{cite key="Jaffe_1981" text="Jaffe, 1981"}}
-- {{cite key="Hotary_and_Robinson_1990" text="Hotary and Robinson, 1990"}}
-- {{cite key="Hotary_and_Robertson_1994" text="Hotary and Robertson, 1994"}}
-- {{cite key="Shi_and_Borgens_1995" text="Shi and Borgens, 1995"}}
-- {{cite key="Altizer_et_al__2001" text="Altizer et al., 2001"}}
-- {{cite key="Nuccitelli_1992" text="Nuccitelli, 1992"}}
-- {{cite key="McCaig_et_al__2005" text="McCaig et al., 2005"}}
-- {{cite key="Zhao_2009" text="Zhao, 2009"}}
-- {{cite key="Chernet_and_Levin_2013" text="Chernet and Levin, 2013"}}
-- {{cite key="Leithe_et_al__2006" text="Leithe et al., 2006"}}
-- {{cite key="Trosko_2007" text="Trosko, 2007"}}
-- {{cite key="Emmons_Bell_et_al__2015" text="Emmons-Bell et al., 2015"}}
-- {{cite key="Oviedo_et_al__2010" text="Oviedo et al., 2010"}}
-- {{cite key="Hay_and_Geddes_1985" text="Hay and Geddes, 1985"}}
-- {{cite key="Gow_and_Morris_1995" text="Gow and Morris, 1995"}}
-- {{cite key="Soler_et_al__1999" text="Soler et al., 1999"}}
-- {{cite key="McCaig_1990" text="McCaig, 1990"}}
-- {{cite key="Yamashita_2013" text="Yamashita, 2013"}}
-- {{cite key="Borgens_1984" text="Borgens, 1984"}}
-- {{cite key="Borgens_et_al__1987" text="Borgens et al., 1987"}}
-- {{cite key="Turing_1952" text="Turing, 1952"}}
-- {{cite key="Raspopovic_et_al__2014" text="Raspopovic et al., 2014"}}
-- {{cite key="Watanabe_and_Kondo_2015" text="Watanabe and Kondo, 2015"}}
-- {{cite key="Bower_and_Beeman_2007" text="Bower and Beeman, 2007"}}
-- {{cite key="Cervera_et_al__2016" text="Cervera et al., 2016"}}
-- {{cite key="Nau_2008" text="Nau, 2008"}}
-- {{cite key="Palacios_Prado_and_Bukauskas_2009" text="Palacios-Prado and Bukauskas, 2009"}}
-- {{cite key="Cervera_et_al__2014" text="Cervera et al., 2014"}}
-- {{cite key="Law_and_Levin_2015" text="Law and Levin, 2015"}}
-- {{cite key="Doursat_and_Sanchez_2014" text="Doursat and Sanchez, 2014"}}
-- {{cite key="Kamm_and_Bashir_2014" text="Kamm and Bashir, 2014"}}
-- {{cite key="Mustard_and_Levin_2014" text="Mustard and Levin, 2014"}}
-- {{cite key="Adamatzky_and_Jones_2011" text="Adamatzky and Jones, 2011"}}
-- {{cite key="Adamatzky_et_al__2012" text="Adamatzky et al., 2012"}}
-- {{cite key="Veech_et_al__1995" text="Veech et al., 1995"}}
-- {{cite key="Millman_and_Aivazis_2011" text="Millman and Aivazis, 2011"}}
-- {{cite key="McLaughlin_and_Poo_1981" text="McLaughlin and Poo, 1981"}}
-- {{cite key="Schafer_2006" text="Schafer, 2006"}}
-- {{cite key="Andreev_2013" text="Andreev, 2013"}}
-- {{cite key="Bowman_and_Baglioni_1984" text="Bowman and Baglioni, 1984"}}
-- {{cite key="Bazant_and_Squires_2004" text="Bazant and Squires, 2004"}}
-- {{cite key="Clements_et_al__1975" text="Clements et al., 1975"}}
-- {{cite key="Heinzel_2008" text="Heinzel, 2008"}}
-- {{cite key="Loof_1985" text="Loof, 1985"}}
-- {{cite key="Matthews_2013a" text="Matthews, 2013a"}}
-- {{cite key="Matthews_2013b" text="Matthews, 2013b"}}
-- {{cite key="Beard_and_Qian_2007" text="Beard and Qian, 2007"}}
-- {{cite key="Pekar_2015" text="Pekar, 2015"}}
-- {{cite key="Smith_and_Crampin_2004" text="Smith and Crampin, 2004"}}
-- {{cite key="Munzer_et_al__1994" text="Munzer et al., 1994"}}
-- {{cite key="Vrbjar_et_al__1994" text="Vrbjar et al., 1994"}}
-- {{cite key="Costa_et_al__1989" text="Costa et al., 1989"}}
-- {{cite key="Ranjan_et_al__2011" text="Ranjan et al., 2011"}}
-- {{cite key="Hamill_et_al__1991" text="Hamill et al., 1991"}}
-- {{cite key="Sprunger_et_al__1996" text="Sprunger et al., 1996"}}
-- {{cite key="Nelson_2004" text="Nelson, 2004"}}
-- {{cite key="Harris_et_al__1983" text="Harris et al., 1983"}}
-- {{cite key="Gao_et_al__2011" text="Gao et al., 2011"}}
-- {{cite key="Delamere_and_Duncan_1977" text="Delamere and Duncan, 1977"}}
-- {{cite key="Adams_et_al__2013" text="Adams et al., 2013"}}
-- {{cite key="Djamgoz_2014" text="Djamgoz, 2014"}}
-- {{cite key="Roberts_and_Stirling_1971" text="Roberts and Stirling, 1971"}}
-- {{cite key="Onganer_et_al__2005" text="Onganer et al., 2005"}}
-- {{cite key="Nuccitelli_2003b" text="Nuccitelli, 2003b"}}
-- {{cite key="Cross_and_Hohenberg_1993" text="Cross and Hohenberg, 1993"}}
-- {{cite key="Milnor_1985" text="Milnor, 1985"}}
-- {{cite key="Levin_2012" text="Levin, 2012"}}
-- {{cite key="Binggeli_and_Weinstein_1986" text="Binggeli and Weinstein, 1986"}}
-- {{cite key="Levin_et_al__2006" text="Levin et al., 2006"}}
-- {{cite key="Tseng_et_al__2011" text="Tseng et al., 2011"}}
-- {{cite key="Tseng_and_Levin_2013" text="Tseng and Levin, 2013"}}
-- {{cite key="Levin_2014" text="Levin, 2014"}}
-- {{cite key="Levin_and_Stephenson_2012" text="Levin and Stephenson, 2012"}}

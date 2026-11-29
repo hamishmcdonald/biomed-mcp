@@ -20,6 +20,6 @@ This info comes from b.schwappach@zmbh.uni-heidelberg.de; cite {{cite key="Schwa
 
 Schwappach, B., Zerangue, N., Jan, Y. N. and Jan, L. Y. (2000). Molecular basis for K(ATP) assembly: transmembrane interactions mediate association of a K+ channel with an ABC transporter. Neuron 26, 155-67.
 
-## Bibliography
+## Extracted citation anchors
 
 - {{cite key="Schwappach_et_al_2000" text="Schwappach et al., 2000"}}

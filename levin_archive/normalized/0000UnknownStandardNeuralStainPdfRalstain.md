@@ -33,7 +33,6 @@ The Bodian stain has been used as the “routine stain” for studying axons and
 Of the various brains of protargol used, we found that that produced by Rogues of Paris (Proteinate d’argent) gave the most consistent results when the following modifications were used:
 
 ## Method
-
 1. Hydrate paraffin sections to distilled water as usual. 2. Incubate slides in 2% Protargol (Rogues)** solution to which 5gm of polished copper shot (i.e., 5gm of polished copper shot for each 100ml of Protargol solution) has been added. Incubate the slides in the Protargol solution for 48 hours at 37 degrees C in the dark. (I rotate the slides after 24 hours). 3. Rinse in 3 changes of dH2O 4. Reduce in 1% Hydroquinone for 10 minutes. 5. Rinse in 3 changes of dH2O 6. Tone in 1% aqueous gold chloride for 10 minutes (15 grain [1 grain = 0.065gm] tube of gold chloride [Fisher] in 97ml of dH2O with 3 drops of glacial acetic acid added). (This solution must be stored in a brown bottle and kept out of contact with any metals. It should be saved because it can be used for months – ideally, it should be filtered before each use.) 7. Rinse in 3 changes of dH2O 8. Develop in 2% oxalic acid for 20 minutes 9. Rinse in 2 changes of dH2O 10. Fix in 5% sodium thiosulfate for 5 minutes 11. Rinse in 5 changes of dH2O 12. Dehydrate and coverslip
 
 *From the Dept. of Experimental Surgery, Walter Reed Army Institute of Research, Washington, D.C. **Available through Roboz Surgical Instrument Company, 810-18th Street, N.W. Washington, D.C. 20006
@@ -63,5 +62,4 @@ A standardized method for staining nerve cells and their processes is presented 
 Comments are given from the author’s experience to aid in giving consistent results.
 
 ## References
-
 1. Bodian, David: A new method for staining nerve fibers and nerve endings in mounted paraffin sections. Anat. Rec. 65: 89-97, 1936 2. Manual of histologic and special staining techniques, Ed. 2, NY: McGraw-Hill, pp. 162-163, 1960. 3. Staining procedures used by the biological stain commission, Ed. 2, Baltimore: Williams & Wilkins Co., pp. 109-110, 1960.

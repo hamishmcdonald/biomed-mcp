@@ -105,7 +105,7 @@ Currently, the centralized database contains the details of 827 different experi
 
 ## Database implementation
 
-We used the database engine SQLite version 3 (public domain) for implementing the database schema designed for the presented formalism (Fig. 5). SQLite is the most used embedded relational database management system and implements most of the Structured Query Language (SQL), facilitating the interoperability with most of the current database infrastructures. An advantage of SQLite is that the database is contained in a single file, which includes both the schema and the data. This facilitates the administration and sharing of databases, since the database file can be easily copied,
+We used the database engine SQLite version 3 (public domain) for implementing the database schema designed for the presented formalism (Fig. 5). SQLite is the most used embedded relational database management system and implements most of the Structured Query Language (SQL), facilitating the interoperability with most of the current database infrastructures. An advantage of SQLite is that the database is contained in a single file, which includes both the schema and the data. This facilitates the administration and sharing of databases, since the database file can be easily copied, downloaded from the web, or sent by e‐mail to a collaborator.
 
 ## Software implementation
 
@@ -113,145 +113,137 @@ We implemented the software tool Limbform as a native standalone desktop applica
 
 ## Bibliography
 
-- {{cite key="reg213-bib-0008" doi="10.1016/j.cell.2008.01.040" pmid="18295584" text="Birnbaum et al., 2008"}}
-- {{cite key="reg213-bib-0012" doi="10.1146/annurev.cellbio.24.110707.175336" pmid="18598212" text="Brockes et al., 2008"}}
-- {{cite key="reg213-bib-0075" text="Maruzzo et al., 2005"}}
-- {{cite key="reg213-bib-0112" doi="10.1002/dvdy.22553" pmid="21290477" text="Stocum et al., 2011"}}
-- {{cite key="reg213-bib-0056" doi="10.1002/ar.22443" pmid="22933418" text="King et al., 2012"}}
-- {{cite key="reg213-bib-0125" doi="10.1186/jbiol105" pmid="19183426" text="Whited et al., 2009"}}
-- {{cite key="reg213-bib-0063" doi="10.2217/rme.11.69" pmid="22050517" text="Levin, 2011"}}
-- {{cite key="reg213-bib-0116" text="Tank, 1981"}}
-- {{cite key="reg213-bib-0091" doi="10.2307/1542775" pmid="28570196" text="Nakatani et al., 1998"}}
-- {{cite key="reg213-bib-0036" pmid="939940" text="French, 1976a"}}
-- {{cite key="reg213-bib-0084" doi="10.1146/annurev-cellbio-092910-154115" pmid="21801016" text="Nacu et al., 2011"}}
-- {{cite key="reg213-bib-0017" pmid="12455626" text="Bryant et al., 2002"}}
-- {{cite key="reg213-bib-0044" doi="10.1186/gb-2004-5-9-r67" pmid="15345051" text="Habermann et al., 2004"}}
-- {{cite key="reg213-bib-0094" doi="10.1186/1471-2164-5-54" pmid="15310388" text="Putta et al., 2004"}}
-- {{cite key="reg213-bib-0028" doi="10.1093/icb/icl005" pmid="21672799" text="Durica et al., 2006"}}
-- {{cite key="reg213-bib-0042" doi="10.1603/0022-2585(2006)043[0009:santgt]2.0.co;2" pmid="16506442" text="Guerrero et al., 2006"}}
-- {{cite key="reg213-bib-0060" doi="10.1016/s1535-6108(02)00133-2" pmid="12242150" text="Lazebnik, 2002"}}
-- {{cite key="reg213-bib-0067" doi="10.1371/journal.pcbi.1002481" pmid="22570595" text="Lobo et al., 2012"}}
-- {{cite key="reg213-bib-0058" doi="10.1098/rsif.2011.0029" pmid="21490004" text="King et al., 2011"}}
-- {{cite key="reg213-bib-0005" doi="10.1002/bies.10260" pmid="12717820" text="Bard, 2003"}}
-- {{cite key="reg213-bib-0107" doi="10.1038/nbt0905-1095" pmid="16151402" text="Soldatova et al., 2005"}}
-- {{cite key="reg213-bib-0108" doi="10.1098/rsif.2006.0134" pmid="17015305" text="Soldatova et al., 2006"}}
-- {{cite key="reg213-bib-0124" doi="10.1093/bioinformatics/btl005" pmid="16428806" text="Whetzel et al., 2006"}}
-- {{cite key="reg213-bib-0121" doi="10.1186/1471-2105-12-257" pmid="21702939" text="Visser et al., 2011"}}
-- {{cite key="reg213-bib-0096" doi="10.1111/j.1399-0004.2010.01436.x" pmid="20412080" text="Robinson et al., 2010"}}
-- {{cite key="reg213-bib-0101" doi="10.1186/1471-2105-12-32" pmid="21261995" text="Schindelman et al., 2011"}}
-- {{cite key="reg213-bib-0041" doi="10.1093/nar/gkl662" pmid="16982638" text="Groth et al., 2007"}}
-- {{cite key="reg213-bib-0032" doi="10.1093/nar/gkr974" pmid="22075990" text="Eppig et al., 2012"}}
-- {{cite key="reg213-bib-0133" doi="10.1093/nar/gkr954" pmid="22067452" text="Yook et al., 2012"}}
-- {{cite key="reg213-bib-0106" doi="10.1002/wsbm.44" pmid="20052305" text="Smith et al., 2009"}}
-- {{cite key="reg213-bib-0007" doi="10.1186/1471-2105-10-S5-S2" pmid="19426459" text="Beck et al., 2009"}}
-- {{cite key="reg213-bib-0123" doi="10.1371/journal.pbio.1000247" pmid="19956802" text="Washington et al., 2009"}}
-- {{cite key="reg213-bib-0083" doi="10.1186/gb-2010-11-1-r2" pmid="20064205" text="Mungall et al., 2010"}}
-- {{cite key="reg213-bib-0068" doi="10.1093/bioinformatics/btt088" pmid="23426257" text="Lobo et al., 2013a"}}
-- {{cite key="reg213-bib-0069" doi="10.1242/bio.20123400" pmid="23429669" text="Lobo et al., 2013b"}}
-- {{cite key="reg213-bib-0021" text="Conte et al., 2004"}}
-- {{cite key="reg213-bib-0076" doi="10.1049/iet-syb:20060038" pmid="17441552" text="Mason et al., 2007"}}
-- {{cite key="reg213-bib-0085" text="Nagl, 1979"}}
-- {{cite key="reg213-bib-0026" doi="10.1111/j.1440-169X.1984.00049.x" pmid="37281748" text="Doi, 1984"}}
-- {{cite key="reg213-bib-0065" doi="10.1016/j.biosystems.2010.08.003" pmid="20837096" text="Lobo et al., 2010"}}
-- {{cite key="reg213-bib-0006" doi="10.1111/j.1469-7580.2011.01371.x" pmid="21463299" text="Bard, 2011"}}
-- {{cite key="reg213-bib-0066" text="Lobo et al., 2011"}}
-- {{cite key="reg213-bib-0093" text="Pach et al., 1999"}}
-- {{cite key="reg213-bib-0048" doi="10.1016/j.gde.2012.11.005" pmid="23266216" text="Iber et al., 2012"}}
-- {{cite key="reg213-bib-0057" doi="10.1126/science.1165620" pmid="19342587" text="King et al., 2009"}}
-- {{cite key="reg213-bib-0109" doi="10.1186/1759-4499-2-1" pmid="20119518" text="Sparkes et al., 2010"}}
-- {{cite key="reg213-bib-0001" doi="10.1016/j.ympev.2013.06.015" pmid="23831456" text="Agnarsson et al., 2013"}}
-- {{cite key="reg213-bib-0002" pmid="6631320" text="Alberch et al., 1983"}}
-- {{cite key="reg213-bib-0003" doi="10.1242/dev.035204" pmid="19474149" text="Bando et al., 2009"}}
-- {{cite key="reg213-bib-0004" doi="10.1242/dev.084590" pmid="23344706" text="Bando et al., 2013"}}
-- {{cite key="reg213-bib-0005" doi="10.1002/bies.10260" pmid="12717820" text="Bard et al., 2003"}}
-- {{cite key="reg213-bib-0006" doi="10.1111/j.1469-7580.2011.01371.x" pmid="21463299" text="Bard et al., 2011"}}
-- {{cite key="reg213-bib-0009" text="Bodemer et al., 1958"}}
-- {{cite key="reg213-bib-0010" doi="10.1016/0012-1606(76)90230-x" pmid="992210" text="Bohn et al., 1976"}}
-- {{cite key="reg213-bib-0011" doi="10.1242/jeb.132.1.79" pmid="3323408" text="Brockes et al., 1987"}}
-- {{cite key="reg213-bib-0013" doi="10.1038/263676a0" pmid="980112" text="Bryant et al., 1976"}}
-- {{cite key="reg213-bib-0014" doi="10.1002/jez.1402040302" pmid="660137" text="Bryant et al., 1978"}}
-- {{cite key="reg213-bib-0015" doi="10.1007/BF00577059" pmid="28304737" text="Bryant et al., 1974"}}
-- {{cite key="reg213-bib-0016" doi="10.1002/jez.1402020102" pmid="925660" text="Bryant et al., 1977"}}
-- {{cite key="reg213-bib-0018" doi="10.1016/0012-1606(75)90282-1" pmid="1204936" text="Carlson et al., 1975"}}
-- {{cite key="reg213-bib-0019" doi="10.1002/jmor.1051540204" pmid="926180" text="Carlson et al., 1977"}}
-- {{cite key="reg213-bib-0020" doi="10.1006/dbio.1997.8732" pmid="9441681" text="Christen et al., 1997"}}
-- {{cite key="reg213-bib-0022" doi="10.1242/dev.102.4.687" pmid="3168786" text="Crawford et al., 1988a"}}
-- {{cite key="reg213-bib-0023" doi="10.1242/dev.104.4.703" pmid="3268411" text="Crawford et al., 1988b"}}
-- {{cite key="reg213-bib-0024" doi="10.1016/j.mce.2012.10.026" pmid="23142248" text="Das et al., 2013"}}
-- {{cite key="reg213-bib-0025" doi="10.1002/jmor.1051100105" pmid="13885494" text="Dent et al., 1962"}}
-- {{cite key="reg213-bib-0026" doi="10.1111/j.1440-169X.1984.00049.x" pmid="37281748" text="Doi et al., 1984"}}
-- {{cite key="reg213-bib-0027" doi="10.1016/0014-4886(71)90159-2" pmid="4328788" text="Drachman et al., 1971"}}
-- {{cite key="reg213-bib-0029" doi="10.1016/j.ydbio.2004.12.029" pmid="15733667" text="Echeverri et al., 2005"}}
-- {{cite key="reg213-bib-0030" doi="10.1002/ar.1092210111" pmid="3291642" text="Egar et al., 1988"}}
-- {{cite key="reg213-bib-0031" doi="10.1016/j.ydbio.2004.02.016" pmid="15136146" text="Endo et al., 2004"}}
-- {{cite key="reg213-bib-0033" doi="10.1111/j.1432-0436.1990.tb00425.x" pmid="2365165" text="Filoni et al., 1990"}}
-- {{cite key="reg213-bib-0034" doi="10.1002/jez.1402600210" pmid="1940823" text="Filoni et al., 1991"}}
-- {{cite key="reg213-bib-0035" doi="10.1002/(sici)1097-010x(19990701)284:2<188::aid-jez8>3.3.co;2-7" pmid="10404647" text="Filoni et al., 1999"}}
-- {{cite key="reg213-bib-0036" pmid="939940" text="French et al., 1976a"}}
-- {{cite key="reg213-bib-0037" doi="10.1007/BF00857640" pmid="28304749" text="French et al., 1976b"}}
-- {{cite key="reg213-bib-0038" doi="10.1126/science.948762" pmid="948762" text="French et al., 1976"}}
-- {{cite key="reg213-bib-0039" doi="10.1002/ar.1091260103" pmid="13362966" text="Goss et al., 1956a"}}
-- {{cite key="reg213-bib-0040" doi="10.1002/ar.1091260303" pmid="13394942" text="Goss et al., 1956b"}}
-- {{cite key="reg213-bib-0043" doi="10.1186/1471-213X-10-15" pmid="20152028" text="Guimond et al., 2010"}}
-- {{cite key="reg213-bib-0045" pmid="6491582" text="Holder et al., 1984"}}
-- {{cite key="reg213-bib-0046" doi="10.1016/0012-1606(80)90432-7" pmid="7371977" text="Holder et al., 1980"}}
-- {{cite key="reg213-bib-0047" doi="10.1016/j.bone.2006.07.005" pmid="16920050" text="Hutchison et al., 2007"}}
-- {{cite key="reg213-bib-0049" doi="10.1073/pnas.94.17.9159" pmid="9256452" text="Imokawa et al., 1997"}}
-- {{cite key="reg213-bib-0050" doi="10.1016/0012-1606(75)90381-4" pmid="1132582" text="Iten et al., 1975"}}
-- {{cite key="reg213-bib-0051" doi="10.1006/dbio.1996.0216" pmid="8812127" text="Jenkins et al., 1996"}}
-- {{cite key="reg213-bib-0052" doi="10.2307/1543023" pmid="29227708" text="Kao et al., 1996"}}
-- {{cite key="reg213-bib-0053" doi="10.2307/1542941" pmid="28574766" text="Kao et al., 1997"}}
-- {{cite key="reg213-bib-0054" text="Kao et al., 1999"}}
-- {{cite key="reg213-bib-0055" doi="10.1101/gad.1475106" pmid="17114576" text="Kawakami et al., 2006"}}
-- {{cite key="reg213-bib-0059" doi="10.1126/science.1147710" pmid="17975060" text="Kumar et al., 2007"}}
-- {{cite key="reg213-bib-0060" doi="10.1016/s1535-6108(02)00133-2" pmid="12242150" text="Lazebnik et al., 2002"}}
-- {{cite key="reg213-bib-0061" doi="10.1371/journal.pone.0050615" pmid="23185640" text="Lee et al., 2012"}}
-- {{cite key="reg213-bib-0062" doi="10.1371/journal.pone.0001227" pmid="18043735" text="Lévesque et al., 2007"}}
-- {{cite key="reg213-bib-0063" doi="10.2217/rme.11.69" pmid="22050517" text="Levin et al., 2011"}}
-- {{cite key="reg213-bib-0064" pmid="6355358" text="Lheureux et al., 1983"}}
-- {{cite key="reg213-bib-0070" pmid="521749" text="Maden et al., 1979"}}
-- {{cite key="reg213-bib-0071" pmid="7400743" text="Maden et al., 1980"}}
-- {{cite key="reg213-bib-0072" doi="10.1038/295672a0" pmid="7057925" text="Maden et al., 1982"}}
-- {{cite key="reg213-bib-0073" pmid="6754846" text="Maden et al., 1982"}}
-- {{cite key="reg213-bib-0074" doi="10.1038/273232a0" pmid="643082" text="Maden et al., 1978"}}
-- {{cite key="reg213-bib-0077" pmid="6631316" text="Meinhardt et al., 1983"}}
-- {{cite key="reg213-bib-0078" doi="10.1002/jez.1401950111" pmid="1255117" text="Mescher et al., 1976"}}
-- {{cite key="reg213-bib-0079" doi="10.1016/0012-1606(81)90214-1" pmid="7286439" text="Mittenthal et al., 1981"}}
-- {{cite key="reg213-bib-0080" text="Mittenthal et al., 1987"}}
-- {{cite key="reg213-bib-0081" doi="10.1016/0012-1606(84)90115-5" pmid="6692979" text="Mittenthal et al., 1983"}}
-- {{cite key="reg213-bib-0082" doi="10.1016/0012-1606(84)90115-5" pmid="6692979" text="Mittenthal et al., 1984"}}
-- {{cite key="reg213-bib-0085" text="Nagl et al., 1979"}}
-- {{cite key="reg213-bib-0086" doi="10.1111/j.1440-169X.2007.00915.x" pmid="17335429" text="Nakamura et al., 2007"}}
-- {{cite key="reg213-bib-0087" doi="10.1007/s00018-007-7432-0" pmid="18030418" text="Nakamura et al., 2008a"}}
-- {{cite key="reg213-bib-0088" doi="10.1016/j.ydbio.2008.04.002" pmid="18486122" text="Nakamura et al., 2008b"}}
-- {{cite key="reg213-bib-0089" text="Nakatani et al., 2000"}}
-- {{cite key="reg213-bib-0090" text="Nakatani et al., 1999"}}
-- {{cite key="reg213-bib-0092" text="Napiórkowska et al., 2007"}}
-- {{cite key="reg213-bib-0095" doi="10.1007/BF00848308" pmid="28305573" text="Randall et al., 1981"}}
-- {{cite key="reg213-bib-0097" doi="10.1002/jez.10110" pmid="12115913" text="Roy et al., 2002"}}
-- {{cite key="reg213-bib-0098" doi="10.1006/dbio.1999.9556" pmid="10656763" text="Roy et al., 2000"}}
-- {{cite key="reg213-bib-0099" doi="10.1016/j.ydbio.2007.09.021" pmid="17959163" text="Satoh et al., 2007"}}
-- {{cite key="reg213-bib-0100" doi="10.1111/j.1440-169X.2010.01214.x" pmid="21158757" text="Satoh et al., 2010"}}
-- {{cite key="reg213-bib-0102" doi="10.2535/ofaj.89.113" pmid="23614983" text="Shimokawa et al., 2013"}}
-- {{cite key="reg213-bib-0103" doi="10.1002/jez.1401080207" pmid="18873226" text="Singer et al., 1948"}}
-- {{cite key="reg213-bib-0104" pmid="7003051" text="Slack et al., 1980"}}
-- {{cite key="reg213-bib-0105" doi="10.1038/257224a0" pmid="1161022" text="Smith et al., 1975"}}
-- {{cite key="reg213-bib-0110" doi="10.1016/0012-1606(75)90246-8" pmid="1181213" text="Stocum et al., 1975"}}
-- {{cite key="reg213-bib-0111" doi="10.1002/jez.1402090306" pmid="490134" text="Stocum et al., 1979"}}
-- {{cite key="reg213-bib-0113" doi="10.1002/dvdy.21025" pmid="17117438" text="Stopper et al., 2007"}}
-- {{cite key="reg213-bib-0114" doi="10.1016/j.cbpc.2008.01.004" pmid="18280794" text="Stueckle et al., 2008"}}
-- {{cite key="reg213-bib-0115" doi="10.1002/jez.1402040303" pmid="660138" text="Tank et al., 1978"}}
-- {{cite key="reg213-bib-0116" text="Tank et al., 1981"}}
-- {{cite key="reg213-bib-0117" doi="10.1002/jez.1402230108" pmid="7130935" text="Tank et al., 1982"}}
-- {{cite key="reg213-bib-0118" doi="10.1016/0012-1606(78)90274-9" pmid="751844" text="Tank et al., 1978"}}
-- {{cite key="reg213-bib-0119" pmid="7310274" text="Thoms et al., 1980"}}
-- {{cite key="reg213-bib-0120" doi="10.1111/j.1432-0436.1981.tb01155.x" pmid="6796448" text="Tsonis et al., 1981"}}
-- {{cite key="reg213-bib-0122" doi="10.1002/(sici)1097-4695(200005)43:2<150::aid-neu5>3.0.co;2-g" pmid="10770844" text="Wang et al., 2000"}}
-- {{cite key="reg213-bib-0126" doi="10.1242/dev.087734" pmid="23344705" text="Whited et al., 2013"}}
-- {{cite key="reg213-bib-0127" doi="10.1006/dbio.1998.8856" pmid="9527876" text="Yokoyama et al., 1998"}}
-- {{cite key="reg213-bib-0128" doi="10.1006/dbio.1999.9587" pmid="10677252" text="Yokoyama et al., 2000"}}
-- {{cite key="reg213-bib-0129" doi="10.1006/dbio.2001.0180" pmid="11319858" text="Yokoyama et al., 2001"}}
-- {{cite key="reg213-bib-0130" doi="10.1002/dvdy.10155" pmid="12412010" text="Yokoyama et al., 2002"}}
-- {{cite key="reg213-bib-0131" doi="10.1016/j.ydbio.2007.03.014" pmid="17442299" text="Yokoyama et al., 2007"}}
-- {{cite key="reg213-bib-0132" doi="10.1371/journal.pone.0021721" pmid="21814549" text="Yokoyama et al., 2011"}}
-- {{cite key="reg213-bib-0134" doi="10.1016/j.ydbio.2012.07.021" pmid="22841627" text="Zhu et al., 2012"}}
+- {{cite key="reg213-bib-0001" doi="10.1016/j.ympev.2013.06.015" pmid="23831456" text="Agnarsson et al., 2013"}} Agnarsson, Rayor (2013). A molecular phylogeny of the Australian huntsman spiders (Sparassidae, Deleninae): implications for taxonomy and social behaviour Mol. Phylogen. Evol.
+- {{cite key="reg213-bib-0002" pmid="6631320" text="Alberch et al., 1983"}} Alberch, Gale (1983). Size dependence during the development of the amphibian foot. Colchicine‐induced digital loss and reduction J. Emb. Exp. Mor.
+- {{cite key="reg213-bib-0003" doi="10.1242/dev.035204" pmid="19474149" text="Bando et al., 2009"}} Bando, Mito, Maeda et al. (2009). Regulation of leg size and shape by the Dachsous/Fat signalling pathway during regeneration Development
+- {{cite key="reg213-bib-0004" doi="10.1242/dev.084590" pmid="23344706" text="Bando et al., 2013"}} Bando, Ishimaru, Kida et al. (2013). Analysis of RNA‐Seq data reveals involvement of JAK/STAT signalling during leg regeneration in the cricket Gryllus bimaculatus Development
+- {{cite key="reg213-bib-0005" doi="10.1002/bies.10260" pmid="12717820" text="Bard et al., 2003"}} Bard (2003). Ontologies: formalising biological knowledge for bioinformatics Bioessays
+- {{cite key="reg213-bib-0006" doi="10.1111/j.1469-7580.2011.01371.x" pmid="21463299" text="Bard et al., 2011"}} Bard (2011). A systems biology representation of developmental anatomy J. Anat.
+- {{cite key="reg213-bib-0007" doi="10.1186/1471-2105-10-S5-S2" pmid="19426459" text="Beck et al., 2009"}} Beck, Morgan, Blake et al. (2009). Practical application of ontologies to annotate and analyse large scale raw mouse phenotype data BMC Bioinformatics
+- {{cite key="reg213-bib-0008" doi="10.1016/j.cell.2008.01.040" pmid="18295584" text="Birnbaum et al., 2008"}} Birnbaum, Alvarado (2008). Slicing across kingdoms: regeneration in plants and animals Cell
+- {{cite key="reg213-bib-0009" text="Bodemer et al., 1958"}} Bodemer (1958). The development of nerve‐induced supernumerary limbs in adult newts (Triturus viridescens) Anat. Rec.
+- {{cite key="reg213-bib-0010" doi="10.1016/0012-1606(76)90230-x" pmid="992210" text="Bohn et al., 1976"}} Bohn (1976). Regeneration of proximal tissues from a more distal amputation level in the insect leg (Blaberus craniifer, Blattaria) Dev. Biol.
+- {{cite key="reg213-bib-0011" doi="10.1242/jeb.132.1.79" pmid="3323408" text="Brockes et al., 1987"}} Brockes (1987). The nerve dependence of amphibian limb regeneration J. Exp. Biol.
+- {{cite key="reg213-bib-0012" doi="10.1146/annurev.cellbio.24.110707.175336" pmid="18598212" text="Brockes et al., 2008"}} Brockes, Kumar (2008). Comparative aspects of animal regeneration Annu. Rev. Cell. Dev. Biol.
+- {{cite key="reg213-bib-0013" doi="10.1038/263676a0" pmid="980112" text="Bryant et al., 1976"}} Bryant (1976). Regenerative failure of double half limbs in Notophthalmus viridescens Nature
+- {{cite key="reg213-bib-0014" doi="10.1002/jez.1402040302" pmid="660137" text="Bryant et al., 1978"}} Bryant, Baca (1978). Regenerative ability of double‐half and half upper arms in the newt, Notophthalmus viridescens J. Exp. Zool.
+- {{cite key="reg213-bib-0015" doi="10.1007/BF00577059" pmid="28304737" text="Bryant et al., 1974"}} Bryant, Iten (1974). The regulative ability of the limb regeneration blastema of Notophlhalmus viridescens: experiments in situ Wilhelm Roux Arch. Entwickl. Mech. Org.
+- {{cite key="reg213-bib-0016" doi="10.1002/jez.1402020102" pmid="925660" text="Bryant et al., 1977"}} Bryant, Iten (1977). Intercalary and supernumerary regeneration in regenerating and mature limbs of Notophthalmus viridescens J. Exp. Zool.
+- {{cite key="reg213-bib-0017" pmid="12455626" text="Bryant et al., 2002"}} Bryant, Endo, Gardiner (2002). Vertebrate limb regeneration and the origin of limb stem cells Int. J. Dev. Biol.
+- {{cite key="reg213-bib-0018" doi="10.1016/0012-1606(75)90282-1" pmid="1204936" text="Carlson et al., 1975"}} Carlson (1975). The effects of rotation and positional change of stump tissues upon morphogenesis of the regenerating axolotl limb Dev. Biol.
+- {{cite key="reg213-bib-0019" doi="10.1002/jmor.1051540204" pmid="926180" text="Carlson et al., 1977"}} Carlson (1977). Inhibition and axial deviation of limb regeneration in newt by means of a digit implanted into amputated limb J. Morphol.
+- {{cite key="reg213-bib-0020" doi="10.1006/dbio.1997.8732" pmid="9441681" text="Christen et al., 1997"}} Christen, Slack (1997). FGF‐8 is associated with anteroposterior patterning and limb regeneration in Xenopus Dev. Biol.
+- {{cite key="reg213-bib-0021" text="Conte et al., 2004"}} Conte, Foggia, Sansone et al. (2004). Thirty years of graph matching in pattern recognition Int. J. Pattern Recog. Artif. Intell.
+- {{cite key="reg213-bib-0022" doi="10.1242/dev.102.4.687" pmid="3168786" text="Crawford et al., 1988a"}} Crawford, Stocum (1988a). Retinoic acid coordinately proximalizes regenerate pattern and blastema differential affinity in axolotl limbs Development
+- {{cite key="reg213-bib-0023" doi="10.1242/dev.104.4.703" pmid="3268411" text="Crawford et al., 1988b"}} Crawford, Stocum (1988b). Retinoic acid proximalizes level‐specific properties responsible for intercalary regeneration in axolotl limbs Development
+- {{cite key="reg213-bib-0024" doi="10.1016/j.mce.2012.10.026" pmid="23142248" text="Das et al., 2013"}} Das, Durica (2013). Ecdysteroid receptor signaling disruption obstructs blastemal cell proliferation during limb regeneration in the fiddler crab, Uca pugilator Mol. Cell. Endocrinol.
+- {{cite key="reg213-bib-0025" doi="10.1002/jmor.1051100105" pmid="13885494" text="Dent et al., 1962"}} Dent (1962). Limb regeneration in larvae and metamorphosing individuals of the South African clawed toad J. Morphol.
+- {{cite key="reg213-bib-0026" doi="10.1111/j.1440-169X.1984.00049.x" pmid="37281748" text="Doi et al., 1984"}} Doi (1984). Graph‐theoretical analysis of cleavage pattern: graph developmental system and its application to cleavage pattern of ascidian egg Dev. Growth Differ.
+- {{cite key="reg213-bib-0027" doi="10.1016/0014-4886(71)90159-2" pmid="4328788" text="Drachman et al., 1971"}} Drachman, Singer (1971). Regeneration in botulinum‐poisoned forelimbs of the newt, Triturus Exp. Neurol.
+- {{cite key="reg213-bib-0028" doi="10.1093/icb/icl005" pmid="21672799" text="Durica et al., 2006"}} Durica, Kupfer, Najar et al. (2006). EST library sequencing of genes expressed during early limb regeneration in the fiddler crab and transcriptional responses to ecdysteroid exposure in limb bud explants Integr. Comp. Biol.
+- {{cite key="reg213-bib-0029" doi="10.1016/j.ydbio.2004.12.029" pmid="15733667" text="Echeverri et al., 2005"}} Echeverri, Tanaka (2005). Proximodistal patterning during limb regeneration Dev. Biol.
+- {{cite key="reg213-bib-0030" doi="10.1002/ar.1092210111" pmid="3291642" text="Egar et al., 1988"}} Egar (1988). Accessory limb production by nerve‐induced cell‐proliferation Anat. Rec.
+- {{cite key="reg213-bib-0031" doi="10.1016/j.ydbio.2004.02.016" pmid="15136146" text="Endo et al., 2004"}} Endo, Bryant, Gardiner (2004). A stepwise model system for limb regeneration Dev. Biol.
+- {{cite key="reg213-bib-0032" doi="10.1093/nar/gkr974" pmid="22075990" text="Eppig et al., 2012"}} Eppig, Blake, Bult et al. (2012). The Mouse Genome Database (MGD): comprehensive resource for genetics and genomics of the laboratory mouse Nucleic Acids Res.
+- {{cite key="reg213-bib-0033" doi="10.1111/j.1432-0436.1990.tb00425.x" pmid="2365165" text="Filoni et al., 1990"}} Filoni, Paglialunga (1990). Effect of denervation on hindlimb regeneration in Xenopus laevis larvae Differentiation
+- {{cite key="reg213-bib-0034" doi="10.1002/jez.1402600210" pmid="1940823" text="Filoni et al., 1991"}} Filoni, Bernardini, Cannata (1991). The influence of denervation on grafted hindlimb regeneration of larval Xenopus laevis J. Exp. Zool.
+- {{cite key="reg213-bib-0035" doi="10.1002/(sici)1097-010x(19990701)284:2<188::aid-jez8>3.3.co;2-7" pmid="10404647" text="Filoni et al., 1999"}} Filoni, Bernardini, Cannata et al. (1999). Nerve‐independence of limb regeneration in larval Xenopus laevis is related to the presence of mitogenic factors in early limb tissues J. Exp. Zool.
+- {{cite key="reg213-bib-0036" pmid="939940" text="French et al., 1976a"}} French (1976a). Leg regeneration in the cockroach, Blatella germanica. II. Regeneration from a non‐congruent tibial graft/host junction J. Emb. Exp. Mor.
+- {{cite key="reg213-bib-0037" doi="10.1007/BF00857640" pmid="28304749" text="French et al., 1976b"}} French (1976b). Leg regeneration in the cockroach, Blattella germanica. I. Regeneration from a congruent tibial graft/host junction Wilhelm Roux Arch. Entwickl. Mech. Org.
+- {{cite key="reg213-bib-0038" doi="10.1126/science.948762" pmid="948762" text="French et al., 1976"}} French, Bryant, Bryant (1976). Pattern regulation in epimorphic fields Science
+- {{cite key="reg213-bib-0039" doi="10.1002/ar.1091260103" pmid="13362966" text="Goss et al., 1956a"}} Goss (1956a). Regenerative inhibition following limb amputation and immediate insertion into the body cavity Anat. Rec.
+- {{cite key="reg213-bib-0040" doi="10.1002/ar.1091260303" pmid="13394942" text="Goss et al., 1956b"}} Goss (1956b). The regenerative responses of amputated limbs to delayed insertion into the body cavity Anat. Rec.
+- {{cite key="reg213-bib-0041" doi="10.1093/nar/gkl662" pmid="16982638" text="Groth et al., 2007"}} Groth, Pavlova, Kalev et al. (2007). PhenomicDB: a new cross‐species genotype/phenotype resource Nucleic Acids Res.
+- {{cite key="reg213-bib-0042" doi="10.1603/0022-2585(2006)043[0009:santgt]2.0.co;2" pmid="16506442" text="Guerrero et al., 2006"}} Guerrero, Nene, George et al. (2006). Sequencing a new target genome: the Boophilus microplus (Acari : Ixodidae) genome project J. Med. Entomol.
+- {{cite key="reg213-bib-0043" doi="10.1186/1471-213X-10-15" pmid="20152028" text="Guimond et al., 2010"}} Guimond, Levesque, Michaud et al. (2010). BMP‐2 functions independently of SHH signaling and triggers cell condensation and apoptosis in regenerating axolotl limbs BMC Dev. Biol.
+- {{cite key="reg213-bib-0044" doi="10.1186/gb-2004-5-9-r67" pmid="15345051" text="Habermann et al., 2004"}} Habermann, Bebin, Herklotz et al. (2004). An Ambystoma mexicanum EST sequencing project: analysis of 17,352 expressed sequence tags from embryonic and regenerating blastema cDNA libraries Genome Biol.
+- {{cite key="reg213-bib-0045" pmid="6491582" text="Holder et al., 1984"}} Holder, Weekes (1984). Regeneration of surgically created mixed‐handed axolotl forelimbs: pattern formation in the dorsal−ventral axis J. Emb. Exp. Mor.
+- {{cite key="reg213-bib-0046" doi="10.1016/0012-1606(80)90432-7" pmid="7371977" text="Holder et al., 1980"}} Holder, Tank, Bryant (1980). Regeneration of symmetrical forelimbs in the axolotl, Ambystoma mexicanum Dev. Biol.
+- {{cite key="reg213-bib-0047" doi="10.1016/j.bone.2006.07.005" pmid="16920050" text="Hutchison et al., 2007"}} Hutchison, Pilote, Roy (2007). The axolotl limb: a model for bone development, regeneration and fracture healing Bone
+- {{cite key="reg213-bib-0048" doi="10.1016/j.gde.2012.11.005" pmid="23266216" text="Iber et al., 2012"}} Iber, Zeller (2012). Making sense − data‐based simulations of vertebrate limb development Curr. Opin. Genet. Dev.
+- {{cite key="reg213-bib-0049" doi="10.1073/pnas.94.17.9159" pmid="9256452" text="Imokawa et al., 1997"}} Imokawa, Yoshizato (1997). Expression of Sonic hedgehog gene in regenerating newt limb blastemas recapitulates that in developing limb buds Proc. Natl. Acad. Sci. USA
+- {{cite key="reg213-bib-0050" doi="10.1016/0012-1606(75)90381-4" pmid="1132582" text="Iten et al., 1975"}} Iten, Bryant (1975). The interaction between the blastema and stump in the establishment of the anterior‐posterior and proximal‐distal organization of the limb regenerate Dev. Biol.
+- {{cite key="reg213-bib-0051" doi="10.1006/dbio.1996.0216" pmid="8812127" text="Jenkins et al., 1996"}} Jenkins, Duerstock, Borgens (1996). Reduction of the current of injury leaving the amputation inhibits limb regeneration in the red spotted newt Dev. Biol.
+- {{cite key="reg213-bib-0052" doi="10.2307/1543023" pmid="29227708" text="Kao et al., 1996"}} Kao, Chang (1996). Homeotic transformation of crab walking leg into claw by autotransplantation of claw tissue Biol. Bull.
+- {{cite key="reg213-bib-0053" doi="10.2307/1542941" pmid="28574766" text="Kao et al., 1997"}} Kao, Chang (1997). Limb regeneration in the eye sockets of crabs Biol. Bull.
+- {{cite key="reg213-bib-0054" text="Kao et al., 1999"}} Kao, Chang (1999). Limb regeneration following auto‐ or interspecies transplantation of crab limb tissues Invertebr. Reprod. Dev.
+- {{cite key="reg213-bib-0055" doi="10.1101/gad.1475106" pmid="17114576" text="Kawakami et al., 2006"}} Kawakami, Esteban, Raya et al. (2006). Wnt/beta‐catenin signaling regulates vertebrate limb regeneration Genes Dev.
+- {{cite key="reg213-bib-0056" doi="10.1002/ar.22443" pmid="22933418" text="King et al., 2012"}} King, Neff, Mescher (2012). The developing Xenopus limb as a model for studies on the balance between inflammation and regeneration Anat. Rec.
+- {{cite key="reg213-bib-0057" doi="10.1126/science.1165620" pmid="19342587" text="King et al., 2009"}} King, Rowland, Oliver et al. (2009). The automation of science Science
+- {{cite key="reg213-bib-0058" doi="10.1098/rsif.2011.0029" pmid="21490004" text="King et al., 2011"}} King, Liakata, Lu et al. (2011). On the formalization and reuse of scientific research J. R. Soc. Interface
+- {{cite key="reg213-bib-0059" doi="10.1126/science.1147710" pmid="17975060" text="Kumar et al., 2007"}} Kumar, Godwin, Gates et al. (2007). Molecular basis for the nerve dependence of limb regeneration in an adult vertebrate Science
+- {{cite key="reg213-bib-0060" doi="10.1016/s1535-6108(02)00133-2" pmid="12242150" text="Lazebnik et al., 2002"}} Lazebnik (2002). Can a biologist fix a radio? − Or, what I learned while studying apoptosis Cancer Cell
+- {{cite key="reg213-bib-0061" doi="10.1371/journal.pone.0050615" pmid="23185640" text="Lee et al., 2012"}} Lee, Gardiner (2012). Regeneration of limb joints in the axolotl (Ambystoma mexicanum) PLoS One
+- {{cite key="reg213-bib-0062" doi="10.1371/journal.pone.0001227" pmid="18043735" text="Lévesque et al., 2007"}} Lévesque, Gatien, Finnson et al. (2007). Transforming growth factor β signaling is essential for limb regeneration in axolotls PLoS One
+- {{cite key="reg213-bib-0063" doi="10.2217/rme.11.69" pmid="22050517" text="Levin et al., 2011"}} Levin (2011). The wisdom of the body: future techniques and approaches to morphogenetic fields in regenerative medicine, developmental biology and cancer Regenerative Med.
+- {{cite key="reg213-bib-0064" pmid="6355358" text="Lheureux et al., 1983"}} Lheureux (1983). Replacement of irradiated epidermis by migration of non‐irradiated epidermis in the newt limb − the necessity of healthy epidermis for regeneration J. Emb. Exp. Mor.
+- {{cite key="reg213-bib-0065" doi="10.1016/j.biosystems.2010.08.003" pmid="20837096" text="Lobo et al., 2010"}} Lobo, Vico (2010). Evolution of form and function in a model of differentiated multicellular organisms with gene regulatory networks BioSyst.
+- {{cite key="reg213-bib-0066" text="Lobo et al., 2011"}} Lobo, Vico, Dassow (2011). Graph grammars with string‐regulated rewriting Theor. Comp. Sci.
+- {{cite key="reg213-bib-0067" doi="10.1371/journal.pcbi.1002481" pmid="22570595" text="Lobo et al., 2012"}} Lobo, Beane, Levin (2012). Modeling planarian regeneration: a primer for reverse‐engineering the worm PLoS Comp. Biol.
+- {{cite key="reg213-bib-0068" doi="10.1093/bioinformatics/btt088" pmid="23426257" text="Lobo et al., 2013a"}} Lobo, Malone, Levin (2013a). Planform: an application and database of graph‐encoded planarian regenerative experiments Bioinformatics
+- {{cite key="reg213-bib-0069" doi="10.1242/bio.20123400" pmid="23429669" text="Lobo et al., 2013b"}} Lobo, Malone, Levin (2013b). Towards a bioinformatics of patterning: a computational approach to understanding regulative morphogenesis Biol. Open
+- {{cite key="reg213-bib-0070" pmid="521749" text="Maden et al., 1979"}} Maden (1979). Regulation and limb regeneration: the effect of partial irradiation J. Emb. Exp. Mor.
+- {{cite key="reg213-bib-0071" pmid="7400743" text="Maden et al., 1980"}} Maden (1980). Intercalary regeneration in the amphibian limb and the rule of distal transformation J. Emb. Exp. Mor.
+- {{cite key="reg213-bib-0072" doi="10.1038/295672a0" pmid="7057925" text="Maden et al., 1982"}} Maden (1982). Vitamin A and pattern formation in the regenerating limb Nature
+- {{cite key="reg213-bib-0073" pmid="6754846" text="Maden et al., 1982"}} Maden, Mustafa (1982). Axial organization of the regenerating limb: asymmetrical behaviour following skin transplantation J. Emb. Exp. Mor.
+- {{cite key="reg213-bib-0074" doi="10.1038/273232a0" pmid="643082" text="Maden et al., 1978"}} Maden, Turner (1978). Supernumerary limbs in the axolotl Nature
+- {{cite key="reg213-bib-0075" text="Maruzzo et al., 2005"}} Maruzzo, Bonato, Brena et al. (2005).  Crustacea and Arthropod Relationships
+- {{cite key="reg213-bib-0076" doi="10.1049/iet-syb:20060038" pmid="17441552" text="Mason et al., 2007"}} Mason, Verwoerd (2007). Graph theory and networks in biology IET Sys. Biol.
+- {{cite key="reg213-bib-0077" pmid="6631316" text="Meinhardt et al., 1983"}} Meinhardt (1983). A boundary model for pattern formation in vertebrate limbs J. Emb. Exp. Mor.
+- {{cite key="reg213-bib-0078" doi="10.1002/jez.1401950111" pmid="1255117" text="Mescher et al., 1976"}} Mescher (1976). Effects on adult newt limb regeneration of partial and complete skin flaps over the amputation surface J. Exp. Zool.
+- {{cite key="reg213-bib-0079" doi="10.1016/0012-1606(81)90214-1" pmid="7286439" text="Mittenthal et al., 1981"}} Mittenthal (1981). Intercalary regeneration in legs of crayfish − distal segments Dev. Biol.
+- {{cite key="reg213-bib-0080" text="Mittenthal et al., 1987"}} Mittenthal (1987). Triplication vs. ‐duplication in regenerated arthropod limbs: multiple stable states in the shaping of cell sheets Math. Modelling
+- {{cite key="reg213-bib-0081" doi="10.1016/0012-1606(84)90115-5" pmid="6692979" text="Mittenthal et al., 1983"}} Mittenthal, Trevarrow (1983). Intercalary regeneration in legs of crayfish − central segments J. Exp. Zool.
+- {{cite key="reg213-bib-0082" doi="10.1016/0012-1606(84)90115-5" pmid="6692979" text="Mittenthal et al., 1984"}} Mittenthal, Trevarrow (1984). Intercalary regeneration in legs of crayfish − proximal segments Dev. Biol.
+- {{cite key="reg213-bib-0083" doi="10.1186/gb-2010-11-1-r2" pmid="20064205" text="Mungall et al., 2010"}} Mungall, Gkoutos, Smith et al. (2010). Integrating phenotype ontologies across multiple species Genome. Biol.
+- {{cite key="reg213-bib-0084" doi="10.1146/annurev-cellbio-092910-154115" pmid="21801016" text="Nacu et al., 2011"}} Nacu, Tanaka (2011). Limb regeneration: a new development? Annu. Rev. Cell. Dev. Biol.
+- {{cite key="reg213-bib-0085" text="Nagl et al., 1979"}} Nagl (1979). A tutorial and bibliographical survey on graph grammars Lect. Notes Comput. Sci
+- {{cite key="reg213-bib-0086" doi="10.1111/j.1440-169X.2007.00915.x" pmid="17335429" text="Nakamura et al., 2007"}} Nakamura, Mito, Tanaka et al. (2007). Involvement of canonical Wnt/Wingless signaling in the determination of the positional values within the leg segment of the cricket Gryllus bimaculatus Dev. Growth Differ.
+- {{cite key="reg213-bib-0087" doi="10.1007/s00018-007-7432-0" pmid="18030418" text="Nakamura et al., 2008a"}} Nakamura, Mito, Bando et al. (2008a). Dissecting insect leg regeneration through RNA interference Cell. Mol. Life Sci.
+- {{cite key="reg213-bib-0088" doi="10.1016/j.ydbio.2008.04.002" pmid="18486122" text="Nakamura et al., 2008b"}} Nakamura, Mito, Miyawaki et al. (2008b). EGFR signaling is required for re‐establishing the proximodistal axis during distal leg regeneration in the cricket Gryllus bimaculatus nymph Dev. Biol.
+- {{cite key="reg213-bib-0089" text="Nakatani et al., 2000"}} Nakatani (2000). Reciprocal transplantation of leg tissue between albino and wild crayfish Procambarus clarkii (Decapoda: Cambaridae) J. Crust. Biol.
+- {{cite key="reg213-bib-0090" text="Nakatani et al., 1999"}} Nakatani, Kitahara (1999). Induction of outgrowths at wounds on the cheliped of Procambarus clarkii (Decapoda: Cambaridae) J. Crust. Biol.
+- {{cite key="reg213-bib-0091" doi="10.2307/1542775" pmid="28570196" text="Nakatani et al., 1998"}} Nakatani, Okada, Kitahara (1998). Induction of extra claws on the chelipeds of a crayfish, Procambarus clarkii Biol. Bull.
+- {{cite key="reg213-bib-0092" text="Napiórkowska et al., 2007"}} Napiórkowska, Jacuński, Templin (2007). Epimorphosis and repair processes of schistomelic pedipalps and walking appendages in Tegenaria atrica (Araneae, Agelenidae) Biologia
+- {{cite key="reg213-bib-0093" text="Pach et al., 1999"}} Pach, Lamb, Preece (1999).  London Mathematical Society Lecture Notes
+- {{cite key="reg213-bib-0094" doi="10.1186/1471-2164-5-54" pmid="15310388" text="Putta et al., 2004"}} Putta, Smith, Walker et al. (2004). From biomedicine to natural history research: EST resources for ambystomatid salamanders BMC Genomics
+- {{cite key="reg213-bib-0095" doi="10.1007/BF00848308" pmid="28305573" text="Randall et al., 1981"}} Randall (1981). Regeneration and autotomy exhibited by the Black Widow spider, Latrodectus variolus walckenaer Wilhelm Roux Arch. Entwickl. Mech. Org.
+- {{cite key="reg213-bib-0096" doi="10.1111/j.1399-0004.2010.01436.x" pmid="20412080" text="Robinson et al., 2010"}} Robinson, Mundlos (2010). The human phenotype ontology Clin. Genet.
+- {{cite key="reg213-bib-0097" doi="10.1002/jez.10110" pmid="12115913" text="Roy et al., 2002"}} Roy, Gardiner (2002). Cyclopamine induces digit loss in regenerating axolotl limbs J. Exp. Zool.
+- {{cite key="reg213-bib-0098" doi="10.1006/dbio.1999.9556" pmid="10656763" text="Roy et al., 2000"}} Roy, Gardiner, Bryant (2000). Vaccinia as a tool for functional analysis in regenerating limbs: ectopic expression of Shh Dev. Biol.
+- {{cite key="reg213-bib-0099" doi="10.1016/j.ydbio.2007.09.021" pmid="17959163" text="Satoh et al., 2007"}} Satoh, Gardiner, Bryant et al. (2007). Nerve‐induced ectopic limb blastemas in the Axolotl are equivalent to amputation‐induced blastemas Dev. Biol.
+- {{cite key="reg213-bib-0100" doi="10.1111/j.1440-169X.2010.01214.x" pmid="21158757" text="Satoh et al., 2010"}} Satoh, Cummings, Bryant et al. (2010). Regulation of proximal‐distal intercalation during limb regeneration in the axolotl (Ambystoma mexicanum) Dev. Growth Differ.
+- {{cite key="reg213-bib-0101" doi="10.1186/1471-2105-12-32" pmid="21261995" text="Schindelman et al., 2011"}} Schindelman, Fernandes, Bastiani et al. (2011). Worm phenotype ontology: integrating phenotype data within and beyond the C. elegans community BMC Bioinformatics
+- {{cite key="reg213-bib-0102" doi="10.2535/ofaj.89.113" pmid="23614983" text="Shimokawa et al., 2013"}} Shimokawa, Kominami, Yasutaka et al. (2013). Misexpression experiment of Tbx5 in axolotl (Ambystoma mexicanum) hindlimb blastema Okajimas Folia Anat. Jpn
+- {{cite key="reg213-bib-0103" doi="10.1002/jez.1401080207" pmid="18873226" text="Singer et al., 1948"}} Singer, Craven (1948). The growth and morphogenesis of the regenerating forelimb of adult Triturus following denervation at various stages of development J. Exp. Zool.
+- {{cite key="reg213-bib-0104" pmid="7003051" text="Slack et al., 1980"}} Slack (1980). Morphogenetic properties of the skin axolotl limb regeneration J. Emb. Exp. Mor.
+- {{cite key="reg213-bib-0105" doi="10.1038/257224a0" pmid="1161022" text="Smith et al., 1975"}} Smith, Wolpert (1975). Nerves and angiogenesis in amphibian limb regeneration Nature
+- {{cite key="reg213-bib-0106" doi="10.1002/wsbm.44" pmid="20052305" text="Smith et al., 2009"}} Smith, Eppig (2009). The mammalian phenotype ontology: enabling robust annotation and comparative analysis Wiley Interdiscip. Rev. Syst. Biol. Med.
+- {{cite key="reg213-bib-0107" doi="10.1038/nbt0905-1095" pmid="16151402" text="Soldatova et al., 2005"}} Soldatova, King (2005). Are the current ontologies in biology good ontologies? Nat. Biotechnol.
+- {{cite key="reg213-bib-0108" doi="10.1098/rsif.2006.0134" pmid="17015305" text="Soldatova et al., 2006"}} Soldatova, King (2006). An ontology of scientific experiments J. R. Soc. Interface
+- {{cite key="reg213-bib-0109" doi="10.1186/1759-4499-2-1" pmid="20119518" text="Sparkes et al., 2010"}} Sparkes, Aubrey, Byrne et al. (2010). Towards robot scientists for autonomous scientific discovery Autom. Exp.
+- {{cite key="reg213-bib-0110" doi="10.1016/0012-1606(75)90246-8" pmid="1181213" text="Stocum et al., 1975"}} Stocum (1975). Regulation after proximal or distal transposition of limb regeneration blastemas and determination of the proximal boundary of the regenerate Dev. Biol.
+- {{cite key="reg213-bib-0111" doi="10.1002/jez.1402090306" pmid="490134" text="Stocum et al., 1979"}} Stocum (1979). Stages of forelimb regeneration in Ambystoma maculatum J. Exp. Zool.
+- {{cite key="reg213-bib-0112" doi="10.1002/dvdy.22553" pmid="21290477" text="Stocum et al., 2011"}} Stocum, Cameron (2011). Looking proximally and distally: 100 years of limb regeneration and beyond Dev. Dyn.
+- {{cite key="reg213-bib-0113" doi="10.1002/dvdy.21025" pmid="17117438" text="Stopper et al., 2007"}} Stopper, Wagner (2007). Inhibition of sonic hedgehog signaling leads to posterior digit loss in Ambystoma mexicanum: parallels to natural digit reduction in urodeles Dev. Dyn.
+- {{cite key="reg213-bib-0114" doi="10.1016/j.cbpc.2008.01.004" pmid="18280794" text="Stueckle et al., 2008"}} Stueckle, Likens, Foran (2008). Limb regeneration and molting processes under chronic methoprene exposure in the mud fiddler crab, Uca pugnax Comp. Biochem. Phys. C
+- {{cite key="reg213-bib-0115" doi="10.1002/jez.1402040303" pmid="660138" text="Tank et al., 1978"}} Tank (1978). The failure of double‐half forelimbs to undergo distal transformation following amputation in the axolotl, Ambystoma mexicanum J. Exp. Zool.
+- {{cite key="reg213-bib-0116" text="Tank et al., 1981"}} Tank (1981). Pattern formation following 180° rotation of regeneration blastemas in the axolotl, Ambystoma mexicanum J. Exp. Zool.
+- {{cite key="reg213-bib-0117" doi="10.1002/jez.1402230108" pmid="7130935" text="Tank et al., 1982"}} Tank (1982). Pattern regulation during regeneration of embryonically produced symmetrical forelimbs in the axolotl, Ambystoma mexicanum J. Exp. Zool.
+- {{cite key="reg213-bib-0118" doi="10.1016/0012-1606(78)90274-9" pmid="751844" text="Tank et al., 1978"}} Tank, Holder (1978). The effect of healing time on the proximodistal organization of double‐half forelimb regenerates in the axolotl, Ambystoma mexicanum Dev. Biol.
+- {{cite key="reg213-bib-0119" pmid="7310274" text="Thoms et al., 1980"}} Thoms, Fallon (1980). Pattern regulation and the origin of extra parts following axial misalignments in the urodele limb bud J. Emb. Exp. Mor.
+- {{cite key="reg213-bib-0120" doi="10.1111/j.1432-0436.1981.tb01155.x" pmid="6796448" text="Tsonis et al., 1981"}} Tsonis, Eguchi (1981). Carcinogens on regeneration. Effects of N‐methyl‐N′‐nitro‐N‐nitrosoguanidine and 4‐nitroquinoline‐1‐oxide on limb regeneration in adult newts Differentiation
+- {{cite key="reg213-bib-0121" doi="10.1186/1471-2105-12-257" pmid="21702939" text="Visser et al., 2011"}} Visser, Abeyruwan, Vempati et al. (2011). BioAssay Ontology (BAO): a semantic description of bioassays and high‐throughput screening results BMC Bioinformatics
+- {{cite key="reg213-bib-0122" doi="10.1002/(sici)1097-4695(200005)43:2<150::aid-neu5>3.0.co;2-g" pmid="10770844" text="Wang et al., 2000"}} Wang, Marchionni, Tassava (2000). Cloning and neuronal expression of a type III newt neuregulin and rescue of denervated, nerve‐dependent newt limb blastemas by rhGGF2 J. Neurobiol.
+- {{cite key="reg213-bib-0123" doi="10.1371/journal.pbio.1000247" pmid="19956802" text="Washington et al., 2009"}} Washington, Haendel, Mungall et al. (2009). Linking human diseases to animal models using ontology‐based phenotype annotation PLoS Biol.
+- {{cite key="reg213-bib-0124" doi="10.1093/bioinformatics/btl005" pmid="16428806" text="Whetzel et al., 2006"}} Whetzel, Parkinson, Causton et al. (2006). The MGED Ontology: a resource for semantics‐based description of microarray experiments Bioinformatics
+- {{cite key="reg213-bib-0125" doi="10.1186/jbiol105" pmid="19183426" text="Whited et al., 2009"}} Whited, Tabin (2009). Limb regeneration revisited J. Biol.
+- {{cite key="reg213-bib-0126" doi="10.1242/dev.087734" pmid="23344705" text="Whited et al., 2013"}} Whited, Tsai, Beier et al. (2013). Pseudotyped retroviruses for infecting axolotl in vivo and in vitro Development
+- {{cite key="reg213-bib-0127" doi="10.1006/dbio.1998.8856" pmid="9527876" text="Yokoyama et al., 1998"}} Yokoyama, Endo, Tamura et al. (1998). Multiple digit formation in Xenopus limb bud recombinants Dev. Biol.
+- {{cite key="reg213-bib-0128" doi="10.1006/dbio.1999.9587" pmid="10677252" text="Yokoyama et al., 2000"}} Yokoyama, Yonei‐Tamura, Endo et al. (2000). Mesenchyme with fgf‐10 expression is responsible for regenerative capacity in xenopus limb buds Dev. Biol.
+- {{cite key="reg213-bib-0129" doi="10.1006/dbio.2001.0180" pmid="11319858" text="Yokoyama et al., 2001"}} Yokoyama, Ide, Tamura (2001). FGF‐10 stimulates limb regeneration ability in Xenopus laevis Dev. Biol.
+- {{cite key="reg213-bib-0130" doi="10.1002/dvdy.10155" pmid="12412010" text="Yokoyama et al., 2002"}} Yokoyama, Tamura, Ide (2002). Anteroposterior axis formation in Xenopus limb bud recombinants: a model of pattern formation during limb regeneration Dev. Dyn.
+- {{cite key="reg213-bib-0131" doi="10.1016/j.ydbio.2007.03.014" pmid="17442299" text="Yokoyama et al., 2007"}} Yokoyama, Ogino, Stoick‐Cooper et al. (2007). Wnt/β‐catenin signaling has an essential role in the initiation of limb regeneration Dev. Biol.
+- {{cite key="reg213-bib-0132" doi="10.1371/journal.pone.0021721" pmid="21814549" text="Yokoyama et al., 2011"}} Yokoyama, Maruoka, Ochi et al. (2011). Different requirement for Wnt/beta‐catenin signaling in limb regeneration of larval and adult Xenopus PLoS One
+- {{cite key="reg213-bib-0133" doi="10.1093/nar/gkr954" pmid="22067452" text="Yook et al., 2012"}} Yook, Harris, Bieri et al. (2012). WormBase 2012: more genomes, more data, new website Nucleic Acids Res.
+- {{cite key="reg213-bib-0134" doi="10.1016/j.ydbio.2012.07.021" pmid="22841627" text="Zhu et al., 2012"}} Zhu, Pao, Satoh et al. (2012). Activation of germline‐specific genes is required for limb regeneration in the Mexican axolotl Dev. Biol.

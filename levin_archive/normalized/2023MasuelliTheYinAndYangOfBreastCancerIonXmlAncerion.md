@@ -36,7 +36,7 @@ This suggests that the L and R glands generate a difference in the bioelectric s
 
 ## Bioinformatic Approach: ICH Gene Signature Involved in L-R Bioelectric Differences
 
-Ion channels play a major role in regulating the bioelectrical properties of tumors. To further investigate which ICH may play a relevant role, we switched to a bioinformatic approach. We obtained a list of human ICH genes from the HGNC database. The list contained 330 genes, of which the expression levels of 319 were
+Ion channels play a major role in regulating the bioelectrical properties of tumors. To further investigate which ICH may play a relevant role, we switched to a bioinformatic approach. We obtained a list of human ICH genes from the HGNC database. The list contained 330 genes, of which the expression levels of 319 were downloaded from 781 invasive breast tumors in The Cancer Genome Atlas (TCGA) dataset, comprising 393 L-sided and 388 R-sided tumors.
 
 To determine whether a set of ICH genes contributed in a relevant way to the L-R differences, we used the computational method Gene Set Enrichment Analysis (GSEA). We selected the four gene sets that showed significant difference, particularly a consistent decrease of their expression in L-sided tumors (*p* < 0.05; FDR < 0.1): WP-ENERGY-METABOLISM (collection: C2), REACTOME-PHASE-0-RAPID-DEPOLARISATION (collection: C2), REACTOME_CARDIAC-CONDUCTION (collection: C2), and CANCER-MODULES (collection: C4). By combining these gene sets, we identified the leading genes that were associated with the tumor laterality: *CACNA1C*, *CACNA2D2*, *CACNB2*, *KCNJ11*, *SCN3A*, and *SCN3B*, signature that we called: 6-ICH signature.
 
@@ -127,7 +127,7 @@ One µg of total RNA was used for the synthesis of cDNA using M-MLV retro-transc
 
 Human ICH genes were obtained from the HUGO Gene Nomenclature Committee (HGNC) database (https://www.genenames.org/data/genegroup/#!/group/177, accessed on 10 February 2023).
 
-Gene expression and laterality data of primary breast tumors were ession (DGE), enrichment analyses, and Kaplan-Meier curves were used.
+Gene expression and laterality data of primary breast tumors were downloaded from The Cancer Genome Atlas (TCGA)-Xena Functional Genomics Explorer-UCSC (https://xenabrowser.net/, accessed on 16 June 2023) (TCGA-Breast Cancer dataset) and exploration tools for differential gene expression (DGE), enrichment analyses, and Kaplan-Meier curves were used.
 
 Dataset enrichment score analyses to compare L-R tumors were performed using the computational method gene set enrichment analysis (GSEA). GSEA allows it to be determined whether pre-defined gene sets show significant differences between two phenotypes (in this case, L- and R-sided tumors). Based on gene expression data from these two biological states, GSEA calculates and ranks the DGE, searches for the gene sets in the Human Molecular Signature Database (MSigDB) containing 33,591 gene sets and identifies the top ones that significantly contribute to the differences between the phenotypes. Leading-edge analysis using the GSEA tool, was used to find associated gene signatures.
 
@@ -137,67 +137,62 @@ Statistical comparisons were performed using GraphPad Prism version 5.03 for Win
 
 ## Bibliography
 
-- {{cite key="B1-ijms-24-11121" doi="10.3390/e24060819" pmid="35741540" label="1." text="Fields et al., 2022"}}
-- {{cite key="B2-ijms-24-11121" doi="10.1002/dneu.22405" pmid="27265625" label="2." text="Mathews et al., 2017"}}
-- {{cite key="B3-ijms-24-11121" doi="10.1101/cshperspect.a026781" pmid="28213438" label="3." text="Hirata et al., 2017"}}
-- {{cite key="B4-ijms-24-11121" doi="10.1242/dmm.005561" pmid="20959630" label="4." text="Blackiston et al., 2011"}}
-- {{cite key="B5-ijms-24-11121" doi="10.1073/pnas.0808328105" pmid="18931301" label="5." text="Morokuma et al., 2008"}}
-- {{cite key="B6-ijms-24-11121" doi="10.1073/pnas.1617743114" pmid="28484005" label="6." text="Trigos et al., 2017"}}
-- {{cite key="B7-ijms-24-11121" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="7." text="Levin, 2021"}}
-- {{cite key="B8-ijms-24-11121" doi="10.1242/DMM.010835" pmid="23471912" label="8." text="Chernet et al., 2013"}}
-- {{cite key="B9-ijms-24-11121" doi="10.3390/cancers14061499" pmid="35326650" label="9." text="Mathews et al., 2022"}}
-- {{cite key="B10-ijms-24-11121" doi="10.1098/rstb.2013.0101" pmid="24493749" label="10." text="Arcangeli et al., 2014"}}
-- {{cite key="B11-ijms-24-11121" doi="10.1152/ajpcell.00113.2011" pmid="21562309" label="11." text="Arcangeli, 2011"}}
-- {{cite key="B12-ijms-24-11121" doi="10.1016/j.ydbio.2019.08.016" pmid="31472116" label="12." text="Lanni et al., 2019"}}
-- {{cite key="B13-ijms-24-11121" doi="10.1089/bioe.2019.0034" pmid="34476377" label="13." text="Srivastava et al., 2020"}}
-- {{cite key="B14-ijms-24-11121" doi="10.1152/physrev.00044.2016" pmid="29412049" label="14." text="Prevarskaya et al., 2018"}}
-- {{cite key="B15-ijms-24-11121" doi="10.1023/B:CACO.0000036171.44162.5f" pmid="15280621" label="15." text="Perkins et al., 2004"}}
-- {{cite key="B16-ijms-24-11121" doi="10.3389/fonc.2018.00390" pmid="30319963" label="16." text="Petitprez et al., 2018"}}
-- {{cite key="B17-ijms-24-11121" doi="10.1098/rstb.2015.0399" pmid="27821529" label="17." text="Levin et al., 2016"}}
-- {{cite key="B18-ijms-24-11121" doi="10.1016/S0092-8674(02)00939-X" pmid="12372302" label="18." text="Levin et al., 2002"}}
-- {{cite key="B19-ijms-24-11121" doi="10.1016/j.omtn.2020.07.006" pmid="32769059" label="19." text="Shi et al., 2020"}}
-- {{cite key="B20-ijms-24-11121" doi="10.1371/journal.pone.0103313" pmid="25083708" label="20." text="Sughrue et al., 2014"}}
-- {{cite key="B21-ijms-24-11121" doi="10.1097/00001648-200003000-00017" pmid="11021617" label="21." text="Titus-Ernstoff et al., 2000"}}
-- {{cite key="B22-ijms-24-11121" doi="10.1007/s10552-005-0615-9" pmid="16633912" label="22." text="Roychoudhuri et al., 2006"}}
-- {{cite key="B23-ijms-24-11121" doi="10.1371/journal.pone.0094815" pmid="24740002" label="23." text="Bao et al., 2014"}}
-- {{cite key="B24-ijms-24-11121" doi="10.1111/j.1469-1809.2007.00402.x" pmid="18021289" label="24." text="Mittwoch, 2008"}}
-- {{cite key="B25-ijms-24-11121" doi="10.1038/onc.2014.149" pmid="24909172" label="25." text="Robichaux et al., 2015"}}
-- {{cite key="B26-ijms-24-11121" doi="10.7717/peerj.11433" pmid="34026368" label="26." text="Huang et al., 2021"}}
-- {{cite key="B27-ijms-24-11121" doi="10.3389/fimmu.2018.01578" pmid="30042763" label="27." text="Zhang et al., 2018"}}
-- {{cite key="B28-ijms-24-11121" doi="10.1038/s41598-022-16749-4" pmid="35927418" label="28." text="Abdou et al., 2022"}}
-- {{cite key="B29-ijms-24-11121" doi="10.1186/s12885-022-10063-y" pmid="36088284" label="29." text="Al Saad et al., 2022"}}
-- {{cite key="B30-ijms-24-11121" doi="10.1371/journal.pone.0157416" pmid="27383829" label="30." text="Campoy et al., 2016"}}
-- {{cite key="B31-ijms-24-11121" doi="10.1186/s10020-022-00457-w" pmid="35123413" label="31." text="Masuelli et al., 2022"}}
-- {{cite key="B32-ijms-24-11121" doi="10.1038/s41587-020-0546-8" pmid="32444850" label="32." text="Goldman et al., 2020"}}
-- {{cite key="B33-ijms-24-11121" doi="10.1016/j.cell.2018.03.034" pmid="29625051" label="33." text="Malta et al., 2018"}}
-- {{cite key="B34-ijms-24-11121" doi="10.1016/j.cell.2023.01.040" pmid="36931265" label="34." text="Nolan et al., 2023"}}
-- {{cite key="B35-ijms-24-11121" doi="10.1002/ajmg.a.36188" pmid="24254848" label="35." text="Ma, 2013"}}
-- {{cite key="B36-ijms-24-11121" doi="10.1039/C6AN00200E" pmid="27004603" label="36." text="Onjiko et al., 2016"}}
-- {{cite key="B37-ijms-24-11121" doi="10.1387/ijdb.180047ml" pmid="29616741" label="37." text="Monsoro-Burq et al., 2018"}}
-- {{cite key="B38-ijms-24-11121" doi="10.1098/rstb.2015.0416" pmid="27821527" label="38." text="Robichaux et al., 2016"}}
-- {{cite key="B39-ijms-24-11121" doi="10.1038/bjc.1947.31" pmid="18906311" label="39." text="Busk et al., 1947"}}
-- {{cite key="B40-ijms-24-11121" doi="10.1007/s00249-009-0467-4" pmid="19455319" label="40." text="Karunasekara et al., 2009"}}
-- {{cite key="B41-ijms-24-11121" doi="10.1007/s13205-016-0572-x" pmid="28330327" label="41." text="Rizvi et al., 2016"}}
-- {{cite key="B42-ijms-24-11121" doi="10.1016/j.ebiom.2021.103767" pmid="34933180" label="42." text="Payne et al., 2022"}}
-- {{cite key="B43-ijms-24-11121" doi="10.1016/BS.APHA.2015.12.006" pmid="26920012" label="43." text="Luiz et al., 2016"}}
-- {{cite key="B44-ijms-24-11121" doi="10.1113/JP282306" pmid="36183245" label="44." text="Leslie et al., 2023"}}
-- {{cite key="B45-ijms-24-11121" doi="10.4161/cc.8.21.9888" pmid="19823012" label="45." text="Blackiston et al., 2009"}}
-- {{cite key="B46-ijms-24-11121" doi="10.3389/fphys.2013.00185" pmid="23882223" label="46." text="Yang et al., 2013"}}
-- {{cite key="B47-ijms-24-11121" doi="10.1016/S0022-5193(86)80209-0" pmid="2443763" label="47." text="Binggeli et al., 1986"}}
-- {{cite key="B48-ijms-24-11121" doi="10.1089/ten.tea.2012.0425.rev" pmid="23738690" label="48." text="Sundelacruz et al., 2013"}}
-- {{cite key="B49-ijms-24-11121" doi="10.1016/j.stem.2012.05.007" pmid="22704512" label="49." text="Visvader et al., 2012"}}
-- {{cite key="B50-ijms-24-11121" doi="10.1136/jcp-2022-208731" pmid="36813558" label="50." text="Lashen et al., 2023"}}
-- {{cite key="B51-ijms-24-11121" doi="10.1186/bcr2912" pmid="22078026" label="51." text="Place et al., 2011"}}
-- {{cite key="B52-ijms-24-11121" doi="10.1126/science.aal2380" pmid="28729483" label="52." text="Flavahan et al., 2017"}}
-- {{cite key="B53-ijms-24-11121" doi="10.1016/j.bbamem.2023.184163" pmid="37172710" label="53." text="Błaszczyk et al., 2023"}}
-- {{cite key="B54-ijms-24-11121" doi="10.1042/BCJ20220445" pmid="36367756" label="54." text="Wills et al., 2022"}}
-- {{cite key="B55-ijms-24-11121" doi="10.1016/j.biopha.2023.114861" pmid="37178575" label="55." text="Kumar et al., 2023"}}
-- {{cite key="B56-ijms-24-11121" doi="10.3332/ecancer.2018.886" pmid="30679953" label="56." text="Pantziarka et al., 2018"}}
-- {{cite key="B57-ijms-24-11121" doi="10.1016/j.bbcan.2022.188808" pmid="36208649" label="57." text="Singh et al., 2022"}}
-- {{cite key="B58-ijms-24-11121" doi="10.1016/j.jmoldx.2012.07.001" pmid="22925694" label="58." text="Marzese et al., 2012"}}
-- {{cite key="B59-ijms-24-11121" doi="10.1006/abio.1999.4253" pmid="10527490" label="59." text="Mandalà et al., 1999"}}
-- {{cite key="B7-ijms-24-11121" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="7." text="Levin et al., 2021"}}
-- {{cite key="B11-ijms-24-11121" doi="10.1152/ajpcell.00113.2011" pmid="21562309" label="11." text="Arcangeli et al., 2011"}}
-- {{cite key="B24-ijms-24-11121" doi="10.1111/j.1469-1809.2007.00402.x" pmid="18021289" label="24." text="Mittwoch et al., 2008"}}
-- {{cite key="B29-ijms-24-11121" doi="10.1186/s12885-022-10063-y" pmid="36088284" label="29." text="Al et al., 2022"}}
-- {{cite key="B35-ijms-24-11121" doi="10.1002/ajmg.a.36188" pmid="24254848" label="35." text="Ma et al., 2013"}}
+- {{cite key="B1-ijms-24-11121" doi="10.3390/e24060819" pmid="35741540" label="1." text="Fields et al., 2022"}} Fields, Levin (2022). Competency in Navigating Arbitrary Spaces as an Invariant for Analyzing Cognition in Diverse Embodiments Entropy
+- {{cite key="B2-ijms-24-11121" doi="10.1002/dneu.22405" pmid="27265625" label="2." text="Mathews et al., 2017"}} Mathews, Levin (2017). Gap Junctional Signaling in Pattern Regulation: Physiological Network Connectivity Instructs Growth and Form Dev. Neurobiol.
+- {{cite key="B3-ijms-24-11121" doi="10.1101/cshperspect.a026781" pmid="28213438" label="3." text="Hirata et al., 2017"}} Hirata, Sahai (2017). Tumor Microenvironment and Differential Responses to Therapy Cold Spring Harb. Perspect. Med.
+- {{cite key="B4-ijms-24-11121" doi="10.1242/dmm.005561" pmid="20959630" label="4." text="Blackiston et al., 2011"}} Blackiston, Adams, Lemire et al. (2011). Transmembrane Potential of GlyCl-Expressing Instructor Cells Induces a Neoplastic-like Conversion of Melanocytes via a Serotonergic Pathway Dis. Model. Mech.
+- {{cite key="B5-ijms-24-11121" doi="10.1073/pnas.0808328105" pmid="18931301" label="5." text="Morokuma et al., 2008"}} Morokuma, Blackiston, Adams et al. (2008). Modulation of Potassium Channel Function Confers a Hyperproliferative Invasive Phenotype on Embryonic Stem Cells Proc. Natl. Acad. Sci. USA
+- {{cite key="B6-ijms-24-11121" doi="10.1073/pnas.1617743114" pmid="28484005" label="6." text="Trigos et al., 2017"}} Trigos, Pearson, Papenfuss et al. (2017). Altered Interactions between Unicellular and Multicellular Genes Drive Hallmarks of Transformation in a Diverse Range of Solid Tumors Proc. Natl. Acad. Sci. USA
+- {{cite key="B7-ijms-24-11121" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="7." text="Levin et al., 2021"}} Levin (2021). Bioelectrical Approaches to Cancer as a Problem of the Scaling of the Cellular Self Prog. Biophys. Mol. Biol.
+- {{cite key="B8-ijms-24-11121" doi="10.1242/DMM.010835" pmid="23471912" label="8." text="Chernet et al., 2013"}} Chernet, Levin (2013). Transmembrane Voltage Potential Is an Essential Cellular Parameter for the Detection and Control of Tumor Development in a Xenopus Model Dis. Model. Mech.
+- {{cite key="B9-ijms-24-11121" doi="10.3390/cancers14061499" pmid="35326650" label="9." text="Mathews et al., 2022"}} Mathews, Kuchling, Baez-Nieto et al. (2022). Ion Channel Drugs Suppress Cancer Phenotype in NG108-15 and U87 Cells: Toward Novel Electroceuticals for Glioblastoma Cancers
+- {{cite key="B10-ijms-24-11121" doi="10.1098/rstb.2013.0101" pmid="24493749" label="10." text="Arcangeli et al., 2014"}} Arcangeli, Crociani, Bencini (2014). Interaction of Tumour Cells with Their Microenvironment: Ion Channels and Cell Adhesion Molecules. A Focus on Pancreatic Cancer Philos. Trans. R. Soc. B Biol. Sci.
+- {{cite key="B11-ijms-24-11121" doi="10.1152/ajpcell.00113.2011" pmid="21562309" label="11." text="Arcangeli et al., 2011"}} Arcangeli (2011). Ion Channels and Transporters in Cancer. 3. Ion Channels in the Tumor Cell-Microenvironment Cross Talk Am. J. Physiol. Cell Physiol.
+- {{cite key="B12-ijms-24-11121" doi="10.1016/j.ydbio.2019.08.016" pmid="31472116" label="12." text="Lanni et al., 2019"}} Lanni, Peal, Ekstrom et al. (2019). Integrated K+ Channel and K+Cl- Cotransporter Functions Are Required for the Coordination of Size and Proportion during Development Dev. Biol.
+- {{cite key="B13-ijms-24-11121" doi="10.1089/bioe.2019.0034" pmid="34476377" label="13." text="Srivastava et al., 2020"}} Srivastava, Kane, Harrison et al. (2020). A Meta-Analysis of Bioelectric Data in Cancer, Embryogenesis, and Regeneration Bioelectricity
+- {{cite key="B14-ijms-24-11121" doi="10.1152/physrev.00044.2016" pmid="29412049" label="14." text="Prevarskaya et al., 2018"}} Prevarskaya, Skryma, Shuba (2018). Ion Channels in Cancer: Are Cancer Hallmarks Oncochannelopathies? Physiol. Rev.
+- {{cite key="B15-ijms-24-11121" doi="10.1023/B:CACO.0000036171.44162.5f" pmid="15280621" label="15." text="Perkins et al., 2004"}} Perkins, Hotes, Kohler et al. (2004). Association between Breast Cancer Laterality and Tumor Location, United States, 1994–1998 Cancer Causes Control
+- {{cite key="B16-ijms-24-11121" doi="10.3389/fonc.2018.00390" pmid="30319963" label="16." text="Petitprez et al., 2018"}} Petitprez, Sun, Lacroix et al. (2018). Quantitative Analyses of the Tumor Microenvironment Composition and Orientation in the Era of Precision Medicine Front. Oncol.
+- {{cite key="B17-ijms-24-11121" doi="10.1098/rstb.2015.0399" pmid="27821529" label="17." text="Levin et al., 2016"}} Levin, Klar, Ramsdell (2016). Introduction to Provocative Questions in Left–Right Asymmetry Philos. Trans. R. Soc. B Biol. Sci.
+- {{cite key="B18-ijms-24-11121" doi="10.1016/S0092-8674(02)00939-X" pmid="12372302" label="18." text="Levin et al., 2002"}} Levin, Thorlin, Robinson et al. (2002). Asymmetries in H+/K+-ATPase and Cell Membrane Potentials Comprise a Very Early Step in Left-Right Patterning Cell
+- {{cite key="B19-ijms-24-11121" doi="10.1016/j.omtn.2020.07.006" pmid="32769059" label="19." text="Shi et al., 2020"}} Shi, Hu, Zhou et al. (2020). MicroRNA Profiling in Paired Left and Right Eyes, Lungs, and Testes of Normal Mice Mol. Ther. Nucleic Acids
+- {{cite key="B20-ijms-24-11121" doi="10.1371/journal.pone.0103313" pmid="25083708" label="20." text="Sughrue et al., 2014"}} Sughrue, Brody (2014). Breast Tumor Laterality in the United States Depends upon the Country of Birth, but Not Race PLoS ONE
+- {{cite key="B21-ijms-24-11121" doi="10.1097/00001648-200003000-00017" pmid="11021617" label="21." text="Titus-Ernstoff et al., 2000"}} Titus-Ernstoff, Newcomb, Egan et al. (2000). Left-Handedness in Relation to Breast Cancer Risk in Postmenopausal Women Epidemiology
+- {{cite key="B22-ijms-24-11121" doi="10.1007/s10552-005-0615-9" pmid="16633912" label="22." text="Roychoudhuri et al., 2006"}} Roychoudhuri, Putcha, Møller (2006). Cancer and Laterality: A Study of the Five Major Paired Organs (UK) Cancer Causes Control
+- {{cite key="B23-ijms-24-11121" doi="10.1371/journal.pone.0094815" pmid="24740002" label="23." text="Bao et al., 2014"}} Bao, Yu, Jiang et al. (2014). The Effect of Laterality and Primary Tumor Site on Cancer-Specific Mortality in Breast Cancer: A SEER Population-Based Study PLoS ONE
+- {{cite key="B24-ijms-24-11121" doi="10.1111/j.1469-1809.2007.00402.x" pmid="18021289" label="24." text="Mittwoch et al., 2008"}} Mittwoch (2008). Different Gene Expressions on the Left and the Right: A Genotype/Phenotype Mismatch in Need of Attention Ann. Hum. Genet.
+- {{cite key="B25-ijms-24-11121" doi="10.1038/onc.2014.149" pmid="24909172" label="25." text="Robichaux et al., 2015"}} Robichaux, Hallett, Fuseler et al. (2015). Mammary Glands Exhibit Molecular Laterality and Undergo Left-Right Asymmetric Ductal Epithelial Growth in MMTV-CNeu Mice Oncogene
+- {{cite key="B26-ijms-24-11121" doi="10.7717/peerj.11433" pmid="34026368" label="26." text="Huang et al., 2021"}} Huang, Duanmu, Liu et al. (2021). Analysis of Multi-Omics Differences in Left-Side and Right-Side Colon Cancer PeerJ
+- {{cite key="B27-ijms-24-11121" doi="10.3389/fimmu.2018.01578" pmid="30042763" label="27." text="Zhang et al., 2018"}} Zhang, Zhao, Dai et al. (2018). Immune Landscape of Colorectal Cancer Tumor Microenvironment from Different Primary Tumor Location Front. Immunol.
+- {{cite key="B28-ijms-24-11121" doi="10.1038/s41598-022-16749-4" pmid="35927418" label="28." text="Abdou et al., 2022"}} Abdou, Gupta, Asaoka et al. (2022). Left Sided Breast Cancer Is Associated with Aggressive Biology and Worse Outcomes than Right Sided Breast Cancer Sci. Rep.
+- {{cite key="B29-ijms-24-11121" doi="10.1186/s12885-022-10063-y" pmid="36088284" label="29." text="Al et al., 2022"}} Al Saad, Al Shenawi, Almarabheh et al. (2022). Is Laterality in Breast Cancer Still Worth Studying? Local Experience in Bahrain BMC Cancer
+- {{cite key="B30-ijms-24-11121" doi="10.1371/journal.pone.0157416" pmid="27383829" label="30." text="Campoy et al., 2016"}} Campoy, Laurito, Branham et al. (2016). Asymmetric Cancer Hallmarks in Breast Tumors on Different Sides of the Body PLoS ONE
+- {{cite key="B31-ijms-24-11121" doi="10.1186/s10020-022-00457-w" pmid="35123413" label="31." text="Masuelli et al., 2022"}} Masuelli, Real, Campoy et al. (2022). Correction to: When Left Does Not Seem Right: Epigenetic and Bioelectric Differences between Left and Right-sided Breast Cancer (Molecular Medicine, (2022), 28, 1, (15), 10.1186/S10020-022-00440-5) Mol. Med.
+- {{cite key="B32-ijms-24-11121" doi="10.1038/s41587-020-0546-8" pmid="32444850" label="32." text="Goldman et al., 2020"}} Goldman, Craft, Hastie et al. (2020). Visualizing and Interpreting Cancer Genomics Data via the Xena Platform Nat. Biotechnol.
+- {{cite key="B33-ijms-24-11121" doi="10.1016/j.cell.2018.03.034" pmid="29625051" label="33." text="Malta et al., 2018"}} Malta, Sokolov, Gentles et al. (2018). Machine Learning Identifies Stemness Features Associated with Oncogenic Dedifferentiation Cell
+- {{cite key="B34-ijms-24-11121" doi="10.1016/j.cell.2023.01.040" pmid="36931265" label="34." text="Nolan et al., 2023"}} Nolan, Lindeman, Visvader (2023). Deciphering Breast Cancer: From Biology to the Clinic Cell
+- {{cite key="B35-ijms-24-11121" doi="10.1002/ajmg.a.36188" pmid="24254848" label="35." text="Ma et al., 2013"}} Ma (2013). Embryonic Left-Right Separation Mechanism Allows Confinement of Mutation-Induced Phenotypes to One Lateral Body Half of Bilaterians Am. J. Med. Genet. Part A
+- {{cite key="B36-ijms-24-11121" doi="10.1039/C6AN00200E" pmid="27004603" label="36." text="Onjiko et al., 2016"}} Onjiko, Morris, Moody et al. (2016). Single-Cell Mass Spectrometry with Multi-Solvent Extraction Identifies Metabolic Differences between Left and Right Blastomeres in the 8-Cell Frog (Xenopus) Embryo Analyst
+- {{cite key="B37-ijms-24-11121" doi="10.1387/ijdb.180047ml" pmid="29616741" label="37." text="Monsoro-Burq et al., 2018"}} Monsoro-Burq, Levin (2018). Avian Models and the Study of Invariant Asymmetry: How the Chicken and the Egg Taught Us to Tell Right from Left Int. J. Dev. Biol.
+- {{cite key="B38-ijms-24-11121" doi="10.1098/rstb.2015.0416" pmid="27821527" label="38." text="Robichaux et al., 2016"}} Robichaux, Fuseler, Patel et al. (2016). Left-Right Analysis of Mammary Gland Development in Retinoid X Receptor-A+/- Mice Philos. Trans. R. Soc. Lond. B. Biol. Sci.
+- {{cite key="B39-ijms-24-11121" doi="10.1038/bjc.1947.31" pmid="18906311" label="39." text="Busk et al., 1947"}} Busk, Clemmesen (1947). The Frequencies of Left- and Right-Sided Breast Cancer Br. J. Cancer
+- {{cite key="B40-ijms-24-11121" doi="10.1007/s00249-009-0467-4" pmid="19455319" label="40." text="Karunasekara et al., 2009"}} Karunasekara, Dulhunty, Casarotto (2009). The Voltage-Gated Calcium-Channel Beta Subunit: More than Just an Accessory Eur. Biophys. J.
+- {{cite key="B41-ijms-24-11121" doi="10.1007/s13205-016-0572-x" pmid="28330327" label="41." text="Rizvi et al., 2016"}} Rizvi, Raza, Rahman et al. (2016). Role of GNB3, NET, KCNJ11, TCF7L2 and GRL Genes Single Nucleotide Polymorphism in the Risk Prediction of Type 2 Diabetes Mellitus 3 Biotech
+- {{cite key="B42-ijms-24-11121" doi="10.1016/j.ebiom.2021.103767" pmid="34933180" label="42." text="Payne et al., 2022"}} Payne, Ram, Srinivasan et al. (2022). Potassium Channel-Driven Bioelectric Signalling Regulates Metastasis in Triple-Negative Breast Cancer EBioMedicine
+- {{cite key="B43-ijms-24-11121" doi="10.1016/BS.APHA.2015.12.006" pmid="26920012" label="43." text="Luiz et al., 2016"}} Luiz, Wood (2016). Sodium Channels in Pain and Cancer: New Therapeutic Opportunities Adv. Pharmacol.
+- {{cite key="B44-ijms-24-11121" doi="10.1113/JP282306" pmid="36183245" label="44." text="Leslie et al., 2023"}} Leslie, Brackenbury (2023). Sodium Channels and the Ionic Microenvironment of Breast Tumours J. Physiol.
+- {{cite key="B45-ijms-24-11121" doi="10.4161/cc.8.21.9888" pmid="19823012" label="45." text="Blackiston et al., 2009"}} Blackiston, McLaughlin, Levin (2009). Bioelectric Controls of Cell Proliferation: Ion Channels, Membrane Voltage and the Cell Cycle Cell Cycle
+- {{cite key="B46-ijms-24-11121" doi="10.3389/fphys.2013.00185" pmid="23882223" label="46." text="Yang et al., 2013"}} Yang, Brackenbury (2013). Membrane Potential and Cancer Progression Front. Physiol.
+- {{cite key="B47-ijms-24-11121" doi="10.1016/S0022-5193(86)80209-0" pmid="2443763" label="47." text="Binggeli et al., 1986"}} Binggeli, Weinstein (1986). Membrane Potentials and Sodium Channels: Hypotheses for Growth Regulation and Cancer Formation Based on Changes in Sodium Channels and Gap Junctions J. Theor. Biol.
+- {{cite key="B48-ijms-24-11121" doi="10.1089/ten.tea.2012.0425.rev" pmid="23738690" label="48." text="Sundelacruz et al., 2013"}} Sundelacruz, Levin, Kaplan (2013). Depolarization Alters Phenotype, Maintains Plasticity of Predifferentiated Mesenchymal Stem Cells Tissue Eng. Part A
+- {{cite key="B49-ijms-24-11121" doi="10.1016/j.stem.2012.05.007" pmid="22704512" label="49." text="Visvader et al., 2012"}} Visvader, Lindeman (2012). Cancer Stem Cells: Current Status and Evolving Complexities Cell Stem Cell
+- {{cite key="B50-ijms-24-11121" doi="10.1136/jcp-2022-208731" pmid="36813558" label="50." text="Lashen et al., 2023"}} Lashen, Toss, Ghannam et al. (2023). Expression, Assessment and Significance of Ki67 Expression in Breast Cancer: An Update J. Clin. Pathol.
+- {{cite key="B51-ijms-24-11121" doi="10.1186/bcr2912" pmid="22078026" label="51." text="Place et al., 2011"}} Place, Jin Huh, Polyak (2011). The Microenvironment in Breast Cancer Progression: Biology and Implications for Treatment Breast Cancer Res.
+- {{cite key="B52-ijms-24-11121" doi="10.1126/science.aal2380" pmid="28729483" label="52." text="Flavahan et al., 2017"}} Flavahan, Gaskell, Bernstein (2017). Epigenetic Plasticity and the Hallmarks of Cancer Science
+- {{cite key="B53-ijms-24-11121" doi="10.1016/j.bbamem.2023.184163" pmid="37172710" label="53." text="Błaszczyk et al., 2023"}} Błaszczyk, Kozioł, Palko-Łabuz et al. (2023). Modulators of Cellular Cholesterol Homeostasis as Antiproliferative and Model Membranes Perturbing Agents Biochim. Biophys. Acta Biomembr.
+- {{cite key="B54-ijms-24-11121" doi="10.1042/BCJ20220445" pmid="36367756" label="54." text="Wills et al., 2022"}} Wills, Hammond (2022). PI(4,5)P2: Signaling the Plasma Membrane Biochem. J.
+- {{cite key="B55-ijms-24-11121" doi="10.1016/j.biopha.2023.114861" pmid="37178575" label="55." text="Kumar et al., 2023"}} Kumar, Zaman, Das et al. (2023). Transient Receptor Potential Vanilloid (TRPV4) Channel Inhibition: A Novel Promising Approach for the Treatment of Lung Diseases Biomed. Pharmacother.
+- {{cite key="B56-ijms-24-11121" doi="10.3332/ecancer.2018.886" pmid="30679953" label="56." text="Pantziarka et al., 2018"}} Pantziarka, Verbaanderd, Sukhatme et al. (2018). ReDO_DB: The Repurposing Drugs in Oncology Database Ecancermedicalscience
+- {{cite key="B57-ijms-24-11121" doi="10.1016/j.bbcan.2022.188808" pmid="36208649" label="57." text="Singh et al., 2022"}} Singh, Awasthi, Malviya (2022). Bioelectronic Medicines: Therapeutic Potential and Advancements in next-Generation Cancer Therapy Biochim. Biophys. Acta Rev. Cancer
+- {{cite key="B58-ijms-24-11121" doi="10.1016/j.jmoldx.2012.07.001" pmid="22925694" label="58." text="Marzese et al., 2012"}} Marzese, Hoon, Chong et al. (2012). DNA Methylation Index and Methylation Profile of Invasive Ductal Breast Tumors J. Mol. Diagn.
+- {{cite key="B59-ijms-24-11121" doi="10.1006/abio.1999.4253" pmid="10527490" label="59." text="Mandalà et al., 1999"}} Mandalà, Serck-Hanssen, Martino et al. (1999). The Fluorescent Cationic Dye Rhodamine 6G as a Probe for Membrane Potential in Bovine Aortic Endothelial Cells Anal. Biochem.

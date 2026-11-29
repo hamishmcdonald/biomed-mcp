@@ -166,60 +166,60 @@ The algorithm used here was initially implemented using Python and Javascript as
 
 ## Bibliography
 
-- {{cite key="CR1" doi="10.7554/eLife.31867" pmid="29620524" label="1." text="1."}}
-- {{cite key="CR3" doi="10.1038/ncomms14826" pmid="28429717" label="3." text="3."}}
-- {{cite key="CR4" doi="10.1016/j.isci.2019.11.014" pmid="31765995" label="4." text="4."}}
-- {{cite key="CR5" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="5." text="5."}}
-- {{cite key="CR9" doi="10.1016/j.neuron.2014.04.002" pmid="24853940" label="9." text="9."}}
-- {{cite key="CR10" doi="10.1073/pnas.231499798" pmid="11698650" label="10." text="10."}}
-- {{cite key="CR11" doi="10.1387/ijdb.180042es" pmid="29938765" label="11." text="11."}}
-- {{cite key="CR12" doi="10.1016/j.tibs.2019.12.005" pmid="32008897" label="12." text="12."}}
-- {{cite key="CR13" label="13." text="13."}}
-- {{cite key="CR14" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="14." text="14."}}
-- {{cite key="CR15" doi="10.1016/j.patter.2023.100737" pmid="37223267" label="15." text="15."}}
-- {{cite key="CR16" label="16." text="16."}}
-- {{cite key="CR17" doi="10.1242/jeb.110270" pmid="25696815" label="17." text="17."}}
-- {{cite key="CR18" doi="10.1016/j.pbiomolbio.2019.06.004" pmid="31255702" label="18." text="18."}}
-- {{cite key="CR19" doi="10.1126/science.aau7187" pmid="32467389" label="19." text="19."}}
-- {{cite key="CR22" doi="10.1098/rstb.2013.0094" pmid="24493742" label="22." text="22."}}
-- {{cite key="CR21" doi="10.1038/s41467-018-03334-5" pmid="29519998" label="21." text="21."}}
-- {{cite key="CR23" doi="10.1016/j.isci.2023.108398" pmid="38034358" label="23." text="23."}}
-- {{cite key="CR24" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" label="24." text="24."}}
-- {{cite key="CR28" doi="10.1016/S0006-3495(01)76096-1" pmid="11222284" label="28." text="28."}}
-- {{cite key="CR25" doi="10.1016/j.bpj.2019.01.029" pmid="30799071" label="25." text="25."}}
-- {{cite key="CR29" doi="10.1002/dneu.22405" pmid="27265625" label="29." text="29."}}
-- {{cite key="CR30" doi="10.1073/pnas.2202104119" pmid="35486697" label="30." text="30."}}
-- {{cite key="CR26" doi="10.3390/ijms161126065" pmid="26610482" label="26." text="26."}}
-- {{cite key="CR31" label="31." text="31."}}
-- {{cite key="CR32" doi="10.1016/j.bbamcr.2016.10.010" pmid="27771293" label="32." text="32."}}
-- {{cite key="CR20" doi="10.1038/s41467-022-34363-w" pmid="36335122" label="20." text="20."}}
-- {{cite key="CR33" doi="10.1016/j.neuron.2018.02.016" pmid="29526554" label="33." text="33."}}
-- {{cite key="CR35" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="35." text="35."}}
-- {{cite key="CR36" doi="10.1038/srep35201" pmid="27731412" label="36." text="36."}}
-- {{cite key="CR37" doi="10.3390/cancers7020813" pmid="26010603" label="37." text="37."}}
-- {{cite key="CR38" doi="10.1016/j.cub.2019.04.008" pmid="31080077" label="38." text="38."}}
-- {{cite key="CR39" doi="10.1242/dev.177709" pmid="31862792" label="39." text="39."}}
-- {{cite key="CR40" doi="10.1016/j.jtbi.2021.110596" pmid="33508328" label="40." text="40."}}
-- {{cite key="CR41" doi="10.3389/fncel.2021.596953" pmid="33897368" label="41." text="41."}}
-- {{cite key="CR42" doi="10.1146/annurev-biophys-062920-063555" pmid="33651949" label="42." text="42."}}
-- {{cite key="CR43" doi="10.1002/advs.202307938" pmid="38526185" label="43." text="43."}}
-- {{cite key="CR44" doi="10.1038/s41467-018-06693-1" pmid="30291250" label="44." text="44."}}
-- {{cite key="CR27" doi="10.1242/dev.180794" pmid="33999994" label="27." text="27."}}
-- {{cite key="CR34" doi="10.3389/fcell.2022.772230" pmid="35237593" label="34." text="34."}}
-- {{cite key="CR45" doi="10.1039/c5tb00144g" pmid="32262456" label="45." text="45."}}
-- {{cite key="CR47" doi="10.1016/j.jtbi.2022.111338" pmid="36343668" label="47." text="47."}}
-- {{cite key="CR48" doi="10.1098/rsif.2007.1108" pmid="17626003" label="48." text="48."}}
-- {{cite key="CR49" doi="10.1073/pnas.2312521121" pmid="38285940" label="49." text="49."}}
-- {{cite key="CR50" doi="10.1016/j.bbagen.2023.130440" pmid="37527731" label="50." text="50."}}
-- {{cite key="CR51" doi="10.1016/j.biosystems.2018.09.012" pmid="30268925" label="51." text="51."}}
-- {{cite key="CR52" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="52." text="52."}}
-- {{cite key="CR53" doi="10.1038/s41467-018-07661-5" pmid="30560870" label="53." text="53."}}
-- {{cite key="CR54" doi="10.3390/cells13131136" pmid="38994988" label="54." text="54."}}
-- {{cite key="CR55" doi="10.1038/nature15709" pmid="26503040" label="55." text="55."}}
-- {{cite key="CR56" doi="10.3389/fncel.2020.00136" pmid="32528251" label="56." text="56."}}
-- {{cite key="CR57" doi="10.3389/fphys.2014.00519" pmid="25646081" label="57." text="57."}}
-- {{cite key="CR2" doi="10.1089/wound.2013.0442" pmid="24761358" label="2." text="2."}}
-- {{cite key="CR6" doi="10.3390/e24060819" pmid="35741540" label="6." text="6."}}
-- {{cite key="CR7" doi="10.1113/jphysiol.1994.sp020370" pmid="7869255" label="7." text="7."}}
-- {{cite key="CR8" doi="10.1152/jn.00002.2017" pmid="28298298" label="8." text="8."}}
-- {{cite key="CR46" doi="10.1038/s41598-022-13281-3" pmid="35654933" label="46." text="46."}}
+- {{cite key="CR1" doi="10.7554/eLife.31867" pmid="29620524" label="1." text="1."}}  (2018). Freddolino, P. L., Yang, J., Momen-Roknabadi, A. & Tavazoie, S. Stochastic tuning of gene expression enables cellular adaptation in the absence of pre-existing regulatory circuitry. Elife7, e31867 (2018).
+- {{cite key="CR2" doi="10.1089/wound.2013.0442" pmid="24761358" label="2." text="2."}}  (2014). Reid, B. & Zhao, M. The Electrical response to Injury: Molecular mechanisms and wound healing. Adv. Wound Care (New Rochelle)3, 184–201 (2014).
+- {{cite key="CR3" doi="10.1038/ncomms14826" pmid="28429717" label="3." text="3."}}  (2017). Schreier, H. I., Soen, Y. & Brenner, N. Exploratory adaptation in large random networks. Nat. Commun.8, 14826 (2017).
+- {{cite key="CR4" doi="10.1016/j.isci.2019.11.014" pmid="31765995" label="4." text="4."}}  (2019). Emmons-Bell, M. et al. Regenerative adaptation to electrochemical perturbation in planaria: a molecular analysis of physiological plasticity. iScience 22, 147–165 (2019).
+- {{cite key="CR5" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="5." text="5."}}  (1971). Levin, M. Bioelectric signaling: reprogrammable circuits underlying embryogenesis, regeneration, and cancer. Cell184, 1971–1989 (2021).
+- {{cite key="CR6" doi="10.3390/e24060819" pmid="35741540" label="6." text="6."}}  (2022). Fields, C. & Levin, M. Competency in navigating arbitrary spaces as an invariant for analyzing cognition in diverse embodiments. Entropy (Basel)24, 819 (2022).
+- {{cite key="CR7" doi="10.1113/jphysiol.1994.sp020370" pmid="7869255" label="7." text="7."}}  (1994). Linsdell, P. & Moody, W. J. Na + channel mis-expression accelerates K + channel development in embryonic Xenopus laevis skeletal muscle. J. Physiol.480, 405–410 (1994).
+- {{cite key="CR8" doi="10.1152/jn.00002.2017" pmid="28298298" label="8." text="8."}}  (2017). Kim, E. Z., Vienne, J., Rosbash, M. & Griffith, L. C. Nonreciprocal homeostatic compensation in Drosophila potassium channel mutants. J. Neurophysiol.117, 2125–2136 (2017).
+- {{cite key="CR9" doi="10.1016/j.neuron.2014.04.002" pmid="24853940" label="9." text="9."}}  (2014). O’Leary, T., Williams, A. H., Franci, A. & Marder, E. Cell types network homeostasis and pathological compensation from a biologically plausible ion channel expression model. Neuron82, 809–821 (2014).
+- {{cite key="CR10" doi="10.1073/pnas.231499798" pmid="11698650" label="10." text="10."}}  (2001). Edelman, G. M. & Gally, J. A. Degeneracy and complexity in biological systems. Proc. Natl. Acad. Sci. USA98, 13763–13768 (2001).
+- {{cite key="CR11" doi="10.1387/ijdb.180042es" pmid="29938765" label="11." text="11."}}  (2018). Cebrià, F., Adell, T. & Saló, E. Rebuilding a planarian: from early signaling to final shape. Int. J. Dev. Biol.62, 537–550 (2018).
+- {{cite key="CR12" doi="10.1016/j.tibs.2019.12.005" pmid="32008897" label="12." text="12."}}  (2020). Csermely, P. et al. Learning of signaling networks: Molecular mechanisms. Trends Biochem. Sci.45, 284–294 (2020).
+- {{cite key="CR13" label="13." text="13."}}  (2023). Stern., M. & Murugan, A. Learning without neurons in Physical systems. Annu. Rev. Condens. Matter Phys.14, 417–441 (2023).
+- {{cite key="CR14" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="14." text="14."}}  (2015). Lyon, P. The cognitive cell: bacterial behavior reconsidered. Front. Microbiol.6, 264 (2015).
+- {{cite key="CR15" doi="10.1016/j.patter.2023.100737" pmid="37223267" label="15." text="15."}}  (2023). Mathews, J., Chang, A. J., Devlin, L. & Levin, M. Cellular signaling pathways as plastic, proto-cognitive systems: implications for biomedicine. Patterns (N Y)4, 100737 (2023).
+- {{cite key="CR16" label="16." text="16."}}  (2023). Cervera, J., Levin, M. & Mafe, S. Bioelectricity of non-excitable cells and multicellular pattern memories: biophysical modeling. Phys. Rep.1004, 1–32 (2023).
+- {{cite key="CR17" doi="10.1242/jeb.110270" pmid="25696815" label="17." text="17."}}  (2015). Moran, Y., Barzilai, M. G., Liebeskind, B. J. & Zakon, H. H. Evolution of voltage-gated ion channels at the emergence of Metazoa. J. Exp. Biol.218, 515–525 (2015).
+- {{cite key="CR18" doi="10.1016/j.pbiomolbio.2019.06.004" pmid="31255702" label="18." text="18."}}  (2019). Cervera, J., Pai, V. P., Levin, M. & Mafe, S. From non-excitable single-cell to multicellular bioelectrical states supported by ion channels and gap junction proteins: electrical potentials as distributed controllers. Prog. Biophys. Mol. Bi
+- {{cite key="CR19" doi="10.1126/science.aau7187" pmid="32467389" label="19." text="19."}}  (2020). Krawczyk, K. et al. Electrogenetic cellular insulin release for real-time glycemic control in type 1 diabetic mice. Science368, 993–1001 (2020).
+- {{cite key="CR20" doi="10.1038/s41467-022-34363-w" pmid="36335122" label="20." text="20."}}  (2022). Sempou, E. et al. Membrane potential drives the exit from pluripotency and cell fate commitment via calcium and mTOR. Nat. Commun.13, 6681 (2022).
+- {{cite key="CR21" doi="10.1038/s41467-018-03334-5" pmid="29519998" label="21." text="21."}}  (2018). Pai, V. P. et al. HCN2 rescues brain defects by enforcing endogenous voltage pre-patterns. Nat. Commun.9, 998 (2018).
+- {{cite key="CR22" doi="10.1098/rstb.2013.0094" pmid="24493742" label="22." text="22."}}  (2014). Urrego, D., Tomczak, A. P., Zahed, F., Stühmer, W. & Pardo, L. A. Potassium channels in cell cycle and cell proliferation. Philos.Trans. R Soc. B369, 20130094 (2014).
+- {{cite key="CR23" doi="10.1016/j.isci.2023.108398" pmid="38034358" label="23." text="23."}}  (2023). Manicka, S., Pai, V. P. & Levin, M. Information integration during bioelectric regulation of morphogenesis of the embryonic frog brain. iScience26, 108398 (2023).
+- {{cite key="CR24" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" label="24." text="24."}}  (2017). Durant, F. et al. Long-Term, stochastic editing of regenerative anatomy via targeting endogenous Bioelectric gradients. Biophys. J.112, 2231–2243 (2017).
+- {{cite key="CR25" doi="10.1016/j.bpj.2019.01.029" pmid="30799071" label="25." text="25."}}  (2019). Durant, F. et al. The role of early bioelectric signals in the regeneration of Planarian Anterior/Posterior polarity. Biophys. J.116, 948–961 (2019).
+- {{cite key="CR26" doi="10.3390/ijms161126065" pmid="26610482" label="26." text="26."}}  (2015). Emmons-Bell, M. et al. Gap junctional blockade stochastically induces different species-specific Head anatomies in genetically wild-type Girardia dorotocephala Flatworms. Int. J. Mol. Sci.16, 27865–27896 (2015).
+- {{cite key="CR27" doi="10.1242/dev.180794" pmid="33999994" label="27." text="27."}}  (2021). Harris, M. P. Bioelectric signaling as a unique regulator of development and regeneration. Development148, dev180794 (2021).
+- {{cite key="CR28" doi="10.1016/S0006-3495(01)76096-1" pmid="11222284" label="28." text="28."}}  (2001). Aslanidi, O. V. et al. Excitation wave propagation as a possible mechanism for signal transmission in pancreatic islets of Langerhans. Biophys. J.80, 1195–1209 (2001).
+- {{cite key="CR29" doi="10.1002/dneu.22405" pmid="27265625" label="29." text="29."}}  (2017). Mathews, J. & Levin, M. Gap junctional signaling in pattern regulation: physiological network connectivity instructs growth and form. Dev. Neurobiol.77, 643–673 (2017).
+- {{cite key="CR30" doi="10.1073/pnas.2202104119" pmid="35486697" label="30." text="30."}}  (2022). Palacios-Prado, N. et al. Endogenous pannexin1 channels form functional intercellular cell-cell channels with characteristic voltage-dependent properties. Proc. Natl. Acad. Sci. USA119, 2202104119 (2022).
+- {{cite key="CR31" label="31." text="31."}}  (1992). Hille, B. Ion Channels of Excitable Membranes (Sinauer Associates, 1992).
+- {{cite key="CR32" doi="10.1016/j.bbamcr.2016.10.010" pmid="27771293" label="32." text="32."}}  (2017). Chan, J. D. et al. Utilizing the planarian voltage-gated ion channel transcriptome to resolve a role for a Ca2+ channel in neuromuscular function and regeneration. Biochim. Biophys. Acta Mol. Cell. Res.1864, 1036–1045 (2017).
+- {{cite key="CR33" doi="10.1016/j.neuron.2018.02.016" pmid="29526554" label="33." text="33."}}  (2018). Hu, W. & Bean, B. P. Differential Control of Axonal and somatic resting potential by voltage-dependent conductances in cortical layer 5 pyramidal neurons. Neuron97, 1315–1326 (2018).
+- {{cite key="CR34" doi="10.3389/fcell.2022.772230" pmid="35237593" label="34." text="34."}}  (2022). George, L. F. & Bates, E. A. Mechanisms underlying influence of bioelectricity in development. Front. Cell. Dev. Biol.10, 772230 (2022).
+- {{cite key="CR35" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="35." text="35."}}  (2015). Bates, E. Ion channels in development and cancer. Annu. Rev. Cell. Dev. Biol.31, 231–247 (2015).
+- {{cite key="CR36" doi="10.1038/srep35201" pmid="27731412" label="36." text="36."}}  (2016). Cervera, J., Meseguer, S. & Mafe, S. The interplay between genetic and bioelectrical signaling permits a spatial regionalisation of membrane potentials in model multicellular ensembles. Sci. Rep.6, 35201 (2016).
+- {{cite key="CR37" doi="10.3390/cancers7020813" pmid="26010603" label="37." text="37."}}  (2015). Rao, V. R., Perez-Neut, M., Kaja, S. & Gentile, S. Voltage-gated ion channels in cancer cell proliferation. Cancers (Basel)7, 849–875 (2015).
+- {{cite key="CR38" doi="10.1016/j.cub.2019.04.008" pmid="31080077" label="38." text="38."}}  (2019). Santin, J. M. & Schulz, D. J. Membrane voltage is a direct feedback signal that influences correlated ion channel expression in neurons. Curr. Biol.29, 1683–1688 (2019).
+- {{cite key="CR39" doi="10.1242/dev.177709" pmid="31862792" label="39." text="39."}}  (2019). Čapek, D. & Müller, P. Positional information and tissue scaling during development and regeneration. Development146, dev177709 (2019).
+- {{cite key="CR40" doi="10.1016/j.jtbi.2021.110596" pmid="33508328" label="40." text="40."}}  (2021). Williamson, C., Chamberlin, H. M. & Dawes, A. T. Coordination of local and long range signaling modulates developmental patterning. J. Theor. Biol.517, 110596 (2021).
+- {{cite key="CR41" doi="10.3389/fncel.2021.596953" pmid="33897368" label="41." text="41."}}  (2021). Wang, Q. & Liu, S. Analysis of Hemichannels and Gap junctions: application and extension of the Passive Transmembrane Ion Transport Model. Front. Cell. Neurosci.15, 596953 (2021).
+- {{cite key="CR42" doi="10.1146/annurev-biophys-062920-063555" pmid="33651949" label="42." text="42."}}  (2021). Lazzari-Dean, J. R., Gest, A. M. M. & Miller, E. W. Measuring Absolute membrane potential across space and time. Annu. Rev. Biophys.50, 447–468 (2021).
+- {{cite key="CR43" doi="10.1002/advs.202307938" pmid="38526185" label="43." text="43."}}  (2024). Rühl, P. et al. An Ultrasensitive genetically encoded Voltage Indicator uncovers the electrical activity of non-excitable cells. Adv. Sci.11, 2307938 (2024).
+- {{cite key="CR44" doi="10.1038/s41467-018-06693-1" pmid="30291250" label="44." text="44."}}  (2018). Glen, C. M., McDevitt, T. C. & Kemp, M. L. Dynamic intercellular transport modulates the spatial patterning of differentiation during early neural commitment. Nat. Commun.9, 4111 (2018).
+- {{cite key="CR45" doi="10.1039/c5tb00144g" pmid="32262456" label="45." text="45."}}  (2015). Rocha, P. R. F. et al. D. M. Low frequency electric current noise in glioma cell populations. J. Mater. Chem.B 3, 5035–5039 (2015).
+- {{cite key="CR46" doi="10.1038/s41598-022-13281-3" pmid="35654933" label="46." text="46."}}  (2022). Carvalho, J. A computational model of organism development and carcinogenesis resulting from cells’ bioelectric properties and communication. Sci. Rep.12, 9206 (2022).
+- {{cite key="CR47" doi="10.1016/j.jtbi.2022.111338" pmid="36343668" label="47." text="47."}}  (2023). Carvalho, J. A computational model of cell membrane bioelectric polarization and depolarization, connected with cell proliferation, in different tissue geometries. J. Theoret. Biol.557, 111338 (2023).
+- {{cite key="CR48" doi="10.1098/rsif.2007.1108" pmid="17626003" label="48." text="48."}}  (2008). Solé, R. V. & Valverde, S. Spontaneous emergence of modularity in cellular networks. J. R Soc. Interface5, 129–133 (2008).
+- {{cite key="CR49" doi="10.1073/pnas.2312521121" pmid="38285940" label="49." text="49."}}  (2024). Long, C. et al. Structured community transitions explain the switching capacity of microbial systems. Proc. Natl. Acad. Sci. USA121, 2312521121 (2024).
+- {{cite key="CR50" doi="10.1016/j.bbagen.2023.130440" pmid="37527731" label="50." text="50."}}  (2023). Cervera, J., Levin, M. & Mafe, S. Correcting instructive electric potential patterns in multicellular systems: external actions and endogenous processes. Biochim. Biophys. Acta Gen. Subj.1867, 130440 (2023).
+- {{cite key="CR51" doi="10.1016/j.biosystems.2018.09.012" pmid="30268925" label="51." text="51."}}  (2018). Harris, A. K. The need for a concept of shape homeostasis. Biosystems173, 65–72 (2018).
+- {{cite key="CR52" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="52." text="52."}}  (2023). Levin, M. Darwin’s agential materials: evolutionary implications of multiscale competency in developmental biology. Cell. Mol. Life Sci.80, 142 (2023).
+- {{cite key="CR53" doi="10.1038/s41467-018-07661-5" pmid="30560870" label="53." text="53."}}  (2018). Li, A. et al. Calcium oscillations coordinate feather mesenchymal cell movement by SHH dependent modulation of gap junction networks. Nat. Commun.9, 5377 (2018).
+- {{cite key="CR54" doi="10.3390/cells13131136" pmid="38994988" label="54." text="54."}}  (2024). Norfleet, D. A. et al. Identification of distinct, quantitative pattern classes from emergent tissue-scale hiPSC Bioelectric properties. Cells13, 1136 (2024).
+- {{cite key="CR55" doi="10.1038/nature15709" pmid="26503040" label="55." text="55."}}  (2015). Prindle, A., Liu, J., Asally, M., Ly, S., Garcia-Ojalvo, J. & Süel. G. M. Ion channels enable electrical communication in bacterial communities. Nature527, 59–63 (2015).
+- {{cite key="CR56" doi="10.3389/fncel.2020.00136" pmid="32528251" label="56." text="56."}}  (2020). Pai, V. P. et al. HCN2 channel-iduced rescue of brain teratogenesis via local and long-range bioelectric repair. Front. Cell. Neurosci.14, 136 (2020).
+- {{cite key="CR57" doi="10.3389/fphys.2014.00519" pmid="25646081" label="57." text="57."}}  (2015). Chernet, B. T., Fields, C. & Levin, M. Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos. Front. Physiol.5, 519 (2015).

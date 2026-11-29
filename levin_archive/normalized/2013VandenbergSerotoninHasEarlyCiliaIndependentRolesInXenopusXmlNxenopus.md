@@ -118,11 +118,76 @@ Supplementary material for this article is available at http://dmm.biologists.or
 
 ## REFERENCES
 
-- Adams D. S., Robinson K. R., Fukumoto T., Yuan S., Albertson R. C., Yelick P., Kuo L., McSweeney M., Levin M. (2006).
-- Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates. Development 133, 1657–1671Alwan S., Reefhuis J., Rasmussen S. A., Olney R. S., Friedman J. M. (2007). Use of selective serotonin-reuptake inhibitors in pregnancy and the risk of birth defects. N. Engl. J. Med. 356, 2684–2692Armakolas A., Klar A. J. (2007). Left-right dynein motor implicated in selective chromatid segregation in mouse cells. Science 315, 100–101Aw S., Levin M. (2009). Is left-right asymmetry a form of planar cell polarity? Development 136, 355–366Aw S., Adams D. S., Qiu D., Levin M. (2008). H,K-ATPase protein localization and Kir4.1 function reveal concordance of three axes during early determination of left-right asymmetry. Mech. Dev. 125, 353–372Basu B., Brueckner M. (2008). Cilia multifunctional organelles at the center of vertebrate left-right asymmetry. Curr. Top. Dev. Biol. 85, 151–174Beyer T., Danilchik M., Thumberger T., Vick P., Tisler M., Schneider I., Bogusch S., Andre P., Ulmer B., Walentek P., et al. (2012). Serotonin signaling is required for Wnt-dependent GRP specification and leftward flow in Xenopus. Curr. Biol. 22, 33–39Bisgrove B. W., Makova S., Yost H. J., Brueckner M. (2012). RFX2 is essential in the ciliated organ of asymmetry and an RFX2 transgene identifies a population of ciliated cells sufficient for fluid flow. Dev. Biol. 363, 166–178Buceta J., Ibañes M., Rasskin-Gutman D., Okada Y., Hirokawa N., Izpisúa-Belmonte J. C. (2005). Nodal cilia dynamics and the specification of the left/right axis in early vertebrate embryo development. Biophys. J. 89, 2199–2209Bunney T. D., De Boer A. H., Levin M. (2003). Fusicoccin signaling reveals 14-3-3 protein function as a novel step in left-right patterning during amphibian embryogenesis. Development 130, 4847–4858Campione M., Steinbeisser H., Schweickert A., Deissler K., van Bebber F., Lowe L. A., Nowotschin S., Viebahn C., Haffter P., Kuehn M. R., et al. (1999). The homeobox gene Pitx2: mediator of asymmetric left-right signaling in vertebrate heart and gut looping. Development 126, 1225–1234Carneiro K., Donnet C., Rejtar T., Karger B. L., Barisone G. A., Díaz E., Kortagere S., Lemire J. M., Levin M. (2011). Histone deacetylase activity is necessary for left-right patterning during vertebrate development. BMC Dev. Biol. 11, 29.Caron A., Xu X., Lin X. (2012). Wnt/β-catenin signaling directly regulates Foxj1 expression and ciliogenesis in zebrafish Kupffer’s vesicle. Development 139, 514–524Chen Y., Wu B., Xu L., Li H., Xia J., Yin W., Li Z., Shi D., Li S., Lin S., et al. (2012). A SNX10/V-ATPase pathway regulates ciliogenesis in vitro and in vivo. Cell Res. 22, 333–345Cheng A. M., Thisse B., Thisse C., Wright C. V. (2000). The lefty-related factor Xatv acts as a feedback inhibitor of nodal signaling in mesoderm induction and L-R axis development in xenopus. Development 127, 1049–1061Essner J. J., Branford W. W., Zhang J., Yost H. J. (2000). Mesendoderm and left-right brain, heart and gut development are differentially regulated by pitx2 isoforms. Development 127, 1081–1093Ferrante M. I., Romio L., Castro S., Collins J. E., Goulding D. A., Stemple D. L., Woolf A. S., Wilson S. W. (2009). Convergent extension movements and ciliary function are mediated by ofd1, a zebrafish orthologue of the human oral-facial-digital type 1 syndrome gene. Hum. Mol. Genet. 18, 289–303Francescatto L., Rothschild S. C., Myers A. L., Tombes R. M. (2010). The activation of membrane targeted CaMK-II in the zebrafish Kupffer’s vesicle is required for left-right asymmetry. Development 137, 2753–2762Fukumoto T., Kema I., Nazarenko D., Levin M. (2003). Serotonin is a novel very early signaling mechanism in left-right asymmetry. Dev. Biol. 259, 490Fukumoto T., Blakely R., Levin M. (2005a). Serotonin transporter function is an early step in left-right patterning in chick and frog embryos. Dev. Neurosci. 27, 349–363Fukumoto T., Kema I. P., Levin M. (2005b). Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos. Curr. Biol. 15, 794–803Gao C., Wang G., Amack J. D., Mitchell D. R. (2010). Oda16/Wdr69 is essential for axonemal dynein assembly and ciliary motility during zebrafish embryogenesis. Dev. Dyn. 239, 2190–2197Gardner R. L. (2010). Normal bias in the direction of fetal rotation depends on blastomere composition during early cleavage in the mouse. PLoS ONE 5, e9610.Gros J., Feistel K., Viebahn C., Blum M., Tabin C. J. (2009). Cell movements at Hensen’s node establish left/right asymmetric gene expression in the chick. Science 324, 941–944Gunthorpe M. J., Lummis S. C. (2001). Conversion of the ion selectivity of the 5-HT(3a) receptor from cationic to anionic reveals a conserved feature of the ligand-gated ion channel superfamily. J. Biol. Chem. 276, 10977–10983Hackett B. P. (2002). Formation and malformation of the vertebrate left-right axis. Curr. Mol. Med. 2, 39–66XenopusHashimoto M., Hamada H. (2010). Translation of anterior-posterior polarity into left-right polarity in the mouse embryo. Curr. Opin. Genet. Dev. 20, 433–437Hatler J. M., Essner J. J., Johnson R. G. (2009). A gap junction connexin is required in the vertebrate left-right organizer. Dev. Biol. 336, 183–191Hyatt B. A., Lohr J. L., Yost H. J. (1996). Initiation of vertebrate left-right axis formation by maternal Vg1. Nature 384, 62–65Jefferson W. N., Williams C. J. (2012). Early mouse embryo asymmetry. Mol. Reprod. Dev. 79, 433.Kim S., Zaghloul N. A., Bubenshchikova E., Oh E. C., Rankin S., Katsanis N., Obara T., Tsiokas L. (2011). Nde1-mediated inhibition of ciliogenesis affects cell cycle re-entry. Nat. Cell Biol. 13, 351–360Kramer K. L., Yost H. J. (2002). Ectodermal syndecan-2 mediates left-right axis formation in migrating mesoderm as a cell-nonautonomous Vg1 cofactor. Dev. Cell 2, 115–124Kramer K. L., Barnette J. E., Yost H. J. (2002). PKCgamma regulates syndecan-2 inside-out signaling during xenopus left-right development. Cell 111, 981–990Levin M., Mercola M. (1998). Gap junctions are involved in the early generation of left-right asymmetry. Dev. Biol. 203, 90–105Levin M., Palmer A. R. (2007). Left-right patterning from the inside out: widespread evidence for intracellular control. Bioessays 29, 271–287Levin M., Thorlin T., Robinson K. R., Nogi T., Mercola M. (2002). Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell 111, 77–89Lin X., Xu X. (2009). Distinct functions of Wnt/beta-catenin signaling in KV development and cardiac asymmetry. Development 136, 207–217Liu D. W., Hsu C. H., Tsai S. M., Hsiao C. D., Wang W. P. (2011). A variant of fibroblast growth factor receptor 2 (Fgfr2) regulates left-right asymmetry in zebrafish. PLoS ONE 6, e21793.Lobikin M., Wang G., Xu J., Hsieh Y. W., Chuang C. F., Lemire J. M., Levin M. (2012).
-- Early, nonciliary role for microtubule proteins in left-right patterning is conserved across kingdoms. Proc. Natl. Acad. Sci. USA 109, 12586–12591Lopes S. S., Lourenço R., Pacheco L., Moreno N., Kreiling J., Saúde L. (2010). Notch signalling regulates left-right asymmetry through ciliary length control. Development 137, 3625–3632McGrath J., Somlo S., Makova S., Tian X., Brueckner M. (2003). Two populations of node monocilia initiate left-right asymmetry in the mouse. Cell 114, 61–73Meno C., Ito Y., Saijoh Y., Matsuda Y., Tashiro K., Kuhara S., Hamada H. (1997). Two closely-related left-right asymmetrically expressed genes, lefty-1 and lefty-2: their distinct expression domains, chromosomal linkage and direct neuralizing activity in Xenopus embryos. Genes Cells 2, 513–524Neugebauer J. M., Amack J. D., Peterson A. G., Bisgrove B. W., Yost H. J. (2009). FGF signalling during embryo development regulates cilia length in diverse epithelia. Nature 458, 651–654Nieuwkoop P. D., Faber J. (1967) Normal table of Xenopus laevis (Daudin).
-- Amsterdam, The Netherlands: North-Holland Publishing CompanyNonaka S., Shiratori H., Saijoh Y., Hamada H. (2002). Determination of left-right patterning of the mouse embryo by artificial nodal flow. Nature 418, 96–99Noorlander C. W., Ververs F. F., Nikkels P. G., van Echteld C. J., Visser G. H., Smidt M. P. (2008). Modulation of serotonin transporter function during fetal development causes dilated heart cardiomyopathy and lifelong behavioral abnormalities. PLoS ONE 3, e2782.Ohkawara B., Niehrs C. (2011). An ATF2-based luciferase reporter to monitor non-canonical Wnt signaling in Xenopus embryos. Dev. Dyn. 240, 188–194Oishi I., Kawakami Y., Raya A., Callol-Massot C., Izpisúa Belmonte J. C. (2006). Regulation of primary cilia formation and left-right patterning in zebrafish by a noncanonical Wnt signaling mediator, duboraya. Nat. Genet. 38, 1316–1322Okabe N., Xu B., Burdine R. D. (2008). Fluid dynamics in zebrafish Kupffer’s vesicle. Dev. Dyn. 237, 3602–3612Okada Y., Nonaka S., Tanaka Y., Saijoh Y., Hamada H., Hirokawa N. (1999). Abnormal nodal flow precedes situs inversus in iv and inv mice. Mol. Cell 4, 459–468Peeters H., Devriendt K. (2006). Human laterality disorders. Eur. J. Med. Genet. 49, 349–362Qiu D., Cheng S. M., Wozniak L., McSweeney M., Perrone E., Levin M. (2005). Localization and loss-of-function implicates ciliary proteins in early, cytoplasmic roles in left-right asymmetry. Dev. Dyn. 234, 176–189Roberts R. M., Katayama M., Magnuson S. R., Falduto M. T., Torres K. E. (2011). Transcript profiling of individual twin blastomeres derived by splitting two-cell stage murine embryos. Biol. Reprod. 84, 487–494Sadler T. W. (2011). Selective serotonin reuptake inhibitors (SSRIs) and heart defects: potential mechanisms for the observed associations. Reprod. Toxicol. 32, 484–489Sampath K., Cheng A. M., Frisch A., Wright C. V. (1997). Functional differences among Xenopus nodal-related genes in left-right axis determination. Development 124, 3293–3302Schweickert A., Weber T., Beyer T., Vick P., Bogusch S., Feistel K., Blum M. (2007). Cilia-driven leftward flow determines laterality in Xenopus. Curr. Biol. 17, 60–66Shinohara K., Kawasumi A., Takamatsu A., Yoshiba S., Botilde Y., Motoyama N., Reith W., Durand B., Shiratori H., Hamada H. (2012). Two rotating cilia in the node cavity are sufficient to break left-right symmetry in the mouse embryo. Nat. Commun. 3, 622.Shu X., Huang J., Dong Y., Choi J., Langenbacher A., Chen J. N. (2007).
-- Na,K-ATPase alpha2 and Ncx4a regulate zebrafish left-right patterning. Development 134, 1921–1930Shuey D. L., Sadler T. W., Lauder J. M. (1992). Serotonin as a regulator of craniofacial morphogenesis: site specific malformations following exposure to serotonin uptake inhibitors. Teratology 46, 367–378Sive H., Grainger R. M., Harland R. (2000). Early development of Xenopus laevis. New York, NY: Cold Spring Harbor Laboratory PressSpéder P., Petzoldt A., Suzanne M., Noselli S. (2007). Strategies to establish left/right asymmetry in vertebrates and invertebrates. Curr. Opin. Genet. Dev. 17, 351–358Sun J. H., Zhang Y., Yin B. Y., Li J. X., Liu G. S., Xu W., Tang S. (2012). Differential expression of Axin1, Cdc25c and Cdkn2d mRNA in 2-cell stage mouse blastomeres. Zygote 20, 305–310Tanaka Y., Okada Y., Hirokawa N. (2005). FGF-induced vesicular release of Sonic hedgehog and retinoic acid in leftward nodal flow is critical for left-right determination. Nature 435, 172–177Vandenberg L. N. (2012). Laterality defects are influenced by timing of treatments and animal model. Differentiation 83, 26–37Vandenberg L. N., Levin M. (2010). Far from solved: a perspective on what we know about early mechanisms of left-right asymmetry. Dev. Dyn. 239, 3131–3146Vandenberg L. N., Levin M. (2012). Polarity proteins are required for left-right axis orientation and twin-twin instruction. Genesis 50, 219–234Vick P., Schweickert A., Weber T., Eberhardt M., Mencl S., Shcherbakov D., Beyer T., Blum M. (2009). Flow on the right side of the gastrocoel roof plate is dispensable for symmetry breakage in the frog Xenopus laevis. Dev. Biol. 331, 281–291Walentek P., Beyer T., Thumberger T., Schweickert A., Blum M. (2012). ATP4a is required for Wnt-dependent Foxj1 expression and leftward flow in Xenopus left-right development. Cell Reports 1, 516–527Wang G., Cadwallader A. B., Jang D. S., Tsang M., Yost H. J., Amack J. D. (2011). The Rho kinase Rock2b establishes anteroposterior asymmetry of the ciliated Kupffer’s vesicle in zebrafish. Development 138, 45–54Zhu L., Belmont J. W., Ware S. M. (2006). Genetics of human heterotaxias. Eur. J. Hum. Genet. 14, 17–25
+Adams D. S., Robinson K. R., Fukumoto T., Yuan S., Albertson R. C., Yelick P., Kuo L., McSweeney M., Levin M. (2006). Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates. Development
+133, 1657–1671Alwan S., Reefhuis J., Rasmussen S. A., Olney R. S., Friedman J. M. (2007). Use of selective serotonin-reuptake inhibitors in pregnancy and the risk of birth defects. N. Engl. J. Med.
+356, 2684–2692Armakolas A., Klar A. J. (2007). Left-right dynein motor implicated in selective chromatid segregation in mouse cells. Science
+315, 100–101Aw S., Levin M. (2009). Is left-right asymmetry a form of planar cell polarity?
+Development
+136, 355–366Aw S., Adams D. S., Qiu D., Levin M. (2008). H,K-ATPase protein localization and Kir4.1 function reveal concordance of three axes during early determination of left-right asymmetry. Mech. Dev.
+125, 353–372Basu B., Brueckner M. (2008). Cilia multifunctional organelles at the center of vertebrate left-right asymmetry. Curr. Top. Dev. Biol.
+85, 151–174Beyer T., Danilchik M., Thumberger T., Vick P., Tisler M., Schneider I., Bogusch S., Andre P., Ulmer B., Walentek P., et al. (2012). Serotonin signaling is required for Wnt-dependent GRP specification and leftward flow in Xenopus. Curr. Biol.
+22, 33–39Bisgrove B. W., Makova S., Yost H. J., Brueckner M. (2012). RFX2 is essential in the ciliated organ of asymmetry and an RFX2 transgene identifies a population of ciliated cells sufficient for fluid flow. Dev. Biol.
+363, 166–178Buceta J., Ibañes M., Rasskin-Gutman D., Okada Y., Hirokawa N., Izpisúa-Belmonte J. C. (2005). Nodal cilia dynamics and the specification of the left/right axis in early vertebrate embryo development. Biophys. J.
+89, 2199–2209Bunney T. D., De Boer A. H., Levin M. (2003). Fusicoccin signaling reveals 14-3-3 protein function as a novel step in left-right patterning during amphibian embryogenesis. Development
+130, 4847–4858Campione M., Steinbeisser H., Schweickert A., Deissler K., van Bebber F., Lowe L. A., Nowotschin S., Viebahn C., Haffter P., Kuehn M. R., et al. (1999). The homeobox gene Pitx2: mediator of asymmetric left-right signaling in vertebrate heart and gut looping. Development
+126, 1225–1234Carneiro K., Donnet C., Rejtar T., Karger B. L., Barisone G. A., Díaz E., Kortagere S., Lemire J. M., Levin M. (2011). Histone deacetylase activity is necessary for left-right patterning during vertebrate development. BMC Dev. Biol.
+11, 29.Caron A., Xu X., Lin X. (2012). Wnt/β-catenin signaling directly regulates Foxj1 expression and ciliogenesis in zebrafish Kupffer’s vesicle. Development
+139, 514–524Chen Y., Wu B., Xu L., Li H., Xia J., Yin W., Li Z., Shi D., Li S., Lin S., et al. (2012). A SNX10/V-ATPase pathway regulates ciliogenesis in vitro and in vivo. Cell Res.
+22, 333–345Cheng A. M., Thisse B., Thisse C., Wright C. V. (2000). The lefty-related factor Xatv acts as a feedback inhibitor of nodal signaling in mesoderm induction and L-R axis development in xenopus. Development
+127, 1049–1061Essner J. J., Branford W. W., Zhang J., Yost H. J. (2000). Mesendoderm and left-right brain, heart and gut development are differentially regulated by pitx2 isoforms. Development
+127, 1081–1093Ferrante M. I., Romio L., Castro S., Collins J. E., Goulding D. A., Stemple D. L., Woolf A. S., Wilson S. W. (2009). Convergent extension movements and ciliary function are mediated by ofd1, a zebrafish orthologue of the human oral-facial-digital type 1 syndrome gene. Hum. Mol. Genet.
+18, 289–303Francescatto L., Rothschild S. C., Myers A. L., Tombes R. M. (2010). The activation of membrane targeted CaMK-II in the zebrafish Kupffer’s vesicle is required for left-right asymmetry. Development
+137, 2753–2762Fukumoto T., Kema I., Nazarenko D., Levin M. (2003). Serotonin is a novel very early signaling mechanism in left-right asymmetry. Dev. Biol.
+259, 490Fukumoto T., Blakely R., Levin M. (2005a). Serotonin transporter function is an early step in left-right patterning in chick and frog embryos. Dev. Neurosci.
+27, 349–363Fukumoto T., Kema I. P., Levin M. (2005b). Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos. Curr. Biol.
+15, 794–803Gao C., Wang G., Amack J. D., Mitchell D. R. (2010). Oda16/Wdr69 is essential for axonemal dynein assembly and ciliary motility during zebrafish embryogenesis. Dev. Dyn.
+239, 2190–2197Gardner R. L. (2010). Normal bias in the direction of fetal rotation depends on blastomere composition during early cleavage in the mouse. PLoS ONE
+5, e9610.Gros J., Feistel K., Viebahn C., Blum M., Tabin C. J. (2009). Cell movements at Hensen’s node establish left/right asymmetric gene expression in the chick. Science
+324, 941–944Gunthorpe M. J., Lummis S. C. (2001). Conversion of the ion selectivity of the 5-HT(3a) receptor from cationic to anionic reveals a conserved feature of the ligand-gated ion channel superfamily. J. Biol. Chem.
+276, 10977–10983Hackett B. P. (2002). Formation and malformation of the vertebrate left-right axis. Curr. Mol. Med.
+2, 39–66XenopusHashimoto M., Hamada H. (2010). Translation of anterior-posterior polarity into left-right polarity in the mouse embryo. Curr. Opin. Genet. Dev.
+20, 433–437Hatler J. M., Essner J. J., Johnson R. G. (2009). A gap junction connexin is required in the vertebrate left-right organizer. Dev. Biol.
+336, 183–191Hyatt B. A., Lohr J. L., Yost H. J. (1996). Initiation of vertebrate left-right axis formation by maternal Vg1. Nature
+384, 62–65Jefferson W. N., Williams C. J. (2012). Early mouse embryo asymmetry. Mol. Reprod. Dev.
+79, 433.Kim S., Zaghloul N. A., Bubenshchikova E., Oh E. C., Rankin S., Katsanis N., Obara T., Tsiokas L. (2011). Nde1-mediated inhibition of ciliogenesis affects cell cycle re-entry. Nat. Cell Biol.
+13, 351–360Kramer K. L., Yost H. J. (2002). Ectodermal syndecan-2 mediates left-right axis formation in migrating mesoderm as a cell-nonautonomous Vg1 cofactor. Dev. Cell
+2, 115–124Kramer K. L., Barnette J. E., Yost H. J. (2002). PKCgamma regulates syndecan-2 inside-out signaling during xenopus left-right development. Cell
+111, 981–990Levin M., Mercola M. (1998). Gap junctions are involved in the early generation of left-right asymmetry. Dev. Biol.
+203, 90–105Levin M., Palmer A. R. (2007). Left-right patterning from the inside out: widespread evidence for intracellular control. Bioessays
+29, 271–287Levin M., Thorlin T., Robinson K. R., Nogi T., Mercola M. (2002). Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell
+111, 77–89Lin X., Xu X. (2009). Distinct functions of Wnt/beta-catenin signaling in KV development and cardiac asymmetry. Development
+136, 207–217Liu D. W., Hsu C. H., Tsai S. M., Hsiao C. D., Wang W. P. (2011). A variant of fibroblast growth factor receptor 2 (Fgfr2) regulates left-right asymmetry in zebrafish. PLoS ONE
+6, e21793.Lobikin M., Wang G., Xu J., Hsieh Y. W., Chuang C. F., Lemire J. M., Levin M. (2012). Early, nonciliary role for microtubule proteins in left-right patterning is conserved across kingdoms. Proc. Natl. Acad. Sci. USA
+109, 12586–12591Lopes S. S., Lourenço R., Pacheco L., Moreno N., Kreiling J., Saúde L. (2010). Notch signalling regulates left-right asymmetry through ciliary length control. Development
+137, 3625–3632McGrath J., Somlo S., Makova S., Tian X., Brueckner M. (2003). Two populations of node monocilia initiate left-right asymmetry in the mouse. Cell
+114, 61–73Meno C., Ito Y., Saijoh Y., Matsuda Y., Tashiro K., Kuhara S., Hamada H. (1997). Two closely-related left-right asymmetrically expressed genes, lefty-1 and lefty-2: their distinct expression domains, chromosomal linkage and direct neuralizing activity in Xenopus embryos. Genes Cells
+2, 513–524Neugebauer J. M., Amack J. D., Peterson A. G., Bisgrove B. W., Yost H. J. (2009). FGF signalling during embryo development regulates cilia length in diverse epithelia. Nature
+458, 651–654Nieuwkoop P. D., Faber J. (1967) Normal table of Xenopus laevis (Daudin). Amsterdam, The Netherlands: North-Holland Publishing CompanyNonaka S., Shiratori H., Saijoh Y., Hamada H. (2002). Determination of left-right patterning of the mouse embryo by artificial nodal flow. Nature
+418, 96–99Noorlander C. W., Ververs F. F., Nikkels P. G., van Echteld C. J., Visser G. H., Smidt M. P. (2008). Modulation of serotonin transporter function during fetal development causes dilated heart cardiomyopathy and lifelong behavioral abnormalities. PLoS ONE
+3, e2782.Ohkawara B., Niehrs C. (2011). An ATF2-based luciferase reporter to monitor non-canonical Wnt signaling in Xenopus embryos. Dev. Dyn.
+240, 188–194Oishi I., Kawakami Y., Raya A., Callol-Massot C., Izpisúa Belmonte J. C. (2006). Regulation of primary cilia formation and left-right patterning in zebrafish by a noncanonical Wnt signaling mediator, duboraya. Nat. Genet.
+38, 1316–1322Okabe N., Xu B., Burdine R. D. (2008). Fluid dynamics in zebrafish Kupffer’s vesicle. Dev. Dyn.
+237, 3602–3612Okada Y., Nonaka S., Tanaka Y., Saijoh Y., Hamada H., Hirokawa N. (1999). Abnormal nodal flow precedes situs inversus in iv and inv mice. Mol. Cell
+4, 459–468Peeters H., Devriendt K. (2006). Human laterality disorders. Eur. J. Med. Genet.
+49, 349–362Qiu D., Cheng S. M., Wozniak L., McSweeney M., Perrone E., Levin M. (2005). Localization and loss-of-function implicates ciliary proteins in early, cytoplasmic roles in left-right asymmetry. Dev. Dyn.
+234, 176–189Roberts R. M., Katayama M., Magnuson S. R., Falduto M. T., Torres K. E. (2011). Transcript profiling of individual twin blastomeres derived by splitting two-cell stage murine embryos. Biol. Reprod.
+84, 487–494Sadler T. W. (2011). Selective serotonin reuptake inhibitors (SSRIs) and heart defects: potential mechanisms for the observed associations. Reprod. Toxicol.
+32, 484–489Sampath K., Cheng A. M., Frisch A., Wright C. V. (1997). Functional differences among Xenopus nodal-related genes in left-right axis determination. Development
+124, 3293–3302Schweickert A., Weber T., Beyer T., Vick P., Bogusch S., Feistel K., Blum M. (2007). Cilia-driven leftward flow determines laterality in Xenopus. Curr. Biol.
+17, 60–66Shinohara K., Kawasumi A., Takamatsu A., Yoshiba S., Botilde Y., Motoyama N., Reith W., Durand B., Shiratori H., Hamada H. (2012). Two rotating cilia in the node cavity are sufficient to break left-right symmetry in the mouse embryo. Nat. Commun.
+3, 622.Shu X., Huang J., Dong Y., Choi J., Langenbacher A., Chen J. N. (2007). Na,K-ATPase alpha2 and Ncx4a regulate zebrafish left-right patterning. Development
+134, 1921–1930Shuey D. L., Sadler T. W., Lauder J. M. (1992). Serotonin as a regulator of craniofacial morphogenesis: site specific malformations following exposure to serotonin uptake inhibitors. Teratology
+46, 367–378Sive H., Grainger R. M., Harland R. (2000). Early development of Xenopus laevis. New York, NY: Cold Spring Harbor Laboratory PressSpéder P., Petzoldt A., Suzanne M., Noselli S. (2007). Strategies to establish left/right asymmetry in vertebrates and invertebrates. Curr. Opin. Genet. Dev.
+17, 351–358Sun J. H., Zhang Y., Yin B. Y., Li J. X., Liu G. S., Xu W., Tang S. (2012). Differential expression of Axin1, Cdc25c and Cdkn2d mRNA in 2-cell stage mouse blastomeres. Zygote
+20, 305–310Tanaka Y., Okada Y., Hirokawa N. (2005). FGF-induced vesicular release of Sonic hedgehog and retinoic acid in leftward nodal flow is critical for left-right determination. Nature
+435, 172–177Vandenberg L. N. (2012). Laterality defects are influenced by timing of treatments and animal model. Differentiation
+83, 26–37Vandenberg L. N., Levin M. (2010). Far from solved: a perspective on what we know about early mechanisms of left-right asymmetry. Dev. Dyn.
+239, 3131–3146Vandenberg L. N., Levin M. (2012). Polarity proteins are required for left-right axis orientation and twin-twin instruction. Genesis
+50, 219–234Vick P., Schweickert A., Weber T., Eberhardt M., Mencl S., Shcherbakov D., Beyer T., Blum M. (2009). Flow on the right side of the gastrocoel roof plate is dispensable for symmetry breakage in the frog Xenopus laevis. Dev. Biol.
+331, 281–291Walentek P., Beyer T., Thumberger T., Schweickert A., Blum M. (2012). ATP4a is required for Wnt-dependent Foxj1 expression and leftward flow in Xenopus left-right development. Cell Reports
+1, 516–527Wang G., Cadwallader A. B., Jang D. S., Tsang M., Yost H. J., Amack J. D. (2011). The Rho kinase Rock2b establishes anteroposterior asymmetry of the ciliated Kupffer’s vesicle in zebrafish. Development
+138, 45–54Zhu L., Belmont J. W., Ware S. M. (2006). Genetics of human heterotaxias. Eur. J. Hum. Genet.
+14, 17–25
 
 ## Associated Data
 
@@ -130,74 +195,136 @@ Supplementary material for this article is available at http://dmm.biologists.or
 
 ## Bibliography
 
-- {{cite key="b26-0060261" doi="10.2174/1566524023363031" pmid="11898848" text="b26-0060261"}}
-- {{cite key="b52-0060261" doi="10.1016/j.ejmg.2005.12.003" pmid="16461029" text="b52-0060261"}}
-- {{cite key="b71-0060261" doi="10.1038/sj.ejhg.5201506" pmid="16251896" text="b71-0060261"}}
-- {{cite key="b6-0060261" doi="10.1016/S0070-2153(08)00806-5" pmid="19147005" text="b6-0060261"}}
-- {{cite key="b28-0060261" doi="10.1016/j.gde.2010.04.002" pmid="20439159" text="b28-0060261"}}
-- {{cite key="b36-0060261" doi="10.1002/bies.20545" pmid="17295291" text="b36-0060261"}}
-- {{cite key="b62-0060261" doi="10.1016/j.gde.2007.05.008" pmid="17643981" text="b62-0060261"}}
-- {{cite key="b24-0060261" doi="10.1126/science.1172478" pmid="19359542" text="b24-0060261"}}
-- {{cite key="b4-0060261" doi="10.1242/dev.015974" pmid="19141667" text="b4-0060261"}}
-- {{cite key="b66-0060261" doi="10.1002/dvdy.22450" pmid="21031419" text="b66-0060261"}}
-- {{cite key="b37-0060261" doi="10.1016/s0092-8674(02)00939-x" pmid="12372302" text="b37-0060261"}}
-- {{cite key="b5-0060261" doi="10.1016/j.mod.2007.10.011" pmid="18160269" text="b5-0060261"}}
-- {{cite key="b20-0060261" doi="10.1159/000088451" pmid="16280633" text="b20-0060261"}}
-- {{cite key="b21-0060261" doi="10.1016/j.cub.2005.03.044" pmid="15886096" text="b21-0060261"}}
-- {{cite key="b1-0060261" doi="10.1242/dev.02341" pmid="16554361" text="b1-0060261"}}
-- {{cite key="b12-0060261" doi="10.1186/1471-213X-11-29" pmid="21599922" text="b12-0060261"}}
-- {{cite key="b7-0060261" doi="10.1016/j.cub.2011.11.027" pmid="22177902" text="b7-0060261"}}
-- {{cite key="b60-0060261" doi="10.1002/tera.1420460407" pmid="1412065" text="b60-0060261"}}
-- {{cite key="b2-0060261" doi="10.1056/NEJMoa066584" pmid="17596602" text="b2-0060261"}}
-- {{cite key="b47-0060261" doi="10.1371/journal.pone.0002782" pmid="18716672" text="b47-0060261"}}
-- {{cite key="b55-0060261" doi="10.1016/j.reprotox.2011.09.004" pmid="21963886" text="b55-0060261"}}
-- {{cite key="b68-0060261" doi="10.1016/j.ydbio.2009.05.547" pmid="19450574" text="b68-0060261"}}
-- {{cite key="b65-0060261" doi="10.1016/j.diff.2011.08.004" pmid="22099174" text="b65-0060261"}}
-- {{cite key="b25-0060261" pmid="11439930" text="b25-0060261"}}
-- {{cite key="b30-0060261" doi="10.1038/384062a0" pmid="8900277" text="b30-0060261"}}
-- {{cite key="b15-0060261" doi="10.1242/dev.127.5.1049" pmid="10662644" text="b15-0060261"}}
-- {{cite key="b16-0060261" doi="10.1242/dev.127.5.1081" pmid="10662647" text="b16-0060261"}}
-- {{cite key="b58-0060261" doi="10.1038/ncomms1624" pmid="22233632" text="b58-0060261"}}
-- {{cite key="b42-0060261" doi="10.1016/s0092-8674(03)00511-7" pmid="12859898" text="b42-0060261"}}
-- {{cite key="b64-0060261" doi="10.1038/nature03494" pmid="15889083" text="b64-0060261"}}
-- {{cite key="b46-0060261" doi="10.1038/nature00849" pmid="12097914" text="b46-0060261"}}
-- {{cite key="b9-0060261" doi="10.1529/biophysj.105.063743" pmid="16040754" text="b9-0060261"}}
-- {{cite key="b51-0060261" doi="10.1016/s1097-2765(00)80197-5" pmid="10549278" text="b51-0060261"}}
-- {{cite key="b19-0060261" text="b19-0060261"}}
-- {{cite key="b69-0060261" doi="10.1016/j.celrep.2012.03.005" pmid="22832275" text="b69-0060261"}}
-- {{cite key="b57-0060261" doi="10.1016/j.cub.2006.10.067" pmid="17208188" text="b57-0060261"}}
-- {{cite key="b40-0060261" doi="10.1073/pnas.1202659109" pmid="22802643" text="b40-0060261"}}
-- {{cite key="b53-0060261" doi="10.1002/dvdy.20509" pmid="16059906" text="b53-0060261"}}
-- {{cite key="b3-0060261" doi="10.1126/science.1129429" pmid="17204651" text="b3-0060261"}}
-- {{cite key="b23-0060261" doi="10.1371/journal.pone.0009610" pmid="20224769" text="b23-0060261"}}
-- {{cite key="b31-0060261" doi="10.1002/mrd.22050" pmid="22573700" text="b31-0060261"}}
-- {{cite key="b33-0060261" doi="10.1016/s1534-5807(01)00107-1" pmid="11782319" text="b33-0060261"}}
-- {{cite key="b10-0060261" doi="10.1242/dev.00698" pmid="12930777" text="b10-0060261"}}
-- {{cite key="b48-0060261" doi="10.1002/dvdy.22500" pmid="21128306" text="b48-0060261"}}
-- {{cite key="b54-0060261" doi="10.1095/biolreprod.110.086884" pmid="21076082" text="b54-0060261"}}
-- {{cite key="b61-0060261" text="b61-0060261"}}
-- {{cite key="b45-0060261" text="b45-0060261"}}
-- {{cite key="b35-0060261" doi="10.1006/dbio.1998.9024" pmid="9806775" text="b35-0060261"}}
-- {{cite key="b27-0060261" doi="10.1016/s0091-679x(08)60307-6" pmid="1811161" text="b27-0060261"}}
-- {{cite key="b56-0060261" doi="10.1242/dev.124.17.3293" pmid="9310324" text="b56-0060261"}}
-- {{cite key="b43-0060261" doi="10.1046/j.1365-2443.1997.1400338.x" pmid="9348041" text="b43-0060261"}}
-- {{cite key="b11-0060261" doi="10.1242/dev.126.6.1225" pmid="10021341" text="b11-0060261"}}
-- {{cite key="b49-0060261" doi="10.1038/ng1892" pmid="17013396" text="b49-0060261"}}
-- {{cite key="b59-0060261" doi="10.1242/dev.02851" pmid="17442698" text="b59-0060261"}}
-- {{cite key="b50-0060261" doi="10.1002/dvdy.21730" pmid="18924242" text="b50-0060261"}}
-- {{cite key="b17-0060261" doi="10.1093/hmg/ddn356" pmid="18971206" text="b17-0060261"}}
-- {{cite key="b29-0060261" doi="10.1016/j.ydbio.2009.09.035" pmid="19799895" text="b29-0060261"}}
-- {{cite key="b38-0060261" doi="10.1242/dev.029561" pmid="19103803" text="b38-0060261"}}
-- {{cite key="b44-0060261" doi="10.1038/nature07753" pmid="19242413" text="b44-0060261"}}
-- {{cite key="b18-0060261" doi="10.1242/dev.049627" pmid="20630945" text="b18-0060261"}}
-- {{cite key="b22-0060261" doi="10.1002/dvdy.22355" pmid="20568242" text="b22-0060261"}}
-- {{cite key="b41-0060261" doi="10.1242/dev.054452" pmid="20876649" text="b41-0060261"}}
-- {{cite key="b32-0060261" doi="10.1038/ncb2183" pmid="21394081" text="b32-0060261"}}
-- {{cite key="b39-0060261" doi="10.1371/journal.pone.0021793" pmid="21747958" text="b39-0060261"}}
-- {{cite key="b70-0060261" doi="10.1242/dev.052985" pmid="21098560" text="b70-0060261"}}
-- {{cite key="b8-0060261" doi="10.1016/j.ydbio.2011.12.030" pmid="22233545" text="b8-0060261"}}
-- {{cite key="b13-0060261" doi="10.1242/dev.071746" pmid="22190638" text="b13-0060261"}}
-- {{cite key="b14-0060261" doi="10.1038/cr.2011.134" pmid="21844891" text="b14-0060261"}}
-- {{cite key="b34-0060261" doi="10.1016/s0092-8674(02)01200-x" pmid="12507425" text="b34-0060261"}}
-- {{cite key="b63-0060261" doi="10.1017/S0967199411000347" pmid="22071115" text="b63-0060261"}}
-- {{cite key="b67-0060261" doi="10.1002/dvg.20825" pmid="22086838" text="b67-0060261"}}
+- {{cite key="b1-0060261" doi="10.1242/dev.02341" pmid="16554361" text="b1-0060261"}}  (2006). Adams D. S., Robinson K. R., Fukumoto T., Yuan S., Albertson R. C., Yelick P., Kuo L., McSweeney M., Levin M. (2006). Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates. D
+- {{cite key="b2-0060261" doi="10.1056/NEJMoa066584" pmid="17596602" text="b2-0060261"}}  (2007). Alwan S., Reefhuis J., Rasmussen S. A., Olney R. S., Friedman J. M. (2007). Use of selective serotonin-reuptake inhibitors in pregnancy and the risk of birth defects. N. Engl. J. Med.
+356, 2684–2692
+- {{cite key="b3-0060261" doi="10.1126/science.1129429" pmid="17204651" text="b3-0060261"}}  (2007). Armakolas A., Klar A. J. (2007). Left-right dynein motor implicated in selective chromatid segregation in mouse cells. Science
+315, 100–101
+- {{cite key="b4-0060261" doi="10.1242/dev.015974" pmid="19141667" text="b4-0060261"}}  (2009). Aw S., Levin M. (2009). Is left-right asymmetry a form of planar cell polarity?
+Development
+136, 355–366
+- {{cite key="b5-0060261" doi="10.1016/j.mod.2007.10.011" pmid="18160269" text="b5-0060261"}}  (2008). Aw S., Adams D. S., Qiu D., Levin M. (2008). H,K-ATPase protein localization and Kir4.1 function reveal concordance of three axes during early determination of left-right asymmetry. Mech. Dev.
+125, 353–372
+- {{cite key="b6-0060261" doi="10.1016/S0070-2153(08)00806-5" pmid="19147005" text="b6-0060261"}}  (2008). Basu B., Brueckner M. (2008). Cilia multifunctional organelles at the center of vertebrate left-right asymmetry. Curr. Top. Dev. Biol.
+85, 151–174
+- {{cite key="b7-0060261" doi="10.1016/j.cub.2011.11.027" pmid="22177902" text="b7-0060261"}}  (2012). Beyer T., Danilchik M., Thumberger T., Vick P., Tisler M., Schneider I., Bogusch S., Andre P., Ulmer B., Walentek P., et al. (2012). Serotonin signaling is required for Wnt-dependent GRP specification and leftward flow in Xenopus. Curr. Bio
+- {{cite key="b8-0060261" doi="10.1016/j.ydbio.2011.12.030" pmid="22233545" text="b8-0060261"}}  (2012). Bisgrove B. W., Makova S., Yost H. J., Brueckner M. (2012). RFX2 is essential in the ciliated organ of asymmetry and an RFX2 transgene identifies a population of ciliated cells sufficient for fluid flow. Dev. Biol.
+363, 166–178
+- {{cite key="b9-0060261" doi="10.1529/biophysj.105.063743" pmid="16040754" text="b9-0060261"}}  (2005). Buceta J., Ibañes M., Rasskin-Gutman D., Okada Y., Hirokawa N., Izpisúa-Belmonte J. C. (2005). Nodal cilia dynamics and the specification of the left/right axis in early vertebrate embryo development. Biophys. J.
+89, 2199–2209
+- {{cite key="b10-0060261" doi="10.1242/dev.00698" pmid="12930777" text="b10-0060261"}}  (2003). Bunney T. D., De Boer A. H., Levin M. (2003). Fusicoccin signaling reveals 14-3-3 protein function as a novel step in left-right patterning during amphibian embryogenesis. Development
+130, 4847–4858
+- {{cite key="b11-0060261" doi="10.1242/dev.126.6.1225" pmid="10021341" text="b11-0060261"}}  (1999). Campione M., Steinbeisser H., Schweickert A., Deissler K., van Bebber F., Lowe L. A., Nowotschin S., Viebahn C., Haffter P., Kuehn M. R., et al. (1999). The homeobox gene Pitx2: mediator of asymmetric left-right signaling in vertebrate hear
+- {{cite key="b12-0060261" doi="10.1186/1471-213X-11-29" pmid="21599922" text="b12-0060261"}}  (2011). Carneiro K., Donnet C., Rejtar T., Karger B. L., Barisone G. A., Díaz E., Kortagere S., Lemire J. M., Levin M. (2011). Histone deacetylase activity is necessary for left-right patterning during vertebrate development. BMC Dev. Biol.
+11, 29.
+- {{cite key="b13-0060261" doi="10.1242/dev.071746" pmid="22190638" text="b13-0060261"}}  (2012). Caron A., Xu X., Lin X. (2012). Wnt/β-catenin signaling directly regulates Foxj1 expression and ciliogenesis in zebrafish Kupffer’s vesicle. Development
+139, 514–524
+- {{cite key="b14-0060261" doi="10.1038/cr.2011.134" pmid="21844891" text="b14-0060261"}}  (2012). Chen Y., Wu B., Xu L., Li H., Xia J., Yin W., Li Z., Shi D., Li S., Lin S., et al. (2012). A SNX10/V-ATPase pathway regulates ciliogenesis in vitro and in vivo. Cell Res.
+22, 333–345
+- {{cite key="b15-0060261" doi="10.1242/dev.127.5.1049" pmid="10662644" text="b15-0060261"}}  (2000). Cheng A. M., Thisse B., Thisse C., Wright C. V. (2000). The lefty-related factor Xatv acts as a feedback inhibitor of nodal signaling in mesoderm induction and L-R axis development in xenopus. Development
+127, 1049–1061
+- {{cite key="b16-0060261" doi="10.1242/dev.127.5.1081" pmid="10662647" text="b16-0060261"}}  (2000). Essner J. J., Branford W. W., Zhang J., Yost H. J. (2000). Mesendoderm and left-right brain, heart and gut development are differentially regulated by pitx2 isoforms. Development
+127, 1081–1093
+- {{cite key="b17-0060261" doi="10.1093/hmg/ddn356" pmid="18971206" text="b17-0060261"}}  (2009). Ferrante M. I., Romio L., Castro S., Collins J. E., Goulding D. A., Stemple D. L., Woolf A. S., Wilson S. W. (2009). Convergent extension movements and ciliary function are mediated by ofd1, a zebrafish orthologue of the human oral-facial-d
+- {{cite key="b18-0060261" doi="10.1242/dev.049627" pmid="20630945" text="b18-0060261"}}  (2010). Francescatto L., Rothschild S. C., Myers A. L., Tombes R. M. (2010). The activation of membrane targeted CaMK-II in the zebrafish Kupffer’s vesicle is required for left-right asymmetry. Development
+137, 2753–2762
+- {{cite key="b19-0060261" text="b19-0060261"}}  (2003). Fukumoto T., Kema I., Nazarenko D., Levin M. (2003). Serotonin is a novel very early signaling mechanism in left-right asymmetry. Dev. Biol.
+259, 490
+- {{cite key="b20-0060261" doi="10.1159/000088451" pmid="16280633" text="b20-0060261"}}  (). Fukumoto T., Blakely R., Levin M. (2005a). Serotonin transporter function is an early step in left-right patterning in chick and frog embryos. Dev. Neurosci.
+27, 349–363
+- {{cite key="b21-0060261" doi="10.1016/j.cub.2005.03.044" pmid="15886096" text="b21-0060261"}}  (). Fukumoto T., Kema I. P., Levin M. (2005b). Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos. Curr. Biol.
+15, 794–803
+- {{cite key="b22-0060261" doi="10.1002/dvdy.22355" pmid="20568242" text="b22-0060261"}}  (2010). Gao C., Wang G., Amack J. D., Mitchell D. R. (2010). Oda16/Wdr69 is essential for axonemal dynein assembly and ciliary motility during zebrafish embryogenesis. Dev. Dyn.
+239, 2190–2197
+- {{cite key="b23-0060261" doi="10.1371/journal.pone.0009610" pmid="20224769" text="b23-0060261"}}  (2010). Gardner R. L. (2010). Normal bias in the direction of fetal rotation depends on blastomere composition during early cleavage in the mouse. PLoS ONE
+5, e9610.
+- {{cite key="b24-0060261" doi="10.1126/science.1172478" pmid="19359542" text="b24-0060261"}}  (2009). Gros J., Feistel K., Viebahn C., Blum M., Tabin C. J. (2009). Cell movements at Hensen’s node establish left/right asymmetric gene expression in the chick. Science
+324, 941–944
+- {{cite key="b25-0060261" pmid="11439930" text="b25-0060261"}}  (2001). Gunthorpe M. J., Lummis S. C. (2001). Conversion of the ion selectivity of the 5-HT(3a) receptor from cationic to anionic reveals a conserved feature of the ligand-gated ion channel superfamily. J. Biol. Chem.
+276, 10977–10983
+- {{cite key="b26-0060261" doi="10.2174/1566524023363031" pmid="11898848" text="b26-0060261"}}  (2002). Hackett B. P. (2002). Formation and malformation of the vertebrate left-right axis. Curr. Mol. Med.
+2, 39–66
+- {{cite key="b27-0060261" doi="10.1016/s0091-679x(08)60307-6" pmid="1811161" text="b27-0060261"}}  (1991). Harland R. M. (1991) In situ hybridization: an improved whole mount method for Xenopus embryos. In Xenopus Laevis: Practical Uses in Cell and Molecular Biology, Vol. 36 (ed. Kay B. K., Peng H. B.) San Diego, CA: Academic Press;
+- {{cite key="b28-0060261" doi="10.1016/j.gde.2010.04.002" pmid="20439159" text="b28-0060261"}}  (2010). Hashimoto M., Hamada H. (2010). Translation of anterior-posterior polarity into left-right polarity in the mouse embryo. Curr. Opin. Genet. Dev.
+20, 433–437
+- {{cite key="b29-0060261" doi="10.1016/j.ydbio.2009.09.035" pmid="19799895" text="b29-0060261"}}  (2009). Hatler J. M., Essner J. J., Johnson R. G. (2009). A gap junction connexin is required in the vertebrate left-right organizer. Dev. Biol.
+336, 183–191
+- {{cite key="b30-0060261" doi="10.1038/384062a0" pmid="8900277" text="b30-0060261"}}  (1996). Hyatt B. A., Lohr J. L., Yost H. J. (1996). Initiation of vertebrate left-right axis formation by maternal Vg1. Nature
+384, 62–65
+- {{cite key="b31-0060261" doi="10.1002/mrd.22050" pmid="22573700" text="b31-0060261"}}  (2012). Jefferson W. N., Williams C. J. (2012). Early mouse embryo asymmetry. Mol. Reprod. Dev.
+79, 433.
+- {{cite key="b32-0060261" doi="10.1038/ncb2183" pmid="21394081" text="b32-0060261"}}  (2011). Kim S., Zaghloul N. A., Bubenshchikova E., Oh E. C., Rankin S., Katsanis N., Obara T., Tsiokas L. (2011). Nde1-mediated inhibition of ciliogenesis affects cell cycle re-entry. Nat. Cell Biol.
+13, 351–360
+- {{cite key="b33-0060261" doi="10.1016/s1534-5807(01)00107-1" pmid="11782319" text="b33-0060261"}}  (2002). Kramer K. L., Yost H. J. (2002). Ectodermal syndecan-2 mediates left-right axis formation in migrating mesoderm as a cell-nonautonomous Vg1 cofactor. Dev. Cell
+2, 115–124
+- {{cite key="b34-0060261" doi="10.1016/s0092-8674(02)01200-x" pmid="12507425" text="b34-0060261"}}  (2002). Kramer K. L., Barnette J. E., Yost H. J. (2002). PKCgamma regulates syndecan-2 inside-out signaling during xenopus left-right development. Cell
+111, 981–990
+- {{cite key="b35-0060261" doi="10.1006/dbio.1998.9024" pmid="9806775" text="b35-0060261"}}  (1998). Levin M., Mercola M. (1998). Gap junctions are involved in the early generation of left-right asymmetry. Dev. Biol.
+203, 90–105
+- {{cite key="b36-0060261" doi="10.1002/bies.20545" pmid="17295291" text="b36-0060261"}}  (2007). Levin M., Palmer A. R. (2007). Left-right patterning from the inside out: widespread evidence for intracellular control. Bioessays
+29, 271–287
+- {{cite key="b37-0060261" doi="10.1016/s0092-8674(02)00939-x" pmid="12372302" text="b37-0060261"}}  (2002). Levin M., Thorlin T., Robinson K. R., Nogi T., Mercola M. (2002). Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell
+111, 77–89
+- {{cite key="b38-0060261" doi="10.1242/dev.029561" pmid="19103803" text="b38-0060261"}}  (2009). Lin X., Xu X. (2009). Distinct functions of Wnt/beta-catenin signaling in KV development and cardiac asymmetry. Development
+136, 207–217
+- {{cite key="b39-0060261" doi="10.1371/journal.pone.0021793" pmid="21747958" text="b39-0060261"}}  (2011). Liu D. W., Hsu C. H., Tsai S. M., Hsiao C. D., Wang W. P. (2011). A variant of fibroblast growth factor receptor 2 (Fgfr2) regulates left-right asymmetry in zebrafish. PLoS ONE
+6, e21793.
+- {{cite key="b40-0060261" doi="10.1073/pnas.1202659109" pmid="22802643" text="b40-0060261"}}  (2012). Lobikin M., Wang G., Xu J., Hsieh Y. W., Chuang C. F., Lemire J. M., Levin M. (2012). Early, nonciliary role for microtubule proteins in left-right patterning is conserved across kingdoms. Proc. Natl. Acad. Sci. USA
+109, 12586–12591
+- {{cite key="b41-0060261" doi="10.1242/dev.054452" pmid="20876649" text="b41-0060261"}}  (2010). Lopes S. S., Lourenço R., Pacheco L., Moreno N., Kreiling J., Saúde L. (2010). Notch signalling regulates left-right asymmetry through ciliary length control. Development
+137, 3625–3632
+- {{cite key="b42-0060261" doi="10.1016/s0092-8674(03)00511-7" pmid="12859898" text="b42-0060261"}}  (2003). McGrath J., Somlo S., Makova S., Tian X., Brueckner M. (2003). Two populations of node monocilia initiate left-right asymmetry in the mouse. Cell
+114, 61–73
+- {{cite key="b43-0060261" doi="10.1046/j.1365-2443.1997.1400338.x" pmid="9348041" text="b43-0060261"}}  (1997). Meno C., Ito Y., Saijoh Y., Matsuda Y., Tashiro K., Kuhara S., Hamada H. (1997). Two closely-related left-right asymmetrically expressed genes, lefty-1 and lefty-2: their distinct expression domains, chromosomal linkage and direct neuralizi
+- {{cite key="b44-0060261" doi="10.1038/nature07753" pmid="19242413" text="b44-0060261"}}  (2009). Neugebauer J. M., Amack J. D., Peterson A. G., Bisgrove B. W., Yost H. J. (2009). FGF signalling during embryo development regulates cilia length in diverse epithelia. Nature
+458, 651–654
+- {{cite key="b45-0060261" text="b45-0060261"}}  (1967). Nieuwkoop P. D., Faber J. (1967) Normal table of Xenopus laevis (Daudin). Amsterdam, The Netherlands: North-Holland Publishing Company
+- {{cite key="b46-0060261" doi="10.1038/nature00849" pmid="12097914" text="b46-0060261"}}  (2002). Nonaka S., Shiratori H., Saijoh Y., Hamada H. (2002). Determination of left-right patterning of the mouse embryo by artificial nodal flow. Nature
+418, 96–99
+- {{cite key="b47-0060261" doi="10.1371/journal.pone.0002782" pmid="18716672" text="b47-0060261"}}  (2008). Noorlander C. W., Ververs F. F., Nikkels P. G., van Echteld C. J., Visser G. H., Smidt M. P. (2008). Modulation of serotonin transporter function during fetal development causes dilated heart cardiomyopathy and lifelong behavioral abnormali
+- {{cite key="b48-0060261" doi="10.1002/dvdy.22500" pmid="21128306" text="b48-0060261"}}  (2011). Ohkawara B., Niehrs C. (2011). An ATF2-based luciferase reporter to monitor non-canonical Wnt signaling in Xenopus embryos. Dev. Dyn.
+240, 188–194
+- {{cite key="b49-0060261" doi="10.1038/ng1892" pmid="17013396" text="b49-0060261"}}  (2006). Oishi I., Kawakami Y., Raya A., Callol-Massot C., Izpisúa Belmonte J. C. (2006). Regulation of primary cilia formation and left-right patterning in zebrafish by a noncanonical Wnt signaling mediator, duboraya. Nat. Genet.
+38, 1316–1322
+- {{cite key="b50-0060261" doi="10.1002/dvdy.21730" pmid="18924242" text="b50-0060261"}}  (2008). Okabe N., Xu B., Burdine R. D. (2008). Fluid dynamics in zebrafish Kupffer’s vesicle. Dev. Dyn.
+237, 3602–3612
+- {{cite key="b51-0060261" doi="10.1016/s1097-2765(00)80197-5" pmid="10549278" text="b51-0060261"}}  (1999). Okada Y., Nonaka S., Tanaka Y., Saijoh Y., Hamada H., Hirokawa N. (1999). Abnormal nodal flow precedes situs inversus in iv and inv mice. Mol. Cell
+4, 459–468
+- {{cite key="b52-0060261" doi="10.1016/j.ejmg.2005.12.003" pmid="16461029" text="b52-0060261"}}  (2006). Peeters H., Devriendt K. (2006). Human laterality disorders. Eur. J. Med. Genet.
+49, 349–362
+- {{cite key="b53-0060261" doi="10.1002/dvdy.20509" pmid="16059906" text="b53-0060261"}}  (2005). Qiu D., Cheng S. M., Wozniak L., McSweeney M., Perrone E., Levin M. (2005). Localization and loss-of-function implicates ciliary proteins in early, cytoplasmic roles in left-right asymmetry. Dev. Dyn.
+234, 176–189
+- {{cite key="b54-0060261" doi="10.1095/biolreprod.110.086884" pmid="21076082" text="b54-0060261"}}  (2011). Roberts R. M., Katayama M., Magnuson S. R., Falduto M. T., Torres K. E. (2011). Transcript profiling of individual twin blastomeres derived by splitting two-cell stage murine embryos. Biol. Reprod.
+84, 487–494
+- {{cite key="b55-0060261" doi="10.1016/j.reprotox.2011.09.004" pmid="21963886" text="b55-0060261"}}  (2011). Sadler T. W. (2011). Selective serotonin reuptake inhibitors (SSRIs) and heart defects: potential mechanisms for the observed associations. Reprod. Toxicol.
+32, 484–489
+- {{cite key="b56-0060261" doi="10.1242/dev.124.17.3293" pmid="9310324" text="b56-0060261"}}  (1997). Sampath K., Cheng A. M., Frisch A., Wright C. V. (1997). Functional differences among Xenopus nodal-related genes in left-right axis determination. Development
+124, 3293–3302
+- {{cite key="b57-0060261" doi="10.1016/j.cub.2006.10.067" pmid="17208188" text="b57-0060261"}}  (2007). Schweickert A., Weber T., Beyer T., Vick P., Bogusch S., Feistel K., Blum M. (2007). Cilia-driven leftward flow determines laterality in Xenopus. Curr. Biol.
+17, 60–66
+- {{cite key="b58-0060261" doi="10.1038/ncomms1624" pmid="22233632" text="b58-0060261"}}  (2012). Shinohara K., Kawasumi A., Takamatsu A., Yoshiba S., Botilde Y., Motoyama N., Reith W., Durand B., Shiratori H., Hamada H. (2012). Two rotating cilia in the node cavity are sufficient to break left-right symmetry in the mouse embryo. Nat. C
+- {{cite key="b59-0060261" doi="10.1242/dev.02851" pmid="17442698" text="b59-0060261"}}  (2007). Shu X., Huang J., Dong Y., Choi J., Langenbacher A., Chen J. N. (2007). Na,K-ATPase alpha2 and Ncx4a regulate zebrafish left-right patterning. Development
+134, 1921–1930
+- {{cite key="b60-0060261" doi="10.1002/tera.1420460407" pmid="1412065" text="b60-0060261"}}  (1992). Shuey D. L., Sadler T. W., Lauder J. M. (1992). Serotonin as a regulator of craniofacial morphogenesis: site specific malformations following exposure to serotonin uptake inhibitors. Teratology
+46, 367–378
+- {{cite key="b61-0060261" text="b61-0060261"}}  (2000). Sive H., Grainger R. M., Harland R. (2000). Early development of Xenopus laevis. New York, NY: Cold Spring Harbor Laboratory Press
+- {{cite key="b62-0060261" doi="10.1016/j.gde.2007.05.008" pmid="17643981" text="b62-0060261"}}  (2007). Spéder P., Petzoldt A., Suzanne M., Noselli S. (2007). Strategies to establish left/right asymmetry in vertebrates and invertebrates. Curr. Opin. Genet. Dev.
+17, 351–358
+- {{cite key="b63-0060261" doi="10.1017/S0967199411000347" pmid="22071115" text="b63-0060261"}}  (2012). Sun J. H., Zhang Y., Yin B. Y., Li J. X., Liu G. S., Xu W., Tang S. (2012). Differential expression of Axin1, Cdc25c and Cdkn2d mRNA in 2-cell stage mouse blastomeres. Zygote
+20, 305–310
+- {{cite key="b64-0060261" doi="10.1038/nature03494" pmid="15889083" text="b64-0060261"}}  (2005). Tanaka Y., Okada Y., Hirokawa N. (2005). FGF-induced vesicular release of Sonic hedgehog and retinoic acid in leftward nodal flow is critical for left-right determination. Nature
+435, 172–177
+- {{cite key="b65-0060261" doi="10.1016/j.diff.2011.08.004" pmid="22099174" text="b65-0060261"}}  (2012). Vandenberg L. N. (2012). Laterality defects are influenced by timing of treatments and animal model. Differentiation
+83, 26–37
+- {{cite key="b66-0060261" doi="10.1002/dvdy.22450" pmid="21031419" text="b66-0060261"}}  (2010). Vandenberg L. N., Levin M. (2010). Far from solved: a perspective on what we know about early mechanisms of left-right asymmetry. Dev. Dyn.
+239, 3131–3146
+- {{cite key="b67-0060261" doi="10.1002/dvg.20825" pmid="22086838" text="b67-0060261"}}  (2012). Vandenberg L. N., Levin M. (2012). Polarity proteins are required for left-right axis orientation and twin-twin instruction. Genesis
+50, 219–234
+- {{cite key="b68-0060261" doi="10.1016/j.ydbio.2009.05.547" pmid="19450574" text="b68-0060261"}}  (2009). Vick P., Schweickert A., Weber T., Eberhardt M., Mencl S., Shcherbakov D., Beyer T., Blum M. (2009). Flow on the right side of the gastrocoel roof plate is dispensable for symmetry breakage in the frog Xenopus laevis. Dev. Biol.
+331, 281–29
+- {{cite key="b69-0060261" doi="10.1016/j.celrep.2012.03.005" pmid="22832275" text="b69-0060261"}}  (2012). Walentek P., Beyer T., Thumberger T., Schweickert A., Blum M. (2012). ATP4a is required for Wnt-dependent Foxj1 expression and leftward flow in Xenopus left-right development. Cell Reports
+1, 516–527
+- {{cite key="b70-0060261" doi="10.1242/dev.052985" pmid="21098560" text="b70-0060261"}}  (2011). Wang G., Cadwallader A. B., Jang D. S., Tsang M., Yost H. J., Amack J. D. (2011). The Rho kinase Rock2b establishes anteroposterior asymmetry of the ciliated Kupffer’s vesicle in zebrafish. Development
+138, 45–54
+- {{cite key="b71-0060261" doi="10.1038/sj.ejhg.5201506" pmid="16251896" text="b71-0060261"}}  (2006). Zhu L., Belmont J. W., Ware S. M. (2006). Genetics of human heterotaxias. Eur. J. Hum. Genet.
+14, 17–25

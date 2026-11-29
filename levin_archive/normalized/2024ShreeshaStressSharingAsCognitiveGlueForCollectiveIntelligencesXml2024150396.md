@@ -102,6 +102,8 @@ Given the presence of a developmental step, two separate configurations of the e
 
 ## Results
 
+3
+
 ## Stress sharing helps populations solve the problem of morphogenesis faster
 
 3.1To determine whether a cellular rearrangement process involving stress sharing helps in discovering the optimal morphogenetic process faster, we compared the evolution of three different populations in-silico, each with a different kind of cellular rearrangement process over 1000 generations.
@@ -226,142 +228,111 @@ The authors declare the following financial interests/personal relationships whi
 
 ## Bibliography
 
-- {{cite key="bib1" doi="10.1016/S0065-230X(06)98004-X" pmid="17433909" label="1" text="Rubin, 2007"}}
-- {{cite key="bib2" doi="10.1002/bies.20403" pmid="16615084" label="2" text="Rubin, 2006"}}
-- {{cite key="bib3" doi="10.1073/pnas.93.5.1825" pmid="8700843" label="3" text="Rubin et al., 1996"}}
-- {{cite key="bib4" pmid="3891078" label="4" text="Rubin, 1985"}}
-- {{cite key="bib5" label="5" text="Levin et al., 2023"}}
-- {{cite key="bib6" doi="10.1162/1064546054407167" pmid="16053574" label="6" text="Bilotta et al., 2005"}}
-- {{cite key="bib7" doi="10.1073/pnas.0307811100" pmid="14732685" label="7" text="Peak et al., 2004"}}
-- {{cite key="bib8" label="8" text="Minati et al., 2002"}}
-- {{cite key="bib9" doi="10.1063/1.4965992" pmid="27802680" label="9" text="Bonforti et al., 2016"}}
-- {{cite key="bib10" label="10" text="Ozturkeri et al., 2011"}}
-- {{cite key="bib11" doi="10.1098/rsif.2016.0555" pmid="27807271" label="11" text="Pezzulo et al., 2016"}}
-- {{cite key="bib12" doi="10.1039/c5ib00221d" pmid="26571046" label="12" text="Pezzulo et al., 2015"}}
-- {{cite key="bib13" label="13" text="Rosenblueth et al., 1943"}}
-- {{cite key="bib14" doi="10.3390/e24060819" pmid="35741540" label="14" text="Fields et al., 2022"}}
-- {{cite key="bib15" doi="10.1007/s10071-023-01780-3" pmid="37204591" label="15" text="Levin, 2023"}}
-- {{cite key="bib16" doi="10.1093/biolinnean/blac073" label="16" text="Clawson et al., 2022"}}
-- {{cite key="bib17" doi="10.1016/j.biosystems.2018.09.012" pmid="30268925" label="17" text="Harris, 2018"}}
-- {{cite key="bib18" doi="10.1038/s41467-018-03334-5" pmid="29519998" label="18" text="Pai et al., 2018"}}
-- {{cite key="bib19" doi="10.1113/JP271930" pmid="26864374" label="19" text="Adams et al., 2016"}}
-- {{cite key="bib20" pmid="3749114" label="20" text="Savic et al., 1986"}}
-- {{cite key="bib21" pmid="3749114" label="21" text="Savic et al., 1986"}}
-- {{cite key="bib22" doi="10.1016/S0022-5193(85)80180-6" label="22" text="Saunders et al., 1985"}}
-- {{cite key="bib23" doi="10.1159/000163205" pmid="6414857" label="23" text="Ho et al., 1983"}}
-- {{cite key="bib24" doi="10.1016/j.molmed.2023.06.007" pmid="37481382" label="24" text="Lagasse et al., 2023"}}
-- {{cite key="bib25" doi="10.1016/j.patter.2023.100737" pmid="37223267" label="25" text="Mathews et al., 2023"}}
-- {{cite key="bib26" label="26" text="Cauchy et al., 2009"}}
-- {{cite key="bib27" doi="10.1093/icb/icab113" pmid="34057460" label="27" text="Wasserman et al., 2021"}}
-- {{cite key="bib28" doi="10.1093/icb/icy114" pmid="30204874" label="28" text="Del Giudice et al., 2018"}}
-- {{cite key="bib29" label="29" text="Taleb, 2012"}}
-- {{cite key="bib30" doi="10.1002/adhm.201601185" pmid="27995768" label="30" text="Darnell et al., 2017"}}
-- {{cite key="bib31" doi="10.1038/ncb3156" pmid="25893915" label="31" text="Lau et al., 2015"}}
-- {{cite key="bib32" doi="10.1115/1.1824129" pmid="15796341" label="32" text="Zamir et al., 2004"}}
-- {{cite key="bib33" label="33" text="Beloussov et al., 1994"}}
-- {{cite key="bib34" doi="10.1016/j.devcel.2018.10.013" pmid="30399336" label="34" text="Hunter et al., 2018"}}
-- {{cite key="bib35" doi="10.1016/j.semcdb.2016.09.004" pmid="27641825" label="35" text="Gilbert et al., 2017"}}
-- {{cite key="bib36" doi="10.1155/2010/214074" pmid="20182529" label="36" text="Fulda et al., 2010"}}
-- {{cite key="bib37" doi="10.3168/jds.S0022-0302(91)78173-3" pmid="2030173" label="37" text="Friend, 1991"}}
-- {{cite key="bib38" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="38" text="Levin, 2022"}}
-- {{cite key="bib39" doi="10.1016/j.semcdb.2018.04.003" pmid="29635019" label="39" text="Levin et al., 2018"}}
-- {{cite key="bib40" doi="10.1016/j.cell.2008.01.040" pmid="18295584" label="40" text="Birnbaum et al., 2008"}}
-- {{cite key="bib41" label="41" text="Holtfreter, 1955"}}
-- {{cite key="bib42" label="42" text="Farinella-Ferruzza, 1956"}}
-- {{cite key="bib43" doi="10.1016/j.ydbio.2019.04.001" pmid="30974103" label="43" text="Pinet et al., 2019"}}
-- {{cite key="bib44" doi="10.1242/dev.175893" pmid="31253636" label="44" text="Pinet et al., 2019"}}
-- {{cite key="bib45" doi="10.1002/dvdy.23770" pmid="22411736" label="45" text="Vandenberg et al., 2012"}}
-- {{cite key="bib46" doi="10.1152/physrev.1929.9.3.399" label="46" text="Cannon, 1929"}}
-- {{cite key="bib47" doi="10.1073/pnas.79.8.2554" pmid="6953413" label="47" text="Hopfield, 1982"}}
-- {{cite key="bib48" doi="10.1103/PhysRevLett.35.1792" label="48" text="Sherrington et al., 1975"}}
-- {{cite key="bib49" label="49" text="Hofstadter et al., 1994"}}
-- {{cite key="bib50" doi="10.3390/e25010131" pmid="36673272" label="50" text="Shreesha et al., 2023"}}
-- {{cite key="bib51" doi="10.1098/rsif.2013.0918" pmid="24402915" label="51" text="Lobo et al., 2014"}}
-- {{cite key="bib52" doi="10.1002/dvdy.22685" pmid="21761475" label="52" text="Vandenberg et al., 2011"}}
-- {{cite key="bib53" doi="10.1109/31.7600" label="53" text="Chua et al., 1988"}}
-- {{cite key="bib54" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="54" text="Levin, 2023"}}
-- {{cite key="bib55" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="55" text="Levin, 2019"}}
-- {{cite key="bib56" doi="10.1162/1064546041255539" pmid="15245630" label="56" text="Beer, 2004"}}
-- {{cite key="bib57" doi="10.1162/ARTL_a_00125" pmid="24494612" label="57" text="Beer, 2014"}}
-- {{cite key="bib58" doi="10.1007/s12064-015-0217-3" pmid="26650201" label="58" text="Ay et al., 2015"}}
-- {{cite key="bib59" label="59" text="Uexküll, 2010"}}
-- {{cite key="bib60" doi="10.1088/1741-2552/ac160f" pmid="34284369" label="60" text="Lu et al., 2021"}}
-- {{cite key="bib61" doi="10.3389/fnsys.2016.00081" pmid="27781035" label="61" text="Huth et al., 2016"}}
-- {{cite key="bib62" doi="10.1016/j.cub.2011.08.031" pmid="21945275" label="62" text="Nishimoto et al., 2011"}}
-- {{cite key="bib63" doi="10.1016/j.neuron.2009.09.006" pmid="19778517" label="63" text="Naselaris et al., 2009"}}
-- {{cite key="bib64" doi="10.1098/rstb.2018.0369" pmid="31006373" label="64" text="Manicka et al., 2019"}}
-- {{cite key="bib65" doi="10.1098/rsif.2014.1383" pmid="25788538" label="65" text="Friston et al., 2015"}}
-- {{cite key="bib66" doi="10.1146/annurev-cellbio-092910-154129" pmid="22559263" label="66" text="Freddolino et al., 2012"}}
-- {{cite key="bib67" doi="10.7554/eLife.31867" pmid="29620524" label="67" text="Freddolino et al., 2018"}}
-- {{cite key="bib68" doi="10.1038/ncomms14826" pmid="28429717" label="68" text="Schreier et al., 2017"}}
-- {{cite key="bib69" doi="10.1038/msb4100147" pmid="17453047" label="69" text="Stern et al., 2007"}}
-- {{cite key="bib70" doi="10.1017/s0033583501003742" pmid="11997981" label="70" text="Marom et al., 2002"}}
-- {{cite key="bib71" doi="10.1186/s13062-015-0097-y" pmid="26631109" label="71" text="Soen et al., 2015"}}
-- {{cite key="bib72" doi="10.1016/j.bbagrm.2014.08.004" pmid="25134463" label="72" text="Elgart et al., 2015"}}
-- {{cite key="bib73" doi="10.1016/j.cogsys.2015.12.007" label="73" text="Heylighen, 2016"}}
-- {{cite key="bib74" doi="10.1016/j.cogsys.2015.12.002" label="74" text="Heylighen, 2016"}}
-- {{cite key="bib75" doi="10.3390/biom12070911" pmid="35883467" label="75" text="Jay et al., 2022"}}
-- {{cite key="bib76" doi="10.1016/j.biosystems.2022.104762" pmid="36064151" label="76" text="Smiley et al., 2022"}}
-- {{cite key="bib77" doi="10.1002/bies.201900245" pmid="32608061" label="77" text="Gawne et al., 2020"}}
-- {{cite key="bib78" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="78" text="Levin, 2021"}}
-- {{cite key="bib79" label="79" text="Moore et al., 2017"}}
-- {{cite key="bib80" doi="10.2174/1874609807666140521095925" pmid="24852018" label="80" text="Heylighen, 2014"}}
-- {{cite key="bib81" doi="10.1098/rstb.2019.0752" pmid="33487109" label="81" text="Lyon et al., 2021"}}
-- {{cite key="bib82" doi="10.3389/fpsyg.2018.02714" pmid="30761057" label="82" text="Solms, 2018"}}
-- {{cite key="bib83" doi="10.1111/nyas.13403" pmid="28640959" label="83" text="Paulson et al., 2017"}}
-- {{cite key="bib84" label="84" text="Nagel, 1986"}}
-- {{cite key="bib85" label="85" text="Nagel, 1974"}}
-- {{cite key="bib86" doi="10.1007/978-3-642-60393-8_9" pmid="8912416" label="86" text="Benndorf et al., 1997"}}
-- {{cite key="bib87" doi="10.1007/BF00371126" pmid="1745613" label="87" text="Oberleithner et al., 1991"}}
-- {{cite key="bib88" doi="10.1016/j.pneurobio.2017.05.004" pmid="28576664" label="88" text="Peters et al., 2017"}}
-- {{cite key="bib89" doi="10.3390/e22050516" pmid="33286288" label="89" text="Friston et al., 2020"}}
-- {{cite key="bib90" doi="10.1016/j.plrev.2023.11.008" pmid="38007924" label="90" text="Solms et al., 2023"}}
-- {{cite key="bib91" doi="10.1017/S0140525X22002783" pmid="37154124" label="91" text="Solms, 2023"}}
-- {{cite key="bib92" doi="10.1016/j.biosystems.2019.104051" pmid="31629783" label="92" text="Georgiev, 2020"}}
-- {{cite key="bib93" doi="10.1016/0303-2647(95)01592-2" pmid="8734529" label="93" text="Conrad, 1996"}}
-- {{cite key="bib94" doi="10.1162/artl.2009.15.2.15200" pmid="19199381" label="94" text="Matos et al., 2009"}}
-- {{cite key="bib95" doi="10.1162/106454603322221487" pmid="12906725" label="95" text="Stanley et al., 2003"}}
-- {{cite key="bib96" label="96" text="Wiener, 1961"}}
-- {{cite key="bib97" doi="10.3390/e24040472" pmid="35455135" label="97" text="Potter et al., 2022"}}
-- {{cite key="bib98" label="98" text="Heylighen, 2022"}}
-- {{cite key="bib99" doi="10.3390/e23081039" pmid="34441179" label="99" text="Busseniers et al., 2021"}}
-- {{cite key="bib100" doi="10.1002/bies.201800188" pmid="30919472" label="100" text="Wagner et al., 2019"}}
-- {{cite key="bib101" doi="10.1371/journal.pbio.2005594" pmid="30142145" label="101" text="Erkenbrack et al., 2018"}}
-- {{cite key="bib102" doi="10.1371/journal.pone.0176258" pmid="28441401" label="102" text="Cisneros et al., 2017"}}
-- {{cite key="bib103" doi="10.1103/PhysRevE.62.3096" pmid="11088803" label="103" text="Matsuda, 2000"}}
-- {{cite key="bib104" doi="10.1016/0022-5193(80)90017-x" pmid="7431953" label="104" text="Totafurno et al., 1980"}}
-- {{cite key="bib105" doi="10.1098/rsif.2015.1092" pmid="27307510" label="105" text="Weber et al., 2016"}}
-- {{cite key="bib106" doi="10.1016/bs.pmbts.2018.03.003" pmid="30072057" label="106" text="Jawaid et al., 2018"}}
-- {{cite key="bib107" doi="10.1073/pnas.1118514109" pmid="22615374" label="107" text="Crews et al., 2012"}}
-- {{cite key="bib108" doi="10.1007/s00294-018-0849-1" pmid="29846762" label="108" text="Xue et al., 2018"}}
-- {{cite key="bib1" doi="10.1016/S0065-230X(06)98004-X" pmid="17433909" label="1" text="Rubin et al., 2007"}}
-- {{cite key="bib2" doi="10.1002/bies.20403" pmid="16615084" label="2" text="Rubin et al., 2006"}}
-- {{cite key="bib4" pmid="3891078" label="4" text="Rubin et al., 1985"}}
-- {{cite key="bib15" doi="10.1007/s10071-023-01780-3" pmid="37204591" label="15" text="Levin et al., 2023"}}
-- {{cite key="bib17" doi="10.1016/j.biosystems.2018.09.012" pmid="30268925" label="17" text="Harris et al., 2018"}}
-- {{cite key="bib28" doi="10.1093/icb/icy114" pmid="30204874" label="28" text="Del et al., 2018"}}
-- {{cite key="bib29" label="29" text="Taleb et al., 2012"}}
-- {{cite key="bib37" doi="10.3168/jds.S0022-0302(91)78173-3" pmid="2030173" label="37" text="Friend et al., 1991"}}
-- {{cite key="bib38" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="38" text="Levin et al., 2022"}}
-- {{cite key="bib41" label="41" text="Holtfreter et al., 1955"}}
-- {{cite key="bib42" label="42" text="Farinella-Ferruzza et al., 1956"}}
-- {{cite key="bib46" doi="10.1152/physrev.1929.9.3.399" label="46" text="Cannon et al., 1929"}}
-- {{cite key="bib47" doi="10.1073/pnas.79.8.2554" pmid="6953413" label="47" text="Hopfield et al., 1982"}}
-- {{cite key="bib54" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="54" text="Levin et al., 2023"}}
-- {{cite key="bib55" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="55" text="Levin et al., 2019"}}
-- {{cite key="bib56" doi="10.1162/1064546041255539" pmid="15245630" label="56" text="Beer et al., 2004"}}
-- {{cite key="bib57" doi="10.1162/ARTL_a_00125" pmid="24494612" label="57" text="Beer et al., 2014"}}
-- {{cite key="bib59" label="59" text="Uexküll et al., 2010"}}
-- {{cite key="bib73" doi="10.1016/j.cogsys.2015.12.007" label="73" text="Heylighen et al., 2016"}}
-- {{cite key="bib74" doi="10.1016/j.cogsys.2015.12.002" label="74" text="Heylighen et al., 2016"}}
-- {{cite key="bib78" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="78" text="Levin et al., 2021"}}
-- {{cite key="bib80" doi="10.2174/1874609807666140521095925" pmid="24852018" label="80" text="Heylighen et al., 2014"}}
-- {{cite key="bib82" doi="10.3389/fpsyg.2018.02714" pmid="30761057" label="82" text="Solms et al., 2018"}}
-- {{cite key="bib84" label="84" text="Nagel et al., 1986"}}
-- {{cite key="bib85" label="85" text="Nagel et al., 1974"}}
-- {{cite key="bib91" doi="10.1017/S0140525X22002783" pmid="37154124" label="91" text="Solms et al., 2023"}}
-- {{cite key="bib92" doi="10.1016/j.biosystems.2019.104051" pmid="31629783" label="92" text="Georgiev et al., 2020"}}
-- {{cite key="bib93" doi="10.1016/0303-2647(95)01592-2" pmid="8734529" label="93" text="Conrad et al., 1996"}}
-- {{cite key="bib96" label="96" text="Wiener et al., 1961"}}
-- {{cite key="bib98" label="98" text="Heylighen et al., 2022"}}
-- {{cite key="bib103" doi="10.1103/PhysRevE.62.3096" pmid="11088803" label="103" text="Matsuda et al., 2000"}}
+- {{cite key="bib1" doi="10.1016/S0065-230X(06)98004-X" pmid="17433909" label="1" text="Rubin et al., 2007"}} Rubin (2007). Ordered heterogeneity and its decline in cancer and aging Adv. Cancer Res.
+- {{cite key="bib2" doi="10.1002/bies.20403" pmid="16615084" label="2" text="Rubin et al., 2006"}} Rubin (2006). What keeps cells in tissues behaving normally in the face of myriad mutations? Bioessays
+- {{cite key="bib3" doi="10.1073/pnas.93.5.1825" pmid="8700843" label="3" text="Rubin et al., 1996"}} Rubin, Chow, Yao (1996). Cellular aging, destabilization, and cancer Proc. Natl. Acad. Sci. U. S. A.
+- {{cite key="bib4" pmid="3891078" label="4" text="Rubin et al., 1985"}} Rubin (1985). Cancer as a dynamic developmental disorder Cancer Res.
+- {{cite key="bib5" label="5" text="Levin et al., 2023"}} Levin, Corning, Kauffman et al. (2023).  Evolution “On Purpose” : Teleonomy in Living Systems
+- {{cite key="bib6" doi="10.1162/1064546054407167" pmid="16053574" label="6" text="Bilotta et al., 2005"}} Bilotta, Pantano (2005). Emergent patterning phenomena in 2D cellular automata Artif. Life
+- {{cite key="bib7" doi="10.1073/pnas.0307811100" pmid="14732685" label="7" text="Peak et al., 2004"}} Peak, West, Messinger et al. (2004). Evidence for complex, collective dynamics and emergent, distributed computation in plants Proc. Natl. Acad. Sci. U.S.A.
+- {{cite key="bib8" label="8" text="Minati et al., 2002"}} Minati, Pessa (2002).
+- {{cite key="bib9" doi="10.1063/1.4965992" pmid="27802680" label="9" text="Bonforti et al., 2016"}} Bonforti, Duran-Nebreda, Montanez et al. (2016). Spatial self-organization in hybrid models of multicellular adhesion Chaos
+- {{cite key="bib10" label="10" text="Ozturkeri et al., 2011"}} Ozturkeri, Johnson (2011). Evolution of self-assembling patterns in cellular automata using development J. Cell. Automata
+- {{cite key="bib11" doi="10.1098/rsif.2016.0555" pmid="27807271" label="11" text="Pezzulo et al., 2016"}} Pezzulo, Levin (2016). Top-down models in biology: explanation and control of complex living systems above the molecular level J. R. Soc. Interface
+- {{cite key="bib12" doi="10.1039/c5ib00221d" pmid="26571046" label="12" text="Pezzulo et al., 2015"}} Pezzulo, Levin (2015). Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs Integr. Biol.
+- {{cite key="bib13" label="13" text="Rosenblueth et al., 1943"}} Rosenblueth, Wiener, Bigelow (1943). Behavior, purpose, and teleology Philos. Sci.
+- {{cite key="bib14" doi="10.3390/e24060819" pmid="35741540" label="14" text="Fields et al., 2022"}} Fields, Levin (2022). Competency in navigating arbitrary spaces as an invariant for analyzing cognition in diverse embodiments Entropy
+- {{cite key="bib15" doi="10.1007/s10071-023-01780-3" pmid="37204591" label="15" text="Levin et al., 2023"}} Levin (2023). Bioelectric networks: the cognitive glue enabling evolutionary scaling from physiology to mind Anim. Cognit.
+- {{cite key="bib16" doi="10.1093/biolinnean/blac073" label="16" text="Clawson et al., 2022"}} Clawson, Levin (2022). Endless forms most beautiful 2.0: teleonomy and the bioengineering of chimaeric and synthetic organisms Biol. J. Linn. Soc.
+- {{cite key="bib17" doi="10.1016/j.biosystems.2018.09.012" pmid="30268925" label="17" text="Harris et al., 2018"}} Harris (2018). The need for a concept of shape homeostasis Biosystems
+- {{cite key="bib18" doi="10.1038/s41467-018-03334-5" pmid="29519998" label="18" text="Pai et al., 2018"}} Pai, Pietak, Willocq et al. (2018). HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns Nat. Commun.
+- {{cite key="bib19" doi="10.1113/JP271930" pmid="26864374" label="19" text="Adams et al., 2016"}} Adams, Uzel, Akagi et al. (2016). Bioelectric signalling via potassium channels: a mechanism for craniofacial dysmorphogenesis in KCNJ2-associated Andersen-Tawil Syndrome J. Physiol.
+- {{cite key="bib20" pmid="3749114" label="20" text="Savic et al., 1986"}} Savic, Belintzev, Beloussov et al. (1986). Morphogenetic activity prepattern in embryonic epithelia Prog. Clin. Biol. Res.
+- {{cite key="bib21" pmid="3749114" label="21" text="Savic et al., 1986"}} Savic, Belintzev, Beloussov et al. (1986).  Progress in Developmental Biology, Part A, Alan R. Liss
+- {{cite key="bib22" doi="10.1016/S0022-5193(85)80180-6" label="22" text="Saunders et al., 1985"}} Saunders, Ho (1985). Primary and secondary waves in prepattern formation J. Theor. Biol.
+- {{cite key="bib23" doi="10.1159/000163205" pmid="6414857" label="23" text="Ho et al., 1983"}} Ho, Saunders, Bolton (1983). Bithorax phenocopy and pattern-formation .2. A model of prepattern formation Exp. Cell Biol.
+- {{cite key="bib24" doi="10.1016/j.molmed.2023.06.007" pmid="37481382" label="24" text="Lagasse et al., 2023"}} Lagasse, Levin (2023). Future medicine: from molecular pathways to the collective intelligence of the body Trends Mol. Med.
+- {{cite key="bib25" doi="10.1016/j.patter.2023.100737" pmid="37223267" label="25" text="Mathews et al., 2023"}} Mathews, Chang, Devlin et al. (2023). Cellular signaling pathways as plastic, proto-cognitive systems: implications for biomedicine Patterns (N Y)
+- {{cite key="bib26" label="26" text="Cauchy et al., 2009"}} Cauchy, Cauchy (2009).  Oeuvres Complètes: Series 2
+- {{cite key="bib27" doi="10.1093/icb/icab113" pmid="34057460" label="27" text="Wasserman et al., 2021"}} Wasserman, Wing, Bickford et al. (2021). Stress responses across the scales of life: toward a universal theory of biological stress Integr. Comp. Biol.
+- {{cite key="bib28" doi="10.1093/icb/icy114" pmid="30204874" label="28" text="Del et al., 2018"}} Del Giudice, Buck, Chaby et al. (2018). What is stress? A systems perspective Integr. Comp. Biol.
+- {{cite key="bib29" label="29" text="Taleb et al., 2012"}} Taleb (2012).
+- {{cite key="bib30" doi="10.1002/adhm.201601185" pmid="27995768" label="30" text="Darnell et al., 2017"}} Darnell, Young, Gu et al. (2017). Substrate stress-relaxation regulates scaffold remodeling and bone formation in vivo Adv. Healthcare Mater.
+- {{cite key="bib31" doi="10.1038/ncb3156" pmid="25893915" label="31" text="Lau et al., 2015"}} Lau, Tao, Liu et al. (2015). Anisotropic stress orients remodelling of mammalian limb bud ectoderm Nat. Cell Biol.
+- {{cite key="bib32" doi="10.1115/1.1824129" pmid="15796341" label="32" text="Zamir et al., 2004"}} Zamir, Taber (2004). Material properties and residual stress in the stage 12 chick heart during cardiac looping J. Biomech. Eng.
+- {{cite key="bib33" label="33" text="Beloussov et al., 1994"}} Beloussov, Akkas (1994).  Biomechanics of Active Movement and Division of Cells
+- {{cite key="bib34" doi="10.1016/j.devcel.2018.10.013" pmid="30399336" label="34" text="Hunter et al., 2018"}} Hunter, Willoughby, Bruce et al. (2018). Oxidative stress orchestrates cell polarity to promote embryonic wound healing Dev. Cell
+- {{cite key="bib35" doi="10.1016/j.semcdb.2016.09.004" pmid="27641825" label="35" text="Gilbert et al., 2017"}} Gilbert, Weaver (2017). Cellular adaptation to biomechanical stress across length scales in tissue homeostasis and disease Semin. Cell Dev. Biol.
+- {{cite key="bib36" doi="10.1155/2010/214074" pmid="20182529" label="36" text="Fulda et al., 2010"}} Fulda, Gorman, Hori et al. (2010). Cellular stress responses: cell survival and cell death Int J Cell Biol
+- {{cite key="bib37" doi="10.3168/jds.S0022-0302(91)78173-3" pmid="2030173" label="37" text="Friend et al., 1991"}} Friend (1991). Behavioral aspects of stress J. Dairy Sci.
+- {{cite key="bib38" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="38" text="Levin et al., 2022"}} Levin (2022). Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds Front. Syst. Neurosci.
+- {{cite key="bib39" doi="10.1016/j.semcdb.2018.04.003" pmid="29635019" label="39" text="Levin et al., 2018"}} Levin, Pietak, Bischof (2018). Planarian regeneration as a model of anatomical homeostasis: recent progress in biophysical and computational approaches Semin. Cell Dev. Biol.
+- {{cite key="bib40" doi="10.1016/j.cell.2008.01.040" pmid="18295584" label="40" text="Birnbaum et al., 2008"}} Birnbaum, Alvarado (2008). Slicing across kingdoms: regeneration in plants and animals Cell
+- {{cite key="bib41" label="41" text="Holtfreter et al., 1955"}} Holtfreter (1955). Transformation of a tail into a limb or gill-like structures J. Exp. Zool.
+- {{cite key="bib42" label="42" text="Farinella-Ferruzza et al., 1956"}} Farinella-Ferruzza (1956). The transformation of a tail into a limb after xenoplastic transformation Experientia
+- {{cite key="bib43" doi="10.1016/j.ydbio.2019.04.001" pmid="30974103" label="43" text="Pinet et al., 2019"}} Pinet, McLaughlin (2019). Mechanisms of physiological tissue remodeling in animals: manipulating tissue, organ, and organism morphology Dev. Biol.
+- {{cite key="bib44" doi="10.1242/dev.175893" pmid="31253636" label="44" text="Pinet et al., 2019"}} Pinet, Deolankar, Leung et al. (2019). Adaptive correction of craniofacial defects in pre-metamorphic Xenopus laevis tadpoles involves thyroid hormone-independent tissue remodeling Development
+- {{cite key="bib45" doi="10.1002/dvdy.23770" pmid="22411736" label="45" text="Vandenberg et al., 2012"}} Vandenberg, Adams, Levin (2012). Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology Dev. Dynam.
+- {{cite key="bib46" doi="10.1152/physrev.1929.9.3.399" label="46" text="Cannon et al., 1929"}} Cannon (1929). Organization for physiological homeostasis Physiol. Rev.
+- {{cite key="bib47" doi="10.1073/pnas.79.8.2554" pmid="6953413" label="47" text="Hopfield et al., 1982"}} Hopfield (1982). Neural networks and physical systems with emergent collective computational abilities Proc. Natl. Acad. Sci. U. S. A.
+- {{cite key="bib48" doi="10.1103/PhysRevLett.35.1792" label="48" text="Sherrington et al., 1975"}} Sherrington, Kirkpatrick (1975). Solvable model of a spin-glass Phys. Rev. Lett.
+- {{cite key="bib49" label="49" text="Hofstadter et al., 1994"}} Hofstadter, Mitchell (1994).  Analogical Connections
+- {{cite key="bib50" doi="10.3390/e25010131" pmid="36673272" label="50" text="Shreesha et al., 2023"}} Shreesha, Levin (2023). Cellular competency during development alters evolutionary dynamics in an artificial embryogeny model Entropy-Switz
+- {{cite key="bib51" doi="10.1098/rsif.2013.0918" pmid="24402915" label="51" text="Lobo et al., 2014"}} Lobo, Solano, Bubenik et al. (2014). A linear-encoding model explains the variability of the target morphology in regeneration J. R. Soc., Interface/the Royal Society
+- {{cite key="bib52" doi="10.1002/dvdy.22685" pmid="21761475" label="52" text="Vandenberg et al., 2011"}} Vandenberg, Morrie, Adams (2011). V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis Dev. Dynam.
+- {{cite key="bib53" doi="10.1109/31.7600" label="53" text="Chua et al., 1988"}} Chua, Yang (1988). Cellular neural networks: theory IEEE Trans. Circ. Syst.
+- {{cite key="bib54" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="54" text="Levin et al., 2023"}} Levin (2023). Darwin's agential materials: evolutionary implications of multiscale competency in developmental biology Cell. Mol. Life Sci.
+- {{cite key="bib55" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="55" text="Levin et al., 2019"}} Levin (2019). The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition Front. Psychol.
+- {{cite key="bib56" doi="10.1162/1064546041255539" pmid="15245630" label="56" text="Beer et al., 2004"}} Beer (2004). Autopoiesis and cognition in the game of life Artif. Life
+- {{cite key="bib57" doi="10.1162/ARTL_a_00125" pmid="24494612" label="57" text="Beer et al., 2014"}} Beer (2014). The cognitive domain of a glider in the game of life Artif. Life
+- {{cite key="bib58" doi="10.1007/s12064-015-0217-3" pmid="26650201" label="58" text="Ay et al., 2015"}} Ay, Lohr (2015). The Umwelt of an embodied agent--a measure-theoretic definition Theory in biosciences = Theorie in den Biowissenschaften
+- {{cite key="bib59" label="59" text="Uexküll et al., 2010"}} Uexküll (2010).
+- {{cite key="bib60" doi="10.1088/1741-2552/ac160f" pmid="34284369" label="60" text="Lu et al., 2021"}} Lu, Lorenc, Zhu et al. (2021). Multi-scale neural decoding and analysis J. Neural. Eng.
+- {{cite key="bib61" doi="10.3389/fnsys.2016.00081" pmid="27781035" label="61" text="Huth et al., 2016"}} Huth, Lee, Nishimoto et al. (2016). Decoding the semantic content of natural movies from human brain activity Front. Syst. Neurosci.
+- {{cite key="bib62" doi="10.1016/j.cub.2011.08.031" pmid="21945275" label="62" text="Nishimoto et al., 2011"}} Nishimoto, Vu, Naselaris et al. (2011). Reconstructing visual experiences from brain activity evoked by natural movies Curr. Biol. : Cailiao Baohu
+- {{cite key="bib63" doi="10.1016/j.neuron.2009.09.006" pmid="19778517" label="63" text="Naselaris et al., 2009"}} Naselaris, Prenger, Kay et al. (2009). Bayesian reconstruction of natural images from human brain activity Neuron
+- {{cite key="bib64" doi="10.1098/rstb.2018.0369" pmid="31006373" label="64" text="Manicka et al., 2019"}} Manicka, Levin (2019). The Cognitive Lens: a primer on conceptual tools for analysing information processing in developmental and regenerative morphogenesis Philos. Trans. R. Soc. Lond. B Biol. Sci.
+- {{cite key="bib65" doi="10.1098/rsif.2014.1383" pmid="25788538" label="65" text="Friston et al., 2015"}} Friston, Levin, Sengupta et al. (2015). Knowing one's place: a free-energy approach to pattern regulation J. R. Soc. Interface
+- {{cite key="bib66" doi="10.1146/annurev-cellbio-092910-154129" pmid="22559263" label="66" text="Freddolino et al., 2012"}} Freddolino, Tavazoie (2012). Beyond homeostasis: a predictive-dynamic framework for understanding cellular behavior Annu. Rev. Cell Dev. Biol.
+- {{cite key="bib67" doi="10.7554/eLife.31867" pmid="29620524" label="67" text="Freddolino et al., 2018"}} Freddolino, Yang, Momen-Roknabadi et al. (2018). Stochastic tuning of gene expression enables cellular adaptation in the absence of pre-existing regulatory circuitry Elife
+- {{cite key="bib68" doi="10.1038/ncomms14826" pmid="28429717" label="68" text="Schreier et al., 2017"}} Schreier, Soen, Brenner (2017). Exploratory adaptation in large random networks Nat. Commun.
+- {{cite key="bib69" doi="10.1038/msb4100147" pmid="17453047" label="69" text="Stern et al., 2007"}} Stern, Dror, Stolovicki et al. (2007). Genome-wide transcriptional plasticity underlies cellular adaptation to novel challenge Mol. Syst. Biol.
+- {{cite key="bib70" doi="10.1017/s0033583501003742" pmid="11997981" label="70" text="Marom et al., 2002"}} Marom, Shahaf (2002). Development, learning and memory in large random networks of cortical neurons: lessons beyond anatomy Q. Rev. Biophys.
+- {{cite key="bib71" doi="10.1186/s13062-015-0097-y" pmid="26631109" label="71" text="Soen et al., 2015"}} Soen, Knafo, Elgart (2015). A principle of organization which facilitates broad Lamarckian-like adaptations by improvisation Biol. Direct
+- {{cite key="bib72" doi="10.1016/j.bbagrm.2014.08.004" pmid="25134463" label="72" text="Elgart et al., 2015"}} Elgart, Snir, Soen (2015). Stress-mediated tuning of developmental robustness and plasticity in flies Biochim. Biophys. Acta
+- {{cite key="bib73" doi="10.1016/j.cogsys.2015.12.007" label="73" text="Heylighen et al., 2016"}} Heylighen (2016). Stigmergy as a universal coordination mechanism II: varieties and evolution Cognit. Syst. Res.
+- {{cite key="bib74" doi="10.1016/j.cogsys.2015.12.002" label="74" text="Heylighen et al., 2016"}} Heylighen (2016). Stigmergy as a universal coordination mechanism I: definition and components Cognit. Syst. Res.
+- {{cite key="bib75" doi="10.3390/biom12070911" pmid="35883467" label="75" text="Jay et al., 2022"}} Jay, Luo, Li (2022). Extracellular heat shock protein-90 (eHsp90): everything you need to know Biomolecules
+- {{cite key="bib76" doi="10.1016/j.biosystems.2022.104762" pmid="36064151" label="76" text="Smiley et al., 2022"}} Smiley, Levin (2022). Competition for finite resources as coordination mechanism for morphogenesis: an evolutionary algorithm study of digital embryogeny Biosystems
+- {{cite key="bib77" doi="10.1002/bies.201900245" pmid="32608061" label="77" text="Gawne et al., 2020"}} Gawne, McKenna, Levin (2020). Competitive and coordinative interactions between body parts produce adaptive developmental outcomes Bioessays
+- {{cite key="bib78" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="78" text="Levin et al., 2021"}} Levin (2021). Bioelectrical approaches to cancer as a problem of the scaling of the cellular self Prog. Biophys. Mol. Biol.
+- {{cite key="bib79" label="79" text="Moore et al., 2017"}} Moore, Walker, Levin (2017). Cancer as a disorder of patterning information: computational and biophysical perspectives on the cancer problem Convergent Science Physical Oncology
+- {{cite key="bib80" doi="10.2174/1874609807666140521095925" pmid="24852018" label="80" text="Heylighen et al., 2014"}} Heylighen (2014). Cybernetic principles of aging and rejuvenation: the buffering- challenging strategy for life extension Curr. Aging Sci.
+- {{cite key="bib81" doi="10.1098/rstb.2019.0752" pmid="33487109" label="81" text="Lyon et al., 2021"}} Lyon, Kuchling (2021). Valuing what happens: a biogenic approach to valence and (potentially) affect Philos. Trans. R. Soc. Lond. B Biol. Sci.
+- {{cite key="bib82" doi="10.3389/fpsyg.2018.02714" pmid="30761057" label="82" text="Solms et al., 2018"}} Solms (2018). The hard problem of consciousness and the free energy principle Front. Psychol.
+- {{cite key="bib83" doi="10.1111/nyas.13403" pmid="28640959" label="83" text="Paulson et al., 2017"}} Paulson, Hustvedt, Solms et al. (2017). The deeper self: an expanded view of consciousness Ann. N. Y. Acad. Sci.
+- {{cite key="bib84" label="84" text="Nagel et al., 1986"}} Nagel (1986).
+- {{cite key="bib85" label="85" text="Nagel et al., 1974"}} Nagel (1974). What is it like to be a bat? Phil. Rev.
+- {{cite key="bib86" doi="10.1007/978-3-642-60393-8_9" pmid="8912416" label="86" text="Benndorf et al., 1997"}} Benndorf, Bielka (1997). Cellular stress response: stress proteins--physiology and implications for cancer, Recent Results Cancer Res.
+- {{cite key="bib87" doi="10.1007/BF00371126" pmid="1745613" label="87" text="Oberleithner et al., 1991"}} Oberleithner, Westphale, Gassner (1991). Alkaline stress transforms Madin-Darby canine kidney cells Pflügers Archiv
+- {{cite key="bib88" doi="10.1016/j.pneurobio.2017.05.004" pmid="28576664" label="88" text="Peters et al., 2017"}} Peters, McEwen, Friston (2017). Uncertainty and stress: why it causes diseases and how it is mastered by the brain Prog. Neurobiol.
+- {{cite key="bib89" doi="10.3390/e22050516" pmid="33286288" label="89" text="Friston et al., 2020"}} Friston, Wiese, Hobson (2020). Sentience and the origins of consciousness: from cartesian duality to markovian monism Entropy
+- {{cite key="bib90" doi="10.1016/j.plrev.2023.11.008" pmid="38007924" label="90" text="Solms et al., 2023"}} Solms, Friston (2023). Is there something it is like to be a strange particle? Comment on 'Path integrals, particular kinds, and strange things Phys. Life Rev.
+- {{cite key="bib91" doi="10.1017/S0140525X22002783" pmid="37154124" label="91" text="Solms et al., 2023"}} Solms (2023). The statistical mechanics of felt uncertainty under active inference Behav. Brain Sci.
+- {{cite key="bib92" doi="10.1016/j.biosystems.2019.104051" pmid="31629783" label="92" text="Georgiev et al., 2020"}} Georgiev (2020). Inner privacy of conscious experiences and quantum information Biosystems
+- {{cite key="bib93" doi="10.1016/0303-2647(95)01592-2" pmid="8734529" label="93" text="Conrad et al., 1996"}} Conrad (1996). Consciousness, privacy, and information Biosystems
+- {{cite key="bib94" doi="10.1162/artl.2009.15.2.15200" pmid="19199381" label="94" text="Matos et al., 2009"}} Matos, Suzuki, Arita (2009). Heterochrony and artificial embryogeny: a method for analyzing artificial embryogenies based on developmental dynamics, artif Life
+- {{cite key="bib95" doi="10.1162/106454603322221487" pmid="12906725" label="95" text="Stanley et al., 2003"}} Stanley, Miikkulainen (2003). A taxonomy for artificial embryogeny Artif. Life
+- {{cite key="bib96" label="96" text="Wiener et al., 1961"}} Wiener (1961).
+- {{cite key="bib97" doi="10.3390/e24040472" pmid="35455135" label="97" text="Potter et al., 2022"}} Potter, Mitchell (2022). Naturalising agent causation Entropy
+- {{cite key="bib98" label="98" text="Heylighen et al., 2022"}} Heylighen (2022). The meaning and origin of goal-directedness: a dynamical systems perspective Biol. J. Linn. Soc.
+- {{cite key="bib99" doi="10.3390/e23081039" pmid="34441179" label="99" text="Busseniers et al., 2021"}} Busseniers, Veloz, Heylighen (2021). Goal directedness, chemical organizations, and cybernetic mechanisms Entropy
+- {{cite key="bib100" doi="10.1002/bies.201800188" pmid="30919472" label="100" text="Wagner et al., 2019"}} Wagner, Erkenbrack, Love (2019). Stress-induced evolutionary innovation: a mechanism for the origin of cell types Bioessays
+- {{cite key="bib101" doi="10.1371/journal.pbio.2005594" pmid="30142145" label="101" text="Erkenbrack et al., 2018"}} Erkenbrack, Maziarz, Griffith et al. (2018). The mammalian decidual cell evolved from a cellular stress response PLoS Biol.
+- {{cite key="bib102" doi="10.1371/journal.pone.0176258" pmid="28441401" label="102" text="Cisneros et al., 2017"}} Cisneros, Bussey, Orr et al. (2017). Ancient genes establish stress-induced mutation as a hallmark of cancer PLoS One
+- {{cite key="bib103" doi="10.1103/PhysRevE.62.3096" pmid="11088803" label="103" text="Matsuda et al., 2000"}} Matsuda (2000). Physical nature of higher-order mutual information: intrinsic correlations and frustration Phys. Rev.
+- {{cite key="bib104" doi="10.1016/0022-5193(80)90017-x" pmid="7431953" label="104" text="Totafurno et al., 1980"}} Totafurno, Lumsden, Trainor (1980). Structure and function in biological hierarchies: an Ising model approach J. Theor. Biol.
+- {{cite key="bib105" doi="10.1098/rsif.2015.1092" pmid="27307510" label="105" text="Weber et al., 2016"}} Weber, Buceta (2016). The cellular Ising model: a framework for phase transitions in multicellular environments J. R. Soc. Interface
+- {{cite key="bib106" doi="10.1016/bs.pmbts.2018.03.003" pmid="30072057" label="106" text="Jawaid et al., 2018"}} Jawaid, Roszkowski, Mansuy (2018). Transgenerational epigenetics of traumatic stress Prog Mol Biol Transl Sci
+- {{cite key="bib107" doi="10.1073/pnas.1118514109" pmid="22615374" label="107" text="Crews et al., 2012"}} Crews, Gillette, Scarpino et al. (2012). Epigenetic transgenerational inheritance of altered stress responses Proc. Natl. Acad. Sci. U.S.A.
+- {{cite key="bib108" doi="10.1007/s00294-018-0849-1" pmid="29846762" label="108" text="Xue et al., 2018"}} Xue, Acar (2018). Mechanisms for the epigenetic inheritance of stress response in single cells Curr. Genet.

@@ -185,6 +185,7 @@ Abdul M., Hoosein N. (2002a). Voltage-gated potassium ion channels in colon canc
 25, 168–182Costa R. M., Mason J., Lee M., Amaya E., Zorn A. M. (2003). Novel gene expression domains reveal early patterning of the Xenopus endoderm. Gene Expr. Patterns
 3, 509–519Dahmane N., Lee J., Robins P., Heller P., Ruiz i Altaba A. (1997). Activation of the transcription factor Gli1 and the Sonic hedgehog signalling pathway in skin tumours. Nature
 389, 876–881Davie J. R. (2003). Inhibition of histone deacetylase activity by butyrate. J. Nutr.
+133
 Suppl., 2485S–2493S+Etchin J., Kanki J. P., Look A. T. (2011). Zebrafish as a model for the study of human cancer. Methods Cell Biol.
 105, 309–337Farias L. M., Ocaña D. B., Díaz L., Larrea F., Avila-Chávez E., Cadena A., Hinojosa L. M., Lara G., Villanueva L. A., Vargas C., et al. (2004). Ether a go-go potassium channels as human cervical cancer markers. Cancer Res.
 64, 6996–7001Fiske J. L., Fomin V. P., Brown M. L., Duncan R. L., Sikes R. A. (2006). Voltage-sensitive ion channels and cancer. Cancer Metastasis Rev.
@@ -252,112 +253,208 @@ J. Cell. Mol. Med.
 
 ## Bibliography
 
-- {{cite key="b19-0060595" doi="10.4161/cc.8.21.9888" pmid="19823012" text="b19-0060595"}}
-- {{cite key="b99-0060595" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="b99-0060595"}}
-- {{cite key="b55-0060595" doi="10.1073/pnas.0611302104" pmid="17517602" text="b55-0060595"}}
-- {{cite key="b57-0060595" doi="10.1016/j.semcdb.2009.04.013" pmid="19406249" text="b57-0060595"}}
-- {{cite key="b4-0060595" doi="10.1089/ten.tea.2008.0080" pmid="18601591" text="b4-0060595"}}
-- {{cite key="b58-0060595" doi="10.1002/bies.201100136" pmid="22237730" text="b58-0060595"}}
-- {{cite key="b76-0060595" doi="10.1016/s0070-2153(03)58001-2" pmid="14711011" text="b76-0060595"}}
-- {{cite key="b65-0060595" doi="10.1152/physrev.00020.2004" pmid="15987799" text="b65-0060595"}}
-- {{cite key="b66-0060595" doi="10.1242/jcs.023564" pmid="19923270" text="b66-0060595"}}
-- {{cite key="b90-0060595" pmid="3891078" text="b90-0060595"}}
-- {{cite key="b50-0060595" doi="10.1016/j.semcdb.2009.07.003" pmid="19595782" text="b50-0060595"}}
-- {{cite key="b59-0060595" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" text="b59-0060595"}}
-- {{cite key="b27-0060595" pmid="21433788" text="b27-0060595"}}
-- {{cite key="b25-0060595" pmid="21433882" text="b25-0060595"}}
-- {{cite key="b34-0060595" doi="10.1016/0022-5193(71)90042-7" pmid="5555269" text="b34-0060595"}}
-- {{cite key="b18-0060595" doi="10.1016/s0022-5193(86)80209-0" pmid="2443763" text="b18-0060595"}}
-- {{cite key="b98-0060595" doi="10.1371/journal.pone.0003737" pmid="19011685" text="b98-0060595"}}
-- {{cite key="b91-0060595" doi="10.1038/sj.onc.1202092" pmid="9796696" text="b91-0060595"}}
-- {{cite key="b81-0060595" doi="10.1093/emboj/18.20.5540" pmid="10523298" text="b81-0060595"}}
-- {{cite key="b83-0060595" doi="10.1073/pnas.1232448100" pmid="12782791" text="b83-0060595"}}
-- {{cite key="b53-0060595" doi="10.1007/s00232-005-0781-4" pmid="16362504" text="b53-0060595"}}
-- {{cite key="b97-0060595" doi="10.1016/j.febslet.2006.03.062" pmid="16783874" text="b97-0060595"}}
-- {{cite key="b21-0060595" doi="10.1517/14728222.12.9.1191" pmid="18694383" text="b21-0060595"}}
-- {{cite key="b17-0060595" doi="10.1152/ajpcell.00047.2011" pmid="21430288" text="b17-0060595"}}
-- {{cite key="b11-0060595" doi="10.2174/092986709787002835" pmid="19149563" text="b11-0060595"}}
-- {{cite key="b12-0060595" doi="10.2174/092986712798992093" pmid="22204341" text="b12-0060595"}}
-- {{cite key="b93-0060595" doi="10.1007/s00232-005-0782-3" pmid="16362505" text="b93-0060595"}}
-- {{cite key="b42-0060595" doi="10.1007/s10555-006-9017-z" pmid="17111226" text="b42-0060595"}}
-- {{cite key="b77-0060595" doi="10.1016/j.ejphar.2009.08.040" pmid="19835862" text="b77-0060595"}}
-- {{cite key="b49-0060595" doi="10.1158/0008-5472.CAN-10-1169" pmid="20651255" text="b49-0060595"}}
-- {{cite key="b87-0060595" doi="10.1371/journal.pone.0011451" pmid="20625512" text="b87-0060595"}}
-- {{cite key="b71-0060595" doi="10.1073/pnas.0808328105" pmid="18931301" text="b71-0060595"}}
-- {{cite key="b20-0060595" doi="10.1242/dmm.005561" pmid="20959630" text="b20-0060595"}}
-- {{cite key="b52-0060595" doi="10.1242/dmm.006791" pmid="21708900" text="b52-0060595"}}
-- {{cite key="b5-0060595" doi="10.1007/s00441-012-1329-4" pmid="22350846" text="b5-0060595"}}
-- {{cite key="b37-0060595" doi="10.1038/39918" pmid="9349822" text="b37-0060595"}}
-- {{cite key="b105-0060595" doi="10.1016/s0960-9822(06)00333-2" pmid="9368757" text="b105-0060595"}}
-- {{cite key="b107-0060595" doi="10.1074/jbc.273.22.13746" pmid="9593716" text="b107-0060595"}}
-- {{cite key="b96-0060595" pmid="2680062" text="b96-0060595"}}
-- {{cite key="b45-0060595" doi="10.1038/sj.onc.1207410" pmid="14755244" text="b45-0060595"}}
-- {{cite key="b68-0060595" doi="10.1111/j.1600-0749.2004.00128.x" pmid="15016307" text="b68-0060595"}}
-- {{cite key="b32-0060595" doi="10.1016/j.cub.2006.11.033" pmid="17196391" text="b32-0060595"}}
-- {{cite key="b8-0060595" doi="10.1242/dev.02341" pmid="16554361" text="b8-0060595"}}
-- {{cite key="b9-0060595" doi="10.1242/dev.02812" pmid="17329365" text="b9-0060595"}}
-- {{cite key="b79-0060595" doi="10.1101/pdb.prot5055" pmid="21356693" text="b79-0060595"}}
-- {{cite key="b109-0060595" doi="10.1242/dev.122.12.3719" pmid="9012493" text="b109-0060595"}}
-- {{cite key="b104-0060595" doi="10.1186/1471-213X-9-37" pmid="19549299" text="b104-0060595"}}
-- {{cite key="b64-0060595" doi="10.1152/ajpcell.00312.2001" pmid="11788352" text="b64-0060595"}}
-- {{cite key="b13-0060595" doi="10.1016/j.mod.2007.10.011" pmid="18160269" text="b13-0060595"}}
-- {{cite key="b102-0060595" pmid="10537076" text="b102-0060595"}}
-- {{cite key="b7-0060595" doi="10.1101/pdb.prot067702" pmid="22474652" text="b7-0060595"}}
-- {{cite key="b6-0060595" doi="10.1101/pdb.top067710" pmid="22474653" text="b6-0060595"}}
-- {{cite key="b73-0060595" doi="10.2174/0929867043365008" pmid="15180562" text="b73-0060595"}}
-- {{cite key="b74-0060595" doi="10.1111/j.1582-4934.2004.tb00271.x" pmid="15256064" text="b74-0060595"}}
-- {{cite key="b43-0060595" doi="10.1159/000088451" pmid="16280633" text="b43-0060595"}}
-- {{cite key="b44-0060595" doi="10.1016/j.cub.2005.03.044" pmid="15886096" text="b44-0060595"}}
-- {{cite key="b60-0060595" doi="10.1006/dbio.1998.9024" pmid="9806775" text="b60-0060595"}}
-- {{cite key="b23-0060595" doi="10.1016/j.ydbio.2004.03.037" pmid="15223338" text="b23-0060595"}}
-- {{cite key="b62-0060595" doi="10.1073/pnas.1430846100" pmid="12829793" text="b62-0060595"}}
-- {{cite key="b33-0060595" doi="10.1113/jphysiol.2004.063859" pmid="15090606" text="b33-0060595"}}
-- {{cite key="b47-0060595" doi="10.1016/j.lfs.2005.10.028" pmid="16375929" text="b47-0060595"}}
-- {{cite key="b101-0060595" doi="10.1002/ar.22495" pmid="22933452" text="b101-0060595"}}
-- {{cite key="b36-0060595" doi="10.1016/s1567-133x(03)00086-3" pmid="12915320" text="b36-0060595"}}
-- {{cite key="b54-0060595" doi="10.1128/MCB.23.8.2669-2679.2003" pmid="12665570" text="b54-0060595"}}
-- {{cite key="b14-0060595" doi="10.1158/0008-5472.CAN-03-3897" pmid="15520174" text="b14-0060595"}}
-- {{cite key="b24-0060595" pmid="19799355" text="b24-0060595"}}
-- {{cite key="b40-0060595" doi="10.1016/B978-0-12-381320-6.00013-8" pmid="21951536" text="b40-0060595"}}
-- {{cite key="b63-0060595" doi="10.1146/annurev-pathol-011110-130330" pmid="21261518" text="b63-0060595"}}
-- {{cite key="b84-0060595" doi="10.1111/j.1742-4658.2012.08477.x" pmid="22239976" text="b84-0060595"}}
-- {{cite key="b26-0060595" pmid="21433982" text="b26-0060595"}}
-- {{cite key="b30-0060595" pmid="7370987" text="b30-0060595"}}
-- {{cite key="b72-0060595" doi="10.1002/jcp.1041130121" pmid="7130286" text="b72-0060595"}}
-- {{cite key="b29-0060595" pmid="2661928" text="b29-0060595"}}
-- {{cite key="b10-0060595" doi="10.1113/jphysiol.1995.sp021065" pmid="8847640" text="b10-0060595"}}
-- {{cite key="b3-0060595" doi="10.1109/TBME.2004.836523" pmid="15605856" text="b3-0060595"}}
-- {{cite key="b41-0060595" doi="10.1158/0008-5472.CAN-04-1204" pmid="15466192" text="b41-0060595"}}
-- {{cite key="b85-0060595" doi="10.1016/j.molmed.2010.01.005" pmid="20167536" text="b85-0060595"}}
-- {{cite key="b100-0060595" doi="10.1056/NEJMoa031918" pmid="15163773" text="b100-0060595"}}
-- {{cite key="b51-0060595" pmid="12816714" text="b51-0060595"}}
-- {{cite key="b89-0060595" doi="10.1634/theoncologist.8-4-307" pmid="12897328" text="b89-0060595"}}
-- {{cite key="b31-0060595" doi="10.1517/14796694.1.1.37" pmid="16555974" text="b31-0060595"}}
-- {{cite key="b92-0060595" doi="10.1158/0008-5472.CAN-05-0404" pmid="16024606" text="b92-0060595"}}
-- {{cite key="b69-0060595" doi="10.1002/ijc.1312" pmid="11410861" text="b69-0060595"}}
-- {{cite key="b95-0060595" doi="10.1148/radiology.218.1.r01ja4995" pmid="11152786" text="b95-0060595"}}
-- {{cite key="b48-0060595" doi="10.1097/SLA.0b013e3181cc939f" pmid="20134314" text="b48-0060595"}}
-- {{cite key="b15-0060595" doi="10.1200/JCO.2001.19.6.1865" pmid="11251019" text="b15-0060595"}}
-- {{cite key="b78-0060595" doi="10.1007/s10549-006-9485-4" pmid="17260093" text="b78-0060595"}}
-- {{cite key="b61-0060595" doi="10.1016/s0092-8674(02)00939-x" pmid="12372302" text="b61-0060595"}}
-- {{cite key="b80-0060595" doi="10.1242/dev.073759" pmid="22159581" text="b80-0060595"}}
-- {{cite key="b2-0060595" pmid="12168861" text="b2-0060595"}}
-- {{cite key="b1-0060595" pmid="12168055" text="b1-0060595"}}
-- {{cite key="b39-0060595" doi="10.1007/s00249-004-0389-0" pmid="14963621" text="b39-0060595"}}
-- {{cite key="b82-0060595" doi="10.1007/s00232-005-0776-1" pmid="16362499" text="b82-0060595"}}
-- {{cite key="b88-0060595" doi="10.1016/j.biocel.2006.12.007" pmid="17307016" text="b88-0060595"}}
-- {{cite key="b106-0060595" doi="10.1007/s00424-007-0258-7" pmid="17429684" text="b106-0060595"}}
-- {{cite key="b16-0060595" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="b16-0060595"}}
-- {{cite key="b86-0060595" doi="10.1371/journal.pone.0036874" pmid="22590629" text="b86-0060595"}}
-- {{cite key="b46-0060595" doi="10.1074/jbc.M405365200" pmid="15322102" text="b46-0060595"}}
-- {{cite key="b70-0060595" doi="10.1074/jbc.C400059200" pmid="14966140" text="b70-0060595"}}
-- {{cite key="b108-0060595" pmid="2211619" text="b108-0060595"}}
-- {{cite key="b67-0060595" doi="10.1083/jcb.98.2.602" pmid="6141173" text="b67-0060595"}}
-- {{cite key="b38-0060595" doi="10.1093/jn/133.7.2485S" pmid="12840228" text="b38-0060595"}}
-- {{cite key="b94-0060595" text="b94-0060595"}}
-- {{cite key="b75-0060595" text="b75-0060595"}}
-- {{cite key="b22-0060595" doi="10.1177/1073858408320293" pmid="18940784" text="b22-0060595"}}
-- {{cite key="b28-0060595" pmid="21433919" text="b28-0060595"}}
-- {{cite key="b35-0060595" doi="10.1159/000224567" pmid="5148061" text="b35-0060595"}}
-- {{cite key="b56-0060595" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" text="b56-0060595"}}
-- {{cite key="b103-0060595" doi="10.1002/dvdy.22685" pmid="21761475" text="b103-0060595"}}
+- {{cite key="b1-0060595" pmid="12168055" text="b1-0060595"}}  (). Abdul M., Hoosein N. (2002a). Voltage-gated potassium ion channels in colon cancer. Oncol. Rep.
+9, 961–964
+- {{cite key="b2-0060595" pmid="12168861" text="b2-0060595"}}  (). Abdul M., Hoosein N. (2002b). Voltage-gated sodium ion channels in prostate cancer: expression and activity. Anticancer Res.
+22, 1727–1730
+- {{cite key="b3-0060595" doi="10.1109/TBME.2004.836523" pmid="15605856" text="b3-0060595"}}  (2004). Aberg P., Nicander I., Hansson J., Geladi P., Holmgren U., Ollmar S. (2004). Skin cancer identification using multifrequency electrical impedance – a potential screening tool. IEEE Trans. Biomed. Eng.
+51, 2097–2102
+- {{cite key="b4-0060595" doi="10.1089/ten.tea.2008.0080" pmid="18601591" text="b4-0060595"}}  (2008). Adams D. S. (2008). A new tool for tissue engineers: ions as regulators of morphogenesis during development and regeneration. Tissue Eng. Part A
+14, 1461–1468
+- {{cite key="b5-0060595" doi="10.1007/s00441-012-1329-4" pmid="22350846" text="b5-0060595"}}  (). Adams D. S., Levin M. (2012a). Endogenous voltage gradients as mediators of cell-cell communication: strategies for investigating bioelectrical signals during pattern formation. Cell Tissue Res. doi: 10.1007/s00441-012-1329-4 [Epub ahead of
+- {{cite key="b6-0060595" doi="10.1101/pdb.top067710" pmid="22474653" text="b6-0060595"}}  (2012). Adams D. S., Levin M. (2012b). General principles for measuring resting membrane potential and ion concentration using fluorescent bioelectricity reporters. Cold Spring Harb. Protoc.
+2012, 385–397
+- {{cite key="b7-0060595" doi="10.1101/pdb.prot067702" pmid="22474652" text="b7-0060595"}}  (2012). Adams D. S., Levin M. (2012c). Measuring resting membrane potential using the fluorescent voltage reporters DiBAC4(3) and CC2-DMPE. Cold Spring Harb. Protoc.
+2012, 459–464
+- {{cite key="b8-0060595" doi="10.1242/dev.02341" pmid="16554361" text="b8-0060595"}}  (2006). Adams D. S., Robinson K. R., Fukumoto T., Yuan S., Albertson R. C., Yelick P., Kuo L., McSweeney M., Levin M. (2006). Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates. D
+- {{cite key="b9-0060595" doi="10.1242/dev.02812" pmid="17329365" text="b9-0060595"}}  (2007). Adams D. S., Masi A., Levin M. (2007). H+pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development
+134, 1323–1335
+- {{cite key="b10-0060595" doi="10.1113/jphysiol.1995.sp021065" pmid="8847640" text="b10-0060595"}}  (1995). Arcangeli A., Bianchi L., Becchetti A., Faravelli L., Coronnello M., Mini E., Olivotto M., Wanke E. (1995). A novel inward-rectifying K+current with a cell-cycle dependence governs the resting potential of mammalian neuroblastoma cells. J.
+- {{cite key="b11-0060595" doi="10.2174/092986709787002835" pmid="19149563" text="b11-0060595"}}  (2009). Arcangeli A., Crociani O., Lastraioli E., Masi A., Pillozzi S., Becchetti A. (2009). Targeting ion channels in cancer: a novel frontier in antineoplastic therapy. Curr. Med. Chem.
+16, 66–93
+- {{cite key="b12-0060595" doi="10.2174/092986712798992093" pmid="22204341" text="b12-0060595"}}  (2012). Arcangeli A., Pillozzi S., Becchetti A. (2012). Targeting ion channels in leukemias: a new challenge for treatment. Curr. Med. Chem.
+19, 683–696
+- {{cite key="b13-0060595" doi="10.1016/j.mod.2007.10.011" pmid="18160269" text="b13-0060595"}}  (2008). Aw S., Adams D. S., Qiu D., Levin M. (2008). H,K-ATPase protein localization and Kir4.1 function reveal concordance of three axes during early determination of left-right asymmetry. Mech. Dev.
+125, 353–372
+- {{cite key="b14-0060595" doi="10.1158/0008-5472.CAN-03-3897" pmid="15520174" text="b14-0060595"}}  (2004). Bandyopadhyay D., Mishra A., Medrano E. E. (2004). Overexpression of histone deacetylase 1 confers resistance to sodium butyrate-mediated apoptosis in melanoma cells through a p53-mediated pathway. Cancer Res.
+64, 7706–7710
+- {{cite key="b15-0060595" doi="10.1200/JCO.2001.19.6.1865" pmid="11251019" text="b15-0060595"}}  (2001). Bast R. C., Jr, Ravdin P., Hayes D. F., Bates S., Fritsche H., Jr, Jessup J. M., Kemeny N., Locker G. Y., Mennel R. G., Somerfield M. R. (2001). 2000 update of recommendations for the use of tumor markers in breast and colorectal cancer: cl
+- {{cite key="b16-0060595" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="b16-0060595"}}  (2011). Beane W. S., Morokuma J., Adams D. S., Levin M. (2011). A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chem. Biol.
+18, 77–89
+- {{cite key="b17-0060595" doi="10.1152/ajpcell.00047.2011" pmid="21430288" text="b17-0060595"}}  (2011). Becchetti A. (2011). Ion channels and transporters in cancer. 1. Ion channels and cell proliferation in cancer. Am. J. Physiol. Cell Physiol.
+301, C255–C265
+- {{cite key="b18-0060595" doi="10.1016/s0022-5193(86)80209-0" pmid="2443763" text="b18-0060595"}}  (1986). Binggeli R., Weinstein R. C. (1986). Membrane potentials and sodium channels: hypotheses for growth regulation and cancer formation based on changes in sodium channels and gap junctions. J. Theor. Biol.
+123, 377–401
+- {{cite key="b19-0060595" doi="10.4161/cc.8.21.9888" pmid="19823012" text="b19-0060595"}}  (2009). Blackiston D. J., McLaughlin K. A., Levin M. (2009). Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle. Cell Cycle
+8, 3527–3536
+- {{cite key="b20-0060595" doi="10.1242/dmm.005561" pmid="20959630" text="b20-0060595"}}  (2011). Blackiston D., Adams D. S., Lemire J. M., Lobikin M., Levin M. (2011). Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway. Dis. Model. Mech.
+4, 67–85
+- {{cite key="b21-0060595" doi="10.1517/14728222.12.9.1191" pmid="18694383" text="b21-0060595"}}  (2008). Brackenbury W. J., Isom L. L. (2008). Voltage-gated Na+channels: potential for beta subunits as therapeutic targets. Expert Opin. Ther. Targets
+12, 1191–1203
+- {{cite key="b22-0060595" doi="10.1177/1073858408320293" pmid="18940784" text="b22-0060595"}}  (2008). Brackenbury W. J., Djamgoz M. B., Isom L. L. (2008). An emerging role for voltage-gated Na+channels in cellular migration: regulation of central nervous system development and potentiation of invasive cancers. Neuroscientist
+14, 571–583
+- {{cite key="b23-0060595" doi="10.1016/j.ydbio.2004.03.037" pmid="15223338" text="b23-0060595"}}  (2004). Brooks R. A., Woodruff R. I. (2004). Calmodulin transmitted through gap junctions stimulates endocytic incorporation of yolk precursors in insect oocytes. Dev. Biol.
+271, 339–349
+- {{cite key="b24-0060595" pmid="19799355" text="b24-0060595"}}  (2009). Bukreeva E. I., Aksenov N. D., Bardin A. A., Pospelov V. A., Pospelova T. V. (2009). [Effect of histone deacetylases inhibitor sodium butyrate (NaB) on transformants E1A + cHa-Ras expressing wild type p53 with supressed transactivation func
+- {{cite key="b25-0060595" pmid="21433882" text="b25-0060595"}}  (1940). Burr H. S. (1940). Biologic organization and the cancer problem. Yale J. Biol. Med.
+12, 277–282
+- {{cite key="b26-0060595" pmid="21433982" text="b26-0060595"}}  (1941). Burr H. S. (1941). Changes in the field properties of mice with transplanted tumors. Yale J. Biol. Med.
+13, 783–788
+- {{cite key="b27-0060595" pmid="21433788" text="b27-0060595"}}  (1938). Burr H. S., Strong L. C., Smith G. M. (1938). Bio-electric correlates of methylcolanthrene-induced Tumors in mice. Yale J. Biol. Med.
+10, 539–544
+- {{cite key="b28-0060595" pmid="21433919" text="b28-0060595"}}  (1940). Burr H. S., Smith G. M., Strong L. C. (1940). Electrometric studies of tumors in mice induced by the external application of benzpyrene. Yale J. Biol. Med.
+12, 711–717
+- {{cite key="b29-0060595" pmid="2661928" text="b29-0060595"}}  (1989). Cameron I. L., Smith N. K. (1989). Cellular concentration of magnesium and other ions in relation to protein synthesis, cell proliferation and cancer. Magnesium
+8, 31–44
+- {{cite key="b30-0060595" pmid="7370987" text="b30-0060595"}}  (1980). Cameron I. L., Smith N. K., Pool T. B., Sparks R. L. (1980). Intracellular concentration of sodium and other elements as related to mitogenesis and oncogenesis in vivo. Cancer Res.
+40, 1493–1500
+- {{cite key="b31-0060595" doi="10.1517/14796694.1.1.37" pmid="16555974" text="b31-0060595"}}  (2005). Chatterjee S. K., Zetter B. R. (2005). Cancer biomarkers: knowing the present and predicting the future. Future Oncol.
+1, 37–50
+- {{cite key="b32-0060595" doi="10.1016/j.cub.2006.11.033" pmid="17196391" text="b32-0060595"}}  (2007). Clement V., Sanchez P., de Tribolet N., Radovanovic I., Ruiz i Altaba A. (2007). HEDGEHOG-GLI1 signaling regulates human glioma growth, cancer stem cell self-renewal, and tumorigenicity. Curr. Biol.
+17, 165–172
+- {{cite key="b33-0060595" doi="10.1113/jphysiol.2004.063859" pmid="15090606" text="b33-0060595"}}  (2004). Coady M. J., Chang M. H., Charron F. M., Plata C., Wallendorff B., Sah J. F., Markowitz S. D., Romero M. F., Lapointe J. Y. (2004). The human tumour suppressor gene SLC5A8 expresses a Na+-monocarboxylate cotransporter. J. Physiol.
+557, 719–
+- {{cite key="b34-0060595" doi="10.1016/0022-5193(71)90042-7" pmid="5555269" text="b34-0060595"}}  (1971). Cone C. D., Jr (1971). Unified theory on the basic mechanism of normal mitotic control and oncogenesis. J. Theor. Biol.
+30, 151–181
+- {{cite key="b35-0060595" doi="10.1159/000224567" pmid="5148061" text="b35-0060595"}}  (1971). Cone C. D., Jr, Tongier M., Jr (1971). Control of somatic cell mitosis by simulated changes in the transmembrane potential level. Oncology
+25, 168–182
+- {{cite key="b36-0060595" doi="10.1016/s1567-133x(03)00086-3" pmid="12915320" text="b36-0060595"}}  (2003). Costa R. M., Mason J., Lee M., Amaya E., Zorn A. M. (2003). Novel gene expression domains reveal early patterning of the Xenopus endoderm. Gene Expr. Patterns
+3, 509–519
+- {{cite key="b37-0060595" doi="10.1038/39918" pmid="9349822" text="b37-0060595"}}  (1997). Dahmane N., Lee J., Robins P., Heller P., Ruiz i Altaba A. (1997). Activation of the transcription factor Gli1 and the Sonic hedgehog signalling pathway in skin tumours. Nature
+389, 876–881
+- {{cite key="b38-0060595" doi="10.1093/jn/133.7.2485S" pmid="12840228" text="b38-0060595"}}  (2003). Davie J. R. (2003). Inhibition of histone deacetylase activity by butyrate. J. Nutr.
+133
+Suppl., 2485S–2493S
+- {{cite key="b39-0060595" doi="10.1007/s00249-004-0389-0" pmid="14963621" text="b39-0060595"}}  (2004). Diss J. K., Fraser S. P., Djamgoz M. B. (2004). Voltage-gated Na+channels: multiplicity of expression, plasticity, functional implications and pathophysiological aspects. Eur. Biophys. J.
+33, 180–193
+- {{cite key="b40-0060595" doi="10.1016/B978-0-12-381320-6.00013-8" pmid="21951536" text="b40-0060595"}}  (2011). Etchin J., Kanki J. P., Look A. T. (2011). Zebrafish as a model for the study of human cancer. Methods Cell Biol.
+105, 309–337
+- {{cite key="b41-0060595" doi="10.1158/0008-5472.CAN-04-1204" pmid="15466192" text="b41-0060595"}}  (2004). Farias L. M., Ocaña D. B., Díaz L., Larrea F., Avila-Chávez E., Cadena A., Hinojosa L. M., Lara G., Villanueva L. A., Vargas C., et al. (2004). Ether a go-go potassium channels as human cervical cancer markers. Cancer Res.
+64, 6996–7001
+- {{cite key="b42-0060595" doi="10.1007/s10555-006-9017-z" pmid="17111226" text="b42-0060595"}}  (2006). Fiske J. L., Fomin V. P., Brown M. L., Duncan R. L., Sikes R. A. (2006). Voltage-sensitive ion channels and cancer. Cancer Metastasis Rev.
+25, 493–500
+- {{cite key="b43-0060595" doi="10.1159/000088451" pmid="16280633" text="b43-0060595"}}  (). Fukumoto T., Blakely R., Levin M. (2005a). Serotonin transporter function is an early step in left-right patterning in chick and frog embryos. Dev. Neurosci.
+27, 349–363
+- {{cite key="b44-0060595" doi="10.1016/j.cub.2005.03.044" pmid="15886096" text="b44-0060595"}}  (). Fukumoto T., Kema I. P., Levin M. (2005b). Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos. Curr. Biol.
+15, 794–803
+- {{cite key="b45-0060595" doi="10.1038/sj.onc.1207410" pmid="14755244" text="b45-0060595"}}  (2004). Gilmore T. D., Kalaitzidis D., Liang M. C., Starczynowski D. T. (2004). The c-Rel transcription factor and B-cell proliferation: a deal with the devil. Oncogene
+23, 2275–2286
+- {{cite key="b46-0060595" doi="10.1074/jbc.M405365200" pmid="15322102" text="b46-0060595"}}  (2004). Gopal E., Fei Y. J., Sugawara M., Miyauchi S., Zhuang L., Martin P., Smith S. B., Prasad P. D., Ganapathy V. (2004). Expression of slc5a8 in kidney and its role in Na(+)-coupled transport of lactate. J. Biol. Chem.
+279, 44522–44532
+- {{cite key="b47-0060595" doi="10.1016/j.lfs.2005.10.028" pmid="16375929" text="b47-0060595"}}  (2006). Gupta N., Martin P. M., Prasad P. D., Ganapathy V. (2006). SLC5A8 (SMCT1)-mediated transport of butyrate forms the basis for the tumor suppressive function of the transporter. Life Sci.
+78, 2419–2425
+- {{cite key="b48-0060595" doi="10.1097/SLA.0b013e3181cc939f" pmid="20134314" text="b48-0060595"}}  (2010). Heneghan H. M., Miller N., Lowery A. J., Sweeney K. J., Newell J., Kerin M. J. (2010). Circulating microRNAs as novel minimally invasive biomarkers for breast cancer. Ann. Surg.
+251, 499–505
+- {{cite key="b49-0060595" doi="10.1158/0008-5472.CAN-10-1169" pmid="20651255" text="b49-0060595"}}  (2010). House C. D., Vaske C. J., Schwartz A. M., Obias V., Frank B., Luu T., Sarvazyan N., Irby R. B., Strausberg R. L., Hales T. G., et al. (2010). Voltage-gated Na+channel SCN5A is a key regulator of a gene transcriptional network that controls
+- {{cite key="b50-0060595" doi="10.1016/j.semcdb.2009.07.003" pmid="19595782" text="b50-0060595"}}  (2009). Huang S., Ernberg I., Kauffman S. (2009). Cancer attractors: a systems view of tumors from a gene network dynamics and developmental perspective. Semin. Cell Dev. Biol.
+20, 869–876
+- {{cite key="b51-0060595" pmid="12816714" text="b51-0060595"}}  (2003). Jiang X. M., Kong J., Lin T., Yu X. Y., Chen Y., Dai Y., Yang H. Y., Sun X. L., Yang J., Yang Y. Q., et al. (2003). [Study on the clinical use of alpha-fetoprotein (AFP) colloidal gold diagnostic strip]. Zhonghua Liu Xing Bing Xue Za Zhi
+24
+- {{cite key="b52-0060595" doi="10.1242/dmm.006791" pmid="21708900" text="b52-0060595"}}  (2011). Jing L., Zon L. I. (2011). Zebrafish as a model for normal and malignant hematopoiesis. Dis. Model. Mech.
+4, 433–438
+- {{cite key="b53-0060595" doi="10.1007/s00232-005-0781-4" pmid="16362504" text="b53-0060595"}}  (2005). Kunzelmann K. (2005). Ion channels and cancer. J. Membr. Biol.
+205, 159–173
+- {{cite key="b54-0060595" doi="10.1128/MCB.23.8.2669-2679.2003" pmid="12665570" text="b54-0060595"}}  (2003). Lagger G., Doetzlhofer A., Schuettengruber B., Haidweger E., Simboeck E., Tischler J., Chiocca S., Suske G., Rotheneder H., Wintersberger E., et al. (2003). The tumor suppressor p53 and histone deacetylase 1 are antagonistic regulators of t
+- {{cite key="b55-0060595" doi="10.1073/pnas.0611302104" pmid="17517602" text="b55-0060595"}}  (2007). Le X., Langenau D. M., Keefe M. D., Kutok J. L., Neuberg D. S., Zon L. I. (2007). Heat shock-inducible Cre/Lox approaches to induce diverse types of tumors and hyperplasia in transgenic zebrafish. Proc. Natl. Acad. Sci. USA
+104, 9410–9415
+- {{cite key="b56-0060595" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" text="b56-0060595"}}  (2007). Levin M. (2007). Large-scale biophysics: ion flows and regeneration. Trends Cell Biol.
+17, 261–270
+- {{cite key="b57-0060595" doi="10.1016/j.semcdb.2009.04.013" pmid="19406249" text="b57-0060595"}}  (2009). Levin M. (2009). Bioelectric mechanisms in regeneration: unique aspects and future perspectives. Semin. Cell Dev. Biol.
+20, 543–556
+- {{cite key="b58-0060595" doi="10.1002/bies.201100136" pmid="22237730" text="b58-0060595"}}  (). Levin M. (2012a). Molecular bioelectricity in developmental biology: new tools and recent discoveries: control of cell behavior and pattern formation by transmembrane potential gradients. Bioessays
+34, 205–217
+- {{cite key="b59-0060595" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" text="b59-0060595"}}  (). Levin M. (2012b). Morphogenetic fields in embryogenesis, regeneration, and cancer: non-local control of complex patterning. Biosystems
+109, 243–261
+- {{cite key="b60-0060595" doi="10.1006/dbio.1998.9024" pmid="9806775" text="b60-0060595"}}  (1998). Levin M., Mercola M. (1998). Gap junctions are involved in the early generation of left-right asymmetry. Dev. Biol.
+203, 90–105
+- {{cite key="b61-0060595" doi="10.1016/s0092-8674(02)00939-x" pmid="12372302" text="b61-0060595"}}  (2002). Levin M., Thorlin T., Robinson K. R., Nogi T., Mercola M. (2002). Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell
+111, 77–89
+- {{cite key="b62-0060595" doi="10.1073/pnas.1430846100" pmid="12829793" text="b62-0060595"}}  (2003). Li H., Myeroff L., Smiraglia D., Romero M. F., Pretlow T. P., Kasturi L., Lutterbaugh J., Rerko R. M., Casey G., Issa J. P., et al. (2003). SLC5A8, a sodium transporter, is a tumor suppressor gene silenced by methylation in human colon aber
+- {{cite key="b63-0060595" doi="10.1146/annurev-pathol-011110-130330" pmid="21261518" text="b63-0060595"}}  (2011). Liu S., Leach S. D. (2011). Zebrafish models for cancer. Annu. Rev. Pathol.
+6, 71–93
+- {{cite key="b64-0060595" doi="10.1152/ajpcell.00312.2001" pmid="11788352" text="b64-0060595"}}  (2002). Marcus D. C., Wu T., Wangemann P., Kofuji P. (2002). KCNJ10 (Kir4.1) potassium channel knockout abolishes endocochlear potential. Am. J. Physiol. Cell Physiol.
+282, C403–C407
+- {{cite key="b65-0060595" doi="10.1152/physrev.00020.2004" pmid="15987799" text="b65-0060595"}}  (2005). McCaig C. D., Rajnicek A. M., Song B., Zhao M. (2005). Controlling cell behavior electrically: current views and future potential. Physiol. Rev.
+85, 943–978
+- {{cite key="b66-0060595" doi="10.1242/jcs.023564" pmid="19923270" text="b66-0060595"}}  (2009). McCaig C. D., Song B., Rajnicek A. M. (2009). Electrical dimensions in cell science. J. Cell Sci.
+122, 4267–4276
+- {{cite key="b67-0060595" doi="10.1083/jcb.98.2.602" pmid="6141173" text="b67-0060595"}}  (1984). McCue P. A., Gubler M. L., Sherman M. I., Cohen B. N. (1984). Sodium butyrate induces histone hyperacetylation and differentiation of murine embryonal carcinoma cells. J. Cell Biol.
+98, 602–608
+- {{cite key="b68-0060595" doi="10.1111/j.1600-0749.2004.00128.x" pmid="15016307" text="b68-0060595"}}  (2004). McNulty S. E., del Rosario R., Cen D., Meyskens F. L., Jr, Yang S. (2004). Comparative expression of NFkappaB proteins in melanocytes of normal skin vs. benign intradermal naevus and human metastatic melanoma biopsies. Pigment Cell Res.
+17,
+- {{cite key="b69-0060595" doi="10.1002/ijc.1312" pmid="11410861" text="b69-0060595"}}  (2001). Mitas M., Mikhitarian K., Walters C., Baron P. L., Elliott B. M., Brothers T. E., Robison J. G., Metcalf J. S., Palesch Y. Y., Zhang Z., et al. (2001). Quantitative real-time RT-PCR detection of breast cancer micrometastasis using a multige
+- {{cite key="b70-0060595" doi="10.1074/jbc.C400059200" pmid="14966140" text="b70-0060595"}}  (2004). Miyauchi S., Gopal E., Fei Y. J., Ganapathy V. (2004). Functional identification of SLC5A8, a tumor suppressor down-regulated in colon cancer, as a Na(+)-coupled transporter for short-chain fatty acids. J. Biol. Chem.
+279, 13293–13296
+- {{cite key="b71-0060595" doi="10.1073/pnas.0808328105" pmid="18931301" text="b71-0060595"}}  (2008). Morokuma J., Blackiston D., Adams D. S., Seebohm G., Trimmer B., Levin M. (2008). Modulation of potassium channel function confers a hyperproliferative invasive phenotype on embryonic stem cells. Proc. Natl. Acad. Sci. USA
+105, 16608–16613
+- {{cite key="b72-0060595" doi="10.1002/jcp.1041130121" pmid="7130286" text="b72-0060595"}}  (1982). Moyer M. P., Moyer R. C., Waite M. R. (1982). A survey of intracellular Na+and K+of various normal, transformed, and tumor cells. J. Cell. Physiol.
+113, 129–133
+- {{cite key="b73-0060595" doi="10.2174/0929867043365008" pmid="15180562" text="b73-0060595"}}  (). Munaron L., Antoniotti S., Fiorio Pla A., Lovisolo D. (2004a). Blocking Ca2+entry: a way to control cell proliferation. Curr. Med. Chem.
+11, 1533–1543
+- {{cite key="b74-0060595" doi="10.1111/j.1582-4934.2004.tb00271.x" pmid="15256064" text="b74-0060595"}}  (). Munaron L., Antoniotti S., Lovisolo D. (2004b). Intracellular calcium signals and control of cell proliferation: how many mechanisms?
+J. Cell. Mol. Med.
+8, 161–168
+- {{cite key="b75-0060595" text="b75-0060595"}}  (1967). Nieuwkoop P. D., Faber J. (1967). Normal Table of Xenopus laevis (Daudin). Amsterdam, Netherlands: North-Holland Publishing Company
+- {{cite key="b76-0060595" doi="10.1016/s0070-2153(03)58001-2" pmid="14711011" text="b76-0060595"}}  (2003). Nuccitelli R. (2003). A role for endogenous electric fields in wound healing. Curr. Top. Dev. Biol.
+58, 1–26
+- {{cite key="b77-0060595" doi="10.1016/j.ejphar.2009.08.040" pmid="19835862" text="b77-0060595"}}  (2009). Onkal R., Djamgoz M. B. (2009). Molecular pharmacology of voltage-gated sodium channel expression in metastatic disease: clinical potential of neonatal Nav1.5 in breast cancer. Eur. J. Pharmacol.
+625, 206–219
+- {{cite key="b78-0060595" doi="10.1007/s10549-006-9485-4" pmid="17260093" text="b78-0060595"}}  (2007). Ouwerkerk R., Jacobs M. A., Macura K. J., Wolff A. C., Stearns V., Mezban S. D., Khouri N. F., Bluemke D. A., Bottomley P. A. (2007). Elevated tissue sodium concentration in malignant breast lesions detected with non-invasive 23Na MRI. Brea
+- {{cite key="b79-0060595" doi="10.1101/pdb.prot5055" pmid="21356693" text="b79-0060595"}}  (2008). Oviedo N. J., Nicolas C. L., Adams D. S., Levin M. (2008). Live imaging of planarian membrane potential using DiBAC4(3). CSH Protoc.
+2008, 5055.
+- {{cite key="b80-0060595" doi="10.1242/dev.073759" pmid="22159581" text="b80-0060595"}}  (2012). Pai V. P., Aw S., Shomrat T., Lemire J. M., Levin M. (2012). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development
+139, 313–323
+- {{cite key="b81-0060595" doi="10.1093/emboj/18.20.5540" pmid="10523298" text="b81-0060595"}}  (1999). Pardo L. A., del Camino D., Sánchez A., Alves F., Brüggemann A., Beckh S., Stühmer W. (1999). Oncogenic potential of EAG K(+) channels. EMBO J.
+18, 5540–5547
+- {{cite key="b82-0060595" doi="10.1007/s00232-005-0776-1" pmid="16362499" text="b82-0060595"}}  (2005). Pardo L. A., Contreras-Jurado C., Zientkowska M., Alves F., Stühmer W. (2005). Role of voltage-gated potassium channels in cancer. J. Membr. Biol.
+205, 115–124
+- {{cite key="b83-0060595" doi="10.1073/pnas.1232448100" pmid="12782791" text="b83-0060595"}}  (2003). Pei L., Wiser O., Slavin A., Mu D., Powers S., Jan L. Y., Hoey T. (2003). Oncogenic potential of TASK3 (Kcnk9) depends on K+channel function. Proc. Natl. Acad. Sci. USA
+100, 7803–7807
+- {{cite key="b84-0060595" doi="10.1111/j.1742-4658.2012.08477.x" pmid="22239976" text="b84-0060595"}}  (2012). Pereira C., Coutinho I., Soares J., Bessa C., Leão M., Saraiva L. (2012). New insights into cancer-related proteins provided by the yeast model. FEBS J.
+279, 697–712
+- {{cite key="b85-0060595" doi="10.1016/j.molmed.2010.01.005" pmid="20167536" text="b85-0060595"}}  (2010). Prevarskaya N., Skryma R., Shuba Y. (2010). Ion channels and the hallmarks of cancer. Trends Mol. Med.
+16, 107–121
+- {{cite key="b86-0060595" doi="10.1371/journal.pone.0036874" pmid="22590629" text="b86-0060595"}}  (2012). Ring H., Mendu S. K., Shirazi-Fard S., Birnir B., Hallböök F. (2012). GABA maintains the proliferation of progenitors in the developing chick ciliary marginal zone and non-pigmented ciliary epithelium. PLoS ONE
+7, e36874.
+- {{cite key="b87-0060595" doi="10.1371/journal.pone.0011451" pmid="20625512" text="b87-0060595"}}  (2010). Roepke T. K., Purtell K., King E. C., La Perle K. M., Lerner D. J., Abbott G. W. (2010). Targeted deletion of Kcne2 causes gastritis cystica profunda and gastric neoplasia. PLoS ONE
+5, e11451.
+- {{cite key="b88-0060595" doi="10.1016/j.biocel.2006.12.007" pmid="17307016" text="b88-0060595"}}  (2007). Roger S., Rollin J., Barascu A., Besson P., Raynal P. I., Iochmann S., Lei M., Bougnoux P., Gruel Y., Le Guennec J. Y. (2007). Voltage-gated sodium channels potentiate the invasive capacities of human non-small-cell lung cancer cell lines.
+- {{cite key="b89-0060595" doi="10.1634/theoncologist.8-4-307" pmid="12897328" text="b89-0060595"}}  (2003). Ross J. S., Fletcher J. A., Linette G. P., Stec J., Clark E., Ayers M., Symmans W. F., Pusztai L., Bloom K. J. (2003). The Her-2/neu gene and protein in breast cancer 2003: biomarker and target of therapy. Oncologist
+8, 307–325
+- {{cite key="b90-0060595" pmid="3891078" text="b90-0060595"}}  (1985). Rubin H. (1985). Cancer as a dynamic developmental disorder. Cancer Res.
+45, 2935–2942
+- {{cite key="b91-0060595" doi="10.1038/sj.onc.1202092" pmid="9796696" text="b91-0060595"}}  (1998). Saito T., Schlegel R., Andresson T., Yuge L., Yamamoto M., Yamasaki H. (1998). Induction of cell transformation by mutated 16K vacuolar H+-ATPase (ductin) is accompanied by down-regulation of gap junctional intercellular communication and t
+- {{cite key="b92-0060595" doi="10.1158/0008-5472.CAN-05-0404" pmid="16024606" text="b92-0060595"}}  (2005). Samowitz W. S., Sweeney C., Herrick J., Albertsen H., Levin T. R., Murtaugh M. A., Wolff R. K., Slattery M. L. (2005). Poor survival associated with the BRAF V600E mutation in microsatellite-stable colon cancers. Cancer Res.
+65, 6063–6069
+- {{cite key="b93-0060595" doi="10.1007/s00232-005-0782-3" pmid="16362505" text="b93-0060595"}}  (2005). Schönherr R. (2005). Clinical relevance of ion channels for diagnosis and therapy of cancer. J. Membr. Biol.
+205, 175–184
+- {{cite key="b94-0060595" text="b94-0060595"}}  (2000). Sive H. L., Grainger R. M., Harland R. M. (2000) Early Development of Xenopus laevis: A Laboratory Manual. Cold Spring Harbor, NY: Cold Spring Harbor Laboratory Press
+- {{cite key="b95-0060595" doi="10.1148/radiology.218.1.r01ja4995" pmid="11152786" text="b95-0060595"}}  (2001). Song J. H., Francis I. R., Platt J. F., Cohan R. H., Mohsin J., Kielb S. J., Korobkin M., Montie J. E. (2001). Bladder tumor detection at virtual cystoscopy. Radiology
+218, 95–100
+- {{cite key="b96-0060595" pmid="2680062" text="b96-0060595"}}  (1989). Stratton M. R., Fisher C., Gusterson B. A., Cooper C. S. (1989). Detection of point mutations in N-ras and K-ras genes of human embryonal rhabdomyosarcomas using oligonucleotide probes and the polymerase chain reaction. Cancer Res.
+49, 6324
+- {{cite key="b97-0060595" doi="10.1016/j.febslet.2006.03.062" pmid="16783874" text="b97-0060595"}}  (2006). Stühmer W., Alves F., Hartung F., Zientkowska M., Pardo L. A. (2006). Potassium channels as tumour markers. FEBS Lett.
+580, 2850–2852
+- {{cite key="b98-0060595" doi="10.1371/journal.pone.0003737" pmid="19011685" text="b98-0060595"}}  (2008). Sundelacruz S., Levin M., Kaplan D. L. (2008). Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells. PLoS ONE
+3, e3737.
+- {{cite key="b99-0060595" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="b99-0060595"}}  (2009). Sundelacruz S., Levin M., Kaplan D. L. (2009). Role of membrane potential in the regulation of cell proliferation and differentiation. Stem Cell Rev.
+5, 231–246
+- {{cite key="b100-0060595" doi="10.1056/NEJMoa031918" pmid="15163773" text="b100-0060595"}}  (2004). Thompson I. M., Pauler D. K., Goodman P. J., Tangen C. M., Lucia M. S., Parnes H. L., Minasian L. M., Ford L. G., Lippman S. M., Crawford E. D., et al. (2004). Prevalence of prostate cancer among men with a prostate-specific antigen level ≤
+- {{cite key="b101-0060595" doi="10.1002/ar.22495" pmid="22933452" text="b101-0060595"}}  (2012). Tseng A.-S., Levin M. (2012). Transducing bioelectric signals into epigenetic pathways during tadpole tail regeneration. Anat. Rec.
+295, 1541–1551
+- {{cite key="b102-0060595" pmid="10537076" text="b102-0060595"}}  (1999). Vafa B., Lewis T. M., Cunningham A. M., Jacques P., Lynch J. W., Schofield P. R. (1999). Identification of a new ligand binding domain in the alpha1 subunit of the inhibitory glycine receptor. J. Neurochem.
+73, 2158–2166
+- {{cite key="b103-0060595" doi="10.1002/dvdy.22685" pmid="21761475" text="b103-0060595"}}  (2011). Vandenberg L. N., Morrie R. D., Adams D. S. (2011). V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev. Dyn.
+240, 1889–1904
+- {{cite key="b104-0060595" doi="10.1186/1471-213X-9-37" pmid="19549299" text="b104-0060595"}}  (2009). Waldner C., Roose M., Ryffel G. U. (2009). Red fluorescent Xenopus laevis: a new tool for grafting analysis. BMC Dev. Biol.
+9, 37.
+- {{cite key="b105-0060595" doi="10.1016/s0960-9822(06)00333-2" pmid="9368757" text="b105-0060595"}}  (1997). Wallingford J. B., Seufert D. W., Virta V. C., Vize P. D. (1997). p53 activity is essential for normal development in Xenopus. Curr. Biol.
+7, 747–757
+- {{cite key="b106-0060595" doi="10.1007/s00424-007-0258-7" pmid="17429684" text="b106-0060595"}}  (2007). Wang J., Xu Y. Q., Liang Y. Y., Gongora R., Warnock D. G., Ma H. P. (2007). An intermediate-conductance Ca(2+)-activated K(+) channel mediates B lymphoma cell cycle progression induced by serum. Pflugers Arch.
+454, 945–956
+- {{cite key="b107-0060595" doi="10.1074/jbc.273.22.13746" pmid="9593716" text="b107-0060595"}}  (1998). Yang S., Lockwood A., Hollett P., Ford R., Kao K. (1998). Overexpression of a novel Xenopus rel mRNA gene induces tumors in early embryos. J. Biol. Chem.
+273, 13746–13752
+- {{cite key="b108-0060595" pmid="2211619" text="b108-0060595"}}  (1990). Yoshida M., Kijima M., Akita M., Beppu T. (1990). Potent and specific inhibition of mammalian histone deacetylase both in vivo and in vitro by trichostatin A. J. Biol. Chem.
+265, 17174–17179
+- {{cite key="b109-0060595" doi="10.1242/dev.122.12.3719" pmid="9012493" text="b109-0060595"}}  (1996). Zernicka-Goetz M., Pines J., Ryan K., Siemering K. R., Haseloff J., Evans M. J., Gurdon J. B. (1996). An indelible lineage marker for Xenopus using a mutated green fluorescent protein. Development
+122, 3719–3724

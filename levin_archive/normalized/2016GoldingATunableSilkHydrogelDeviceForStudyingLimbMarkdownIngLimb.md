@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2016GoldingATunableSilkHydrogelDeviceForStudy
 quality: "ok"
 quality_reasons: ""
 ---
-
 # A Tunable Silk Hydrogel Device for Studying Limb Regeneration in Adult Xenopus laevis , PLoS One , 11(6): e0155618
 
 ## Abstract
@@ -53,10 +52,6 @@ The goal of the presented work was to implement this new design for the X . laev
 
 The device ( Fig 1 ) was composed of three separate components: 1) an outer sleeve made from Dragonskin Very Fast 10A silicone rubber (Smooth On, Easton, PA), 2) a rubber strip (McMasterCarr, Robbinsville, NJ) used to attach the device to the amputated limb, and 3) a hydrogel insert used to deliver the different types of biochemical (or mechanical) stimuli applied to the wound bed. The size of the device can be modified to fit each animal, but generally sizes which range from an inner diameter of 7 to 18 mm were pre-prepared. The thickness of the walls of the device ranged from 1.25 to 1.5 mm, and the overall length of the outer sleeve was 18 to 30 mm long, but can be trimmed to fit the animal upon attachment. The volume of the hydrogel depends upon the size of the device but can range from .3 to 1.5 mL. The outer sleeve of the device was composed of a soft two-part (part A and part B) silicone polymer Dragonskin. Polymerization was achieved by mixing the two components in a 1:1 mass ratio. This was then poured into a 3D printed acrylonitrile butadiene styrene mold (Dimension Elite, Stratasys, Edina MN) and allowed to solidify for an hour. Each ABS mold was coated with an acrylic resin (Rust-Oleum, Vernon Hills, IL) to prevent contamination of the outer sleeve of the device by possible leechables from the ABS mold. Due to the nature of the silicone elastomer any contamination from the mold would result in inhibition of the curing process. Thus, a successfully cured outer sleeve would indicate that there was minimal or no contamination from the ABS mold.
 
-- PNG larger image
-
-- TIFF original image
-
 (A) Image of the device attached to the animal using a silicone wrap for attachment. (B) Final version of the soft Dragonskin. The purple arrow points out a device with an outer sleeve with no inner hydrogel insert, while the black arrow points out an experimental device with a hydrogel. (C) Schematic of the outer silicone and silk hydrogel insert. (D) Diagram of the hydrogel insert fabrication process.
 
 (A) Image of the device attached to the animal using a silicone wrap for attachment. (B) Final version of the soft Dragonskin. The purple arrow points out a device with an outer sleeve with no inner hydrogel insert, while the black arrow points out an experimental device with a hydrogel. (C) Schematic of the outer silicone and silk hydrogel insert. (D) Diagram of the hydrogel insert fabrication process.
@@ -93,10 +88,6 @@ The device could be attached and removed by the earlier described method for bot
 
 The device utilizes a hydrogel insert to manipulate the wound-bed environment. This is in contrast to previous devices, which employed a solution reservoir [ 20 ]. The hydrogel insert can be removed without harm to the animal or destruction of the hydrogel. Further, the hydrogels were successfully used in post attachment analysis for mechanical testing and for mass balance assays to assess swelling and degradation ( Fig 2 ). For the typical hydrogel concentration and time of attachment, 3.0% (w/v) and 24 hours, two statistically significant trends in the hydrogel physical properties were observed. The first was an increase of stiffness of the hydrogel insert during the time of attachment (175 N/m to 250 N/m), and the second was an average loss of hydrogel volume (62% pre/post attachment), without a corresponding loss of silk polymer mass during the time of attachment. These changes in stiffness and volume affect overall regenerative outcomes due to changes in hydration state and mechanical forces at the wound site [ 31 ], thus characterization of these two physical parameters is essential. The volume loss was similar to the contraction reported for silk HRP hydrogels in phosphate buffer [ 26 ]. Instant Ocean, used to maintain the health of the frogs, has a concentration of ions similar to phosphate buffer and since the silk HRP hydrogel is anionic, it would constrict in the presence of monovalent cations.
 
-- PNG larger image
-
-- TIFF original image
-
 (A) Change in Stiffness of Hydrogel insert Pre and Post (24 hr) Device Attachment with varying gelation parameters (B) Contraction rate of hydrogel inserts with varying gelation conditions (C) Loss of mass of hydrogel over different time periods of attachment (D) Schematic of the silk hydrogel’s dynamic nature during device attachment. (E) Images of two HRP silk hydrogels. One of the hydrogels was cast with frog water (FW) in its gelation solution, while the other hydrogel had only distilled water (diH 2 O) in its gelation solution. Images are taken at time of gelation, and one hour after gelation. (Statistical significance: * for p < 0.05, ** for p < 0.01, and *** for p < 0.001).
 
 (A) Change in Stiffness of Hydrogel insert Pre and Post (24 hr) Device Attachment with varying gelation parameters (B) Contraction rate of hydrogel inserts with varying gelation conditions (C) Loss of mass of hydrogel over different time periods of attachment (D) Schematic of the silk hydrogel’s dynamic nature during device attachment. (E) Images of two HRP silk hydrogels. One of the hydrogels was cast with frog water (FW) in its gelation solution, while the other hydrogel had only distilled water (diH 2 O) in its gelation solution. Images are taken at time of gelation, and one hour after gelation. (Statistical significance: * for p < 0.05, ** for p < 0.01, and *** for p < 0.001).
@@ -109,10 +100,6 @@ While varying concentration affected the stiffness of the hydrogel insert, it pl
 
 The physical dimensions of developing spikes in the animals were measured. A trend was observed in increased spike length in the animals with the devices ( Fig 3 ), although this was not statistically significant. In addition, it was noted that the spikes of the animals with devices were a dark red color ( Fig 3 ). The control animals had shorter spikes than the animals that had sleeves. Volume and surface area analysis with micro-CT was utilized to quantify the observations ( Fig 3 ). The animals with devices had a significant increase in bone volume and surface area. The complexity of bone architecture, that is a decrease in pore size with a corresponding increase in pore number and bone density, was quantified by taking the ratio of the new bone surface area over the new bone volume. The larger this ratio, the more osteoblast/osteoclast remodeling is needed to achieve the observed porous structure in the bone [ 4 ]. There was a statistical increase in this ratio in animals with devices compared to those without ( Fig 3 ).
 
-- PNG larger image
-
-- TIFF original image
-
 (A) Resultant spike with animals with and without device attachment (B) Non-destructive measurements of animals with and without device. (C) Micro-CT bone volume and surface area of animals that had a device attached versus those who did not. (Statistical significance: * for p < 0.05, ** for p < 0.01, and * for p < 0.001).
 
 (A) Resultant spike with animals with and without device attachment (B) Non-destructive measurements of animals with and without device. (C) Micro-CT bone volume and surface area of animals that had a device attached versus those who did not. (Statistical significance: * for p < 0.05, ** for p < 0.01, and * for p < 0.001).
@@ -120,10 +107,6 @@ The physical dimensions of developing spikes in the animals were measured. A tre
 {{cite key="10.1371/journal.pone.0155618.g003" doi="10.1371/journal.pone.0155618.g003" text="10.1371/journal.pone.0155618.g003"}}
 
 The histology and micro-CT images presented in Fig 4 compare differences between animals with and without devices. The micro-CTs for both device and control animal subgroups showed signs of calcified tissue. However, the ratio of bone surface area to bone volume was much higher in the animals with devices (device animals) compared to those without the device (controls). This outcome points to a more developed calcified tissue in the device animals. The tissue from the controls appeared to be hollow, similar morphologically to a fibrocartilage callus. The calcified tissue in the device animals was denser and featured smaller pores. While the controls also exhibited porous structures, in the device animals the porous architecture was present throughout the calcified tissue. The marrow cavity of the old bone was open to the new bone growth in the device animals but not in the controls. In the controls, the bone at the amputation site had been degraded, while in the device animals the old bone had been remodeled. The histology for the tissues from the subjects with the devices demonstrated this trend with atypical tissue formation behind the old bone. This tissue was morphologically similar to the hyaline cartilage seen in the spike core of the animal ( Fig 4 ).
-
-- PNG larger image
-
-- TIFF original image
 
 (A) and (B) Histology and Micro-CT. Red Arrows : Porous calcified tissue growth or old bone growth remodeling. Signs of osteoblast and osteoclast reconstruction can be observed in the tissues dense structure that is filled with marrow pockets. Orange Arrow : Bony callus formation, this is typically connected to the old bone around the amputation site and is hollow. Black Arrows: Formation of hyaline cartilage behind the old bone. Green Arrow : Connection site of old marrow cavity to new tissue growth. Brown Arrow : Signs that the old marrow cavity did not connect with the new tissue growth. Purple Arrow : Invasion of tissue into the cartilage spike core. (C) and (D) Immunohistological Stains. Green : Acetyl- N-Alpha Tubulin (α-Tubulin) (Nerve) Red : Smooth Muscle Actin (SMA) (Vasculature) Yellow : Collagen type II (Col2) (cartillage type II only found in abundance in hyaline cartilage) Purple : Phosphorylated Mothers Against Decapentaplegic Homolog (pSMAD 5/9) (TGF-β activator, signs of proliferation and differentiation/ not cartilage behavior) Orange Arrow : Location where protein would be typically found in spike. White Arrow : Location where protein would not be typically found in spike.
 
@@ -139,29 +122,17 @@ The fourth presented antibody, collagen type II, was detected in the cartilage c
 
 Fig 5 shows the histology of animals with the three different types of outer sleeves implemented in the device design. It should be noted that typical spike formation for X . laevis will have a hyaline cartilage center with peripheral tissues composed of skin, mucosal glands, and fibrocartilage [ 15 ]. The different types of tissue observed in typical spike formation have been well documented histologically [ 14 , 15 , 33 ], and the histology from these early studies was used as an aid in identifying the observed tissue types. The spike formation of the device animals where a cloth sleeve was used had higher calcified tissue volume and surface area than cloth sleeve control animal, but were otherwise morphologically similar to the controls. This was reflected in the decrease in new bone surface area to volume ratio for the cloth device animals in comparison to controls ( Table 1 ). The stiff outer sleeve design showed differences morphologically to the other device designs ( Fig 5 ). The key differences were that the animals wearing the devices showed atypical tissue formation in the tissue around the old bone growth and in the hyaline cartilage spike. These spikes were shorter and thicker at the base than in the controls. Histologically the soft dragon skin device resulted in longer and narrower spike formation as well as more tissue integration between the spike cartilage core and the surrounding tissue [ 15 ].
 
-- PNG larger image
-
-- TIFF original image
-
 (A) Variations Observe in Different Outer Sleeve Design. Red Arrow : Signs of Spike core isolation Brown Arrow : Connection of center cartilage tissue with without outside tissue. Orange Arrow : Ectopic Bone Growth. Purple Arrow : Bone Marrow Pocket. Green Arrow : Cartilage tissue behind the old bone. (B) Variations Observed in Different Modes of Attachment. Red Arrow : Ectopic (beyond plane of amputation) calcified tissue formation Green Arrow : Calcified tissue behind site of amputation White Arrow : Calcified Tissue at the site of amputation.
 
 (A) Variations Observe in Different Outer Sleeve Design. Red Arrow : Signs of Spike core isolation Brown Arrow : Connection of center cartilage tissue with without outside tissue. Orange Arrow : Ectopic Bone Growth. Purple Arrow : Bone Marrow Pocket. Green Arrow : Cartilage tissue behind the old bone. (B) Variations Observed in Different Modes of Attachment. Red Arrow : Ectopic (beyond plane of amputation) calcified tissue formation Green Arrow : Calcified tissue behind site of amputation White Arrow : Calcified Tissue at the site of amputation.
 
 {{cite key="10.1371/journal.pone.0155618.g005" doi="10.1371/journal.pone.0155618.g005" text="10.1371/journal.pone.0155618.g005"}}
 
-- PNG larger image
-
-- TIFF original image
-
 {{cite key="10.1371/journal.pone.0155618.t001" doi="10.1371/journal.pone.0155618.t001" text="10.1371/journal.pone.0155618.t001"}}
 
 The current method of attachment used both a rubber wrap and two surgical stitches to secure the device to the amputation site with minimal damage to surrounding tissue. However, in order to understand the effect that this method of attachment on biological outcomes, both methods were evaluated individually. Thus, the devices were attached to the animals for 24 hours using either a wrap or two stitches. Micro-CT was used to image changes in calcified bone formation at 2 months post amputation. Both methods led to some calcification and showed signs of calcified tissue forward of the amputation plane. The stitching attachment method showed more calcified tissue behind the amputation plane than the wrap. The wrap attachment showed signs of calcified tissue formation within the new tissue of the cartilage spike. A small domain of calcified tissue was observed in the spike formed ( Fig 5 ) which was confirmed using micro-CT volume analysis and is well beyond the amputation plane.
 
 One of the major changes in device design was the addition of the hydrogel inserts ( Fig 6A ). Micro-CT was used to compare calcified tissue formation between a device animal with no hydrogel insert ( Fig 6A , no hydrogel) and a device animal with a hydrogel insert ( Fig 6A , with hydrogel). At about 2 months post device attachment the device animal (for this situation it was a control and an experimental animal) with the attached hydrogel insert device had more calcified tissue compared to the control. Volume analysis estimated bone density of the calcified tissue growth at 0.00022 μm -1 and 0.00399 μm -1 for no hydrogel and hydrogel, respectively. The morphological difference that resulted from the addition of the hydrogel insert to the hydrogel base was also characterized ( Fig 6B ). The animals had the same stiff outer sleeve and utilized the wrap method of attachment. The animal in Fig 6B with hydrogel had only a hydrogel base, while the animal in Fig 6B hydrogel had both a hydrogel base and sleeve. Micro-CT was also compared with the histology. The biggest difference was at the base of the spike; in Fig 6B , no hydrogel the amputation site was clearly defined with dense pockets of calcified tissue growth, while the hydrogel animal showed a large mass of disorganized bone marrow like tissue, calcified tissue, and hyaline cartilage.
-
-- PNG larger image
-
-- TIFF original image
 
 (A) Micro-CT of the change in calcified tissue in two animals in the current soft Dragonskin generation of the device. (B) Comparison of resultant morphological outcomes with a stiff outer sleeve device, with and without the hydrogel insert. The hydrogel animal has an additional Micro-CT image in order to confirm that the observed changes in the histological stain are not due to tissue processing error. The dotted line represents the point of amputation.
 
@@ -190,10 +161,6 @@ No matter which biological pathways are utilized to induce regeneration, innerva
 The ECM plays major roles in tissue structure, cellular communication, and cell differentiation [ 12 ]. All of these are critical factors for successful tissue regeneration [ 12 ]. Each tissue type has a particular ECM composition designed to allow that tissue to perform its given function [ 12 ]. If the ECM composition is altered, then the function and tissue type could be altered. The results indicated a possible decrease in a major component of the typical spike ECM composition, which could point to a major alteration in the overall tissue in the device animals. Immunohistology is a qualitative assessment of the changes observed in the resultant tissue. More quantitative measures will be needed before definitive conclusions can be drawn on the observed morphological changes present in the device animal group. Yet, these findings, in the aggregate, suggest that the tissue in the resultant spike for the device animals has deviated from what is typically seen in this tissue for adult X . laevis [ 15 ]. Furthermore, this shift from the norm is one that shows an increase in innervation, vascularization, and proliferation; all requirements for regeneration [ 13 ].
 
 One of the most defining features of the experimental animals was the level of connection that the usually isolated cartilage tissue of the spike core had with the surrounding tissue. This level of connection was seen to some degree in all the animals with devices in the stiff and soft dragonskin outer sleeve versions. Furthermore, the spike core of the experimental animals was usually connected to the old bone marrow. Device animals also had cartilage formation that surrounded the old bone growth behind the amputation plane. The expression of nerve and vasculature protein markers also tended to enter the spike core through this cartilage bridge. All the pro-regenerative changes that were observed in device animals looked similar to endochrondral ossification as seen in bone fracture healing [ 4 ]. Fracture healing occurs in three major steps: inflammation, repair, and remodeling [ 1 , 4 ]. The initial inflammatory response is a destructive phase in which the body destroys any foreign entities and removes damaged tissue. In the following reparative phase, hyaline cartilage forms around the fractured bone site and forms a calcified shell. The cartilage tissue then undergoes vascularization and innervation which leads to calcification and then transformation to progenitor bone cells [ 4 ]. At this point the final stage of wound healing occurs in which the newly formed bone is remodeled to its final dense and porous architecture [ 4 ]. Almost every major observed difference seen in the animals with devices can be placed into the context of these fracture healing steps, and is summarized in Table 2 . Recent work from Dawson et al observed similar trends between mice fingertip amputation and fingertip bone fracture healing [ 49 ]. The key to complete regeneration in adults could be linked to manipulating the biophysical cues that controls wound resolution. Future work will explore this possibility, but what should be noted is that this device provides the required platform to explore these types of questions.
-
-- PNG larger image
-
-- TIFF original image
 
 {{cite key="10.1371/journal.pone.0155618.t002" doi="10.1371/journal.pone.0155618.t002" text="10.1371/journal.pone.0155618.t002"}}
 
@@ -255,387 +222,115 @@ Conceived and designed the experiments: AG JG CHR ML DK. Performed the experimen
 
 - 2. Fernando WA, Leininger E, Simkin J, Li N, Malcom C a., Sathyamoorthi S, et al. Wound healing and blastema formation in regenerating digit tips of adult mice. Dev Biol. 2011;350: 301–310. pmid:21145316 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 3. Martin P. Wound healing—aiming for perfect skin regeneration. Science. 1997;276: 75–81. pmid:9082989 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 4. Carter DR, Beaupré GS. Skeletal function and form: mechanobiology of skeletal development, aging, and regeneration. Journal of Biomechanics. 2001. Available: View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 5. Bielefeld KA, Amini-Nik S, Alman BA. Cutaneous wound healing: Recruiting developmental pathways for regeneration. Cell Mol Life Sci. 2013;70: 2059–2081. pmid:23052205 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 6. Olczyk P, Mencner A, Komosinska-vassev K. The Role of the Extracellular Matrix Components in Cutaneous Wound Healing. 2014;2014: 12–14. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 7. Tsonis P a. Regeneration in vertebrates. Dev Biol. 2000;221: 273–284. pmid:10790325 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 8. Alzahrani MM, Anam E a., Makhdom AM, Villemure I, Hamdy RC. The Effect of Altering the Mechanical Loading Environment on the Expression of Bone Regenerating Molecules in Cases of Distraction Osteogenesis. Front Endocrinol (Lausanne). 2014;5: 214. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 9. Armstrong VJ, Muzylak M, Sunters A, Zaman G, Saxon LK, Price JS, et al. Wnt/β-catenin signaling is a component of osteoblastic bone cell early responses to load-bearing and requires estrogen receptor α. J Biol Chem. 2007;282: 20715–20727. pmid:17491024 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 10. Leppik LP, Froemel D, Slavici A, Ovadia ZN, Hudak L, Henrich D, et al. Effects of electrical stimulation on rat limb regeneration, a new look at an old model. Sci Rep. Nature Publishing Group; 2015;5: 18353. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 11. Ferguson MWJ, O‘kane S. Scar-free healing: from embryonic mechanisms to adult therapeutic intervention. Phil Trans R Soc Lond B. 2004;359: 839–850. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 12. Ratner BD, Hoffman AS, Schoen FJ, Lemons JE. Biomaterials science: an introduction to materials in medicine. Chemical Engineering. 2004. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 13. Stocum DL, Cameron JA. Looking proximally and distally: 100 years of limb regeneration and beyond. Dev Dyn. 2011;240: 943–968. pmid:21290477 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 14. Wu Y, Wang K, Karapetyan A, Fernando WA, Simkin J, Han M, et al. Connective Tissue Fibroblast Properties Are Position-Dependent during Mouse Digit Tip Regeneration. PLoS One. 2013;8. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 15. Dent JN. Limb regeneration in larvae and metamorphosing individuals of the South African clawed toad. J Morphol. 1962;110: 61–77. pmid:13885494 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 16. Caroline W. Beck,1* Juan Carlos Izpisu´a Belmonte,2 3 and Bea Christen. Beyond Early Development: Xenopus as an Emerging Model for the Study of Regenerative Mechanisms. Dev Dyn. 2009;238: 1226–1248. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 17. Satoh A, Suzuki M, Amano T, Tamura K, Ide H. Joint development in Xenopus laevis and induction of segmentations in regenerating froglet limb (spike). Dev Dyn. 2005;233: 1444–1453. pmid:15977182 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 18. Lin G, Chen Y, Slack JMW. Imparting Regenerative Capacity to Limbs by Progenitor Cell Transplantation. Dev Cell. Elsevier Inc.; 2013;24: 41–51. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 19. Sambasivarao S V. Cellular Electroporation Induces Dedifferentiation in Intact Newt Limbs. 2013;18: 1199–1216. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 20. Hechavarria D, Dewilde A, Braunhut S, Levin M, Kaplan DL. BioDome regenerative sleeve for biochemical and biophysical stimulation of tissue regeneration. Med Eng Phys. 2010;32: 1065–1073. pmid:20708956 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 21. Rockwood DN, Preda RC, Yucel T, Wang X, Lovett ML, Kaplan DL. Materials fabrication from Bombyx mori silk fibroin. Nat Protoc. 2011;6: 1612–1631. pmid:21959241 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 22. Wenk E, Merkle HP, Meinel L. Silk fibroin as a vehicle for drug delivery applications. J Control Release. Elsevier B.V.; 2011;150: 128–141. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 23. Numata K, Kaplan DL. Silk-based delivery systems of bioactive molecules. Adv Drug Deliv Rev. Elsevier B.V.; 2010;62: 1497–1508. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 24. Hofmann S, Wong Po Foo CT, Rossetti F, Textor M, Vunjak-Novakovic G, Kaplan DL, et al. Silk fibroin as an organic polymer for controlled drug delivery. J Control Release. 2006;111: 219–227. pmid:16458987 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 25. Witte MB, Barbul A. General Principles of Wound Healing. Surg Clin North Am. 1997;77: 509–528. pmid:9194878 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 26. Partlow BP, Hanna CW, Rnjak-Kovacina J, Moreau JE, Applegate MB, Burke K a., et al. Highly tunable elastomeric silk biomaterials. Adv Funct Mater. 2014;24: 4615–4624. pmid:25395921 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 27. Kim SW, Bae YH, Okano T. Hydrogels: swelling, drug loading, and release. Pharm Res. 1992;9: 283–290. pmid:1614957 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 28. Haremaki T, Deglincerti A, Brivanlou AH. Huntingtin is required for ciliogenesis and neurogenesis during early Xenopus development. Dev Biol. Elsevier; 2015;408: 305–315. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 29. Vernon a. E. A single cdk inhibitor, p27Xic1, functions beyond cell cycle regulation to promote muscle differentiation in Xenopus. Development. 2003;130: 71–83. pmid:12441292 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 30. Stoick-Cooper CL, Weidinger G, Riehle KJ, Hubbert C, Major MB, Fausto N, et al. Distinct Wnt signaling pathways have opposing roles in appendage regeneration. Development. 2007;134: 479–489. pmid:17185322 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 31. Agha R, Ogawa R, Pietramaggiori G, Orgill DP. A Review of the Role of Mechanical Forces in Cutaneous Wound Healing. J Surg Res. Elsevier Inc; 2011;171: 700–708. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 32. Kramarenko EY, Philippova OE, Khokhlov AR. Polyelectrolyte networks as highly sensitive polymers. Polym Sci Ser C. 2006;48: 1–20. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 33. Rao N, Song F, Jhamb D, Wang M, Milner DJ, Price NM, et al. Proteomic analysis of fibroblastema formation in regenerating hind limbs of Xenopus laevis froglets and comparison to axolotl. BMC Dev Biol. 2014;14: 32. pmid:25063185 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 34. Chao EYS, Inoue N, Ripamonti U, Fenwick S. Biophysical stimulation of bone fracture repair, regeneration and remodelling. Eur Cells Mater. 2003;6: 72–85. papers://82E9EA27-E255-4A82-9E40-6DAC45A310F4/Paper/p632 View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 35. Agha R, Ogawa R, Pietramaggiori G, Orgill DP. A Review of the Role of Mechanical Forces in Cutaneous Wound Healing. J Surg Res. Elsevier Inc; 2011;171: 700–708. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 36. Laftah WA, Hashim S, Ibrahim AN. Polymer Hydrogels: A Review. Polym Plast Technol Eng. 2011;50: 1475–1486. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 37. Boudrant J, Legrand J. Bioprocess engineering. Process Biochemistry. 201045: 1757. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 38. Imoto T. Stabilization of protein. Cellular and Molecular Life Sciences. 1997. pp. 215–223. pmid:9104483
 
 - 39. Timasheff SN. Solvent stabilization of protein structure. Protein Stab Fold Theory Pract. 1996;379: 253–270. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 40. Kareska S. Factors Affecting Hydrogen Peroxidase Activity. Essai. 2010;7. Available: http://dc.cod.edu/essai/vol7/iss1/27 View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 41. Hudson EP, Eppler RK, Clark DS. Biocatalysis in semi-aqueous and nearly anhydrous conditions. Curr Opin Biotechnol. 2005;16: 637–643. pmid:16256329 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 42. Wiegand C, White R. Microdeformation in wound healing. Wound Repair Regen. 2013;21: 793–799. pmid:24134318 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 43. Lancerotto L, Orgill DP. Mechanoregulation of Angiogenesis in Wound Healing. Adv wound care. 2014;3: 626–634. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 44. Chin MS, Ogawa R, Lancerotto L, Pietramaggiori G, Schomacker KT, Mathews JC, et al. In vivo acceleration of skin growth using a servo-controlled stretching device. Tissue Eng Part C Methods. 2010;16: 397–405. pmid:19601702 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 45. Pufe T, Lemke A, Kurz B, Petersen W, Tillmann B, Grodzinsky AJ, et al. Mechanical overload induces VEGF in cartilage discs via hypoxia-inducible factor. Am J Pathol. American Society for Investigative Pathology; 2004;164: 185–192. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 46. Müller-Gerbl M, Schulte E, Putz R. The thickness of the calcified layer of articular cartilage: a function of the load supported? J Anat. 1987;154: 103–11. Available: http://www.pubmedcentral.nih.gov/articlerender.fcgi?artid=1261840&tool=pmcentrez&rendertype=abstract pmid:3446655 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 47. Endo T, Bryant S V, Gardiner DM. A stepwise model system for limb regeneration. Dev Biol. 2004;270: 135–145. pmid:15136146 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 48. Monaghan JR, Epp LG, Putta S, Page RB, Walker J a, Beachy CK, et al. Microarray and cDNA sequence analysis of transcription during nerve-dependent limb regeneration. BMC Biol. 2009;7: 1. pmid:19144100 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 49. Dawson Lindsay A., Simkin Jennifer, Sauque Michelle, Pela Maegan, Palkowski Teresa and M K. Analogous cellular contribution and healing mechanisms following digit amputation and phalangeal fracture in mice. Regeneration. 2016; View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 50. Santosh N, Windsor LJ, Mahmoudi BS, Li B, Zhang W, Chernoff E a, et al. Matrix metalloproteinase expression during blastema formation in regeneration-competent versus regeneration-deficient amphibian limbs. Dev Dyn. 2011;240: 1127–41. pmid:21128310 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 51. Skinner HCW, Nalbandian J. Tetracyclines and mineralized tissues: review and perspectives. Yale J Biol Med. 1975;48: 377–397. pmid:1210343 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 52. Yuehuei H. An K LM. Handbook of Histology Methods for Bone and Cartilage. New York: Springer Science & Business Media; 2003.
 
 - 53. Clément-Lacroix P, Ai M, Morvan F, Roman-Roman S, Vayssière B, Belleville C, et al. Lrp5-independent activation of Wnt signaling by lithium chloride increases bone formation and bone mass in mice. Proc Natl Acad Sci U S A. 2005;102: 17406–11. pmid:16293698 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 54. Schumacher M, Guennoun R, Mercier G, Désarnaud F, Lacor P, Bénavides J, et al. Progesterone synthesis and myelin formation in peripheral nerves. Brain Res Rev. 2001;37: 343–359. pmid:11744099 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 55. Coughlan DC, Quilty FP, Corrigan OI. Effect of drug physicochemical properties on swelling/deswelling kinetics and pulsatile drug release from thermoresponsive poly(N-isopropylacrylamide) hydrogels. J Control Release. 2004;98: 97–114. pmid:15245893 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 56. Ahadian S, Sadeghian RB, Salehi S, Ostrovidov S, Bae H, Ramalingam M, et al. Bioconjugated Hydrogels for Tissue Engineering and Regenerative Medicine. Bioconjug Chem. 2015; 150921142822007. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 57. Qiu Y, Park K. Environment-sensitive hydrogels for drug delivery. Adv Drug Deliv Rev. Elsevier B.V.; 2012;64: 49–60. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 ## Bibliography
 

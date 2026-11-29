@@ -146,50 +146,47 @@ All data are expressed as mean±s.d., with at least 3 biological replicates anal
 
 ## Bibliography
 
-- {{cite key="BIO031807C37" doi="10.1148/radiol.2016161584" pmid="27552432" text="Soares de Oliveira-Szejnfeld et al., 2016"}}
-- {{cite key="BIO031807C38" doi="10.1016/j.stem.2016.02.016" pmid="26952870" text="Tang et al., 2016"}}
-- {{cite key="BIO031807C11" doi="10.1016/j.stem.2016.04.014" pmid="27162029" text="Dang et al., 2016"}}
-- {{cite key="BIO031807C13" doi="10.1016/j.stem.2016.12.005" pmid="28132835" text="Gabriel et al., 2017"}}
-- {{cite key="BIO031807C14" doi="10.1126/science.aaf6116" pmid="27064148" text="Garcez et al., 2016"}}
-- {{cite key="BIO031807C22" doi="10.1016/j.stem.2016.07.019" pmid="27524440" text="Liang et al., 2016"}}
-- {{cite key="BIO031807C30" doi="10.1016/j.celrep.2016.08.038" pmid="27568284" text="Onorati et al., 2016"}}
-- {{cite key="BIO031807C23" doi="10.1161/CIRCRESAHA.116.309866" pmid="27650556" text="Liu et al., 2016"}}
-- {{cite key="BIO031807C1" doi="10.1016/j.chom.2016.09.006" pmid="27693308" text="Bayless et al., 2016"}}
-- {{cite key="BIO031807C10" doi="10.1038/nature18296" pmid="27279226" text="Cugola et al., 2016"}}
-- {{cite key="BIO031807C41" doi="10.1038/ncomms14575" pmid="28220786" text="Vermillion et al., 2017"}}
-- {{cite key="BIO031807C21" doi="10.1016/j.immuni.2017.02.012" pmid="28314593" text="Li et al., 2017"}}
-- {{cite key="BIO031807C20" doi="10.1016/j.stem.2016.10.017" pmid="27814481" text="Li et al., 2016"}}
-- {{cite key="BIO031807C26" doi="10.1016/j.cell.2016.05.008" pmid="27180225" text="Miner et al., 2016"}}
-- {{cite key="BIO031807C18" doi="10.1016/j.chom.2016.03.010" pmid="27066744" text="Lazear et al., 2016"}}
-- {{cite key="BIO031807C4" doi="10.1016/j.stemcr.2016.07.017" pmid="27569063" text="Cairns et al., 2016"}}
-- {{cite key="BIO031807C24" doi="10.1016/0736-5748(95)00010-E" pmid="7484217" text="Lundgren et al., 1995"}}
-- {{cite key="BIO031807C35" doi="10.1002/tera.1420190302" pmid="473080" text="Schneider et al., 1979"}}
-- {{cite key="BIO031807C44" doi="10.1186/s12861-015-0077-6" pmid="26208519" text="Zhou et al., 2015"}}
-- {{cite key="BIO031807C17" doi="10.1002/dvdy.24093" pmid="24357262" text="Kain et al., 2014"}}
-- {{cite key="BIO031807C2" doi="10.1124/jpet.115.227025" pmid="26432906" text="Bjornstad et al., 2015"}}
-- {{cite key="BIO031807C8" doi="10.1097/OGX.0000000000000236" pmid="26490164" text="Cordeiro et al., 2015"}}
-- {{cite key="BIO031807C5" doi="10.1016/S1473-3099(16)00095-5" pmid="26897108" text="Calvet et al., 2016"}}
-- {{cite key="BIO031807C43" doi="10.1038/nm.4184" pmid="27571349" text="Xu et al., 2016"}}
-- {{cite key="BIO031807C6" doi="10.1128/JVI.02154-14" pmid="25339777" text="Chai et al., 2015"}}
-- {{cite key="BIO031807C12" doi="10.1001/jamaophthalmol.2016.0267" pmid="26865554" text="de Paula Freitas et al., 2016"}}
-- {{cite key="BIO031807C16" text="Hayes et al., 1991"}}
-- {{cite key="BIO031807C19" text="Levy et al., 1940"}}
-- {{cite key="BIO031807C25" doi="10.1242/dev.072348" pmid="22434866" text="Mackenzie et al., 2012"}}
-- {{cite key="BIO031807C42" doi="10.1099/0022-1317-30-1-123" pmid="1245842" text="Way et al., 1976"}}
-- {{cite key="BIO031807C9" doi="10.1637/8829-040209-ResNote.1" pmid="20095164" text="Crespo et al., 2009"}}
-- {{cite key="BIO031807C15" doi="10.1089/scd.2016.0231" pmid="27627457" text="Goodfellow et al., 2016"}}
-- {{cite key="BIO031807C39" doi="10.1016/S0140-6736(16)00006-4" pmid="26775125" text="Ventura et al., 2016a"}}
-- {{cite key="BIO031807C40" doi="10.5935/0004-2749.20160002" pmid="26840156" text="Ventura et al., 2016b"}}
-- {{cite key="BIO031807C29" doi="10.1002/uog.15831" pmid="26731034" text="Oliveira Melo et al., 2016"}}
-- {{cite key="BIO031807C32" doi="10.1056/NEJMsr1604338" pmid="27074377" text="Rasmussen et al., 2016"}}
-- {{cite key="BIO031807C34" doi="10.1371/journal.pntd.0004517" pmid="26914330" text="Sarno et al., 2016"}}
-- {{cite key="BIO031807C36" doi="10.1242/dev.143768" pmid="27729407" text="Shao et al., 2016"}}
-- {{cite key="BIO031807C3" doi="10.3389/fpsyt.2012.00019" pmid="22457654" text="Bozzi et al., 2012"}}
-- {{cite key="BIO031807C7" doi="10.1016/j.neubiorev.2012.07.005" pmid="22841562" text="Coghlan et al., 2012"}}
-- {{cite key="BIO031807C31" doi="10.1016/j.molmed.2011.03.003" pmid="21514225" text="Ramamoorthi et al., 2011"}}
-- {{cite key="BIO031807C28" doi="10.1016/j.gep.2013.05.006" pmid="23727298" text="Ojeda et al., 2013"}}
-- {{cite key="BIO031807C27" doi="10.1038/npjvaccines.2016.21" pmid="29263859" text="Muthumani et al., 2016"}}
-- {{cite key="BIO031807C33" doi="10.1016/j.cell.2017.06.040" pmid="28708997" text="Richner et al., 2017"}}
-- {{cite key="BIO031807C12" doi="10.1001/jamaophthalmol.2016.0267" pmid="26865554" text="de et al., 2016"}}
-- {{cite key="BIO031807C29" doi="10.1002/uog.15831" pmid="26731034" text="Oliveira et al., 2016"}}
-- {{cite key="BIO031807C37" doi="10.1148/radiol.2016161584" pmid="27552432" text="Soares et al., 2016"}}
+- {{cite key="BIO031807C1" doi="10.1016/j.chom.2016.09.006" pmid="27693308" text="Bayless et al., 2016"}} Bayless, Greenberg, Swigut et al. (2016). Zika virus infection induces cranial neural crest cells to produce cytokines at levels detrimental for neurogenesis Cell Host Microbe
+- {{cite key="BIO031807C2" doi="10.1124/jpet.115.227025" pmid="26432906" text="Bjornstad et al., 2015"}} Bjornstad, Austdal, Roald et al. (2015). Cracking the egg: potential of the developing chicken as a model system for nonclinical safety studies of pharmaceuticals J. Pharmacol. Exp. Ther.
+- {{cite key="BIO031807C3" doi="10.3389/fpsyt.2012.00019" pmid="22457654" text="Bozzi et al., 2012"}} Bozzi, Casarosa, Caleo (2012). Epilepsy as a neurodevelopmental disorder Front. Psychiatry
+- {{cite key="BIO031807C4" doi="10.1016/j.stemcr.2016.07.017" pmid="27569063" text="Cairns et al., 2016"}} Cairns, Chwalek, Moore et al. (2016). Expandable and rapidly differentiating human induced neural stem cell lines for multiple tissue engineering applications Stem Cell Rep.
+- {{cite key="BIO031807C5" doi="10.1016/S1473-3099(16)00095-5" pmid="26897108" text="Calvet et al., 2016"}} Calvet, Aguiar, Melo et al. (2016). Detection and sequencing of Zika virus from amniotic fluid of fetuses with microcephaly in Brazil: a case study Lancet Infect. Dis.
+- {{cite key="BIO031807C6" doi="10.1128/JVI.02154-14" pmid="25339777" text="Chai et al., 2015"}} Chai, She, Huang et al. (2015). Expression of neuronal CXCL10 induced by rabies virus infection initiates infiltration of inflammatory cells, production of chemokines and cytokines, and enhancement of blood-brain barrier permeability J. Virol.
+- {{cite key="BIO031807C7" doi="10.1016/j.neubiorev.2012.07.005" pmid="22841562" text="Coghlan et al., 2012"}} Coghlan, Horder, Inkster et al. (2012). GABA system dysfunction in autism and related disorders: from synapse to symptoms Neurosci. Biobehav. Rev.
+- {{cite key="BIO031807C8" doi="10.1097/OGX.0000000000000236" pmid="26490164" text="Cordeiro et al., 2015"}} Cordeiro, Tsimis, Burd (2015). Infections and brain development Obstet. Gynecol. Surv.
+- {{cite key="BIO031807C9" doi="10.1637/8829-040209-ResNote.1" pmid="20095164" text="Crespo et al., 2009"}} Crespo, Shivaprasad, Franca et al. (2009). Isolation and distribution of West Nile virus in embryonated chicken eggs Avian Dis.
+- {{cite key="BIO031807C10" doi="10.1038/nature18296" pmid="27279226" text="Cugola et al., 2016"}} Cugola, Fernandes, Russo et al. (2016). The Brazilian Zika virus strain causes birth defects in experimental models Nature
+- {{cite key="BIO031807C11" doi="10.1016/j.stem.2016.04.014" pmid="27162029" text="Dang et al., 2016"}} Dang, Tiwari, Lichinchi et al. (2016). Zika virus depletes neural progenitors in human cerebral organoids through activation of the innate immune receptor TLR3 Cell Stem Cell
+- {{cite key="BIO031807C12" doi="10.1001/jamaophthalmol.2016.0267" pmid="26865554" text="de et al., 2016"}} de Paula Freitas, de Oliveira Dias, Prazeres et al. (2016). Ocular findings in infants with microcephaly associated with presumed Zika virus congenital infection in salvador, brazil JAMA Ophthalmol.
+- {{cite key="BIO031807C13" doi="10.1016/j.stem.2016.12.005" pmid="28132835" text="Gabriel et al., 2017"}} Gabriel, Ramani, Karow et al. (2017). Recent Zika virus isolates induce premature differentiation of neural progenitors in human brain organoids Cell Stem Cell
+- {{cite key="BIO031807C14" doi="10.1126/science.aaf6116" pmid="27064148" text="Garcez et al., 2016"}} Garcez, Loiola, Madeiro da Costa et al. (2016). Zika virus impairs growth in human neurospheres and brain organoids Science
+- {{cite key="BIO031807C15" doi="10.1089/scd.2016.0231" pmid="27627457" text="Goodfellow et al., 2016"}} Goodfellow, Tesla, Simchick et al. (2016). Zika virus induced mortality and microcephaly in chicken embryos Stem Cells Dev.
+- {{cite key="BIO031807C16" text="Hayes et al., 1991"}} Hayes, Laws (1991).  Handbook of Pesticide Toxicology
+- {{cite key="BIO031807C17" doi="10.1002/dvdy.24093" pmid="24357262" text="Kain et al., 2014"}} Kain, Miller, Jones-Paris et al. (2014). The chick embryo as an expanding experimental model for cancer and cardiovascular research Dev. Dyn.
+- {{cite key="BIO031807C18" doi="10.1016/j.chom.2016.03.010" pmid="27066744" text="Lazear et al., 2016"}} Lazear, Govero, Smith et al. (2016). A mouse model of Zika virus pathogenesis Cell Host Microbe
+- {{cite key="BIO031807C19" text="Levy et al., 1940"}} Levy, Palmer (1940). Chemistry of the chick embryo: II. weight, nitrogen, and dipeptidase accumulation J. Biol. Chem.
+- {{cite key="BIO031807C20" doi="10.1016/j.stem.2016.10.017" pmid="27814481" text="Li et al., 2016"}} Li, Xu, Ye et al. (2016). Zika virus disrupts neural progenitor development and leads to microcephaly in mice Cell Stem Cell
+- {{cite key="BIO031807C21" doi="10.1016/j.immuni.2017.02.012" pmid="28314593" text="Li et al., 2017"}} Li, Deng, Wang et al. (2017). 25-hydroxycholesterol protects host against Zika virus infection and its associated microcephaly in a mouse model Immunity
+- {{cite key="BIO031807C22" doi="10.1016/j.stem.2016.07.019" pmid="27524440" text="Liang et al., 2016"}} Liang, Luo, Zeng et al. (2016). Zika virus NS4A and NS4B proteins deregulate Akt-mTOR signaling in human fetal neural stem cells to inhibit neurogenesis and induce autophagy Cell Stem Cell
+- {{cite key="BIO031807C23" doi="10.1161/CIRCRESAHA.116.309866" pmid="27650556" text="Liu et al., 2016"}} Liu, DeLalio, Isakson et al. (2016). AXL-mediated productive infection of human endothelial cells by Zika virus Circ. Res.
+- {{cite key="BIO031807C24" doi="10.1016/0736-5748(95)00010-E" pmid="7484217" text="Lundgren et al., 1995"}} Lundgren, Mattsson, Johansson et al. (1995). Morphological and GABA-immunoreactive development of the embryonic chick telencephalon Int. J. Dev. Neurosci.
+- {{cite key="BIO031807C25" doi="10.1242/dev.072348" pmid="22434866" text="Mackenzie et al., 2012"}} Mackenzie, Ruhrberg (2012). Diverse roles for VEGF-A in the nervous system Development
+- {{cite key="BIO031807C26" doi="10.1016/j.cell.2016.05.008" pmid="27180225" text="Miner et al., 2016"}} Miner, Cao, Govero et al. (2016). Zika virus infection during pregnancy in mice causes placental damage and fetal demise Cell
+- {{cite key="BIO031807C27" doi="10.1038/npjvaccines.2016.21" pmid="29263859" text="Muthumani et al., 2016"}} Muthumani, Griffin, Agarwal et al. (2016). In vivo protection against ZIKV infection and pathogenesis through passive antibody transfer and active immunisation with a prMEnv DNA vaccine Npj Vaccines
+- {{cite key="BIO031807C28" doi="10.1016/j.gep.2013.05.006" pmid="23727298" text="Ojeda et al., 2013"}} Ojeda, Munjaal, Lwigale (2013). Expression of CXCL12 and CXCL14 during eye development in chick and mouse Gene Expr. Patterns
+- {{cite key="BIO031807C29" doi="10.1002/uog.15831" pmid="26731034" text="Oliveira et al., 2016"}} Oliveira Melo, Malinger, Ximenes et al. (2016). Zika virus intrauterine infection causes fetal brain abnormality and microcephaly: tip of the iceberg? Ultrasound Obstet. Gynecol.
+- {{cite key="BIO031807C30" doi="10.1016/j.celrep.2016.08.038" pmid="27568284" text="Onorati et al., 2016"}} Onorati, Li, Liu et al. (2016). Zika virus disrupts phospho-TBK1 localization and mitosis in human neuroepithelial stem cells and radial glia Cell Rep.
+- {{cite key="BIO031807C31" doi="10.1016/j.molmed.2011.03.003" pmid="21514225" text="Ramamoorthi et al., 2011"}} Ramamoorthi, Lin (2011). The contribution of GABAergic dysfunction to neurodevelopmental disorders Trends Mol. Med.
+- {{cite key="BIO031807C32" doi="10.1056/NEJMsr1604338" pmid="27074377" text="Rasmussen et al., 2016"}} Rasmussen, Jamieson, Honein et al. (2016). Zika virus and birth defects–reviewing the evidence for causality N. Engl. J. Med.
+- {{cite key="BIO031807C33" doi="10.1016/j.cell.2017.06.040" pmid="28708997" text="Richner et al., 2017"}} Richner, Jagger, Shan et al. (2017). Vaccine mediated protection against Zika virus-induced congenital disease Cell
+- {{cite key="BIO031807C34" doi="10.1371/journal.pntd.0004517" pmid="26914330" text="Sarno et al., 2016"}} Sarno, Sacramento, Khouri et al. (2016). Zika virus infection and stillbirths: a case of hydrops fetalis, hydranencephaly and fetal demise PLoS Negl. Trop. Dis.
+- {{cite key="BIO031807C35" doi="10.1002/tera.1420190302" pmid="473080" text="Schneider et al., 1979"}} Schneider, Norton (1979). Equivalent ages in rat, mouse and chick embryos Teratology
+- {{cite key="BIO031807C36" doi="10.1242/dev.143768" pmid="27729407" text="Shao et al., 2016"}} Shao, Herrlinger, Yang et al. (2016). Zika virus infection disrupts neurovascular development and results in postnatal microcephaly with brain damage Development
+- {{cite key="BIO031807C37" doi="10.1148/radiol.2016161584" pmid="27552432" text="Soares et al., 2016"}} Soares de Oliveira-Szejnfeld, Levine, Melo et al. (2016). Congenital brain abnormalities and Zika virus: what the radiologist can expect to see prenatally and postnatally Radiology
+- {{cite key="BIO031807C38" doi="10.1016/j.stem.2016.02.016" pmid="26952870" text="Tang et al., 2016"}} Tang, Hammack, Ogden et al. (2016). Zika virus infects human cortical neural progenitors and attenuates their growth Cell Stem Cell
+- {{cite key="BIO031807C39" doi="10.1016/S0140-6736(16)00006-4" pmid="26775125" text="Ventura et al., 2016a"}} Ventura, Maia, Bravo-Filho et al. (2016a). Zika virus in Brazil and macular atrophy in a child with microcephaly Lancet
+- {{cite key="BIO031807C40" doi="10.5935/0004-2749.20160002" pmid="26840156" text="Ventura et al., 2016b"}} Ventura, Maia, Ventura et al. (2016b). Ophthalmological findings in infants with microcephaly and presumable intra-uterus Zika virus infection Arq. Bras. Oftalmol.
+- {{cite key="BIO031807C41" doi="10.1038/ncomms14575" pmid="28220786" text="Vermillion et al., 2017"}} Vermillion, Lei, Shabi et al. (2017). Intrauterine Zika virus infection of pregnant immunocompetent mice models transplacental transmission and adverse perinatal outcomes Nat. Commun.
+- {{cite key="BIO031807C42" doi="10.1099/0022-1317-30-1-123" pmid="1245842" text="Way et al., 1976"}} Way, Bowen, Platt (1976). Comparative studies of some African arboviruses in cell culture and in mice J. Gen. Virol.
+- {{cite key="BIO031807C43" doi="10.1038/nm.4184" pmid="27571349" text="Xu et al., 2016"}} Xu, Lee, Wen et al. (2016). Identification of small-molecule inhibitors of Zika virus infection and induced neural cell death via a drug repurposing screen Nat. Med.
+- {{cite key="BIO031807C44" doi="10.1186/s12861-015-0077-6" pmid="26208519" text="Zhou et al., 2015"}} Zhou, Chen, Shan et al. (2015). Monitoring brain development of chick embryos in vivo using 3.0 T MRI: subdivision volume change and preliminary structural quantification using DTI BMC Dev. Biol.

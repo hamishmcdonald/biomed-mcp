@@ -144,74 +144,66 @@ Statistically significant differences between groups were determined by performi
 
 ## Bibliography
 
-- {{cite key="pone.0003737-Levin1" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" label="1" text="Levin, 2007"}}
-- {{cite key="pone.0003737-McCaig1" doi="10.1152/physrev.00020.2004" pmid="15987799" label="2" text="McCaig et al., 2005"}}
-- {{cite key="pone.0003737-Altizer1" doi="10.1002/dvdy.1158" pmid="11500976" label="3" text="Altizer et al., 2001"}}
-- {{cite key="pone.0003737-Nuccitelli1" doi="10.1093/oxfordjournals.rpd.a006375" pmid="14690282" label="9" text="Nuccitelli, 2003"}}
-- {{cite key="pone.0003737-Becker1" pmid="4503923" label="10" text="Becker et al., 1972"}}
-- {{cite key="pone.0003737-Smith1" doi="10.1111/j.1749-6632.1974.tb26816.x" pmid="4548335" label="12" text="Smith, 1974"}}
-- {{cite key="pone.0003737-Adams1" doi="10.1242/dev.02812" pmid="17329365" label="13" text="Adams et al., 2007"}}
-- {{cite key="pone.0003737-Putney1" doi="10.1074/jbc.M308099200" pmid="12947095" label="14" text="Putney et al., 2003"}}
-- {{cite key="pone.0003737-Erskine1" doi="10.1006/dbio.1995.1285" pmid="7556917" label="15" text="Erskine et al., 1995"}}
-- {{cite key="pone.0003737-Stewart1" doi="10.1006/dbio.1995.1286" pmid="7556918" label="18" text="Stewart et al., 1995"}}
-- {{cite key="pone.0003737-Zhao1" doi="10.1038/nature04925" pmid="16871217" label="19" text="Zhao et al., 2006"}}
-- {{cite key="pone.0003737-Song1" doi="10.1073/pnas.202235299" pmid="12368473" label="20" text="Song et al., 2002"}}
-- {{cite key="pone.0003737-Biagiotti1" doi="10.1634/stemcells.2004-0264" pmid="16100002" label="21" text="Biagiotti et al., 2006"}}
-- {{cite key="pone.0003737-VanKempen1" doi="10.1159/000074541" pmid="14586170" label="25" text="Van Kempen et al., 2003"}}
-- {{cite key="pone.0003737-Sun1" doi="10.1634/stemcells.2004-0316" pmid="16043459" label="28" text="Sun et al., 2005"}}
-- {{cite key="pone.0003737-Erdogan1" doi="10.1159/000087159" pmid="16043967" label="29" text="Erdogan et al., 2005"}}
-- {{cite key="pone.0003737-Avram1" doi="10.1016/j.jaad.2006.06.022" pmid="17317490" label="30" text="Avram et al., 2007"}}
-- {{cite key="pone.0003737-Spiegelman1" doi="10.2337/diabetes.47.4.507" pmid="9568680" label="31" text="Spiegelman, 1998"}}
-- {{cite key="pone.0003737-Chawla1" doi="10.1210/endo.135.2.8033830" pmid="8033830" label="32" text="Chawla et al., 1994"}}
-- {{cite key="pone.0003737-Tontonoz2" doi="10.1016/0959-437x(95)80025-5" pmid="8664544" label="34" text="Tontonoz et al., 1995"}}
-- {{cite key="pone.0003737-Schoonjans1" pmid="8895578" label="35" text="Schoonjans et al., 1996"}}
-- {{cite key="pone.0003737-Schoonjans2" doi="10.1016/0005-2760(96)00066-5" pmid="8695669" label="36" text="Schoonjans et al., 1996"}}
-- {{cite key="pone.0003737-Auwerx1" doi="10.3109/10408369209114602" pmid="1489519" label="37" text="Auwerx et al., 1992"}}
-- {{cite key="pone.0003737-ZurNieden1" doi="10.1046/j.1432-0436.2003.700602.x" pmid="12558600" label="38" text="Zur Nieden et al., 2003"}}
-- {{cite key="pone.0003737-Fisher1" pmid="2404984" label="39" text="Fisher et al., 1990"}}
-- {{cite key="pone.0003737-Hunter1" doi="10.1073/pnas.90.18.8562" pmid="8397409" label="40" text="Hunter et al., 1993"}}
-- {{cite key="pone.0003737-Hunter2" doi="10.1042/bj3020175" pmid="7915111" label="41" text="Hunter et al., 1994"}}
-- {{cite key="pone.0003737-Olszta1" label="42" text="Olszta et al., 2007"}}
-- {{cite key="pone.0003737-Binggeli1" doi="10.1016/s0022-5193(86)80209-0" pmid="2443763" label="43" text="Binggeli et al., 1986"}}
-- {{cite key="pone.0003737-Hoenicke1" doi="10.1016/s1053-2498(01)00307-2" pmid="11595566" label="44" text="Hoenicke et al., 2001"}}
-- {{cite key="pone.0003737-Xiong1" doi="10.1159/000211362" pmid="8688197" label="47" text="Xiong et al., 1995"}}
-- {{cite key="pone.0003737-Cone1" doi="10.1016/0022-5193(71)90042-7" pmid="5555269" label="48" text="Cone, 1971"}}
-- {{cite key="pone.0003737-Wonderlin1" doi="10.1007/s002329900135" pmid="8929284" label="50" text="Wonderlin et al., 1996"}}
-- {{cite key="pone.0003737-Arcangeli1" doi="10.1111/j.1460-9568.1997.tb01689.x" pmid="9517465" label="51" text="Arcangeli et al., 1997"}}
-- {{cite key="pone.0003737-Arcangeli2" pmid="10413451" label="52" text="Arcangeli et al., 1999"}}
-- {{cite key="pone.0003737-FischerLougheed1" doi="10.1083/jcb.153.4.677" pmid="11352930" label="53" text="Fischer-Lougheed et al., 2001"}}
-- {{cite key="pone.0003737-Liu1" doi="10.1111/j.1469-7793.1998.467bk.x" pmid="9705997" label="54" text="Liu et al., 1998"}}
-- {{cite key="pone.0003737-Konig1" doi="10.1074/jbc.M313932200" pmid="15084602" label="27" text="Konig et al., 2004"}}
-- {{cite key="pone.0003737-Cone3" doi="10.1159/000224545" pmid="5495918" label="55" text="Cone, 1970"}}
-- {{cite key="pone.0003737-Olivotto1" doi="10.1002/bies.950180612" pmid="8787537" label="56" text="Olivotto et al., 1996"}}
-- {{cite key="pone.0003737-Cone2" doi="10.1159/000224567" pmid="5148061" label="49" text="Cone et al., 1971"}}
-- {{cite key="pone.0003737-Altman1" doi="10.1096/fj.01-0656fje" pmid="11772952" label="57" text="Altman et al., 2002"}}
-- {{cite key="pone.0003737-Bustin1" doi="10.1677/jme.1.01755" pmid="15956331" label="58" text="Bustin et al., 2005"}}
-- {{cite key="pone.0003737-Nolan1" doi="10.1038/nprot.2006.236" pmid="17406449" label="60" text="Nolan et al., 2006"}}
-- {{cite key="pone.0003737-Mauney1" doi="10.1016/j.biomaterials.2007.08.017" pmid="17765303" label="61" text="Mauney et al., 2007"}}
-- {{cite key="pone.0003737-Meinel2" doi="10.1016/j.biomaterials.2006.05.021" pmid="16765437" label="63" text="Meinel et al., 2006"}}
-- {{cite key="pone.0003737-Levin1" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" label="1" text="Levin et al., 2007"}}
-- {{cite key="pone.0003737-Altizer2" doi="10.1002/jez.10141" pmid="12486807" label="4" text="Altizer et al., 2002"}}
-- {{cite key="pone.0003737-Borgens1" doi="10.1002/jez.1402440204" pmid="3430119" label="5" text="Borgens et al., 1987"}}
-- {{cite key="pone.0003737-Borgens2" doi="10.1073/pnas.74.10.4528" pmid="270701" label="6" text="Borgens et al., 1977"}}
-- {{cite key="pone.0003737-Borgens3" doi="10.1002/jez.1402090304" pmid="490133" label="7" text="Borgens et al., 1979"}}
-- {{cite key="pone.0003737-Jenkins1" doi="10.1006/dbio.1996.0216" pmid="8812127" label="8" text="Jenkins et al., 1996"}}
-- {{cite key="pone.0003737-Nuccitelli1" doi="10.1093/oxfordjournals.rpd.a006375" pmid="14690282" label="9" text="Nuccitelli et al., 2003"}}
-- {{cite key="pone.0003737-Borgens4" doi="10.1002/jez.1402000310" pmid="301554" label="11" text="Borgens et al., 1977"}}
-- {{cite key="pone.0003737-Smith1" doi="10.1111/j.1749-6632.1974.tb26816.x" pmid="4548335" label="12" text="Smith et al., 1974"}}
-- {{cite key="pone.0003737-McCaig2" label="16" text="McCaig et al., 1996"}}
-- {{cite key="pone.0003737-McCaig3" doi="10.1002/(SICI)1097-0177(200003)217:3<299::AID-DVDY8>3.0.CO;2-G" pmid="10741424" label="17" text="McCaig et al., 2000"}}
-- {{cite key="pone.0003737-Cai1" doi="10.1046/j.1471-4159.2003.02184.x" pmid="14675165" label="22" text="Cai et al., 2004"}}
-- {{cite key="pone.0003737-GersdorffKorsgaard1" doi="10.1007/s004240100625" pmid="11692262" label="23" text="Gersdorff et al., 2001"}}
-- {{cite key="pone.0003737-Heubach1" doi="10.1113/jphysiol.2003.055806" pmid="14578475" label="24" text="Heubach et al., 2004"}}
-- {{cite key="pone.0003737-VanKempen1" doi="10.1159/000074541" pmid="14586170" label="25" text="Van et al., 2003"}}
-- {{cite key="pone.0003737-Cho1" doi="10.1097/00001756-200208070-00020" pmid="12167771" label="26" text="Cho et al., 2002"}}
-- {{cite key="pone.0003737-Spiegelman1" doi="10.2337/diabetes.47.4.507" pmid="9568680" label="31" text="Spiegelman et al., 1998"}}
-- {{cite key="pone.0003737-Tontonoz1" doi="10.1101/gad.8.10.1224" pmid="7926726" label="33" text="Tontonoz et al., 1994"}}
-- {{cite key="pone.0003737-ZurNieden1" doi="10.1046/j.1432-0436.2003.700602.x" pmid="12558600" label="38" text="Zur et al., 2003"}}
-- {{cite key="pone.0003737-Lawson1" doi="10.1046/j.1523-1755.2000.00923.x" pmid="10720937" label="45" text="Lawson et al., 2000"}}
-- {{cite key="pone.0003737-NielsenKudsk1" pmid="8960816" label="46" text="Nielsen-Kudsk et al., 1996"}}
-- {{cite key="pone.0003737-Cone1" doi="10.1016/0022-5193(71)90042-7" pmid="5555269" label="48" text="Cone et al., 1971"}}
-- {{cite key="pone.0003737-Cone3" doi="10.1159/000224545" pmid="5495918" label="55" text="Cone et al., 1970"}}
-- {{cite key="pone.0003737-Giulietti1" doi="10.1006/meth.2001.1261" pmid="11846608" label="59" text="Giulietti et al., 2001"}}
-- {{cite key="pone.0003737-Meinel1" doi="10.1016/j.bone.2005.06.010" pmid="16140599" label="62" text="Meinel et al., 2005"}}
+- {{cite key="pone.0003737-Levin1" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" label="1" text="Levin et al., 2007"}} Levin (2007). Large-scale biophysics: ion flows and regeneration. Trends in Cell Biology
+- {{cite key="pone.0003737-McCaig1" doi="10.1152/physrev.00020.2004" pmid="15987799" label="2" text="McCaig et al., 2005"}} McCaig, Rajnicek, Song et al. (2005). Controlling cell behavior electrically: Current views and future potential. Physiological Reviews
+- {{cite key="pone.0003737-Altizer1" doi="10.1002/dvdy.1158" pmid="11500976" label="3" text="Altizer et al., 2001"}} Altizer, Moriarty, Bell et al. (2001). Endogenous electric current is associated with normal development of the vertebrate limb. Developmental Dynamics
+- {{cite key="pone.0003737-Altizer2" doi="10.1002/jez.10141" pmid="12486807" label="4" text="Altizer et al., 2002"}} Altizer, Stewart, Albertson et al. (2002). Skin flaps inhibit both the current of injury at the amputation surface and regeneration of that limb in newts. Journal of Experimental Zoology
+- {{cite key="pone.0003737-Borgens1" doi="10.1002/jez.1402440204" pmid="3430119" label="5" text="Borgens et al., 1987"}} Borgens, Callahan, Rouleau (1987). Anatomy of axolotl flank integument during limb bud development with special reference to a transcutaneous current predicting limb formation. Journal of Experimental Zoology
+- {{cite key="pone.0003737-Borgens2" doi="10.1073/pnas.74.10.4528" pmid="270701" label="6" text="Borgens et al., 1977"}} Borgens, Vanable, Jaffe (1977). Bioelectricity and regeneration: Large currents leave the stumps of regenerating newt limbs. Proceedings of the National Academy of Sciences of the United States of America
+- {{cite key="pone.0003737-Borgens3" doi="10.1002/jez.1402090304" pmid="490133" label="7" text="Borgens et al., 1979"}} Borgens, Vanable, Jaffe (1979). Reduction of sodium dependent stump currents disturbs urodele limb regeneration. Journal of Experimental Zoology
+- {{cite key="pone.0003737-Jenkins1" doi="10.1006/dbio.1996.0216" pmid="8812127" label="8" text="Jenkins et al., 1996"}} Jenkins, Duerstock, Borgens (1996). Reduction of the current of injury leaving the amputation inhibits limb regeneration in the red spotted newt. Developmental Biology
+- {{cite key="pone.0003737-Nuccitelli1" doi="10.1093/oxfordjournals.rpd.a006375" pmid="14690282" label="9" text="Nuccitelli et al., 2003"}} Nuccitelli (2003). Endogenous electric fields in embryos during development, regeneration and wound healing. Radiation Protection Dosimetry
+- {{cite key="pone.0003737-Becker1" pmid="4503923" label="10" text="Becker et al., 1972"}} Becker, Spadaro (1972). Electrical stimulation of partial limb regeneration in mammals. Bulletin of the New York Academy of Medicine: Journal of Urban Health
+- {{cite key="pone.0003737-Borgens4" doi="10.1002/jez.1402000310" pmid="301554" label="11" text="Borgens et al., 1977"}} Borgens, Vanable, Jaffe (1977). Bioelectricity and regeneration. I. Initiation of frog limb regeneration by minute currents. Journal of Experimental Zoology
+- {{cite key="pone.0003737-Smith1" doi="10.1111/j.1749-6632.1974.tb26816.x" pmid="4548335" label="12" text="Smith et al., 1974"}} Smith (1974). Effects of electrode placement on stimulation of adult frog limb regeneration. Annals of the New York Academy of Sciences
+- {{cite key="pone.0003737-Adams1" doi="10.1242/dev.02812" pmid="17329365" label="13" text="Adams et al., 2007"}} Adams, Masi, Levin (2007). H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development
+- {{cite key="pone.0003737-Putney1" doi="10.1074/jbc.M308099200" pmid="12947095" label="14" text="Putney et al., 2003"}} Putney, Barber (2003). Na-H Exchange-dependent Increase in Intracellular pH Times G2/M Entry and Transition. Journal of Biological Chemistry
+- {{cite key="pone.0003737-Erskine1" doi="10.1006/dbio.1995.1285" pmid="7556917" label="15" text="Erskine et al., 1995"}} Erskine, McCaig (1995). Growth cone neurotransmitter receptor activation modulates electric field-guided nerve growth. Developmental Biology
+- {{cite key="pone.0003737-McCaig2" label="16" text="McCaig et al., 1996"}} McCaig, Erskine, Anonymous (1996). Nerve growth and nerve guidance in a physiological electric field. Nerve Growth and Nerve Guidance
+- {{cite key="pone.0003737-McCaig3" doi="10.1002/(SICI)1097-0177(200003)217:3<299::AID-DVDY8>3.0.CO;2-G" pmid="10741424" label="17" text="McCaig et al., 2000"}} McCaig, Sangster, Stewart (2000). Neurotrophins enhance electric field-directed growth cone guidance and directed nerve branching. Developmental Dynamics
+- {{cite key="pone.0003737-Stewart1" doi="10.1006/dbio.1995.1286" pmid="7556918" label="18" text="Stewart et al., 1995"}} Stewart, Erskine, McCaig (1995). Calcium channel subtypes and intracellular calcium stores modulate electric field-stimulated and -oriented nerve growth. Developmental Biology
+- {{cite key="pone.0003737-Zhao1" doi="10.1038/nature04925" pmid="16871217" label="19" text="Zhao et al., 2006"}} Zhao, Song, Pu et al. (2006). Electrical signals control wound healing through phosphatidylinositol-3-OH kinase-γ and PTEN. Nature
+- {{cite key="pone.0003737-Song1" doi="10.1073/pnas.202235299" pmid="12368473" label="20" text="Song et al., 2002"}} Song, Zhao, Forrester et al. (2002). Electrical cues regulate the orientation and frequency of cell division and the rate of wound healing in vivo. Proceedings of the National Academy of Sciences of the United States of America
+- {{cite key="pone.0003737-Biagiotti1" doi="10.1634/stemcells.2004-0264" pmid="16100002" label="21" text="Biagiotti et al., 2006"}} Biagiotti, D'Amico, Marzi et al. (2006). Cell renewing in neuroblastoma: Electrophysiological and immunocytochemical characterization of stem cells and derivatives. Stem Cells
+- {{cite key="pone.0003737-Cai1" doi="10.1046/j.1471-4159.2003.02184.x" pmid="14675165" label="22" text="Cai et al., 2004"}} Cai, Cheng, Luo et al. (2004). Membrane properties of rat embryonic multipotent neural stem cells. Journal of Neurochemistry
+- {{cite key="pone.0003737-GersdorffKorsgaard1" doi="10.1007/s004240100625" pmid="11692262" label="23" text="Gersdorff et al., 2001"}} Gersdorff Korsgaard, Christophersen, Ahring et al. (2001). Identification of a novel voltage-gated Na+ channel rNav1.5a in the rat hippocampal progenitor stem cell line HiB5. Pflugers Archiv European Journal of Physiology
+- {{cite key="pone.0003737-Heubach1" doi="10.1113/jphysiol.2003.055806" pmid="14578475" label="24" text="Heubach et al., 2004"}} Heubach, Graf, Leutheuser et al. (2004). Electrophysiological properties of human mesenchymal stem cells. Journal of Physiology
+- {{cite key="pone.0003737-VanKempen1" doi="10.1159/000074541" pmid="14586170" label="25" text="Van et al., 2003"}} Van Kempen, Van Ginneken, De Grijs et al. (2003). Expression of the electrophysiological system during murine embryonic stem cell cardiac differentiation. Cellular Physiology and Biochemistry
+- {{cite key="pone.0003737-Cho1" doi="10.1097/00001756-200208070-00020" pmid="12167771" label="26" text="Cho et al., 2002"}} Cho, Bae, Choi et al. (2002). Human neural stem cells: Electrophysiological properties of voltage-gated ion channels. NeuroReport
+- {{cite key="pone.0003737-Konig1" doi="10.1074/jbc.M313932200" pmid="15084602" label="27" text="Konig et al., 2004"}} Konig, Hinard, Arnaudeau et al. (2004). Membrane hyperpolarization triggers myogenin and myocyte enhancer factor-2 expression during human myoblast differentiation. Journal of Biological Chemistry
+- {{cite key="pone.0003737-Sun1" doi="10.1634/stemcells.2004-0316" pmid="16043459" label="28" text="Sun et al., 2005"}} Sun, Buzanska, Domanska-Janik et al. (2005). Voltage-sensitive and ligand-gated channels in differentiating neural stem-like cells derived from the nonhematopoietic fraction of human umbilical cord blood. Stem Cells
+- {{cite key="pone.0003737-Erdogan1" doi="10.1159/000087159" pmid="16043967" label="29" text="Erdogan et al., 2005"}} Erdogan, Schaefer, Schaefer et al. (2005). Margatoxin inhibits VEGF-induced hyperpolarization, proliferation and nitric oxide production of human endothelial cells. Journal of Vascular Research
+- {{cite key="pone.0003737-Avram1" doi="10.1016/j.jaad.2006.06.022" pmid="17317490" label="30" text="Avram et al., 2007"}} Avram, Avram, James (2007). Subcutaneous fat in normal and diseased states. 3. Adipogenesis: From stem cell to fat cell. Journal of the American Academy of Dermatology
+- {{cite key="pone.0003737-Spiegelman1" doi="10.2337/diabetes.47.4.507" pmid="9568680" label="31" text="Spiegelman et al., 1998"}} Spiegelman (1998). PPAR-γ: Adipogenic regulator and thiazolidinedione receptor. Diabetes
+- {{cite key="pone.0003737-Chawla1" doi="10.1210/endo.135.2.8033830" pmid="8033830" label="32" text="Chawla et al., 1994"}} Chawla, Schwarz, Dimaculangan et al. (1994). Peroxisome proliferator-activated receptor (PPAR) γ: Adipose-predominant expression and induction early in adipocyte differentiation. Endocrinology
+- {{cite key="pone.0003737-Tontonoz1" doi="10.1101/gad.8.10.1224" pmid="7926726" label="33" text="Tontonoz et al., 1994"}} Tontonoz, Hu, Graves et al. (1994). mPPARγ2: Tissue-specific regulator of an adipocyte enhancer. Genes and Development
+- {{cite key="pone.0003737-Tontonoz2" doi="10.1016/0959-437x(95)80025-5" pmid="8664544" label="34" text="Tontonoz et al., 1995"}} Tontonoz, Hu, Spiegelman (1995). Regulation of adipocyte gene expression and differentiation by peroxisome proliferator activated receptor γ. Current Opinion in Genetics and Development
+- {{cite key="pone.0003737-Schoonjans1" pmid="8895578" label="35" text="Schoonjans et al., 1996"}} Schoonjans, Peinado-Onsurbe, Lefebvre et al. (1996). PPARα and PPARγ activators direct a distinct tissue-specific transcriptional response via a PPRE in the lipoprotein lipase gene. EMBO Journal
+- {{cite key="pone.0003737-Schoonjans2" doi="10.1016/0005-2760(96)00066-5" pmid="8695669" label="36" text="Schoonjans et al., 1996"}} Schoonjans, Staels, Auwerx (1996). The peroxisome proliferator activated receptors (PPARs) and their effects on lipid metabolism and adipocyte differentiation. Biochimica et Biophysica Acta-Lipids and Lipid Metabolism
+- {{cite key="pone.0003737-Auwerx1" doi="10.3109/10408369209114602" pmid="1489519" label="37" text="Auwerx et al., 1992"}} Auwerx, Leroy, Schoonjans (1992). Lipoprotein lipase: Recent contributions from molecular biology. Critical Reviews in Clinical Laboratory Sciences
+- {{cite key="pone.0003737-ZurNieden1" doi="10.1046/j.1432-0436.2003.700602.x" pmid="12558600" label="38" text="Zur et al., 2003"}} Zur Nieden, Kempka, Ahr (2003). In vitro differentiation of embryonic stem cells into mineralized osteoblasts. Differentiation
+- {{cite key="pone.0003737-Fisher1" pmid="2404984" label="39" text="Fisher et al., 1990"}} Fisher, McBride, Termine et al. (1990). Human bone sialoprotein. Deduced protein sequence and chromosomal localization. Journal of Biological Chemistry
+- {{cite key="pone.0003737-Hunter1" doi="10.1073/pnas.90.18.8562" pmid="8397409" label="40" text="Hunter et al., 1993"}} Hunter, Goldberg (1993). Nucleation of hydroxyapatite by bone sialoprotein. Proceedings of the National Academy of Sciences of the United States of America
+- {{cite key="pone.0003737-Hunter2" doi="10.1042/bj3020175" pmid="7915111" label="41" text="Hunter et al., 1994"}} Hunter, Goldberg (1994). Modulation of crystal formation by bone phosphoproteins: Role of glutamic acid-rich sequences in the nucleation of hydroxyapatite by bone sialoprotein. Biochemical Journal
+- {{cite key="pone.0003737-Olszta1" label="42" text="Olszta et al., 2007"}} Olszta, Cheng, Jee et al. (2007). Bone structure and formation: A new perspective. Materials Science and Engineering R: Reports
+- {{cite key="pone.0003737-Binggeli1" doi="10.1016/s0022-5193(86)80209-0" pmid="2443763" label="43" text="Binggeli et al., 1986"}} Binggeli, Weinstein (1986). Membrane potentials and sodium channels: Hypotheses for growth regulation and cancer formation based on changes in sodium channels and gap junctions. Journal of Theoretical Biology
+- {{cite key="pone.0003737-Hoenicke1" doi="10.1016/s1053-2498(01)00307-2" pmid="11595566" label="44" text="Hoenicke et al., 2001"}} Hoenicke, Damiano (2001). Superior 12-hour heart preservation with pinacidil hyperpolarizing solution compared to University of Wisconsin solution. Journal of Heart and Lung Transplantation
+- {{cite key="pone.0003737-Lawson1" doi="10.1046/j.1523-1755.2000.00923.x" pmid="10720937" label="45" text="Lawson et al., 2000"}} Lawson (2000). Potassium channel openers as potential therapeutic weapons in ion channel disease. Kidney International
+- {{cite key="pone.0003737-NielsenKudsk1" pmid="8960816" label="46" text="Nielsen-Kudsk et al., 1996"}} Nielsen-Kudsk (1996). Potassium channel modulation: A new drug principle for regulation of smooth muscle contractility. Studies on isolated airways and arteries. Danish Medical Bulletin
+- {{cite key="pone.0003737-Xiong1" doi="10.1159/000211362" pmid="8688197" label="47" text="Xiong et al., 1995"}} Xiong, Harmon (1995). Evidence that diazoxide promotes calcium influx in mouse keratinocyte cultures by membrane hyperpolarization. Skin Pharmacology
+- {{cite key="pone.0003737-Cone1" doi="10.1016/0022-5193(71)90042-7" pmid="5555269" label="48" text="Cone et al., 1971"}} Cone (1971). Unified theory on the basic mechanism of normal mitotic control and oncogenesis. Journal of Theoretical Biology
+- {{cite key="pone.0003737-Cone2" doi="10.1159/000224567" pmid="5148061" label="49" text="Cone et al., 1971"}} Cone, Tongier (1971). Control of somatic cell mitosis by simulated changes in the transmembrane potential level. Oncology
+- {{cite key="pone.0003737-Wonderlin1" doi="10.1007/s002329900135" pmid="8929284" label="50" text="Wonderlin et al., 1996"}} Wonderlin, Strobl (1996). Potassium channels, proliferation and G1 progression. Journal of Membrane Biology
+- {{cite key="pone.0003737-Arcangeli1" doi="10.1111/j.1460-9568.1997.tb01689.x" pmid="9517465" label="51" text="Arcangeli et al., 1997"}} Arcangeli, Rosati, Cherubini et al. (1997). HERG- and IRK-like inward rectifier currents are sequentially expressed during neuronal development of neural crest cells and their derivatives. European Journal of Neuroscience
+- {{cite key="pone.0003737-Arcangeli2" pmid="10413451" label="52" text="Arcangeli et al., 1999"}} Arcangeli, Rosati, Crociani et al. (1999). Modulation of HERG current and herg gene expression during retinoic acid treatment of human neuroblastoma cells: Potentiating effects of BDNF. Journal of Neurobiology
+- {{cite key="pone.0003737-FischerLougheed1" doi="10.1083/jcb.153.4.677" pmid="11352930" label="53" text="Fischer-Lougheed et al., 2001"}} Fischer-Lougheed, Liu, Espinos et al. (2001). Human myoblast fusion requires expression of functional inward rectifier Kir2.1 channels. Journal of Cell Biology
+- {{cite key="pone.0003737-Liu1" doi="10.1111/j.1469-7793.1998.467bk.x" pmid="9705997" label="54" text="Liu et al., 1998"}} Liu, Bijlenga, Fischer-Lougheed et al. (1998). Role of an inward rectifier K+ current and of hyperpolarization in human myoblast fusion. Journal of Physiology
+- {{cite key="pone.0003737-Cone3" doi="10.1159/000224545" pmid="5495918" label="55" text="Cone et al., 1970"}} Cone (1970). Variation of the transmembrane potential level as a basic mechanism of mitosis control. Oncology
+- {{cite key="pone.0003737-Olivotto1" doi="10.1002/bies.950180612" pmid="8787537" label="56" text="Olivotto et al., 1996"}} Olivotto, Arcangeli, Carla et al. (1996). Electric fields at the plasma membrane level: A neglected element in the mechanisms of cell signalling. BioEssays
+- {{cite key="pone.0003737-Altman1" doi="10.1096/fj.01-0656fje" pmid="11772952" label="57" text="Altman et al., 2002"}} Altman, Horan, Martin et al. (2002). Cell differentiation by mechanical stress. The FASEB journal : official publication of the Federation of American Societies for Experimental Biology
+- {{cite key="pone.0003737-Bustin1" doi="10.1677/jme.1.01755" pmid="15956331" label="58" text="Bustin et al., 2005"}} Bustin, Benes, Nolan et al. (2005). Quantitative real-time RT-PCR-A perspective. Journal of Molecular Endocrinology
+- {{cite key="pone.0003737-Giulietti1" doi="10.1006/meth.2001.1261" pmid="11846608" label="59" text="Giulietti et al., 2001"}} Giulietti, Overbergh, Valckx et al. (2001). An overview of real-time quantitative PCR: Applications to quantify cytokine gene expression. Methods
+- {{cite key="pone.0003737-Nolan1" doi="10.1038/nprot.2006.236" pmid="17406449" label="60" text="Nolan et al., 2006"}} Nolan, Hands, Bustin (2006). Quantification of mRNA using real-time RT-PCR. Nature Protocols
+- {{cite key="pone.0003737-Mauney1" doi="10.1016/j.biomaterials.2007.08.017" pmid="17765303" label="61" text="Mauney et al., 2007"}} Mauney, Nguyen, Gillen et al. (2007). Engineering adipose-like tissue in vitro and in vivo utilizing human bone marrow and adipose-derived mesenchymal stem cells with silk fibroin 3D scaffolds. Biomaterials
+- {{cite key="pone.0003737-Meinel1" doi="10.1016/j.bone.2005.06.010" pmid="16140599" label="62" text="Meinel et al., 2005"}} Meinel, Fajardo, Hofmann et al. (2005). Silk implants for the healing of critical size bone defects. Bone
+- {{cite key="pone.0003737-Meinel2" doi="10.1016/j.biomaterials.2006.05.021" pmid="16765437" label="63" text="Meinel et al., 2006"}} Meinel, Hofmann, Betz et al. (2006). Osteogenesis by human mesenchymal stem cells cultured on silk biomaterials: Comparison of adenovirus mediated gene transfer and protein delivery of BMP-2. Biomaterials

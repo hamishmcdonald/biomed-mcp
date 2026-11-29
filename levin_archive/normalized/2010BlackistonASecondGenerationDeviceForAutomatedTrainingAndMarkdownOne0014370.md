@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2010BlackistonASecondGenerationDeviceForAutom
 quality: "ok"
 quality_reasons: ""
 ---
-
 # A second-generation device for automated training and quantitative behavior analyses of molecularly-tractable model organisms , PLoS One , 5(12): e14370
 
 ## Abstract
@@ -41,10 +40,6 @@ Several commercial efforts have attempted to fill the gap. The most popular off-
 
 A variety of custom software has also been developed for specific tasks, including tracking multiple organisms that cross paths or following individuals in three-dimensional space [39] , [40] . However, all existing commercially-available systems lack a key feature: the ability to perform automated training and learning tasks in real time. To address a more complete repertoire of questions about behavior (as well as perform screens of mutations or drugs that affect learning and memory), it is necessary to be able to perform operant conditioning as well as simpler associative learning. Operant (instrumental) conditioning requires that a system not only be able to track multiple individuals in parallel but must also give immediate individual feedback to each organism based on behavior. For example, if lights or shock are used as training stimuli in a task where an animal is taught to avoid a moving light or stay in a particular region of the dish, they must be executed in real time in response to the potentially different actions of each individual, and the stimuli must be insulated from all surrounding members undergoing training. Table 1 lists the rich variety of behavioral paradigms and illustrates which are and are not possible using current commercial systems.
 
-- PNG larger image
-
-- TIFF original image
-
 {{cite key="10.1371/journal.pone.0014370.t001" doi="10.1371/journal.pone.0014370.t001" text="10.1371/journal.pone.0014370.t001"}}
 
 While salesmen generally tell customers that, for example, “shock effectors could easily be added” to their system, the reality is that numerous engineering, fabrication, and software issues must be overcome in order to adapt an existing tracking system and enable it to give positive and negative feedback to each animal in real time. Moreover, the various requirements are highly interdependent, and multiple cost-feature tradeoffs have to be managed. It is difficult for an investigator who wants to perform behavioral experiments to test numerous choices of cameras, lenses, electrodes, and other components. Creating individual animal chambers (amenable to differential light levels and spatially-homogenous shock with no “special points” due to electrodes breaking radial symmetry of the dish) and modifying software to control them at high speeds in real time is a very difficult task.
@@ -65,10 +60,6 @@ We built a system that can be readily applied to studies in Xenopus , planaria, 
 
 The automated behavior machine consists of a multi-channel experiment environment that is comprised of modules, with each module containing three experimental channels. The system is connected to a single PC running Microsoft Windows™, and the top-level system schematic is shown in Fig. 1A . A single channel is fundamentally a Skinner Chamber, in which one animal receives stimuli, is observed, and is given feedback in the form of light and/or weak electric shock. Our current system has four banks of 3 modules (12 units total), although additional banks can be readily added for higher throughput. The modules are mounted in an aluminum frame, bolted in place, and raised off the ground for ease of access. Each bank of channels contains three Petri-Dish holders (designed to snugly fit standard 6 cm Petri Dishes), three Machine Vision Cameras (Insight-Micro 1400, Cognex Corporation, Natick MA) and three channels of control electronics ( Fig. 1B,C ).
 
-- PNG larger image
-
-- TIFF original image
-
 The system consists of a bank of individual cells connected to controllers, with the whole device running an embedded Linux system and communicating with a master PC computer via Ethernet networking. Panel ( A ) shows the top-level system architecture. The components are as follows. Training Apparatus Controller Gateway Device (TACGWD) and MNIC/MCM Device: The TACGWD acts as the logical TCP/IP interface between the host PC, MV Cameras, and all excitation related electronics. (The PoE Switch is the physical layer interface). Machine Vision Cameras (MV Cameras): The Machine Vision (MV) Cameras provide image acquisition and image processing functionality to determine the organism coordinates, size and other parameters related to the organism geometry. Channel Control Modules (CCM): The CCMs provide demultiplexing for excitation related communications between the TACGWD/MNIC and the ECMS. (I.E., each CCM interprets addressed multi-drop network commands for it's corresponding ECM channel). Excitation Control Module (ECM): The ECMs execute excitation-related commands from the CCM and provide control signaling to SCM and ICM hardware accordingly. The SCM and ICM contain no MCUs, so all firmware functionality resides in the ECM. Shock Control Module (SCM): The SCM provides a voltage controlled current source and 6 half-H bridge networks. Together these circuits generate a rotating AC current to drive the 6 electrodes in the Electrode Holder Assembly. Illumination Control Module (ICM): The ICM provides 4 quadrants of blue Negative Reinforcement (NR) Illumination and 4 quadrants of red Back-Ground (BG) illumination. ( B ) The general design includes an illumination head with four quadrants, containing blue and red LED's in each, that illuminates a petri-dish from above. Within each petri dish is a 12-sided electrode holder, hexagonal in design, that can deliver electric shock to the dish based on organism behavior. Below the dish is a red bypass filter (to remove all light except for red, simplifying background subtraction) and an individual camera which records video for each channel. Video feeds and electrical connections from the illumination head and electrode holder run behind the physical device and are processed/controlled by a separate electronics rack, which is in turn connected to a PC for control by the user. ( C ) The physical device is composed of 4 separate banks each containing 3 channels, for a total of 12 testing environments, and is raised off the floor for ease of access. ( D ) A close up of an open bank of channels reveals the illumination head with dividers, electrode holders, petri dishes. The connection running to the electronics rack can be seen in the background. The basic workflow is shown in ( E ). After loading the animals and setting up trial parameters on the master PC, the device runs (in parallel, for each dish independently) a cycle consisting of altering dish conditions (if needed), ascertaining coordinates of centroid of each animal, determining which animals' dish conditions are to be changed based on the trial type (e.g., shock applied as punishment, or lights turned off as reward), and writing current state data to log file. At the end, special scripts process all of the data and produce numerous statistics characterizing the behavior of each channel's subject.
 
 The system consists of a bank of individual cells connected to controllers, with the whole device running an embedded Linux system and communicating with a master PC computer via Ethernet networking. Panel ( A ) shows the top-level system architecture. The components are as follows. Training Apparatus Controller Gateway Device (TACGWD) and MNIC/MCM Device: The TACGWD acts as the logical TCP/IP interface between the host PC, MV Cameras, and all excitation related electronics. (The PoE Switch is the physical layer interface). Machine Vision Cameras (MV Cameras): The Machine Vision (MV) Cameras provide image acquisition and image processing functionality to determine the organism coordinates, size and other parameters related to the organism geometry. Channel Control Modules (CCM): The CCMs provide demultiplexing for excitation related communications between the TACGWD/MNIC and the ECMS. (I.E., each CCM interprets addressed multi-drop network commands for it's corresponding ECM channel). Excitation Control Module (ECM): The ECMs execute excitation-related commands from the CCM and provide control signaling to SCM and ICM hardware accordingly. The SCM and ICM contain no MCUs, so all firmware functionality resides in the ECM. Shock Control Module (SCM): The SCM provides a voltage controlled current source and 6 half-H bridge networks. Together these circuits generate a rotating AC current to drive the 6 electrodes in the Electrode Holder Assembly. Illumination Control Module (ICM): The ICM provides 4 quadrants of blue Negative Reinforcement (NR) Illumination and 4 quadrants of red Back-Ground (BG) illumination. ( B ) The general design includes an illumination head with four quadrants, containing blue and red LED's in each, that illuminates a petri-dish from above. Within each petri dish is a 12-sided electrode holder, hexagonal in design, that can deliver electric shock to the dish based on organism behavior. Below the dish is a red bypass filter (to remove all light except for red, simplifying background subtraction) and an individual camera which records video for each channel. Video feeds and electrical connections from the illumination head and electrode holder run behind the physical device and are processed/controlled by a separate electronics rack, which is in turn connected to a PC for control by the user. ( C ) The physical device is composed of 4 separate banks each containing 3 channels, for a total of 12 testing environments, and is raised off the floor for ease of access. ( D ) A close up of an open bank of channels reveals the illumination head with dividers, electrode holders, petri dishes. The connection running to the electronics rack can be seen in the background. The basic workflow is shown in ( E ). After loading the animals and setting up trial parameters on the master PC, the device runs (in parallel, for each dish independently) a cycle consisting of altering dish conditions (if needed), ascertaining coordinates of centroid of each animal, determining which animals' dish conditions are to be changed based on the trial type (e.g., shock applied as punishment, or lights turned off as reward), and writing current state data to log file. At the end, special scripts process all of the data and produce numerous statistics characterizing the behavior of each channel's subject.
@@ -79,10 +70,6 @@ Each Petri-dish is illuminated by an Illumination Control Module (ICM) that sits
 
 The workflow is shown in Fig. 1E . In a front-end application running on a PC (see Figure 2 for a sample of the graphical user interface), the user describes a set of stimuli and a set of outcomes that will occur if the animal behaves in specific ways. The user interface is flexible, so that almost any conceivable relationship between lights and position of the animal can cause a change in light conditions or a mild electric shock. Thus for example, the user can select for a single lit quadrant out of four, and shock the animal if it does not stay within it; if the lit quadrant moves every so often, the animal is trained continually across days, with no intervention on the part of the experimenter, to follow the moving light. Pauses, yoked controls, and many complex variants of this can be accommodated. Samples of types of trials that can be performed are in Table 1 .
 
-- PNG larger image
-
-- TIFF original image
-
 Through this interface, the user defines the trial to be performed. Observation-only trials (useful to characterize behavior of mutants or pharmacologically-altered individuals) can be run simply by leaving out any shock or light feedback to the animals. In this example, the GUI is programmed for a planarian phototaxis trial as describe in Fig. 5 . Notable features of this GUI include: (1) e-mail notification, both after a successful trial ends and immediately if a serious problem occurs during the trial; (2) yoked control mode can be indicated for half of the device chambers (the 6 even or odd channels); (3) light punishment can be associated with a specific position of the animal -4 quadrants can be set to yes (Y) or no (N) with specific distances from the edge or center or with general movement (speed), and the electric shock conditions can be set similarly (independently); (4) blue light illumination in different intensities can be set as background or punishment for each one of the quadrants; and (5) data quality threshold filter can detect abnormal animal movements like jumps of a large distance in a short time that may indicate a tracking problem. The threshold setting 0–1 will determine when punishment should be stopped in order to prevent false training.
 
 Through this interface, the user defines the trial to be performed. Observation-only trials (useful to characterize behavior of mutants or pharmacologically-altered individuals) can be run simply by leaving out any shock or light feedback to the animals. In this example, the GUI is programmed for a planarian phototaxis trial as describe in Fig. 5 . Notable features of this GUI include: (1) e-mail notification, both after a successful trial ends and immediately if a serious problem occurs during the trial; (2) yoked control mode can be indicated for half of the device chambers (the 6 even or odd channels); (3) light punishment can be associated with a specific position of the animal -4 quadrants can be set to yes (Y) or no (N) with specific distances from the edge or center or with general movement (speed), and the electric shock conditions can be set similarly (independently); (4) blue light illumination in different intensities can be set as background or punishment for each one of the quadrants; and (5) data quality threshold filter can detect abnormal animal movements like jumps of a large distance in a short time that may indicate a tracking problem. The threshold setting 0–1 will determine when punishment should be stopped in order to prevent false training.
@@ -92,10 +79,6 @@ Through this interface, the user defines the trial to be performed. Observation-
 Once the parameters of the trial are set and the animals loaded into the machine, the trial begins. Its progress can be monitored on the PC, but it runs unattended, continuously providing stimuli as instructed, observing the position of the animals, changing the light/shock as needed, and recording all of the data in a logfile. An email is sent at the completion of the trial. At this point, the dataset is processed using a custom Excel™ script, which identifies any irregularities (e.g., instances of failed tracking) and produces summary statistics on all of the main characteristics of the experiment. The dataset also contains tracking information as QuickTime movies (so that specific behaviors in any channel can be re-analyzed by hand), as well as static curiosity maps (pseudocolored occupancy plots showing at a glance where each animal spent most of its time during an entire trial).
 
 Software allows light to be controlled in individual quadrants ( Fig. 3A shows the efficiency of the top-mounted divider in establishing distinct light and dark quadrants). Red light is always used as background illumination and is typically set homogonously between all quadrants, while blue lights are turned on as a training or punishment stimulus. A red filter (632 nm narrowband) rests just above each camera effectively removing any blue light from the video feed, even though it is perceived by the animals clearly. This allows the camera to be sensitive to subtle changes in shadow (e.g., a planarian moving along the dish's edge) despite large variations in overall light levels perceived by the animals in different quadrants and dishes. The use of two different colors was driven by the need of the camera to be able to see animals without providing an unpleasant environment for organisms that are negatively phototactic. For example, planaria generally avoid light [103] , but have very low sensitivity to light in the red range of the spectrum [104] .
-
-- PNG larger image
-
-- TIFF original image
 
 (A) A divider extends vertically from the LED assembly (without touching the water in the dish) and provides for excellent separation between light and dark quadrants (minimal light leakage). ( A' ) The electrode assembly is composed of a round insert composed of white delrin, 6 iridium oxide-coated titanium electrodes, and control electronics. The width and height of the insert were designed for a snug fit with the walls and base of the petri-dishes used in experiments, to ensure planarians could not exit the testing environment from below. When shocks are issued to a given dish holder, two adjacent posts send and receive shock from the two opposite posts at an AC frequency specified by the user. Every 8 ms the source and sink electrodes rotate to the right, with a complete rotation occurring in 48 ms (the shortest shock that can be delivered). To ensure that animals received a nearly identical shock regardless of their position or orientation, finite element analysis was used to model the J field. While there are six physical electrodes, only 4 poles are shown in the model analyses (panels B–D) because only four are active during any given shock pulse. ( B ) A conventional 2-electrode design has a highly anisotropic field density, with hot spots near the electrodes and a defined polarity that will affect animals differently depending on their orientation with respect to the positive and negative poles, and the line connecting them. ( C ) A six-electrode design does better, but exhibits some dead spots as well as hot spots around the edge. ( D ) Much better homogeneity is obtained by using a 6-electrode design in which the electrodes take turns being the positive and negative pole. In this scheme, 82% of the dish area has a current density within 30% of the mean.
 
@@ -147,10 +130,6 @@ The work was performed in 3 phases. First, a single-channel prototype was create
 
 A goal of all automated behavior analysis systems is to be able to rapidly screen basic behaviors of organisms, including preferences for locations, lighting conditions, and general activity levels. A useful feature for analysis of trial data is the “curiosity plot,” a pseudocolored heatmap showing the relative frequency of occupancy for each position in the dish. To illustrate, a 14-day-old Xenopus tadpole was placed in the device with the top half of the dish illuminated with red light and the bottom half of the dish illuminated with blue light ( Fig. 4A ). The curiosity plot software reads in the position of the tadpole over the 30 minute trial and places a blue spot (size determined by user) on a map of the dish for each timepoint. Where dots overlap (indicating multiple visits to this location by the animal during the trial), the color increases in intensity, from blue to green, yellow, then red. The output shows that over the course of a 30 minute trial the tadpole spends the majority of the time at the edges of the dish with no obvious preference or blue or red illuminated halves ( Fig. 4B ). To screen for effective levels of shock (those that illicit a behavioral response but do not injure or kill the organism over long periods of exposure) in different organisms, heat plots can be used to determine if tadpoles avoid quadrants that are punished. Tadpoles receiving a 1.4 mA shock when located in the blue half of the dish quickly learn to spend the majority of their time on the non-punished red side ( Fig. 4C ). Heat plots can be generated within minutes of trial completion and provide a convenient way to evaluate light preference as well as responses to varying intensities and durations of shock.
 
-- PNG larger image
-
-- TIFF original image
-
 ( A ) Different quadrants of the dish can be set with varying light conditions (color and brightness), for instance half of the dish in red light and the other half in blue light. ( B ) Curiosity plots demonstrate overall preference for both light color and dish location (such as the edge or center of the dish), as illustrated by trials showing that tadpoles have no preference for either red or blue light. ( C ) When tadpoles receive a 1.4 mA electric shock under blue light, individuals now spend almost all of their time under the red illuminated half of the dish. Higher intensity of color (red) in heat plot indicates more time spent in that location.
 
 ( A ) Different quadrants of the dish can be set with varying light conditions (color and brightness), for instance half of the dish in red light and the other half in blue light. ( B ) Curiosity plots demonstrate overall preference for both light color and dish location (such as the edge or center of the dish), as illustrated by trials showing that tadpoles have no preference for either red or blue light. ( C ) When tadpoles receive a 1.4 mA electric shock under blue light, individuals now spend almost all of their time under the red illuminated half of the dish. Higher intensity of color (red) in heat plot indicates more time spent in that location.
@@ -164,10 +143,6 @@ Here we describe preliminary studies characterizing suitable planaria species fo
 In each of the experiment trials, we utilized the device to track locomotor and exploration behavior, as well as light preference, of 12 planarians simultaneously. A total of 24 worms from each species (0.5–1 cm in length) were tested in 4 separate trials (results are displayed as the average of the entire group for each species). Each trial lasted 122 minutes. During the initial 2 minutes, the environment was illuminated with a homogenous red light background. Following this initial period, one half of the training environment was illuminated with blue light and the other half remained red. After one hour the illumination halves were swapped.
 
 The results show that both species prefer red background illumination over blue ( Fig. 5 ). At the end of the first two minutes of the trial (where the whole environment was illuminated with red light), the worms were found scattered uniformly ( Fig. 5A,B , starting state). Shortly after half of the dish was illuminated with the blue light, worms started moving from the blue light to the half illuminated with red light; at the end of the first hour most worms (23 out of 24) from each group were located in the red half. Examination of the last 10 minutes of the first hour reveal that both species spent approximately 95% of their time in the red illuminated half ( Fig. 5,A,B ). After the illumination quadrants were exchanged, the D. japonica worms slowly moved to the red half, however the majority of the S. mediterranea worms stayed in their original locale— previously illuminated with red but now illuminated with blue ( Fig. 5 .A,B). At the end of the second hour, 13/24 D. japonica but only 2/24 S. mediterranea were found in the red illuminated half (as a group, D. japonica spent 55% of the time in the red half while S. mediterranea spent only 8.17% during the last 10 minutes of the trial, Fig. 5 A,B ).
-
-- PNG larger image
-
-- TIFF original image
 
 During the trial one half of the training environment was illuminated with blue light and the other half with red. After one hour, illumination quadrants were exchanged so that the red half was now blue and vice versa (see arrow A–D). ( A,B ) Preference to light, the histograms summarize the percentage of time spent by the overall worms from each species ( S. mediterranea in A and D. japonica in B ) stayed in the red or blue illuminated half. Each category bar represents an average of 10 minutes, except for the first category (see arrow) that indicates the initial position of the worms just before the start of the trial, when all dish quadrants were illuminated by red light. Both species preferred the red light and were located in this half by the end of the exploratory phase (n = 23/24 D. japonica , n = 23/24 and S. mediterranea respectively); afterwards, they quit moving and settled down. Reversing the color light in each half induced just some of the subjects (13/24 of D. japonica but only 2/24 of S. mediterranea ) to move into the red illuminated half. ( C ) Comparing movement rates and ( D ) explored area, both species demonstrated an exploratory phase, after which movement rates and exploration dropped to low levels. D. japonica (red triangles) showed significantly greater average speed and area explored than did S. mediterranea (black triangles). ( E for S. mediterranea , F for D. japonica ) Occupancy maps enable the ready evaluation of overall positional trends during trials. The plots generated from the behavioral data of the most active worm from each species during the first hour of the trial are shown. The red illuminated half is up in E and down in F, both indicating a preference for red over blue light as well as for the edge of the dish.
 
@@ -185,10 +160,6 @@ Applicability of the system to a range of aquatic organisms enables comparisons 
 
 The data reveal that while Xenopus tadpoles showed no preference for either color light, spending roughly half of the time in both blue and red halves, zebrafish spent approximately 70% of the time under the blue light ( Fig. 6A , t test p = 0.032). In addition, zebrafish also appeared more active, moving around the dish at greater speeds than the tadpoles during the course of the 30 minute evaluation ( Fig. 6B ). Interestingly both organisms showed a 15–20 minute exploratory phase during the beginning of the trial, with movement rates starting high while the tadpoles and fry adjusted to the training environment. After this initial period, movement rates remained steady (up to 2 hours of evaluation, data not shown).
 
-- PNG larger image
-
-- TIFF original image
-
 Tadpoles and fry were placed in the device with one half of each testing environment illuminated with red light and the other half illuminated with blue light. Images were recorded at 10 frames per second to accurately measure the movement rates of each organism. ( A ) Over a 30 minute initial preference trial, Xenopus tadpoles showed no preference for either blue or red light, while Danio fry spent more of their time under blue light. ( B ) Comparing movement rates, both organisms demonstrated a 15–20 minute exploratory phase, after which movement rates became stable, with zebrafish showing a greater average speed than Xenopus . N = 9, 12 for Danio and Xenopus respectively, error bars indicate ±1 SEM.
 
 Tadpoles and fry were placed in the device with one half of each testing environment illuminated with red light and the other half illuminated with blue light. Images were recorded at 10 frames per second to accurately measure the movement rates of each organism. ( A ) Over a 30 minute initial preference trial, Xenopus tadpoles showed no preference for either blue or red light, while Danio fry spent more of their time under blue light. ( B ) Comparing movement rates, both organisms demonstrated a 15–20 minute exploratory phase, after which movement rates became stable, with zebrafish showing a greater average speed than Xenopus . N = 9, 12 for Danio and Xenopus respectively, error bars indicate ±1 SEM.
@@ -202,10 +173,6 @@ While zebrafish have been shown to be good learners in classical conditioning ex
 The training phase proceeded exactly as did the initial preference evaluation, with the exception of a 1.2 mA AC shock being delivered if the tadpole was in the low intensity red half of the dish, thus conditioning the organism to stay under the blue light. The light was rotated 90° clockwise every 10 minutes during the trial to prevent tadpoles remaining motionless in the red half of the dish without actually experiencing an electric shock, and thus only appearing to learn. During this phase, four identical training sessions of 30 minutes were executed, separated by 90 minute rest periods where the entire dish was illuminated with blue light. Following the final 90 minute rest session, tadpoles were tested for light preference with the exact same setup as the initial phase, where occupancy in neither the red nor in the blue half of the dish was punished.
 
 Results showed that similar to the Xenopus /zebrafish comparison, tadpoles initially possess no preference for either low intensity red or high intensity blue light at the beginning of the trial ( Fig. 7 , pre-training). However, following four training sessions in which the red quadrants were punished, tadpoles showed a significant change in behavior, spending more time in the high intensity blue half of the dish ( Fig. 7 , post training, 2way repeated measure ANOVA P<0.001) of their time in the high intensity blue half of the dish. This behavior was not due to individuals remaining motionless during the trial as overall blue preference was maintained even after light rotation at 10 and 20 minutes respectively.
-
-- PNG larger image
-
-- TIFF original image
 
 ( A ) Tadpoles 14 days of age were placed into the device individually, with half of the dish illuminated with low intensity red light and the opposite half illuminated with high intensity blue light. The location of each tadpole was recorded and pooled over five min time intervals across a 30 min evaluation. To ensure that increased occupancy of the target quadrant could not be due to simple inactivity, every 10 minutes, the light pattern rotated 90° in a clockwise direction (see diagrams, top of graph). Following initial preference evaluation, tadpoles received red aversion training by punishing individuals in red quadrants with a 1.2 mA electric shock. Conditions were identical to the initial preference phase; lights were rotated 90° every 10 minutes during a 30 minute session. Tadpoles were subjected to four identical training sessions followed by 90-minute rest periods under blue light. Following training, tadpoles were reassessed for light preference exactly as in the initial phase, with no quadrants being punished, and showed a significant difference from untrained behavior, spending more time under blue quadrants (2way repeated measure ANOVA P<0.001). N = 24, error bars indicate ±1 SEM. Red line represents no preference for low intensity red light or high intensity blue light. ( B ) During each of the 4 training phases, tadpoles strongly avoid the punishing red half of the dish. ( C ) Examination of the first five minutes of the initial training session reveals that tadpoles move to non-punishing quadrants within the first 30 seconds (6 individual tadpoles shown). ( D ) Movement rates show an increased ‘exploratory’ phase during the first 30 minutes of the trial (initial preference phase) but remain relatively constant across training and post-training sessions. N = 24 for A, B, D and 6 individuals for C, error bars indicate ±1 SEM. Red line in (A) represents no preference for low intensity red light or high intensity blue light.
 
@@ -289,1101 +256,377 @@ Conceived and designed the experiments: DB TS ML. Performed the experiments: DB 
 
 - 1. van Swinderen B, Brembs B 2010 Attention-like deficit and hyperactivity in a Drosophila memory mutant. J Neurosci 30: 1003–1014. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 2. Bert B, Fink H, Rothe J, Walstab J, Bonisch H 2008 Learning and memory in 5-HT(1A)-receptor mutant mice. Behav Brain Res 195: 78–85. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 3. Costa RM, Honjo T, Silva AJ 2003 Learning and memory deficits in Notch mutant mice. Curr Biol 13: 1348–1354. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 4. Brightwell JJ, Smith CA, Neve RL, Colombo PJ 2008 Transfection of mutant CREB in the striatum, but not the hippocampus, impairs long-term memory for response learning. Neurobiol Learn Mem 89: 27–35. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 5. Rosenthal R 1976 Experimenter effects in behavioral research. New York: Irvington Publishers: distributed by Halsted Press.
 
 - 6. Nielsen DM, Crnic LS 2002 Automated analysis of foot-shock sensitivity and concurrent freezing behavior in mice. J Neurosci Methods 115: 199–209. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 7. Boisvert MJ, Sherry DF 2000 A system for the automated recording of feeding behavior and body weight. Physiol Behav 71: 147–151. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 8. Valentinuzzi VS, Kolker DE, Vitaterna MH, Shimomura K, Whiteley A, et al. 1998 Automated measurement of mouse freezing behavior and its use for quantitative trait locus analysis of contextual fear conditioning in (BALB/cJ x C57BL/6J)F2 mice. Learn Mem 5: 391–403. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 9. Madrid JA, Matas P, Sanchez-Vazquez FJ, Cuenca EM 1995 A contact eatometer for automated continuous recording of feeding behavior in rats. Physiol Behav 57: 129–134. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 10. Hulsey MG, Martin RJ 1991 A system for automated recording and analysis of feeding behavior. Physiol Behav 50: 403–408. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 11. Sanberg PR, Hagenmeyer SH, Henault MA 1985 Automated measurement of multivariate locomotor behavior in rodents. Neurobehav Toxicol Teratol 7: 87–94. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 12. Torello MW, Czekajewski J, Potter EA, Kober KJ, Fung YK 1983 An automated method for measurement of circling behavior in the mouse. Pharmacol Biochem Behav 19: 13–17. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 13. Fernandez de Miguel F, Cohen J, Zamora L, Arechiga H 1989 An automated system for detection and analysis of locomotor behavior in crustaceans. Bol Estud Med Biol 37: 71–76. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 14. Kokel D, Bryan J, Laggner C, White R, Cheung CY, et al. 2010 Rapid behavior-based identification of neuroactive small molecules in the zebrafish. Nat Chem Biol 6: 231–237. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 15. Creton R 2009 Automated analysis of behavior in zebrafish larvae. Behav Brain Res 203: 127–136. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 16. Cahill GM 2007 Automated video image analysis of larval zebrafish locomotor rhythms. Methods Mol Biol 362: 83–94. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 17. Tanaka NK, Awasaki T, Shimada T, Ito K 2004 Integration of chemosensory pathways in the Drosophila second-order olfactory centers. Curr Biol 14: 449–457. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 18. Cronin CJ, Mendel JE, Mukhtar S, Kim YM, Stirbl RC, et al. 2005 An automated system for measuring parameters of nematode sinusoidal movement. BMC Genet 6: 5. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 19. Chronis N, Zimmer M, Bargmann CI 2007 Microfluidics for in vivo imaging of neuronal and behavioral activity in Caenorhabditis elegans . Nat Methods 4: 727–731. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 20. Tiras KP, Aslanidi KB 1981 Device for the graphic recording of planaria behavior. Zhurnal Vysshei Nervnoi Deyatelnosti Imeni I P Pavlova 31: 874–877. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 21. McConnell JV, Cornwell PR, Clay M 1960 An apparatus for conditioning planaria. American Journal of Psychology 73: 618–622. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 22. Sadauskas KK, Shuranova ZhP 1982 [Method of recording the actograms of small aquatic animals and primary automatic processing of the information]. Zh Vyssh Nerv Deiat Im I P Pavlova 32: 1176–1179. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 23. Corning WC, Freed S 1968 Planarian behaviour and biochemistry. Nature 219: 1227–1229. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 24. Lee RM 1963 Conditioning of a free operant response in planaria. Science 139: 1048–1049. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 25. Fusaoka E, Inoue T, Mineta K, Agata K, Takeuchi K 2006 Structure and function of primitive immunoglobulin superfamily neural cell adhesion molecules: a lesson from studies on planarian. Genes Cells 11: 541–555. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 26. Nishimura K, Kitamura Y, Inoue T, Umesono Y, Sano S, et al. 2007 Reconstruction of dopaminergic neural network and locomotion function in planarian regenerates. Dev Neurobiol 67: 1059–1078. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 27. Prober DA, Rihel J, Onah AA, Sung RJ, Schier AF 2006 Hypocretin/orexin overexpression induces an insomnia-like phenotype in zebrafish. J Neurosci 26: 13400–13410. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 28. Zhdanova IV, Wang SY, Leclair OU, Danilova NP 2001 Melatonin promotes sleep-like state in zebrafish. Brain Res 903: 263–268. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 29. Irons TD, MacPhail RC, Hunter DL, Padilla S 2010 Acute neuroactive drug exposures alter locomotor activity in larval zebrafish. Neurotoxicol Teratol 32: 84–90. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 30. Lopez Patino MA, Yu L, Yamamoto BK, Zhdanova IV 2008 Gender differences in zebrafish responses to cocaine withdrawal. Physiol Behav 95: 36–47. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 31. Berghmans S, Hunt J, Roach A, Goldsmith P 2007 Zebrafish offer the potential for a primary screen to identify a wide variety of potential anticonvulsants. Epilepsy Res 75: 18–28. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 32. Gerlai R, Lahav M, Guo S, Rosenthal A 2000 Drinks like a fish: zebra fish ( Danio rerio ) as a behavior genetic model to study alcohol effects. Pharmacol Biochem Behav 67: 773–782. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 33. Gerlai R, Lee V, Blaser R 2006 Effects of acute and chronic ethanol exposure on the behavior of adult zebrafish (Danio rerio). Pharmacol Biochem Behav 85: 752–761. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 34. Al-Imari L, Gerlai R 2008 Sight of conspecifics as reward in associative learning in zebrafish (Danio rerio). Behav Brain Res 189: 216–219. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 35. Bass SL, Gerlai R 2008 Zebrafish (Danio rerio) responds differentially to stimulus fish: the effects of sympatric and allopatric predators and harmless fish. Behav Brain Res 186: 107–117. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 36. Gerlai R, Fernandes Y, Pereira T 2009 Zebrafish (Danio rerio) responds to the animated image of a predator: towards the development of an automated aversive task. Behav Brain Res 201: 318–324. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 37. Speedie N, Gerlai R 2008 Alarm substance induced behavioral responses in zebrafish (Danio rerio). Behav Brain Res 188: 168–177. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 38. Blaser R, Gerlai R 2006 Behavioral phenotyping in zebrafish: comparison of three behavioral quantification methods. Behav Res Methods 38: 456–469. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 39. Delcourt J, Becco C, Ylieff MY, Caps H, Vandewalle N, et al. 2006 Comparing the EthoVision 2.3 system and a new computerized multitracking prototype system to measure the swimming behavior in fry fish. Behav Res Methods 38: 704–710. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 40. Zhu L, Weng W 2007 Catadioptric stereo-vision system for the real-time monitoring of 3D behavior in aquatic animals. Physiol Behav 91: 106–119. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 41. Vandenberg LN, Levin M 2010 Consistent left-right asymmetry cannot be established by late organizers in Xenopus unless the late organizer is a conjoined twin. Development 137: 1095–1105. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 42. Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB, et al. 2010 Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev Biol 339: 188–199. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 43. Hicks C, Sorocco D, Levin M 2006 Automated analysis of behavior: A computer-controlled system for drug screening and the investigation of learning. J Neurobiol 66: 977–990. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 44. Reddien PW, Sanchez Alvarado A 2004 Fundamentals of planarian regeneration. Annu Rev Cell Dev Biol 20: 725–757. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 45. Newmark PA, Alvarado AS 2002 Not your father's planarian: a classic model enters the era of functional genomics. Nature Reviews Genetics 3: 210–219. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 46. Oviedo NJ, Beane WS 2009 Regeneration: The origin of cancer or a possible cure? Semin Cell Dev Biol 20: 557–564. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 47. Schaeffer DJ 1993 Planarians as a model system for in vivo tumorigenesis studies. Ecotoxicol Environ Saf 25: 1–18. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 48. Rowlands AL, Pagan OR 2008 Parthenolide prevents the expression of cocaine-induced withdrawal behavior in planarians. Eur J Pharmacol 583: 170–172. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 49. Rawls S, Gerber K, Ding Z, Roth C, Raffa R 2008 Agmatine: identification and inhibition of methamphetamine, kappa opioid, and cannabinoid withdrawal in planarians. Synapse 62: 927–934. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 50. Rawls SM, Baron S, Ding Z, Roth C, Zaveri N, et al. 2008 Nociceptin attenuates methamphetamine abstinence-induced withdrawal-like behavior in planarians. Neuropeptides 42: 229–237. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 51. Rawls SM, Cavallo F, Capasso A, Ding Z, Raffa RB 2008 The beta-lactam antibiotic ceftriaxone inhibits physical dependence and abstinence-induced withdrawal from cocaine, amphetamine, methamphetamine, and clorazepate in planarians. Eur J Pharmacol 584: 278–284. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 52. Sacavage S, Patel H, Zielinski M, Acker J, Phillips A, et al. 2008 Withdrawal-like behavior in planarians is dependent on drug exposure duration. Neurosci Lett 439: 84–88. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 53. Pagan OR, Rowlands AL, Fattore AL, Coudron T, Urban KR, et al. 2009 A cembranoid from tobacco prevents the expression of nicotine-induced withdrawal behavior in planarian worms. Eur J Pharmacol 615: 118–124. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 54. Eisenstein EM 1997 Selecting a model system for neurobiological studies of learning and memory. Behav Brain Res 82: 121–132. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 55. Wells PH 1967 Training flatworms in a Van Oye maze. In: Ratner WCCSC, editor. Chemistry of Learning. New York: Plenum. pp. 251–254.
 
 - 56. Jacobson A, Horowitz S, Fried C 1967 Classical conditioning, pseudoconditioning, or sensitization in the planarian. Journal of Comparative & Physiological Psychology 64: 73–79. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 57. Block RA, McConnell JV 1967 Classically conditioned discrimination in the planarian, Dugesia dorotocephala. Nature 215: 1465–1466. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 58. Corning WC 1964 Evidence of right-left discrimination in planarians. The Journal of Psychology 58: 131–139. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 59. Best J, Rubenstein I 1962 Maze leaning and associated behavior in Planaria. Journal of Comparative & Physiological Psychology 560–566. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 60. Humphries B 1961 Maze learning in planaria. Worm Runner's Digest 3: 114–115. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 61. Sarnat HB, Netsky GM 1985 The brain of the planarian as the ancestor of the human brain. Canadian Journal of Neurological Sciences. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 62. Wassersug R, Hessler CM 1971 Tadpole behaviour: Aggregation in larval Xenopus laevis . Animal Behaviour 19: 386–389. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 63. Katz LC, Potel MJ, Wassersug RJ 1981 Structure and mechanisms of schooling in tadpoles of the clawed frog, Xenopus laevis . Animal Behaviour 29: 20–33. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 64. Uretsky ME, Rahwan RG 1996 Problems of conditioning Xenopus laevis tadpoles with standard avoidance-response learning paradigms. Psychol Rep 79: 763–773. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 65. Gonzalo A, Lopez P, Martin J 2007 Iberian green frog tadpoles may learn to recognize novel predators from chemical alarm cues of conspecifics. Animal Behaviour 74: 447–453. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 66. Strickler-Shaw S, Taylor DH 1991 Lead inhibits acquisition and retention learning in bullfrog tadpoles. Neurotoxicol Teratol 13: 167–173. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 67. Strickler-Shaw S, Taylor DH 1990 Sublethal exposure to lead inhibits acquisition and retention of discriminate avoidance learning in green frog ( Rana clamitans ) tadpoles. Environ Toxicol Chem 9: 47–52. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 68. Punzo F 1991 Group learning in tadpoles of Rana heckscheri . Journal of Herpetology 25: 214–217. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 69. Punzo F 1976 The effects of early experience on habitat selection in tadpoles. Journal of the Bombay Natural Historical Society 73: 270–277. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 70. Hoff K, Ingle D 1988 Frogs have short term memory of obstacles. Society of Neuroscience Abstracts 14: 692-. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 71. Hoff K 1989 Changes in evasive maneuvers during metamprphosis in bullfrogs. American Zoologist 29: 43. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 72. Elepfandt A 1985 Naturalistic conditioning reveals good learning in a frog ( Xenopus laevis ). Naturwissenschaften 72: 492–493. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 73. Elepfandt A 1986 Wave frequency recognition and absolute pitch for water-waves in the clawed frog, Xenopus laevis . Journal of Comparative Physiology a-Sensory Neural and Behavioral Physiology 158: 235–238. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 74. Elepfandt A, Eistetter I, Fleig A, Gunther E, Hainich M, et al. 2000 Hearing threshold and frequency discrimination in the purely aquatic frog Xenopus laevis (pipidae): Measurement by means of conditioning. Journal of Experimental Biology 203: 3621–3629. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 75. Mathis A, Ferrari MC, Windel N, Messier F, Chivers DP 2008 Learning by embryos and the ghost of predation future. Proc Biol Sci 275: 2603–2607. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 76. Miller R, Berk A 1977 Retention over metamorphosis in the African claw-toed frog. Journal of Experimental Psycology 3: 343–356. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 77. Masse K, Bhamra S, Eason R, Dale N, Jones EA 2007 Purine-mediated signalling triggers eye development. Nature 449: 1058–1062. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 78. Viczian AS, Solessio EC, Lyou Y, Zuber ME 2009 Generation of functional eyes from pluripotent cells. PLoS Biol 7: e1000174. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 79. Kuriyama S, Ueda A, Kinoshita T 2003 Xerl is a secreted protein required for establishing the neural plate/neural crest boundary in Xenopus embryo. J Exp Zool A Comp Exp Biol 296: 108–116. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 80. Monsoro-Burq AH, Wang E, Harland R 2005 Msx1 and Pax3 cooperate to mediate FGF8 and WNT signals during Xenopus neural crest induction. Dev Cell 8: 167–178. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 81. Barnett MW, Seville RA, Nijjar S, Old RW, Jones EA 2001 Xenopus Enhancer of Zeste (XEZ); an anteriorly restricted polycomb gene with a role in neural patterning. Mech Dev 102: 157–167. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 82. Levin M, Thorlin T, Robinson KR, Nogi T, Mercola M 2002 Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell 111: 77–89. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 83. Essner JJ, Amack JD, Nyholm MK, Harris EB, Yost HJ 2005 Kupffer's vesicle is a ciliated organ of asymmetry in the zebrafish embryo that initiates left-right development of the brain, heart and gut. Development 132: 1247–1260. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 84. Laurent MN, Blitz IL, Hashimoto C, Rothbacher U, Cho KW 1997 The Xenopus homeobox gene twin mediates Wnt induction of goosecoid in establishment of Spemann's organizer. Development 124: 4905–4916. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 85. Nascone N, Mercola M 1997 Organizer induction determines left-right asymmetry in Xenopus. Dev Biol 189: 68–78. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 86. Jones S, Ribera A 1994 Overexpression of a potassium channel gene perturbs neural differentiation. Journal of Neuroscience 14: 2789–2799. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 87. Ermakova GV, Alexandrova EM, Kazanskaya OV, Vasiliev OL, Smith MW, et al. 1999 The homeobox gene, Xanf-1, can control both neural differentiation and patterning in the presumptive anterior neurectoderm of the Xenopus laevis embryo. Development 126: 4513–4523. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 88. Fukumoto T, Kema IP, Levin M 2005 Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos. Curr Biol 15: 794–803. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 89. Borla MA, Palecek B, Budick S, O'Malley DM 2002 Prey capture by larval zebrafish: evidence for fine axial motor control. Brain Behav Evol 60: 207–229. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 90. Miklosi A, Andrew RJ 1999 Right eye use associated with decision to bite in zebrafish. Behav Brain Res 105: 199–205. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 91. Miklosi A, Andrew RJ, Gasparini S 2001 Role of right hemifield in visual control of approach to target in zebrafish. Behav Brain Res 122: 57–65. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 92. Spence R, Smith C 2007 The role of early learning in determining shoaling preferences based on visual cues in the zebrafish, Danio rerio . Ethology 113: 62–67. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 93. Turnell ER, Mann KD, Rosenthal GG, Gerlach G 2003 Mate choice in zebrafish (Danio rerio) analyzed with video-stimulus techniques. Biol Bull 205: 225–226. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 94. Brockerhoff SE, Hurley JB, Janssen-Bienhold U, Neuhauss SC, Driever W, et al. 1995 A behavioral screen for isolating zebrafish mutants with visual system defects. Proc Natl Acad Sci U S A 92: 10545–10549. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 95. Sison M, Cawker J, Buske C, Gerlai R 2006 Fishing for genes influencing vertebrate behavior: zebrafish making headway. Lab Anim (NY) 35: 33–39. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 96. Pan Y, Kaiguo M, Razak Z, Westwood JT, Gerlai RChronic alcohol exposure induced gene expression changes in the zebrafish brain. Behav Brain Res. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 97. Darland T, Dowling JE 2001 Behavioral screening for cocaine sensitivity in mutagenized zebrafish. Proc Natl Acad Sci U S A 98: 11691–11696. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 98. Goldsmith P 2001 Modelling eye diseases in zebrafish. Neuroreport 12: A73–77. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 99. Rawashdeh O, de Borsetti NH, Roman G, Cahill GM 2007 Melatonin suppresses nighttime memory formation in zebrafish. Science 318: 1144–1146. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 100. Renier C, Faraco JH, Bourgin P, Motley T, Bonaventure P, et al. 2007 Genomic and functional conservation of sedative-hypnotic targets in the zebrafish. Pharmacogenet Genomics 17: 237–253. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 101. Bretaud S, Li Q, Lockwood BL, Kobayashi K, Lin E, et al. 2007 A choice behavior for morphine reveals experience-dependent drug preference and underlying neural substrates in developing larval zebrafish. Neuroscience 146: 1109–1116. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 102. Fernandes Y, Gerlai R 2009 Long-term behavioral changes in response to early developmental exposure to ethanol in zebrafish. Alcohol Clin Exp Res 33: 601–609. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 103. Inoue T, Kumamoto H, Okamoto K, Umesono Y, Sakai M, et al. 2004 Morphological and functional recovery of the planarian photosensing system during head regeneration. Zoolog Sci 21: 275–283. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 104. Brown HM, Ito H, Ogden TE 1968 Spectral sensitivity of the planarian ocellus. Journal of General Physiology 51: 255–260. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 105. McConnell JV, editor. 1965 A Manual of Psychological Experimentation on Planarians. 1 ed. Ann Arbor, Michigan: The Worm Runner's Digest. 111 p.
 
 - 106. Cebria F, Newmark PA 2005 Planarian homologs of netrin and netrin receptor are required for proper regeneration of the central nervous system and the maintenance of nervous system architecture. Development 132: 3691–3703. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 107. Jacobson ALaM, James V 1962 Research on learning in the planarian. Carolina Tips XXV: 25–27. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 108. Corning WC, Riccio D 1970 The planarian controversy. In: Byrne W, editor. Molecular approaches to learning and memory. New York: Academic Press. pp. 107–150.
 
 - 109. Rilling M 1996 The mystery of the vanished citations: James McConnell's forgotten 1960s quest for planarian learning, a biochemical engram, and celebrity. American Psychologist 51: 589–598. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 110. Orii H, Kato K, Umesono Y, Sakurai T, Agata K, et al. 1999 The planarian HOM/HOX homeobox genes (Plox) expressed along the anteroposterior axis. Dev Biol 210: 456–468. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 111. Orii H, Mochii M, Watanabe K 2003 A simple "soaking method" for RNA interference in the planarian Dugesia japonica . Dev Genes Evol 213: 138–141. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 112. Sanchez Alvarado A, Newmark PA, Robb SM, Juste R 2002 The Schmidtea mediterranea database as a molecular resource for studying platyhelminthes, stem cells and regeneration. Development 129: 5659–5665. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 113. Stephen WS 1963 The influence of varying light intensities on speed of movement in Planaria Lugubris . Worm Runner's Digest 5: 40–45. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 114. Thompson R, McConnell JV 1955 Classical conditioning in the planarian Dugesia dorotocephala . Journal of comparative and physiological psychology 48: 65–68. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 115. Wells PH 1963 Experiments on conditions of learning in planarian flatworms. Worm Runner's Digest 5: 58–59. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 116. Jacobson AL, Fried C, Horowitz SD 1966 Planarians and memory. Nature 209: 599–601. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 117. Cornwell P 1961 An attempted replication of studies by Halas, et al. and by Thompson and McConnell. Worm Runner's Digest 3: 91–98. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 118. Murphy J 1963 Learning in the planarian. Worm Runner's Digest 5: 37–41. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 119. Corning W, John E 1961 Effect of ribonuclease on retention of conditioned response in regenerated planarians. Science 134: 1363–1365. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 120. Roe K 1963 In search of the locus of learning in planarians. Worm Runner's Digest 5: 16–24. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 121. Best J 1963 Protopsychology. Scientific American. 62- p.
 
 - 122. Hartry AL, Morton WD, Keithlee P 1964 Planaria - Memory Transfer through Cannibalism Reexamined. Science 146: 274–275. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 123. Ungar G 1974 Molecular Coding of Memory. Life Sciences 14: 595–604. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 124. Jamieson D, Roberts A 2000 Responses of young Xenopus laevis tadpoles to light dimming: possible roles for the pineal eye. J Exp Biol 203(Pt 12): 1857–1867. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 125. Pronych SP, Souza KA, Neff AW, Wassersug RJ 1996 Optomotor behaviour in Xenopus laevis tadpoles as a measure of the effect of gravity on visual and vestibular neural integration. J Exp Biol 199(12): 2689–2701. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 126. Moriya T, Kito K, Miyashita Y, Asami K 1996 Preference for background color of the Xenopus laevis tadpole. J Exp Zool 276: 335–344. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 127. Copp NH, McKenzie T 1984 Effects of light-deprivation on development of photopositive behavior in Xenopus laevis tadpoles . J Exp Zool 230: 219–228. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 128. Lum AM, Wassersug RJ, Potel MJ, Lerner SA 1982 Schooling behavior of tadpoles: a potential indicator of ototoxicity. Pharmacol Biochem Behav 17: 363–366. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 129. Roberts A 1978 Pineal eye and behaviour in Xenopus tadpoles. Nature 273: 774–775. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 130. Gerlai R 2003 Zebra fish: an uncharted behavior genetic model. Behav Genet 33: 461–468. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 131. Fetcho JR, Liu KS 1998 Zebrafish as a model system for studying neuronal circuits and behavior. Ann N Y Acad Sci 860: 333–345. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 132. Granato M, van Eeden FJ, Schach U, Trowe T, Brand M, et al. 1996 Genes controlling and mediating locomotion behavior of the zebrafish embryo and larva. Development 123: 399–413. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 133. Cahill GM, Hurd MW, Batchelor MM 1998 Circadian rhythmicity in the locomotor activity of larval zebrafish. Neuroreport 9: 3445–3449. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 134. McElligott MB, O'Malley DM 2005 Prey tracking by larval zebrafish: axial kinematics and visual control. Brain Behav Evol 66: 177–196. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 135. Engeszer RE, Ryan MJ, Parichy DM 2004 Learned social preference in zebrafish. Curr Biol 14: 881–884. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 136. Baier H 2000 Zebrafish on the move: towards a behavior-genetic analysis of vertebrate vision. Curr Opin Neurobiol 10: 451–455. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 137. Muto A, Orger MB, Wehman AM, Smear MC, Kay JN, et al. 2005 Forward genetic analysis of visual behavior in zebrafish. PLoS Genet 1: e66. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 138. Rick JM, Horschke I, Neuhauss SC 2000 Optokinetic behavior is reversed in achiasmatic mutant zebrafish larvae. Curr Biol 10: 595–598. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 139. de la Cruz CC, Der-Avakian A, Spyropoulos DD, Tieu DD, Carpenter EM 1999 Targeted disruption of Hoxd9 and Hoxd10 alters locomotor behavior, vertebral identity, and peripheral nervous system development. Dev Biol 216: 595–610. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 140. Masino MA, Fetcho JR 2005 Fictive swimming motor patterns in wild type and mutant larval zebrafish. J Neurophysiol 93: 3177–3188. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 141. Noldus LP, Spink AJ, Tegelenbosch RA 2001 EthoVision: a versatile video tracking system for automation of behavioral experiments. Behav Res Methods Instrum Comput 33: 398–414. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 142. Giacomini NJ, Rose B, Kobayashi K, Guo S 2006 Antipsychotics produce locomotor impairment in larval zebrafish. Neurotoxicol Teratol 28: 245–250. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 143. Carvan MJ 3rd, Loucks E, Weber DN, Williams FE 2004 Ethanol effects on the developing zebrafish: neurobehavior and skeletal morphogenesis. Neurotoxicol Teratol 26: 757–768. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 144. Arbib MA 1967 Automata theory and development: I. J Theor Biol 14: 131–156. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 145. Arbib MA 1985 Rana computatrix: progress report, 1984. Fed Proc 44: 2956–2958. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 146. Arbib MA 1985 In search of the person: philosophical explorations in cognitive science. Amherst: University of Massachusetts.
 
 - 147. Neumann EK, Wheeler DA, Bernstein AS, Burnside JW, Hall JC 1992 Artificial neural network classification of Drosophila courtship song mutants. Biol Cybern 66: 485–496. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 148. Prentice SD, Patla AE, Stacey DA 2001 Artificial neural network model for the generation of muscle activation patterns for human locomotion. J Electromyogr Kinesiol 11: 19–30. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 149. Tosh CR, Ruxton GD 2006 Artificial neural network properties associated with wiring patterns in the visual projections of vertebrates and arthropods. Am Nat 168: E38–52. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 150. Nichols CD 2006 Drosophila melanogaster neurobiology, neuropharmacology, and how the fly can inform central nervous system drug discovery. Pharmacol Ther 112: 677–700. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 151. Koob GF 2006 The neurobiology of addiction: a neuroadaptational view relevant for diagnosis. Addiction 101: Suppl 123–30. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 152. Key B, Devine CA 2003 Zebrafish as an experimental model: strategies for developmental and molecular neurobiology studies. Methods Cell Sci 25: 1–6. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 153. Wyart C, Del Bene F, Warp E, Scott EK, Trauner D, et al. 2009 Optogenetic dissection of a behavioural module in the vertebrate spinal cord. Nature 461: 407–410. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 154. Miller G 2006 Optogenetics. Shining new light on neural circuits. Science 314: 1674–1676. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 155. Miesenbock G, Kevrekidis IG 2005 Optical imaging and control of genetically designated neurons in functioning circuits. Annu Rev Neurosci 28: 533–563. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 156. Pulak R 2006 Techniques for analysis, sorting, and dispensing of C. elegans on the COPAS flow-sorting system. Methods Mol Biol 351: 275–286. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 157. Cheung A, Dantzig JA, Hollingworth S, Baylor SM, Goldman YE, et al. 2002 A small-molecule inhibitor of skeletal muscle myosin II. Nature Cell Biology 4: 83–88. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 158. Goodnow RA Jr 2001 Current practices in generation of small molecule new leads. Journal of Cellular Biochemistry - Supplement Suppl 3713–21. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 159. Koide K, Finkelstein JM, Ball Z, Verdine GL 2001 A synthetic library of cell-permeable molecules. Journal of the American Chemical Society 123: 398–408. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 160. Nuttall ME 2001 Drug discovery and target validation. Cells Tissues Organs 169: 265–271. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 161. Katayama T, Furuya M, Yamaichi K, Konishi K, Sugiura N, et al. 2001 Discovery of a non-peptide small molecule that selectively mimics the biological actions of calcitonin. Biochimica et Biophysica Acta 1526: 183–190. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 162. MacNeil IA, Tiong CL, Minor C, August PR, Grossman TH, et al. 2001 Expression and isolation of antimicrobial small molecules from soil DNA libraries. Journal of Molecular Microbiology & Biotechnology 3: 301–308. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 163. Bensing BA, Rubens CE, Sullam PM 2001 Genetic loci of Streptococcus mitis that mediate binding to human platelets. Infection & Immunity 69: 1373–1380. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 164. Stephen AG, Worthy KM, Towler E, Mikovits JA, Sei S, et al. 2002 Identification of HIV-1 nucleocapsid protein: nucleic acid antagonists with cellular anti-HIV activity. Biochemical & Biophysical Research Communications 296: 1228–1237. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 165. Cram EJ, Clark SG, Schwarzbauer JE 2003 Talin loss-of-function uncovers roles in cell contractility and migration in C. elegans . J Cell Sci Pt. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 166. Thatcher JD, Fernandez AP, Beaster-Jones L, Haun C, Okkema PG 2001 The Caenorhabditis elegans peb-1 gene encodes a novel DNA-binding protein involved in morphogenesis of the pharynx, vulva, and hindgut. Dev Biol 229: 480–493. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 167. Vastenhouw NL, Fischer SE, Robert VJ, Thijssen KL, Fraser AG, et al. 2003 A Genome-Wide Screen Identifies 27 Genes Involved in Transposon Silencing in C. elegans . Curr Biol 13: 1311–1316. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 168. Lee SS, Lee RY, Fraser AG, Kamath RS, Ahringer J, et al. 2003 A systematic RNAi screen identifies a critical role for mitochondria in C. elegans longevity. Nat Genet 33: 40–48. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 169. Tseng AS, Hariharan IK 2002 An overexpression screen in Drosophila for genes that restrict growth or cell-cycle progression in the developing eye. Genetics 162: 229–243. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 170. Colaiacovo MP, Stanfield GM, Reddy KC, Reinke V, Kim SK, et al. 2002 A targeted RNAi screen for genes involved in chromosome morphogenesis and nuclear organization in the Caenorhabditis elegans germline. Genetics 162: 113–128. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 171. Caveman A 2000 "I'll have a genome with chips, please". J Cell Sci 113(Pt 20): 3543–3544. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 172. Gonczy P, Echeverri C, Oegema K, Coulson A, Jones SJ, et al. 2000 Functional genomic analysis of cell division in C. elegans using RNAi of genes on chromosome III. Nature 408: 331–336. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 173. Chen Z, Zhao H 2003 A highly efficient and sensitive screening method for trans-activation activity of estrogen receptors. Gene 306: 127–134. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 174. Zon LI, Peterson RT 2005 In vivo drug discovery in the zebrafish. Nat Rev Drug Discov 4: 35–44. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 175. Stern HM, Murphey RD, Shepard JL, Amatruda JF, Straub CT, et al. 2005 Small molecules that delay S phase suppress a zebrafish bmyb mutant. Nat Chem Biol 1: 366–370. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 176. Peterson RT, Shaw SY, Peterson TA, Milan DJ, Zhong TP, et al. 2004 Chemical suppression of a genetic mutation in a zebrafish model of aortic coarctation. Nat Biotechnol 22: 595–599. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 177. MacRae CA, Peterson RT 2003 Zebrafish-based small molecule discovery. Chem Biol 10: 901–908. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 178. MacRae CA, Fishman MC 2002 Zebrafish: the complete cardiovascular compendium. Cold Spring Harb Symp Quant Biol 67: 301–307. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 179. den Hertog J 2005 Chemical genetics: Drug screens in Zebrafish. Biosci Rep 25: 289–297. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 180. Ninkovic J, Bally-Cuif L 2006 The zebrafish as a model system for assessing the reinforcing properties of drugs of abuse. Methods 39: 262–274. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 181. Gill MS, Olsen A, Sampayo JN, Lithgow GJ 2003 An automated high-throughput assay for survival of the nematode Caenorhabditis elegans . Free Radic Biol Med 35: 558–565. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 182. Bang PI, Yelick PC, Malicki JJ, Sewell WF 2002 High-throughput behavioral screening method for detecting auditory response defects in zebrafish. J Neurosci Methods 118: 177–187. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 183. Russo A, Borrelli F 2005 Bacopa monniera , a reputed nootropic plant: an overview. Phytomedicine 12: 305–317. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 184. Parng C, Roy NM, Ton C, Lin Y, McGrath P 2006 Neurotoxicity assessment using zebrafish. J Pharmacol Toxicol Methods. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 185. Parng C, Ton C, Lin YX, Roy NM, McGrath P 2006 A zebrafish assay for identifying neuroprotectants in vivo. Neurotoxicol Teratol. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 186. Ton C, Parng C 2005 The use of zebrafish for assessing ototoxic and otoprotective agents. Hear Res 208: 79–88. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 187. Parng C 2005 In vivo zebrafish assays for toxicity testing. Curr Opin Drug Discov Devel 8: 100–106. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 ## Bibliography
 

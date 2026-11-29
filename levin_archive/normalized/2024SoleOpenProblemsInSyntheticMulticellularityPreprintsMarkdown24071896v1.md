@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2024SoleOpenProblemsInSyntheticMulticellulari
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Open Problems in Synthetic Multicellularity , Preprints
 
 ## Abstract
@@ -168,25 +167,17 @@ Synthetic biology, stem cell-derived organoids, and the synthesis of living robo
 
 Knoll, A. H. The multiple origins of complex multicellularity. Annu Rev. Earth Planetary Sci. 39 , 217–239 2011.
 
-Article CAS Google Scholar
-
 - Grosberg, R. K. & Strathmann, R. R. The evolution of multicellularity: a minor major transition? Annu. Rev. Ecol. Evol. Syst. 38 , 621–654 2007. Article Google Scholar
 
 Grosberg, R. K. & Strathmann, R. R. The evolution of multicellularity: a minor major transition? Annu. Rev. Ecol. Evol. Syst. 38 , 621–654 2007.
-
-Article Google Scholar
 
 - Levin, M. The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition. Front Psychol. 10 , 2688 2019. Article PubMed PubMed Central Google Scholar
 
 Levin, M. The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition. Front Psychol. 10 , 2688 2019.
 
-Article PubMed PubMed Central Google Scholar
-
 - Ruiz-Trillo, I. et al. The origins of multicellularity: a multi-taxon genome initiative. Trend Genetics 23 , 113–118 2007. Article CAS Google Scholar
 
 Ruiz-Trillo, I. et al. The origins of multicellularity: a multi-taxon genome initiative. Trend Genetics 23 , 113–118 2007.
-
-Article CAS Google Scholar
 
 - Ruiz-Trillo, I. & Nedelcu, A. M. Evolutionary Transitions to Multicellular Life: Principles and Mechanisms 1st edn, vol. 489 {{cite key="Springer_2015" text="Springer, 2015"}}.
 
@@ -196,55 +187,37 @@ Ruiz-Trillo, I. & Nedelcu, A. M. Evolutionary Transitions to Multicellular Life:
 
 Sebé-Pedrós, A., Degnan, B. M. & Ruiz-Trillo, I. The origin of metazoa: a unicellular perspective. Nat. Rev. Genetics 18 , 498–512 2017.
 
-Article PubMed Google Scholar
-
 - Newman, S. A. & Bhat, R. Dynamical patterning modules: a “pattern language” for development and evolution of multicellular form. Int. J. Dev. Biol. 53 , 693 2009. Article CAS PubMed Google Scholar
 
 Newman, S. A. & Bhat, R. Dynamical patterning modules: a “pattern language” for development and evolution of multicellular form. Int. J. Dev. Biol. 53 , 693 2009.
-
-Article CAS PubMed Google Scholar
 
 - Newman, S. A. Physico-genetic determinants in the evolution of development. Science 338 , 217–219 2012. Article CAS PubMed Google Scholar
 
 Newman, S. A. Physico-genetic determinants in the evolution of development. Science 338 , 217–219 2012.
 
-Article CAS PubMed Google Scholar
-
 - Lloyd, S. Measures of complexity: a nonexhaustive list. IEEE Control Syst. Magaz. 21 , 7–8 2001. Article Google Scholar
 
 Lloyd, S. Measures of complexity: a nonexhaustive list. IEEE Control Syst. Magaz. 21 , 7–8 2001.
-
-Article Google Scholar
 
 - Salazar-Ciudad, I., Newman, S. & Solé, R. Phenotypic and dynamical transitions in model genetic networks i. emergence of patterns and genotype-phenotype relationships. Evol. Dev. 3 , 84–94 2001. Article CAS PubMed Google Scholar
 
 Salazar-Ciudad, I., Newman, S. & Solé, R. Phenotypic and dynamical transitions in model genetic networks i. emergence of patterns and genotype-phenotype relationships. Evol. Dev. 3 , 84–94 2001.
 
-Article CAS PubMed Google Scholar
-
 - Ratcliff, W. C., Denison, R. F., Borrello, M. & Travisano, M. Experimental evolution of multicellularity. Proc. Natl Acad. Sci. USA 109 , 1595–1600 2012. Article CAS PubMed PubMed Central Google Scholar
 
 Ratcliff, W. C., Denison, R. F., Borrello, M. & Travisano, M. Experimental evolution of multicellularity. Proc. Natl Acad. Sci. USA 109 , 1595–1600 2012.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Herron, M. D. et al. De novo origins of multicellularity in response to predation. Sci. Rep. 9 , 2328 2019. Article PubMed PubMed Central Google Scholar
 
 Herron, M. D. et al. De novo origins of multicellularity in response to predation. Sci. Rep. 9 , 2328 2019.
 
-Article PubMed PubMed Central Google Scholar
-
 - Kriegman, S., Blackiston, D., Levin, M. & Bongard, J. A scalable pipeline for designing reconfigurable organisms. Proc. Natl Acad. Sci. USA 117 , 1853–1859 2020. Article CAS PubMed PubMed Central Google Scholar
 
 Kriegman, S., Blackiston, D., Levin, M. & Bongard, J. A scalable pipeline for designing reconfigurable organisms. Proc. Natl Acad. Sci. USA 117 , 1853–1859 2020.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Blackiston, D., Kriegman, S., Bongard, J. & Levin, M. Biological robots: perspectives on an emerging interdisciplinary field. Soft Robotics 10 , 674–686 2023. Article PubMed PubMed Central Google Scholar
 
 Blackiston, D., Kriegman, S., Bongard, J. & Levin, M. Biological robots: perspectives on an emerging interdisciplinary field. Soft Robotics 10 , 674–686 2023.
-
-Article PubMed PubMed Central Google Scholar
 
 - Goodwin, B. How the Leopard Changed its Spots: The Evolution of Complexity , Reprint ed, Vol. 276 Princeton University {{cite key="Press_2001" text="Press, 2001"}}.
 
@@ -254,67 +227,45 @@ Goodwin, B. How the Leopard Changed its Spots: The Evolution of Complexity , Rep
 
 Alberch, P. The logic of monsters: evidence for internal constraint in development and evolution. Geobios 22 , 21–57 1989.
 
-Article Google Scholar
-
 - Alberch, P. From genes to phenotype: dynamical systems and evolvability. Genetica 84 , 5–11 1991. Article CAS PubMed Google Scholar
 
 Alberch, P. From genes to phenotype: dynamical systems and evolvability. Genetica 84 , 5–11 1991.
-
-Article CAS PubMed Google Scholar
 
 - Turing, A. M. The chemical basis of morphogenesis. Bull. Math. Biol. 52 , 153–197 1990. Article CAS PubMed Google Scholar
 
 Turing, A. M. The chemical basis of morphogenesis. Bull. Math. Biol. 52 , 153–197 1990.
 
-Article CAS PubMed Google Scholar
-
 - Huang, S. The molecular and mathematical basis of Waddington’s epigenetic landscape: a framework for post-Darwinian biology? Bioessays 34 , 149–157 2012. Article CAS PubMed Google Scholar
 
 Huang, S. The molecular and mathematical basis of Waddington’s epigenetic landscape: a framework for post-Darwinian biology? Bioessays 34 , 149–157 2012.
-
-Article CAS PubMed Google Scholar
 
 - Furusawa, C. & Kaneko, K. Origin of complexity in multicellular organisms. Phys. Rev. Lett. 84 , 6130 2000. Article CAS PubMed Google Scholar
 
 Furusawa, C. & Kaneko, K. Origin of complexity in multicellular organisms. Phys. Rev. Lett. 84 , 6130 2000.
 
-Article CAS PubMed Google Scholar
-
 - Nadell, C. D. et al. Cutting through the complexity of cell collectives. Proc. R. Soc. B Biol. Sci. 280 , 20122770 2013. Article Google Scholar
 
 Nadell, C. D. et al. Cutting through the complexity of cell collectives. Proc. R. Soc. B Biol. Sci. 280 , 20122770 2013.
-
-Article Google Scholar
 
 - McMillen, P. & Levin, M. Collective intelligence: A unifying concept for integrating biology across scales and substrates. Communi. Biol. 7 , 378 2024. Article Google Scholar
 
 McMillen, P. & Levin, M. Collective intelligence: A unifying concept for integrating biology across scales and substrates. Communi. Biol. 7 , 378 2024.
 
-Article Google Scholar
-
 - Solé, R. Synthetic transitions: towards a new synthesis. Philo. Trans. R. Soc. B Biological Sciences 371 , 20150438 2016. Article Google Scholar
 
 Solé, R. Synthetic transitions: towards a new synthesis. Philo. Trans. R. Soc. B Biological Sciences 371 , 20150438 2016.
-
-Article Google Scholar
 
 - Ebrahimkhani, M. R. & Ebisuya, M. Synthetic developmental biology: build and control multicellular systems. Cur. Opin. Chem. Biol. 52 , 9–15 2019. Article CAS Google Scholar
 
 Ebrahimkhani, M. R. & Ebisuya, M. Synthetic developmental biology: build and control multicellular systems. Cur. Opin. Chem. Biol. 52 , 9–15 2019.
 
-Article CAS Google Scholar
-
 - Martínez-Ara, G., Stapornwongkul, K. S. & Ebisuya, M. Scaling up complexity in synthetic developmental biology. Science 378 , 864–868 2022. Article PubMed Google Scholar
 
 Martínez-Ara, G., Stapornwongkul, K. S. & Ebisuya, M. Scaling up complexity in synthetic developmental biology. Science 378 , 864–868 2022.
 
-Article PubMed Google Scholar
-
 - Davies, J. & Levin, M. Synthetic morphology with agential materials. Nat. Rev. Bioeng. 1 , 46–59 2023. Article CAS Google Scholar
 
 Davies, J. & Levin, M. Synthetic morphology with agential materials. Nat. Rev. Bioeng. 1 , 46–59 2023.
-
-Article CAS Google Scholar
 
 - Levin, M. Darwin’s agential materials: evolutionary implications of multiscale competency in developmental biology. Cell. Mol. Life Sci. 80 , 142 2023.
 
@@ -324,8 +275,6 @@ Levin, M. Darwin’s agential materials: evolutionary implications of multiscale
 
 Kamm, R. D. & Bashir, R. Creating living cellular machines. Annal. Biomed. Eng. 42 , 445–459 2013.
 
-Article Google Scholar
-
 - Kamm, R. D. et al. Perspective: The promise of multi-cellular engineered living systems. APL Bioeng. 2 , 040901 2018.
 
 Kamm, R. D. et al. Perspective: The promise of multi-cellular engineered living systems. APL Bioeng. 2 , 040901 2018.
@@ -334,43 +283,29 @@ Kamm, R. D. et al. Perspective: The promise of multi-cellular engineered living 
 
 Bongard, J. & Levin, M. Living things are not (20th century) machines: updating mechanism metaphors in light of the modern science of machine behavior. Front. Ecoll. Evol. 9 , 650726 2021.
 
-Article Google Scholar
-
 - Bongard, J. & Levin, M. There’s plenty of room right here: Biological systems as evolved, overloaded, multi-scale machines. Biomimetics 8 , 110 2023. Article PubMed PubMed Central Google Scholar
 
 Bongard, J. & Levin, M. There’s plenty of room right here: Biological systems as evolved, overloaded, multi-scale machines. Biomimetics 8 , 110 2023.
-
-Article PubMed PubMed Central Google Scholar
 
 - Bashor, C. J., Horwitz, A. A., Peisajovich, S. G. & Lim, W. A. Rewiring cells: synthetic biology as a tool to interrogate the organizational principles of living systems. Ann. Rev. Biophys. 39 , 515–537 2010. Article CAS Google Scholar
 
 Bashor, C. J., Horwitz, A. A., Peisajovich, S. G. & Lim, W. A. Rewiring cells: synthetic biology as a tool to interrogate the organizational principles of living systems. Ann. Rev. Biophys. 39 , 515–537 2010.
 
-Article CAS Google Scholar
-
 - Nielsen, A. A. et al. Genetic circuit design automation. Science 352 , aac7341 2016. Article PubMed Google Scholar
 
 Nielsen, A. A. et al. Genetic circuit design automation. Science 352 , aac7341 2016.
-
-Article PubMed Google Scholar
 
 - Cameron, D. E., Bashor, C. J. & Collins, J. J. A brief history of synthetic biology. Nat/. Rev. Microbiol. 12 , 381–390 2014. Article CAS PubMed Google Scholar
 
 Cameron, D. E., Bashor, C. J. & Collins, J. J. A brief history of synthetic biology. Nat/. Rev. Microbiol. 12 , 381–390 2014.
 
-Article CAS PubMed Google Scholar
-
 - Ma, Y. et al. Synthetic mammalian signaling circuits for robust cell population control. Cell 185 , 967–979.e12 2022. Article PubMed PubMed Central Google Scholar
 
 Ma, Y. et al. Synthetic mammalian signaling circuits for robust cell population control. Cell 185 , 967–979.e12 2022.
 
-Article PubMed PubMed Central Google Scholar
-
 - Youk, H. & Lim, W. A. Secreting and sensing the same molecule allows cells to achieve versatile social behaviors. Science 343 , 1242782 2014. Article PubMed PubMed Central Google Scholar
 
 Youk, H. & Lim, W. A. Secreting and sensing the same molecule allows cells to achieve versatile social behaviors. Science 343 , 1242782 2014.
-
-Article PubMed PubMed Central Google Scholar
 
 - Amos, M. Cellular computing. In Computational Complexity (ed. Meyers, R.) {{cite key="Springer_2004" text="Springer, 2004"}}.
 
@@ -380,103 +315,69 @@ Amos, M. Cellular computing. In Computational Complexity (ed. Meyers, R.) {{cite
 
 Grozinger, L. et al. Pathways to cellular supremacy in biocomputing. Nat. Commun. 10 , 5250 2019.
 
-Article PubMed PubMed Central Google Scholar
-
 - Goñi-Moreno, Á. Biocomputation: Moving beyond turing with living cellular computers. Commun. ACM 67 , 70–77 2024. Article Google Scholar
 
 Goñi-Moreno, Á. Biocomputation: Moving beyond turing with living cellular computers. Commun. ACM 67 , 70–77 2024.
-
-Article Google Scholar
 
 - Tamsir, A., Tabor, J. J. & Voigt, C. A. Robust multicellular computing using genetically encoded nor gates and chemical ‘wires’. Nature 469 , 212–215 2011. Article CAS PubMed Google Scholar
 
 Tamsir, A., Tabor, J. J. & Voigt, C. A. Robust multicellular computing using genetically encoded nor gates and chemical ‘wires’. Nature 469 , 212–215 2011.
 
-Article CAS PubMed Google Scholar
-
 - Regot, S. et al. Distributed biological computation with multicellular engineered networks. Nature 469 , 207–211 2011. Article CAS PubMed Google Scholar
 
 Regot, S. et al. Distributed biological computation with multicellular engineered networks. Nature 469 , 207–211 2011.
-
-Article CAS PubMed Google Scholar
 
 - Moon, T. S., Lou, C., Tamsir, A., Stanton, B. C. & Voigt, C. A. Genetic programs constructed from layered logic gates in single cells. Nature 491 , 249–253 2012. Article CAS PubMed PubMed Central Google Scholar
 
 Moon, T. S., Lou, C., Tamsir, A., Stanton, B. C. & Voigt, C. A. Genetic programs constructed from layered logic gates in single cells. Nature 491 , 249–253 2012.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Macia, J. et al. Implementation of complex biological logic circuits using spatially distributed multicellular consortia. PLOS Computational Biology 12 , e1004685 2016. Article PubMed PubMed Central Google Scholar
 
 Macia, J. et al. Implementation of complex biological logic circuits using spatially distributed multicellular consortia. PLOS Computational Biology 12 , e1004685 2016.
-
-Article PubMed PubMed Central Google Scholar
 
 - Basu, S., Gerchman, Y., Collins, C. H., Arnold, F. H. & Weiss, R. A synthetic multicellular system for programmed pattern formation. Nature 434 , 1130–1134 2005. Article CAS PubMed Google Scholar
 
 Basu, S., Gerchman, Y., Collins, C. H., Arnold, F. H. & Weiss, R. A synthetic multicellular system for programmed pattern formation. Nature 434 , 1130–1134 2005.
 
-Article CAS PubMed Google Scholar
-
 - Song, H., Ding, M.-Z., Jia, X.-Q., Ma, Q. & Yuan, Y.-J. Synthetic microbial consortia: from systematic analysis to construction and applications. Chem. Soc. Rev. 43 , 6954–6981 2014. Article CAS PubMed Google Scholar
 
 Song, H., Ding, M.-Z., Jia, X.-Q., Ma, Q. & Yuan, Y.-J. Synthetic microbial consortia: from systematic analysis to construction and applications. Chem. Soc. Rev. 43 , 6954–6981 2014.
-
-Article CAS PubMed Google Scholar
 
 - Steinberg, M. S. Differential adhesion in morphogenesis: a modern view. Curr. Opin. Genet Dev. 17 , 281–286 2007. Article CAS PubMed Google Scholar
 
 Steinberg, M. S. Differential adhesion in morphogenesis: a modern view. Curr. Opin. Genet Dev. 17 , 281–286 2007.
 
-Article CAS PubMed Google Scholar
-
 - Krens, S. G. & Heisenberg, C.-P. Cell sorting in development. Curr. Top. Dev. Biol. 95 , 189–213 2011. Article PubMed Google Scholar
 
 Krens, S. G. & Heisenberg, C.-P. Cell sorting in development. Curr. Top. Dev. Biol. 95 , 189–213 2011.
-
-Article PubMed Google Scholar
 
 - Davies, J. A. Synthetic morphology: prospects for engineered, self-constructing anatomies. J. Anatomy 212 , 707–719 2008. Article CAS Google Scholar
 
 Davies, J. A. Synthetic morphology: prospects for engineered, self-constructing anatomies. J. Anatomy 212 , 707–719 2008.
 
-Article CAS Google Scholar
-
 - Hopfield, J. Physics, computation, and why biology looks so different. J. Theor. Biol. 171 , 53–60 1994. Article Google Scholar
 
 Hopfield, J. Physics, computation, and why biology looks so different. J. Theor. Biol. 171 , 53–60 1994.
-
-Article Google Scholar
 
 - Nicholson, D. J. Is the cell really a machine? J. Theor. Biol. 477 , 108–126 2019. Article PubMed Google Scholar
 
 Nicholson, D. J. Is the cell really a machine? J. Theor. Biol. 477 , 108–126 2019.
 
-Article PubMed Google Scholar
-
 - Voigt, C. A. Genetic parts to program bacteria. Curr. Opin. Biotechnol. 17 , 548–557 2006. Article CAS PubMed Google Scholar
 
 Voigt, C. A. Genetic parts to program bacteria. Curr. Opin. Biotechnol. 17 , 548–557 2006.
-
-Article CAS PubMed Google Scholar
 
 - Ruder, W. C., Lu, T. & Collins, J. J. Synthetic biology moving into the clinic. Science 333 , 1248–1252 2011. Article CAS PubMed Google Scholar
 
 Ruder, W. C., Lu, T. & Collins, J. J. Synthetic biology moving into the clinic. Science 333 , 1248–1252 2011.
 
-Article CAS PubMed Google Scholar
-
 - Benenson, Y. Biomolecular computing systems: principles, progress and potential. Nat. Rev. Genet. 13 , 455–468 2012. Article CAS PubMed Google Scholar
 
 Benenson, Y. Biomolecular computing systems: principles, progress and potential. Nat. Rev. Genet. 13 , 455–468 2012.
 
-Article CAS PubMed Google Scholar
-
 - Brophy, J. A. & Voigt, C. A. Principles of genetic circuit design. Nat. Methods 11 , 508–520 2014. Article CAS PubMed PubMed Central Google Scholar
 
 Brophy, J. A. & Voigt, C. A. Principles of genetic circuit design. Nat. Methods 11 , 508–520 2014.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Dannenfelser, R. et al. Discriminatory power of combinatorial antigen recognition in cancer t cell therapies. Cell Syst. 11 , 215–228.e5 2020. PubMed PubMed Central Google Scholar
 
@@ -488,61 +389,41 @@ PubMed PubMed Central Google Scholar
 
 Vidiella, B. et al. Engineering self-organized criticality in living cells. Nat. Commun. 12 , 4415 2021.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Solé, R. et al. Synthetic collective intelligence. Biosystems 148 , 47–61 2016. Article PubMed Google Scholar
 
 Solé, R. et al. Synthetic collective intelligence. Biosystems 148 , 47–61 2016.
-
-Article PubMed Google Scholar
 
 - Macia, J., Vidiella, B. & Solé, R. V. Synthetic associative learning in engineered multicellular consortia. J. R. Soc. Interface 14 , 20170158 2017. Article PubMed PubMed Central Google Scholar
 
 Macia, J., Vidiella, B. & Solé, R. V. Synthetic associative learning in engineered multicellular consortia. J. R. Soc. Interface 14 , 20170158 2017.
 
-Article PubMed PubMed Central Google Scholar
-
 - Solé, R. V. & Macia, J. Expanding the landscape of biological computation with synthetic multicellular consortia. Nat. Comput. 12 , 485–497 2013. Article Google Scholar
 
 Solé, R. V. & Macia, J. Expanding the landscape of biological computation with synthetic multicellular consortia. Nat. Comput. 12 , 485–497 2013.
-
-Article Google Scholar
 
 - Solé, R. & Valverde, S. Evolving complexity: how tinkering shapes cells, software and ecological networks. Philos. Trans. R. Soc. B. Biol. Sci. 375 , 20190325 2020. Article Google Scholar
 
 Solé, R. & Valverde, S. Evolving complexity: how tinkering shapes cells, software and ecological networks. Philos. Trans. R. Soc. B. Biol. Sci. 375 , 20190325 2020.
 
-Article Google Scholar
-
 - Koza, J. R., Keane, M. A. & Streeter, M. J. Evolving inventions. Sci. Am. 288 , 52–59 2003. Article PubMed Google Scholar
 
 Koza, J. R., Keane, M. A. & Streeter, M. J. Evolving inventions. Sci. Am. 288 , 52–59 2003.
-
-Article PubMed Google Scholar
 
 - Wang, B., Kitney, R. I., Joly, N. & Buck, M. Engineering modular and orthogonal genetic logic gates for robust digital-like synthetic biology. Nat. Commun. 2 , 508 2011. Article PubMed Google Scholar
 
 Wang, B., Kitney, R. I., Joly, N. & Buck, M. Engineering modular and orthogonal genetic logic gates for robust digital-like synthetic biology. Nat. Commun. 2 , 508 2011.
 
-Article PubMed Google Scholar
-
 - Macia, J. & Sole, R. How to make a synthetic multicellular computer. PLoS ONE 9 , e81248 2014. Article PubMed PubMed Central Google Scholar
 
 Macia, J. & Sole, R. How to make a synthetic multicellular computer. PLoS ONE 9 , e81248 2014.
-
-Article PubMed PubMed Central Google Scholar
 
 - Moreno, A. & Etxeberria, A. Agency in natural and artificial systems. Artificial Life 11 , 161–175 2005. Article PubMed Google Scholar
 
 Moreno, A. & Etxeberria, A. Agency in natural and artificial systems. Artificial Life 11 , 161–175 2005.
 
-Article PubMed Google Scholar
-
 - Moreno, A. On minimal autonomous agency: natural and artificial. Complex Syste. 27 , 289–313 2018. Article Google Scholar
 
 Moreno, A. On minimal autonomous agency: natural and artificial. Complex Syste. 27 , 289–313 2018.
-
-Article Google Scholar
 
 - Ball, P. How Life Works: a User’s Guide to the New Biology , Vol, 541 University of Chicago {{cite key="Press_2023" text="Press, 2023"}}.
 
@@ -556,13 +437,9 @@ Bonner, J. T. The Evolution of Complexity by Means of Natural Selection Princeto
 
 Valentine, J. W., Collins, A. G. & Meyer, C. P. Morphological complexity increase in metazoans. Paleobiology 20 , 131–142 1994.
 
-Article Google Scholar
-
 - Kauffman, S. A. Metabolic stability and epigenesis in randomly constructed genetic nets. J. Theor Biol. 22 , 437–467 1969. Article CAS PubMed Google Scholar
 
 Kauffman, S. A. Metabolic stability and epigenesis in randomly constructed genetic nets. J. Theor Biol. 22 , 437–467 1969.
-
-Article CAS PubMed Google Scholar
 
 - Huang, S. Multistability and multicellularity: cell fates as high-dimensional attractors of gene regulatory networks. In Computational Systems Biology , 293–326 {{cite key="Elsevier_2006" text="Elsevier, 2006"}}.
 
@@ -572,19 +449,13 @@ Huang, S. Multistability and multicellularity: cell fates as high-dimensional at
 
 Koseska, A., Zaikin, A., Kurths, J. & García-Ojalvo, J. Timing cellular decision making under noise via cell-cell communication. PLoS ONE 4 , e4872 2009.
 
-Article PubMed PubMed Central Google Scholar
-
 - Gardner, T. S., Cantor, C. R. & Collins, J. J. Construction of a genetic toggle switch in Escherichia coli. Nature 403 , 339–342 2000. Article CAS PubMed Google Scholar
 
 Gardner, T. S., Cantor, C. R. & Collins, J. J. Construction of a genetic toggle switch in Escherichia coli. Nature 403 , 339–342 2000.
 
-Article CAS PubMed Google Scholar
-
 - Zhu, R., del Rio-Salgado, J. M., Garcia-Ojalvo, J. & Elowitz, M. B. Synthetic multistability in mammalian cells. Science 375 , eabg9765 2022. Article CAS PubMed Google Scholar
 
 Zhu, R., del Rio-Salgado, J. M., Garcia-Ojalvo, J. & Elowitz, M. B. Synthetic multistability in mammalian cells. Science 375 , eabg9765 2022.
-
-Article CAS PubMed Google Scholar
 
 - Deutsch, A. & Dormann, S. Mathematical modeling of biological pattern formation {{cite key="Springer_2005" text="Springer, 2005"}}.
 
@@ -594,31 +465,21 @@ Deutsch, A. & Dormann, S. Mathematical modeling of biological pattern formation 
 
 Ollé-Vila, A., Duran-Nebreda, S., Conde-Pueyo, N., Montañez, R. & Solé, R. A morphospace for synthetic organs and organoids: the possible and the actual. Integrative Biol. 8 , 485–503 2016.
 
-Article Google Scholar
-
 - Mombach, J. C., Glazier, J. A., Raphael, R. C. & Zajac, M. Quantitative comparison between differential adhesion models and cell sorting in the presence and absence of fluctuations. Phys. Rev. Lett. 75 , 2244 1995. Article CAS PubMed Google Scholar
 
 Mombach, J. C., Glazier, J. A., Raphael, R. C. & Zajac, M. Quantitative comparison between differential adhesion models and cell sorting in the presence and absence of fluctuations. Phys. Rev. Lett. 75 , 2244 1995.
-
-Article CAS PubMed Google Scholar
 
 - Glass, D. S. & Riedel-Kruse, I. H. A synthetic bacterial cell-cell adhesion toolbox for programming multicellular morphologies and patterns. Cell 174 , 649–658 2018. Article CAS PubMed Google Scholar
 
 Glass, D. S. & Riedel-Kruse, I. H. A synthetic bacterial cell-cell adhesion toolbox for programming multicellular morphologies and patterns. Cell 174 , 649–658 2018.
 
-Article CAS PubMed Google Scholar
-
 - Stevens, A. J. et al. Programming multicellular assembly with synthetic cell adhesion molecules. Nature 614 , 144–152 2023. Article CAS PubMed Google Scholar
 
 Stevens, A. J. et al. Programming multicellular assembly with synthetic cell adhesion molecules. Nature 614 , 144–152 2023.
 
-Article CAS PubMed Google Scholar
-
 - Wauford, N. et al. Synthetic symmetry breaking and programmable multicellular structure formation. Cell Syst. 14 , 806–818 2023. Article CAS PubMed PubMed Central Google Scholar
 
 Wauford, N. et al. Synthetic symmetry breaking and programmable multicellular structure formation. Cell Syst. 14 , 806–818 2023.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Ball, P. Organisms as Agents of Evolution. https://www.templeton.org/discoveries/agency-in-biology 2023.
 
@@ -628,31 +489,21 @@ Ball, P. Organisms as Agents of Evolution. https://www.templeton.org/discoveries
 
 Corrò, C., Novellasdemunt, L. & Li, V. S. A brief history of organoids. Am. J. Physiol. Cell Physiol. 319 , C151–C165 2020.
 
-Article PubMed PubMed Central Google Scholar
-
 - Lancaster, M. A. & Knoblich, J. A. Organogenesis in a dish: modeling development and disease using organoid technologies. Science 345 , 1247125 2014. Article PubMed Google Scholar
 
 Lancaster, M. A. & Knoblich, J. A. Organogenesis in a dish: modeling development and disease using organoid technologies. Science 345 , 1247125 2014.
-
-Article PubMed Google Scholar
 
 - Sasai, Y. Cytosystems dynamics in self-organization of tissue architecture. Nature 493 , 318–326 2013. Article CAS PubMed Google Scholar
 
 Sasai, Y. Cytosystems dynamics in self-organization of tissue architecture. Nature 493 , 318–326 2013.
 
-Article CAS PubMed Google Scholar
-
 - Moris, N. et al. An in vitro model of early anteroposterior organization during human development. Nature 582 , 410–415 2020. Article CAS PubMed Google Scholar
 
 Moris, N. et al. An in vitro model of early anteroposterior organization during human development. Nature 582 , 410–415 2020.
 
-Article CAS PubMed Google Scholar
-
 - Beccari, L. et al. Multi-axial self-organization properties of mouse embryonic stem cells into gastruloids. Nature 562 , 272–276 2018. Article CAS PubMed Google Scholar
 
 Beccari, L. et al. Multi-axial self-organization properties of mouse embryonic stem cells into gastruloids. Nature 562 , 272–276 2018.
-
-Article CAS PubMed Google Scholar
 
 - Lane, N. Life Ascending: The Ten Great Inventions of Evolution Reprint edn, Vol. 352 WW {{cite key="Norton_2010" text="Norton, 2010"}}.
 
@@ -666,49 +517,33 @@ Llinás, R. R. I of the Vortex: From Neurons to Self . Vol. 314 MIT {{cite key="
 
 Jablonka, E. & Lamb, M. J. The evolution of information in the major transitions. J. Theor. Biol. 239 , 236–246 2006.
 
-Article CAS PubMed Google Scholar
-
 - Ginsburg, S. & Jablonka, E. The evolution of associative learning: a factor in the Cambrian explosion. J. Theor. Biol. 266 , 11–20 2010. Article PubMed Google Scholar
 
 Ginsburg, S. & Jablonka, E. The evolution of associative learning: a factor in the Cambrian explosion. J. Theor. Biol. 266 , 11–20 2010.
-
-Article PubMed Google Scholar
 
 - Trestman, M. The Cambrian explosion and the origins of embodied cognition. Biol. Theory 8 , 80–92 2013. Article Google Scholar
 
 Trestman, M. The Cambrian explosion and the origins of embodied cognition. Biol. Theory 8 , 80–92 2013.
 
-Article Google Scholar
-
 - Ginsburg, S. & Jablonka, E. Evolutionary transitions in learning and cognition. Philos. Trans.e R. Soc. B 376 , 20190766 2021. Article Google Scholar
 
 Ginsburg, S. & Jablonka, E. Evolutionary transitions in learning and cognition. Philos. Trans.e R. Soc. B 376 , 20190766 2021.
-
-Article Google Scholar
 
 - Hsieh, S., Plotnick, R. E. & Bush, A. M. The phanerozoic aftermath of the Cambrian information revolution: sensory and cognitive complexity in marine faunas. Paleobiology 48 , 397–419 2022. Article Google Scholar
 
 Hsieh, S., Plotnick, R. E. & Bush, A. M. The phanerozoic aftermath of the Cambrian information revolution: sensory and cognitive complexity in marine faunas. Paleobiology 48 , 397–419 2022.
 
-Article Google Scholar
-
 - Gunawardena, J. Learning outside the brain: Integrating cognitive science and systems biology. Proc. IEEE 110 , 590–612 2022. Article Google Scholar
 
 Gunawardena, J. Learning outside the brain: Integrating cognitive science and systems biology. Proc. IEEE 110 , 590–612 2022.
-
-Article Google Scholar
 
 - Gumuskaya, G. et al. Motile living biobots self-construct from adult human somatic progenitor seed cells. Adv. Sci. 11 , 2303575 2024. Article CAS Google Scholar
 
 Gumuskaya, G. et al. Motile living biobots self-construct from adult human somatic progenitor seed cells. Adv. Sci. 11 , 2303575 2024.
 
-Article CAS Google Scholar
-
 - Fields, C. & Levin, M. Competency in navigating arbitrary spaces as an invariant for analyzing cognition in diverse embodiments. Entropy 24 , 819 2022. Article PubMed PubMed Central Google Scholar
 
 Fields, C. & Levin, M. Competency in navigating arbitrary spaces as an invariant for analyzing cognition in diverse embodiments. Entropy 24 , 819 2022.
-
-Article PubMed PubMed Central Google Scholar
 
 - Chernet, B. T. & Levin, M. Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in axenopusmodel. Dis. Mod. Mech. 6 , 595–607 2013. CAS Google Scholar
 
@@ -720,37 +555,25 @@ CAS Google Scholar
 
 Levin, M. Bioelectrical approaches to cancer as a problem of the scaling of the cellular self. Prog. Biophys. Mol. Biol. 165 , 102–113 2021.
 
-Article CAS PubMed Google Scholar
-
 - Smith, J. M. et al. Developmental constraints and evolution: a perspective from the Mountain Lake conference on development and evolution. Quarterly Rev. Biol. 60 , 265–287 1985. Article Google Scholar
 
 Smith, J. M. et al. Developmental constraints and evolution: a perspective from the Mountain Lake conference on development and evolution. Quarterly Rev. Biol. 60 , 265–287 1985.
-
-Article Google Scholar
 
 - Ferrell, J. E. Bistability, bifurcations, and Waddington’s epigenetic landscape. Currr. Biol. 22 , R458–R466 2012. Article CAS Google Scholar
 
 Ferrell, J. E. Bistability, bifurcations, and Waddington’s epigenetic landscape. Currr. Biol. 22 , R458–R466 2012.
 
-Article CAS Google Scholar
-
 - Urrios, A. et al. A synthetic multicellular memory device. ACS Synthetic Biol. 5 , 862–873 2016. Article CAS Google Scholar
 
 Urrios, A. et al. A synthetic multicellular memory device. ACS Synthetic Biol. 5 , 862–873 2016.
-
-Article CAS Google Scholar
 
 - Biswas, S., Manicka, S., Hoel, E. & Levin, M. Gene regulatory networks exhibit several kinds of memory: quantification of memory in biological and random transcriptional networks. iScience 24 , 102131 2021. Article CAS PubMed PubMed Central Google Scholar
 
 Biswas, S., Manicka, S., Hoel, E. & Levin, M. Gene regulatory networks exhibit several kinds of memory: quantification of memory in biological and random transcriptional networks. iScience 24 , 102131 2021.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Biswas, S., Clawson, W. & Levin, M. Learning in transcriptional network models: computational discovery of pathway-level memory and effective interventions. Int. J. Mol. Sci. 24 , 285 2022. Article PubMed PubMed Central Google Scholar
 
 Biswas, S., Clawson, W. & Levin, M. Learning in transcriptional network models: computational discovery of pathway-level memory and effective interventions. Int. J. Mol. Sci. 24 , 285 2022.
-
-Article PubMed PubMed Central Google Scholar
 
 - Yang, C.-Y. et al. Encoding membrane-potential-based memory within a microbial community. Cell Syst. 10 , 417–423.e3 2020. PubMed PubMed Central Google Scholar
 
@@ -762,13 +585,9 @@ PubMed PubMed Central Google Scholar
 
 Gabalda-Sagarra, M., Carey, L. B. & Garcia-Ojalvo, J. Recurrence-based information processing in gene regulatory networks. Chaos. Interdiscip. J. Nonlinear Sci. 28 , 106313 2018.
 
-Article Google Scholar
-
 - Vidal-Saez, M. S., Vilarroya, O. & Garcia-Ojalvo, J. Biological computation through recurrence. Biochem. Biophys. Res. Commun. 728 , 150301 2024. Article CAS PubMed Google Scholar
 
 Vidal-Saez, M. S., Vilarroya, O. & Garcia-Ojalvo, J. Biological computation through recurrence. Biochem. Biophys. Res. Commun. 728 , 150301 2024.
-
-Article CAS PubMed Google Scholar
 
 - Wilson, E. O. The Insect Societies illustrated edn, Vol 562 Harvard University {{cite key="Press_1971" text="Press, 1971"}}.
 
@@ -777,8 +596,6 @@ Wilson, E. O. The Insect Societies illustrated edn, Vol 562 Harvard University {
 - Bonabeau, E., Theraulaz, G., Deneubourg, J.-L., Aron, S. & Camazine, S. Self-organization in social insects. Trend Ecol. Evol. 12 , 188–193 1997. Article CAS Google Scholar
 
 Bonabeau, E., Theraulaz, G., Deneubourg, J.-L., Aron, S. & Camazine, S. Self-organization in social insects. Trend Ecol. Evol. 12 , 188–193 1997.
-
-Article CAS Google Scholar
 
 - Gordon, D. M. Ants at Work: How an Insect Society is Organized Vol. 192 {{cite key="Simon_and_Schuster_1999" text="Simon and Schuster, 1999"}}.
 
@@ -792,8 +609,6 @@ Bonabeau, E., Dorigo, M. & Theraulaz, G. Swarm Intelligence: From Natural to Art
 
 Prindle, A. et al. Ion channels enable electrical communication in bacterial communities. Nature 527 , 59–63 2015.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Larkin, J. W. et al. Signal percolation within a bacterial commun ity. Cell Syst. 7 , 137–145.e3 2018. PubMed PubMed Central Google Scholar
 
 Larkin, J. W. et al. Signal percolation within a bacterial commun ity. Cell Syst. 7 , 137–145.e3 2018.
@@ -804,139 +619,93 @@ PubMed PubMed Central Google Scholar
 
 Martinez-Corral, R., Liu, J., Prindle, A., Süel, G. M. & Garcia-Ojalvo, J. Metabolic basis of brain-like electrical signalling in bacterial communities. Philos. Trans. R. Soc. B 374 , 20180382 2019.
 
-Article CAS Google Scholar
-
 - Libby, E. & Rainey, P. B. A conceptual framework for the evolutionary origins of multicellularity. Phys. Biol. 10 , 035001 2013. Article PubMed Google Scholar
 
 Libby, E. & Rainey, P. B. A conceptual framework for the evolutionary origins of multicellularity. Phys. Biol. 10 , 035001 2013.
-
-Article PubMed Google Scholar
 
 - Yamamoto, H. et al. Impact of modular organization on dynamical richness in cortical networks. Sci. Adv. 4 , eaau4914 2018. Article PubMed PubMed Central Google Scholar
 
 Yamamoto, H. et al. Impact of modular organization on dynamical richness in cortical networks. Sci. Adv. 4 , eaau4914 2018.
 
-Article PubMed PubMed Central Google Scholar
-
 - Yamamoto, H. et al. Modular architecture facilitates noise-driven control of synchrony in neuronal networks. Sci. Adv. 9 , eade1755 2023. Article CAS PubMed PubMed Central Google Scholar
 
 Yamamoto, H. et al. Modular architecture facilitates noise-driven control of synchrony in neuronal networks. Sci. Adv. 9 , eade1755 2023.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Staps, M., Van Gestel, J. & Tarnita, C. E. Emergence of diverse life cycles and life histories at the origin of multicellularity. Nat. Ecol. Evol. 3 , 1197–1205 2019. Article PubMed Google Scholar
 
 Staps, M., Van Gestel, J. & Tarnita, C. E. Emergence of diverse life cycles and life histories at the origin of multicellularity. Nat. Ecol. Evol. 3 , 1197–1205 2019.
 
-Article PubMed Google Scholar
-
 - Pentz, J. T. et al. Evolutionary consequences of nascent multicellular life cycles. Elife 12 , e84336 2023. Article CAS PubMed PubMed Central Google Scholar
 
 Pentz, J. T. et al. Evolutionary consequences of nascent multicellular life cycles. Elife 12 , e84336 2023.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Kriegman, S., Blackiston, D., Levin, M. & Bongard, J. Kinematic self-replication in reconfigurable organisms. Proc. Natl Acad. Sci. USA 118 , e2112672118 2021. Article CAS PubMed PubMed Central Google Scholar
 
 Kriegman, S., Blackiston, D., Levin, M. & Bongard, J. Kinematic self-replication in reconfigurable organisms. Proc. Natl Acad. Sci. USA 118 , e2112672118 2021.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Doulcier, G., Takacs, P., Hammerschmidt, K. & Bourrat, P. Stability of ecologically scaffolded traits during evolutionary transitions in individuality. Nat. Commun. 15 , 6566 2024. Article CAS PubMed PubMed Central Google Scholar
 
 Doulcier, G., Takacs, P., Hammerschmidt, K. & Bourrat, P. Stability of ecologically scaffolded traits during evolutionary transitions in individuality. Nat. Commun. 15 , 6566 2024.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Gregory, T. R. The evolution of complex organs. Evol. Edu. Outreach 1 , 358–389 2008. Article Google Scholar
 
 Gregory, T. R. The evolution of complex organs. Evol. Edu. Outreach 1 , 358–389 2008.
 
-Article Google Scholar
-
 - Theraulaz, G., Bonabeau, E. & Deneubourg, J.-L. The origin of nest complexity in social insects. Complexity 3 , 15–25 1998. Article Google Scholar
 
 Theraulaz, G., Bonabeau, E. & Deneubourg, J.-L. The origin of nest complexity in social insects. Complexity 3 , 15–25 1998.
-
-Article Google Scholar
 
 - Bonabeau, E. et al. A model for the emergence of pillars, walls and royal chambers in termite nests. Philos. Trans. R. Soc. London. Series B. Biol. Sci. 353 , 1561–1576 1998. Article Google Scholar
 
 Bonabeau, E. et al. A model for the emergence of pillars, walls and royal chambers in termite nests. Philos. Trans. R. Soc. London. Series B. Biol. Sci. 353 , 1561–1576 1998.
 
-Article Google Scholar
-
 - Turner, J. S. Termites as models of swarm cognition. Swarm Intell. 5 , 19–43 2011. Article Google Scholar
 
 Turner, J. S. Termites as models of swarm cognition. Swarm Intell. 5 , 19–43 2011.
-
-Article Google Scholar
 
 - Foo, J. L., Ling, H., Lee, Y. S. & Chang, M. W. Microbiome engineering: current applications and its future. Biotechnol. J. 12 , 1600099 2017. Article Google Scholar
 
 Foo, J. L., Ling, H., Lee, Y. S. & Chang, M. W. Microbiome engineering: current applications and its future. Biotechnol. J. 12 , 1600099 2017.
 
-Article Google Scholar
-
 - Dou, J. & Bennett, M. R. Synthetic biology and the gut microbiome. Biotechnol. J. 13 , 1700159 2018. Article Google Scholar
 
 Dou, J. & Bennett, M. R. Synthetic biology and the gut microbiome. Biotechnol. J. 13 , 1700159 2018.
-
-Article Google Scholar
 
 - Solé, R. V., Montañez, R. & Duran-Nebreda, S. Synthetic circuit designs for earth terraformation. Biol. Direct 10 , 1–10 2015. Article Google Scholar
 
 Solé, R. V., Montañez, R. & Duran-Nebreda, S. Synthetic circuit designs for earth terraformation. Biol. Direct 10 , 1–10 2015.
 
-Article Google Scholar
-
 - Conde-Pueyo, N. et al. Synthetic biology for terraformation lessons from Mars, Earth, and the microbiome. life 10 , 14 2020. Article PubMed PubMed Central Google Scholar
 
 Conde-Pueyo, N. et al. Synthetic biology for terraformation lessons from Mars, Earth, and the microbiome. life 10 , 14 2020.
-
-Article PubMed PubMed Central Google Scholar
 
 - Foster, K. R., Schluter, J., Coyte, K. Z. & Rakoff-Nahoum, S. The evolution of the host microbiome as an ecosystem on a leash. Nature 548 , 43–51 2017. Article CAS PubMed PubMed Central Google Scholar
 
 Foster, K. R., Schluter, J., Coyte, K. Z. & Rakoff-Nahoum, S. The evolution of the host microbiome as an ecosystem on a leash. Nature 548 , 43–51 2017.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Zhang, F. et al. Biohybrid microrobots locally and actively deliver drug-loaded nanoparticles to inhibit the progression of lung metastasis. Sci. Adv. 10 , eadn6157 2024. Article CAS PubMed PubMed Central Google Scholar
 
 Zhang, F. et al. Biohybrid microrobots locally and actively deliver drug-loaded nanoparticles to inhibit the progression of lung metastasis. Sci. Adv. 10 , eadn6157 2024.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Kunitomo, H. et al. Concentration memory-dependent synaptic plasticity of a taste circuit regulates salt concentration chemotaxis in Caenorhabditis elegans. Nat. Commun. 4 , 2210 2013. Article PubMed Google Scholar
 
 Kunitomo, H. et al. Concentration memory-dependent synaptic plasticity of a taste circuit regulates salt concentration chemotaxis in Caenorhabditis elegans. Nat. Commun. 4 , 2210 2013.
 
-Article PubMed Google Scholar
-
 - Hiroki, S. et al. Molecular encoding and synaptic decoding of context during salt chemotaxis in c. elegans. Nat. Commun. 13 , 2928 2022. Article CAS PubMed PubMed Central Google Scholar
 
 Hiroki, S. et al. Molecular encoding and synaptic decoding of context during salt chemotaxis in c. elegans. Nat. Commun. 13 , 2928 2022.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Vidal-Saez, M. S., Vilarroya, O. & Garcia-Ojalvo, J. A multiscale sensorimotor model of experience-dependent behavior in a minimal organism. Biophys. J. 123 , 1654–1667 2024. Article CAS PubMed Google Scholar
 
 Vidal-Saez, M. S., Vilarroya, O. & Garcia-Ojalvo, J. A multiscale sensorimotor model of experience-dependent behavior in a minimal organism. Biophys. J. 123 , 1654–1667 2024.
 
-Article CAS PubMed Google Scholar
-
 - Lyon, P., Keijzer, F., Arendt, D. & Levin, M. Reframing cognition: getting down to biological basics. Philos. Trans. R. Soc. B. Biol. Sci. 376 , 20190750 2021. Article Google Scholar
 
 Lyon, P., Keijzer, F., Arendt, D. & Levin, M. Reframing cognition: getting down to biological basics. Philos. Trans. R. Soc. B. Biol. Sci. 376 , 20190750 2021.
 
-Article Google Scholar
-
 - Bongard, J. C. Evolutionary robotics: aking a biologically inspired approach to the design of autonomous, adaptive machines. Commun. ACM 56 , 74–83 2013. Article Google Scholar
 
 Bongard, J. C. Evolutionary robotics: aking a biologically inspired approach to the design of autonomous, adaptive machines. Commun. ACM 56 , 74–83 2013.
-
-Article Google Scholar
 
 - Nolfi, S., Bongard, J., Husbands, P. & Floreano, D. Evolutionary robotics. In Springer Handbook of Robotics (eds. Siciliano, B. & Khatib, O) 2035–2068 Springer International {{cite key="Publishing_2016" text="Publishing, 2016"}}.
 
@@ -946,13 +715,9 @@ Nolfi, S., Bongard, J., Husbands, P. & Floreano, D. Evolutionary robotics. In Sp
 
 Seilacher, A. Fossil behavior. Sci. Am. 217 , 72–83 1967.
 
-Article Google Scholar
-
 - Plotnick, R. E. Behavioral biology of trace fossils. Paleobiology 38 , 459–473 2012. Article Google Scholar
 
 Plotnick, R. E. Behavioral biology of trace fossils. Paleobiology 38 , 459–473 2012.
-
-Article Google Scholar
 
 - Andrianantoandro, E., Basu, S., Karig, D. K. & Weiss, R. Synthetic biology: new engineering rules for an emerging discipline. Mol. Syst. Biol. 2 , 2006–0028 2006. Article PubMed Central Google Scholar
 
@@ -964,13 +729,9 @@ Article PubMed Central Google Scholar
 
 Lopatkin, A. J. & Collins, J. J. Predictive biology: modelling, understanding and harnessing microbial complexity. Nat. Rev. Microbiol. 18 , 507–520 2020.
 
-Article CAS PubMed Google Scholar
-
 - Michod, R. E. Evolution of individuality during the transition from unicellular to multicellular life. Proc. Natl Acad. Sci. USA 104 , 8613–8618 2007. Article CAS PubMed PubMed Central Google Scholar
 
 Michod, R. E. Evolution of individuality during the transition from unicellular to multicellular life. Proc. Natl Acad. Sci. USA 104 , 8613–8618 2007.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Godfrey-Smith, P. Darwinian Populations and Natural Selection, Vol. 218 Oxford University Press, {{cite key="USA_2009" text="USA, 2009"}}.
 
@@ -986,13 +747,9 @@ PubMed Google Scholar
 
 Lazebnik, Y. Can a biologist fix a radio?-or, what I learned while studying apoptosis. Cancer Cell 2 , 179–182 2002.
 
-Article CAS PubMed Google Scholar
-
 - Lobo, D., Solano, M., Bubenik, G. A. & Levin, M. A linear-encoding model explains the variability of the target morphology in regeneration. J. R. Soc. Interface 11 , 20130918 2014. Article PubMed PubMed Central Google Scholar
 
 Lobo, D., Solano, M., Bubenik, G. A. & Levin, M. A linear-encoding model explains the variability of the target morphology in regeneration. J. R. Soc. Interface 11 , 20130918 2014.
-
-Article PubMed PubMed Central Google Scholar
 
 - Bonner, J. T. The Social Amoebae: the Biology of Cellular Slime Molds, Vol. 144 Princeton University {{cite key="Press_2008" text="Press, 2008"}}.
 
@@ -1002,8 +759,6 @@ Bonner, J. T. The Social Amoebae: the Biology of Cellular Slime Molds, Vol. 144 
 
 Palsson, E. & Othmer, H. G. A model for individual and collective cell movement in dictyostelium discoideum. Proc. Natl Acad. Sci. USA 97 , 10448–10453 2000.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Adamatzky, A. Physarum Machines: Computers From Slime Mould , Vol. 74 World {{cite key="Scientific_2010" text="Scientific, 2010"}}.
 
 Adamatzky, A. Physarum Machines: Computers From Slime Mould , Vol. 74 World {{cite key="Scientific_2010" text="Scientific, 2010"}}.
@@ -1012,37 +767,25 @@ Adamatzky, A. Physarum Machines: Computers From Slime Mould , Vol. 74 World {{ci
 
 Corominas-Murtra, B. & Petridou, N. Viscoelastic networks: forming cells and tissues. Front. Phys. 9 , 666916 2021.
 
-Article Google Scholar
-
 - Petridou, N. I., Corominas-Murtra, B., Heisenberg, C.-P. & Hannezo, E. Rigidity percolation uncovers a structural basis for embryonic tissue phase transitions. Cell 184 , 1914–1928.e19 2021. Article PubMed PubMed Central Google Scholar
 
 Petridou, N. I., Corominas-Murtra, B., Heisenberg, C.-P. & Hannezo, E. Rigidity percolation uncovers a structural basis for embryonic tissue phase transitions. Cell 184 , 1914–1928.e19 2021.
-
-Article PubMed PubMed Central Google Scholar
 
 - Lenne, P.-F. & Trivedi, V. Sculpting tissues by phase transitions. Nat. Commun. 13 , 664 2022. Article CAS PubMed PubMed Central Google Scholar
 
 Lenne, P.-F. & Trivedi, V. Sculpting tissues by phase transitions. Nat. Commun. 13 , 664 2022.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Doursat, R., Sayama, H. & Michel, O. A review of morphogenetic engineering. Nat. Comput. 12 , 517–535 2013. Article Google Scholar
 
 Doursat, R., Sayama, H. & Michel, O. A review of morphogenetic engineering. Nat. Comput. 12 , 517–535 2013.
-
-Article Google Scholar
 
 - Delile, J., Herrmann, M., Peyriéras, N. & Doursat, R. A cell-based computational model of early embryogenesis coupling mechanical behaviour and gene regulation. Nat. Commun. 8 , 13929 2017. Article CAS PubMed PubMed Central Google Scholar
 
 Delile, J., Herrmann, M., Peyriéras, N. & Doursat, R. A cell-based computational model of early embryogenesis coupling mechanical behaviour and gene regulation. Nat. Commun. 8 , 13929 2017.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Slavkov, I. et al. Morphogenesis in robot swarms. Sci. Robotics 3 , eaau9178 2018. Article Google Scholar
 
 Slavkov, I. et al. Morphogenesis in robot swarms. Sci. Robotics 3 , eaau9178 2018.
-
-Article Google Scholar
 
 - Morris, S. C. Life’s Solution: Inevitable Humans in a Lonely Universe Cambridge University {{cite key="Press_2003" text="Press, 2003"}}.
 
@@ -1056,43 +799,29 @@ Solé, R. et al. Fundamental constraints to the logic of living systems. Interfa
 
 Bozdag, G. O., Libby, E., Pineau, R., Reinhard, C. T. & Ratcliff, W. C. Oxygen suppression of macroscopic multicellularity. Nat. Commun. 12 , 2838 2021.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Hopfield, J. J. Neural networks and physical systems with emergent collective computational abilities. Proc. Natl Acad. Sci. USA 79 , 2554–2558 1982. Article CAS PubMed PubMed Central Google Scholar
 
 Hopfield, J. J. Neural networks and physical systems with emergent collective computational abilities. Proc. Natl Acad. Sci. USA 79 , 2554–2558 1982.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Zhou, J. X. & Huang, S. Understanding gene circuits at cell-fate branch points for rational cell reprogramming. Trend Genet. 27 , 55–62 2011. Article CAS Google Scholar
 
 Zhou, J. X. & Huang, S. Understanding gene circuits at cell-fate branch points for rational cell reprogramming. Trend Genet. 27 , 55–62 2011.
 
-Article CAS Google Scholar
-
 - Mjolsness, E., Sharp, D. H. & Reinitz, J. A connectionist model of development. J. Theor. Biol. 152 , 429–453 1991. Article CAS PubMed Google Scholar
 
 Mjolsness, E., Sharp, D. H. & Reinitz, J. A connectionist model of development. J. Theor. Biol. 152 , 429–453 1991.
-
-Article CAS PubMed Google Scholar
 
 - Salazar-Ciudad, I., Garcia-Fernández, J. & Solé, R. V. Gene networks capable of pattern formation: from induction to reaction–diffusion. J. Theor. Biol. 205 , 587–603 2000. Article CAS PubMed Google Scholar
 
 Salazar-Ciudad, I., Garcia-Fernández, J. & Solé, R. V. Gene networks capable of pattern formation: from induction to reaction–diffusion. J. Theor. Biol. 205 , 587–603 2000.
 
-Article CAS PubMed Google Scholar
-
 - Solé, R. V., Salazar-Ciudad, I. & Garcia-Fernández, J. Common pattern formation, modularity and phase transitions in a gene network model of morphogenesis. Phys. A. Stat. Mech. Appl. 305 , 640–654 2002. Article Google Scholar
 
 Solé, R. V., Salazar-Ciudad, I. & Garcia-Fernández, J. Common pattern formation, modularity and phase transitions in a gene network model of morphogenesis. Phys. A. Stat. Mech. Appl. 305 , 640–654 2002.
 
-Article Google Scholar
-
 - Koch, A.-J. & Meinhardt, H. Biological pattern formation: from basic mechanisms to complex structures. Rev. Mod. Phys. 66 , 1481 1994. Article Google Scholar
 
 Koch, A.-J. & Meinhardt, H. Biological pattern formation: from basic mechanisms to complex structures. Rev. Mod. Phys. 66 , 1481 1994.
-
-Article Google Scholar
 
 - Murray, J. D. Mathematical Biology II . Interdisciplinary Applied Mathematics 3 edn {{cite key="Springer_2002" text="Springer, 2002"}}.
 
@@ -1102,19 +831,13 @@ Murray, J. D. Mathematical Biology II . Interdisciplinary Applied Mathematics 3 
 
 Sagués, F., Sancho, J. M. & García-Ojalvo, J. Spatiotemporal order out of noise. Rev. Modern Phys. 79 , 829–882 2007.
 
-Article Google Scholar
-
 - Munteanu, A. & Sole, R. V. Neutrality and robustness in evo-devo: emergence of lateral inhibition. PLoS Comput. Biol. 4 , e1000226 2008. Article PubMed PubMed Central Google Scholar
 
 Munteanu, A. & Sole, R. V. Neutrality and robustness in evo-devo: emergence of lateral inhibition. PLoS Comput. Biol. 4 , e1000226 2008.
 
-Article PubMed PubMed Central Google Scholar
-
 - Cotterell, J. & Sharpe, J. An atlas of gene regulatory networks reveals multiple three-gene mechanisms for interpreting morphogen gradients. Mol. Syst. Biol. 6 , 425 2010. Article PubMed PubMed Central Google Scholar
 
 Cotterell, J. & Sharpe, J. An atlas of gene regulatory networks reveals multiple three-gene mechanisms for interpreting morphogen gradients. Mol. Syst. Biol. 6 , 425 2010.
-
-Article PubMed PubMed Central Google Scholar
 
 - Solé, R. V., Fernández, P. & Kauffman, S. A. Adaptive walks in a gene network model of morphogenesis: insights into the Cambrian explosion. Int. J. Dev. Biol. 47 , 685–93 2003. PubMed Google Scholar
 
@@ -1126,13 +849,9 @@ PubMed Google Scholar
 
 Stern, M. & Murugan, A. Learning without neurons in physical systems. Annu. Rev. Condensed Matter Phys. 14 , 417–441 2023.
 
-Article Google Scholar
-
 - Stern, M., Liu, A. J. & Balasubramanian, V. Physical effects of learning. Phys. Rev. E 109 , 024311 2024. Article CAS PubMed Google Scholar
 
 Stern, M., Liu, A. J. & Balasubramanian, V. Physical effects of learning. Phys. Rev. E 109 , 024311 2024.
-
-Article CAS PubMed Google Scholar
 
 - Pfeifer, R. & Scheier, C. Understanding Intelligence Vol. 700 MIT {{cite key="Press_2001" text="Press, 2001"}}.
 
@@ -1204,27 +923,15 @@ Wyss Institute for Biologically Inspired Engineering, Harvard University, Boston
 
 - Ricard Solé View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Núria Conde–Pueyo View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 - Jordi Pla–Mauri View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Jordi Garcia–Ojalvo View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 - Nuria Montserrat View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Michael Levin View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 R.S: Original conceptualization, supervision and first draft. N.C-P: writing, conceptualization and discussion. J.P-M: writing, conceptualization and discussion. J.G-O: writing, conceptualization and discussion. N.M: writing, conceptualization and discussion. writing, conceptualization and discussion. M.L: writing, supervision, conceptualization and discussion.
 

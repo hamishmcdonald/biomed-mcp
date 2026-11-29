@@ -142,7 +142,7 @@ Total RNA was sent to the University Genomic Core. RNA quality was measured with
 
 ## Transcriptomic analysis
 
-The reads were trimmed for adapter “CTGTCTCTTATACACATCTCCGAGCCCACGAGAC” and polyX tails, then filtered by sequencing Phred quality (≥Q15) using fastp{{cite key="CR179" doi="10.1093/bioinformatics/bty560" pmid="30423086" label="179." text="Chen et al., 2018"}}. *Xenopus laevis* genome sequences and gene annotation were nerate the genome indexes. STAR aligner option was set to sjdbOverhang = 75 for 76-bp reads, as was ideal. Adapter-trimmed reads were aligned to the genome using STAR aligner with the two-pass option. Reads were mapped across the genome to identify novel splice junctions in the first-pass. These new annotations were then incorporated into the reference indexes, and reads were re-aligned with this new reference in the second pass. Gene expression was estimated from the gene alignments using RSEM tool for accurate quantification of gene and isoform expression from RNA-Seq data{{cite key="CR181" doi="10.1186/1471-2105-12-323" pmid="21816040" label="181." text="Li et al., 2011"}}. Low-expressing genes were filtered out by only keeping genes that had counts per million (CPM) more than 0.6 in at least 3 samples. There were 28,009 genes after filtering. Counts were normalized by weighted trimmed mean of M-values (TMM){{cite key="CR182" doi="10.1186/gb-2010-11-3-r25" pmid="20196867" label="182." text="Robinson et al., 2010"}}. Voom transformation{{cite key="CR183" doi="10.1186/gb-2014-15-2-r29" pmid="24485249" label="183." text="Law et al., 2014"}} was performed to transform counts into logCPM where logCPM = log2(106∗count/(library size∗normalization factor)). PCA analysis was performed to provide an overall view of the data. Differential gene expression analysis between groups was performed using limma{{cite key="CR184" doi="10.1093/nar/gkv007" pmid="25605792" label="184." text="Ritchie, 2015"}}.
+The reads were trimmed for adapter “CTGTCTCTTATACACATCTCCGAGCCCACGAGAC” and polyX tails, then filtered by sequencing Phred quality (≥Q15) using fastp{{cite key="CR179" doi="10.1093/bioinformatics/bty560" pmid="30423086" label="179." text="Chen et al., 2018"}}. *Xenopus laevis* genome sequences and gene annotation were downloaded from the NCBI genome database, version 10.1. GenomeGenerate module of the STAR aligner{{cite key="CR180" doi="10.1093/bioinformatics/bts635" pmid="23104886" label="180." text="Dobin, 2013"}} was used to generate the genome indexes. STAR aligner option was set to sjdbOverhang = 75 for 76-bp reads, as was ideal. Adapter-trimmed reads were aligned to the genome using STAR aligner with the two-pass option. Reads were mapped across the genome to identify novel splice junctions in the first-pass. These new annotations were then incorporated into the reference indexes, and reads were re-aligned with this new reference in the second pass. Gene expression was estimated from the gene alignments using RSEM tool for accurate quantification of gene and isoform expression from RNA-Seq data{{cite key="CR181" doi="10.1186/1471-2105-12-323" pmid="21816040" label="181." text="Li et al., 2011"}}. Low-expressing genes were filtered out by only keeping genes that had counts per million (CPM) more than 0.6 in at least 3 samples. There were 28,009 genes after filtering. Counts were normalized by weighted trimmed mean of M-values (TMM){{cite key="CR182" doi="10.1186/gb-2010-11-3-r25" pmid="20196867" label="182." text="Robinson et al., 2010"}}. Voom transformation{{cite key="CR183" doi="10.1186/gb-2014-15-2-r29" pmid="24485249" label="183." text="Law et al., 2014"}} was performed to transform counts into logCPM where logCPM = log2(106∗count/(library size∗normalization factor)). PCA analysis was performed to provide an overall view of the data. Differential gene expression analysis between groups was performed using limma{{cite key="CR184" doi="10.1093/nar/gkv007" pmid="25605792" label="184." text="Ritchie, 2015"}}.
 
 ## Inter-individual gene count variability analysis
 
@@ -212,232 +212,193 @@ Reporting Summary
 
 ## Bibliography
 
-- {{cite key="CR1" doi="10.1002/(SICI)1521-1878(199904)21:4<326::AID-BIES9>3.0.CO;2-0" label="1." text="Budd, 1999"}}
-- {{cite key="CR6" doi="10.1242/dev.121.2.333" pmid="7768176" label="6." text="Burke et al., 1995"}}
-- {{cite key="CR7" doi="10.1146/annurev-cellbio-020823-011522" pmid="37418774" label="7." text="Kicheva et al., 2023"}}
-- {{cite key="CR13" doi="10.1002/reg2.48" pmid="27499876" label="13." text="Pai, 2016"}}
-- {{cite key="CR14" doi="10.1038/s41559-024-02398-5" pmid="38622362" label="14." text="14."}}
-- {{cite key="CR18" doi="10.1016/j.semcdb.2011.12.004" pmid="22210502" label="18." text="Harrison et al., 2012"}}
-- {{cite key="CR19" doi="10.1016/j.isci.2021.102505" pmid="34041452" label="19." text="Ebrahimkhani et al., 2021"}}
-- {{cite key="CR29" doi="10.1073/pnas.1907051116" pmid="31527266" label="29." text="Aydin, 2019"}}
-- {{cite key="CR23" doi="10.1007/s10439-013-0902-7" pmid="24006130" label="23." text="Kamm et al., 2014"}}
-- {{cite key="CR30" doi="10.1089/soro.2014.0014" label="30." text="Doursat et al., 2014"}}
-- {{cite key="CR31" label="31." text="31."}}
-- {{cite key="CR32" doi="10.1089/soro.2022.0142" pmid="37083430" label="32." text="Blackiston et al., 2023"}}
-- {{cite key="CR35" doi="10.1073/pnas.1910837117" pmid="31932426" label="35." text="Kriegman et al., 2020"}}
-- {{cite key="CR33" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="33." text="33."}}
-- {{cite key="CR34" doi="10.1073/pnas.2112672118" pmid="34845026" label="34." text="34."}}
-- {{cite key="CR36" doi="10.1038/s44222-022-00001-9" label="36." text="Davies et al., 2023"}}
-- {{cite key="CR42" doi="10.1126/science.abc6182" pmid="33384378" label="42." text="Chvykov, 2021"}}
-- {{cite key="CR43" label="43." text="43."}}
-- {{cite key="CR48" doi="10.1016/j.jtbi.2015.02.029" pmid="25752259" label="48." text="Montevil et al., 2015"}}
-- {{cite key="CR49" doi="10.1101/pdb.prot097410" pmid="29084863" label="49." text="Ariizumi et al., 2017"}}
-- {{cite key="CR55" doi="10.1186/s12864-022-08953-3" pmid="36273135" label="55." text="Johnson et al., 2022"}}
-- {{cite key="CR56" doi="10.1093/nar/gky771" pmid="30165493" label="56." text="Angerilli et al., 2018"}}
-- {{cite key="CR61" doi="10.3791/61604" pmid="32804169" label="61." text="61."}}
-- {{cite key="CR62" doi="10.1126/sciadv.add5745" pmid="37027470" label="62." text="Lee, 2023"}}
-- {{cite key="CR63" doi="10.1007/s11047-013-9398-1" label="63." text="Doursat et al., 2013"}}
-- {{cite key="CR65" doi="10.1016/j.copbio.2019.03.016" pmid="31128430" label="65." text="Santorelli et al., 2019"}}
-- {{cite key="CR66" doi="10.1088/0034-4885/78/3/036602" pmid="25719211" label="66." text="Braun, 2015"}}
-- {{cite key="CR69" doi="10.1038/ncomms14826" pmid="28429717" label="69." text="Schreier et al., 2017"}}
-- {{cite key="CR70" doi="10.1038/s41598-021-96095-z" pmid="34400689" label="70." text="Antiga, 2021"}}
-- {{cite key="CR74" doi="10.1007/s12024-015-9704-6" pmid="26318598" label="74." text="Javan et al., 2015"}}
-- {{cite key="CR178" label="178." text="178."}}
-- {{cite key="CR68" doi="10.1038/msb4100147" pmid="17453047" label="68." text="Stern et al., 2007"}}
-- {{cite key="CR75" doi="10.1016/j.isci.2022.103924" pmid="35265809" label="75." text="Shomar et al., 2022"}}
-- {{cite key="CR76" doi="10.1534/genetics.106.055442" pmid="16510783" label="76." text="Stolovicki et al., 2006"}}
-- {{cite key="CR77" label="77." text="77."}}
-- {{cite key="CR78" doi="10.3389/fnmol.2019.00235" pmid="31649505" label="78." text="Climer et al., 2019"}}
-- {{cite key="CR79" doi="10.1126/science.aar5780" pmid="29700227" label="79." text="79."}}
-- {{cite key="CR80" doi="10.1093/molbev/msab293" pmid="34597405" label="80." text="Cantalapiedra et al., 2021"}}
-- {{cite key="CR81" doi="10.1093/nar/gkac194" pmid="35325185" label="81." text="Sherman, 2022"}}
-- {{cite key="CR82" doi="10.1038/nprot.2008.211" pmid="19131956" label="82." text="Huang da et al., 2009"}}
-- {{cite key="CR83" doi="10.3389/fgene.2019.00381" pmid="31118945" label="83." text="Nelson, 2019"}}
-- {{cite key="CR84" doi="10.1038/nrg2918" pmid="21164525" label="84." text="Barabasi et al., 2011"}}
-- {{cite key="CR85" doi="10.1038/s41598-021-87987-1" pmid="33888761" label="85." text="Pio-Lopez et al., 2021"}}
-- {{cite key="CR86" doi="10.1038/srep17386" pmid="26639632" label="86." text="Cantini et al., 2015"}}
-- {{cite key="CR87" doi="10.1093/nar/gkw199" pmid="27098042" label="87." text="Reimand, 2016"}}
-- {{cite key="CR88" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="88." text="Levin, 2022"}}
-- {{cite key="CR92" doi="10.1016/j.immuni.2024.03.007" pmid="38599162" label="92." text="Pradeu et al., 2024"}}
-- {{cite key="CR93" doi="10.1371/journal.pone.0101606" pmid="24984086" label="93." text="Ramlochansingh et al., 2014"}}
-- {{cite key="CR71" doi="10.1016/j.gene.2020.144349" pmid="31935499" label="71." text="Scott et al., 2020"}}
-- {{cite key="CR73" doi="10.1016/j.gene.2018.06.090" pmid="30180965" label="73." text="Tolbert, 2018"}}
-- {{cite key="CR94" doi="10.1002/bies.201700066" pmid="28787088" label="94." text="94."}}
-- {{cite key="CR97" doi="10.3389/fmicb.2023.1345633" pmid="38282739" label="97." text="Javan et al., 2023"}}
-- {{cite key="CR98" label="98." text="98."}}
-- {{cite key="CR103" doi="10.1016/j.tig.2007.08.014" pmid="18029048" label="103." text="Domazet-Loso et al., 2007"}}
-- {{cite key="CR2" doi="10.1038/srep13015" pmid="26290154" label="2." text="Payne et al., 2015"}}
-- {{cite key="CR20" doi="10.1016/j.cbpa.2019.04.006" pmid="31102790" label="20." text="Ebrahimkhani et al., 2019"}}
-- {{cite key="CR104" doi="10.1016/j.tibtech.2017.11.003" pmid="29229492" label="104." text="Velazquez et al., 2018"}}
-- {{cite key="CR105" doi="10.1098/rsif.2017.0158" pmid="28404872" label="105." text="Macia et al., 2017"}}
-- {{cite key="CR25" label="25." text="25."}}
-- {{cite key="CR106" doi="10.1016/j.cdev.2021.203764" pmid="34974205" label="106." text="Nanos et al., 2021"}}
-- {{cite key="CR37" label="37." text="37."}}
-- {{cite key="CR107" doi="10.1038/s44222-022-00001-9" label="107." text="Davies et al., 2023"}}
-- {{cite key="CR108" doi="10.1088/1478-3975/8/1/015001" pmid="21301065" label="108." text="Davies et al., 2011"}}
-- {{cite key="CR109" doi="10.1016/j.devcel.2010.05.012" pmid="20627072" label="109." text="Egeblad et al., 2010"}}
-- {{cite key="CR110" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="110." text="Levin, 2019"}}
-- {{cite key="CR111" doi="10.1152/physiol.00004.2024" pmid="38624244" label="111." text="Noble, 2024"}}
-- {{cite key="CR112" doi="10.1007/s00776-014-0684-2" pmid="25542223" label="112." text="Omachi, 2015"}}
-- {{cite key="CR114" doi="10.1177/0363546515597488" pmid="26311443" label="114." text="Tokunaga, 2015"}}
-- {{cite key="CR115" doi="10.1523/JNEUROSCI.15-03-02141.1995" pmid="7891157" label="115." text="Struyk, 1995"}}
-- {{cite key="CR116" doi="10.1186/s12862-019-1364-9" pmid="30696414" label="116." text="Da Lage et al., 2019"}}
-- {{cite key="CR117" doi="10.1016/j.toxicon.2007.02.016" pmid="17412383" label="117." text="Rehana et al., 2007"}}
-- {{cite key="CR118" doi="10.1006/frne.1999.0183" pmid="10433861" label="118." text="Patel, 1999"}}
-- {{cite key="CR119" doi="10.3389/fphys.2020.00096" pmid="32116799" label="119." text="Gururaja Rao et al., 2020"}}
-- {{cite key="CR120" doi="10.1242/jcs.189795" pmid="27852828" label="120." text="Argenzio et al., 2016"}}
-- {{cite key="CR121" doi="10.1016/b978-0-12-571150-0.50009-3" pmid="7740187" label="121." text="Blendy, 1995"}}
-- {{cite key="CR122" doi="10.3390/e24060819" pmid="35741540" label="122." text="122."}}
-- {{cite key="CR123" doi="10.1038/290775a0" pmid="7219562" label="123." text="Cooke, 1981"}}
-- {{cite key="CR124" pmid="479743" label="124." text="Cooke, 1979"}}
-- {{cite key="CR125" doi="10.7554/eLife.92683" pmid="39804159" label="125." text="125."}}
-- {{cite key="CR127" doi="10.3390/ijms24010285" pmid="36613729" label="127." text="127."}}
-- {{cite key="CR128" doi="10.1038/s41467-023-44522-2" pmid="38233424" label="128." text="Tung, 2024"}}
-- {{cite key="CR129" doi="10.1002/j.1460-2075.1995.tb00030.x" pmid="7641680" label="129." text="Dunlop et al., 1995"}}
-- {{cite key="CR131" doi="10.1186/s12861-016-0124-y" pmid="27412523" label="131." text="Lautemann et al., 2016"}}
-- {{cite key="CR132" doi="10.1242/dev.02341" pmid="16554361" label="132." text="Adams, 2006"}}
-- {{cite key="CR135" doi="10.1167/iovs.08-2743" pmid="18836173" label="135." text="Nuckels et al., 2009"}}
-- {{cite key="CR136" doi="10.1016/j.molonc.2013.11.002" pmid="24309677" label="136." text="Kobia et al., 2014"}}
-- {{cite key="CR138" doi="10.1007/s00424-007-0382-4" pmid="18026982" label="138." text="Hinton et al., 2009"}}
-- {{cite key="CR139" doi="10.3389/fcell.2020.00215" pmid="32300592" label="139." text="Beach, 2020"}}
-- {{cite key="CR141" doi="10.1086/497996" pmid="16380907" label="141." text="Snoeckx, 2005"}}
-- {{cite key="CR142" doi="10.1002/cne.22509" pmid="21165971" label="142." text="Verpy, 2011"}}
-- {{cite key="CR143" doi="10.1162/ARTL_a_00219" pmid="28140632" label="143." text="Muller et al., 2017"}}
-- {{cite key="CR144" doi="10.1103/PhysRevLett.127.198102" pmid="34797132" label="144." text="Boselli et al., 2021"}}
-- {{cite key="CR149" doi="10.2976/1.3043738" pmid="19794816" label="149." text="Cartwright et al., 2009"}}
-- {{cite key="CR150" doi="10.1002/advs.202303575" pmid="38032125" label="150." text="Gumuskaya, 2024"}}
-- {{cite key="CR151" label="151." text="151."}}
-- {{cite key="CR154" doi="10.1098/rsos.181358" pmid="30662740" label="154." text="Lillis, 2018"}}
-- {{cite key="CR155" pmid="4159802" label="155." text="Selman et al., 1965"}}
-- {{cite key="CR157" doi="10.1016/0045-6039(78)90020-9" label="157." text="Robertson, 1978"}}
-- {{cite key="CR158" doi="10.1016/0045-6039(82)90002-1" pmid="6811140" label="158." text="Lovtrup-Rein et al., 1982"}}
-- {{cite key="CR160" doi="10.1371/journal.pone.0097693" pmid="24831956" label="160." text="Tsuchiya et al., 2014"}}
-- {{cite key="CR159" doi="10.1159/000163142" pmid="6124469" label="159." text="Lovtrup-Rein et al., 1982"}}
-- {{cite key="CR161" label="161." text="161."}}
-- {{cite key="CR167" doi="10.1016/S0022-2275(20)39487-6" pmid="4950559" label="167." text="Forney et al., 1971"}}
-- {{cite key="CR168" doi="10.1073/pnas.1505411112" pmid="26150481" label="168." text="Baker, 2015"}}
-- {{cite key="CR169" doi="10.1083/jcb.202205045" pmid="36314986" label="169." text="169."}}
-- {{cite key="CR89" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="89." text="Levin, 2023"}}
-- {{cite key="CR170" doi="10.1038/s42003-024-06037-4" pmid="38548821" label="170." text="McMillen et al., 2024"}}
-- {{cite key="CR176" doi="10.1038/nrc3606" pmid="24213474" label="176." text="Aktipis et al., 2013"}}
-- {{cite key="CR177" label="177." text="177."}}
-- {{cite key="CR52" doi="10.1385/1-59259-678-9:1" pmid="10503220" label="52." text="Green, 1999"}}
-- {{cite key="CR179" doi="10.1093/bioinformatics/bty560" pmid="30423086" label="179." text="Chen et al., 2018"}}
-- {{cite key="CR181" doi="10.1186/1471-2105-12-323" pmid="21816040" label="181." text="Li et al., 2011"}}
-- {{cite key="CR182" doi="10.1186/gb-2010-11-3-r25" pmid="20196867" label="182." text="Robinson et al., 2010"}}
-- {{cite key="CR183" doi="10.1186/gb-2014-15-2-r29" pmid="24485249" label="183." text="Law et al., 2014"}}
-- {{cite key="CR184" doi="10.1093/nar/gkv007" pmid="25605792" label="184." text="Ritchie, 2015"}}
-- {{cite key="CR185" label="185." text="185."}}
-- {{cite key="CR186" doi="10.1093/nar/gkac888" pmid="36243972" label="186." text="Seal, 2023"}}
-- {{cite key="CR187" doi="10.1093/nar/gkac1000" pmid="36370105" label="187." text="Szklarczyk, 2023"}}
-- {{cite key="CR188" doi="10.1093/bioinformatics/btz171" pmid="30873536" label="188." text="Arendsee, 2019"}}
-- {{cite key="CR189" doi="10.1093/bib/bbab155" pmid="33959747" label="189." text="189."}}
-- {{cite key="CR190" doi="10.1101/pdb.prot5532" pmid="21123419" label="190." text="Blackiston et al., 2010"}}
-- {{cite key="CR1" doi="10.1002/(SICI)1521-1878(199904)21:4<326::AID-BIES9>3.0.CO;2-0" label="1." text="Budd et al., 1999"}}
-- {{cite key="CR3" doi="10.1016/j.ydbio.2018.02.012" pmid="29571612" label="3." text="Belus et al., 2018"}}
-- {{cite key="CR4" doi="10.1038/s41598-021-85415-y" pmid="33712657" label="4." text="Alhazmi et al., 2021"}}
-- {{cite key="CR5" doi="10.1016/j.ydbio.2019.08.016" pmid="31472116" label="5." text="Lanni et al., 2019"}}
-- {{cite key="CR8" doi="10.1016/j.gde.2018.08.004" pmid="30278289" label="8." text="Smith et al., 2018"}}
-- {{cite key="CR9" doi="10.1016/j.devcel.2020.11.025" pmid="33321105" label="9." text="Goodwin et al., 2021"}}
-- {{cite key="CR10" doi="10.1016/j.tcb.2021.02.008" pmid="33712293" label="10." text="Wagh et al., 2021"}}
-- {{cite key="CR11" doi="10.1016/j.scitotenv.2023.165954" pmid="37536606" label="11." text="Ripley et al., 2023"}}
-- {{cite key="CR12" doi="10.1139/facets-2017-0015" label="12." text="Oomen et al., 2017"}}
-- {{cite key="CR13" doi="10.1002/reg2.48" pmid="27499876" label="13." text="Pai et al., 2016"}}
-- {{cite key="CR15" doi="10.1126/science.1113832" pmid="16469913" label="15." text="Davidson et al., 2006"}}
-- {{cite key="CR16" doi="10.1016/j.cell.2008.06.030" pmid="18614008" label="16." text="Carroll et al., 2008"}}
-- {{cite key="CR17" doi="10.1146/annurev.cellbio.18.020402.140619" pmid="12142278" label="17." text="True et al., 2002"}}
-- {{cite key="CR21" doi="10.1063/5.0014918" pmid="32596624" label="21." text="Menciassi et al., 2020"}}
-- {{cite key="CR22" doi="10.1063/1.5038337" pmid="31069321" label="22." text="Kamm et al., 2018"}}
-- {{cite key="CR24" doi="10.1088/1748-3190/ac9c3b" pmid="36265472" label="24." text="24."}}
-- {{cite key="CR26" doi="10.1063/1.5134477" pmid="32161837" label="26." text="Aydin et al., 2020"}}
-- {{cite key="CR27" doi="10.1088/1758-5090/ab268c" pmid="31158828" label="27." text="Sample et al., 2019"}}
-- {{cite key="CR28" doi="10.1073/pnas.1916138116" pmid="31796592" label="28." text="Pagan-Diaz et al., 2019"}}
-- {{cite key="CR29" doi="10.1073/pnas.1907051116" pmid="31527266" label="29." text="Aydin et al., 2019"}}
-- {{cite key="CR38" doi="10.1038/s41586-022-04889-6" pmid="35831595" label="38." text="Tan et al., 2022"}}
-- {{cite key="CR39" doi="10.1073/pnas.2111142118" pmid="34853169" label="39." text="39."}}
-- {{cite key="CR40" doi="10.1073/pnas.2010542118" pmid="33547237" label="40." text="40."}}
-- {{cite key="CR41" label="41." text="41."}}
-- {{cite key="CR42" doi="10.1126/science.abc6182" pmid="33384378" label="42." text="Chvykov et al., 2021"}}
-- {{cite key="CR44" doi="10.1002/bies.201900135" pmid="32484248" label="44." text="Brash et al., 2020"}}
-- {{cite key="CR45" doi="10.1007/s11023-018-9458-5" label="45." text="Winning et al., 2018"}}
-- {{cite key="CR46" doi="10.1016/j.pbiomolbio.2018.01.001" pmid="29307754" label="46." text="Masiello et al., 2018"}}
-- {{cite key="CR47" doi="10.1086/699192" label="47." text="Bechtel et al., 2018"}}
-- {{cite key="CR50" doi="10.1002/9780470151808.sc01d05s9" pmid="19382122" label="50." text="50."}}
-- {{cite key="CR51" doi="10.1101/pdb.prot4744" pmid="21357092" label="51." text="Sive et al., 2007"}}
-- {{cite key="CR52" doi="10.1385/1-59259-678-9:1" pmid="10503220" label="52." text="Green et al., 1999"}}
-- {{cite key="CR53" doi="10.1038/s41598-021-93524-x" pmid="34267234" label="53." text="Satou-Kobayashi et al., 2021"}}
-- {{cite key="CR54" doi="10.1016/j.ydbio.2023.10.004" pmid="37890713" label="54." text="Huber et al., 2024"}}
-- {{cite key="CR57" doi="10.1159/000492973" pmid="30300884" label="57." text="Sun et al., 2018"}}
-- {{cite key="CR58" doi="10.1007/978-1-4939-8784-9_18" pmid="30151772" label="58." text="Walentek et al., 2018"}}
-- {{cite key="CR59" doi="10.1002/dvg.23001" pmid="28095645" label="59." text="59."}}
-- {{cite key="CR60" doi="10.1242/dev.126.21.4715" pmid="10518489" label="60." text="Deblandre et al., 1999"}}
-- {{cite key="CR62" doi="10.1126/sciadv.add5745" pmid="37027470" label="62." text="Lee et al., 2023"}}
-- {{cite key="CR64" doi="10.1016/j.stemcr.2021.04.007" pmid="33979593" label="64." text="Ho et al., 2021"}}
-- {{cite key="CR66" doi="10.1088/0034-4885/78/3/036602" pmid="25719211" label="66." text="Braun et al., 2015"}}
-- {{cite key="CR67" doi="10.2976/1.3353782" pmid="20811567" label="67." text="David et al., 2010"}}
-- {{cite key="CR70" doi="10.1038/s41598-021-96095-z" pmid="34400689" label="70." text="Antiga et al., 2021"}}
-- {{cite key="CR72" doi="10.1038/s41598-020-63727-9" pmid="32313164" label="72." text="Javan et al., 2020"}}
-- {{cite key="CR73" doi="10.1016/j.gene.2018.06.090" pmid="30180965" label="73." text="Tolbert et al., 2018"}}
-- {{cite key="CR81" doi="10.1093/nar/gkac194" pmid="35325185" label="81." text="Sherman et al., 2022"}}
-- {{cite key="CR82" doi="10.1038/nprot.2008.211" pmid="19131956" label="82." text="Huang et al., 2009"}}
-- {{cite key="CR83" doi="10.3389/fgene.2019.00381" pmid="31118945" label="83." text="Nelson et al., 2019"}}
-- {{cite key="CR87" doi="10.1093/nar/gkw199" pmid="27098042" label="87." text="Reimand et al., 2016"}}
-- {{cite key="CR88" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="88." text="Levin et al., 2022"}}
-- {{cite key="CR89" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="89." text="Levin et al., 2023"}}
-- {{cite key="CR90" label="90." text="90."}}
-- {{cite key="CR91" doi="10.1016/j.bbrc.2024.150396" pmid="39018974" label="91." text="91."}}
-- {{cite key="CR95" doi="10.1098/rsob.160267" pmid="28123054" label="95." text="95."}}
-- {{cite key="CR96" label="96." text="96."}}
-- {{cite key="CR99" doi="10.3390/genes10120963" pmid="31766757" label="99." text="99."}}
-- {{cite key="CR100" doi="10.1093/molbev/msu319" pmid="25415965" label="100." text="Sestak et al., 2015"}}
-- {{cite key="CR101" doi="10.1186/1742-9994-10-18" pmid="23587066" label="101." text="Sestak et al., 2013"}}
-- {{cite key="CR102" doi="10.1186/1741-7007-8-66" pmid="20492640" label="102." text="Domazet-Loso et al., 2010"}}
-- {{cite key="CR110" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="110." text="Levin et al., 2019"}}
-- {{cite key="CR111" doi="10.1152/physiol.00004.2024" pmid="38624244" label="111." text="Noble et al., 2024"}}
-- {{cite key="CR112" doi="10.1007/s00776-014-0684-2" pmid="25542223" label="112." text="Omachi et al., 2015"}}
-- {{cite key="CR113" doi="10.1089/scd.2014.0314" pmid="25351164" label="113." text="Alberton et al., 2015"}}
-- {{cite key="CR114" doi="10.1177/0363546515597488" pmid="26311443" label="114." text="Tokunaga et al., 2015"}}
-- {{cite key="CR115" doi="10.1523/JNEUROSCI.15-03-02141.1995" pmid="7891157" label="115." text="Struyk et al., 1995"}}
-- {{cite key="CR116" doi="10.1186/s12862-019-1364-9" pmid="30696414" label="116." text="Da et al., 2019"}}
-- {{cite key="CR118" doi="10.1006/frne.1999.0183" pmid="10433861" label="118." text="Patel et al., 1999"}}
-- {{cite key="CR119" doi="10.3389/fphys.2020.00096" pmid="32116799" label="119." text="Gururaja et al., 2020"}}
-- {{cite key="CR121" doi="10.1016/b978-0-12-571150-0.50009-3" pmid="7740187" label="121." text="Blendy et al., 1995"}}
-- {{cite key="CR123" doi="10.1038/290775a0" pmid="7219562" label="123." text="Cooke et al., 1981"}}
-- {{cite key="CR124" pmid="479743" label="124." text="Cooke et al., 1979"}}
-- {{cite key="CR126" doi="10.1016/j.isci.2021.102131" pmid="33748699" label="126." text="Biswas et al., 2021"}}
-- {{cite key="CR128" doi="10.1038/s41467-023-44522-2" pmid="38233424" label="128." text="Tung et al., 2024"}}
-- {{cite key="CR130" doi="10.1002/bies.950170311" pmid="7538293" label="130." text="Finbow et al., 1995"}}
-- {{cite key="CR132" doi="10.1242/dev.02341" pmid="16554361" label="132." text="Adams et al., 2006"}}
-- {{cite key="CR133" doi="10.1242/dev.02812" pmid="17329365" label="133." text="Adams et al., 2007"}}
-- {{cite key="CR134" doi="10.1089/jop.2022.0085" pmid="36867156" label="134." text="134."}}
-- {{cite key="CR137" doi="10.1186/1756-9966-29-44" pmid="20459683" label="137." text="Spugnini et al., 2010"}}
-- {{cite key="CR139" doi="10.3389/fcell.2020.00215" pmid="32300592" label="139." text="Beach et al., 2020"}}
-- {{cite key="CR140" doi="10.2174/138920211797904098" pmid="22547955" label="140." text="Iossa et al., 2011"}}
-- {{cite key="CR141" doi="10.1086/497996" pmid="16380907" label="141." text="Snoeckx et al., 2005"}}
-- {{cite key="CR142" doi="10.1002/cne.22509" pmid="21165971" label="142." text="Verpy et al., 2011"}}
-- {{cite key="CR145" doi="10.1371/journal.pbio.2005536" pmid="30001335" label="145." text="Haas et al., 2018"}}
-- {{cite key="CR146" doi="10.1073/pnas.1218869110" pmid="23487771" label="146." text="Elgeti et al., 2013"}}
-- {{cite key="CR147" doi="10.3389/fmicb.2013.00229" pmid="23966987" label="147." text="Clark et al., 2013"}}
-- {{cite key="CR148" doi="10.4161/cib.3.4.11974" pmid="20798831" label="148." text="Clark et al., 2010"}}
-- {{cite key="CR150" doi="10.1002/advs.202303575" pmid="38032125" label="150." text="Gumuskaya et al., 2024"}}
-- {{cite key="CR152" doi="10.1371/journal.pone.0010660" pmid="20498831" label="152." text="Vermeij et al., 2010"}}
-- {{cite key="CR153" doi="10.1098/rsos.231514" pmid="38481984" label="153." text="Aoki et al., 2024"}}
-- {{cite key="CR154" doi="10.1098/rsos.181358" pmid="30662740" label="154." text="Lillis et al., 2018"}}
-- {{cite key="CR156" doi="10.1242/dev.032425" pmid="19363155" label="156." text="Jorgensen et al., 2009"}}
-- {{cite key="CR157" doi="10.1016/0045-6039(78)90020-9" label="157." text="Robertson et al., 1978"}}
-- {{cite key="CR162" doi="10.15252/msb.202110704" pmid="34994048" label="162." text="Schink et al., 2022"}}
-- {{cite key="CR163" doi="10.1534/genetics.107.070904" pmid="17339216" label="163." text="Hynes et al., 2007"}}
-- {{cite key="CR164" doi="10.3390/molecules26175129" pmid="34500562" label="164." text="164."}}
-- {{cite key="CR165" doi="10.1186/s13568-014-0075-2" pmid="25309846" label="165." text="Beier et al., 2014"}}
-- {{cite key="CR166" doi="10.1007/BF00413491" pmid="5750910" label="166." text="Lowery et al., 1968"}}
-- {{cite key="CR168" doi="10.1073/pnas.1505411112" pmid="26150481" label="168." text="Baker et al., 2015"}}
-- {{cite key="CR171" doi="10.1007/s10071-023-01780-3" pmid="37204591" label="171." text="171."}}
-- {{cite key="CR172" label="172." text="172."}}
-- {{cite key="CR173" doi="10.1534/genetics.120.303163" pmid="32371438" label="173." text="Sommer et al., 2020"}}
-- {{cite key="CR174" label="174." text="174."}}
-- {{cite key="CR175" doi="10.1016/j.semcancer.2013.06.005" pmid="23796463" label="175." text="Gyurko et al., 2013"}}
-- {{cite key="CR180" doi="10.1093/bioinformatics/bts635" pmid="23104886" label="180." text="Dobin et al., 2013"}}
-- {{cite key="CR184" doi="10.1093/nar/gkv007" pmid="25605792" label="184." text="Ritchie et al., 2015"}}
-- {{cite key="CR186" doi="10.1093/nar/gkac888" pmid="36243972" label="186." text="Seal et al., 2023"}}
-- {{cite key="CR187" doi="10.1093/nar/gkac1000" pmid="36370105" label="187." text="Szklarczyk et al., 2023"}}
-- {{cite key="CR188" doi="10.1093/bioinformatics/btz171" pmid="30873536" label="188." text="Arendsee et al., 2019"}}
+- {{cite key="CR1" doi="10.1002/(SICI)1521-1878(199904)21:4<326::AID-BIES9>3.0.CO;2-0" label="1." text="Budd et al., 1999"}} Budd (1999). Does evolution in body patterning genes drive morphological change—or vice versa? BioEssays
+- {{cite key="CR2" doi="10.1038/srep13015" pmid="26290154" label="2." text="Payne et al., 2015"}} Payne, Wagner (2015). Function does not follow form in gene regulatory circuits Sci. Rep.
+- {{cite key="CR3" doi="10.1016/j.ydbio.2018.02.012" pmid="29571612" label="3." text="Belus et al., 2018"}} Belus (2018). Kir2.1 is important for efficient BMP signaling in mammalian face development Dev. Biol.
+- {{cite key="CR4" doi="10.1038/s41598-021-85415-y" pmid="33712657" label="4." text="Alhazmi et al., 2021"}} Alhazmi (2021). Synergistic roles of Wnt modulators R-spondin2 and R-spondin3 in craniofacial morphogenesis and dental development Sci. Rep.
+- {{cite key="CR5" doi="10.1016/j.ydbio.2019.08.016" pmid="31472116" label="5." text="Lanni et al., 2019"}} Lanni (2019). Integrated K+ channel and K+Cl- cotransporter functions are required for the coordination of size and proportion during development Dev. Biol.
+- {{cite key="CR6" doi="10.1242/dev.121.2.333" pmid="7768176" label="6." text="Burke et al., 1995"}} Burke, Nelson, Morgan et al. (1995). Hox genes and the evolution of vertebrate axial morphology Development
+- {{cite key="CR7" doi="10.1146/annurev-cellbio-020823-011522" pmid="37418774" label="7." text="Kicheva et al., 2023"}} Kicheva, Briscoe (2023). Control of tissue development by morphogens Annu. Rev. Cell Dev. Biol.
+- {{cite key="CR8" doi="10.1016/j.gde.2018.08.004" pmid="30278289" label="8." text="Smith et al., 2018"}} Smith, Rebeiz, Davidson (2018). From pattern to process: studies at the interface of gene regulatory networks, morphogenesis, and evolution Curr. Opin. Genet. Dev.
+- {{cite key="CR9" doi="10.1016/j.devcel.2020.11.025" pmid="33321105" label="9." text="Goodwin et al., 2021"}} Goodwin, Nelson (2021). Mechanics of development Dev. Cell
+- {{cite key="CR10" doi="10.1016/j.tcb.2021.02.008" pmid="33712293" label="10." text="Wagh et al., 2021"}} Wagh (2021). Mechanical regulation of transcription: recent advances Trends Cell Biol.
+- {{cite key="CR11" doi="10.1016/j.scitotenv.2023.165954" pmid="37536606" label="11." text="Ripley et al., 2023"}} Ripley (2023). Warming during embryogenesis induces a lasting transcriptomic signature in fishes Sci. Total Environ.
+- {{cite key="CR12" doi="10.1139/facets-2017-0015" label="12." text="Oomen et al., 2017"}} Oomen, Hutchings (2017). Transcriptomic responses to environmental change in fishes: insights from RNA sequencing FACETS
+- {{cite key="CR13" doi="10.1002/reg2.48" pmid="27499876" label="13." text="Pai et al., 2016"}} Pai (2016). Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation Regeneration
+- {{cite key="CR14" doi="10.1038/s41559-024-02398-5" pmid="38622362" label="14." text="14."}}  ().
+- {{cite key="CR15" doi="10.1126/science.1113832" pmid="16469913" label="15." text="Davidson et al., 2006"}} Davidson, Erwin (2006). Gene regulatory networks and the evolution of animal body plans Science
+- {{cite key="CR16" doi="10.1016/j.cell.2008.06.030" pmid="18614008" label="16." text="Carroll et al., 2008"}} Carroll (2008). Evo-devo and an expanding evolutionary synthesis: a genetic theory of morphological evolution Cell
+- {{cite key="CR17" doi="10.1146/annurev.cellbio.18.020402.140619" pmid="12142278" label="17." text="True et al., 2002"}} True, Carroll (2002). Gene co-option in physiological and morphological evolution Annu. Rev. Cell Dev. Biol.
+- {{cite key="CR18" doi="10.1016/j.semcdb.2011.12.004" pmid="22210502" label="18." text="Harrison et al., 2012"}} Harrison, Wright, Mank (2012). The evolution of gene expression and the transcriptome-phenotype relationship Semin. Cell Dev. Biol.
+- {{cite key="CR19" doi="10.1016/j.isci.2021.102505" pmid="34041452" label="19." text="Ebrahimkhani et al., 2021"}} Ebrahimkhani, Levin (2021). Synthetic living machines: a new window on life iScience
+- {{cite key="CR20" doi="10.1016/j.cbpa.2019.04.006" pmid="31102790" label="20." text="Ebrahimkhani et al., 2019"}} Ebrahimkhani, Ebisuya (2019). Synthetic developmental biology: build and control multicellular systems Curr. Opin. Chem. Biol.
+- {{cite key="CR21" doi="10.1063/5.0014918" pmid="32596624" label="21." text="Menciassi et al., 2020"}} Menciassi, Takeuchi, Kamm (2020). Biohybrid systems: Borrowing from nature to make better machines APL Bioeng.
+- {{cite key="CR22" doi="10.1063/1.5038337" pmid="31069321" label="22." text="Kamm et al., 2018"}} Kamm (2018). Perspective: the promise of multi-cellular engineered living systems APL Bioeng.
+- {{cite key="CR23" doi="10.1007/s10439-013-0902-7" pmid="24006130" label="23." text="Kamm et al., 2014"}} Kamm, Bashir (2014). Creating living cellular machines Ann. Biomed. Eng.
+- {{cite key="CR24" doi="10.1088/1748-3190/ac9c3b" pmid="36265472" label="24." text="24."}}  ().
+- {{cite key="CR25" label="25." text="25."}}  ().
+- {{cite key="CR26" doi="10.1063/1.5134477" pmid="32161837" label="26." text="Aydin et al., 2020"}} Aydin (2020). Development of 3D neuromuscular bioactuators APL Bioeng.
+- {{cite key="CR27" doi="10.1088/1758-5090/ab268c" pmid="31158828" label="27." text="Sample et al., 2019"}} Sample (2019). Multi-cellular engineered living systems: building a community around responsible research on emergence Biofabrication
+- {{cite key="CR28" doi="10.1073/pnas.1916138116" pmid="31796592" label="28." text="Pagan-Diaz et al., 2019"}} Pagan-Diaz (2019). Engineering geometrical 3-dimensional untethered in vitro neural tissue mimic Proc. Natl. Acad. Sci. USA
+- {{cite key="CR29" doi="10.1073/pnas.1907051116" pmid="31527266" label="29." text="Aydin et al., 2019"}} Aydin (2019). Neuromuscular actuation of biohybrid motile bots Proc. Natl. Acad. Sci. USA
+- {{cite key="CR30" doi="10.1089/soro.2014.0014" label="30." text="Doursat et al., 2014"}} Doursat, Sanchez (2014). Growing fine-grained multicellular robots Soft Robot.
+- {{cite key="CR31" label="31." text="31."}}  ().
+- {{cite key="CR32" doi="10.1089/soro.2022.0142" pmid="37083430" label="32." text="Blackiston et al., 2023"}} Blackiston, Kriegman, Bongard et al. (2023). Biological robots: perspectives on an emerging interdisciplinary field Soft Robot
+- {{cite key="CR33" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="33." text="33."}}  ().
+- {{cite key="CR34" doi="10.1073/pnas.2112672118" pmid="34845026" label="34." text="34."}}  ().
+- {{cite key="CR35" doi="10.1073/pnas.1910837117" pmid="31932426" label="35." text="Kriegman et al., 2020"}} Kriegman, Blackiston, Levin et al. (2020). A scalable pipeline for designing reconfigurable organisms Proc. Natl. Acad. Sci. USA
+- {{cite key="CR36" doi="10.1038/s44222-022-00001-9" label="36." text="Davies et al., 2023"}} Davies, Levin (2023). Synthetic morphology with agential materials Nat. Rev. Bioeng.
+- {{cite key="CR37" label="37." text="37."}}  ().
+- {{cite key="CR38" doi="10.1038/s41586-022-04889-6" pmid="35831595" label="38." text="Tan et al., 2022"}} Tan (2022). Odd dynamics of living chiral crystals Nature
+- {{cite key="CR39" doi="10.1073/pnas.2111142118" pmid="34853169" label="39." text="39."}}  ().
+- {{cite key="CR40" doi="10.1073/pnas.2010542118" pmid="33547237" label="40." text="40."}}  ().
+- {{cite key="CR41" label="41." text="41."}}  ().
+- {{cite key="CR42" doi="10.1126/science.abc6182" pmid="33384378" label="42." text="Chvykov et al., 2021"}} Chvykov (2021). Low rattling: A predictive principle for self-organization in active collectives Science
+- {{cite key="CR43" label="43." text="43."}}  ().
+- {{cite key="CR44" doi="10.1002/bies.201900135" pmid="32484248" label="44." text="Brash et al., 2020"}} Brash (2020). Rethinking causation for data-intensive biology: constraints, cancellations, and quantized organisms: causality in complex organisms is sculpted by constraints rather than instigators, with outcomes perhaps better described by quantized patterns than rectilinear pathways BioEssays
+- {{cite key="CR45" doi="10.1007/s11023-018-9458-5" label="45." text="Winning et al., 2018"}} Winning, Bechtel (2018). Rethinking causality in biological and neural mechanisms: constraints and control Mind Mach.
+- {{cite key="CR46" doi="10.1016/j.pbiomolbio.2018.01.001" pmid="29307754" label="46." text="Masiello et al., 2018"}} Masiello, Verna, Cucina et al. (2018). Physical constraints in cell fate specification. A case in point: microgravity and phenotypes differentiation Prog. Biophys. Mol. Biol.
+- {{cite key="CR47" doi="10.1086/699192" label="47." text="Bechtel et al., 2018"}} Bechtel (2018). The importance of constraints and control in biological mechanisms: insights from cancer research Philos. Sci.
+- {{cite key="CR48" doi="10.1016/j.jtbi.2015.02.029" pmid="25752259" label="48." text="Montevil et al., 2015"}} Montevil, Mossio (2015). Biological organisation as closure of constraints J. Theor. Biol.
+- {{cite key="CR49" doi="10.1101/pdb.prot097410" pmid="29084863" label="49." text="Ariizumi et al., 2017"}} Ariizumi, Michiue, Asashima (2017). In vitro induction of xenopus embryonic organs using animal cap cells Cold Spring Harb. Protoc.
+- {{cite key="CR50" doi="10.1002/9780470151808.sc01d05s9" pmid="19382122" label="50." text="50."}}  ().
+- {{cite key="CR51" doi="10.1101/pdb.prot4744" pmid="21357092" label="51." text="Sive et al., 2007"}} Sive, Grainger, Harland (2007). Animal cap isolation from xenopus laevis CSH Protoc.
+- {{cite key="CR52" doi="10.1385/1-59259-678-9:1" pmid="10503220" label="52." text="Green et al., 1999"}} Green (1999). The animal cap assay Methods Mol. Biol.
+- {{cite key="CR53" doi="10.1038/s41598-021-93524-x" pmid="34267234" label="53." text="Satou-Kobayashi et al., 2021"}} Satou-Kobayashi, Kim, Fukamizu et al. (2021). Temporal transcriptomic profiling reveals dynamic changes in gene expression of Xenopus animal cap upon activin treatment Sci. Rep.
+- {{cite key="CR54" doi="10.1016/j.ydbio.2023.10.004" pmid="37890713" label="54." text="Huber et al., 2024"}} Huber, LaBonne (2024). Small molecule-mediated reprogramming of Xenopus blastula stem cells to a neural crest state Dev. Biol.
+- {{cite key="CR55" doi="10.1186/s12864-022-08953-3" pmid="36273135" label="55." text="Johnson et al., 2022"}} Johnson, Freedman, Braun et al. (2022). Quantitative analysis of transcriptome dynamics provides novel insights into developmental state transitions BMC Genom.
+- {{cite key="CR56" doi="10.1093/nar/gky771" pmid="30165493" label="56." text="Angerilli et al., 2018"}} Angerilli, Smialowski, Rupp (2018). The Xenopus animal cap transcriptome: building a mucociliary epithelium Nucleic Acids Res
+- {{cite key="CR57" doi="10.1159/000492973" pmid="30300884" label="57." text="Sun et al., 2018"}} Sun (2018). Na+/H+ exchangers are required for the development and function of vertebrate mucociliary epithelia Cells Tissues Organs
+- {{cite key="CR58" doi="10.1007/978-1-4939-8784-9_18" pmid="30151772" label="58." text="Walentek et al., 2018"}} Walentek (2018). Manipulating and analyzing cell type composition of the xenopus mucociliary epidermis Methods Mol. Biol.
+- {{cite key="CR59" doi="10.1002/dvg.23001" pmid="28095645" label="59." text="59."}}  ().
+- {{cite key="CR60" doi="10.1242/dev.126.21.4715" pmid="10518489" label="60." text="Deblandre et al., 1999"}} Deblandre, Wettstein, Koyano-Nakagawa et al. (1999). A two-step mechanism generates the spacing pattern of the ciliated cells in the skin of Xenopus embryos Development
+- {{cite key="CR61" doi="10.3791/61604" pmid="32804169" label="61." text="61."}}  ().
+- {{cite key="CR62" doi="10.1126/sciadv.add5745" pmid="37027470" label="62." text="Lee et al., 2023"}} Lee (2023). A single-cell, time-resolved profiling of Xenopus mucociliary epithelium reveals nonhierarchical model of development Sci. Adv.
+- {{cite key="CR63" doi="10.1007/s11047-013-9398-1" label="63." text="Doursat et al., 2013"}} Doursat, Sayama, Michel (2013). A review of morphogenetic engineering Nat. Comput.
+- {{cite key="CR64" doi="10.1016/j.stemcr.2021.04.007" pmid="33979593" label="64." text="Ho et al., 2021"}} Ho, Morsut (2021). Novel synthetic biology approaches for developmental systems Stem Cell Rep.
+- {{cite key="CR65" doi="10.1016/j.copbio.2019.03.016" pmid="31128430" label="65." text="Santorelli et al., 2019"}} Santorelli, Lam, Morsut (2019). Synthetic development: building mammalian multicellular structures with artificial genetic programs Curr. Opin. Biotechnol.
+- {{cite key="CR66" doi="10.1088/0034-4885/78/3/036602" pmid="25719211" label="66." text="Braun et al., 2015"}} Braun (2015). The unforeseen challenge: from genotype-to-phenotype in cell populations Rep. Prog. Phys.
+- {{cite key="CR67" doi="10.2976/1.3353782" pmid="20811567" label="67." text="David et al., 2010"}} David, Stolovicki, Haziz et al. (2010). Inherited adaptation of genome-rewired cells in response to a challenging environment HFSP J.
+- {{cite key="CR68" doi="10.1038/msb4100147" pmid="17453047" label="68." text="Stern et al., 2007"}} Stern, Dror, Stolovicki et al. (2007). Genome-wide transcriptional plasticity underlies cellular adaptation to novel challenge Mol. Syst. Biol.
+- {{cite key="CR69" doi="10.1038/ncomms14826" pmid="28429717" label="69." text="Schreier et al., 2017"}} Schreier, Soen, Brenner (2017). Exploratory adaptation in large random networks Nat. Commun.
+- {{cite key="CR70" doi="10.1038/s41598-021-96095-z" pmid="34400689" label="70." text="Antiga et al., 2021"}} Antiga (2021). Cell survival and DNA damage repair are promoted in the human blood thanatotranscriptome shortly after death Sci. Rep.
+- {{cite key="CR71" doi="10.1016/j.gene.2020.144349" pmid="31935499" label="71." text="Scott et al., 2020"}} Scott, Finley, Watson et al. (2020). Life and death: a systematic comparison of antemortem and postmortem gene expression Gene
+- {{cite key="CR72" doi="10.1038/s41598-020-63727-9" pmid="32313164" label="72." text="Javan et al., 2020"}} Javan (2020). Identification of cadaveric liver tissues using thanatotranscriptome biomarkers Sci. Rep.
+- {{cite key="CR73" doi="10.1016/j.gene.2018.06.090" pmid="30180965" label="73." text="Tolbert et al., 2018"}} Tolbert (2018). The thanatotranscriptome: gene expression of male reproductive organs after death Gene
+- {{cite key="CR74" doi="10.1007/s12024-015-9704-6" pmid="26318598" label="74." text="Javan et al., 2015"}} Javan, Can, Finley et al. (2015). The apoptotic thanatotranscriptome associated with the liver of cadavers Forensic. Sci. Med. Pathol.
+- {{cite key="CR75" doi="10.1016/j.isci.2022.103924" pmid="35265809" label="75." text="Shomar et al., 2022"}} Shomar, Barak, Brenner (2022). Cancer progression as a learning process iScience
+- {{cite key="CR76" doi="10.1534/genetics.106.055442" pmid="16510783" label="76." text="Stolovicki et al., 2006"}} Stolovicki, Dror, Brenner et al. (2006). Synthetic gene recruitment reveals adaptive reprogramming of gene regulation in yeast Genetics
+- {{cite key="CR77" label="77." text="77."}}  ().
+- {{cite key="CR78" doi="10.3389/fnmol.2019.00235" pmid="31649505" label="78." text="Climer et al., 2019"}} Climer, Cox, Reynolds et al. (2019). Oncomodulin: the enigmatic parvalbumin protein Front. Mol. Neurosci.
+- {{cite key="CR79" doi="10.1126/science.aar5780" pmid="29700227" label="79." text="79."}}  ().
+- {{cite key="CR80" doi="10.1093/molbev/msab293" pmid="34597405" label="80." text="Cantalapiedra et al., 2021"}} Cantalapiedra, Hernandez-Plaza, Letunic et al. (2021). eggNOG-mapper v2: functional annotation, orthology assignments, and domain prediction at the metagenomic scale Mol. Biol. Evol.
+- {{cite key="CR81" doi="10.1093/nar/gkac194" pmid="35325185" label="81." text="Sherman et al., 2022"}} Sherman (2022). DAVID: a web server for functional enrichment analysis and functional annotation of gene lists (2021 update) Nucleic Acids Res.
+- {{cite key="CR82" doi="10.1038/nprot.2008.211" pmid="19131956" label="82." text="Huang et al., 2009"}} Huang da, Sherman, Lempicki (2009). Systematic and integrative analysis of large gene lists using DAVID bioinformatics resources Nat. Protoc.
+- {{cite key="CR83" doi="10.3389/fgene.2019.00381" pmid="31118945" label="83." text="Nelson et al., 2019"}} Nelson (2019). To embed or not: network embedding as a paradigm in computational biology Front. Genet.
+- {{cite key="CR84" doi="10.1038/nrg2918" pmid="21164525" label="84." text="Barabasi et al., 2011"}} Barabasi, Gulbahce, Loscalzo (2011). Network medicine: a network-based approach to human disease Nat. Rev. Genet.
+- {{cite key="CR85" doi="10.1038/s41598-021-87987-1" pmid="33888761" label="85." text="Pio-Lopez et al., 2021"}} Pio-Lopez, Valdeolivas, Tichit et al. (2021). MultiVERSE: a multiplex and multiplex-heterogeneous network embedding approach Sci. Rep.
+- {{cite key="CR86" doi="10.1038/srep17386" pmid="26639632" label="86." text="Cantini et al., 2015"}} Cantini, Medico, Fortunato et al. (2015). Detection of gene communities in multi-networks reveals cancer drivers Sci. Rep.
+- {{cite key="CR87" doi="10.1093/nar/gkw199" pmid="27098042" label="87." text="Reimand et al., 2016"}} Reimand (2016). g:Profiler-a web server for functional interpretation of gene lists (2016 update) Nucleic Acids Res.
+- {{cite key="CR88" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="88." text="Levin et al., 2022"}} Levin (2022). Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds Front. Syst. Neurosci.
+- {{cite key="CR89" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="89." text="Levin et al., 2023"}} Levin (2023). Darwin’s agential materials: evolutionary implications of multiscale competency in developmental biology Cell Mol. Life Sci.
+- {{cite key="CR90" label="90." text="90."}}  ().
+- {{cite key="CR91" doi="10.1016/j.bbrc.2024.150396" pmid="39018974" label="91." text="91."}}  ().
+- {{cite key="CR92" doi="10.1016/j.immuni.2024.03.007" pmid="38599162" label="92." text="Pradeu et al., 2024"}} Pradeu, Thomma, Girardin et al. (2024). The conceptual foundations of innate immunity: taking stock 30 years later Immunity
+- {{cite key="CR93" doi="10.1371/journal.pone.0101606" pmid="24984086" label="93." text="Ramlochansingh et al., 2014"}} Ramlochansingh, Branoner, Chagnaud et al. (2014). Efficacy of tricaine methanesulfonate (MS-222) as an anesthetic agent for blocking sensory-motor responses in Xenopus laevis tadpoles PLoS ONE
+- {{cite key="CR94" doi="10.1002/bies.201700066" pmid="28787088" label="94." text="94."}}  ().
+- {{cite key="CR95" doi="10.1098/rsob.160267" pmid="28123054" label="95." text="95."}}  ().
+- {{cite key="CR96" label="96." text="96."}}  ().
+- {{cite key="CR97" doi="10.3389/fmicb.2023.1345633" pmid="38282739" label="97." text="Javan et al., 2023"}} Javan, Singh, Finley et al. (2023). Complexity of human death: its physiological, transcriptomic, and microbiological implications Front. Microbiol.
+- {{cite key="CR98" label="98." text="98."}}  ().
+- {{cite key="CR99" doi="10.3390/genes10120963" pmid="31766757" label="99." text="99."}}  ().
+- {{cite key="CR100" doi="10.1093/molbev/msu319" pmid="25415965" label="100." text="Sestak et al., 2015"}} Sestak, Domazet-Loso (2015). Phylostratigraphic profiles in zebrafish uncover chordate origins of the vertebrate brain Mol. Biol. Evol.
+- {{cite key="CR101" doi="10.1186/1742-9994-10-18" pmid="23587066" label="101." text="Sestak et al., 2013"}} Sestak, Bozicevic, Bakaric et al. (2013). Phylostratigraphic profiles reveal a deep evolutionary history of the vertebrate head sensory systems Front. Zool.
+- {{cite key="CR102" doi="10.1186/1741-7007-8-66" pmid="20492640" label="102." text="Domazet-Loso et al., 2010"}} Domazet-Loso, Tautz (2010). Phylostratigraphic tracking of cancer genes suggests a link to the emergence of multicellularity in metazoa BMC Biol.
+- {{cite key="CR103" doi="10.1016/j.tig.2007.08.014" pmid="18029048" label="103." text="Domazet-Loso et al., 2007"}} Domazet-Loso, Brajkovic, Tautz (2007). A phylostratigraphy approach to uncover the genomic history of major adaptations in metazoan lineages Trends Genet.
+- {{cite key="CR104" doi="10.1016/j.tibtech.2017.11.003" pmid="29229492" label="104." text="Velazquez et al., 2018"}} Velazquez, Su, Cahan et al. (2018). Programming morphogenesis through systems and synthetic biology Trends Biotechnol.
+- {{cite key="CR105" doi="10.1098/rsif.2017.0158" pmid="28404872" label="105." text="Macia et al., 2017"}} Macia, Vidiella, Sole (2017). Synthetic associative learning in engineered multicellular consortia J. R. Soc. Interface
+- {{cite key="CR106" doi="10.1016/j.cdev.2021.203764" pmid="34974205" label="106." text="Nanos et al., 2021"}} Nanos, Levin (2021). Multi-scale Chimerism: an experimental window on the algorithms of anatomical control Cells Dev.
+- {{cite key="CR107" doi="10.1038/s44222-022-00001-9" label="107." text="Davies et al., 2023"}} Davies, Levin (2023). Synthetic morphology with agential materials Nat. Rev. Bioeng.
+- {{cite key="CR108" doi="10.1088/1478-3975/8/1/015001" pmid="21301065" label="108." text="Davies et al., 2011"}} Davies, Lineweaver (2011). Cancer tumors as Metazoa 1.0: tapping genes of ancient ancestors Phys. Biol.
+- {{cite key="CR109" doi="10.1016/j.devcel.2010.05.012" pmid="20627072" label="109." text="Egeblad et al., 2010"}} Egeblad, Nakasone, Werb (2010). Tumors as organs: complex tissues that interface with the entire organism Dev. cell
+- {{cite key="CR110" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="110." text="Levin et al., 2019"}} Levin (2019). The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition Front. Psychol.
+- {{cite key="CR111" doi="10.1152/physiol.00004.2024" pmid="38624244" label="111." text="Noble et al., 2024"}} Noble (2024). Unraveling the enigma of organismal death: insights, implications, and unexplored frontiers Physiology
+- {{cite key="CR112" doi="10.1007/s00776-014-0684-2" pmid="25542223" label="112." text="Omachi et al., 2015"}} Omachi (2015). Expression of tenocyte lineage-related factors in regenerated tissue at sites of tendon defect J. Orthop. Sci.
+- {{cite key="CR113" doi="10.1089/scd.2014.0314" pmid="25351164" label="113." text="Alberton et al., 2015"}} Alberton (2015). Loss of tenomodulin results in reduced self-renewal and augmented senescence of tendon stem/progenitor cells Stem Cells Dev.
+- {{cite key="CR114" doi="10.1177/0363546515597488" pmid="26311443" label="114." text="Tokunaga et al., 2015"}} Tokunaga (2015). FGF-2 stimulates the growth of tenogenic progenitor cells to facilitate the generation of tenomodulin-positive tenocytes in a rat rotator cuff healing model Am. J. Sports Med.
+- {{cite key="CR115" doi="10.1523/JNEUROSCI.15-03-02141.1995" pmid="7891157" label="115." text="Struyk et al., 1995"}} Struyk (1995). Cloning of neurotrimin defines a new subfamily of differentially expressed neural cell adhesion molecules J. Neurosci.
+- {{cite key="CR116" doi="10.1186/s12862-019-1364-9" pmid="30696414" label="116." text="Da et al., 2019"}} Da Lage, Thomas, Bonneau et al. (2019). Evolution of salivary glue genes in Drosophila species BMC Evol. Biol.
+- {{cite key="CR117" doi="10.1016/j.toxicon.2007.02.016" pmid="17412383" label="117." text="Rehana et al., 2007"}} Rehana, Manjunatha Kini (2007). Molecular isoforms of cobra venom factor-like proteins in the venom of Austrelaps superbus Toxicon
+- {{cite key="CR118" doi="10.1006/frne.1999.0183" pmid="10433861" label="118." text="Patel et al., 1999"}} Patel (1999). Somatostatin and its receptor family Front. Neuroendocrinol.
+- {{cite key="CR119" doi="10.3389/fphys.2020.00096" pmid="32116799" label="119." text="Gururaja et al., 2020"}} Gururaja Rao, Patel, Singh (2020). Intracellular chloride channels: novel biomarkers in diseases Front. Physiol.
+- {{cite key="CR120" doi="10.1242/jcs.189795" pmid="27852828" label="120." text="Argenzio et al., 2016"}} Argenzio, Moolenaar (2016). Emerging biological roles of Cl- intracellular channel proteins J. Cell Sci.
+- {{cite key="CR121" doi="10.1016/b978-0-12-571150-0.50009-3" pmid="7740187" label="121." text="Blendy et al., 1995"}} Blendy (1995). Molecular genetic analysis of cAMP and glucocorticoid signaling in development Recent Prog. Horm. Res.
+- {{cite key="CR122" doi="10.3390/e24060819" pmid="35741540" label="122." text="122."}}  ().
+- {{cite key="CR123" doi="10.1038/290775a0" pmid="7219562" label="123." text="Cooke et al., 1981"}} Cooke (1981). Scale of body pattern adjusts to available cell number in amphibian embryos Nature
+- {{cite key="CR124" pmid="479743" label="124." text="Cooke et al., 1979"}} Cooke (1979). Cell number in relation to primary pattern formation in the embryo of Xenopus laevis. I: the cell cycle during new pattern formation in response to implanted organisers J. Embryol. Exp. Morphol.
+- {{cite key="CR125" doi="10.7554/eLife.92683" pmid="39804159" label="125." text="125."}}  ().
+- {{cite key="CR126" doi="10.1016/j.isci.2021.102131" pmid="33748699" label="126." text="Biswas et al., 2021"}} Biswas, Manicka, Hoel et al. (2021). Gene regulatory networks exhibit several kinds of memory: quantification of memory in biological and random transcriptional networks iScience
+- {{cite key="CR127" doi="10.3390/ijms24010285" pmid="36613729" label="127." text="127."}}  ().
+- {{cite key="CR128" doi="10.1038/s41467-023-44522-2" pmid="38233424" label="128." text="Tung et al., 2024"}} Tung (2024). Embryos assist morphogenesis of others through calcium and ATP signaling mechanisms in collective teratogen resistance Nat. Commun.
+- {{cite key="CR129" doi="10.1002/j.1460-2075.1995.tb00030.x" pmid="7641680" label="129." text="Dunlop et al., 1995"}} Dunlop, Jones, Finbow (1995). Membrane insertion and assembly of ductin: a polytopic channel with dual orientations EMBO J.
+- {{cite key="CR130" doi="10.1002/bies.950170311" pmid="7538293" label="130." text="Finbow et al., 1995"}} Finbow, Harrison, Jones (1995). Ductin-a proton pump component, a gap junction channel and a neurotransmitter release channel Bioessays
+- {{cite key="CR131" doi="10.1186/s12861-016-0124-y" pmid="27412523" label="131." text="Lautemann et al., 2016"}} Lautemann, Bohrmann (2016). Relating proton pumps with gap junctions: colocalization of ductin, the channel-forming subunit c of V-ATPase, with subunit a and with innexins 2 and 3 during Drosophila oogenesis BMC Dev. Biol.
+- {{cite key="CR132" doi="10.1242/dev.02341" pmid="16554361" label="132." text="Adams et al., 2006"}} Adams (2006). Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates Development
+- {{cite key="CR133" doi="10.1242/dev.02812" pmid="17329365" label="133." text="Adams et al., 2007"}} Adams, Masi, Levin (2007). H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration Development
+- {{cite key="CR134" doi="10.1089/jop.2022.0085" pmid="36867156" label="134." text="134."}}  ().
+- {{cite key="CR135" doi="10.1167/iovs.08-2743" pmid="18836173" label="135." text="Nuckels et al., 2009"}} Nuckels, Ng, Darland et al. (2009). The vacuolar-ATPase complex regulates retinoblast proliferation and survival, photoreceptor morphogenesis, and pigmentation in the zebrafish eye Investig. Ophthalmol. Vis. Sci.
+- {{cite key="CR136" doi="10.1016/j.molonc.2013.11.002" pmid="24309677" label="136." text="Kobia et al., 2014"}} Kobia, Duchi, Deflorian et al. (2014). Pharmacologic inhibition of vacuolar H+ ATPase reduces physiologic and oncogenic Notch signaling Mol. Oncol.
+- {{cite key="CR137" doi="10.1186/1756-9966-29-44" pmid="20459683" label="137." text="Spugnini et al., 2010"}} Spugnini, Citro, Fais (2010). Proton pump inhibitors as anti vacuolar-ATPases drugs: a novel anticancer strategy J. Exp. Clin. Cancer Res.
+- {{cite key="CR138" doi="10.1007/s00424-007-0382-4" pmid="18026982" label="138." text="Hinton et al., 2009"}} Hinton, Bond, Forgac (2009). V-ATPase functions in normal and disease processes Pflug. Arch.
+- {{cite key="CR139" doi="10.3389/fcell.2020.00215" pmid="32300592" label="139." text="Beach et al., 2020"}} Beach (2020). GJB2 mutations linked to hearing loss exhibit differential trafficking and functional defects as revealed in cochlear-relevant cells Front. Cell Dev. Biol.
+- {{cite key="CR140" doi="10.2174/138920211797904098" pmid="22547955" label="140." text="Iossa et al., 2011"}} Iossa, Marciano, Franze (2011). GJB2 gene mutations in syndromic skin diseases with sensorineural hearing loss Curr. Genom.
+- {{cite key="CR141" doi="10.1086/497996" pmid="16380907" label="141." text="Snoeckx et al., 2005"}} Snoeckx (2005). GJB2 mutations and degree of hearing loss: a multicenter study Am. J. Hum. Genet.
+- {{cite key="CR142" doi="10.1002/cne.22509" pmid="21165971" label="142." text="Verpy et al., 2011"}} Verpy (2011). Stereocilin connects outer hair cell stereocilia to one another and to the tectorial membrane J. Comp. Neurol.
+- {{cite key="CR143" doi="10.1162/ARTL_a_00219" pmid="28140632" label="143." text="Muller et al., 2017"}} Muller, Hoffmann (2017). What is morphological computation? on how the body contributes to cognition and control Artif. Life
+- {{cite key="CR144" doi="10.1103/PhysRevLett.127.198102" pmid="34797132" label="144." text="Boselli et al., 2021"}} Boselli, Jullien, Lauga et al. (2021). Fluid mechanics of mosaic ciliated tissues Phys. Rev. Lett.
+- {{cite key="CR145" doi="10.1371/journal.pbio.2005536" pmid="30001335" label="145." text="Haas et al., 2018"}} Haas, Hohn, Honerkamp-Smith et al. (2018). The noisy basis of morphogenesis: mechanisms and mechanics of cell sheet folding inferred from developmental variability PLoS Biol.
+- {{cite key="CR146" doi="10.1073/pnas.1218869110" pmid="23487771" label="146." text="Elgeti et al., 2013"}} Elgeti, Gompper (2013). Emergence of metachronal waves in cilia arrays Proc. Natl. Acad. Sci. USA
+- {{cite key="CR147" doi="10.3389/fmicb.2013.00229" pmid="23966987" label="147." text="Clark et al., 2013"}} Clark (2013). Ciliates learn to diagnose and correct classical error syndromes in mating strategies Front. Microbiol.
+- {{cite key="CR148" doi="10.4161/cib.3.4.11974" pmid="20798831" label="148." text="Clark et al., 2010"}} Clark (2010). On classical and quantum error-correction in ciliate mate selection Commun. Integr. Biol.
+- {{cite key="CR149" doi="10.2976/1.3043738" pmid="19794816" label="149." text="Cartwright et al., 2009"}} Cartwright, Piro, Tuval (2009). Fluid dynamics in developmental biology: moving fluids that shape ontogeny HFSP J.
+- {{cite key="CR150" doi="10.1002/advs.202303575" pmid="38032125" label="150." text="Gumuskaya et al., 2024"}} Gumuskaya (2024). Motile living biobots self-construct from adult human somatic progenitor seed cells Adv. Sci.
+- {{cite key="CR151" label="151." text="151."}}  ().
+- {{cite key="CR152" doi="10.1371/journal.pone.0010660" pmid="20498831" label="152." text="Vermeij et al., 2010"}} Vermeij, Marhaver, Huijbers et al. (2010). Coral larvae move toward reef sounds PLoS ONE
+- {{cite key="CR153" doi="10.1098/rsos.231514" pmid="38481984" label="153." text="Aoki et al., 2024"}} Aoki (2024). Soundscape enrichment increases larval settlement rates for the brooding coral Porites astreoides R. Soc. Open Sci.
+- {{cite key="CR154" doi="10.1098/rsos.181358" pmid="30662740" label="154." text="Lillis et al., 2018"}} Lillis (2018). Soundscapes influence the settlement of the common Caribbean coral Porites astreoides irrespective of light conditions R. Soc. Open Sci.
+- {{cite key="CR155" pmid="4159802" label="155." text="Selman et al., 1965"}} Selman, Pawsey (1965). The utilization of yolk platelets by tissues of Xenopus embryos studied by a safranin staining method J. Embryol. Exp. Morphol.
+- {{cite key="CR156" doi="10.1242/dev.032425" pmid="19363155" label="156." text="Jorgensen et al., 2009"}} Jorgensen, Steen, Steen et al. (2009). The mechanism and pattern of yolk consumption provide insight into embryonic nutrition in Xenopus Development
+- {{cite key="CR157" doi="10.1016/0045-6039(78)90020-9" label="157." text="Robertson et al., 1978"}} Robertson (1978). Labilization of the superficial layer and reduction in size of yolk platelets during early development of Xenopus laevis Cell Differ.
+- {{cite key="CR158" doi="10.1016/0045-6039(82)90002-1" pmid="6811140" label="158." text="Lovtrup-Rein et al., 1982"}} Lovtrup-Rein, Nelson (1982). Changes in mitochondrial respiration during the development of Xenopus laevis Cell Differ.
+- {{cite key="CR159" doi="10.1159/000163142" pmid="6124469" label="159." text="Lovtrup-Rein et al., 1982"}} Lovtrup-Rein, Nelson (1982). Changes in energy metabolism during the early development of Xenopus laevis Exp. Cell Biol.
+- {{cite key="CR160" doi="10.1371/journal.pone.0097693" pmid="24831956" label="160." text="Tsuchiya et al., 2014"}} Tsuchiya, Pham, Hu et al. (2014). Changes in acetyl CoA levels during the early embryonic development of Xenopus laevis PLoS ONE
+- {{cite key="CR161" label="161." text="161."}}  ().
+- {{cite key="CR162" doi="10.15252/msb.202110704" pmid="34994048" label="162." text="Schink et al., 2022"}} Schink (2022). Glycolysis/gluconeogenesis specialization in microbes is driven by biochemical constraints of flux sensing Mol. Syst. Biol.
+- {{cite key="CR163" doi="10.1534/genetics.107.070904" pmid="17339216" label="163." text="Hynes et al., 2007"}} Hynes (2007). Transcriptional control of gluconeogenesis in Aspergillus nidulans Genetics
+- {{cite key="CR164" doi="10.3390/molecules26175129" pmid="34500562" label="164." text="164."}}  ().
+- {{cite key="CR165" doi="10.1186/s13568-014-0075-2" pmid="25309846" label="165." text="Beier et al., 2014"}} Beier, Hahn, Bornscheuer et al. (2014). Metabolism of alkenes and ketones by Candida maltosa and related yeasts AMB Express
+- {{cite key="CR166" doi="10.1007/BF00413491" pmid="5750910" label="166." text="Lowery et al., 1968"}} Lowery, Foster, Jurtshuk (1968). The growth of various filamentous fungi and yeasts on n-alkanes and ketones Arch. Fur Mikrobiol.
+- {{cite key="CR167" doi="10.1016/S0022-2275(20)39487-6" pmid="4950559" label="167." text="Forney et al., 1971"}} Forney, Markovetz (1971). The biolow of methvl ketones J. Lipid Res.
+- {{cite key="CR168" doi="10.1073/pnas.1505411112" pmid="26150481" label="168." text="Baker et al., 2015"}} Baker (2015). Vacuolar ATPase depletion affects mitochondrial ATPase function, kinetoplast dependency, and drug sensitivity in trypanosomes Proc. Natl. Acad. Sci. USA
+- {{cite key="CR169" doi="10.1083/jcb.202205045" pmid="36314986" label="169." text="169."}}  ().
+- {{cite key="CR170" doi="10.1038/s42003-024-06037-4" pmid="38548821" label="170." text="McMillen et al., 2024"}} McMillen, Levin (2024). Collective intelligence: a unifying concept for integrating biology across scales and substrates Commun. Biol.
+- {{cite key="CR171" doi="10.1007/s10071-023-01780-3" pmid="37204591" label="171." text="171."}}  ().
+- {{cite key="CR172" label="172." text="172."}}  ().
+- {{cite key="CR173" doi="10.1534/genetics.120.303163" pmid="32371438" label="173." text="Sommer et al., 2020"}} Sommer (2020). Phenotypic plasticity: from theory and genetics to current and future challenges Genetics
+- {{cite key="CR174" label="174." text="174."}}  ().
+- {{cite key="CR175" doi="10.1016/j.semcancer.2013.06.005" pmid="23796463" label="175." text="Gyurko et al., 2013"}} Gyurko (2013). Adaptation and learning of molecular networks as a description of cancer development at the systems-level: potential use in anti-cancer therapies Semin. Cancer Biol.
+- {{cite key="CR176" doi="10.1038/nrc3606" pmid="24213474" label="176." text="Aktipis et al., 2013"}} Aktipis, Boddy, Gatenby et al. (2013). Life history trade-offs in cancer evolution Nat. Rev. Cancer
+- {{cite key="CR177" label="177." text="177."}}  ().
+- {{cite key="CR178" label="178." text="178."}}  ().
+- {{cite key="CR179" doi="10.1093/bioinformatics/bty560" pmid="30423086" label="179." text="Chen et al., 2018"}} Chen, Zhou, Chen et al. (2018). fastp: an ultra-fast all-in-one FASTQ preprocessor Bioinformatics
+- {{cite key="CR180" doi="10.1093/bioinformatics/bts635" pmid="23104886" label="180." text="Dobin et al., 2013"}} Dobin (2013). STAR: ultrafast universal RNA-seq aligner Bioinformatics
+- {{cite key="CR181" doi="10.1186/1471-2105-12-323" pmid="21816040" label="181." text="Li et al., 2011"}} Li, Dewey (2011). RSEM: accurate transcript quantification from RNA-Seq data with or without a reference genome BMC Bioinforma.
+- {{cite key="CR182" doi="10.1186/gb-2010-11-3-r25" pmid="20196867" label="182." text="Robinson et al., 2010"}} Robinson, Oshlack (2010). A scaling normalization method for differential expression analysis of RNA-seq data Genome Biol.
+- {{cite key="CR183" doi="10.1186/gb-2014-15-2-r29" pmid="24485249" label="183." text="Law et al., 2014"}} Law, Chen, Shi et al. (2014). voom: precision weights unlock linear model analysis tools for RNA-seq read counts Genome Biol.
+- {{cite key="CR184" doi="10.1093/nar/gkv007" pmid="25605792" label="184." text="Ritchie et al., 2015"}} Ritchie (2015). limma powers differential expression analyses for RNA-sequencing and microarray studies Nucleic Acids Res.
+- {{cite key="CR185" label="185." text="185."}}  ().
+- {{cite key="CR186" doi="10.1093/nar/gkac888" pmid="36243972" label="186." text="Seal et al., 2023"}} Seal (2023). Genenames.org: the HGNC resources in 2023 Nucleic Acids Res.
+- {{cite key="CR187" doi="10.1093/nar/gkac1000" pmid="36370105" label="187." text="Szklarczyk et al., 2023"}} Szklarczyk (2023). The STRING database in 2023: protein-protein association networks and functional enrichment analyses for any sequenced genome of interest Nucleic Acids Res.
+- {{cite key="CR188" doi="10.1093/bioinformatics/btz171" pmid="30873536" label="188." text="Arendsee et al., 2019"}} Arendsee (2019). phylostratr: a framework for phylostratigraphy Bioinformatics
+- {{cite key="CR189" doi="10.1093/bib/bbab155" pmid="33959747" label="189." text="189."}}  ().
+- {{cite key="CR190" doi="10.1101/pdb.prot5532" pmid="21123419" label="190." text="Blackiston et al., 2010"}} Blackiston, Vandenberg, Levin (2010). High-throughput Xenopus laevis immunohistochemistry using agarose sections Cold Spring Harb. Protoc.

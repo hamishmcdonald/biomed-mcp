@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2018MooreInformEfficientInformationTheoreticA
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Inform: Efficient Information-Theoretic Analysis of Collective Behaviors
 
 - D G Douglas G. Moore 1
@@ -328,19 +327,11 @@ The reviewer, JL, declared a past collaboration with one of the authors, SW, to 
 
 Anderson E Bai Z Bischof C Blackford S Demmel, J J Du Croz J . 1999. LAPACK users’ guide , Third Edn . Philadelphia, PA : Society for Industrial and Applied Mathematics .
 
-- Google Scholar
-
-- View reference in article
-
 - 2 Ay N Polani D . 2008. Information flows in causal networks . Advs. Complex Syst. 11 ( 01 ), 17 – 41 . 10.1142/S0219525908001465 CrossRef Google Scholar View reference in article
 
 Ay N Polani D . 2008. Information flows in causal networks . Advs. Complex Syst. 11 ( 01 ), 17 – 41 . 10.1142/S0219525908001465
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 3 Ballerini M Cabibbo N Candelier R Cavagna A Cisbani E Giardina I et al . 2008. Interaction ruling animal collective behavior depends on topological rather than metric distance: Evidence from a field study . Proc. Natl. Acad. Sci. U.S.A. 105 ( 4 ), 1232 – 7 . 10.1073/pnas.0711437105 CrossRef Google Scholar View reference in article
 
@@ -348,19 +339,11 @@ Ballerini M Cabibbo N Candelier R Cavagna A Cisbani E Giardina I et al . 2008. I
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 4 Barnett L Seth A. K . 2014. The MVGC multivariate Granger causality toolbox: A new approach to Granger-causal inference . J. Neurosci. Methods 223 , 50 – 68 . 10.1016/j.jneumeth.2013.10.018 CrossRef Google Scholar View reference in article
 
 Barnett L Seth A. K . 2014. The MVGC multivariate Granger causality toolbox: A new approach to Granger-causal inference . J. Neurosci. Methods 223 , 50 – 68 . 10.1016/j.jneumeth.2013.10.018
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 5 Beane W. S Morokuma J Adams D. S Levin M . 2011. A chemical genetics approach reveals H,K-ATPase-Mediated Membrane membrane voltage is required for planarian head regeneration . Chem. Biol. 18 ( 1 ), 77 – 89 . 10.1016/j.chembiol.2010.11.012 CrossRef Google Scholar View reference in article
 
@@ -368,19 +351,11 @@ Beane W. S Morokuma J Adams D. S Levin M . 2011. A chemical genetics approach re
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 6 Bertschinger N Rauh J Olbrich E Jost J Ay N . 2014. Quantifying unique information . Entropy 16 ( 4 ), 2161 – 83 . 10.3390/e16042161 CrossRef Google Scholar View reference in article
 
 Bertschinger N Rauh J Olbrich E Jost J Ay N . 2014. Quantifying unique information . Entropy 16 ( 4 ), 2161 – 83 . 10.3390/e16042161
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 7 Bialek W Nemenman I Tishby N . 2001a. Predictability, complexity, and learning . Neural Comput. 13 ( 11 ), 2409 – 63 . 10.1162/089976601753195969 CrossRef Google Scholar View reference in article
 
@@ -388,27 +363,15 @@ Bialek W Nemenman I Tishby N . 2001a. Predictability, complexity, and learning .
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 8 Bialek W Nemenman I Tishby N . 2001b. Complexity through nonextensivity . Physica A 302 ( 1-4 ), 89 – 99 . 10.1016/S0378-4371(01)00444-7 CrossRef Google Scholar View reference in article
 
 Bialek W Nemenman I Tishby N . 2001b. Complexity through nonextensivity . Physica A 302 ( 1-4 ), 89 – 99 . 10.1016/S0378-4371(01)00444-7
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 9 Biehl M Ikegami T Polani D . 2016. “ Towards information based spatiotemporal patterns as a foundation for agent representation in dynamical systems ” Proceedings of the Artificial Life Conference 2016 ( Cambridge, MA ), pp. 722 – 729 . Google Scholar View reference in article
 
 Biehl M Ikegami T Polani D . 2016. “ Towards information based spatiotemporal patterns as a foundation for agent representation in dynamical systems ” Proceedings of the Artificial Life Conference 2016 ( Cambridge, MA ), pp. 722 – 729 .
-
-- Google Scholar
-
-- View reference in article
 
 - 10 Boedecker J Obst O Lizier J. T Mayer N. M Asada M . 2012. Information processing in echo state networks at the edge of chaos . Theory Biosci. 131 ( 3 ), 205 – 13 . 10.1007/s12064-011-0146-8 CrossRef Google Scholar View reference in article
 
@@ -416,19 +379,11 @@ Boedecker J Obst O Lizier J. T Mayer N. M Asada M . 2012. Information processing
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 11 Butail S Mwaffo V Porfiri M . 2016. Model-free information-theoretic approach to infer leadership in pairs of zebrafish . Phys. Rev. E 93 ( 4 ): 042411 . 10.1103/PhysRevE.93.042411 CrossRef Google Scholar View reference in article
 
 Butail S Mwaffo V Porfiri M . 2016. Model-free information-theoretic approach to infer leadership in pairs of zebrafish . Phys. Rev. E 93 ( 4 ): 042411 . 10.1103/PhysRevE.93.042411
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 12 Challet D Zhang Y. -C . 1997. Emergence of cooperation and organization in an evolutionary game . Physica A 246 ( 3-4 ), 407 – 18 . 10.1016/S0378-4371(97)00419-6 CrossRef Google Scholar View reference in article
 
@@ -436,27 +391,15 @@ Challet D Zhang Y. -C . 1997. Emergence of cooperation and organization in an ev
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 13 Couzin I. D Krause J Franks N. R Levin S. A . 2005. Effective leadership and decision-making in animal groups on the move . Nature 433 ( 7025 ), 513 – 6 . 10.1038/nature03236 CrossRef Google Scholar View reference in article
 
 Couzin I. D Krause J Franks N. R Levin S. A . 2005. Effective leadership and decision-making in animal groups on the move . Nature 433 ( 7025 ), 513 – 6 . 10.1038/nature03236
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 14 Cover T. M Thomas J. A . 2005. Elements of Information Theory . Hoboken, NJ, USA : John Wiley & Sons, Inc . Google Scholar View reference in article
 
 Cover T. M Thomas J. A . 2005. Elements of Information Theory . Hoboken, NJ, USA : John Wiley & Sons, Inc .
-
-- Google Scholar
-
-- View reference in article
 
 - 15 Crutchfield J. P Feldman D. P . 2003. Regularities unseen, randomness observed: Levels of entropy convergence . Chaos 13 ( 1 ), 25 – 54 . 10.1063/1.1530990 CrossRef Google Scholar View reference in article
 
@@ -464,19 +407,11 @@ Crutchfield J. P Feldman D. P . 2003. Regularities unseen, randomness observed: 
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 16 Durant F Morokuma J Fields C Williams K Adams D. S Levin M . 2017. Long-term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients . Biophys. J. 112 ( 10 ), 2231 – 43 . 10.1016/j.bpj.2017.04.011 CrossRef Google Scholar View reference in article
 
 Durant F Morokuma J Fields C Williams K Adams D. S Levin M . 2017. Long-term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients . Biophys. J. 112 ( 10 ), 2231 – 43 . 10.1016/j.bpj.2017.04.011
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 17 Emmons-Bell M Durant F Hammelman J Bessonov N Volpert V Morokuma J et al . 2015. Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-type girardia dorotocephala flatworms . Int. J. Mol. Sci. 16 ( 11 ), 27865 – 96 . 10.3390/ijms161126065 CrossRef Google Scholar View reference in article
 
@@ -484,17 +419,11 @@ Emmons-Bell M Durant F Hammelman J Bessonov N Volpert V Morokuma J et al . 2015.
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 18 Feldman D. P Crutchfield J. P . 2003. Structural information in two-dimensional patterns: Entropy convergence and excess entropy . Phys. Rev. E 67 ( 5 ): 051104 . 10.1103/PhysRevE.67.051104 CrossRef Google Scholar
 
 Feldman D. P Crutchfield J. P . 2003. Structural information in two-dimensional patterns: Entropy convergence and excess entropy . Phys. Rev. E 67 ( 5 ): 051104 . 10.1103/PhysRevE.67.051104
 
 - CrossRef
-
-- Google Scholar
 
 - 19 Franks N. R Pratt S. C Mallon E. B Britton N. F Sumpter D. J. T . 2002. Information flow, opinion polling and collective intelligence in house-hunting social insects . Philosophical Transactions of the Royal Society B: Biological Sciences 357 ( 1427 ), 1567 – 83 . 10.1098/rstb.2002.1066 CrossRef Google Scholar View reference in article
 
@@ -502,19 +431,11 @@ Franks N. R Pratt S. C Mallon E. B Britton N. F Sumpter D. J. T . 2002. Informat
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 20 Gauvrit N Singmann H Soler-Toscano F Zenil H . 2016. Algorithmic complexity for psychology: a user-friendly implementation of the coding theorem method . Behav. Res. Methods 48 ( 1 ), 314 – 29 . 10.3758/s13428-015-0574-3 CrossRef Google Scholar View reference in article
 
 Gauvrit N Singmann H Soler-Toscano F Zenil H . 2016. Algorithmic complexity for psychology: a user-friendly implementation of the coding theorem method . Behav. Res. Methods 48 ( 1 ), 314 – 29 . 10.3758/s13428-015-0574-3
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 21 Goldstone R. L Janssen M. A . 2005. Computational models of collective behavior . Trends Cogn. Sci. (Regul. Ed.). 9 ( 9 ), 424 – 30 . 10.1016/j.tics.2005.07.009 CrossRef Google Scholar View reference in article
 
@@ -522,17 +443,9 @@ Goldstone R. L Janssen M. A . 2005. Computational models of collective behavior 
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 22 Havrda J Charvát F . 1967. Quantification method of classification processes. concept of structural -entropy . Kybernetika 3 ( 1 ), 30 – 5 . Google Scholar View reference in article
 
 Havrda J Charvát F . 1967. Quantification method of classification processes. concept of structural -entropy . Kybernetika 3 ( 1 ), 30 – 5 .
-
-- Google Scholar
-
-- View reference in article
 
 - 23 Hoel E . 2017. When the map is better than the territory . Entropy 19 ( 5 ): 188 . 10.3390/e19050188 CrossRef Google Scholar View reference in article
 
@@ -540,19 +453,11 @@ Hoel E . 2017. When the map is better than the territory . Entropy 19 ( 5 ): 188
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 24 Hoel E. P Albantakis L Tononi G . 2013. Quantifying causal emergence shows that macro can beat micro . Proc. Natl. Acad. Sci. U.S.A. 110 ( 49 ), 19790 – 5 . 10.1073/pnas.1314922110 CrossRef Google Scholar View reference in article
 
 Hoel E. P Albantakis L Tononi G . 2013. Quantifying causal emergence shows that macro can beat micro . Proc. Natl. Acad. Sci. U.S.A. 110 ( 49 ), 19790 – 5 . 10.1073/pnas.1314922110
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 25 Honey C. J Kötter R Breakspear M Sporns O . 2007. Network structure of cerebral cortex shapes functional connectivity on multiple time scales . Proc. Natl. Acad. Sci. U.S.A. 104 ( 24 ), 10240 – 5 . 10.1073/pnas.0701519104 CrossRef Google Scholar View reference in article
 
@@ -560,19 +465,11 @@ Honey C. J Kötter R Breakspear M Sporns O . 2007. Network structure of cerebral
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 26 Kaiser A Schreiber T . 2002. Information transfer in continuous processes . Physica D: Nonlinear Phenomena 166 ( 1-2 ), 43 – 62 . 10.1016/S0167-2789(02)00432-3 CrossRef Google Scholar View reference in article
 
 Kaiser A Schreiber T . 2002. Information transfer in continuous processes . Physica D: Nonlinear Phenomena 166 ( 1-2 ), 43 – 62 . 10.1016/S0167-2789(02)00432-3
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 27 Kim H Davies P Walker S. I . 2015. New scaling relation for information transfer in biological networks . J. R. Soc. Interface 12 ( 113 ): 20150944 . 10.1098/rsif.2015.0944 CrossRef Google Scholar View reference in article
 
@@ -580,19 +477,11 @@ Kim H Davies P Walker S. I . 2015. New scaling relation for information transfer
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 28 Kraskov A Stögbauer H Grassberger P . 2004. Estimating mutual information . Phys. Rev. E 69 ( 6 ): 066138 . 10.1103/PhysRevE.69.066138 CrossRef Google Scholar View reference in article
 
 Kraskov A Stögbauer H Grassberger P . 2004. Estimating mutual information . Phys. Rev. E 69 ( 6 ): 066138 . 10.1103/PhysRevE.69.066138
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 29 Kullback S Leibler R. A . 1951. On information and sufficiency . Ann. Math. Statist. 22 ( 1 ), 79 – 86 . 10.1214/aoms/1177729694 CrossRef Google Scholar View reference in article
 
@@ -600,19 +489,11 @@ Kullback S Leibler R. A . 1951. On information and sufficiency . Ann. Math. Stat
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 30 Langton C. G . 1990. Computation at the edge of chaos: phase transitions and emergent computation . Physica D: Nonlinear Phenomena 42 ( 1-3 ), 12 – 37 . 10.1016/0167-2789(90)90064-V CrossRef Google Scholar View reference in article
 
 Langton C. G . 1990. Computation at the edge of chaos: phase transitions and emergent computation . Physica D: Nonlinear Phenomena 42 ( 1-3 ), 12 – 37 . 10.1016/0167-2789(90)90064-V
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 31 Lawson C. L Hanson R. J Kincaid D. R Krogh F. T . 1979. Basic linear algebra subprograms for fortran usage . ACM Trans. Math. Softw. 5 ( 3 ), 308 – 23 . 10.1145/355841.355847 CrossRef Google Scholar View reference in article
 
@@ -620,19 +501,11 @@ Lawson C. L Hanson R. J Kincaid D. R Krogh F. T . 1979. Basic linear algebra sub
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 32 Lindner M Vicente R Priesemann V Wibral M . 2011. TRENTOOL: a matlab open source toolbox to analyse information flow in time series data with transfer entropy . BMC Neurosci. 12 ( 1 ): 119 . 10.1186/1471-2202-12-119 CrossRef Google Scholar View reference in article
 
 Lindner M Vicente R Priesemann V Wibral M . 2011. TRENTOOL: a matlab open source toolbox to analyse information flow in time series data with transfer entropy . BMC Neurosci. 12 ( 1 ): 119 . 10.1186/1471-2202-12-119
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 33 Lizier J. T . 2014. JIDT: an information-theoretic toolkit for studying the dynamics of complex systems . Front. Robot. AI 1 ( December ), 1 – 20 . 10.3389/frobt.2014.00011 CrossRef Google Scholar View reference in article
 
@@ -640,17 +513,11 @@ Lizier J. T . 2014. JIDT: an information-theoretic toolkit for studying the dyna
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 34 Lizier J. T Heinzle J Horstmann A Haynes J. -D Prokopenko M . 2011. Multivariate information-theoretic measures reveal directed information structure and task relevant changes in fMRI connectivity . J. Comput. Neurosci. 30 ( 1 ), 85 – 107 . 10.1007/s10827-010-0271-2 CrossRef Google Scholar
 
 Lizier J. T Heinzle J Horstmann A Haynes J. -D Prokopenko M . 2011. Multivariate information-theoretic measures reveal directed information structure and task relevant changes in fMRI connectivity . J. Comput. Neurosci. 30 ( 1 ), 85 – 107 . 10.1007/s10827-010-0271-2
 
 - CrossRef
-
-- Google Scholar
 
 - 35 Lizier J. T Prokopenko M Zomaya A. Y . 2008. Local information transfer as a spatiotemporal filter for complex systems . Phys. Rev. E 77 ( 2 ): 026110 . 10.1103/PhysRevE.77.026110 CrossRef Google Scholar View reference in article
 
@@ -658,19 +525,11 @@ Lizier J. T Prokopenko M Zomaya A. Y . 2008. Local information transfer as a spa
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 36 Lizier J. T Prokopenko M Zomaya A. Y . 2010. Information modification and particle collisions in distributed computation . Chaos 20 ( 3 ), 037109 . 10.1063/1.3486801 CrossRef Google Scholar View reference in article
 
 Lizier J. T Prokopenko M Zomaya A. Y . 2010. Information modification and particle collisions in distributed computation . Chaos 20 ( 3 ), 037109 . 10.1063/1.3486801
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 37 Lizier J. T Prokopenko M Zomaya A. Y . 2012. Local measures of information storage in complex distributed computation . Inf. Sci. (Ny). 208 , 39 – 54 . 10.1016/j.ins.2012.04.016 CrossRef Google Scholar View reference in article
 
@@ -678,25 +537,13 @@ Lizier J. T Prokopenko M Zomaya A. Y . 2012. Local measures of information stora
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 38 Lizier J. T Prokopenko M Zomaya A. Y . 2014. A framework for the local information dynamics of distributed computation in complex systems. In Guided self-organization: inception . 115 – 158 . Google Scholar View reference in article
 
 Lizier J. T Prokopenko M Zomaya A. Y . 2014. A framework for the local information dynamics of distributed computation in complex systems. In Guided self-organization: inception . 115 – 158 .
 
-- Google Scholar
-
-- View reference in article
-
 - 39 Lizier JT Piraveenan M Pradhana D Prokopenko Yaeger LS . 2009. “ Functional and structural topologies in evolved neural networks ” European Conference on Artificial Life pp. 140 – 7 . Google Scholar View reference in article
 
 Lizier JT Piraveenan M Pradhana D Prokopenko Yaeger LS . 2009. “ Functional and structural topologies in evolved neural networks ” European Conference on Artificial Life pp. 140 – 7 .
-
-- Google Scholar
-
-- View reference in article
 
 - 40 Marshall J. A Bogacz R Dornhaus A Planqué R Kovacs T Franks N. R . 2009. On optimal decision-making in brains and social insect colonies . J. R. Soc. Interface 6 ( 40 ), 1065 – 74 . 10.1098/rsif.2008.0511 CrossRef Google Scholar View reference in article
 
@@ -704,27 +551,15 @@ Marshall J. A Bogacz R Dornhaus A Planqué R Kovacs T Franks N. R . 2009. On opt
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 41 Meyer B . 2017. Optimal information transfer and stochastic resonance in collective decision making . Swarm Intell. 11 ( 2 ), 131 – 154 . 10.1007/s11721-017-0136-7 CrossRef Google Scholar View reference in article
 
 Meyer B . 2017. Optimal information transfer and stochastic resonance in collective decision making . Swarm Intell. 11 ( 2 ), 131 – 154 . 10.1007/s11721-017-0136-7
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 42 Mitchell M . 1996. Computation in cellular automata: a selected review . Nonstandard Computation 95 – 140 . Google Scholar View reference in article
 
 Mitchell M . 1996. Computation in cellular automata: a selected review . Nonstandard Computation 95 – 140 .
-
-- Google Scholar
-
-- View reference in article
 
 - 43 Montalto A Faes L Marinazzo D . 2014. MuTE: a matlab toolbox to compare established and novel estimators of the multivariate transfer entropy . PLoS ONE 9 ( 10 ): e109462 . 10.1371/journal.pone.0109462 CrossRef Google Scholar View reference in article
 
@@ -732,15 +567,9 @@ Montalto A Faes L Marinazzo D . 2014. MuTE: a matlab toolbox to compare establis
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 44 Moore DG Valentini G Walker SI Levin M . 2017. “ Inform: a toolkit for information-theoretic analysis of complex systems ” Proceedings of the 2017 IEEE Symposium Series on Computational Intelligence ( Honolulu, HI, USA ), 1 – 8 . Google Scholar
 
 Moore DG Valentini G Walker SI Levin M . 2017. “ Inform: a toolkit for information-theoretic analysis of complex systems ” Proceedings of the 2017 IEEE Symposium Series on Computational Intelligence ( Honolulu, HI, USA ), 1 – 8 .
-
-- Google Scholar
 
 - 45 Mwaffo V Butail S Porfiri M . 2017. Analysis of pairwise interactions in a maximum likelihood sense to identify leaders in a group . Front. Robot. AI 4 : 35 . 10.3389/frobt.2017.00035 CrossRef Google Scholar
 
@@ -748,15 +577,11 @@ Mwaffo V Butail S Porfiri M . 2017. Analysis of pairwise interactions in a maxim
 
 - CrossRef
 
-- Google Scholar
-
 - 46 Oviedo N. J Morokuma J Walentek P Kema I. P Gu M. B Ahn J. -M et al . 2010. Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration . Dev. Biol. 339 ( 1 ), 188 – 199 . 10.1016/j.ydbio.2009.12.012 CrossRef Google Scholar
 
 Oviedo N. J Morokuma J Walentek P Kema I. P Gu M. B Ahn J. -M et al . 2010. Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration . Dev. Biol. 339 ( 1 ), 188 – 199 . 10.1016/j.ydbio.2009.12.012
 
 - CrossRef
-
-- Google Scholar
 
 - 47 Parzen E . 1962. On estimation of a probability density function and mode . Ann. Math. Statist. 33 ( 3 ), 1065 – 1076 . 10.1214/aoms/1177704472 CrossRef Google Scholar
 
@@ -764,15 +589,11 @@ Parzen E . 1962. On estimation of a probability density function and mode . Ann.
 
 - CrossRef
 
-- Google Scholar
-
 - 48 Pezzulo G Levin M . 2015. Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs . Integr. Biol. 7 ( 12 ), 1487 – 1517 . 10.1039/C5IB00221D CrossRef Google Scholar
 
 Pezzulo G Levin M . 2015. Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs . Integr. Biol. 7 ( 12 ), 1487 – 1517 . 10.1039/C5IB00221D
 
 - CrossRef
-
-- Google Scholar
 
 - 49 Pietak A Levin M . 2016. Exploring instructive physiological signaling with the bioelectric tissue simulation engine . Front. Bioeng. Biotechnol. 4 ( Pt 4 ), 55 . 10.3389/fbioe.2016.00055 CrossRef Google Scholar
 
@@ -780,15 +601,11 @@ Pietak A Levin M . 2016. Exploring instructive physiological signaling with the 
 
 - CrossRef
 
-- Google Scholar
-
 - 50 Pietak A Levin M . 2017. Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation . J. R. Soc. Interface 14 ( 134 ): 20170425 . 10.1098/rsif.2017.0425 CrossRef Google Scholar
 
 Pietak A Levin M . 2017. Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation . J. R. Soc. Interface 14 ( 134 ): 20170425 . 10.1098/rsif.2017.0425
 
 - CrossRef
-
-- Google Scholar
 
 - 51 Pratt S Mallon E Sumpter D Franks N . 2002. Quorum sensing, recruitment, and collective decision-making during colony emigration by the ant Leptothorax albipennis . Behav. Ecol. Sociobiol. (Print). 52 ( 2 ), 117 – 127 . 10.1007/s00265-002-0487-x CrossRef Google Scholar
 
@@ -796,19 +613,13 @@ Pratt S Mallon E Sumpter D Franks N . 2002. Quorum sensing, recruitment, and col
 
 - CrossRef
 
-- Google Scholar
-
 - 52 Rényi A . 1961. “ On measures of entropy and information ” Proceedings of the Fourth Berkeley Symposium on Mathematical Statistics and Probability, Volume 1: Contributions to the Theory of Statistics pp. 547 – 561 . Google Scholar
 
 Rényi A . 1961. “ On measures of entropy and information ” Proceedings of the Fourth Berkeley Symposium on Mathematical Statistics and Probability, Volume 1: Contributions to the Theory of Statistics pp. 547 – 561 .
 
-- Google Scholar
-
 - 53 Reznikova Z Ryabako B . 1994. Experimental study of the ants’ communication system with the application of the information theory approach . Memorabilia Zoologica 48 , 219 – 236 . Google Scholar
 
 Reznikova Z Ryabako B . 1994. Experimental study of the ants’ communication system with the application of the information theory approach . Memorabilia Zoologica 48 , 219 – 236 .
-
-- Google Scholar
 
 - 54 Rosenblatt M . 1956. Remarks on some nonparametric estimates of a density function . Ann. Math. Statist. 27 ( 3 ), 832 – 837 . 10.1214/aoms/1177728190 CrossRef Google Scholar
 
@@ -816,15 +627,11 @@ Rosenblatt M . 1956. Remarks on some nonparametric estimates of a density functi
 
 - CrossRef
 
-- Google Scholar
-
 - 55 Sasaki T Granovskiy B Mann R. P Sumpter D. J. T Pratt S. C . 2013. Ant colonies outperform individuals when a sensory discrimination task is difficult but not when it is easy . Proc. Natl. Acad. Sci. U.S.A. 110 ( 34 ), 13769 – 13773 . 10.1073/pnas.1304917110 CrossRef Google Scholar
 
 Sasaki T Granovskiy B Mann R. P Sumpter D. J. T Pratt S. C . 2013. Ant colonies outperform individuals when a sensory discrimination task is difficult but not when it is easy . Proc. Natl. Acad. Sci. U.S.A. 110 ( 34 ), 13769 – 13773 . 10.1073/pnas.1304917110
 
 - CrossRef
-
-- Google Scholar
 
 - 56 Schreiber T . 2000. Measuring Information Transfer . Phys. Rev. Lett. 85 ( 2 ), 461 – 464 . 10.1103/PhysRevLett.85.461 CrossRef Google Scholar
 
@@ -832,13 +639,9 @@ Schreiber T . 2000. Measuring Information Transfer . Phys. Rev. Lett. 85 ( 2 ), 
 
 - CrossRef
 
-- Google Scholar
-
 - 57 Shannon C. E . 1948. A mathematical theory of communication . The Bell System Technical Journal 1928 , 379 – 423 . Google Scholar
 
 Shannon C. E . 1948. A mathematical theory of communication . The Bell System Technical Journal 1928 , 379 – 423 .
-
-- Google Scholar
 
 - 58 Sheĭman I. M Kreshchenko N. D . 2015. Regeneration of planarians: experimental object . Russ. J. Dev. Biol. 46 ( 1 ), 1 – 9 . 10.1134/S1062360415010075 CrossRef Google Scholar
 
@@ -846,15 +649,11 @@ Sheĭman I. M Kreshchenko N. D . 2015. Regeneration of planarians: experimental 
 
 - CrossRef
 
-- Google Scholar
-
 - 59 Soler-Toscano F Zenil H Delahaye J. -P Gauvrit N Nicolas G . 2014. Calculating kolmogorov complexity from the output frequency distributions of small turing machines . PLoS ONE 9 ( 5 ): e96223 . 10.1371/journal.pone.0096223 CrossRef Google Scholar
 
 Soler-Toscano F Zenil H Delahaye J. -P Gauvrit N Nicolas G . 2014. Calculating kolmogorov complexity from the output frequency distributions of small turing machines . PLoS ONE 9 ( 5 ): e96223 . 10.1371/journal.pone.0096223
 
 - CrossRef
-
-- Google Scholar
 
 - 60 Sperati V Trianni V Nolfi S . 2008. Evolving coordinated group behaviours through maximisation of mean mutual information . Swarm Intell. 2 ( 2-4 ), 73 – 95 . 10.1007/s11721-008-0017-1 CrossRef Google Scholar
 
@@ -862,15 +661,11 @@ Sperati V Trianni V Nolfi S . 2008. Evolving coordinated group behaviours throug
 
 - CrossRef
 
-- Google Scholar
-
 - 61 Sperati V Trianni V Nolfi S . 2011. Self-organised path formation in a swarm of robots . Swarm Intell. 5 ( 2 ), 97 – 119 . 10.1007/s11721-011-0055-y CrossRef Google Scholar
 
 Sperati V Trianni V Nolfi S . 2011. Self-organised path formation in a swarm of robots . Swarm Intell. 5 ( 2 ), 97 – 119 . 10.1007/s11721-011-0055-y
 
 - CrossRef
-
-- Google Scholar
 
 - 62 Tononi G Sporns O Edelman G. M . 1994. A measure for brain complexity: relating functional segregation and integration in the nervous system . Proc. Natl. Acad. Sci. U.S.A. 91 ( 11 ), 5033 – 5037 . 10.1073/pnas.91.11.5033 CrossRef Google Scholar
 
@@ -878,15 +673,11 @@ Tononi G Sporns O Edelman G. M . 1994. A measure for brain complexity: relating 
 
 - CrossRef
 
-- Google Scholar
-
 - 63 Tsallis C . 1988. Possible generalization of Boltzmann-Gibbs statistics . J. Stat. Phys. 52 ( 1-2 ), 479 – 487 . 10.1007/BF01016429 CrossRef Google Scholar
 
 Tsallis C . 1988. Possible generalization of Boltzmann-Gibbs statistics . J. Stat. Phys. 52 ( 1-2 ), 479 – 487 . 10.1007/BF01016429
 
 - CrossRef
-
-- Google Scholar
 
 - 64 Vakorin V. A Krakovska O. A McIntosh A. R . 2009. Confounding effects of indirect connections on causality estimation . J. Neurosci. Methods 184 ( 1 ), 152 – 160 . 10.1016/j.jneumeth.2009.07.014 CrossRef Google Scholar
 
@@ -894,15 +685,11 @@ Vakorin V. A Krakovska O. A McIntosh A. R . 2009. Confounding effects of indirec
 
 - CrossRef
 
-- Google Scholar
-
 - 65 Valentini G Ferrante E Dorigo M . 2017. The best-of- n problem in robot swarms: Formalization, state of the art, and novel perspectives . Front. Robot. AI 4 : 9 . 10.3389/frobt.2017.00009 CrossRef Google Scholar
 
 Valentini G Ferrante E Dorigo M . 2017. The best-of- n problem in robot swarms: Formalization, state of the art, and novel perspectives . Front. Robot. AI 4 : 9 . 10.3389/frobt.2017.00009
 
 - CrossRef
-
-- Google Scholar
 
 - 66 Valentini G Ferrante E Hamann H Dorigo M . 2016. Collective decision with 100 Kilobots: speed versus accuracy in binary discrimination problems . Auton. Agent. Multi. Agent. Syst. 30 ( 3 ), 553 – 580 . 10.1007/s10458-015-9323-3 CrossRef Google Scholar
 
@@ -910,13 +697,9 @@ Valentini G Ferrante E Hamann H Dorigo M . 2016. Collective decision with 100 Ki
 
 - CrossRef
 
-- Google Scholar
-
 - 67 Walker SI Cisneros L Davies P . 2013. “ Evolutionary transitions and top-down causation ” Proceedings of Artificial Life XIII 283 – 290 . Google Scholar
 
 Walker SI Cisneros L Davies P . 2013. “ Evolutionary transitions and top-down causation ” Proceedings of Artificial Life XIII 283 – 290 .
-
-- Google Scholar
 
 - 68 Walker SI Kim H Davies P. C . 2016. The informational architecture of the cell . Philos. Trans. A Math. Phys. Eng. Sci. 374 2063: 20150057 . 10.1098/rsta.2015.0057 CrossRef Google Scholar
 
@@ -924,31 +707,21 @@ Walker SI Kim H Davies P. C . 2016. The informational architecture of the cell .
 
 - CrossRef
 
-- Google Scholar
-
 - 69 Wibral M Vicente R Lizier J. T . 2014. Directed information measures in neuroscience . Germany : Springer . Google Scholar
 
 Wibral M Vicente R Lizier J. T . 2014. Directed information measures in neuroscience . Germany : Springer .
-
-- Google Scholar
 
 - 70 Williams P Beer R . 2010. Information dynamics of evolved agents . From Animals to Animats 11 , 38 – 49 . Google Scholar
 
 Williams P Beer R . 2010. Information dynamics of evolved agents . From Animals to Animats 11 , 38 – 49 .
 
-- Google Scholar
-
 - 71 Williams P. L Beer R. D . 2010. Nonnegative Decomposition of Multivariate Information . New York : Cornell University , 1 – 14 . Google Scholar
 
 Williams P. L Beer R. D . 2010. Nonnegative Decomposition of Multivariate Information . New York : Cornell University , 1 – 14 .
 
-- Google Scholar
-
 - 72 Zenil H Marshall JAR Tegnér J . 2015. “ Approximations of algorithmic and structural complexity validate cognitive-behavioural experimental results ” Quantitative Methods (q-bio.QM) 1 – 33 . Google Scholar
 
 Zenil H Marshall JAR Tegnér J . 2015. “ Approximations of algorithmic and structural complexity validate cognitive-behavioural experimental results ” Quantitative Methods (q-bio.QM) 1 – 33 .
-
-- Google Scholar
 
 ## Summary
 

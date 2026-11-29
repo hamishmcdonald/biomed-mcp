@@ -172,79 +172,79 @@ This work was sponsored by the Defense Advanced Research Projects Agency (DARPA)
 
 Ayers J.
 Living Machines: A Handbook of Research in Biomimetic and Biohybrid Systems. Oxford University Press: Oxford; 2018; pp. 483–490.2.Tang T-C, An B, Yuanyuan Huang Y, Sangita Vasikaranet al. Materials design by synthetic biology. Nat Rev Mater
-2021;6:332–350.3.Ricotti L, Trimmer B, Feinberg AW, et al.
+2021;6:332–350.3.Ricotti L, Trimmer B, Feinberg AW, et al. 
 Biohybrid actuators for robotics: A review of devices actuated by living cells. Sci Robot
-2017;2:eaaq0495; doi: 10.1126/scirobotics.aaq04954.Sun L, Yu Y, Chen Z, et al.
+2017;2:eaaq0495; doi: 10.1126/scirobotics.aaq04954.Sun L, Yu Y, Chen Z, et al. 
 Biohybrid robotics with living cell actuation. Chem Soc Rev
 2020;49:4043–4069.5.Mestre R, Patiño T, Sanchez S. Biohybrid robotics: From the nanoscale to the macroscale. Wiley Interdiscip Rev Nanomed Nanobiotechnol
-2021;13:e1703; doi: 10.1002/wnan.17036.Heinrich MK, von Mammen S, Hofstadler DN, et al.
+2021;13:e1703; doi: 10.1002/wnan.17036.Heinrich MK, von Mammen S, Hofstadler DN, et al. 
 Constructing living buildings: A review of relevant technologies for a novel application of biohybrid robotics. J R Soc Interface
-2019;16:20190238; doi: 10.1098/rsif.2019.02387.Blackiston D, Lederer E, Kriegman S, et al.
+2019;16:20190238; doi: 10.1098/rsif.2019.02387.Blackiston D, Lederer E, Kriegman S, et al. 
 A cellular platform for the development of synthetic living machines. Sci Robot
-2021;6:eabf1571.8.Kriegman S, Blackiston D, Levin M, et al.
+2021;6:eabf1571.8.Kriegman S, Blackiston D, Levin M, et al. 
 A scalable pipeline for designing reconfigurable organisms. Proc Natl Acad Sci U S A
-2020;117:1853–1859.9.Kriegman S, Blackiston D, Levin M, et al.
+2020;117:1853–1859.9.Kriegman S, Blackiston D, Levin M, et al. 
 Kinematic self-replication in reconfigurable organisms. Proc Natl Acad Sci U S A
 2021;118:e2112672118.10.Ratcliff WC. The biological robots are coming! But note they have been here for ∼3.5 billion years. GEN Biotechnol
 2022;1:26–27.11.Green J. The animal cap assay. Methods Mol Biol
-1999;127:1–13; doi: 10.1385/1-59259-678-9:112.Ariizumi T, Takahashi S, Chan TC, et al.
+1999;127:1–13; doi: 10.1385/1-59259-678-9:112.Ariizumi T, Takahashi S, Chan TC, et al. 
 Isolation and differentiation of Xenopus animal cap cells. Curr Protoc Stem Cell Biol
 2009;5 Chapter 1, Unit 1D; doi: 10.1002/9780470151808.sc01d05s913.Gallagher BC, Hainski AM, Moody SA. Autonomous differentiation of dorsal axial structures from an animal cap cleavage stage blastomere in Xenopus. Development
 1991;112:1103–1114.14.Xenopus laevis15.Xenopus16.Xenopus17.Sokol S, Melton D. Pre-existent pattern in Xenopus animal pole cells revealed by induction with activin. Nature
-1991;351:409–411.18.Webster VA, Chapin KJ, Hawley EL, et al.
-Aplysia californica as a novel source of material for biohybrid robots and organic machines. In: Biomimetic and Biohybrid Systems: 5th International Conference, Living Machines 2016, Edinburgh, UK, July 19–22, 2016. Proceedings:
-5, pp. 365–374. Springer International Publishing, 2016.19.Webster VA, Young FR, Patel JM, et al.
-3D-printed biohybrid robots powered by neuromuscular tissue circuits from Aplysia californica. In: Biomimetic and Biohybrid Systems: 6th International Conference, Living Machines 2017, Stanford, CA, USA, July 26–28, 2017, Proceedings 6, pp. 475–486. Springer:
-International Publishing, 2017.20.Sakar MS, Neal D, Boudou T, et al.
+1991;351:409–411.18.Webster VA, Chapin KJ, Hawley EL, et al. 
+Aplysia californica as a novel source of material for biohybrid robots and organic machines. In: Biomimetic and Biohybrid Systems: 5th International Conference, Living Machines 2016, Edinburgh, UK, July 19–22, 2016. Proceedings: 
+5, pp. 365–374. Springer International Publishing, 2016.19.Webster VA, Young FR, Patel JM, et al. 
+3D-printed biohybrid robots powered by neuromuscular tissue circuits from Aplysia californica. In: Biomimetic and Biohybrid Systems: 6th International Conference, Living Machines 2017, Stanford, CA, USA, July 26–28, 2017, Proceedings 6, pp. 475–486. Springer: 
+International Publishing, 2017.20.Sakar MS, Neal D, Boudou T, et al. 
 Formation and optogenetic control of engineered 3D skeletal muscle bioactuators. Lab Chip
 2012;12:4976–4985.21.Lin Z, Jiang T, Shang J. The emerging technology of biohybrid micro-robots: A review. Bio-Des Manuf
-2022;5:107–132.22.Cvetkovic C, Raman R, Chan V, et al.
+2022;5:107–132.22.Cvetkovic C, Raman R, Chan V, et al. 
 Three-dimensionally printed biological machines powered by skeletal muscle. Proc Natl Acad Sci U S A
 2014;111:10125–10130; doi: 10.1073/pnas.140157711123.Xenopus24.Xenopus25.Xenopus26.Xenopus27.Xenopus28.Xenopus29.Xenopus30.Pepper JW, Herron MD. Does biology need an organism concept?
 Biol Rev
 2008;83:621–627.31.Folse III HJ, Roughgarden J. What is an individual organism? A multilevel selection perspective. Q Rev Biol
 2010;85:447–472.32.Wilson JA. Ontological butchery: Organism concepts and biological generalizations. Philos Sci
 2000;67:S301–S311.33.Morimoto Y, Onoe H, Takeuchi S. Biohybrid robot powered by an antagonistic pair of skeletal muscle tissues. Sci Robot
-2018;3:eaat4440; doi: 10.1126/scirobotics.aat444034.Nawroth JC, Lee H, Feinberg A, et al.
+2018;3:eaat4440; doi: 10.1126/scirobotics.aat444034.Nawroth JC, Lee H, Feinberg A, et al. 
 A tissue-engineered jellyfish with biomimetic propulsion. Nat Biotechnol
-2012;30:792–797; doi: 10.1038/nbt.226935.Park SJ, Dauerman HL, Uemura S, et al.
+2012;30:792–797; doi: 10.1038/nbt.226935.Park SJ, Dauerman HL, Uemura S, et al. 
 Phototactic guidance of a tissue-engineered soft-robotic ray. Science
 2016;353:158–162; doi: 10.1126/science.aaf4292.36.Tamaru J, Yui T, Hashida T. Autonomously moving pine-cone robots: Using pine cones as natural hygromorphic actuators and as components of mechanisms. Artif Life
 2020;26:80–89.37.Ochi K, Matsumoto M. Non-electrically driven robot composed of oat seeds with awns. Artif Life Robot
-2021;26:442–449.38.Cejkova J, Banno T, Hanczyc MM, et al.
+2021;26:442–449.38.Cejkova J, Banno T, Hanczyc MM, et al. 
 Droplets as liquid robots. Artif Life
-2017;23:528–549; doi: 10.1162/ARTL_a_0024339.Fan X, Sun M, Sun L, et al.
+2017;23:528–549; doi: 10.1162/ARTL_a_0024339.Fan X, Sun M, Sun L, et al. 
 Ferrofluid droplets as liquid microrobots with multiple deformabilities. Adv Funct Mater
-2020;30:2000138.40.Fan X, Dong X, Karacakol AC, et al.
+2020;30:2000138.40.Fan X, Dong X, Karacakol AC, et al. 
 Reconfigurable multifunctional ferrofluid droplet robots. Proc Natl Acad Sci U S A
-2020;117;27916–27926; doi: 10.1073/pnas.201638811741.Li F, Shu J, Zhang L, et al.
+2020;117;27916–27926; doi: 10.1073/pnas.201638811741.Li F, Shu J, Zhang L, et al. 
 Liquid metal droplet robot. Appl Mater Today
-2020;19:100597.42.Caenorhabditis elegans43.Bubela T, Nisbet MC, Borchelt R, et al.
+2020;19:100597.42.Caenorhabditis elegans43.Bubela T, Nisbet MC, Borchelt R, et al. 
 Science communication reconsidered. Nat Biotechnol
 2009;27:514–518.44.Weingart P, Guenther L. Science communication and the issue of trust. J Sci Commun
-2016;15:C01.45.Cheplygina V, Hermans F, Albers C, et al.
+2016;15:C01.45.Cheplygina V, Hermans F, Albers C, et al. 
 Ten simple rules for getting started on Twitter as a scientist. PLoS Comput Biol
-2020;16:e1007513; doi: 10.1371/journal.pcbi.100751346.Wehner M, Truby RL, Fitzgerald DJ, et al.
+2020;16:e1007513; doi: 10.1371/journal.pcbi.100751346.Wehner M, Truby RL, Fitzgerald DJ, et al. 
 An integrated design and fabrication strategy for entirely soft, autonomous robots. Nature
-2016;536:451–455.47.Kriegman S, Nasab AM, Shah D, et al.
+2016;536:451–455.47.Kriegman S, Nasab AM, Shah D, et al. 
 Scalable sim-to-real transfer of soft robot designs. IEEE Int Con Soft Robot
-2020;3:359–366; doi: 10.1109/RoboSoft48309.2020.911600448.Yim M, ei-min Shen W, Behnam Salemi B, et al.
+2020;3:359–366; doi: 10.1109/RoboSoft48309.2020.911600448.Yim M, ei-min Shen W, Behnam Salemi B, et al. 
 Modular self-reconfigurable robot systems [grand challenges of robotics]. IEEE Robot Autom Mag
-2007;14:43–52.49.White P, Zykov V, Bongard JC, et al.
+2007;14:43–52.49.White P, Zykov V, Bongard JC, et al. 
 Three dimensional stochastic reconfiguration of modular robots. Proceedings of Robotics: Science and Systems,
 2005; doi: 10..15607/RSS.2005.I.02250.Sims K. Evolving 3D morphology and behavior by competition. Artif Life
 1994;1:353–372.51.Jakobi N. Evolutionary robotics and the radical envelope-of-noise hypothesis. Adapt Behav
 1997;6:325–368.52.Lipson H, Pollack JB. Automatic design and manufacture of robotic lifeforms. Nature
-2000;406:974–978.53.Cheney N, Bongard J, SunSpiral V, et al.
+2000;406:974–978.53.Cheney N, Bongard J, SunSpiral V, et al. 
 Scalable co-optimization of morphology and control in embodied machines. J R Soc Interface
 2018;15:20170937.54.Bongard J, Zykov V, Lipson H. Resilient machines through continuous self-modeling. Science
-2006;314:1118–1121.55.Pathak D, Lu C, Darrell T, et al.
+2006;314:1118–1121.55.Pathak D, Lu C, Darrell T, et al. 
 Learning to control self-assembling morphologies: A study of generalization via modularity. Adv Neural Inf Process Syst
 2019;32.56.Ha D. Reinforcement learning for improving agent design. Artif Life
-2019;25:352–365.57.Ma P, Tao Du, Zhang JZ, et al.
+2019;25:352–365.57.Ma P, Tao Du, Zhang JZ, et al. 
 DiffAqua: A differentiable computational design pipeline for soft underwater swimmers with shape interpolation. ACM Transact Graphics (TOG)
 2021;40:1–14.58.Bongard JC. Evolutionary robotics. Commun ACM
-2013;56:74–83.59.Hu Y, Liu J, Spielberg A, et al.
+2013;56:74–83.59.Hu Y, Liu J, Spielberg A, et al. 
 Chainqueen: A real-time differentiable physical simulator for soft robotics. In: Proceeding of the International Conference on Robotics and Automation (ICRA), 2019; pp. 6265–6271.60.Powers J, Grindle R, Frati L, et al. A good body is all you need: Avoiding catastrophic interference via agent architecture search. 2021; arXiv preprint arXiv:2108.08398.61.Pearl J. The seven tools of causal inference, with reflections on machine learning. Commun ACM
 2019;62:54–60.62.Tomoda K, Kime C. Synthetic embryology: Early mammalian embryo modeling systems from cell cultures. Dev Growth Differ
 2021;63:116–126; doi: 10.1111/dgd.1271363.Rosado-Olivieri EA, Brivanlou AH. Synthetic by design: Exploiting tissue self-organization to explore early human embryology. Dev Biol
@@ -261,16 +261,16 @@ J Theor Biol
 2022; doi: 10..1093/biolinnean/blac07374.Davies JA, Glykofrydis F. Engineering pattern formation and morphogenesis. Biochem Soc Trans
 2020;48:1177–1185; doi: 10.1042/BST2020001375.Sole R, Moses M, Forrest S. Liquid brains, solid brains. Philos Trans R Soc Lond B Biol Sci
 2019;374:20190040; doi: 10.1098/rstb.2019.004076.Sole R. Synthetic transitions: Towards a new synthesis. Philos Trans R Soc Lond B Biol Sci
-2016;371:20150438; doi: 10.1098/rstb.2015.043877.Kouvaris K, Clune J, Kounios L, et al.
+2016;371:20150438; doi: 10.1098/rstb.2015.043877.Kouvaris K, Clune J, Kounios L, et al. 
 How evolution learns to generalise: Using the principles of learning theory to understand the evolution of developmental organisation. PLoS Comput Biol
 2017;13:e1005358; doi: 10.1371/journal.pcbi.100535878.Watson RA, Szathmary E. How can evolution learn?
 Trends Ecol Evol
 2016;31:147–157; doi: 10.1016/j.tree.2015.11.00979.Fields C, Levin M. Competency in navigating arbitrary spaces as an invariant for analyzing cognition in diverse embodiments. Entropy (Basel)
-2022;24:819; doi: 10.3390/e2406081980.Kaspar C, Ravoo BJ, van der Wiel WG, et al.
+2022;24:819; doi: 10.3390/e2406081980.Kaspar C, Ravoo BJ, van der Wiel WG, et al. 
 The rise of intelligent matter. Nature
 2021;594:345–355; doi: 10.1038/s41586-021-03453-y81.Pishvar M, Harne RL. Foundations for soft, smart matter by active mechanical metamaterials. Adv Sci (Weinh)
 2020;7:2001384; doi: 10.1002/advs.20200138482.Pfeifer R, Iida F, Lungarella M. Cognition from the bottom up: On biological inspiration, body morphology, and soft materials. Trends Cogn Sci
-2014;18:404–413; doi: 10.1016/j.tics.2014.04.00483.Ratcliff WC, Herron M, Conlin PL, et al.
+2014;18:404–413; doi: 10.1016/j.tics.2014.04.00483.Ratcliff WC, Herron M, Conlin PL, et al. 
 Nascent life cycles and the emergence of higher-level individuality. Philos Trans R Soc Lond B Biol Sci
 2017;372:20160420; doi: 10.1098/rstb.2016.042084.Baluška F, Levin M. On having no head: Cognition throughout biological systems. Front Psychol
 2016;7:902; doi: 10.3389/fpsyg.2016.0090285.Fields C, Bischof J, Levin M. Morphological coordination: A common ancestral function unifying neural and non-neural signaling. Physiology (Bethesda)
@@ -284,141 +284,292 @@ Nascent life cycles and the emergence of higher-level individuality. Philos Tran
 2006;7:11–29; doi: 10.1007/s10339-005-0016-893.Levin M, Bongard J, Lunshof JE. Applications and ethics of computer-designed organisms. Nat Rev Mol Cell Biol
 2020;21:655–656; doi: 10.1038/s41580-020-00284-z94.Lewis ACF. Where bioethics meets machine ethics. Am J Bioeth
 2020;20:22–24; doi: 10.1080/15265161.2020.181947195.Smith JA, Boyd KM; Institute of Medical Ethics (Great Britain). Lives in the Balance: The Ethics of Using Animals in Biomedical Research: The Report of a Working Party of the Institute of Medical Ethics. Oxford University Press: Oxford; 1991.96.Mathews J, Levin M. The body electric 2.0: Recent advances in developmental bioelectricity for regenerative and synthetic bioengineering. Curr Opin Biotechnol
-2018;52:134–144; doi: 10.1016/j.copbio.2018.03.00897.Lee KY, Liu CC, Chen DY, et al.
+2018;52:134–144; doi: 10.1016/j.copbio.2018.03.00897.Lee KY, Liu CC, Chen DY, et al. 
 An autonomously swimming biohybrid fish designed with human cardiac biophysics. Science
-2022;375:639–647; doi: 10.1126/science.abh047498.Lund K, Manzo AJ, Dabby N, et al.
+2022;375:639–647; doi: 10.1126/science.abh047498.Lund K, Manzo AJ, Dabby N, et al. 
 Molecular robots guided by prescriptive landscapes. Nature
-2010;465:206–210; doi: 10.1038/nature0901299.Li Z, Seo Y, Aydin O, et al.
+2010;465:206–210; doi: 10.1038/nature0901299.Li Z, Seo Y, Aydin O, et al. 
 Biohybrid valveless pump-bot powered by engineered skeletal muscle. Proc Natl Acad Sci U S A
-2019;116:1543–1548; doi: 10.1073/pnas.1817682116100.Chan V, Park K, Collens MB, et al.
+2019;116:1543–1548; doi: 10.1073/pnas.1817682116100.Chan V, Park K, Collens MB, et al. 
 Development of miniaturized walking biological machines. Sci Rep
-2012;2:857; doi: 10.1038/srep00857101.Tan TH, Yang TY, Chen YM, et al.
+2012;2:857; doi: 10.1038/srep00857101.Tan TH, Yang TY, Chen YM, et al. 
 Odd dynamics of living chiral crystals. Nature
-2022;607:287–293; doi: 10.1038/s41586-022-04889-6102.Vidiella B, Vidiella B, Guillamon A, et al.
+2022;607:287–293; doi: 10.1038/s41586-022-04889-6102.Vidiella B, Vidiella B, Guillamon A, et al. 
 Engineering self-organized criticality in living cells. Nat Commun
-2021;12:4415; doi: 10.1038/s41467-021-24695-4103.Urrios A, Macia J, Manzoni R, et al.
+2021;12:4415; doi: 10.1038/s41467-021-24695-4103.Urrios A, Macia J, Manzoni R, et al. 
 A synthetic multicellular memory device. Acs Synth Biol
-2016;5:862–873; doi: 10.1021/acssynbio.5b00252104.Solé R, Amor DR, Duran-Nebreda S, et al.
+2016;5:862–873; doi: 10.1021/acssynbio.5b00252104.Solé R, Amor DR, Duran-Nebreda S, et al. 
 Synthetic collective intelligence. Biosystems
 2016;148:47–61; doi: 10.1016/j.biosystems.2016.01.002105.Doursat R, Sanchez C. Growing fine-grained multicellular robots. Soft Robot
 2014;1:110–121.106.Doursat R, Sayama H, Michel O. A review of morphogenetic engineering. Nat Comput
 2013;12:517–535; doi: 10.1007/S11047-013-9398-1107.Doursat R, Sayama H, Michel O, eds. Morphogenetic Engineering: Reconciling Self-Organization and Architecture. In: Morphogenetic Engineering: Toward Programmable Complex Systems. Springer: Berlin, Heidelberg;
-2012; pp. 1–24; doi: 10.1007/978-3-642-33902-8_1108.Kamm RD, Bashir R, Arora N, et al.
+2012; pp. 1–24; doi: 10.1007/978-3-642-33902-8_1108.Kamm RD, Bashir R, Arora N, et al. 
 Perspective: The promise of multi-cellular engineered living systems. Apl Bioeng
 2018;2:040901; doi: 10.1063/1.5038337109.Lohn JD, Hornby GS. Evolvable hardware: Using evolutionary computation to design and optimize hardware systems. IEEE Comput Intell Mag
-2006;1:19–27.110.Howison T, Hauser S, Hughes J, et al.
+2006;1:19–27.110.Howison T, Hauser S, Hughes J, et al. 
 Reality-assisted evolution of soft robots through large-scale physical experimentation: A review. Artif Life
 2020;26:484–506.
 
 ## Bibliography
 
-- {{cite key="B1" label="1." text="1."}}
-- {{cite key="B7" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="7." text="7."}}
-- {{cite key="B10" label="10." text="10."}}
-- {{cite key="B11" doi="10.1385/1-59259-678-9:1" pmid="10503220" label="11." text="11."}}
-- {{cite key="B18" label="18." text="18."}}
-- {{cite key="B8" doi="10.1073/pnas.1910837117" pmid="31932426" label="8." text="8."}}
-- {{cite key="B9" doi="10.1073/pnas.2112672118" pmid="34845026" label="9." text="9."}}
-- {{cite key="B23" doi="10.1093/nar/gky771" pmid="30165493" label="23." text="23."}}
-- {{cite key="B24" doi="10.3791/61604" pmid="32804169" label="24." text="24."}}
-- {{cite key="B26" doi="10.1016/B978-0-12-397944-5.00010-9" pmid="23522471" label="26." text="26."}}
-- {{cite key="B30" doi="10.1111/j.1469-185X.2008.00057.x" pmid="18947335" label="30." text="30."}}
-- {{cite key="B31" doi="10.1086/656905" pmid="21243964" label="31." text="31."}}
-- {{cite key="B32" label="32." text="32."}}
-- {{cite key="B20" doi="10.1039/c2lc40338b" pmid="22976544" label="20." text="20."}}
-- {{cite key="B22" doi="10.1073/pnas.1401577111" pmid="24982152" label="22." text="22."}}
-- {{cite key="B33" doi="10.1126/scirobotics.aat4440" pmid="33141706" label="33." text="33."}}
-- {{cite key="B36" doi="10.1162/artl_a_00310" pmid="32027530" label="36." text="36."}}
-- {{cite key="B37" label="37." text="37."}}
-- {{cite key="B38" doi="10.1162/ARTL_a_00243" pmid="28985113" label="38." text="38."}}
-- {{cite key="B42" doi="10.1126/scirobotics.abe3950" pmid="34193562" label="42." text="42."}}
-- {{cite key="B43" doi="10.1038/nbt0609-514" pmid="19513051" label="43." text="43."}}
-- {{cite key="B44" label="44." text="44."}}
-- {{cite key="B45" doi="10.1371/journal.pcbi.1007513" pmid="32040507" label="45." text="45."}}
-- {{cite key="B46" doi="10.1038/nature19100" pmid="27558065" label="46." text="46."}}
-- {{cite key="B47" doi="10.1109/RoboSoft48309.2020.9116004" label="47." text="47."}}
-- {{cite key="B48" label="48." text="48."}}
-- {{cite key="B49" label="49." text="49."}}
-- {{cite key="B50" label="50." text="50."}}
-- {{cite key="B55" label="55." text="55."}}
-- {{cite key="B58" label="58." text="58."}}
-- {{cite key="B59" label="59." text="59."}}
-- {{cite key="B60" label="60." text="60."}}
-- {{cite key="B61" label="61." text="61."}}
-- {{cite key="B62" doi="10.1111/dgd.12713" pmid="33540477" label="62." text="62."}}
-- {{cite key="B66" doi="10.1098/rsif.2016.0555" pmid="27807271" label="66." text="66."}}
-- {{cite key="B67" label="67." text="67."}}
-- {{cite key="B68" doi="10.3389/fevo.2021.650726" label="68." text="68."}}
-- {{cite key="B69" doi="10.1016/j.jtbi.2019.06.002" pmid="31173758" label="69." text="69."}}
-- {{cite key="B70" doi="10.1016/j.cdev.2021.203764" pmid="34974205" label="70." text="70."}}
-- {{cite key="B71" doi="10.1016/j.tcb.2011.10.005" pmid="22130222" label="71." text="71."}}
-- {{cite key="B72" doi="10.1007/s10439-013-0902-7" pmid="24006130" label="72." text="72."}}
-- {{cite key="B73" label="73." text="73."}}
-- {{cite key="B74" doi="10.1042/BST20200013" pmid="32510150" label="74." text="74."}}
-- {{cite key="B77" doi="10.1371/journal.pcbi.1005358" pmid="28384156" label="77." text="77."}}
-- {{cite key="B78" doi="10.1016/j.tree.2015.11.009" pmid="26705684" label="78." text="78."}}
-- {{cite key="B79" doi="10.3390/e24060819" pmid="35741540" label="79." text="79."}}
-- {{cite key="B85" doi="10.1152/physiol.00027.2019" pmid="31799909" label="85." text="85."}}
-- {{cite key="B86" doi="10.1080/19420889.2016.1192733" pmid="27574538" label="86." text="86."}}
-- {{cite key="B87" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="87." text="87."}}
-- {{cite key="B88" doi="10.1039/c5ib00221d" pmid="26571046" label="88." text="88."}}
-- {{cite key="B89" doi="10.1016/j.bbrc.2020.10.077" pmid="33162026" label="89." text="89."}}
-- {{cite key="B90" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="90." text="90."}}
-- {{cite key="B91" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="91." text="91."}}
-- {{cite key="B92" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="92." text="92."}}
-- {{cite key="B93" doi="10.1038/s41580-020-00284-z" pmid="32782340" label="93." text="93."}}
-- {{cite key="B94" doi="10.1080/15265161.2020.1819471" pmid="33103981" label="94." text="94."}}
-- {{cite key="B95" label="95." text="95."}}
-- {{cite key="B96" doi="10.1016/j.copbio.2018.03.008" pmid="29684787" label="96." text="96."}}
-- {{cite key="B3" doi="10.1126/scirobotics.aaq0495" pmid="33157905" label="3." text="3."}}
-- {{cite key="B34" doi="10.1038/nbt.2269" pmid="22820316" label="34." text="34."}}
-- {{cite key="B35" doi="10.1126/science.aaf4292" pmid="27387948" label="35." text="35."}}
-- {{cite key="B75" doi="10.1098/rstb.2019.0040" pmid="31006374" label="75." text="75."}}
-- {{cite key="B97" doi="10.1126/science.abh0474" pmid="35143298" label="97." text="97."}}
-- {{cite key="B65" doi="10.1016/j.isci.2021.102505" pmid="34041452" label="65." text="65."}}
-- {{cite key="B108" doi="10.1063/1.5038337" pmid="31069321" label="108." text="108."}}
-- {{cite key="B109" label="109." text="109."}}
-- {{cite key="B110" doi="10.1162/artl_a_00330" pmid="33493077" label="110." text="110."}}
-- {{cite key="B2" label="2." text="2."}}
-- {{cite key="B4" doi="10.1039/d0cs00120a" pmid="32417875" label="4." text="4."}}
-- {{cite key="B5" doi="10.1002/wnan.1703" pmid="33533200" label="5." text="5."}}
-- {{cite key="B6" doi="10.1098/rsif.2019.0238" pmid="31362616" label="6." text="6."}}
-- {{cite key="B12" doi="10.1002/9780470151808.sc01d05s9" pmid="19382122" label="12." text="12."}}
-- {{cite key="B13" doi="10.1242/dev.112.4.1103" pmid="1935699" label="13." text="13."}}
-- {{cite key="B14" doi="10.1101/pdb.prot4744" pmid="21357092" label="14." text="14."}}
-- {{cite key="B15" pmid="8887546" label="15." text="15."}}
-- {{cite key="B16" label="16." text="16."}}
-- {{cite key="B17" doi="10.1038/351409a0" pmid="2034291" label="17." text="17."}}
-- {{cite key="B19" label="19." text="19."}}
-- {{cite key="B21" label="21." text="21."}}
-- {{cite key="B25" doi="10.1002/1097-0169(200010)47:2<154::AID-CM6>3.0.CO;2-L" pmid="11013395" label="25." text="25."}}
-- {{cite key="B27" doi="10.1002/dvg.23001" pmid="28095645" label="27." text="27."}}
-- {{cite key="B28" doi="10.1038/s41467-020-14385-y" pmid="32005801" label="28." text="28."}}
-- {{cite key="B29" doi="10.1007/978-1-4939-8784-9_18" pmid="30151772" label="29." text="29."}}
-- {{cite key="B39" label="39." text="39."}}
-- {{cite key="B40" doi="10.1073/pnas.2016388117" pmid="33106419" label="40." text="40."}}
-- {{cite key="B41" label="41." text="41."}}
-- {{cite key="B51" label="51." text="51."}}
-- {{cite key="B52" doi="10.1038/35023115" pmid="10984047" label="52." text="52."}}
-- {{cite key="B53" doi="10.1098/rsif.2017.0937" pmid="29899155" label="53." text="53."}}
-- {{cite key="B54" doi="10.1126/science.1133687" pmid="17110570" label="54." text="54."}}
-- {{cite key="B56" doi="10.1162/artl_a_00301" pmid="31697584" label="56." text="56."}}
-- {{cite key="B57" label="57." text="57."}}
-- {{cite key="B63" doi="10.1016/j.ydbio.2021.01.004" pmid="33476596" label="63." text="63."}}
-- {{cite key="B64" doi="10.1242/dev.188573" pmid="32366376" label="64." text="64."}}
-- {{cite key="B76" doi="10.1098/rstb.2015.0438" pmid="27431516" label="76." text="76."}}
-- {{cite key="B80" doi="10.1038/s41586-021-03453-y" pmid="34135518" label="80." text="80."}}
-- {{cite key="B81" doi="10.1002/advs.202001384" pmid="32999844" label="81." text="81."}}
-- {{cite key="B82" doi="10.1016/j.tics.2014.04.004" pmid="24839893" label="82." text="82."}}
-- {{cite key="B83" doi="10.1098/rstb.2016.0420" pmid="29061893" label="83." text="83."}}
-- {{cite key="B84" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="84." text="84."}}
-- {{cite key="B98" doi="10.1038/nature09012" pmid="20463735" label="98." text="98."}}
-- {{cite key="B99" doi="10.1073/pnas.1817682116" pmid="30635415" label="99." text="99."}}
-- {{cite key="B100" doi="10.1038/srep00857" pmid="23155480" label="100." text="100."}}
-- {{cite key="B101" doi="10.1038/s41586-022-04889-6" pmid="35831595" label="101." text="101."}}
-- {{cite key="B102" doi="10.1038/s41467-021-24695-4" pmid="34285228" label="102." text="102."}}
-- {{cite key="B103" doi="10.1021/acssynbio.5b00252" pmid="27439436" label="103." text="103."}}
-- {{cite key="B104" doi="10.1016/j.biosystems.2016.01.002" pmid="26868302" label="104." text="104."}}
-- {{cite key="B105" label="105." text="105."}}
-- {{cite key="B106" doi="10.1007/S11047-013-9398-1" label="106." text="106."}}
-- {{cite key="B107" doi="10.1007/978-3-642-33902-8_1" label="107." text="107."}}
+- {{cite key="B1" label="1." text="1."}}  (2018). Ayers J.
+Living Machines: A Handbook of Research in Biomimetic and Biohybrid Systems. Oxford University Press: Oxford; 2018; pp. 483–490.
+- {{cite key="B2" label="2." text="2."}}  (2021). Tang T-C, An B, Yuanyuan Huang Y, Sangita Vasikaranet al. Materials design by synthetic biology. Nat Rev Mater
+2021;6:332–350.
+- {{cite key="B3" doi="10.1126/scirobotics.aaq0495" pmid="33157905" label="3." text="3."}}  (2017). Ricotti L, Trimmer B, Feinberg AW, et al. 
+Biohybrid actuators for robotics: A review of devices actuated by living cells. Sci Robot
+2017;2:eaaq0495; doi: 10.1126/scirobotics.aaq0495
+- {{cite key="B4" doi="10.1039/d0cs00120a" pmid="32417875" label="4." text="4."}}  (2020). Sun L, Yu Y, Chen Z, et al. 
+Biohybrid robotics with living cell actuation. Chem Soc Rev
+2020;49:4043–4069.
+- {{cite key="B5" doi="10.1002/wnan.1703" pmid="33533200" label="5." text="5."}}  (2021). Mestre R, Patiño T, Sanchez S. Biohybrid robotics: From the nanoscale to the macroscale. Wiley Interdiscip Rev Nanomed Nanobiotechnol
+2021;13:e1703; doi: 10.1002/wnan.1703
+- {{cite key="B6" doi="10.1098/rsif.2019.0238" pmid="31362616" label="6." text="6."}}  (2019). Heinrich MK, von Mammen S, Hofstadler DN, et al. 
+Constructing living buildings: A review of relevant technologies for a novel application of biohybrid robotics. J R Soc Interface
+2019;16:20190238; doi: 10.1098/rsif.2019.0238
+- {{cite key="B7" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="7." text="7."}}  (2021). Blackiston D, Lederer E, Kriegman S, et al. 
+A cellular platform for the development of synthetic living machines. Sci Robot
+2021;6:eabf1571.
+- {{cite key="B8" doi="10.1073/pnas.1910837117" pmid="31932426" label="8." text="8."}}  (2020). Kriegman S, Blackiston D, Levin M, et al. 
+A scalable pipeline for designing reconfigurable organisms. Proc Natl Acad Sci U S A
+2020;117:1853–1859.
+- {{cite key="B9" doi="10.1073/pnas.2112672118" pmid="34845026" label="9." text="9."}}  (2021). Kriegman S, Blackiston D, Levin M, et al. 
+Kinematic self-replication in reconfigurable organisms. Proc Natl Acad Sci U S A
+2021;118:e2112672118.
+- {{cite key="B10" label="10." text="10."}}  (2022). Ratcliff WC. The biological robots are coming! But note they have been here for ∼3.5 billion years. GEN Biotechnol
+2022;1:26–27.
+- {{cite key="B11" doi="10.1385/1-59259-678-9:1" pmid="10503220" label="11." text="11."}}  (1999). Green J. The animal cap assay. Methods Mol Biol
+1999;127:1–13; doi: 10.1385/1-59259-678-9:1
+- {{cite key="B12" doi="10.1002/9780470151808.sc01d05s9" pmid="19382122" label="12." text="12."}}  (2009). Ariizumi T, Takahashi S, Chan TC, et al. 
+Isolation and differentiation of Xenopus animal cap cells. Curr Protoc Stem Cell Biol
+2009;5 Chapter 1, Unit 1D; doi: 10.1002/9780470151808.sc01d05s9
+- {{cite key="B13" doi="10.1242/dev.112.4.1103" pmid="1935699" label="13." text="13."}}  (1991). Gallagher BC, Hainski AM, Moody SA. Autonomous differentiation of dorsal axial structures from an animal cap cleavage stage blastomere in Xenopus. Development
+1991;112:1103–1114.
+- {{cite key="B14" doi="10.1101/pdb.prot4744" pmid="21357092" label="14." text="14."}}  (2007). Sive HL, Grainger RM, Harland RM. Animal cap isolation from Xenopus laevis. CSH Protoc
+2007;2007:pdb prot4744; doi: 10.1101/pdb.prot4744
+- {{cite key="B15" pmid="8887546" label="15." text="15."}}  (1996). Sasai Y, Lu B, Piccolo S, et al. 
+Endoderm induction by the organizer-secreted factors chordin and noggin in Xenopus animal caps. EMBO J
+1996;15:4547–4555.
+- {{cite key="B16" label="16." text="16."}}  (1987). Jones E, Woodland H. The development of animal cap cells in Xenopus: A measure of the start of animal cap competence to form mesoderm. Development
+1987;101:557–563.
+- {{cite key="B17" doi="10.1038/351409a0" pmid="2034291" label="17." text="17."}}  (1991). Sokol S, Melton D. Pre-existent pattern in Xenopus animal pole cells revealed by induction with activin. Nature
+1991;351:409–411.
+- {{cite key="B18" label="18." text="18."}}  (2016). Webster VA, Chapin KJ, Hawley EL, et al. 
+Aplysia californica as a novel source of material for biohybrid robots and organic machines. In: Biomimetic and Biohybrid Systems: 5th International Conference, Living Machines 2016, Edinburgh, UK,
+- {{cite key="B19" label="19." text="19."}}  (2017). Webster VA, Young FR, Patel JM, et al. 
+3D-printed biohybrid robots powered by neuromuscular tissue circuits from Aplysia californica. In: Biomimetic and Biohybrid Systems: 6th International Conference, Living Machines 2017, Stanford, CA, U
+- {{cite key="B20" doi="10.1039/c2lc40338b" pmid="22976544" label="20." text="20."}}  (2012). Sakar MS, Neal D, Boudou T, et al. 
+Formation and optogenetic control of engineered 3D skeletal muscle bioactuators. Lab Chip
+2012;12:4976–4985.
+- {{cite key="B21" label="21." text="21."}}  (2022). Lin Z, Jiang T, Shang J. The emerging technology of biohybrid micro-robots: A review. Bio-Des Manuf
+2022;5:107–132.
+- {{cite key="B22" doi="10.1073/pnas.1401577111" pmid="24982152" label="22." text="22."}}  (2014). Cvetkovic C, Raman R, Chan V, et al. 
+Three-dimensionally printed biological machines powered by skeletal muscle. Proc Natl Acad Sci U S A
+2014;111:10125–10130; doi: 10.1073/pnas.1401577111
+- {{cite key="B23" doi="10.1093/nar/gky771" pmid="30165493" label="23." text="23."}}  (2018). Angerilli A, Smialowski P, Rupp RA. The Xenopus animal cap transcriptome: Building a mucociliary epithelium. Nucleic Acids Res
+2018;46:8772–8787; doi: 10.1093/nar/gky771
+- {{cite key="B24" doi="10.3791/61604" pmid="32804169" label="24." text="24."}}  (2020). Kang HJ, Kim HY. Mucociliary epithelial organoids from Xenopus embryonic cells: Generation, culture and high-resolution live imaging. J Vis Exp
+2020; doi: 10..3791/61604
+- {{cite key="B25" doi="10.1002/1097-0169(200010)47:2<154::AID-CM6>3.0.CO;2-L" pmid="11013395" label="25." text="25."}}  (2000). Huynh MH, Hong H, Delovitch S, et al. 
+Association of SPARC (osteonectin, BM-40) with extracellular and intracellular components of the ciliated surface ectoderm of Xenopus embryos. Cell Motil Cytoskeleton
+2000;47:154–162; doi: 10.1002/1097
+- {{cite key="B26" doi="10.1016/B978-0-12-397944-5.00010-9" pmid="23522471" label="26." text="26."}}  (2013). Werner ME, Mitchell BJ. Using Xenopus skin to study cilia development and function. Methods Enzymol
+2013;525:191–217; doi: 10.1016/B978-0-12-397944-5.00010-9
+- {{cite key="B27" doi="10.1002/dvg.23001" pmid="28095645" label="27." text="27."}}  (2017). Walentek P, Quigley IK. What we can learn from a tadpole about ciliopathies and airway diseases: Using systems biology in Xenopus to study cilia and mucociliary epithelia. Genesis
+2017;55:e23001; doi: 10.1002/dvg.23001
+- {{cite key="B28" doi="10.1038/s41467-020-14385-y" pmid="32005801" label="28." text="28."}}  (2020). Kim HY, Jackson TR, Stuckenholz C, et al. 
+Tissue mechanics drives regeneration of a mucociliated epidermis on the surface of Xenopus embryonic aggregates. Nat Commun
+2020;11:665; doi: 10.1038/s41467-020-14385-y
+- {{cite key="B29" doi="10.1007/978-1-4939-8784-9_18" pmid="30151772" label="29." text="29."}}  (2018). Walentek P. Manipulating and analyzing cell type composition of the Xenopus mucociliary epidermis. Methods Mol Biol
+2018;1865:251–263; doi: 10.1007/978-1-4939-8784-9_18
+- {{cite key="B30" doi="10.1111/j.1469-185X.2008.00057.x" pmid="18947335" label="30." text="30."}}  (2008). Pepper JW, Herron MD. Does biology need an organism concept?
+Biol Rev
+2008;83:621–627.
+- {{cite key="B31" doi="10.1086/656905" pmid="21243964" label="31." text="31."}}  (2010). Folse III HJ, Roughgarden J. What is an individual organism? A multilevel selection perspective. Q Rev Biol
+2010;85:447–472.
+- {{cite key="B32" label="32." text="32."}}  (2000). Wilson JA. Ontological butchery: Organism concepts and biological generalizations. Philos Sci
+2000;67:S301–S311.
+- {{cite key="B33" doi="10.1126/scirobotics.aat4440" pmid="33141706" label="33." text="33."}}  (2018). Morimoto Y, Onoe H, Takeuchi S. Biohybrid robot powered by an antagonistic pair of skeletal muscle tissues. Sci Robot
+2018;3:eaat4440; doi: 10.1126/scirobotics.aat4440
+- {{cite key="B34" doi="10.1038/nbt.2269" pmid="22820316" label="34." text="34."}}  (2012). Nawroth JC, Lee H, Feinberg A, et al. 
+A tissue-engineered jellyfish with biomimetic propulsion. Nat Biotechnol
+2012;30:792–797; doi: 10.1038/nbt.2269
+- {{cite key="B35" doi="10.1126/science.aaf4292" pmid="27387948" label="35." text="35."}}  (2016). Park SJ, Dauerman HL, Uemura S, et al. 
+Phototactic guidance of a tissue-engineered soft-robotic ray. Science
+2016;353:158–162; doi: 10.1126/science.aaf4292.
+- {{cite key="B36" doi="10.1162/artl_a_00310" pmid="32027530" label="36." text="36."}}  (2020). Tamaru J, Yui T, Hashida T. Autonomously moving pine-cone robots: Using pine cones as natural hygromorphic actuators and as components of mechanisms. Artif Life
+2020;26:80–89.
+- {{cite key="B37" label="37." text="37."}}  (2021). Ochi K, Matsumoto M. Non-electrically driven robot composed of oat seeds with awns. Artif Life Robot
+2021;26:442–449.
+- {{cite key="B38" doi="10.1162/ARTL_a_00243" pmid="28985113" label="38." text="38."}}  (2017). Cejkova J, Banno T, Hanczyc MM, et al. 
+Droplets as liquid robots. Artif Life
+2017;23:528–549; doi: 10.1162/ARTL_a_00243
+- {{cite key="B39" label="39." text="39."}}  (2020). Fan X, Sun M, Sun L, et al. 
+Ferrofluid droplets as liquid microrobots with multiple deformabilities. Adv Funct Mater
+2020;30:2000138.
+- {{cite key="B40" doi="10.1073/pnas.2016388117" pmid="33106419" label="40." text="40."}}  (2020). Fan X, Dong X, Karacakol AC, et al. 
+Reconfigurable multifunctional ferrofluid droplet robots. Proc Natl Acad Sci U S A
+2020;117;27916–27926; doi: 10.1073/pnas.2016388117
+- {{cite key="B41" label="41." text="41."}}  (2020). Li F, Shu J, Zhang L, et al. 
+Liquid metal droplet robot. Appl Mater Today
+2020;19:100597.
+- {{cite key="B42" doi="10.1126/scirobotics.abe3950" pmid="34193562" label="42." text="42."}}  (2021). Dong X, Zheng Y, Chen S, et al. 
+Toward a living soft microrobot through optogenetic locomotion control of Caenorhabditis elegans. Sci Robot
+2021;6:eabe3950.
+- {{cite key="B43" doi="10.1038/nbt0609-514" pmid="19513051" label="43." text="43."}}  (2009). Bubela T, Nisbet MC, Borchelt R, et al. 
+Science communication reconsidered. Nat Biotechnol
+2009;27:514–518.
+- {{cite key="B44" label="44." text="44."}}  (2016). Weingart P, Guenther L. Science communication and the issue of trust. J Sci Commun
+2016;15:C01.
+- {{cite key="B45" doi="10.1371/journal.pcbi.1007513" pmid="32040507" label="45." text="45."}}  (2020). Cheplygina V, Hermans F, Albers C, et al. 
+Ten simple rules for getting started on Twitter as a scientist. PLoS Comput Biol
+2020;16:e1007513; doi: 10.1371/journal.pcbi.1007513
+- {{cite key="B46" doi="10.1038/nature19100" pmid="27558065" label="46." text="46."}}  (2016). Wehner M, Truby RL, Fitzgerald DJ, et al. 
+An integrated design and fabrication strategy for entirely soft, autonomous robots. Nature
+2016;536:451–455.
+- {{cite key="B47" doi="10.1109/RoboSoft48309.2020.9116004" label="47." text="47."}}  (2020). Kriegman S, Nasab AM, Shah D, et al. 
+Scalable sim-to-real transfer of soft robot designs. IEEE Int Con Soft Robot
+2020;3:359–366; doi: 10.1109/RoboSoft48309.2020.9116004
+- {{cite key="B48" label="48." text="48."}}  (2007). Yim M, ei-min Shen W, Behnam Salemi B, et al. 
+Modular self-reconfigurable robot systems [grand challenges of robotics]. IEEE Robot Autom Mag
+2007;14:43–52.
+- {{cite key="B49" label="49." text="49."}}  (2005). White P, Zykov V, Bongard JC, et al. 
+Three dimensional stochastic reconfiguration of modular robots. Proceedings of Robotics: Science and Systems,
+2005; doi: 10..15607/RSS.2005.I.022
+- {{cite key="B50" label="50." text="50."}}  (1994). Sims K. Evolving 3D morphology and behavior by competition. Artif Life
+1994;1:353–372.
+- {{cite key="B51" label="51." text="51."}}  (1997). Jakobi N. Evolutionary robotics and the radical envelope-of-noise hypothesis. Adapt Behav
+1997;6:325–368.
+- {{cite key="B52" doi="10.1038/35023115" pmid="10984047" label="52." text="52."}}  (2000). Lipson H, Pollack JB. Automatic design and manufacture of robotic lifeforms. Nature
+2000;406:974–978.
+- {{cite key="B53" doi="10.1098/rsif.2017.0937" pmid="29899155" label="53." text="53."}}  (2018). Cheney N, Bongard J, SunSpiral V, et al. 
+Scalable co-optimization of morphology and control in embodied machines. J R Soc Interface
+2018;15:20170937.
+- {{cite key="B54" doi="10.1126/science.1133687" pmid="17110570" label="54." text="54."}}  (2006). Bongard J, Zykov V, Lipson H. Resilient machines through continuous self-modeling. Science
+2006;314:1118–1121.
+- {{cite key="B55" label="55." text="55."}}  (2019). Pathak D, Lu C, Darrell T, et al. 
+Learning to control self-assembling morphologies: A study of generalization via modularity. Adv Neural Inf Process Syst
+2019;32.
+- {{cite key="B56" doi="10.1162/artl_a_00301" pmid="31697584" label="56." text="56."}}  (2019). Ha D. Reinforcement learning for improving agent design. Artif Life
+2019;25:352–365.
+- {{cite key="B57" label="57." text="57."}}  (2021). Ma P, Tao Du, Zhang JZ, et al. 
+DiffAqua: A differentiable computational design pipeline for soft underwater swimmers with shape interpolation. ACM Transact Graphics (TOG)
+2021;40:1–14.
+- {{cite key="B58" label="58." text="58."}}  (2013). Bongard JC. Evolutionary robotics. Commun ACM
+2013;56:74–83.
+- {{cite key="B59" label="59." text="59."}}  (2019). Hu Y, Liu J, Spielberg A, et al. 
+Chainqueen: A real-time differentiable physical simulator for soft robotics. In: Proceeding of the International Conference on Robotics and Automation (ICRA), 2019; pp. 6265–6271.
+- {{cite key="B60" label="60." text="60."}}  (2021). Powers J, Grindle R, Frati L, et al. A good body is all you need: Avoiding catastrophic interference via agent architecture search. 2021; arXiv preprint arXiv:2108.08398.
+- {{cite key="B61" label="61." text="61."}}  (2019). Pearl J. The seven tools of causal inference, with reflections on machine learning. Commun ACM
+2019;62:54–60.
+- {{cite key="B62" doi="10.1111/dgd.12713" pmid="33540477" label="62." text="62."}}  (2021). Tomoda K, Kime C. Synthetic embryology: Early mammalian embryo modeling systems from cell cultures. Dev Growth Differ
+2021;63:116–126; doi: 10.1111/dgd.12713
+- {{cite key="B63" doi="10.1016/j.ydbio.2021.01.004" pmid="33476596" label="63." text="63."}}  (2021). Rosado-Olivieri EA, Brivanlou AH. Synthetic by design: Exploiting tissue self-organization to explore early human embryology. Dev Biol
+2021;474:16–21; doi: 10.1016/j.ydbio.2021.01.004
+- {{cite key="B64" doi="10.1242/dev.188573" pmid="32366376" label="64." text="64."}}  (2020). Haase K, Freedman BS. Once upon a dish: Engineering multicellular systems. Development
+2020;147:dev188573; doi: 10.1242/dev.188573
+- {{cite key="B65" doi="10.1016/j.isci.2021.102505" pmid="34041452" label="65." text="65."}}  (2021). Ebrahimkhani MR, Levin M. Synthetic living machines: A new window on life. iScience
+2021;24:102505; doi: 10.1016/j.isci.2021.102505
+- {{cite key="B66" doi="10.1098/rsif.2016.0555" pmid="27807271" label="66." text="66."}}  (2016). Pezzulo G, Levin M. Top-down models in biology: Explanation and control of complex living systems above the molecular level. J R Soc Interface
+2016;13; doi: 10.1098/rsif.2016.0555
+- {{cite key="B67" label="67." text="67."}}  (1995). Langton CG. Artificial Life: An Overview. MIT Press: Cambridge, MA; 1995.
+- {{cite key="B68" doi="10.3389/fevo.2021.650726" label="68." text="68."}}  (2021). Bongard J, Levin M. Living things are not (20th century) machines: Updating mechanism metaphors in light of the modern science of machine behavior. Front Ecol Evol
+2021;9:650726; doi: 10.3389/fevo.2021.650726
+- {{cite key="B69" doi="10.1016/j.jtbi.2019.06.002" pmid="31173758" label="69." text="69."}}  (2019). Nicholson DJ. Is the cell really a machine?
+J Theor Biol
+2019;477:108–126; doi: 10.1016/j.jtbi.2019.06.002
+- {{cite key="B70" doi="10.1016/j.cdev.2021.203764" pmid="34974205" label="70." text="70."}}  (2021). Nanos V, Levin M. Multi-scale Chimerism: An experimental window on the algorithms of anatomical control. Cells Dev
+2021;169:203764; doi: 10.1016/j.cdev.2021.203764
+- {{cite key="B71" doi="10.1016/j.tcb.2011.10.005" pmid="22130222" label="71." text="71."}}  (2012). Davidson LA. Epithelial machines that shape the embryo. Trends Cell Biol
+2012;22:82–87; doi: 10.1016/j.tcb.2011.10.005
+- {{cite key="B72" doi="10.1007/s10439-013-0902-7" pmid="24006130" label="72." text="72."}}  (2014). Kamm RD, Bashir R. Creating living cellular machines. Ann Biomed Eng
+2014;42:445–459; doi: 10.1007/s10439-013-0902-7
+- {{cite key="B73" label="73." text="73."}}  (2022). Clawson WP, Levin M. Endless forms most beautiful: Teleonomy and the bioengineering of chimeric and synthetic organisms. Biol J Linnean Soc
+2022; doi: 10..1093/biolinnean/blac073
+- {{cite key="B74" doi="10.1042/BST20200013" pmid="32510150" label="74." text="74."}}  (2020). Davies JA, Glykofrydis F. Engineering pattern formation and morphogenesis. Biochem Soc Trans
+2020;48:1177–1185; doi: 10.1042/BST20200013
+- {{cite key="B75" doi="10.1098/rstb.2019.0040" pmid="31006374" label="75." text="75."}}  (2019). Sole R, Moses M, Forrest S. Liquid brains, solid brains. Philos Trans R Soc Lond B Biol Sci
+2019;374:20190040; doi: 10.1098/rstb.2019.0040
+- {{cite key="B76" doi="10.1098/rstb.2015.0438" pmid="27431516" label="76." text="76."}}  (2016). Sole R. Synthetic transitions: Towards a new synthesis. Philos Trans R Soc Lond B Biol Sci
+2016;371:20150438; doi: 10.1098/rstb.2015.0438
+- {{cite key="B77" doi="10.1371/journal.pcbi.1005358" pmid="28384156" label="77." text="77."}}  (2017). Kouvaris K, Clune J, Kounios L, et al. 
+How evolution learns to generalise: Using the principles of learning theory to understand the evolution of developmental organisation. PLoS Comput Biol
+2017;13:e1005358; doi: 10.1371/journal.pcbi.1005
+- {{cite key="B78" doi="10.1016/j.tree.2015.11.009" pmid="26705684" label="78." text="78."}}  (2016). Watson RA, Szathmary E. How can evolution learn?
+Trends Ecol Evol
+2016;31:147–157; doi: 10.1016/j.tree.2015.11.009
+- {{cite key="B79" doi="10.3390/e24060819" pmid="35741540" label="79." text="79."}}  (2022). Fields C, Levin M. Competency in navigating arbitrary spaces as an invariant for analyzing cognition in diverse embodiments. Entropy (Basel)
+2022;24:819; doi: 10.3390/e24060819
+- {{cite key="B80" doi="10.1038/s41586-021-03453-y" pmid="34135518" label="80." text="80."}}  (2021). Kaspar C, Ravoo BJ, van der Wiel WG, et al. 
+The rise of intelligent matter. Nature
+2021;594:345–355; doi: 10.1038/s41586-021-03453-y
+- {{cite key="B81" doi="10.1002/advs.202001384" pmid="32999844" label="81." text="81."}}  (2020). Pishvar M, Harne RL. Foundations for soft, smart matter by active mechanical metamaterials. Adv Sci (Weinh)
+2020;7:2001384; doi: 10.1002/advs.202001384
+- {{cite key="B82" doi="10.1016/j.tics.2014.04.004" pmid="24839893" label="82." text="82."}}  (2014). Pfeifer R, Iida F, Lungarella M. Cognition from the bottom up: On biological inspiration, body morphology, and soft materials. Trends Cogn Sci
+2014;18:404–413; doi: 10.1016/j.tics.2014.04.004
+- {{cite key="B83" doi="10.1098/rstb.2016.0420" pmid="29061893" label="83." text="83."}}  (2017). Ratcliff WC, Herron M, Conlin PL, et al. 
+Nascent life cycles and the emergence of higher-level individuality. Philos Trans R Soc Lond B Biol Sci
+2017;372:20160420; doi: 10.1098/rstb.2016.0420
+- {{cite key="B84" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="84." text="84."}}  (2016). Baluška F, Levin M. On having no head: Cognition throughout biological systems. Front Psychol
+2016;7:902; doi: 10.3389/fpsyg.2016.00902
+- {{cite key="B85" doi="10.1152/physiol.00027.2019" pmid="31799909" label="85." text="85."}}  (2020). Fields C, Bischof J, Levin M. Morphological coordination: A common ancestral function unifying neural and non-neural signaling. Physiology (Bethesda)
+2020;35:16–30; doi: 10.1152/physiol.00027.2019
+- {{cite key="B86" doi="10.1080/19420889.2016.1192733" pmid="27574538" label="86." text="86."}}  (2016). Sullivan KG, Emmons-Bell M, Levin M. Physiological inputs regulate species-specific anatomy during embryogenesis and regeneration. Commun Integr Biol
+2016;9:e1192733; doi: 10.1080/19420889.2016.1192733
+- {{cite key="B87" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="87." text="87."}}  (2021). Levin M. Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer. Cell
+2021;184:1971–1989; doi: 10.1016/j.cell.2021.02.034
+- {{cite key="B88" doi="10.1039/c5ib00221d" pmid="26571046" label="88." text="88."}}  (2015). Pezzulo G, Levin M. Re-membering the body: Applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Integr Biol (Camb)
+2015;7:1487–1517; doi: 10.1039/c5ib00221d
+- {{cite key="B89" doi="10.1016/j.bbrc.2020.10.077" pmid="33162026" label="89." text="89."}}  (2020). Levin M. Life, death, and self: Fundamental questions of primitive cognition viewed through the lens of body plasticity and synthetic organisms. Biochem Biophys Res Commun
+2020;564:114–133; doi: 10.1016/j.bbrc.2020.10.077
+- {{cite key="B90" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="90." text="90."}}  (2019). Levin M. The computational boundary of a “self”: Developmental bioelectricity drives multicellularity and scale-free cognition. Front Psychol
+2019;10:2688; doi: 10.3389/fpsyg.2019.02688
+- {{cite key="B91" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="91." text="91."}}  (2022). Levin M. Technological approach to mind everywhere: An experimentally-grounded framework for understanding diverse bodies and minds. Front Syst Neurosci
+2022;16:768201; doi: 10.3389/fnsys.2022.768201
+- {{cite key="B92" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="92." text="92."}}  (2006). Lyon P. The biogenic approach to cognition. Cogn Process
+2006;7:11–29; doi: 10.1007/s10339-005-0016-8
+- {{cite key="B93" doi="10.1038/s41580-020-00284-z" pmid="32782340" label="93." text="93."}}  (2020). Levin M, Bongard J, Lunshof JE. Applications and ethics of computer-designed organisms. Nat Rev Mol Cell Biol
+2020;21:655–656; doi: 10.1038/s41580-020-00284-z
+- {{cite key="B94" doi="10.1080/15265161.2020.1819471" pmid="33103981" label="94." text="94."}}  (2020). Lewis ACF. Where bioethics meets machine ethics. Am J Bioeth
+2020;20:22–24; doi: 10.1080/15265161.2020.1819471
+- {{cite key="B95" label="95." text="95."}}  (1991). Smith JA, Boyd KM; Institute of Medical Ethics (Great Britain). Lives in the Balance: The Ethics of Using Animals in Biomedical Research: The Report of a Working Party of the Institute of Medical Ethics. Oxford University Press: Oxford; 199
+- {{cite key="B96" doi="10.1016/j.copbio.2018.03.008" pmid="29684787" label="96." text="96."}}  (2018). Mathews J, Levin M. The body electric 2.0: Recent advances in developmental bioelectricity for regenerative and synthetic bioengineering. Curr Opin Biotechnol
+2018;52:134–144; doi: 10.1016/j.copbio.2018.03.008
+- {{cite key="B97" doi="10.1126/science.abh0474" pmid="35143298" label="97." text="97."}}  (2022). Lee KY, Liu CC, Chen DY, et al. 
+An autonomously swimming biohybrid fish designed with human cardiac biophysics. Science
+2022;375:639–647; doi: 10.1126/science.abh0474
+- {{cite key="B98" doi="10.1038/nature09012" pmid="20463735" label="98." text="98."}}  (2010). Lund K, Manzo AJ, Dabby N, et al. 
+Molecular robots guided by prescriptive landscapes. Nature
+2010;465:206–210; doi: 10.1038/nature09012
+- {{cite key="B99" doi="10.1073/pnas.1817682116" pmid="30635415" label="99." text="99."}}  (2019). Li Z, Seo Y, Aydin O, et al. 
+Biohybrid valveless pump-bot powered by engineered skeletal muscle. Proc Natl Acad Sci U S A
+2019;116:1543–1548; doi: 10.1073/pnas.1817682116
+- {{cite key="B100" doi="10.1038/srep00857" pmid="23155480" label="100." text="100."}}  (2012). Chan V, Park K, Collens MB, et al. 
+Development of miniaturized walking biological machines. Sci Rep
+2012;2:857; doi: 10.1038/srep00857
+- {{cite key="B101" doi="10.1038/s41586-022-04889-6" pmid="35831595" label="101." text="101."}}  (2022). Tan TH, Yang TY, Chen YM, et al. 
+Odd dynamics of living chiral crystals. Nature
+2022;607:287–293; doi: 10.1038/s41586-022-04889-6
+- {{cite key="B102" doi="10.1038/s41467-021-24695-4" pmid="34285228" label="102." text="102."}}  (2021). Vidiella B, Vidiella B, Guillamon A, et al. 
+Engineering self-organized criticality in living cells. Nat Commun
+2021;12:4415; doi: 10.1038/s41467-021-24695-4
+- {{cite key="B103" doi="10.1021/acssynbio.5b00252" pmid="27439436" label="103." text="103."}}  (2016). Urrios A, Macia J, Manzoni R, et al. 
+A synthetic multicellular memory device. Acs Synth Biol
+2016;5:862–873; doi: 10.1021/acssynbio.5b00252
+- {{cite key="B104" doi="10.1016/j.biosystems.2016.01.002" pmid="26868302" label="104." text="104."}}  (2016). Solé R, Amor DR, Duran-Nebreda S, et al. 
+Synthetic collective intelligence. Biosystems
+2016;148:47–61; doi: 10.1016/j.biosystems.2016.01.002
+- {{cite key="B105" label="105." text="105."}}  (2014). Doursat R, Sanchez C. Growing fine-grained multicellular robots. Soft Robot
+2014;1:110–121.
+- {{cite key="B106" doi="10.1007/S11047-013-9398-1" label="106." text="106."}}  (2013). Doursat R, Sayama H, Michel O. A review of morphogenetic engineering. Nat Comput
+2013;12:517–535; doi: 10.1007/S11047-013-9398-1
+- {{cite key="B107" doi="10.1007/978-3-642-33902-8_1" label="107." text="107."}}  (2012). Doursat R, Sayama H, Michel O, eds. Morphogenetic Engineering: Reconciling Self-Organization and Architecture. In: Morphogenetic Engineering: Toward Programmable Complex Systems. Springer: Berlin, Heidelberg;
+2012; pp. 1–24; doi: 10.1007/97
+- {{cite key="B108" doi="10.1063/1.5038337" pmid="31069321" label="108." text="108."}}  (2018). Kamm RD, Bashir R, Arora N, et al. 
+Perspective: The promise of multi-cellular engineered living systems. Apl Bioeng
+2018;2:040901; doi: 10.1063/1.5038337
+- {{cite key="B109" label="109." text="109."}}  (2006). Lohn JD, Hornby GS. Evolvable hardware: Using evolutionary computation to design and optimize hardware systems. IEEE Comput Intell Mag
+2006;1:19–27.
+- {{cite key="B110" doi="10.1162/artl_a_00330" pmid="33493077" label="110." text="110."}}  (2020). Howison T, Hauser S, Hughes J, et al. 
+Reality-assisted evolution of soft robots through large-scale physical experimentation: A review. Artif Life
+2020;26:484–506.

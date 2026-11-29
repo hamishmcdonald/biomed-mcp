@@ -251,30 +251,3 @@ This article is a US Government work and, as such, is in the public domain in th
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 ### Supplementary Materials
-
-## Bibliography
-
-- {{cite key="Adams_and_Levin_2005" text="Adams and Levin, 2005"}}
-- {{cite key="Chen_and_Levin_2004" text="Chen and Levin, 2004"}}
-- {{cite key="Shimeld_and_Levin_2006" text="Shimeld and Levin, 2006"}}
-- {{cite key="Crews_and_Splittgerber_1999" text="Crews and Splittgerber, 1999"}}
-- {{cite key="Koh_and_Crews_2002" text="Koh and Crews, 2002"}}
-- {{cite key="Lunn_and_Stockwell_2005" text="Lunn and Stockwell, 2005"}}
-- {{cite key="Mayer_2003" text="Mayer, 2003"}}
-- {{cite key="Mitchison_1994" text="Mitchison, 1994"}}
-- {{cite key="Smukste_and_Stockwell_2005" text="Smukste and Stockwell, 2005"}}
-- {{cite key="Stockwell_2000a" text="Stockwell, 2000a"}}
-- {{cite key="Yeh_and_Crews_2003" text="Yeh and Crews, 2003"}}
-- {{cite key="Arita_2003" text="Arita, 2003"}}
-- {{cite key="Barnes_and_Sharp_1999" text="Barnes and Sharp, 1999"}}
-- {{cite key="Borodina_and_Nielsen_2005" text="Borodina and Nielsen, 2005"}}
-- {{cite key="Fiehn_and_Weckwerth_2003" text="Fiehn and Weckwerth, 2003"}}
-- {{cite key="Hartig_1994" text="Hartig, 1994"}}
-- {{cite key="Levin_2004" text="Levin, 2004"}}
-- {{cite key="Buznikov_and_Shmukler_1981" text="Buznikov and Shmukler, 1981"}}
-- {{cite key="Levin_and_Mercola_1998" text="Levin and Mercola, 1998"}}
-- {{cite key="Bellemann_and_Franckowiak_1985" text="Bellemann and Franckowiak, 1985"}}
-- {{cite key="Borgens_1982" text="Borgens, 1982"}}
-- {{cite key="Alshuaib_and_Mathew_2004" text="Alshuaib and Mathew, 2004"}}
-- {{cite key="Blau_and_Rossi_1999" text="Blau and Rossi, 1999"}}
-- {{cite key="Young_and_Keizer_1992" text="Young and Keizer, 1992"}}

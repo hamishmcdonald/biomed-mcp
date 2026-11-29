@@ -3,7 +3,6 @@ title: ""
 quality: "ok"
 quality_reasons: ""
 ---
-
 # The role of early bioelectric signals in the regeneration of planarian anterior/posterior polarity , Biophysical Journal , 116(5): 948-961
 
 The Role of Early Bioelectric Signals in the Regeneration of Planarian Anterior/Posterior Polarity - PMC
@@ -65,43 +64,36 @@ The Role of Early Bioelectric Signals in the Regeneration of Planarian Anterior/
 Fallon Durant
 Fallon Durant
 Allen Discovery Center at Tufts University, Department of Biology, Tufts University, Medford, Massachusetts
-Find articles by
 Fallon Durant
 ,
 Johanna Bischof
 Johanna Bischof
 Allen Discovery Center at Tufts University, Department of Biology, Tufts University, Medford, Massachusetts
-Find articles by
 Johanna Bischof
 ,
 Chris Fields
 Chris Fields
 Allen Discovery Center at Tufts University, Department of Biology, Tufts University, Medford, Massachusetts
-Find articles by
 Chris Fields
 ,
 Junji Morokuma
 Junji Morokuma
 Allen Discovery Center at Tufts University, Department of Biology, Tufts University, Medford, Massachusetts
-Find articles by
 Junji Morokuma
 ,
 Joshua LaPalme
 Joshua LaPalme
 Allen Discovery Center at Tufts University, Department of Biology, Tufts University, Medford, Massachusetts
-Find articles by
 Joshua LaPalme
 ,
 Alison Hoi
 Alison Hoi
 Allen Discovery Center at Tufts University, Department of Biology, Tufts University, Medford, Massachusetts
-Find articles by
 Alison Hoi
 ,
 Michael Levin
 Michael Levin
 Allen Discovery Center at Tufts University, Department of Biology, Tufts University, Medford, Massachusetts
-Find articles by
 Michael Levin
 1,
 ∗
@@ -346,7 +338,6 @@ A
 ). Similarly, the significant differences between anterior and posterior blastemas on the same fragment seen at 3 h after amputation (
 Fig. 1
 Ba
-, quantified in
 Fig. 1
 C
 ) persisted at 6, 12, 18, 24, and 48 h after amputation (
@@ -354,12 +345,10 @@ Fig. 1
 Bb
 –
 d
-, quantified in
 Fig. 1
 C
 ).
 Figure 1.
-Open in a new tab
 AP differences in bioelectric signaling exist before the earliest asymmetrically expressed gene
 notum
 appears. (
@@ -500,12 +489,10 @@ B
 ), we observed no difference in the size of the cells (
 Fig. S3
 A
-, quantified in
 Fig. S3
 B
 ), indicating that the difference in osmolarity between the solutions is unlikely to explain the observed phenotype.
 Figure 2.
-Open in a new tab
 Nigericin and monensin treatment depolarizes worm fragments and leads to regeneration of double-headed planaria. (
 A
 ) Treatment timeline for ionophore (nigericin and monensin) solutions is shown. PT fragments were amputated from WT
@@ -654,7 +641,6 @@ and
 S2
 .
 Figure 3.
-Open in a new tab
 A model integrating planarian bioelectrics to regenerative outcomes. (
 A
 ) Cells at the surfaces of wound blastema (inserts) are predicted to measure the difference between their own depolarization (V
@@ -830,13 +816,11 @@ Cb
 , 89%, N = 37). This leads to the regeneration of a worm with normal AP polarity. When a regenerating planarian is exposed to a depolarizing solution of nigericin for the first 3 h of regeneration, at 3 h postamputation, the anterior blastema is depolarized relative to the posterior blastema (
 Fig. 4
 Ac
-, quantified in
 Fig. 4
 B
 ), as is observed in controls. However, at 6 h postamputation, unlike controls, the depolarization between the anterior and posterior blastema is indistinguishable (
 Fig. 4
 Ad
-, quantified in
 Fig. 4
 B
 ). This occurs even though nigericin is washed out after the first 3 h after amputation and is no longer detectable in the tissue at 6 h (
@@ -858,7 +842,6 @@ expression in the ectopic heads induced by
 notum
 and may influence other downstream targets participating in regenerative control.
 Figure 4.
-Open in a new tab
 A brief, 3-h depolarization changes early expression of
 notum
 . (
@@ -957,7 +940,6 @@ regulates AP polarity,
 β-catenin
 is likely to serve not only AP polarity but also tissue scaling during regeneration because both are disrupted upon its inhibition.
 Figure 5.
-Open in a new tab
 β-catenin
 RNAi induces double-headed planaria without depolarization. (
 A
@@ -1045,7 +1027,6 @@ b
 ) in contrast to the depolarization observed in fragments treated with nigericin solution (
 Fig. 5
 Cc
-, quantified in
 Fig. 5
 D
 ), even though both

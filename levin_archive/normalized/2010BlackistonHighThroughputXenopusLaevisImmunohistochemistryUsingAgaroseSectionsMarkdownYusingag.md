@@ -287,10 +287,3 @@ We thank members of the Levin lab and the Xenopus community for their help and a
 - Monsoro-Burq AH. A rapid protocol for whole-mount in situ hybridization on Xenopus embryos. Cold Spring Harb Protoc. 2007 doi: 10.1101/pdb.prot4809. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Wallingford JB. Preparation of fixed Xenopus embryos for confocal imaging. Cold Spring Harb Protoc. 2010 doi: 10.1101/pdb.prot5426. [ DOI ] [ PubMed ] [ Google Scholar ]
-
-## Bibliography
-
-- {{cite key="Monsoro_Burq_2007" text="Monsoro-Burq, 2007"}}
-- {{cite key="Lee_et_al__2008" text="Lee et al., 2008"}}
-- {{cite key="Wallingford_2010" text="Wallingford, 2010"}}
-- {{cite key="Gerth_et_al__2005" text="Gerth et al., 2005"}}

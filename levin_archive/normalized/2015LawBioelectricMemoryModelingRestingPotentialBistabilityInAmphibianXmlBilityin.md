@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2015LawBioelectricMemoryModelingRestingPotent
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Bioelectric memory: modeling resting potential bistability in amphibian embryos and mammalian cells
 
 ## Abstract
@@ -39,54 +38,14 @@ A key property of developmental bioelectricity is the ability of key cells to ma
 ## Conductance models
 
 Membrane potentials evolve in time due to currents that flow across the membrane through populations of ion channels, and these channel populations themselves activate or inactivate at rates that often depend on the membrane potential. Conductance models are systems of ordinary differential equations that allow one to simulate and interpret these interdependent processes. The elementary theory is due essentially to Hodgkin and Huxley [{{cite key="CR48" doi="10.1113/jphysiol.1952.sp004717" pmid="14946713" label="48." text="Hodgkin et al., 1952"}}], and recapitulated in some detail in Additional file 1: Section 1. The standard form for this system is in terms of current:1\documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  -C\frac{dV}{dt}={I}_{ext}+{\displaystyle \sum_i{g}_i\cdot \left(V-{E}_i\right)}−CdVdt=Iext+∑igi⋅V−Ei
 
 where *i* indexes the ion channels, *C* is the membrane capacitance, *V* the membrane potential, *I**ext* a source of external current (e.g. a voltage clamp), and *E* the reversal potential of an ion channel. Each channel conductance *g**i* takes the form2\documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  g=\overline{g}{m}^a{h}^bg=g¯mahb
 
 where *a* and *b* are natural numbers and \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  \overline{g}g¯ is the maximal conductance for that channel. The functions *m*(*V*, *t*) and *h*(*V*, *t*) are themselves governed by the differential equations:3\documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  {\tau}_m\frac{dm}{dt}={m}_{\infty }-mτmdmdt=m∞−m4\documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  {\tau}_h\frac{dh}{dt}={h}_{\infty }-hτhdhdt=h∞−h
 
 and the functions *x*∞(*V*) and *τ**x*(*V*) are experimentally determined (typically by voltage clamping; [{{cite key="CR49" doi="10.1113/jphysiol.1952.sp004718" pmid="14946714" label="49." text="Hodgkin et al., 1952"}}]). The steady-state activity *x*∞ is typically fit to a sigmoid function ranging the interval [0,1], and the relaxation time *τ**x* is usually approximately Gaussian (e.g. [{{cite key="CR50" label="50." text="Izhikevich, 2007"}}]). Together, these two functions describe the voltage-dependence of channel kinetics.
@@ -94,45 +53,13 @@ and the functions *x*∞(*V*) and *τ**x*(*V*) are experimentally determined (ty
 ## Definition of bistability
 
 A fixed point in voltage is a point at which \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  \frac{dV}{dt}=0dVdt=0, and such a point is called asymptotically stable (or an *attractor*) if, given a nearby initial voltage and time derivative thereof, the system always evolves toward that voltage value. When assessing stability by simulation, we will adopt a looser convention, saying a conductance model is bistable, or has two *memories*, if for all chosen initial voltages in the physiological range, the dynamics evolve toward one of two final voltages. Mono- and multistability are defined similarly.
 
 ## Timescales and phase portrait analysis
 
 Some channel models are tractable to analytic methods that can guarantee multistability. To wit, the membrane timescale is \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  {\tau}_{membrane}=\frac{{\overline{g}}_{leak}}{C}τmembrane=g¯leakC, corresponding to the relaxation time of a simple RC circuit with the leak channel as resistor and membrane as capacitor; so-called *fast* channel variables with *τ**x* < < *τ**membrane* are amenable to a reduction of variables *x*(*V*, *t*) ≈ *x*∞(*V*) [{{cite key="CR50" label="50." text="Izhikevich, 2007"}}]. When all channel variables are fast, the system can be expressed one-dimensionally as \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  \frac{dV}{dt}=f(V)dVdt=fV, and the dynamics are qualitatively captured by the phase portrait method illustrated in Fig. 2. One may verify by visual inspection that such systems have memories: those roots of *f*(*V*) where the slope \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  \frac{d}{dV}f(V)ddVfV is negative.
 
 ## Methods
@@ -150,23 +77,7 @@ The ion channel models were recalibrated to one of two sets of mock experimental
 ## Membrane constants and channel timescales
 
 We let the membrane capacitance *C* = 1 *μF*/*cm*2 and the leak conductance \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  {\overline{g}}_{leak}=200\mu S/c{m}^2g¯leak=200μS/cm2, corresponding to a linear membrane time constant *τ**membrane* = 5 *ms*. Timescale ranges were computed for the transition region of all channel variables in the following way: the voltages at which *x*∞ = 0.05 and *x*∞ = 0.95 were computed, and *τ**x* was then evaluated at these voltages to obtain an effective timescale range for membrane variables. We classified as fast all variables whose effective timescale range fell below the membrane time constant (Table 3) non-leak channels had maximum conductance set to \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  {\overline{g}}_i=2mS/c{m}^2g¯i=2mS/cm2: ten times the leak conductance.Table 3Simulated ion channelsChannelRemarksReferenceCav2.1Fast, Persistent[{{cite key="CR57" doi="10.1016/S0006-8993(00)03206-6" pmid="11164813" label="57." text="Miyasho et al., 2001"}}]Cav2.2[{{cite key="CR55" doi="10.1016/S0306-4522(97)00351-5" pmid="9607715" label="55." text="Huang et al., 1998"}}]Cav2.3[{{cite key="CR57" doi="10.1016/S0006-8993(00)03206-6" pmid="11164813" label="57." text="Miyasho et al., 2001"}}]Cav3.3[{{cite key="CR63" doi="10.1113/jphysiol.2006.114496" pmid="17082234" label="63." text="Traboulsie et al., 2007"}}]HCN1Persistent[{{cite key="CR58" doi="10.1046/j.1432-1327.2001.02036.x" pmid="11248683" label="58." text="Moosmang et al., 2001"}}]HCN2Persistent[{{cite key="CR58" doi="10.1046/j.1432-1327.2001.02036.x" pmid="11248683" label="58." text="Moosmang et al., 2001"}}]HCN3Persistent[{{cite key="CR58" doi="10.1046/j.1432-1327.2001.02036.x" pmid="11248683" label="58." text="Moosmang et al., 2001"}}]HCN4Persistent[{{cite key="CR58" doi="10.1046/j.1432-1327.2001.02036.x" pmid="11248683" label="58." text="Moosmang et al., 2001"}}]Kir2.1Fast activation[{{cite key="CR56" doi="10.1113/jphysiol.2005.085746" pmid="16109731" label="56." text="Makary et al., 2005"}}]Kv1.1[{{cite key="CR52" doi="10.1126/science.2539643" pmid="2539643" label="52." text="Christie et al., 1989"}}]Kv1.2[{{cite key="CR61" doi="10.1016/S0014-2999(96)00556-0" pmid="8957259" label="61." text="Sprunger et al., 1996"}}]Kv1.4[{{cite key="CR62" doi="10.1002/j.1460-2075.1989.tb08483.x" pmid="2555158" label="62." text="Stuhmer et al., 1989"}}]Kv1.6[{{cite key="CR54" doi="10.1002/j.1460-2075.1990.tb08299.x" pmid="2347305" label="54." text="Grupe et al., 1990"}}]Kv2.1[{{cite key="CR64" doi="10.1016/0896-6273(90)90082-Q" pmid="2206531" label="64." text="VanDongen et al., 1990"}}]Kv2.2[{{cite key="CR59" doi="10.1152/ajpgi.1998.274.5.G901" pmid="9612272" label="59." text="Schmalz et al., 1998"}}]Nav1.3Fast activation[{{cite key="CR53" doi="10.1523/JNEUROSCI.21-16-05952.2001" pmid="11487618" label="53." text="Cummins et al., 2001"}}]Nav1.6Fast, Persistent[{{cite key="CR60" doi="10.1523/JNEUROSCI.18-16-06093.1998" pmid="9698304" label="60." text="Smith et al., 1998"}}]See text for definition of fast variables and persistent channels
 
 ## Combinatorial model construction and simulation
@@ -184,25 +95,9 @@ The channel models considered included four major families: HCN channels as well
 ## Nav1.6 + leak is bistable in mammalian models
 
 We first investigated in some detail the known bistability in the mammalian Nav1.6 + leak model (*cf*. the Na,p + leak model so-called in [{{cite key="CR50" label="50." text="Izhikevich, 2007"}}]), both by simulation and through the phase portrait method. After the fast channel reduction, the model is:5\documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  -C\frac{dV}{dt}=\frac{{\overline{g}}_{Na}}{1+{e}^{-0.1565\cdot \left(V+17\right)}}\cdot \left(V-{E}_{Na}\right)+{\overline{g}}_{leak}\cdot \left(V-{E}_{leak}\right)+{I}_{ext}−CdVdt=g¯Na1+e−0.1565⋅V+17⋅V−ENa+g¯leak⋅V−Eleak+Iext
 
 where *E**Na* = 60 *mV* and *E**leak* = − 67 *mV*. Transmembrane currents near one equilibrium are visualized directly in Fig. 1b, c and voltage evolution near clamp release is shown in Fig. 1d. The former illustrates one part of the simple underlying mechanism: at the high-voltage memory, the *Na* channels are largely open and overwhelm the leak channel current so that the voltage approaches the sodium reversal potential. At the low-voltage memory, the *Na* channels are closed, and the voltage approaches an equilibrium near the leak reversal. This system’s dynamics are further elucidated in the phase portrait in Fig. 2a, where the voltage evolves in the direction of \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  \frac{dV}{dt}dVdt (black arrowheads). Two memory voltages may be ascertained from this diagram, and simulations from 30 clamped initial conditions (Fig. 2b) confirmed that voltages evolve toward one of these two equilibria. Thus, in mammals, if Nav1.6 and leak channels are the ion channels predominantly expressed in a cell, and if the sodium channels are overexpressed relative to the leak channels, one might expect two stable memory states: one near the sodium reversal and one near the leak reversal.Fig. 1Modeling of voltage stability for ion channel combinations. Our approach for retrieving, calibrating, and simulating is diagrammed in (**a**). Currents (suppresing a factor of 2) for an arbitrary ion channel are schematized geometrically in (**b**); inward or outward currents are represented by wedge areas inside or outside the circle, respectively (**c**) Currents diagrammed using the method illustrated in **b** at three voltages above (*top*), below (*bottom*) and at (*middle*) a stable equilibrium for the Nav1.6 + leak model system, in mammals, with a 10:1 ratio of maximal conductances between Nav1.6 and leak channels. Arrows indicate the direction of voltage evolution. Note that in these diagrams, *V* and *E* have been shifted by +150 mV to be strictly positive. **d** Simulations of voltage evolution in the mammalian Nav1.6 + leak model after a 50 *ms* initial voltage-clamping period, with corresponding currents as indicated in **c**Fig. 2Phase-space diagrams and simulations demonstrate Nav1.6 + leak is bistable for mammalian cells but not for amphibian oocytes. We compared the phase spaces and membrane voltage dynamics for the Nav1.6 + leak model (with 10:1 maximal conductance ratio) under mammalian and amphibian oocyte conditions. **a** Phase plane for the timescale-reduced Nav1.6 + leak model for mammals and **b** corresponding simulations of voltage evolution. **c** Phase plane of the same ion channels expressed in amphibian oocyte models with corresponding simulation in (**d**). Black arrows in (**a**) and (**c**) indicate the direction of voltage evolution. Red curves indicate dV/dt as a function of V for the combined system, while blue (resp. green) indicates dV/dt supposing the Nav1.6 channel (resp. leak channel) were expressed alone. In the simulations, 30 initial voltages were chosen ranging from −140 to 150 *mV* and clamped for 50 *ms* before release. The model is bistable in the mammalian case, but monostable in the amphibian case
 
 ## Nav1.6 + leak is monostable in amphibian oocyte models
@@ -238,23 +133,7 @@ Although our models assert a specific 2 *mS*/*cm*2 maximal conductance for its n
 Interestingly, the specific channels we identified are already implicated in examples of bioelectric control of patterning. For example, Kir2.1 is known to regulate muscle cell differentiation [{{cite key="CR83" doi="10.1242/dev.011387" pmid="18216177" label="83." text="Hinard et al., 2008"}}–{{cite key="CR86" doi="10.1093/hmg/ddu462" pmid="25205110" label="86." text="Sacco et al., 2014"}}] and craniofacial patterning (being responsible for Andersen Tawil Syndrome and its craniofacial deformities [{{cite key="CR87" doi="10.1242/dev.078592" pmid="22949619" label="87." text="Dahal et al., 2012"}}–{{cite key="CR89" doi="10.1007/s00424-010-0820-6" pmid="20306271" label="89." text="Tristani-Firouzi et al., 2010"}}]). Likewise, the NaV1.6 channel is implicated in neural development [{{cite key="CR90" doi="10.1016/j.neuron.2013.09.012" pmid="24139034" label="90." text="Black et al., 2013"}}–{{cite key="CR92" doi="10.1242/dev.02559" pmid="16943272" label="92." text="Pineda et al., 2006"}}].
 
 The ion channels we have simulated, of course, do not represent channels in totality, and our work highlights the need for further contributions to databases such as Channelpedia; Nav1.2 and Nav1.5, for instance, are also strongly implicated in patterning [{{cite key="CR33" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="33." text="Tseng et al., 2010"}}] and cellular controls [{{cite key="CR93" doi="10.1016/j.ejphar.2009.08.040" pmid="19835862" label="93." text="Onkal et al., 2009"}}–{{cite key="CR95" doi="10.1007/s10549-012-2102-9" pmid="22678159" label="95." text="Yang et al., 2012"}}] but not found in this database. More complete repositories of channel models should facilitate further discoveries based on combinatorial approaches such as this one. However, given the set we have simulated, the relative rarity of channels capable of generating bistable voltage patterns raises the possibility that three- and higher-fold stability is *not possible* for uncoupled cells in uniform bath conditions without the aid of regulatory processes or modulators that alter the level of ion channel expression or efficacy. This hypothesis would be falsified if a combination of fast ion channels could be found such that the Equation (1) has 5 or more zero crossings with derivatives of alternating sign. If membrane voltage multistability indeed represents a switch affecting cell metabolism, then a deeper search for higher-fold stability would certainly be worthwhile. This, however, may depend on the relative expression levels of different ion channel populations. Maximizing the number of memories for an arbitrary set of fast ion channel models is equivalent to the following optimization problem: \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  \underset{\overline{\mathbf{g}}}{ \arg \max}\left|r\left(f\left(V,\overline{\mathbf{g}}\right)\right)\right|argmaxg¯|rfVg¯|, where *f* is the right hand side of equation (1), \documentclass[12pt]{minimal}
- \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
- \usepackage{amsbsy}
- \usepackage{mathrsfs}
- \usepackage{upgreek}
- \setlength{\oddsidemargin}{-69pt}
  \overline{\mathbf{g}}g¯ is a vector of maximal conductances, and |*r*(⋅)| counts the real roots of a function.
 
 However, it is not necessary that individual cells shoulder all the burden for multistability. Given that evidence indicates many locally stable voltages existing concurrently in frog embryos, it is likely that gap-junction coupling plays a much larger role *in vivo* than in the relatively simple ion channel dynamics we have depicted here. Moreover, the memories we have approached here are fixed points: zero-dimensional subspaces of the phase space. There is certainly no reason that higher-dimensional attractors - stable voltage oscillations, for instance - should not also be considered as candidates for functional memories, although the means of transduction between membrane potential oscillations and cell metabolic processes is less obvious. Finally, it should be noted that *in vivo*, some cells are able to regulate both internal and external ion levels as well as the complement of ion channels, allowing them to fine-tune the stability points of any voltage memories. Future studies must examine the constraints and capabilities of such self-tuning electric networks in the context of multicellular tissues.

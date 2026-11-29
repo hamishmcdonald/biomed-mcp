@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2024PaiXenobotTranscriptomicsGeneExpressionCh
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Xenobot Transcriptomics: Gene Expression Changes in wild-type cells forming a synthetic biobot , OSF Preprints
 
 ## Abstract
@@ -190,79 +189,53 @@ RNA-sequencing data generated during the study are available in the NCBI GEO pub
 
 Budd, G. E. Does evolution in body patterning genes drive morphological change—or vice versa?. BioEssays 21 , 326–332 1999.
 
-Article Google Scholar
-
 - Payne, J. L. & Wagner, A. Function does not follow form in gene regulatory circuits. Sci. Rep. 5 , 13015 2015. Article CAS PubMed PubMed Central Google Scholar
 
 Payne, J. L. & Wagner, A. Function does not follow form in gene regulatory circuits. Sci. Rep. 5 , 13015 2015.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Belus, M. T. et al. Kir2.1 is important for efficient BMP signaling in mammalian face development. Dev. Biol. 444 , S297–S307 2018. Article CAS PubMed PubMed Central Google Scholar
 
 Belus, M. T. et al. Kir2.1 is important for efficient BMP signaling in mammalian face development. Dev. Biol. 444 , S297–S307 2018.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Alhazmi, N. et al. Synergistic roles of Wnt modulators R-spondin2 and R-spondin3 in craniofacial morphogenesis and dental development. Sci. Rep. 11 , 5871 2021. Article CAS PubMed PubMed Central Google Scholar
 
 Alhazmi, N. et al. Synergistic roles of Wnt modulators R-spondin2 and R-spondin3 in craniofacial morphogenesis and dental development. Sci. Rep. 11 , 5871 2021.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Lanni, J. S. et al. Integrated K+ channel and K+Cl- cotransporter functions are required for the coordination of size and proportion during development. Dev. Biol. 456 , 164–178 2019. Article CAS PubMed PubMed Central Google Scholar
 
 Lanni, J. S. et al. Integrated K+ channel and K+Cl- cotransporter functions are required for the coordination of size and proportion during development. Dev. Biol. 456 , 164–178 2019.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Burke, A. C., Nelson, C. E., Morgan, B. A. & Tabin, C. Hox genes and the evolution of vertebrate axial morphology. Development 121 , 333–346 1995. Article CAS PubMed Google Scholar
 
 Burke, A. C., Nelson, C. E., Morgan, B. A. & Tabin, C. Hox genes and the evolution of vertebrate axial morphology. Development 121 , 333–346 1995.
-
-Article CAS PubMed Google Scholar
 
 - Kicheva, A. & Briscoe, J. Control of tissue development by morphogens. Annu. Rev. Cell Dev. Biol. 39 , 91–121 2023. Article CAS PubMed Google Scholar
 
 Kicheva, A. & Briscoe, J. Control of tissue development by morphogens. Annu. Rev. Cell Dev. Biol. 39 , 91–121 2023.
 
-Article CAS PubMed Google Scholar
-
 - Smith, S. J., Rebeiz, M. & Davidson, L. From pattern to process: studies at the interface of gene regulatory networks, morphogenesis, and evolution. Curr. Opin. Genet. Dev. 51 , 103–110 2018. Article CAS PubMed Google Scholar
 
 Smith, S. J., Rebeiz, M. & Davidson, L. From pattern to process: studies at the interface of gene regulatory networks, morphogenesis, and evolution. Curr. Opin. Genet. Dev. 51 , 103–110 2018.
-
-Article CAS PubMed Google Scholar
 
 - Goodwin, K. & Nelson, C. M. Mechanics of development. Dev. Cell 56 , 240–250 2021. Article CAS PubMed Google Scholar
 
 Goodwin, K. & Nelson, C. M. Mechanics of development. Dev. Cell 56 , 240–250 2021.
 
-Article CAS PubMed Google Scholar
-
 - Wagh, K. et al. Mechanical regulation of transcription: recent advances. Trends Cell Biol. 31 , 457–472 2021. Article CAS PubMed PubMed Central Google Scholar
 
 Wagh, K. et al. Mechanical regulation of transcription: recent advances. Trends Cell Biol. 31 , 457–472 2021.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Ripley, D. M. et al. Warming during embryogenesis induces a lasting transcriptomic signature in fishes. Sci. Total Environ. 902 , 165954 2023. Article CAS PubMed Google Scholar
 
 Ripley, D. M. et al. Warming during embryogenesis induces a lasting transcriptomic signature in fishes. Sci. Total Environ. 902 , 165954 2023.
 
-Article CAS PubMed Google Scholar
-
 - Oomen, R. A. & Hutchings, J. A. Transcriptomic responses to environmental change in fishes: insights from RNA sequencing. FACETS 2 , 610–641 2017. Article Google Scholar
 
 Oomen, R. A. & Hutchings, J. A. Transcriptomic responses to environmental change in fishes: insights from RNA sequencing. FACETS 2 , 610–641 2017.
 
-Article Google Scholar
-
 - Pai, V. P. et al. Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation. Regeneration 3 , 3–25 2016. Article CAS PubMed Google Scholar
 
 Pai, V. P. et al. Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation. Regeneration 3 , 3–25 2016.
-
-Article CAS PubMed Google Scholar
 
 - Mantica, F. et al. Evolution of tissue-specific expression of ancestral genes across vertebrates and insects. Nat. Ecol. Evol . {{cite key="10.1038/s41559-024-02398-5" doi="10.1038/s41559-024-02398-5" text="10.1038/s41559-024-02398-5"}} 2024.
 
@@ -272,55 +245,37 @@ Mantica, F. et al. Evolution of tissue-specific expression of ancestral genes ac
 
 Davidson, E. H. & Erwin, D. H. Gene regulatory networks and the evolution of animal body plans. Science 311 , 796–800 2006.
 
-Article CAS PubMed Google Scholar
-
 - Carroll, S. B. Evo-devo and an expanding evolutionary synthesis: a genetic theory of morphological evolution. Cell 134 , 25–36 2008. Article CAS PubMed Google Scholar
 
 Carroll, S. B. Evo-devo and an expanding evolutionary synthesis: a genetic theory of morphological evolution. Cell 134 , 25–36 2008.
-
-Article CAS PubMed Google Scholar
 
 - True, J. R. & Carroll, S. B. Gene co-option in physiological and morphological evolution. Annu. Rev. Cell Dev. Biol. 18 , 53–80 2002. Article CAS PubMed Google Scholar
 
 True, J. R. & Carroll, S. B. Gene co-option in physiological and morphological evolution. Annu. Rev. Cell Dev. Biol. 18 , 53–80 2002.
 
-Article CAS PubMed Google Scholar
-
 - Harrison, P. W., Wright, A. E. & Mank, J. E. The evolution of gene expression and the transcriptome-phenotype relationship. Semin. Cell Dev. Biol. 23 , 222–229 2012. Article CAS PubMed Google Scholar
 
 Harrison, P. W., Wright, A. E. & Mank, J. E. The evolution of gene expression and the transcriptome-phenotype relationship. Semin. Cell Dev. Biol. 23 , 222–229 2012.
-
-Article CAS PubMed Google Scholar
 
 - Ebrahimkhani, M. R. & Levin, M. Synthetic living machines: a new window on life. iScience 24 , 102505 2021. Article CAS PubMed PubMed Central Google Scholar
 
 Ebrahimkhani, M. R. & Levin, M. Synthetic living machines: a new window on life. iScience 24 , 102505 2021.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Ebrahimkhani, M. R. & Ebisuya, M. Synthetic developmental biology: build and control multicellular systems. Curr. Opin. Chem. Biol. 52 , 9–15 2019. Article CAS PubMed Google Scholar
 
 Ebrahimkhani, M. R. & Ebisuya, M. Synthetic developmental biology: build and control multicellular systems. Curr. Opin. Chem. Biol. 52 , 9–15 2019.
-
-Article CAS PubMed Google Scholar
 
 - Menciassi, A., Takeuchi, S. & Kamm, R. D. Biohybrid systems: Borrowing from nature to make better machines. APL Bioeng. 4 , 020401 2020. Article PubMed PubMed Central Google Scholar
 
 Menciassi, A., Takeuchi, S. & Kamm, R. D. Biohybrid systems: Borrowing from nature to make better machines. APL Bioeng. 4 , 020401 2020.
 
-Article PubMed PubMed Central Google Scholar
-
 - Kamm, R. D. et al. Perspective: the promise of multi-cellular engineered living systems. APL Bioeng. 2 , 040901 2018. Article PubMed PubMed Central Google Scholar
 
 Kamm, R. D. et al. Perspective: the promise of multi-cellular engineered living systems. APL Bioeng. 2 , 040901 2018.
 
-Article PubMed PubMed Central Google Scholar
-
 - Kamm, R. D. & Bashir, R. Creating living cellular machines. Ann. Biomed. Eng. 42 , 445–459 2014. Article PubMed Google Scholar
 
 Kamm, R. D. & Bashir, R. Creating living cellular machines. Ann. Biomed. Eng. 42 , 445–459 2014.
-
-Article PubMed Google Scholar
 
 - Webster-Wood, V. A. et al. Biohybrid robots: recent progress, challenges, and perspectives. Bioinspir. Biomim. 18 , {{cite key="10.1088/1748-3190/ac9c3b" doi="10.1088/1748-3190/ac9c3b" text="10.1088/1748-3190/ac9c3b"}} 2022.
 
@@ -334,31 +289,21 @@ Clawson, W. P. & Levin, M. Endless forms most beautiful 2.0: teleonomy and the b
 
 Aydin, O. et al. Development of 3D neuromuscular bioactuators. APL Bioeng. 4 , 016107 2020.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Sample, M. et al. Multi-cellular engineered living systems: building a community around responsible research on emergence. Biofabrication 11 , 043001 2019. Article PubMed PubMed Central Google Scholar
 
 Sample, M. et al. Multi-cellular engineered living systems: building a community around responsible research on emergence. Biofabrication 11 , 043001 2019.
-
-Article PubMed PubMed Central Google Scholar
 
 - Pagan-Diaz, G. J. et al. Engineering geometrical 3-dimensional untethered in vitro neural tissue mimic. Proc. Natl. Acad. Sci. USA 116 , 25932–25940 2019. Article CAS PubMed PubMed Central Google Scholar
 
 Pagan-Diaz, G. J. et al. Engineering geometrical 3-dimensional untethered in vitro neural tissue mimic. Proc. Natl. Acad. Sci. USA 116 , 25932–25940 2019.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Aydin, O. et al. Neuromuscular actuation of biohybrid motile bots. Proc. Natl. Acad. Sci. USA 116 , 19841–19847 2019. Article CAS PubMed PubMed Central Google Scholar
 
 Aydin, O. et al. Neuromuscular actuation of biohybrid motile bots. Proc. Natl. Acad. Sci. USA 116 , 19841–19847 2019.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Doursat, R. & Sanchez, C. Growing fine-grained multicellular robots. Soft Robot. 1 , 110–121 2014. Article Google Scholar
 
 Doursat, R. & Sanchez, C. Growing fine-grained multicellular robots. Soft Robot. 1 , 110–121 2014.
-
-Article Google Scholar
 
 - Doursat, R., Sayama, H. & Michel, O. (eds) Morphogenetic Engineering: Reconciling Self-Organization and Architecture 1–24 {{cite key="Springer_2012" text="Springer, 2012"}}.
 
@@ -367,8 +312,6 @@ Doursat, R., Sayama, H. & Michel, O. (eds) Morphogenetic Engineering: Reconcilin
 - Blackiston, D., Kriegman, S., Bongard, J. & Levin, M. Biological robots: perspectives on an emerging interdisciplinary field. Soft Robot 10 , 674–686 2023. Article PubMed PubMed Central Google Scholar
 
 Blackiston, D., Kriegman, S., Bongard, J. & Levin, M. Biological robots: perspectives on an emerging interdisciplinary field. Soft Robot 10 , 674–686 2023.
-
-Article PubMed PubMed Central Google Scholar
 
 - Blackiston, D. et al. A cellular platform for the development of synthetic living machines. Sci. Robot 6 , {{cite key="10.1126/scirobotics.abf1571" doi="10.1126/scirobotics.abf1571" text="10.1126/scirobotics.abf1571"}} 2021.
 
@@ -382,13 +325,9 @@ Kriegman, S., Blackiston, D., Levin, M. & Bongard, J. Kinematic self-replication
 
 Kriegman, S., Blackiston, D., Levin, M. & Bongard, J. A scalable pipeline for designing reconfigurable organisms. Proc. Natl. Acad. Sci. USA 117 , 1853–1859 2020.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Davies, J. & Levin, M. Synthetic morphology with agential materials. Nat. Rev. Bioeng. 1 , 46–59 2023. Article CAS Google Scholar
 
 Davies, J. & Levin, M. Synthetic morphology with agential materials. Nat. Rev. Bioeng. 1 , 46–59 2023.
-
-Article CAS Google Scholar
 
 - Langton, C. G. Artificial Life: an Overview MIT {{cite key="Press_1995" text="Press, 1995"}}.
 
@@ -397,8 +336,6 @@ Langton, C. G. Artificial Life: an Overview MIT {{cite key="Press_1995" text="Pr
 - Tan, T. H. et al. Odd dynamics of living chiral crystals. Nature 607 , 287–293 2022. Article CAS PubMed Google Scholar
 
 Tan, T. H. et al. Odd dynamics of living chiral crystals. Nature 607 , 287–293 2022.
-
-Article CAS PubMed Google Scholar
 
 - Zampetaki, A. V., Liebchen, B., Ivlev, A. V. & Lowen, H. Collective self-optimization of communicating active particles. Proc. Natl. Acad. Sci. USA 118 , {{cite key="10.1073/pnas.2111142118" doi="10.1073/pnas.2111142118" text="10.1073/pnas.2111142118"}} 2021.
 
@@ -416,8 +353,6 @@ Nguyen, C. et al. Emergent collective locomotion in an active polymer model of e
 
 Chvykov, P. et al. Low rattling: A predictive principle for self-organization in active collectives. Science 371 , 90–95 2021.
 
-Article CAS PubMed Google Scholar
-
 - Deacon, T. W. Incomplete Nature: How Mind Emerged from Matter 1st edn, W.W. Norton & Co., 2012.
 
 Deacon, T. W. Incomplete Nature: How Mind Emerged from Matter 1st edn, W.W. Norton & Co., 2012.
@@ -426,37 +361,25 @@ Deacon, T. W. Incomplete Nature: How Mind Emerged from Matter 1st edn, W.W. Nort
 
 Brash, D. E. Rethinking causation for data-intensive biology: constraints, cancellations, and quantized organisms: causality in complex organisms is sculpted by constraints rather than instigators, with outcomes perhaps better described by quantized patterns than rectilinear pathways. BioEssays 42 , e1900135 2020.
 
-Article PubMed PubMed Central Google Scholar
-
 - Winning, J. & Bechtel, W. Rethinking causality in biological and neural mechanisms: constraints and control. Mind Mach. 28 , 287–310 2018. Article Google Scholar
 
 Winning, J. & Bechtel, W. Rethinking causality in biological and neural mechanisms: constraints and control. Mind Mach. 28 , 287–310 2018.
-
-Article Google Scholar
 
 - Masiello, M. G., Verna, R., Cucina, A. & Bizzarri, M. Physical constraints in cell fate specification. A case in point: microgravity and phenotypes differentiation. Prog. Biophys. Mol. Biol. 134 , 55–67 2018. Article PubMed Google Scholar
 
 Masiello, M. G., Verna, R., Cucina, A. & Bizzarri, M. Physical constraints in cell fate specification. A case in point: microgravity and phenotypes differentiation. Prog. Biophys. Mol. Biol. 134 , 55–67 2018.
 
-Article PubMed Google Scholar
-
 - Bechtel, W. The importance of constraints and control in biological mechanisms: insights from cancer research. Philos. Sci. 85 , 573–593 2018. Article Google Scholar
 
 Bechtel, W. The importance of constraints and control in biological mechanisms: insights from cancer research. Philos. Sci. 85 , 573–593 2018.
-
-Article Google Scholar
 
 - Montevil, M. & Mossio, M. Biological organisation as closure of constraints. J. Theor. Biol. 372 , 179–191 2015. Article PubMed Google Scholar
 
 Montevil, M. & Mossio, M. Biological organisation as closure of constraints. J. Theor. Biol. 372 , 179–191 2015.
 
-Article PubMed Google Scholar
-
 - Ariizumi, T., Michiue, T. & Asashima, M. In vitro induction of xenopus embryonic organs using animal cap cells. Cold Spring Harb. Protoc. 2017 , pdb prot097410 2017. Article PubMed Google Scholar
 
 Ariizumi, T., Michiue, T. & Asashima, M. In vitro induction of xenopus embryonic organs using animal cap cells. Cold Spring Harb. Protoc. 2017 , pdb prot097410 2017.
-
-Article PubMed Google Scholar
 
 - Ariizumi, T. et al. Isolation and differentiation of Xenopus animal cap cells. Curr. Protoc. Stem Cell Biol. Unit 1D 5, {{cite key="10.1002/9780470151808.sc01d05s9" doi="10.1002/9780470151808.sc01d05s9" text="10.1002/9780470151808.sc01d05s9"}} 2009.
 
@@ -472,43 +395,29 @@ PubMed Google Scholar
 
 Green, J. The animal cap assay. Methods Mol. Biol. 127 , 1–13 1999.
 
-Article CAS PubMed Google Scholar
-
 - Satou-Kobayashi, Y., Kim, J. D., Fukamizu, A. & Asashima, M. Temporal transcriptomic profiling reveals dynamic changes in gene expression of Xenopus animal cap upon activin treatment. Sci. Rep. 11 , 14537 2021. Article CAS PubMed PubMed Central Google Scholar
 
 Satou-Kobayashi, Y., Kim, J. D., Fukamizu, A. & Asashima, M. Temporal transcriptomic profiling reveals dynamic changes in gene expression of Xenopus animal cap upon activin treatment. Sci. Rep. 11 , 14537 2021.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Huber, P. B. & LaBonne, C. Small molecule-mediated reprogramming of Xenopus blastula stem cells to a neural crest state. Dev. Biol. 505 , 34–41 2024. Article CAS PubMed Google Scholar
 
 Huber, P. B. & LaBonne, C. Small molecule-mediated reprogramming of Xenopus blastula stem cells to a neural crest state. Dev. Biol. 505 , 34–41 2024.
 
-Article CAS PubMed Google Scholar
-
 - Johnson, K., Freedman, S., Braun, R. & LaBonne, C. Quantitative analysis of transcriptome dynamics provides novel insights into developmental state transitions. BMC Genom. 23 , 723 2022. Article CAS Google Scholar
 
 Johnson, K., Freedman, S., Braun, R. & LaBonne, C. Quantitative analysis of transcriptome dynamics provides novel insights into developmental state transitions. BMC Genom. 23 , 723 2022.
-
-Article CAS Google Scholar
 
 - Angerilli, A., Smialowski, P. & Rupp, R. A. The Xenopus animal cap transcriptome: building a mucociliary epithelium. Nucleic Acids Res 46 , 8772–8787 2018. Article CAS PubMed PubMed Central Google Scholar
 
 Angerilli, A., Smialowski, P. & Rupp, R. A. The Xenopus animal cap transcriptome: building a mucociliary epithelium. Nucleic Acids Res 46 , 8772–8787 2018.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Sun, D. I. et al. Na+/H+ exchangers are required for the development and function of vertebrate mucociliary epithelia. Cells Tissues Organs 205 , 279–292 2018. Article CAS PubMed Google Scholar
 
 Sun, D. I. et al. Na+/H+ exchangers are required for the development and function of vertebrate mucociliary epithelia. Cells Tissues Organs 205 , 279–292 2018.
 
-Article CAS PubMed Google Scholar
-
 - Walentek, P. Manipulating and analyzing cell type composition of the xenopus mucociliary epidermis. Methods Mol. Biol. 1865 , 251–263 2018. Article CAS PubMed Google Scholar
 
 Walentek, P. Manipulating and analyzing cell type composition of the xenopus mucociliary epidermis. Methods Mol. Biol. 1865 , 251–263 2018.
-
-Article CAS PubMed Google Scholar
 
 - Walentek, P. & Quigley, I. K. What we can learn from a tadpole about ciliopathies and airway diseases: using systems biology in Xenopus to study cilia and mucociliary epithelia. Genesis 55 , {{cite key="10.1002/dvg.23001" doi="10.1002/dvg.23001" text="10.1002/dvg.23001"}} 2017.
 
@@ -518,8 +427,6 @@ Walentek, P. & Quigley, I. K. What we can learn from a tadpole about ciliopathie
 
 Deblandre, G. A., Wettstein, D. A., Koyano-Nakagawa, N. & Kintner, C. A two-step mechanism generates the spacing pattern of the ciliated cells in the skin of Xenopus embryos. Development 126 , 4715–4728 1999.
 
-Article CAS PubMed Google Scholar
-
 - Kang, H. J. & Kim, H. Y. Mucociliary epithelial organoids from xenopus embryonic cells: generation, culture and high-resolution live imaging. J. Vis. Exp . {{cite key="10.3791/61604" doi="10.3791/61604" text="10.3791/61604"}} 2020.
 
 Kang, H. J. & Kim, H. Y. Mucociliary epithelial organoids from xenopus embryonic cells: generation, culture and high-resolution live imaging. J. Vis. Exp . {{cite key="10.3791/61604" doi="10.3791/61604" text="10.3791/61604"}} 2020.
@@ -528,91 +435,61 @@ Kang, H. J. & Kim, H. Y. Mucociliary epithelial organoids from xenopus embryonic
 
 Lee, J. et al. A single-cell, time-resolved profiling of Xenopus mucociliary epithelium reveals nonhierarchical model of development. Sci. Adv. 9 , eadd5745 2023.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Doursat, R., Sayama, H. & Michel, O. A review of morphogenetic engineering. Nat. Comput. 12 , 517–535 2013. Article Google Scholar
 
 Doursat, R., Sayama, H. & Michel, O. A review of morphogenetic engineering. Nat. Comput. 12 , 517–535 2013.
-
-Article Google Scholar
 
 - Ho, C. & Morsut, L. Novel synthetic biology approaches for developmental systems. Stem Cell Rep. 16 , 1051–1064 2021. Article CAS Google Scholar
 
 Ho, C. & Morsut, L. Novel synthetic biology approaches for developmental systems. Stem Cell Rep. 16 , 1051–1064 2021.
 
-Article CAS Google Scholar
-
 - Santorelli, M., Lam, C. & Morsut, L. Synthetic development: building mammalian multicellular structures with artificial genetic programs. Curr. Opin. Biotechnol. 59 , 130–140 2019. Article CAS PubMed PubMed Central Google Scholar
 
 Santorelli, M., Lam, C. & Morsut, L. Synthetic development: building mammalian multicellular structures with artificial genetic programs. Curr. Opin. Biotechnol. 59 , 130–140 2019.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Braun, E. The unforeseen challenge: from genotype-to-phenotype in cell populations. Rep. Prog. Phys. 78 , 036602 2015. Article PubMed Google Scholar
 
 Braun, E. The unforeseen challenge: from genotype-to-phenotype in cell populations. Rep. Prog. Phys. 78 , 036602 2015.
 
-Article PubMed Google Scholar
-
 - David, L., Stolovicki, E., Haziz, E. & Braun, E. Inherited adaptation of genome-rewired cells in response to a challenging environment. HFSP J. 4 , 131–141 2010. Article CAS PubMed PubMed Central Google Scholar
 
 David, L., Stolovicki, E., Haziz, E. & Braun, E. Inherited adaptation of genome-rewired cells in response to a challenging environment. HFSP J. 4 , 131–141 2010.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Stern, S., Dror, T., Stolovicki, E., Brenner, N. & Braun, E. Genome-wide transcriptional plasticity underlies cellular adaptation to novel challenge. Mol. Syst. Biol. 3 , 106 2007. Article PubMed PubMed Central Google Scholar
 
 Stern, S., Dror, T., Stolovicki, E., Brenner, N. & Braun, E. Genome-wide transcriptional plasticity underlies cellular adaptation to novel challenge. Mol. Syst. Biol. 3 , 106 2007.
 
-Article PubMed PubMed Central Google Scholar
-
 - Schreier, H. I., Soen, Y. & Brenner, N. Exploratory adaptation in large random networks. Nat. Commun. 8 , 14826 2017. Article PubMed PubMed Central Google Scholar
 
 Schreier, H. I., Soen, Y. & Brenner, N. Exploratory adaptation in large random networks. Nat. Commun. 8 , 14826 2017.
-
-Article PubMed PubMed Central Google Scholar
 
 - Antiga, L. G. et al. Cell survival and DNA damage repair are promoted in the human blood thanatotranscriptome shortly after death. Sci. Rep. 11 , 16585 2021. Article CAS PubMed PubMed Central Google Scholar
 
 Antiga, L. G. et al. Cell survival and DNA damage repair are promoted in the human blood thanatotranscriptome shortly after death. Sci. Rep. 11 , 16585 2021.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Scott, L., Finley, S. J., Watson, C. & Javan, G. T. Life and death: a systematic comparison of antemortem and postmortem gene expression. Gene 731 , 144349 2020. Article CAS PubMed Google Scholar
 
 Scott, L., Finley, S. J., Watson, C. & Javan, G. T. Life and death: a systematic comparison of antemortem and postmortem gene expression. Gene 731 , 144349 2020.
-
-Article CAS PubMed Google Scholar
 
 - Javan, G. T. et al. Identification of cadaveric liver tissues using thanatotranscriptome biomarkers. Sci. Rep. 10 , 6639 2020. Article CAS PubMed PubMed Central Google Scholar
 
 Javan, G. T. et al. Identification of cadaveric liver tissues using thanatotranscriptome biomarkers. Sci. Rep. 10 , 6639 2020.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Tolbert, M. et al. The thanatotranscriptome: gene expression of male reproductive organs after death. Gene 675 , 191–196 2018. Article CAS PubMed Google Scholar
 
 Tolbert, M. et al. The thanatotranscriptome: gene expression of male reproductive organs after death. Gene 675 , 191–196 2018.
-
-Article CAS PubMed Google Scholar
 
 - Javan, G. T., Can, I., Finley, S. J. & Soni, S. The apoptotic thanatotranscriptome associated with the liver of cadavers. Forensic. Sci. Med. Pathol. 11 , 509–516 2015. Article CAS PubMed Google Scholar
 
 Javan, G. T., Can, I., Finley, S. J. & Soni, S. The apoptotic thanatotranscriptome associated with the liver of cadavers. Forensic. Sci. Med. Pathol. 11 , 509–516 2015.
 
-Article CAS PubMed Google Scholar
-
 - Shomar, A., Barak, O. & Brenner, N. Cancer progression as a learning process. iScience 25 , 103924 2022. Article CAS PubMed PubMed Central Google Scholar
 
 Shomar, A., Barak, O. & Brenner, N. Cancer progression as a learning process. iScience 25 , 103924 2022.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Stolovicki, E., Dror, T., Brenner, N. & Braun, E. Synthetic gene recruitment reveals adaptive reprogramming of gene regulation in yeast. Genetics 173 , 75–85 2006. Article CAS PubMed PubMed Central Google Scholar
 
 Stolovicki, E., Dror, T., Brenner, N. & Braun, E. Synthetic gene recruitment reveals adaptive reprogramming of gene regulation in yeast. Genetics 173 , 75–85 2006.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Levin, M. in Evolution “On Purpose”: Teleonomy in Living Systems (eds Peter, A. C. et al.) The MIT {{cite key="Press_2023" text="Press, 2023"}}.
 
@@ -622,8 +499,6 @@ Levin, M. in Evolution “On Purpose”: Teleonomy in Living Systems (eds Peter,
 
 Climer, L. K., Cox, A. M., Reynolds, T. J. & Simmons, D. D. Oncomodulin: the enigmatic parvalbumin protein. Front. Mol. Neurosci. 12 , 235 2019.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Briggs, J. A. et al. The dynamics of gene expression in vertebrate embryogenesis at single-cell resolution. Science 360 , {{cite key="10.1126/science.aar5780" doi="10.1126/science.aar5780" text="10.1126/science.aar5780"}} 2018.
 
 Briggs, J. A. et al. The dynamics of gene expression in vertebrate embryogenesis at single-cell resolution. Science 360 , {{cite key="10.1126/science.aar5780" doi="10.1126/science.aar5780" text="10.1126/science.aar5780"}} 2018.
@@ -632,61 +507,41 @@ Briggs, J. A. et al. The dynamics of gene expression in vertebrate embryogenesis
 
 Cantalapiedra, C. P., Hernandez-Plaza, A., Letunic, I., Bork, P. & Huerta-Cepas, J. eggNOG-mapper v2: functional annotation, orthology assignments, and domain prediction at the metagenomic scale. Mol. Biol. Evol. 38 , 5825–5829 2021.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Sherman, B. T. et al. DAVID: a web server for functional enrichment analysis and functional annotation of gene lists 2021 update. Nucleic Acids Res. 50 , W216–W221 2022. Article CAS PubMed PubMed Central Google Scholar
 
 Sherman, B. T. et al. DAVID: a web server for functional enrichment analysis and functional annotation of gene lists 2021 update. Nucleic Acids Res. 50 , W216–W221 2022.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Huang da, W., Sherman, B. T. & Lempicki, R. A. Systematic and integrative analysis of large gene lists using DAVID bioinformatics resources. Nat. Protoc. 4 , 44–57 2009. Article PubMed Google Scholar
 
 Huang da, W., Sherman, B. T. & Lempicki, R. A. Systematic and integrative analysis of large gene lists using DAVID bioinformatics resources. Nat. Protoc. 4 , 44–57 2009.
 
-Article PubMed Google Scholar
-
 - Nelson, W. et al. To embed or not: network embedding as a paradigm in computational biology. Front. Genet. 10 , 381 2019. Article CAS PubMed PubMed Central Google Scholar
 
 Nelson, W. et al. To embed or not: network embedding as a paradigm in computational biology. Front. Genet. 10 , 381 2019.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Barabasi, A. L., Gulbahce, N. & Loscalzo, J. Network medicine: a network-based approach to human disease. Nat. Rev. Genet. 12 , 56–68 2011. Article CAS PubMed PubMed Central Google Scholar
 
 Barabasi, A. L., Gulbahce, N. & Loscalzo, J. Network medicine: a network-based approach to human disease. Nat. Rev. Genet. 12 , 56–68 2011.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Pio-Lopez, L., Valdeolivas, A., Tichit, L., Remy, E. & Baudot, A. MultiVERSE: a multiplex and multiplex-heterogeneous network embedding approach. Sci. Rep. 11 , 8794 2021. Article CAS PubMed PubMed Central Google Scholar
 
 Pio-Lopez, L., Valdeolivas, A., Tichit, L., Remy, E. & Baudot, A. MultiVERSE: a multiplex and multiplex-heterogeneous network embedding approach. Sci. Rep. 11 , 8794 2021.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Cantini, L., Medico, E., Fortunato, S. & Caselle, M. Detection of gene communities in multi-networks reveals cancer drivers. Sci. Rep. 5 , 17386 2015. Article CAS PubMed PubMed Central Google Scholar
 
 Cantini, L., Medico, E., Fortunato, S. & Caselle, M. Detection of gene communities in multi-networks reveals cancer drivers. Sci. Rep. 5 , 17386 2015.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Reimand, J. et al. g:Profiler-a web server for functional interpretation of gene lists 2016 update. Nucleic Acids Res. 44 , W83–W89 2016. Article CAS PubMed PubMed Central Google Scholar
 
 Reimand, J. et al. g:Profiler-a web server for functional interpretation of gene lists 2016 update. Nucleic Acids Res. 44 , W83–W89 2016.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Levin, M. Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds. Front. Syst. Neurosci. 16 , 768201 2022. Article PubMed PubMed Central Google Scholar
 
 Levin, M. Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds. Front. Syst. Neurosci. 16 , 768201 2022.
 
-Article PubMed PubMed Central Google Scholar
-
 - Levin, M. Darwin’s agential materials: evolutionary implications of multiscale competency in developmental biology. Cell Mol. Life Sci. 80 , 142 2023. Article CAS PubMed PubMed Central Google Scholar
 
 Levin, M. Darwin’s agential materials: evolutionary implications of multiscale competency in developmental biology. Cell Mol. Life Sci. 80 , 142 2023.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Blattner, M. & Levin, M. Long range communication via gap junctions and stress in planarian morphogenesis: a computational study. Bioelectricity 5 2023.
 
@@ -700,13 +555,9 @@ Shreesha, L. & Levin, M. Stress sharing as cognitive glue for collective intelli
 
 Pradeu, T., Thomma, B., Girardin, S. E. & Lemaitre, B. The conceptual foundations of innate immunity: taking stock 30 years later. Immunity 57 , 613–631 2024.
 
-Article CAS PubMed Google Scholar
-
 - Ramlochansingh, C., Branoner, F., Chagnaud, B. P. & Straka, H. Efficacy of tricaine methanesulfonate (MS-222) as an anesthetic agent for blocking sensory-motor responses in Xenopus laevis tadpoles. PLoS ONE 9 , e101606 2014. Article PubMed PubMed Central Google Scholar
 
 Ramlochansingh, C., Branoner, F., Chagnaud, B. P. & Straka, H. Efficacy of tricaine methanesulfonate (MS-222) as an anesthetic agent for blocking sensory-motor responses in Xenopus laevis tadpoles. PLoS ONE 9 , e101606 2014.
-
-Article PubMed PubMed Central Google Scholar
 
 - Pozhitkov, A. E. & Noble, P. A. Gene expression in the twilight of death: the increase of thousands of transcripts has implications to transplantation, cancer, and forensic research. Bioessays 39 , {{cite key="10.1002/bies.201700066" doi="10.1002/bies.201700066" text="10.1002/bies.201700066"}} 2017.
 
@@ -724,8 +575,6 @@ Abouhashem, A. S. et al. The prolonged terminal phase of human life induces surv
 
 Javan, G. T., Singh, K., Finley, S. J., Green, R. L. & Sen, C. K. Complexity of human death: its physiological, transcriptomic, and microbiological implications. Front. Microbiol. 14 , 1345633 2023.
 
-Article PubMed Google Scholar
-
 - Zhou, J. X. et al. Phylostratigraphic analysis of tumor and developmental transcriptomes reveals relationship between oncogenesis, phylogenesis and ontogenesis. Converg. Sci. Phys. Oncol. 4 , {{cite key="10.1088/2057-1739/aab1b0" doi="10.1088/2057-1739/aab1b0" text="10.1088/2057-1739/aab1b0"}} 2018.
 
 Zhou, J. X. et al. Phylostratigraphic analysis of tumor and developmental transcriptomes reveals relationship between oncogenesis, phylogenesis and ontogenesis. Converg. Sci. Phys. Oncol. 4 , {{cite key="10.1088/2057-1739/aab1b0" doi="10.1088/2057-1739/aab1b0" text="10.1088/2057-1739/aab1b0"}} 2018.
@@ -738,133 +587,89 @@ Mustafin, Z. S. et al. Phylostratigraphic analysis shows the earliest originatio
 
 Sestak, M. S. & Domazet-Loso, T. Phylostratigraphic profiles in zebrafish uncover chordate origins of the vertebrate brain. Mol. Biol. Evol. 32 , 299–312 2015.
 
-Article CAS PubMed Google Scholar
-
 - Sestak, M. S., Bozicevic, V., Bakaric, R., Dunjko, V. & Domazet-Loso, T. Phylostratigraphic profiles reveal a deep evolutionary history of the vertebrate head sensory systems. Front. Zool. 10 , 18 2013. Article PubMed PubMed Central Google Scholar
 
 Sestak, M. S., Bozicevic, V., Bakaric, R., Dunjko, V. & Domazet-Loso, T. Phylostratigraphic profiles reveal a deep evolutionary history of the vertebrate head sensory systems. Front. Zool. 10 , 18 2013.
-
-Article PubMed PubMed Central Google Scholar
 
 - Domazet-Loso, T. & Tautz, D. Phylostratigraphic tracking of cancer genes suggests a link to the emergence of multicellularity in metazoa. BMC Biol. 8 , 66 2010. Article PubMed PubMed Central Google Scholar
 
 Domazet-Loso, T. & Tautz, D. Phylostratigraphic tracking of cancer genes suggests a link to the emergence of multicellularity in metazoa. BMC Biol. 8 , 66 2010.
 
-Article PubMed PubMed Central Google Scholar
-
 - Domazet-Loso, T., Brajkovic, J. & Tautz, D. A phylostratigraphy approach to uncover the genomic history of major adaptations in metazoan lineages. Trends Genet. 23 , 533–539 2007. Article CAS PubMed Google Scholar
 
 Domazet-Loso, T., Brajkovic, J. & Tautz, D. A phylostratigraphy approach to uncover the genomic history of major adaptations in metazoan lineages. Trends Genet. 23 , 533–539 2007.
-
-Article CAS PubMed Google Scholar
 
 - Velazquez, J. J., Su, E., Cahan, P. & Ebrahimkhani, M. R. Programming morphogenesis through systems and synthetic biology. Trends Biotechnol. 36 , 415–429 2018. Article CAS PubMed Google Scholar
 
 Velazquez, J. J., Su, E., Cahan, P. & Ebrahimkhani, M. R. Programming morphogenesis through systems and synthetic biology. Trends Biotechnol. 36 , 415–429 2018.
 
-Article CAS PubMed Google Scholar
-
 - Macia, J., Vidiella, B. & Sole, R. V. Synthetic associative learning in engineered multicellular consortia. J. R. Soc. Interface 14 , 20170158 2017. Article PubMed PubMed Central Google Scholar
 
 Macia, J., Vidiella, B. & Sole, R. V. Synthetic associative learning in engineered multicellular consortia. J. R. Soc. Interface 14 , 20170158 2017.
-
-Article PubMed PubMed Central Google Scholar
 
 - Nanos, V. & Levin, M. Multi-scale Chimerism: an experimental window on the algorithms of anatomical control. Cells Dev. 169 , 203764 2021. Article PubMed Google Scholar
 
 Nanos, V. & Levin, M. Multi-scale Chimerism: an experimental window on the algorithms of anatomical control. Cells Dev. 169 , 203764 2021.
 
-Article PubMed Google Scholar
-
 - Davies, J. A. & Levin, M. Synthetic morphology with agential materials. Nat. Rev. Bioeng. 1 , 46–59 2023. Article CAS Google Scholar
 
 Davies, J. A. & Levin, M. Synthetic morphology with agential materials. Nat. Rev. Bioeng. 1 , 46–59 2023.
-
-Article CAS Google Scholar
 
 - Davies, P. C. W. & Lineweaver, C. H. Cancer tumors as Metazoa 1.0: tapping genes of ancient ancestors. Phys. Biol. 8 , 015001 2011. Article CAS PubMed PubMed Central Google Scholar
 
 Davies, P. C. W. & Lineweaver, C. H. Cancer tumors as Metazoa 1.0: tapping genes of ancient ancestors. Phys. Biol. 8 , 015001 2011.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Egeblad, M., Nakasone, E. S. & Werb, Z. Tumors as organs: complex tissues that interface with the entire organism. Dev. cell 18 , 884–901 2010. Article CAS PubMed PubMed Central Google Scholar
 
 Egeblad, M., Nakasone, E. S. & Werb, Z. Tumors as organs: complex tissues that interface with the entire organism. Dev. cell 18 , 884–901 2010.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Levin, M. The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition. Front. Psychol. 10 , 2688 2019. Article PubMed PubMed Central Google Scholar
 
 Levin, M. The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition. Front. Psychol. 10 , 2688 2019.
 
-Article PubMed PubMed Central Google Scholar
-
 - Noble, P. A. et al. Unraveling the enigma of organismal death: insights, implications, and unexplored frontiers. Physiology 39 , 000–000 2024. Article CAS Google Scholar
 
 Noble, P. A. et al. Unraveling the enigma of organismal death: insights, implications, and unexplored frontiers. Physiology 39 , 000–000 2024.
-
-Article CAS Google Scholar
 
 - Omachi, T. et al. Expression of tenocyte lineage-related factors in regenerated tissue at sites of tendon defect. J. Orthop. Sci. 20 , 380–389 2015. Article CAS PubMed Google Scholar
 
 Omachi, T. et al. Expression of tenocyte lineage-related factors in regenerated tissue at sites of tendon defect. J. Orthop. Sci. 20 , 380–389 2015.
 
-Article CAS PubMed Google Scholar
-
 - Alberton, P. et al. Loss of tenomodulin results in reduced self-renewal and augmented senescence of tendon stem/progenitor cells. Stem Cells Dev. 24 , 597–609 2015. Article CAS PubMed Google Scholar
 
 Alberton, P. et al. Loss of tenomodulin results in reduced self-renewal and augmented senescence of tendon stem/progenitor cells. Stem Cells Dev. 24 , 597–609 2015.
-
-Article CAS PubMed Google Scholar
 
 - Tokunaga, T. et al. FGF-2 stimulates the growth of tenogenic progenitor cells to facilitate the generation of tenomodulin-positive tenocytes in a rat rotator cuff healing model. Am. J. Sports Med. 43 , 2411–2422 2015. Article PubMed Google Scholar
 
 Tokunaga, T. et al. FGF-2 stimulates the growth of tenogenic progenitor cells to facilitate the generation of tenomodulin-positive tenocytes in a rat rotator cuff healing model. Am. J. Sports Med. 43 , 2411–2422 2015.
 
-Article PubMed Google Scholar
-
 - Struyk, A. F. et al. Cloning of neurotrimin defines a new subfamily of differentially expressed neural cell adhesion molecules. J. Neurosci. 15 , 2141–2156 1995. Article CAS PubMed PubMed Central Google Scholar
 
 Struyk, A. F. et al. Cloning of neurotrimin defines a new subfamily of differentially expressed neural cell adhesion molecules. J. Neurosci. 15 , 2141–2156 1995.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Da Lage, J. L., Thomas, G. W. C., Bonneau, M. & Courtier-Orgogozo, V. Evolution of salivary glue genes in Drosophila species. BMC Evol. Biol. 19 , 36 2019. Article PubMed PubMed Central Google Scholar
 
 Da Lage, J. L., Thomas, G. W. C., Bonneau, M. & Courtier-Orgogozo, V. Evolution of salivary glue genes in Drosophila species. BMC Evol. Biol. 19 , 36 2019.
 
-Article PubMed PubMed Central Google Scholar
-
 - Rehana, S. & Manjunatha Kini, R. Molecular isoforms of cobra venom factor-like proteins in the venom of Austrelaps superbus. Toxicon 50 , 32–52 2007. Article CAS PubMed Google Scholar
 
 Rehana, S. & Manjunatha Kini, R. Molecular isoforms of cobra venom factor-like proteins in the venom of Austrelaps superbus. Toxicon 50 , 32–52 2007.
-
-Article CAS PubMed Google Scholar
 
 - Patel, Y. C. Somatostatin and its receptor family. Front. Neuroendocrinol. 20 , 157–198 1999. Article CAS PubMed Google Scholar
 
 Patel, Y. C. Somatostatin and its receptor family. Front. Neuroendocrinol. 20 , 157–198 1999.
 
-Article CAS PubMed Google Scholar
-
 - Gururaja Rao, S., Patel, N. J. & Singh, H. Intracellular chloride channels: novel biomarkers in diseases. Front. Physiol. 11 , 96 2020. Article PubMed PubMed Central Google Scholar
 
 Gururaja Rao, S., Patel, N. J. & Singh, H. Intracellular chloride channels: novel biomarkers in diseases. Front. Physiol. 11 , 96 2020.
-
-Article PubMed PubMed Central Google Scholar
 
 - Argenzio, E. & Moolenaar, W. H. Emerging biological roles of Cl- intracellular channel proteins. J. Cell Sci. 129 , 4165–4174 2016. Article CAS PubMed Google Scholar
 
 Argenzio, E. & Moolenaar, W. H. Emerging biological roles of Cl- intracellular channel proteins. J. Cell Sci. 129 , 4165–4174 2016.
 
-Article CAS PubMed Google Scholar
-
 - Blendy, J. A. et al. Molecular genetic analysis of cAMP and glucocorticoid signaling in development. Recent Prog. Horm. Res. 50 , 97–108 1995. CAS PubMed Google Scholar
 
 Blendy, J. A. et al. Molecular genetic analysis of cAMP and glucocorticoid signaling in development. Recent Prog. Horm. Res. 50 , 97–108 1995.
-
-CAS PubMed Google Scholar
 
 - Fields, C. & Levin, M. Competency in navigating arbitrary spaces as an invariant for analyzing cognition in diverse embodiments. Entropy 24 , {{cite key="10.3390/e24060819" doi="10.3390/e24060819" text="10.3390/e24060819"}} 2022.
 
@@ -874,13 +679,9 @@ Fields, C. & Levin, M. Competency in navigating arbitrary spaces as an invariant
 
 Cooke, J. Scale of body pattern adjusts to available cell number in amphibian embryos. Nature 290 , 775–778 1981.
 
-Article CAS PubMed Google Scholar
-
 - Cooke, J. Cell number in relation to primary pattern formation in the embryo of Xenopus laevis . I: the cell cycle during new pattern formation in response to implanted organisers. J. Embryol. Exp. Morphol. 51 , 165–182 1979. CAS PubMed Google Scholar
 
 Cooke, J. Cell number in relation to primary pattern formation in the embryo of Xenopus laevis . I: the cell cycle during new pattern formation in response to implanted organisers. J. Embryol. Exp. Morphol. 51 , 165–182 1979.
-
-CAS PubMed Google Scholar
 
 - Etcheverry, M., Moulin-Frier, C., Oudeyer, P.-Y. & Levin, M. AI-driven automated discovery tools reveal diverse behavioral competencies of biological networks. eLIfe , {{cite key="10.7554/eLife.92683.2" doi="10.7554/eLife.92683.2" text="10.7554/eLife.92683.2"}} 2024.
 
@@ -890,8 +691,6 @@ Etcheverry, M., Moulin-Frier, C., Oudeyer, P.-Y. & Levin, M. AI-driven automated
 
 Biswas, S., Manicka, S., Hoel, E. & Levin, M. Gene regulatory networks exhibit several kinds of memory: quantification of memory in biological and random transcriptional networks. iScience 24 , 102131 2021.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Biswas, S., Clawson, W. & Levin, M. Learning in transcriptional network models: computational discovery of pathway-level memory and effective interventions. Int. J. Mol. Sci. 24 , {{cite key="10.3390/ijms24010285" doi="10.3390/ijms24010285" text="10.3390/ijms24010285"}} 2022.
 
 Biswas, S., Clawson, W. & Levin, M. Learning in transcriptional network models: computational discovery of pathway-level memory and effective interventions. Int. J. Mol. Sci. 24 , {{cite key="10.3390/ijms24010285" doi="10.3390/ijms24010285" text="10.3390/ijms24010285"}} 2022.
@@ -900,37 +699,25 @@ Biswas, S., Clawson, W. & Levin, M. Learning in transcriptional network models: 
 
 Tung, A. et al. Embryos assist morphogenesis of others through calcium and ATP signaling mechanisms in collective teratogen resistance. Nat. Commun. 15 , 535 2024.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Dunlop, J., Jones, P. C. & Finbow, M. E. Membrane insertion and assembly of ductin: a polytopic channel with dual orientations. EMBO J. 14 , 3609–3616 1995. Article CAS PubMed PubMed Central Google Scholar
 
 Dunlop, J., Jones, P. C. & Finbow, M. E. Membrane insertion and assembly of ductin: a polytopic channel with dual orientations. EMBO J. 14 , 3609–3616 1995.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Finbow, M. E., Harrison, M. & Jones, P. Ductin-a proton pump component, a gap junction channel and a neurotransmitter release channel. Bioessays 17 , 247–255 1995. Article CAS PubMed Google Scholar
 
 Finbow, M. E., Harrison, M. & Jones, P. Ductin-a proton pump component, a gap junction channel and a neurotransmitter release channel. Bioessays 17 , 247–255 1995.
 
-Article CAS PubMed Google Scholar
-
 - Lautemann, J. & Bohrmann, J. Relating proton pumps with gap junctions: colocalization of ductin, the channel-forming subunit c of V-ATPase, with subunit a and with innexins 2 and 3 during Drosophila oogenesis. BMC Dev. Biol. 16 , 24 2016. Article PubMed PubMed Central Google Scholar
 
 Lautemann, J. & Bohrmann, J. Relating proton pumps with gap junctions: colocalization of ductin, the channel-forming subunit c of V-ATPase, with subunit a and with innexins 2 and 3 during Drosophila oogenesis. BMC Dev. Biol. 16 , 24 2016.
-
-Article PubMed PubMed Central Google Scholar
 
 - Adams, D. S. et al. Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates. Development 133 , 1657–1671 2006. Article CAS PubMed Google Scholar
 
 Adams, D. S. et al. Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates. Development 133 , 1657–1671 2006.
 
-Article CAS PubMed Google Scholar
-
 - Adams, D. S., Masi, A. & Levin, M. H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development 134 , 1323–1335 2007. Article CAS PubMed Google Scholar
 
 Adams, D. S., Masi, A. & Levin, M. H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development 134 , 1323–1335 2007.
-
-Article CAS PubMed Google Scholar
 
 - Kha, C. X., Nava, I. & Tseng, K. A. V-ATPase regulates retinal progenitor cell proliferation during eye regrowth in Xenopus. J. Ocul. Pharmacol. Ther . {{cite key="10.1089/jop.2022.0085" doi="10.1089/jop.2022.0085" text="10.1089/jop.2022.0085"}} 2023.
 
@@ -940,97 +727,65 @@ Kha, C. X., Nava, I. & Tseng, K. A. V-ATPase regulates retinal progenitor cell p
 
 Nuckels, R. J., Ng, A., Darland, T. & Gross, J. M. The vacuolar-ATPase complex regulates retinoblast proliferation and survival, photoreceptor morphogenesis, and pigmentation in the zebrafish eye. Investig. Ophthalmol. Vis. Sci. 50 , 893–905 2009.
 
-Article Google Scholar
-
 - Kobia, F., Duchi, S., Deflorian, G. & Vaccari, T. Pharmacologic inhibition of vacuolar H+ ATPase reduces physiologic and oncogenic Notch signaling. Mol. Oncol. 8 , 207–220 2014. Article CAS PubMed Google Scholar
 
 Kobia, F., Duchi, S., Deflorian, G. & Vaccari, T. Pharmacologic inhibition of vacuolar H+ ATPase reduces physiologic and oncogenic Notch signaling. Mol. Oncol. 8 , 207–220 2014.
-
-Article CAS PubMed Google Scholar
 
 - Spugnini, E. P., Citro, G. & Fais, S. Proton pump inhibitors as anti vacuolar-ATPases drugs: a novel anticancer strategy. J. Exp. Clin. Cancer Res. 29 , 44 2010. Article PubMed PubMed Central Google Scholar
 
 Spugnini, E. P., Citro, G. & Fais, S. Proton pump inhibitors as anti vacuolar-ATPases drugs: a novel anticancer strategy. J. Exp. Clin. Cancer Res. 29 , 44 2010.
 
-Article PubMed PubMed Central Google Scholar
-
 - Hinton, A., Bond, S. & Forgac, M. V-ATPase functions in normal and disease processes. Pflug. Arch. 457 , 589–598 2009. Article CAS Google Scholar
 
 Hinton, A., Bond, S. & Forgac, M. V-ATPase functions in normal and disease processes. Pflug. Arch. 457 , 589–598 2009.
-
-Article CAS Google Scholar
 
 - Beach, R. et al. GJB2 mutations linked to hearing loss exhibit differential trafficking and functional defects as revealed in cochlear-relevant cells. Front. Cell Dev. Biol. 8 , 215 2020. Article PubMed PubMed Central Google Scholar
 
 Beach, R. et al. GJB2 mutations linked to hearing loss exhibit differential trafficking and functional defects as revealed in cochlear-relevant cells. Front. Cell Dev. Biol. 8 , 215 2020.
 
-Article PubMed PubMed Central Google Scholar
-
 - Iossa, S., Marciano, E. & Franze, A. GJB2 gene mutations in syndromic skin diseases with sensorineural hearing loss. Curr. Genom. 12 , 475–785 2011. Article CAS Google Scholar
 
 Iossa, S., Marciano, E. & Franze, A. GJB2 gene mutations in syndromic skin diseases with sensorineural hearing loss. Curr. Genom. 12 , 475–785 2011.
-
-Article CAS Google Scholar
 
 - Snoeckx, R. L. et al. GJB2 mutations and degree of hearing loss: a multicenter study. Am. J. Hum. Genet. 77 , 945–957 2005. Article CAS PubMed PubMed Central Google Scholar
 
 Snoeckx, R. L. et al. GJB2 mutations and degree of hearing loss: a multicenter study. Am. J. Hum. Genet. 77 , 945–957 2005.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Verpy, E. et al. Stereocilin connects outer hair cell stereocilia to one another and to the tectorial membrane. J. Comp. Neurol. 519 , 194–210 2011. Article CAS PubMed PubMed Central Google Scholar
 
 Verpy, E. et al. Stereocilin connects outer hair cell stereocilia to one another and to the tectorial membrane. J. Comp. Neurol. 519 , 194–210 2011.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Muller, V. C. & Hoffmann, M. What is morphological computation? on how the body contributes to cognition and control. Artif. Life 23 , 1–24 2017. Article PubMed Google Scholar
 
 Muller, V. C. & Hoffmann, M. What is morphological computation? on how the body contributes to cognition and control. Artif. Life 23 , 1–24 2017.
 
-Article PubMed Google Scholar
-
 - Boselli, F., Jullien, J., Lauga, E. & Goldstein, R. E. Fluid mechanics of mosaic ciliated tissues. Phys. Rev. Lett. 127 , 198102 2021. Article CAS PubMed PubMed Central Google Scholar
 
 Boselli, F., Jullien, J., Lauga, E. & Goldstein, R. E. Fluid mechanics of mosaic ciliated tissues. Phys. Rev. Lett. 127 , 198102 2021.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Haas, P. A., Hohn, S., Honerkamp-Smith, A. R., Kirkegaard, J. B. & Goldstein, R. E. The noisy basis of morphogenesis: mechanisms and mechanics of cell sheet folding inferred from developmental variability. PLoS Biol. 16 , e2005536 2018. Article PubMed PubMed Central Google Scholar
 
 Haas, P. A., Hohn, S., Honerkamp-Smith, A. R., Kirkegaard, J. B. & Goldstein, R. E. The noisy basis of morphogenesis: mechanisms and mechanics of cell sheet folding inferred from developmental variability. PLoS Biol. 16 , e2005536 2018.
 
-Article PubMed PubMed Central Google Scholar
-
 - Elgeti, J. & Gompper, G. Emergence of metachronal waves in cilia arrays. Proc. Natl. Acad. Sci. USA 110 , 4470–4475 2013. Article CAS PubMed PubMed Central Google Scholar
 
 Elgeti, J. & Gompper, G. Emergence of metachronal waves in cilia arrays. Proc. Natl. Acad. Sci. USA 110 , 4470–4475 2013.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Clark, K. B. Ciliates learn to diagnose and correct classical error syndromes in mating strategies. Front. Microbiol. 4 , 229 2013. Article PubMed PubMed Central Google Scholar
 
 Clark, K. B. Ciliates learn to diagnose and correct classical error syndromes in mating strategies. Front. Microbiol. 4 , 229 2013.
 
-Article PubMed PubMed Central Google Scholar
-
 - Clark, K. B. On classical and quantum error-correction in ciliate mate selection. Commun. Integr. Biol. 3 , 374–378 2010. Article PubMed PubMed Central Google Scholar
 
 Clark, K. B. On classical and quantum error-correction in ciliate mate selection. Commun. Integr. Biol. 3 , 374–378 2010.
-
-Article PubMed PubMed Central Google Scholar
 
 - Cartwright, J. H., Piro, O. & Tuval, I. Fluid dynamics in developmental biology: moving fluids that shape ontogeny. HFSP J. 3 , 77–93 2009. Article PubMed Google Scholar
 
 Cartwright, J. H., Piro, O. & Tuval, I. Fluid dynamics in developmental biology: moving fluids that shape ontogeny. HFSP J. 3 , 77–93 2009.
 
-Article PubMed Google Scholar
-
 - Gumuskaya, G. et al. Motile living biobots self-construct from adult human somatic progenitor seed cells. Adv. Sci. 11 , e2303575 2024. Article Google Scholar
 
 Gumuskaya, G. et al. Motile living biobots self-construct from adult human somatic progenitor seed cells. Adv. Sci. 11 , e2303575 2024.
-
-Article Google Scholar
 
 - Pysanczyn, J. W. et al. The role of acoustics within the sensory landscape of coral larval settlement. Front. Marine Sci. 10 , 1111599 2023.
 
@@ -1040,55 +795,37 @@ Pysanczyn, J. W. et al. The role of acoustics within the sensory landscape of co
 
 Vermeij, M. J., Marhaver, K. L., Huijbers, C. M., Nagelkerken, I. & Simpson, S. D. Coral larvae move toward reef sounds. PLoS ONE 5 , e10660 2010.
 
-Article PubMed PubMed Central Google Scholar
-
 - Aoki, N. et al. Soundscape enrichment increases larval settlement rates for the brooding coral Porites astreoides. R. Soc. Open Sci. 11 , 231514 2024. Article PubMed PubMed Central Google Scholar
 
 Aoki, N. et al. Soundscape enrichment increases larval settlement rates for the brooding coral Porites astreoides. R. Soc. Open Sci. 11 , 231514 2024.
-
-Article PubMed PubMed Central Google Scholar
 
 - Lillis, A. et al. Soundscapes influence the settlement of the common Caribbean coral Porites astreoides irrespective of light conditions. R. Soc. Open Sci. 5 , 181358 2018. Article CAS PubMed PubMed Central Google Scholar
 
 Lillis, A. et al. Soundscapes influence the settlement of the common Caribbean coral Porites astreoides irrespective of light conditions. R. Soc. Open Sci. 5 , 181358 2018.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Selman, G. G. & Pawsey, G. J. The utilization of yolk platelets by tissues of Xenopus embryos studied by a safranin staining method. J. Embryol. Exp. Morphol. 14 , 191–212 1965. CAS PubMed Google Scholar
 
 Selman, G. G. & Pawsey, G. J. The utilization of yolk platelets by tissues of Xenopus embryos studied by a safranin staining method. J. Embryol. Exp. Morphol. 14 , 191–212 1965.
-
-CAS PubMed Google Scholar
 
 - Jorgensen, P., Steen, J. A., Steen, H. & Kirschner, M. W. The mechanism and pattern of yolk consumption provide insight into embryonic nutrition in Xenopus. Development 136 , 1539–1548 2009. Article CAS PubMed PubMed Central Google Scholar
 
 Jorgensen, P., Steen, J. A., Steen, H. & Kirschner, M. W. The mechanism and pattern of yolk consumption provide insight into embryonic nutrition in Xenopus. Development 136 , 1539–1548 2009.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Robertson, N. Labilization of the superficial layer and reduction in size of yolk platelets during early development of Xenopus laevis. Cell Differ. 7 , 185–192 1978. Article Google Scholar
 
 Robertson, N. Labilization of the superficial layer and reduction in size of yolk platelets during early development of Xenopus laevis. Cell Differ. 7 , 185–192 1978.
-
-Article Google Scholar
 
 - Lovtrup-Rein, H. & Nelson, L. Changes in mitochondrial respiration during the development of Xenopus laevis. Cell Differ. 11 , 125–133 1982. Article CAS PubMed Google Scholar
 
 Lovtrup-Rein, H. & Nelson, L. Changes in mitochondrial respiration during the development of Xenopus laevis. Cell Differ. 11 , 125–133 1982.
 
-Article CAS PubMed Google Scholar
-
 - Lovtrup-Rein, H. & Nelson, L. Changes in energy metabolism during the early development of Xenopus laevis. Exp. Cell Biol. 50 , 162–168 1982. CAS PubMed Google Scholar
 
 Lovtrup-Rein, H. & Nelson, L. Changes in energy metabolism during the early development of Xenopus laevis. Exp. Cell Biol. 50 , 162–168 1982.
 
-CAS PubMed Google Scholar
-
 - Tsuchiya, Y., Pham, U., Hu, W., Ohnuma, S. & Gout, I. Changes in acetyl CoA levels during the early embryonic development of Xenopus laevis. PLoS ONE 9 , e97693 2014. Article PubMed PubMed Central Google Scholar
 
 Tsuchiya, Y., Pham, U., Hu, W., Ohnuma, S. & Gout, I. Changes in acetyl CoA levels during the early embryonic development of Xenopus laevis. PLoS ONE 9 , e97693 2014.
-
-Article PubMed PubMed Central Google Scholar
 
 - Lehninger, A. L., Nelson, D. L. & Cox, M. M. Lehninger principles of biochemistry . Vol. c.1 Worth {{cite key="Publishers_2000" text="Publishers, 2000"}}.
 
@@ -1098,13 +835,9 @@ Lehninger, A. L., Nelson, D. L. & Cox, M. M. Lehninger principles of biochemistr
 
 Schink, S. J. et al. Glycolysis/gluconeogenesis specialization in microbes is driven by biochemical constraints of flux sensing. Mol. Syst. Biol. 18 , e10704 2022.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Hynes, M. J. et al. Transcriptional control of gluconeogenesis in Aspergillus nidulans. Genetics 176 , 139–150 2007. Article CAS PubMed PubMed Central Google Scholar
 
 Hynes, M. J. et al. Transcriptional control of gluconeogenesis in Aspergillus nidulans. Genetics 176 , 139–150 2007.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Walker, R. P., Chen, Z. H. & Famiani, F. Gluconeogenesis in plants: a key interface between organic acid/amino acid/lipid and sugar metabolism. Molecules 26 , {{cite key="10.3390/molecules26175129" doi="10.3390/molecules26175129" text="10.3390/molecules26175129"}} 2021.
 
@@ -1114,25 +847,17 @@ Walker, R. P., Chen, Z. H. & Famiani, F. Gluconeogenesis in plants: a key interf
 
 Beier, A., Hahn, V., Bornscheuer, U. T. & Schauer, F. Metabolism of alkenes and ketones by Candida maltosa and related yeasts. AMB Express 4 , 75 2014.
 
-Article PubMed PubMed Central Google Scholar
-
 - Lowery, C. E., Foster, J. W. & Jurtshuk, P. The growth of various filamentous fungi and yeasts on n-alkanes and ketones. Arch. Fur Mikrobiol. 60 , 246–254 1968. Article CAS Google Scholar
 
 Lowery, C. E., Foster, J. W. & Jurtshuk, P. The growth of various filamentous fungi and yeasts on n-alkanes and ketones. Arch. Fur Mikrobiol. 60 , 246–254 1968.
-
-Article CAS Google Scholar
 
 - Forney, F. W. & Markovetz, A. J. The biolow of methvl ketones. J. Lipid Res. 12 , 383–395 1971. Article CAS PubMed Google Scholar
 
 Forney, F. W. & Markovetz, A. J. The biolow of methvl ketones. J. Lipid Res. 12 , 383–395 1971.
 
-Article CAS PubMed Google Scholar
-
 - Baker, N. et al. Vacuolar ATPase depletion affects mitochondrial ATPase function, kinetoplast dependency, and drug sensitivity in trypanosomes. Proc. Natl. Acad. Sci. USA 112 , 9112–9117 2015. Article CAS PubMed PubMed Central Google Scholar
 
 Baker, N. et al. Vacuolar ATPase depletion affects mitochondrial ATPase function, kinetoplast dependency, and drug sensitivity in trypanosomes. Proc. Natl. Acad. Sci. USA 112 , 9112–9117 2015.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Li, T. Y. et al. V-ATPase/TORC1-mediated ATFS-1 translation directs mitochondrial UPR activation in C. elegans. J. Cell Biol. 222 , {{cite key="10.1083/jcb.202205045" doi="10.1083/jcb.202205045" text="10.1083/jcb.202205045"}} 2023.
 
@@ -1141,8 +866,6 @@ Li, T. Y. et al. V-ATPase/TORC1-mediated ATFS-1 translation directs mitochondria
 - McMillen, P. & Levin, M. Collective intelligence: a unifying concept for integrating biology across scales and substrates. Commun. Biol. 7 , 378 2024. Article PubMed PubMed Central Google Scholar
 
 McMillen, P. & Levin, M. Collective intelligence: a unifying concept for integrating biology across scales and substrates. Commun. Biol. 7 , 378 2024.
-
-Article PubMed PubMed Central Google Scholar
 
 - Levin, M. Bioelectric networks: the cognitive glue enabling evolutionary scaling from physiology to mind. Anim. Cogn . {{cite key="10.1007/s10071-023-01780-3" doi="10.1007/s10071-023-01780-3" text="10.1007/s10071-023-01780-3"}} 2023.
 
@@ -1156,8 +879,6 @@ West-Eberhard, M. J. In Oxford Scholarship Online Oxford University {{cite key="
 
 Sommer, R. J. Phenotypic plasticity: from theory and genetics to current and future challenges. Genetics 215 , 1–13 2020.
 
-Article PubMed PubMed Central Google Scholar
-
 - Gilroy, S. & Trewavas, T. Agency, teleonomy and signal transduction in plant systems. Biol. J. Linnean Soci. {{cite key="10.1093/biolinnean/blac021" doi="10.1093/biolinnean/blac021" text="10.1093/biolinnean/blac021"}} 2022.
 
 Gilroy, S. & Trewavas, T. Agency, teleonomy and signal transduction in plant systems. Biol. J. Linnean Soci. {{cite key="10.1093/biolinnean/blac021" doi="10.1093/biolinnean/blac021" text="10.1093/biolinnean/blac021"}} 2022.
@@ -1166,13 +887,9 @@ Gilroy, S. & Trewavas, T. Agency, teleonomy and signal transduction in plant sys
 
 Gyurko, D. M. et al. Adaptation and learning of molecular networks as a description of cancer development at the systems-level: potential use in anti-cancer therapies. Semin. Cancer Biol. 23 , 262–269 2013.
 
-Article CAS PubMed Google Scholar
-
 - Aktipis, C. A., Boddy, A. M., Gatenby, R. A., Brown, J. S. & Maley, C. C. Life history trade-offs in cancer evolution. Nat. Rev. Cancer 13 , 883–892 2013. Article CAS PubMed PubMed Central Google Scholar
 
 Aktipis, C. A., Boddy, A. M., Gatenby, R. A., Brown, J. S. & Maley, C. C. Life history trade-offs in cancer evolution. Nat. Rev. Cancer 13 , 883–892 2013.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Sive, H., Grainger, R. M. and Harland, R. Early Development of Xenopus Laevis Cold Spring Harbor Laboratory {{cite key="Press_2000" text="Press, 2000"}}.
 
@@ -1186,37 +903,25 @@ Nieuwkoop, P. D. & Faber, J. Normal table of Xenopus laevis (Daudin): a systemat
 
 Chen, S., Zhou, Y., Chen, Y. & Gu, J. fastp: an ultra-fast all-in-one FASTQ preprocessor. Bioinformatics 34 , i884–i890 2018.
 
-Article PubMed PubMed Central Google Scholar
-
 - Dobin, A. et al. STAR: ultrafast universal RNA-seq aligner. Bioinformatics 29 , 15–21 2013. Article CAS PubMed Google Scholar
 
 Dobin, A. et al. STAR: ultrafast universal RNA-seq aligner. Bioinformatics 29 , 15–21 2013.
-
-Article CAS PubMed Google Scholar
 
 - Li, B. & Dewey, C. N. RSEM: accurate transcript quantification from RNA-Seq data with or without a reference genome. BMC Bioinforma. 12 , 323 2011. Article CAS Google Scholar
 
 Li, B. & Dewey, C. N. RSEM: accurate transcript quantification from RNA-Seq data with or without a reference genome. BMC Bioinforma. 12 , 323 2011.
 
-Article CAS Google Scholar
-
 - Robinson, M. D. & Oshlack, A. A scaling normalization method for differential expression analysis of RNA-seq data. Genome Biol. 11 , R25 2010. Article PubMed PubMed Central Google Scholar
 
 Robinson, M. D. & Oshlack, A. A scaling normalization method for differential expression analysis of RNA-seq data. Genome Biol. 11 , R25 2010.
-
-Article PubMed PubMed Central Google Scholar
 
 - Law, C. W., Chen, Y., Shi, W. & Smyth, G. K. voom: precision weights unlock linear model analysis tools for RNA-seq read counts. Genome Biol. 15 , R29 2014. Article PubMed PubMed Central Google Scholar
 
 Law, C. W., Chen, Y., Shi, W. & Smyth, G. K. voom: precision weights unlock linear model analysis tools for RNA-seq read counts. Genome Biol. 15 , R29 2014.
 
-Article PubMed PubMed Central Google Scholar
-
 - Ritchie, M. E. et al. limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Res. 43 , e47 2015. Article PubMed PubMed Central Google Scholar
 
 Ritchie, M. E. et al. limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Res. 43 , e47 2015.
-
-Article PubMed PubMed Central Google Scholar
 
 - Wang, X. et al. Community Preserving Network Embedding. In Proc. AAAI conference on Artificial Intelligence 31 {{cite key="AAAI_2017" text="AAAI, 2017"}}.
 
@@ -1226,19 +931,13 @@ Wang, X. et al. Community Preserving Network Embedding. In Proc. AAAI conference
 
 Seal, R. L. et al. Genenames.org: the HGNC resources in 2023. Nucleic Acids Res. 51 , D1003–D1009 2023.
 
-Article CAS PubMed Google Scholar
-
 - Szklarczyk, D. et al. The STRING database in 2023: protein-protein association networks and functional enrichment analyses for any sequenced genome of interest. Nucleic Acids Res. 51 , D638–D646 2023. Article CAS PubMed Google Scholar
 
 Szklarczyk, D. et al. The STRING database in 2023: protein-protein association networks and functional enrichment analyses for any sequenced genome of interest. Nucleic Acids Res. 51 , D638–D646 2023.
 
-Article CAS PubMed Google Scholar
-
 - Arendsee, Z. et al. phylostratr: a framework for phylostratigraphy. Bioinformatics 35 , 3617–3627 2019. Article CAS PubMed Google Scholar
 
 Arendsee, Z. et al. phylostratr: a framework for phylostratigraphy. Bioinformatics 35 , 3617–3627 2019.
-
-Article CAS PubMed Google Scholar
 
 - Yates, B., Gray, K. A., Jones, T. E. M. & Bruford, E. A. Updates to HCOP: the HGNC comparison of orthology predictions tool. Brief. Bioinform. 22 , {{cite key="10.1093/bib/bbab155" doi="10.1093/bib/bbab155" text="10.1093/bib/bbab155"}} 2021.
 
@@ -1247,8 +946,6 @@ Yates, B., Gray, K. A., Jones, T. E. M. & Bruford, E. A. Updates to HCOP: the HG
 - Blackiston, D., Vandenberg, L. N. & Levin, M. High-throughput Xenopus laevis immunohistochemistry using agarose sections. Cold Spring Harb. Protoc. 2010 , pdb prot5532 2010. Article PubMed PubMed Central Google Scholar
 
 Blackiston, D., Vandenberg, L. N. & Levin, M. High-throughput Xenopus laevis immunohistochemistry using agarose sections. Cold Spring Harb. Protoc. 2010 , pdb prot5532 2010.
-
-Article PubMed PubMed Central Google Scholar
 
 Download references
 
@@ -1272,27 +969,15 @@ Megan M. Sperry & Michael Levin
 
 - Vaibhav P. Pai View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Léo Pio-Lopez View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 - Megan M. Sperry View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Patrick Erickson View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 - Parande Tayyebi View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Michael Levin View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 V.P.P., and M.L. conceived the ideas and specific experimental approaches. V.P.P. and P.T. carried out experiments and data collection. L.P-L., P.E., and M.S. performed the data analysis. V.P.P. and M.L. wrote the manuscript, with text contributions from all co-authors.
 

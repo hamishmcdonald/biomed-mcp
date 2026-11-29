@@ -432,7 +432,7 @@ Pezzulo G., Levin M., Integr. Biol.
 2023, 10.1016/j.matt.2023.09.013.7.a) Kriegman S., Blackiston D., Levin M., Bongard J., Proc. Natl. Acad. Sci. USA
 2021, 118, e2112672118;b) Blackiston D., Lederer E., Kriegman S., Garnier S., Bongard J., Levin M., Sci. Robot
 2021, 6, eabf1571;c) Kriegman S., Blackiston D., Levin M., Bongard J., Proc. Natl. Acad. Sci. USA
-2020, 117, 1853.8.Doursat R., Sayama H., Michel O., in Understanding Complex Systems, (Eds.: Doursat R., Sayama H., Michel O.), Springer Berlin, Heidelberg:
+2020, 117, 1853.8.Doursat R., Sayama H., Michel O., in Understanding Complex Systems, (Eds.: Doursat R., Sayama H., Michel O.), Springer Berlin, Heidelberg: 
 Boselli F., Jullien J., Lauga E., Goldstein R. E., Phys. Rev. Lett.
 2021, 127, 198102.10.Dye B. R., Hill D. R., Ferguson M. A., Tsai Y.‐H., Nagy M. S., Dyal R., Wells J. M., Mayhew C. N., Nattiv R., Klein O. D., White E. S., Deutsch G. H., Spence J. R., Elife
 2015, 4, 05098.11.a) Stroulios G., Brown T., Moreni G., Kondro D., Dei A., Eaves A., Louis S., Hou J., Chang W., Pajkrt D., Wolthers K. C., Sridhar A., Simmini S., Sci. Rep.
@@ -482,7 +482,7 @@ Boselli F., Jullien J., Lauga E., Goldstein R. E., Phys. Rev. Lett.
 2022, 23, 467.33.Baluška F., Levin M., Front. Psychol.
 2016, 7, 902.34.a) Davies J. A., Cachat E., Biochem. Soc. Trans.
 2016, 44, 696;b) Clawson W. P., Levin M., Biological J. Linnean Society
-2022, 139, 457.35.a) Kauffman S. A., The Origins of Order: Self‐Organization and Selection in Evolution, Oxford University Press, New York:
+2022, 139, 457.35.a) Kauffman S. A., The Origins of Order: Self‐Organization and Selection in Evolution, Oxford University Press, New York: 
 1993;b) Roli A., Kauffman S. A., Entropy (Basel)
 2020, 22, 1163.36.Nagode M., Fajdiga M., Communications in Statistics – Theory and Methods
 2011, 40, 876.37.Tabor J., Spurek P., Pattern Recognition
@@ -533,48 +533,87 @@ The data that support the findings of this study are available from the correspo
 
 ## Bibliography
 
-- {{cite key="advs6928-bib-0001" doi="10.1039/c5ib00221d" pmid="26571046" label="1." text="1."}}
-- {{cite key="advs6928-bib-0002" doi="10.1007/s10439-013-0902-7" pmid="24006130" label="2." text="2."}}
-- {{cite key="advs6928-bib-0003" doi="10.1038/msb4100073" pmid="16738572" label="3." text="3."}}
-- {{cite key="advs6928-bib-0004" doi="10.1126/scirobotics.aaq0495" pmid="33157905" label="4." text="4."}}
-- {{cite key="advs6928-bib-0005" doi="10.1039/c2lc40338b" pmid="22976544" label="5." text="5."}}
-- {{cite key="advs6928-bib-0006" doi="10.1126/scirobotics.aaz9519" pmid="34043546" label="6." text="6."}}
-- {{cite key="advs6928-bib-0007" doi="10.1073/pnas.2112672118" pmid="34845026" label="7." text="7."}}
-- {{cite key="advs6928-bib-0008" label="8." text="8."}}
-- {{cite key="advs6928-bib-0009" doi="10.1103/PhysRevLett.127.198102" pmid="34797132" label="9." text="9."}}
-- {{cite key="advs6928-bib-0010" doi="10.7554/eLife.05098" pmid="25803487" label="10." text="10."}}
-- {{cite key="advs6928-bib-0011" doi="10.1038/s41598-022-11700-z" pmid="35538146" label="11." text="11."}}
-- {{cite key="advs6928-bib-0012" doi="10.1186/1465-9921-8-86" pmid="18039378" label="12." text="12."}}
-- {{cite key="advs6928-bib-0013" doi="10.1002/cpsc.1" pmid="27171795" label="13." text="13."}}
-- {{cite key="advs6928-bib-0014" doi="10.1016/j.xpro.2023.102154" pmid="36917607" label="14." text="14."}}
-- {{cite key="advs6928-bib-0015" doi="10.15252/embj.2018100300" pmid="30643021" label="15." text="15."}}
-- {{cite key="advs6928-bib-0016" doi="10.1016/j.celrep.2019.01.108" pmid="30811997" label="16." text="16."}}
-- {{cite key="advs6928-bib-0017" doi="10.1016/j.jsb.2009.05.005" pmid="19481153" label="17." text="17."}}
-- {{cite key="advs6928-bib-0018" pmid="7061416" label="18." text="18."}}
-- {{cite key="advs6928-bib-0019" doi="10.1073/pnas.1710653115" pmid="29358406" label="19." text="19."}}
-- {{cite key="advs6928-bib-0020" doi="10.1038/nature10936" pmid="22425997" label="20." text="20."}}
-- {{cite key="advs6928-bib-0021" doi="10.1080/19420889.2021.2005863" pmid="34925687" label="21." text="21."}}
-- {{cite key="advs6928-bib-0022" doi="10.1080/106351501753328811" pmid="12116939" label="22." text="22."}}
-- {{cite key="advs6928-bib-0023" doi="10.1371/journal.pone.0188806" pmid="29182683" label="23." text="23."}}
-- {{cite key="advs6928-bib-0024" doi="10.1016/j.pbiomolbio.2018.01.001" pmid="29307754" label="24." text="24."}}
-- {{cite key="advs6928-bib-0025" doi="10.1002/bies.20545" pmid="17295291" label="25." text="25."}}
-- {{cite key="advs6928-bib-0026" doi="10.1038/35023115" pmid="10984047" label="26." text="26."}}
-- {{cite key="advs6928-bib-0027" doi="10.1007/978-1-61779-207-6_2" pmid="21748666" label="27." text="27."}}
-- {{cite key="advs6928-bib-0028" doi="10.1016/j.stemcr.2016.07.017" pmid="27569063" label="28." text="28."}}
-- {{cite key="advs6928-bib-0029" doi="10.1073/pnas.1512241112" pmid="26598673" label="29." text="29."}}
-- {{cite key="advs6928-bib-0030" doi="10.1042/BST20200013" pmid="32510150" label="30." text="30."}}
-- {{cite key="advs6928-bib-0031" doi="10.1098/rstb.2015.0443" pmid="27431521" label="31." text="31."}}
-- {{cite key="advs6928-bib-0032" doi="10.1038/s41576-022-00466-9" pmid="35338360" label="32." text="32."}}
-- {{cite key="advs6928-bib-0033" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="33." text="33."}}
-- {{cite key="advs6928-bib-0034" doi="10.1042/BST20150289" pmid="27284030" label="34." text="34."}}
-- {{cite key="advs6928-bib-0035" doi="10.3390/e22101163" pmid="33286932" label="35." text="35."}}
-- {{cite key="advs6928-bib-0036" label="36." text="36."}}
-- {{cite key="advs6928-bib-0037" label="37." text="37."}}
-- {{cite key="advs6928-bib-0038" doi="10.48550/arXiv.1508.04559" label="38." text="38."}}
-- {{cite key="advs6928-bib-0039" doi="10.1140/epje/s10189-021-00031-y" pmid="33683488" label="39." text="39."}}
-- {{cite key="advs6928-bib-0040" label="40." text="40."}}
-- {{cite key="advs6928-bib-0041" label="41." text="41."}}
-- {{cite key="advs6928-bib-0042" label="42." text="42."}}
-- {{cite key="advs6928-bib-0043" label="43." text="43."}}
-- {{cite key="advs6928-bib-0044" label="44." text="44."}}
-- {{cite key="advs6928-bib-0045" label="45." text="45."}}
+- {{cite key="advs6928-bib-0001" doi="10.1039/c5ib00221d" pmid="26571046" label="1." text="1."}}  (2015). Pezzulo G., Levin M., Integr. Biol.
+2015, 7, 1487.
+- {{cite key="advs6928-bib-0002" doi="10.1007/s10439-013-0902-7" pmid="24006130" label="2." text="2."}}  (2014). a) Kamm R. D., Bashir R., Ann. Biomed. Eng.
+2014, 42, 445;
+- {{cite key="advs6928-bib-0003" doi="10.1038/msb4100073" pmid="16738572" label="3." text="3."}}  (2006). a) Andrianantoandro E., Basu S., Karig D. K., Weiss R., Mol. Syst. Biol.
+2006, 2, 0028;
+- {{cite key="advs6928-bib-0004" doi="10.1126/scirobotics.aaq0495" pmid="33157905" label="4." text="4."}}  (2017). a) Ricotti L., Trimmer B., Feinberg A. W., Raman R., Parker K. K., Bashir R., Sitti M., Martel S., Dario P., Menciassi A., Sci Robot
+2017, 2, eaaq0495;
+- {{cite key="advs6928-bib-0005" doi="10.1039/c2lc40338b" pmid="22976544" label="5." text="5."}}  (2012). a) Sakar M. S., Neal D., Boudou T., Borochin M. A., Li Y., Weiss R., Kamm R. D., Chen C. S., Asada H. H., Lab Chip
+2012, 12, 4976;
+- {{cite key="advs6928-bib-0006" doi="10.1126/scirobotics.aaz9519" pmid="34043546" label="6." text="6."}}  (2021). a) Zhang H., Li Z., Gao C., Fan X., Pang Y., Li T., Wu Z., Xie H., He Q., Sci. Robot.
+2021, 6, aaz9519;
+- {{cite key="advs6928-bib-0007" doi="10.1073/pnas.2112672118" pmid="34845026" label="7." text="7."}}  (2021). a) Kriegman S., Blackiston D., Levin M., Bongard J., Proc. Natl. Acad. Sci. USA
+2021, 118, e2112672118;
+- {{cite key="advs6928-bib-0008" label="8." text="8."}}  (2012). Doursat R., Sayama H., Michel O., in Understanding Complex Systems, (Eds.: Doursat R., Sayama H., Michel O.), Springer Berlin, Heidelberg: 
+2012.
+- {{cite key="advs6928-bib-0009" doi="10.1103/PhysRevLett.127.198102" pmid="34797132" label="9." text="9."}}  (2021). Boselli F., Jullien J., Lauga E., Goldstein R. E., Phys. Rev. Lett.
+2021, 127, 198102.
+- {{cite key="advs6928-bib-0010" doi="10.7554/eLife.05098" pmid="25803487" label="10." text="10."}}  (2015). Dye B. R., Hill D. R., Ferguson M. A., Tsai Y.‐H., Nagy M. S., Dyal R., Wells J. M., Mayhew C. N., Nattiv R., Klein O. D., White E. S., Deutsch G. H., Spence J. R., Elife
+2015, 4, 05098.
+- {{cite key="advs6928-bib-0011" doi="10.1038/s41598-022-11700-z" pmid="35538146" label="11." text="11."}}  (2022). a) Stroulios G., Brown T., Moreni G., Kondro D., Dei A., Eaves A., Louis S., Hou J., Chang W., Pajkrt D., Wolthers K. C., Sridhar A., Simmini S., Sci. Rep.
+2022, 12, 7673;
+- {{cite key="advs6928-bib-0012" doi="10.1186/1465-9921-8-86" pmid="18039378" label="12." text="12."}}  (2007). Deslee G., Dury S., Perotin J. M., Al Alam D., Vitry F., Boxio R., Gangloff S. C., Guenounou M., Lebargy F., Belaaouaj A., Respir. Res.
+2007, 8, 86.
+- {{cite key="advs6928-bib-0013" doi="10.1002/cpsc.1" pmid="27171795" label="13." text="13."}}  (2016). Hild M., Jaffe A. B., Curr. Protoc. Stem Cell Biol.
+2016, 37, IE 9.
+- {{cite key="advs6928-bib-0014" doi="10.1016/j.xpro.2023.102154" pmid="36917607" label="14." text="14."}}  (2023). Wijesekara P., Patel K. Z., Otto E. L., Campbell P. G., Ren X., STAR Protoc.
+2023, 4, 102154.
+- {{cite key="advs6928-bib-0015" doi="10.15252/embj.2018100300" pmid="30643021" label="15." text="15."}}  (2019). a) Sachs N., Papaspyropoulos A., Zomer‐Van Ommen D. D., Heo I., Böttinger L., Klay D., Weeber F., Huelsz‐Prince G., Iakobachvili N., Amatngalim G. D., De Ligt J., Van Hoeck A., Proost N., Viveen M. C., Lyubimova A., Teeven L., Derakhshan S.
+- {{cite key="advs6928-bib-0016" doi="10.1016/j.celrep.2019.01.108" pmid="30811997" label="16." text="16."}}  (2019). Co J. Y., Margalef‐Català M., Li X., Mah A. T., Kuo C. J., Monack D. M., Amieva M. R., Cell Rep.
+2019, 26, 2509.
+- {{cite key="advs6928-bib-0017" doi="10.1016/j.jsb.2009.05.005" pmid="19481153" label="17." text="17."}}  (2009). Soofi S. S., Last J. A., Liliensiek S. J., Nealey P. F., Murphy C. J., J. Struct. Biol.
+2009, 167, 216.
+- {{cite key="advs6928-bib-0018" pmid="7061416" label="18." text="18."}}  (1982). Yedgar S., Weinstein D. B., Patsch W., Schonfeld G., Casanada F. E., Steinberg D., J. Biol. Chem.
+1982, 257, 2188.
+- {{cite key="advs6928-bib-0019" doi="10.1073/pnas.1710653115" pmid="29358406" label="19." text="19."}}  (2018). Bennett M., Cantini M., Reboud J., Cooper J. M., Roca‐Cusachs P., Salmeron‐Sanchez M., Proc. Natl. Acad. Sci. USA
+2018, 115, 1192.
+- {{cite key="advs6928-bib-0020" doi="10.1038/nature10936" pmid="22425997" label="20." text="20."}}  (2012). a) Firestone A. J., Weinger J. S., Maldonado M., Barlan K., Langston L. D., O'donnell M., Gelfand V. I., Kapoor T. M., Chen J. K., Nature
+2012, 484, 125;
+- {{cite key="advs6928-bib-0021" doi="10.1080/19420889.2021.2005863" pmid="34925687" label="21." text="21."}}  (2021). Abramson C. I., Levin M., Commun. Integr. Biol.
+2021, 14, 230.
+- {{cite key="advs6928-bib-0022" doi="10.1080/106351501753328811" pmid="12116939" label="22." text="22."}}  (2001). a) Wiens J. J., Syst. Biol.
+2001, 50, 689;
+- {{cite key="advs6928-bib-0023" doi="10.1371/journal.pone.0188806" pmid="29182683" label="23." text="23."}}  (2017). a) Marramà G., Kriwet J., PLoS One
+2017, 12, e0188806;
+- {{cite key="advs6928-bib-0024" doi="10.1016/j.pbiomolbio.2018.01.001" pmid="29307754" label="24." text="24."}}  (2018). a) Masiello M. G., Verna R., Cucina A., Bizzarri M., Prog. Biophys. Mol. Biol.
+2018, 134, 55;
+- {{cite key="advs6928-bib-0025" doi="10.1002/bies.20545" pmid="17295291" label="25." text="25."}}  (2007). a) Levin M., Palmer A. R., BioEssays
+2007, 29, 271;
+- {{cite key="advs6928-bib-0026" doi="10.1038/35023115" pmid="10984047" label="26." text="26."}}  (2000). Lipson H., Pollack J. B., Nature
+2000, 406, 974.
+- {{cite key="advs6928-bib-0027" doi="10.1007/978-1-61779-207-6_2" pmid="21748666" label="27." text="27."}}  (2011). a) Cory G., Methods Mol. Biol.
+2011, 769, 25;
+- {{cite key="advs6928-bib-0028" doi="10.1016/j.stemcr.2016.07.017" pmid="27569063" label="28." text="28."}}  (2016). Cairns D. M., Chwalek K., Moore Y. E., Kelley M. R., Abbott R. D., Moss S., Kaplan D. L., Stem Cell Rep.
+2016, 7, 557.
+- {{cite key="advs6928-bib-0029" doi="10.1073/pnas.1512241112" pmid="26598673" label="29." text="29."}}  (2015). Reid C. R., Lutz M. J., Powell S., Kao A. B., Couzin I. D., Garnier S., Proc. Natl. Acad. Sci. USA
+2015, 112, 15113.
+- {{cite key="advs6928-bib-0030" doi="10.1042/BST20200013" pmid="32510150" label="30." text="30."}}  (2020). a) Davies J. A., Glykofrydis F., Biochem. Soc. Trans.
+2020, 48, 1177;
+- {{cite key="advs6928-bib-0031" doi="10.1098/rstb.2015.0443" pmid="27431521" label="31." text="31."}}  (2016). a) Newman S. A., Philos. Trans. R. Soc. B Biol. Sci.
+2016, 371, 20150443;
+- {{cite key="advs6928-bib-0032" doi="10.1038/s41576-022-00466-9" pmid="35338360" label="32." text="32."}}  (2022). Ingber D. E., Nat. Rev. Genet.
+2022, 23, 467.
+- {{cite key="advs6928-bib-0033" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="33." text="33."}}  (2016). Baluška F., Levin M., Front. Psychol.
+2016, 7, 902.
+- {{cite key="advs6928-bib-0034" doi="10.1042/BST20150289" pmid="27284030" label="34." text="34."}}  (2016). a) Davies J. A., Cachat E., Biochem. Soc. Trans.
+2016, 44, 696;
+- {{cite key="advs6928-bib-0035" doi="10.3390/e22101163" pmid="33286932" label="35." text="35."}}  (1993). a) Kauffman S. A., The Origins of Order: Self‐Organization and Selection in Evolution, Oxford University Press, New York: 
+1993;
+- {{cite key="advs6928-bib-0036" label="36." text="36."}}  (2011). Nagode M., Fajdiga M., Communications in Statistics – Theory and Methods
+2011, 40, 876.
+- {{cite key="advs6928-bib-0037" label="37." text="37."}}  (2014). Tabor J., Spurek P., Pattern Recognition
+2014, 47, 3046.
+- {{cite key="advs6928-bib-0038" doi="10.48550/arXiv.1508.04559" label="38." text="38."}}  (2015). Tabor J., Spurek P., Kamieniecki K., Śmieja M., Misztal K., arXiv
+2015, 10.48550/arXiv.1508.04559.
+- {{cite key="advs6928-bib-0039" doi="10.1140/epje/s10189-021-00031-y" pmid="33683488" label="39." text="39."}}  (2021). Hansen J. N., Rassmann S., Stuven B., Jurisch‐Yaksi N., Wachten D., Eur. Phys. J. E. Soft Matter
+2021, 44, 18.
+- {{cite key="advs6928-bib-0040" label="40." text="40."}}  (2022). Gombin J., Vaidyanathan R., Agafonkin V., A Very Fast 2D Concave Hull Algorithm, https://joelgombin.github.io/concaveman/ (accessed: August 2022).
+- {{cite key="advs6928-bib-0041" label="41." text="41."}}  (2019). Hahsler M., Piekenbrock M., Doran D., J. Statist. Software
+2019, 91, 1.
+- {{cite key="advs6928-bib-0042" label="42." text="42."}}  (2022). Maechler M., Rousseeuw P., Struyf A., Hubert M., Hornik K., Cluster Analysis Basics and Extensions, https://cran.r‐project.org/web/packages/cluster/citation.html (accessed: August 2022).
+- {{cite key="advs6928-bib-0043" label="43." text="43."}}  (2022). Lafarge T., Pateiro‐Lopez B., Implementation of the 3D Alpha‐Shape for the Reconstruction of 3D Sets from a Point Cloud, https://cran.r‐project.org/web/packages/alphashape3d/alphashape3d.pdf (accessed: August 2022).
+- {{cite key="advs6928-bib-0044" label="44." text="44."}}  (2022). Oles A., RBioFormats: R interface to Bio‐Formats, https://github.com/aoles/RBioFormats (accessed: August 2022).
+- {{cite key="advs6928-bib-0045" label="45." text="45."}}  (2022). Garnier S., Muschelli J., Revision – A computer vision library for R, https://swarm‐lab.github.io/Rvision/ (accessed: August 2022).

@@ -252,7 +252,7 @@ Sperry, M., Novak, R., Keshari, V., Dinis, A. L. M., Cartwright, M. J., Camacho,
 
 Levin, S. P., and Levin, M. 2021, Physarum polycephalum: Establishing an Assay for Testing Decision-making Under Shifting Somatic Boundaries , bioRxiv , doi:10.1101/2021.10.17.464734 URL
 
-Payne, S. K., Ram, P., Srinivasan, D. H., Le, T. T., Levin, M., and Oudin, M. J. 2021, Potassium channel-driven bioelectric signaling regulates metastasis in triple-negative
+Payne, S. K., Ram, P., Srinivasan, D. H., Le, T. T., Levin, M., and Oudin, M. J. 2021, Potassium channel-driven bioelectric signaling regulates metastasis in triple-negative 
  breast cancer , bioRxiv , doi:10.1101/2021.04.06.438714 URL
 
 Fields, C., and Levin, M. 2021, Metabolic limits on classical information processing by biological cells , arXiv , doi:10.48550/arXiv.2103.17061 URL
@@ -263,12 +263,12 @@ Bischof, J., LaPalme, J., Miller, K., Morokuma, J., Williams, K., Fields, C., an
 
 Brodsky, M. 2020, Turing-like patterns can arise from purely bioelectric mechanisms , bioRxiv , doi:10.1101/336461 URL
 
-Pentagna, N., Soares dos Santos, F., Martins de Almeida, F., Abreu, J. G., Levin, M., and Carneiro, K. 2020, Epigenetic immune-modulation
+Pentagna, N., Soares dos Santos, F., Martins de Almeida, F., Abreu, J. G., Levin, M., and Carneiro, K. 2020, Epigenetic immune-modulation 
  by Histone Deacetylase Activity (HDAC) of tissue and organ regeneration in Xenopus laevis , bioRxiv , doi:10.1101/2020.02.05.936294 URL
 
 Hazan, H., Levin, M. 2020, BindsNET – A Framework for Spiking Neuronal Simulation , Medium URL
 
-Hoel, E., Klein, B., Swain, A., Grebenow, R., Levin, M. 2020, Evolution leads to emergence:
+Hoel, E., Klein, B., Swain, A., Grebenow, R., Levin, M. 2020, Evolution leads to emergence: 
  An analysis of protein interactomes across the tree of life , bioRxiv , doi:10.1101/2020.05.03.074419 PDF
 
 Murugan, N., Kaltman, D., Jin, H., Chien, M., Flores, R., Nguyen, C., Tuzoff, D., Minabutdinov, A., Kane, A., Novak, R., Ingber, D. 2020, Mechanosensation Mediates Long-Range Spatial Decision-Making in an Aneural Organism , bioRxiv , doi:10.1101/2020.03.20.985523 PDF
@@ -283,23 +283,23 @@ Manicka, S., and Levin, M. 2019, Modeling somatic computation with non-neural bi
 
 Pezzulo, G., LaPalme, J., Durant, F., and Levin, M. 2019, Bistability of Somatic Pattern Memories: Stochastic Outcomes in Bioelectric Circuits Underlying Regeneration , Preprints.org , 2019110348 URL
 
-Leigh, N. D., Sessa, S., Dragalzew, A. C., Payzin-Dogru, D., Sousa, J. F.,
- Aggouras, A., Johnson, K., Dunlap, G. S., Haas, B. J., Levin, M., Schneider, I., and Whited, J. L. 2019, von Willebrand Factor D and EGF Domains is an evolutionarily conserved and required
+Leigh, N. D., Sessa, S., Dragalzew, A. C., Payzin-Dogru, D., Sousa, J. F., 
+ Aggouras, A., Johnson, K., Dunlap, G. S., Haas, B. J., Levin, M., Schneider, I., and Whited, J. L. 2019, von Willebrand Factor D and EGF Domains is an evolutionarily conserved and required 
  feature of blastemas capable of multi-tissue appendage regeneration , bioRxiv , doi:10.1101/842948 PDF
 
 Minh-Thai, T.N., Samarasinghe, S., and Levin, M. 2019, A comprehensive conceptual and computational dynamics framework for Autonomous Regeneration Systems , bioRxiv , doi:10.1101/820613 PDF
 
 Bischof, J., Day, M.E., Miller, K.A., LaPalme, J., and Levin, M. 2019, Nervous System and Tissue Polarity Dynamically Adapt to New Morphologies in Planaria , bioRxiv , doi:10.1101/815688 PDF
 
-Bonzanni, M., Payne, S. L., Adelfio, M., Kaplan, D. L.,
- Levin, M., and Oudin, M. J. 2019, Defined
- extracellular ionic solutions to study and manipulate the cellular
+Bonzanni, M., Payne, S. L., Adelfio, M., Kaplan, D. L., 
+ Levin, M., and Oudin, M. J. 2019, Defined 
+ extracellular ionic solutions to study and manipulate the cellular 
  resting membrane potential , bioRxiv , doi 10.1101/785444 PDF
 
-Sullivan, K. G., Vandenberg, L. N., and Levin, M. 2018, Cellular Migration
+Sullivan, K. G., Vandenberg, L. N., and Levin, M. 2018, Cellular Migration 
  May Exhibit Intrinsic Left-Right Asymmetries: A meta-analysis , bioRxiv , doi:10.1101/052191 PDF
 
 Ferenc, N. N., and Levin, M. 2017, Effects of Ivermectin exposure on regeneration of D. dorotocephala planaria , bioRxiv , doi:10.1101/186650 PDF
 
-McDowell, G. S., Rajadurai, S., and Levin, M. 2016, From cytoskeletal dynamics
+McDowell, G. S., Rajadurai, S., and Levin, M. 2016, From cytoskeletal dynamics 
  to organ asymmetry: a non-linear, regulative pathway underlies left-right patterning , bioRxiv , doi:10.1101/052191 PDF

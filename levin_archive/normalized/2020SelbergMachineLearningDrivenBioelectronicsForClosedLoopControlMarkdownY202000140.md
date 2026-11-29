@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2020SelbergMachineLearningDrivenBioelectronic
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Machine Learning-Driven Bioelectronics for Closed-Loop Control of Cells , Advanced Intelligent Systems , 2(12): 2000140
 
 Correspondence ,
@@ -387,18 +386,14 @@ Toffanin, P.
 Harbers, M.
  2010. Dynamic crossmodal links revealed by steady‐state responses in auditory–visual divided attention. International Journal of Psychophysiology, 75(1), 3–15. 10.1016/j.ijpsycho.2009.09.013 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Dienes, Z.
  2008. Understanding psychology as a science: An introduction to scientific and statistical inference. London, UK:
 Macmillan International Higher Education. [ Google Scholar ]
 
-- Dienes, Z.
  2014. Using Bayes to get the most out of non‐significant results. Frontiers in Psychology, 5, 781
 10.3389/fpsyg.2014.00781 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Dienes, Z.
  2016. How Bayes factors change scientific practice. Journal of Mathematical Psychology, 72, 78–89. 10.1016/j.jmp.2015.10.003 [ DOI ] [ Google Scholar ]
 
-- Dienes, Z.
 , &
 Mclatchie, N.
  2018. Four reasons to prefer Bayesian analyses over significance testing. Psychonomic Bulletin & Review, 25(1), 207–218. 10.3758/s13423-017-1266-z [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
@@ -415,7 +410,6 @@ Adamonis, J.
 ,
 Ostroff, J.
 , …
-Picton, T. W.
  2002. Estimating the audiogram using multiple auditory steady‐state responses. Journal of the American Academy of Audiology, 13(4), 205–224. 10.1055/s-0040-1715964 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Driver, J.
@@ -578,7 +572,6 @@ Stapells, D. R.
 ,
 Scherg, M.
 , &
-Picton, T. W.
  2002. Intracerebral sources of human auditory steady‐state responses. Brain Topography, 15(2), 69–86. 10.1023/A:1021470822922 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Hunt, A. R.
@@ -688,7 +681,6 @@ Maher, V. L.
 
 - Lins, O. G.
 ,
-Picton, T. W.
 ,
 Boucher, B. L.
 ,
@@ -817,7 +809,6 @@ Maiste, A. C.
 ,
 Stapells, D. R.
 , &
-Picton, T. W.
  1991. The human auditory steady‐state evoked potentials. Acta Oto‐Laryngologica, 111(suppl. 491), 153–160. 10.3109/00016489109136793 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Polich, J.
@@ -858,7 +849,6 @@ Fujioka, T.
 
 - Ross, B.
 ,
-Picton, T. W.
 ,
 Herdman, A. T.
 , &

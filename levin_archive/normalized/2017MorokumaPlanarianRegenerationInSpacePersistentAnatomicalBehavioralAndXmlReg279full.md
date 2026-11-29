@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2017MorokumaPlanarianRegenerationInSpacePersi
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Planarian regeneration in space: Persistent anatomical, behavioral, and bacteriological changes induced by space travel
 
 ## Abstract
@@ -168,35 +167,19 @@ Ten randomly chosen worms from each group were homogenized in 400 μL of phospha
 
 Figure S1. Temperature profile for planaria during the SpX‐5 mission. The timing of critical events is also listed below the plot.
 
-Click here for additional data file.
-
 Figure S2. Total ion chromatograms for Earth‐only (red) and space‐exposed (blue) worms. (A) The LC‐MS was run in positive ion mode. (B) The LC‐MS was run in negative ion mode.
-
-Click here for additional data file.
 
 Supplemental Figure 3. Worm colony growth before and after being in space. The number of worms before and after one month in a sealed tube, either while traveling to space and back (circles + dotted lines), or left on Earth (triangles + solid lines), together with number of worms after additional two months on Earth (same starting sample N = same color). Worm colonies which have traveled to space, all have shown slightly reduced rate in colony size growth, compared to their Earth counterparts. (See Supplemental Table 2.) Note that the colony from 10 whole worms left of Earth did not survive the duration of the additional two months on Earth for an unknown reason.
 
-Click here for additional data file.
-
 Supplemental Data: Protein sequence alignments for the proteins identified in Supplemental Table 1
-
-Click here for additional data file.
 
 Table S1: Proteins identified using mass spectrometry that were present in the space‐exposed worm water sample but not in the Earth‐only worm water sample
 
-Click here for additional data file.
-
 Supplemental Table 2: Worm colony growth after space mission.
-
-Click here for additional data file.
 
 Video S1. Control worms transferred into fresh water, after spending a month in a sealed tube on Earth. Note that after being gathered and placed in the middle of a Petri dish, the worms immediately extend and begin to move and spread out, avoiding the bright light from above, similarly to normal worms.
 
-Click here for additional data file.
-
 Video S2. Worms after spending a month in a sealed tube in space, transferred into fresh water. Note that after being gathered and placed in the middle of a Petri dish, the worms will stay in a ventrally curled position as in a state of shock, and will not extend nor begin to move for an extended period of time, notwithstanding the presence of a bright light from above.
-
-Click here for additional data file.
 
 ## Bibliography
 

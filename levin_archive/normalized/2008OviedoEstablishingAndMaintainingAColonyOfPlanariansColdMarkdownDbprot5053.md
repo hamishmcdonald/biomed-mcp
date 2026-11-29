@@ -238,11 +238,3 @@ Cold Spring Harb. Protoc
 1965. The distribution of fresh-water triclad planarians in Jefferson County, Ohio.
 Ohio J. Sci
 65: 305–318. [ Google Scholar ]
-
-## Bibliography
-
-- {{cite key="Oviedo_et_al__2008a" text="Oviedo et al., 2008a"}}
-- {{cite key="Oviedo_et_al__2008b" text="Oviedo et al., 2008b"}}
-- {{cite key="Oviedo_et_al__2008c" text="Oviedo et al., 2008c"}}
-- {{cite key="Stokely_et_al__1965" text="Stokely et al., 1965"}}
-- {{cite key="Newmark_2005" text="Newmark, 2005"}}

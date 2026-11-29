@@ -1,0 +1,451 @@
+{
+  "generatedAt": "2026-11-29T13:47:02.337Z",
+  "depthConstraint": {
+    "citationDepthMaxForFetch": 3,
+    "totalEntries": 1039,
+    "obtainedDepthViolations": 0
+  },
+  "paritySnapshots": [
+    {
+      "query": "bioelectric regeneration memory",
+      "restEquivalent": [
+        {
+          "chunkId": "doi:10.1002_bies.202400196::c0036",
+          "paperId": "doi:10.1002_bies.202400196",
+          "paperTitle": "The Multiscale Wisdom of the Body: Collective Intelligence as a Tractable Interface for Next‐Generation Biomedicine",
+          "section": "Birth Defect Repair and Limb Regeneration",
+          "snippet": "Another is the prepattern that determines the polarity of the planarian head‐tail axis [Beane et al., 2011]. Altering the bioelectric pattern for just a few hours can convert regenerating planaria into a 2‐headed form [Durant et al., 2017, Durant et al., 2019]. Remarkably, the bioelectric circuit is a true memory because once flipped into a 2‐head state, it is permanent: 2‐headed worms will continue to regenerate with two heads in perpetuity without further manipulation [Oviedo et al., 2010]. Th",
+          "score": 1,
+          "paperPath": "levin_archive\\papers\\2024_Levin_The_Multiscale_Wisdom_of_the_Body_Collective_Intelligence.xml",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1098_rsta.2025.0082::c0027",
+          "paperId": "doi:10.1098_rsta.2025.0082",
+          "paperTitle": "Brains and where else? Mapping theories of consciousness to unconventional embodiments",
+          "section": "Brains and where else? Mapping theories of consciousness to unconventional embodiments",
+          "snippet": "The use of tools and concepts of neuroscience and behavioral science is already paying off in terms of empirical discoveries and new experimental vistas in these fields, for example in the use of the collective intelligence of cells navigating anatomical morphospace to impact birth defects, regeneration, and cancer (reviewed in [173-175]) and the investigation of learning and memory in gene-regulatory networks with possible impacts on a wide range of pharmacological use cases [176-179]. But to d",
+          "score": 1,
+          "paperPath": "levin_archive\\papers\\2026_Rouleau_Brains_and_where_else_Mapping_theories_of_consciousness.pdf",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1098_rsif.2017.0425::c0030",
+          "paperId": "doi:10.1098_rsif.2017.0425",
+          "paperTitle": "Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation",
+          "section": "2.4. Bioelectricity integrated anterior–posterior regeneration polarity control network",
+          "snippet": "H. Morgan as early as 1904, complete with emphasis placed on its bioelectric aspects [ 100 ]. After amputation of head and tail, the remaining portions of many worm species remember the previous orientation of head and tail, and each fragment of the worm regenerates the original head/tail orientation accordingly [ 101 – 104 ]. While much is known about the cellular mechanisms that are necessary for stem cell control during planaria regeneration, many unanswered questions remain about the mechani",
+          "score": 1,
+          "paperPath": "levin_archive\\papers\\2017_Pietak_Bioelectric_Gene_and_Reaction_Networks_Computational_Modelin.md",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1098_rsif.2017.0425::c0049",
+          "paperId": "doi:10.1098_rsif.2017.0425",
+          "paperTitle": "Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation",
+          "section": "3.2. V mem controls memory, homeostat and switch network moieties",
+          "snippet": "These results help to understand an otherwise extremely puzzling phenomenon: the ability of tissues to represent specific target morphologies for regenerative outcomes that can be edited or re-written, as has been observed in deer antlers, crab claws and planarian head–tail patterning (reviewed in [ 136 ]). They also reveal a simple network that can be exploited in synthetic biology applications for implementing state in bioengineered constructs. While set-point shifting, homeostatic state contr",
+          "score": 1,
+          "paperPath": "levin_archive\\papers\\2017_Pietak_Bioelectric_Gene_and_Reaction_Networks_Computational_Modelin.md",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1063_1.5038337::c0017",
+          "paperId": "doi:10.1063_1.5038337",
+          "paperTitle": "Perspective: The promise of multi-cellular engineered living systems",
+          "section": "III. CONTROLLING EMERGENCE",
+          "snippet": "More importantly, recent studies revealed that the dynamics of bioelectric networks process a kind of tissue memory that specifies high-level properties such as size control, organ identity, and axial polarity of the entire body plan. 47 Recent developments of pharmacological and optogenetic techniques for specific manipulation of bioelectric circuits in non-neural, somatic tissues have shown the ability to trigger appendage regeneration, reprogram gut into complete eyes, alter the number of leg",
+          "score": 1,
+          "paperPath": "levin_archive\\papers\\2018_Kamm_Perspective_the_promise_of_multi_cellular_engineered_living.md",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        }
+      ],
+      "mcpEquivalent": [
+        {
+          "chunkId": "doi:10.1002_bies.202400196::c0036",
+          "paperId": "doi:10.1002_bies.202400196",
+          "paperTitle": "The Multiscale Wisdom of the Body: Collective Intelligence as a Tractable Interface for Next‐Generation Biomedicine",
+          "section": "Birth Defect Repair and Limb Regeneration",
+          "snippet": "Another is the prepattern that determines the polarity of the planarian head‐tail axis [Beane et al., 2011]. Altering the bioelectric pattern for just a few hours can convert regenerating planaria into a 2‐headed form [Durant et al., 2017, Durant et al., 2019]. Remarkably, the bioelectric circuit is a true memory because once flipped into a 2‐head state, it is permanent: 2‐headed worms will continue to regenerate with two heads in perpetuity without further manipulation [Oviedo et al., 2010]. Th",
+          "score": 1,
+          "paperPath": "levin_archive\\papers\\2024_Levin_The_Multiscale_Wisdom_of_the_Body_Collective_Intelligence.xml",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1098_rsta.2025.0082::c0027",
+          "paperId": "doi:10.1098_rsta.2025.0082",
+          "paperTitle": "Brains and where else? Mapping theories of consciousness to unconventional embodiments",
+          "section": "Brains and where else? Mapping theories of consciousness to unconventional embodiments",
+          "snippet": "The use of tools and concepts of neuroscience and behavioral science is already paying off in terms of empirical discoveries and new experimental vistas in these fields, for example in the use of the collective intelligence of cells navigating anatomical morphospace to impact birth defects, regeneration, and cancer (reviewed in [173-175]) and the investigation of learning and memory in gene-regulatory networks with possible impacts on a wide range of pharmacological use cases [176-179]. But to d",
+          "score": 1,
+          "paperPath": "levin_archive\\papers\\2026_Rouleau_Brains_and_where_else_Mapping_theories_of_consciousness.pdf",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1098_rsif.2017.0425::c0030",
+          "paperId": "doi:10.1098_rsif.2017.0425",
+          "paperTitle": "Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation",
+          "section": "2.4. Bioelectricity integrated anterior–posterior regeneration polarity control network",
+          "snippet": "H. Morgan as early as 1904, complete with emphasis placed on its bioelectric aspects [ 100 ]. After amputation of head and tail, the remaining portions of many worm species remember the previous orientation of head and tail, and each fragment of the worm regenerates the original head/tail orientation accordingly [ 101 – 104 ]. While much is known about the cellular mechanisms that are necessary for stem cell control during planaria regeneration, many unanswered questions remain about the mechani",
+          "score": 1,
+          "paperPath": "levin_archive\\papers\\2017_Pietak_Bioelectric_Gene_and_Reaction_Networks_Computational_Modelin.md",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1098_rsif.2017.0425::c0049",
+          "paperId": "doi:10.1098_rsif.2017.0425",
+          "paperTitle": "Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation",
+          "section": "3.2. V mem controls memory, homeostat and switch network moieties",
+          "snippet": "These results help to understand an otherwise extremely puzzling phenomenon: the ability of tissues to represent specific target morphologies for regenerative outcomes that can be edited or re-written, as has been observed in deer antlers, crab claws and planarian head–tail patterning (reviewed in [ 136 ]). They also reveal a simple network that can be exploited in synthetic biology applications for implementing state in bioengineered constructs. While set-point shifting, homeostatic state contr",
+          "score": 1,
+          "paperPath": "levin_archive\\papers\\2017_Pietak_Bioelectric_Gene_and_Reaction_Networks_Computational_Modelin.md",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1063_1.5038337::c0017",
+          "paperId": "doi:10.1063_1.5038337",
+          "paperTitle": "Perspective: The promise of multi-cellular engineered living systems",
+          "section": "III. CONTROLLING EMERGENCE",
+          "snippet": "More importantly, recent studies revealed that the dynamics of bioelectric networks process a kind of tissue memory that specifies high-level properties such as size control, organ identity, and axial polarity of the entire body plan. 47 Recent developments of pharmacological and optogenetic techniques for specific manipulation of bioelectric circuits in non-neural, somatic tissues have shown the ability to trigger appendage regeneration, reprogram gut into complete eyes, alter the number of leg",
+          "score": 1,
+          "paperPath": "levin_archive\\papers\\2018_Kamm_Perspective_the_promise_of_multi_cellular_engineered_living.md",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "query": "xenobot collective intelligence",
+      "restEquivalent": [
+        {
+          "chunkId": "doi:10.1007_s00018_023_04790_z::c0020",
+          "paperId": "doi:10.1007_s00018_023_04790_z",
+          "paperTitle": "Darwin’s agential materials: evolutionary implications of multiscale competency in developmental biology",
+          "section": "Scaling up from cellular competency to collective intelligence",
+          "snippet": "Basal cellular competencies did not disappear during the transition to multicellularity: instead, they scaled up as a collective intelligence to operate in larger and more complex problem spaces [ 13 ]. Models of mechanisms by which single-cell competencies potentiate problem-solving capacities in larger and different problem spaces include gap junctional merging of intracellular milieus and other forms of tissue-level signaling (e.g., stress propagation). This promotes sharing of chemical engra",
+          "score": 1,
+          "paperPath": "levin_archive\\papers\\2023_Levin_Darwin_s_agential_materials_evolutionary_implications_of_mul.md",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1007_s00018_023_04790_z::c0058",
+          "paperId": "doi:10.1007_s00018_023_04790_z",
+          "paperTitle": "Darwin’s agential materials: evolutionary implications of multiscale competency in developmental biology",
+          "section": "Beginner’s mind: self-organization on the fly as the origin of multiscale competency",
+          "snippet": "Successful creatures must operate with a kind of “Beginner’s Mind” with respect to the collective intelligence of morphogenesis. There is an interesting parallel here with neuroscience, in which behavior is a combination of past history and on-the-fly decision-making. Much as each organism must interpret its physical engrams in real time to select actions, morphogenesis is a dynamic process that acts by interpreting the genetic material with which it must work. For example, Xenobot cells interpr",
+          "score": 1,
+          "paperPath": "levin_archive\\papers\\2023_Levin_Darwin_s_agential_materials_evolutionary_implications_of_mul.md",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1016_j.pbiomolbio.2024.07.005::c0013",
+          "paperId": "doi:10.1016_j.pbiomolbio.2024.07.005",
+          "paperTitle": "Bioelectric pharmacology of cancer: A systematic review of ion channel drugs affecting the cancer phenotype , Progress in Biophysics and Molecular Biology , 191",
+          "section": "Bioelectric pharmacology of cancer: A systematic review of ion channel drugs affecting the cancer phenotype , Progress in Biophysics and Molecular Biology , 191",
+          "snippet": "We thank Abigail Shudofsky and Susan Lewis for assistance with the manuscript, and David Kofman for help with the literature search process. 10 Figure Legends Figure 1: bioelectric inputs to the cancer phenotype 11 (A) The ability of cells to cooperate toward large-scale endpoints of tissue and organ homeostasis requires them to communicate as a collective intelligence (Levin 2019; Levin 2021b). (B) Neurons in the brain communicate and process information via ion channel proteins in their membra",
+          "score": 0.6666666666666666,
+          "paperPath": "levin_archive\\papers\\2024_Kofman_Bioelectric_pharmacology_of_cancer_A_systematic_review_of.pdf",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1002_bies.202400196::c0000",
+          "paperId": "doi:10.1002_bies.202400196",
+          "paperTitle": "The Multiscale Wisdom of the Body: Collective Intelligence as a Tractable Interface for Next‐Generation Biomedicine",
+          "section": "Abstract",
+          "snippet": "The dominant paradigm in biomedicine focuses on genetically‐specified components of cells and their biochemical dynamics, emphasizing bottom‐up emergence of complexity. Here, I explore the biomedical implications of a complementary emerging field: diverse intelligence. Using tools from behavioral science and multiscale neuroscience, we can study development, regenerative repair, and cancer suppression as behaviors of a collective intelligence of cells navigating the spaces of possible morphologi",
+          "score": 0.6666666666666666,
+          "paperPath": "levin_archive\\papers\\2024_Levin_The_Multiscale_Wisdom_of_the_Body_Collective_Intelligence.xml",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1002_bies.202400196::c0007",
+          "paperId": "doi:10.1002_bies.202400196",
+          "paperTitle": "The Multiscale Wisdom of the Body: Collective Intelligence as a Tractable Interface for Next‐Generation Biomedicine",
+          "section": "Introduction",
+          "snippet": "While I freely make use of metaphors—perspectives on data that suggest next experiments—that have proven effective in areas such as computer and information sciences [Levin, 2022], I do not argue that living material is a computer in the sense that it uses anything like today's mainstream computer architectures, or that the typical Turing Machine model is sufficient to deal with self‐assembling, self‐modifying, multiscale goal‐driven living systems [Bongard et al., 2021]. What I do claim is that",
+          "score": 0.6666666666666666,
+          "paperPath": "levin_archive\\papers\\2024_Levin_The_Multiscale_Wisdom_of_the_Body_Collective_Intelligence.xml",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        }
+      ],
+      "mcpEquivalent": [
+        {
+          "chunkId": "doi:10.1007_s00018_023_04790_z::c0020",
+          "paperId": "doi:10.1007_s00018_023_04790_z",
+          "paperTitle": "Darwin’s agential materials: evolutionary implications of multiscale competency in developmental biology",
+          "section": "Scaling up from cellular competency to collective intelligence",
+          "snippet": "Basal cellular competencies did not disappear during the transition to multicellularity: instead, they scaled up as a collective intelligence to operate in larger and more complex problem spaces [ 13 ]. Models of mechanisms by which single-cell competencies potentiate problem-solving capacities in larger and different problem spaces include gap junctional merging of intracellular milieus and other forms of tissue-level signaling (e.g., stress propagation). This promotes sharing of chemical engra",
+          "score": 1,
+          "paperPath": "levin_archive\\papers\\2023_Levin_Darwin_s_agential_materials_evolutionary_implications_of_mul.md",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1007_s00018_023_04790_z::c0058",
+          "paperId": "doi:10.1007_s00018_023_04790_z",
+          "paperTitle": "Darwin’s agential materials: evolutionary implications of multiscale competency in developmental biology",
+          "section": "Beginner’s mind: self-organization on the fly as the origin of multiscale competency",
+          "snippet": "Successful creatures must operate with a kind of “Beginner’s Mind” with respect to the collective intelligence of morphogenesis. There is an interesting parallel here with neuroscience, in which behavior is a combination of past history and on-the-fly decision-making. Much as each organism must interpret its physical engrams in real time to select actions, morphogenesis is a dynamic process that acts by interpreting the genetic material with which it must work. For example, Xenobot cells interpr",
+          "score": 1,
+          "paperPath": "levin_archive\\papers\\2023_Levin_Darwin_s_agential_materials_evolutionary_implications_of_mul.md",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1016_j.pbiomolbio.2024.07.005::c0013",
+          "paperId": "doi:10.1016_j.pbiomolbio.2024.07.005",
+          "paperTitle": "Bioelectric pharmacology of cancer: A systematic review of ion channel drugs affecting the cancer phenotype , Progress in Biophysics and Molecular Biology , 191",
+          "section": "Bioelectric pharmacology of cancer: A systematic review of ion channel drugs affecting the cancer phenotype , Progress in Biophysics and Molecular Biology , 191",
+          "snippet": "We thank Abigail Shudofsky and Susan Lewis for assistance with the manuscript, and David Kofman for help with the literature search process. 10 Figure Legends Figure 1: bioelectric inputs to the cancer phenotype 11 (A) The ability of cells to cooperate toward large-scale endpoints of tissue and organ homeostasis requires them to communicate as a collective intelligence (Levin 2019; Levin 2021b). (B) Neurons in the brain communicate and process information via ion channel proteins in their membra",
+          "score": 0.6666666666666666,
+          "paperPath": "levin_archive\\papers\\2024_Kofman_Bioelectric_pharmacology_of_cancer_A_systematic_review_of.pdf",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1002_bies.202400196::c0000",
+          "paperId": "doi:10.1002_bies.202400196",
+          "paperTitle": "The Multiscale Wisdom of the Body: Collective Intelligence as a Tractable Interface for Next‐Generation Biomedicine",
+          "section": "Abstract",
+          "snippet": "The dominant paradigm in biomedicine focuses on genetically‐specified components of cells and their biochemical dynamics, emphasizing bottom‐up emergence of complexity. Here, I explore the biomedical implications of a complementary emerging field: diverse intelligence. Using tools from behavioral science and multiscale neuroscience, we can study development, regenerative repair, and cancer suppression as behaviors of a collective intelligence of cells navigating the spaces of possible morphologi",
+          "score": 0.6666666666666666,
+          "paperPath": "levin_archive\\papers\\2024_Levin_The_Multiscale_Wisdom_of_the_Body_Collective_Intelligence.xml",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1002_bies.202400196::c0007",
+          "paperId": "doi:10.1002_bies.202400196",
+          "paperTitle": "The Multiscale Wisdom of the Body: Collective Intelligence as a Tractable Interface for Next‐Generation Biomedicine",
+          "section": "Introduction",
+          "snippet": "While I freely make use of metaphors—perspectives on data that suggest next experiments—that have proven effective in areas such as computer and information sciences [Levin, 2022], I do not argue that living material is a computer in the sense that it uses anything like today's mainstream computer architectures, or that the typical Turing Machine model is sufficient to deal with self‐assembling, self‐modifying, multiscale goal‐driven living systems [Bongard et al., 2021]. What I do claim is that",
+          "score": 0.6666666666666666,
+          "paperPath": "levin_archive\\papers\\2024_Levin_The_Multiscale_Wisdom_of_the_Body_Collective_Intelligence.xml",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "query": "predictive processing embodied cognition",
+      "restEquivalent": [
+        {
+          "chunkId": "doi:10.1098_rsta.2025.0082::c0023",
+          "paperId": "doi:10.1098_rsta.2025.0082",
+          "paperTitle": "Brains and where else? Mapping theories of consciousness to unconventional embodiments",
+          "section": "Brains and where else? Mapping theories of consciousness to unconventional embodiments",
+          "snippet": "terminal product of complex, quantum computations performed by oscillating electromagnetic dipoles as qubits that undergo state reduction with a definite outcome Predictive processing Original formulation Perception depends on predictive inference of the causes of sensory signals; provides a framework for systematically mapping neural mechanisms to aspects of consciousness [157-160] Substitutions sensory  inputs neural  internal/processor Expanded aneurocentric formulation Consciousness arises",
+          "score": 0.75,
+          "paperPath": "levin_archive\\papers\\2026_Rouleau_Brains_and_where_else_Mapping_theories_of_consciousness.pdf",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1111_tops.12717::c0052",
+          "paperId": "doi:10.1111_tops.12717",
+          "paperTitle": "Nested Selves: Self-Organization and Shared Markov Blankets in Prenatal Development in Humans , Topics in Cognitive Science , in press",
+          "section": "Nested Selves: Self-Organization and Shared Markov Blankets in Prenatal Development in Humans , Topics in Cognitive Science , in press",
+          "snippet": "Glass, L. (2005). Multistable spatiotemporal patterns of cardiac activity. Proceedings of the National Academy of Sciences of USA ,102, 10409–10410. Gregory, R. L. (1968). Perceptual illusions and brain models. Proceedings of the Royal Society of London. Series B: Biological Sciences ,171(1024), 279–296. Gregory, R. L. (1980). Perceptions as hypotheses. Philosophical Transactions of the Royal Society of London Series B-Biological Sciences ,290(1038), 181–197. Haken, H. (1983). Synergetics: An In",
+          "score": 0.75,
+          "paperPath": "levin_archive\\papers\\2023_Ciaunica_Nested_Selves_Self_Organization_and_Shared_Markov_Blankets.pdf",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.3389_fnint.2023.1057622_full::c0004",
+          "paperId": "doi:10.3389_fnint.2023.1057622_full",
+          "paperTitle": "The brain is not mental! coupling neuronal and immune cellular processing in human organisms",
+          "section": "1. Introduction",
+          "snippet": "Similarly, the field of cognitive neuroscience focuses on how the brain receives and process the information in a such a way to result in adaptive behavior. The embodied cognition paradigm has been heralded as an alternative to the mainstream cognitive science Varela et al., 1991. A central tenet of this approach is that the mechanisms of cognition have evolved to assist biological organisms in their adaptive interactions with the environment Maturana and Varela, 1980. Cognition is thus first an",
+          "score": 0.75,
+          "paperPath": "levin_archive\\papers\\2023_Ciaunica_The_Brain_is_not_Mental_Coupling_Neuronal_and.md",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.3389_fnint.2023.1057622_full::c0007",
+          "paperId": "doi:10.3389_fnint.2023.1057622_full",
+          "paperTitle": "The brain is not mental! coupling neuronal and immune cellular processing in human organisms",
+          "section": "1. Introduction",
+          "snippet": "Self-organizing autonomous systems are organizationally closed such that the network of processes is recursively dependent on each other in the generation and realization of the processes themselves Rosen, 2005. Moreover, they constitute the system as “unity recognizable in the space (domain) in which the processes exist” Varela, 1979 :55. Self-organization in living systems must feature the emergence of boundaries that define an internal space – the boundaries of the Self Levin, 2021a, while ke",
+          "score": 0.75,
+          "paperPath": "levin_archive\\papers\\2023_Ciaunica_The_Brain_is_not_Mental_Coupling_Neuronal_and.md",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.3389_fnint.2023.1057622_full::c0044",
+          "paperId": "doi:10.3389_fnint.2023.1057622_full",
+          "paperTitle": "The brain is not mental! coupling neuronal and immune cellular processing in human organisms",
+          "section": "7. Conclusion and future prospects",
+          "snippet": "This paper proposed a shift in perspective from neuronal to cellular (i.e., immune) processing as an essential step to understand the fundamental nature of human mental processes and cognition. This approach is in line with previous seminal embodied cognition views reframing cognition to reflect its fundamental biological organismic basis Maturana and Varela, 1980 Lyon et al., 2021. The embodied and enactive approaches seminally claim that cognition (brain processes) necessarily requires interac",
+          "score": 0.75,
+          "paperPath": "levin_archive\\papers\\2023_Ciaunica_The_Brain_is_not_Mental_Coupling_Neuronal_and.md",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        }
+      ],
+      "mcpEquivalent": [
+        {
+          "chunkId": "doi:10.1098_rsta.2025.0082::c0023",
+          "paperId": "doi:10.1098_rsta.2025.0082",
+          "paperTitle": "Brains and where else? Mapping theories of consciousness to unconventional embodiments",
+          "section": "Brains and where else? Mapping theories of consciousness to unconventional embodiments",
+          "snippet": "terminal product of complex, quantum computations performed by oscillating electromagnetic dipoles as qubits that undergo state reduction with a definite outcome Predictive processing Original formulation Perception depends on predictive inference of the causes of sensory signals; provides a framework for systematically mapping neural mechanisms to aspects of consciousness [157-160] Substitutions sensory  inputs neural  internal/processor Expanded aneurocentric formulation Consciousness arises",
+          "score": 0.75,
+          "paperPath": "levin_archive\\papers\\2026_Rouleau_Brains_and_where_else_Mapping_theories_of_consciousness.pdf",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.1111_tops.12717::c0052",
+          "paperId": "doi:10.1111_tops.12717",
+          "paperTitle": "Nested Selves: Self-Organization and Shared Markov Blankets in Prenatal Development in Humans , Topics in Cognitive Science , in press",
+          "section": "Nested Selves: Self-Organization and Shared Markov Blankets in Prenatal Development in Humans , Topics in Cognitive Science , in press",
+          "snippet": "Glass, L. (2005). Multistable spatiotemporal patterns of cardiac activity. Proceedings of the National Academy of Sciences of USA ,102, 10409–10410. Gregory, R. L. (1968). Perceptual illusions and brain models. Proceedings of the Royal Society of London. Series B: Biological Sciences ,171(1024), 279–296. Gregory, R. L. (1980). Perceptions as hypotheses. Philosophical Transactions of the Royal Society of London Series B-Biological Sciences ,290(1038), 181–197. Haken, H. (1983). Synergetics: An In",
+          "score": 0.75,
+          "paperPath": "levin_archive\\papers\\2023_Ciaunica_Nested_Selves_Self_Organization_and_Shared_Markov_Blankets.pdf",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.3389_fnint.2023.1057622_full::c0004",
+          "paperId": "doi:10.3389_fnint.2023.1057622_full",
+          "paperTitle": "The brain is not mental! coupling neuronal and immune cellular processing in human organisms",
+          "section": "1. Introduction",
+          "snippet": "Similarly, the field of cognitive neuroscience focuses on how the brain receives and process the information in a such a way to result in adaptive behavior. The embodied cognition paradigm has been heralded as an alternative to the mainstream cognitive science Varela et al., 1991. A central tenet of this approach is that the mechanisms of cognition have evolved to assist biological organisms in their adaptive interactions with the environment Maturana and Varela, 1980. Cognition is thus first an",
+          "score": 0.75,
+          "paperPath": "levin_archive\\papers\\2023_Ciaunica_The_Brain_is_not_Mental_Coupling_Neuronal_and.md",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.3389_fnint.2023.1057622_full::c0007",
+          "paperId": "doi:10.3389_fnint.2023.1057622_full",
+          "paperTitle": "The brain is not mental! coupling neuronal and immune cellular processing in human organisms",
+          "section": "1. Introduction",
+          "snippet": "Self-organizing autonomous systems are organizationally closed such that the network of processes is recursively dependent on each other in the generation and realization of the processes themselves Rosen, 2005. Moreover, they constitute the system as “unity recognizable in the space (domain) in which the processes exist” Varela, 1979 :55. Self-organization in living systems must feature the emergence of boundaries that define an internal space – the boundaries of the Self Levin, 2021a, while ke",
+          "score": 0.75,
+          "paperPath": "levin_archive\\papers\\2023_Ciaunica_The_Brain_is_not_Mental_Coupling_Neuronal_and.md",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        },
+        {
+          "chunkId": "doi:10.3389_fnint.2023.1057622_full::c0044",
+          "paperId": "doi:10.3389_fnint.2023.1057622_full",
+          "paperTitle": "The brain is not mental! coupling neuronal and immune cellular processing in human organisms",
+          "section": "7. Conclusion and future prospects",
+          "snippet": "This paper proposed a shift in perspective from neuronal to cellular (i.e., immune) processing as an essential step to understand the fundamental nature of human mental processes and cognition. This approach is in line with previous seminal embodied cognition views reframing cognition to reflect its fundamental biological organismic basis Maturana and Varela, 1980 Lyon et al., 2021. The embodied and enactive approaches seminally claim that cognition (brain processes) necessarily requires interac",
+          "score": 0.75,
+          "paperPath": "levin_archive\\papers\\2023_Ciaunica_The_Brain_is_not_Mental_Coupling_Neuronal_and.md",
+          "prefetch": {
+            "up": [],
+            "down": [],
+            "citations": []
+          }
+        }
+      ]
+    }
+  ]
+}

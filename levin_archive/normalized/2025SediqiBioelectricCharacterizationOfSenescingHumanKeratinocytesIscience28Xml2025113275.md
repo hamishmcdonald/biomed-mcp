@@ -175,148 +175,133 @@ All data are reported as mean ± standard error of the difference (SED) unless o
 
 ## Bibliography
 
-- {{cite key="bib1" doi="10.1038/s43587-022-00252-6" pmid="37117782" label="1" text="Cohen et al., 2022"}}
-- {{cite key="bib2" doi="10.1016/j.arr.2024.102310" pmid="38636560" label="2" text="Pio-Lopez et al., 2024"}}
-- {{cite key="bib3" doi="10.1016/j.mrrev.2011.05.001" pmid="21600302" label="3" text="Freitas et al., 2011"}}
-- {{cite key="bib4" doi="10.1038/s43587-021-00150-3" pmid="36846190" label="4" text="Gladyshev et al., 2021"}}
-- {{cite key="bib5" doi="10.1016/j.cub.2011.07.020" pmid="21959160" label="5" text="Kirkwood et al., 2011"}}
-- {{cite key="bib6" doi="10.2174/1874609812666191014111422" pmid="31660847" label="6" text="Trubitsyn, 2020"}}
-- {{cite key="bib7" doi="10.1021/acschemneuro.3c00532" pmid="38214973" label="7" text="Tenchov et al., 2024"}}
-- {{cite key="bib8" doi="10.1038/s43587-023-00527-6" pmid="38102202" label="8" text="Lu et al., 2023"}}
-- {{cite key="bib9" doi="10.1016/S0065-230X(06)98004-X" pmid="17433909" label="9" text="Rubin, 2007"}}
-- {{cite key="bib10" doi="10.1002/bies.20403" pmid="16615084" label="10" text="Rubin, 2006"}}
-- {{cite key="bib11" doi="10.1073/pnas.91.3.1039" pmid="8302828" label="11" text="Rubin, 1994"}}
-- {{cite key="bib12" doi="10.1073/pnas.91.2.599" pmid="8290570" label="12" text="Chow et al., 1994"}}
-- {{cite key="bib13" doi="10.1073/pnas.90.22.10715" pmid="8248164" label="13" text="Rubin, 1993"}}
-- {{cite key="bib14" doi="10.3390/e24060819" pmid="35741540" label="14" text="Fields et al., 2022"}}
-- {{cite key="bib15" doi="10.1039/c5ib00221d" pmid="26571046" label="15" text="Pezzulo et al., 2015"}}
-- {{cite key="bib16" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="16" text="Levin, 2021"}}
-- {{cite key="bib17" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="17" text="Bates, 2015"}}
-- {{cite key="bib18" doi="10.1242/dev.180794" pmid="33999994" label="18" text="Harris, 2021"}}
-- {{cite key="bib19" doi="10.1007/s12015-009-9080-2" pmid="19562527" label="19" text="Sundelacruz et al., 2009"}}
-- {{cite key="bib20" doi="10.4161/cc.8.21.9888" pmid="19823012" label="20" text="Blackiston et al., 2009"}}
-- {{cite key="bib21" doi="10.1002/reg2.48" pmid="27499876" label="21" text="Pai et al., 2016"}}
-- {{cite key="bib22" doi="10.1007/s00232-005-0780-5" pmid="16362503" label="22" text="Lang et al., 2005"}}
-- {{cite key="bib23" doi="10.1098/rstb.2013.0102" pmid="24493750" label="23" text="Schwab et al., 2014"}}
-- {{cite key="bib24" doi="10.3390/ijms222413615" pmid="34948411" label="24" text="Chen et al., 2021"}}
-- {{cite key="bib25" doi="10.1038/nn.3744" pmid="24952642" label="25" text="Li et al., 2014"}}
-- {{cite key="bib26" doi="10.1242/jcs.114959" pmid="23077175" label="26" text="Galva et al., 2012"}}
-- {{cite key="bib27" doi="10.1371/journal.pone.0019257" pmid="21559285" label="27" text="Chen et al., 2011"}}
-- {{cite key="bib28" doi="10.1152/physrev.2001.81.1.1" pmid="11152752" label="28" text="Mazzanti et al., 2001"}}
-- {{cite key="bib29" doi="10.1002/dneu.22405" pmid="27265625" label="29" text="Mathews et al., 2017"}}
-- {{cite key="bib30" doi="10.3760/cma.j.issn.1008-1275.2010.01.011" pmid="20109370" label="30" text="Wang et al., 2010"}}
-- {{cite key="bib31" doi="10.1016/j.semcdb.2008.12.009" pmid="19146969" label="31" text="Zhao, 2009"}}
-- {{cite key="bib32" doi="10.3389/fcell.2022.772230" pmid="35237593" label="32" text="George et al., 2022"}}
-- {{cite key="bib33" doi="10.1091/mbc.E13-12-0708" pmid="25425556" label="33" text="Levin, 2014"}}
-- {{cite key="bib34" doi="10.1016/j.biosystems.2017.08.009" pmid="28855098" label="34" text="Levin et al., 2018"}}
-- {{cite key="bib35" doi="10.1111/wrr.13032" pmid="35662339" label="35" text="Pai et al., 2022"}}
-- {{cite key="bib36" doi="10.1038/s41467-018-03334-5" pmid="29519998" label="36" text="Pai et al., 2018"}}
-- {{cite key="bib37" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="37" text="Pai et al., 2015"}}
-- {{cite key="bib38" doi="10.1387/ijdb.150197ml" pmid="26198142" label="38" text="Pai et al., 2015"}}
-- {{cite key="bib39" doi="10.1073/pnas.93.5.1825" pmid="8700843" label="39" text="Rubin et al., 1996"}}
-- {{cite key="bib40" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" label="40" text="Lobikin et al., 2012"}}
-- {{cite key="bib41" doi="10.4172/2324-9110.S1-002" pmid="25525610" label="41" text="Chernet et al., 2013"}}
-- {{cite key="bib42" doi="10.1242/dmm.010835" pmid="23471912" label="42" text="Chernet et al., 2013"}}
-- {{cite key="bib43" doi="10.1152/physrev.00044.2016" pmid="29412049" label="43" text="Prevarskaya et al., 2018"}}
-- {{cite key="bib44" doi="10.1089/bioe.2022.0034" label="44" text="Foust et al., 2023"}}
-- {{cite key="bib45" doi="10.1089/bioe.2019.0013" pmid="32292893" label="45" text="Payne et al., 2019"}}
-- {{cite key="bib46" doi="10.1016/j.isci.2019.11.023" pmid="31837520" label="46" text="Levin et al., 2019"}}
-- {{cite key="bib47" doi="10.1016/j.ydbio.2017.08.032" pmid="29291972" label="47" text="McLaughlin et al., 2018"}}
-- {{cite key="bib48" doi="10.1002/jcp.26120" pmid="28776687" label="48" text="Pchelintseva et al., 2018"}}
-- {{cite key="bib49" doi="10.1089/ten.tea.2012.0425.rev" pmid="23738690" label="49" text="Sundelacruz et al., 2013"}}
-- {{cite key="bib50" doi="10.1089/bioe.2018.0005" pmid="32292891" label="50" text="Sundelacruz et al., 2019"}}
-- {{cite key="bib51" doi="10.1038/srep18279" pmid="26658512" label="51" text="Sundelacruz et al., 2015"}}
-- {{cite key="bib52" doi="10.1038/sj.cdd.4400773" pmid="11313704" label="52" text="Bhuyan et al., 2001"}}
-- {{cite key="bib53" doi="10.1152/ajpcell.1995.268.4.C799" pmid="7733230" label="53" text="Nelson et al., 1995"}}
-- {{cite key="bib54" doi="10.1038/s42003-021-02675-0" pmid="34620975" label="54" text="Rühl et al., 2021"}}
-- {{cite key="bib55" doi="10.1007/978-1-0716-3577-3_6" pmid="38060181" label="55" text="McMillen et al., 2024"}}
-- {{cite key="bib56" doi="10.1016/bs.mie.2020.04.028" pmid="32560798" label="56" text="Kirk et al., 2020"}}
-- {{cite key="bib57" doi="10.3390/ijms24054421" pmid="36901851" label="57" text="Li et al., 2023"}}
-- {{cite key="bib58" doi="10.1038/s41413-022-00204-1" pmid="35256591" label="58" text="Chen et al., 2022"}}
-- {{cite key="bib59" doi="10.1111/acel.12736" pmid="29446526" label="59" text="Warnier et al., 2018"}}
-- {{cite key="bib60" doi="10.1016/j.gde.2019.06.014" pmid="31442749" label="60" text="Whited et al., 2019"}}
-- {{cite key="bib61" doi="10.1002/dvdy.22685" pmid="21761475" label="61" text="Vandenberg et al., 2011"}}
-- {{cite key="bib62" doi="10.1016/j.pharmthera.2023.108560" pmid="37952903" label="62" text="Park et al., 2023"}}
-- {{cite key="bib63" label="63" text="63"}}
-- {{cite key="bib64" doi="10.1046/j.1523-1747.2002.19634.x" pmid="12518790" label="64" text="Eckert et al., 2002"}}
-- {{cite key="bib65" doi="10.1016/j.exger.2019.110780" pmid="31794850" label="65" text="Gruber et al., 2020"}}
-- {{cite key="bib66" doi="10.1021/jacs.5b06644" pmid="26237573" label="66" text="Huang et al., 2015"}}
-- {{cite key="bib67" doi="10.3389/fnins.2021.643859" pmid="34054405" label="67" text="Walker et al., 2021"}}
-- {{cite key="bib68" doi="10.1007/978-1-0716-3577-3_6" pmid="38060181" label="68" text="McMillen et al., 2024"}}
-- {{cite key="bib69" doi="10.7554/eLife.44522" pmid="31545164" label="69" text="Lazzari-Dean et al., 2019"}}
-- {{cite key="bib70" doi="10.1021/acs.accounts.9b00514" pmid="31834772" label="70" text="Liu et al., 2020"}}
-- {{cite key="bib71" doi="10.1158/1541-7786.MCR-13-0350" pmid="24136988" label="71" text="LaPak et al., 2014"}}
-- {{cite key="bib72" doi="10.3389/fragi.2023.1129107" pmid="36873743" label="72" text="Hartmann et al., 2023"}}
-- {{cite key="bib73" doi="10.1038/s41418-023-01197-y" pmid="37596440" label="73" text="Shaban et al., 2025"}}
-- {{cite key="bib74" doi="10.1371/journal.pone.0185292" pmid="29023511" label="74" text="Sosnik et al., 2017"}}
-- {{cite key="bib75" doi="10.1016/j.medengphy.2013.09.006" pmid="24099693" label="75" text="Irianto et al., 2014"}}
-- {{cite key="bib76" doi="10.1007/978-1-62703-239-1_12" pmid="23296659" label="76" text="Aird et al., 2013"}}
-- {{cite key="bib77" doi="10.1371/journal.pbio.3000599" pmid="31945054" label="77" text="Basisty et al., 2020"}}
-- {{cite key="bib78" doi="10.1007/s10555-024-10195-6" pmid="38976181" label="78" text="Djamgoz, 2024"}}
-- {{cite key="bib79" doi="10.1016/j.tips.2024.03.001" pmid="38641490" label="79" text="Balasubramanian et al., 2024"}}
-- {{cite key="bib80" doi="10.1016/j.isci.2018.12.003" pmid="30590250" label="80" text="Churchill et al., 2019"}}
-- {{cite key="bib81" doi="10.1002/jcp.21026" pmid="17301957" label="81" text="Cao et al., 2007"}}
-- {{cite key="bib82" doi="10.1186/s12861-019-0192-x" pmid="31226923" label="82" text="Weiß et al., 2019"}}
-- {{cite key="bib83" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" label="83" text="Durant et al., 2017"}}
-- {{cite key="bib84" doi="10.1093/bioinformatics/btx351" pmid="28575207" label="84" text="Schmal et al., 2017"}}
-- {{cite key="bib85" doi="10.1016/j.cell.2008.03.039" pmid="18555778" label="85" text="Kuilman et al., 2008"}}
-- {{cite key="bib86" doi="10.1146/annurev-pathol-121808-102144" pmid="20078217" label="86" text="Coppé et al., 2010"}}
-- {{cite key="bib87" doi="10.3390/cells11071180" pmid="35406743" label="87" text="Venkatachalam, 2022"}}
-- {{cite key="bib88" doi="10.1038/ncb2784" pmid="23770676" label="88" text="Acosta et al., 2013"}}
-- {{cite key="bib89" doi="10.1113/jphysiol.2014.271940" pmid="24882814" label="89" text="Levin, 2014"}}
-- {{cite key="bib90" doi="10.1038/nrg.2018.9" pmid="29479084" label="90" text="Ge et al., 2018"}}
-- {{cite key="bib91" doi="10.1111/acel.14358" pmid="39370688" label="91" text="Yu et al., 2025"}}
-- {{cite key="bib92" doi="10.1111/acel.12632" pmid="28699239" label="92" text="Wiley et al., 2017"}}
-- {{cite key="bib93" doi="10.1083/jcb.201610113" pmid="28566325" label="93" text="Carroll et al., 2017"}}
-- {{cite key="bib94" doi="10.1002/jcp.1041500311" pmid="1537881" label="94" text="Matsuda et al., 1992"}}
-- {{cite key="bib95" doi="10.1111/acel.12950" pmid="30907060" label="95" text="Palmer et al., 2019"}}
-- {{cite key="bib96" doi="10.3390/ijms231911845" pmid="36233146" label="96" text="Marrella et al., 2022"}}
-- {{cite key="bib97" doi="10.1079/NRR200252" pmid="19079937" label="97" text="Dardevet et al., 2003"}}
-- {{cite key="bib98" doi="10.3389/fnins.2022.1086168" pmid="36523429" label="98" text="Qiu et al., 2022"}}
-- {{cite key="bib99" doi="10.1186/s12861-020-00220-6" pmid="32635900" label="99" text="Schotthöfer et al., 2020"}}
-- {{cite key="bib100" doi="10.1186/s12861-019-0203-y" pmid="31718540" label="100" text="Weiß et al., 2019"}}
-- {{cite key="bib101" doi="10.1093/icb/21.3.675" label="101" text="Telfer et al., 1981"}}
-- {{cite key="bib102" doi="10.1038/286084a0" pmid="7393329" label="102" text="Woodruff et al., 1980"}}
-- {{cite key="bib103" doi="10.1073/pnas.76.3.1328" pmid="16592630" label="103" text="Jaffe et al., 1979"}}
-- {{cite key="bib104" doi="10.1111/j.1749-6632.1974.tb26807.x" pmid="4531271" label="104" text="Woodruff et al., 1974"}}
-- {{cite key="bib105" doi="10.1021/acsomega.8b01514" pmid="30411043" label="105" text="Cervera et al., 2018"}}
-- {{cite key="bib106" doi="10.1016/j.pbiomolbio.2019.06.004" pmid="31255702" label="106" text="Cervera et al., 2019"}}
-- {{cite key="bib107" doi="10.1021/acs.jpcb.9b01717" pmid="31003574" label="107" text="Cervera et al., 2019"}}
-- {{cite key="bib108" doi="10.1098/rsif.2017.0425" pmid="28954851" label="108" text="Pietak et al., 2017"}}
-- {{cite key="bib109" doi="10.3389/fbioe.2016.00055" pmid="27458581" label="109" text="Pietak et al., 2016"}}
-- {{cite key="bib110" doi="10.3390/cancers14061499" pmid="35326650" label="110" text="Mathews et al., 2022"}}
-- {{cite key="bib111" pmid="2547520" label="111" text="Stevenson et al., 1989"}}
-- {{cite key="bib112" doi="10.1089/bioe.2019.0034" pmid="34476377" label="112" text="Srivastava et al., 2021"}}
-- {{cite key="bib113" doi="10.4049/jimmunol.1102048" pmid="21930960" label="113" text="Rider et al., 2011"}}
-- {{cite key="bib114" doi="10.15252/emmm.202115653" pmid="35785521" label="114" text="Paldor et al., 2022"}}
-- {{cite key="bib115" doi="10.1006/excr.1994.1246" pmid="8082719" label="115" text="Xie et al., 1994"}}
-- {{cite key="bib116" doi="10.1038/s41580-020-00314-w" pmid="33328614" label="116" text="Di Micco et al., 2021"}}
-- {{cite key="bib117" doi="10.1111/joim.13141" pmid="32686219" label="117" text="Kirkland et al., 2020"}}
-- {{cite key="bib118" doi="10.1242/dev.073759" pmid="22159581" label="118" text="Pai et al., 2012"}}
-- {{cite key="bib119" doi="10.18632/oncotarget.1935" pmid="24830454" label="119" text="Chernet et al., 2014"}}
-- {{cite key="bib120" doi="10.1101/cshperspect.a015370" pmid="25561721" label="120" text="Rittié et al., 2015"}}
-- {{cite key="bib121" doi="10.15252/embj.2019101982" pmid="31633821" label="121" text="Victorelli et al., 2019"}}
-- {{cite key="bib122" doi="10.3390/bioengineering10060711" pmid="37370642" label="122" text="Evans et al., 2023"}}
-- {{cite key="bib123" doi="10.1016/j.pbiomolbio.2024.07.005" pmid="38971325" label="123" text="Kofman et al., 2024"}}
-- {{cite key="bib124" doi="10.2174/1381612823666170530105837" pmid="28554310" label="124" text="Tuszynski et al., 2017"}}
-- {{cite key="bib125" doi="10.1016/j.bbamem.2015.03.034" pmid="25843679" label="125" text="Kale et al., 2015"}}
-- {{cite key="bib126" doi="10.1371/journal.pone.0298286" pmid="38743674" label="126" text="Marquez et al., 2024"}}
-- {{cite key="bib127" doi="10.1007/s44174-024-00209-w" pmid="40717782" label="127" text="Dechiraju et al., 2025"}}
-- {{cite key="bib128" doi="10.1111/wrr.13191" pmid="38794912" label="128" text="Asefifeyzabadi et al., 2024"}}
-- {{cite key="bib130" doi="10.1371/journal.pone.0017636" pmid="21407812" label="129" text="Rutledge, 2011"}}
-- {{cite key="bib129" doi="10.3390/biom13020362" pmid="36830731" label="130" text="Krzystyniak et al., 2023"}}
-- {{cite key="bib6" doi="10.2174/1874609812666191014111422" pmid="31660847" label="6" text="Trubitsyn et al., 2020"}}
-- {{cite key="bib9" doi="10.1016/S0065-230X(06)98004-X" pmid="17433909" label="9" text="Rubin et al., 2007"}}
-- {{cite key="bib10" doi="10.1002/bies.20403" pmid="16615084" label="10" text="Rubin et al., 2006"}}
-- {{cite key="bib11" doi="10.1073/pnas.91.3.1039" pmid="8302828" label="11" text="Rubin et al., 1994"}}
-- {{cite key="bib13" doi="10.1073/pnas.90.22.10715" pmid="8248164" label="13" text="Rubin et al., 1993"}}
-- {{cite key="bib16" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="16" text="Levin et al., 2021"}}
-- {{cite key="bib17" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="17" text="Bates et al., 2015"}}
-- {{cite key="bib18" doi="10.1242/dev.180794" pmid="33999994" label="18" text="Harris et al., 2021"}}
-- {{cite key="bib31" doi="10.1016/j.semcdb.2008.12.009" pmid="19146969" label="31" text="Zhao et al., 2009"}}
-- {{cite key="bib33" doi="10.1091/mbc.E13-12-0708" pmid="25425556" label="33" text="Levin et al., 2014"}}
-- {{cite key="bib78" doi="10.1007/s10555-024-10195-6" pmid="38976181" label="78" text="Djamgoz et al., 2024"}}
-- {{cite key="bib87" doi="10.3390/cells11071180" pmid="35406743" label="87" text="Venkatachalam et al., 2022"}}
-- {{cite key="bib89" doi="10.1113/jphysiol.2014.271940" pmid="24882814" label="89" text="Levin et al., 2014"}}
-- {{cite key="bib116" doi="10.1038/s41580-020-00314-w" pmid="33328614" label="116" text="Di et al., 2021"}}
-- {{cite key="bib130" doi="10.1371/journal.pone.0017636" pmid="21407812" label="129" text="Rutledge et al., 2011"}}
+- {{cite key="bib1" doi="10.1038/s43587-022-00252-6" pmid="37117782" label="1" text="Cohen et al., 2022"}} Cohen, Ferrucci, Fülöp et al. (2022). A complex systems approach to aging biology Nat. Aging
+- {{cite key="bib2" doi="10.1016/j.arr.2024.102310" pmid="38636560" label="2" text="Pio-Lopez et al., 2024"}} Pio-Lopez, Levin (2024). Aging as a loss of morphostatic information: A developmental bioelectricity perspective Ageing Res. Rev.
+- {{cite key="bib3" doi="10.1016/j.mrrev.2011.05.001" pmid="21600302" label="3" text="Freitas et al., 2011"}} Freitas, de Magalhães (2011). A review and appraisal of the DNA damage theory of ageing Mutat. Res.
+- {{cite key="bib4" doi="10.1038/s43587-021-00150-3" pmid="36846190" label="4" text="Gladyshev et al., 2021"}} Gladyshev, Kritchevsky, Clarke et al. (2021). Molecular Damage in Aging Nat. Aging
+- {{cite key="bib5" doi="10.1016/j.cub.2011.07.020" pmid="21959160" label="5" text="Kirkwood et al., 2011"}} Kirkwood, Melov (2011). On the programmed/non-programmed nature of ageing within the life history Curr. Biol.
+- {{cite key="bib6" doi="10.2174/1874609812666191014111422" pmid="31660847" label="6" text="Trubitsyn et al., 2020"}} Trubitsyn (2020). The Mechanism of Programmed Aging: The Way to Create a Real Remedy for Senescence Curr. Aging Sci.
+- {{cite key="bib7" doi="10.1021/acschemneuro.3c00532" pmid="38214973" label="7" text="Tenchov et al., 2024"}} Tenchov, Sasso, Wang et al. (2024). Antiaging Strategies and Remedies: A Landscape of Research Progress and Promise ACS Chem. Neurosci.
+- {{cite key="bib8" doi="10.1038/s43587-023-00527-6" pmid="38102202" label="8" text="Lu et al., 2023"}} Lu, Tian, Sinclair (2023). The Information Theory of Aging Nat. Aging
+- {{cite key="bib9" doi="10.1016/S0065-230X(06)98004-X" pmid="17433909" label="9" text="Rubin et al., 2007"}} Rubin (2007). Ordered heterogeneity and its decline in cancer and aging Adv. Cancer Res.
+- {{cite key="bib10" doi="10.1002/bies.20403" pmid="16615084" label="10" text="Rubin et al., 2006"}} Rubin (2006). What keeps cells in tissues behaving normally in the face of myriad mutations? Bioessays
+- {{cite key="bib11" doi="10.1073/pnas.91.3.1039" pmid="8302828" label="11" text="Rubin et al., 1994"}} Rubin (1994). Cellular epigenetics: control of the size, shape, and spatial distribution of transformed foci by interactions between the transformed and nontransformed cells Proc. Natl. Acad. Sci. USA
+- {{cite key="bib12" doi="10.1073/pnas.91.2.599" pmid="8290570" label="12" text="Chow et al., 1994"}} Chow, Yao, Rubin (1994). Cellular epigenetics: topochronology of progressive "spontaneous" transformation of cells under growth constraint Proc. Natl. Acad. Sci. USA
+- {{cite key="bib13" doi="10.1073/pnas.90.22.10715" pmid="8248164" label="13" text="Rubin et al., 1993"}} Rubin (1993). Cellular epigenetics: effects of passage history on competence of cells for "spontaneous" transformation Proc. Natl. Acad. Sci. USA
+- {{cite key="bib14" doi="10.3390/e24060819" pmid="35741540" label="14" text="Fields et al., 2022"}} Fields, Levin (2022). Competency in Navigating Arbitrary Spaces as an Invariant for Analyzing Cognition in Diverse Embodiments Entropy
+- {{cite key="bib15" doi="10.1039/c5ib00221d" pmid="26571046" label="15" text="Pezzulo et al., 2015"}} Pezzulo, Levin (2015). Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs Integr. Biol.
+- {{cite key="bib16" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="16" text="Levin et al., 2021"}} Levin (2021). Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer Cell
+- {{cite key="bib17" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="17" text="Bates et al., 2015"}} Bates (2015). Ion channels in development and cancer Annu. Rev. Cell Dev. Biol.
+- {{cite key="bib18" doi="10.1242/dev.180794" pmid="33999994" label="18" text="Harris et al., 2021"}} Harris (2021). Bioelectric signaling as a unique regulator of development and regeneration Development
+- {{cite key="bib19" doi="10.1007/s12015-009-9080-2" pmid="19562527" label="19" text="Sundelacruz et al., 2009"}} Sundelacruz, Levin, Kaplan (2009). Role of membrane potential in the regulation of cell proliferation and differentiation Stem Cell Rev. Rep.
+- {{cite key="bib20" doi="10.4161/cc.8.21.9888" pmid="19823012" label="20" text="Blackiston et al., 2009"}} Blackiston, McLaughlin, Levin (2009). Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle Cell Cycle
+- {{cite key="bib21" doi="10.1002/reg2.48" pmid="27499876" label="21" text="Pai et al., 2016"}} Pai, Martyniuk, Echeverri et al. (2016). Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation Regeneration
+- {{cite key="bib22" doi="10.1007/s00232-005-0780-5" pmid="16362503" label="22" text="Lang et al., 2005"}} Lang, Föller, Lang et al. (2005). Ion channels in cell proliferation and apoptotic cell death J. Membr. Biol.
+- {{cite key="bib23" doi="10.1098/rstb.2013.0102" pmid="24493750" label="23" text="Schwab et al., 2014"}} Schwab, Stock (2014). Ion channels and transporters in tumour cell migration and invasion Philos. Trans. R. Soc. Lond. B Biol. Sci.
+- {{cite key="bib24" doi="10.3390/ijms222413615" pmid="34948411" label="24" text="Chen et al., 2021"}} Chen, Hassani Nia, Stauber (2021). Ion Channels and Transporters in Muscle Cell Differentiation Int. J. Mol. Sci.
+- {{cite key="bib25" doi="10.1038/nn.3744" pmid="24952642" label="25" text="Li et al., 2014"}} Li, Jie, Huang et al. (2014). Nuclear BK channels regulate gene expression via the control of nuclear calcium signaling Nat. Neurosci.
+- {{cite key="bib26" doi="10.1242/jcs.114959" pmid="23077175" label="26" text="Galva et al., 2012"}} Galva, Artigas, Gatto (2012). Nuclear Na+/K+-ATPase plays an active role in nucleoplasmic Ca2+ homeostasis J. Cell Sci.
+- {{cite key="bib27" doi="10.1371/journal.pone.0019257" pmid="21559285" label="27" text="Chen et al., 2011"}} Chen, Sánchez, Rubio et al. (2011). Functional K(v)10.1 channels localize to the inner nuclear membrane PLoS One
+- {{cite key="bib28" doi="10.1152/physrev.2001.81.1.1" pmid="11152752" label="28" text="Mazzanti et al., 2001"}} Mazzanti, Bustamante, Oberleithner (2001). Electrical dimension of the nuclear envelope Physiol. Rev.
+- {{cite key="bib29" doi="10.1002/dneu.22405" pmid="27265625" label="29" text="Mathews et al., 2017"}} Mathews, Levin (2017). Gap junctional signaling in pattern regulation: Physiological network connectivity instructs growth and form Dev. Neurobiol.
+- {{cite key="bib30" doi="10.3760/cma.j.issn.1008-1275.2010.01.011" pmid="20109370" label="30" text="Wang et al., 2010"}} Wang, Zhao (2010). Regulation of tissue repair and regeneration by electric fields Chin. J. Traumatol.
+- {{cite key="bib31" doi="10.1016/j.semcdb.2008.12.009" pmid="19146969" label="31" text="Zhao et al., 2009"}} Zhao (2009). Electrical fields in wound healing-An overriding signal that directs cell migration Semin. Cell Dev. Biol.
+- {{cite key="bib32" doi="10.3389/fcell.2022.772230" pmid="35237593" label="32" text="George et al., 2022"}} George, Bates (2022). Mechanisms Underlying Influence of Bioelectricity in Development Front. Cell Dev. Biol.
+- {{cite key="bib33" doi="10.1091/mbc.E13-12-0708" pmid="25425556" label="33" text="Levin et al., 2014"}} Levin (2014). Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo Mol. Biol. Cell
+- {{cite key="bib34" doi="10.1016/j.biosystems.2017.08.009" pmid="28855098" label="34" text="Levin et al., 2018"}} Levin, Martyniuk (2018). The bioelectric code: An ancient computational medium for dynamic control of growth and form Biosystems
+- {{cite key="bib35" doi="10.1111/wrr.13032" pmid="35662339" label="35" text="Pai et al., 2022"}} Pai, Levin (2022). HCN2 channel-induced rescue of brain, eye, heart and gut teratogenesis caused by nicotine, ethanol and aberrant notch signalling Wound Repair Regen.
+- {{cite key="bib36" doi="10.1038/s41467-018-03334-5" pmid="29519998" label="36" text="Pai et al., 2018"}} Pai, Pietak, Willocq et al. (2018). HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns Nat. Commun.
+- {{cite key="bib37" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="37" text="Pai et al., 2015"}} Pai, Lemire, Paré et al. (2015). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation J. Neurosci.
+- {{cite key="bib38" doi="10.1387/ijdb.150197ml" pmid="26198142" label="38" text="Pai et al., 2015"}} Pai, Lemire, Chen et al. (2015). Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS Int. J. Dev. Biol.
+- {{cite key="bib39" doi="10.1073/pnas.93.5.1825" pmid="8700843" label="39" text="Rubin et al., 1996"}} Rubin, Chow, Yao (1996). Cellular aging, destabilization, and cancer Proc. Natl. Acad. Sci. USA
+- {{cite key="bib40" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" label="40" text="Lobikin et al., 2012"}} Lobikin, Chernet, Lobo et al. (2012). Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo Phys. Biol.
+- {{cite key="bib41" doi="10.4172/2324-9110.S1-002" pmid="25525610" label="41" text="Chernet et al., 2013"}} Chernet, Levin (2013). Endogenous Voltage Potentials and the Microenvironment: Bioelectric Signals that Reveal, Induce and Normalize Cancer. J Clin Exp Oncol Suppl J. Clin. Exp. Oncol.
+- {{cite key="bib42" doi="10.1242/dmm.010835" pmid="23471912" label="42" text="Chernet et al., 2013"}} Chernet, Levin (2013). Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model Dis. Model. Mech.
+- {{cite key="bib43" doi="10.1152/physrev.00044.2016" pmid="29412049" label="43" text="Prevarskaya et al., 2018"}} Prevarskaya, Skryma, Shuba (2018). Ion Channels in Cancer: Are Cancer Hallmarks Oncochannelopathies? Physiol. Rev.
+- {{cite key="bib44" doi="10.1089/bioe.2022.0034" label="44" text="Foust et al., 2023"}} Foust, Quicke, Sun et al. (2023). Voltage-Sensitive Optical Probes for Measuring Cell Membrane Potentials: An Update and Applications to “Nonexcitable” Cells Bioelectricity
+- {{cite key="bib45" doi="10.1089/bioe.2019.0013" pmid="32292893" label="45" text="Payne et al., 2019"}} Payne, Levin, Oudin (2019). Bioelectric Control of Metastasis in Solid Tumors Bioelectricity
+- {{cite key="bib46" doi="10.1016/j.isci.2019.11.023" pmid="31837520" label="46" text="Levin et al., 2019"}} Levin, Selberg, Rolandi (2019). Endogenous Bioelectrics in Development, Cancer, and Regeneration: Drugs and Bioelectronic Devices as Electroceuticals for Regenerative Medicine iScience
+- {{cite key="bib47" doi="10.1016/j.ydbio.2017.08.032" pmid="29291972" label="47" text="McLaughlin et al., 2018"}} McLaughlin, Levin (2018). Bioelectric signaling in regeneration: Mechanisms of ionic controls of growth and form Dev. Biol.
+- {{cite key="bib48" doi="10.1002/jcp.26120" pmid="28776687" label="48" text="Pchelintseva et al., 2018"}} Pchelintseva, Djamgoz (2018). Mesenchymal stem cell differentiation: Control by calcium-activated potassium channels J. Cell. Physiol.
+- {{cite key="bib49" doi="10.1089/ten.tea.2012.0425.rev" pmid="23738690" label="49" text="Sundelacruz et al., 2013"}} Sundelacruz, Levin, Kaplan (2013). Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells Tissue Eng. Part A
+- {{cite key="bib50" doi="10.1089/bioe.2018.0005" pmid="32292891" label="50" text="Sundelacruz et al., 2019"}} Sundelacruz, Moody, Levin et al. (2019). Membrane Potential Depolarization Alters Calcium Flux and Phosphate Signaling During Osteogenic Differentiation of Human Mesenchymal Stem Cells Bioelectricity
+- {{cite key="bib51" doi="10.1038/srep18279" pmid="26658512" label="51" text="Sundelacruz et al., 2015"}} Sundelacruz, Levin, Kaplan (2015). Comparison of the depolarization response of human mesenchymal stem cells from different donors Sci. Rep.
+- {{cite key="bib52" doi="10.1038/sj.cdd.4400773" pmid="11313704" label="52" text="Bhuyan et al., 2001"}} Bhuyan, Varshney, Mathew (2001). Resting membrane potential as a marker of apoptosis: studies on Xenopus oocytes microinjected with cytochrome c Cell Death Differ.
+- {{cite key="bib53" doi="10.1152/ajpcell.1995.268.4.C799" pmid="7733230" label="53" text="Nelson et al., 1995"}} Nelson, Quayle (1995). Physiological roles and properties of potassium channels in arterial smooth muscle Am. J. Physiol.
+- {{cite key="bib54" doi="10.1038/s42003-021-02675-0" pmid="34620975" label="54" text="Rühl et al., 2021"}} Rühl, Langner, Reidel et al. (2021). Monitoring of compound resting membrane potentials of cell cultures with ratiometric genetically encoded voltage indicators Commun. Biol.
+- {{cite key="bib55" doi="10.1007/978-1-0716-3577-3_6" pmid="38060181" label="55" text="McMillen et al., 2024"}} McMillen, Levin (2024). Optical Estimation of Bioelectric Patterns in Living Embryos Methods Mol. Biol.
+- {{cite key="bib56" doi="10.1016/bs.mie.2020.04.028" pmid="32560798" label="56" text="Kirk et al., 2020"}} Kirk, Raliski, Miller (2020). Monitoring neuronal activity with voltage-sensitive fluorophores Methods Enzymol.
+- {{cite key="bib57" doi="10.3390/ijms24054421" pmid="36901851" label="57" text="Li et al., 2023"}} Li, Gong, Chen et al. (2023). PPP3R1 Promotes MSCs Senescence by Inducing Plasma Membrane Depolarization and Increasing Ca(2+) Influx Int. J. Mol. Sci.
+- {{cite key="bib58" doi="10.1038/s41413-022-00204-1" pmid="35256591" label="58" text="Chen et al., 2022"}} Chen, Jin, Cheng et al. (2022). mTORC1 induces plasma membrane depolarization and promotes preosteoblast senescence by regulating the sodium channel Scn1a Bone Res.
+- {{cite key="bib59" doi="10.1111/acel.12736" pmid="29446526" label="59" text="Warnier et al., 2018"}} Warnier, Flaman, Chouabe et al. (2018). The SCN9A channel and plasma membrane depolarization promote cellular senescence through Rb pathway Aging Cell
+- {{cite key="bib60" doi="10.1016/j.gde.2019.06.014" pmid="31442749" label="60" text="Whited et al., 2019"}} Whited, Levin (2019). Bioelectrical controls of morphogenesis: from ancient mechanisms of cell coordination to biomedical opportunities Curr. Opin. Genet. Dev.
+- {{cite key="bib61" doi="10.1002/dvdy.22685" pmid="21761475" label="61" text="Vandenberg et al., 2011"}} Vandenberg, Morrie, Adams (2011). V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis Dev. Dyn.
+- {{cite key="bib62" doi="10.1016/j.pharmthera.2023.108560" pmid="37952903" label="62" text="Park et al., 2023"}} Park, Lee, Cho et al. (2023). What matters in aging is signaling for responsiveness Pharmacol. Ther.
+- {{cite key="bib63" label="63" text="63"}}  ().
+- {{cite key="bib64" doi="10.1046/j.1523-1747.2002.19634.x" pmid="12518790" label="64" text="Eckert et al., 2002"}} Eckert, Efimova, Dashti et al. (2002). Keratinocyte survival, differentiation, and death: many roads lead to mitogen-activated protein kinase J. Investig. Dermatol. Symp. Proc.
+- {{cite key="bib65" doi="10.1016/j.exger.2019.110780" pmid="31794850" label="65" text="Gruber et al., 2020"}} Gruber, Kremslehner, Eckhart et al. (2020). Cell aging and cellular senescence in skin aging - Recent advances in fibroblast and keratinocyte biology Exp. Gerontol.
+- {{cite key="bib66" doi="10.1021/jacs.5b06644" pmid="26237573" label="66" text="Huang et al., 2015"}} Huang, Walker, Miller (2015). A Photostable Silicon Rhodamine Platform for Optical Voltage Sensing J. Am. Chem. Soc.
+- {{cite key="bib67" doi="10.3389/fnins.2021.643859" pmid="34054405" label="67" text="Walker et al., 2021"}} Walker, Raliski, Karbasi et al. (2021). Optical Spike Detection and Connectivity Analysis With a Far-Red Voltage-Sensitive Fluorophore Reveals Changes to Network Connectivity in Development and Disease Front. Neurosci.
+- {{cite key="bib68" doi="10.1007/978-1-0716-3577-3_6" pmid="38060181" label="68" text="McMillen et al., 2024"}} McMillen, Levin (2024).
+- {{cite key="bib69" doi="10.7554/eLife.44522" pmid="31545164" label="69" text="Lazzari-Dean et al., 2019"}} Lazzari-Dean, Gest, Miller (2019). Optical estimation of absolute membrane potential using fluorescence lifetime imaging eLife
+- {{cite key="bib70" doi="10.1021/acs.accounts.9b00514" pmid="31834772" label="70" text="Liu et al., 2020"}} Liu, Miller (2020). Electrophysiology, Unplugged: Imaging Membrane Potential with Fluorescent Indicators Acc. Chem. Res.
+- {{cite key="bib71" doi="10.1158/1541-7786.MCR-13-0350" pmid="24136988" label="71" text="LaPak et al., 2014"}} LaPak, Burd (2014). The molecular balancing act of p16(INK4a) in cancer and aging Mol. Cancer Res.
+- {{cite key="bib72" doi="10.3389/fragi.2023.1129107" pmid="36873743" label="72" text="Hartmann et al., 2023"}} Hartmann, Herling, Hartmann et al. (2023). Systematic estimation of biological age of in vitro cell culture systems by an age-associated marker panel Front. Aging
+- {{cite key="bib73" doi="10.1038/s41418-023-01197-y" pmid="37596440" label="73" text="Shaban et al., 2025"}} Shaban, Gasser (2025). Dynamic 3D genome reorganization during senescence: defining cell states through chromatin Cell Death Differ.
+- {{cite key="bib74" doi="10.1371/journal.pone.0185292" pmid="29023511" label="74" text="Sosnik et al., 2017"}} Sosnik, Vieira, Webster et al. (2017). A new and improved algorithm for the quantification of chromatin condensation from microscopic data shows decreased chromatin condensation in regenerating axolotl limb cells PLoS One
+- {{cite key="bib75" doi="10.1016/j.medengphy.2013.09.006" pmid="24099693" label="75" text="Irianto et al., 2014"}} Irianto, Lee, Knight (2014). Quantification of chromatin condensation level by image processing Med. Eng. Phys.
+- {{cite key="bib76" doi="10.1007/978-1-62703-239-1_12" pmid="23296659" label="76" text="Aird et al., 2013"}} Aird, Zhang (2013). Detection of senescence-associated heterochromatin foci (SAHF) Methods Mol. Biol.
+- {{cite key="bib77" doi="10.1371/journal.pbio.3000599" pmid="31945054" label="77" text="Basisty et al., 2020"}} Basisty, Kale, Jeon et al. (2020). A proteomic atlas of senescence-associated secretomes for aging biomarker development PLoS Biol.
+- {{cite key="bib78" doi="10.1007/s10555-024-10195-6" pmid="38976181" label="78" text="Djamgoz et al., 2024"}} Djamgoz (2024). Electrical excitability of cancer cells-CELEX model updated Cancer Metastasis Rev.
+- {{cite key="bib79" doi="10.1016/j.tips.2024.03.001" pmid="38641490" label="79" text="Balasubramanian et al., 2024"}} Balasubramanian, Weston, Levin et al. (2024). Electroceuticals: emerging applications beyond the nervous system and excitable tissues Trends Pharmacol. Sci.
+- {{cite key="bib80" doi="10.1016/j.isci.2018.12.003" pmid="30590250" label="80" text="Churchill et al., 2019"}} Churchill, Winter, Tuszynski et al. (2019). EDEn-Electroceutical Design Environment: Ion Channel Tissue Expression Database with Small Molecule Modulators iScience
+- {{cite key="bib81" doi="10.1002/jcp.21026" pmid="17301957" label="81" text="Cao et al., 2007"}} Cao, Healey, Amaral et al. (2007). ATP-sensitive potassium channel: a novel target for protection against UV-induced human skin cell damage J. Cell. Physiol.
+- {{cite key="bib82" doi="10.1186/s12861-019-0192-x" pmid="31226923" label="82" text="Weiß et al., 2019"}} Weiß, Bohrmann (2019). Electrochemical patterns during Drosophila oogenesis: ion-transport mechanisms generate stage-specific gradients of pH and membrane potential in the follicle-cell epithelium BMC Dev. Biol.
+- {{cite key="bib83" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" label="83" text="Durant et al., 2017"}} Durant, Morokuma, Fields et al. (2017). Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous Bioelectric Gradients Biophys. J.
+- {{cite key="bib84" doi="10.1093/bioinformatics/btx351" pmid="28575207" label="84" text="Schmal et al., 2017"}} Schmal, Myung, Herzel et al. (2017). Moran's I quantifies spatio-temporal pattern formation in neural imaging data Bioinformatics
+- {{cite key="bib85" doi="10.1016/j.cell.2008.03.039" pmid="18555778" label="85" text="Kuilman et al., 2008"}} Kuilman, Michaloglou, Vredeveld et al. (2008). Oncogene-induced senescence relayed by an interleukin-dependent inflammatory network Cell
+- {{cite key="bib86" doi="10.1146/annurev-pathol-121808-102144" pmid="20078217" label="86" text="Coppé et al., 2010"}} Coppé, Desprez, Krtolica et al. (2010). The senescence-associated secretory phenotype: the dark side of tumor suppression Annu. Rev. Pathol.
+- {{cite key="bib87" doi="10.3390/cells11071180" pmid="35406743" label="87" text="Venkatachalam et al., 2022"}} Venkatachalam (2022). Regulation of Aging and Longevity by Ion Channels and Transporters Cells
+- {{cite key="bib88" doi="10.1038/ncb2784" pmid="23770676" label="88" text="Acosta et al., 2013"}} Acosta, Banito, Wuestefeld et al. (2013). A complex secretory program orchestrated by the inflammasome controls paracrine senescence Nat. Cell Biol.
+- {{cite key="bib89" doi="10.1113/jphysiol.2014.271940" pmid="24882814" label="89" text="Levin et al., 2014"}} Levin (2014). Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration J. Physiol.
+- {{cite key="bib90" doi="10.1038/nrg.2018.9" pmid="29479084" label="90" text="Ge et al., 2018"}} Ge, Fuchs (2018). Stretching the limits: from homeostasis to stem cell plasticity in wound healing and cancer Nat. Rev. Genet.
+- {{cite key="bib91" doi="10.1111/acel.14358" pmid="39370688" label="91" text="Yu et al., 2025"}} Yu, Ganier, Allison et al. (2025). Mapping epidermal and dermal cellular senescence in human skin aging Aging Cell
+- {{cite key="bib92" doi="10.1111/acel.12632" pmid="28699239" label="92" text="Wiley et al., 2017"}} Wiley, Flynn, Morrissey et al. (2017). Analysis of individual cells identifies cell-to-cell variability following induction of cellular senescence Aging Cell
+- {{cite key="bib93" doi="10.1083/jcb.201610113" pmid="28566325" label="93" text="Carroll et al., 2017"}} Carroll, Nelson, Rabanal-Ruiz et al. (2017). Persistent mTORC1 signaling in cell senescence results from defects in amino acid and growth factor sensing J. Cell Biol.
+- {{cite key="bib94" doi="10.1002/jcp.1041500311" pmid="1537881" label="94" text="Matsuda et al., 1992"}} Matsuda, Okamura, Sato et al. (1992). Decreased response to epidermal growth factor during cellular senescence in cultured human microvascular endothelial cells J. Cell. Physiol.
+- {{cite key="bib95" doi="10.1111/acel.12950" pmid="30907060" label="95" text="Palmer et al., 2019"}} Palmer, Xu, Zhu et al. (2019). Targeting senescent cells alleviates obesity-induced metabolic dysfunction Aging Cell
+- {{cite key="bib96" doi="10.3390/ijms231911845" pmid="36233146" label="96" text="Marrella et al., 2022"}} Marrella, Facoetti, Cassani (2022). Cellular Senescence in Immunity against Infections Int. J. Mol. Sci.
+- {{cite key="bib97" doi="10.1079/NRR200252" pmid="19079937" label="97" text="Dardevet et al., 2003"}} Dardevet, Rieu, Fafournoux et al. (2003). Leucine: a key amino acid in ageing-associated sarcopenia? Nutr. Res. Rev.
+- {{cite key="bib98" doi="10.3389/fnins.2022.1086168" pmid="36523429" label="98" text="Qiu et al., 2022"}} Qiu, Li, Luo et al. (2022). Detection of differentially expressed genes in spatial transcriptomics data by spatial analysis of spatial transcriptomics: A novel method based on spatial statistics Front. Neurosci.
+- {{cite key="bib99" doi="10.1186/s12861-020-00220-6" pmid="32635900" label="99" text="Schotthöfer et al., 2020"}} Schotthöfer, Bohrmann (2020). Analysing bioelectrical phenomena in the Drosophila ovary with genetic tools: tissue-specific expression of sensors for membrane potential and intracellular pH, and RNAi-knockdown of mechanisms involved in ion exchange BMC Dev. Biol.
+- {{cite key="bib100" doi="10.1186/s12861-019-0203-y" pmid="31718540" label="100" text="Weiß et al., 2019"}} Weiß, Bohrmann (2019). Electrochemical gradients are involved in regulating cytoskeletal patterns during epithelial morphogenesis in the Drosophila ovary BMC Dev. Biol.
+- {{cite key="bib101" doi="10.1093/icb/21.3.675" label="101" text="Telfer et al., 1981"}} Telfer, Woodruff, Huebner (1981). Electrical Polarity and Cellular-Differentiation in Meroistic Ovaries Am. Zool.
+- {{cite key="bib102" doi="10.1038/286084a0" pmid="7393329" label="102" text="Woodruff et al., 1980"}} Woodruff, Telfer (1980). Electrophoresis of proteins in intercellular bridges Nature
+- {{cite key="bib103" doi="10.1073/pnas.76.3.1328" pmid="16592630" label="103" text="Jaffe et al., 1979"}} Jaffe, Woodruff (1979). Large electrical currents traverse developing Ceropia follicles Proc. Natl. Acad. Sci. USA
+- {{cite key="bib104" doi="10.1111/j.1749-6632.1974.tb26807.x" pmid="4531271" label="104" text="Woodruff et al., 1974"}} Woodruff, Telfer (1974). Electrical properties of ovarian cells linked by intercellular bridges Ann. N. Y. Acad. Sci.
+- {{cite key="bib105" doi="10.1021/acsomega.8b01514" pmid="30411043" label="105" text="Cervera et al., 2018"}} Cervera, Meseguer, Mafé (2018). Intercellular Connectivity and Multicellular Bioelectric Oscillations in Nonexcitable Cells: A Biophysical Model ACS Omega
+- {{cite key="bib106" doi="10.1016/j.pbiomolbio.2019.06.004" pmid="31255702" label="106" text="Cervera et al., 2019"}} Cervera, Pai, Levin et al. (2019). From non-excitable single-cell to multicellular bioelectrical states supported by ion channels and gap junction proteins: Electrical potentials as distributed controllers Prog. Biophys. Mol. Biol.
+- {{cite key="bib107" doi="10.1021/acs.jpcb.9b01717" pmid="31003574" label="107" text="Cervera et al., 2019"}} Cervera, Manzanares, Mafé et al. (2019). Synchronization of Bioelectric Oscillations in Networks of Nonexcitable Cells: From Single-Cell to Multicellular States J. Phys. Chem. B
+- {{cite key="bib108" doi="10.1098/rsif.2017.0425" pmid="28954851" label="108" text="Pietak et al., 2017"}} Pietak, Levin (2017). Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation J. R. Soc. Interface
+- {{cite key="bib109" doi="10.3389/fbioe.2016.00055" pmid="27458581" label="109" text="Pietak et al., 2016"}} Pietak, Levin (2016). Exploring Instructive Physiological Signaling with the Bioelectric Tissue Simulation Engine Front. Bioeng. Biotechnol.
+- {{cite key="bib110" doi="10.3390/cancers14061499" pmid="35326650" label="110" text="Mathews et al., 2022"}} Mathews, Kuchling, Baez-Nieto et al. (2022). Ion Channel Drugs Suppress Cancer Phenotype in NG108-15 and U87 Cells: Toward Novel Electroceuticals for Glioblastoma Cancers
+- {{cite key="bib111" pmid="2547520" label="111" text="Stevenson et al., 1989"}} Stevenson, Binggeli, Weinstein et al. (1989). Relationship between Cell-Membrane Potential and Natural-Killer Cell Cytolysis in Human Hepatocellular-Carcinoma Cells Cancer Res.
+- {{cite key="bib112" doi="10.1089/bioe.2019.0034" pmid="34476377" label="112" text="Srivastava et al., 2021"}} Srivastava, Kane, Harrison et al. (2021). A Meta-Analysis of Bioelectric Data in Cancer, Embryogenesis, and Regeneration Bioelectricity
+- {{cite key="bib113" doi="10.4049/jimmunol.1102048" pmid="21930960" label="113" text="Rider et al., 2011"}} Rider, Carmi, Guttman et al. (2011). IL-1alpha and IL-1beta recruit different myeloid cells and promote different stages of sterile inflammation J. Immunol.
+- {{cite key="bib114" doi="10.15252/emmm.202115653" pmid="35785521" label="114" text="Paldor et al., 2022"}} Paldor, Levkovitch-Siany, Eidelshtein et al. (2022). Single-cell transcriptomics reveals a senescence-associated IL-6/CCR6 axis driving radiodermatitis EMBO Mol. Med.
+- {{cite key="bib115" doi="10.1006/excr.1994.1246" pmid="8082719" label="115" text="Xie et al., 1994"}} Xie, Hu (1994). Modulation of gap junctions in senescent endothelial cells Exp. Cell Res.
+- {{cite key="bib116" doi="10.1038/s41580-020-00314-w" pmid="33328614" label="116" text="Di et al., 2021"}} Di Micco, Krizhanovsky, Baker et al. (2021). Cellular senescence in ageing: from mechanisms to therapeutic opportunities Nat. Rev. Mol. Cell Biol.
+- {{cite key="bib117" doi="10.1111/joim.13141" pmid="32686219" label="117" text="Kirkland et al., 2020"}} Kirkland, Tchkonia (2020). Senolytic drugs: from discovery to translation J. Intern. Med.
+- {{cite key="bib118" doi="10.1242/dev.073759" pmid="22159581" label="118" text="Pai et al., 2012"}} Pai, Aw, Shomrat et al. (2012). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis Development
+- {{cite key="bib119" doi="10.18632/oncotarget.1935" pmid="24830454" label="119" text="Chernet et al., 2014"}} Chernet, Levin (2014). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range Oncotarget
+- {{cite key="bib120" doi="10.1101/cshperspect.a015370" pmid="25561721" label="120" text="Rittié et al., 2015"}} Rittié, Fisher (2015). Natural and sun-induced aging of human skin Cold Spring Harb. Perspect. Med.
+- {{cite key="bib121" doi="10.15252/embj.2019101982" pmid="31633821" label="121" text="Victorelli et al., 2019"}} Victorelli, Lagnado, Halim et al. (2019). Senescent human melanocytes drive skin ageing via paracrine telomere dysfunction EMBO J.
+- {{cite key="bib122" doi="10.3390/bioengineering10060711" pmid="37370642" label="122" text="Evans et al., 2023"}} Evans, Sen (2023). Electrochemical Devices in Cutaneous Wound Healing Bioengineering
+- {{cite key="bib123" doi="10.1016/j.pbiomolbio.2024.07.005" pmid="38971325" label="123" text="Kofman et al., 2024"}} Kofman, Levin (2024). Bioelectric pharmacology of cancer: A systematic review of ion channel drugs affecting the cancer phenotype Prog. Biophys. Mol. Biol.
+- {{cite key="bib124" doi="10.2174/1381612823666170530105837" pmid="28554310" label="124" text="Tuszynski et al., 2017"}} Tuszynski, Tilli, Levin (2017). Ion Channel and Neurotransmitter Modulators as Electroceutical Approaches to the Control of Cancer Curr. Pharm. Des.
+- {{cite key="bib125" doi="10.1016/j.bbamem.2015.03.034" pmid="25843679" label="125" text="Kale et al., 2015"}} Kale, Amin, Pandey (2015). Targeting ion channels for cancer therapy by repurposing the approved drugs Biochim. Biophys. Acta
+- {{cite key="bib126" doi="10.1371/journal.pone.0298286" pmid="38743674" label="126" text="Marquez et al., 2024"}} Marquez, Dechiraju, Baniya et al. (2024). Delivering biochemicals with precision using bioelectronic devices enhanced with feedback control PLoS One
+- {{cite key="bib127" doi="10.1007/s44174-024-00209-w" pmid="40717782" label="127" text="Dechiraju et al., 2025"}} Dechiraju, Li, Comerci et al. (2025). Bioelectronic Delivery of Potassium Ions Controls Membrane Voltage and Growth Dynamics in Bacteria Biofilms Biomed. Mater. Devices
+- {{cite key="bib128" doi="10.1111/wrr.13191" pmid="38794912" label="128" text="Asefifeyzabadi et al., 2024"}} Asefifeyzabadi, Nguyen, Li et al. (2024). A pro-reparative bioelectronic device for controlled delivery of ions and biomolecules Wound Repair Regen.
+- {{cite key="bib130" doi="10.1371/journal.pone.0017636" pmid="21407812" label="129" text="Rutledge et al., 2011"}} Rutledge (2011). A Java program for LRE-based real-time qPCR that enables large-scale absolute quantification PLoS One
+- {{cite key="bib129" doi="10.3390/biom13020362" pmid="36830731" label="130" text="Krzystyniak et al., 2023"}} Krzystyniak, Gluchowska, Mosieniak et al. (2023). Fiji-Based Tool for Rapid and Unbiased Analysis of SA-beta-Gal Activity in Cultured Cells Biomolecules

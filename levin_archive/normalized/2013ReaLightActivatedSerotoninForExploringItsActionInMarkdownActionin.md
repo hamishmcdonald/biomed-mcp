@@ -359,39 +359,3 @@ Publisher's Disclaimer: This is a PDF file of an unedited manuscript that has be
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 ### Supplementary Materials
-
-## Bibliography
-
-- {{cite key="Barnes_and_Sharp_1999" text="Barnes and Sharp, 1999"}}
-- {{cite key="Feldberg_and_Toh_1953" text="Feldberg and Toh, 1953"}}
-- {{cite key="Jackson_and_Yakel_1995" text="Jackson and Yakel, 1995"}}
-- {{cite key="Roshchina_2001" text="Roshchina, 2001"}}
-- {{cite key="Frazer_and_Hensler_1999" text="Frazer and Hensler, 1999"}}
-- {{cite key="Daubert_and_Condron_2010" text="Daubert and Condron, 2010"}}
-- {{cite key="Bardin_2011a" text="Bardin, 2011a"}}
-- {{cite key="Bardin_2011b" text="Bardin, 2011b"}}
-- {{cite key="Basbaum_and_Fields_1978a" text="Basbaum and Fields, 1978a"}}
-- {{cite key="Basbaum_and_Fields_1978b" text="Basbaum and Fields, 1978b"}}
-- {{cite key="Vandenberg_and_Levin_2010" text="Vandenberg and Levin, 2010"}}
-- {{cite key="Ellis_Davies_2007" text="Ellis-Davies, 2007"}}
-- {{cite key="Kramer_and_Chambers_2011" text="Kramer and Chambers, 2011"}}
-- {{cite key="Mayer_and_Heckel_2006" text="Mayer and Heckel, 2006"}}
-- {{cite key="Young_and_Deiters_2007" text="Young and Deiters, 2007"}}
-- {{cite key="Dore_2005" text="Dore, 2005"}}
-- {{cite key="Dore_and_Wilson_2011" text="Dore and Wilson, 2011"}}
-- {{cite key="Boahen_and_MacDonald_2005" text="Boahen and MacDonald, 2005"}}
-- {{cite key="Fedoryak_and_Dore_2002" text="Fedoryak and Dore, 2002"}}
-- {{cite key="Papageorgiou_and_Corrie_1997" text="Papageorgiou and Corrie, 1997"}}
-- {{cite key="Kiskin_and_Ogden_2002" text="Kiskin and Ogden, 2002"}}
-- {{cite key="Holz_and_Anderson_1984" text="Holz and Anderson, 1984"}}
-- {{cite key="Todorovic_and_Anderson_1990" text="Todorovic and Anderson, 1990"}}
-- {{cite key="Harper_and_Lawson_1985a" text="Harper and Lawson, 1985a"}}
-- {{cite key="Harper_and_Lawson_1985b" text="Harper and Lawson, 1985b"}}
-- {{cite key="McLachlan_1996" text="McLachlan, 1996"}}
-- {{cite key="Lawson_and_Waddell_1991" text="Lawson and Waddell, 1991"}}
-- {{cite key="Freshney_1987" text="Freshney, 1987"}}
-- {{cite key="Raible_and_Kruse_2000" text="Raible and Kruse, 2000"}}
-- {{cite key="Hatchard_and_Parker_1956" text="Hatchard and Parker, 1956"}}
-- {{cite key="Westerfield_2007" text="Westerfield, 2007"}}
-- {{cite key="Trapani_and_Nicolson_2010" text="Trapani and Nicolson, 2010"}}
-- {{cite key="Nieuwkoop_and_Faber_1967" text="Nieuwkoop and Faber, 1967"}}

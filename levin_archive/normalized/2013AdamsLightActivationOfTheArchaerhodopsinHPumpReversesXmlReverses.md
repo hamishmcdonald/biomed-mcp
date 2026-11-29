@@ -112,35 +112,30 @@ All tests on optogenetic constructs compared the light *versus* dark treatments.
 
 ## Bibliography
 
-- {{cite key="b15" doi="10.1523/JNEUROSCI.4190-10.2010" pmid="21068304" text="Knöpfel et al., 2010"}}
-- {{cite key="b17" doi="10.1002/bies.201100136" pmid="22237730" text="Levin, 2012"}}
-- {{cite key="b16" doi="10.1016/j.semcdb.2009.04.013" pmid="19406249" text="Levin, 2009"}}
-- {{cite key="b1" doi="10.1242/dev.02812" pmid="17329365" text="Adams et al., 2007"}}
-- {{cite key="b3" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="Beane et al., 2011"}}
-- {{cite key="b20" doi="10.1242/dev.073759" pmid="22159581" text="Pai et al., 2012"}}
-- {{cite key="b28" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" text="Tseng et al., 2010"}}
-- {{cite key="b27" doi="10.1002/ar.22495" pmid="22933452" text="Tseng et al., 2012"}}
-- {{cite key="b4" doi="10.1016/S1534-5807(03)00233-8" pmid="12967562" text="Beck et al., 2003"}}
-- {{cite key="b5" doi="10.1038/nature08652" pmid="20054397" text="Chow et al., 2010"}}
-- {{cite key="b29" doi="10.1002/dvdy.22685" pmid="21761475" text="Vandenberg et al., 2011"}}
-- {{cite key="b7" doi="10.1111/j.1440-1754.1972.tb01793.x" pmid="5074173" text="Douglas, 1972"}}
-- {{cite key="b13" doi="10.1016/S0022-3468(74)80220-4" pmid="4473530" text="Illingworth, 1974"}}
-- {{cite key="b14" doi="10.1088/0143-0815/1/1/007" text="Illingworth et al., 1980"}}
-- {{cite key="b22" doi="10.1152/ajpgi.2000.278.2.G197" pmid="10666043" text="Praetorius et al., 2000"}}
-- {{cite key="b23" doi="10.1007/s002329900584" pmid="10552015" text="Sabirov et al., 1999"}}
-- {{cite key="b6" doi="10.1126/science.2402639" pmid="2402639" text="Coffman et al., 1990"}}
-- {{cite key="b9" doi="10.1006/dbio.1999.9374" pmid="10433834" text="Feledy et al., 1999"}}
-- {{cite key="b10" doi="10.1186/1749-8104-7-13" pmid="22537391" text="Gaete et al., 2012"}}
-- {{cite key="b26" doi="10.1093/icb/10.2.113" pmid="5426253" text="Thornton, 1970"}}
-- {{cite key="b11" doi="10.1038/ajg.2009.122" pmid="19491869" text="Gill et al., 2009"}}
-- {{cite key="b21" doi="10.1056/NEJMoa1002689" pmid="21105793" text="Pasternak et al., 2010"}}
-- {{cite key="b25" text="Sive et al., 2000"}}
-- {{cite key="b19" text="Nieuwkoop et al., 1967"}}
-- {{cite key="b12" doi="10.1016/s0091-679x(08)60307-6" pmid="1811161" text="Harland et al., 1991"}}
-- {{cite key="b18" doi="10.1016/S0006-3495(96)79686-8" pmid="8785285" text="Morley et al., 1996"}}
-- {{cite key="b24" doi="10.1016/0167-4889(92)90098-V" pmid="1327152" text="Sasaki et al., 1992"}}
-- {{cite key="b7" doi="10.1111/j.1440-1754.1972.tb01793.x" pmid="5074173" text="Douglas et al., 1972"}}
-- {{cite key="b13" doi="10.1016/S0022-3468(74)80220-4" pmid="4473530" text="Illingworth et al., 1974"}}
-- {{cite key="b16" doi="10.1016/j.semcdb.2009.04.013" pmid="19406249" text="Levin et al., 2009"}}
-- {{cite key="b17" doi="10.1002/bies.201100136" pmid="22237730" text="Levin et al., 2012"}}
-- {{cite key="b26" doi="10.1093/icb/10.2.113" pmid="5426253" text="Thornton et al., 1970"}}
+- {{cite key="b1" doi="10.1242/dev.02812" pmid="17329365" text="Adams et al., 2007"}} Adams, Masi, Levin (2007). H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development
+- {{cite key="b3" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="Beane et al., 2011"}} Beane, Morokuma, Adams et al. (2011). A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chem. Biol.
+- {{cite key="b4" doi="10.1016/S1534-5807(03)00233-8" pmid="12967562" text="Beck et al., 2003"}} Beck, Christen, Slack (2003). Molecular pathways needed for regeneration of spinal cord and muscle in a vertebrate. Dev. Cell
+- {{cite key="b5" doi="10.1038/nature08652" pmid="20054397" text="Chow et al., 2010"}} Chow, Han, Dobry et al. (2010). High-performance genetically targetable optical neural silencing by light-driven proton pumps. Nature
+- {{cite key="b6" doi="10.1126/science.2402639" pmid="2402639" text="Coffman et al., 1990"}} Coffman, Harris, Kintner (1990). Xotch, the Xenopus homolog of Drosophila notch. Science
+- {{cite key="b7" doi="10.1111/j.1440-1754.1972.tb01793.x" pmid="5074173" text="Douglas et al., 1972"}} Douglas (1972). Conservative management of guillotine amputation of the finger in children. Aust. Paediatr. J.
+- {{cite key="b9" doi="10.1006/dbio.1999.9374" pmid="10433834" text="Feledy et al., 1999"}} Feledy, Beanan, Sandoval et al. (1999). Inhibitory patterning of the anterior neural plate in Xenopus by homeodomain factors Dlx3 and Msx1. Dev. Biol.
+- {{cite key="b10" doi="10.1186/1749-8104-7-13" pmid="22537391" text="Gaete et al., 2012"}} Gaete, Muñoz, Sánchez et al. (2012). Spinal cord regeneration in Xenopus tadpoles proceeds through activation of Sox2-positive cells. Neural Dev.
+- {{cite key="b11" doi="10.1038/ajg.2009.122" pmid="19491869" text="Gill et al., 2009"}} Gill, O'Brien, Einarson et al. (2009). The safety of proton pump inhibitors (PPIs) in pregnancy: a meta-analysis. Am. J. Gastroenterol.
+- {{cite key="b12" doi="10.1016/s0091-679x(08)60307-6" pmid="1811161" text="Harland et al., 1991"}} Harland, Kay, Peng (1991). In situ hybridization: an improved whole mount method for Xenopus embryos. Xenopus Laevis: Practical Uses In Cell And Molecular Biology (Methods In Cell Biology, Vol. 36)
+- {{cite key="b13" doi="10.1016/S0022-3468(74)80220-4" pmid="4473530" text="Illingworth et al., 1974"}} Illingworth (1974). Trapped fingers and amputated finger tips in children. J. Pediatr. Surg.
+- {{cite key="b14" doi="10.1088/0143-0815/1/1/007" text="Illingworth et al., 1980"}} Illingworth, Barker (1980). Measurement of electrical currents emerging during the regeneration of amputated finger tips in children. Clin. Phys. Physiol. Meas.
+- {{cite key="b15" doi="10.1523/JNEUROSCI.4190-10.2010" pmid="21068304" text="Knöpfel et al., 2010"}} Knöpfel, Lin, Levskaya et al. (2010). Toward the second generation of optogenetic tools. J. Neurosci.
+- {{cite key="b16" doi="10.1016/j.semcdb.2009.04.013" pmid="19406249" text="Levin et al., 2009"}} Levin (2009). Bioelectric mechanisms in regeneration: unique aspects and future perspectives. Semin. Cell Dev. Biol.
+- {{cite key="b17" doi="10.1002/bies.201100136" pmid="22237730" text="Levin et al., 2012"}} Levin (2012). Molecular bioelectricity in developmental biology: new tools and recent discoveries: control of cell behavior and pattern formation by transmembrane potential gradients. Bioessays
+- {{cite key="b18" doi="10.1016/S0006-3495(96)79686-8" pmid="8785285" text="Morley et al., 1996"}} Morley, Taffet, Delmar (1996). Intramolecular interactions mediate pH regulation of connexin43 channels. Biophys. J.
+- {{cite key="b19" text="Nieuwkoop et al., 1967"}} Nieuwkoop, Faber (1967).  Normal Table Of Xenopus Laevis (Daudin): A Systematical And Chronological Survey Of The Development From The Fertilized Egg Till The End Of Metamorphosis, 2nd edition
+- {{cite key="b20" doi="10.1242/dev.073759" pmid="22159581" text="Pai et al., 2012"}} Pai, Aw, Shomrat et al. (2012). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development
+- {{cite key="b21" doi="10.1056/NEJMoa1002689" pmid="21105793" text="Pasternak et al., 2010"}} Pasternak, Hviid (2010). Use of proton-pump inhibitors in early pregnancy and the risk of birth defects. N. Engl. J. Med.
+- {{cite key="b22" doi="10.1152/ajpgi.2000.278.2.G197" pmid="10666043" text="Praetorius et al., 2000"}} Praetorius, Andreasen, Jensen et al. (2000). NHE1, NHE2, and NHE3 contribute to regulation of intracellular pH in murine duodenal epithelial cells. Am. J. Physiol.
+- {{cite key="b23" doi="10.1007/s002329900584" pmid="10552015" text="Sabirov et al., 1999"}} Sabirov, Azimov, Ando–Akatsuka et al. (1999). Na+ sensitivity of ROMK1 K+ channel: role of the Na+/H+ antiporter. J. Membr. Biol.
+- {{cite key="b24" doi="10.1016/0167-4889(92)90098-V" pmid="1327152" text="Sasaki et al., 1992"}} Sasaki, Ishibashi, Nagai et al. (1992). Regulation mechanisms of intracellular pH of Xenopus laevis oocyte. Biochim. Biophys. Acta
+- {{cite key="b25" text="Sive et al., 2000"}} Sive, Grainger, Harland (2000).  Early Development Of Xenopus Laevis: A Laboratory Manual
+- {{cite key="b26" doi="10.1093/icb/10.2.113" pmid="5426253" text="Thornton et al., 1970"}} Thornton (1970). Amphibian limb regeneration and its relation to nerves. Am. Zool.
+- {{cite key="b27" doi="10.1002/ar.22495" pmid="22933452" text="Tseng et al., 2012"}} Tseng, Levin (2012). Transducing bioelectric signals into epigenetic pathways during tadpole tail regeneration. Anat. Rec.
+- {{cite key="b28" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" text="Tseng et al., 2010"}} Tseng, Beane, Lemire et al. (2010). Induction of vertebrate regeneration by a transient sodium current. J. Neurosci.
+- {{cite key="b29" doi="10.1002/dvdy.22685" pmid="21761475" text="Vandenberg et al., 2011"}} Vandenberg, Morrie, Adams (2011). V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev. Dyn.

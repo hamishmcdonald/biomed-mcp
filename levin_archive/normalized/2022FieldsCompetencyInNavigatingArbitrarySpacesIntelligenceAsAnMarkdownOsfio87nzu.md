@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2022FieldsCompetencyInNavigatingArbitrarySpac
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Competency in Navigating Arbitrary Spaces as an Invariant for Analyzing Cognition in Diverse Embodiments
 
 Correspondence: michael.levin@tufts.edu
@@ -270,15 +269,9 @@ Conceptualization: M.L. and C.F. Writing and editing: M.L. and C.F. All authors 
 
 ## Institutional Review Board Statement
 
-Not applicable.
-
 ## Informed Consent Statement
 
-Not applicable.
-
 ## Data Availability Statement
-
-Not applicable.
 
 ## Conflicts of Interest
 
@@ -791,8 +784,6 @@ Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in p
 ## Associated Data
 
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
-
-Not applicable.
 
 ## Bibliography
 

@@ -436,7 +436,7 @@ a) Ho C., Morsut L., Stem Cell Rep.
 2019, 11, 3238.20.Harris M. A., Clark J., Ireland A., Lomax J., Ashburner M., Foulger R., Eilbeck K., Lewis S., Marshall B., Mungall C., Richter J., Rubin G. M., Blake J. A., Bult C., Dolan M., Drabkin H., Eppig J. T., Hill D. P., Ni L., Ringwald M., Balakrishnan R., Cherry J. M., Christie K. R., Costanzo M. C., Dwight S. S., Engel S., Fisk D. G., Hirschman J. E., Hong E. L., Nash R. S., et al., Nucleic Acids Res.
 2004, 32, D258.21.Beddington R. S., Robertson E. J., Cell
 1999, 96, 195.22.Muhr J., Arbor T. C., K. M.
-Ackerman, Embryology, Gastrulation, StatPearls Publishing, FL, USA:
+Ackerman, Embryology, Gastrulation, StatPearls Publishing, FL, USA: 
 a) Wan H., Dingle S., Xu Y., Besnard V., Kaestner K. H., Ang S. L., Wert S., Stahlman M. T., Whitsett J. A., J. Biol. Chem.
 2005, 280, 13809;b) Mavromatakis Y. E., Lin W., Metzakopian E., Ferri A. L., Yan C. H., Sasaki H., Whisett J., Ang S. L., Mech. Dev.
 2011, 128, 90.24.Wilm B., James R. G., Schultheiss T. M., Hogan B. L., Dev. Biol.
@@ -489,7 +489,7 @@ a) Wan H., Dingle S., Xu Y., Besnard V., Kaestner K. H., Ang S. L., Wert S., Sta
 2020, 1732, 146653;c) Haase K., Freedman B. S., Development
 2020, 147, dev188573;d) Levin M., Bongard J., Lunshof J. E., Nat. Rev. Mol. Cell Biol.
 2020, 21, 655;e) Rijssenbeek J., Synthese
-2025, 205, 52.49.a) Baluska F., Reber A. S.,
+2025, 205, 52.49.a) Baluska F., Reber A. S., 
 W. B.
 Miller, Jr.
 , Biosystems
@@ -531,68 +531,131 @@ The data that support the findings of this study are available from the correspo
 
 ## Bibliography
 
-- {{cite key="advs11772-bib-0001" doi="10.1016/j.stemcr.2021.04.007" pmid="33979593" label="1." text="1."}}
-- {{cite key="advs11772-bib-0002" doi="10.1007/s00280-024-04747-4" pmid="39754614" label="2." text="2."}}
-- {{cite key="advs11772-bib-0003" doi="10.1002/advs.202303575" pmid="38032125" label="3." text="3."}}
-- {{cite key="advs11772-bib-0004" doi="10.1038/nature19100" pmid="27558065" label="4." text="4."}}
-- {{cite key="advs11772-bib-0005" doi="10.1038/s41467-022-30802-w" pmid="35701405" label="5." text="5."}}
-- {{cite key="advs11772-bib-0006" doi="10.1038/s41467-021-26607-y" pmid="34753910" label="6." text="6."}}
-- {{cite key="advs11772-bib-0007" doi="10.1038/s41586-020-2626-9" pmid="32848225" label="7." text="7."}}
-- {{cite key="advs11772-bib-0008" doi="10.1038/nature25443" pmid="29364873" label="8." text="8."}}
-- {{cite key="advs11772-bib-0009" doi="10.1063/5.0014918" pmid="32596624" label="9." text="9."}}
-- {{cite key="advs11772-bib-0010" doi="10.1038/nbt.2269" pmid="22820316" label="10." text="10."}}
-- {{cite key="advs11772-bib-0011" doi="10.1126/science.aaf4292" pmid="27387948" label="11." text="11."}}
-- {{cite key="advs11772-bib-0012" doi="10.1073/pnas.1516139113" pmid="26976577" label="12." text="12."}}
-- {{cite key="advs11772-bib-0013" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="13." text="13."}}
-- {{cite key="advs11772-bib-0014" doi="10.1242/dev.140103" pmid="28292845" label="14." text="14."}}
-- {{cite key="advs11772-bib-0015" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="15." text="15."}}
-- {{cite key="advs11772-bib-0016" doi="10.1152/ajplung.00536.2020" pmid="35080188" label="16." text="16."}}
-- {{cite key="advs11772-bib-0017" doi="10.1038/s41598-022-11700-z" pmid="35538146" label="17." text="17."}}
-- {{cite key="advs11772-bib-0018" doi="10.1016/j.isci.2022.104730" pmid="35942088" label="18." text="18."}}
-- {{cite key="advs11772-bib-0019" doi="10.1186/gb-2013-14-10-r115" pmid="24138928" label="19." text="19."}}
-- {{cite key="advs11772-bib-0020" doi="10.1093/nar/gkh036" pmid="14681407" label="20." text="20."}}
-- {{cite key="advs11772-bib-0021" doi="10.1016/s0092-8674(00)80560-7" pmid="9988215" label="21." text="21."}}
-- {{cite key="advs11772-bib-0022" pmid="32119281" label="22." text="22."}}
-- {{cite key="advs11772-bib-0023" doi="10.1074/jbc.M414122200" pmid="15668254" label="23." text="23."}}
-- {{cite key="advs11772-bib-0024" doi="10.1016/j.ydbio.2004.03.034" pmid="15196959" label="24." text="24."}}
-- {{cite key="advs11772-bib-0025" doi="10.3389/fcell.2021.799772" pmid="35036406" label="25." text="25."}}
-- {{cite key="advs11772-bib-0026" doi="10.1073/pnas.1002077107" pmid="20643952" label="26." text="26."}}
-- {{cite key="advs11772-bib-0027" doi="10.1242/dev.02829" pmid="17360769" label="27." text="27."}}
-- {{cite key="advs11772-bib-0028" doi="10.1016/s0092-8674(00)81143-5" pmid="9546389" label="28." text="28."}}
-- {{cite key="advs11772-bib-0029" doi="10.1016/j.tig.2007.08.014" pmid="18029048" label="29." text="29."}}
-- {{cite key="advs11772-bib-0030" doi="10.1016/j.scr.2020.102048" pmid="33128954" label="30." text="30."}}
-- {{cite key="advs11772-bib-0031" doi="10.1016/j.tcb.2011.10.005" pmid="22130222" label="31." text="31."}}
-- {{cite key="advs11772-bib-0032" doi="10.1016/j.tree.2009.08.005" pmid="19800144" label="32." text="32."}}
-- {{cite key="advs11772-bib-0033" doi="10.1111/j.1524-475X.2011.00723.x" pmid="22092802" label="33." text="33."}}
-- {{cite key="advs11772-bib-0034" doi="10.1101/cshperspect.a041232" pmid="36376081" label="34." text="34."}}
-- {{cite key="advs11772-bib-0035" doi="10.1038/s41556-022-01007-6" pmid="36253535" label="35." text="35."}}
-- {{cite key="advs11772-bib-0036" doi="10.1073/pnas.1916138116" pmid="31796592" label="36." text="36."}}
-- {{cite key="advs11772-bib-0037" doi="10.1126/science.adh3073" pmid="38060660" label="37." text="37."}}
-- {{cite key="advs11772-bib-0038" doi="10.1080/19420889.2021.2005863" pmid="34925687" label="38." text="38."}}
-- {{cite key="advs11772-bib-0039" doi="10.1038/s41591-023-02784-9" pmid="38355974" label="39." text="39."}}
-- {{cite key="advs11772-bib-0040" doi="10.3390/genes12050611" pmid="33919082" label="40." text="40."}}
-- {{cite key="advs11772-bib-0041" doi="10.1186/s13059-019-1824-y" pmid="31767039" label="41." text="41."}}
-- {{cite key="advs11772-bib-0042" doi="10.1016/j.cell.2024.01.049" pmid="38428398" label="42." text="42."}}
-- {{cite key="advs11772-bib-0043" doi="10.1126/sciadv.abg6082" pmid="34172448" label="43." text="43."}}
-- {{cite key="advs11772-bib-0044" doi="10.1186/s13287-023-03599-8" pmid="38111010" label="44." text="44."}}
-- {{cite key="advs11772-bib-0045" doi="10.1038/s41563-024-01971-4" pmid="39134648" label="45." text="45."}}
-- {{cite key="advs11772-bib-0046" doi="10.1016/j.plrev.2019.06.001" pmid="31320316" label="46." text="46."}}
-- {{cite key="advs11772-bib-0047" doi="10.1083/jcb.201612094" pmid="28003330" label="47." text="47."}}
-- {{cite key="advs11772-bib-0048" doi="10.1038/s41563-020-00804-4" pmid="33199860" label="48." text="48."}}
-- {{cite key="advs11772-bib-0049" doi="10.1016/j.biosystems.2022.104694" pmid="35595194" label="49." text="49."}}
-- {{cite key="advs11772-bib-0050" doi="10.1093/bioinformatics/bty560" pmid="30423086" label="50." text="50."}}
-- {{cite key="advs11772-bib-0051" doi="10.1038/nbt.3519" pmid="27043002" label="51." text="51."}}
-- {{cite key="advs11772-bib-0052" doi="10.12688/f1000research.7563.1" pmid="26925227" label="52." text="52."}}
-- {{cite key="advs11772-bib-0053" doi="10.1186/gb-2010-11-3-r25" pmid="20196867" label="53." text="53."}}
-- {{cite key="advs11772-bib-0054" doi="10.1186/gb-2014-15-2-r29" pmid="24485249" label="54." text="54."}}
-- {{cite key="advs11772-bib-0055" doi="10.1053/j.seminoncol.2018.11.002" pmid="30558821" label="55." text="55."}}
-- {{cite key="advs11772-bib-0056" doi="10.1186/1741-7007-8-66" pmid="20492640" label="56." text="56."}}
-- {{cite key="advs11772-bib-0057" doi="10.1038/nsmb.2660" pmid="23934149" label="57." text="57."}}
-- {{cite key="advs11772-bib-0058" doi="10.1093/nar/gkad347" pmid="37144459" label="58." text="58."}}
-- {{cite key="advs11772-bib-0059" doi="10.1093/nar/gkv007" pmid="25605792" label="59." text="59."}}
-- {{cite key="advs11772-bib-0060" doi="10.1073/pnas.0506580102" pmid="16199517" label="60." text="60."}}
-- {{cite key="advs11772-bib-0061" label="61." text="61."}}
-- {{cite key="advs11772-bib-0062" label="62." text="62."}}
-- {{cite key="advs11772-bib-0063" label="63." text="63."}}
-- {{cite key="advs11772-bib-0064" doi="10.1093/nar/gkad1025" pmid="37941124" label="64." text="64."}}
-- {{cite key="advs11772-bib-0065" doi="10.1093/nar/gky1128" pmid="30445619" label="65." text="65."}}
+- {{cite key="advs11772-bib-0001" doi="10.1016/j.stemcr.2021.04.007" pmid="33979593" label="1." text="1."}}  (2021). a) Ho C., Morsut L., Stem Cell Rep.
+2021, 16, 1051;
+- {{cite key="advs11772-bib-0002" doi="10.1007/s00280-024-04747-4" pmid="39754614" label="2." text="2."}}  (2025). a) Kumar N., Mangla M., Cancer Chemother. Pharmacol.
+2025, 95, 18;
+- {{cite key="advs11772-bib-0003" doi="10.1002/advs.202303575" pmid="38032125" label="3." text="3."}}  (2023). Gumuskaya G., Srivastava P., Cooper B. G., Lesser H., Semegran B., Garnier S., Levin M., Adv. Sci.
+2023, 11, 2303575.
+- {{cite key="advs11772-bib-0004" doi="10.1038/nature19100" pmid="27558065" label="4." text="4."}}  (2016). Wehner M., Truby R. L., Fitzgerald D. J., Mosadegh B., Whitesides G. M., Lewis J. A., Wood R. J., Nature
+2016, 536, 451.
+- {{cite key="advs11772-bib-0005" doi="10.1038/s41467-022-30802-w" pmid="35701405" label="5." text="5."}}  (2022). Ze Q., Wu S., Dai J., Leanza S., Ikeda G., Yang P. C., Iaccarino G., Zhao R. R., Nat. Commun.
+2022, 13, 3118.
+- {{cite key="advs11772-bib-0006" doi="10.1038/s41467-021-26607-y" pmid="34753910" label="6." text="6."}}  (2021). Dillinger C., Nama N., Ahmed D., Nat. Commun.
+2021, 12, 6455.
+- {{cite key="advs11772-bib-0007" doi="10.1038/s41586-020-2626-9" pmid="32848225" label="7." text="7."}}  (2020). Miskin M. Z., Cortese A. J., Dorsey K., Esposito E. P., Reynolds M. F., Liu Q., Cao M., Muller D. A., McEuen P. L., Cohen I., Nature
+2020, 584, 557.
+- {{cite key="advs11772-bib-0008" doi="10.1038/nature25443" pmid="29364873" label="8." text="8."}}  (2018). a) Hu W., Lum G. Z., Mastrangeli M., Sitti M., Nature
+2018, 554, 81;
+- {{cite key="advs11772-bib-0009" doi="10.1063/5.0014918" pmid="32596624" label="9." text="9."}}  (2020). a) Menciassi A., Takeuchi S., Kamm R. D., APL Bioeng.
+2020, 4, 020401;
+- {{cite key="advs11772-bib-0010" doi="10.1038/nbt.2269" pmid="22820316" label="10." text="10."}}  (2012). Nawroth J. C., Lee H., Feinberg A. W., Ripplinger C. M., McCain M. L., Grosberg A., Dabiri J. O., Parker K. K., Nat. Biotechnol.
+2012, 30, 792.
+- {{cite key="advs11772-bib-0011" doi="10.1126/science.aaf4292" pmid="27387948" label="11." text="11."}}  (2016). Park S.‐J., Gazzola M., Park K. S., Park S., Di Santo V., Blevins E. L., Lind J. U., Campbell P. H., Dauth S., Capulli A. K., Pasqualini F. S., Ahn S., Cho A., Yuan H., Maoz B. M., Vijaykumar R., Choi J.‐W., Deisseroth K., Lauder G. V., Mah
+- {{cite key="advs11772-bib-0012" doi="10.1073/pnas.1516139113" pmid="26976577" label="12." text="12."}}  (2016). a) Raman R., Cvetkovic C., Uzel S. G., Platt R. J., Sengupta P., Kamm R. D., Bashir R., Proc. Natl. Acad. Sci. USA
+2016, 113, 3497;
+- {{cite key="advs11772-bib-0013" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="13." text="13."}}  (2021). a) Blackiston D., Lederer E., Kriegman S., Garnier S., Bongard J., Levin M., Sci. Rob.
+2021, 6, abf1571;
+- {{cite key="advs11772-bib-0014" doi="10.1242/dev.140103" pmid="28292845" label="14." text="14."}}  (2017). a) Barkauskas C. E., Chung M.‐I., Fioret B., Gao X., Katsura H., Hogan B. L. M., Development
+2017, 144, 986;
+- {{cite key="advs11772-bib-0015" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="15." text="15."}}  (2016). a) Baluška F., Levin M., Front. Psychol.
+2016, 7, 902;
+- {{cite key="advs11772-bib-0016" doi="10.1152/ajplung.00536.2020" pmid="35080188" label="16." text="16."}}  (2022). Boecking C. A., Walentek P., Zlock L. T., Sun D. I., Wolters P. J., Ishikawa H., Jin B.‐J., Haggie P. M., Marshall W. F., Verkman A. S., Finkbeiner W. E., Am. J. Physiol. Lung Cell. Mol. Physiol.
+2022, 322, L420.
+- {{cite key="advs11772-bib-0017" doi="10.1038/s41598-022-11700-z" pmid="35538146" label="17." text="17."}}  (2022). Stroulios G., Brown T., Moreni G., Kondro D., Dei A., Eaves A., Louis S., Hou J., Chang W., Pajkrt D., Wolthers K. C., Sridhar A., Simmini S., Sci. Rep.
+2022, 12, 7673.
+- {{cite key="advs11772-bib-0018" doi="10.1016/j.isci.2022.104730" pmid="35942088" label="18." text="18."}}  (2022). Wijesekara P., Yadav P., Perkins L. A., Stolz D. B., Franks J. M., Watkins S. C., Jacome E. R., Brody S. L., Horani A., Xu J., Farimani A. B., Ren X., iScience
+2022, 25, 104730.
+- {{cite key="advs11772-bib-0019" doi="10.1186/gb-2013-14-10-r115" pmid="24138928" label="19." text="19."}}  (2013). a) Horvath S., Genome Biol.
+2013, 14, R115;
+- {{cite key="advs11772-bib-0020" doi="10.1093/nar/gkh036" pmid="14681407" label="20." text="20."}}  (2004). Harris M. A., Clark J., Ireland A., Lomax J., Ashburner M., Foulger R., Eilbeck K., Lewis S., Marshall B., Mungall C., Richter J., Rubin G. M., Blake J. A., Bult C., Dolan M., Drabkin H., Eppig J. T., Hill D. P., Ni L., Ringwald M., Balakri
+- {{cite key="advs11772-bib-0021" doi="10.1016/s0092-8674(00)80560-7" pmid="9988215" label="21." text="21."}}  (1999). Beddington R. S., Robertson E. J., Cell
+1999, 96, 195.
+- {{cite key="advs11772-bib-0022" pmid="32119281" label="22." text="22."}}  (2023). Muhr J., Arbor T. C., K. M.
+Ackerman, Embryology, Gastrulation, StatPearls Publishing, FL, USA: 
+2023.
+- {{cite key="advs11772-bib-0023" doi="10.1074/jbc.M414122200" pmid="15668254" label="23." text="23."}}  (2005). a) Wan H., Dingle S., Xu Y., Besnard V., Kaestner K. H., Ang S. L., Wert S., Stahlman M. T., Whitsett J. A., J. Biol. Chem.
+2005, 280, 13809;
+- {{cite key="advs11772-bib-0024" doi="10.1016/j.ydbio.2004.03.034" pmid="15196959" label="24." text="24."}}  (2004). Wilm B., James R. G., Schultheiss T. M., Hogan B. L., Dev. Biol.
+2004, 271, 176.
+- {{cite key="advs11772-bib-0025" doi="10.3389/fcell.2021.799772" pmid="35036406" label="25." text="25."}}  (2021). Yan Y., Wang Q., Front. Cell Dev. Biol.
+2021, 9, 799772.
+- {{cite key="advs11772-bib-0026" doi="10.1073/pnas.1002077107" pmid="20643952" label="26." text="26."}}  (2010). Evseenko D., Zhu Y., Schenke‐Layland K., Kuo J., Latour B., Ge S., Scholes J., Dravid G., Li X., MacLellan W. R., Crooks G. M., Proc. Natl. Acad. Sci. USA
+2010, 107, 13742.
+- {{cite key="advs11772-bib-0027" doi="10.1242/dev.02829" pmid="17360769" label="27." text="27."}}  (2007). Andoniadou C. L., Signore M., Sajedi E., Gaston‐Massuet C., Kelberman D., Burns A. J., Itasaki N., Dattani M., Martinez‐Barbera J. P., Development
+2007, 134, 1499.
+- {{cite key="advs11772-bib-0028" doi="10.1016/s0092-8674(00)81143-5" pmid="9546389" label="28." text="28."}}  (1998). Pagan‐Westphal S. M., Tabin C. J., Cell
+1998, 93, 25.
+- {{cite key="advs11772-bib-0029" doi="10.1016/j.tig.2007.08.014" pmid="18029048" label="29." text="29."}}  (2007). a) Domazet‐Loso T., Brajkovic J., Tautz D., Trends Genet.
+2007, 23, 533;
+- {{cite key="advs11772-bib-0030" doi="10.1016/j.scr.2020.102048" pmid="33128954" label="30." text="30."}}  (2020). Woappi Y., Altomare D., Creek K. E., Pirisi L., Stem Cell Res.
+2020, 49, 102048.
+- {{cite key="advs11772-bib-0031" doi="10.1016/j.tcb.2011.10.005" pmid="22130222" label="31." text="31."}}  (2012). Davidson L. A., Trends Cell Biol.
+2012, 22, 82.
+- {{cite key="advs11772-bib-0032" doi="10.1016/j.tree.2009.08.005" pmid="19800144" label="32." text="32."}}  (2010). Bely A. E., Nyberg K. G., Trends Ecol. Evol.
+2010, 25, 161.
+- {{cite key="advs11772-bib-0033" doi="10.1111/j.1524-475X.2011.00723.x" pmid="22092802" label="33." text="33."}}  (2011). a) Nuccitelli R., Nuccitelli P., Li C., Narsing S., Pariser D. M., Lui K., Wound Repair Regener.
+2011, 19, 645;
+- {{cite key="advs11772-bib-0034" doi="10.1101/cshperspect.a041232" pmid="36376081" label="34." text="34."}}  (2023). Sun X., Joost S., Kasper M., Cold Spring Harbor Perspect. Biol.
+2023, 15, a041232.
+- {{cite key="advs11772-bib-0035" doi="10.1038/s41556-022-01007-6" pmid="36253535" label="35." text="35."}}  (2022). a) Tanaka J., Senpuku H., Ogawa M., Yasuhara R., Ohnuma S., Takamatsu K., Watanabe T., Mabuchi Y., Nakamura S., Ishida S., Sadaoka T., Takaki T., Shirota T., Shimane T., Inoue T., Sakai T., Mori M., Tsuji T., Saito I., Mishima K., Nat. Cell
+- {{cite key="advs11772-bib-0036" doi="10.1073/pnas.1916138116" pmid="31796592" label="36." text="36."}}  (2019). a) Pagan‐Diaz G. J., Ramos‐Cruz K. P., Sam R., Kandel M. E., Aydin O., Saif M. T. A., Popescu G., Bashir R., Proc. Natl. Acad. Sci. USA
+2019, 116, 25932;
+- {{cite key="advs11772-bib-0037" doi="10.1126/science.adh3073" pmid="38060660" label="37." text="37."}}  (2023). a) Nelson B. J., Pané S., Science
+2023, 382, 1120;
+- {{cite key="advs11772-bib-0038" doi="10.1080/19420889.2021.2005863" pmid="34925687" label="38." text="38."}}  (2021). Abramson C. I., Levin M., Commun. Integr. Biol.
+2021, 14, 230.
+- {{cite key="advs11772-bib-0039" doi="10.1038/s41591-023-02784-9" pmid="38355974" label="39." text="39."}}  (2024). a) Moqri M., Herzog C., Poganik J. R., Ying K., Justice J. N., Belsky D. W., Higgins‐Chen A. T., Chen B. H., Cohen A. A., Fuellen G., Hagg S., Marioni R. E., Widschwendter M., Fortney K., Fedichev P. O., Zhavoronkov A., Barzilai N., Lasky‐S
+- {{cite key="advs11772-bib-0040" doi="10.3390/genes12050611" pmid="33919082" label="40." text="40."}}  (2021). a) Larocca D., Lee J., West M. D., Labat I., Sternberg H., Genes
+2021, 12, 611;
+- {{cite key="advs11772-bib-0041" doi="10.1186/s13059-019-1824-y" pmid="31767039" label="41." text="41."}}  (2019). Bell C. G., Lowe R., Adams P. D., Baccarelli A. A., Beck S., Bell J. T., Christensen B. C., Gladyshev V. N., Heijmans B. T., Horvath S., Ideker T., Issa J. J., Kelsey K. T., Marioni R. E., Reik W., Relton C. L., Schalkwyk L. C., Teschendorf
+- {{cite key="advs11772-bib-0042" doi="10.1016/j.cell.2024.01.049" pmid="38428398" label="42." text="42."}}  (2024). a) Ying K., Tyshkovskiy A., Chen Q., Latorre‐Crespo E., Zhang B., Liu H., Matei‐Dediu B., Poganik J. R., Moqri M., Kirschne K., Lasky‐Su J., Gladyshev V. N., bioRxiv
+2024, 613599;
+- {{cite key="advs11772-bib-0043" doi="10.1126/sciadv.abg6082" pmid="34172448" label="43." text="43."}}  (2021). Kerepesi C., Zhang B., Lee S. G., Trapp A., Gladyshev V. N., Sci. Adv.
+2021, 7, abg6082.
+- {{cite key="advs11772-bib-0044" doi="10.1186/s13287-023-03599-8" pmid="38111010" label="44." text="44."}}  (2023). Krasnova O., Kovaleva A., Saveleva A., Kulakova K., Bystrova O., Martynova M., Domnina A., Sopova J., Neganova I., Stem Cell Res. Ther.
+2023, 14, 373.
+- {{cite key="advs11772-bib-0045" doi="10.1038/s41563-024-01971-4" pmid="39134648" label="45." text="45."}}  (2024). Xu X., Wang W., Liu Y., Backemo J., Heuchel M., Wang W., Nie Y., Iqbal I., Kratz K., Lendlein A., Ma N., Nat. Mater.
+2024, 23, 1748.
+- {{cite key="advs11772-bib-0046" doi="10.1016/j.plrev.2019.06.001" pmid="31320316" label="46." text="46."}}  (2020). a) Kuchling F., Friston K., Georgiev G., Levin M., Phys. Life Rev.
+2020, 33, 88;
+- {{cite key="advs11772-bib-0047" doi="10.1083/jcb.201612094" pmid="28003330" label="47." text="47."}}  (2017). a) Bugaj L. J., O'Donoghue G. P., Lim W. A., J. Cell Biol.
+2017, 216, 25;
+- {{cite key="advs11772-bib-0048" doi="10.1038/s41563-020-00804-4" pmid="33199860" label="48." text="48."}}  (2021). a) Garreta E., Kamm R. D., Chuva de Sousa Lopes S. M., Lancaster M. A., Weiss R., Trepat X., Hyun I., Montserrat N., Nat. Mater.
+2021, 20, 145;
+- {{cite key="advs11772-bib-0049" doi="10.1016/j.biosystems.2022.104694" pmid="35595194" label="49." text="49."}}  (2022). a) Baluska F., Reber A. S., 
+W. B.
+Miller, Jr.
+, Biosystems
+2022, 218, 104694;
+- {{cite key="advs11772-bib-0050" doi="10.1093/bioinformatics/bty560" pmid="30423086" label="50." text="50."}}  (2018). Chen S., Zhou Y., Chen Y., Gu J., Bioinformatics
+2018, 34, i884.
+- {{cite key="advs11772-bib-0051" doi="10.1038/nbt.3519" pmid="27043002" label="51." text="51."}}  (2016). Bray N. L., Pimentel H., Melsted P., Pachter L., Nat. Biotechnol.
+2016, 34, 525.
+- {{cite key="advs11772-bib-0052" doi="10.12688/f1000research.7563.1" pmid="26925227" label="52." text="52."}}  (2015). Soneson C., Love M. I., Robinson M. D., F1000Research
+2015, 4, 1521.
+- {{cite key="advs11772-bib-0053" doi="10.1186/gb-2010-11-3-r25" pmid="20196867" label="53." text="53."}}  (2010). Robinson M. D., Oshlack A., Genome Biol.
+2010, 11, R25.
+- {{cite key="advs11772-bib-0054" doi="10.1186/gb-2014-15-2-r29" pmid="24485249" label="54." text="54."}}  (2014). Law C. W., Chen Y., Shi W., Smyth G. K., Genome Biol.
+2014, 15, R29.
+- {{cite key="advs11772-bib-0055" doi="10.1053/j.seminoncol.2018.11.002" pmid="30558821" label="55." text="55."}}  (2019). Litman T., Stein W. D., Semin. Oncol.
+2019, 46, 3.
+- {{cite key="advs11772-bib-0056" doi="10.1186/1741-7007-8-66" pmid="20492640" label="56." text="56."}}  (2010). Domazet‐Loso T., Tautz D., BMC Biol.
+2010, 8, 66.
+- {{cite key="advs11772-bib-0057" doi="10.1038/nsmb.2660" pmid="23934149" label="57." text="57."}}  (2013). Yan L., Yang M., Guo H., Yang L., Wu J., Li R., Liu P., Lian Y., Zheng X., Yan J., Huang J., Li M., Wu X., Wen L., Lao K., Li R., Qiao J., Tang F., Nat. Struct. Mol. Biol.
+2013, 20, 1131.
+- {{cite key="advs11772-bib-0058" doi="10.1093/nar/gkad347" pmid="37144459" label="58." text="58."}}  (2023). Kolberg L., Raudvere U., Kuzmin I., Adler P., Vilo J., Peterson H., Nucleic Acids Res.
+2023, 51, W207.
+- {{cite key="advs11772-bib-0059" doi="10.1093/nar/gkv007" pmid="25605792" label="59." text="59."}}  (2015). Ritchie M. E., Phipson B., Wu D., Hu Y., Law C. W., Shi W., Smyth G. K., Nucleic Acids Res.
+2015, 43, 47.
+- {{cite key="advs11772-bib-0060" doi="10.1073/pnas.0506580102" pmid="16199517" label="60." text="60."}}  (2005). Subramanian A., Tamayo P., Mootha V. K., Mukherjee S., Ebert B. L., Gillette M. A., Paulovich A., Pomeroy S. L., Golub T. R., Lander E. S., Mesirov J. P., Proc. Natl. Acad. Sci. USA
+2005, 102, 15545.
+- {{cite key="advs11772-bib-0061" label="61." text="61."}}  (1995). Benjamini Y., Hochberg Y., J. R. Stat. Soc.: Ser. B Stat. Methodol.
+1995, 57, 289.
+- {{cite key="advs11772-bib-0062" label="62." text="62."}}  (1912). Jaccard P., New Phytol.
+1912, 11, 37.
+- {{cite key="advs11772-bib-0063" label="63." text="63."}}  (2008). Blondel V. D., Guillaume J.‐L., Lambiotte R., Lefebvre E., J. Stat. Mech.: Theory Exp.
+2008, P10008.
+- {{cite key="advs11772-bib-0064" doi="10.1093/nar/gkad1025" pmid="37941124" label="64." text="64."}}  (2024). a) Milacic M., Beavers D., Conley P., Gong C., Gillespie M., Griss J., Haw R., Jassal B., Matthews L., May B., Petryszak R., Ragueneau E., Rothfels K., Sevilla C., Shamovsky V., Stephan R., Tiwari K., Varusai T., Weiser J., Wright A., Wu G.
+- {{cite key="advs11772-bib-0065" doi="10.1093/nar/gky1128" pmid="30445619" label="65." text="65."}}  (2019). Yevshin I., Sharipov R., Kolmykov S., Kondrakhin Y., Kolpakov F., Nucleic Acids Res.
+2019, 47, D100.

@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2019PietakNeuralControlOfBodyPlanAxisInRegene
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Neural control of body-plan axis in regenerating planaria , PLOS Computational Biology , 15(4): e1006904
 
 ## Abstract
@@ -42,10 +41,6 @@ Humanity’s inability to regenerate significant portions of anatomy (e.g. lost 
 
 Body-plan consists of precisely-organized collectives of different cell types, where cells receive cues to proliferate and differentiate by responding to morphogens, including molecular-genetic [ 6 – 8 ], mechanical [ 9 – 11 ], and bioelectrical [ 12 – 14 ] signals. Therefore, spatial patterns of morphogens can serve as instructive pre-patterns to induce changes to single cell identity and ultimately specify aspects of the final body-plan [ 6 , 15 – 18 ] ( Fig 1 ). Planaria maintain a population of pluripotent adult stem cells ( neoblasts ), which migrate to wounds to form a blastema, where subsequent proliferation and differentiation ultimately regenerates lost portions of head, trunk, and tail [ 19 – 22 ]. Neoblasts respond to morphogenetic gene products [ 19 , 20 , 22 – 24 ] and chemical messengers [ 25 – 27 ] to produce the needed cell types to transition the blastema at the former anterior portion of a wound into a new head, while creating tails at wound sites facing the original posterior.
 
-- PNG larger image
-
-- TIFF original image
-
 We hypothesize morphogens to be transported on a vector field coincident with neuronal axons (A), with hypothesized transport polarity as shown in (B). We further hypothesize that vector transport of morphogens occurs on aligned microtubule arrays in nerve axons (C, D). A regulatory network (E) integrates molecular-genetic interactions with vector transport in nerves to produce stable, self-assembling morphogen gradients consistent with planarian body-plan in homeostasis (F), and capable of responding to cutting event perturbations to establish new gradients (G). Head and tail regeneration are assumed to be related to concentrations of ERK and β -Cat, respectively (F, G, H). The percentage of regenerated heteromorphoses in a population was estimated from steady-state ERK and β -Cat gradients after cutting (G), where average morphogen concentration at wound edges (G ii , and iii ) were used to define the probability of the blastema developing into a head or tail (G, H) using a Markov Chain Model for Regeneration (see text and Fig 3 for details). Head (G, transition ‘ i ’) and tail (G, transition ‘ iv ’) regions existing on a fragment prior to cutting were assumed to be terminally differentiated, and to therefore remain as head or tail in the regenerated fragment. In the regulatory network of E, blue lines with circular endpoints represent activating interaction, whereas red lines with flat-line ends represent an inhibitory relationship. Kinesin symbol on Hedgehog node, and dynein symbol on NRF, signify proposed transport of the respective factors. Hh—Hedgehog, Ptc—Patched, Wnt—Wingless/integrated (Wnt1 and Wnt11 combined), β -Cat— β -Catenin, ERK—extracellular-signal regulated kinase, cAMP—cyclic adenosine monophophate, NRF—Notum Regulating Factor.
 
 We hypothesize morphogens to be transported on a vector field coincident with neuronal axons (A), with hypothesized transport polarity as shown in (B). We further hypothesize that vector transport of morphogens occurs on aligned microtubule arrays in nerve axons (C, D). A regulatory network (E) integrates molecular-genetic interactions with vector transport in nerves to produce stable, self-assembling morphogen gradients consistent with planarian body-plan in homeostasis (F), and capable of responding to cutting event perturbations to establish new gradients (G). Head and tail regeneration are assumed to be related to concentrations of ERK and β -Cat, respectively (F, G, H). The percentage of regenerated heteromorphoses in a population was estimated from steady-state ERK and β -Cat gradients after cutting (G), where average morphogen concentration at wound edges (G ii , and iii ) were used to define the probability of the blastema developing into a head or tail (G, H) using a Markov Chain Model for Regeneration (see text and Fig 3 for details). Head (G, transition ‘ i ’) and tail (G, transition ‘ iv ’) regions existing on a fragment prior to cutting were assumed to be terminally differentiated, and to therefore remain as head or tail in the regenerated fragment. In the regulatory network of E, blue lines with circular endpoints represent activating interaction, whereas red lines with flat-line ends represent an inhibitory relationship. Kinesin symbol on Hedgehog node, and dynein symbol on NRF, signify proposed transport of the respective factors. Hh—Hedgehog, Ptc—Patched, Wnt—Wingless/integrated (Wnt1 and Wnt11 combined), β -Cat— β -Catenin, ERK—extracellular-signal regulated kinase, cAMP—cyclic adenosine monophophate, NRF—Notum Regulating Factor.
@@ -54,29 +49,17 @@ We hypothesize morphogens to be transported on a vector field coincident with ne
 
 For whole planaria in morphological homeostasis, factors such as β -Catenin ( β -Cat), Wingless/Integrated (Wnt), extracellular-regulated receptor kinase (ERK), Notum, as well as other position control genes (PCGs), are found as concentration gradients with characteristic polarities with respect to the anterior-posterior axis of the worm [ 18 , 24 , 28 – 35 ]. Remarkably, during early regeneration (from 15 to 72 hours after injury), these same morphogens spontaneously reform their original polarity in each fragment of a worm cut into multiple pieces [ 24 , 28 – 34 ]. Consistent with the concept of positional information regulating the body-plan, various heteromorphoses can be generated through experimentally-applied genetic and pharmacological interventions, which act by influencing levels of morphogens involved in anterior-posterior axis control [ 32 , 36 , 37 ] ( Fig 2 , Table 1 ).
 
-- PNG larger image
-
-- TIFF original image
-
 Heteromorphoses resulting from 10 different RNAi/pharmacological manipulations (A ‘ i ’ through ‘ x ’) are predicted by experimentally-consistent perturbations to our regulatory network model (A ‘ i ’ through ‘ x ’ and B). Experimentally-consistent model-predicted morphogen gradients are found for homeostasis (A, leftmost panel), normal wild-type regeneration (A, transition ‘o’), and interventions associated with abnormal posterior regeneration (head on the posterior to regenerate 2H, A, transition ‘ i ’ through ‘ iii ’), abnormal posterior regeneration (e.g. loss of tail, A ‘ iv ’), abnormal anterior regeneration (loss of head, A transitions ‘ v ’ to ‘ viii ’), or duplication of tail on the anterior (A, transition ‘ ix ’ and ‘ x ’). Specific sites of the regulatory network model where treatments ‘ i ’ through ‘ x ’ act as perturbations, are shown as yellow ellipses in (B). References to intervention outcomes are summarized in Table 1 . In the regulatory network of B, blue lines with circular endpoints represent activating interaction, whereas red lines with flat-line ends represent an inhibitory relationship. Dark blue lines represent a proposed activation interaction induced by a pharmacological agent, whereas dark red arrows represent a proposed inhibition interaction induced by a pharmacological agent or RNAi. Dopamine 2 receptor—D2R, Serotonin 7 receptor—5HT7R.
 
 Heteromorphoses resulting from 10 different RNAi/pharmacological manipulations (A ‘ i ’ through ‘ x ’) are predicted by experimentally-consistent perturbations to our regulatory network model (A ‘ i ’ through ‘ x ’ and B). Experimentally-consistent model-predicted morphogen gradients are found for homeostasis (A, leftmost panel), normal wild-type regeneration (A, transition ‘o’), and interventions associated with abnormal posterior regeneration (head on the posterior to regenerate 2H, A, transition ‘ i ’ through ‘ iii ’), abnormal posterior regeneration (e.g. loss of tail, A ‘ iv ’), abnormal anterior regeneration (loss of head, A transitions ‘ v ’ to ‘ viii ’), or duplication of tail on the anterior (A, transition ‘ ix ’ and ‘ x ’). Specific sites of the regulatory network model where treatments ‘ i ’ through ‘ x ’ act as perturbations, are shown as yellow ellipses in (B). References to intervention outcomes are summarized in Table 1 . In the regulatory network of B, blue lines with circular endpoints represent activating interaction, whereas red lines with flat-line ends represent an inhibitory relationship. Dark blue lines represent a proposed activation interaction induced by a pharmacological agent, whereas dark red arrows represent a proposed inhibition interaction induced by a pharmacological agent or RNAi. Dopamine 2 receptor—D2R, Serotonin 7 receptor—5HT7R.
 
 {{cite key="10.1371/journal.pcbi.1006904.g002" doi="10.1371/journal.pcbi.1006904.g002" text="10.1371/journal.pcbi.1006904.g002"}}
 
-- PNG larger image
-
-- TIFF original image
-
 {{cite key="10.1371/journal.pcbi.1006904.t001" doi="10.1371/journal.pcbi.1006904.t001" text="10.1371/journal.pcbi.1006904.t001"}}
 
 A major knowledge gap exists in determining how wound-induced repolarization of morphogens occurs in each fragment of a cut planaria. Reaction-diffusion mechanisms (e.g. diffusing proteinaceous transcription products or other signaling factors that regulate each other’s expression and activity levels), have long been proposed to account for self-assembly of molecular pre-patterns in a variety of biological systems [ 6 , 15 , 17 , 43 , 44 ], including the gradients observed in planaria homeostasis and regeneration [ 45 – 47 ]. However, the dependence of reaction-diffusion mechanisms on the size of a biological system—which is an intrinsic feature of most reaction-diffusion models—may limit their ability to account for chemical gradients in planaria fragments of diverse size [ 48 , 49 ]. Specifically, for a system of interacting molecules with fixed rates of diffusion and other physically-constrained factors, a gradient may spontaneously develop for a system at a certain size, but this pattern will drastically change (e.g. a categorical change in pattern type from smooth gradient to stripes or spots) when the system size increases [ 48 , 49 ]. This scale-dependence of reaction-diffusion schemes can be mitigated by incorporating directional transport, here termed vector transport , of substances into the reaction-diffusion scheme, which has been shown to robustly account for self-assembly of concentration gradients in a manner essentially independent of size scale [ 48 , 50 , 51 ]. The complex nature of emergent outcomes driven by such processes underscore the essential need to simulate models of regeneration in a spatialized framework to fully determine their large-scale patterning properties, extract testable predictions, and ultimately develop strategies for rational modulation of outcomes in biomedical and synthetic biology settings.
 
 Here we present, and quantitatively analyze, an inclusive model of the molecular regulation underlying planarian regeneration, synthesizing much published work on the results of physiological and molecular-genetic manipulations (Tables 1 and 2 ). Our model combines a molecular signaling network at the cellular level with vector transport of morphogens (e.g. the directional transport of morphogens by a vector field), and correctly predicts regenerative patterning outcomes in a variety of settings, including editing of regenerative pattern without use of molecular or genetic manipulations. Our model also explains several outstanding puzzles in planarian regeneration, such as how self-assembling, self-scaling morphogen gradients can form in pieces of different size and location across the worm; the mechanistic origin of various heteromorphoses (e.g. one-headed, two-headed, missing-head or missing-tail outcomes) under a range of pharmacological and RNAi interventions; and the instructive role of the nervous system in regeneration. We also tested a number of unique predictions of this model experimentally ( Table 2 ). Hypothesizing that vector transport can take place on the aligned microtubules of nerves enabled the experimental discovery of the crucial role for nerve directionality in determining the AP polarity of fragments, including the re-setting of pre-existing polarity. We show how cooperation of biophysical and molecular-genetic processes can functionally link single cell physiology and long-range anatomical patterning. Importantly, while this work explores mechanisms enabling body-plan regeneration and target morphology in the context of planarian regeneration ( Fig 1 ), the underlying concepts reveal a powerful, multi-scale patterning system that is applicable to a wide range of biological systems and contexts, such as embryogenesis, regeneration, cancer, and the bioengineering of organoids [ 52 , 53 ].
-
-- PNG larger image
-
-- TIFF original image
 
 {{cite key="10.1371/journal.pcbi.1006904.t002" doi="10.1371/journal.pcbi.1006904.t002" text="10.1371/journal.pcbi.1006904.t002"}}
 
@@ -118,10 +101,6 @@ The resulting model produces stable, self-assembling morphogen gradients as outp
 
 The final component of our model works from the fundamental hypothesis that molecular morphogen gradients ultimately specify the anterior-posterior head/tail decision by changing blastema identity (via morphogen influence on neoblast differentiation). Conceptually, neoblasts located at the blastema of a wounded region were assumed to probabilistically differentiate towards anterior or posterior lineages, thereby shaping the identity of the blastema towards the regeneration of a head or tail at the wound ( Fig 1G ). Consistent with experimental reports, ERK concentrations were assumed to promote development of an anterior/head identity [ 24 , 30 , 31 ], while β -Cat was assumed to promote establishment of posterior/tail identity [ 36 , 37 ]. A Markov Chain Model of Regeneration was developed to predict regeneration outcomes in a population of planaria under the influence of steady-state morphogen concentration levels at wound sites of the model. The premise of the Markov Model is summarized in Fig 3 . The transition probabilities from blastema to head ( α BH ) and from blastema to tail ( α BT ) were estimated in terms of averaged concentrations of ERK and β -Cat (respectively) at wound edges ( Fig 3A and 3B ): (3) (4) Where C 1 = 0.75 nM, C 2 = 300 nM, κ 1 = 0.05 nM, and κ 2 = 40.0 nM. Values for the reverse transitions were set as constants, where β HB = β TB = 5.0 x 10 −3 . These parameter values were chosen based on inspection of ERK and β -Cat morphogen gradients produced by model output under the normal regeneration condition (i.e. without an applied intervention) and choosing values that appropriately prescribe head and tail regions at anterior and posterior wound sites.
 
-- PNG larger image
-
-- TIFF original image
-
 Concentrations of key instructive morphogens (ERK and β -Cat) were sampled and averaged at each model cut line (A). The base Markov Chain assumed possible transitions of the blastema at the cutting site into a potential head or tail, with the additional case that failure to transition to head or tail represents a failed regeneration (B). Head, tail, or blastema (failed) probabilities were represented by pH , pT , and pB , respectively (B, C). Transition rates from blastema to head ( α BH ) were assumed to be increased by ERK concentrations at the wound (B, Eq 3 ), while transitions from blastema to tail ( α BT ) were assumed to be increased by β -Cat concentrations at the wound (B, Eq 4 ). Regeneration outcomes at cut-lines were calculated probabilistically, where existing head and tail remained unchanged on top and bottommost fragments (C). To determine the frequencies of heteromorphoses in a particular fragment appearing in a population of regenerates, the probabilities of each possible outcome at each cut line of the fragment were multiplied (D). The respective predicted fraction of heteromorphoses appearing in the population were inferred from the combinations shown in (D), where the possible heteromorphoses and their net probabilities are shown in (E).
 
 Concentrations of key instructive morphogens (ERK and β -Cat) were sampled and averaged at each model cut line (A). The base Markov Chain assumed possible transitions of the blastema at the cutting site into a potential head or tail, with the additional case that failure to transition to head or tail represents a failed regeneration (B). Head, tail, or blastema (failed) probabilities were represented by pH , pT , and pB , respectively (B, C). Transition rates from blastema to head ( α BH ) were assumed to be increased by ERK concentrations at the wound (B, Eq 3 ), while transitions from blastema to tail ( α BT ) were assumed to be increased by β -Cat concentrations at the wound (B, Eq 4 ). Regeneration outcomes at cut-lines were calculated probabilistically, where existing head and tail remained unchanged on top and bottommost fragments (C). To determine the frequencies of heteromorphoses in a particular fragment appearing in a population of regenerates, the probabilities of each possible outcome at each cut line of the fragment were multiplied (D). The respective predicted fraction of heteromorphoses appearing in the population were inferred from the combinations shown in (D), where the possible heteromorphoses and their net probabilities are shown in (E).
@@ -158,10 +137,6 @@ Dynein transport function was inhibited by pre-soaking intact animals in 3 μ M 
 
 For all other pharmacological treatments, excised pre-tail fragments were treated immediately after cutting for the first three days of regeneration, after which the regenerating fragments were washed in Poland Spring Water and allowed to regenerate for 10 days at 20 °C before scoring regenerative outcomes. All pharmacological stock solutions were aliquoted and stored at -20 °C. Bromocriptine (Tocris 0427) 50 mM stock solution in DMSO was used at a final concentration of 2 μ M, MDL12330A (Tocris 1436) 50 mM DMSO stock solution was diluted to 20 μ M, U0126 (Tocris 1144) was used at a concentration of 18 μ M, and 3-isobutyl-1-methylxanthine (IBMX) (Sigma I5879) was dissolved in DMSO and used at a concentration of 200 μ M. A referenced summary of projected downstream targets for these pharmacological agents is given in Table 3 . Bromocriptine treatment was also used on N = 52 worms cut into 5 equal fragments each.
 
-- PNG larger image
-
-- TIFF original image
-
 {{cite key="10.1371/journal.pcbi.1006904.t003" doi="10.1371/journal.pcbi.1006904.t003" text="10.1371/journal.pcbi.1006904.t003"}}
 
 To detect the pattern of cilia driven flow, an experimental procedure similar to [ 56 ] was used. Planaria were placed ventral side up in a small dish so that they attached to the surface of the water and a small amount of Carmine powder (Sigma) was sprinkled onto their ventral side. The movement of the powder particles was recorded on a Nikon AZ 100M microscope with an Andor DL-604M camera at 100 ms frame rate for 2 mins at a time. Slime and powder build-up was periodically removed. The functionality of the method was controlled by applying the same assay to worms treated with 3% ethanol to block cilia function [ 85 ] and worms cooled to 4°C, both of which showed a complete lack of cilia-driven powder movement. To analyze the flow pattern, recordings of 1.5 to 2 s were selected in which the worm showed no muscle-driven movement and analyzed using the PIVlab application [ 86 , 87 ] in MATLAB (MathWorks). Particle image velocimetry (PIV) was calculated in an interrogation area of 64 x 48 x 32 pixels for subsequent passes for all frames, data was smoothed, and all frames were averaged to result in the shown flow pattern.
@@ -179,10 +154,6 @@ The core of the model is a regulatory network including major molecular signals 
 We first tested the model’s ability to correctly predict outcomes of experimental manipulations known to alter regenerative outcomes in planaria by simulating 10 different RNAi and pharmacological interventions as perturbations to key components of the regulatory network ( Fig 2 ). Specifically, we modeled RNAi against Wnt, Hh, β -Cat, APC, and Notum, as well as chemical manipulations of ERK, cAMP, dopamine, and serotonin ( Fig 2 and Tables 1 and 3 ). Of these 10 different interventions, cAMP inhibition by MDL12330A and cAMP enhancement by the phosphodiesterase inhibitor IBMX have not been previously reported. Overall, the model generated stable morphogen concentration patterns, which were predictive of body-plan outcomes observed in experiments ( Fig 2 ) for interventions associated with both abnormal posterior regeneration (e.g. head on the posterior to regenerate 2H, Fig 2A i to 2A iii ), abnormal anterior regeneration (e.g. loss of head or tail on the anterior, Fig 2A v to 2A x ), or loss of tail ( Fig 2A iv ). These model predictions, where regenerated body-plan is interpreted in terms of stable morphogen gradients after cutting the model, matched corresponding experimental outcomes, which we compiled from published work from a number of different labs, as well as from new experiments ( Table 1 and 3 ). Details of predicted morphogen gradients and morphological outcomes for all interventions considered in the model are summarized in S3 Fig .
 
 The model also explains puzzling observations that have been reported experimentally with regards to Notum [ 32 , 34 ]. In the model, Notum is transcribed at anterior-facing wounds ( S4 Fig ) and therefore appears as an anterior-polarized gradient under normal regeneration conditions, as is observed experimentally [ 28 , 29 , 32 ] ( Fig 4A ). Consistent with this anterior localization, experimental RNAi data shows that Notum is required for head induction [ 32 ], which our model reflects as a loss of anterior signals following simulated RNAi against Notum ( Fig 2Aix ). Paradoxically, the same experimental data [ 32 ] shows loss of Notum signal in 2H heteromorphoses, which is also recapitulated in our model ( Fig 4B and 4C ). Conversely, treatments leading to loss of anterior development (e.g. APC RNAi, S3L Fig ) are predicted by the model to show very high Notum levels in spite of producing 0H regenerates—this is further consistent with the previously reported data [ 34 ].
-
-- PNG larger image
-
-- TIFF original image
 
 For normal wild-type regeneration, the model predicts polarized gradients of ERK, β -Cat and Notum for each of the 5 cut fragments (A), which are predicted and found to regenerate as 100% 1H in each of the 5 cut fragments (0% 2H heteromorphoses). Partial (i.e. incompletely blocked) RNAi of β -Cat is predicted to show more morphogen gradient polarity disruption, and therefore more 2H regenerates, in fragments progressively closer to the head (B), a prediction that parallels experimental observations (D). In contrast, model perturbations inhibiting β -Cat stability (e.g. via decreased cAMP with bromocriptine treatment) are predicted to show more morphogen polarity disruption (C), and therefore, a higher frequency of 2H regenerates, in fragments cut closer to the tail (E). These modeling prediction trends are corroborated by experiment (D, E). Note that experimentally, the tail piece was only cut on one side and can consequently only regenerate as a 1H, as it only has one blastema.
 
@@ -208,29 +179,17 @@ In addition to the signaling network within the individual cell, our model relie
 
 As vector transport of morphogens is proposed to be determined by nerve axon polarity, and morphogen concentration is instructive for regenerated body-plan, we predicted that the average (net) polarity of nerves contained in a cut fragment would drive the patterning of the primary axis in head/tail regeneration. We sought to test this prediction by analyzing regeneration outcomes in a variety of different cutting scenarios involving the monopolar and bipolar nerve polarity maps of 1H and 2H heteromorphoses (Figs 5 , 6 and 7 ).
 
-- PNG larger image
-
-- TIFF original image
-
 Excised trunk fragments of planaria were cut with an additional incision to generate a long segment containing a VNC with backwards polarity (cuts shown as red dotted line on traced nerve map in A, and on synapsin stain in B), or with an inverted incision of the same pattern to generate a long, free segment containing a VNC with forwards polarity (red dotted line on traced nerve map in I, and on synapsin stain in J). Modeling-predicted morphogen gradients were consistent with the formation of a tail on the long, free segment for the backward-polarity VNC incision pattern (G, H), and head formation on the long, free segment for the forwards-polarity VNC cutting pattern (O, P). These predictions were a direct match to actual regeneration outcomes (N = 80/80). The backwards-polarity VNC (synapsin stains in C, D, E, and final body-plan in F) showed regeneration of a tail on the long, free segment, as predicted. The forwards-polarity VNC (synapsin stains in K, L, M, and final body-plan in N), showed regeneration of a head on the long, free segment, as predicted.
 
 Excised trunk fragments of planaria were cut with an additional incision to generate a long segment containing a VNC with backwards polarity (cuts shown as red dotted line on traced nerve map in A, and on synapsin stain in B), or with an inverted incision of the same pattern to generate a long, free segment containing a VNC with forwards polarity (red dotted line on traced nerve map in I, and on synapsin stain in J). Modeling-predicted morphogen gradients were consistent with the formation of a tail on the long, free segment for the backward-polarity VNC incision pattern (G, H), and head formation on the long, free segment for the forwards-polarity VNC cutting pattern (O, P). These predictions were a direct match to actual regeneration outcomes (N = 80/80). The backwards-polarity VNC (synapsin stains in C, D, E, and final body-plan in F) showed regeneration of a tail on the long, free segment, as predicted. The forwards-polarity VNC (synapsin stains in K, L, M, and final body-plan in N), showed regeneration of a head on the long, free segment, as predicted.
 
 {{cite key="10.1371/journal.pcbi.1006904.g005" doi="10.1371/journal.pcbi.1006904.g005" text="10.1371/journal.pcbi.1006904.g005"}}
 
-- PNG larger image
-
-- TIFF original image
-
 Synapsin stains of whole 1H worms (A) and hypothesized nerve polarity map traces with location of rectangular fragment cut regions are shown (B, G). The aspect ratio of all fragments was cut such that the longest side of the rectangular fragment corresponded with the original anterior-posterior axis. Rectangular fragments cut from the side margin of worms (B, with time-course of synapsin stains of fragments shown in C, D, and E) regenerated with anterior-posterior axis oriented perpendicular to the original axis (F), consistent with the fragment’s proposed net nerve polarity (B and C), an outcome which was observed in N = 94/94 replicates. In contrast, fragments of the same size and shape cut to include a portion of the ventral nerve cord (G, with time-course shown in H, I and J) regenerated as 1H worms with new axis corresponding to that of the original worm (K), an outcome observed in N = 103/103 replicates.
 
 Synapsin stains of whole 1H worms (A) and hypothesized nerve polarity map traces with location of rectangular fragment cut regions are shown (B, G). The aspect ratio of all fragments was cut such that the longest side of the rectangular fragment corresponded with the original anterior-posterior axis. Rectangular fragments cut from the side margin of worms (B, with time-course of synapsin stains of fragments shown in C, D, and E) regenerated with anterior-posterior axis oriented perpendicular to the original axis (F), consistent with the fragment’s proposed net nerve polarity (B and C), an outcome which was observed in N = 94/94 replicates. In contrast, fragments of the same size and shape cut to include a portion of the ventral nerve cord (G, with time-course shown in H, I and J) regenerated as 1H worms with new axis corresponding to that of the original worm (K), an outcome observed in N = 103/103 replicates.
 
 {{cite key="10.1371/journal.pcbi.1006904.g006" doi="10.1371/journal.pcbi.1006904.g006" text="10.1371/journal.pcbi.1006904.g006"}}
-
-- PNG larger image
-
-- TIFF original image
 
 Planaria heteromophoses show organism-level polarities consistent with head number. In 1H worms (A), cilia flow vector fields (B) occur as monopolar gradients with flow directed away from the single head (B, C). In 2H worms (D) bipolar cilia flow fields were observed (E), which exhibit coordinated beat movement away from each of the two heads (F). From the bipolar cilia beat in 2H worms, we hypothesize a bipolar nervous system, where example synapsin stains of a whole 2H worm (F, G) and nerve polarity map trace (H) are shown. The white dotted line shows location of proposed line of symmetry at the midpoint between the two pharnyx for the bipolar 2H transport gradient (H), which is consistent with the observed location of cilia beat flow pattern symmetry in 2H worms. Panels I, J, K, L, M, and N show model-predicted steady-state ERK concentrations, where higher ERK levels are probabilistically associated with head outcomes (as shown in O). Cutting 2H worms showed experimental regeneration outcomes consistent with model predictions for a variety of cutting scenarios (I, J, K, L, M, N). A Chi 2 test was used to compare model and experimental frequencies which showed corroboration between experiment and the model with p < 0.05.
 
@@ -420,911 +379,255 @@ The authors express gratitude to Joshua Finkelstein and Anna Kane of the Allen D
 
 - 1. Sánchez Alvarado A. Q&A: What Is Regeneration, and Why Look to Planarians for Answers? BMC Biology. 2012;10:88. pmid:23136835 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 2. Morgan TH. Experimental Studies of the Regeneration of Planaria Maculata. Roux’s archives of developmental biology. 1898;7(2-3):364–397. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 3. Bessonov N, Levin M, Morozova N, Reinberg N, Tosenberger A, Volpert V. Target Morphology and Cell Memory: A Model of Regenerative Pattern Formation. Neural Regen Res. 2015;10(12):1901–5. pmid:26889161 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 4. Lobo D, Solano M, Bubenik GA, Levin M. A Linear-Encoding Model Explains the Variability of the Target Morphology in Regeneration. Journal of The Royal Society Interface. 2014;11(92):20130918–20130918. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 5. Fincher CT, Wurtzel O, de Hoog T, Kravarik KM, Reddien PW. Cell Type Transcriptome Atlas for the Planarian Schmidtea Mediterranea. Science. 2018; p. eaaq1736. pmid:29674431 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 6. Green JBA, Sharpe J. Positional Information and Reaction-Diffusion: Two Big Ideas in Developmental Biology Combine. Development. 2015;142(7):1203–1211. pmid:25804733 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 7. Hironaka Ki, Morishita Y. Encoding and Decoding of Positional Information in Morphogen-Dependent Patterning. Current Opinion in Genetics & Development. 2012;22(6):553–561. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 8. Biteau B, Hochmuth CE, Jasper H. Maintaining Tissue Homeostasis: Dynamic Control of Somatic Stem Cell Activity. Cell stem cell. 2011;9(5):402–411. pmid:22056138 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 9. Munjal A, Philippe JM, Munro E, Lecuit T. A Self-Organized Biomechanical Network Drives Shape Changes during Tissue Morphogenesis. Nature. 2015;524(7565):351–5. pmid:26214737 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 10. Newman SA, Bhat R. Dynamical Patterning Modules: Physico-Genetic Determinants of Morphological Development and Evolution. Physical Biology. 2008;5(1):015008. pmid:18403826 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 11. Wurtzel O, Oderberg IM, Reddien PW. Planarian Epidermal Stem Cells Respond to Positional Cues to Promote Cell-Type Diversity. Developmental Cell. 2017;40(5):491–504.e5. pmid:28292427 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 12. Sundelacruz S, Levin M, Kaplan DL. Membrane Potential Controls Adipogenic and Osteogenic Differentiation of Mesenchymal Stem Cells. PLOS ONE. 2008;3(11):e3737. pmid:19011685 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 13. Sundelacruz S, Levin M, Kaplan DL. Role of Membrane Potential in the Regulation of Cell Proliferation and Differentiation. Stem Cell Reviews and Reports. 2009;5(3):231–246. pmid:19562527 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 14. Pai VP, Martyniuk CJ, Echeverri K, Sundelacruz S, Kaplan DL, Levin M. Genome-Wide Analysis Reveals Conserved Transcriptional Responses Downstream of Resting Potential Change in Xenopus Embryos, Axolotl Regeneration, and Human Mesenchymal Cell Differentiation. Regeneration. 2016;3(1):3–25. pmid:27499876 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 15. Wolpert L. Positional Information and Patterning Revisited. Journal of Theoretical Biology. 2011;269(1):359–365. pmid:21044633 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 16. Meinhardt H. Pattern Formation in Biology: A Comparison of Models and Experiments. Reports on Progress in Physics. 1992;55(6):797. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 17. Koch AJ, Meinhardt H. Biological Pattern Formation: From Basic Mechanisms to Complex Structures. Reviews of Modern Physics. 1994;66(4):1481–1507. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 18. Witchley JN, Mayer M, Wagner DE, Owen JH, Reddien PW. Muscle Cells Provide Instructions for Planarian Regeneration. Cell reports. 2013;4(4):633–641. pmid:23954785 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 19. Wenemoser D, Reddien PW. Planarian Regeneration Involves Distinct Stem Cell Responses to Wounds and Tissue Absence. Developmental biology. 2010;344(2):979–991. pmid:20599901 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 20. Scimone ML, Kravarik KM, Lapan SW, Reddien PW. Neoblast Specialization in Regeneration of the Planarian Schmidtea Mediterranea. Stem Cell Reports. 2014;3(2):339–352. pmid:25254346 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 21. Sánchez Alvarado A, Kang H. Multicellularity, Stem Cells, and the Neoblasts of the Planarian Schmidtea Mediterranea. Experimental Cell Research. 2005;306(2):299–308. pmid:15925584 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 22. Rink JC. Stem Cell Systems and Regeneration in Planaria. Development Genes and Evolution. 2013;223(1-2):67–84. pmid:23138344 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 23. Hill EM, Petersen CP. Wnt/Notum Spatial Feedback Inhibition Controls Neoblast Differentiation to Regulate Reversible Growth of the Planarian Brain. Development. 2015. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 24. Tasaki J, Shibata N, Nishimura O, Itomi K, Tabata Y, Son F, et al. ERK Signaling Controls Blastema Cell Differentiation during Planarian Regeneration. Development. 2011;138(12):2417–2427. pmid:21610023 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 25. Chan JD, Agbedanu PN, Zamanian M, Gruba SM, Haynes CL, Day TA, et al. ‘Death and Axes’: Unexpected Ca2+ Entry Phenologs Predict New Anti-Schistosomal Agents. PLoS Pathogens. 2014;10(2):e1003942. pmid:24586156 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 26. Chan JD, Marchant JS. Pharmacological and Functional Genetic Assays to Manipulate Regeneration of the Planarian Dugesia Japonica. Journal of Visualized Experiments: JoVE. 2011;(54). View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 27. Moraczewski J, Martelly I, Franquinet R, Castagna M. Protein Kinase C Activity during Planarian Regeneration. Comparative Biochemistry and Physiology Part B: Comparative Biochemistry. 1987;87(4):703–707. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 28. Owlarn S, Bartscherer K. Go Ahead, Grow a Head! A Planarian’s Guide to Anterior Regeneration: Planarian Anterior Regeneration. Regeneration. 2016;3(3):139–155. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 29. Adell T, Cebria F, Salo E. Gradients in Planarian Regeneration and Homeostasis. Cold Spring Harbor Perspectives in Biology. 2010;2(1):a000505–a000505. pmid:20182600 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 30. Agata K, Tasaki J, Nakajima E, Umesono Y. Recent Identification of an ERK Signal Gradient Governing Planarian Regeneration. Zoology. 2014;117(3):161–162. pmid:24854393 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 31. Umesono Y, Tasaki J, Nishimura Y, Hrouda M, Kawaguchi E, Yazawa S, et al. The Molecular Logic for Planarian Regeneration along the Anterior–Posterior Axis. Nature. 2013;500(7460):73–76. pmid:23883928 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 32. Petersen CP, Reddien PW. Polarized Notum Activation at Wounds Inhibits Wnt Function to Promote Planarian Head Regeneration. Science. 2011;332(6031):852–855. pmid:21566195 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 33. Petersen CP, Reddien PW. A Wound-Induced Wnt Expression Program Controls Planarian Regeneration Polarity. Proceedings of the National Academy of Sciences of the United States of America. 2009;106(40):17061–17066. pmid:19805089 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 34. Stückemann T, Cleland JP, Werner S, Thi-Kim Vu H, Bayersdorf R, Liu SY, et al. Antagonistic Self-Organizing Patterning Systems Control Maintenance and Regeneration of the Anteroposterior Axis in Planarians. Developmental Cell. 2017;40(3):248–263.e4. pmid:28171748 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 35. Reuter H, März M, Vogg MC, Eccles D, Grífol-Boldú L, Wehner D, et al. B -Catenin-Dependent Control of Positional Information along the AP Body Axis in Planarians Involves a Teashirt Family Member. Cell Reports. 2015;10(2):253–265. pmid:25558068 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 36. Gurley KA, Rink JC, Alvarado AS. Beta-Catenin Defines Head Versus Tail Identity During Planarian Regeneration and Homeostasis. Science. 2008;319(5861):323–327. pmid:18063757 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 37. Gurley KA, Elliott SA, Simakov O, Schmidt HA, Holstein TW, Alvarado AS. Expression of Secreted Wnt Pathway Components Reveals Unexpected Complexity of the Planarian Amputation Response. Developmental Biology. 2010;347(1):24–39. pmid:20707997 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 38. Sureda-Gómez M, Pascual-Carreras E, Adell T. Posterior Wnts Have Distinct Roles in Specification and Patterning of the Planarian Posterior Region. International Journal of Molecular Sciences. 2015;16(11):26543–26554. pmid:26556349 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 39. Yazawa S, Umesono Y, Hayashi T, Tarui H, Agata K. Planarian Hedgehog/Patched Establishes Anterior–Posterior Polarity by Regulating Wnt Signaling. Proceedings of the National Academy of Sciences. 2009;106(52):22329–22334. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 40. Rink JC, Gurley KA, Elliott SA, Sanchez Alvarado A. Planarian Hh Signaling Regulates Regeneration Polarity and Links Hh Pathway Evolution to Cilia. Science. 2009;326(5958):1406–10. pmid:19933103 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 41. Chai G, Ma C, Bao K, Zheng L, Wang X, Sun Z, et al. Complete Functional Segregation of Planarian -Catenin-1 and -2 in Mediating Wnt Signaling and Cell Adhesion. Journal of Biological Chemistry. 2010;285(31):24120–24130. pmid:20511647 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 42. Chan JD, Grab T, Marchant JS. Kinetic Profiling an Abundantly Expressed Planarian Serotonergic GPCR Identifies Bromocriptine as a Perdurant Antagonist. International Journal for Parasitology: Drugs and Drug Resistance. 2016;6(3):356–363. pmid:27397764 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 43. Meinhardt H, Gierer A. Pattern Formation by Local Self-Activation and Lateral Inhibition. Bioessays. 2000;22(8):753–760. pmid:10918306 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 44. Turing AM. The Chemical Basis of Morphogenesis. Philosophical Transactions of the Royal Society of London B: Biological Sciences. 1952;237(641):37–72. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 45. Schiffmann Y. Turing-Child Field Underlies Spatial Periodicity in Drosophila and Planarians. Progress in Biophysics and Molecular Biology. 2011;105(3):258–269. pmid:21187110 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 46. Meinhardt H. Beta-Catenin and Axis Formation in Planarians. BioEssays. 2009;31(1):5–9. pmid:19154002 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 47. Lobo D, Levin M. Inferring Regulatory Networks from Experimental Morphological Phenotypes: A Computational Method Reverse-Engineers Planarian Regeneration. PLoS Comput Biol. 2015;11(6):e1004295. pmid:26042810 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 48. Pietak A, Levin M. Bioelectrical Control of Positional Information in Development and Regeneration: A Review of Conceptual and Computational Advances. Progress in biophysics and molecular biology. 2018. pmid:29626560 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 49. Werner S, Stückemann T, Beirán Amigo M, Rink JC, Jülicher F, Friedrich BM. Scaling and Regeneration of Self-Organized Patterns. Physical Review Letters. 2015;114(13). View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 50. Young DA. A Polar Transport Mechanism for Biological Pattern Formation. Physics Letters A. 1982;89(1):52–54. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 51. Young DA. A Polar Transport Model of Planarian Regeneration. Differentiation. 2006;25(1-3):1–4. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 52. Lewis J. From Signals to Patterns: Space, Time, and Mathematics in Developmental Biology. Science (New York, NY). 2008;322(5900):399–403. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 53. Doursat R, Sánchez C. Growing Fine-Grained Multicellular Robots. Soft Robotics. 2014;1(2):110–121. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 54. McWhinnie MA. The Effect of Colchicine on Reconstitutional Development in Dugesia Dorotocephala. The Biological Bulletin. 1955;108(1):54–65. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 55. McWhinnie MA, Gleason MM. Histological Changes in Regenerating Pieces of Dugesia Dorotocephala Treated with Colchicine. The Biological Bulletin. 1957;112(3):371–376. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 56. Rustia CP. The Control of Biaxial Development in the Reconstitution of Pieces of Planaria. Journal of Experimental Zoology Part A: Ecological Genetics and Physiology. 1925;42(1):111–142. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 57. Okamoto K, Takeuchi K, Agata K. Neural Projections in Planarian Brain Revealed by Fluorescent Dye Tracing. Zoological Science. 2005;22(5):535–546. pmid:15930826 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 58. Wang IE, Lapan SW, Scimone ML, Clandinin TR, Reddien PW. Hedgehog Signaling Regulates Gene Expression in Planarian Glia. eLife;5. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 59. Millman KJ, Aivazis M. Python for Scientists and Engineers. Computing in Science & Engineering. 2011;13(2):9–12. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 60. Oliphant TE. Python for Scientific Computing. Computing in Science & Engineering. 2007;9(3):10–20. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 61. Pietak A, Levin M. Exploring Instructive Physiological Signaling with the Bioelectric Tissue Simulation Engine. Bioinformatics and Computational Biology. 2016; p. 55. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 62. Pietak A, Levin M. Bioelectric Gene and Reaction Networks: Computational Modelling of Genetic, Biochemical and Bioelectrical Dynamics in Pattern Regulation. Journal of the Royal Society, Interface. 2017;14(134). pmid:28954851 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 63. Agata K, Soejima Y, Kato K, Kobayashi C, Umesono Y, Watanabe K. Structure of the Planarian Central Nervous System (CNS) Revealed by Neuronal Cell Markers. Zoological Science. 1998;15(3):433–440. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 64. Tang Y, Scott D, Das U, Gitler D, Ganguly A, Roy S. Fast Vesicle Transport Is Required for the Slow Axonal Transport of Synapsin. Journal of Neuroscience. 2013;33(39):15362–15375. pmid:24068803 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 65. Maday S, Twelvetrees AE, Moughamian AJ, Holzbaur ELF. AXONAL TRANSPORT: CARGO-SPECIFIC MECHANISMS OF MOTILITY AND REGULATION. Neuron. 2014;84(2):292–309. pmid:25374356 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 66. Cosker KE, Courchesne SL, Segal RA. Action in the Axon: Generation and Transport of Signaling Endosomes. Current Opinion in Neurobiology. 2008;18(3):270–275. pmid:18778772 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 67. Benary U, Kofahl B, Hecht A, Wolf J. Modeling Wnt/ β -Catenin Target Gene Expression in APC and Wnt Gradients Under Wild Type and Mutant Conditions. Frontiers in Physiology. 2013;4:21. pmid:23508686 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 68. Gasior K, Hauck M, Wilson A, Bhattacharya S. A Theoretical Model of the Wnt Signaling Pathway in the Epithelial Mesenchymal Transition. Theoretical Biology and Medical Modelling. 2017;14(1):19. pmid:28992816 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 69. Dzeja P, Terzic A. Adenylate Kinase and AMP Signaling Networks: Metabolic Monitoring, Signal Communication and Body Energy Sensing. International Journal of Molecular Sciences. 2009;10(4):1729–1772. pmid:19468337 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 70. Dzeja PP, Zeleznikar RJ, Goldberg ND. Adenylate Kinase: Kinetic Behavior in Intact Cells Indicates It Is Integral to Multiple Cellular Processes. Molecular and Cellular Biochemistry. 1998;184(1-2):169–182. pmid:9746320 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 71. Beavo JA, Rogers NL, Crofford OB, Hardman JG, Sutherland EW, Newman EV. Effects of Xanthine Derivatives on Lipolysis and on Adenosine 3’,5’-Monophosphate Phosphodiesterase Activity. Molecular Pharmacology. 1970;6(6):597–603. pmid:4322367 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 72. Ivonnet P, Salathe M, Conner GE. Hydrogen Peroxide Stimulation of CFTR Reveals an Epac-Mediated, Soluble AC-Dependent cAMP Amplification Pathway Common to GPCR Signalling. British Journal of Pharmacology. 2015;172(1):173–184. pmid:25220136 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 73. Stonehouse AH, Jones FS. Bromocriptine and Clozapine Regulate Dopamine 2 Receptor Gene Expression in the Mouse Striatum. Journal of molecular neuroscience: MN. 2005;25(1):29–36. pmid:15781964 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 74. Kim SY, Choi KC, Chang MS, Kim MH, Kim SY, Na YS, et al. The Dopamine D2 Receptor Regulates the Development of Dopaminergic Neurons via Extracellular Signal-Regulated Kinase and Nurr1 Activation. The Journal of Neuroscience: The Official Journal of the Society for Neuroscience. 2006;26(17):4567–4576. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 75. Tiras K P, Gudkov SV, Emelyanenko VI, Aslanidi KB. Reactive Oxygen Species Registration in Planarian Regeneration. Applied Physics Research. 2015;7(6):13. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 76. Pirotte N, Stevens AS, Fraguas S, Plusquin M, Van Roten A, Van Belleghem F, et al. Reactive Oxygen Species in Planarian Regeneration: An Upstream Necessity for Correct Patterning and Brain Formation. Oxidative Medicine and Cellular Longevity. 2015;2015:1–19. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 77. Oviedo NJ, Nicolas CL, Adams DS, Levin M. Establishing and Maintaining a Colony of Planarians. CSH Protoc. 2008;2008:pdb prot5053. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 78. Nogi T, Levin M. Characterization of Innexin Gene Expression and Functional Roles of Gap-Junctional Communication in Planarian Regeneration. Developmental Biology. 2005;287(2):314–335. pmid:16243308 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 79. Durant F, Morokuma J, Fields C, Williams K, Adams DS, Levin M. Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous Bioelectric Gradients. Biophysical Journal. 2017;112(10):2231–2243. pmid:28538159 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 80. Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB, Ahn JM, et al. Long-Range Neural and Gap Junction Protein-Mediated Cues Control Polarity during Planarian Regeneration. Developmental Biology. 2010;339(1):188–199. pmid:20026026 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 81. Kiortsis V. Factors of Regeneration in Spirographis Spallanzanii. Regeneration in animals and related problems;.
 
 - 82. Klagges BR, Heimbeck G, Godenschwege TA, Hofbauer A, Pflugfelder GO, Reifegerste R, et al. Invertebrate Synapsins: A Single Gene Codes for Several Isoforms in Drosophila. The Journal of Neuroscience: The Official Journal of the Society for Neuroscience. 1996;16(10):3154–3165. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 83. Rouhana L, Weiss JA, Forsthoefel DJ, Lee H, King RS, Inoue T, et al. RNA Interference by Feeding in Vitro-Synthesized Double-Stranded RNA to Planarians: Methodology and Dynamics. Developmental Dynamics: An Official Publication of the American Association of Anatomists. 2013;242(6):718–730. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 84. Duncia JV, Santella JB, Higley CA, Pitts WJ, Wityak J, Frietze WE, et al. MEK Inhibitors: The Chemistry and Biological Activity of U0126, Its Analogs, and Cyclization Products. Bioorganic & Medicinal Chemistry Letters. 1998;8(20):2839–2844. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 85. Dexter JP, Tamme MB, Lind CH, Collins EM. On-Chip Immobilization of Planarians for in Vivo Imaging. Scientific reports. 2014;4:6388. pmid:25227263 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 86. Thielicke W, Stamhuis E. PIVlab—Towards User-Friendly, Affordable and Accurate Digital Particle Image Velocimetry in MATLAB. Journal of Open Research Software. 2014;2(1). View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 87. Thielicke W, Stamhuis EJ. PIVlab—Time-Resolved Digital Particle Image Velocimetry Tool for MATLAB; 2015.
 
 - 88. Werner ME, Hwang P, Huisman F, Taborek P, Yu CC, Mitchell BJ. Actin and Microtubules Drive Differential Aspects of Planar Cell Polarity in Multiciliated Cells. The Journal of Cell Biology. 2011;195(1):19–26. pmid:21949415 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 89. Vladar EK, Bayly RD, Sangoram AM, Scott MP, Axelrod JD. Microtubules Enable the Planar Cell Polarity of Airway Cilia. Current Biology. 2012;22(23):2203–2212. pmid:23122850 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 90. Siegrist SE, Doe CQ. Microtubule-Induced Cortical Cell Polarity. Genes & Development. 2007;21(5):483–496. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 91. Kreitzer G, Myat MM. Microtubule Motors in Establishment of Epithelial Cell Polarity. Cold Spring Harbor Perspectives in Biology. 2017; p. a027896. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 92. Gundersen GG, Kreitzer G, Cook T, Liao G. Microtubules as Determinants of Cellular Polarity. The Biological Bulletin. 1998;194(3):358–360. pmid:9664662 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 93. Guirao B, Meunier A, Mortaud S, Aguilar A, Corsi JM, Strehl L, et al. Coupling between Hydrodynamic Forces and Planar Cell Polarity Orients Mammalian Motile Cilia. Nature Cell Biology. 2010;12(4):341–350. pmid:20305650 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 94. Qiu D, Cheng SM, Wozniak L, McSweeney M, Perrone E, Levin M. Localization and Loss-of-Function Implicates Ciliary Proteins in Early, Cytoplasmic Roles in Left-Right Asymmetry. Dev Dyn. 2005;234(1):176–89. pmid:16059906 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 95. Basten SG, Giles RH. Functional Aspects of Primary Cilia in Signaling, Cell Cycle and Tumorigenesis. Cilia. 2013;2:6. pmid:23628112 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 96. May-Simera HL, Kelley MW. Cilia, Wnt Signaling, and the Cytoskeleton. Cilia. 2012;1:7. pmid:23351924 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 97. Murdoch JN, Copp AJ. The Relationship between Sonic Hedgehog Signaling, Cilia, and Neural Tube Defects. Birth Defects Research Part A, Clinical and Molecular Teratology. 2010;88(8):633–652. pmid:20544799 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 98. Wallingford JB. Planar Cell Polarity, Ciliogenesis and Neural Tube Defects. Human Molecular Genetics. 2006;15(suppl_2):R227–R234. pmid:16987888 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 99. Werner ME, Mitchell BJ. Understanding Ciliated Epithelia: The Power of Xenopus . genesis. 2012;50(3):176–185. pmid:22083727 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 100. Zhang X, Cheong SM, Amado NG, Reis AH, MacDonald BT, Zebisch M, et al. Notum Is Required for Neural and Head Induction via Wnt Deacylation, Oxidation, and Inactivation. Developmental Cell. 2015;32(6):719–730. pmid:25771893 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 101. Kakugawa S, Langton PF, Zebisch M, Howell SA, Chang TH, Liu Y, et al. Notum Deacylates Wnt Proteins to Suppress Signalling Activity. Nature. 2015;519(7542):187–192. pmid:25731175 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 102. Tuma PL, Hubbard AL. Transcytosis: Crossing Cellular Barriers. Physiological Reviews. 2003;83(3):871–932. pmid:12843411 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 103. Kornberg TB, Roy S. Cytonemes as Specialized Signaling Filopodia. Development (Cambridge, England). 2014;141(4):729–736. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 104. Mathews J, Levin M. Gap Junctional Signaling in Pattern Regulation: Physiological Network Connectivity Instructs Growth and Form. Developmental Neurobiology. 2016; p. n/a–n/a. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 105. Conde C, Cáceres A. Microtubule Assembly, Organization and Dynamics in Axons and Dendrites. Nature Reviews Neuroscience. 2009;10(5):319–332. pmid:19377501 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 106. Tahirovic Sax, Bradke F. Neuronal Polarity. Cold Spring Harbor Perspectives in Biology. 2009;1(3). pmid:20066106 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 107. Wortman JC, Shrestha UM, Barry DM, Garcia ML, Gross SP, Yu CC. Axonal Transport: How High Microtubule Density Can Compensate for Boundary Effects in Small-Caliber Axons. Biophysical Journal. 2014;106(4):813–823. pmid:24559984 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 108. Morgan TH. Growth and Regeneration in Planaria Lugubris. Archiv für Entwicklungsmechanik der Organismen. 1901;13(1):179–212. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 109. Morgan TH. Regeneration of Heteromorphic Tails in Posterior Pieces of Planaria Simplicissima. Journal of Experimental Zoology. 1904;1(3):385–393. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 110. Morgan TH. The Control of Heteromorphosis in Planaria Maculata. Archiv für Entwicklungsmechanik der Organismen. 1904;17(4):683–695. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 111. Sokolowski TR, Erdmann T, ten Wolde PR. Mutual Repression Enhances the Steepness and Precision of Gene Expression Boundaries. PLOS Computational Biology. 2012;8(8):e1002654. pmid:22956897 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 112. Bischoff M, Gradilla AC, Seijo I, Andrés G, Rodríguez-Navas C, González-Méndez L, et al. Cytonemes Are Required for the Establishment of a Normal Hedgehog Morphogen Gradient in Drosophila Epithelia. Nature Cell Biology. 2013;15(11):1269–1281. pmid:24121526 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 113. Sanders TA, Llagostera E, Barna M. Specialized Filopodia Direct Long-Range Transport of Shh during Vertebrate Tissue Patterning. Nature. 2013;497(7451):628–632. pmid:23624372 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 114. Stanganello E, Hagemann AIH, Mattes B, Sinner C, Meyen D, Weber S, et al. Filopodia-Based Wnt Transport during Vertebrate Tissue Patterning. Nature Communications. 2015;6:5846. pmid:25556612 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 115. Morfini GA, Burns MR, Stenoien DL, Brady ST. Chapter 8—Axonal Transport. In: Brady ST, Siegel GJ, Albers RW, Price DL, editors. Basic Neurochemistry (Eighth Edition). New York: Academic Press; 2012. p. 146–164.
 
 - 116. Ferguson IA, Schweitzer JB, Johnson EM. Basic Fibroblast Growth Factor: Receptor-Mediated Internalization, Metabolism, and Anterograde Axonal Transport in Retinal Ganglion Cells. The Journal of Neuroscience: The Official Journal of the Society for Neuroscience. 1990;10(7):2176–2189. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 117. Taylor AM, Wu J, Tai HC, Schuman E. Axonal Translation of β -Catenin Regulates Synaptic Vesicle Dynamics. The Journal of neuroscience: the official journal of the Society for Neuroscience. 2013;33(13):5584–5589. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 118. von Bartheld CS, Wang X, Butowt R. Anterograde Axonal Transport, Transcytosis, and Recycling of Neurotrophic Factors: The Concept of Trophic Currencies in Neural Networks. Molecular Neurobiology. 2001 Aug-Dec;24(1-3):1–28. pmid:11831547 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 119. Bondy SC, Madsen CJ. Axoplasmic Transport of RNA. Journal of Neurobiology. 1973;4(6):535–542. pmid:4130195 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 120. Jarlstedt J, Karlsson JO. Evidence for Axonal Transport of RNA in Mammalian Neurons. Experimental Brain Research. 1973;16(5):501–506. pmid:4695778 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 121. Sahoo PK, Smith DS, Perrone-Bizzozero N, Twiss JL. Axonal mRNA Transport and Translation at a Glance. Journal of Cell Science. 2018;131(8):jcs196808. pmid:29654160 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 122. Mondia JP, Levin M, Omenetto FG, Orendorff RD, Branch MR, Adams DS. Long-Distance Signals Are Required for Morphogenesis of the Regenerating Xenopus Tadpole Tail, as Shown by Femtosecond-Laser Ablation. PloS one. 2011;6(9):e24953. pmid:21949803 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 123. Kumar A, Brockes JP. Nerve Dependence in Tissue, Organ, and Appendage Regeneration. Trends in Neurosciences. 2012;35(11):691–699. pmid:22989534 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - 124. Mondia JP, Adams DS, Orendorff RD, Levin M, Omenetto FG. Patterned Femtosecond-Laser Ablation of Xenopus Laevis Melanocytes for Studies of Cell Migration, Wound Repair, and Developmental Processes. Biomed Opt Express. 2011;2(8):2383–91. pmid:21833375 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 125. Herrera-Rincon C, Pai VP, Moran KM, Lemire JM, Levin M. The Brain Is Required for Normal Muscle and Nerve Patterning during Early Xenopus Development. Nature Communications. 2017;8. pmid:28943634 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - 126. Modzelewska K, Lauritzen A, Hasenoeder S, Brown L, Georgiou J, Moghal N. Neurons Refine the Caenorhabditis Elegans Body Plan by Directing Axial Patterning by Wnts. PLoS biology. 2013;11(1):e1001465. pmid:23319891 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 ## Bibliography
 

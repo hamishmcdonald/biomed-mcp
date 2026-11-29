@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2019LeighVonWillebrandFactorDAndEgfDomainsIs.
 quality: "ok"
 quality_reasons: ""
 ---
-
 # von Willebrand factor D and EGF domains is an evolutionarily conserved and required feature of blastemas capable of multitissue appendage regeneration
 
 Correspondence Jessica L. Whited, Department of Stem Cell and Regenerative Biology, Harvard University, 7 Divinity Ave. Cambridge, MA 02138.
@@ -168,12 +167,6 @@ While the blastema is required for regeneration, wound healing and activation of
 N. D. L.: Wrote the paper, initiation/conception, animal experiments/in situ, orthology analysis, experimental design, and manuscript editing. S. S., A. C. D., D. P. D., J. F. S., G. S. D.: Animal experiments/in situ, experimental design, manuscript editing. A. N. A., K. J., M. L.: Animal experiments/in situ and Manuscript editing. B. J. H.: Initiation/conception and Manuscript editing. I. S.: Experimental design, Manuscript editing, Contributed resources. J. L. W.: Wrote the paper, initiation/conception, corresponding author, animal experiments/in situ, experimental design, manuscript editing, and contributed resources.
 
 ## Supporting information
-
-Supporting information
-
-Supporting information
-
-Supporting information
 
 ## ACKNOWLEDGMENTS
 
@@ -668,12 +661,6 @@ Lee, H. S.
 ## Associated Data
 
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
-
-Supporting information
-
-Supporting information
-
-Supporting information
 
 ## Bibliography
 

@@ -1,5 +1,5 @@
 ---
-title: "\\\"Automated analysis of behavior: a computer-controlled system for drug screening and the investigation of learning,\\\" Journal of Neurobiology , 66(9): 977-990"
+title: "\\\\\"Automated analysis of behavior: a computer-controlled system for drug screening and the investigation of learning,\\\\\" Journal of Neurobiology , 66(9): 977-990"
 year: "2006"
 doi: ""
 source_format: "pdf"
@@ -10,7 +10,7 @@ quality: "ok"
 quality_reasons: ""
 ---
 
-# \"Automated analysis of behavior: a computer-controlled system for drug screening and the investigation of learning,\" Journal of Neurobiology , 66(9): 977-990
+# \\"Automated analysis of behavior: a computer-controlled system for drug screening and the investigation of learning,\\" Journal of Neurobiology , 66(9): 977-990
 
 Automated Analysis of Behavior: A Computer-Controlled System for Drug Screening and the Investigation of Learning Caitlin Hicks,1 Debra Sorocco,1 Michael Levin1,2 1 Forsyth Center for Regenerative and Developmental Biology, The Forsyth Institute, Boston, Massachusetts 02115 2 Developmental Biology Department, Harvard School of Dental Medicine, Boston, Massachusetts 02115 Received 9 February 2006; accepted 13 March 2006 ABSTRACT: Efforts to understand cognition will be greatly facilitated by computerized systems that enable the automated analysis of animal behavior. A number of controversies in the invertebrate learning ﬁeld have resulted from difﬁculties inherent in manual experiments. Driven by the necessity to overcome these problems during investigation of neural function in planarian ﬂatworms and frog larvae, we designed and developed a prototype for an inexpensive, ﬂexible system that enables automated control and analysis of behavior and learning. Applicable to a variety of small animals such as ﬂatworms and zebraﬁsh, this system allows automated analysis of innate behavior, as well as of learning and memory in a plethora of conditioning paradigms. We present here the schematics of a basic prototype, which overcomes experimenter effects and operator tedium, enabling a large number of animals to be analyzed with transparent on-line access to primary data. A scaled-up version of this technology represents an efﬁcient methodology to screen pharmacological and genetic libraries for novel neuroactive reagents of basic and biomedical relevance. ' 2006 Wiley Periodicals, Inc. J Neurobiol 66: 977–990, 2006 Keywords: automated behavior analysis; learning; memory; testing; screening
 

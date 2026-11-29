@@ -151,3 +151,104 @@ Competing interests
 The authors declare no competing or financial interests.
 
 ## Supplementary information
+
+## Bibliography
+
+- {{cite key="Nacu_et_al__2016" text="Nacu et al., 2016"}}
+- {{cite key="Tanaka_2016" text="Tanaka, 2016"}}
+- {{cite key="Tanaka_and_Reddien_2011" text="Tanaka and Reddien, 2011"}}
+- {{cite key="Poss_2010" text="Poss, 2010"}}
+- {{cite key="Johnson_et_al__2017" text="Johnson et al., 2017"}}
+- {{cite key="Bubenik_and_Pavlansky_1965" text="Bubenik and Pavlansky, 1965"}}
+- {{cite key="Bubenik_1990" text="Bubenik, 1990"}}
+- {{cite key="Marburger_et_al__1972" text="Marburger et al., 1972"}}
+- {{cite key="Rodgers_et_al__2017" text="Rodgers et al., 2017"}}
+- {{cite key="Borgens_1986" text="Borgens, 1986"}}
+- {{cite key="Frazee_1909" text="Frazee, 1909"}}
+- {{cite key="Levin_2007" text="Levin, 2007"}}
+- {{cite key="Levin_et_al__2017" text="Levin et al., 2017"}}
+- {{cite key="Morgan_and_Dimon_1904" text="Morgan and Dimon, 1904"}}
+- {{cite key="Rose_1974" text="Rose, 1974"}}
+- {{cite key="Smith_1974" text="Smith, 1974"}}
+- {{cite key="Tseng_and_Levin_2013" text="Tseng and Levin, 2013"}}
+- {{cite key="Bates_2015" text="Bates, 2015"}}
+- {{cite key="Funk_2013" text="Funk, 2013"}}
+- {{cite key="Levin_and_Martyniuk_2017" text="Levin and Martyniuk, 2017"}}
+- {{cite key="McCaig_et_al__2005" text="McCaig et al., 2005"}}
+- {{cite key="Wang_and_Zhao_2010" text="Wang and Zhao, 2010"}}
+- {{cite key="Sundelacruz_et_al__2009" text="Sundelacruz et al., 2009"}}
+- {{cite key="Yasuda_and_Adams_2010" text="Yasuda and Adams, 2010"}}
+- {{cite key="Adams_et_al__2016" text="Adams et al., 2016"}}
+- {{cite key="Durant_et_al__2017" text="Durant et al., 2017"}}
+- {{cite key="Levin_et_al__2002" text="Levin et al., 2002"}}
+- {{cite key="Perathoner_et_al__2014" text="Perathoner et al., 2014"}}
+- {{cite key="Vandenberg_et_al__2011" text="Vandenberg et al., 2011"}}
+- {{cite key="Adams_and_Levin_2012a" text="Adams and Levin, 2012a"}}
+- {{cite key="Oviedo_et_al__2008" text="Oviedo et al., 2008"}}
+- {{cite key="Borodinsky_and_Belgacem_2016" text="Borodinsky and Belgacem, 2016"}}
+- {{cite key="Borodinsky_et_al__2012" text="Borodinsky et al., 2012"}}
+- {{cite key="Herrera_Rincon_et_al__2017" text="Herrera-Rincon et al., 2017"}}
+- {{cite key="Swapna_and_Borodinsky_2012" text="Swapna and Borodinsky, 2012"}}
+- {{cite key="Dent_1962" text="Dent, 1962"}}
+- {{cite key="Slack_et_al__2004" text="Slack et al., 2004"}}
+- {{cite key="Tseng_and_Levin_2008" text="Tseng and Levin, 2008"}}
+- {{cite key="Borgens_et_al__1977a" text="Borgens et al., 1977a"}}
+- {{cite key="Sharma_and_Niazi_1990" text="Sharma and Niazi, 1990"}}
+- {{cite key="Adams_et_al__2007" text="Adams et al., 2007"}}
+- {{cite key="Tseng_et_al__2010" text="Tseng et al., 2010"}}
+- {{cite key="Adams_et_al__2013" text="Adams et al., 2013"}}
+- {{cite key="Golding_et_al__2016" text="Golding et al., 2016"}}
+- {{cite key="King_et_al__2012" text="King et al., 2012"}}
+- {{cite key="Lin_et_al__2013" text="Lin et al., 2013"}}
+- {{cite key="Neff_et_al__2011" text="Neff et al., 2011"}}
+- {{cite key="Yokoyama_et_al__2011a" text="Yokoyama et al., 2011a"}}
+- {{cite key="Chernet_et_al__2015" text="Chernet et al., 2015"}}
+- {{cite key="Chernet_and_Levin_2014" text="Chernet and Levin, 2014"}}
+- {{cite key="Pai_et_al__2015a" text="Pai et al., 2015a"}}
+- {{cite key="Levin_and_Mercola_1999" text="Levin and Mercola, 1999"}}
+- {{cite key="Nieuwkoop_and_Faber_1967" text="Nieuwkoop and Faber, 1967"}}
+- {{cite key="Adams_and_Levin_2012b" text="Adams and Levin, 2012b"}}
+- {{cite key="Jang_et_al__2011" text="Jang et al., 2011"}}
+- {{cite key="Krotz_et_al__2004" text="Krotz et al., 2004"}}
+- {{cite key="Pare_et_al__2017" text="Pare et al., 2017"}}
+- {{cite key="Wolff_et_al__2003" text="Wolff et al., 2003"}}
+- {{cite key="Beane_et_al__2011" text="Beane et al., 2011"}}
+- {{cite key="Blackiston_et_al__2011" text="Blackiston et al., 2011"}}
+- {{cite key="Chernet_and_Levin_2013" text="Chernet and Levin, 2013"}}
+- {{cite key="Ivanov_et_al__2013" text="Ivanov et al., 2013"}}
+- {{cite key="Jia_et_al__2013" text="Jia et al., 2013"}}
+- {{cite key="Pai_et_al__2012" text="Pai et al., 2012"}}
+- {{cite key="Caine_and_McLaughlin_2013" text="Caine and McLaughlin, 2013"}}
+- {{cite key="Tseng_2017" text="Tseng, 2017"}}
+- {{cite key="Combes_et_al__2004" text="Combes et al., 2004"}}
+- {{cite key="Chera_et_al__2009" text="Chera et al., 2009"}}
+- {{cite key="Tseng_et_al__2007" text="Tseng et al., 2007"}}
+- {{cite key="Boutillier_et_al__1999" text="Boutillier et al., 1999"}}
+- {{cite key="Franco_et_al__2006" text="Franco et al., 2006"}}
+- {{cite key="Gilbert_and_Knox_1997" text="Gilbert and Knox, 1997"}}
+- {{cite key="Knopfel_et_al__2015" text="Knopfel et al., 2015"}}
+- {{cite key="Matzke_and_Matzke_2015" text="Matzke and Matzke, 2015"}}
+- {{cite key="McLaughlin_and_Levin_2018" text="McLaughlin and Levin, 2018"}}
+- {{cite key="Lobo_et_al__2014" text="Lobo et al., 2014"}}
+- {{cite key="Pai_et_al__2016" text="Pai et al., 2016"}}
+- {{cite key="Beck_et_al__2006" text="Beck et al., 2006"}}
+- {{cite key="Cannata_et_al__2001" text="Cannata et al., 2001"}}
+- {{cite key="Endo_et_al__1997" text="Endo et al., 1997"}}
+- {{cite key="Yokoyama_et_al__2007" text="Yokoyama et al., 2007"}}
+- {{cite key="Farkas_and_Monaghan_2017" text="Farkas and Monaghan, 2017"}}
+- {{cite key="Kumar_and_Brockes_2012" text="Kumar and Brockes, 2012"}}
+- {{cite key="Singer_1952" text="Singer, 1952"}}
+- {{cite key="Farkas_et_al__2016" text="Farkas et al., 2016"}}
+- {{cite key="Pai_et_al__2018" text="Pai et al., 2018"}}
+- {{cite key="Robinson_and_Messerli_1996" text="Robinson and Messerli, 1996"}}
+- {{cite key="Li_et_al__2016" text="Li et al., 2016"}}
+- {{cite key="Sundelacruz_et_al__2008" text="Sundelacruz et al., 2008"}}
+- {{cite key="Kamate_and_Chetal_2011" text="Kamate and Chetal, 2011"}}
+- {{cite key="Kortum_et_al__2015" text="Kortum et al., 2015"}}
+- {{cite key="Masotti_et_al__2015" text="Masotti et al., 2015"}}
+- {{cite key="Veale_et_al__2014" text="Veale et al., 2014"}}
+- {{cite key="Xie_et_al__2010" text="Xie et al., 2010"}}
+- {{cite key="Leppik_et_al__2015" text="Leppik et al., 2015"}}
+- {{cite key="Burr_1940" text="Burr, 1940"}}
+- {{cite key="Burr_et_al__1938" text="Burr et al., 1938"}}
+- {{cite key="Levin_2011" text="Levin, 2011"}}

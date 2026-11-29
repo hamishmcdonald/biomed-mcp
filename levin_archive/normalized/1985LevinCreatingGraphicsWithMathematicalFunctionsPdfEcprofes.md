@@ -11,3 +11,5 @@ quality_reasons: "stub_or_too_short"
 ---
 
 # Creating graphics with mathematical functions
+
+

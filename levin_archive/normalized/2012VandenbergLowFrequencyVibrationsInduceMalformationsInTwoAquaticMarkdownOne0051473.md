@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2012VandenbergLowFrequencyVibrationsInduceMal
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Low frequency vibrations induce malformations in two aquatic species in a frequency-, waveform-, and direction-specific manner , PLoS One , 7(12): e51473
 
 ## Abstract
@@ -64,10 +63,6 @@ For all treatments, experiments were run in duplicate or triplicate on separate 
 
 In a previous study, vertical sine wave vibrations ranging from 7 to 200 Hz were administered to Xenopus embryos, and effects on the orientation of the LR axis were examined [10] . Three frequencies were found to induce significant levels of heterotaxia: 7 Hz, 15 Hz and 100 Hz. To determine the effects of changing the shape of the wave (sine, square, or triangle waveforms) on LR patterning, these three frequencies were administered to Xenopus embryos from 1 cell to stage 19 (late neurulation) and embryos were scored at stage 45 ( Figure 1A ). All nine treatments induced significant levels of heterotaxia (p<0.001) with varying levels of effectiveness; sine and square waves were most effective at randomizing the LR axis when the administered frequencies were 7 or 15 Hz, but triangle waves were most effective when the administered frequency was 100 Hz ( Figure 1B ).
 
-- PNG larger image
-
-- TIFF original image
-
 A) Shown are embryos with different organ situs (position), including three with various forms of heterotaxia, i.e. the inversion in placement of one or more organs. Red arrows indicate the apex of the heart; green arrows indicate the gall bladder; yellow arrows indicate the coiling of the gut. These animals were exposed to one of three vibrations that were previously shown to affect left-right patterning. Here, the waveforms were varied between sine, square and triangle waves. B) Vibrations applied vertically induce heterotaxia, regardless of which frequency and waveform combination was applied. C) Vibrations applied horizontally also induce heterotaxia. Heterotaxia rates in un-vibrated controls were approximately 1%. Numbers on bars indicate frequencies of phenotypes for that treatment. At least 110 embryos were included for each treatment. *p<0.01; **p<<0.001 relative to controls; on panel C, # indicates significant differences from vertical treatment (p<0.01).
 
 A) Shown are embryos with different organ situs (position), including three with various forms of heterotaxia, i.e. the inversion in placement of one or more organs. Red arrows indicate the apex of the heart; green arrows indicate the gall bladder; yellow arrows indicate the coiling of the gut. These animals were exposed to one of three vibrations that were previously shown to affect left-right patterning. Here, the waveforms were varied between sine, square and triangle waves. B) Vibrations applied vertically induce heterotaxia, regardless of which frequency and waveform combination was applied. C) Vibrations applied horizontally also induce heterotaxia. Heterotaxia rates in un-vibrated controls were approximately 1%. Numbers on bars indicate frequencies of phenotypes for that treatment. At least 110 embryos were included for each treatment. *p<0.01; **p<<0.001 relative to controls; on panel C, # indicates significant differences from vertical treatment (p<0.01).
@@ -80,10 +75,6 @@ Because environmental vibrations are not expected to be limited to vibrations mo
 
 In our previous study of the effects of low frequency vibrations on the left-right axis, we focused our analyses on vibrations at 7 Hz because we noted that 15 Hz sine vertical vibrations produced neural tube defects in some embryos [10] . Embryos with these defects have incomplete closure of the neural tube which typically manifests as tadpoles with two separate, parallel tail segments ( Figure 2 ), shortened anterior-posterior axes and curved spines; these defects are also often accompanied by malformations in other body structures including craniofacial malformations and edema.
 
-- PNG larger image
-
-- TIFF original image
-
 Xenopus laevis embryos were vibrated from 1-cell through st. 19 (late neurulation) and then allowed to develop in a vibration-free environment approximately stage 45. A) The majority of embryos develop as tadpoles with properly fused spinal cords. B, B’, B”) Examples of tadpoles with neural tube defects (NTDs). NTDs were defined by shortened axes and un-fused spinal cords. Animals often developed split tails. (These animals were produced with 15 Hz sine vertical vibrations.) C) Applying vibrations vertically to embryos induced significant numbers of NTDs at all frequencies tested, but only for certain waveforms. D) NTDs were also observed following vibration in the horizontal direction, but only for specific combinations of frequencies/waveforms. Numbers on bars indicate frequencies of phenotypes for that treatment. NTDs were observed in <1% of controls. Each group includes at least 100 treated embryos. *p<0.01, **p<<0.001 relative to controls; on panel D, # indicates significant differences from vertical treatment (p<0.01).
 
 Xenopus laevis embryos were vibrated from 1-cell through st. 19 (late neurulation) and then allowed to develop in a vibration-free environment approximately stage 45. A) The majority of embryos develop as tadpoles with properly fused spinal cords. B, B’, B”) Examples of tadpoles with neural tube defects (NTDs). NTDs were defined by shortened axes and un-fused spinal cords. Animals often developed split tails. (These animals were produced with 15 Hz sine vertical vibrations.) C) Applying vibrations vertically to embryos induced significant numbers of NTDs at all frequencies tested, but only for certain waveforms. D) NTDs were also observed following vibration in the horizontal direction, but only for specific combinations of frequencies/waveforms. Numbers on bars indicate frequencies of phenotypes for that treatment. NTDs were observed in <1% of controls. Each group includes at least 100 treated embryos. *p<0.01, **p<<0.001 relative to controls; on panel D, # indicates significant differences from vertical treatment (p<0.01).
@@ -93,10 +84,6 @@ Xenopus laevis embryos were vibrated from 1-cell through st. 19 (late neurulatio
 To determine which frequencies, waveforms and directions of applied vibrations produced neural tube defects, we examined embryos following a total of eighteen treatments (resulting from combinations of three frequencies [7 Hz, 15 Hz and 100 Hz], three waveforms [sinusoidal, triangular and square], and two wave directions [horizontal and vertical]). Seven of the eighteen treatments produced significant increases in neural tube defects with frequencies of 6% to 20% compared to just 1% in un-vibrated controls (p<0.01). For vertical vibrations, the most effective treatments were 7 Hz triangle, 15 Hz sine and 100 Hz sine ( Figure 2C ). For horizontal vibrations, the most effective treatments were 15 Hz sine, 15 Hz square, 100 Hz sine, and 100 Hz triangle ( Figure 2D ). From these results, we conclude that all there are frequency-, waveform- and wave direction-specific effects on the manifestation of neural tube defects.
 
 While examining tadpoles for heterotaxia and neural tube defects, we also noted a significant number of treated animals manifesting abnormal tails, with many displaying bent tails starting from approximately stage 43 ( Figure 3 ). In the majority of affected individuals, their tails exhibited a single bend or kink such that the end of the tail bent downward toward the ventral side of the organism ( Figure 3B ). Whereas most affected tadpoles had only one bend in their tail, some exhibited two or more distinct kinks along the length of this organ ( Figure 3C ). Additionally, in a number of affected individuals, their tails bent to the left or right side of the body ( Figure 3E ).
-
-- PNG larger image
-
-- TIFF original image
 
 Xenopus laevis embryos were exposed to vibrations with a range of frequencies, waveforms and directions from 1-cell until approximately st. 19 (late neurulation). These embryos, as well as control embryos raised in a vibration-free environment, were scored at approximately stage 45 for abnormal tail morphologies. Compared to the normal tail appearance (A), a wide variety of bent tail phenotypes were seen, including: B) a single kink in the spine of the tail in the dorsal-ventral plane (kink marked by a green arrow in B’); C) two distinct kinks located within a small distance of each other (both kinks marked by red arrows in C’); D) a more gentle bending of the tail tissue in the dorsal-ventral plane; and E) a distinct kink in the tail in the left-right plane. (Animals shown in panels B-E were all produced with 15 Hz sine vertical vibrations.) For both vertical (F) and horizontal (G) vibrations, several frequencies and waveforms induced significant numbers of tail abnormalities. Numbers on bars indicate frequencies of phenotypes for that treatment. In un-vibrated controls, bent tails were observed in <8%. Each group includes at least 100 tadpoles. *p<0.01, **p<<0.001 relative to controls; on panel G, # indicates significant differences from vertical treatment (p<0.01).
 
@@ -114,10 +101,6 @@ From these results, we conclude that low frequency vibrations alter morphogenesi
 
 Although Xenopus and zebrafish are both aquatic animals, there are significant differences in the embryonic architecture of these two animals that may influence their susceptibility to interference from vibration treatment. For example, the early Xenopus embryo is mesolecithal, with moderate vegetal yolk disposition and holoblastic (complete) cell cleavages, whereas the zebrafish embryo is telolecithal with dense yolk and a discoidal embryo that sits atop it and undergoes meroblastic (incomplete) cell cleavages. To determine whether vibrations induce alterations in LR patterning, neural tube defects and abnormal tail morphogenesis, an initial screening of nine frequencies applied to zebrafish embryos in two directions (vertical and horizontal) for a total of eighteen treatments were tested. For this first study of zebrafish, only sinusoidal waveforms were examined. We observed heterotaxia following treatment with five frequencies ( Figure 4A, 4B ); both horizontal and vertical treatments were effective for four of these five frequencies ( Figure 4B ). Interestingly, four treatments also induced isomerism, or the loss of LR asymmetry, but these were observed only when vibrations were administered horizontally ( Figure 4A, 4C ).
 
-- PNG larger image
-
-- TIFF original image
-
 A) Organ situs was scored in zebrafish fry 7 days post fertilization using the auto-fluorescence of the pancreas and gall bladder (circled). In vibrated fish, inversions were often observed (with the gall bladder positioned to the left of the pancreas); isomerisms (with the gall bladder directly above the pancreas) were observed less often. These animals were generated by 20 or 30 Hz vertical sine vibrations. B) The incidence of heterotaxia observed in vibrated zebrafish for a total of 18 treatments. Heterotaxia was observed in 3–4% of un-vibrated controls. C) Isomerisms were induced by a few horizontal vibration treatments only. Isomerisms were never observed in untreated fish. D) Typical tail morphology in zebrafish fry at 7 days post fertilization. E-E”) Examples of abnormal tail morphologies observed in zebrafish that were vibrated from 1-cell overnight. These animals were generated by 20 or 30 Hz horizontal sine vibrations. F) Abnormal tail morphologies were rare, but significant numbers were observed following two horizontal vibration treatments. For all graphs, each group includes at least 110 fish. *p<0.01, **p<<0.001 relative to controls; # indicates significant differences between horizontal and vertical treatments (p<0.01).
 
 A) Organ situs was scored in zebrafish fry 7 days post fertilization using the auto-fluorescence of the pancreas and gall bladder (circled). In vibrated fish, inversions were often observed (with the gall bladder positioned to the left of the pancreas); isomerisms (with the gall bladder directly above the pancreas) were observed less often. These animals were generated by 20 or 30 Hz vertical sine vibrations. B) The incidence of heterotaxia observed in vibrated zebrafish for a total of 18 treatments. Heterotaxia was observed in 3–4% of un-vibrated controls. C) Isomerisms were induced by a few horizontal vibration treatments only. Isomerisms were never observed in untreated fish. D) Typical tail morphology in zebrafish fry at 7 days post fertilization. E-E”) Examples of abnormal tail morphologies observed in zebrafish that were vibrated from 1-cell overnight. These animals were generated by 20 or 30 Hz horizontal sine vibrations. F) Abnormal tail morphologies were rare, but significant numbers were observed following two horizontal vibration treatments. For all graphs, each group includes at least 110 fish. *p<0.01, **p<<0.001 relative to controls; # indicates significant differences between horizontal and vertical treatments (p<0.01).
@@ -129,10 +112,6 @@ Bent or other morphologically affected tails were never observed in untreated co
 ### Vibrations Affect Patterning of Zebrafish Embryos in a Frequency-, Waveform-, and Direction-specific Manner
 
 Our initial screen of 18 treatments identified several frequencies of sine waveform vibrations that disrupt LR patterning and tail morphogenesis in zebrafish embryos. To determine whether zebrafish embryos are affected by other waveforms, we selected two frequencies (15 Hz, 150 Hz) to examine in greater detail. Similar to what we report for Xenopus embryos, we found that zebrafish embryos are more sensitive to some waveforms than to others. When scoring LR patterning defects (heterotaxia+isomerisms), we observed waveform- and direction- specific effects for both 15 Hz and 150 Hz ( Figure 5A, 5B ). For example, when vertical vibrations were applied, 15 Hz sine and square waves were the only effective treatments ( Figure 5A ). For horizontally administered waves, every treatment with the exception of 15 Hz triangle waves induced LR patterning defects ( Figure 5B ).
-
-- PNG larger image
-
-- TIFF original image
 
 Zebrafish embryos were vibrated from 1-cell through the 5 somite stage, and then allowed to develop in a vibration-free environment until 7 days post-fertilization when they were scored for LR patterning defects (heterotaxia+isomerisms) and abnormal tail morphologies. A) Effects of vibrations applied vertically to LR patterning. Only two treatments induced LR defects. B) Vibrations applied horizontally also induce LR defects. When vibrations were applied in this direction, every treatment with the exception of 15 Hz triangle waves induced significant numbers of LR patterning defects. LR defects were observed in approximately 5% of untreated controls. C) Vertical vibrations induce abnormal tail morphologies in two treatments: 15 Hz triangle and 150 Hz square. D) Horizontal vibrations also induced malformed tails in two different treatments: 15 Hz sine and 150 Hz square waves. Numbers on bars indicate frequencies of phenotypes for that treatment. For all treatments, each group includes at least 110 fish. On graphs, *p<0.01, **p<<0.001 relative to controls; # indicates significant differences between horizontal and vertical treatments (p<0.01).
 
@@ -186,107 +165,39 @@ Conceived and designed the experiments: LNV CS ML. Performed the experiments: LN
 
 - 1. Hayes TB, Falso P, Gallipeau S, Stice M 2010 The cause of global amphibian declines: a developmental endocrinologist’s perspective. J Exp Biol 213: 921–933. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 2. Reeder AL, Ruiz MO, Pessier A, Brown LE, Levengood JM, et al. 2005 Intersexuality and the cricket frog decline: historic and geographic trends. Environ Health Perspect 113: 261–265. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 3. Vandenberg LN, Colborn T, Hayes TB, Heindel JJ, Jacobs DR, et al. 2012 Hormones and endocrine disrupting chemicals: low dose effects and non-monotonic dose responses. Endocrine Reviews 33: 378–455. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 4. Gilbert SF 2006 Developmental Biology. Massachusetts: Sinauer Associates.
 
 - 5. Neumann CJ 2002 Vertebrate development: a view from the zebrafish. Seminars in Cell & Developmental Biology 13: 469. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 6. Strathmann RR 2000 Functional design in the evolution of embryos and larvae. Seminars in Cell & Developmental Biology 11: 395–402. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 7. Callery EM 2006 There’s more than one frog in the pond: a survey of the Amphibia and their contributions to developmental biology. Seminars in Cell & Developmental Biology 17: 80–92. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 8. Lewis ML 2002 The cytoskeleton, apoptosis, and gene expression in T lymphocytes and other mammalian cells exposed to altered gravity. Adv Space Biol Med 8: 77–128. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 9. Lewis ML, Cubano LA, Zhao B, Dinh H-K, Pabalan JG, et al. 2001 cDNA microarray reveals altered cytoskeletal gene expression in space-flown leukemic T lymphocytes (Jurkat). FASEB J 15: 1783–1785. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 10. Vandenberg LN, Pennarola BW, Levin M 2011 Low frequency vibrations disrupt left-right patterning in the Xenopus embryo. PLoS ONE 6: e23306. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 11. Gibert Y, Sassi-Messai S, Fini JB, Bernard L, Zalko D, et al. 2011 Bisphenol A induces otolith malformations during vertebrate embryogenesis. BMC Dev Biol 11: 4. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 12. Fini JB, Riu A, Debrauwer L, Hillenweck A, Le Mevel S, et al. 2012 Parallel biotransformation of tetrabromobisphenol A in Xenopus laevis and mammals: Xenopus as a model for endocrine perturbation studies. Toxicol Sci 125: 359–367. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 13. Terrien X, Fini JB, Demeneix BA, Schramm KW, Prunet P 2011 Generation of fluorescent zebrafish to study endocrine disruption and potential crosstalk between thyroid hormone and corticosteroids. Aquat Toxicol 105: 13–20. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 14. Vandenberg LN, Levin M 2010 Far from solved: a perspective on what we know about early mechanisms of left-right asymmetry. Dev Dyn 239: 3131–3146. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 15. Danilchik MV, Brown EE, Riegert K 2006 Intrinsic chiral properties of the Xenopus egg cortex: an early indicator of left-right asymmetry? Development 133: 4517–4526. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 16. Pilot F, Lecuit T 2005 Compartmentalized morphogenesis in epithelia: from cell to tissue shape. Dev Dyn 232: 685–694. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 17. Colas JF, Schoenwolf GC 2001 Towards a cellular and molecular understanding of neurulation. Dev Dyn 221: 117–145. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 18. Herman GE, El-Hodiri HM 2002 The role of ZIC3 in vertebrate development. Cytogenet Genome Res 99: 229–235. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 19. Sive H, Grainger RM, Harland R 2000 Early development of Xenopus laevis. New York: Cold Spring Harbor Laboratory Press.
 
@@ -296,51 +207,19 @@ Conceived and designed the experiments: LNV CS ML. Performed the experiments: LN
 
 - 22. Adams DS, Robinson KR, Fukumoto T, Yuan S, Albertson RC, et al. 2006 Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates. Development 133: 1657–1671. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 23. Zotin AI, Daniukov Iu G 1967 Effects of vibration on the development of amphibia and fish embryos. Izv Akad Nauk SSSR Biol 6: 879–883. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 24. Aggio RBM, Obolonkin V, Villas-Boas SG 2012 Sonic vibration affects the metabolism of yeast cells growing in liquid culture: a metabolomic study. Metabolomics 8: 670–678. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 25. Xie L, Jacobson JM, Choi ES, Busa B, Donahue LR, et al. 2006 Low-level mechanical vibrations can influence bone resorption and bone formation in the growing skeleton. Bone 39: 1059–1066. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 26. Wenger KH, Freeman JD, Fulzele S, Immel DM, Powell BD, et al. 2010 Effect of whole-body vibration on bone properties in aging mice. Bone 47: 746–755. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 27. Toraason MA, Badger DW, Wright GL 1980 Gastrointestinal response in rats to vibration and restraint. Environ Res 23: 341–347. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 28. Nakamura H, Katoh A, Nohara S, Okada A 1992 Experimental studies on the pathogenesis of the gastric mucosal lesions induced by whole-body vibration. Environ Res 58: 220–229. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 29. Bantle JA 1971 Effects of mechanical vibrations on the growth and development of mouse embryos. Aerosp Med 42: 1087–1091. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 30. Taggart LC, Alem NM, Frear HM 1990 Effect of vibration frequency and acceleration magnitude of chicken embryos on viability and development, phase I. Fort Rucker, AL: US Army Aeromedical Research Laboratory.
 
@@ -348,93 +227,33 @@ Conceived and designed the experiments: LNV CS ML. Performed the experiments: LN
 
 - 32. Sabo V, Boda K, Peter V 1982 Effect of vibration on the hatchability and mortality of embryos of Japanese quails. Polnohospodarstvo 28: 527–533. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 33. Morvan-Dubois G, Demeneix BA, Sachs LM 2008 Xenopus laevis as a model for studying thyroid hormone signalling: from development to metamorphosis. Mol Cell Endocrinol 293: 71–79. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 34. Meunier R 2012 Stages in the development of a model organism as a platform for mechanistic models in developmental biology: Zebrafish, 1970–2000. Stud Hist Philos Biol Biomed Sci 43: 522–531. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 35. Veldman MB, Lin S 2008 Zebrafish as a developmental model organism for pediatric research. Pediatr Res 64: 470–476. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 36. Wheeler GN, Brandli AW 2009 Simple vertebrate models for chemical genetics and drug discovery screens: Lessons from zebrafish and Xenopus. Dev Dyn 238: 1287–1308. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 37. Gagnon R, Foreman J, Hunse C, Patrick J 1989 Effects of low-frequency vibration on human term fetuses. Am J Obstet Gynecol 161: 1479–1485. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 38. Gerhardt KJ, Abrams RM 2000 The fetus: fetal exposures to sound and vibroacoustic stimulation. J Perinatol 20: S20–29. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 39. Futatsuka M, Maeda S, Inaoka T, Nagano M, Shono M, et al. 1998 Whole-body vibration and health effects in the agricultural machinery drivers. Ind Health 36: 127–132. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 40. Paschold HW, Mayton AG 2011 Whole-body vibration: building awareness in SH&E. Professional Safety 56: 30–35. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 41. Bovenzi M, Hulshof CT 1999 An updated review of epidemiologic studies on the relationship between exposure to whole-body vibration and low back pain 1986–1997. Int Arch Occup Environ Health 72: 351–365. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 42. Solecki L 2010 Assessment of annual exposure of private farmers to whole body mechanical vibration on selected family farms of plant production profile. Ann Agric Environ Med 17: 243–250. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 43. Abbate C, Micali E, Giorgianni C, Munao F, Brecciaroli R, et al. 2004 Affective correlates of occupational exposure to whole-body vibration. A case-control study. Psychother Psychosom 73: 375–379. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - 44. Seidel H, Heide R 1986 Long-term effects of whole-body vibration: a critical survey of the literature. Int Arch Occup Environ Health 58: 1–26. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 45. McDonald AD, McDonald JC, Armstrong B, Cherry NM, Cote R, et al. 1988 Fetal death and work in pregnancy. Brit J Ind Med 45: 148–157. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - 46. Hemminki K, Mutanen P, Saloniemi I, Luoma K 1981 Congenital malformations and maternal occupation in Finland: multivariate analysis. J Epidemiol Comm Health 35: 5–10. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 ## Bibliography
 

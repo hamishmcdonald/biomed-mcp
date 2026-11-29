@@ -382,6 +382,7 @@ We thank Amanda Allen and Erin Switzer for expert animal care, Joan Lemire for p
 60, 1811–1816. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Donaldson MR, Yoon G, Fu YH & Ptacek LJ 2004. Andersen‐Tawil syndrome: a model of clinical variability, pleiotropy, and genetic heterogeneity. Annals of medicine
+36
 Suppl 1, 92–97. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Epps DE, Wolfe ML & Groppi V 1994. Characterization of the steady‐state and dynamic fluorescence properties of the potential‐sensitive dye bis‐(1,3‐dibutylbarbituric acid)trimethine oxonol (Dibac4(3)) in model systems and cells. Chem Phys Lipids
@@ -740,49 +741,3 @@ Fig. S1 . (A) Components of a system for using optogenetics in Xenopus (not to s
 Fig. S2 . (A) Chip used to hold the embryos in place for time‐lapse imaging and/or repeated exposure to light. The trap Adams et al . 2014 Zhu et al . 2014 is made of PDMS and has been filled with blue dye to show the shape of the microfluidics chamber. White arrows indicate the direction of flow of medium circulated by a peristaltic pump (not shown) at 5–10 ml min −1 . The channel is surrounded by a second channel (lighter blue ink) that is connected to a vacuum; this vacuum channel seals the chip to the plastic sheet and prevents leaks. (B) A close up showing an individual embryo slot. White lines indicate the widths of the openings facing the channel; the difference leads to the pressure gradient that holds the embryos in place (direction indicated by arrow). (C) Image of a chip with embryos in each slot. Also visible are the attached tubes bringing medium to the chip.
 
 Fig. S3 . WISH for craniofacial patterning genes in embryos injected with the dominant negative (DN) D71V mRNA and with WT KCNJ2 . Ten markers were used to characterize the effect of the DN and WT KCNJ2s on craniofacial patterning. The marker is indicated to the left of each row; two columns of images each are presented for untreated controls (No Treatment), embryos injected with the D71V DN variant, and embryos injected with the WT KCNJ2 construct. The normal pattern, at two different stages, is shown in the two left most columns. Examples of mispatterning of the markers are shown in the other columns. There was no consistent difference between the effects of the DN and the WT, indicating that the direction of change of V mem does not prescribe a particular subset of defects.
-
-## Bibliography
-
-- {{cite key="Firouzi_2006" text="Firouzi, 2006"}}
-- {{cite key="Bates_2013" text="Bates, 2013"}}
-- {{cite key="Adams_2008" text="Adams, 2008"}}
-- {{cite key="Tseng_Levin_2013" text="Tseng & Levin, 2013"}}
-- {{cite key="Levin_2014" text="Levin, 2014"}}
-- {{cite key="Beck_Slack_2001" text="Beck & Slack, 2001"}}
-- {{cite key="Gross_Hanken_2005" text="Gross & Hanken, 2005"}}
-- {{cite key="Robert_Cohen_2011" text="Robert & Cohen, 2011"}}
-- {{cite key="Chernet_Levin_2013" text="Chernet & Levin, 2013"}}
-- {{cite key="Pratt_Khakhalin_2013" text="Pratt & Khakhalin, 2013"}}
-- {{cite key="Jongsma_Wilders_2001" text="Jongsma & Wilders, 2001"}}
-- {{cite key="Levin_2012" text="Levin, 2012"}}
-- {{cite key="Levin_Stevenson_2012" text="Levin & Stevenson, 2012"}}
-- {{cite key="Pai_Levin_2013" text="Pai & Levin, 2013"}}
-- {{cite key="Adams_Levin_2013" text="Adams & Levin, 2013"}}
-- {{cite key="Harland_1991" text="Harland, 1991"}}
-- {{cite key="Adams_Levin_2012" text="Adams & Levin, 2012"}}
-- {{cite key="Truesdell_LaBonne_2004" text="Truesdell & LaBonne, 2004"}}
-- {{cite key="Vernon_LaBonne_2006" text="Vernon & LaBonne, 2006"}}
-- {{cite key="Zaghloul_Moody_2007" text="Zaghloul & Moody, 2007"}}
-- {{cite key="Klimova_Kozmik_2014" text="Klimova & Kozmik, 2014"}}
-- {{cite key="Ahrens_Schlosser_2005" text="Ahrens & Schlosser, 2005"}}
-- {{cite key="Badge_2007" text="Badge, 2007"}}
-- {{cite key="Schlosser_2006" text="Schlosser, 2006"}}
-- {{cite key="Levin_2013" text="Levin, 2013"}}
-- {{cite key="Chernet_Levin_2014" text="Chernet & Levin, 2014"}}
-- {{cite key="Pai_2015" text="Pai, 2015"}}
-- {{cite key="Ren_Ambros_2015" text="Ren & Ambros, 2015"}}
-- {{cite key="Firouzi_Etheridge_2010" text="Firouzi & Etheridge, 2010"}}
-- {{cite key="Pouget_2008" text="Pouget, 2008"}}
-- {{cite key="Wheeler_Liu_2012" text="Wheeler & Liu, 2012"}}
-- {{cite key="Lobikin_2015" text="Lobikin, 2015"}}
-- {{cite key="Vandenberg_Levin_2013" text="Vandenberg & Levin, 2013"}}
-- {{cite key="Liu_Tonegawa_2010" text="Liu & Tonegawa, 2010"}}
-- {{cite key="Aprea_Calegari_2012" text="Aprea & Calegari, 2012"}}
-- {{cite key="Nieuwkoop_Faber_1994" text="Nieuwkoop & Faber, 1994"}}
-- {{cite key="Galanopoulou_2010" text="Galanopoulou, 2010"}}
-- {{cite key="Nakanishi_Okazawa_2006" text="Nakanishi & Okazawa, 2006"}}
-- {{cite key="Greer_Greenberg_2008" text="Greer & Greenberg, 2008"}}
-- {{cite key="Tomson_Battino_2009" text="Tomson & Battino, 2009"}}
-- {{cite key="Diaz_Levin_2014" text="Diaz & Levin, 2014"}}
-- {{cite key="Hart_2008" text="Hart, 2008"}}
-- {{cite key="Becchetti_Arcangeli_2010" text="Becchetti & Arcangeli, 2010"}}

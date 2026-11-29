@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\0000UnknownPursuingLatex"
 quality: "ok"
 quality_reasons: ""
 ---
-
 # pursuing
 
 Comments on Thomason's paper on closed model structure on
@@ -1243,7 +1242,6 @@ the canonical functor , where as usual here is
 defined as , is via the test category $$, as
 the composition in the bottom row of
  @c@
- [baseline=(O.base)]
  &
  &
  &
@@ -1371,7 +1369,6 @@ that can be viewed as the composition
  , ]
 and hence it can be inserted in the commutative diagram
  @c@
- [baseline=(O.base)]
  _A & _ & _A & _ &
  |[alias=O]|
 where the functor
@@ -1428,7 +1425,6 @@ induced by the left exact functor , where $$ is the
  [:_/F _F ]
 defined by the object $F$ of . We thus get a diagram
  @c@
- [baseline=(O.base)]
  &
  & & (_/F)
  &
@@ -1470,7 +1466,6 @@ Thus, it seems there are good prospects for getting canonical functors
 whose composition is , i.e., inserting into the
 commutative diagram
  @c@
- [baseline=(O.base)]
  _A & _A & |[alias=O]|
  .
 The next question then which arises is *whether the second
@@ -2131,7 +2126,6 @@ sum up:
  finite products, $f:A M$ a functor, we assume $A$ is a
  *precontractor*. Then $f(A)$ generates a contractibility
  structure in $M$ in each of the following three cases:
- [label=),font=]
  $A$ stable under finite products, and $f$ commutes to these.
  There exists a functor $f_!: M$ extending $f$, and
  commuting to final object and binary products in of
@@ -2225,7 +2219,6 @@ is clearly stable under finite products.
  contractible, this would mean that $A$ is trivial, which is against
  our assumptions, qed.
  Let $(M,M)$ be a contractibility structure.
- [label=),font=]
  The following conditions are equivalent (and will be
  expressed by saying that this given contractibility structure is
  *trivial*):
@@ -2325,7 +2318,6 @@ afterthought to theorem of section :
  . We assume $A$ *strictly totally
  -aspheric*, i.e., totally -aspheric and moreover any
  object of $A$ has a section (over $e_$).
- [label=),font=]
  The homotopy structure $h_$ on is equal to the
  canonical homotopy structure $h_$ defined by $0$-connected
  intervals, and equal also to the homotopy structure $h$ defined by
@@ -2640,7 +2632,6 @@ the situation, so I don't feel I altogether have been loosing my time.
 There are four main variants of categories of standard simplices,
 inserting into a diagram
  @c@
- [baseline=(O.base)]
  & &
  |[alias=O]|
 where denotes the category of non-ordered standard
@@ -2805,7 +2796,6 @@ full subcategory of the category of abelian presheaves on
 $B$. It will be useful to keep in mind the following diagram of
 canonical functors
  @c@
- [baseline=(O.base)]
  B &
  (B) & |[alias=O]|
 where $_B$ is the canonical inclusion, $_B$ is the
@@ -3309,7 +3299,6 @@ corresponding to a map in $(B')$. The relevant fact now is that
 we have a commutative diagram of functors (up to can. isomorphism as
 usual)
  @c@
- [baseline=(O.base)]
  (B') &
  B' (B) & |[alias=O]|
 where the horizontal arrows are the canonical inclusion
@@ -3327,7 +3316,6 @@ small direct sums, and from the canonical isomorphism
  f_!(^F') ^(f_!(F')),
 i.e., commutation up to canonical isomorphism of the diagram
  @c@
- [baseline=(O.base)]
  B' &
  B' & |[alias=O]|
 the verification of which is immediate. (For a generalization to
@@ -3499,7 +3487,6 @@ chain complexes with components in $(B)$ rather than in $(B)$,
 we'll say that $ L_$ is an *abelianizator for
  $A$*, if the following diagram commutes up to isomorphism:
  @c@
- [baseline=(O.base)]
  & _A & &
  _ & |[alias=O]|
  .
@@ -5956,7 +5943,6 @@ To sum up, we get the
 
  Let $P$ be any small $k$-additive category, and let be a
  $k$-additive category which satisfies the following assumptions:
- [label=),font=]
 
  is abelian, and stable under small inverse limits,
 

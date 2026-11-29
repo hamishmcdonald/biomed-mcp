@@ -227,7 +227,7 @@ Additional Perspectives on Regeneration available at www.cshperspectives.org
 - Bryant DM, Sousounis K, Farkas JE, Bryant S, Thao N, Guzikowski AR, Monaghan JR, Levin M, Whited JL. 2017a. Repeated removal of developing limb buds permanently reduces appendage size in the highly-regenerative axolotl. Dev Biol
 424: 1–9. 10.1016/j.ydbio.2017.02.013 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Bryant DM, Sousounis K, Payzin-Dogru D, Bryant S, Sandoval AGW, Martinez Fernandez J, Mariano R, Oshiro R, Wong AY, Leigh ND, et al.
+- Bryant DM, Sousounis K, Payzin-Dogru D, Bryant S, Sandoval AGW, Martinez Fernandez J, Mariano R, Oshiro R, Wong AY, Leigh ND, et al. 
 2017b. Identification of regenerative roadblocks via repeat deployment of limb regeneration in axolotls. NPJ Regen Med
 2: 30. 10.1038/s41536-017-0034-z [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -303,7 +303,7 @@ Additional Perspectives on Regeneration available at www.cshperspectives.org
 - Dawson LA, Yu L, Yan M, Marrero L, Schanes PP, Dolan C, Pela M, Petersen B, Han M, Muneoka K. 2017. The periosteal requirement and temporal dynamics of BMP2-induced middle phalanx regeneration in the adult mouse. Regeneration
 4: 140–150. 10.1002/reg2.81 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Dawson LA, Schanes PP, Kim P, Imholt FM, Qureshi O, Dolan CP, Yu L, Yan M, Zimmel KN, Falck AR, et al.
+- Dawson LA, Schanes PP, Kim P, Imholt FM, Qureshi O, Dolan CP, Yu L, Yan M, Zimmel KN, Falck AR, et al. 
 2018. Blastema formation and periosteal ossification in the regenerating adult mouse digit. Wound Repair Regen
 26: 263–273. 10.1111/wrr.12666 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -599,7 +599,7 @@ Exp Dermatol
 - Nuccitelli R, Robinson K, Jaffe L. 1986. On electrical currents in development. Bioessays
 5: 292–294. 10.1002/bies.950050616 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ohuchi H, Nakagawa T, Yamamoto A, Araga A, Ohata T, Ishimaru Y, Yoshioka H, Kuwana T, Nohno T, Yamasaki M, et al.
+- Ohuchi H, Nakagawa T, Yamamoto A, Araga A, Ohata T, Ishimaru Y, Yoshioka H, Kuwana T, Nohno T, Yamasaki M, et al. 
 1997. The mesenchymal factor, FGF10, initiates and maintains the outgrowth of the chick limb bud through interaction with FGF8, an apical ectodermal factor. Development
 124: 2235–2244. 10.1242/dev.124.11.2235 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -672,7 +672,7 @@ Exp Dermatol
 - Riddle RD, Johnson RL, Laufer E, Tabin C. 1993. Sonic hedgehog mediates the polarizing activity of the ZPA. Cell
 75: 1401–1416. 10.1016/0092-8674(93)90626-2 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Rinkevich Y, Walmsley GG, Hu MS, Maan ZN, Newman AM, Drukker M, Januszyk M, Krampitz GW, Gurtner GC, Lorenz HP, et al.
+- Rinkevich Y, Walmsley GG, Hu MS, Maan ZN, Newman AM, Drukker M, Januszyk M, Krampitz GW, Gurtner GC, Lorenz HP, et al. 
 2015. Skin fibrosis. Identification and isolation of a dermal lineage with intrinsic fibrogenic potential. Science
 348: aaa2151. 10.1126/science.aaa2151 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -826,7 +826,7 @@ Exp Dermatol
 - Vieira WA, Wells KM, Raymond MJ, De Souza L, Garcia E, McCusker CD. 2019. FGF, BMP, and RA signaling are sufficient for the induction of complete limb regeneration from non-regenerating wounds on Ambystoma mexicanum limbs. Dev Biol
 451: 146–157. 10.1016/j.ydbio.2019.04.008 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Vieux-Rochas M, Bouhali K, Mantero S, Garaffo G, Provero P, Astigiano S, Barbieri O, Caratozzolo MF, Tullo A, Guerrini L, et al.
+- Vieux-Rochas M, Bouhali K, Mantero S, Garaffo G, Provero P, Astigiano S, Barbieri O, Caratozzolo MF, Tullo A, Guerrini L, et al. 
 2013. BMP-mediated functional cooperation between Dlx5;Dlx6 and Msx1;Msx2 during mammalian limb development. PLoS ONE
 8: e51700. 10.1371/journal.pone.0051700 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -857,7 +857,7 @@ Exp Dermatol
 - Yakushiji N, Suzuki M, Satoh A, Ide H, Tamura K. 2009. Effects of activation of hedgehog signaling on patterning, growth, and differentiation in Xenopus froglet limb regeneration. Dev Dyn
 238: 1887–1896. 10.1002/dvdy.22011 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Yan T, Jiang X, Guo X, Chen W, Tang D, Zhang J, Zhang X, Zhang D, Zhang Q, Jia J, et al.
+- Yan T, Jiang X, Guo X, Chen W, Tang D, Zhang J, Zhang X, Zhang D, Zhang Q, Jia J, et al. 
 2017. Electric field-induced suppression of PTEN drives epithelial-to-mesenchymal transition via mTORC1 activation. J Dermatol Sci
 85: 96–105. 10.1016/j.jdermsci.2016.11.007 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -900,7 +900,7 @@ Exp Dermatol
 - Zhao M. 2009. Electrical fields in wound healing—an overriding signal that directs cell migration. Semin Cell Dev Biol
 20: 674–682. 10.1016/j.semcdb.2008.12.009 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Zhao M, Song B, Pu J, Wada T, Reid B, Tai G, Wang F, Guo A, Walczysko P, Gu Y, et al.
+- Zhao M, Song B, Pu J, Wada T, Reid B, Tai G, Wang F, Guo A, Walczysko P, Gu Y, et al. 
 2006. Electrical signals control wound healing through phosphatidylinositol-3-OH kinase-γ and PTEN. Nature
 442: 457–460. 10.1038/nature04925 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -915,123 +915,3 @@ Exp Dermatol
 
 - Zupanc GK. 2008. Adult neurogenesis and neuronal regeneration in the brain of teleost fish. J Physiol Paris
 102: 357–373. 10.1016/j.jphysparis.2008.10.007 [ DOI ] [ PubMed ] [ Google Scholar ]
-
-## Bibliography
-
-- {{cite key="Ziegler_Graham_et_al__2008" text="Ziegler-Graham et al., 2008"}}
-- {{cite key="Windrich_et_al__2016" text="Windrich et al., 2016"}}
-- {{cite key="Trent_et_al__2020" text="Trent et al., 2020"}}
-- {{cite key="Moore_et_al__2018" text="Moore et al., 2018"}}
-- {{cite key="Monavarian_et_al__2019" text="Monavarian et al., 2019"}}
-- {{cite key="Pezzulo_and_Levin_2016" text="Pezzulo and Levin, 2016"}}
-- {{cite key="Holstein_et_al__2003" text="Holstein et al., 2003"}}
-- {{cite key="Alvarado_2013" text="Alvarado, 2013"}}
-- {{cite key="Maruzzo_and_Bortolin_2013" text="Maruzzo and Bortolin, 2013"}}
-- {{cite key="Birnbaum_and_Alvarado_2008" text="Birnbaum and Alvarado, 2008"}}
-- {{cite key="Brockes_1997" text="Brockes, 1997"}}
-- {{cite key="Maden_2008" text="Maden, 2008"}}
-- {{cite key="McCusker_and_Gardiner_2011" text="McCusker and Gardiner, 2011"}}
-- {{cite key="Dent_1962" text="Dent, 1962"}}
-- {{cite key="Poss_et_al__2003" text="Poss et al., 2003"}}
-- {{cite key="Zupanc_2008" text="Zupanc, 2008"}}
-- {{cite key="Zupanc_2011" text="Zupanc, 2011"}}
-- {{cite key="Muneoka_and_Dawson_2020" text="Muneoka and Dawson, 2020"}}
-- {{cite key="Jacyniak_et_al__2017" text="Jacyniak et al., 2017"}}
-- {{cite key="Lozito_and_Tuan_2017" text="Lozito and Tuan, 2017"}}
-- {{cite key="Lehoczky_2017" text="Lehoczky, 2017"}}
-- {{cite key="Dawson_et_al__2018" text="Dawson et al., 2018"}}
-- {{cite key="Seifert_and_Muneoka_2018" text="Seifert and Muneoka, 2018"}}
-- {{cite key="Kierdorf_et_al__2007" text="Kierdorf et al., 2007"}}
-- {{cite key="Li_et_al__2014" text="Li et al., 2014"}}
-- {{cite key="Gurtner_et_al__2008" text="Gurtner et al., 2008"}}
-- {{cite key="Illingworth_1974" text="Illingworth, 1974"}}
-- {{cite key="Shieh_and_Cheng_2015" text="Shieh and Cheng, 2015"}}
-- {{cite key="Jafari_et_al__2017" text="Jafari et al., 2017"}}
-- {{cite key="Price_et_al__2005" text="Price et al., 2005"}}
-- {{cite key="Li_2012" text="Li, 2012"}}
-- {{cite key="Londono_et_al__2018" text="Londono et al., 2018"}}
-- {{cite key="Allen_et_al__2016" text="Allen et al., 2016"}}
-- {{cite key="Han_et_al__2005" text="Han et al., 2005"}}
-- {{cite key="Repesh_and_Oberpriller_1978" text="Repesh and Oberpriller, 1978"}}
-- {{cite key="Carlson_et_al__1998" text="Carlson et al., 1998"}}
-- {{cite key="Pearl_et_al__2008" text="Pearl et al., 2008"}}
-- {{cite key="Beck_et_al__2009" text="Beck et al., 2009"}}
-- {{cite key="Gidge_and_Rose_1944" text="Gidge and Rose, 1944"}}
-- {{cite key="Mescher_1976" text="Mescher, 1976"}}
-- {{cite key="Martin_1998" text="Martin, 1998"}}
-- {{cite key="Mahmood_et_al__1995" text="Mahmood et al., 1995"}}
-- {{cite key="Ohuchi_et_al__1997" text="Ohuchi et al., 1997"}}
-- {{cite key="Cohn_et_al__1995" text="Cohn et al., 1995"}}
-- {{cite key="Christen_and_Slack_1997" text="Christen and Slack, 1997"}}
-- {{cite key="Christensen_et_al__2002" text="Christensen et al., 2002"}}
-- {{cite key="Dungan_et_al__2002" text="Dungan et al., 2002"}}
-- {{cite key="Sun_et_al__2002" text="Sun et al., 2002"}}
-- {{cite key="Giampaoli_et_al__2003" text="Giampaoli et al., 2003"}}
-- {{cite key="Pajni_Underwood_et_al__2007" text="Pajni-Underwood et al., 2007"}}
-- {{cite key="Yu_et_al__2010" text="Yu et al., 2010"}}
-- {{cite key="Makanae_et_al__2014" text="Makanae et al., 2014"}}
-- {{cite key="Norrie_et_al__2014" text="Norrie et al., 2014"}}
-- {{cite key="Vieira_et_al__2019" text="Vieira et al., 2019"}}
-- {{cite key="Davidson_et_al__1991" text="Davidson et al., 1991"}}
-- {{cite key="Kostakopoulou_et_al__1996" text="Kostakopoulou et al., 1996"}}
-- {{cite key="Koshiba_et_al__1998" text="Koshiba et al., 1998"}}
-- {{cite key="Han_et_al__2003" text="Han et al., 2003"}}
-- {{cite key="Johnson_et_al__2020" text="Johnson et al., 2020"}}
-- {{cite key="Gardiner_et_al__1995" text="Gardiner et al., 1995"}}
-- {{cite key="Nelson_et_al__1996" text="Nelson et al., 1996"}}
-- {{cite key="Riddle_et_al__1993" text="Riddle et al., 1993"}}
-- {{cite key="Chiang_et_al__2001" text="Chiang et al., 2001"}}
-- {{cite key="Yakushiji_et_al__2009" text="Yakushiji et al., 2009"}}
-- {{cite key="Weiss_1927" text="Weiss, 1927"}}
-- {{cite key="Schaxel_1934" text="Schaxel, 1934"}}
-- {{cite key="Trampusch_1966" text="Trampusch, 1966"}}
-- {{cite key="Stocum_and_Dearlove_1972" text="Stocum and Dearlove, 1972"}}
-- {{cite key="Pescitelli_and_Stocum_1980" text="Pescitelli and Stocum, 1980"}}
-- {{cite key="Pecorino_et_al__1996a" text="Pecorino et al., 1996a"}}
-- {{cite key="Takeo_et_al__2013" text="Takeo et al., 2013"}}
-- {{cite key="Leung_et_al__2014" text="Leung et al., 2014"}}
-- {{cite key="Mohammad_et_al__1999" text="Mohammad et al., 1999"}}
-- {{cite key="Wu_et_al__2013" text="Wu et al., 2013"}}
-- {{cite key="Shabbir_et_al__2015" text="Shabbir et al., 2015"}}
-- {{cite key="Li_et_al__2017" text="Li et al., 2017"}}
-- {{cite key="Rong_et_al__2019" text="Rong et al., 2019"}}
-- {{cite key="Wanek_et_al__1989" text="Wanek et al., 1989"}}
-- {{cite key="Yokoyama_et_al__1998" text="Yokoyama et al., 1998"}}
-- {{cite key="Bryant_and_Iten_1977" text="Bryant and Iten, 1977"}}
-- {{cite key="Mittenthal_and_Trevarrow_1984" text="Mittenthal and Trevarrow, 1984"}}
-- {{cite key="Crawford_and_Stocum_1988" text="Crawford and Stocum, 1988"}}
-- {{cite key="Beck_et_al__1999" text="Beck et al., 1999"}}
-- {{cite key="Endo_et_al__2004" text="Endo et al., 2004"}}
-- {{cite key="Masaki_and_Ide_2007" text="Masaki and Ide, 2007"}}
-- {{cite key="Shimokawa_et_al__2012" text="Shimokawa et al., 2012"}}
-- {{cite key="Martin_1997" text="Martin, 1997"}}
-- {{cite key="Gonzalez_et_al__2016" text="Gonzalez et al., 2016"}}
-- {{cite key="Gourevitch_et_al__2009" text="Gourevitch et al., 2009"}}
-- {{cite key="Turner_et_al__2010a" text="Turner et al., 2010a"}}
-- {{cite key="McCormack_1983" text="McCormack, 1983"}}
-- {{cite key="Neufeld_1980" text="Neufeld, 1980"}}
-- {{cite key="Rose_1945" text="Rose, 1945"}}
-- {{cite key="Polezhayev_1946" text="Polezhayev, 1946"}}
-- {{cite key="Borgens_1984" text="Borgens, 1984"}}
-- {{cite key="Jiang_et_al__2018" text="Jiang et al., 2018"}}
-- {{cite key="Rinkevich_et_al__2015" text="Rinkevich et al., 2015"}}
-- {{cite key="Santosh_et_al__2011" text="Santosh et al., 2011"}}
-- {{cite key="Yates_et_al__2012" text="Yates et al., 2012"}}
-- {{cite key="Satoh_et_al__2012" text="Satoh et al., 2012"}}
-- {{cite key="Sundelacruz_and_Kaplan_2009" text="Sundelacruz and Kaplan, 2009"}}
-- {{cite key="Benders_et_al__2013" text="Benders et al., 2013"}}
-- {{cite key="Caudwell_et_al__2015" text="Caudwell et al., 2015"}}
-- {{cite key="Pritchard_and_Kaplan_2011" text="Pritchard and Kaplan, 2011"}}
-- {{cite key="Yucel_et_al__2014" text="Yucel et al., 2014"}}
-- {{cite key="Golding_et_al__2016" text="Golding et al., 2016"}}
-- {{cite key="Suckow_et_al__1999" text="Suckow et al., 1999"}}
-- {{cite key="D_Onofrio_et_al__2011" text="D'Onofrio et al., 2011"}}
-- {{cite key="Turner_et_al__2010b" text="Turner et al., 2010b"}}
-- {{cite key="Page_et_al__2011" text="Page et al., 2011"}}
-- {{cite key="Valentin_et_al__2010" text="Valentin et al., 2010"}}
-- {{cite key="Yu_et_al__2019b" text="Yu et al., 2019b"}}
-- {{cite key="Chen_2014" text="Chen, 2014"}}
-- {{cite key="Darnell_et_al__2017" text="Darnell et al., 2017"}}
-- {{cite key="Gerli_et_al__2018" text="Gerli et al., 2018"}}
-- {{cite key="Han_et_al__2001" text="Han et al., 2001"}}
-- {{cite key="Poss_et_al__2000" text="Poss et al., 2000"}}

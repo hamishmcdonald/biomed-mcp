@@ -74,138 +74,113 @@ No competing financial interests exist.
 
 ## References
 
-- Becker K., Balsa-Canto E., Cicin-Sain D., et al.
-
+- Becker K., Balsa-Canto E., Cicin-Sain D., et al. 
+2013. 
 Reverse-engineering post-transcriptional regulation of gap genes in Drosophila melanogaster. PLoS Comput. Biol.
 9, e1003281. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Bonneau R., Reiss D.J., Shannon P., et al.
-
+- Bonneau R., Reiss D.J., Shannon P., et al. 
+2006. 
 The Inferelator: An algorithm for learning parsimonious regulatory networks from systems-biology data sets de novo . Genome Biol. 7, R36. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Crombach A., Wotton K.R., Cicin-Sain D., et al.
-
+- Crombach A., Wotton K.R., Cicin-Sain D., et al. 
+2012. 
 Efficient reverse-engineering of a developmental gene regulatory network. PLoS Comput. Biol.
 8, e1002589. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Fomekong-Nanfack Y., Kaandorp J.A., and Blom J.
-
+2007. 
 Efficient parameter estimation for spatio-temporal models of pattern formation: Case study of Drosophila melanogaster. Bioinformatics
 23, 3356–3363 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Gardner T.S., di Bernardo D., Lorenz D., and Collins J.J.
-
+2003. 
 Inferring genetic networks and identifying compound mode of action via expression profiling. Science
 301, 102–105 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Hecker M., Lambeck S., Toepfer S., et al.
-
+- Hecker M., Lambeck S., Toepfer S., et al. 
+2009. 
 Gene regulatory network inference: Data integration in dynamic models—A review. Biosystems
 96, 86–103 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Kimura S., Ide K., Kashihara A., et al.
-
+- Kimura S., Ide K., Kashihara A., et al. 
+2005. 
 Inference of S-system models of genetic networks using a cooperative coevolutionary algorithm. Bioinformatics
 21, 1154–1163 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Liu L.Z., Wu F.X., and Zhang W.J., 2012.
+- Liu L.Z., Wu F.X., and Zhang W.J., 2012. 
 Reverse engineering of gene regulatory networks from biological data. Wires Data Min. Knowl.
 2, 365–385 [ Google Scholar ]
 
-- Lobikin M., Lobo D., Blackiston D.J., et al.
-
+- Lobikin M., Lobo D., Blackiston D.J., et al. 
+2015. 
 Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochastic all-or-none hyperpigmentation. Sci. Signal. 8, ra99. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Lobo D., Hammelman J., and Levin M.
-
+2016. 
 MoCha software tool. Available at: lobolab.umbc.edu/mocha. Accessed February
 16, 2016 [ Google Scholar ]
 
 - Lobo D., and Levin M.
-
+2015. 
 Inferring regulatory networks from experimental morphological phenotypes: A computational method reverse-engineers planarian regeneration. PLoS Comput. Biol. 11, e1004295. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Lobo D., Beane W.S., and Levin M.
-
+2012. 
 Modeling planarian regeneration: A primer for reverse-engineering the worm. PLoS Comput. Biol.
 8, e1002481. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Lobo D., Feldman E.B., Shah M., et al.
-
+- Lobo D., Feldman E.B., Shah M., et al. 
+2014. 
 A bioinformatics expert system linking functional data to anatomical outcomes in limb regeneration. Regeneration
 1, 37–56 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Lobo D., Malone T.J., and Levin M.
-
+2013. 
 Towards a bioinformatics of patterning: A computational approach to understanding regulative morphogenesis. Biol. Open. 2, 156–169 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Margolin A.A., Nemenman I., Basso K., et al.
-
+- Margolin A.A., Nemenman I., Basso K., et al. 
+2006. 
 ARACNE: An algorithm for the reconstruction of gene regulatory networks in a mammalian cellular context. BMC Bioinform.
+7
 Suppl 1, S7. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Molinelli E.J., Korkut A., Wang W., et al.
-
+- Molinelli E.J., Korkut A., Wang W., et al. 
+2013. 
 Perturbation biology: Inferring signaling networks in cellular systems. PLoS Comput. Biol.
 9, e1003290. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Perkins T.J., Jaeger J., Reinitz J., and Glass L.
-
+2006. 
 Reverse engineering the gap gene network of Drosophila melanogaster. PLoS Comput. Biol.
 2, 417–428 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Reinitz J., Mjolsness E., and Sharp D.H.
-
+1995. 
 Model for cooperative control of positional information in Drosophila by bicoid and maternal hunchback. J. Exp. Zool.
 271, 47–56 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Sirbu A., Ruskin H., and Crane M.
-
+2010. 
 Comparison of evolutionary algorithms in gene regulatory network model inference. BMC Bioinform. 11, 59. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Szklarczyk D., Franceschini A., Wyder S., et al.
-
+- Szklarczyk D., Franceschini A., Wyder S., et al. 
+2015. 
 STRING v10: Protein–protein interaction networks, integrated over the tree of life. Nucleic Acids Res. 43, D447–D452 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Tegner J., Yeung M.K., Hasty J., and Collins J.J.
-
+2003. 
 Reverse engineering gene networks: Integrating genetic perturbations with dynamical modeling. Proc. Natl. Acad. Sci. U S A
 100, 5944–5949 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Venkatesan A., Tripathi S., de Galdeano A.S., et al.
-
+- Venkatesan A., Tripathi S., de Galdeano A.S., et al. 
+2014. 
 Finding gene regulatory network candidates using the gene expression knowledge base. BMC Bioinform. 15, 386. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Wirth N., 1983.
+- Wirth N., 1983. 
 Programming in MODULA-2. Springer-Verlag, New York [ Google Scholar ]
 
 - Yeung M.K.S., Tegnér J., and Collins J.J.
-
+2002. 
 Reverse engineering gene networks using singular value decomposition and robust regression. Proc. Natl. Acad. Sci. U S A
 99, 6163–6168 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
-
-## Bibliography
-
-- {{cite key="Hecker_et_al__2009" text="Hecker et al., 2009"}}
-- {{cite key="Sirbu_et_al__2010" text="Sirbu et al., 2010"}}
-- {{cite key="Liu_et_al__2012" text="Liu et al., 2012"}}
-- {{cite key="Becker_et_al__2013" text="Becker et al., 2013"}}
-- {{cite key="Yeung_et_al__2002" text="Yeung et al., 2002"}}
-- {{cite key="Gardner_et_al__2003" text="Gardner et al., 2003"}}
-- {{cite key="Tegner_et_al__2003" text="Tegner et al., 2003"}}
-- {{cite key="Kimura_et_al__2005" text="Kimura et al., 2005"}}
-- {{cite key="Bonneau_et_al__2006" text="Bonneau et al., 2006"}}
-- {{cite key="Margolin_et_al__2006" text="Margolin et al., 2006"}}
-- {{cite key="Molinelli_et_al__2013" text="Molinelli et al., 2013"}}
-- {{cite key="Reinitz_et_al__1995" text="Reinitz et al., 1995"}}
-- {{cite key="Perkins_et_al__2006" text="Perkins et al., 2006"}}
-- {{cite key="Fomekong_Nanfack_et_al__2007" text="Fomekong-Nanfack et al., 2007"}}
-- {{cite key="Crombach_et_al__2012" text="Crombach et al., 2012"}}
-- {{cite key="Lobikin_et_al__2015" text="Lobikin et al., 2015"}}
-- {{cite key="Lobo_and_Levin_2015" text="Lobo and Levin, 2015"}}
-- {{cite key="Lobo_et_al__2013" text="Lobo et al., 2013"}}
-- {{cite key="Szklarczyk_et_al__2015" text="Szklarczyk et al., 2015"}}
-- {{cite key="Venkatesan_et_al__2014" text="Venkatesan et al., 2014"}}
-- {{cite key="Wirth_1983" text="Wirth, 1983"}}
-- {{cite key="Lobo_et_al__2016" text="Lobo et al., 2016"}}
-- {{cite key="Lobo_et_al__2012" text="Lobo et al., 2012"}}

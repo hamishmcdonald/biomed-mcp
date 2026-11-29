@@ -109,112 +109,105 @@ The stages selected for the antineoplastic drugs mirror those of the light treat
 
 ## Bibliography
 
-- {{cite key="R1" doi="10.1007/s00441-012-1329-4" pmid="22350846" label="1" text="Adams et al., 2013"}}
-- {{cite key="R7" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" label="7" text="Levin, 2007"}}
-- {{cite key="R8" doi="10.1002/wsbm.1236" pmid="23897652" label="8" text="Levin, 2013"}}
-- {{cite key="R12" doi="10.1002/reg2.48" pmid="27499876" label="12" text="Pai et al., 2015"}}
-- {{cite key="R13" doi="10.3390/cancers7020813" pmid="26010603" label="13" text="Rao et al., 2015"}}
-- {{cite key="R17" doi="10.1152/ajpcell.00047.2011" pmid="21430288" label="17" text="Becchetti, 2011"}}
-- {{cite key="R18" doi="10.1002/dvdy.21613" pmid="18629870" label="18" text="Kasemeier-Kulesa et al., 2008"}}
-- {{cite key="R23" doi="10.1016/S0002-9440(10)61227-8" pmid="16251424" label="23" text="Maffini et al., 2005"}}
-- {{cite key="R24" doi="10.1016/s0022-5193(86)80209-0" pmid="2443763" label="24" text="Binggeli et al., 1986"}}
-- {{cite key="R25" pmid="21433788" label="25" text="Burr et al., 1938"}}
-- {{cite key="R26" doi="10.3389/fphys.2013.00185" pmid="23882223" label="26" text="Yang et al., 2013"}}
-- {{cite key="R33" doi="10.1098/rstb.2013.0092" pmid="24493741" label="33" text="Djamgoz et al., 2014"}}
-- {{cite key="R34" doi="10.2174/092986712798992093" pmid="22204341" label="34" text="Arcangeli et al., 2012"}}
-- {{cite key="R38" doi="10.18632/oncotarget.2829" pmid="25596745" label="38" text="Perez-Neut et al., 2015"}}
-- {{cite key="R3" doi="10.18632/oncotarget.1935" pmid="24830454" label="3" text="Chernet et al., 2014"}}
-- {{cite key="R39" doi="10.1242/dmm.005561" pmid="20959630" label="39" text="Blackiston et al., 2011"}}
-- {{cite key="R43" doi="10.4172/2324-9110.S1-002" pmid="25525610" label="43" text="Chernet et al., 2013"}}
-- {{cite key="R44" doi="10.1146/annurev-neuro-061010-113817" pmid="21692661" label="44" text="Fenno et al., 2011"}}
-- {{cite key="R47" doi="10.1016/j.cell.2010.02.037" pmid="20303157" label="47" text="Gradinaru et al., 2010"}}
-- {{cite key="R45" doi="10.1523/JNEUROSCI.4190-10.2010" pmid="21068304" label="45" text="Knopfel et al., 2010"}}
-- {{cite key="R48" doi="10.1387/ijdb.140207ml" pmid="25896279" label="48" text="Adams et al., 2014"}}
-- {{cite key="R49" doi="10.1242/bio.20133665" pmid="23519324" label="49" text="Adams et al., 2013"}}
-- {{cite key="R50" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" label="50" text="Lobikin et al., 2012"}}
-- {{cite key="R51" doi="10.1242/dev.073759" pmid="22159581" label="51" text="Pai et al., 2012"}}
-- {{cite key="R55" doi="10.1007/s13311-014-0317-7" pmid="25449797" label="55" text="Blackiston et al., 2015"}}
-- {{cite key="R4" doi="10.1242/dmm.010835" pmid="23471912" label="4" text="Chernet et al., 2013"}}
-- {{cite key="R56" doi="10.1016/j.semcdb.2012.03.015" pmid="22507445" label="56" text="Nutt, 2012"}}
-- {{cite key="R60" doi="10.1016/s0168-9525(99)01800-4" pmid="10498932" label="60" text="Wallingford, 1999"}}
-- {{cite key="R61" doi="10.1002/bdra.20793" pmid="21538812" label="61" text="Kaltenbrun et al., 2011"}}
-- {{cite key="R66" doi="10.1016/j.ydbio.2015.02.003" pmid="25704511" label="66" text="Hardwick et al., 2015"}}
-- {{cite key="R67" doi="10.1074/jbc.273.22.13746" pmid="9593716" label="67" text="Yang et al., 1998"}}
-- {{cite key="R68" doi="10.1016/s0960-9822(06)00333-2" pmid="9368757" label="68" text="Wallingford et al., 1997"}}
-- {{cite key="R42" doi="10.1242/dmm.010835" pmid="23471912" label="42" text="Chernet et al., 2013"}}
-- {{cite key="R69" doi="10.1038/nature08652" pmid="20054397" label="69" text="Chow et al., 2010"}}
-- {{cite key="R70" doi="10.1387/ijdb.140207ml" pmid="25896279" label="70" text="Adams et al., 2014"}}
-- {{cite key="R71" doi="10.1073/pnas.0611302104" pmid="17517602" label="71" text="Le et al., 2007"}}
-- {{cite key="R41" doi="10.3389/fphys.2014.00519" pmid="25646081" label="41" text="Chernet et al., 2015"}}
-- {{cite key="R72" doi="10.1021/bi901634p" pmid="20000562" label="72" text="Bamann et al., 2010"}}
-- {{cite key="R73" doi="10.1016/j.bbabio.2013.10.014" pmid="24212055" label="73" text="Lorenz-Fonfria et al., 2014"}}
-- {{cite key="R54" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="54" text="Pai et al., 2015"}}
-- {{cite key="R74" doi="10.1101/pdb.prot067702" pmid="22474652" label="74" text="Adams et al., 2012"}}
-- {{cite key="R78" doi="10.1242/dev.02812" pmid="17329365" label="78" text="Adams et al., 2007"}}
-- {{cite key="R79" doi="10.1136/jcp.56.6.412" pmid="12783965" label="79" text="Sebire et al., 2003"}}
-- {{cite key="R81" doi="10.2353/ajpath.2009.080631" pmid="19147825" label="81" text="Davicioni et al., 2009"}}
-- {{cite key="R82" doi="10.1387/ijdb.150198ml" pmid="26198143" label="82" text="Lobikin et al., 2015"}}
-- {{cite key="R53" doi="10.1002/bies.201100136" pmid="22237730" label="53" text="Levin, 2012"}}
-- {{cite key="R83" doi="10.1242/jcs.023564" pmid="19923270" label="83" text="McCaig et al., 2009"}}
-- {{cite key="R85" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" label="85" text="Levin, 2012"}}
-- {{cite key="R40" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" label="40" text="Lobikin et al., 2012"}}
-- {{cite key="R86" doi="10.1073/pnas.90.12.5858" pmid="8516337" label="86" text="Arcangeli et al., 1993"}}
-- {{cite key="R87" doi="10.1387/ijdb.140207ml" pmid="25896279" label="87" text="Adams et al., 2014"}}
-- {{cite key="R88" doi="10.1016/j.bpj.2008.11.034" pmid="19254539" label="88" text="Lin et al., 2009"}}
-- {{cite key="R89" doi="10.1016/j.bpj.2009.10.052" pmid="20197028" label="89" text="Berndt et al., 2010"}}
-- {{cite key="R10" doi="10.4172/2324-9110.S1-002" pmid="25525610" label="10" text="Chernet et al., 2013"}}
-- {{cite key="R90" doi="10.1101/pdb.top112" pmid="21632787" label="90" text="Fortin et al., 2011"}}
-- {{cite key="R92" doi="10.1038/mt.2011.103" pmid="21610698" label="92" text="Caporale et al., 2011"}}
-- {{cite key="R93" doi="10.1155/2014/934038" pmid="25013812" label="93" text="Bizzarri et al., 2014"}}
-- {{cite key="R97" doi="10.1002/ijc.11491" pmid="14566816" label="97" text="Kenny et al., 2003"}}
-- {{cite key="R98" label="98" text="Sive et al., 2000"}}
-- {{cite key="R99" label="99" text="Nieuwkoop et al., 1967"}}
-- {{cite key="R2" doi="10.1089/ten.tea.2008.0080" pmid="18601591" label="2" text="Adams et al., 2008"}}
-- {{cite key="R5" doi="10.4161/cib.22595" pmid="23802040" label="5" text="Tseng et al., 2013"}}
-- {{cite key="R6" doi="10.1016/j.semcdb.2009.04.013" pmid="19406249" label="6" text="Levin et al., 2009"}}
-- {{cite key="R7" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" label="7" text="Levin et al., 2007"}}
-- {{cite key="R8" doi="10.1002/wsbm.1236" pmid="23897652" label="8" text="Levin et al., 2013"}}
-- {{cite key="R9" label="9" text="Pullar et al., 2011"}}
-- {{cite key="R11" doi="10.1113/jphysiol.2014.271940" pmid="24882814" label="11" text="Levin et al., 2014"}}
-- {{cite key="R14" doi="10.1007/s12015-009-9080-2" pmid="19562527" label="14" text="Sundelacruz et al., 2009"}}
-- {{cite key="R15" doi="10.4161/cc.8.21.9888" pmid="19823012" label="15" text="Blackiston et al., 2009"}}
-- {{cite key="R16" doi="10.1098/rstb.2013.0094" pmid="24493742" label="16" text="Urrego et al., 2014"}}
-- {{cite key="R17" doi="10.1152/ajpcell.00047.2011" pmid="21430288" label="17" text="Becchetti et al., 2011"}}
-- {{cite key="R19" doi="10.1002/dvdy.21190" pmid="17557303" label="19" text="Hess et al., 2007"}}
-- {{cite key="R20" doi="10.1038/nrc2108" pmid="17384580" label="20" text="Hendrix et al., 2007"}}
-- {{cite key="R21" doi="10.1038/nrc1092" pmid="12778131" label="21" text="Hendrix et al., 2003"}}
-- {{cite key="R22" doi="10.1007/s12307-012-0099-6" pmid="22782446" label="22" text="Tarin et al., 2012"}}
-- {{cite key="R27" doi="10.5582/bst.8.1" pmid="24647107" label="27" text="Chen et al., 2014"}}
-- {{cite key="R28" doi="10.1098/rstb.2013.0108" pmid="24493756" label="28" text="Lang et al., 2014"}}
-- {{cite key="R29" doi="10.1016/j.ejphar.2009.08.040" pmid="19835862" label="29" text="Onkal et al., 2009"}}
-- {{cite key="R30" doi="10.1038/embor.2008.75" pmid="18451877" label="30" text="Fraser et al., 2008"}}
-- {{cite key="R31" doi="10.1517/14728222.12.9.1191" pmid="18694383" label="31" text="Brackenbury et al., 2008"}}
-- {{cite key="R32" doi="10.1038/nn.4088" pmid="26258683" label="32" text="Huang et al., 2015"}}
-- {{cite key="R35" doi="10.2174/092986709787002835" pmid="19149563" label="35" text="Arcangeli et al., 2009"}}
-- {{cite key="R36" doi="10.1016/j.ejca.2013.03.016" pmid="23683551" label="36" text="Frede et al., 2013"}}
-- {{cite key="R37" doi="10.18632/oncotarget.3797" pmid="25945833" label="37" text="Perez-Neut et al., 2015"}}
-- {{cite key="R46" doi="10.1016/j.cell.2010.03.019" pmid="20371341" label="46" text="Liu et al., 2010"}}
-- {{cite key="R52" doi="10.1002/ar.22495" pmid="22933452" label="52" text="Tseng et al., 2012"}}
-- {{cite key="R53" doi="10.1002/bies.201100136" pmid="22237730" label="53" text="Levin et al., 2012"}}
-- {{cite key="R56" doi="10.1016/j.semcdb.2012.03.015" pmid="22507445" label="56" text="Nutt et al., 2012"}}
-- {{cite key="R57" pmid="23390375" label="57" text="Nedelkovska et al., 2013"}}
-- {{cite key="R58" doi="10.1242/dmm.002022" pmid="19892884" label="58" text="Cross et al., 2009"}}
-- {{cite key="R59" doi="10.2741/3238" pmid="19273061" label="59" text="Goyos et al., 2009"}}
-- {{cite key="R60" doi="10.1016/s0168-9525(99)01800-4" pmid="10498932" label="60" text="Wallingford et al., 1999"}}
-- {{cite key="R62" doi="10.1242/dmm.012138" pmid="23929939" label="62" text="Pratt et al., 2013"}}
-- {{cite key="R63" doi="10.1016/j.dci.2011.01.014" pmid="21277325" label="63" text="Robert et al., 2011"}}
-- {{cite key="R64" doi="10.1016/j.addr.2014.02.004" pmid="24576445" label="64" text="Schmitt et al., 2014"}}
-- {{cite key="R65" doi="10.1016/j.ydbio.2015.01.003" pmid="25601449" label="65" text="Haynes-Gimore et al., 2015"}}
-- {{cite key="R75" doi="10.1101/pdb.top067710" pmid="22474653" label="75" text="Adams et al., 2012"}}
-- {{cite key="R76" doi="10.1101/pdb.prot5055" pmid="21356693" label="76" text="Oviedo et al., 2008"}}
-- {{cite key="R77" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" label="77" text="Beane et al., 2011"}}
-- {{cite key="R80" doi="10.1097/00000478-200109000-00005" pmid="11688574" label="80" text="Cessna et al., 2001"}}
-- {{cite key="R84" doi="10.1152/physrev.00020.2004" pmid="15987799" label="84" text="McCaig et al., 2005"}}
-- {{cite key="R85" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" label="85" text="Levin et al., 2012"}}
-- {{cite key="R91" doi="10.1152/jn.00251.2011" pmid="21525363" label="91" text="Fortin et al., 2011"}}
-- {{cite key="R94" doi="10.1371/journal.pone.0083770" pmid="24386275" label="94" text="D'Anselmi et al., 2013"}}
-- {{cite key="R95" doi="10.14670/HH-28.155" pmid="23275300" label="95" text="Bizzarri et al., 2013"}}
-- {{cite key="R96" doi="10.1016/j.ccr.2004.12.013" pmid="15652746" label="96" text="Bissell et al., 2005"}}
-- {{cite key="R100" doi="10.1002/cyto.a.22571" pmid="25287981" label="100" text="Zhu et al., 2014"}}
-- {{cite key="R101" doi="10.1016/j.devcel.2004.06.005" pmid="15239961" label="101" text="Kawakami et al., 2004"}}
-- {{cite key="R102" doi="10.1113/jphysiol.1983.sp014945" pmid="6655587" label="102" text="Gillespie et al., 1983"}}
+- {{cite key="R1" doi="10.1007/s00441-012-1329-4" pmid="22350846" label="1" text="Adams et al., 2013"}} Adams, Levin (2013). Endogenous voltage gradients as mediators of cell-cell communication: strategies for investigating bioelectrical signals during pattern formation Cell Tissue Res
+- {{cite key="R2" doi="10.1089/ten.tea.2008.0080" pmid="18601591" label="2" text="Adams et al., 2008"}} Adams (2008). A new tool for tissue engineers: ions as regulators of morphogenesis during development and regeneration Tissue engineering
+- {{cite key="R3" doi="10.18632/oncotarget.1935" pmid="24830454" label="3" text="Chernet et al., 2014"}} Chernet, Levin (2014). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range Oncotarget
+- {{cite key="R4" doi="10.1242/dmm.010835" pmid="23471912" label="4" text="Chernet et al., 2013"}} Chernet, Levin (2013). Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model Dis Model Mech
+- {{cite key="R5" doi="10.4161/cib.22595" pmid="23802040" label="5" text="Tseng et al., 2013"}} Tseng, Levin (2013). Cracking the bioelectric code: Probing endogenous ionic controls of pattern formation Communicative & Integrative Biology
+- {{cite key="R6" doi="10.1016/j.semcdb.2009.04.013" pmid="19406249" label="6" text="Levin et al., 2009"}} Levin (2009). Bioelectric mechanisms in regeneration: Unique aspects and future perspectives Semin Cell Dev Biol
+- {{cite key="R7" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" label="7" text="Levin et al., 2007"}} Levin (2007). Large-scale biophysics: ion flows and regeneration Trends Cell Biol
+- {{cite key="R8" doi="10.1002/wsbm.1236" pmid="23897652" label="8" text="Levin et al., 2013"}} Levin (2013). Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities Wiley Interdiscip Rev Syst Biol Med
+- {{cite key="R9" label="9" text="Pullar et al., 2011"}} Pullar (2011).  Biological effects of electromagnetics series
+- {{cite key="R10" doi="10.4172/2324-9110.S1-002" pmid="25525610" label="10" text="Chernet et al., 2013"}} Chernet, Levin (2013). Endogenous Voltage Potentials and the Microenvironment: Bioelectric Signals that Reveal, Induce and Normalize Cancer J Clin Exp Oncol
+- {{cite key="R11" doi="10.1113/jphysiol.2014.271940" pmid="24882814" label="11" text="Levin et al., 2014"}} Levin (2014). Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration The Journal of physiology
+- {{cite key="R12" doi="10.1002/reg2.48" pmid="27499876" label="12" text="Pai et al., 2015"}} Pai, Martyniuk, Echeverri et al. (2015). Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation Regeneration
+- {{cite key="R13" doi="10.3390/cancers7020813" pmid="26010603" label="13" text="Rao et al., 2015"}} Rao, Perez-Neut, Kaja et al. (2015). Voltage-gated ion channels in cancer cell proliferation Cancers (Basel)
+- {{cite key="R14" doi="10.1007/s12015-009-9080-2" pmid="19562527" label="14" text="Sundelacruz et al., 2009"}} Sundelacruz, Levin, Kaplan (2009). Role of membrane potential in the regulation of cell proliferation and differentiation Stem cell reviews and reports
+- {{cite key="R15" doi="10.4161/cc.8.21.9888" pmid="19823012" label="15" text="Blackiston et al., 2009"}} Blackiston, McLaughlin, Levin (2009). Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle Cell Cycle
+- {{cite key="R16" doi="10.1098/rstb.2013.0094" pmid="24493742" label="16" text="Urrego et al., 2014"}} Urrego, Tomczak, Zahed et al. (2014). Potassium channels in cell cycle and cell proliferation Philosophical transactions of the Royal Society of London Series B, Biological sciences
+- {{cite key="R17" doi="10.1152/ajpcell.00047.2011" pmid="21430288" label="17" text="Becchetti et al., 2011"}} Becchetti (2011). 1. Ion channels and cell proliferation in cancer American journal of physiology Cell physiology
+- {{cite key="R18" doi="10.1002/dvdy.21613" pmid="18629870" label="18" text="Kasemeier-Kulesa et al., 2008"}} Kasemeier-Kulesa, Teddy, Postovit et al. (2008). Reprogramming multipotent tumor cells with the embryonic neural crest microenvironment Dev Dyn
+- {{cite key="R19" doi="10.1002/dvdy.21190" pmid="17557303" label="19" text="Hess et al., 2007"}} Hess, Margaryan, Seftor et al. (2007). Deciphering the signaling events that promote melanoma tumor cell vasculogenic mimicry and their link to embryonic vasculogenesis: role of the Eph receptors Dev Dyn
+- {{cite key="R20" doi="10.1038/nrc2108" pmid="17384580" label="20" text="Hendrix et al., 2007"}} Hendrix, Seftor, Seftor et al. (2007). Reprogramming metastatic tumour cells with embryonic microenvironments Nat Rev Cancer
+- {{cite key="R21" doi="10.1038/nrc1092" pmid="12778131" label="21" text="Hendrix et al., 2003"}} Hendrix, Seftor, Hess et al. (2003). Vasculogenic mimicry and tumour-cell plasticity: lessons from melanoma Nature reviews Cancer
+- {{cite key="R22" doi="10.1007/s12307-012-0099-6" pmid="22782446" label="22" text="Tarin et al., 2012"}} Tarin (2012). Clinical and Biological Implications of the Tumor Microenvironment Cancer Microenviron
+- {{cite key="R23" doi="10.1016/S0002-9440(10)61227-8" pmid="16251424" label="23" text="Maffini et al., 2005"}} Maffini, Calabro, Soto et al. (2005). Stromal regulation of neoplastic development: age-dependent normalization of neoplastic mammary cells by mammary stroma The American journal of pathology
+- {{cite key="R24" doi="10.1016/s0022-5193(86)80209-0" pmid="2443763" label="24" text="Binggeli et al., 1986"}} Binggeli, Weinstein (1986). Membrane potentials and sodium channels: hypotheses for growth regulation and cancer formation based on changes in sodium channels and gap junctions J Theor Biol
+- {{cite key="R25" pmid="21433788" label="25" text="Burr et al., 1938"}} Burr, Strong, Smith (1938). Bioelectric correlates of methylcolantherene-induced tumors in mice Yale J Biol Med
+- {{cite key="R26" doi="10.3389/fphys.2013.00185" pmid="23882223" label="26" text="Yang et al., 2013"}} Yang, Brackenbury (2013). Membrane potential and cancer progression Front Physiol
+- {{cite key="R27" doi="10.5582/bst.8.1" pmid="24647107" label="27" text="Chen et al., 2014"}} Chen, Luan, Yu et al. (2014). Transient receptor potential (TRP) channels, promising potential diagnostic and therapeutic tools for cancer Biosci Trends
+- {{cite key="R28" doi="10.1098/rstb.2013.0108" pmid="24493756" label="28" text="Lang et al., 2014"}} Lang, Stournaras (2014). Ion channels in cancer: future perspectives and clinical potential Philosophical transactions of the Royal Society of London Series B, Biological sciences
+- {{cite key="R29" doi="10.1016/j.ejphar.2009.08.040" pmid="19835862" label="29" text="Onkal et al., 2009"}} Onkal, Djamgoz (2009). Molecular pharmacology of voltage-gated sodium channel expression in metastatic disease: clinical potential of neonatal Nav1. 5 in breast cancer Eur J Pharmacol
+- {{cite key="R30" doi="10.1038/embor.2008.75" pmid="18451877" label="30" text="Fraser et al., 2008"}} Fraser, Pardo (2008). Ion channels: functional expression and therapeutic potential in cancer. Colloquium on Ion Channels and Cancer EMBO reports
+- {{cite key="R31" doi="10.1517/14728222.12.9.1191" pmid="18694383" label="31" text="Brackenbury et al., 2008"}} Brackenbury, Isom (2008). Voltage-gated Na+ channels: potential for beta subunits as therapeutic targets Expert opinion on therapeutic targets
+- {{cite key="R32" doi="10.1038/nn.4088" pmid="26258683" label="32" text="Huang et al., 2015"}} Huang, He, Dubuc et al. (2015). EAG2 potassium channel with evolutionarily conserved function as a brain tumor target Nat Neurosci
+- {{cite key="R33" doi="10.1098/rstb.2013.0092" pmid="24493741" label="33" text="Djamgoz et al., 2014"}} Djamgoz, Coombes, Schwab (2014). Ion transport and cancer: from initiation to metastasis Philosophical transactions of the Royal Society of London Series B, Biological sciences
+- {{cite key="R34" doi="10.2174/092986712798992093" pmid="22204341" label="34" text="Arcangeli et al., 2012"}} Arcangeli, Pillozzi, Becchetti (2012). Targeting ion channels in leukemias: a new challenge for treatment Current medicinal chemistry
+- {{cite key="R35" doi="10.2174/092986709787002835" pmid="19149563" label="35" text="Arcangeli et al., 2009"}} Arcangeli, Crociani, Lastraioli et al. (2009). Targeting ion channels in cancer: a novel frontier in antineoplastic therapy Current medicinal chemistry
+- {{cite key="R36" doi="10.1016/j.ejca.2013.03.016" pmid="23683551" label="36" text="Frede et al., 2013"}} Frede, Fraser, Oskay-Ozcelik et al. (2013). Ovarian cancer: Ion channel and aquaporin expression as novel targets of clinical potential Eur J Cancer
+- {{cite key="R37" doi="10.18632/oncotarget.3797" pmid="25945833" label="37" text="Perez-Neut et al., 2015"}} Perez-Neut, Rao, Gentile (2015). hERG1/Kv11 1 activation stimulates transcription of p21waf/cip in breast cancer cells via a calcineurin-dependent mechanism. Oncotarget
+- {{cite key="R38" doi="10.18632/oncotarget.2829" pmid="25596745" label="38" text="Perez-Neut et al., 2015"}} Perez-Neut, Shum, Cuevas et al. (2015). Stimulation of hERG1 channel activity promotes a calcium-dependent degradation of cyclin E2, but not cyclin E1, in breast cancer cells Oncotarget
+- {{cite key="R39" doi="10.1242/dmm.005561" pmid="20959630" label="39" text="Blackiston et al., 2011"}} Blackiston, Adams, Lemire et al. (2011). Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway Disease models & mechanisms
+- {{cite key="R40" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" label="40" text="Lobikin et al., 2012"}} Lobikin, Chernet, Lobo et al. (2012). Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo Physical biology
+- {{cite key="R41" doi="10.3389/fphys.2014.00519" pmid="25646081" label="41" text="Chernet et al., 2015"}} Chernet, Fields, Levin (2015). Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos Front Physiol
+- {{cite key="R42" doi="10.1242/dmm.010835" pmid="23471912" label="42" text="Chernet et al., 2013"}} Chernet, Levin (2013). Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model Disease models & mechanisms
+- {{cite key="R43" doi="10.4172/2324-9110.S1-002" pmid="25525610" label="43" text="Chernet et al., 2013"}} Chernet, Levin (2013). Endogenous Voltage Potentials and the Microenvironment: Bioelectric Signals that Reveal, Induce and Normalize Cancer J Clin Exp Oncol
+- {{cite key="R44" doi="10.1146/annurev-neuro-061010-113817" pmid="21692661" label="44" text="Fenno et al., 2011"}} Fenno, Yizhar, Deisseroth (2011). The development and application of optogenetics Annu Rev Neurosci
+- {{cite key="R45" doi="10.1523/JNEUROSCI.4190-10.2010" pmid="21068304" label="45" text="Knopfel et al., 2010"}} Knopfel, Lin, Levskaya et al. (2010). Toward the second generation of optogenetic tools J Neurosci
+- {{cite key="R46" doi="10.1016/j.cell.2010.03.019" pmid="20371341" label="46" text="Liu et al., 2010"}} Liu, Tonegawa (2010). Optogenetics 3. 0 Cell
+- {{cite key="R47" doi="10.1016/j.cell.2010.02.037" pmid="20303157" label="47" text="Gradinaru et al., 2010"}} Gradinaru, Zhang, Ramakrishnan et al. (2010). Molecular and cellular approaches for diversifying and extending optogenetics Cell
+- {{cite key="R48" doi="10.1387/ijdb.140207ml" pmid="25896279" label="48" text="Adams et al., 2014"}} Adams, Lemire, Kramer et al. (2014). Optogenetics in Developmental Biology: using light to control ion flux-dependent signals in Xenopus embryos The International journal of developmental biology
+- {{cite key="R49" doi="10.1242/bio.20133665" pmid="23519324" label="49" text="Adams et al., 2013"}} Adams, Tseng, Levin (2013). Light-activation of the Archaerhodopsin H(+)-pump reverses age-dependent loss of vertebrate regeneration: sparking system-level controls in vivo Biology open
+- {{cite key="R50" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" label="50" text="Lobikin et al., 2012"}} Lobikin, Chernet, Lobo et al. (2012). Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo Phys Biol
+- {{cite key="R51" doi="10.1242/dev.073759" pmid="22159581" label="51" text="Pai et al., 2012"}} Pai, Aw, Shomrat et al. (2012). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis Development
+- {{cite key="R52" doi="10.1002/ar.22495" pmid="22933452" label="52" text="Tseng et al., 2012"}} Tseng, Levin (2012). Transducing bioelectric signals into epigenetic pathways during tadpole tail regeneration Anatomical record
+- {{cite key="R53" doi="10.1002/bies.201100136" pmid="22237730" label="53" text="Levin et al., 2012"}} Levin (2012). Molecular bioelectricity in developmental biology: new tools and recent discoveries: control of cell behavior and pattern formation by transmembrane potential gradients Bioessays
+- {{cite key="R54" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="54" text="Pai et al., 2015"}} Pai, Lemire, Pare et al. (2015). Endogenous Gradients of Resting Potential Instructively Pattern Embryonic Neural Tissue via Notch Signaling and Regulation of Proliferation The Journal of Neuroscience
+- {{cite key="R55" doi="10.1007/s13311-014-0317-7" pmid="25449797" label="55" text="Blackiston et al., 2015"}} Blackiston, Anderson, Rahman et al. (2015). A Novel Method for Inducing Nerve Growth via Modulation of Host Resting Potential: Gap Junction-Mediated and Serotonergic Signaling Mechanisms Neurotherapeutics
+- {{cite key="R56" doi="10.1016/j.semcdb.2012.03.015" pmid="22507445" label="56" text="Nutt et al., 2012"}} Nutt (2012). The Xenopus oocyte: a model for studying the metabolic regulation of cancer cell death Semin Cell Dev Biol
+- {{cite key="R57" pmid="23390375" label="57" text="Nedelkovska et al., 2013"}} Nedelkovska, Robert (2013). Hsp72 mediates stronger antigen-dependent non-classical MHC class Ib anti-tumor responses than hsc73 in Xenopus laevis Cancer Immun
+- {{cite key="R58" doi="10.1242/dmm.002022" pmid="19892884" label="58" text="Cross et al., 2009"}} Cross, Powers (2009). Learning about cancer from frogs: analysis of mitotic spindles in Xenopus egg extracts Disease models & mechanisms
+- {{cite key="R59" doi="10.2741/3238" pmid="19273061" label="59" text="Goyos et al., 2009"}} Goyos, Robert (2009). Tumorigenesis and anti-tumor immune responses in Xenopus Front Biosci (Landmark Ed)
+- {{cite key="R60" doi="10.1016/s0168-9525(99)01800-4" pmid="10498932" label="60" text="Wallingford et al., 1999"}} Wallingford (1999). Tumors in tadpoles: the Xenopus embryo as a model system for the study of tumorigenesis Trends Genet
+- {{cite key="R61" doi="10.1002/bdra.20793" pmid="21538812" label="61" text="Kaltenbrun et al., 2011"}} Kaltenbrun, Tandon, Amin et al. (2011). Xenopus: An emerging model for studying congenital heart disease Birth defects research Part A, Clinical and molecular teratology
+- {{cite key="R62" doi="10.1242/dmm.012138" pmid="23929939" label="62" text="Pratt et al., 2013"}} Pratt, Khakhalin (2013). Modeling human neurodevelopmental disorders in the Xenopus tadpole: from mechanisms to therapeutic targets Disease models & mechanisms
+- {{cite key="R63" doi="10.1016/j.dci.2011.01.014" pmid="21277325" label="63" text="Robert et al., 2011"}} Robert, Cohen (2011). The genus Xenopus as a multispecies model for evolutionary and comparative immunobiology of the 21st century Dev Comp Immunol
+- {{cite key="R64" doi="10.1016/j.addr.2014.02.004" pmid="24576445" label="64" text="Schmitt et al., 2014"}} Schmitt, Gull, Brandli (2014). Engineering Xenopus embryos for phenotypic drug discovery screening Advanced drug delivery reviews
+- {{cite key="R65" doi="10.1016/j.ydbio.2015.01.003" pmid="25601449" label="65" text="Haynes-Gimore et al., 2015"}} Haynes-Gimore, Banach, Brown et al. (2015). Semi-solid tumor model in Xenopus laevis/gilli cloned tadpoles for intravital study of neovascularization, immune cells and melanophore infiltration Dev Biol
+- {{cite key="R66" doi="10.1016/j.ydbio.2015.02.003" pmid="25704511" label="66" text="Hardwick et al., 2015"}} Hardwick, Philpott (2015). An oncologists friend: How Xenopus contributes to cancer research Dev Biol
+- {{cite key="R67" doi="10.1074/jbc.273.22.13746" pmid="9593716" label="67" text="Yang et al., 1998"}} Yang, Lockwood, Hollett et al. (1998). Overexpression of a novel Xenopus rel mRNA gene induces tumors in early embryos J Biol Chem
+- {{cite key="R68" doi="10.1016/s0960-9822(06)00333-2" pmid="9368757" label="68" text="Wallingford et al., 1997"}} Wallingford, Seufert, Virta et al. (1997). p53 activity is essential for normal development in Xenopus Curr Biol
+- {{cite key="R69" doi="10.1038/nature08652" pmid="20054397" label="69" text="Chow et al., 2010"}} Chow, Han, Dobry et al. (2010). High-performance genetically targetable optical neural silencing by light-driven proton pumps Nature
+- {{cite key="R70" doi="10.1387/ijdb.140207ml" pmid="25896279" label="70" text="Adams et al., 2014"}} Adams, Lemire, Kramer et al. (2014). Optogenetics in Developmental Biology: using light to control ion flux-dependent signals in Xenopus embryos Int J Dev Biol
+- {{cite key="R71" doi="10.1073/pnas.0611302104" pmid="17517602" label="71" text="Le et al., 2007"}} Le, Langenau, Keefe et al. (2007). Heat shock-inducible Cre/Lox approaches to induce diverse types of tumors and hyperplasia in transgenic zebrafish Proc Natl Acad Sci U S A
+- {{cite key="R72" doi="10.1021/bi901634p" pmid="20000562" label="72" text="Bamann et al., 2010"}} Bamann, Gueta, Kleinlogel et al. (2010). Structural guidance of the photocycle of channelrhodopsin-2 by an interhelical hydrogen bond Biochemistry
+- {{cite key="R73" doi="10.1016/j.bbabio.2013.10.014" pmid="24212055" label="73" text="Lorenz-Fonfria et al., 2014"}} Lorenz-Fonfria, Heberle (2014). Channelrhodopsin unchained: structure and mechanism of a light-gated cation channel Biochim Biophys Acta
+- {{cite key="R74" doi="10.1101/pdb.prot067702" pmid="22474652" label="74" text="Adams et al., 2012"}} Adams, Levin (2012). Measuring resting membrane potential using the fluorescent voltage reporters DiBAC4 and CC2-DMPE Cold Spring Harbor protocols
+- {{cite key="R75" doi="10.1101/pdb.top067710" pmid="22474653" label="75" text="Adams et al., 2012"}} Adams, Levin (2012). General principles for measuring resting membrane potential and ion concentration using fluorescent bioelectricity reporters Cold Spring Harbor protocols
+- {{cite key="R76" doi="10.1101/pdb.prot5055" pmid="21356693" label="76" text="Oviedo et al., 2008"}} Oviedo, Nicolas, Adams et al. (2008). Live Imaging of Planarian Membrane Potential Using DiBAC4 CSH Protoc
+- {{cite key="R77" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" label="77" text="Beane et al., 2011"}} Beane, Morokuma, Adams et al. (2011). A Chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration Chemistry & Biology
+- {{cite key="R78" doi="10.1242/dev.02812" pmid="17329365" label="78" text="Adams et al., 2007"}} Adams, Masi, Levin (2007). H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration Development
+- {{cite key="R79" doi="10.1136/jcp.56.6.412" pmid="12783965" label="79" text="Sebire et al., 2003"}} Sebire, Malone (2003). Myogenin and MyoD1 expression in paediatric rhabdomyosarcomas J Clin Pathol
+- {{cite key="R80" doi="10.1097/00000478-200109000-00005" pmid="11688574" label="80" text="Cessna et al., 2001"}} Cessna, Zhou, Perkins et al. (2001). Are myogenin and myoD1 expression specific for rhabdomyosarcoma? A study of 150 cases, with emphasis on spindle cell mimics Am J Surg Pathol
+- {{cite key="R81" doi="10.2353/ajpath.2009.080631" pmid="19147825" label="81" text="Davicioni et al., 2009"}} Davicioni, Anderson, Finckenstein et al. (2009). Molecular classification of rhabdomyosarcoma—genotypic and phenotypic determinants of diagnosis: a report from the Children's Oncology Group Am J Pathol
+- {{cite key="R82" doi="10.1387/ijdb.150198ml" pmid="26198143" label="82" text="Lobikin et al., 2015"}} Lobikin, Pare, Kaplan et al. (2015). Selective depolarization of transmembrane potential alters muscle patterning and muscle cell localization in Xenopus laevis embryos Int J Dev Biol
+- {{cite key="R83" doi="10.1242/jcs.023564" pmid="19923270" label="83" text="McCaig et al., 2009"}} McCaig, Song, Rajnicek (2009). Electrical dimensions in cell science J Cell Sci
+- {{cite key="R84" doi="10.1152/physrev.00020.2004" pmid="15987799" label="84" text="McCaig et al., 2005"}} McCaig, Rajnicek, Song et al. (2005). Controlling cell behavior electrically: current views and future potential Physiol Rev
+- {{cite key="R85" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" label="85" text="Levin et al., 2012"}} Levin (2012). Morphogenetic fields in embryogenesis, regeneration, and cancer: non-local control of complex patterning Bio Systems
+- {{cite key="R86" doi="10.1073/pnas.90.12.5858" pmid="8516337" label="86" text="Arcangeli et al., 1993"}} Arcangeli, Carla, Bene et al. (1993). Polar/apolar compounds induce leukemia cell differentiation by modulating cell-surface potential PNAS
+- {{cite key="R87" doi="10.1387/ijdb.140207ml" pmid="25896279" label="87" text="Adams et al., 2014"}} Adams, Lemire, Kramer et al. (2014). Optogenetics in Developmental Biology: using light to control ion flux-dependent signals in Xenopus embryos Int J Dev Biol
+- {{cite key="R88" doi="10.1016/j.bpj.2008.11.034" pmid="19254539" label="88" text="Lin et al., 2009"}} Lin, Lin, Steinbach et al. (2009). Characterization of engineered channelrhodopsin variants with improved properties and kinetics Biophys J
+- {{cite key="R89" doi="10.1016/j.bpj.2009.10.052" pmid="20197028" label="89" text="Berndt et al., 2010"}} Berndt, Prigge, Gradmann et al. (2010). Two open states with progressive proton selectivities in the branched channelrhodopsin-2 photocycle Biophys J
+- {{cite key="R90" doi="10.1101/pdb.top112" pmid="21632787" label="90" text="Fortin et al., 2011"}} Fortin, Dunn, Kramer (2011). Engineering light-regulated ion channels Cold Spring Harb Protoc
+- {{cite key="R91" doi="10.1152/jn.00251.2011" pmid="21525363" label="91" text="Fortin et al., 2011"}} Fortin, Dunn, Fedorchak et al. (2011). Optogenetic photochemical control of designer K+ channels in mammalian neurons J Neurophysiol
+- {{cite key="R92" doi="10.1038/mt.2011.103" pmid="21610698" label="92" text="Caporale et al., 2011"}} Caporale, Kolstad, Lee et al. (2011). LiGluR restores visual responses in rodent models of inherited blindness Mol Ther
+- {{cite key="R93" doi="10.1155/2014/934038" pmid="25013812" label="93" text="Bizzarri et al., 2014"}} Bizzarri, Cucina (2014). Tumor and the microenvironment: a chance to reframe the paradigm of carcinogenesis? Biomed Res Int
+- {{cite key="R94" doi="10.1371/journal.pone.0083770" pmid="24386275" label="94" text="D'Anselmi et al., 2013"}} D'Anselmi, Masiello, Cucina et al. (2013). Microenvironment promotes tumor cell reprogramming in human breast cancer cell lines PloS one
+- {{cite key="R95" doi="10.14670/HH-28.155" pmid="23275300" label="95" text="Bizzarri et al., 2013"}} Bizzarri, Pasqualato, Cucina et al. (2013). Physical forces and non linear dynamics mould fractal cell shape. Quantitative morphological parameters and cell phenotype Histol Histopathol
+- {{cite key="R96" doi="10.1016/j.ccr.2004.12.013" pmid="15652746" label="96" text="Bissell et al., 2005"}} Bissell, Labarge (2005). Context, tissue plasticity, and cancer: are tumor stem cells also regulated by the microenvironment? Cancer Cell
+- {{cite key="R97" doi="10.1002/ijc.11491" pmid="14566816" label="97" text="Kenny et al., 2003"}} Kenny, Bissell (2003). Tumor reversion: correction of malignant behavior by microenvironmental cues International journal of cancer
+- {{cite key="R98" label="98" text="Sive et al., 2000"}} Sive, Grainger, Harland (2000).  Early Development of Xenopus Laevis
+- {{cite key="R99" label="99" text="Nieuwkoop et al., 1967"}} Nieuwkoop, Faber (1967).  Normal Table of Xenopus laevis (Daudin)
+- {{cite key="R100" doi="10.1002/cyto.a.22571" pmid="25287981" label="100" text="Zhu et al., 2014"}} Zhu, Skommer, Huang et al. (2014). Fishing on chips: Up-and-coming technological advances in analysis of zebrafish and Xenopus embryos Cytometry A
+- {{cite key="R101" doi="10.1016/j.devcel.2004.06.005" pmid="15239961" label="101" text="Kawakami et al., 2004"}} Kawakami, Takeda, Kawakami et al. (2004). A transposon-mediated gene trap approach identifies developmentally regulated genes in zebrafish Dev Cell
+- {{cite key="R102" doi="10.1113/jphysiol.1983.sp014945" pmid="6655587" label="102" text="Gillespie et al., 1983"}} Gillespie (1983). The distribution of small ions during the early development of Xenopus laevis and Ambystoma mexicanum embryos J Physiol

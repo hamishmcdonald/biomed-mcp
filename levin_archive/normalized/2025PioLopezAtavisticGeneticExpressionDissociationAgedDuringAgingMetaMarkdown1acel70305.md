@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2025PioLopezAtavisticGeneticExpressionDissoci
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Atavistic Genetic Expression Dissociation (AGED) During Aging: Meta‐Phylostratigraphic Evidence of Cellular and Tissue‐Level Phylogenetic Dissociation
 
 Correspondence: Michael Levin ( michael.levin@tufts.edu )
@@ -335,19 +334,15 @@ Suppl 1: S1‐002. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 2024. “The Multiscale Wisdom of the Body: Collective Intelligence as a Tractable Interface for Next‐Generation Biomedicine.” BioEssays
 47: e202400196. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Lidsky, P. V.
 , and Andino R.. 2020. “Epidemics as an Adaptive Driving Force Determining Lifespan Setpoints.” Proceedings of the National Academy of Sciences of the United States of America
 117, no. 30: 17937–17948. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Lidsky, P. V.
 , and Andino R.. 2022. “Could Aging Evolve as a Pathogen Control Strategy?” Trends in Ecology & Evolution
 37, no. 12: 1046–1057. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Lidsky, P. V.
 , Yuan J., and Andino R.. 2023. “Reconsidering Life History Theory Amid Infectious Diseases.” Trends in Ecology & Evolution
 38, no. 8: 699–700. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Lidsky, P. V.
 , Yuan J., Rulison J. M., and Andino‐Pavlovsky R.. 2022. “Is Aging an Inevitable Characteristic of Organic Life or an Evolutionary Adaptation?” Biochemistry (Moscow)
 87, no. 12: 1413–1445. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -501,3 +496,76 @@ Suppl 1: S1‐002. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 The code for data analysis is available on Github at this address: https://github.com/LPioL/atavisticDissociation .
+
+## Bibliography
+
+- {{cite key="Gladyshev_et_al__2021" text="Gladyshev et al., 2021"}}
+- {{cite key="Austad_and_Hoffman_2018" text="Austad and Hoffman, 2018"}}
+- {{cite key="Partridge_et_al__2018" text="Partridge et al., 2018"}}
+- {{cite key="Rubin_2007" text="Rubin, 2007"}}
+- {{cite key="Rubin_et_al__1996" text="Rubin et al., 1996"}}
+- {{cite key="Hayflick_2007" text="Hayflick, 2007"}}
+- {{cite key="Kirkwood_and_Melov_2011" text="Kirkwood and Melov, 2011"}}
+- {{cite key="Lidsky_et_al__2023" text="Lidsky et al., 2023"}}
+- {{cite key="Lidsky_and_Andino_2022" text="Lidsky and Andino, 2022"}}
+- {{cite key="Church_2005" text="Church, 2005"}}
+- {{cite key="Gems_2022" text="Gems, 2022"}}
+- {{cite key="Skulachev_and_Skulachev_2014" text="Skulachev and Skulachev, 2014"}}
+- {{cite key="Fields_and_Levin_2022" text="Fields and Levin, 2022"}}
+- {{cite key="Harris_2018" text="Harris, 2018"}}
+- {{cite key="Pezzulo_and_Levin_2016" text="Pezzulo and Levin, 2016"}}
+- {{cite key="Belmonte_2004" text="Belmonte, 2004"}}
+- {{cite key="Stone_1997" text="Stone, 1997"}}
+- {{cite key="Pezzulo_and_Levin_2015" text="Pezzulo and Levin, 2015"}}
+- {{cite key="Levin_2023a" text="Levin, 2023a"}}
+- {{cite key="Levin_2023b" text="Levin, 2023b"}}
+- {{cite key="Friston_et_al__2015" text="Friston et al., 2015"}}
+- {{cite key="McMillen_and_Levin_2024" text="McMillen and Levin, 2024"}}
+- {{cite key="Lagasse_and_Levin_2023" text="Lagasse and Levin, 2023"}}
+- {{cite key="Levin_2024" text="Levin, 2024"}}
+- {{cite key="Levin_2021" text="Levin, 2021"}}
+- {{cite key="Moore_et_al__2017" text="Moore et al., 2017"}}
+- {{cite key="Chernet_and_Levin_2013" text="Chernet and Levin, 2013"}}
+- {{cite key="Lopez_and_Levin_2024" text="Lopez and Levin, 2024"}}
+- {{cite key="Lopez_et_al__2024" text="Lopez et al., 2024"}}
+- {{cite key="Newman_and_Bhat_2009" text="Newman and Bhat, 2009"}}
+- {{cite key="McGhee_2007" text="McGhee, 2007"}}
+- {{cite key="Vila_et_al__2016" text="Vila et al., 2016"}}
+- {{cite key="Nebreda_et_al__2016" text="Nebreda et al., 2016"}}
+- {{cite key="Raff_1996" text="Raff, 1996"}}
+- {{cite key="Gilbert_et_al__1996" text="Gilbert et al., 1996"}}
+- {{cite key="Jeffery_and_Raff_1983" text="Jeffery and Raff, 1983"}}
+- {{cite key="Nijenhuis_et_al__1998" text="Nijenhuis et al., 1998"}}
+- {{cite key="Waller_et_al__2001" text="Waller et al., 2001"}}
+- {{cite key="Tautz_2010" text="Tautz, 2010"}}
+- {{cite key="Lineweaver_and_Davies_2021" text="Lineweaver and Davies, 2021"}}
+- {{cite key="Bussey_et_al__2017" text="Bussey et al., 2017"}}
+- {{cite key="Davies_and_Lineweaver_2011" text="Davies and Lineweaver, 2011"}}
+- {{cite key="Rubin_1985" text="Rubin, 1985"}}
+- {{cite key="Palmer_et_al__2021" text="Palmer et al., 2021"}}
+- {{cite key="Tikhonov_et_al__2024" text="Tikhonov et al., 2024"}}
+- {{cite key="Zou_et_al__2021" text="Zou et al., 2021"}}
+- {{cite key="Avelar_et_al__2020" text="Avelar et al., 2020"}}
+- {{cite key="Velasco_et_al__2020" text="Velasco et al., 2020"}}
+- {{cite key="Lu_et_al__2022" text="Lu et al., 2022"}}
+- {{cite key="Jin_et_al__2024" text="Jin et al., 2024"}}
+- {{cite key="Wagner_et_al__2009" text="Wagner et al., 2009"}}
+- {{cite key="Ashburner_et_al__2000" text="Ashburner et al., 2000"}}
+- {{cite key="Kanehisa_et_al__2017" text="Kanehisa et al., 2017"}}
+- {{cite key="Subramanian_et_al__2005" text="Subramanian et al., 2005"}}
+- {{cite key="Nie_et_al__2022" text="Nie et al., 2022"}}
+- {{cite key="Schaum_et_al__2020" text="Schaum et al., 2020"}}
+- {{cite key="Izgi_et_al__2022" text="Izgi et al., 2022"}}
+- {{cite key="Soto_and_Sonnenschein_2004" text="Soto and Sonnenschein, 2004"}}
+- {{cite key="Litman_and_Stein_2019" text="Litman and Stein, 2019"}}
+- {{cite key="Campisi_2013" text="Campisi, 2013"}}
+- {{cite key="Khosla_et_al__2020" text="Khosla et al., 2020"}}
+- {{cite key="Thomas_et_al__2016" text="Thomas et al., 2016"}}
+- {{cite key="Conboy_et_al__2005" text="Conboy et al., 2005"}}
+- {{cite key="Levin_2019" text="Levin, 2019"}}
+- {{cite key="Thomas_et_al__2017" text="Thomas et al., 2017"}}
+- {{cite key="Friston_2012" text="Friston, 2012"}}
+- {{cite key="Kirchhoff_et_al__2018" text="Kirchhoff et al., 2018"}}
+- {{cite key="Parr_et_al__2022" text="Parr et al., 2022"}}
+- {{cite key="Kuchling_et_al__2020" text="Kuchling et al., 2020"}}
+- {{cite key="Lopez_et_al__2022" text="Lopez et al., 2022"}}

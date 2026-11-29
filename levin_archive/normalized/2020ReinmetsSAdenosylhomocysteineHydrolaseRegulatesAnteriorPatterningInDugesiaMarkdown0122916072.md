@@ -4,8 +4,8 @@ year: "2020"
 doi: "10.1101/2020.01.22.916072"
 source_format: "markdown"
 source_path: "levin_archive\papers\2020ReinmetsSAdenosylhomocysteineHydrolaseRegulatesAnteriorPatterningInD.md"
-quality: "ok"
-quality_reasons: ""
+quality: "fail"
+quality_reasons: "stub_or_too_short"
 ---
 
 # S-adenosylhomocysteine hydrolase regulates anterior patterning in Dugesia japonica

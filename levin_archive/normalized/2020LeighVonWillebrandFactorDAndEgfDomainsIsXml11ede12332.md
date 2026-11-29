@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2020LeighVonWillebrandFactorDAndEgfDomainsIs.
 quality: "ok"
 quality_reasons: ""
 ---
-
 # von Willebrand factor D and EGF domains is an evolutionarily conserved and required feature of blastemas capable of multitissue appendage regeneration
 
 ## Abstract
@@ -129,18 +128,6 @@ N. D. L.: Wrote the paper, initiation/conception, animal experiments/in situ, or
 
 ## Supporting information
 
-Supporting information
-
-Click here for additional data file.
-
-Supporting information
-
-Click here for additional data file.
-
-Supporting information
-
-Click here for additional data file.
-
 ## ACKNOWLEDGMENTS
 
 This study was supported by the Eunice Kennedy Shriver National Institute of Child and Human Development (R03HD083434 and R01HD095494 to Jessica L. Whited) and the Office of the Director (DP2HD087953 to Jessica L. Whited) of the National Institutes of Health. Nicholas D. Leigh was supported by Award Number F32HD092120 from the Eunice Kennedy Shriver National Institute of Child and Human Development of the National Institutes of Health. This study was supported by the Allen Discovery Center program through The Paul G. Allen Frontiers Group (12171 to Michael Levin). Portions of this study were conducted on the O2 High Performance Compute Cluster, supported by the Research Computing Group, at Harvard Medical School. See http://rc.hms.harvard.edu for more information. Support for work on lungfish and *Polypterus* was provided by CNPq Universal Program (Grant 403248/2016‐7) and CAPES/DAAD PROBRAL (Grant 88881.198758/2018‐01) to Igor Schneider, and a postdoctoral fellowship from CNPq to Aline C. Dragalzew. We thank William Ye, Adam Gramy, Sarah Lemire, and Bonney Couper‐Kiablick for expert animal care and other members of the Whited lab for feedback and discussions. We also thank Dr. Mansi Srivastava and Dr. Ryan Walker for their insights on orthology and protein structure, Dr. Jenny Lanni for insightful input, and Dr. James Monaghan and Timothy Duerr for sharing information on whole mount in situ protocols.
@@ -172,18 +159,6 @@ Leigh ND, Sessa S, Dragalzew AC, et al. von Willebrand factor D and EGF domains 
 ## Associated Data
 
 ## Supplementary Materials
-
-Supporting information
-
-Click here for additional data file.
-
-Supporting information
-
-Click here for additional data file.
-
-Supporting information
-
-Click here for additional data file.
 
 ## Bibliography
 

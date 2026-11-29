@@ -13,9 +13,7 @@ quality_reasons: ""
 I agree with Rob Kass' point that we can and should make use of
 statistical methods developed under different philosophies, and I am
 happy to take the opportunity to elaborate on some of his arguments.
-
 ## Foundations of Probability
-
 Kass describes probability theory
 as anchored upon physical randomization (coin flips, die rolls and the
 like) but being useful more generally as a mathematical model. I
@@ -28,9 +26,7 @@ is closely connected to frequentist probability statements, in that both
 are conditional on ``reference sets'' of comparable events. We discuss
 these issues further in Chapter 1 of *Bayesian Data Analysis*,
 featuring examples from sports betting and record linkage.
-
 ## Confidence Intervals and Hypothesis Tests
-
 I agree with Kass
 that confidence and statistical significance are ``valuable inferential
 tools.'' They are treated differently in classical and Bayesian
@@ -55,9 +51,7 @@ make use of the mathematics of probability to make conditionally valid
 statements about unobserved quantities, and we also want to make use of
 this same probability theory to reveal areas in which our models do not
 fit the data.
-
 ## Sampling
-
 Kass discusses the role of sampling as a model for
 understanding statistical inference. But sampling is more than a
 metaphor; it is crucial in many aspects of statistics. This is evident
@@ -78,9 +72,7 @@ framework for inference, and I think this will work even better if he
 emphasizes the generalization from real samples to real
 populations---not just mathematical constructs---that are central to so
 much of our applied inferences.
-
 ## Subjectivity and Belief
-
 The only two statements in Kass'
 article that I clearly disagree with are the following two claims: ``the
 only solid foundation for Bayesianism is subjective,'' and ``the most
@@ -126,9 +118,7 @@ either. But these models can
 still be useful: they are still a part of statistics and even a part of
 science (to the extent that science includes data collection and
 description as well as deep theories).
-
 ## Different Schools of Statistics
-
 Like Kass, I believe that
 philosophical debates can be a good thing, if they motivate us to think
 carefully about our unexamined assumptions. Perhaps even the existence
@@ -140,8 +130,6 @@ intolerant group. Ideas of sampling, inference, and model checking are
 important in many different statistical traditions and we are lucky to
 have so many different ideas on which to draw for inspiration in our
 applied and methodological research.
-
 ## Acknowledgments
-
 This work was supported in part by Institute of Education
 National Security Agency.

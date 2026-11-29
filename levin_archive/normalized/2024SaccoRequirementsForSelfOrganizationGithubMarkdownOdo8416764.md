@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2024SaccoRequirementsForSelfOrganizationGithu
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Requirements for self organization
 
 What do you need to have a structure emerge spontaneously?
@@ -514,10 +513,8 @@ Similarly to the theorems in we are going to start the system with every spin eq
  $$
  \Delta E=\sum_{\langle j,k\rangle}\sum_p^N
  F\left(X^p_kX^q_k+
- \sum_{\langle i,j\rangle\neq k}X^p_iX^q_i
  \right)-
  F\left(-X^p_kX^q_k+
- \sum_{\langle i,j\rangle\neq k}X^p_iX^q_i
  \right)
  $$
  The reason why the first summation is only for the spins $j$ neighboring $k$ is because only Hamiltonian windows that have the spin $k$ inside them are direcly influenced by the spin flip. To make the calculations easier, we are going to define the local change in energy, which by how much the Hamiltonian window centered in $j$ changes his energy when the spin $k$ is flipped.
@@ -525,10 +522,8 @@ Similarly to the theorems in we are going to start the system with every spin eq
  \Delta E_\textrm{loc}(j)\equiv
  \sum_p^N
  F\left(X^p_kX^q_k+
- \sum_{\langle i,j\rangle\neq k}X^p_iX^q_i
  \right)-
  F\left(-X^p_kX^q_k+
- \sum_{\langle i,j\rangle\neq k}X^p_iX^q_i
  \right)
  $$
  We can now write the total difference in energy as

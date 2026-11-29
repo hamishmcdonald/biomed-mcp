@@ -224,140 +224,101 @@ It has been argued strongly, and widely assumed across biological thinking, that
 
 ## Bibliography
 
-- {{cite key="B1-entropy-26-00765" pmid="30164232" label="1." text="Darwin, 1859"}}
-- {{cite key="B2-entropy-26-00765" label="2." text="Futuyma, 1979"}}
-- {{cite key="B3-entropy-26-00765" label="3." text="Lewontin, 1970"}}
-- {{cite key="B4-entropy-26-00765" label="4." text="Dawkins, 1983"}}
-- {{cite key="B5-entropy-26-00765" doi="10.1098/rspb.2015.1019" pmid="26246559" label="5." text="Laland et al., 2015"}}
-- {{cite key="B6-entropy-26-00765" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="6." text="Levin, 2023"}}
-- {{cite key="B7-entropy-26-00765" doi="10.1073/pnas.0806714105" pmid="18791073" label="7." text="Nowak et al., 2008"}}
-- {{cite key="B8-entropy-26-00765" label="8." text="Cairns-Smith et al., 1986"}}
-- {{cite key="B9-entropy-26-00765" label="9." text="Maynard Smith et al., 1997"}}
-- {{cite key="B10-entropy-26-00765" doi="10.3402/tellusa.v26i1-2.9731" label="10." text="Lovelock et al., 1974"}}
-- {{cite key="B11-entropy-26-00765" doi="10.1186/s13062-015-0094-1" pmid="26643685" label="11." text="Power et al., 2015"}}
-- {{cite key="B12-entropy-26-00765" doi="10.1007/s100219900037" label="12." text="Levin, 1998"}}
-- {{cite key="B13-entropy-26-00765" label="13." text="Wilson et al., 2016"}}
-- {{cite key="B14-entropy-26-00765" doi="10.1111/j.1365-2435.2007.01283.x" label="14." text="Ghalambor et al., 2007"}}
-- {{cite key="B15-entropy-26-00765" label="15." text="West-Eberhard, 2003"}}
-- {{cite key="B16-entropy-26-00765" label="16." text="Mitchell, 1997"}}
-- {{cite key="B17-entropy-26-00765" doi="10.1017/S0140525X00015405" label="17." text="Campbell, 1983"}}
-- {{cite key="B18-entropy-26-00765" doi="10.1037/h0040373" pmid="13690223" label="18." text="Campbell, 1960"}}
-- {{cite key="B19-entropy-26-00765" doi="10.1126/science.240.4860.1802" pmid="17842436" label="19." text="Edelman, 1987"}}
-- {{cite key="B20-entropy-26-00765" doi="10.1162/NECO_a_00031" pmid="20804380" label="20." text="Fernando et al., 2010"}}
-- {{cite key="B21-entropy-26-00765" label="21." text="Fernando et al., 2009"}}
-- {{cite key="B22-entropy-26-00765" doi="10.3389/fncom.2012.00024" pmid="22557963" label="22." text="Fernando et al., 2012"}}
-- {{cite key="B23-entropy-26-00765" doi="10.1146/annurev-conmatphys-040821-113439" label="23." text="Stern et al., 2022"}}
-- {{cite key="B24-entropy-26-00765" doi="10.1016/j.xcrp.2024.102151" label="24." text="Strong et al., 2024"}}
-- {{cite key="B25-entropy-26-00765" doi="10.1371/journal.pcbi.1002739" pmid="23133353" label="25." text="McGregor et al., 2012"}}
-- {{cite key="B26-entropy-26-00765" label="26." text="26."}}
-- {{cite key="B27-entropy-26-00765" label="27." text="Venkatesan et al., 2022"}}
-- {{cite key="B28-entropy-26-00765" doi="10.1021/nl203687n" pmid="22141918" label="28." text="Kim et al., 2012"}}
-- {{cite key="B29-entropy-26-00765" doi="10.1103/PhysRevX.11.021045" label="29." text="Stern et al., 2021"}}
-- {{cite key="B30-entropy-26-00765" label="30." text="Wright et al., 2021"}}
-- {{cite key="B31-entropy-26-00765" doi="10.1103/PhysRevX.10.031044" label="31." text="Stern et al., 2020"}}
-- {{cite key="B32-entropy-26-00765" doi="10.1126/science.abc6182" pmid="33384378" label="32." text="Chvykov et al., 2021"}}
-- {{cite key="B33-entropy-26-00765" doi="10.1073/pnas.2000807117" pmid="32546522" label="33." text="Stern et al., 2020"}}
-- {{cite key="B34-entropy-26-00765" doi="10.1016/j.tree.2015.11.009" pmid="26705684" label="34." text="Watson et al., 2016"}}
-- {{cite key="B35-entropy-26-00765" doi="10.1111/evo.12337" pmid="24351058" label="35." text="Watson et al., 2014"}}
-- {{cite key="B36-entropy-26-00765" doi="10.3233/JAD-219015" pmid="34719513" label="36." text="Sun et al., 2021"}}
-- {{cite key="B37-entropy-26-00765" doi="10.1073/pnas.79.8.2554" pmid="6953413" label="37." text="Hopfield, 1982"}}
-- {{cite key="B38-entropy-26-00765" label="38." text="Hebb, 1949"}}
-- {{cite key="B39-entropy-26-00765" label="39." text="39."}}
-- {{cite key="B40-entropy-26-00765" doi="10.1002/cplx.20346" label="40." text="Watson et al., 2011"}}
-- {{cite key="B41-entropy-26-00765" doi="10.1177/1059712311412797" label="41." text="Watson et al., 2011"}}
-- {{cite key="B42-entropy-26-00765" doi="10.1007/BF00339943" pmid="4027280" label="42." text="Hopfield et al., 1985"}}
-- {{cite key="B43-entropy-26-00765" label="43." text="Waddington, 1957"}}
-- {{cite key="B44-entropy-26-00765" label="44." text="Skyrms, 1975"}}
-- {{cite key="B45-entropy-26-00765" doi="10.2307/2342435" label="45." text="Fisher, 1935"}}
-- {{cite key="B46-entropy-26-00765" doi="10.1016/S0019-9958(64)90131-7" label="46." text="Solmonoff, 1964"}}
-- {{cite key="B47-entropy-26-00765" doi="10.1007/s13752-023-00447-z" pmid="38463532" label="47." text="Watson, 2024"}}
-- {{cite key="B48-entropy-26-00765" doi="10.1371/journal.pcbi.1005358" pmid="28384156" label="48." text="Kouvaris et al., 2017"}}
-- {{cite key="B49-entropy-26-00765" label="49." text="Valiant, 2013"}}
-- {{cite key="B50-entropy-26-00765" doi="10.1098/rstb.2009.0056" pmid="19805422" label="50." text="Grafen, 2009"}}
-- {{cite key="B51-entropy-26-00765" doi="10.1007/s10539-013-9421-z" label="51." text="Birch, 2014"}}
-- {{cite key="B52-entropy-26-00765" label="52." text="Holland, 1975"}}
-- {{cite key="B53-entropy-26-00765" doi="10.3390/e24060819" pmid="35741540" label="53." text="Fields et al., 2022"}}
-- {{cite key="B54-entropy-26-00765" doi="10.1098/rspb.1979.0086" pmid="42062" label="54." text="Gould et al., 1979"}}
-- {{cite key="B55-entropy-26-00765" label="55." text="Levins et al., 1985"}}
-- {{cite key="B56-entropy-26-00765" doi="10.1126/science.220.4598.671" pmid="17813860" label="56." text="Kirkpatrick et al., 1983"}}
-- {{cite key="B57-entropy-26-00765" label="57." text="Varela et al., 1992"}}
-- {{cite key="B58-entropy-26-00765" label="58." text="Kauffman, 1993"}}
-- {{cite key="B59-entropy-26-00765" label="59." text="Gross et al., 2009"}}
-- {{cite key="B60-entropy-26-00765" doi="10.1371/journal.pcbi.0020140" pmid="17054392" label="60." text="Santos et al., 2006"}}
-- {{cite key="B61-entropy-26-00765" label="61." text="Ashby, 1952"}}
-- {{cite key="B62-entropy-26-00765" doi="10.1186/s13062-015-0097-y" pmid="26631109" label="62." text="Soen et al., 2015"}}
-- {{cite key="B63-entropy-26-00765" label="63." text="Betts et al., 2008"}}
-- {{cite key="B64-entropy-26-00765" doi="10.1016/j.procs.2018.01.087" label="64." text="Zarco et al., 2018"}}
-- {{cite key="B65-entropy-26-00765" doi="10.1007/s11692-015-9358-z" pmid="27932852" label="65." text="Watson et al., 2016"}}
-- {{cite key="B66-entropy-26-00765" label="66." text="Kounios et al., 2016"}}
-- {{cite key="B67-entropy-26-00765" doi="10.1162/artl_a_00030" pmid="21554113" label="67." text="Davies et al., 2011"}}
-- {{cite key="B68-entropy-26-00765" doi="10.1162/artl_a_00029" pmid="21554114" label="68." text="Watson et al., 2011"}}
-- {{cite key="B69-entropy-26-00765" doi="10.1023/A:1025002218498" label="69." text="Bickhard, 2003"}}
-- {{cite key="B70-entropy-26-00765" doi="10.1242/dev.00425" pmid="12668618" label="70." text="Salazar-Ciudad et al., 2003"}}
-- {{cite key="B71-entropy-26-00765" label="71." text="Forgacs et al., 2005"}}
-- {{cite key="B72-entropy-26-00765" label="72." text="Newman, 2022"}}
-- {{cite key="B73-entropy-26-00765" label="73." text="Provine, 1989"}}
-- {{cite key="B74-entropy-26-00765" label="74." text="Alexander et al., 2021"}}
-- {{cite key="B75-entropy-26-00765" label="75." text="Roylance, 2001"}}
-- {{cite key="B76-entropy-26-00765" doi="10.1126/science.3755256" pmid="3755256" label="76." text="Hopfield et al., 1986"}}
-- {{cite key="B77-entropy-26-00765" label="77." text="Karp, 2010"}}
-- {{cite key="B78-entropy-26-00765" doi="10.1002/bies.202300025" pmid="38254311" label="78." text="Livnat et al., 2024"}}
-- {{cite key="B79-entropy-26-00765" label="79." text="Watson, 2012"}}
-- {{cite key="B80-entropy-26-00765" label="80." text="80."}}
-- {{cite key="B81-entropy-26-00765" doi="10.1111/brv.12190" pmid="25899152" label="81." text="Birch, 2016"}}
-- {{cite key="B82-entropy-26-00765" doi="10.1126/science.7244649" pmid="7244649" label="82." text="Skinner, 1981"}}
-- {{cite key="B83-entropy-26-00765" label="83." text="Harper, 2009"}}
-- {{cite key="B84-entropy-26-00765" doi="10.1214/09-EJS485" label="84." text="Shalizi, 2009"}}
-- {{cite key="B85-entropy-26-00765" doi="10.1073/pnas.1406556111" pmid="24979793" label="85." text="Chastain et al., 2014"}}
-- {{cite key="B86-entropy-26-00765" doi="10.1111/j.1420-9101.2008.01647.x" pmid="19032501" label="86." text="Frank, 2009"}}
-- {{cite key="B87-entropy-26-00765" doi="10.1073/pnas.2120037119" pmid="35121666" label="87." text="Vanchurin et al., 2021"}}
-- {{cite key="B88-entropy-26-00765" doi="10.1023/B:ORIG.0000016446.51012.bc" pmid="15068037" label="88." text="Pross, 2004"}}
-- {{cite key="B89-entropy-26-00765" doi="10.1089/ast.2019.2045" pmid="31841362" label="89." text="Damer et al., 2020"}}
-- {{cite key="B90-entropy-26-00765" label="90." text="Campbell, 2011"}}
-- {{cite key="B91-entropy-26-00765" doi="10.1080/00213624.2005.11506859" label="91." text="Hodgson, 2005"}}
-- {{cite key="B92-entropy-26-00765" doi="10.1109/4235.585893" label="92." text="Wolpert et al., 1997"}}
-- {{cite key="B93-entropy-26-00765" doi="10.1007/s42979-022-01109-w" label="93." text="Caldwell et al., 2022"}}
-- {{cite key="B94-entropy-26-00765" label="94." text="Caldwell et al., 2021"}}
-- {{cite key="B95-entropy-26-00765" label="95." text="Caldwell et al., 2018"}}
-- {{cite key="B96-entropy-26-00765" doi="10.1177/26339137231168355" label="96." text="Watson et al., 2023"}}
-- {{cite key="B97-entropy-26-00765" label="97." text="Wang et al., 2019"}}
-- {{cite key="B98-entropy-26-00765" label="98." text="Tissot et al., 2023"}}
-- {{cite key="B1-entropy-26-00765" pmid="30164232" label="1." text="Darwin et al., 1859"}}
-- {{cite key="B2-entropy-26-00765" label="2." text="Futuyma et al., 1979"}}
-- {{cite key="B3-entropy-26-00765" label="3." text="Lewontin et al., 1970"}}
-- {{cite key="B4-entropy-26-00765" label="4." text="Dawkins et al., 1983"}}
-- {{cite key="B6-entropy-26-00765" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="6." text="Levin et al., 2023"}}
-- {{cite key="B9-entropy-26-00765" label="9." text="Maynard et al., 1997"}}
-- {{cite key="B12-entropy-26-00765" doi="10.1007/s100219900037" label="12." text="Levin et al., 1998"}}
-- {{cite key="B15-entropy-26-00765" label="15." text="West-Eberhard et al., 2003"}}
-- {{cite key="B16-entropy-26-00765" label="16." text="Mitchell et al., 1997"}}
-- {{cite key="B17-entropy-26-00765" doi="10.1017/S0140525X00015405" label="17." text="Campbell et al., 1983"}}
-- {{cite key="B18-entropy-26-00765" doi="10.1037/h0040373" pmid="13690223" label="18." text="Campbell et al., 1960"}}
-- {{cite key="B19-entropy-26-00765" doi="10.1126/science.240.4860.1802" pmid="17842436" label="19." text="Edelman et al., 1987"}}
-- {{cite key="B37-entropy-26-00765" doi="10.1073/pnas.79.8.2554" pmid="6953413" label="37." text="Hopfield et al., 1982"}}
-- {{cite key="B38-entropy-26-00765" label="38." text="Hebb et al., 1949"}}
-- {{cite key="B43-entropy-26-00765" label="43." text="Waddington et al., 1957"}}
-- {{cite key="B44-entropy-26-00765" label="44." text="Skyrms et al., 1975"}}
-- {{cite key="B45-entropy-26-00765" doi="10.2307/2342435" label="45." text="Fisher et al., 1935"}}
-- {{cite key="B46-entropy-26-00765" doi="10.1016/S0019-9958(64)90131-7" label="46." text="Solmonoff et al., 1964"}}
-- {{cite key="B47-entropy-26-00765" doi="10.1007/s13752-023-00447-z" pmid="38463532" label="47." text="Watson et al., 2024"}}
-- {{cite key="B49-entropy-26-00765" label="49." text="Valiant et al., 2013"}}
-- {{cite key="B50-entropy-26-00765" doi="10.1098/rstb.2009.0056" pmid="19805422" label="50." text="Grafen et al., 2009"}}
-- {{cite key="B51-entropy-26-00765" doi="10.1007/s10539-013-9421-z" label="51." text="Birch et al., 2014"}}
-- {{cite key="B52-entropy-26-00765" label="52." text="Holland et al., 1975"}}
-- {{cite key="B58-entropy-26-00765" label="58." text="Kauffman et al., 1993"}}
-- {{cite key="B61-entropy-26-00765" label="61." text="Ashby et al., 1952"}}
-- {{cite key="B69-entropy-26-00765" doi="10.1023/A:1025002218498" label="69." text="Bickhard et al., 2003"}}
-- {{cite key="B72-entropy-26-00765" label="72." text="Newman et al., 2022"}}
-- {{cite key="B73-entropy-26-00765" label="73." text="Provine et al., 1989"}}
-- {{cite key="B75-entropy-26-00765" label="75." text="Roylance et al., 2001"}}
-- {{cite key="B77-entropy-26-00765" label="77." text="Karp et al., 2010"}}
-- {{cite key="B79-entropy-26-00765" label="79." text="Watson et al., 2012"}}
-- {{cite key="B81-entropy-26-00765" doi="10.1111/brv.12190" pmid="25899152" label="81." text="Birch et al., 2016"}}
-- {{cite key="B82-entropy-26-00765" doi="10.1126/science.7244649" pmid="7244649" label="82." text="Skinner et al., 1981"}}
-- {{cite key="B83-entropy-26-00765" label="83." text="Harper et al., 2009"}}
-- {{cite key="B84-entropy-26-00765" doi="10.1214/09-EJS485" label="84." text="Shalizi et al., 2009"}}
-- {{cite key="B86-entropy-26-00765" doi="10.1111/j.1420-9101.2008.01647.x" pmid="19032501" label="86." text="Frank et al., 2009"}}
-- {{cite key="B88-entropy-26-00765" doi="10.1023/B:ORIG.0000016446.51012.bc" pmid="15068037" label="88." text="Pross et al., 2004"}}
-- {{cite key="B90-entropy-26-00765" label="90." text="Campbell et al., 2011"}}
-- {{cite key="B91-entropy-26-00765" doi="10.1080/00213624.2005.11506859" label="91." text="Hodgson et al., 2005"}}
+- {{cite key="B1-entropy-26-00765" pmid="30164232" label="1." text="Darwin et al., 1859"}} Darwin (1859).  On the Origin of Species by Means of Natural Selection, or, The Preservation of Favoured Races in the Struggle for Life
+- {{cite key="B2-entropy-26-00765" label="2." text="Futuyma et al., 1979"}} Futuyma (1979).  Evolutinary Biology
+- {{cite key="B3-entropy-26-00765" label="3." text="Lewontin et al., 1970"}} Lewontin (1970). The units of selection Annu. Rev. Ecol. Syst.
+- {{cite key="B4-entropy-26-00765" label="4." text="Dawkins et al., 1983"}} Dawkins (1983). Universal darwinism Evolution from Molecules to Men
+- {{cite key="B5-entropy-26-00765" doi="10.1098/rspb.2015.1019" pmid="26246559" label="5." text="Laland et al., 2015"}} Laland, Uller, Feldman et al. (2015). The extended evolutionary synthesis: Its structure, assumptions and predictions Proc. R. Soc. B Biol. Sci.
+- {{cite key="B6-entropy-26-00765" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="6." text="Levin et al., 2023"}} Levin (2023). Darwin’s agential materials: Evolutionary implications of multiscale competency in developmental biology Cell. Mol. Life Sci.
+- {{cite key="B7-entropy-26-00765" doi="10.1073/pnas.0806714105" pmid="18791073" label="7." text="Nowak et al., 2008"}} Nowak, Ohtsuki (2008). Prevolutionary dynamics and the origin of evolution Proc. Natl. Acad. Sci. USA
+- {{cite key="B8-entropy-26-00765" label="8." text="Cairns-Smith et al., 1986"}} Cairns-Smith, Hartman, Cairns-Smith (1986).  Clay Minerals and the Origin of Life
+- {{cite key="B9-entropy-26-00765" label="9." text="Maynard et al., 1997"}} Maynard Smith, Szathmary (1997).  The Major Transitions in Evolution
+- {{cite key="B10-entropy-26-00765" doi="10.3402/tellusa.v26i1-2.9731" label="10." text="Lovelock et al., 1974"}} Lovelock, Margulis (1974). Atmospheric homeostasis by and for the biosphere: The Gaia hypothesis Tellus
+- {{cite key="B11-entropy-26-00765" doi="10.1186/s13062-015-0094-1" pmid="26643685" label="11." text="Power et al., 2015"}} Power, Watson, Szathmáry et al. (2015). What can ecosystems learn? Expanding evolutionary ecology with learning theory Biol. Direct
+- {{cite key="B12-entropy-26-00765" doi="10.1007/s100219900037" label="12." text="Levin et al., 1998"}} Levin (1998). Ecosystems and the biosphere as complex adaptive systems Ecosystems
+- {{cite key="B13-entropy-26-00765" label="13." text="Wilson et al., 2016"}} Wilson, Wilson, Kirman (2016). Two Meanings of Complex Adaptive Systems Complexity and Evolution: Toward a New Synthesis for Economics
+- {{cite key="B14-entropy-26-00765" doi="10.1111/j.1365-2435.2007.01283.x" label="14." text="Ghalambor et al., 2007"}} Ghalambor, McKay, Carroll et al. (2007). Adaptive versus non-adaptive phenotypic plasticity and the potential for contemporary adaptation in new environments Funct. Ecol.
+- {{cite key="B15-entropy-26-00765" label="15." text="West-Eberhard et al., 2003"}} West-Eberhard (2003).  Developmental Plasticity and Evolution
+- {{cite key="B16-entropy-26-00765" label="16." text="Mitchell et al., 1997"}} Mitchell (1997).  Machine Learning
+- {{cite key="B17-entropy-26-00765" doi="10.1017/S0140525X00015405" label="17." text="Campbell et al., 1983"}} Campbell (1983). The general algorithm for adaptation in learning, evolution, and perception Behav. Brain Sci.
+- {{cite key="B18-entropy-26-00765" doi="10.1037/h0040373" pmid="13690223" label="18." text="Campbell et al., 1960"}} Campbell (1960). Blind variation and selective retentions in creative thought as in other knowledge processes Psychol. Rev.
+- {{cite key="B19-entropy-26-00765" doi="10.1126/science.240.4860.1802" pmid="17842436" label="19." text="Edelman et al., 1987"}} Edelman (1987).  Neural Darwinism: The Theory of Neuronal Group Selection
+- {{cite key="B20-entropy-26-00765" doi="10.1162/NECO_a_00031" pmid="20804380" label="20." text="Fernando et al., 2010"}} Fernando, Goldstein, Szathmáry (2010). The neuronal replicator hypothesis Neural Comput.
+- {{cite key="B21-entropy-26-00765" label="21." text="Fernando et al., 2009"}} Fernando, Szathmáry (2009).  Natural Selection in the Brain, in towards a Theory of Thinking: Building Blocks for a Conceptual Framework
+- {{cite key="B22-entropy-26-00765" doi="10.3389/fncom.2012.00024" pmid="22557963" label="22." text="Fernando et al., 2012"}} Fernando, Szathmáry, Husbands (2012). Selectionist and evolutionary approaches to brain function: A critical appraisal Front. Comput. Neurosc.
+- {{cite key="B23-entropy-26-00765" doi="10.1146/annurev-conmatphys-040821-113439" label="23." text="Stern et al., 2022"}} Stern, Murugan (2022). Learning without neurons in physical systems arXiv
+- {{cite key="B24-entropy-26-00765" doi="10.1016/j.xcrp.2024.102151" label="24." text="Strong et al., 2024"}} Strong, Holderbaum, Hayashi (2024). Electro-active polymer hydrogels exhibit emergent memory when embodied in a simulated game environment Cell Rep. Phys. Sci.
+- {{cite key="B25-entropy-26-00765" doi="10.1371/journal.pcbi.1002739" pmid="23133353" label="25." text="McGregor et al., 2012"}} McGregor, Vasas, Husbands et al. (2012). Evolution of associative learning in chemical networks PLoS Comput. Biol.
+- {{cite key="B26-entropy-26-00765" label="26." text="26."}} Parsa, Wang, O’Hern et al. (). Evolving programmable computational metamaterials Proceedings of the Genetic and Evolutionary Computation Conference
+- {{cite key="B27-entropy-26-00765" label="27." text="Venkatesan et al., 2022"}} Venkatesan, Williams (2022).  Brain Inspired Electronics
+- {{cite key="B28-entropy-26-00765" doi="10.1021/nl203687n" pmid="22141918" label="28." text="Kim et al., 2012"}} Kim, Gaba, Wheeler et al. (2012). A functional hybrid memristor crossbar-array/CMOS system for data storage and neuromorphic applications Nano Lett.
+- {{cite key="B29-entropy-26-00765" doi="10.1103/PhysRevX.11.021045" label="29." text="Stern et al., 2021"}} Stern, Hexner, Rocks et al. (2021). Supervised learning in physical networks: From machine learning to learning machines Phys. Rev. X
+- {{cite key="B30-entropy-26-00765" label="30." text="Wright et al., 2021"}} Wright, Onodera, Stein et al. (2021). Deep physical neural networks enabled by a backpropagation algorithm for arbitrary physical systems arXiv
+- {{cite key="B31-entropy-26-00765" doi="10.1103/PhysRevX.10.031044" label="31." text="Stern et al., 2020"}} Stern, Pinson, Murugan (2020). Continual learning of multiple memories in mechanical networks Phys. Rev. X
+- {{cite key="B32-entropy-26-00765" doi="10.1126/science.abc6182" pmid="33384378" label="32." text="Chvykov et al., 2021"}} Chvykov, Berrueta, Vardhan et al. (2021). Low rattling: A predictive principle for self-organization in active collectives Science
+- {{cite key="B33-entropy-26-00765" doi="10.1073/pnas.2000807117" pmid="32546522" label="33." text="Stern et al., 2020"}} Stern, Arinze, Perez et al. (2020). Supervised learning through physical changes in a mechanical system Proc. Natl. Acad. Sci. USA
+- {{cite key="B34-entropy-26-00765" doi="10.1016/j.tree.2015.11.009" pmid="26705684" label="34." text="Watson et al., 2016"}} Watson, Szathmary (2016). How can evolution learn? Trends Ecol. Evol.
+- {{cite key="B35-entropy-26-00765" doi="10.1111/evo.12337" pmid="24351058" label="35." text="Watson et al., 2014"}} Watson, Wagner, Pavlicev et al. (2014). The evolution of phenotypic correlations and “developmental memory” Evolution
+- {{cite key="B36-entropy-26-00765" doi="10.3233/JAD-219015" pmid="34719513" label="36." text="Sun et al., 2021"}} Sun, Dong, Levin et al. (2021). Erratum to: Systolic Blood Pressure and Cognition in the Elderly: The Northern Manhattan Study J. Alzheimer’s Dis.
+- {{cite key="B37-entropy-26-00765" doi="10.1073/pnas.79.8.2554" pmid="6953413" label="37." text="Hopfield et al., 1982"}} Hopfield (1982). Neural networks and physical systems with emergent collective computational abilities Proc. Natl. Acad. Sci. USA
+- {{cite key="B38-entropy-26-00765" label="38." text="Hebb et al., 1949"}} Hebb (1949).  The Organization of Behavior. A Neuropsychological Theory
+- {{cite key="B39-entropy-26-00765" label="39." text="39."}} Watson, Buckley, Mills et al. (). Associative memory in gene regulation networks Proceedings of the Twelfth International Conference on the Synthesis and Simulation of Living Systems, ALIFE 2010
+- {{cite key="B40-entropy-26-00765" doi="10.1002/cplx.20346" label="40." text="Watson et al., 2011"}} Watson, Buckley, Mills (2011). Optimization in “self-modeling” complex adaptive systems Complexity
+- {{cite key="B41-entropy-26-00765" doi="10.1177/1059712311412797" label="41." text="Watson et al., 2011"}} Watson, Mills, Buckley (2011). Transformations in the scale of behavior and the global optimization of constraints in adaptive networks Adapt. Behav.
+- {{cite key="B42-entropy-26-00765" doi="10.1007/BF00339943" pmid="4027280" label="42." text="Hopfield et al., 1985"}} Hopfield, Tank (1985). “Neural” computation of decisions in optimization problems Biol. Cybern.
+- {{cite key="B43-entropy-26-00765" label="43." text="Waddington et al., 1957"}} Waddington (1957).  The Strategy of the Genes
+- {{cite key="B44-entropy-26-00765" label="44." text="Skyrms et al., 1975"}} Skyrms (1975).  Choice and Chance: An Introduction to Inductive Logic
+- {{cite key="B45-entropy-26-00765" doi="10.2307/2342435" label="45." text="Fisher et al., 1935"}} Fisher (1935). The logic of inductive inference J. R. Stat. Soc.
+- {{cite key="B46-entropy-26-00765" doi="10.1016/S0019-9958(64)90131-7" label="46." text="Solmonoff et al., 1964"}} Solmonoff (1964). A formal theory of inductive inference. (parts I and II) Inf. Control.
+- {{cite key="B47-entropy-26-00765" doi="10.1007/s13752-023-00447-z" pmid="38463532" label="47." text="Watson et al., 2024"}} Watson (2024). Agency, Goal-Directed Behavior, and Part-Whole Relationships in Biological Systems Biol. Theory
+- {{cite key="B48-entropy-26-00765" doi="10.1371/journal.pcbi.1005358" pmid="28384156" label="48." text="Kouvaris et al., 2017"}} Kouvaris, Clune, Kounios et al. (2017). How evolution learns to generalise: Using the principles of learning theory to understand the evolution of developmental organisation PLoS Comput. Biol.
+- {{cite key="B49-entropy-26-00765" label="49." text="Valiant et al., 2013"}} Valiant (2013).  Probably Approximately Correct: Nature’s Algorithms for Learning and Prospering in a Complex World
+- {{cite key="B50-entropy-26-00765" doi="10.1098/rstb.2009.0056" pmid="19805422" label="50." text="Grafen et al., 2009"}} Grafen (2009). Formalizing Darwinism and inclusive fitness theory Philos. Trans. R. Soc. B Biol. Sci.
+- {{cite key="B51-entropy-26-00765" doi="10.1007/s10539-013-9421-z" label="51." text="Birch et al., 2014"}} Birch (2014). Has Grafen formalized Darwin? Commentary on Grafen’s ‘The Formal Darwinism project in outline’ Biol. Philos.
+- {{cite key="B52-entropy-26-00765" label="52." text="Holland et al., 1975"}} Holland (1975).  Adaptation in Natural and Artificial Systems
+- {{cite key="B53-entropy-26-00765" doi="10.3390/e24060819" pmid="35741540" label="53." text="Fields et al., 2022"}} Fields, Levin (2022). Competency in Navigating Arbitrary Spaces: Intelligence as an Invariant for Analyzing Cognition in Diverse Embodiments Entropy
+- {{cite key="B54-entropy-26-00765" doi="10.1098/rspb.1979.0086" pmid="42062" label="54." text="Gould et al., 1979"}} Gould, Lewontin (1979). The spandrels of San Marco and the Panglossian paradigm: A critique of the adaptationist programme. Proceedings of the royal society of London Ser. B Biol. Sci.
+- {{cite key="B55-entropy-26-00765" label="55." text="Levins et al., 1985"}} Levins, Lewontin (1985).  The Dialectical Biologist
+- {{cite key="B56-entropy-26-00765" doi="10.1126/science.220.4598.671" pmid="17813860" label="56." text="Kirkpatrick et al., 1983"}} Kirkpatrick, Gelatt, Vecchi (1983). Optimization by simulated annealing Science
+- {{cite key="B57-entropy-26-00765" label="57." text="Varela et al., 1992"}} Varela, Bourgine (1992). Introduction: Toward a Practice of Autonomous Systems Proceedings of the First European Conference on Artificial Life
+- {{cite key="B58-entropy-26-00765" label="58." text="Kauffman et al., 1993"}} Kauffman (1993).  The Origins of Order: Self-Organization and Selection in Evolution
+- {{cite key="B59-entropy-26-00765" label="59." text="Gross et al., 2009"}} Gross, Sayama (2009).  Adaptive Networks: Theory, Models and Applications
+- {{cite key="B60-entropy-26-00765" doi="10.1371/journal.pcbi.0020140" pmid="17054392" label="60." text="Santos et al., 2006"}} Santos, Pacheco, Lenaerts (2006). Cooperation prevails when individuals adjust their social ties PLoS Comput. Biol.
+- {{cite key="B61-entropy-26-00765" label="61." text="Ashby et al., 1952"}} Ashby (1952).  Design for a Brain: The Origin of Adaptive Behaviour
+- {{cite key="B62-entropy-26-00765" doi="10.1186/s13062-015-0097-y" pmid="26631109" label="62." text="Soen et al., 2015"}} Soen, Knafo, Elgart (2015). A principle of organization which facilitates broad Lamarckian-like adaptations by improvisation Biol. Direct
+- {{cite key="B63-entropy-26-00765" label="63." text="Betts et al., 2008"}} Betts, Lenton (2008).  Second Chances for Lucky Gaia: A Hypothesis of Sequential Selection
+- {{cite key="B64-entropy-26-00765" doi="10.1016/j.procs.2018.01.087" label="64." text="Zarco et al., 2018"}} Zarco, Froese (2018). Self-modeling in Hopfield neural networks with continuous activation function Procedia Comput. Sci.
+- {{cite key="B65-entropy-26-00765" doi="10.1007/s11692-015-9358-z" pmid="27932852" label="65." text="Watson et al., 2016"}} Watson, Mills, Buckley et al. (2016). Evolutionary connectionism: Algorithmic principles underlying the evolution of biological organisation in evo-devo, evo-eco and evolutionary transitions Evol. Biol.
+- {{cite key="B66-entropy-26-00765" label="66." text="Kounios et al., 2016"}} Kounios, Clune, Kouvaris et al. (2016). Resolving the paradox of evolvability with learning theory: How evolution learns to improve evolvability on rugged fitness landscapes arXiv
+- {{cite key="B67-entropy-26-00765" doi="10.1162/artl_a_00030" pmid="21554113" label="67." text="Davies et al., 2011"}} Davies, Watson, Mills et al. (2011). “If You Can’t Be With the One You Love, Love the One You’re With”: How Individual Habituation of Agent Interactions Improves Global Utility Artif. Life
+- {{cite key="B68-entropy-26-00765" doi="10.1162/artl_a_00029" pmid="21554114" label="68." text="Watson et al., 2011"}} Watson, Mills, Buckley (2011). Global adaptation in networks of selfish components: Emergent associative memory at the system scale Artif. Life
+- {{cite key="B69-entropy-26-00765" doi="10.1023/A:1025002218498" label="69." text="Bickhard et al., 2003"}} Bickhard (2003). Variations in Variation and Selection: The Ubiquity of the Variation-and-Selective-Retention Ratchet in Emergent Organizational Complexity, Part II: Quantum Field Theory Found. Sci.
+- {{cite key="B70-entropy-26-00765" doi="10.1242/dev.00425" pmid="12668618" label="70." text="Salazar-Ciudad et al., 2003"}} Salazar-Ciudad, Jernvall, Newman (2003). Mechanisms of pattern formation in development and evolution Development
+- {{cite key="B71-entropy-26-00765" label="71." text="Forgacs et al., 2005"}} Forgacs, Newman (2005).  Biological Physics of the Developing Embryo
+- {{cite key="B72-entropy-26-00765" label="72." text="Newman et al., 2022"}} Newman (2022).  Self-Organization in Embryonic Development: Myth and Reality, in Self-Organization as a New Paradigm in Evolutionary Biology: From Theory to Applied Cases in the Tree of Life
+- {{cite key="B73-entropy-26-00765" label="73." text="Provine et al., 1989"}} Provine (1989).  Sewall Wright and Evolutionary Biology
+- {{cite key="B74-entropy-26-00765" label="74." text="Alexander et al., 2021"}} Alexander, Cunningham, Lanier et al. (2021). The autodidactic universe arXiv
+- {{cite key="B75-entropy-26-00765" label="75." text="Roylance et al., 2001"}} Roylance (2001).  Engineering Viscoelasticity
+- {{cite key="B76-entropy-26-00765" doi="10.1126/science.3755256" pmid="3755256" label="76." text="Hopfield et al., 1986"}} Hopfield, Tank (1986). Computing with neural circuits: A model Science
+- {{cite key="B77-entropy-26-00765" label="77." text="Karp et al., 2010"}} Karp (2010).  Reducibility among Combinatorial Problems
+- {{cite key="B78-entropy-26-00765" doi="10.1002/bies.202300025" pmid="38254311" label="78." text="Livnat et al., 2024"}} Livnat, Love (2024). Mutation and evolution: Conceptual possibilities BioEssays
+- {{cite key="B79-entropy-26-00765" label="79." text="Watson et al., 2012"}} Watson (2012). Is evolution by natural selection the algorithm of biological evolution? Proceedings of the ALIFE 2012: The Thirteenth International Conference on the Synthesis and Simulation of Living Systems
+- {{cite key="B80-entropy-26-00765" label="80." text="80."}} Wright (). The roles of mutation, inbreeding, crossbreeding, and selection in evolution Proceedings of the Sixth International Congress of Genetics
+- {{cite key="B81-entropy-26-00765" doi="10.1111/brv.12190" pmid="25899152" label="81." text="Birch et al., 2016"}} Birch (2016). Natural selection and the maximization of fitness Biol. Rev.
+- {{cite key="B82-entropy-26-00765" doi="10.1126/science.7244649" pmid="7244649" label="82." text="Skinner et al., 1981"}} Skinner (1981). Selection by consequences Science
+- {{cite key="B83-entropy-26-00765" label="83." text="Harper et al., 2009"}} Harper (2009). The replicator equation as an inference dynamic arXiv
+- {{cite key="B84-entropy-26-00765" doi="10.1214/09-EJS485" label="84." text="Shalizi et al., 2009"}} Shalizi (2009). Dynamics of Bayesian updating with dependent data and misspecified models Electron. J. Stat.
+- {{cite key="B85-entropy-26-00765" doi="10.1073/pnas.1406556111" pmid="24979793" label="85." text="Chastain et al., 2014"}} Chastain, Livnat, Papadimitriou et al. (2014). Algorithms, games, and evolution Proc. Natl. Acad. Sci. USA
+- {{cite key="B86-entropy-26-00765" doi="10.1111/j.1420-9101.2008.01647.x" pmid="19032501" label="86." text="Frank et al., 2009"}} Frank (2009). Natural selection maximizes Fisher information J. Evol. Biol.
+- {{cite key="B87-entropy-26-00765" doi="10.1073/pnas.2120037119" pmid="35121666" label="87." text="Vanchurin et al., 2021"}} Vanchurin, Wolf, Katsnelson et al. (2021). Towards a Theory of Evolution as Multilevel Learning arXiv
+- {{cite key="B88-entropy-26-00765" doi="10.1023/B:ORIG.0000016446.51012.bc" pmid="15068037" label="88." text="Pross et al., 2004"}} Pross (2004). Causation and the origin of life. Metabolism or replication first? Orig. Life Evol. Biosph.
+- {{cite key="B89-entropy-26-00765" doi="10.1089/ast.2019.2045" pmid="31841362" label="89." text="Damer et al., 2020"}} Damer, Deamer (2020). The hot spring hypothesis for an origin of life Astrobiology
+- {{cite key="B90-entropy-26-00765" label="90." text="Campbell et al., 2011"}} Campbell (2011).  Universal Darwinism: The Path of Knowledge
+- {{cite key="B91-entropy-26-00765" doi="10.1080/00213624.2005.11506859" label="91." text="Hodgson et al., 2005"}} Hodgson (2005). Generalizing Darwinism to social evolution: Some early attempts J. Econ. Issues
+- {{cite key="B92-entropy-26-00765" doi="10.1109/4235.585893" label="92." text="Wolpert et al., 1997"}} Wolpert, Macready (1997). No free lunch theorems for optimization IEEE Trans. Evol. Comput.
+- {{cite key="B93-entropy-26-00765" doi="10.1007/s42979-022-01109-w" label="93." text="Caldwell et al., 2022"}} Caldwell, Knowles, Thies et al. (2022). Deep Optimisation: Transitioning the Scale of Evolutionary Search by Inducing and Searching in Deep Representations SN Comput. Sci.
+- {{cite key="B94-entropy-26-00765" label="94." text="Caldwell et al., 2021"}} Caldwell, Knowles, Thies et al. (2021). Deep Optimisation: Multi-scale Evolution by Inducing and Searching in Deep Representations Proceedings of the International Conference on the Applications of Evolutionary Computation (Part of EvoStar)
+- {{cite key="B95-entropy-26-00765" label="95." text="Caldwell et al., 2018"}} Caldwell, Watson, Thies et al. (2018). Deep optimisation: Solving combinatorial optimisation problems using deep neural networks arXiv
+- {{cite key="B96-entropy-26-00765" doi="10.1177/26339137231168355" label="96." text="Watson et al., 2023"}} Watson, Levin (2023). The collective intelligence of evolution and development Collect. Intell.
+- {{cite key="B97-entropy-26-00765" label="97." text="Wang et al., 2019"}} Wang, Roychowdhury (2019). OIM: Oscillator-based Ising machines for solving combinatorial optimisation problems Proceedings of the Unconventional Computation and Natural Computation: 18th International Conference, UCNC 2019
+- {{cite key="B98-entropy-26-00765" label="98." text="Tissot et al., 2023"}} Tissot, Levin, Buckley et al. (2023). An Ability to Respond Begins with Inner Alignment: How Phase Synchronisation Effects Transitions to Higher Levels of Agency bioRxiv

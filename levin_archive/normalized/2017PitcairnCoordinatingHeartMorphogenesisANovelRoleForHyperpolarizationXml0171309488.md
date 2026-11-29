@@ -143,101 +143,96 @@ All statistical analyses were performed using IBM SPSS statistics version 22 or 
 
 ## Bibliography
 
-- {{cite key="cit0001" doi="10.1152/physrev.00029.2008" pmid="19584315" label="[1]" text="Biel et al., 2009"}}
-- {{cite key="cit0004" doi="10.3390/ijms16011429" pmid="25580535" label="[4]" text="Herrmann et al., 2015"}}
-- {{cite key="cit0006" doi="10.1152/physiologyonline.2002.17.1.32" pmid="11821534" label="[6]" text="Accili et al., 2002"}}
-- {{cite key="cit0007" doi="10.1016/S0008-6363(99)00037-1" pmid="10533577" label="[7]" text="Cerbai et al., 1999"}}
-- {{cite key="cit0011" doi="10.1016/S1567-133X(03)00125-X" pmid="14643687" label="[11]" text="Garcia-Frigola et al., 2003"}}
-- {{cite key="cit0014" doi="10.1073/pnas.2434235100" pmid="14657344" label="[14]" text="Stieber et al., 2003"}}
-- {{cite key="cit0016" doi="10.1016/j.tcm.2010.01.001" pmid="20382345" label="[16]" text="Afouda et al., 2009"}}
-- {{cite key="cit0021" doi="10.1016/S1050-1738(03)00102-6" pmid="12922021" label="[21]" text="Mohun et al., 2003"}}
-- {{cite key="cit0023" doi="10.1016/S0012-1606(03)00112-X" pmid="12781678" label="[23]" text="Brand, 2003"}}
-- {{cite key="cit0024" label="[24]" text="Pitcairn et al., 2016"}}
-- {{cite key="cit0033" doi="10.1242/dev.00844" pmid="14602677" label="[33]" text="Shu et al., 2003"}}
-- {{cite key="cit0035" doi="10.1016/j.ajhg.2015.01.003" pmid="25683120" label="[35]" text="Chong et al., 2015"}}
-- {{cite key="cit0039" doi="10.1091/mbc.E13-12-0708" pmid="25425556" label="[39]" text="Levin, 2014"}}
-- {{cite key="cit0010" doi="10.1016/j.hrthm.2011.03.043" pmid="21421080" label="[10]" text="Vicente-Steijn et al., 2011"}}
-- {{cite key="cit0018" doi="10.1006/dbio.1999.9559" pmid="10644412" label="[18]" text="Mohun et al., 2000"}}
-- {{cite key="cit0042" doi="10.1242/dev.093385" pmid="23637334" label="[42]" text="Tandon et al., 2013"}}
-- {{cite key="cit0020" doi="10.1093/nar/gku956" pmid="25313157" label="[20]" text="Karpinka et al., 2015"}}
-- {{cite key="cit0043" doi="10.1161/01.RES.85.1.e1" pmid="10400919" label="[43]" text="Shi et al., 1999"}}
-- {{cite key="cit0044" doi="10.1074/jbc.M311953200" pmid="15123648" label="[44]" text="Ueda et al., 2004"}}
-- {{cite key="cit0045" doi="10.1161/CIRCULATIONAHA.107.706887" pmid="17646576" label="[45]" text="Nof et al., 2007"}}
-- {{cite key="cit0046" doi="10.1161/01.RES.0000024390.97889.C6" pmid="12089064" label="[46]" text="Xue et al., 2002"}}
-- {{cite key="cit0047" doi="10.1016/0092-8674(91)90573-H" pmid="1717160" label="[47]" text="Smith et al., 1991"}}
-- {{cite key="cit0048" doi="10.1242/dev.121.3.707" pmid="7720578" label="[48]" text="Pannese et al., 1995"}}
-- {{cite key="cit0049" doi="10.1016/j.ydbio.2006.10.033" pmid="17123501" label="[49]" text="Foley et al., 2007"}}
-- {{cite key="cit0052" pmid="17609501" label="[52]" text="Wagner et al., 1997"}}
-- {{cite key="cit0053" doi="10.1006/dbio.2000.9739" pmid="10882517" label="[53]" text="Branford et al., 2000"}}
-- {{cite key="cit0056" doi="10.1006/dbio.2001.0164" pmid="11254357" label="[56]" text="Breckenridge et al., 2001"}}
-- {{cite key="cit0063" doi="10.1006/dbio.2000.9802" pmid="10926762" label="[63]" text="Shi et al., 2000"}}
-- {{cite key="cit0064" doi="10.1242/dev.121.5.1467" pmid="7789276" label="[64]" text="Danos et al., 1995"}}
-- {{cite key="cit0065" doi="10.1016/j.ydbio.2011.01.021" pmid="21276789" label="[65]" text="Peyrot et al., 2011"}}
-- {{cite key="cit0066" doi="10.1242/dev.124.17.3293" pmid="9310324" label="[66]" text="Sampath et al., 1997"}}
-- {{cite key="cit0067" doi="10.1242/dev.127.5.1081" pmid="10662647" label="[67]" text="Essner et al., 2000"}}
-- {{cite key="cit0069" doi="10.1098/rstb.2015.0409" pmid="27821521" label="[69]" text="McDowell et al., 2016"}}
-- {{cite key="cit0070" doi="10.1242/dev.078592" pmid="22949619" label="[70]" text="Dahal et al., 2012"}}
-- {{cite key="cit0073" doi="10.1016/j.tcb.2006.10.003" pmid="17064899" label="[73]" text="Arcangeli et al., 2006"}}
-- {{cite key="cit0074" doi="10.1074/jbc.M112.366955" pmid="22613709" label="[74]" text="Greene et al., 2012"}}
-- {{cite key="cit0075" doi="10.1074/jbc.M109151200" pmid="11706034" label="[75]" text="Paine-Saunders et al., 2002"}}
-- {{cite key="cit0076" doi="10.1038/nature02190" pmid="14712268" label="[76]" text="Raya et al., 2004"}}
-- {{cite key="cit0077" doi="10.1002/reg2.48" pmid="27499876" label="[77]" text="Pai et al., 2015"}}
-- {{cite key="cit0079" doi="10.1002/reg2.48" pmid="27499876" label="[79]" text="Pai et al., 2016"}}
-- {{cite key="cit0080" doi="10.1387/ijdb.140207ml" pmid="25896279" label="[80]" text="Spencer et al., 2014"}}
-- {{cite key="cit0081" label="[81]" text="Niewkoop et al., 1994"}}
-- {{cite key="cit0084" doi="10.1152/physiolgenomics.00117.2002" pmid="12454206" label="[84]" text="Ye et al., 2003"}}
-- {{cite key="cit0085" doi="10.1021/bi8009295" pmid="19238754" label="[85]" text="Ye et al., 2008"}}
-- {{cite key="cit0087" doi="10.1016/s0091-679x(08)60307-6" pmid="1811161" label="[87]" text="Harland, 1991"}}
-- {{cite key="cit0088" doi="10.1242/dev.115.2.573" pmid="1425340" label="[88]" text="Dale et al., 1992"}}
-- {{cite key="cit0061" doi="10.1242/dev.126.6.1225" pmid="10021341" label="[61]" text="Campione et al., 1999"}}
-- {{cite key="cit0089" doi="10.1046/j.1365-2443.1997.1400338.x" pmid="9348041" label="[89]" text="Meno et al., 1997"}}
-- {{cite key="cit0090" doi="10.1016/0092-8674(94)90514-2" pmid="8124714" label="[90]" text="Roelink et al., 1994"}}
-- {{cite key="cit0091" doi="10.1002/1097-0177(2000)9999:9999%3c::AID-DVDY1027%3e3.0.CO;2-8" pmid="10906780" label="[91]" text="Kelly et al., 2000"}}
-- {{cite key="cit0092" label="[92]" text="Team, 2013"}}
-- {{cite key="cit0093" label="[93]" text="Fife, 2015"}}
-- {{cite key="cit0002" doi="10.1038/nrd3576" pmid="22094868" label="[2]" text="Postea et al., 2011"}}
-- {{cite key="cit0003" doi="10.1016/j.pharmthera.2005.01.005" pmid="15963351" label="[3]" text="Baruscotti et al., 2005"}}
-- {{cite key="cit0005" doi="10.3389/fphys.2012.00240" pmid="22783204" label="[5]" text="Bucchi et al., 2012"}}
-- {{cite key="cit0008" doi="10.1007/s004240050309" pmid="9000433" label="[8]" text="Robinson et al., 1997"}}
-- {{cite key="cit0009" doi="10.1161/01.RES.88.5.536" pmid="11249878" label="[9]" text="Yasui et al., 2001"}}
-- {{cite key="cit0012" doi="10.1016/j.tcm.2014.08.009" pmid="25442735" label="[12]" text="Liang et al., 2015"}}
-- {{cite key="cit0013" doi="10.1161/CIRCRESAHA.113.301588" pmid="23743334" label="[13]" text="Liang et al., 2013"}}
-- {{cite key="cit0015" doi="10.1038/emboj.2008.3" pmid="18219271" label="[15]" text="Harzheim et al., 2008"}}
-- {{cite key="cit0017" doi="10.1016/j.semcdb.2016.02.022" pmid="26910255" label="[17]" text="[17]"}}
-- {{cite key="cit0019" doi="10.1006/dbio.1999.9558" pmid="10644411" label="[19]" text="Kolker et al., 2000"}}
-- {{cite key="cit0022" doi="10.1016/j.semcdb.2006.11.010" pmid="17194606" label="[22]" text="Warkman et al., 2007"}}
-- {{cite key="cit0023" doi="10.1016/S0012-1606(03)00112-X" pmid="12781678" label="[23]" text="Brand et al., 2003"}}
-- {{cite key="cit0025" doi="10.1002/bies.201100136" pmid="22237730" label="[25]" text="Levin et al., 2012"}}
-- {{cite key="cit0026" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" label="[26]" text="Levin et al., 2012"}}
-- {{cite key="cit0027" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" label="[27]" text="Levin et al., 2007"}}
-- {{cite key="cit0028" doi="10.4172/2324-9110.S1-004&hl=en&num=20&as_sdt=0,22" label="[28]" text="Funk et al., 2014"}}
-- {{cite key="cit0029" doi="10.1113/jphysiol.2014.271940" pmid="24882814" label="[29]" text="Levin et al., 2014"}}
-- {{cite key="cit0030" doi="10.1371/journal.pgen.1004080" pmid="24453984" label="[30]" text="Perathoner et al., 2014"}}
-- {{cite key="cit0031" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="[31]" text="Pai et al., 2015"}}
-- {{cite key="cit0032" doi="10.1242/dev.073759" pmid="22159581" label="[32]" text="Pai et al., 2012"}}
-- {{cite key="cit0034" doi="10.1161/01.RES.0000141529.48143.6e" pmid="15297381" label="[34]" text="Yuan et al., 2004"}}
-- {{cite key="cit0036" doi="10.1016/j.ajhg.2008.07.010" pmid="18678320" label="[36]" text="Barel et al., 2008"}}
-- {{cite key="cit0037" doi="10.1016/j.ajhg.2014.12.011" pmid="25620207" label="[37]" text="Masotti et al., 2015"}}
-- {{cite key="cit0038" doi="10.1007/s00424-010-0820-6" pmid="20306271" label="[38]" text="Tristani-Firouzi et al., 2010"}}
-- {{cite key="cit0039" doi="10.1091/mbc.E13-12-0708" pmid="25425556" label="[39]" text="Levin et al., 2014"}}
-- {{cite key="cit0040" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="[40]" text="Bates et al., 2015"}}
-- {{cite key="cit0041" doi="10.1242/dev.061614" pmid="21490068" label="[41]" text="Lee et al., 2011"}}
-- {{cite key="cit0050" doi="10.1242/dev.124.17.3293" pmid="9310324" label="[50]" text="Sampath et al., 1997"}}
-- {{cite key="cit0051" doi="10.1242/dev.124.8.1465" pmid="9108363" label="[51]" text="Lohr et al., 1997"}}
-- {{cite key="cit0054" doi="10.1242/dev.127.5.1049" pmid="10662644" label="[54]" text="Cheng et al., 2000"}}
-- {{cite key="cit0055" doi="10.1006/dbio.1999.9594" pmid="10677256" label="[55]" text="Chang et al., 2000"}}
-- {{cite key="cit0057" doi="10.1016/j.ydbio.2007.03.001" pmid="17395172" label="[57]" text="Chocron et al., 2007"}}
-- {{cite key="cit0058" doi="10.1242/dev.124.21.4373" pmid="9334285" label="[58]" text="Chen et al., 1997"}}
-- {{cite key="cit0059" doi="10.1016/j.ydbio.2006.06.009" pmid="16836994" label="[59]" text="Ai et al., 2006"}}
-- {{cite key="cit0060" doi="10.1242/dev.02470" pmid="16835440" label="[60]" text="Shiratori et al., 2006"}}
-- {{cite key="cit0062" doi="10.1016/S0012-1606(03)00389-0" pmid="14550790" label="[62]" text="Dagle et al., 2003"}}
-- {{cite key="cit0068" doi="10.1093/eurheartj/ehs391" pmid="23178648" label="[68]" text="Duhme et al., 2013"}}
-- {{cite key="cit0071" doi="10.1016/j.gde.2013.05.001" pmid="23756044" label="[71]" text="Bates et al., 2013"}}
-- {{cite key="cit0072" doi="10.1113/JP271930" pmid="26864374" label="[72]" text="Adams et al., 2016"}}
-- {{cite key="cit0078" doi="10.1002/ar.22495" pmid="22933452" label="[78]" text="Tseng et al., 2012"}}
-- {{cite key="cit0082" doi="10.1085/jgp.115.6.697" pmid="10828244" label="[82]" text="Kuzhikandathil et al., 2000"}}
-- {{cite key="cit0083" doi="10.1073/pnas.102609499" pmid="12032359" label="[83]" text="Preisig-Müller et al., 2002"}}
-- {{cite key="cit0086" doi="10.1074/jbc.M109.007583" pmid="19574228" label="[86]" text="Ye et al., 2009"}}
-- {{cite key="cit0087" doi="10.1016/s0091-679x(08)60307-6" pmid="1811161" label="[87]" text="Harland et al., 1991"}}
-- {{cite key="cit0092" label="[92]" text="Team et al., 2013"}}
-- {{cite key="cit0093" label="[93]" text="Fife et al., 2015"}}
+- {{cite key="cit0001" doi="10.1152/physrev.00029.2008" pmid="19584315" label="[1]" text="Biel et al., 2009"}} Biel, Wahl-Schott, Michalakis et al. (2009). Hyperpolarization-activated cation channels: from genes to function Physiol Rev
+- {{cite key="cit0002" doi="10.1038/nrd3576" pmid="22094868" label="[2]" text="Postea et al., 2011"}} Postea, Biel (2011). Exploring HCN channels as novel drug targets Nat Revi Drug Discov
+- {{cite key="cit0003" doi="10.1016/j.pharmthera.2005.01.005" pmid="15963351" label="[3]" text="Baruscotti et al., 2005"}} Baruscotti, Bucchi, DiFrancesco (2005). Physiology and pharmacology of the cardiac pacemaker (“funny”) current Pharmacol Ther
+- {{cite key="cit0004" doi="10.3390/ijms16011429" pmid="25580535" label="[4]" text="Herrmann et al., 2015"}} Herrmann, Schnorr, Ludwig (2015). HCN Channels—modulators of cardiac and neuronal excitability Int J Mol Sci
+- {{cite key="cit0005" doi="10.3389/fphys.2012.00240" pmid="22783204" label="[5]" text="Bucchi et al., 2012"}} Bucchi, Barbuti, DiFrancesco (2012). Funny current and cardiac rhythm: insights from HCN knockout and transgenic mouse models Front Physiol
+- {{cite key="cit0006" doi="10.1152/physiologyonline.2002.17.1.32" pmid="11821534" label="[6]" text="Accili et al., 2002"}} Accili, Proenza, Baruscotti et al. (2002). From funny current to HCN channels: 20 years of excitation Physiology
+- {{cite key="cit0007" doi="10.1016/S0008-6363(99)00037-1" pmid="10533577" label="[7]" text="Cerbai et al., 1999"}} Cerbai, Pino, Sartiani et al. (1999). Influence of postnatal-development on If occurrence and properties in neonatal rat ventricular myocytes Cardiovasc Res
+- {{cite key="cit0008" doi="10.1007/s004240050309" pmid="9000433" label="[8]" text="Robinson et al., 1997"}} Robinson, Yu, Chang et al. (1997). Developmental change in the voltage-dependence of the pacemaker current, if, in rat ventricle cells Pflügers Arch
+- {{cite key="cit0009" doi="10.1161/01.RES.88.5.536" pmid="11249878" label="[9]" text="Yasui et al., 2001"}} Yasui, Liu, Opthof et al. (2001). If current and spontaneous activity in mouse embryonic ventricular myocytes Circ Res
+- {{cite key="cit0010" doi="10.1016/j.hrthm.2011.03.043" pmid="21421080" label="[10]" text="Vicente-Steijn et al., 2011"}} Vicente-Steijn, Passier, Wisse et al. (2011). Funny current channel HCN4 delineates the developing cardiac conduction system in chicken heart Heart Rhythm
+- {{cite key="cit0011" doi="10.1016/S1567-133X(03)00125-X" pmid="14643687" label="[11]" text="Garcia-Frigola et al., 2003"}} Garcia-Frigola, Shi, Evans (2003). Expression of the hyperpolarization-activated cyclic nucleotide-gated cation channel HCN4 during mouse heart development Gene Expr Patterns
+- {{cite key="cit0012" doi="10.1016/j.tcm.2014.08.009" pmid="25442735" label="[12]" text="Liang et al., 2015"}} Liang, Evans, Sun (2015). Insights into cardiac conduction system formation provided by HCN4 expression Trends Cardiovasc Med
+- {{cite key="cit0013" doi="10.1161/CIRCRESAHA.113.301588" pmid="23743334" label="[13]" text="Liang et al., 2013"}} Liang, Wang, Lin et al. (2013). HCN4 dynamically marks the first heart field and conduction system precursors Circ Res
+- {{cite key="cit0014" doi="10.1073/pnas.2434235100" pmid="14657344" label="[14]" text="Stieber et al., 2003"}} Stieber, Herrmann, Feil et al. (2003). The hyperpolarization-activated channel HCN4 is required for the generation of pacemaker action potentials in the embryonic heart Proc Natl Acad Sci
+- {{cite key="cit0015" doi="10.1038/emboj.2008.3" pmid="18219271" label="[15]" text="Harzheim et al., 2008"}} Harzheim, Pfeiffer, Fabritz et al. (2008). Cardiac pacemaker function of HCN4 channels in mice is confined to embryonic development and requires cyclic AMP EMBO J
+- {{cite key="cit0016" doi="10.1016/j.tcm.2010.01.001" pmid="20382345" label="[16]" text="Afouda et al., 2009"}} Afouda, Hoppler (2009). Xenopus explants as an experimental model system for studying heart development Trends Cardiovasc Med
+- {{cite key="cit0017" doi="10.1016/j.semcdb.2016.02.022" pmid="26910255" label="[17]" text="[17]"}} Duncan, Khokha ().
+- {{cite key="cit0018" doi="10.1006/dbio.1999.9559" pmid="10644412" label="[18]" text="Mohun et al., 2000"}} Mohun, Leong, Weninger et al. (2000). The morphology of heart development in Xenopus laevis Dev Biol
+- {{cite key="cit0019" doi="10.1006/dbio.1999.9558" pmid="10644411" label="[19]" text="Kolker et al., 2000"}} Kolker, Tajchman, Weeks (2000). Confocal imaging of early heart development in Xenopus laevis Dev Biol
+- {{cite key="cit0020" doi="10.1093/nar/gku956" pmid="25313157" label="[20]" text="Karpinka et al., 2015"}} Karpinka, Fortriede, Burns et al. (2015). Xenbase, the Xenopus model organism database; new virtualized system, data types and genomes Nucleic Acids Res
+- {{cite key="cit0021" doi="10.1016/S1050-1738(03)00102-6" pmid="12922021" label="[21]" text="Mohun et al., 2003"}} Mohun, Orford, Shang (2003). The origins of cardiac tissue in the amphibian, Xenopus laevis Trends Cardiovasc Med
+- {{cite key="cit0022" doi="10.1016/j.semcdb.2006.11.010" pmid="17194606" label="[22]" text="Warkman et al., 2007"}} Warkman, Krieg (2007). Xenopus as a model system for vertebrate heart development Seminars Cell Dev Biol
+- {{cite key="cit0023" doi="10.1016/S0012-1606(03)00112-X" pmid="12781678" label="[23]" text="Brand et al., 2003"}} Brand (2003). Heart development: molecular insights into cardiac specification and early morphogenesis Dev Biol
+- {{cite key="cit0024" label="[24]" text="Pitcairn et al., 2016"}} Pitcairn, McLaughlin (2016). Bioelectric signaling coordinates patterning decisions during embryogenesis Trends Dev Biol
+- {{cite key="cit0025" doi="10.1002/bies.201100136" pmid="22237730" label="[25]" text="Levin et al., 2012"}} Levin (2012). Molecular bioelectricity in developmental biology: new tools and recent discoveries: control of cell behavior and pattern formation by transmembrane potential gradients BioEssays
+- {{cite key="cit0026" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" label="[26]" text="Levin et al., 2012"}} Levin, Stevenson (2012). Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering Annu Rev Biomed Eng
+- {{cite key="cit0027" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" label="[27]" text="Levin et al., 2007"}} Levin (2007). Large-scale biophysics: ion flows and regeneration Trends Cell Biol
+- {{cite key="cit0028" doi="10.4172/2324-9110.S1-004&hl=en&num=20&as_sdt=0,22" label="[28]" text="Funk et al., 2014"}} Funk, Thiede (2014). Ion gradients and electric fields-an intrinsic part of biological processes J Clin Exp Oncol
+- {{cite key="cit0029" doi="10.1113/jphysiol.2014.271940" pmid="24882814" label="[29]" text="Levin et al., 2014"}} Levin (2014). Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration J Physiol
+- {{cite key="cit0030" doi="10.1371/journal.pgen.1004080" pmid="24453984" label="[30]" text="Perathoner et al., 2014"}} Perathoner, Daane, Henrion et al. (2014). Bioelectric signaling regulates size in zebrafish fins PLoS Genet
+- {{cite key="cit0031" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="[31]" text="Pai et al., 2015"}} Pai, Lemire, Paré et al. (2015). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation J Neurosci
+- {{cite key="cit0032" doi="10.1242/dev.073759" pmid="22159581" label="[32]" text="Pai et al., 2012"}} Pai, Aw, Shomrat et al. (2012). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis Development
+- {{cite key="cit0033" doi="10.1242/dev.00844" pmid="14602677" label="[33]" text="Shu et al., 2003"}} Shu, Cheng, Patel et al. (2003). Na, K-ATPase is essential for embryonic heart development in the zebrafish Development
+- {{cite key="cit0034" doi="10.1161/01.RES.0000141529.48143.6e" pmid="15297381" label="[34]" text="Yuan et al., 2004"}} Yuan (2004). The small heart mutation reveals novel roles of Na+/K+-ATPase in maintaining ventricular cardiomyocyte morphology and viability in zebrafish Circ Res
+- {{cite key="cit0035" doi="10.1016/j.ajhg.2015.01.003" pmid="25683120" label="[35]" text="Chong et al., 2015"}} Chong, McMillin, Shively et al. (2015). De novo mutations in NALCN cause a syndrome characterized by congenital contractures of the limbs and face, hypotonia, and developmental delay Am J Hum Genet
+- {{cite key="cit0036" doi="10.1016/j.ajhg.2008.07.010" pmid="18678320" label="[36]" text="Barel et al., 2008"}} Barel, Shalev, Ofir et al. (2008). Maternally inherited Birk Barel mental retardation dysmorphism syndrome caused by a mutation in the genomically imprinted potassium channel KCNK9 Am J Hum Genet
+- {{cite key="cit0037" doi="10.1016/j.ajhg.2014.12.011" pmid="25620207" label="[37]" text="Masotti et al., 2015"}} Masotti, Uva, Davis-Keppen (2015). Keppen-lubinsky syndrome is caused by mutations in the inwardly rectifying K+ channel encoded by KCNJ6 Am J Hum Genet
+- {{cite key="cit0038" doi="10.1007/s00424-010-0820-6" pmid="20306271" label="[38]" text="Tristani-Firouzi et al., 2010"}} Tristani-Firouzi, Etheridge (2010). Kir 2.1 channelopathies: the Andersen–Tawil syndrome Pflügers Archiv-Euro J Physiol
+- {{cite key="cit0039" doi="10.1091/mbc.E13-12-0708" pmid="25425556" label="[39]" text="Levin et al., 2014"}} Levin (2014). Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo Mol Biol Cell
+- {{cite key="cit0040" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="[40]" text="Bates et al., 2015"}} Bates (2015). Ion channels in development and cancer Annu Rev Cell Dev Biol
+- {{cite key="cit0041" doi="10.1242/dev.061614" pmid="21490068" label="[41]" text="Lee et al., 2011"}} Lee, Saint-Jeannet (2011). Cardiac neural crest is dispensable for outflow tract septation in Xenopus Development
+- {{cite key="cit0042" doi="10.1242/dev.093385" pmid="23637334" label="[42]" text="Tandon et al., 2013"}} Tandon, Miteva, Kuchenbrod et al. (2013). Tcf21 regulates the specification and maturation of proepicardial cells Development
+- {{cite key="cit0043" doi="10.1161/01.RES.85.1.e1" pmid="10400919" label="[43]" text="Shi et al., 1999"}} Shi, Wymore, Yu et al. (1999). Distribution and prevalence of hyperpolarization-activated cation channel (HCN) mRNA expression in cardiac tissues Circ Res
+- {{cite key="cit0044" doi="10.1074/jbc.M311953200" pmid="15123648" label="[44]" text="Ueda et al., 2004"}} Ueda, Nakamura, Hayashi et al. (2004). Functional characterization of a trafficking-defective HCN4 mutation, D553N, associated with cardiac arrhythmia J Biol Chem
+- {{cite key="cit0045" doi="10.1161/CIRCULATIONAHA.107.706887" pmid="17646576" label="[45]" text="Nof et al., 2007"}} Nof, Luria, Brass et al. (2007). Point mutation in the HCN4 cardiac ion channel pore affecting synthesis, trafficking, and functional expression is associated with familial asymptomatic sinus bradycardia Circulation
+- {{cite key="cit0046" doi="10.1161/01.RES.0000024390.97889.C6" pmid="12089064" label="[46]" text="Xue et al., 2002"}} Xue, Marbán, Li (2002). Dominant-negative suppression of HCN1- and HCN2-encoded pacemaker currents by an engineered HCN1 construct: insights into structure-function relationships and multimerization Circ Res
+- {{cite key="cit0047" doi="10.1016/0092-8674(91)90573-H" pmid="1717160" label="[47]" text="Smith et al., 1991"}} Smith, Price, Green et al. (1991). Expression of a Xenopus homolog of Brachyury (T) is an immediate-early response to mesoderm induction Cell
+- {{cite key="cit0048" doi="10.1242/dev.121.3.707" pmid="7720578" label="[48]" text="Pannese et al., 1995"}} Pannese, Polo, Andreazzoli et al. (1995). The Xenopus homologue of Otx2 is a maternal homeobox gene that demarcates and specifies anterior body regions Development
+- {{cite key="cit0049" doi="10.1016/j.ydbio.2006.10.033" pmid="17123501" label="[49]" text="Foley et al., 2007"}} Foley, Korol, Timmer et al. (2007). Multiple functions of Cerberus cooperate to induce heart downstream of Nodal Dev Biol
+- {{cite key="cit0050" doi="10.1242/dev.124.17.3293" pmid="9310324" label="[50]" text="Sampath et al., 1997"}} Sampath, Cheng, Frisch et al. (1997). Functional differences among Xenopus nodal-related genes in left-right axis determination Development
+- {{cite key="cit0051" doi="10.1242/dev.124.8.1465" pmid="9108363" label="[51]" text="Lohr et al., 1997"}} Lohr, Danos, Yost (1997). Left-right asymmetry of a nodal-related gene is regulated by dorsoanterior midline structures during Xenopus development Dev Suppl
+- {{cite key="cit0052" pmid="17609501" label="[52]" text="Wagner et al., 1997"}} Wagner, Siddiqui (1997). Signal transduction in early heart development (I): cardiogenic induction and heart tube formation Exp Biol Med
+- {{cite key="cit0053" doi="10.1006/dbio.2000.9739" pmid="10882517" label="[53]" text="Branford et al., 2000"}} Branford, Essner, Yost (2000). Regulation of gut and heart left–right asymmetry by context-dependent interactions between Xenopus lefty and BMP4 signaling Dev Biol
+- {{cite key="cit0054" doi="10.1242/dev.127.5.1049" pmid="10662644" label="[54]" text="Cheng et al., 2000"}} Cheng, Thisse, Thisse et al. (2000). The lefty-related factor Xatv acts as a feedback inhibitor of nodal signaling in mesoderm induction and LR axis development in xenopus Development
+- {{cite key="cit0055" doi="10.1006/dbio.1999.9594" pmid="10677256" label="[55]" text="Chang et al., 2000"}} Chang, Zwijsen, Vogel et al. (2000). Smad5 is essential for left–right asymmetry in mice Dev Biol
+- {{cite key="cit0056" doi="10.1006/dbio.2001.0164" pmid="11254357" label="[56]" text="Breckenridge et al., 2001"}} Breckenridge, Mohun, Amaya (2001). A role for BMP signalling in heart looping morphogenesis in Xenopus Dev Biol
+- {{cite key="cit0057" doi="10.1016/j.ydbio.2007.03.001" pmid="17395172" label="[57]" text="Chocron et al., 2007"}} Chocron, Verhoeven, Rentzsch et al. (2007). Zebrafish Bmp4 regulates left-right asymmetry at two distinct developmental time points Dev Biol
+- {{cite key="cit0058" doi="10.1242/dev.124.21.4373" pmid="9334285" label="[58]" text="Chen et al., 1997"}} Chen, van Eeden, Warren et al. (1997). Left-right pattern of cardiac BMP4 may drive asymmetry of the heart in zebrafish Development
+- {{cite key="cit0059" doi="10.1016/j.ydbio.2006.06.009" pmid="16836994" label="[59]" text="Ai et al., 2006"}} Ai, Liu, Ma et al. (2006). Pitx2 regulates cardiac left–right asymmetry by patterning second cardiac lineage-derived myocardium Dev Biol
+- {{cite key="cit0060" doi="10.1242/dev.02470" pmid="16835440" label="[60]" text="Shiratori et al., 2006"}} Shiratori, Yashiro, Shen et al. (2006). Conserved regulation and role of Pitx2 in situs-specific morphogenesis of visceral organs Development
+- {{cite key="cit0061" doi="10.1242/dev.126.6.1225" pmid="10021341" label="[61]" text="Campione et al., 1999"}} Campione, Steinbeisser, Schweickert et al. (1999). The homeobox gene Pitx2: mediator of asymmetric left-right signaling in vertebrate heart and gut looping Development
+- {{cite key="cit0062" doi="10.1016/S0012-1606(03)00389-0" pmid="14550790" label="[62]" text="Dagle et al., 2003"}} Dagle, Sabel, Littig et al. (2003). Pitx2c attenuation results in cardiac defects and abnormalities of intestinal orientation in developing Xenopus laevis Dev Biol
+- {{cite key="cit0063" doi="10.1006/dbio.2000.9802" pmid="10926762" label="[63]" text="Shi et al., 2000"}} Shi, Katsev, Cai et al. (2000). BMP signaling is required for heart formation in vertebrates Dev Biol
+- {{cite key="cit0064" doi="10.1242/dev.121.5.1467" pmid="7789276" label="[64]" text="Danos et al., 1995"}} Danos, Yost (1995). Linkage of Cardiac Left-Right Asymmetry and Dorsal-Anterior Development in Xenopus Development
+- {{cite key="cit0065" doi="10.1016/j.ydbio.2011.01.021" pmid="21276789" label="[65]" text="Peyrot et al., 2011"}} Peyrot, Wallingford, Harland (2011). A revised model of Xenopus dorsal midline development: differential and separable requirements for Notch and Shh signaling Dev Biol
+- {{cite key="cit0066" doi="10.1242/dev.124.17.3293" pmid="9310324" label="[66]" text="Sampath et al., 1997"}} Sampath, Cheng, Frisch et al. (1997). Functional differences among Xenopus nodal-related genes in left-right axis determination Development
+- {{cite key="cit0067" doi="10.1242/dev.127.5.1081" pmid="10662647" label="[67]" text="Essner et al., 2000"}} Essner, Branford, Zhang et al. (2000). Mesendoderm and left-right brain, heart and gut development are differentially regulated by pitx2 isoforms Development
+- {{cite key="cit0068" doi="10.1093/eurheartj/ehs391" pmid="23178648" label="[68]" text="Duhme et al., 2013"}} Duhme, Schweizer, Thomas et al. (2013). Altered HCN4 channel C-linker interaction is associated with familial tachycardia–bradycardia syndrome and atrial fibrillation Euro Heart J
+- {{cite key="cit0069" doi="10.1098/rstb.2015.0409" pmid="27821521" label="[69]" text="McDowell et al., 2016"}} McDowell, Rajadurai, Levin (2016). From cytoskeletal dynamics to organ asymmetry: a non-linear, regulative pathway underlies left-right patterning bioRxiv
+- {{cite key="cit0070" doi="10.1242/dev.078592" pmid="22949619" label="[70]" text="Dahal et al., 2012"}} Dahal, Rawson, Gassaway et al. (2012). An inwardly rectifying K+ channel is required for patterning Development
+- {{cite key="cit0071" doi="10.1016/j.gde.2013.05.001" pmid="23756044" label="[71]" text="Bates et al., 2013"}} Bates (2013). A potential molecular target for morphological defects of fetal alcohol syndrome: Kir2. 1 Curr Opin Genet Dev
+- {{cite key="cit0072" doi="10.1113/JP271930" pmid="26864374" label="[72]" text="Adams et al., 2016"}} Adams, Uzel, Akagi et al. (2016). Bioelectric signalling via potassium channels: a mechanism for craniofacial dysmorphogenesis in KCNJ2-associated Andersen-Tawil Syndrome J Physiol
+- {{cite key="cit0073" doi="10.1016/j.tcb.2006.10.003" pmid="17064899" label="[73]" text="Arcangeli et al., 2006"}} Arcangeli, Becchetti (2006). Complex functional interaction between integrin receptors and ion channels Trends Cell Biol
+- {{cite key="cit0074" doi="10.1074/jbc.M112.366955" pmid="22613709" label="[74]" text="Greene et al., 2012"}} Greene, Kang, Kosenko et al. (2012). Adrenergic regulation of HCN4 channel requires protein association with β2-adrenergic receptor J Biol Chem
+- {{cite key="cit0075" doi="10.1074/jbc.M109151200" pmid="11706034" label="[75]" text="Paine-Saunders et al., 2002"}} Paine-Saunders, Viviano, Economides et al. (2002). Heparan sulfate proteoglycans retain Noggin at the cell surface a potential mechanism for shaping bone morphogenetic protein gradients J Biol Chem
+- {{cite key="cit0076" doi="10.1038/nature02190" pmid="14712268" label="[76]" text="Raya et al., 2004"}} Raya, Kawakami, Rodríguez-Esteban et al. (2004). Notch activity acts as a sensor for extracellular calcium during vertebrate left-right determination Nature
+- {{cite key="cit0077" doi="10.1002/reg2.48" pmid="27499876" label="[77]" text="Pai et al., 2015"}} Pai, Martyniuk, Echeverri et al. (2015). Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation Regeneration
+- {{cite key="cit0078" doi="10.1002/ar.22495" pmid="22933452" label="[78]" text="Tseng et al., 2012"}} Tseng, Levin (2012). Transducing bioelectric signals into epigenetic pathways during tadpole tail regeneration Anat Rec
+- {{cite key="cit0079" doi="10.1002/reg2.48" pmid="27499876" label="[79]" text="Pai et al., 2016"}} Pai, Martyniuk, Echeverri et al. (2016). Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation Regeneration (Oxf)
+- {{cite key="cit0080" doi="10.1387/ijdb.140207ml" pmid="25896279" label="[80]" text="Spencer et al., 2014"}} Spencer, Lemire, Kramer et al. (2014). Optogenetics in Developmental Biology: using light to control ion flux-dependent signals in Xenopus embryos Int J Dev Biol
+- {{cite key="cit0081" label="[81]" text="Niewkoop et al., 1994"}} Niewkoop, Faber (1994).  Normal Table of Xenopus laevis
+- {{cite key="cit0082" doi="10.1085/jgp.115.6.697" pmid="10828244" label="[82]" text="Kuzhikandathil et al., 2000"}} Kuzhikandathil, Oxford (2000). Dominant-negative mutants identify a role for GIRK channels in D3 dopamine receptor-mediated regulation of spontaneous secretory activity J Gen Physiol
+- {{cite key="cit0083" doi="10.1073/pnas.102609499" pmid="12032359" label="[83]" text="Preisig-Müller et al., 2002"}} Preisig-Müller, Schlichthörl, Goerge et al. (2002). Heteromerization of Kir2.x potassium channels contributes to the phenotype of Andersen's syndrome Proc Natl Acad Sci U S A
+- {{cite key="cit0084" doi="10.1152/physiolgenomics.00117.2002" pmid="12454206" label="[84]" text="Ye et al., 2003"}} Ye, Valdivia, Ackerman et al. (2003). A common human SCN5A polymorphism modifies expression of an arrhythmia causing mutation Physiol Genomics
+- {{cite key="cit0085" doi="10.1021/bi8009295" pmid="19238754" label="[85]" text="Ye et al., 2008"}} Ye, Balijepalli, Foell et al. (2008). Caveolin-3 associates with and affects the function of hyperpolarization-activated cyclic nucleotide-gated channel 4 Biochemistry
+- {{cite key="cit0086" doi="10.1074/jbc.M109.007583" pmid="19574228" label="[86]" text="Ye et al., 2009"}} Ye, Nerbonne (2009). Proteolytic processing of HCN2 and co-assembly with HCN4 in the generation of cardiac pacemaker channels J Biol Chem
+- {{cite key="cit0087" doi="10.1016/s0091-679x(08)60307-6" pmid="1811161" label="[87]" text="Harland et al., 1991"}} Harland (1991). In situ hybridization: an improved whole-mount method for Xenopus embryos Methods Cell Biol
+- {{cite key="cit0088" doi="10.1242/dev.115.2.573" pmid="1425340" label="[88]" text="Dale et al., 1992"}} Dale, Howes, Price et al. (1992). Bone morphogenetic protein 4: a ventralizing factor in early Xenopus development Development
+- {{cite key="cit0089" doi="10.1046/j.1365-2443.1997.1400338.x" pmid="9348041" label="[89]" text="Meno et al., 1997"}} Meno, Ito, Saijoh et al. (1997). Two closely-related left-right asymmetrically expressed genes, lefty-1 and lefty-2: their distinct expression domains, chromosomal linkage and direct neuralizing activity in Xenopus embryos Genes Cells
+- {{cite key="cit0090" doi="10.1016/0092-8674(94)90514-2" pmid="8124714" label="[90]" text="Roelink et al., 1994"}} Roelink, Augsburger, Heemskerk et al. (1994). Floor plate and motor neuron induction by vhh-1, a vertebrate homolog of hedgehog expressed by the notochord Cell
+- {{cite key="cit0091" doi="10.1002/1097-0177(2000)9999:9999%3c::AID-DVDY1027%3e3.0.CO;2-8" pmid="10906780" label="[91]" text="Kelly et al., 2000"}} Kelly, Melton (2000). Development of the pancreas in Xenopus laevis Dev Dyn
+- {{cite key="cit0092" label="[92]" text="Team et al., 2013"}} Team (2013). R: A language and environment for statistical computing
+- {{cite key="cit0093" label="[93]" text="Fife et al., 2015"}} Fife (2015). Fife package R Package

@@ -140,81 +140,80 @@ Abdel Razek AA, Kandell AY, Elsorogy LG, Elmongy A. Basett AA. Disorders of cort
 
 ## Bibliography
 
-- {{cite key="b3" doi="10.1007/s00429-013-0627-2" pmid="24026287" text="b3"}}
-- {{cite key="b16" doi="10.1016/j.jneumeth.2013.08.002" pmid="23954264" text="b16"}}
-- {{cite key="b27" doi="10.1002/cne.23264" pmid="23172137" text="b27"}}
-- {{cite key="b34" text="Hebb DO. New York Wiley. 1949. pp. 60–78. editor. Hebb DOs. The Organization of Behavior, 1949"}}
-- {{cite key="b13" doi="10.1016/j.neuron.2010.09.023" pmid="21040841" text="b13"}}
-- {{cite key="b64" doi="10.1371/journal.pone.0041873" pmid="22848644" text="b64"}}
-- {{cite key="b61" doi="10.1038/nrn3469" pmid="23511908" text="b61"}}
-- {{cite key="b77" doi="10.3389/fnhum.2013.00609" pmid="24098278" text="b77"}}
-- {{cite key="b63" doi="10.1046/j.1528-1157.2002.26901.x" pmid="11906505" text="b63"}}
-- {{cite key="b26" doi="10.1503/jpn.110074" pmid="22452963" text="b26"}}
-- {{cite key="b31" doi="10.1016/j.pscychresns.2011.10.008" pmid="22809740" text="b31"}}
-- {{cite key="b18" doi="10.1016/j.neuroimage.2004.12.036" pmid="15808979" text="b18"}}
-- {{cite key="b19" doi="10.3174/ajnr.A3753" pmid="24113470" text="b19"}}
-- {{cite key="b21" doi="10.1001/archpsyc.62.11.1218" pmid="16275809" text="b21"}}
-- {{cite key="b76" doi="10.1093/brain/aws335" pmid="23388407" text="b76"}}
-- {{cite key="b38" doi="10.1016/j.schres.2012.03.015" pmid="22542243" text="b38"}}
-- {{cite key="b55" doi="10.1002/hbm.21094" pmid="20607751" text="b55"}}
-- {{cite key="b52" doi="10.1016/j.cortex.2012.02.011" pmid="22482692" text="b52"}}
-- {{cite key="b67" doi="10.1007/s11682-013-9257-9" pmid="24100952" text="b67"}}
-- {{cite key="b68" doi="10.1016/j.pscychresns.2012.06.002" pmid="23168382" text="b68"}}
-- {{cite key="b8" doi="10.3389/fnhum.2013.00624" pmid="24098281" text="b8"}}
-- {{cite key="b42" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" text="b42"}}
-- {{cite key="b65" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="b65"}}
-- {{cite key="b39" doi="10.1126/science.274.5290.1133" pmid="8895456" text="b39"}}
-- {{cite key="b53" doi="10.1203/00006450-199904010-00001" pmid="10203134" text="b53"}}
-- {{cite key="b22" doi="10.1016/s0896-6273(04)00266-1" pmid="15157417" text="b22"}}
-- {{cite key="b75" doi="10.1523/JNEUROSCI.2864-12.2012" pmid="23015452" text="b75"}}
-- {{cite key="b46" doi="10.1016/s0092-8674(02)00939-x" pmid="12372302" text="b46"}}
-- {{cite key="b41" doi="10.1089/scd.2010.0484" pmid="21126173" text="b41"}}
-- {{cite key="b43" doi="10.1002/bies.201100136" pmid="22237730" text="b43"}}
-- {{cite key="b44" doi="10.1002/wsbm.1236" pmid="23897652" text="b44"}}
-- {{cite key="b45" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" text="b45"}}
-- {{cite key="b7" doi="10.1242/dev.086900" pmid="23250205" text="b7"}}
-- {{cite key="b69" doi="10.4161/cib.22595" pmid="23802040" text="b69"}}
-- {{cite key="b60" doi="10.1182/blood-2010-01-262675" pmid="20644115" text="b60"}}
-- {{cite key="b9" doi="10.1242/dmm.005561" pmid="20959630" text="b9"}}
-- {{cite key="b49" doi="10.1074/jbc.M111.262634" pmid="22033924" text="b49"}}
-- {{cite key="b23" doi="10.1074/jbc.R112.408229" pmid="23038260" text="b23"}}
-- {{cite key="b24" doi="10.1111/j.1469-7793.1999.00121.x" pmid="10517806" text="b24"}}
-- {{cite key="b35" doi="10.1088/0967-3334/18/1/004" pmid="9046537" text="b35"}}
-- {{cite key="b51" doi="10.1016/j.mimet.2008.03.002" pmid="18417231" text="b51"}}
-- {{cite key="b72" doi="10.1364/OE.20.023442" pmid="23188308" text="b72"}}
-- {{cite key="b2" doi="10.1007/s00441-012-1329-4" pmid="22350846" text="b2"}}
-- {{cite key="b36" doi="10.1016/j.neuroimage.2008.01.027" pmid="18325790" text="b36"}}
-- {{cite key="b1" doi="10.3174/ajnr.A1223" pmid="18687750" text="b1"}}
-- {{cite key="b66" doi="10.1007/s00234-010-0715-4" pmid="20480153" text="b66"}}
-- {{cite key="b54" doi="10.1016/j.nic.2012.02.012" pmid="22548938" text="b54"}}
-- {{cite key="b40" pmid="23584216" text="b40"}}
-- {{cite key="b73" doi="10.3389/fnmol.2012.00045" pmid="22518100" text="b73"}}
-- {{cite key="b33" doi="10.1038/nrn1669" pmid="15861182" text="b33"}}
-- {{cite key="b57" doi="10.1146/annurev.neuro.31.060407.125649" pmid="18558859" text="b57"}}
-- {{cite key="b74" doi="10.3389/fnmol.2012.00071" pmid="22685427" text="b74"}}
-- {{cite key="b4" doi="10.1016/j.febslet.2014.02.010" pmid="24560787" text="b4"}}
-- {{cite key="b71" doi="10.1002/cne.21727" pmid="18425804" text="b71"}}
-- {{cite key="b25" doi="10.1073/pnas.1216958110" pmid="23401510" text="b25"}}
-- {{cite key="b20" doi="10.1016/j.pneurobio.2012.07.001" pmid="22789698" text="b20"}}
-- {{cite key="b12" pmid="8651283" text="b12"}}
-- {{cite key="b50" doi="10.1001/jamaneurol.2013.574" pmid="23090334" text="b50"}}
-- {{cite key="b10" doi="10.1186/1756-6606-7-2" pmid="24405574" text="b10"}}
-- {{cite key="b47" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" text="b47"}}
-- {{cite key="b15" doi="10.1242/dmm.010835" pmid="23471912" text="b15"}}
-- {{cite key="b14" doi="10.31887/DCNS.2012.14.4/gbuzsaki" pmid="23393413" text="b14"}}
-- {{cite key="b37" doi="10.1007/s00422-013-0555-5" pmid="23559034" text="b37"}}
-- {{cite key="b30" doi="10.1242/dev.087668" pmid="23757410" text="b30"}}
-- {{cite key="b28" doi="10.1371/journal.pcbi.1001049" pmid="21253556" text="b28"}}
-- {{cite key="b29" doi="10.3389/fninf.2011.00012" pmid="21863139" text="b29"}}
-- {{cite key="b6" doi="10.1093/cercor/bhi018" pmid="15635060" text="b6"}}
-- {{cite key="b62" doi="10.1038/srep02541" pmid="23985926" text="b62"}}
-- {{cite key="b5" doi="10.1073/pnas.0804650106" pmid="19666520" text="b5"}}
-- {{cite key="b17" doi="10.1001/archpsyc.58.6.545" pmid="11386983" text="b17"}}
-- {{cite key="b48" doi="10.1111/j.1460-9568.2007.05763.x" pmid="17897392" text="b48"}}
-- {{cite key="b32" pmid="13366861" text="b32"}}
-- {{cite key="b11" doi="10.1038/202262a0" pmid="14167782" text="b11"}}
-- {{cite key="b58" doi="10.1016/s0959-4388(02)00322-7" pmid="12049929" text="b58"}}
-- {{cite key="b59" doi="10.1001/archpsyc.1995.03950220015005" pmid="7575100" text="b59"}}
-- {{cite key="b56" doi="10.1001/archpsyc.55.3.215" pmid="9510215" text="b56"}}
-- {{cite key="b34" text="Hebb et al., 1949"}}
-- {{cite key="b501" text="b501"}}
+- {{cite key="b1" doi="10.3174/ajnr.A1223" pmid="18687750" text="b1"}}  (2009). Abdel Razek AA, Kandell AY, Elsorogy LG, Elmongy A. Basett AA. Disorders of cortical formation: MR imaging features. AJNR Am. J. Neuroradiol. 2009;30:4–11. doi: 10.3174/ajnr.A1223.
+- {{cite key="b2" doi="10.1007/s00441-012-1329-4" pmid="22350846" text="b2"}}  (2013). Adams DS. Levin M. Endogenous voltage gradients as mediators of cell-cell communication: strategies for investigating bioelectrical signals during pattern formation. Cell Tissue Res. 2013;352:95–122. doi: 10.1007/s00441-012-1329-4.
+- {{cite key="b3" doi="10.1007/s00429-013-0627-2" pmid="24026287" text="b3"}}  (2013). Anstotz M, Cosgrove KE, Hack I, Mugnaini E, Maccaferri G. Lubke JH. Morphology, input-output relations and synaptic connectivity of Cajal-Retzius cells in layer 1 of the developing neocortex of CXCR4-EGFP mice. Brain Struct. Funct. 2013 doi
+- {{cite key="b4" doi="10.1016/j.febslet.2014.02.010" pmid="24560787" text="b4"}}  (2014). Baker MW. Macagno ER. Control of neuronal morphology and connectivity: emerging developmental roles for gap junctional proteins. FEBS Lett. 2014;588:1470–1479. doi: 10.1016/j.febslet.2014.02.010.
+- {{cite key="b5" doi="10.1073/pnas.0804650106" pmid="19666520" text="b5"}}  (2009). Bandeira F, Lent R. Herculano-Houzel S. Changing numbers of neuronal and non-neuronal cells underlie postnatal brain growth in the rat. Proc. Natl Acad. Sci. USA. 2009;106:14108–14113. doi: 10.1073/pnas.0804650106.
+- {{cite key="b6" doi="10.1093/cercor/bhi018" pmid="15635060" text="b6"}}  (2005). Barbas H, Medalla M, Alade O, Suski J, Zikopoulos B. Lera P. Relationship of prefrontal connections to inhibitory systems in superior temporal areas in the rhesus monkey. Cereb. Cortex. 2005;15:1356–1370. doi: 10.1093/cercor/bhi018.
+- {{cite key="b7" doi="10.1242/dev.086900" pmid="23250205" text="b7"}}  (2013). Beane WS, Morokuma J, Lemire JM. Levin M. Bioelectric signaling regulates head and organ size during planarian regeneration. Development. 2013;140:313–322. doi: 10.1242/dev.086900.
+- {{cite key="b8" doi="10.3389/fnhum.2013.00624" pmid="24098281" text="b8"}}  (2013). Bernhardt BC, Hong S, Bernasconi A. Bernasconi N. Imaging structural and functional brain networks in temporal lobe epilepsy. Front. Hum. Neurosci. 2013;7:624. doi: 10.3389/fnhum.2013.00624.
+- {{cite key="b9" doi="10.1242/dmm.005561" pmid="20959630" text="b9"}}  (2011). Blackiston D, Adams DS, Lemire JM, Lobikin M. Levin M. Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway. Dis. Model Mech. 2011;4:67–85. doi: 10.1242/
+- {{cite key="b10" doi="10.1186/1756-6606-7-2" pmid="24405574" text="b10"}}  (2014). Bode A. Lynch JW. The impact of human hyperekplexia mutations on glycine receptor structure and function. Mol. Brain. 2014;7:2. doi: 10.1186/1756-6606-7-2.
+- {{cite key="b11" doi="10.1038/202262a0" pmid="14167782" text="b11"}}  (1964). Brizzee KR. Effects of single and fractionated doses of total body X-irradiation in utero on growth of the brain and its parts. Nature. 1964;202:262–264. doi: 10.1038/202262a0.
+- {{cite key="b12" pmid="8651283" text="b12"}}  (1996). Brune W, Weber RG, Saul B, von Knebel Doeberitz M, Grond-Ginsbach C, Kellerman K, et al. A GLRA1 null mutation in recessive hyperekplexia challenges the functional role of glycine receptors. Am. J. Hum. Genet. 1996;58:989–997.
+- {{cite key="b13" doi="10.1016/j.neuron.2010.09.023" pmid="21040841" text="b13"}}  (2010). Buzsaki G. Neural syntax: cell assemblies, synapsembles, and readers. Neuron. 2010;68:362–385. doi: 10.1016/j.neuron.2010.09.023.
+- {{cite key="b14" doi="10.31887/DCNS.2012.14.4/gbuzsaki" pmid="23393413" text="b14"}}  (2012). Buzsaki G. Watson BO. Brain rhythms and neural syntax: implications for efficient coding of cognitive content and neuropsychiatric disease. Dialogues Clin. Neurosci. 2012;14:345–367. doi: 10.31887/DCNS.2012.14.4/gbuzsaki.
+- {{cite key="b15" doi="10.1242/dmm.010835" pmid="23471912" text="b15"}}  (2013). Chernet BT. Levin M. Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model. Dis. Model Mech. 2013;6:595–607. doi: 10.1242/dmm.010835.
+- {{cite key="b16" doi="10.1016/j.jneumeth.2013.08.002" pmid="23954264" text="b16"}}  (2013). Comin CH. da Fontoura Costa L. Shape, connectedness and dynamics in neuronal networks. J. Neurosci. Methods. 2013;220(2):100–15. doi: 10.1016/j.jneumeth.2013.08.002.
+- {{cite key="b17" doi="10.1001/archpsyc.58.6.545" pmid="11386983" text="b17"}}  (2001). Cotter D, Mackay D, Landau S, Kerwin R. Everall I. Reduced glial cell density and neuronal size in the anterior cingulate cortex in major depressive disorder. Arch. Gen. Psychiatry. 2001;58:545–553. doi: 10.1001/archpsyc.58.6.545.
+- {{cite key="b18" doi="10.1016/j.neuroimage.2004.12.036" pmid="15808979" text="b18"}}  (2005). Csernansky JG, Wang L, Swank J, Miller JP, Gado M, McKeel D, et al. Preclinical detection of Alzheimer's disease: hippocampal shape and volume predict dementia onset in the elderly. Neuroimage. 2005;25:783–792. doi: 10.1016/j.neuroimage.200
+- {{cite key="b19" doi="10.3174/ajnr.A3753" pmid="24113470" text="b19"}}  (2014). d'Ambrosio A, Gallo A, Trojsi F, Corbo D, Esposito F, Cirillo M, et al. Frontotemporal cortical thinning in amyotrophic lateral sclerosis. AJNR Am. J. Neuroradiol. 2014;35(2):304–10. doi: 10.3174/ajnr.A3753.
+- {{cite key="b20" doi="10.1016/j.pneurobio.2012.07.001" pmid="22789698" text="b20"}}  (2012). D'Amelio M. Rossini PM. Brain excitability and connectivity of neuronal assemblies in Alzheimer's disease: from animal models to human findings. Prog. Neurobiol. 2012;99:42–60. doi: 10.1016/j.pneurobio.2012.07.001.
+- {{cite key="b21" doi="10.1001/archpsyc.62.11.1218" pmid="16275809" text="b21"}}  (2005). Davatzikos C, Shen D, Gur RC, Wu X, Liu D, Fan Y, et al. Whole-brain morphometric study of schizophrenia revealing a spatially complex set of focal abnormalities. Arch. Gen. Psychiatry. 2005;62:1218–1227. doi: 10.1001/archpsyc.62.11.1218.
+- {{cite key="b22" doi="10.1016/s0896-6273(04)00266-1" pmid="15157417" text="b22"}}  (2004). Deisseroth K, Singla S, Toda H, Monje M, Palmer TD. Malenka RC. Excitation-neurogenesis coupling in adult neural stem/progenitor cells. Neuron. 2004;42:535–552. doi: 10.1016/s0896-6273(04)00266-1.
+- {{cite key="b23" doi="10.1074/jbc.R112.408229" pmid="23038260" text="b23"}}  (2012). Dutertre S, Becker CM. Betz H. Inhibitory glycine receptors: an update. J. Biol. Chem. 2012;287:40216–40223. doi: 10.1074/jbc.R112.408229.
+- {{cite key="b24" doi="10.1111/j.1469-7793.1999.00121.x" pmid="10517806" text="b24"}}  (1999). Ehrlich I, Lohrke S. Friauf E. Shift from depolarizing to hyperpolarizing glycine action in rat auditory neurones is due to age-dependent Cl- regulation. J. Physiol. 1999;520(Pt 1):121–137. doi: 10.1111/j.1469-7793.1999.00121.x.
+- {{cite key="b25" doi="10.1073/pnas.1216958110" pmid="23401510" text="b25"}}  (2013). Feldt Muldoon S, Soltesz I. Cossart R. Spatially clustered neuronal assemblies comprise the microstructure of synchrony in chronically epileptic networks. Proc. Natl Acad. Sci. USA. 2013;110:3567–3572. doi: 10.1073/pnas.1216958110.
+- {{cite key="b26" doi="10.1503/jpn.110074" pmid="22452963" text="b26"}}  (2012). Fontenelle LF, Harrison BJ, Pujol J, Davey CG, Fornito A, Bora E, et al. Brain functional connectivity during induced sadness in patients with obsessive-compulsive disorder. J. Psychiatry Neurosci. 2012;37:231–240. doi: 10.1503/jpn.110074.
+- {{cite key="b27" doi="10.1002/cne.23264" pmid="23172137" text="b27"}}  (2013). Foxworthy WA, Clemo HR. Meredith MA. Laminar and connectional organization of a multisensory cortex. J. Comp. Neurol. 2013;521:1867–1890. doi: 10.1002/cne.23264.
+- {{cite key="b28" doi="10.1371/journal.pcbi.1001049" pmid="21253556" text="b28"}}  (2011). French L. Pavlidis P. Relationships between gene expression and brain wiring in the adult rodent brain. PLoS Comput. Biol. 2011;7:e1001049. doi: 10.1371/journal.pcbi.1001049.
+- {{cite key="b29" doi="10.3389/fninf.2011.00012" pmid="21863139" text="b29"}}  (2011). French L, Tan PP. Pavlidis P. Large-scale analysis of gene expression and connectivity in the rodent brain: insights through data integration. Front. Neuroinform. 2011;5:12. doi: 10.3389/fninf.2011.00012.
+- {{cite key="b30" doi="10.1242/dev.087668" pmid="23757410" text="b30"}}  (2013). Gao P, Sultan KT, Zhang XJ. Shi SH. Lineage-dependent circuit assembly in the neocortex. Development. 2013;140:2645–2655. doi: 10.1242/dev.087668.
+- {{cite key="b31" doi="10.1016/j.pscychresns.2011.10.008" pmid="22809740" text="b31"}}  (2012). Gimenez M, Pujol J, Ortiz H, Soriano-Mas C, Lopez-Sola M, Farre M, et al. Altered brain functional connectivity in relation to perception of scrutiny in social anxiety disorder. Psychiatry Res. 2012;202:214–223. doi: 10.1016/j.pscychresns.2
+- {{cite key="b32" pmid="13366861" text="b32"}}  (1956). Haddara M. A quantitative study of the postnatal changes in the packing density of the neurons in the visual cortex of the mouse. J. Anat. 1956;90:494–501.
+- {{cite key="b33" doi="10.1038/nrn1669" pmid="15861182" text="b33"}}  (2005). Harris KD. Neural signatures of cell assembly organization. Nat. Rev. Neurosci. 2005;6:399–407. doi: 10.1038/nrn1669.
+- {{cite key="b34" text="Hebb et al., 1949"}} Hebb DO. New York Wiley. 1949. pp. 60–78. editor. Hebb DOs. The Organization of Behavior (1949). Hebb DO. New York Wiley. 1949. pp. 60–78. editor. Hebb DOs. The Organization of Behavior, Introduction and Chapter 4, “The first stage of perception: growth of the assembly,” pp. xi–xix.
+- {{cite key="b35" doi="10.1088/0967-3334/18/1/004" pmid="9046537" text="b35"}}  (1997). Hoper J. Spectrophotometric in vivo determination of local mitochondrial metabolism by use of a tetrazolium salt. Physiol. Meas. 1997;18:61–66. doi: 10.1088/0967-3334/18/1/004.
+- {{cite key="b36" doi="10.1016/j.neuroimage.2008.01.027" pmid="18325790" text="b36"}}  (2008). Hutton C, De Vita E, Ashburner J, Deichmann R. Turner R. Voxel-based cortical thickness measurements in MRI. Neuroimage. 2008;40:1701–1710. doi: 10.1016/j.neuroimage.2008.01.027.
+- {{cite key="b37" doi="10.1007/s00422-013-0555-5" pmid="23559034" text="b37"}}  (2013). Huyck CR. Passmore PJ. A review of cell assemblies. Biol. Cybern. 2013;107:263–288. doi: 10.1007/s00422-013-0555-5.
+- {{cite key="b38" doi="10.1016/j.schres.2012.03.015" pmid="22542243" text="b38"}}  (2012). Karnik-Henry MS, Wang L, Barch DM, Harms MP, Campanella C. Csernansky JG. Medial temporal lobe structure and cognition in individuals with schizophrenia and in their non-psychotic siblings. Schizophr. Res. 2012;138:128–135. doi: 10.1016/j.s
+- {{cite key="b39" doi="10.1126/science.274.5290.1133" pmid="8895456" text="b39"}}  (1996). Katz LC. Shatz CJ. Synaptic activity and the construction of cortical circuits. Science. 1996;274:1133–1138. doi: 10.1126/science.274.5290.1133.
+- {{cite key="b40" pmid="23584216" text="b40"}}  (2013). Kuhnt D, Bauer MH, Ganslandt O. Nimsky C. Functional imaging: where do we go from here? J. Neurosurg. Sci. 2013;57:1–11.
+- {{cite key="b41" doi="10.1089/scd.2010.0484" pmid="21126173" text="b41"}}  (2011). Lange C, Prenninger S, Knuckles P, Taylor V, Levin M. Calegari F. The H(+) vacuolar ATPase maintains neural stem cells in the developing mouse cortex. Stem Cells Dev. 2011;20:843–850. doi: 10.1089/scd.2010.0484.
+- {{cite key="b42" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" text="b42"}}  (2007). Levin M. Large-scale biophysics: ion flows and regeneration. Trends Cell Biol. 2007;17:261–270. doi: 10.1016/j.tcb.2007.04.007.
+- {{cite key="b43" doi="10.1002/bies.201100136" pmid="22237730" text="b43"}}  (2012). Levin M. Molecular bioelectricity in developmental biology: new tools and recent discoveries: control of cell behavior and pattern formation by transmembrane potential gradients. BioEssays. 2012;34:205–217. doi: 10.1002/bies.201100136.
+- {{cite key="b44" doi="10.1002/wsbm.1236" pmid="23897652" text="b44"}}  (2013). Levin M. Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities. Wiley Interdiscip. Rev. Syst. Biol. Med. 2013;5:657–676. doi: 10.1002/wsbm.1236.
+- {{cite key="b45" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" text="b45"}}  (2012). Levin M. Stevenson CG. Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering. Annu. Rev. Biomed. Eng. 2012;14:295–323. doi: 10.1146/annurev-bioeng-071811-150114.
+- {{cite key="b46" doi="10.1016/s0092-8674(02)00939-x" pmid="12372302" text="b46"}}  (2002). Levin M, Thorlin T, Robinson KR, Nogi T. Mercola M. Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell. 2002;111:77–89. doi: 10.1016/s0092-8674(02)00939-x.
+- {{cite key="b47" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" text="b47"}}  (2012). Lobikin M, Chernet B, Lobo D. Levin M. Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo. Phys. Biol. 2012;9:65002. doi: 10.1088/1478-3975/9/6/065002.
+- {{cite key="b48" doi="10.1111/j.1460-9568.2007.05763.x" pmid="17897392" text="b48"}}  (2007). Lyck L, Kroigard T. Finsen B. Unbiased cell quantification reveals a continued increase in the number of neocortical neurones during early post-natal development in mice. Eur. J. Neurosci. 2007;26:1749–1764. doi: 10.1111/j.1460-9568.2007.05
+- {{cite key="b49" doi="10.1074/jbc.M111.262634" pmid="22033924" text="b49"}}  (2011). Lynagh T, Webb TI, Dixon CL, Cromer BA. Lynch JW. Molecular determinants of ivermectin sensitivity at the glycine receptor chloride channel. J. Biol. Chem. 2011;286:43913–43924. doi: 10.1074/jbc.M111.262634.
+- {{cite key="b50" doi="10.1001/jamaneurol.2013.574" pmid="23090334" text="b50"}}  (2013). McKeon A, Martinez-Hernandez E, Lancaster E, Matsumoto JY, Harvey RJ, McEvoy KM, et al. Glycine receptor autoimmune spectrum with stiff-man syndrome phenotype. JAMA Neurol. 2013;70:44–50. doi: 10.1001/jamaneurol.2013.574.
+- {{cite key="b51" doi="10.1016/j.mimet.2008.03.002" pmid="18417231" text="b51"}}  (2008). Ngamwongsatit P, Banada PP, Panbangred W. Bhunia AK. WST-1-based cell cytotoxicity assay as a substitute for MTT-based assay for rapid detection of toxigenic Bacillus species using CHO cell line. J. Microbiol. Methods. 2008;73:211–215. doi:
+- {{cite key="b501" text="b501"}}  (2014). Özkucur N, He J, Levin M, Kaplan DL. 2014. Reprogramming of cortical neurons by Vmem and differentiation of stemness from tumorigenic. (in review)
+- {{cite key="b52" doi="10.1016/j.cortex.2012.02.011" pmid="22482692" text="b52"}}  (2013). Palacios EM, Sala-Llonch R, Junque C, Fernandez-Espejo D, Roig T, Tormos JM, et al. Long-term declarative memory deficits in diffuse TBI: correlations with cortical thickness, white matter integrity and hippocampal volume. Cortex. 2013;49:6
+- {{cite key="b53" doi="10.1203/00006450-199904010-00001" pmid="10203134" text="b53"}}  (1999). Penn AA. Shatz CJ. Brain waves and brain wiring: the role of endogenous and sensory-driven neural activity in development. Pediatr. Res. 1999;45:447–458. doi: 10.1203/00006450-199904010-00001.
+- {{cite key="b54" doi="10.1016/j.nic.2012.02.012" pmid="22548938" text="b54"}}  (2012). Prabhakaran V, Nair VA, Austin BP, La C, Gallagher TA, Wu Y, et al. Current status and future perspectives of magnetic resonance high-field imaging: a summary. Neuroimaging Clin. N. Am. 2012;22:373–397. doi: 10.1016/j.nic.2012.02.012. xii.
+- {{cite key="b55" doi="10.1002/hbm.21094" pmid="20607751" text="b55"}}  (2011). Pujol J, Soriano-Mas C, Gispert JD, Bossa M, Reig S, Ortiz H, et al. Variations in the shape of the frontobasal brain region in obsessive-compulsive disorder. Hum. Brain Mapp. 2011;32:1100–1108. doi: 10.1002/hbm.21094.
+- {{cite key="b56" doi="10.1001/archpsyc.55.3.215" pmid="9510215" text="b56"}}  (1998). Rajkowska G, Selemon LD. Goldman-Rakic PS. Neuronal and glial somal size in the prefrontal cortex: a postmortem morphometric study of schizophrenia and Huntington disease. Arch. Gen. Psychiatry. 1998;55:215–224. doi: 10.1001/archpsyc.55.3.2
+- {{cite key="b57" doi="10.1146/annurev.neuro.31.060407.125649" pmid="18558859" text="b57"}}  (2008). Salinas PC. Zou Y. Wnt signaling in neural circuit assembly. Annu. Rev. Neurosci. 2008;31:339–358. doi: 10.1146/annurev.neuro.31.060407.125649.
+- {{cite key="b58" doi="10.1016/s0959-4388(02)00322-7" pmid="12049929" text="b58"}}  (2002). Sauvageot CM. Stiles CD. Molecular mechanisms controlling cortical gliogenesis. Curr. Opin. Neurobiol. 2002;12:244–249. doi: 10.1016/s0959-4388(02)00322-7.
+- {{cite key="b59" doi="10.1001/archpsyc.1995.03950220015005" pmid="7575100" text="b59"}}  (1995). Selemon LD, Rajkowska G. Goldman-Rakic PS. Abnormally high neuronal density in the schizophrenic cortex. A morphometric analysis of prefrontal area 9 and occipital area 17. Arch. Gen. Psychiatry. 1995;52:805–818. doi: 10.1001/archpsyc.1995.
+- {{cite key="b60" doi="10.1182/blood-2010-01-262675" pmid="20644115" text="b60"}}  (2010). Sharmeen S, Skrtic M, Sukhai MA, Hurren R, Gronda M, Wang X, et al. The antiparasitic agent ivermectin induces chloride-dependent membrane hyperpolarization and cell death in leukemia cells. Blood. 2010;116:3593–3603. doi: 10.1182/blood-201
+- {{cite key="b61" doi="10.1038/nrn3469" pmid="23511908" text="b61"}}  (2013). Shepherd GM. Corticostriatal connectivity and its role in disease. Nat. Rev. Neurosci. 2013;14:278–291. doi: 10.1038/nrn3469.
+- {{cite key="b62" doi="10.1038/srep02541" pmid="23985926" text="b62"}}  (2013). Shimono M. Non-uniformity of cell density and networks in the monkey brain. Sci. Rep. 2013;3:2541. doi: 10.1038/srep02541.
+- {{cite key="b63" doi="10.1046/j.1528-1157.2002.26901.x" pmid="11906505" text="b63"}}  (2002). Spencer SS. Neural networks in human epilepsy: evidence of and implications for treatment. Epilepsia. 2002;43:219–227. doi: 10.1046/j.1528-1157.2002.26901.x.
+- {{cite key="b64" doi="10.1371/journal.pone.0041873" pmid="22848644" text="b64"}}  (2012). Sudmeyer M, Pieperhoff P, Ferrea S, Krause H, Groiss SJ, Elben S, et al. Longitudinal deformation-based morphometry reveals spatio-temporal dynamics of brain volume changes in patients with corticobasal syndrome. PLoS ONE. 2012;7:e41873. do
+- {{cite key="b65" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="b65"}}  (2009). Sundelacruz S, Levin M. Kaplan DL. Role of membrane potential in the regulation of cell proliferation and differentiation. Stem Cell Rev. 2009;5:231–246. doi: 10.1007/s12015-009-9080-2.
+- {{cite key="b66" doi="10.1007/s00234-010-0715-4" pmid="20480153" text="b66"}}  (2010). Takao H, Abe O. Ohtomo K. Computational analysis of cerebral cortex. Neuroradiology. 2010;52:691–698. doi: 10.1007/s00234-010-0715-4.
+- {{cite key="b67" doi="10.1007/s11682-013-9257-9" pmid="24100952" text="b67"}}  (2014). Tate DF, York GE, Reid MW, Cooper DB, Jones L, Robin DA, et al. Preliminary findings of cortical thickness abnormalities in blast injured service members and their relationship to clinical findings. Brain Imaging Behav. 2014;8(1):102–9. doi
+- {{cite key="b68" doi="10.1016/j.pscychresns.2012.06.002" pmid="23168382" text="b68"}}  (2013). Thomann PA, Wustenberg T, Nolte HM, Menzel PB, Wolf RC, Essig M, et al. Hippocampal and entorhinal cortex volume decline in cognitively intact elderly. Psychiatry Res. 2013;211:31–36. doi: 10.1016/j.pscychresns.2012.06.002.
+- {{cite key="b69" doi="10.4161/cib.22595" pmid="23802040" text="b69"}}  (2013). Tseng A. Levin M. Cracking the bioelectric code: probing endogenous ionic controls of pattern formation. Commun. Integr. Biol. 2013;6:1–8. doi: 10.4161/cib.22595.
+- {{cite key="b71" doi="10.1002/cne.21727" pmid="18425804" text="b71"}}  (2008). Xu HP. Tian N. Glycine receptor-mediated synaptic transmission regulates the maturation of ganglion cell synaptic connectivity. J. Comp. Neurol. 2008;509:53–71. doi: 10.1002/cne.21727.
+- {{cite key="b72" doi="10.1364/OE.20.023442" pmid="23188308" text="b72"}}  (2012). Xylas J, Quinn KP, Hunter M. Georgakoudi I. Improved Fourier-based characterization of intracellular fractal features. Opt. Express. 2012;20:23442–23455. doi: 10.1364/OE.20.023442.
+- {{cite key="b73" doi="10.3389/fnmol.2012.00045" pmid="22518100" text="b73"}}  (2012). Yagi T. Molecular codes for neuronal individuality and cell assembly in the brain. Front. Mol. Neurosci. 2012;5:45. doi: 10.3389/fnmol.2012.00045.
+- {{cite key="b74" doi="10.3389/fnmol.2012.00071" pmid="22685427" text="b74"}}  (2012). Yoshida Y. Semaphorin signaling in vertebrate neural circuit assembly. Front. Mol. Neurosci. 2012;5:71. doi: 10.3389/fnmol.2012.00071.
+- {{cite key="b75" doi="10.1523/JNEUROSCI.2864-12.2012" pmid="23015452" text="b75"}}  (2012). Young SZ, Taylor MM, Wu S, Ikeda-Matsuo Y, Kubera C. Bordey A. NKCC1 knockdown decreases neuron production through GABA(A)-regulated neural progenitor proliferation and delays dendrite development. J. Neurosci. 2012;32:13630–13638. doi: 10.
+- {{cite key="b76" doi="10.1093/brain/aws335" pmid="23388407" text="b76"}}  (2013). Zierhut KC, Grassmann R, Kaufmann J, Steiner J, Bogerts B. Schiltz K. Hippocampal CA1 deformity is related to symptom severity and antipsychotic dosage in schizophrenia. Brain. 2013;136:804–814. doi: 10.1093/brain/aws335.
+- {{cite key="b77" doi="10.3389/fnhum.2013.00609" pmid="24098278" text="b77"}}  (2013). Zikopoulos B. Barbas H. Altered neural connectivity in excitatory and inhibitory cortical circuits in autism. Front. Hum. Neurosci. 2013;7:609. doi: 10.3389/fnhum.2013.00609.

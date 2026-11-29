@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2018VallverduSlimeMouldTheFundamentalMechanis
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Slime mould: the fundamental mechanisms of biological cognition
 
 ## Abstract
@@ -174,7 +173,6 @@ To find the minimum processes of cognition in cognitive biology we must take int
 firsthead
 tail
 
-|r| continued on next page lasttail
 head
 
 |r| continued from previous page lasttail
@@ -185,47 +183,33 @@ m2.1754599in|m1.9740598inm1.8163599in|
 m3.8691597in|** P. polycephalum** Behaviour
  |m2.1754599in|*Continuity &
 m3.8691597in|Tubulin isotypes relationship between P. polycephalum and different mammals, including humans {{cite key="clayton1980comparison" text="clayton1980comparison"}}
- |m2.1754599in| &
 m3.8691597in|Intracellular communication: reaction-diffusion model {{cite key="yamada2007dispersion" text="yamada2007dispersion"}}
- |m2.1754599in| &
 m3.8691597in|Decision making and ``scatter'' or
 state of indecision between different attractors for foraging {{cite key="takagi2007indecisive" text="takagi2007indecisive"}}
  |m2.1754599in|*Control &
 m3.8691597in|Unit microtubules for migrating towards the conductive cores plasmodium area {{cite key="ueda2000microtubule" text="ueda2000microtubule"}}
- |m2.1754599in| &
 m3.8691597in|Decision making and ``scattor'' or
 state of indecision between different attractors for foraging {{cite key="takagi2007indecisive" text="takagi2007indecisive"}}
- |m2.1754599in| &
 m3.8691597in|Anticipation and memory periodic pulses {{cite key="saigusa2008amoebae" text="saigusa2008amoebae"}}
- |m2.1754599in| &
 m3.8691597in|Distribution of nutrients {{cite key="dussutour2010amoeboid" text="dussutour2010amoeboid"}}
- |m2.1754599in| &
 m3.8691597in|Using his trail for spatial memory {{cite key="reid2012slime" text="reid2012slime"}}
- |m2.1754599in| &
 m3.8691597in|A stimulus triggers the release of a signaling molecule, generating a feedback loop {{cite key="alim2013random" text="alim2013random"}}.
  |m2.1754599in|*Interaction &
 m3.8691597in|Chemotaxis {{cite key="durham1976control" text="durham1976control"}}{{cite key="keller1970initiation" text="keller1970initiation"}}{{cite key="keller1971model" text="keller1971model"}}
- |m2.1754599in| &
 m3.8691597in|Microtubule associated with chemotaxis {{cite key="ueda1994microtubules" text="ueda1994microtubules"}}{{cite key="ueda2005intelligent" text="ueda2005intelligent"}}
- |m2.1754599in| &
 m3.8691597in|Irrationality making food choices {{cite key="latty2011irrational" text="latty2011irrational"}}
 
- |m2.1754599in| &
 m3.8691597in|To leave chemicals in the environment, which are attractive to congeners to find food. Communication-based to cooperation and sociality {{cite key="vogel2015phenotypic" text="vogel2015phenotypic"}}.
- |m2.1754599in| &
 m3.8691597in|Fusion microplasmodia to form macroplasmodia in a percolation transition {{cite key="fessel2012physarum" text="fessel2012physarum"}}.
 
  |m2.1754599in|Normativity &
 m3.8691597in|Rules for biologically inspired design adaptive networks
 {{cite key="tero2010rules" text="tero2010rules"}}
- |m2.1754599in| &
 m3.8691597in|Comparative evaluation standards for decision making food
 {{cite key="latty2011irrational" text="latty2011irrational"}}
- |m2.1754599in| &
 m3.8691597in|Precise speed decision making {{cite key="latty2011structure" text="latty2011structure"}}
  |m2.1754599in|*Memory &
 m3.8691597in|Anticipation and memory periodic pulses {{cite key="saigusa2008amoebae" text="saigusa2008amoebae"}}
- |m2.1754599in| &
 m3.8691597in|Using his trail for spatial memory {{cite key="reid2012slime" text="reid2012slime"}}
  |l|Selectivity &
 m3.8691597in|Decision making and ``scatter'' or
@@ -276,7 +260,6 @@ firsthead
 
 tail
 
-|r| continued on next page lasttail
 head
 
 |r| continued from previous page m2.1587598in|m3.7761598in|
@@ -284,38 +267,28 @@ head
 |m6.0136595in| **Minimum Cognitive Principles** |m2.1587598in|**M "u**ller, di Primio and Lengeler (2001) &
 ** P. polycephalum** Behaviour |m2.1587598in|2.1587598inModifiable stimulus-response pathways [base of all behaviours] &
 Minimum travel toward food {{cite key="nakagaki2000intelligence" text="nakagaki2000intelligence"}}
- |m2.1587598in| &
 Retroactivity negative {{cite key="nakagaki2000intelligence" text="nakagaki2000intelligence"}}
- |m2.1587598in| &
 ATP at the tip of plasmodium supervenes locomotive capacity {{cite key="takagi2007indecisive" text="takagi2007indecisive"}}
- |m2.1587598in| &
 Detection stimulus intensity differences through the Weber-Fechner Law {{cite key="mori2013cognition" text="mori2013cognition"}}
  |m2.1587598in|Selective search &
 Rules for Biologically Inspired Design adaptive networks {{cite key="tero2010rules" text="tero2010rules"}}
  |m2.1587598in|*Selective search &
 Comparative evaluation standards for decision making food {{cite key="latty2011irrational" text="latty2011irrational"}}
- |m2.1587598in| &
 Precise speed decision making {{cite key="latty2011speed" text="latty2011speed"}}
- |m2.1587598in| &
 Decision making, taking into account the variables of the key strengths of different foods {{cite key="reid2013amoeboid" text="reid2013amoeboid"}}
- |m2.1587598in| &
 Decision-making for solves the two-armed bandit {{cite key="reid2016decision" text="reid2016decision"}}
  |m2.1587598in|*Perception &
 Barriers of maze {{cite key="nakagaki2000intelligence" text="nakagaki2000intelligence"}}
- |m2.1587598in| &
 Foraging sources {{cite key="nakagaki2000intelligence" text="nakagaki2000intelligence"}}
  |m2.1587598in|*Memory &
 Anticipation and memory periodic pulses {{cite key="saigusa2008amoebae" text="saigusa2008amoebae"}}
- |m2.1587598in| &
 Using his trail for spatial memory {{cite key="reid2012slime" text="reid2012slime"}}
 
  |m2.1587598in|Expectations formation reaction [on the sudden deprivation of food] &
 Reaction-diffusion model for streaming oscillation patterns {{cite key="yamada2007dispersion" text="yamada2007dispersion"}}
- |m2.1587598in| &
 Distribution of nutrients {{cite key="dussutour2010amoeboid" text="dussutour2010amoeboid"}}
  |m2.1587598in|*Detecting the identity &
 Detection of changes in rates between separate paths to take parts {{cite key="reid2012slime" text="reid2012slime"}}
- |m2.1587598in| &
 Minimum distance {{cite key="nakagaki2000intelligence" text="nakagaki2000intelligence"}}
  |m2.1587598in|*Scrutiny [in selective search] &
 Composition of a set of networks basic topologies {{cite key="nakagaki2004obtaining" text="nakagaki2004obtaining"}} |m2.1587598in| &
@@ -326,33 +299,25 @@ Decision making and ``scatter'' or state of indecision between different attract
 Morphodynamic changes that depend on the environment for motility {{cite key="takamatsu2009environment" text="takamatsu2009environment"}}
  |m2.1587598in|*Adaptation &
 Rules for Biologically Inspired Design Adaptive Networks {{cite key="tero2010rules" text="tero2010rules"}}
- |m2.1587598in| &
 The stimulus comes from attractants or repellants (external) provides the impetus for
 morphological adaptation {{cite key="mayne2015role" text="mayne2015role"}}. Maximizing internal flows by adapting patterns of contraction to size {{cite key="alim2017mechanism" text="alim2017mechanism"}}.
  |m2.1587598in|*Habituation [creating habits] &
 Responsiveness decline and spontaneous recovery {{cite key="boisseau2016habituation" text="boisseau2016habituation"}}
- |m2.1587598in| &
 Habituation to be exposed to an innocuous repellent and transfer learning to another cell no exposed {{cite key="vogel2016direct" text="vogel2016direct"}}.
  |m2.1587598in|*Learning &
 The aversive response still occurred to another stimulus {{cite key="boisseau2016habituation" text="boisseau2016habituation"}}
- |m2.1587598in| &
 Associative learning to acquire a reversed thermotactic property, a new preference for the lower temperature {{cite key="shirakawa2011associative" text="shirakawa2011associative"}}.
  |m2.1587598in|*Cooperation &
 Production of fruiting bodies {{cite key="seifriz1931structure" text="seifriz1931structure"}}{{cite key="seifriz1936protoplasm" text="seifriz1936protoplasm"}}{{cite key="seifriz1938recent" text="seifriz1938recent"}}
- |m2.1587598in| &
 Interdependent collective irrationality of cooperative behaviour and violation of the principle of collective decision regularly supply {{cite key="latty2011speed" text="latty2011speed"}}
- |m2.1587598in| &
 To leave chemicals in the environment, which are attractive to congeners to find food. Communication-based to cooperation and sociality {{cite key="vogel2015phenotypic" text="vogel2015phenotypic"}}
- |m2.1587598in| &
 Fusion microplasmodia to form macroplasmodia in a percolation transition {{cite key="fessel2012physarum" text="fessel2012physarum"}}
  |m2.1587598in|*Flexibility [tensegrity] &
 Unit microtubules for migrating towards the conductive cores plasmodium area {{cite key="ueda2000microtubule" text="ueda2000microtubule"}}
- |m2.1587598in| &
 Ratio of electric current flow and polarization associated with the actin-myosin and microtubules that coordinate the flow (streaming) of the plasmodium and its oscillations to the ``mobiligence'' {{cite key="mayne2015toward" text="mayne2015toward"}}
  |m2.1587598in|2.1587598inBody reconfigurability [Synthesising a situation-dependent or self-destruction of effectors and sensors; to avoid hunger] &
 Plasmodium to sclerotia {{cite key="seifriz1939materialistic" text="seifriz1939materialistic"}}{{cite key="gehenio" text="gehenio"}}{{cite key="jump1954studies" text="jump1954studies"}}
 
- |m2.1587598in| &
 Reaction-diffusion parameters under sol-gel conditions the plasmalemma {{cite key="takagi2007indecisive" text="takagi2007indecisive"}}
 
  m2.1754599in &
@@ -380,7 +345,6 @@ firsthead
 lasttail
 tail
 
-|r| continued on next page lasttail
 head
 
 |r| continued from previous page m2.11566in|m3.91776in|
@@ -388,7 +352,6 @@ head
 |m6.1121597in| **Mental/Cognitive processes** |m2.11566in|**Gregory Bateson (1979)** &
 ** P. polycephalum** Behaviour |m2.11566in|2.11566inA mind is an aggregate of interacting parts or components &
 Interdependent collective irrationality of cooperative behaviour for decision making {{cite key="latty2011irrational" text="latty2011irrational"}}
- |m2.11566in| &
 Precise speeds and decision-making {{cite key="latty2011speed" text="latty2011speed"}} |m2.11566in| &
 Distribution of nutrients {{cite key="dussutour2010amoeboid" text="dussutour2010amoeboid"}} |m2.11566in| &
 Using his trail for spatial memory {{cite key="reid2012slime" text="reid2012slime"}} |m2.11566in| &
@@ -401,15 +364,11 @@ Distribution of nutrients {{cite key="dussutour2010amoeboid" text="dussutour2010
 Reaction-diffusion model for streaming oscillation patterns {{cite key="yamada2007dispersion" text="yamada2007dispersion"}}
  |m2.11566in|2.11566inIn the mental process, the effects of the difference should be seen as transformations &
 Internal communication: Reaction-diffusion model {{cite key="yamada2007dispersion" text="yamada2007dispersion"}}
- |m2.11566in| &
 Decision making and ``scattor'' or state of indecision between different attractors for foraging {{cite key="takagi2007indecisive" text="takagi2007indecisive"}}
- |m2.11566in| &
 Rules for biologically inspired design adaptive networks {{cite key="tero2010rules" text="tero2010rules"}}
  |m2.11566in|(i.e., coded versions) of events that have preceded &
 Comparative assessment standards for making food choices {{cite key="latty2011irrational" text="latty2011irrational"}}
- |m2.11566in| &
 Precise speed and decision-making {{cite key="latty2011structure" text="latty2011structure"}}
- |m2.11566in| &
 Decision-making for solves the two-armed bandit {{cite key="reid2016decision" text="reid2016decision"}}
  |m2.11566in|The description and classification of these transformation &
 Rules for biologically inspired design adaptive networks {{cite key="tero2010rules" text="tero2010rules"}}
@@ -429,7 +388,6 @@ While Bateson worked from the scientific intuition forged from the observational
 
 tail
 
-|r| continued on next page lasttail
 head
 
 |r| continued from previous page lasttail
@@ -565,7 +523,6 @@ A. Dussutour, T. Latty,
  M. Beekman, S. J. Simpson,
  Amoeboid organism solves complex nutritional
  challenges,
- Proceedings of the National Academy of Sciences
  107 (2010) 4607--4611.
 
 T. Shirakawa, Y.-P. Gunji,
@@ -783,7 +740,6 @@ M. R. Dietrich,
 
 S. Kauffman, J. J. Wille,
  The mitotic oscillator in physarum polycephalum,
- Journal of theoretical biology
  55 (1975) 47--93.
 
 R. Mayne, J. Jones,
@@ -802,7 +758,6 @@ A. Grebecki, M. Cie 'slawska,
  Cytobiologie 17
  (1978) 335--342.
 
-A. Adamatzky,
  Physarum machine: implementation of a
  kolmogorov-uspensky machine on a biological substrate,
  Parallel Processing Letters 17
@@ -812,7 +767,6 @@ G. Terzis, R. Arp,
  Information and living systems: Philosophical and scientific
  perspectives, MIT Press, 2011.
 
-A. Adamatzky,
  Routing physarum with repellents,
  The European Physical Journal E: Soft Matter and
  Biological Physics 31 (2010)
@@ -945,7 +899,6 @@ B. J. Liebeskind, D. M. Hillis,
  H. H. Zakon,
  Evolution of sodium channels predates the origin of
  nervous systems in animals,
- Proceedings of the National Academy of Sciences
  108 (2011) 9154--9159.
 
 F. Baluka, M. Levin,
@@ -990,9 +943,7 @@ L. Song, S. M. Nadkarni,
  European journal of cell biology
  85 (2006) 981--989.
 
-E. F. Keller, L. A. Segel,
  Model for chemotaxis,
- Journal of theoretical biology
  30 (1971) 225--234.
 
 D. J. Knowles, M. J. Carlile,
@@ -1001,7 +952,6 @@ D. J. Knowles, M. J. Carlile,
  Microbiology 108
  (1978) 17--25.
 
-E. F. Keller, L. A. Segel,
  Initiation of slime mold aggregation viewed as an
  instability,
  Journal of Theoretical Biology
@@ -1011,7 +961,6 @@ R. Mayne, A. Adamatzky,
  J. Jones,
  On the role of the plasmodial cytoskeleton in
  facilitating intelligent behavior in slime mold physarum polycephalum,
- Communicative & integrative biology
  8 (2015) e1059007.
 
 H. R. Maturana, Biology of cognition,
@@ -1046,7 +995,6 @@ M. L. Spetch, A. Friedman,
 F. Baluka, S. Mancuso,
  Deep evolutionary origins of neurobiology: turning
  the essence of'neural'upside-down,
- Communicative & integrative biology
  2 (2009) 60--65.
 
 P. Lyon,
@@ -1117,7 +1065,6 @@ C. R. Reid, T. Latty,
  A. Dussutour, M. Beekman,
  Slime mold uses an externalized spatial “memory”
  to navigate in complex environments,
- Proceedings of the National Academy of Sciences
  109 (2012) 17490--17494.
 
 K. Alim, G. Amselem,
@@ -1125,18 +1072,14 @@ K. Alim, G. Amselem,
  A. Pringle,
  Random network peristalsis in physarum polycephalum
  organizes fluid flows across an individual,
- Proceedings of the National Academy of Sciences
  110 (2013) 13306--13311.
 
-E. F. Keller, L. A. Segel,
  Initiation of slime mold aggregation viewed as an
  instability,
  Journal of Theoretical Biology
  26 (1970) 399--415.
 
-E. F. Keller, L. A. Segel,
  Model for chemotaxis,
- Journal of theoretical biology
  30 (1971) 225--234.
 
 M. Ueda, S. Ogihara,
@@ -1199,7 +1142,6 @@ R. Mayne, A. Adamatzky,
  J. Jones,
  On the role of the plasmodial cytoskeleton in
  facilitating intelligent behavior in slime mold physarum polycephalum,
- Communicative & integrative biology
  8 (2015) e1059007.
 
 T. Nakagaki, R. Kobayashi,
@@ -1265,14 +1207,12 @@ A. Takamatsu, E. Takaba,
  G. Takizawa,
  Environment-dependent morphology in plasmodium of
  true slime mold physarum polycephalum and a network growth model,
- Journal of theoretical biology
  256 (2009) 29--44.
 
 K. Alim, N. Andrew,
  A. Pringle, M. P. Brenner,
  Mechanism of signal propagation in physarum
  polycephalum,
- Proceedings of the National Academy of Sciences
  114 (2017) 5136--5141.
 
 R. P. Boisseau, D. Vogel,
@@ -1331,12 +1271,10 @@ S. Brier,
 J. Von Uexk "ull, Bedeutungslehre,
  Barth, 1940.
 
-A. Adamatzky,
  From reaction-diffusion to physarum computing,
  Natural Computing 8
  (2009) 431--447.
 
-A. Adamatzky,
  If bz medium did spanning trees these would be the
  same trees as physarum built,
  Physics Letters A 373
@@ -1345,20 +1283,17 @@ A. Adamatzky,
 G. A. Mashour, M. T. Alkire,
  Evolution of consciousness: Phylogeny, ontogeny, and
  emergence from general anesthesia,
- Proceedings of the National Academy of Sciences
  110 (2013) 10357--10364.
 
 A. B. Barron, C. Klein,
  What insects can tell us about the origins of
  consciousness,
- Proceedings of the National Academy of Sciences
  113 (2016) 4900--4908.
 
 F. Baluka, K. Yokawa,
  S. Mancuso, K. Baverstock,
  Understanding of anesthesia--why consciousness is
  essential for life and not based on genes,
- Communicative & integrative biology
  9 (2016) e1238118.
 
 P. Calvo, V. P. Sahi,
@@ -1392,14 +1327,12 @@ J. Gardiner,
 J. Gardiner,
  Subcellular neuronal quasicrystals: Implications for
  consciousness,
- Communicative & integrative biology
  8 (2015) e983760.
 
 P. W. Barlow,
  The natural history of consciousness, and the
  question of whether plants are conscious, in relation to the hameroff-penrose
  quantum-physical ‘orch or’theory of universal consciousness,
- Communicative & integrative biology
  8 (2015) e1041696.
 
 L. Margulis,

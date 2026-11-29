@@ -35,6 +35,12 @@ Image galleries provide a rich source of diverse information about a product whi
  </concept>
  </ccs2012>
 
+ 
+ 
+ 
+ 
+ 
+
 ## Introduction
 
 Today's web experience is becoming increasingly more visual. A product description in a typical e-commerce marketplace is usually accompanied by a related image gallery. Whether those images are uploaded by the sellers themselves, or sourced by the e-commerce platform, they tend to considerably enrich user experience and provide customers with a valuable informational resource at various stages of their decision-making process {{cite key="di2014picture" text="Di et al., 2014"}} {{cite key="ma2019understanding" text="Ma et al., 2019"}}.
@@ -118,7 +124,7 @@ The training pipeline is implemented with Tensorflow v1.12.0 {{cite key="tensorf
 
 ## Evaluation
 
-Our work is motivated by many real-world recommendation and retrieval tasks which require some form of product representation. We hypothesize that image gallery alone provides a rich source of information, and that we can use MTL to learn how to compress visual gallery into useful features for downstream tasks. As such, our main evaluation criterion is how well our gallery encoding approach can extract features useful to *new* downstream tasks. To evaluate this we look at the gains in computational and statistical efficiency in a ``hold out" task of predicting property star rating from image gallery (Section ). Section analyses relative performance of the two MTL approaches.
+Our work is motivated by many real-world recommendation and retrieval tasks which require some form of product representation. We hypothesize that image gallery alone provides a rich source of information, and that we can use MTL to learn how to compress visual gallery into useful features for downstream tasks. As such, our main evaluation criterion is how well our gallery encoding approach can extract features useful to *new* downstream tasks. To evaluate this we look at the gains in computational and statistical efficiency in a ``hold out" task of predicting property star rating from image gallery (Section ). Section analyses relative performance of the two MTL approaches. 
 
 Figure and Figure provide limited qualitative evaluation of the embeddings. The former is a visualization of two examples of embeddings-based accommodation retrieval based on a collection of ``seed" photos. The fast similarity search was performed using bucketed random projections version of the locality-sensitive hashing {{cite key="indyk1998approximate" text="Indyk et al., 1998"}}. Figure offers a 2D mapping of representations {{cite key="mcinnes2018umap" text="McInnes et al., 2018"}} learned by the gallery encoder on a random sample of accommodations.
 
@@ -147,36 +153,79 @@ The authors wish to thank Shlomi Haver, Stas Girkin and Ivana Rebic for their he
 
 ## Bibliography
 
-- {{cite key="di2014picture" text="Di et al., 2014"}}
-- {{cite key="ma2019understanding" text="Ma et al., 2019"}}
-- {{cite key="krizhevsky2012imagenet" text="krizhevsky2012imagenet"}}
-- {{cite key="szegedy2015going" text="Szegedy et al., 2015"}}
-- {{cite key="he2016deep" text="He et al., 2016"}}
-- {{cite key="imagenet_cvpr09" text="Krizhevsky et al., 2012"}}
-- {{cite key="oquab2014learning" text="Oquab et al., 2014"}}
-- {{cite key="korshunova2018bruno" text="Korshunova et al., 2018"}}
-- {{cite key="zaheer2017deep" text="Zaheer et al., 2017"}}
-- {{cite key="vinyals2015order" text="Vinyals et al., 2015"}}
-- {{cite key="lee2019set" text="Lee et al., 2019"}}
-- {{cite key="Vaswani2017AttentionIA" text="Vaswani et al., 2017"}}
-- {{cite key="devlin2018bert" text="Devlin et al., 2018"}}
-- {{cite key="caruana1997multitask" text="Caruana et al., 1997"}}
-- {{cite key="zhang2018overview" text="Zhang et al., 2018"}}
-- {{cite key="ruder2017overview" text="Ruder et al., 2017"}}
-- {{cite key="duong-etal-2015-low" doi="10.3115/v1/P15-2139" text="Duong et al., 2015"}}
-- {{cite key="standley2019tasks" text="Standley et al., 2019"}}
-- {{cite key="gong2019comparison" text="Gong et al., 2019"}}
-- {{cite key="karpathy" text="Karpathy et al."}}
-- {{cite key="kendall2018multi" text="Kendall et al., 2018"}}
-- {{cite key="weston2014memory" text="Weston et al., 2014"}}
-- {{cite key="kalra2019learning" text="Kalra et al., 2019"}}
-- {{cite key="ren2015faster" text="Ren et al., 2015"}}
-- {{cite key="teichmann2018multinet" text="Teichmann et al., 2018"}}
-- {{cite key="eigen2015predicting" text="Eigen et al., 2015"}}
-- {{cite key="kokkinos2017ubernet" text="Kokkinos et al., 2017"}}
-- {{cite key="misra2016cross" text="Misra et al., 2016"}}
-- {{cite key="simonyan2014very" text="Simonyan et al., 2014"}}
-- {{cite key="tensorflow2015-whitepaper" text="Xiaoqiang~Zheng, 2015"}}
-- {{cite key="indyk1998approximate" text="Indyk et al., 1998"}}
-- {{cite key="mcinnes2018umap" text="McInnes et al., 2018"}}
-- {{cite key="sener2018multi" text="Sener et al., 2018"}}
+- {{cite key="di2014picture" text="Di et al., 2014"}} Di, Wei and Sundaresan, Neel and Piramuthu, Robinson and Bhardwaj, Anurag (2014). Is a picture really worth a thousand words? -on the role of images in e-commerce Proceedings of the 7th ACM international conference on Web search and data mining
+- {{cite key="ma2019understanding" text="Ma et al., 2019"}} Ma, Xiao and Mezghani, Lina and Wilber, Kimberly and Hong, Hui and Piramuthu, Robinson and Naaman, Mor and Belongie, Serge (2019). Understanding Image Quality and Trust in Peer-to-Peer Marketplaces 2019 IEEE Winter Conference on Applications of Computer Vision (WACV)
+- {{cite key="krizhevsky2012imagenet" text="krizhevsky2012imagenet"}}  ().
+- {{cite key="szegedy2015going" text="Szegedy et al., 2015"}} Szegedy, Christian and Liu, Wei and Jia, Yangqing and Sermanet, Pierre and Reed, Scott and Anguelov, Dragomir and Erhan, Dumitru and Vanhoucke, Vincent and Rabinovich, Andrew (2015). Going deeper with convolutions Proceedings of the IEEE conference on computer vision and pattern recognition
+- {{cite key="he2016deep" text="He et al., 2016"}} He, Kaiming and Zhang, Xiangyu and Ren, Shaoqing and Sun, Jian (2016). Deep residual learning for image recognition Proceedings of the IEEE conference on computer vision and pattern recognition
+- {{cite key="imagenet_cvpr09" text="Krizhevsky et al., 2012"}} Krizhevsky, Alex and Sutskever, Ilya and Hinton, Geoffrey E (2012). Imagenet classification with deep convolutional neural networks Advances in neural information processing systems
+- {{cite key="oquab2014learning" text="Oquab et al., 2014"}} Oquab, Maxime and Bottou, Leon and Laptev, Ivan and Sivic, Josef (2014). Learning and transferring mid-level image representations using convolutional neural networks Proceedings of the IEEE conference on computer vision and pattern recognition
+- {{cite key="korshunova2018bruno" text="Korshunova et al., 2018"}} Korshunova, Iryna and Degrave, Jonas and Husz{\'a}r, Ferenc and Gal, Yarin and Gretton, Arthur and Dambre, Joni (2018). Bruno: A deep recurrent model for exchangeable data Advances in Neural Information Processing Systems
+- {{cite key="zaheer2017deep" text="Zaheer et al., 2017"}} Zaheer, Manzil and Kottur, Satwik and Ravanbakhsh, Siamak and Poczos, Barnabas and Salakhutdinov, Ruslan R and Smola, Alexander J (2017). Deep sets Advances in neural information processing systems
+- {{cite key="vinyals2015order" text="Vinyals et al., 2015"}} Vinyals, Oriol and Bengio, Samy and Kudlur, Manjunath (2015). Order matters: Sequence to sequence for sets arXiv preprint arXiv:1511.06391
+- {{cite key="lee2019set" text="Lee et al., 2019"}} Lee, Juho and Lee, Yoonho and Kim, Jungtaek and Kosiorek, Adam and Choi, Seungjin and Teh, Yee Whye (2019). Set Transformer: A Framework for Attention-based Permutation-Invariant Neural Networks International Conference on Machine Learning
+- {{cite key="Vaswani2017AttentionIA" text="Vaswani et al., 2017"}} Ashish Vaswani and Noam Shazeer and Niki Parmar and Jakob Uszkoreit and Llion Jones and Aidan N. Gomez and Lukasz Kaiser and Illia Polosukhin (2017). Attention is All you Need NIPS
+- {{cite key="devlin2018bert" text="Devlin et al., 2018"}} Devlin, Jacob and Chang, Ming-Wei and Lee, Kenton and Toutanova, Kristina (2018). Bert: Pre-training of deep bidirectional transformers for language understanding arXiv preprint arXiv:1810.04805
+- {{cite key="caruana1997multitask" text="Caruana et al., 1997"}} Caruana, Rich (1997). Multitask learning Machine learning
+- {{cite key="zhang2018overview" text="Zhang et al., 2018"}} Zhang, Yu and Yang, Qiang (2018). An overview of multi-task learning National Science Review
+- {{cite key="ruder2017overview" text="Ruder et al., 2017"}} Ruder, Sebastian (2017). An overview of multi-task learning in deep neural networks arXiv preprint arXiv:1706.05098
+- {{cite key="duong-etal-2015-low" doi="10.3115/v1/P15-2139" text="Duong et al., 2015"}} Duong, Long and
+ Cohn, Trevor and
+ Bird, Steven and
+ Cook, Paul (2015). Low Resource Dependency Parsing: Cross-lingual Parameter Sharing in a Neural Network Parser Proceedings of the 53rd Annual Meeting of the Association for Computational Linguistics and the 7th International Joint Conference on Natural Language Processing (Volume 2: Short Papers)
+- {{cite key="standley2019tasks" text="Standley et al., 2019"}} Standley, Trevor and Zamir, Amir R and Chen, Dawn and Guibas, Leonidas and Malik, Jitendra and Savarese, Silvio (2019). Which Tasks Should Be Learned Together in Multi-task Learning? arXiv preprint arXiv:1905.07553
+- {{cite key="gong2019comparison" text="Gong et al., 2019"}} Gong, Ting and Lee, Tyler and Stephenson, Cory and Renduchintala, Venkata and Padhy, Suchismita and Ndirango, Anthony and Keskin, Gokce and Elibol, Oguz H (2019). A Comparison of Loss Weighting Strategies for Multi task Learning in Deep Neural Networks IEEE Access
+- {{cite key="karpathy" text="Karpathy et al."}} Karpathy, Andej (). Multi-task learning in the wilderness
+- {{cite key="kendall2018multi" text="Kendall et al., 2018"}} Kendall, Alex and Gal, Yarin and Cipolla, Roberto (2018). Multi-task learning using uncertainty to weigh losses for scene geometry and semantics Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition
+- {{cite key="weston2014memory" text="Weston et al., 2014"}} Weston, Jason and Chopra, Sumit and Bordes, Antoine (2014). Memory networks arXiv preprint arXiv:1410.3916
+- {{cite key="kalra2019learning" text="Kalra et al., 2019"}} Kalra, Shivam and Adnan, Mohammed and Taylor, Graham and Tizhoosh, Hamid (2019). Learning Permutation Invariant Representations using Memory Networks arXiv preprint arXiv:1911.07984
+- {{cite key="ren2015faster" text="Ren et al., 2015"}} Ren, Shaoqing and He, Kaiming and Girshick, Ross and Sun, Jian (2015). Faster r-cnn: Towards real-time object detection with region proposal networks Advances in neural information processing systems
+- {{cite key="teichmann2018multinet" text="Teichmann et al., 2018"}} Teichmann, Marvin and Weber, Michael and Zoellner, Marius and Cipolla, Roberto and Urtasun, Raquel (2018). Multinet: Real-time joint semantic reasoning for autonomous driving 2018 IEEE Intelligent Vehicles Symposium (IV)
+- {{cite key="eigen2015predicting" text="Eigen et al., 2015"}} Eigen, David and Fergus, Rob (2015). Predicting depth, surface normals and semantic labels with a common multi-scale convolutional architecture Proceedings of the IEEE international conference on computer vision
+- {{cite key="kokkinos2017ubernet" text="Kokkinos et al., 2017"}} Kokkinos, Iasonas (2017). Ubernet: Training a universal convolutional neural network for low-, mid-, and high-level vision using diverse datasets and limited memory Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition
+- {{cite key="misra2016cross" text="Misra et al., 2016"}} Misra, Ishan and Shrivastava, Abhinav and Gupta, Abhinav and Hebert, Martial (2016). Cross-stitch networks for multi-task learning Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition
+- {{cite key="simonyan2014very" text="Simonyan et al., 2014"}} Simonyan, Karen and Zisserman, Andrew (2014). Very deep convolutional networks for large-scale image recognition arXiv preprint arXiv:1409.1556
+- {{cite key="tensorflow2015-whitepaper" text="Xiaoqiang~Zheng, 2015"}} Mart\'{\i}n~Abadi and
+ Ashish~Agarwal and
+ Paul~Barham and
+ Eugene~Brevdo and
+ Zhifeng~Chen and
+ Craig~Citro and
+ Greg~S.~Corrado and
+ Andy~Davis and
+ Jeffrey~Dean and
+ Matthieu~Devin and
+ Sanjay~Ghemawat and
+ Ian~Goodfellow and
+ Andrew~Harp and
+ Geoffrey~Irving and
+ Michael~Isard and
+ Yangqing Jia and
+ Rafal~Jozefowicz and
+ Lukasz~Kaiser and
+ Manjunath~Kudlur and
+ Josh~Levenberg and
+ Dan~Man\'{e} and
+ Rajat~Monga and
+ Sherry~Moore and
+ Derek~Murray and
+ Chris~Olah and
+ Mike~Schuster and
+ Jonathon~Shlens and
+ Benoit~Steiner and
+ Ilya~Sutskever and
+ Kunal~Talwar and
+ Paul~Tucker and
+ Vincent~Vanhoucke and
+ Vijay~Vasudevan and
+ Fernanda~Vi\'{e}gas and
+ Oriol~Vinyals and
+ Pete~Warden and
+ Martin~Wattenberg and
+ Martin~Wicke and
+ Yuan~Yu and
+ Xiaoqiang~Zheng (2015). {TensorFlow}: Large-Scale Machine Learning on Heterogeneous Systems
+- {{cite key="kingma2014method" text="{Kingma} et al., 2014"}} Diederik P. {Kingma} and Jimmy {Ba} (2014). Adam: A Method for Stochastic Optimization Proceedings of the 3rd International Conference on Learning Representations (ICLR)
+- {{cite key="indyk1998approximate" text="Indyk et al., 1998"}} Indyk, Piotr and Motwani, Rajeev (1998). Approximate nearest neighbors: towards removing the curse of dimensionality Proceedings of the thirtieth annual ACM symposium on Theory of computing
+- {{cite key="mcinnes2018umap" text="McInnes et al., 2018"}} McInnes, Leland and Healy, John and Melville, James (2018). Umap: Uniform manifold approximation and projection for dimension reduction arXiv preprint arXiv:1802.03426
+- {{cite key="sener2018multi" text="Sener et al., 2018"}} Sener, Ozan and Koltun, Vladlen (2018). Multi-task learning as multi-objective optimization Advances in Neural Information Processing Systems

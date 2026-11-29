@@ -164,7 +164,7 @@ Skeletal-element patterning: For each time point, pattern of residual (or intact
 
 Twenty-seven animals belonging, respectively, each group (Control, Sham and Prog-device; n = 9 per group) were used for RNA sequencing of blastema tissue. We performed three biological replicates (or surgery days) with three animals per condition. Twenty-four hours after treatment, animals were sacrificed and *blastema* (or proximal stump) tissue was removed and immediately frozen with liquid nitrogen. Total RNA for each sample was isolated by using TRIzol™ Reagent (Ambion, Invitrogen #15596018)– chloroform, following standard manufacturer’s protocol. Each sample was independently processed for total RNA extraction and purification. Before conducting NGS assays, RNAs from each condition and biological replicate were pooled. We analyzed 9 pooled samples in total: three biological replicates per three experimental conditions (each sample with RNA from three animals). NGS analyses were performed by The MIT BioMicro Center (Boston, MA). Samples were quality controlled on a Fragment Analyzer (Advanced Analytical) to determine DV200 scores. The mRNA from 1 µg of total RNA was isolated using Illumina human/mouse/ rat RiboZero Gold and prepared into Illumina libraries using the Kapa RNA HyperPrep kit and 10 cycles of amplification. Final libraries were pooled and quality controlled using qPCR (Roche LC480II) as well as the Fragment Analyzer and sequenced on HiSeq2000 for 40 nucleotides. Following sequencing, data processing was performed using the standard Illumina pipeline. Fastq files were generated for data processing and assembly. The accession number for the RNA-seq data reported in this paper is NCBI GEO: GSE118454.
 
-The quality of the RNA-seq sequence data was first evaluated using FastQC (http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) prior to further downstream analysis. Low quality sequences were trimmed and poor quality reads were removed using Trimmomatic ({{cite key="R5" doi="10.1093/bioinformatics/btu170" pmid="24695404" text="Bolger et al., 2014"}}). Differential gene (DE) expression analysis was conducted using The Star Aligner ({{cite key="R14" doi="10.1093/bioinformatics/bts635" pmid="23104886" text="Dobin et al., 2013"}}) to map high quality single end reads to the genome, *X. laevis* v9.2 and the gene annotation was d Fragments Per Kilobase of transcript per Million mapped reads (FPKM), were extracted for further analysis. The estimated read counts were used as input for edgeR ({{cite key="R47" doi="10.1093/bioinformatics/btp616" pmid="19910308" text="Robinson et al., 2010"}}) to perform DE analysis. A generalize linear regression model was developed to identify DE genes and the thresholds were set at FDR 0.05 and fold change of greater than 2 or less than 0.5. Three comparisons were performed (comparing Control, Sham, and Prog-Device among each other). Prior to the DE analysis, PCA was performed to identify outlier samples. No outlier samples were detected with this approach.
+The quality of the RNA-seq sequence data was first evaluated using FastQC (http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) prior to further downstream analysis. Low quality sequences were trimmed and poor quality reads were removed using Trimmomatic ({{cite key="R5" doi="10.1093/bioinformatics/btu170" pmid="24695404" text="Bolger et al., 2014"}}). Differential gene (DE) expression analysis was conducted using The Star Aligner ({{cite key="R14" doi="10.1093/bioinformatics/bts635" pmid="23104886" text="Dobin et al., 2013"}}) to map high quality single end reads to the genome, *X. laevis* v9.2 and the gene annotation was downloaded from Xenbase (http://www.xenbase.org/entry/). Gene expression was obtained using RSEM ({{cite key="R33" doi="10.1186/1471-2105-12-323" pmid="21816040" text="Li et al., 2011"}}). The expected read counts and Fragments Per Kilobase of transcript per Million mapped reads (FPKM), were extracted for further analysis. The estimated read counts were used as input for edgeR ({{cite key="R47" doi="10.1093/bioinformatics/btp616" pmid="19910308" text="Robinson et al., 2010"}}) to perform DE analysis. A generalize linear regression model was developed to identify DE genes and the thresholds were set at FDR 0.05 and fold change of greater than 2 or less than 0.5. Three comparisons were performed (comparing Control, Sham, and Prog-Device among each other). Prior to the DE analysis, PCA was performed to identify outlier samples. No outlier samples were detected with this approach.
 
 ## Pathway analysis
 
@@ -225,82 +225,74 @@ All statistical analysis was performed using GraphPad Prism (GraphPad Software, 
 
 ## Supplementary Material
 
+1234
+
 ## Bibliography
 
-- {{cite key="R67" doi="10.1016/j.apmr.2007.11.005" pmid="18295618" text="Ziegler-Graham et al., 2008"}}
-- {{cite key="R25" doi="10.1101/gad.1475106" pmid="17114576" text="Kawakami et al., 2006"}}
-- {{cite key="R29" doi="10.1038/srep18353" pmid="26678416" text="Leppik et al., 2015"}}
-- {{cite key="R6" doi="10.1146/annurev.cellbio.24.110707.175336" pmid="18598212" text="Brockes et al., 2008"}}
-- {{cite key="R12" doi="10.1002/jmor.1051100105" pmid="13885494" text="Dent, 1962"}}
-- {{cite key="R1" doi="10.1242/dev.02812" pmid="17329365" text="Adams et al., 2007"}}
-- {{cite key="R2" doi="10.1242/bio.20133665" pmid="23519324" text="Adams et al., 2013"}}
-- {{cite key="R62" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" text="Tseng et al., 2010"}}
-- {{cite key="R19" doi="10.1016/j.medengphy.2010.07.010" pmid="20708956" text="Hechavarria et al., 2010"}}
-- {{cite key="R17" doi="10.1371/journal.pone.0155618" pmid="27257960" text="Golding et al., 2016"}}
-- {{cite key="R27" doi="10.1530/ror.0.0050189" pmid="11006169" text="Koenig et al., 2000"}}
-- {{cite key="R8" doi="10.1002/jbm.b.10059" pmid="14598397" text="Chávez-Delgado et al., 2003"}}
-- {{cite key="R49" pmid="12833231" text="Rosales-Cortes et al., 2003"}}
-- {{cite key="R38" doi="10.1016/0165-6147(91)90531-v" pmid="2063480" text="McEwen, 1991"}}
-- {{cite key="R50" doi="10.1111/j.1524-475X.2008.00440.x" pmid="19152650" text="Routley et al., 2009"}}
-- {{cite key="R20" doi="10.1016/s1534-5807(01)00064-8" pmid="11703938" text="Hennighausen et al., 2001"}}
-- {{cite key="R36" doi="10.1016/j.jsbmb.2011.11.002" pmid="22101209" text="Luoma et al., 2012"}}
-- {{cite key="R46" doi="10.1095/biolreprod66.6.1775" pmid="12021061" text="Patrat et al., 2002"}}
-- {{cite key="R21" text="Herrera-Rincon et al., 2016"}}
-- {{cite key="R31" text="Levin et al., 2011"}}
-- {{cite key="R32" doi="10.1091/mbc.E13-12-0708" pmid="25425556" text="Levin, 2014"}}
-- {{cite key="R34" doi="10.1387/ijdb.150198ml" pmid="26198143" text="Lobikin et al., 2015"}}
-- {{cite key="R39" doi="10.1016/j.ydbio.2017.08.032" pmid="29291972" text="McLaughlin et al., 2018"}}
-- {{cite key="R60" doi="10.4161/cib.22595" pmid="23802040" text="Tseng et al., 2013"}}
-- {{cite key="R61" doi="10.1016/j.ydbio.2006.10.048" pmid="17150209" text="Tseng et al., 2007"}}
-- {{cite key="R4" doi="10.1073/pnas.220302597" pmid="11050156" text="Bayaa et al., 2000"}}
-- {{cite key="R37" doi="10.1002/jcb.20941" pmid="16721828" text="Martinez et al., 2006"}}
-- {{cite key="R58" doi="10.1073/pnas.250492197" pmid="11114187" text="Tian et al., 2000"}}
-- {{cite key="R66" doi="10.1002/ar.1092120213" pmid="3842040" text="Young et al., 1985"}}
-- {{cite key="R59" pmid="13416124" text="Tschumi, 1957"}}
-- {{cite key="R13" doi="10.1007/BF00417867" pmid="7553770" text="Di Rosa et al., 1995"}}
-- {{cite key="R56" doi="10.1016/j.devcel.2011.06.016" pmid="21763617" text="Tanaka et al., 2011"}}
-- {{cite key="R51" doi="10.1371/journal.pone.0140156" pmid="26452224" text="Sammarco et al., 2015"}}
-- {{cite key="R63" doi="10.1002/reg2.28" pmid="27499865" text="Tsutsumi et al., 2015"}}
-- {{cite key="R3" text="Archard, 2012"}}
-- {{cite key="R7" text="Burghardt, 2013"}}
-- {{cite key="R24" text="Ihmied et al., 1995"}}
-- {{cite key="R23" text="Holmes et al., 2016"}}
-- {{cite key="R18" doi="10.1016/j.jmb.2016.06.020" pmid="27380738" text="Grimm et al., 2016"}}
-- {{cite key="R53" doi="10.1002/jez.1402470106" pmid="3183582" text="Sessions et al., 1988"}}
-- {{cite key="R45" doi="10.1387/ijdb.150197ml" pmid="26198142" text="Pai et al., 2015"}}
-- {{cite key="R10" doi="10.3389/fphys.2014.00519" pmid="25646081" text="Chernet et al., 2015"}}
-- {{cite key="R9" doi="10.18632/oncotarget.1935" pmid="24830454" text="Chernet et al., 2014"}}
-- {{cite key="R22" doi="10.1038/s41467-017-00597-2" pmid="28943634" text="Herrera-Rincon et al., 2017"}}
-- {{cite key="R48" doi="10.1016/j.celrep.2017.03.066" pmid="28423312" text="Rodgers et al., 2017"}}
-- {{cite key="R30" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" text="Levin, 2007"}}
-- {{cite key="R57" doi="10.1111/j.1432-0436.1982.tb01242.x" pmid="7173524" text="Tassava et al., 1982"}}
-- {{cite key="R28" doi="10.1016/j.tins.2012.08.003" pmid="22989534" text="Kumar et al., 2012"}}
-- {{cite key="R54" doi="10.1086/398873" pmid="14949331" text="Singer, 1952"}}
-- {{cite key="R41" doi="10.1016/j.bone.2008.07.005" pmid="18692165" text="Miura et al., 2008"}}
-- {{cite key="R64" doi="10.1073/pnas.87.18.7260" pmid="2169622" text="Udagawa et al., 1990"}}
-- {{cite key="R44" doi="10.1038/nature20173" pmid="27798600" text="Nakada et al., 2017"}}
-- {{cite key="R43" doi="10.1371/journal.pone.0024953" pmid="21949803" text="Mondia et al., 2011"}}
-- {{cite key="R26" doi="10.1111/j.1755-0998.2010.02924.x" pmid="21429143" text="Klingenberg, 2011"}}
-- {{cite key="R5" doi="10.1093/bioinformatics/btu170" pmid="24695404" text="Bolger et al., 2014"}}
-- {{cite key="R14" doi="10.1093/bioinformatics/bts635" pmid="23104886" text="Dobin et al., 2013"}}
-- {{cite key="R47" doi="10.1093/bioinformatics/btp616" pmid="19910308" text="Robinson et al., 2010"}}
-- {{cite key="R42" doi="10.1007/s004270050132" pmid="9510536" text="Miyanaga et al., 1998"}}
-- {{cite key="R11" doi="10.1016/0012-1606(89)90134-6" pmid="2680681" text="Chu et al., 1989"}}
-- {{cite key="R55" text="Suvarna et al., 2013"}}
-- {{cite key="R16" doi="10.1016/0022-4731(80)90177-6" pmid="7464129" text="Gaetjens et al., 1980"}}
-- {{cite key="R65" doi="10.1021/bc3006418" pmid="23600997" text="Weinstain et al., 2013"}}
-- {{cite key="R15" doi="10.1016/j.ydbio.2010.11.035" pmid="21145316" text="Fernando et al., 2011"}}
-- {{cite key="R35" doi="10.1083/jcb.201006074" pmid="20956378" text="Lumpkin et al., 2010"}}
-- {{cite key="R40" doi="10.1016/0306-4522(88)90175-3" pmid="3173695" text="Mearow et al., 1988"}}
-- {{cite key="R52" doi="10.1098/rspb.1981.0017" pmid="6112757" text="Scott et al., 1981"}}
-- {{cite key="R3" text="Archard et al., 2012"}}
-- {{cite key="R7" text="Burghardt et al., 2013"}}
-- {{cite key="R12" doi="10.1002/jmor.1051100105" pmid="13885494" text="Dent et al., 1962"}}
-- {{cite key="R13" doi="10.1007/BF00417867" pmid="7553770" text="Di et al., 1995"}}
-- {{cite key="R26" doi="10.1111/j.1755-0998.2010.02924.x" pmid="21429143" text="Klingenberg et al., 2011"}}
-- {{cite key="R30" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" text="Levin et al., 2007"}}
-- {{cite key="R32" doi="10.1091/mbc.E13-12-0708" pmid="25425556" text="Levin et al., 2014"}}
-- {{cite key="R33" doi="10.1186/1471-2105-12-323" pmid="21816040" text="Li et al., 2011"}}
-- {{cite key="R38" doi="10.1016/0165-6147(91)90531-v" pmid="2063480" text="McEwen et al., 1991"}}
-- {{cite key="R54" doi="10.1086/398873" pmid="14949331" text="Singer et al., 1952"}}
-- {{cite key="R59" pmid="13416124" text="Tschumi et al., 1957"}}
+- {{cite key="R1" doi="10.1242/dev.02812" pmid="17329365" text="Adams et al., 2007"}} Adams, Masi, Levin (2007). H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development
+- {{cite key="R2" doi="10.1242/bio.20133665" pmid="23519324" text="Adams et al., 2013"}} Adams, Tseng, Levin (2013). Light-activation of the Archaerhodopsin H(+)-pump reverses age-dependent loss of vertebrate regeneration: sparking system-level controls in vivo. Biol. Open
+- {{cite key="R3" text="Archard et al., 2012"}} Archard (2012). Effect of enrichment on the behaviour and growth of juvenile Xenopus laevis. Appl. Anim. Behav. Sci
+- {{cite key="R4" doi="10.1073/pnas.220302597" pmid="11050156" text="Bayaa et al., 2000"}} Bayaa, Booth, Sheng et al. (2000). The classical progesterone receptor mediates Xenopus oocyte maturation through a nongenomic mechanism. Proc. Natl. Acad. Sci. USA
+- {{cite key="R5" doi="10.1093/bioinformatics/btu170" pmid="24695404" text="Bolger et al., 2014"}} Bolger, Lohse, Usadel (2014). Trimmomatic: a flexible trimmer for Illumina sequence data. Bioinformatics
+- {{cite key="R6" doi="10.1146/annurev.cellbio.24.110707.175336" pmid="18598212" text="Brockes et al., 2008"}} Brockes, Kumar (2008). Comparative aspects of animal regeneration. Annu. Rev. Cell Dev. Biol
+- {{cite key="R7" text="Burghardt et al., 2013"}} Burghardt (2013). Environmental enrichment and cognitive complexity in reptiles and amphibians: concepts, review, and implications for captive populations. Appl. Anim. Behav. Sci
+- {{cite key="R8" doi="10.1002/jbm.b.10059" pmid="14598397" text="Chávez-Delgado et al., 2003"}} Chávez-Delgado, Mora-Galindo, Gomez-Pinedo et al. (2003). Facial nerve regeneration through progesterone-loaded chitosan prosthesis. A preliminary report. J. Biomed. Mater. Res. B Appl. Biomater
+- {{cite key="R9" doi="10.18632/oncotarget.1935" pmid="24830454" text="Chernet et al., 2014"}} Chernet, Levin (2014). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. Oncotarget
+- {{cite key="R10" doi="10.3389/fphys.2014.00519" pmid="25646081" text="Chernet et al., 2015"}} Chernet, Fields, Levin (2015). Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos. Front. Physiol
+- {{cite key="R11" doi="10.1016/0012-1606(89)90134-6" pmid="2680681" text="Chu et al., 1989"}} Chu, Klymkowsky (1989). The appearance of acetylated alpha-tubulin during early development and cellular differentiation in Xenopus. Dev. Biol
+- {{cite key="R12" doi="10.1002/jmor.1051100105" pmid="13885494" text="Dent et al., 1962"}} Dent (1962). Limb regeneration in larvae and metamorphosing individuals of the South African clawed toad. J. Morphol
+- {{cite key="R13" doi="10.1007/BF00417867" pmid="7553770" text="Di et al., 1995"}} Di Rosa, Panara, Fagotti et al. (1995). Expression of alpha SM actin in terrestrial ectothermic vertebrates. Cell Tissue Res
+- {{cite key="R14" doi="10.1093/bioinformatics/bts635" pmid="23104886" text="Dobin et al., 2013"}} Dobin, Davis, Schlesinger et al. (2013). STAR: ultrafast universal RNA-seq aligner. Bioinformatics
+- {{cite key="R15" doi="10.1016/j.ydbio.2010.11.035" pmid="21145316" text="Fernando et al., 2011"}} Fernando, Leininger, Simkin et al. (2011). Wound healing and blastema formation in regenerating digit tips of adult mice. Dev. Biol
+- {{cite key="R16" doi="10.1016/0022-4731(80)90177-6" pmid="7464129" text="Gaetjens et al., 1980"}} Gaetjens, Pertschuk (1980). Synthesis of fluorescein labelled steroid hormone-albumin conjugates for the fluorescent histochemical detection of hormone receptors. J. Steroid Biochem
+- {{cite key="R17" doi="10.1371/journal.pone.0155618" pmid="27257960" text="Golding et al., 2016"}} Golding, Guay, Herrera-Rincon et al. (2016). A tunable silk hydrogel device for studying limb regeneration in adult Xenopus laevis. PLoS One
+- {{cite key="R18" doi="10.1016/j.jmb.2016.06.020" pmid="27380738" text="Grimm et al., 2016"}} Grimm, Hartig, Edwards (2016). Progesterone receptor signaling mechanisms. J. Mol. Biol
+- {{cite key="R19" doi="10.1016/j.medengphy.2010.07.010" pmid="20708956" text="Hechavarria et al., 2010"}} Hechavarria, Dewilde, Braunhut et al. (2010). BioDome regenerative sleeve for biochemical and biophysical stimulation of tissue regeneration. Med. Eng. Phys
+- {{cite key="R20" doi="10.1016/s1534-5807(01)00064-8" pmid="11703938" text="Hennighausen et al., 2001"}} Hennighausen, Robinson (2001). Signaling pathways in mammary gland development. Dev. Cell
+- {{cite key="R21" text="Herrera-Rincon et al., 2016"}} Herrera-Rincon, Levin, Gardiner (2016).  Regenerative Engineering and Developmental Biology: Principles and Applications
+- {{cite key="R22" doi="10.1038/s41467-017-00597-2" pmid="28943634" text="Herrera-Rincon et al., 2017"}} Herrera-Rincon, Pai, Moran et al. (2017). The brain is required for normal muscle and nerve patterning during early Xenopus development. Nat. Commun
+- {{cite key="R23" text="Holmes et al., 2016"}} Holmes, Emmans, Jones et al. (2016). Impact of tank background on the welfare of the African clawed frog, Xenopus laevis (Daudin). Appl. Anim. Behav. Sci
+- {{cite key="R24" text="Ihmied et al., 1995"}} Ihmied, Taylor (1995). Effect of temperature on surfacing behaviour in Xenopus laevis. J. Therm. Biol
+- {{cite key="R25" doi="10.1101/gad.1475106" pmid="17114576" text="Kawakami et al., 2006"}} Kawakami, Rodriguez Esteban, Raya et al. (2006). Wnt/beta-catenin signaling regulates vertebrate limb regeneration. Genes Dev
+- {{cite key="R26" doi="10.1111/j.1755-0998.2010.02924.x" pmid="21429143" text="Klingenberg et al., 2011"}} Klingenberg (2011). MorphoJ: an integrated software package for geometric morphometrics. Mol. Ecol. Resour
+- {{cite key="R27" doi="10.1530/ror.0.0050189" pmid="11006169" text="Koenig et al., 2000"}} Koenig, Gong, Pelissier (2000). Role of progesterone in peripheral nerve repair. Rev. Reprod
+- {{cite key="R28" doi="10.1016/j.tins.2012.08.003" pmid="22989534" text="Kumar et al., 2012"}} Kumar, Brockes (2012). Nerve dependence in tissue, organ, and appendage regeneration. Trends Neurosci
+- {{cite key="R29" doi="10.1038/srep18353" pmid="26678416" text="Leppik et al., 2015"}} Leppik, Froemel, Slavici et al. (2015). Effects of electrical stimulation on rat limb regeneration, a new look at an old model. Sci. Rep
+- {{cite key="R30" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" text="Levin et al., 2007"}} Levin (2007). Large-scale biophysics: ion flows and regeneration. Trends Cell Biol
+- {{cite key="R31" text="Levin et al., 2011"}} Levin, Pullar (2011).  The Physiology of Bioelectricity in Development, Tissue Regeneration and Cancer
+- {{cite key="R32" doi="10.1091/mbc.E13-12-0708" pmid="25425556" text="Levin et al., 2014"}} Levin (2014). Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo. Mol. Biol. Cell
+- {{cite key="R33" doi="10.1186/1471-2105-12-323" pmid="21816040" text="Li et al., 2011"}} Li, Dewey (2011). RSEM: accurate transcript quantification from RNA-seq data with or without a reference genome. BMC Bioinformatics
+- {{cite key="R34" doi="10.1387/ijdb.150198ml" pmid="26198143" text="Lobikin et al., 2015"}} Lobikin, Pare´, Kaplan et al. (2015). Selective depolarization of transmembrane potential alters muscle patterning and muscle cell localization in Xenopus laevis embryos. Int. J. Dev. Biol
+- {{cite key="R35" doi="10.1083/jcb.201006074" pmid="20956378" text="Lumpkin et al., 2010"}} Lumpkin, Marshall, Nelson (2010). The cell biology of touch. J. Cell Biol
+- {{cite key="R36" doi="10.1016/j.jsbmb.2011.11.002" pmid="22101209" text="Luoma et al., 2012"}} Luoma, Stern, Mermelstein (2012). Progesterone inhibition of neuronal calcium signaling underlies aspects of progesterone-mediated neuroprotection. J. Steroid Biochem. Mol. Biol
+- {{cite key="R37" doi="10.1002/jcb.20941" pmid="16721828" text="Martinez et al., 2006"}} Martinez, Grandy, Pasten et al. (2006). Plasma membrane destination of the classical Xenopus laevis progesterone receptor accelerates progesterone-induced oocyte maturation. J. Cell. Biochem
+- {{cite key="R38" doi="10.1016/0165-6147(91)90531-v" pmid="2063480" text="McEwen et al., 1991"}} McEwen (1991). Non-genomic and genomic effects of steroids on neural activity. Trends Pharmacol. Sci
+- {{cite key="R39" doi="10.1016/j.ydbio.2017.08.032" pmid="29291972" text="McLaughlin et al., 2018"}} McLaughlin, Levin (2018). Bioelectric signaling in regeneration: mechanisms of ionic controls of growth and form. Dev. Biol
+- {{cite key="R40" doi="10.1016/0306-4522(88)90175-3" pmid="3173695" text="Mearow et al., 1988"}} Mearow, Diamond (1988). Merkel cells and the mechanosensitivity of normal and regenerating nerves in Xenopus skin. Neuroscience
+- {{cite key="R41" doi="10.1016/j.bone.2008.07.005" pmid="18692165" text="Miura et al., 2008"}} Miura, Hanaoka, Togashi (2008). Skeletogenesis in Xenopus tropicalis: characteristic bone development in an anuran amphibian. Bone
+- {{cite key="R42" doi="10.1007/s004270050132" pmid="9510536" text="Miyanaga et al., 1998"}} Miyanaga, Shiurba, Nagata et al. (1998). Induction of blood cells in Xenopus embryo explants. Dev. Genes Evol
+- {{cite key="R43" doi="10.1371/journal.pone.0024953" pmid="21949803" text="Mondia et al., 2011"}} Mondia, Levin, Omenetto et al. (2011). Long-distance signals are required for morphogenesis of the regenerating Xenopus tadpole tail, as shown by femtosecond-laser ablation. PLoS One
+- {{cite key="R44" doi="10.1038/nature20173" pmid="27798600" text="Nakada et al., 2017"}} Nakada, Canseco, Thet et al. (2017). Hypoxia induces heart regeneration in adult mice. Nature
+- {{cite key="R45" doi="10.1387/ijdb.150197ml" pmid="26198142" text="Pai et al., 2015"}} Pai, Lemire, Chen et al. (2015). Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS. Int. J. Dev. Biol
+- {{cite key="R46" doi="10.1095/biolreprod66.6.1775" pmid="12021061" text="Patrat et al., 2002"}} Patrat, Serres, Jouannet (2002). Progesterone induces hyperpolarization after a transient depolarization phase in human spermatozoa. Biol. Reprod
+- {{cite key="R47" doi="10.1093/bioinformatics/btp616" pmid="19910308" text="Robinson et al., 2010"}} Robinson, McCarthy, Smyth (2010). edgeR: a Bioconductor package for differential expression analysis of digital gene expression data. Bioinformatics
+- {{cite key="R48" doi="10.1016/j.celrep.2017.03.066" pmid="28423312" text="Rodgers et al., 2017"}} Rodgers, Schroeder, Ma et al. (2017). HGFA is an injury-regulated systemic factor that induces the transition of stem cells into GAlert. Cell Rep
+- {{cite key="R49" pmid="12833231" text="Rosales-Cortes et al., 2003"}} Rosales-Cortes, Peregrina-Sandoval, Banuelos-Pineda et al. (2003). [Regeneration of the axotomised sciatic nerve in dogs using the tubulisation technique with Chitosan biomaterial preloaded with progesterone]. Rev. Neurol
+- {{cite key="R50" doi="10.1111/j.1524-475X.2008.00440.x" pmid="19152650" text="Routley et al., 2009"}} Routley, Ashcroft (2009). Effect of estrogen and progesterone on macrophage activation during wound healing. Wound Repair Regen
+- {{cite key="R51" doi="10.1371/journal.pone.0140156" pmid="26452224" text="Sammarco et al., 2015"}} Sammarco, Simkin, Cammack et al. (2015). Hyperbaric oxygen promotes proximal bone regeneration and organized collagen composition during digit regeneration. PLoS One
+- {{cite key="R52" doi="10.1098/rspb.1981.0017" pmid="6112757" text="Scott et al., 1981"}} Scott, Cooper, Diamond (1981). Merkel cells as targets of the mechanosensory nerves in salamander skin. Proc. R. Soc. Lond. B Biol. Sci
+- {{cite key="R53" doi="10.1002/jez.1402470106" pmid="3183582" text="Sessions et al., 1988"}} Sessions, Bryant (1988). Evidence that regenerative ability is an intrinsic property of limb cells in Xenopus. J. Exp. Zool
+- {{cite key="R54" doi="10.1086/398873" pmid="14949331" text="Singer et al., 1952"}} Singer (1952). The influence of the nerve in regeneration of the amphibian extremity. Q. Rev. Biol
+- {{cite key="R55" text="Suvarna et al., 2013"}} Suvarna, Layton, Bancroft (2013).  Bancroft’s Theory and Practice of Histological Techniques
+- {{cite key="R56" doi="10.1016/j.devcel.2011.06.016" pmid="21763617" text="Tanaka et al., 2011"}} Tanaka, Reddien (2011). The cellular basis for animal regeneration. Dev. Cell
+- {{cite key="R57" doi="10.1111/j.1432-0436.1982.tb01242.x" pmid="7173524" text="Tassava et al., 1982"}} Tassava, Olsen (1982). Higher vertebrates do not regenerate digits and legs because the wound epidermis is not functional. A hypothesis. Differentiation
+- {{cite key="R58" doi="10.1073/pnas.250492197" pmid="11114187" text="Tian et al., 2000"}} Tian, Kim, Heilig et al. (2000). Identification of XPR-1, a progesterone receptor required for Xenopus oocyte activation. Proc. Natl. Acad. Sci. USA
+- {{cite key="R59" pmid="13416124" text="Tschumi et al., 1957"}} Tschumi (1957). The growth of the hindlimb bud of Xenopus laevis and its dependence upon the epidermis. J. Anat
+- {{cite key="R60" doi="10.4161/cib.22595" pmid="23802040" text="Tseng et al., 2013"}} Tseng, Levin (2013). Cracking the bioelectric code: probing endogenous ionic controls of pattern formation. Commun. Integr. Biol
+- {{cite key="R61" doi="10.1016/j.ydbio.2006.10.048" pmid="17150209" text="Tseng et al., 2007"}} Tseng, Adams, Qiu et al. (2007). Apoptosis is required during early stages of tail regeneration in Xenopus laevis. Dev. Biol
+- {{cite key="R62" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" text="Tseng et al., 2010"}} Tseng, Beane, Lemire et al. (2010). Induction of vertebrate regeneration by a transient sodium current. J. Neurosci
+- {{cite key="R63" doi="10.1002/reg2.28" pmid="27499865" text="Tsutsumi et al., 2015"}} Tsutsumi, Inoue, Yamada et al. (2015). Reintegration of the regenerated and the remaining tissues during joint regeneration in the newt Cynops pyrrhogaster. Regeneration
+- {{cite key="R64" doi="10.1073/pnas.87.18.7260" pmid="2169622" text="Udagawa et al., 1990"}} Udagawa, Takahashi, Akatsu et al. (1990). Origin of osteoclasts: mature monocytes and macrophages are capable of differentiating into osteoclasts under a suitable microenvironment prepared by bone marrow-derived stromal cells. Proc. Natl. Acad. Sci. USA
+- {{cite key="R65" doi="10.1021/bc3006418" pmid="23600997" text="Weinstain et al., 2013"}} Weinstain, Kanter, Friedman et al. (2013). Fluorescent ligand for human progesterone receptor imaging in live cells. Bioconjug. Chem
+- {{cite key="R66" doi="10.1002/ar.1092120213" pmid="3842040" text="Young et al., 1985"}} Young, Bailey, Markwald et al. (1985). Histological analysis of limb regeneration in postmetamorphic adult Ambystoma. Anat. Rec
+- {{cite key="R67" doi="10.1016/j.apmr.2007.11.005" pmid="18295618" text="Ziegler-Graham et al., 2008"}} Ziegler-Graham, MacKenzie, Ephraim et al. (2008). Estimating the prevalence of limb loss in the United States: 2005 to 2050. Arch. Phys. Med. Rehabil

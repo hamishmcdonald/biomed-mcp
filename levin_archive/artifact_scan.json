@@ -1,0 +1,39 @@
+{
+  "scanned": 886,
+  "files_with_issues": 2,
+  "issue_totals": {
+    "repeated_headers": 2
+  },
+  "fixed_files": 0,
+  "top_midword_examples": [],
+  "files": [
+    {
+      "file": "2016SullivanNeurotransmitterSignalingPathwaysRequiredForNormalDevelopmentInXml67abstract.md",
+      "title": "",
+      "quality": "ok",
+      "bytes": 105388,
+      "issues": [
+        "repeated_headers"
+      ],
+      "counts": {
+        "repeated_headers": 214
+      },
+      "midword_examples": [],
+      "fixed": 0
+    },
+    {
+      "file": "2017BlackistonSerotonergicStimulationInducesNerveGrowthAndPromotesVisualMarkdownRomotesv.md",
+      "title": "\\\\\\\\\\\"Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a vertebrat",
+      "quality": "ok",
+      "bytes": 68810,
+      "issues": [
+        "repeated_headers"
+      ],
+      "counts": {
+        "repeated_headers": 31
+      },
+      "midword_examples": [],
+      "fixed": 0
+    }
+  ]
+}

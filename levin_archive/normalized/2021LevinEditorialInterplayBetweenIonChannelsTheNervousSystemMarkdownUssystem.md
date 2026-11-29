@@ -108,24 +108,3 @@ The authors declare that the research was conducted in the absence of any commer
 30, 13192–13200. 10.1523/JNEUROSCI.3315-10.2010 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Wright M. A., Ribera A. B. 2010. Brain-derived neurotrophic factor mediates non-cell-autonomous regulation of sensory neuron position and identity. J. Neurosci. 30, 14513–14521. 10.1523/JNEUROSCI.4025-10.2010 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
-
-## Bibliography
-
-- {{cite key="Bates_2015" text="Bates, 2015"}}
-- {{cite key="Belus_et_al__2018" text="Belus et al., 2018"}}
-- {{cite key="Levin_and_Martyniuk_2018" text="Levin and Martyniuk, 2018"}}
-- {{cite key="Churchill_et_al__2018" text="Churchill et al., 2018"}}
-- {{cite key="Tseng_et_al__2010" text="Tseng et al., 2010"}}
-- {{cite key="Arcangeli_et_al__2012" text="Arcangeli et al., 2012"}}
-- {{cite key="Hortopan_et_al__2010" text="Hortopan et al., 2010"}}
-- {{cite key="Pineda_et_al__2006" text="Pineda et al., 2006"}}
-- {{cite key="Wright_and_Ribera_2010" text="Wright and Ribera, 2010"}}
-- {{cite key="Perathoner_et_al__2014" text="Perathoner et al., 2014"}}
-- {{cite key="Silic_and_Zhang_2018" text="Silic and Zhang, 2018"}}
-- {{cite key="Lanni_et_al__2019" text="Lanni et al., 2019"}}
-- {{cite key="Dahal_et_al__2012" text="Dahal et al., 2012"}}
-- {{cite key="George_et_al__2019" text="George et al., 2019"}}
-- {{cite key="Hernandez_Diaz_and_Levin_2014" text="Hernandez-Diaz and Levin, 2014"}}
-- {{cite key="Spitzer_et_al__2013" text="Spitzer et al., 2013"}}
-- {{cite key="Pai_et_al__2015a" text="Pai et al., 2015a"}}
-- {{cite key="Barabasi_and_Barabasi_2020" text="Barabasi and Barabasi, 2020"}}

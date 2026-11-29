@@ -295,7 +295,7 @@ The data that support the findings of this study are available from the correspo
 1999, 96, 195. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 22. Muhr J., Arbor T. C., K. M.
-Ackerman, Embryology, Gastrulation, StatPearls Publishing, FL, USA:
+Ackerman, Embryology, Gastrulation, StatPearls Publishing, FL, USA: 
 2023. [ PubMed ] [ Google Scholar ]
 
 - 23. a) Wan H., Dingle S., Xu Y., Besnard V., Kaestner K. H., Ang S. L., Wert S., Stahlman M. T., Whitsett J. A., J. Biol. Chem.
@@ -402,7 +402,7 @@ Ackerman, Embryology, Gastrulation, StatPearls Publishing, FL, USA:
 2020, 21, 655; [ DOI ] [ PubMed ] [ Google Scholar ]; e) Rijssenbeek J., Synthese
 2025, 205, 52. [ Google Scholar ]
 
-- 49. a) Baluska F., Reber A. S.,
+- 49. a) Baluska F., Reber A. S., 
 W. B.
 Miller, Jr.
 , Biosystems

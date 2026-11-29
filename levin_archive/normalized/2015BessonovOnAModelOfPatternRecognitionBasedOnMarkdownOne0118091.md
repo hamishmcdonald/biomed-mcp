@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2015BessonovOnAModelOfPatternRecognitionBased
 quality: "ok"
 quality_reasons: ""
 ---
-
 # On a model of pattern recognition based on cell memory , PLoS One , 10(2): e0118091
 
 ## Abstract
@@ -62,27 +61,15 @@ Clearly, cells located in different parts of the domain will receive different s
 
 Let us consider some examples. Signal distribution for a rectangular domain is shown in Fig. 1 . Here f ( d ) = 1/ d 2 . The value u ( x ) at the boundary is less than inside the domain, and the value at the corners is less than in other points of the boundary. The signal distribution depends on the function f ( d ) ( Fig. 2 ).
 
-- PNG larger image
-
-- TIFF original image
-
 The value of the signal in each cell (right), f ( d ) = 1/ d 2 .
 
 The value of the signal in each cell (right), f ( d ) = 1/ d 2 .
 
 {{cite key="10.1371/journal.pone.0118091.g001" doi="10.1371/journal.pone.0118091.g001" text="10.1371/journal.pone.0118091.g001"}}
 
-- PNG larger image
-
-- TIFF original image
-
 {{cite key="10.1371/journal.pone.0118091.g002" doi="10.1371/journal.pone.0118091.g002" text="10.1371/journal.pone.0118091.g002"}}
 
 Suppose that a part of cells is removed (white cells in Fig. 3 ). The remaining cells will be called control cells. We can define two signals in control cells: the old signal where I 0 is the set of cells in the original cell structure, I c is the set of control cells, and the new signal
-
-- PNG larger image
-
-- TIFF original image
 
 White cells show places of removed cells. Red cells are the remaining cells which are at the boundary with the removed cells (blastema).
 
@@ -91,10 +78,6 @@ White cells show places of removed cells. Red cells are the remaining cells whic
 {{cite key="10.1371/journal.pone.0118091.g003" doi="10.1371/journal.pone.0118091.g003" text="10.1371/journal.pone.0118091.g003"}}
 
 The old signal is measured in control cells from all cells in the original structure before amputation. The new signal is measured also in control cells which they receive from remaining (control) cells after amputation. These two signal distributions are different, and that difference is clearly seen near the cut ( Fig. 4 ).
-
-- PNG larger image
-
-- TIFF original image
 
 {{cite key="10.1371/journal.pone.0118091.g004" doi="10.1371/journal.pone.0118091.g004" text="10.1371/journal.pone.0118091.g004"}}
 
@@ -138,10 +121,6 @@ Conditions 3a and 3b give close results. In the first case, we choose the cell w
 
 The example shown in Fig. 5 illustrates how the algorithm of cell choice works. According to condition 1, we consider all cells at the nodes of the grid near the cut (red cells). They are marked with black dots in the figure. Next, we verify that they satisfy condition 2. Some of them may not satisfy it. Fig. 5 (right) contains two additional candidates in comparison with Fig. 5 (left). This small difference appears to be crucial. We will see that condition 2 is necessary for normal regeneration. Finally, among all candidates, which satisfy conditions 1 and 2, we choose the first new cell according to condition 3a or 3b.
 
-- PNG larger image
-
-- TIFF original image
-
 Black dots show possible candidates for new cells. Two cases are presented: with condition 2 (left), without condition 2 (right). Arrows show two additional candidates which appear without condition 2.
 
 Black dots show possible candidates for new cells. Two cases are presented: with condition 2 (left), without condition 2 (right). Arrows show two additional candidates which appear without condition 2.
@@ -150,17 +129,9 @@ Black dots show possible candidates for new cells. Two cases are presented: with
 
 Continuation of regeneration without condition 2 is shown in Fig. 6 . When the first row is filled, the best cell according to condition 3a is in the middle of the second row. However, condition 3b favors a cell at the continuation of the cut row (the last row of remaining cells). The algorithm with condition 3a (without condition 2) shows a better regeneration. New cells fill 5 rows of the original form and then it adds a cell outside the original form. Yellow cells show the places where condition 2 is not satisfied. The blue is the worst among such cells, that is where the difference u i − u i * is maximal.
 
-- PNG larger image
-
-- TIFF original image
-
 {{cite key="10.1371/journal.pone.0118091.g006" doi="10.1371/journal.pone.0118091.g006" text="10.1371/journal.pone.0118091.g006"}}
 
 If we use condition 2, then both algorithms (3a and 3b) correctly regenerate the original form ( Fig. 7 ). Figs. 8 and 9 show the evolution of the new signal u i ( t ) in the control cells during regeneration. It gradually grows and after the regeneration of several dozens of cells it comes close to the old signal.
-
-- PNG larger image
-
-- TIFF original image
 
 Both algorithms 3a and 3b give the same result.
 
@@ -168,15 +139,7 @@ Both algorithms 3a and 3b give the same result.
 
 {{cite key="10.1371/journal.pone.0118091.g007" doi="10.1371/journal.pone.0118091.g007" text="10.1371/journal.pone.0118091.g007"}}
 
-- PNG larger image
-
-- TIFF original image
-
 {{cite key="10.1371/journal.pone.0118091.g008" doi="10.1371/journal.pone.0118091.g008" text="10.1371/journal.pone.0118091.g008"}}
-
-- PNG larger image
-
-- TIFF original image
 
 {{cite key="10.1371/journal.pone.0118091.g009" doi="10.1371/journal.pone.0118091.g009" text="10.1371/journal.pone.0118091.g009"}}
 
@@ -204,19 +167,11 @@ Regeneration depends on the value of parameter n and on the size of the domain. 
 
 Let us note that condition 2 is verified with certain precision. We require that ( u i − u i * ) / u i * < ϵ , where ϵ is a small positive number ( ϵ = 10 −14 in the simulations shown in Figs. 10 – 12 . If this inequality is not satisfied in any of the control points (cells), then the simulation is stopped. Yellow and blue points show where the condition u i < u i * is not satisfied. Such points can appear during the simulation.
 
-- PNG larger image
-
-- TIFF original image
-
 Red cells show the regenerated domain, white cells its difference with the original domain, blue and yellow cells show where condition 2 is not satisfied.
 
 Red cells show the regenerated domain, white cells its difference with the original domain, blue and yellow cells show where condition 2 is not satisfied.
 
 {{cite key="10.1371/journal.pone.0118091.g010" doi="10.1371/journal.pone.0118091.g010" text="10.1371/journal.pone.0118091.g010"}}
-
-- PNG larger image
-
-- TIFF original image
 
 Possible size of the regenerated domain is essentially greater in the second case but it is also limited.
 
@@ -224,17 +179,9 @@ Possible size of the regenerated domain is essentially greater in the second cas
 
 {{cite key="10.1371/journal.pone.0118091.g011" doi="10.1371/journal.pone.0118091.g011" text="10.1371/journal.pone.0118091.g011"}}
 
-- PNG larger image
-
-- TIFF original image
-
 {{cite key="10.1371/journal.pone.0118091.g012" doi="10.1371/journal.pone.0118091.g012" text="10.1371/journal.pone.0118091.g012"}}
 
 Up to now we considered a model example with a fixed shape of initial and reduced domains. The algorithm presented above allowed us to obtain the exact solution of the problem of regeneration for some class of original and reduced domains. Some examples are shown in Figs. 13 and 14 for rectangular and ellipsoid domains. We can cut off different parts of these domains and the system restores them to the original form.
-
-- PNG larger image
-
-- TIFF original image
 
 Red cells show the regenerated parts.
 
@@ -242,19 +189,11 @@ Red cells show the regenerated parts.
 
 {{cite key="10.1371/journal.pone.0118091.g013" doi="10.1371/journal.pone.0118091.g013" text="10.1371/journal.pone.0118091.g013"}}
 
-- PNG larger image
-
-- TIFF original image
-
 {{cite key="10.1371/journal.pone.0118091.g014" doi="10.1371/journal.pone.0118091.g014" text="10.1371/journal.pone.0118091.g014"}}
 
 Let us note that in all examples of correct regeneration, the regenerated part of the domain is convex or it is composed of several separated convex subdomains for which regeneration occurs almost independently. The algorithm described above is not aimed for nonconvex domains because the distance between two cells is measured along the straight interval connecting them. If the domain is not convex and the signal propagates along the tissue, then the distance between two points should also be measured along the tissue.
 
 The regenerated domains presented in the previous sections are not necessarily convex. However, each regenerated part is convex. The signals produced and received by cells decay with distance, which is measured along the straight line connecting cells. In the case where the domain is not convex, the signal can propagate outside of the domain filled by cells. Biologically, this means that there are some other tissues which can transmit signals but which do not participate in the process of regeneration. Some examples of regeneration of nonconvex structures are shown in Fig. 15 .
-
-- PNG larger image
-
-- TIFF original image
 
 Regenerated part is shown in red, remaining part after amputation in green. The red cells adjacent to green cells belong to the remaining part (blastema).
 
@@ -263,10 +202,6 @@ Regenerated part is shown in red, remaining part after amputation in green. The 
 {{cite key="10.1371/journal.pone.0118091.g015" doi="10.1371/journal.pone.0118091.g015" text="10.1371/journal.pone.0118091.g015"}}
 
 As discussed above, if the size of regenerating domain is too large, the control cells cannot distinguish signals correctly, and regeneration becomes abnormal. This critical size of the domain depends on its form. Moreover if the domain is not convex, it becomes more difficult for control cells to interpret signals and the size of the domain is even more important. Let us illustrate it with the example in Fig. 16 . Correct regeneration is shown in the left image. We remove one more row of cells (middle image) and regeneration becomes wrong. We stop the process of regeneration when the first wrong cell appears (it is cell C in the middle image). Why does it appear here and not in the left image?
-
-- PNG larger image
-
-- TIFF original image
 
 A small change in the cell structure modifies the signals received by the control cells A and B . This can result in the appearance of a wrong cell C (see the explanation in the text.
 
@@ -277,10 +212,6 @@ A small change in the cell structure modifies the signals received by the contro
 The nearest control cell to the cell C in the middle image is the cell B . Let u B * be the old signal in cell B , and u B ( t 0 ) the new signal just before the appearance of cell C . The signal u BC produced by cell C and received by cell B adds to the total signal received by cell B . It remains smaller than the old signal, (2)
 
 Therefore the second condition of the algorithm remains satisfied and cell C is added to the regenerated structure. After that regeneration continues incorrectly ( Fig. 17 ).
-
-- PNG larger image
-
-- TIFF original image
 
 {{cite key="10.1371/journal.pone.0118091.g017" doi="10.1371/journal.pone.0118091.g017" text="10.1371/journal.pone.0118091.g017"}}
 
@@ -300,19 +231,11 @@ Limitations of the algorithm. The algorithm of cell structure regeneration sugge
 
 Figs. 18 and 19 show regeneration of a long thin domain for different values of parameters and sizes of the domain. There are some optimal values where the algorithm is more efficient. If we consider the size of the cell structure close to its maximal admissible value, the algorithm becomes sensitive to small changes of parameters or geometry. In particular, if the remaining part of the domain after amputation is less than some critical value ( Fig. 18 , left), then regeneration fails.
 
-- PNG larger image
-
-- TIFF original image
-
 The signal decays as 1/ x n , n = 1.5, ϵ = 10 −15 .
 
 The signal decays as 1/ x n , n = 1.5, ϵ = 10 −15 .
 
 {{cite key="10.1371/journal.pone.0118091.g018" doi="10.1371/journal.pone.0118091.g018" text="10.1371/journal.pone.0118091.g018"}}
-
-- PNG larger image
-
-- TIFF original image
 
 {{cite key="10.1371/journal.pone.0118091.g019" doi="10.1371/journal.pone.0118091.g019" text="10.1371/journal.pone.0118091.g019"}}
 
@@ -336,10 +259,6 @@ A limitation of this approach is that position of the second head can be arbitra
 
 These arguments should not be considered as a proof of impossibility of this mechanism of planarian regeneration. Such complex and poorly understood processes always leave a possibility for different modelling approaches. On the other hand, the method with cell memory eagerly reproduces two-headed or multi-headed structures with any head location ( Fig. 20 ).
 
-- PNG larger image
-
-- TIFF original image
-
 {{cite key="10.1371/journal.pone.0118091.g020" doi="10.1371/journal.pone.0118091.g020" text="10.1371/journal.pone.0118091.g020"}}
 
 Morphogenesis. The model of regeneration discussed above is based on the assumption that cells can register a signal coming from other cells. When a part of the tissue is amputated, the signal is changed. The process of regeneration consists in restoring the tissue which has the same distribution of signals.
@@ -347,10 +266,6 @@ Morphogenesis. The model of regeneration discussed above is based on the assumpt
 A similar approach can be used to describe initial tissue growth. Consider a domain filled by cells. Suppose that each cell has some value u i * prescribed to it. This hypothetical signal appears in the process of embryogenesis due to some genetic and epigenetic factors. It can correspond to distribution of some morphogenes. This initial domain can be considered as an organizing center. The signal distributed inside it stimulates appearance of new cells around it. These new cells will be placed in such a way, that the signal which they produce coincide with u i * inside the organizing center.
 
 An illustration of this mechanism is shown in Fig. 21 . The initial domain is a square at the center. Depending on the distribution of the signal inside this domain, different structures can grow from it.
-
-- PNG larger image
-
-- TIFF original image
 
 {{cite key="10.1371/journal.pone.0118091.g021" doi="10.1371/journal.pone.0118091.g021" text="10.1371/journal.pone.0118091.g021"}}
 
@@ -370,161 +285,43 @@ Wrote the paper: ML VV. Computer code: NB NR. Numerical simulations: AT VV. Biol
 
 - [1]. Birnbaum KD, Alvarado AS 2008 Slicing across kingdoms: regeneration in plants and animals. Cell 132: 697–710. pmid:18295584 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - [2]. Reddien P, Snchez Alvarado A 2004 Fundamentals of planarian regeneration. Annu Rev Cell Dev Biol 20: 725–757. pmid:15473858 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - [3]. Maden M 2008 Axolotl/newt. Methods Mol Biol 461: 467–480. pmid:19030817 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - [4]. Baddour JA, Sousounis K, Tsonis PA 2012 Organ repair and regeneration: an overview. Birth Defects Res C Embryo Today 96: 1–29. pmid:22457174 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - [5]. Levin M 2011 The wisdom of the body: future techniques and approaches to morphogenetic fields in regenerative medicine, developmental biology and cancer. Regenerative medicine 6: 667–673. pmid:22050517 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - [6]. Stocum DL, Cameron JA 2011 Looking proximally and distally: 100 years of limb regeneration and beyond. Dev Dyn 240: 943–968. pmid:21290477 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - [7]. Kragl M, Knapp D, Nacu E, Khattak S, Maden M et al 2009 Cells keep a memory of their tissue origin during axolotl limb regeneration. Nature 460: 60–65. pmid:19571878 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - [8]. Kragl M, Knapp D, Nacu E, Khattak S, Schnapp E et al 2008 Novel insights into the flexibility of cell and positional identity during urodele limb regeneration. Cold Spring Harb Symp Quant Biol 73: 583–592. pmid:19028989 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - [9]. Badugu A, Kraemer C, Germann P, Menshykau D, Iber D 2012 Digit patterning during limb development as a result of the BMP-receptor interaction. Sci Rep 2: 991. pmid:23251777 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - [10]. Belintsev BN, Beloussov LV, Zaraisky AG 1987 Model of pattern formation in epithelial morphogenesis. J Theor Biol 129: 369–394. pmid:3455468 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - [11]. Economou AD, Ohazama A, Porntaveetus T, Sharpe PT, Kondo S et al 2012 Periodic stripe formation by a Turing mechanism operating at growth zones in the mammalian palate. Nat Genet 44: 348–351. pmid:22344222 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - [12]. Kusch I, Markus M 1996 Mollusc shell pigmentation: Cellular automaton simulations and evidence for undecidability. J Theor Biol 178: 333–340. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - [13]. Meinhardt H 2008 Models of biological pattern formation: from elementary steps to the organization of embryonic axes. Current Topics in Developmental Biology 81: 1–63. pmid:18023723 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - [14]. Rauch EM, Millonas MM 2004 The role of trans-membrane signal transduction in Turing-type cellular pattern formation. J Theor Biol 226: 401–407. pmid:14759646 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - [15]. Schiffmann Y 2007 Self-organization in and on biological spheres. Prog Biophys Mol Biol 95: 50–59. pmid:17448527 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - [16]. Levin M 2012 Morphogenetic fields in embryogenesis, regeneration, and cancer: non-local control of complex patterning. Bio Systems 109: 243–261. pmid:22542702 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - [17]. Vandenberg LN, Adams DS, Levin M 2012 Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology. Developmental Dynamics 241: 863–878. pmid:22411736 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - [18]. Casadesus J, DAri D 2002 Memory in bacteria and phage. BioEssays 24: 512–518. pmid:12111734 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - [19]. Chang HY, Chi JT, Dudoit S, Bondre C, van de Rijn M, et al. 2002 Diversity, topographic differentiation, and positional memory in human fibroblasts. Proc Natl Acad Sci U S A 99: 12877–12882. pmid:12297622 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - [20]. Nakagaki T 2001 Smart behavior of true slime mold in a labyrinth [Review]. Research in Microbiology 152: 767–770. pmid:11763236 View Article PubMed/NCBI Google Scholar
-
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
 
 - [21]. Hamilton TC 1975 Behavioral plasticity in protozoans. In: Eisenstein EM, editor. Aneural Organisms in Neurobiology. New York: Plenum Press. pp. 111–130.
 
@@ -534,43 +331,17 @@ Wrote the paper: ML VV. Computer code: NB NR. Numerical simulations: AT VV. Biol
 
 - [24]. Levin M 2014 Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration. Journal of Physiology 592(11): 22952305. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - [25]. Levin M, Stevenson C 2012 Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering. Annual Reviews in Biomedical Engineering 14: 295–323. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - [26]. Astor JC, Adami C 2000 A developmental model for the evolution of artificial neural networks. Artificial Life 6: 189–218. pmid:11224915 View Article PubMed/NCBI Google Scholar
 
-- View Article
-
-- PubMed/NCBI
-
-- Google Scholar
-
 - [27]. Hampton AN, Adami C 2004 Evolution of robust developmental neural networks. Proc Artif Life 9: 438–443. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 - [28]. Deutsch A, Dormann S 2005 Cellular automaton modeling of biological pattern formation: characterization, applications, and analysis. Birkhäuser, Boston.
 
 - [29]. Beane WS, Morokuma J, Adams DS, Levin M 2011 A chemical genetics approach reveals H, K-ATPase-mediated membrane voltage is required for planarian head regeneration. Cell Chemistry and Biology 18: 77–89. View Article Google Scholar
 
-- View Article
-
-- Google Scholar
-
 - [30]. Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB et al 2010 Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Developmental Biology 339: 188199. View Article Google Scholar
-
-- View Article
-
-- Google Scholar
 
 ## Bibliography
 

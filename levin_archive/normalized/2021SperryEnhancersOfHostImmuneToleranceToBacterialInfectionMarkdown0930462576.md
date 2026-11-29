@@ -32,7 +32,7 @@ Current therapeutic strategies against bacterial infections focus on reduction o
 
 The authors have declared no competing interest.
 
-## Supplementary Material
+Supplementary Material
 
 Thank you for your interest in spreading the word about bioRxiv.
 

@@ -93,8 +93,3 @@ Conflict of Interest : none declared.
 - Smith CL, Eppig JT. The mammalian phenotype ontology: enabling robust annotation and comparative analysis. Wiley Interdiscip. Rev. Syst. Biol. Med. 2009;1:390–399. doi: 10.1002/wsbm.44. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 Articles from Bioinformatics are provided here courtesy of Oxford University Press
-
-## Bibliography
-
-- {{cite key="Alvarado_2004" text="Alvarado, 2004"}}
-- {{cite key="Smith_and_Eppig_2009" text="Smith and Eppig, 2009"}}

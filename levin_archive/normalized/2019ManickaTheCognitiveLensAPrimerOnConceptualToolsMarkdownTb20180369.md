@@ -324,660 +324,660 @@ This research was supported by the Allen Discovery Center program through the Pa
 
 ## References
 
-- 1. Levin M, Martyniuk CJ.
-
+- 1. Levin M, Martyniuk CJ. 
+2017. 
 The bioelectric code: an ancient computational medium for dynamic control of growth and form. Biosystems
 164, 76–93. 10.1016/j.biosystems.2017.08.009 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 2. Pezzulo G, Levin M.
-
+- 2. Pezzulo G, Levin M. 
+2016. 
 Top-down models in biology: explanation and control of complex living systems above the molecular level. J. R. Soc. Interface
 13, 20160555 10.1098/rsif.2016.0555 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 3. Barkai N, Ben-Zvi D.
-
+- 3. Barkai N, Ben-Zvi D. 
+2009. 
 'Big frog, small frog'—maintaining proportions in embryonic development. FEBS J.
 276, 1196–1207. 10.1111/j.1742-4658.2008.06854.x [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 4. Durant F, Morokuma J, Fields C, Williams K, Adams DS, Levin M.
-
+- 4. Durant F, Morokuma J, Fields C, Williams K, Adams DS, Levin M. 
+2017. 
 Long-term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients. Biophys. J.
 112, 2231–2243. 10.1016/j.bpj.2017.04.011 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 5. Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB, Ahn JM, Hwang JS, Gojobori T, Levin M.
-
+- 5. Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB, Ahn JM, Hwang JS, Gojobori T, Levin M. 
+2010. 
 Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev. Biol.
 339, 188–199. 10.1016/j.ydbio.2009.12.012 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 6. Rosenblueth A, Wiener N, Bigelow J.
-
+- 6. Rosenblueth A, Wiener N, Bigelow J. 
+1943. 
 Behavior, purpose, and teleology. Philos. Sci.
 10, 18–24. ( 10.1086/286788) [ DOI ] [ Google Scholar ]
 
-- 7. Bubenik AB, Pavlansky R.
-
+- 7. Bubenik AB, Pavlansky R. 
+1965. 
 Trophic responses to trauma in growing antlers. J. Exp. Zool.
 159, 289–302. ( 10.1002/jez.1401590302) [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 8. Levin M.
-
+2014. 
 Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration. J. Physiol. (Lond.)
 592, 2295–2305. 10.1113/jphysiol.2014.271940 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 9. Moore D, Walker SI, Levin M.
-
+- 9. Moore D, Walker SI, Levin M. 
+2017. 
 Cancer as a disorder of patterning information: computational and biophysical perspectives on the cancer problem. Convergent Sci. Phys. Oncol.
 3, 043001 10.1088/2057-1739/aa8548 [ DOI ] [ Google Scholar ]
 
-- 10. Baluska F, Levin M.
-
+- 10. Baluska F, Levin M. 
+2016. 
 On having no head: cognition throughout biological systems. Front. Psychol.
 7, 902 10.3389/fpsyg.2016.00902 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 11. Bryant DM, et al.
-
+- 11. Bryant DM, et al. 
+2017. 
 A tissue-mapped axolotl de novo transcriptome enables identification of limb regeneration factors. Cell Rep.
 18, 762–776. 10.1016/j.celrep.2016.12.063 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 12. Mathews J, Levin M.
-
+- 12. Mathews J, Levin M. 
+2018. 
 The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering. Curr. Opin. Biotechnol.
 52, 134–144. 10.1016/j.copbio.2018.03.008 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 13. Kamm RD, Bashir R.
-
+- 13. Kamm RD, Bashir R. 
+2014. 
 Creating living cellular machines. Ann. Biomed. Eng.
 42, 445–459. ( 10.1007/s10439-013-0902-7) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 14. Lobo D, Solano M, Bubenik GA, Levin M.
-
+- 14. Lobo D, Solano M, Bubenik GA, Levin M. 
+2014. 
 A linear-encoding model explains the variability of the target morphology in regeneration. J. R. Soc. Interface
 11, 20130918 10.1098/rsif.2013.0918 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 15. Auletta G, Ellis GF, Jaeger L.
-
+- 15. Auletta G, Ellis GF, Jaeger L. 
+2008. 
 Top-down causation by information control: from a philosophical problem to a scientific research programme. J. R. Soc. Interface
 5, 1159–1172. 10.1098/rsif.2008.0018 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 16. Noble D.
-
+2012. 
 A theory of biological relativity: no privileged level of causation. Interface Focus
 2, 55–64. 10.1098/rsfs.2011.0067 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 17. Ellis GF. R.
-
+2008. 
 On the nature of causation in complex systems. Trans. R. Soc. South Afr.
 63, 69–84. 10.1080/00359190809519211 [ DOI ] [ Google Scholar ]
 
-- 18. Hoel EP, Albantakis L, Tononi G.
-
+- 18. Hoel EP, Albantakis L, Tononi G. 
+2013. 
 Quantifying causal emergence shows that macro can beat micro. Proc. Natl Acad. Sci. USA
 110, 19 790–19 795. ( 10.1073/pnas.1314922110) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 19. Friston K, Sengupta B, Auletta G.
-
+- 19. Friston K, Sengupta B, Auletta G. 
+2014. 
 Cognitive dynamics: from attractors to active inference. Proc. IEEE
 102, 427–445. 10.1109/Jproc.2014.2306251 [ DOI ] [ Google Scholar ]
 
-- 20. Poggio T, Torre V, Koch C.
-
+- 20. Poggio T, Torre V, Koch C. 
+1985. 
 Computational vision and regularization theory. Nature
 317, 314–319. ( 10.1038/317314a0) [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 21. Grossberg S.
-
+1978. 
 Communication, memory, and development. In Progress in theoretical biology (eds Rosen R, Snell F), pp. 183–232. Cambridge, MA: Academic Press. [ Google Scholar ]
 
-- 22. Keijzer F, van Duijn M, Lyon P.
-
+- 22. Keijzer F, van Duijn M, Lyon P. 
+2013. 
 What nervous systems do: early evolution, input–output, and the skin brain thesis. Adapt Behav.
 21, 67–85. ( 10.1177/1059712312465330) [ DOI ] [ Google Scholar ]
 
-- 23. Sole R, Amor DR, Duran-Nebreda S, Conde-Pueyo N, Carbonell-Ballestero M, Montanez R.
-
+- 23. Sole R, Amor DR, Duran-Nebreda S, Conde-Pueyo N, Carbonell-Ballestero M, Montanez R. 
+2016. 
 Synthetic collective intelligence. Biosystems
 148, 47–61. 10.1016/j.biosystems.2016.01.002 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 24. Lyon P.
-
+2006. 
 The biogenic approach to cognition. Cogn. Process.
 7, 11–29. ( 10.1007/s10339-005-0016-8) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 25. Herrera-Rincon C, Pai VP, Moran KM, Lemire JM, Levin M.
-
+- 25. Herrera-Rincon C, Pai VP, Moran KM, Lemire JM, Levin M. 
+2017. 
 The brain is required for normal muscle and nerve patterning during early Xenopus development. Nat. Commun.
 8, 587 ( 10.1038/s41467-017-00597-2) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 26. Pawlowski A, Weddell G.
-
+- 26. Pawlowski A, Weddell G. 
+1967. 
 Induction of tumours in denervated skin. Nature
 213, 1234–1236. ( 10.1038/2131234a0) [ DOI ] [ Google Scholar ]
 
-- 27. Blackiston DJ, Levin M.
-
+- 27. Blackiston DJ, Levin M. 
+2013. 
 Ectopic eyes outside the head in Xenopus tadpoles provide sensory data for light-mediated learning. J. Exp. Biol.
 216, 1031–1040. ( 10.1242/jeb.074963) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 28. Velazquez JJ, Su E, Cahan P, Ebrahimkhani MR.
-
+- 28. Velazquez JJ, Su E, Cahan P, Ebrahimkhani MR. 
+2017. 
 Programming morphogenesis through systems and synthetic biology. Trends Biotechnol.
 36, 415–429. 10.1016/j.tibtech.2017.11.003 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 29. Teague BP, Guye P, Weiss R.
-
+- 29. Teague BP, Guye P, Weiss R. 
+2016. 
 Synthetic morphogenesis. Cold Spring Harb. Perspect. Biol.
 8, a023929 ( 10.1101/cshperspect.a023929) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 30. Doursat R, Sayama H, Michel O.
-
+- 30. Doursat R, Sayama H, Michel O. 
+2012. 
 Morphogenetic engineering: reconciling self-organization and architecture. In Morphogenetic engineering. Understanding complex systems (ed. Doursat R, Sayama H, Michel O), pp. 1–24. Berlin, Germany: Springer; ( 10.1007/978-3-642-33902-8_1) [ DOI ] [ Google Scholar ]
 
 - 31. Mitchell M.
-
+2009. 
 Complexity: a guided tour. Oxford, UK: Oxford University Press. [ Google Scholar ]
 
-- 32. Davidson LA, Joshi SD, Kim HY, von Dassow M, Zhang L, Zhou J.
-
+- 32. Davidson LA, Joshi SD, Kim HY, von Dassow M, Zhang L, Zhou J. 
+2010. 
 Emergent morphogenesis: elastic mechanics of a self-deforming tissue. J. Biomech.
 43, 63–70. 10.1016/j.jbiomech.2009.09.010 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 33. Pezzulo G, Levin M.
-
+- 33. Pezzulo G, Levin M. 
+2015. 
 Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Integr. Biol. (Camb.)
 7, 1487–1517. ( 10.1039/c5ib00221d) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 34. Blackiston DJ, Silva Casey E, Weiss MR.
-
+- 34. Blackiston DJ, Silva Casey E, Weiss MR. 
+2008. 
 Retention of memory through metamorphosis: can a moth remember what it learned as a caterpillar?
 PLoS ONE
 3, e1736 ( 10.1371/journal.pone.0001736) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 35. Shomrat T, Levin M.
-
+- 35. Shomrat T, Levin M. 
+2013. 
 An automated training paradigm reveals long-term memory in planarians and its persistence through head regeneration. J. Exp. Biol.
 216, 3799–3810. ( 10.1242/jeb.087809) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 36. Tseng AS, Beane WS, Lemire JM, Masi A, Levin M.
-
+- 36. Tseng AS, Beane WS, Lemire JM, Masi A, Levin M. 
+2010. 
 Induction of vertebrate regeneration by a transient sodium current. J. Neurosci.
 30, 13 192–13 200. 10.1523/JNEUROSCI.3315-10.2010 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 37. Pai VP, Aw S, Shomrat T, Lemire JM, Levin M.
-
+- 37. Pai VP, Aw S, Shomrat T, Lemire JM, Levin M. 
+2012. 
 Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis . Development
 139, 313–323. ( 10.1242/dev.073759) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 38. Chernet BT, Adams DS, Lobikin M, Levin M.
-
+- 38. Chernet BT, Adams DS, Lobikin M, Levin M. 
+2016. 
 Use of genetically encoded, light-gated ion translocators to control tumorigenesis. Oncotarget
 7, 19 575–19 588. ( 10.18632/oncotarget.8036) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 39. Prokopenko M, Boschetti F, Ryan AJ.
-
+- 39. Prokopenko M, Boschetti F, Ryan AJ. 
+2009. 
 An information-theoretic primer on complexity, self-organization, and emergence. Complexity
 15, 11–28. 10.1002/cplx.20249 [ DOI ] [ Google Scholar ]
 
 - 40. Neisser U.
-
+2014. 
 Cognitive psychology: classic edition. London, UK: Psychology Press. [ Google Scholar ]
 
 - 41. Duijn MV, Keijzer F, Franken D.2006. Principles of minimal cognition - casting cognition as sensorimotor coordination. Adapt. Behav.14, pp. 157–170.
 
 - 42. Lyon P.
-
+2015. 
 The cognitive cell: bacterial behavior reconsidered. Front. Microbiol.
 6, 264 10.3389/fmicb.2015.00264 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 43. Maturana HR, Varela FJ.
-
+- 43. Maturana HR, Varela FJ. 
+1991. 
 Autopoiesis and cognition: the realization of the living. Berlin, Germany: Springer Science & Business Media. [ Google Scholar ]
 
 - 44. Friston K.
-
+2013. 
 Life as we know it. J. R. Soc. Interface
 10, 20130475 10.1098/rsif.2013.0475 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 45. Barandiaran X, Moreno A.
-
+- 45. Barandiaran X, Moreno A. 
+2006. 
 On what makes certain dynamical systems cognitive: a minimally cognitive organization. Adapt. Behav.
 14, 171–185. ( 10.1177/105971230601400208) [ DOI ] [ Google Scholar ]
 
-- 46. Tang SKY, Marshall WF.
-
+- 46. Tang SKY, Marshall WF. 
+2018. 
 Cell learning. Curr. Biol.
 28, R1180–R1184. 10.1016/j.cub.2018.09.015 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 47. Goodwin BC.1978. A cognitive view of biological process. J. Soc. Biol. Struct.1, 117–125.
 
-- 48. Prindle A, Liu J, Asally M, Ly S, Garcia-Ojalvo J, Suel GM.
-
+- 48. Prindle A, Liu J, Asally M, Ly S, Garcia-Ojalvo J, Suel GM. 
+2015. 
 Ion channels enable electrical communication in bacterial communities. Nature
 527, 59–63. ( 10.1038/nature15709) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 49. Larsen PE, Zerbs S, Laible PD, Collart FR, Korajczyk P, Dai Y, Noirot P.
-
+- 49. Larsen PE, Zerbs S, Laible PD, Collart FR, Korajczyk P, Dai Y, Noirot P. 
+2018. 
 Modeling the Pseudomonas sulfur regulome by quantifying the storage and communication of information. mSystems
 3, e00189-17 ( 10.1128/mSystems.00189-17) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 50. Koseska A, Bastiaens PI.
-
+- 50. Koseska A, Bastiaens PI. 
+2017. 
 Cell signaling as a cognitive process. EMBO J.
 36, 568–582. 10.15252/embj.201695383 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 51. Complexity Explorer Glossary. Santa Fe, NM: Santa Fe Institute.
 See https://www.complexityexplorer.org/explore/glossary accessed 18 {{cite key="November_2018" text="November, 2018"}}. [ Google Scholar ]
 
-- 52. Mcculloch WS, Pitts W.
-
+- 52. Mcculloch WS, Pitts W. 
+1990. 
 A logical calculus of the ideas immanent in nervous activity. Bull. Math. Biol.
 52, 99–115. ( 10.1007/Bf02459570) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 53. Tompkins N, Ning L, Camille G, Michael HG, Ermentrout B, Epstein IR, Fraden S.
-
+- 53. Tompkins N, Ning L, Camille G, Michael HG, Ermentrout B, Epstein IR, Fraden S. 
+2014. 
 Testing Turing's theory of morphogenesis in chemical cells. Proc. Natl Acad. Sci. USA
 111, 4397–4402. 10.1073/pnas.1322005111 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 54. Froese T, Woodward A, Ikegami T.
-
+- 54. Froese T, Woodward A, Ikegami T. 
+2013. 
 Turing instabilities in biology, culture, and consciousness? On the enactive origins of symbolic material culture. Adapt. Behav.
 21, 1990214 ( 10.1177/1059712313483145) [ DOI ] [ Google Scholar ]
 
-- 55. Boettiger A, Ermentrout B, Oster G.
-
+- 55. Boettiger A, Ermentrout B, Oster G. 
+2009. 
 The neural origins of shell structure and pattern in aquatic mollusks. Proc. Natl Acad. Sci. USA
 106, 6837–6842. ( 10.1073/pnas.0810311106) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 56. Stovold JH, O'Keefe SEM.
-
+- 56. Stovold JH, O'Keefe SEM. 
+2017. 
 Associative memory in reaction-diffusion chemistry. In Advances in unconventional computing (ed. A Adamatzky), pp. 141–165. Cham, Switzerland: Springer. [ Google Scholar ]
 
-- 57. Allen Hjelmfelt EDW, Ross J.
-
+- 57. Allen Hjelmfelt EDW, Ross J. 
+1992. 
 Chemical implementation of finite-state machines. Proc. Natl Acad. Sci. USA
 89, 383–387. ( 10.1073/pnas.89.1.383) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 58. Allen Hjelmfelt EDW, Ross J.
-
+- 58. Allen Hjelmfelt EDW, Ross J. 
+1991. 
 Chemical implementation of neural networks and Turing machines. Proc. Natl Acad. Sci. USA
 88, 10 983–10 987. ( 10.1073/pnas.88.24.10983) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 59. Watson RA, Buckley CL, Mills R, Davies A.
-
+- 59. Watson RA, Buckley CL, Mills R, Davies A. 
+2010. 
 Associative memory in gene regulation networks. In Proc. XII Artificial Life Conf., Odense, Denmark, 19–23 August 2010
 (ed. H Fellerman, M Dörr, M Hanczy, LL Laursen, S Mauer, D Merkle, P-A Monard, K Støy, S Rasmussen), pp. 194–201. Cambridge, MA: MIT Press. [ Google Scholar ]
 
-- 60. Watson RA, Wagner GP, Pavlicev M, Weinreich DM, Mills R.
-
+- 60. Watson RA, Wagner GP, Pavlicev M, Weinreich DM, Mills R. 
+2014. 
 The evolution of phenotypic correlations and ‘developmental memory’. Evolution
 68, 1124–1138. ( 10.1111/evo.12337) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 61. Sorek M, Balaban NQ, Loewenstein Y.
-
+- 61. Sorek M, Balaban NQ, Loewenstein Y. 
+2013. 
 Stochasticity, bistability and the wisdom of crowds: a model for associative learning in genetic regulatory networks. PLoS Comput. Biol.
 9, e1003179 ( 10.1371/journal.pcbi.1003179) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 62. Hopfield JJ.
-
+1984. 
 Neurons with graded response have collective computational properties like those of two-state neurons. Proc. Natl Acad. Sci. USA
 81, 3088–3092. ( 10.1073/pnas.81.10.3088) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 63. Kouvaris K, Clune J, Kounios L, Brede M, Watson RA.
-
+- 63. Kouvaris K, Clune J, Kounios L, Brede M, Watson RA. 
+2017. 
 How evolution learns to generalise: using the principles of learning theory to understand the evolution of developmental organisation. PLoS Comput. Biol.
 13, e1005358 ( 10.1371/journal.pcbi.1005358) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 64. Watson RA, et al.
-et al.
-
+- 64. Watson RA, et al. 
+et al. 
+2016. 
 Evolutionary connectionism: algorithmic principles underlying the evolution of biological organisation in evo-devo, evo-eco and evolutionary transitions. Evol. Biol.
 43, 553–581. ( 10.1007/s11692-015-9358-z) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 65. Watson RA, Szathmary E.
-
+- 65. Watson RA, Szathmary E. 
+2016. 
 How can evolution learn?
 Trends Ecol. Evol.
 31, 147–157. 10.1016/j.tree.2015.11.009 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 66. Power DA, Watson RA, Szathmary E, Mills R, Powers ST, Doncaster CP, Czapp B.
-
+- 66. Power DA, Watson RA, Szathmary E, Mills R, Powers ST, Doncaster CP, Czapp B. 
+2015. 
 What can ecosystems learn? Expanding evolutionary ecology with learning theory. Biol. Direct
 10, 69 ( 10.1186/s13062-015-0094-1) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 67. Edelman GM.
-
+1987. 
 Neural Darwinism: the theory of neuronal group selection. New York: NY: Basic Books. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 68. McLaughlin KA, Levin M.
-
+- 68. McLaughlin KA, Levin M. 
+2018. 
 Bioelectric signaling in regeneration: mechanisms of ionic controls of growth and form. Dev. Biol.
 433, 177–189. 10.1016/j.ydbio.2017.08.032 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 69. Pietak A, Levin M.
-
+- 69. Pietak A, Levin M. 
+2017. 
 Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation. J. R. Soc. Interface
 14, 20170425 10.1098/rsif.2017.0425 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 70. Prentice-Mott HV, Meroz Y, Carlson A, Levine MA, Davidson MW, Irimia D, Charras GT, Mahadevan L, Shah JV.
-
+- 70. Prentice-Mott HV, Meroz Y, Carlson A, Levine MA, Davidson MW, Irimia D, Charras GT, Mahadevan L, Shah JV. 
+2016. 
 Directional memory arises from long-lived cytoskeletal asymmetries in polarized chemotactic cells. Proc. Natl Acad. Sci. USA
 113, 1267–1272. ( 10.1073/pnas.1513289113) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 71. Craddock TJ, Tuszynski JA, Hameroff S.
-
+- 71. Craddock TJ, Tuszynski JA, Hameroff S. 
+2012. 
 Cytoskeletal signaling: is memory encoded in microtubule lattices by CaMKII phosphorylation?. PLoS Comput. Biol.
 8, e1002421 ( 10.1371/journal.pcbi.1002421) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 72. Marr D.
-
+1982. 
 Vision: a computational investigation into the human representation and processing of visual information. Cambridge, MA: MIT Press. [ Google Scholar ]
 
-- 73. Steyvers M, Lee MD, Wagenmakers E-J.
-
+- 73. Steyvers M, Lee MD, Wagenmakers E-J. 
+2009. 
 A Bayesian analysis of human decision-making on bandit problems. J. Math. Psychol.
 53, 168–179. 10.1016/j.jmp.2008.11.002 [ DOI ] [ Google Scholar ]
 
-- 74. Turner BM, Dennis S, Van Zandt T.
-
+- 74. Turner BM, Dennis S, Van Zandt T. 
+2013. 
 Likelihood-free Bayesian analysis of memory models. Psychol. Rev.
 120, 667 ( 10.1037/a0032458) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 75. Beer RD.
-
+2000. 
 Dynamical approaches to cognitive science. Trends Cogn. Sci.
 4, 91–99. ( 10.1016/S1364-6613(99)01440-0) [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 76. Strogatz SH.
-
+2018. 
 Nonlinear dynamics and chaos: with applications to physics, biology, chemistry, and engineering. Boca Raton, FL: CRC Press. [ Google Scholar ]
 
 - 77. Izhikevich EM.
-
+2007. 
 Dynamical systems in neuroscience. New York, NY: MIT Press. [ Google Scholar ]
 
-- 78. Huang S, Ernberg I, Kauffman S.
-
+- 78. Huang S, Ernberg I, Kauffman S. 
+2009. 
 Cancer attractors: a systems view of tumors from a gene network dynamics and developmental perspective. Semin. Cell Dev. Biol.
 20, 869–876. 10.1016/j.semcdb.2009.07.003 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 79. Sullivan KG, Emmons-Bell M, Levin M.
-
+- 79. Sullivan KG, Emmons-Bell M, Levin M. 
+2016. 
 Physiological inputs regulate species-specific anatomy during embryogenesis and regeneration. Commun. Integr. Biol.
 9, e1192733 10.1080/19420889.2016.1192733 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 80. Huang S, Eichler G, Bar-Yam Y, Ingber DE.
-
+- 80. Huang S, Eichler G, Bar-Yam Y, Ingber DE. 
+2005. 
 Cell fates as high-dimensional attractor states of a complex gene regulatory network. Phys. Rev. Lett.
 94, 128701 ( 10.1103/PhysRevLett.94.128701) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 81. Kauffman SA, Strohman RC.
-
+- 81. Kauffman SA, Strohman RC. 
+1994. 
 The origins of order: self organization and selection in evolution. New York: NY: Oxford University Press. [ Google Scholar ]
 
-- 82. Mojtahedi M, Skupin A, Zhou J, Castano IG, Leong-Quong RY, Chang H, Trachana K, Giuliani A, Huang S.
-
+- 82. Mojtahedi M, Skupin A, Zhou J, Castano IG, Leong-Quong RY, Chang H, Trachana K, Giuliani A, Huang S. 
+2016. 
 Cell fate decision as high-dimensional critical state transition. PLoS Biol.
 14, e2000640 10.1371/journal.pbio.2000640 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 83. Marques-Pita M, Rocha LM.
-
+- 83. Marques-Pita M, Rocha LM. 
+2013. 
 Canalization and control in automata networks: body segmentation in Drosophila melanogaster . PLoS ONE
 8, e55946 ( 10.1371/journal.pone.0055946) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 84. Zanudo JG, Albert R.
-
+- 84. Zanudo JG, Albert R. 
+2015. 
 Cell fate reprogramming by control of intracellular network dynamics. PLoS Comput. Biol.
 11, e1004193 ( 10.1371/journal.pcbi.1004193) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 85. Paolo ED.
-
+2003. 
 Organismically-inspired robotics: homeostatic adaptation and teleology beyond sensorimotor loop. In Dynamical systems approach to embodiment and sociality
 (ed. K Murase, T Asakura), pp. 19–42. South Australia: Advanced Knowledge International. [ Google Scholar ]
 
 - 86. Mcculloch WS.
-
+1951. 
 Why the mind is in the head? In Cerebral mechanisms in behavior: The Hixon Symposium, California Institute of Technology, September 1948 (ed. Jeffress LA.), pp. 42–81. New York, NY: Wiley. London, UK: Chapman & Hall. [ Google Scholar ]
 
 - 87. Mcculloch WS.
-
+1945. 
 A heterarchy of values determined by the topology of nervous nets. Bull. Math. Biophys.
 7, 89–93. ( 10.1007/BF02478457) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 88. McClelland JL, Rogers TT.
-
+- 88. McClelland JL, Rogers TT. 
+2003. 
 The parallel distributed processing approach to semantic cognition. Nat. Rev. Neurosci.
 4, 310–322. ( 10.1038/nrn1076) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 89. Rumelhart DE, McClelland JL, University of California San Diego PDP Research Group. 1986.
+- 89. Rumelhart DE, McClelland JL, University of California San Diego PDP Research Group. 1986. 
 Parallel distributed processing: explorations in the microstructure of cognition. Cambridge, MA: MIT Press. [ Google Scholar ]
 
-- 90. Isaac AMC, Szymanik J, Verbrugge R.
-
+- 90. Isaac AMC, Szymanik J, Verbrugge R. 
+2014. 
 Logic and complexity in cognitive science. In Johan van Benthem on logic and information dynamics (eds A Baltag, S Smets), pp. 787–824. Cham, Switzerland: Springer International Publishing. ( 10.1007/978-3-319-06025-5_30) [ DOI ] [ Google Scholar ]
 
-- 91. De A, Chakravarthy VS, Levin M.
-
+- 91. De A, Chakravarthy VS, Levin M. 
+2016. 
 A computational model of planarian regeneration. Int. J. Parallel Emergent Distrib. Syst.
 32, 331–347. 10.1080/17445760.2016.1185521 [ DOI ] [ Google Scholar ]
 
-- 92. Shen JP, Mariela D, Liu F, Tang C.
-
+- 92. Shen JP, Mariela D, Liu F, Tang C. 
+2018. 
 Toward deciphering developmental patterning with deep neural network. BioRxiv. ( 10.1101/374439) [ DOI ] [ Google Scholar ]
 
 - 93. Webb S.
-
+2018. 
 Deep learning for biology. Nature
 554, 555 ( 10.1038/d41586-018-02174-z) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 94. Kriegeskorte N, Douglas PK.
-
+- 94. Kriegeskorte N, Douglas PK. 
+2018. 
 Cognitive computational neuroscience. Nat. Neurosci.
 21, 1148–1160. ( 10.1038/s41593-018-0210-5) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 95. McDonnell MD, Ikeda S, Manton JH.
-
+- 95. McDonnell MD, Ikeda S, Manton JH. 
+2011. 
 An introductory review of information theory in the context of computational neurosciences. Biol. Cyber.
 105, 55 ( 10.1007/s00422-011-0451-9) [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 96. Shannon CE, Weaver W, Burks AW.1951. The mathematical theory of communication. Champaign, IL: University of Illinois Press.
 
-- 97. Tkačik G, Bialek W.
-
+- 97. Tkačik G, Bialek W. 
+2016. 
 Information processing in living systems. Annu. Rev. Cond. Matter Phys.
 7, 89–117. ( 10.1146/annurev-conmatphys-031214-014803) [ DOI ] [ Google Scholar ]
 
-- 98. Walker SI, Kim H, Davies PCW.
-
+- 98. Walker SI, Kim H, Davies PCW. 
+2016. 
 The informational architecture of the cell. Phil. Trans. R. Soc. A
 374, 20150057 10.1098/rsta.2015.0057 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 99. Lizier JT, Bertschinger N, Jost J, Wibral M.
-
+- 99. Lizier JT, Bertschinger N, Jost J, Wibral M. 
+2018. 
 Information decomposition of target effects from multi-source interactions: perspectives on previous, current and future work. Entropy
 20, 307 10.3390/e20040307 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 100. Hoel E.
-
+2017. 
 When the map is better than the territory. Entropy
 19, 188 10.3390/e19050188 [ DOI ] [ Google Scholar ]
 
-- 101. Beer RD, Williams PL.
-
+- 101. Beer RD, Williams PL. 
+2015. 
 Information processing and dynamics in minimally cognitive agents. Cogn. Sci.
 39, 1–38. ( 10.1111/cogs.12142) [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 102. Suchman LA.
-
+1987. 
 Plans and situated actions: the problem of human-machine communication. Cambridge, UK: Cambridge University Press. [ Google Scholar ]
 
 - 103. Hutchins E.
-
+1995. 
 Cognition in the wild. Cambridge, MA: MIT Press. [ Google Scholar ]
 
 - 104. Clark A.
-
+1998. 
 Being there: putting brain, body, and world together again. Cambridge, MA: MIT Press. [ Google Scholar ]
 
-- 105. Izquierdo EJ, Beer RD.
-
+- 105. Izquierdo EJ, Beer RD. 
+2016. 
 The whole worm: brain–body–environment models of C. elegans . Curr. Opin. Neurobiol.
 40, 23–30. 10.1016/j.conb.2016.06.005 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 106. Izquierdo EJ, Williams PL, Beer RD.
-
+- 106. Izquierdo EJ, Williams PL, Beer RD. 
+2015. 
 Information flow through a model of the C. elegans klinotaxis circuit. PLoS ONE
 10, e0140397 ( 10.1371/journal.pone.0140397) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 107. Bugaj LJ, O'Donoghue GP, Lim WA.
-
+- 107. Bugaj LJ, O'Donoghue GP, Lim WA. 
+2017. 
 Interrogating cellular perception and decision making with optogenetic tools. J. Cell Biol.
 216, 25–28. 10.1083/jcb.201612094 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 108. Mitchell A, Lim W.
-
+- 108. Mitchell A, Lim W. 
+2016. 
 Cellular perception and misperception: internal models for decision-making shaped by evolutionary experience. Bioessays
 38, 845–849. 10.1002/bies.201600090 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 109. Emmert-Streib F, Dehmer M.
-
+- 109. Emmert-Streib F, Dehmer M. 
+2009. 
 Information processing in the transcriptional regulatory network of yeast: functional robustness. BMC Syst. Biol.
 3, 35 ( 10.1186/1752-0509-3-35) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 110. Waltermann C, Klipp E.
-
+- 110. Waltermann C, Klipp E. 
+2011. 
 Information theory based approaches to cellular signaling. Biochim. Biophys. Acta
 1810, 924–932. 10.1016/j.bbagen.2011.07.009 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 111. Gatenby RA, Frieden BR.
-
+- 111. Gatenby RA, Frieden BR. 
+2007. 
 Information theory in living systems, methods, applications, and challenges. Bull. Math. Biol.
 69, 635–657. ( 10.1007/s11538-006-9141-5) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 112. Friston K, Levin M, Sengupta B, Pezzulo G.
-
+- 112. Friston K, Levin M, Sengupta B, Pezzulo G. 
+2015. 
 Knowing one's place: a free-energy approach to pattern regulation. J. R. Soc. Interface
 12, 20141383 10.1098/rsif.2014.1383 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 113. Morin D.
-
+2008. 
 Introduction to classical mechanics: with problems and solutions. Cambridge, UK: Cambridge University Press. [ Google Scholar ]
 
-- 114. Kaila VR. I, Annila A.
-
+- 114. Kaila VR. I, Annila A. 
+2008. 
 Natural selection for least action. Proc. R. Soc. A
 464, 3055–3070. 10.1098/rspa.2008.0178 [ DOI ] [ Google Scholar ]
 
 - 115. Chatterjee A.
-
+2016. 
 Thermodynamics of action and organization in a system. Complexity
 21, 307–317. ( 10.1002/cplx.21744) [ DOI ] [ Google Scholar ]
 
-- 116. Georgiev G, Georgiev I.
-
+- 116. Georgiev G, Georgiev I. 
+2002. 
 The least action and the metric of an organized system. Open Syst. Inf. Dyn.
 9, 371–380. ( 10.1023/A:1021858318296) [ DOI ] [ Google Scholar ]
 
-- 117. Chatterjee A, Georgiev G, Iannacchione G.
-
+- 117. Chatterjee A, Georgiev G, Iannacchione G. 
+2017. 
 Aging and efficiency in living systems: complexity, adaptation and self-organization. Mech. Ageing Dev.
 163, 2–7. 10.1016/j.mad.2017.02.009 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 118. Oettler J, Schmid VS, Zankl N, Rey O, Dress A, Heinze J.
-
+- 118. Oettler J, Schmid VS, Zankl N, Rey O, Dress A, Heinze J. 
+2013. 
 Fermat's principle of least time predicts refraction of ant trails at substrate borders. PLoS ONE
 8, e59739 ( 10.1371/journal.pone.0059739) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 119. Graves A.2011. Practical variational inference for neural networks. In Proc. Neural Information Processing Systems, Granada, Spain, 12–17 December 2011 (eds J Shawe-Taylor, RS Zemel, PL Bartlett, F Pereira, KQ Weinberger), pp. 2348–2356. New York, NY: Curran Associates.
 
-- 120. Frandina S, Gori M, Lippi M, Maggini M, Melacci S.
-
+- 120. Frandina S, Gori M, Lippi M, Maggini M, Melacci S. 
+2013. 
 Inference, learning, and laws of nature. In IJCAI NeSy Workshop, Beijing, PR China, 3–9 August 2013 (eds AS d'Avila Garcez, P Hitzler, LC Lamb), pp. 20–23. Menlo Park, California: AAAI Press/International Joint Conferences on Artificial Intelligence. [ Google Scholar ]
 
-- 121. Betti A, Gori M.
-
+- 121. Betti A, Gori M. 
+2016. 
 The principle of least cognitive action. Theoret. Comput. Sci.
 633, 83–99. 10.1016/j.tcs.2015.06.042 [ DOI ] [ Google Scholar ]
 
-- 122. Varpula S, Annila A, Beck C.
-
+- 122. Varpula S, Annila A, Beck C. 
+2013. 
 Thoughts about thinking: cognition according to the second law of thermodynamics. Adv. Stud. Biol
 5, 135–149. 10.12988/asb.2013.13012 [ DOI ] [ Google Scholar ]
 
-- 123. Friston K, Kilner J, Harrison L.
-
+- 123. Friston K, Kilner J, Harrison L. 
+2006. 
 A free energy principle for the brain. J. Physiol. (Paris)
 100, 70–87. 10.1016/j.jphysparis.2006.10.001 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 124. Friston KJ, Daunizeau J, Kilner J, Kiebel SJ.
-
+- 124. Friston KJ, Daunizeau J, Kilner J, Kiebel SJ. 
+2010. 
 Action and behavior: a free-energy formulation. Biol. Cybern
 102, 227–260. ( 10.1007/s00422-010-0364-z) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 125. Pezzulo G, Rigoli F, Friston K.
-
+- 125. Pezzulo G, Rigoli F, Friston K. 
+2015. 
 Active inference, homeostatic regulation and adaptive behavioural control. Prog. Neurobiol.
 134, 17–35. 10.1016/j.pneurobio.2015.09.001 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 126. Abramson CI, Chicas-Mosier AM.
-
+- 126. Abramson CI, Chicas-Mosier AM. 
+2016. 
 Learning in plants: lessons from Mimosa pudica . Front. Psychol.
 7, 417 10.3389/fpsyg.2016.00417 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 127. Zipf GK.
-
+1946. 
 The psychology of language. In Encyclopedia of psychology (ed. PL Harriman), pp. 332–341. New York, NY: Philosophical Library. [ Google Scholar ]
 
 - 128. Newman MEJ.
-
+2005. 
 Power laws, Pareto distributions and Zipf's law. Contemp. Phys.
 46, 323–351. ( 10.1080/00107510500052444) [ DOI ] [ Google Scholar ]
 
-- 129. Salge C, Ay N, Polani D, Prokopenko M.
-
+- 129. Salge C, Ay N, Polani D, Prokopenko M. 
+2015. 
 Zipf's law: balancing signal usage cost and communication efficiency. PLoS ONE
 10, e0139475 ( 10.1371/journal.pone.0139475) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 130. Mora T, Bialek W.
-
+- 130. Mora T, Bialek W. 
+2011. 
 Are biological systems poised at criticality?
 J. Stat. Phys.
 144, 268–302. ( 10.1007/s10955-011-0229-4) [ DOI ] [ Google Scholar ]
 
-- 131. Nivala M, Ko CY, Nivala M, Weiss JN, Qu Z.
-
+- 131. Nivala M, Ko CY, Nivala M, Weiss JN, Qu Z. 
+2012. 
 Criticality in intracellular calcium signaling in cardiac myocytes. Biophys. J.
 102, 2433–2442. 10.1016/j.bpj.2012.05.001 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 132. Timme NM, Marshall NJ, Bennett N, Ripp M, Lautzenhiser E, Beggs JM.
-
+- 132. Timme NM, Marshall NJ, Bennett N, Ripp M, Lautzenhiser E, Beggs JM. 
+2016. 
 Criticality maximizes complexity in neural tissue. Front. Physiol.
 7, 425 10.3389/fphys.2016.00425 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 133. Lopez L, Piegari E, Sigaut L, Ponce Dawson S.
-
+- 133. Lopez L, Piegari E, Sigaut L, Ponce Dawson S. 
+2012. 
 Intracellular calcium signals display an avalanche-like behavior over multiple lengthscales. Front. Physiol.
 3, 350 10.3389/fphys.2012.00350 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 134. Zenil H, Kiani NA, Marabita F, Deng Y, Elias S, Schmidt A, Ball G, Tegner J.
-
+- 134. Zenil H, Kiani NA, Marabita F, Deng Y, Elias S, Schmidt A, Ball G, Tegner J. 
+2018. 
 An algorithmic information calculus for causal discovery and reprogramming systems. BioRxiv. ( 10.1101/185637) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 135. Turing A, Mathison A.
-
+- 135. Turing A, Mathison A. 
+1937. 
 On computable numbers, with an application to the Entscheidungsproblem. Proc. Lond. Math. Soc.
 2, 230–265. [ Google Scholar ]
 
-- 136. Mathy F, Feldman J.
-
+- 136. Mathy F, Feldman J. 
+2012. 
 What's magic about magic numbers? Chunking and data compression in short-term memory. Cognition
 122, 346–362. 10.1016/j.cognition.2011.11.003 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 137. Feldman J.
-
+2006. 
 An algebra of human concept learning. J. Math. Psychol.
 50, 339–368. 10.1016/j.jmp.2006.03.002 [ DOI ] [ Google Scholar ]
 
-- 138. Gauvrit N, Singmann H, Soler-Toscano F, Zenil H.
-
+- 138. Gauvrit N, Singmann H, Soler-Toscano F, Zenil H. 
+2016. 
 Algorithmic complexity for psychology: a user-friendly implementation of the coding theorem method. Behav. Res. Meth.
 48, 314–329. ( 10.3758/s13428-015-0574-3) [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -985,12 +985,12 @@ Algorithmic complexity for psychology: a user-friendly implementation of the cod
 
 1957 The strategy of the genes: a discussion of some aspects of theoretical biology. Crows Nest, NSW, Australia: Allen & Unwin. [ Google Scholar ]
 
-- 140. Zenil H, Kiani NA, Tegnér J.
-
+- 140. Zenil H, Kiani NA, Tegnér J. 
+2018. 
 Algorithmic information dynamics of persistent patterns and colliding particles in the game of life. arXiv Preprint. See http://arxiv.org/abs/1802.07181 .
 
-- 141. Fernando CT, Liekens AM, Bingle LE, Beck C, Lenser T, Stekel DJ, Rowe JE.
-
+- 141. Fernando CT, Liekens AM, Bingle LE, Beck C, Lenser T, Stekel DJ, Rowe JE. 
+2009. 
 Molecular circuits for associative learning in single-celled organisms. J. R. Soc. Interface
 6, 463–469. 10.1098/rsif.2008.0344 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -999,8 +999,3 @@ Molecular circuits for associative learning in single-celled organisms. J. R. So
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 This article has no additional data.
-
-## Bibliography
-
-- {{cite key="10.6084/m9.figshare.c.4431404" doi="10.6084/m9.figshare.c.4431404" text="10.6084/m9.figshare.c.4431404"}}
-- {{cite key="November_2018" text="November, 2018"}}

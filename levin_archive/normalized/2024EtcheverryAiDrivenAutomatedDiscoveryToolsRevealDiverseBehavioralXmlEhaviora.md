@@ -144,7 +144,7 @@ For the main experiments on biological networks, the intervention space I⊂R+n 
 
 ## Biological networks database
 
-All the ODE models we use in this work are mat. From all models referenced on the website, we only consider the ones that are curated, that have at least three nodes, and that are handled by the SBMLtoODEjax simulator (as SBMLtoODEjax does not handle models with discrete events, custom functions, or other specific cases as detailed in {{cite key="bib40" doi="10.48550/arXiv.2307.08452" text="Etcheverry et al., 2023b"}}). Note that the original models 37, 262, 263, 284, 454, 455, 459, 461, and 624 have been previously analyzed while clamping certain nodes at fixed values (as detailed in Supplementary file 1). Here, we relaxed this condition for a more realistic simulation in which all of the nodes' concentration are free to vary.
+All the ODE models we use in this work are downloaded from the BioModels database ({{cite key="bib51" doi="10.1093/nar/gkx1023" text="Glont, 2018"}}, {{cite key="bib89" doi="10.1093/nar/gkz1055" pmid="31701150" text="Malik-Sheriff et al., 2020"}}) in SBML format. From all models referenced on the website, we only consider the ones that are curated, that have at least three nodes, and that are handled by the SBMLtoODEjax simulator (as SBMLtoODEjax does not handle models with discrete events, custom functions, or other specific cases as detailed in {{cite key="bib40" doi="10.48550/arXiv.2307.08452" text="Etcheverry et al., 2023b"}}). Note that the original models 37, 262, 263, 284, 454, 455, 459, 461, and 624 have been previously analyzed while clamping certain nodes at fixed values (as detailed in Supplementary file 1). Here, we relaxed this condition for a more realistic simulation in which all of the nodes' concentration are free to vary.
 
 To ensure the inclusion of models suitable for our analyses, we then applied specific filters to the collected models.
 
@@ -234,173 +234,144 @@ Statistical analyses were performed using custom code in Python 3.9 (relevant li
 
 ## Bibliography
 
-- {{cite key="bib119" doi="10.3389/fcell.2017.00076" pmid="28913334" text="Sanz-Ezquerro et al., 2017"}}
-- {{cite key="bib100" text="Padilla-Longoria Enrique Balleza et al., 2008"}}
-- {{cite key="bib59" doi="10.1103/PhysRevLett.94.128701" pmid="15903968" text="Huang et al., 2005"}}
-- {{cite key="bib29" doi="10.1038/nature09645" pmid="21164479" text="Davidson, 2010"}}
-- {{cite key="bib103" doi="10.1016/j.cell.2011.02.017" pmid="21414487" text="Peter et al., 2011"}}
-- {{cite key="bib128" doi="10.1371/journal.pcbi.1002208" pmid="21998573" text="Ten Tusscher et al., 2011"}}
-- {{cite key="bib67" doi="10.1162/ARTL_a_00262" text="Kim et al., 2018"}}
-- {{cite key="bib125" doi="10.1146/annurev-cellbio-120319-114716" text="Srivastava, 2021"}}
-- {{cite key="bib123" doi="10.1007/s00018-017-2679-6" text="Singh et al., 2018"}}
-- {{cite key="bib109" doi="10.1186/s12859-019-3230-6" pmid="31888440" text="Qin et al., 2019"}}
-- {{cite key="bib43" doi="10.1038/s41467-019-13091-8" pmid="31712603" text="Fazilaty et al., 2019"}}
-- {{cite key="bib30" text="Davies et al., 2022"}}
-- {{cite key="bib130" doi="10.1126/science.aat0271" pmid="29853554" text="Toda et al., 2018"}}
-- {{cite key="bib131" doi="10.1126/science.abc0033" pmid="33060357" text="Toda et al., 2020"}}
-- {{cite key="bib58" doi="10.1016/j.stemcr.2021.04.007" text="Ho et al., 2021"}}
-- {{cite key="bib118" doi="10.1016/j.copbio.2019.03.016" pmid="31128430" text="Santorelli et al., 2019"}}
-- {{cite key="bib31" doi="10.1089/10665270252833208" text="de Jong, 2002"}}
-- {{cite key="bib121" doi="10.1186/1471-2105-8-S6-S9" pmid="17903290" text="Schlitt et al., 2007"}}
-- {{cite key="bib45" doi="10.1371/journal.pcbi.1005756" pmid="29621256" text="Fetrow et al., 2018"}}
-- {{cite key="bib32" doi="10.1016/j.artmed.2018.10.006" pmid="30420244" text="Delgado et al., 2019"}}
-- {{cite key="bib51" doi="10.1093/nar/gkx1023" text="Glont, 2018"}}
-- {{cite key="bib89" doi="10.1093/nar/gkz1055" pmid="31701150" text="Malik-Sheriff et al., 2020"}}
-- {{cite key="bib65" doi="10.1142/9789814415743_0003" text="Kauffman, 1993"}}
-- {{cite key="bib66" text="Kauffman, 1995"}}
-- {{cite key="bib2" doi="10.1080/19420889.2021.2005863" pmid="34925687" text="Abramson et al., 2021"}}
-- {{cite key="bib3" doi="10.3389/fpsyg.2016.00902" pmid="27445884" text="Baluška et al., 2016"}}
-- {{cite key="bib34" doi="10.3390/e24111576" text="Dodig-Crnkovic, 2022"}}
-- {{cite key="bib129" doi="10.3390/ijms222111868" pmid="34769300" text="Timsit et al., 2021"}}
-- {{cite key="bib64" text="Katz et al., 2018"}}
-- {{cite key="bib26" doi="10.1016/j.tibs.2019.12.005" pmid="32008897" text="Csermely et al., 2020"}}
-- {{cite key="bib53" doi="10.1016/j.semcancer.2013.06.005" pmid="23796463" text="Gyurkó et al., 2013"}}
-- {{cite key="bib46" doi="10.31234/osf.io/87nzu" text="Fields et al., 2022"}}
-- {{cite key="bib138" text="Watson et al., 2010"}}
-- {{cite key="bib91" doi="10.1016/j.patter.2023.100737" pmid="37223267" text="Mathews et al., 2023"}}
-- {{cite key="bib75" doi="10.1016/j.molmed.2023.06.007" pmid="37481382" text="Lagasse et al., 2023"}}
-- {{cite key="bib23" doi="10.1093/biolinnean/blac073" text="Clawson et al., 2023"}}
-- {{cite key="bib72" doi="10.1063/5.0061376" pmid="34717356" text="Krist et al., 2021"}}
-- {{cite key="bib20" doi="10.1162/ARTL_a_00243" pmid="28985113" text="Čejková et al., 2017"}}
-- {{cite key="bib55" doi="10.1016/j.procs.2011.09.058" text="Hanczyc et al., 2011"}}
-- {{cite key="bib114" doi="10.1086/286788" text="Rosenblueth et al., 1943"}}
-- {{cite key="bib17" doi="10.3389/fevo.2021.650726" text="Bongard et al., 2021"}}
-- {{cite key="bib79" doi="10.3389/fnsys.2022.768201" pmid="35401131" text="Levin, 2022"}}
-- {{cite key="bib87" doi="10.1007/s10339-005-0016-8" pmid="16628463" text="Lyon, 2006"}}
-- {{cite key="bib7" doi="10.1177/105971230601400208" text="Barandiaran et al., 2006"}}
-- {{cite key="bib95" text="Müller et al., 2000"}}
-- {{cite key="bib92" doi="10.1177/1059712319891742" text="McGivern, 2020"}}
-- {{cite key="bib81" doi="10.1007/s00018-023-04790-z" pmid="37156924" text="Levin, 2023b"}}
-- {{cite key="bib104" doi="10.1039/C5IB00221D" text="Pezzulo et al., 2015"}}
-- {{cite key="bib105" doi="10.1098/rsif.2016.0555" pmid="27807271" text="Pezzulo et al., 2016"}}
-- {{cite key="bib139" doi="10.1158/0008-5472.CAN-07-0382" pmid="18199530" text="Wong et al., 2008"}}
-- {{cite key="bib117" doi="10.3390/ijms19041086" pmid="29621141" text="Samuel et al., 2018"}}
-- {{cite key="bib73" doi="10.18388/abp.2020_5744" pmid="34460209" text="Krzysztoń et al., 2021"}}
-- {{cite key="bib9" doi="10.1097/MOH.0b013e3281900f01" pmid="17534158" text="Baum, 2007"}}
-- {{cite key="bib85" doi="10.1098/rsif.2013.0918" pmid="24402915" text="Lobo et al., 2014"}}
-- {{cite key="bib127" doi="10.1016/0079-6107(79)90027-0" text="Stucki, 1979"}}
-- {{cite key="bib60" doi="10.1021/jp036567u" text="Ingalls, 2004"}}
-- {{cite key="bib61" doi="10.1042/BSE0450177" pmid="18793132" text="Ingalls, 2008"}}
-- {{cite key="bib36" doi="10.1089/cmb.2009.0172" text="Donzé et al., 2010"}}
-- {{cite key="bib28" doi="10.1016/j.tcs.2011.01.014" text="Dang et al., 2011"}}
-- {{cite key="bib37" doi="10.1371/journal.pone.0024246" pmid="21980344" text="Donzé et al., 2011"}}
-- {{cite key="bib115" doi="10.1038/s41540-022-00249-2" pmid="36182954" text="Rozum et al., 2022"}}
-- {{cite key="bib126" doi="10.1038/npjsba.2015.14" pmid="28725463" text="Steinway et al., 2015"}}
-- {{cite key="bib140" doi="10.1371/journal.pcbi.1004193" pmid="25849586" text="Zañudo et al., 2015"}}
-- {{cite key="bib141" doi="10.1073/pnas.1617387114" pmid="28655847" text="Zañudo et al., 2017"}}
-- {{cite key="bib47" doi="10.1007/978-3-030-60327-4_9" text="Fontanals et al., 2020"}}
-- {{cite key="bib96" doi="10.1186/s12918-016-0332-x" text="Murrugarra et al., 2016"}}
-- {{cite key="bib21" doi="10.1186/s12918-018-0576-8" text="Choo et al., 2018"}}
-- {{cite key="bib22" doi="10.1038/s41598-019-49571-6" text="Choo et al., 2019"}}
-- {{cite key="bib101" doi="10.1049/ip-syb:20050096" text="Paladugu et al., 2006"}}
-- {{cite key="bib49" doi="10.1016/j.semcdb.2014.06.012" text="François, 2014"}}
-- {{cite key="bib99" doi="10.1371/journal.pone.0116258" pmid="25616055" text="Noman et al., 2015"}}
-- {{cite key="bib57" doi="10.1186/s12859-019-2788-3" pmid="31029103" text="Hiscock, 2019"}}
-- {{cite key="bib122" doi="10.1038/s41467-021-23420-5" text="Shen et al., 2021"}}
-- {{cite key="bib19" doi="10.1016/j.cell.2018.05.015" text="Camacho et al., 2018"}}
-- {{cite key="bib135" doi="10.1021/acssynbio.0c00129" text="Volk et al., 2020"}}
-- {{cite key="bib68" doi="10.1038/nrd2195" pmid="17318209" text="Kitano, 2007a"}}
-- {{cite key="bib90" doi="10.1098/rstb.2018.0369" text="Manicka et al., 2019"}}
-- {{cite key="bib15" doi="10.1016/j.isci.2021.102131" pmid="33748699" text="Biswas et al., 2021"}}
-- {{cite key="bib16" doi="10.3390/ijms24010285" text="Biswas et al., 2023"}}
-- {{cite key="bib8" doi="10.1016/j.robot.2012.05.008" text="Baranes et al., 2013"}}
-- {{cite key="bib48" text="Forestier et al., 2022"}}
-- {{cite key="bib52" doi="10.1126/sciadv.aay4237" pmid="32064348" text="Grizou et al., 2020"}}
-- {{cite key="bib42" doi="10.1101/671362" text="Falk et al., 2024"}}
-- {{cite key="bib112" text="Reinke et al., 2020"}}
-- {{cite key="bib38" text="Etcheverry et al., 2020"}}
-- {{cite key="bib54" text="Hamon et al., 2024"}}
-- {{cite key="bib69" doi="10.1038/msb4100179" pmid="17882156" text="Kitano, 2007b"}}
-- {{cite key="bib44" doi="10.1038/nrg3949" pmid="26184598" text="Félix et al., 2015"}}
-- {{cite key="bib62" doi="10.1371/journal.pbio.0020123" pmid="15208707" text="Ingolia, 2004"}}
-- {{cite key="bib88" doi="10.1038/msb4100111" pmid="17170765" text="Ma et al., 2006"}}
-- {{cite key="bib33" doi="10.1038/ng1856" pmid="16941010" text="Deutscher et al., 2006"}}
-- {{cite key="bib136" doi="10.1038/35018085" pmid="10910359" text="von Dassow et al., 2000"}}
-- {{cite key="bib74" doi="10.1007/3-540-36481-1_11" text="Kwang-Hyun et al., 2003"}}
-- {{cite key="bib77" text="Lehman et al., 2008"}}
-- {{cite key="bib78" doi="10.1162/EVCO_a_00025" pmid="20868264" text="Lehman et al., 2011"}}
-- {{cite key="bib27" doi="10.1038/nature14422" pmid="26017452" text="Cully et al., 2015"}}
-- {{cite key="bib108" doi="10.3389/frobt.2016.00040" text="Pugh et al., 2016"}}
-- {{cite key="bib35" doi="10.1145/3321707.3321752" text="Doncieux et al., 2019"}}
-- {{cite key="bib12" text="Benureau, 2015"}}
-- {{cite key="bib11" doi="10.1038/s41416-019-0648-6" pmid="31831859" text="Bell et al., 2020"}}
-- {{cite key="bib113" doi="10.1093/bioinformatics/btp200" pmid="19477984" text="Rizk et al., 2009"}}
-- {{cite key="bib137" doi="10.1242/jeb.199.1.21" pmid="9317262" text="Walcott, 1996"}}
-- {{cite key="bib86" doi="10.1007/s002650100396" text="Luschi et al., 2001"}}
-- {{cite key="bib14" doi="10.1242/jeb.204.24.4177" pmid="11815643" text="Bisch-Knaden et al., 2001"}}
-- {{cite key="bib1" text="Abramson, 1994"}}
-- {{cite key="bib83" doi="10.1073/pnas.1408628111" pmid="25228772" text="Li et al., 2014"}}
-- {{cite key="bib82" doi="10.1371/journal.pcbi.1003165" pmid="23935477" text="Li et al., 2013"}}
-- {{cite key="bib134" doi="10.1016/j.bpj.2020.11.2279" pmid="33453275" text="Venkatachalapathy et al., 2021"}}
-- {{cite key="bib76" doi="10.1053/j.gastro.2006.07.012" pmid="17030190" text="Lee et al., 2006"}}
-- {{cite key="bib111" doi="10.1016/0925-4773(94)00310-j" pmid="7748785" text="Reinitz et al., 1995"}}
-- {{cite key="bib63" doi="10.1534/genetics.104.027334" pmid="15342511" text="Jaeger et al., 2004"}}
-- {{cite key="bib25" doi="10.1038/msb.2010.74" pmid="21045819" text="Cotterell et al., 2010"}}
-- {{cite key="bib94" doi="10.1371/journal.pcbi.1003290" pmid="24367245" text="Molinelli et al., 2013"}}
-- {{cite key="bib133" doi="10.1016/j.biosystems.2017.12.011" pmid="29326068" text="Vallverdú et al., 2018"}}
-- {{cite key="bib10" doi="10.1016/j.jmb.2015.07.007" pmid="26189159" text="Beekman et al., 2015"}}
-- {{cite key="bib116" doi="10.1103/PhysRevLett.100.018101" pmid="18232821" text="Saigusa et al., 2008"}}
-- {{cite key="bib98" doi="10.1039/B706317M" text="Nakagaki et al., 2008"}}
-- {{cite key="bib24" text="Colas et al., 2018"}}
-- {{cite key="bib56" doi="10.1162/106365603321828970" pmid="12804094" text="Hansen et al., 2003"}}
-- {{cite key="bib102" doi="10.1038/s41467-022-31245-z" pmid="35790733" text="Pandi et al., 2022"}}
-- {{cite key="bib84" doi="10.1016/j.cels.2019.10.008" pmid="31759947" text="Libby et al., 2019"}}
-- {{cite key="bib106" doi="10.3389/fbioe.2016.00055" pmid="27458581" text="Pietak et al., 2016"}}
-- {{cite key="bib70" doi="10.15252/embj.201695383" pmid="28137748" text="Koseska et al., 2017"}}
-- {{cite key="bib5" doi="10.1016/j.biosystems.2022.104694" pmid="35595194" text="Baluška et al., 2022"}}
-- {{cite key="bib6" doi="10.1093/biolinnean/blac005" text="Baluška et al., 2023"}}
-- {{cite key="bib110" doi="10.1016/j.bbrc.2020.08.115" pmid="32950231" text="Reber et al., 2021"}}
-- {{cite key="bib4" doi="10.1016/j.pbiomolbio.2021.11.001" pmid="34742993" text="Baluška et al., 2021"}}
-- {{cite key="bib13" doi="10.1002/adma.201707028" pmid="30256463" text="Bernheim-Groswasser et al., 2018"}}
-- {{cite key="bib120" doi="10.1101/530782" text="Scheiner, 2019"}}
-- {{cite key="bib39" text="Etcheverry et al., 2023a"}}
-- {{cite key="bib40" doi="10.48550/arXiv.2307.08452" text="Etcheverry et al., 2023b"}}
-- {{cite key="bib132" doi="10.1006/jtbi.2000.2150" pmid="11013117" text="Topp et al., 2000"}}
-- {{cite key="bib124" text="Smallbone, 2013"}}
-- {{cite key="bib107" doi="10.1145/2739480.2754664" text="Pugh et al., 2015"}}
-- {{cite key="bib93" doi="10.21105/joss.00205" text="McInnes et al., 2017"}}
-- {{cite key="bib50" text="Gillies, 2022"}}
-- {{cite key="bib1" text="Abramson et al., 1994"}}
-- {{cite key="bib9" doi="10.1097/MOH.0b013e3281900f01" pmid="17534158" text="Baum et al., 2007"}}
-- {{cite key="bib12" text="Benureau et al., 2015"}}
-- {{cite key="bib18" doi="10.3390/biomimetics8010110" pmid="36975340" text="Bongard et al., 2023"}}
-- {{cite key="bib29" doi="10.1038/nature09645" pmid="21164479" text="Davidson et al., 2010"}}
-- {{cite key="bib31" doi="10.1089/10665270252833208" text="de et al., 2002"}}
-- {{cite key="bib34" doi="10.3390/e24111576" text="Dodig-Crnkovic et al., 2022"}}
-- {{cite key="bib41" text="Etcheverry et al., 2024"}}
-- {{cite key="bib49" doi="10.1016/j.semcdb.2014.06.012" text="François et al., 2014"}}
-- {{cite key="bib50" text="Gillies et al., 2022"}}
-- {{cite key="bib51" doi="10.1093/nar/gkx1023" text="Glont et al., 2018"}}
-- {{cite key="bib57" doi="10.1186/s12859-019-2788-3" pmid="31029103" text="Hiscock et al., 2019"}}
-- {{cite key="bib60" doi="10.1021/jp036567u" text="Ingalls et al., 2004"}}
-- {{cite key="bib61" doi="10.1042/BSE0450177" pmid="18793132" text="Ingalls et al., 2008"}}
-- {{cite key="bib62" doi="10.1371/journal.pbio.0020123" pmid="15208707" text="Ingolia et al., 2004"}}
-- {{cite key="bib65" doi="10.1142/9789814415743_0003" text="Kauffman et al., 1993"}}
-- {{cite key="bib66" text="Kauffman et al., 1995"}}
-- {{cite key="bib68" doi="10.1038/nrd2195" pmid="17318209" text="Kitano et al., 2007a"}}
-- {{cite key="bib69" doi="10.1038/msb4100179" pmid="17882156" text="Kitano et al., 2007b"}}
-- {{cite key="bib71" doi="10.1073/pnas.1910837117" text="Kriegman et al., 2020"}}
-- {{cite key="bib79" doi="10.3389/fnsys.2022.768201" pmid="35401131" text="Levin et al., 2022"}}
-- {{cite key="bib80" doi="10.1007/s10071-023-01780-3" pmid="37204591" text="Levin et al., 2023a"}}
-- {{cite key="bib81" doi="10.1007/s00018-023-04790-z" pmid="37156924" text="Levin et al., 2023b"}}
-- {{cite key="bib87" doi="10.1007/s10339-005-0016-8" pmid="16628463" text="Lyon et al., 2006"}}
-- {{cite key="bib92" doi="10.1177/1059712319891742" text="McGivern et al., 2020"}}
-- {{cite key="bib97" doi="10.1002/adma.202008161" text="Murugan et al., 2021"}}
-- {{cite key="bib100" text="Padilla-Longoria et al., 2008"}}
-- {{cite key="bib120" doi="10.1101/530782" text="Scheiner et al., 2019"}}
-- {{cite key="bib124" text="Smallbone et al., 2013"}}
-- {{cite key="bib125" doi="10.1146/annurev-cellbio-120319-114716" text="Srivastava et al., 2021"}}
-- {{cite key="bib127" doi="10.1016/0079-6107(79)90027-0" text="Stucki et al., 1979"}}
-- {{cite key="bib128" doi="10.1371/journal.pcbi.1002208" pmid="21998573" text="Ten et al., 2011"}}
-- {{cite key="bib136" doi="10.1038/35018085" pmid="10910359" text="von et al., 2000"}}
-- {{cite key="bib137" doi="10.1242/jeb.199.1.21" pmid="9317262" text="Walcott et al., 1996"}}
+- {{cite key="bib1" text="Abramson et al., 1994"}} Abramson (1994).  A Primer of Invertebrate Learning: The Behavioral Perspective
+- {{cite key="bib2" doi="10.1080/19420889.2021.2005863" pmid="34925687" text="Abramson et al., 2021"}} Abramson, Levin (2021). Behaviorist approaches to investigating memory and learning: a primer for synthetic biology and bioengineering Communicative & Integrative Biology
+- {{cite key="bib3" doi="10.3389/fpsyg.2016.00902" pmid="27445884" text="Baluška et al., 2016"}} Baluška, Levin (2016). On having no head: cognition throughout biological systems Frontiers in Psychology
+- {{cite key="bib4" doi="10.1016/j.pbiomolbio.2021.11.001" pmid="34742993" text="Baluška et al., 2021"}} Baluška, Reber (2021). Cellular and organismal agency - not based on genes: a comment on baverstock Progress in Biophysics and Molecular Biology
+- {{cite key="bib5" doi="10.1016/j.biosystems.2022.104694" pmid="35595194" text="Baluška et al., 2022"}} Baluška, Reber, Miller (2022). Cellular sentience as the primary source of biological order and evolution Bio Systems
+- {{cite key="bib6" doi="10.1093/biolinnean/blac005" text="Baluška et al., 2023"}} Baluška, Miller, Reber (2023). Cellular and evolutionary perspectives on organismal cognition: from unicellular to multicellular organisms Biological Journal of the Linnean Society
+- {{cite key="bib7" doi="10.1177/105971230601400208" text="Barandiaran et al., 2006"}} Barandiaran, Moreno (2006). On what makes certain dynamical systems cognitive: a minimally cognitive organization program Adaptive Behavior
+- {{cite key="bib8" doi="10.1016/j.robot.2012.05.008" text="Baranes et al., 2013"}} Baranes, Oudeyer (2013). Active learning of inverse models with intrinsically motivated goal exploration in robots Robotics and Autonomous Systems
+- {{cite key="bib9" doi="10.1097/MOH.0b013e3281900f01" pmid="17534158" text="Baum et al., 2007"}} Baum (2007). Insertional mutagenesis in gene therapy and stem cell biology Current Opinion in Hematology
+- {{cite key="bib10" doi="10.1016/j.jmb.2015.07.007" pmid="26189159" text="Beekman et al., 2015"}} Beekman, Latty (2015). Brainless but multi-headed: decision making by the acellular slime mould physarum polycephalum Journal of Molecular Biology
+- {{cite key="bib11" doi="10.1038/s41416-019-0648-6" pmid="31831859" text="Bell et al., 2020"}} Bell, Gilan (2020). Principles and mechanisms of non-genetic resistance in cancer British Journal of Cancer
+- {{cite key="bib12" text="Benureau et al., 2015"}} Benureau (2015).  Self Exploration of Sensorimotor Spaces in Robots
+- {{cite key="bib13" doi="10.1002/adma.201707028" pmid="30256463" text="Bernheim-Groswasser et al., 2018"}} Bernheim-Groswasser, Gov, Safran et al. (2018). Living matter: mesoscopic active materials Advanced Materials
+- {{cite key="bib14" doi="10.1242/jeb.204.24.4177" pmid="11815643" text="Bisch-Knaden et al., 2001"}} Bisch-Knaden, Wehner (2001). Egocentric information helps desert ants to navigate around familiar obstacles The Journal of Experimental Biology
+- {{cite key="bib15" doi="10.1016/j.isci.2021.102131" pmid="33748699" text="Biswas et al., 2021"}} Biswas, Manicka, Hoel et al. (2021). Gene regulatory networks exhibit several kinds of memory: quantification of memory in biological and random transcriptional networks iScience
+- {{cite key="bib16" doi="10.3390/ijms24010285" text="Biswas et al., 2023"}} Biswas, Clawson, Levin (2023). Learning in transcriptional network models: computational discovery of pathway-level memory and effective interventions International Journal of Molecular Sciences
+- {{cite key="bib17" doi="10.3389/fevo.2021.650726" text="Bongard et al., 2021"}} Bongard, Levin (2021). Living things are not (20th Century) machines: updating mechanism metaphors in light of the modern science of machine behavior Frontiers in Ecology and Evolution
+- {{cite key="bib18" doi="10.3390/biomimetics8010110" pmid="36975340" text="Bongard et al., 2023"}} Bongard, Levin (2023). There’s plenty of room right here: biological systems as evolved, overloaded, multi-scale machines Biomimetics
+- {{cite key="bib19" doi="10.1016/j.cell.2018.05.015" text="Camacho et al., 2018"}} Camacho, Collins, Powers et al. (2018). Next-generation machine learning for biological networks Cell
+- {{cite key="bib20" doi="10.1162/ARTL_a_00243" pmid="28985113" text="Čejková et al., 2017"}} Čejková, Banno, Hanczyc et al. (2017). Droplets As Liquid Robots Artificial Life
+- {{cite key="bib21" doi="10.1186/s12918-018-0576-8" text="Choo et al., 2018"}} Choo, Ban, Joo et al. (2018). The phenotype control kernel of a biomolecular regulatory network BMC Systems Biology
+- {{cite key="bib22" doi="10.1038/s41598-019-49571-6" text="Choo et al., 2019"}} Choo, Park, Cho (2019). Minimal intervening control of biomolecular networks leading to a desired cellular state Scientific Reports
+- {{cite key="bib23" doi="10.1093/biolinnean/blac073" text="Clawson et al., 2023"}} Clawson, Levin (2023). Endless forms most beautiful 2.0: teleonomy and the bioengineering of chimaeric and synthetic organisms Biological Journal of the Linnean Society
+- {{cite key="bib24" text="Colas et al., 2018"}} Colas, Sigaud, Oudeyer (2018). GEP-PG: decoupling exploration and exploitation in deep reinforcement learning algorithms arXiv
+- {{cite key="bib25" doi="10.1038/msb.2010.74" pmid="21045819" text="Cotterell et al., 2010"}} Cotterell, Sharpe (2010). An atlas of gene regulatory networks reveals multiple three-gene mechanisms for interpreting morphogen gradients Molecular Systems Biology
+- {{cite key="bib26" doi="10.1016/j.tibs.2019.12.005" pmid="32008897" text="Csermely et al., 2020"}} Csermely, Kunsic, Mendik et al. (2020). Learning of signaling networks: molecular mechanisms Trends in Biochemical Sciences
+- {{cite key="bib27" doi="10.1038/nature14422" pmid="26017452" text="Cully et al., 2015"}} Cully, Clune, Tarapore et al. (2015). Robots that can adapt like animals Nature
+- {{cite key="bib28" doi="10.1016/j.tcs.2011.01.014" text="Dang et al., 2011"}} Dang, Le Guernic, Maler (2011). Computing reachable states for nonlinear biological models Theoretical Computer Science
+- {{cite key="bib29" doi="10.1038/nature09645" pmid="21164479" text="Davidson et al., 2010"}} Davidson (2010). Emerging properties of animal gene regulatory networks Nature
+- {{cite key="bib30" text="Davies et al., 2022"}} Davies, Levin (2022).  OSF
+- {{cite key="bib31" doi="10.1089/10665270252833208" text="de et al., 2002"}} de Jong (2002). Modeling and simulation of genetic regulatory systems: a literature review Journal of Computational Biology
+- {{cite key="bib32" doi="10.1016/j.artmed.2018.10.006" pmid="30420244" text="Delgado et al., 2019"}} Delgado, Gómez-Vela (2019). Computational methods for Gene Regulatory Networks reconstruction and analysis: A review Artificial Intelligence in Medicine
+- {{cite key="bib33" doi="10.1038/ng1856" pmid="16941010" text="Deutscher et al., 2006"}} Deutscher, Meilijson, Kupiec et al. (2006). Multiple knockout analysis of genetic robustness in the yeast metabolic network Nature Genetics
+- {{cite key="bib34" doi="10.3390/e24111576" text="Dodig-Crnkovic et al., 2022"}} Dodig-Crnkovic (2022). Cognition as morphological/morphogenetic embodied computation in vivo Entropy
+- {{cite key="bib35" doi="10.1145/3321707.3321752" text="Doncieux et al., 2019"}} Doncieux, Laflaquière, Coninx (2019).  Novelty search: a theoretical perspective
+- {{cite key="bib36" doi="10.1089/cmb.2009.0172" text="Donzé et al., 2010"}} Donzé, Clermont, Langmead (2010). Parameter synthesis in nonlinear dynamical systems: application to systems biology Journal of Computational Biology
+- {{cite key="bib37" doi="10.1371/journal.pone.0024246" pmid="21980344" text="Donzé et al., 2011"}} Donzé, Fanchon, Gattepaille et al. (2011). Robustness analysis and behavior discrimination in enzymatic reaction networks PLOS ONE
+- {{cite key="bib38" text="Etcheverry et al., 2020"}} Etcheverry, Moulin-Frier, Oudeyer (2020). Hierarchically organized latent modules for exploratory search in morphogenetic systems inc arXiv
+- {{cite key="bib39" text="Etcheverry et al., 2023a"}} Etcheverry, Moulin-Frier, Oudeyer et al. (2023a).  Software Heritage
+- {{cite key="bib40" doi="10.48550/arXiv.2307.08452" text="Etcheverry et al., 2023b"}} Etcheverry, Levin, Moulin-Frier et al. (2023b). SBMLtoODEjax: efficient simulation and optimization of ODE SBML Models in JAX arXiv
+- {{cite key="bib41" text="Etcheverry et al., 2024"}} Etcheverry, Moulin-Frier, Oudeyer et al. (2024).  Software Heritage
+- {{cite key="bib42" doi="10.1101/671362" text="Falk et al., 2024"}} Falk, Roach, Gilpin et al. (2024). Curiosity-Driven Search for Novel Nonequilibrium Behaviors bioRxiv
+- {{cite key="bib43" doi="10.1038/s41467-019-13091-8" pmid="31712603" text="Fazilaty et al., 2019"}} Fazilaty, Rago, Kass Youssef et al. (2019). A gene regulatory network to control EMT programs in development and disease Nature Communications
+- {{cite key="bib44" doi="10.1038/nrg3949" pmid="26184598" text="Félix et al., 2015"}} Félix, Barkoulas (2015). Pervasive robustness in biological systems Nature Reviews. Genetics
+- {{cite key="bib45" doi="10.1371/journal.pcbi.1005756" pmid="29621256" text="Fetrow et al., 2018"}} Fetrow, Babbitt (2018). New computational approaches to understanding molecular protein function PLOS Computational Biology
+- {{cite key="bib46" doi="10.31234/osf.io/87nzu" text="Fields et al., 2022"}} Fields, Levin (2022). competency in navigating arbitrary spaces: intelligence as an invariant for analyzing cognition in diverse embodiments PsyArXiv
+- {{cite key="bib47" doi="10.1007/978-3-030-60327-4_9" text="Fontanals et al., 2020"}} Fontanals, Tonello, Siebert et al. (2020).  Cham
+- {{cite key="bib48" text="Forestier et al., 2022"}} Forestier, Portelas, Mollard et al. (2022). Intrinsically motivated goal exploration processes with automatic curriculum learning arXiv
+- {{cite key="bib49" doi="10.1016/j.semcdb.2014.06.012" text="François et al., 2014"}} François (2014). Evolving phenotypic networks in silico Seminars in Cell & Developmental Biology
+- {{cite key="bib50" text="Gillies et al., 2022"}} Gillies (2022). The Shapely User Manual
+- {{cite key="bib51" doi="10.1093/nar/gkx1023" text="Glont et al., 2018"}} Glont (2018). BioModels: expanding horizons to include more modelling approaches and formats Nucleic Acids Research
+- {{cite key="bib52" doi="10.1126/sciadv.aay4237" pmid="32064348" text="Grizou et al., 2020"}} Grizou, Points, Sharma et al. (2020). A curious formulation robot enables the discovery of A novel protocell behavior Science Advances
+- {{cite key="bib53" doi="10.1016/j.semcancer.2013.06.005" pmid="23796463" text="Gyurkó et al., 2013"}} Gyurkó, Veres, Módos et al. (2013). Adaptation and learning of molecular networks as a description of cancer development at the systems-level: potential use in anti-cancer therapies Seminars in Cancer Biology
+- {{cite key="bib54" text="Hamon et al., 2024"}} Hamon, Etcheverry, Chan et al. (2024). Discovering Sensorimotor Agency in Cellular Automata Using Diversity Search arXiv
+- {{cite key="bib55" doi="10.1016/j.procs.2011.09.058" text="Hanczyc et al., 2011"}} Hanczyc, Caschera, Rasmussen (2011). Models of minimal physical intelligence Procedia Computer Science
+- {{cite key="bib56" doi="10.1162/106365603321828970" pmid="12804094" text="Hansen et al., 2003"}} Hansen, Müller, Koumoutsakos (2003). Reducing the time complexity of the derandomized evolution strategy with covariance matrix adaptation (CMA-ES) Evolutionary Computation
+- {{cite key="bib57" doi="10.1186/s12859-019-2788-3" pmid="31029103" text="Hiscock et al., 2019"}} Hiscock (2019). Adapting machine-learning algorithms to design gene circuits BMC Bioinformatics
+- {{cite key="bib58" doi="10.1016/j.stemcr.2021.04.007" text="Ho et al., 2021"}} Ho, Morsut (2021). Novel synthetic biology approaches for developmental systems Stem Cell Reports
+- {{cite key="bib59" doi="10.1103/PhysRevLett.94.128701" pmid="15903968" text="Huang et al., 2005"}} Huang, Eichler, Bar-Yam et al. (2005). Cell fates as high-dimensional attractor states of a complex gene regulatory network Physical Review Letters
+- {{cite key="bib60" doi="10.1021/jp036567u" text="Ingalls et al., 2004"}} Ingalls (2004). A frequency domain approach to sensitivity analysis of biochemical networks The Journal of Physical Chemistry B
+- {{cite key="bib61" doi="10.1042/BSE0450177" pmid="18793132" text="Ingalls et al., 2008"}} Ingalls (2008). Sensitivity analysis: from model parameters to system behaviour Essays in Biochemistry
+- {{cite key="bib62" doi="10.1371/journal.pbio.0020123" pmid="15208707" text="Ingolia et al., 2004"}} Ingolia (2004). Topology and robustness in the Drosophila segment polarity network PLOS Biology
+- {{cite key="bib63" doi="10.1534/genetics.104.027334" pmid="15342511" text="Jaeger et al., 2004"}} Jaeger, Blagov, Kosman et al. (2004). Dynamical analysis of regulatory interactions in the gap gene system of Drosophila melanogaster Genetics
+- {{cite key="bib64" text="Katz et al., 2018"}} Katz, Springer, Fontana (2018). Embodying probabilistic inference in biochemical circuits arXiv
+- {{cite key="bib65" doi="10.1142/9789814415743_0003" text="Kauffman et al., 1993"}} Kauffman (1993).  The origins of order: self-organization and selection in evolution
+- {{cite key="bib66" text="Kauffman et al., 1995"}} Kauffman (1995).  At home in the universe: the search for laws of self-organization and complexity
+- {{cite key="bib67" doi="10.1162/ARTL_a_00262" text="Kim et al., 2018"}} Kim, Sayama (2018). How criticality of gene regulatory networks affects the resulting morphogenesis under genetic perturbations Artificial Life
+- {{cite key="bib68" doi="10.1038/nrd2195" pmid="17318209" text="Kitano et al., 2007a"}} Kitano (2007a). A robustness-based approach to systems-oriented drug design Nature Reviews. Drug Discovery
+- {{cite key="bib69" doi="10.1038/msb4100179" pmid="17882156" text="Kitano et al., 2007b"}} Kitano (2007b). Towards a theory of biological robustness Molecular Systems Biology
+- {{cite key="bib70" doi="10.15252/embj.201695383" pmid="28137748" text="Koseska et al., 2017"}} Koseska, Bastiaens (2017). Cell signaling as a cognitive process The EMBO Journal
+- {{cite key="bib71" doi="10.1073/pnas.1910837117" text="Kriegman et al., 2020"}} Kriegman, Blackiston, Levin et al. (2020). A scalable pipeline for designing reconfigurable organisms PNAS
+- {{cite key="bib72" doi="10.1063/5.0061376" pmid="34717356" text="Krist et al., 2021"}} Krist, Sen, Noid (2021). A simple theory for molecular chemotaxis driven by specific binding interactions The Journal of Chemical Physics
+- {{cite key="bib73" doi="10.18388/abp.2020_5744" pmid="34460209" text="Krzysztoń et al., 2021"}} Krzysztoń, Wan, Petreczky et al. (2021). Gene-circuit therapy on the horizon: synthetic biology tools for engineered therapeutics Acta Biochimica Polonica
+- {{cite key="bib74" doi="10.1007/3-540-36481-1_11" text="Kwang-Hyun et al., 2003"}} Kwang-Hyun, Sung-Young, Hyun-Woo et al. (2003).  Computational Methods in Systems Biology
+- {{cite key="bib75" doi="10.1016/j.molmed.2023.06.007" pmid="37481382" text="Lagasse et al., 2023"}} Lagasse, Levin (2023). Future medicine: from molecular pathways to the collective intelligence of the body Trends in Molecular Medicine
+- {{cite key="bib76" doi="10.1053/j.gastro.2006.07.012" pmid="17030190" text="Lee et al., 2006"}} Lee, Tian, Sedivy et al. (2006). Loss of Raf kinase inhibitor protein promotes cell proliferation and migration of human hepatoma cells Gastroenterology
+- {{cite key="bib77" text="Lehman et al., 2008"}} Lehman, Stanley (2008). Exploiting open-endedness to solve problems through the search for novelty
+- {{cite key="bib78" doi="10.1162/EVCO_a_00025" pmid="20868264" text="Lehman et al., 2011"}} Lehman, Stanley (2011). Abandoning objectives: evolution through the search for novelty alone Evolutionary Computation
+- {{cite key="bib79" doi="10.3389/fnsys.2022.768201" pmid="35401131" text="Levin et al., 2022"}} Levin (2022). Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds Frontiers in Systems Neuroscience
+- {{cite key="bib80" doi="10.1007/s10071-023-01780-3" pmid="37204591" text="Levin et al., 2023a"}} Levin (2023a). Bioelectric networks: the cognitive glue enabling evolutionary scaling from physiology to mind Animal Cognition
+- {{cite key="bib81" doi="10.1007/s00018-023-04790-z" pmid="37156924" text="Levin et al., 2023b"}} Levin (2023b). Darwin’s agential materials: evolutionary implications of multiscale competency in developmental biology Cellular and Molecular Life Sciences
+- {{cite key="bib82" doi="10.1371/journal.pcbi.1003165" pmid="23935477" text="Li et al., 2013"}} Li, Wang (2013). Quantifying cell fate decisions for differentiation and reprogramming of a human stem cell network: landscape and biological paths PLOS Computational Biology
+- {{cite key="bib83" doi="10.1073/pnas.1408628111" pmid="25228772" text="Li et al., 2014"}} Li, Wang (2014). Landscape and flux reveal a new global view and physical quantification of mammalian cell cycle PNAS
+- {{cite key="bib84" doi="10.1016/j.cels.2019.10.008" pmid="31759947" text="Libby et al., 2019"}} Libby, Briers, Haghighi et al. (2019). Automated design of pluripotent stem cell self-organization Cell Systems
+- {{cite key="bib85" doi="10.1098/rsif.2013.0918" pmid="24402915" text="Lobo et al., 2014"}} Lobo, Solano, Bubenik et al. (2014). A linear-encoding model explains the variability of the target morphology in regeneration Journal of the Royal Society, Interface
+- {{cite key="bib86" doi="10.1007/s002650100396" text="Luschi et al., 2001"}} Luschi, Åkesson, Broderick et al. (2001). Testing the navigational abilities of ocean migrants: displacement experiments on green sea turtles (Chelonia mydas) Behavioral Ecology and Sociobiology
+- {{cite key="bib87" doi="10.1007/s10339-005-0016-8" pmid="16628463" text="Lyon et al., 2006"}} Lyon (2006). The biogenic approach to cognition Cognitive Processing
+- {{cite key="bib88" doi="10.1038/msb4100111" pmid="17170765" text="Ma et al., 2006"}} Ma, Lai, Ouyang et al. (2006). Robustness and modular design of the Drosophila segment polarity network Molecular Systems Biology
+- {{cite key="bib89" doi="10.1093/nar/gkz1055" pmid="31701150" text="Malik-Sheriff et al., 2020"}} Malik-Sheriff, Glont, Nguyen et al. (2020). BioModels-15 years of sharing computational models in life science Nucleic Acids Research
+- {{cite key="bib90" doi="10.1098/rstb.2018.0369" text="Manicka et al., 2019"}} Manicka, Levin (2019). The Cognitive Lens: a primer on conceptual tools for analysing information processing in developmental and regenerative morphogenesis Philosophical Transactions of the Royal Society B
+- {{cite key="bib91" doi="10.1016/j.patter.2023.100737" pmid="37223267" text="Mathews et al., 2023"}} Mathews, Chang, Devlin et al. (2023). Cellular signaling pathways as plastic, proto-cognitive systems: Implications for biomedicine Patterns
+- {{cite key="bib92" doi="10.1177/1059712319891742" text="McGivern et al., 2020"}} McGivern (2020). Active materials: minimal models of cognition? Adaptive Behavior
+- {{cite key="bib93" doi="10.21105/joss.00205" text="McInnes et al., 2017"}} McInnes, Healy, Astels (2017). hdbscan: Hierarchical density based clustering The Journal of Open Source Software
+- {{cite key="bib94" doi="10.1371/journal.pcbi.1003290" pmid="24367245" text="Molinelli et al., 2013"}} Molinelli, Korkut, Wang et al. (2013). Perturbation biology: inferring signaling networks in cellular systems PLOS Computational Biology
+- {{cite key="bib95" text="Müller et al., 2000"}} Müller, Lengeler (2000). Minimal cognition in unicellular organisms Anim. Animats
+- {{cite key="bib96" doi="10.1186/s12918-016-0332-x" text="Murrugarra et al., 2016"}} Murrugarra, Veliz-Cuba, Aguilar et al. (2016). Identification of control targets in Boolean molecular network models via computational algebra BMC Systems Biology
+- {{cite key="bib97" doi="10.1002/adma.202008161" text="Murugan et al., 2021"}} Murugan, Kaltman, Jin et al. (2021). Mechanosensation mediates long‐range spatial decision‐making in an aneural organism Advanced Materials
+- {{cite key="bib98" doi="10.1039/B706317M" text="Nakagaki et al., 2008"}} Nakagaki, Guy (2008). Intelligent behaviors of amoeboid movement based on complex dynamics of soft matter Soft Matter
+- {{cite key="bib99" doi="10.1371/journal.pone.0116258" pmid="25616055" text="Noman et al., 2015"}} Noman, Monjo, Moscato et al. (2015). Evolving robust gene regulatory networks PLOS ONE
+- {{cite key="bib100" text="Padilla-Longoria et al., 2008"}} Padilla-Longoria Enrique Balleza, Benítez, Espinosa-Soto et al. (2008).  Practical Systems Biology
+- {{cite key="bib101" doi="10.1049/ip-syb:20050096" text="Paladugu et al., 2006"}} Paladugu, Chickarmane, Deckard et al. (2006). In silico evolution of functional modules in biochemical networks IEE Proceedings - Systems Biology
+- {{cite key="bib102" doi="10.1038/s41467-022-31245-z" pmid="35790733" text="Pandi et al., 2022"}} Pandi, Diehl, Yazdizadeh Kharrazi et al. (2022). A versatile active learning workflow for optimization of genetic and metabolic networks Nature Communications
+- {{cite key="bib103" doi="10.1016/j.cell.2011.02.017" pmid="21414487" text="Peter et al., 2011"}} Peter, Davidson (2011). Evolution of gene regulatory networks controlling body plan development Cell
+- {{cite key="bib104" doi="10.1039/C5IB00221D" text="Pezzulo et al., 2015"}} Pezzulo, Levin (2015). Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs Integrative Biology
+- {{cite key="bib105" doi="10.1098/rsif.2016.0555" pmid="27807271" text="Pezzulo et al., 2016"}} Pezzulo, Levin (2016). Top-down models in biology: explanation and control of complex living systems above the molecular level Journal of the Royal Society, Interface
+- {{cite key="bib106" doi="10.3389/fbioe.2016.00055" pmid="27458581" text="Pietak et al., 2016"}} Pietak, Levin (2016). Exploring instructive physiological signaling with the bioelectric tissue simulation engine Frontiers in Bioengineering and Biotechnology
+- {{cite key="bib107" doi="10.1145/2739480.2754664" text="Pugh et al., 2015"}} Pugh, Soros, Szerlip et al. (2015). Confronting the challenge of quality diversity
+- {{cite key="bib108" doi="10.3389/frobt.2016.00040" text="Pugh et al., 2016"}} Pugh, Soros, Stanley (2016). Quality diversity: a new frontier for evolutionary computation Frontiers in Robotics and AI
+- {{cite key="bib109" doi="10.1186/s12859-019-3230-6" pmid="31888440" text="Qin et al., 2019"}} Qin, Yang, Ma et al. (2019). The exploration of disease-specific gene regulatory networks in esophageal carcinoma and stomach adenocarcinoma BMC Bioinformatics
+- {{cite key="bib110" doi="10.1016/j.bbrc.2020.08.115" pmid="32950231" text="Reber et al., 2021"}} Reber, Baluška (2021). Cognition in some surprising places Biochemical and Biophysical Research Communications
+- {{cite key="bib111" doi="10.1016/0925-4773(94)00310-j" pmid="7748785" text="Reinitz et al., 1995"}} Reinitz, Sharp (1995). Mechanism of eve stripe formation Mechanisms of Development
+- {{cite key="bib112" text="Reinke et al., 2020"}} Reinke, Etcheverry, Oudeyer (2020). Intrinsically motivated discovery of diverse patterns in self-organizing systems
+- {{cite key="bib113" doi="10.1093/bioinformatics/btp200" pmid="19477984" text="Rizk et al., 2009"}} Rizk, Batt, Fages et al. (2009). A general computational method for robustness analysis with applications to synthetic gene networks Bioinformatics
+- {{cite key="bib114" doi="10.1086/286788" text="Rosenblueth et al., 1943"}} Rosenblueth, Wiener, Bigelow (1943). Behavior, Purpose and Teleology Philosophy of Science
+- {{cite key="bib115" doi="10.1038/s41540-022-00249-2" pmid="36182954" text="Rozum et al., 2022"}} Rozum, Albert (2022). Leveraging network structure in nonlinear control NPJ Systems Biology and Applications
+- {{cite key="bib116" doi="10.1103/PhysRevLett.100.018101" pmid="18232821" text="Saigusa et al., 2008"}} Saigusa, Tero, Nakagaki et al. (2008). Amoebae anticipate periodic events Physical Review Letters
+- {{cite key="bib117" doi="10.3390/ijms19041086" pmid="29621141" text="Samuel et al., 2018"}} Samuel, Rosenberry, Lee et al. (2018). Correcting calcium dysregulation in chronic heart failure using SERCA2a gene therapy International Journal of Molecular Sciences
+- {{cite key="bib118" doi="10.1016/j.copbio.2019.03.016" pmid="31128430" text="Santorelli et al., 2019"}} Santorelli, Lam, Morsut (2019). Synthetic development: building mammalian multicellular structures with artificial genetic programs Current Opinion in Biotechnology
+- {{cite key="bib119" doi="10.3389/fcell.2017.00076" pmid="28913334" text="Sanz-Ezquerro et al., 2017"}} Sanz-Ezquerro, Münsterberg, Stricker (2017). Editorial: signaling pathways in embryonic development Frontiers in Cell and Developmental Biology
+- {{cite key="bib120" doi="10.1101/530782" text="Scheiner et al., 2019"}} Scheiner (2019). A compilation of and typology for abundance-, phylogenetic- and functional-based diversity metrics bioRxiv
+- {{cite key="bib121" doi="10.1186/1471-2105-8-S6-S9" pmid="17903290" text="Schlitt et al., 2007"}} Schlitt, Brazma (2007). Current approaches to gene regulatory network modelling BMC Bioinformatics
+- {{cite key="bib122" doi="10.1038/s41467-021-23420-5" text="Shen et al., 2021"}} Shen, Liu, Tu et al. (2021). Finding gene network topologies for given biological function with recurrent neural network Nature Communications
+- {{cite key="bib123" doi="10.1007/s00018-017-2679-6" text="Singh et al., 2018"}} Singh, Ramsey, Filtz et al. (2018). Differential gene regulatory networks in development and disease Cellular and Molecular Life Sciences : CMLS
+- {{cite key="bib124" text="Smallbone et al., 2013"}} Smallbone (2013). Metabolic control analysis: rereading reder arXiv
+- {{cite key="bib125" doi="10.1146/annurev-cellbio-120319-114716" text="Srivastava et al., 2021"}} Srivastava (2021). beyond casual resemblance: rigorous frameworks for comparing regeneration across species Annual Review of Cell and Developmental Biology
+- {{cite key="bib126" doi="10.1038/npjsba.2015.14" pmid="28725463" text="Steinway et al., 2015"}} Steinway, Zañudo, Michel et al. (2015). Combinatorial interventions inhibit TGFβ-driven epithelial-to-mesenchymal transition and support hybrid cellular phenotypes NPJ Systems Biology and Applications
+- {{cite key="bib127" doi="10.1016/0079-6107(79)90027-0" text="Stucki et al., 1979"}} Stucki (1979). Stability analysis of biochemical systems— A practical guide Progress in Biophysics and Molecular Biology
+- {{cite key="bib128" doi="10.1371/journal.pcbi.1002208" pmid="21998573" text="Ten et al., 2011"}} Ten Tusscher, Hogeweg (2011). Evolution of networks for body plan patterning; interplay of modularity, robustness and evolvability PLOS Computational Biology
+- {{cite key="bib129" doi="10.3390/ijms222111868" pmid="34769300" text="Timsit et al., 2021"}} Timsit, Grégoire (2021). Towards the idea of molecular brains International Journal of Molecular Sciences
+- {{cite key="bib130" doi="10.1126/science.aat0271" pmid="29853554" text="Toda et al., 2018"}} Toda, Blauch, Tang et al. (2018). Programming self-organizing multicellular structures with synthetic cell-cell signaling Science
+- {{cite key="bib131" doi="10.1126/science.abc0033" pmid="33060357" text="Toda et al., 2020"}} Toda, McKeithan, Hakkinen et al. (2020). Engineering synthetic morphogen systems that can program multicellular patterning Science
+- {{cite key="bib132" doi="10.1006/jtbi.2000.2150" pmid="11013117" text="Topp et al., 2000"}} Topp, Promislow, deVries et al. (2000). A model of beta-cell mass, insulin, and glucose kinetics: pathways to diabetes Journal of Theoretical Biology
+- {{cite key="bib133" doi="10.1016/j.biosystems.2017.12.011" pmid="29326068" text="Vallverdú et al., 2018"}} Vallverdú, Castro, Mayne et al. (2018). Slime mould: the fundamental mechanisms of biological cognition Bio Systems
+- {{cite key="bib134" doi="10.1016/j.bpj.2020.11.2279" pmid="33453275" text="Venkatachalapathy et al., 2021"}} Venkatachalapathy, Azarin, Sarkar (2021). Trajectory-based energy landscapes of gene regulatory networks Biophysical Journal
+- {{cite key="bib135" doi="10.1021/acssynbio.0c00129" text="Volk et al., 2020"}} Volk, Lourentzou, Mishra et al. (2020). Biosystems design by machine learning ACS Synthetic Biology
+- {{cite key="bib136" doi="10.1038/35018085" pmid="10910359" text="von et al., 2000"}} von Dassow, Meir, Munro et al. (2000). The segment polarity network is a robust developmental module Nature
+- {{cite key="bib137" doi="10.1242/jeb.199.1.21" pmid="9317262" text="Walcott et al., 1996"}} Walcott (1996). Pigeon homing: observations, experiments and confusions The Journal of Experimental Biology
+- {{cite key="bib138" text="Watson et al., 2010"}} Watson, Buckley, Mills et al. (2010). Associative memory in gene regulation networks
+- {{cite key="bib139" doi="10.1158/0008-5472.CAN-07-0382" pmid="18199530" text="Wong et al., 2008"}} Wong, Nuyten, Regev et al. (2008). Revealing targeted therapy for human cancer by gene module maps Cancer Research
+- {{cite key="bib140" doi="10.1371/journal.pcbi.1004193" pmid="25849586" text="Zañudo et al., 2015"}} Zañudo, Albert (2015). Cell fate reprogramming by control of intracellular network dynamics PLOS Computational Biology
+- {{cite key="bib141" doi="10.1073/pnas.1617387114" pmid="28655847" text="Zañudo et al., 2017"}} Zañudo, Yang, Albert (2017). Structure-based control of complex networks with nonlinear dynamics PNAS

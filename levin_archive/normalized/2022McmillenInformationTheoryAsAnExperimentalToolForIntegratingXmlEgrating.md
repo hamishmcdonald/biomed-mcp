@@ -234,63 +234,63 @@ Data available on request.
 
 ## Bibliography
 
-- {{cite key="B1-ijms-23-09580" doi="10.1038/s41580-019-0127-1" pmid="30962573" label="1." text="1."}}
-- {{cite key="B2-ijms-23-09580" label="2." text="2."}}
-- {{cite key="B3-ijms-23-09580" doi="10.1016/j.pbiomolbio.2012.09.005" pmid="23085071" label="3." text="3."}}
-- {{cite key="B4-ijms-23-09580" doi="10.1049/ip-syb:20050101" pmid="16986616" label="4." text="4."}}
-- {{cite key="B5-ijms-23-09580" doi="10.1016/j.molcel.2017.07.016" pmid="28826673" label="5." text="5."}}
-- {{cite key="B6-ijms-23-09580" doi="10.1016/j.devcel.2019.01.009" pmid="30753836" label="6." text="6."}}
-- {{cite key="B7-ijms-23-09580" doi="10.1016/j.cell.2013.11.004" pmid="24315106" label="7." text="7."}}
-- {{cite key="B8-ijms-23-09580" doi="10.1126/science.aao3048" pmid="30166458" label="8." text="8."}}
-- {{cite key="B9-ijms-23-09580" doi="10.1186/ar4568" pmid="25166268" label="9." text="9."}}
-- {{cite key="B10-ijms-23-09580" label="10." text="10."}}
-- {{cite key="B11-ijms-23-09580" doi="10.1007/s11023-018-9458-5" label="11." text="11."}}
-- {{cite key="B12-ijms-23-09580" doi="10.1387/ijdb.140207ml" pmid="25896279" label="12." text="12."}}
-- {{cite key="B13-ijms-23-09580" doi="10.1146/annurev-arplant-070109-104628" pmid="20192754" label="13." text="13."}}
-- {{cite key="B14-ijms-23-09580" doi="10.1186/1471-2105-7-386" pmid="16916470" label="14." text="14."}}
-- {{cite key="B15-ijms-23-09580" doi="10.1371/journal.pone.0004189" pmid="19142232" label="15." text="15."}}
-- {{cite key="B16-ijms-23-09580" doi="10.1371/journal.pcbi.1004055" pmid="25798588" label="16." text="16."}}
-- {{cite key="B17-ijms-23-09580" doi="10.1073/pnas.1314922110" pmid="24248356" label="17." text="17."}}
-- {{cite key="B18-ijms-23-09580" doi="10.1007/s10699-010-9171-1" label="18." text="18."}}
-- {{cite key="B19-ijms-23-09580" label="19." text="19."}}
-- {{cite key="B20-ijms-23-09580" label="20." text="20."}}
-- {{cite key="B21-ijms-23-09580" doi="10.1088/2057-1739/aa8548" label="21." text="21."}}
-- {{cite key="B22-ijms-23-09580" doi="10.1016/j.cbpa.2019.04.020" pmid="31150899" label="22." text="22."}}
-- {{cite key="B23-ijms-23-09580" doi="10.1016/j.cell.2017.05.038" pmid="28622505" label="23." text="23."}}
-- {{cite key="B24-ijms-23-09580" doi="10.1098/rsif.2016.0555" pmid="27807271" label="24." text="24."}}
-- {{cite key="B25-ijms-23-09580" doi="10.1002/j.1538-7305.1948.tb01338.x" label="25." text="25."}}
-- {{cite key="B26-ijms-23-09580" doi="10.1242/dev.164210" pmid="30126906" label="26." text="26."}}
-- {{cite key="B27-ijms-23-09580" doi="10.1016/S0092-8674(00)80451-1" pmid="9393857" label="27." text="27."}}
-- {{cite key="B28-ijms-23-09580" doi="10.1101/gad.14.13.1678" pmid="10887161" label="28." text="28."}}
-- {{cite key="B29-ijms-23-09580" doi="10.1016/j.cell.2017.08.043" pmid="28942924" label="29." text="29."}}
-- {{cite key="B30-ijms-23-09580" doi="10.1387/ijdb.041958mm" pmid="15906246" label="30." text="30."}}
-- {{cite key="B31-ijms-23-09580" doi="10.1111/dgd.12242" pmid="26542934" label="31." text="31."}}
-- {{cite key="B32-ijms-23-09580" doi="10.3389/fninf.2014.00001" pmid="24501593" label="32." text="32."}}
-- {{cite key="B33-ijms-23-09580" doi="10.1162/ARTL_a_00221" pmid="28140630" label="33." text="33."}}
-- {{cite key="B34-ijms-23-09580" doi="10.3389/frobt.2014.00011" label="34." text="34."}}
-- {{cite key="B35-ijms-23-09580" doi="10.1007/s10827-010-0271-2" pmid="20799057" label="35." text="35."}}
-- {{cite key="B36-ijms-23-09580" doi="10.1103/PhysRevLett.85.461" pmid="10991308" label="36." text="36."}}
-- {{cite key="B37-ijms-23-09580" doi="10.1016/S0167-2789(02)00432-3" label="37." text="37."}}
-- {{cite key="B38-ijms-23-09580" doi="10.1242/dmm.005561" pmid="20959630" label="38." text="38."}}
-- {{cite key="B39-ijms-23-09580" doi="10.1126/scisignal.aac6609" pmid="26443706" label="39." text="39."}}
-- {{cite key="B40-ijms-23-09580" doi="10.1038/srep41339" pmid="28128301" label="40." text="40."}}
-- {{cite key="B41-ijms-23-09580" doi="10.1016/0896-6273(91)90243-S" pmid="1672071" label="41." text="41."}}
-- {{cite key="B42-ijms-23-09580" doi="10.1006/meth.1999.0774" pmid="10356353" label="42." text="42."}}
-- {{cite key="B43-ijms-23-09580" doi="10.1016/j.neuron.2012.06.006" pmid="22726828" label="43." text="43."}}
-- {{cite key="B44-ijms-23-09580" doi="10.1088/1478-3975/aabb18" pmid="29611534" label="44." text="44."}}
-- {{cite key="B45-ijms-23-09580" doi="10.1016/j.ceca.2014.12.002" pmid="25601027" label="45." text="45."}}
-- {{cite key="B46-ijms-23-09580" doi="10.1016/j.bbagen.2013.11.015" pmid="24269537" label="46." text="46."}}
-- {{cite key="B47-ijms-23-09580" doi="10.3389/fnmol.2012.00064" pmid="22593733" label="47." text="47."}}
-- {{cite key="B48-ijms-23-09580" doi="10.1016/j.bpj.2019.01.007" pmid="30704858" label="48." text="48."}}
-- {{cite key="B49-ijms-23-09580" doi="10.1016/j.molcel.2013.09.015" pmid="24140422" label="49." text="49."}}
-- {{cite key="B50-ijms-23-09580" doi="10.1016/j.devcel.2017.10.016" pmid="29112851" label="50." text="50."}}
-- {{cite key="B51-ijms-23-09580" doi="10.1016/j.tcb.2016.11.008" pmid="27989655" label="51." text="51."}}
-- {{cite key="B52-ijms-23-09580" doi="10.1242/jcs.067579" pmid="21266466" label="52." text="52."}}
-- {{cite key="B53-ijms-23-09580" doi="10.1073/pnas.1221538110" pmid="23297209" label="53." text="53."}}
-- {{cite key="B54-ijms-23-09580" doi="10.1016/j.celrep.2015.11.017" pmid="26673322" label="54." text="54."}}
-- {{cite key="B55-ijms-23-09580" label="55." text="55."}}
-- {{cite key="B56-ijms-23-09580" doi="10.3389/frobt.2018.00060" pmid="33718436" label="56." text="56."}}
-- {{cite key="B57-ijms-23-09580" doi="10.4161/bioa.25339" pmid="23760352" label="57." text="57."}}
-- {{cite key="B58-ijms-23-09580" doi="10.1101/2021.11.08.467793" pmid="36922596" label="58." text="58."}}
-- {{cite key="B59-ijms-23-09580" doi="10.1007/978-1-0716-0779-4_20" pmid="32939726" label="59." text="59."}}
-- {{cite key="B60-ijms-23-09580" doi="10.1101/pdb.rec102749" label="60." text="60."}}
+- {{cite key="B1-ijms-23-09580" doi="10.1038/s41580-019-0127-1" pmid="30962573" label="1." text="1."}}  (2019). Bizzarri M., Brash D.E., Briscoe J., Grieneisen V.A., Stern C., Levin M., Bizzari M. A call for a better understanding of causation in cell biology. Nat. Rev. Mol. Cell Biol. 2019;20:261–262. doi: 10.1038/s41580-019-0127-1.
+- {{cite key="B2-ijms-23-09580" label="2." text="2."}}  (2017). Gomez-Martin A. Causal Circuit Explanations of Behavior: Are Necessity and Sufficiency Necessary and Sufficient? In: Çelik A., Wernet M.F., editors. Decoding Neural Circuit Structure and Function. Springer International Publishing AG; Berli
+- {{cite key="B3-ijms-23-09580" doi="10.1016/j.pbiomolbio.2012.09.005" pmid="23085071" label="3." text="3."}}  (2013). Tasaki K.M. Circular causality in integrative multi-scale systems biology and its interaction with traditional medicine. Prog. Biophys. Mol. Biol. 2013;111:144–146. doi: 10.1016/j.pbiomolbio.2012.09.005.
+- {{cite key="B4-ijms-23-09580" doi="10.1049/ip-syb:20050101" pmid="16986616" label="4." text="4."}}  (2006). Thomas R. Circular causality. IEE Proc. Syst. Boil. 2006;153:140–153. doi: 10.1049/ip-syb:20050101.
+- {{cite key="B5-ijms-23-09580" doi="10.1016/j.molcel.2017.07.016" pmid="28826673" label="5." text="5."}}  (2017). Wilson M.Z., Ravindran P., Lim W.A., Toettcher J.E. Tracing Information Flow from Erk to Target Gene Induction Reveals Mechanisms of Dynamic and Combinatorial Control. Mol. Cell. 2017;67:757–769.e5. doi: 10.1016/j.molcel.2017.07.016.
+- {{cite key="B6-ijms-23-09580" doi="10.1016/j.devcel.2019.01.009" pmid="30753836" label="6." text="6."}}  (2019). Johnson H.E., Toettcher J.E. Signaling Dynamics Control Cell Fate in the Early Drosophila Embryo. Dev. Cell. 2019;48:361–370.e3. doi: 10.1016/j.devcel.2019.01.009.
+- {{cite key="B7-ijms-23-09580" doi="10.1016/j.cell.2013.11.004" pmid="24315106" label="7." text="7."}}  (2013). Toettcher J.E., Weiner O.D., Lim W.A. Using Optogenetics to Interrogate the Dynamic Control of Signal Transmission by the Ras/Erk Module. Cell. 2013;155:1422–1434. doi: 10.1016/j.cell.2013.11.004.
+- {{cite key="B8-ijms-23-09580" doi="10.1126/science.aao3048" pmid="30166458" label="8." text="8."}}  (2018). Bugaj L.J., Sabnis A.J., Mitchell A., Garbarino J.E., Toettcher J.E., Bivona T.G., Lim W.A. Cancer mutations and targeted drugs can disrupt dynamic signal encoding by the Ras-Erk pathway. Science. 2018;361:eaao3048. doi: 10.1126/science.aao
+- {{cite key="B9-ijms-23-09580" doi="10.1186/ar4568" pmid="25166268" label="9." text="9."}}  (2014). Baughman R.P., Lower E.E. Goldilocks, vitamin D and sarcoidosis. Arthritis Res. Ther. 2014;16:111. doi: 10.1186/ar4568.
+- {{cite key="B10-ijms-23-09580" label="10." text="10."}}  (). Juel B.E., Comolatti R., Tononi G., Albantakis L. When is an action caused from within? Quantifying the causal chain leading to actions in simulated agents. arXiv. 20191904.02995
+- {{cite key="B11-ijms-23-09580" doi="10.1007/s11023-018-9458-5" label="11." text="11."}}  (2018). Winning J., Bechtel W. Rethinking Causality in Biological and Neural Mechanisms: Constraints and Control. Minds Mach. 2018;28:287–310. doi: 10.1007/s11023-018-9458-5.
+- {{cite key="B12-ijms-23-09580" doi="10.1387/ijdb.140207ml" pmid="25896279" label="12." text="12."}}  (2014). Adams D.S., Lemire J.M., Kramer R.H., Levin M. Optogenetics in Developmental Biology: Using light to control ion flux-dependent signals in Xenopus embryos. Int. J. Dev. Biol. 2014;58:851–861. doi: 10.1387/ijdb.140207ml.
+- {{cite key="B13-ijms-23-09580" doi="10.1146/annurev-arplant-070109-104628" pmid="20192754" label="13." text="13."}}  (2010). Dodd A.N., Kudla J., Sanders D. The Language of Calcium Signaling. Annu. Rev. Plant Biol. 2010;61:593–620. doi: 10.1146/annurev-arplant-070109-104628.
+- {{cite key="B14-ijms-23-09580" doi="10.1186/1471-2105-7-386" pmid="16916470" label="14." text="14."}}  (2006). Zhao J., Yu H., Luo J.-H., Cao Z.-W., Li Y.-X. Hierarchical modularity of nested bow-ties in metabolic networks. BMC Bioinform. 2006;7:386. doi: 10.1186/1471-2105-7-386.
+- {{cite key="B15-ijms-23-09580" doi="10.1371/journal.pone.0004189" pmid="19142232" label="15." text="15."}}  (2009). Polouliakh N., Nock R., Nielsen F., Kitano H. G-Protein Coupled Receptor Signaling Architecture of Mammalian Immune Cells. PLoS ONE. 2009;4:e4189. doi: 10.1371/journal.pone.0004189.
+- {{cite key="B16-ijms-23-09580" doi="10.1371/journal.pcbi.1004055" pmid="25798588" label="16." text="16."}}  (2015). Friedlander T., Mayo A.E., Tlusty T., Alon U. Evolution of Bow-Tie Architectures in Biology. PLoS Comput. Biol. 2015;11:e1004055. doi: 10.1371/journal.pcbi.1004055.
+- {{cite key="B17-ijms-23-09580" doi="10.1073/pnas.1314922110" pmid="24248356" label="17." text="17."}}  (2013). Hoel E.P., Albantakis L., Tononi G. Quantifying causal emergence shows that macro can beat micro. Proc. Natl. Acad. Sci. USA. 2013;110:19790–19795. doi: 10.1073/pnas.1314922110.
+- {{cite key="B18-ijms-23-09580" doi="10.1007/s10699-010-9171-1" label="18." text="18."}}  (2010). Heylighen F. The Self-Organization of Time and Causality: Steps Towards Understanding the Ultimate Origin. Found. Sci. 2010;15:345–356. doi: 10.1007/s10699-010-9171-1.
+- {{cite key="B19-ijms-23-09580" label="19." text="19."}}  (1995). Saunders P., Ho M.W. Causal Link. New Sci. 1995;148:56–57.
+- {{cite key="B20-ijms-23-09580" label="20." text="20."}}  (1982). Marr D. Vision: A Computational Investigation into the Human Representation and Processing of Visual Information. W.H. Freeman; San Francisco, CA, USA: 1982.
+- {{cite key="B21-ijms-23-09580" doi="10.1088/2057-1739/aa8548" label="21." text="21."}}  (2017). Moore D., Walker S.I., Levin M. Cancer as a disorder of patterning information: Computational and biophysical perspectives on the cancer problem. Converg. Sci. Phys. Oncol. 2017;3:043001. doi: 10.1088/2057-1739/aa8548.
+- {{cite key="B22-ijms-23-09580" doi="10.1016/j.cbpa.2019.04.020" pmid="31150899" label="22." text="22."}}  (2019). Toda S., Frankel N.W., Lim W.A. Engineering cell–cell communication networks: Programming multicellular behaviors. Curr. Opin. Chem. Biol. 2019;52:31–38. doi: 10.1016/j.cbpa.2019.04.020.
+- {{cite key="B23-ijms-23-09580" doi="10.1016/j.cell.2017.05.038" pmid="28622505" label="23." text="23."}}  (2017). Boyle E.A., Li Y.I., Pritchard J.K. An Expanded View of Complex Traits: From Polygenic to Omnigenic. Cell. 2017;169:1177–1186. doi: 10.1016/j.cell.2017.05.038.
+- {{cite key="B24-ijms-23-09580" doi="10.1098/rsif.2016.0555" pmid="27807271" label="24." text="24."}}  (2016). Pezzulo G., Levin M. Top-down models in biology: Explanation and control of complex living systems above the molecular level. J. R. Soc. Interface. 2016;13:20160555. doi: 10.1098/rsif.2016.0555.
+- {{cite key="B25-ijms-23-09580" doi="10.1002/j.1538-7305.1948.tb01338.x" label="25." text="25."}}  (1948). Shannon C.E. A Mathematical Theory of Communication. Bell Syst. Tech. J. 1948;27:379–423. doi: 10.1002/j.1538-7305.1948.tb01338.x.
+- {{cite key="B26-ijms-23-09580" doi="10.1242/dev.164210" pmid="30126906" label="26." text="26."}}  (2018). Busse S.M., McMillen P.T., Levin M. Cross-limb communication during Xenopus hind-limb regenerative response: Non-local bioelectric injury signals. Development. 2018;145:dev.164210. doi: 10.1242/dev.164210.
+- {{cite key="B27-ijms-23-09580" doi="10.1016/S0092-8674(00)80451-1" pmid="9393857" label="27." text="27."}}  (1997). Palmeirim I., Henrique D., Ish-Horowicz D., Pourquié O. Avian hairy Gene Expression Identifies a Molecular Clock Linked to Vertebrate Segmentation and Somitogenesis. Cell. 1997;91:639–648. doi: 10.1016/S0092-8674(00)80451-1.
+- {{cite key="B28-ijms-23-09580" doi="10.1101/gad.14.13.1678" pmid="10887161" label="28." text="28."}}  (2000). Holley S.A., Geisler R., Nüsslein-Volhard C. Control of her1 expression during zebrafish somitogenesis by a Delta-dependent oscillator and an independent wave-front activity. Genes Dev. 2000;14:1678–1690. doi: 10.1101/gad.14.13.1678.
+- {{cite key="B29-ijms-23-09580" doi="10.1016/j.cell.2017.08.043" pmid="28942924" label="29." text="29."}}  (2017). Hubaud A., Regev I., Mahadevan L., Pourquié O. Excitable Dynamics and Yap-Dependent Mechanical Cues Drive the Segmentation Clock. Cell. 2017;171:668–682.e11. doi: 10.1016/j.cell.2017.08.043.
+- {{cite key="B30-ijms-23-09580" doi="10.1387/ijdb.041958mm" pmid="15906246" label="30." text="30."}}  (2005). Maroto M., Dale J.K., Dequeant M.-L., Petit A.-C., Pourquié O. Synchronised cycling gene oscillations in presomitic mesoderm cells require cell-cell contact. Int. J. Dev. Biol. 2005;49:309–315. doi: 10.1387/ijdb.041958mm.
+- {{cite key="B31-ijms-23-09580" doi="10.1111/dgd.12242" pmid="26542934" label="31." text="31."}}  (2015). Webb A.B., Oates A.C. Timing by rhythms: Daily clocks and developmental rulers. Dev. Growth Differ. 2015;58:43–58. doi: 10.1111/dgd.12242.
+- {{cite key="B32-ijms-23-09580" doi="10.3389/fninf.2014.00001" pmid="24501593" label="32." text="32."}}  (2014). Ewibral M., Lizier J.T., Evögler S., Epriesemann V., Egaluske R. Local active information storage as a tool to understand distributed neural information processing. Front. Neuroinformatics. 2014;8:1. doi: 10.3389/fninf.2014.00001.
+- {{cite key="B33-ijms-23-09580" doi="10.1162/ARTL_a_00221" pmid="28140630" label="33." text="33."}}  (2017). Cliff O., Lizier J., Wang X.R., Wang P., Obst O., Prokopenko M. Quantifying Long-Range Interactions and Coherent Structure in Multi-Agent Dynamics. Artif. Life. 2017;23:34–57. doi: 10.1162/ARTL_a_00221.
+- {{cite key="B34-ijms-23-09580" doi="10.3389/frobt.2014.00011" label="34." text="34."}}  (2014). Lizier J.T. JIDT: An Information-Theoretic Toolkit for Studying the Dynamics of Complex Systems. Front. Robot. AI. 2014;1:11. doi: 10.3389/frobt.2014.00011.
+- {{cite key="B35-ijms-23-09580" doi="10.1007/s10827-010-0271-2" pmid="20799057" label="35." text="35."}}  (2010). Lizier J.T., Heinzle J., Horstmann A., Haynes J.-D., Prokopenko M. Multivariate information-theoretic measures reveal directed information structure and task relevant changes in fMRI connectivity. J. Comput. Neurosci. 2010;30:85–107. doi: 1
+- {{cite key="B36-ijms-23-09580" doi="10.1103/PhysRevLett.85.461" pmid="10991308" label="36." text="36."}}  (2000). Schreiber T. Measuring Information Transfer. Phys. Rev. Lett. 2000;85:461–464. doi: 10.1103/PhysRevLett.85.461.
+- {{cite key="B37-ijms-23-09580" doi="10.1016/S0167-2789(02)00432-3" label="37." text="37."}}  (2002). Kaiser A., Schreiber T. Information transfer in continuous processes. Phys. D Nonlinear Phenom. 2002;166:43–62. doi: 10.1016/S0167-2789(02)00432-3.
+- {{cite key="B38-ijms-23-09580" doi="10.1242/dmm.005561" pmid="20959630" label="38." text="38."}}  (2011). Blackiston D., Adams D., Lemire J.M., Lobikin M., Levin M. Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway. Dis. Model. Mech. 2011;4:67–85. doi: 10.
+- {{cite key="B39-ijms-23-09580" doi="10.1126/scisignal.aac6609" pmid="26443706" label="39." text="39."}}  (2015). Lobikin M., Lobo D., Blackiston D.J., Martyniuk C.J., Tkachenko E., Levin M. Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochastic all-or-none hyperpigmentation. Sci. Signal. 2015;8:ra99. doi:
+- {{cite key="B40-ijms-23-09580" doi="10.1038/srep41339" pmid="28128301" label="40." text="40."}}  (2017). Lobo D., Lobikin M., Levin M. Discovering novel phenotypes with automatically inferred dynamic models: A partial melanocyte conversion in Xenopus. Sci. Rep. 2017;7:41339. doi: 10.1038/srep41339.
+- {{cite key="B41-ijms-23-09580" doi="10.1016/0896-6273(91)90243-S" pmid="1672071" label="41." text="41."}}  (1991). Yuste R., Katz L.C. Control of postsynaptic Ca2+ influx in developing neocortex by excitatory and inhibitory neurotransmitters. Neuron. 1991;6:333–344. doi: 10.1016/0896-6273(91)90243-S.
+- {{cite key="B42-ijms-23-09580" doi="10.1006/meth.1999.0774" pmid="10356353" label="42." text="42."}}  (1999). Smetters D., Majewska A., Yuste R. Detecting Action Potentials in Neuronal Populations with Calcium Imaging. Methods. 1999;18:215–221. doi: 10.1006/meth.1999.0774.
+- {{cite key="B43-ijms-23-09580" doi="10.1016/j.neuron.2012.06.006" pmid="22726828" label="43." text="43."}}  (2012). Alivisatos A.P., Chun M., Church G.M., Greenspan R.J., Roukes M.L., Yuste R. The Brain Activity Map Project and the Challenge of Functional Connectomics. Neuron. 2012;74:970–974. doi: 10.1016/j.neuron.2012.06.006.
+- {{cite key="B44-ijms-23-09580" doi="10.1088/1478-3975/aabb18" pmid="29611534" label="44." text="44."}}  (2018). Brodskiy P.A., Zartman J.J. Calcium as a signal integrator in developing epithelial tissues. Phys. Biol. 2018;15:051001. doi: 10.1088/1478-3975/aabb18.
+- {{cite key="B45-ijms-23-09580" doi="10.1016/j.ceca.2014.12.002" pmid="25601027" label="45." text="45."}}  (2015). Plattner H. Molecular aspects of calcium signalling at the crossroads of unikont and bikont eukaryote evolution—The ciliated protozoan Paramecium in focus. Cell Calcium. 2015;57:174–185. doi: 10.1016/j.ceca.2014.12.002.
+- {{cite key="B46-ijms-23-09580" doi="10.1016/j.bbagen.2013.11.015" pmid="24269537" label="46." text="46."}}  (2014). Smedler E., Uhlén P. Frequency decoding of calcium oscillations. Biochim. Biophys. Acta (BBA) Gen. Subj. 2014;1840:964–969. doi: 10.1016/j.bbagen.2013.11.015.
+- {{cite key="B47-ijms-23-09580" doi="10.3389/fnmol.2012.00064" pmid="22593733" label="47." text="47."}}  (2012). Leclerc C., Néant I., Moreau M. The calcium: An early signal that initiates the formation of the nervous system during embryogenesis. Front. Mol. Neurosci. 2012;5:3. doi: 10.3389/fnmol.2012.00064.
+- {{cite key="B48-ijms-23-09580" doi="10.1016/j.bpj.2019.01.007" pmid="30704858" label="48." text="48."}}  (2019). Brodskiy P.A., Wu Q., Soundarrajan D.K., Huizar F.J., Chen J., Liang P., Narciso C., Levis M.K., Arredondo-Walsh N., Chen D.Z., et al. Decoding Calcium Signaling Dynamics during Drosophila Wing Disc Development. Biophys. J. 2019;116:725–740
+- {{cite key="B49-ijms-23-09580" doi="10.1016/j.molcel.2013.09.015" pmid="24140422" label="49." text="49."}}  (2013). Aoki K., Kumagai Y., Sakurai A., Komatsu N., Fujita Y., Shionyu C., Matsuda M. Stochastic ERK Activation Induced by Noise and Cell-to-Cell Propagation Regulates Cell Density-Dependent Proliferation. Mol. Cell. 2013;52:529–540. doi: 10.1016/
+- {{cite key="B50-ijms-23-09580" doi="10.1016/j.devcel.2017.10.016" pmid="29112851" label="50." text="50."}}  (2017). Aoki K., Kondo Y., Naoki H., Hiratsuka T., Itoh R.E., Matsuda M. Propagating Wave of ERK Activation Orients Collective Cell Migration. Dev. Cell. 2017;43:305–317.e5. doi: 10.1016/j.devcel.2017.10.016.
+- {{cite key="B51-ijms-23-09580" doi="10.1016/j.tcb.2016.11.008" pmid="27989655" label="51." text="51."}}  (2016). Coravos J.S., Mason F., Martin A.C. Actomyosin Pulsing in Tissue Integrity Maintenance during Morphogenesis. Trends Cell Biol. 2016;27:276–283. doi: 10.1016/j.tcb.2016.11.008.
+- {{cite key="B52-ijms-23-09580" doi="10.1242/jcs.067579" pmid="21266466" label="52." text="52."}}  (2011). Kim H.Y., Davidson L.A. Punctuated actin contractions during convergent extension and their permissive regulation by the non-canonical Wnt-signaling pathway. J. Cell Sci. 2011;124:635–646. doi: 10.1242/jcs.067579.
+- {{cite key="B53-ijms-23-09580" doi="10.1073/pnas.1221538110" pmid="23297209" label="53." text="53."}}  (2013). Wu M., Wu X., De Camilli P. Calcium oscillations-coupled conversion of actin travelling waves to standing oscillations. Proc. Natl. Acad. Sci. USA. 2013;110:1339–1344. doi: 10.1073/pnas.1221538110.
+- {{cite key="B54-ijms-23-09580" doi="10.1016/j.celrep.2015.11.017" pmid="26673322" label="54." text="54."}}  (2015). Christodoulou N., Skourides P.A. Cell-Autonomous Ca 2+ Flashes Elicit Pulsed Contractions of an Apical Actin Network to Drive Apical Constriction during Neural Tube Closure. Cell Rep. 2015;13:2189–2202. doi: 10.1016/j.celrep.2015.11.017.
+- {{cite key="B55-ijms-23-09580" label="55." text="55."}}  (2019). Moore D., McMillen P. CAIM: Information Analysis of Imaging Data. 2019. [(accessed on 12 July 2022)]. Available online: https://github.com/ELIFE-ASU/caim.
+- {{cite key="B56-ijms-23-09580" doi="10.3389/frobt.2018.00060" pmid="33718436" label="56." text="56."}}  (2018). Moore D.G., Valentini G., Walker S.I., Levin M. Inform: Efficient Information-Theoretic Analysis of Collective Behaviors. Front. Robot. AI. 2018;5:60. doi: 10.3389/frobt.2018.00060.
+- {{cite key="B57-ijms-23-09580" doi="10.4161/bioa.25339" pmid="23760352" label="57." text="57."}}  (2013). Röper K. Supracellular actomyosin assemblies during development. BioArchitecture. 2013;3:45–49. doi: 10.4161/bioa.25339.
+- {{cite key="B58-ijms-23-09580" doi="10.1101/2021.11.08.467793" pmid="36922596" label="58." text="58."}}  (2021). Zhang Y., Rózsa M., Liang Y., Bushey D., Wei Z., Zheng J., Reep D., Broussard G.J., Tsang A., Tsegaye G., et al. Fast and sensitive GCaMP calcium indicators for imaging neural populations. bioRxiv. 2021 doi: 10.1101/2021.11.08.467793.
+- {{cite key="B59-ijms-23-09580" doi="10.1007/978-1-0716-0779-4_20" pmid="32939726" label="59." text="59."}}  (2020). Gouignard N., Rouvière C., Theveneau E. The Epithelial-to Mesenchymal Transition. Humana; New York, NY, USA: 2020. Using Xenopus Neural Crest Explants to Study Epithelial-Mesenchymal Transition; pp. 257–274.
+- {{cite key="B60-ijms-23-09580" doi="10.1101/pdb.rec102749" label="60." text="60."}}  (2018). Cold Spring Harbor Laboratory Press . Cold Spring Harbor Protocols. Volume 2018. Cold Spring Harbor Laboratory Press; Cold Spring Harbor, NY, USA: 2018. Marc’s Modified Ringer’s Solution (pH 7.8)

@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\0000UnknownTheProblemOfIndividualityLatex"
 quality: "ok"
 quality_reasons: ""
 ---
-
 # The Problem of Individuality
 
 1.5
@@ -880,7 +879,6 @@ It then follows that there exists
 $ 0$ (which is bounded independently of $n$) such that
 
 ^n_u^n
-[EL(u^n+Z^n)+
  E(u^n+Z^n,^n)]
  n[R_X|Y^WZ()+].
 
@@ -900,11 +898,8 @@ of $n$ (for $ > 0$).
 For this value of $$, we then have
 
 && _u^n ^c
-[EL(u^n+Z^n)+
  E(u^n+Z^n,^n)] &=& _u^n
-[EL(u^n+Z^n)+
  E(u^n+Z^n,^n)]- & &_u^n
-[EL(u^n+Z^n)+
  E(u^n+Z^n,^n)] &&n^n[R_X|Y^WZ()+]-
 n||[R_X|Y^WZ()-+] &&n^n[R_X|Y^WZ()+]-
 n^n[R_X|Y^WZ()-+] &=&n^n.
@@ -916,7 +911,6 @@ transmitted uncompressed plus an extra bit to tell that
 they are uncompressed), then we have
 
 _u^n ^c
-[EL(u^n+Z^n)+
  E(u^n+Z^n,^n)]
 &&n|^c|(L+_) &=& ^c n^n(L+_) &&n2^-m^n(L+_).
 
@@ -1111,7 +1105,6 @@ T. M. Cover and J. A. Thomas, Elements of Information Theory,
 John Wiley & Sons, 1991.
 
 W. H. R. Equitz and T. M. Cover, ``Successive refinement of information,''
- IEEE Trans. Inform. Theory /,
 vol. IT--37, no. 2, pp. 269--275, March 1991.
 
 R. G. Gallager, Information Theory and Reliable Communication,
@@ -1122,7 +1115,6 @@ A. Lempel and J. Ziv, ``Compression of two--dimensional data,''
 
 B. Rimoldi, ``Successive refinement of information: characterization of
 achievable rates,''
- IEEE Trans. Inform. Theory /,
 vol. IT--40, no. 1, pp. 253--259, January 1994.
 
 E. Ordentlich, T. Weissman, M. J. Weinberger,
@@ -1145,15 +1137,12 @@ T. Weissman, E. Ordentlich, G. Seroussi, S. Verd 'u, and M. J. Weinberger,
 
 A. D. Wyner and J. Ziv, ``The rate--distortion function for source
 coding with side information at the decoder,''
- IEEE Trans. Inform. Theory /,
 vol. IT--22, no. 1, pp. 1--10, January 1976.
 
 J. Ziv, ``Coding theorems for individual sequences,''
- IEEE Trans. Inform. Theory /,
 vol. IT--24, no. 4, pp. 405--412, July 1978.
 
 J. Ziv, ``Distortion--rate theory for individual sequences,''
- IEEE Trans. Inform. Theory /,
 vol. IT--26, no. 2, pp. 137--143, March 1980.
 
 J. Ziv, ``Fixed--rate encoding of individual sequences with side
@@ -1163,7 +1152,6 @@ vol. IT--30, no. 2, pp. 348--452, March 1984.
 
 J. Ziv and A. Lempel, ``Compression of individual sequences via
 variable-rate coding,''
- IEEE Trans. Inform. Theory /,
 vol. IT--24, no. 5, pp. 530--536, September 1978.
 
 ## Bibliography

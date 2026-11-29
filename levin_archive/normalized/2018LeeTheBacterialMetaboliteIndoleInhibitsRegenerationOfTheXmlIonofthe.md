@@ -150,66 +150,66 @@ For each bacterial inoculum prepared (see Transparent Methods), 150 μL of the 
 
 ## Bibliography
 
-- {{cite key="bib33" doi="10.1073/pnas.1218525110" pmid="23391737" text="bib33"}}
-- {{cite key="bib49" doi="10.1128/mBio.00155-18" pmid="29511074" text="bib49"}}
-- {{cite key="bib60" doi="10.1242/jeb.101725" pmid="24577449" text="bib60"}}
-- {{cite key="bib9" doi="10.1038/ni.2640" pmid="23778795" text="bib9"}}
-- {{cite key="bib29" doi="10.1126/science.1195568" pmid="21205662" text="bib29"}}
-- {{cite key="bib46" doi="10.1016/j.chom.2015.04.011" pmid="25974299" text="bib46"}}
-- {{cite key="bib57" doi="10.1146/annurev-neuro-072116-031347" pmid="28301775" text="bib57"}}
-- {{cite key="bib47" doi="10.1002/(SICI)1521-1878(200006)22:6<578::AID-BIES11>3.0.CO;2-#" pmid="10842312" text="bib47"}}
-- {{cite key="bib48" doi="10.1038/nrg1923" pmid="17047686" text="bib48"}}
-- {{cite key="bib8" doi="10.1016/j.tree.2009.08.005" pmid="19800144" text="bib8"}}
-- {{cite key="bib10" doi="10.1146/annurev.cellbio.24.110707.175336" pmid="18598212" text="bib10"}}
-- {{cite key="bib22" doi="10.1002/dvdy.10227" pmid="12557204" text="bib22"}}
-- {{cite key="bib11" doi="10.1126/science.1115200" pmid="16373567" text="bib11"}}
-- {{cite key="bib53" doi="10.1016/j.devcel.2011.06.016" pmid="21763617" text="bib53"}}
-- {{cite key="bib16" doi="10.1097/00001432-200404000-00004" pmid="15021046" text="bib16"}}
-- {{cite key="bib17" doi="10.1126/scitranslmed.3009337" pmid="25473038" text="bib17"}}
-- {{cite key="bib24" doi="10.1016/j.chembiol.2015.12.008" pmid="26933733" text="bib24"}}
-- {{cite key="bib44" doi="10.1016/j.cmet.2017.05.008" pmid="28625867" text="bib44"}}
-- {{cite key="bib51" doi="10.1016/j.cmet.2014.10.016" pmid="25440054" text="bib51"}}
-- {{cite key="bib15" doi="10.1002/reg2.54" pmid="27499881" text="bib15"}}
-- {{cite key="bib31" doi="10.1371/journal.pcbi.1002481" pmid="22570595" text="bib31"}}
-- {{cite key="bib45" doi="10.1146/annurev.cellbio.20.010403.095114" pmid="15473858" text="bib45"}}
-- {{cite key="bib35" text="bib35"}}
-- {{cite key="bib5" doi="10.7554/eLife.16793" pmid="27441386" text="bib5"}}
-- {{cite key="bib4" doi="10.1016/j.ympev.2008.01.032" pmid="18359250" text="bib4"}}
-- {{cite key="bib20" doi="10.1242/dmm.006692" pmid="21135057" text="bib20"}}
-- {{cite key="bib36" doi="10.1002/reg2.79" pmid="28616247" text="bib36"}}
-- {{cite key="bib26" doi="10.7554/eLife.12850" pmid="27074666" text="bib26"}}
-- {{cite key="bib32" doi="10.1371/journal.pcbi.1004295" pmid="26042810" text="bib32"}}
-- {{cite key="bib42" doi="10.1126/science.1149943" pmid="18063755" text="bib42"}}
-- {{cite key="bib21" doi="10.1242/bio.024554" pmid="28302668" text="bib21"}}
-- {{cite key="bib41" doi="10.1111/j.1749-6632.1963.tb16655.x" pmid="13942330" text="bib41"}}
-- {{cite key="bib1" doi="10.1016/j.chom.2014.08.002" pmid="25211076" text="bib1"}}
-- {{cite key="bib34" text="bib34"}}
-- {{cite key="bib7" doi="10.1242/dev.086900" pmid="23250205" text="bib7"}}
-- {{cite key="bib39" doi="10.1002/dvdy.10228" pmid="12557210" text="bib39"}}
-- {{cite key="bib55" doi="10.2174/138161208783378716" pmid="18220823" text="bib55"}}
-- {{cite key="bib2" doi="10.1016/j.tcb.2011.01.005" pmid="21353778" text="bib2"}}
-- {{cite key="bib3" doi="10.1006/scdb.1999.0324" pmid="10497094" text="bib3"}}
-- {{cite key="bib18" doi="10.3390/ijms161126065" pmid="26610482" text="bib18"}}
-- {{cite key="bib50" doi="10.1038/nature24660" pmid="29168507" text="bib50"}}
-- {{cite key="bib23" doi="10.1128/mBio.01157-16" pmid="27795388" text="bib23"}}
-- {{cite key="bib58" doi="10.1016/j.cell.2014.05.041" pmid="25036636" text="bib58"}}
-- {{cite key="bib59" doi="10.1016/j.cell.2015.02.034" pmid="25815984" text="bib59"}}
-- {{cite key="bib28" doi="10.1016/j.tim.2015.08.001" pmid="26439294" text="bib28"}}
-- {{cite key="bib13" doi="10.1016/j.bbamem.2012.02.022" pmid="22387460" text="bib13"}}
-- {{cite key="bib6" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="bib6"}}
-- {{cite key="bib38" doi="10.1371/journal.pntd.0000464" pmid="19554083" text="bib38"}}
-- {{cite key="bib27" doi="10.1111/j.1574-6976.2009.00204.x" pmid="20070374" text="bib27"}}
-- {{cite key="bib52" doi="10.1002/9780470122877.ch6" pmid="236639" text="bib52"}}
-- {{cite key="bib14" doi="10.1128/AEM.02787-15" pmid="26386049" text="bib14"}}
-- {{cite key="bib30" doi="10.1099/mic.0.064139-0" pmid="23397453" text="bib30"}}
-- {{cite key="bib40" doi="10.1016/j.gene.2017.02.024" pmid="28219778" text="bib40"}}
-- {{cite key="bib56" doi="10.1080/21505594.2016.1276689" pmid="28051908" text="bib56"}}
-- {{cite key="bib62" doi="10.1111/mec.14544" pmid="29473977" text="bib62"}}
-- {{cite key="bib64" doi="10.1038/nrmicro2540" pmid="21407244" text="bib64"}}
-- {{cite key="bib63" doi="10.1128/mBio.01294-18" pmid="30065092" text="bib63"}}
-- {{cite key="bib19" doi="10.1046/j.1463-1318.2002.00346.x" pmid="12780618" text="bib19"}}
-- {{cite key="bib43" doi="10.1016/j.ejphar.2010.10.057" pmid="21044624" text="bib43"}}
-- {{cite key="bib54" doi="10.3181/00379727-216-44174" pmid="9349693" text="bib54"}}
-- {{cite key="bib61" doi="10.1021/jf050034w" pmid="15969492" text="bib61"}}
-- {{cite key="bib37" doi="10.1073/pnas.1834205100" pmid="12917490" text="bib37"}}
-- {{cite key="bib25" pmid="20272095" text="bib25"}}
+- {{cite key="bib1" doi="10.1016/j.chom.2014.08.002" pmid="25211076" text="bib1"}}  (2014). Abnave P., Mottola G., Gimenez G., Boucherit N., Trouplin V., Torre C., Conti F., Ben Amara A., Lepolard C., Djian B. Screening in planarians identifies MORN2 as a key component in LC3-associated phagocytosis and resistance to bacterial inf
+- {{cite key="bib2" doi="10.1016/j.tcb.2011.01.005" pmid="21353778" text="bib2"}}  (2011). Aboobaker A.A. Planarian stem cells: a simple paradigm for regeneration. Trends Cell Biol. 2011;21:304–311. doi: 10.1016/j.tcb.2011.01.005.
+- {{cite key="bib3" doi="10.1006/scdb.1999.0324" pmid="10497094" text="bib3"}}  (1999). Agata K., Watanabe K. Molecular and cellular aspects of planarian regeneration. Semin. Cell Dev. Biol. 1999;10:377–383. doi: 10.1006/scdb.1999.0324.
+- {{cite key="bib4" doi="10.1016/j.ympev.2008.01.032" pmid="18359250" text="bib4"}}  (2008). Álvarez-Presas M., Baguñà J., Riutort M. Molecular phylogeny of land and freshwater planarians (Tricladida, Platyhelminthes): from freshwater to land and back. Mol. Phylogenet. Evol. 2008;47:555–568. doi: 10.1016/j.ympev.2008.01.032.
+- {{cite key="bib5" doi="10.7554/eLife.16793" pmid="27441386" text="bib5"}}  (2016). Arnold C.P., Merryman M.S., Harris-Arnold A., McKinney S.A., Seidel C.W., Loethen S., Proctor K.N., Guo L., Sánchez Alvarado A. Pathogenic shifts in endogenous microbiota impede tissue regeneration via distinct activation of TAK1/MKK/p38. E
+- {{cite key="bib6" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="bib6"}}  (2011). Beane W.S., Morokuma J., Adams D.S., Levin M. A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chem. Biol. 2011;18:77–89. doi: 10.1016/j.chembiol.2010.11.012.
+- {{cite key="bib7" doi="10.1242/dev.086900" pmid="23250205" text="bib7"}}  (2013). Beane W.S., Morokuma J., Lemire J.M., Levin M. Bioelectric signaling regulates head and organ size during planarian regeneration. Development. 2013;140:313–322. doi: 10.1242/dev.086900.
+- {{cite key="bib8" doi="10.1016/j.tree.2009.08.005" pmid="19800144" text="bib8"}}  (2010). Bely A.E., Nyberg K.G. Evolution of animal regeneration: re-emergence of a field. Trends Ecol. Evol. 2010;25:161–170. doi: 10.1016/j.tree.2009.08.005.
+- {{cite key="bib9" doi="10.1038/ni.2640" pmid="23778795" text="bib9"}}  (2013). Brestoff J.R., Artis D. Commensal bacteria at the interface of host metabolism and the immune system. Nat. Immunol. 2013;14:676–684. doi: 10.1038/ni.2640.
+- {{cite key="bib10" doi="10.1146/annurev.cellbio.24.110707.175336" pmid="18598212" text="bib10"}}  (2008). Brockes J.P., Kumar A. Comparative aspects of animal regeneration. Annu. Rev. Cell Dev. Biol. 2008;24:525–549. doi: 10.1146/annurev.cellbio.24.110707.175336.
+- {{cite key="bib11" doi="10.1126/science.1115200" pmid="16373567" text="bib11"}}  (2005). Brockes J.P., Kumar A. Appendage regeneration in adult vertebrates and implications for regenerative medicine. Science. 2005;310:1919–1923. doi: 10.1126/science.1115200.
+- {{cite key="bib13" doi="10.1016/j.bbamem.2012.02.022" pmid="22387460" text="bib13"}}  (2012). Chimerel C., Field C.M., Piñero-Fernandez S., Keyser U.F., Summers D.K. Indole prevents Escherichia coli cell division by modulating membrane potential. Biochim. Biophys. Acta. 2012;1818:1590–1594. doi: 10.1016/j.bbamem.2012.02.022.
+- {{cite key="bib14" doi="10.1128/AEM.02787-15" pmid="26386049" text="bib14"}}  (2015). Darkoh C., Chappell C., Gonzales C., Okhuysen P. A rapid and specific method for the detection of indole in complex biological samples. Appl. Environ. Microbiol. 2015;81:8093–8097. doi: 10.1128/AEM.02787-15.
+- {{cite key="bib15" doi="10.1002/reg2.54" pmid="27499881" text="bib15"}}  (2016). Durant F., Lobo D., Hammelman J., Levin M. Physiological controls of large-scale patterning in planarian regeneration: a molecular and computational perspective on growth and form. Regeneration. 2016;3:78–102. doi: 10.1002/reg2.54.
+- {{cite key="bib16" doi="10.1097/00001432-200404000-00004" pmid="15021046" text="bib16"}}  (2004). Edwards R., Harding K.G. Bacteria and wound healing. Curr. Opin. Infect. Dis. 2004;17:91–96. doi: 10.1097/00001432-200404000-00004.
+- {{cite key="bib17" doi="10.1126/scitranslmed.3009337" pmid="25473038" text="bib17"}}  (2014). Eming S.A., Martin P., Tomic-Canic M. Wound repair and regeneration: mechanisms, signaling, and translation. Sci. Transl. Med. 2014;6:265sr6. doi: 10.1126/scitranslmed.3009337.
+- {{cite key="bib18" doi="10.3390/ijms161126065" pmid="26610482" text="bib18"}}  (2015). Emmons-Bell M., Durant F., Hammelman J., Bessonov N., Volpert V., Morokuma J., Pinet K., Adams D.S., Pietak A., Lobo D., Levin M. Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-t
+- {{cite key="bib19" doi="10.1046/j.1463-1318.2002.00346.x" pmid="12780618" text="bib19"}}  (2002). Frydoonfar H.R., McGrath D.R., Spigelman A.D. Inhibition of proliferation of a colon cancer cell line by indole-3-carbinol. Colorectal. Dis. 2002;4:205–207. doi: 10.1046/j.1463-1318.2002.00346.x.
+- {{cite key="bib20" doi="10.1242/dmm.006692" pmid="21135057" text="bib20"}}  (2011). Gentile L., Cebrià F., Bartscherer K. The planarian flatworm: an in vivo model for stem cell biology and nervous system regeneration. Dis. Model. Mech. 2011;4:12–19. doi: 10.1242/dmm.006692.
+- {{cite key="bib21" doi="10.1242/bio.024554" pmid="28302668" text="bib21"}}  (2017). Hayes M.J. Sulphated glycosaminoglycans support an assortment of planarian rhabdite structures. Biol. Open. 2017;6:571–581. doi: 10.1242/bio.024554.
+- {{cite key="bib22" doi="10.1002/dvdy.10227" pmid="12557204" text="bib22"}}  (2003). Holstein T.W., Hobmayer E., Technau U. Cnidarians: an evolutionarily conserved model system for regeneration? Dev. Dyn. 2003;226:257–267. doi: 10.1002/dvdy.10227.
+- {{cite key="bib23" doi="10.1128/mBio.01157-16" pmid="27795388" text="bib23"}}  (2016). Kastman E.K., Kamelamela N., Norville J.W., Cosetta C.M., Dutton R.J., Wolfe B.E. Biotic interactions shape the ecological distributions of Staphylococcus species. MBio. 2016;7 doi: 10.1128/mBio.01157-16.
+- {{cite key="bib24" doi="10.1016/j.chembiol.2015.12.008" pmid="26933733" text="bib24"}}  (2016). Koppel N., Balskus E.P. Exploring and understanding the biochemical diversity of the human microbiota. Cell Chem. Biol. 2016;23:18–30. doi: 10.1016/j.chembiol.2015.12.008.
+- {{cite key="bib25" pmid="20272095" text="bib25"}}  (1947). Kuiken K.A., Lyman C.M., Hale F. The tryptophan content of meat. J. Biol. Chem. 1947;171:561–564.
+- {{cite key="bib26" doi="10.7554/eLife.12850" pmid="27074666" text="bib26"}}  (2016). Lander R., Petersen C.P. Wnt, Ptk7, and FGFRL expression gradients control trunk positional identity in planarian regeneration. Elife. 2016;5 doi: 10.7554/eLife.12850.
+- {{cite key="bib27" doi="10.1111/j.1574-6976.2009.00204.x" pmid="20070374" text="bib27"}}  (2010). Lee J.-H., Lee J. Indole as an intercellular signal in microbial communities. FEMS Microbiol. Rev. 2010;34:426–444. doi: 10.1111/j.1574-6976.2009.00204.x.
+- {{cite key="bib28" doi="10.1016/j.tim.2015.08.001" pmid="26439294" text="bib28"}}  (2015). Lee J.-H., Wood T.K., Lee J. Roles of indole as an interspecies and interkingdom signaling molecule. Trends Microbiol. 2015;23:707–718. doi: 10.1016/j.tim.2015.08.001.
+- {{cite key="bib29" doi="10.1126/science.1195568" pmid="21205662" text="bib29"}}  (2010). Lee Y.K., Mazmanian S.K. Has the microbiota played a critical role in the evolution of the adaptive immune system? Science. 2010;330:1768–1773. doi: 10.1126/science.1195568.
+- {{cite key="bib30" doi="10.1099/mic.0.064139-0" pmid="23397453" text="bib30"}}  (2013). Li G., Young K.D. Indole production by the tryptophanase TnaA in Escherichia coli is determined by the amount of exogenous tryptophan. Microbiology. 2013;159:402–410. doi: 10.1099/mic.0.064139-0.
+- {{cite key="bib31" doi="10.1371/journal.pcbi.1002481" pmid="22570595" text="bib31"}}  (2012). Lobo D., Beane W.S., Levin M. Modeling planarian regeneration: a primer for reverse-engineering the worm. PLoS Comput. Biol. 2012;8:e1002481. doi: 10.1371/journal.pcbi.1002481.
+- {{cite key="bib32" doi="10.1371/journal.pcbi.1004295" pmid="26042810" text="bib32"}}  (2015). Lobo D., Levin M. Inferring regulatory networks from experimental morphological phenotypes: a computational method reverse-engineers planarian regeneration. PLoS Comput. Biol. 2015;11:e1004295. doi: 10.1371/journal.pcbi.1004295.
+- {{cite key="bib33" doi="10.1073/pnas.1218525110" pmid="23391737" text="bib33"}}  (2013). McFall-Ngai M., Hadfield M.G., Bosch T.C.G., Carey H.V., Domazet-Lošo T., Douglas A.E., Dubilier N., Eberl G., Fukami T., Gilbert S.F. Animals in a bacterial world, a new imperative for the life sciences. Proc. Natl. Acad. Sci. U S A. 2013;
+- {{cite key="bib34" text="bib34"}}  (1955). Miller, C.A., Johnson, W.H., Millis, S.C. (1955). The sterilization and preliminary attempts in the axenic cultivation of the black planarian Dugesia orotocephala, In: Proceedings of the Indiana Academy of Science. pp. 237–242.
+- {{cite key="bib35" text="bib35"}}  (). Morgan T.H. Experimental studies of the regeneration of Planaria maculata. Rouxs. Arch. Dev. Biol. 1898;7:364–397.
+- {{cite key="bib36" doi="10.1002/reg2.79" pmid="28616247" text="bib36"}}  (2017). Morokuma J., Durant F., Williams K.B., Finkelstein J.M., Blackiston D.J., Clements T., Reed D.W., Roberts M., Jain M., Kimel K. Planarian regeneration in space: Persistent anatomical, behavioral, and bacteriological changes induced by space
+- {{cite key="bib37" doi="10.1073/pnas.1834205100" pmid="12917490" text="bib37"}}  (2003). Newmark P.A., Reddien P.W., Cebrià F., Sánchez Alvarado A. Ingestion of bacterially expressed double-stranded RNA inhibits gene expression in planarians. Proc. Natl. Acad. Sci. U S A. 2003;100(Suppl 1):11861–11865. doi: 10.1073/pnas.1834205
+- {{cite key="bib38" doi="10.1371/journal.pntd.0000464" pmid="19554083" text="bib38"}}  (2009). Nogi T., Zhang D., Chan J.D., Marchant J.S. A novel biological activity of praziquantel requiring voltage-operated Ca2+ channel beta subunits: subversion of flatworm regenerative polarity. PLoS Negl. Trop. Dis. 2009;3:e464. doi: 10.1371/jou
+- {{cite key="bib39" doi="10.1002/dvdy.10228" pmid="12557210" text="bib39"}}  (2003). Oviedo N.J., Newmark P.A., Sánchez Alvarado A. Allometric scaling and proportion regulation in the freshwater planarian Schmidtea mediterranea. Dev. Dyn. 2003;226:326–333. doi: 10.1002/dvdy.10228.
+- {{cite key="bib40" doi="10.1016/j.gene.2017.02.024" pmid="28219778" text="bib40"}}  (2017). Pang Q., Gao L., Bai Y., Deng H., Han Y., Hu W., Zhang Y., Yuan S., Sun W., Lu Y. Identification and characterization of a novel multifunctional placenta specific protein 8 in Dugesia japonica. Gene. 2017;613:1–9. doi: 10.1016/j.gene.2017.0
+- {{cite key="bib41" doi="10.1111/j.1749-6632.1963.tb16655.x" pmid="13942330" text="bib41"}}  (1963). Pedersen K.J. Slime-secreting cells of planarians. Ann. N. Y. Acad. Sci. 1963;106:424–443. doi: 10.1111/j.1749-6632.1963.tb16655.x.
+- {{cite key="bib42" doi="10.1126/science.1149943" pmid="18063755" text="bib42"}}  (2008). Petersen C.P., Reddien P.W. Smed-βcatenin-1 Is required for anteroposterior blastema polarity in planarian regeneration. Science. 2008;319:327–330. doi: 10.1126/science.1149943.
+- {{cite key="bib43" doi="10.1016/j.ejphar.2010.10.057" pmid="21044624" text="bib43"}}  (2011). Ping J., Li J.-T., Liao Z.-X., Shang L., Wang H. Indole-3-carbinol inhibits hepatic stellate cells proliferation by blocking NADPH oxidase/reactive oxygen species/p38 MAPK pathway. Eur. J. Pharmacol. 2011;650:656–662. doi: 10.1016/j.ejphar.
+- {{cite key="bib44" doi="10.1016/j.cmet.2017.05.008" pmid="28625867" text="bib44"}}  (2017). Postler T.S., Ghosh S. Understanding the holobiont: how microbial metabolites affect human health and shape the immune system. Cell Metab. 2017;26:110–130. doi: 10.1016/j.cmet.2017.05.008.
+- {{cite key="bib62" doi="10.1111/mec.14544" pmid="29473977" text="bib62"}}  (2018). Ramsby B.D., Hoogenboom M.O., Whalan S., Webster N.S. Elevated seawater temperature disrupts the microbiome of an ecologically important bioeroding sponge. Mol. Ecol. 2018;27:2124–2137. doi: 10.1111/mec.14544.
+- {{cite key="bib45" doi="10.1146/annurev.cellbio.20.010403.095114" pmid="15473858" text="bib45"}}  (2004). Reddien P.W., Sánchez Alvarado A. Fundamentals of planarian regeneration. Annu. Rev. Cell Dev. Biol. 2004;20:725–757. doi: 10.1146/annurev.cellbio.20.010403.095114.
+- {{cite key="bib63" doi="10.1128/mBio.01294-18" pmid="30065092" text="bib63"}}  (2018). Reese A.T., Dunn R.R. Drivers of microbiome biodiversity: a review of general rules, feces, and ignorance. MBio. 2018;9 doi: 10.1128/mBio.01294-18.
+- {{cite key="bib46" doi="10.1016/j.chom.2015.04.011" pmid="25974299" text="bib46"}}  (2015). Sampson T.R., Mazmanian S.K. Control of brain development, function, and behavior by the microbiome. Cell Host Microbe. 2015;17:565–576. doi: 10.1016/j.chom.2015.04.011.
+- {{cite key="bib47" doi="10.1002/(SICI)1521-1878(200006)22:6<578::AID-BIES11>3.0.CO;2-#" pmid="10842312" text="bib47"}}  (2000). Sánchez Alvarado A. Regeneration in the metazoans: why does it happen? Bioessays. 2000;22:578–590. doi: 10.1002/(SICI)1521-1878(200006)22:6<578::AID-BIES11>3.0.CO;2-#.
+- {{cite key="bib48" doi="10.1038/nrg1923" pmid="17047686" text="bib48"}}  (2006). Sánchez Alvarado A., Tsonis P.A. Bridging the regeneration gap: genetic insights from diverse animal models. Nat. Rev. Genet. 2006;7:873–884. doi: 10.1038/nrg1923.
+- {{cite key="bib49" doi="10.1128/mBio.00155-18" pmid="29511074" text="bib49"}}  (2018). Sannino D.R., Dobson A.J., Edwards K., Angert E.R., Buchon N. The Drosophila melanogaster gut microbiota provisions thiamine to its host. MBio. 2018;9 doi: 10.1128/mBio.00155-18.
+- {{cite key="bib50" doi="10.1038/nature24660" pmid="29168507" text="bib50"}}  (2017). Scimone M.L., Cote L.E., Reddien P.W. Orthogonal muscle fibres have different instructive roles in planarian regeneration. Nature. 2017;551:623–628. doi: 10.1038/nature24660.
+- {{cite key="bib51" doi="10.1016/j.cmet.2014.10.016" pmid="25440054" text="bib51"}}  (2014). Sharon G., Garg N., Debelius J., Knight R., Dorrestein P.C., Mazmanian S.K. Specialized metabolites from the microbiome in health and disease. Cell Metab. 2014;20:719–730. doi: 10.1016/j.cmet.2014.10.016.
+- {{cite key="bib52" doi="10.1002/9780470122877.ch6" pmid="236639" text="bib52"}}  (1975). Snell E.E. Tryptophanase: structure, catalytic activities, and mechanism of action. Adv. Enzymol. Relat. Areas Mol. Biol. 1975;42:287–333. doi: 10.1002/9780470122877.ch6.
+- {{cite key="bib64" doi="10.1038/nrmicro2540" pmid="21407244" text="bib64"}}  (2011). Spor A., Koren O., Ley R. Unravelling the effects of the environment and host genotype on the gut microbiome. Nat. Rev. Microbiol. 2011;9:279–290. doi: 10.1038/nrmicro2540.
+- {{cite key="bib53" doi="10.1016/j.devcel.2011.06.016" pmid="21763617" text="bib53"}}  (2011). Tanaka E.M., Reddien P.W. The cellular basis for animal regeneration. Dev. Cell. 2011;21:172–185. doi: 10.1016/j.devcel.2011.06.016.
+- {{cite key="bib54" doi="10.3181/00379727-216-44174" pmid="9349693" text="bib54"}}  (1997). Telang N.T., Katdare M., Bradlow H.L., Osborne M.P., Fishman J. Inhibition of proliferation and modulation of estradiol metabolism: novel mechanisms for breast cancer prevention by the phytochemical indole-3-carbinol. Proc. Soc. Exp. Biol.
+- {{cite key="bib55" doi="10.2174/138161208783378716" pmid="18220823" text="bib55"}}  (2008). Tettamanti G., Saló E., González-Estévez C., Felix D.A., Grimaldi A., de Eguileor M. Autophagy in invertebrates: insights into development, regeneration and body remodeling. Curr. Pharm. Des. 2008;14:116–125. doi: 10.2174/138161208783378716
+- {{cite key="bib56" doi="10.1080/21505594.2016.1276689" pmid="28051908" text="bib56"}}  (2017). Tsoumtsa L.L., Torre C., Trouplin V., Coiffard B., Gimenez G., Mege J.-L., Ghigo E. Antimicrobial capacity of the freshwater planarians against S. aureus is under the control of timeless. Virulence. 2017;8:1160–1169. doi: 10.1080/21505594.2
+- {{cite key="bib57" doi="10.1146/annurev-neuro-072116-031347" pmid="28301775" text="bib57"}}  (2017). Vuong H.E., Yano J.M., Fung T.C., Hsiao E.Y. The microbiome and host behavior. Annu. Rev. Neurosci. 2017;40:21–49. doi: 10.1146/annurev-neuro-072116-031347.
+- {{cite key="bib58" doi="10.1016/j.cell.2014.05.041" pmid="25036636" text="bib58"}}  (2014). Wolfe B.E., Button J.E., Santarelli M., Dutton R.J. Cheese rind communities provide tractable systems for in situ and in vitro studies of microbial diversity. Cell. 2014;158:422–433. doi: 10.1016/j.cell.2014.05.041.
+- {{cite key="bib59" doi="10.1016/j.cell.2015.02.034" pmid="25815984" text="bib59"}}  (2015). Wolfe B.E., Dutton R.J. Fermented foods as experimentally tractable microbial ecosystems. Cell. 2015;161:49–55. doi: 10.1016/j.cell.2015.02.034.
+- {{cite key="bib60" doi="10.1242/jeb.101725" pmid="24577449" text="bib60"}}  (2014). Wong A.C.-N., Dobson A.J., Douglas A.E. Gut microbiota dictates the metabolic response of Drosophila to diet. J. Exp. Biol. 2014;217:1894–1901. doi: 10.1242/jeb.101725.
+- {{cite key="bib61" doi="10.1021/jf050034w" pmid="15969492" text="bib61"}}  (2005). Wu H.-T., Lin S.-H., Chen Y.-H. Inhibition of cell proliferation and in vitro markers of angiogenesis by indole-3-carbinol, a major indole metabolite present in cruciferous vegetables. J. Agric. Food Chem. 2005;53:5164–5169. doi: 10.1021/jf

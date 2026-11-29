@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2022KuchlingMetacognitionAsAConsequenceOfComp
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Metacognition as a Consequence of Competing Evolutionary Time Scales
 
 ## Abstract
@@ -238,15 +237,9 @@ This publication was made possible through the support of Grant 62212 from the J
 
 ## Institutional Review Board Statement
 
-Not applicable.
-
 ## Informed Consent Statement
 
-Not applicable.
-
 ## Data Availability Statement
-
-Not applicable.
 
 ## Conflicts of Interest
 
@@ -271,8 +264,6 @@ The authors declare no conflict of interest.
 ## Associated Data
 
 ## Data Availability Statement
-
-Not applicable.
 
 ## Bibliography
 

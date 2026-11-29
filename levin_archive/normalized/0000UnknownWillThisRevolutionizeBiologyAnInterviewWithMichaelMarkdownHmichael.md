@@ -553,7 +553,3 @@ Evolution just produces things that survive—in whatever capacity possible.
 Can humans survive without very desirable regenerative capacities? Apparently yes, so here we are.
 
 The notion “Don’t mess with nature” makes no sense—nature results from a randomly driven hill climbing process and doesn’t necessarily optimize for any of the things that we value. So we can—and in medicine, we ethically must —do better than what nature has given us.
-
-## Bibliography
-
-- {{cite key="January_2022" text="January, 2022"}}

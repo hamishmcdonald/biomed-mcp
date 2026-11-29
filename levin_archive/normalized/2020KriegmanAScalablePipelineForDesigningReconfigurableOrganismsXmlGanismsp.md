@@ -172,41 +172,69 @@ The source code necessary for reproducing the computational results reported in 
 
 ## Bibliography
 
-- {{cite key="r1" doi="10.1242/jeb.074963" pmid="23447666" label="1." text="1."}}
-- {{cite key="r2" doi="10.1002/dvdy.23770" pmid="22411736" label="2." text="2."}}
-- {{cite key="r3" doi="10.1063/1.5038337" pmid="31069321" label="3." text="3."}}
-- {{cite key="r4" doi="10.1126/science.aad6253" pmid="27013737" label="4." text="4."}}
-- {{cite key="r5" doi="10.1242/dev.079590" pmid="23093423" label="5." text="5."}}
-- {{cite key="r6" doi="10.1126/science.aaf4292" pmid="27387948" label="6." text="6."}}
-- {{cite key="r8" doi="10.1038/nbt.2269" pmid="22820316" label="8." text="8."}}
-- {{cite key="r9" label="9." text="9."}}
-- {{cite key="r10" doi="10.1098/rsif.2017.0937" pmid="29899155" label="10." text="10."}}
-- {{cite key="r11" doi="10.1038/35023115" pmid="10984047" label="11." text="11."}}
-- {{cite key="r13" label="13." text="13."}}
-- {{cite key="r14" label="14." text="14."}}
-- {{cite key="r15" label="15." text="15."}}
-- {{cite key="r16" doi="10.1021/nl5040573" pmid="25380062" label="16." text="16."}}
-- {{cite key="r17" label="17." text="17."}}
-- {{cite key="r18" label="18." text="18."}}
-- {{cite key="r19" label="19." text="Schmidt M., 2011"}}
-- {{cite key="r20" doi="10.1242/dev.126.21.4715" pmid="10518489" label="20." text="20."}}
-- {{cite key="r21" doi="10.1126/science.1245842" pmid="24531967" label="21." text="21."}}
-- {{cite key="r22" label="22." text="22."}}
-- {{cite key="r23" doi="10.1038/290775a0" pmid="7219562" label="23." text="23."}}
-- {{cite key="r24" label="24." text="24."}}
-- {{cite key="r25" label="25." text="25."}}
-- {{cite key="r26" label="26." text="Zeiler M. D., 2014"}}
-- {{cite key="r27" doi="10.1126/science.aat0271" pmid="29853554" label="27." text="27."}}
-- {{cite key="r28" doi="10.1039/c2nr32600k" pmid="23166050" label="28." text="28."}}
-- {{cite key="r29" doi="10.1126/scirobotics.aam6431" pmid="31552379" label="29." text="29."}}
-- {{cite key="r30" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="30." text="30."}}
-- {{cite key="r31" doi="10.3389/fphys.2018.00959" pmid="30072919" label="31." text="31."}}
-- {{cite key="r32" label="32." text="32."}}
-- {{cite key="r33" label="33." text="33."}}
-- {{cite key="r34" doi="10.1186/1471-213X-9-37" pmid="19549299" label="34." text="34."}}
-- {{cite key="r35" doi="10.1242/dev.126.8.1611" pmid="10079224" label="35." text="35."}}
-- {{cite key="r36" doi="10.1073/pnas.1910837117" pmid="31932426" label="36." text="36."}}
-- {{cite key="r7" doi="10.1073/pnas.1324214111" pmid="25114234" label="7." text="7."}}
-- {{cite key="r12" doi="10.1126/science.1133687" pmid="17110570" label="12." text="12."}}
-- {{cite key="r19" label="19." text="Schmidt et al., 2011"}}
-- {{cite key="r26" label="26." text="Zeiler et al., 2014"}}
+- {{cite key="r1" doi="10.1242/jeb.074963" pmid="23447666" label="1." text="1."}}  (2013). Blackiston D. J., Levin M., Ectopic eyes outside the head in Xenopus tadpoles provide sensory data for light-mediated learning. J. Exp. Biol.
+216, 1031–1040 (2013).
+- {{cite key="r2" doi="10.1002/dvdy.23770" pmid="22411736" label="2." text="2."}}  (2012). Vandenberg L. N., Adams D. S., Levin M., Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology. Dev. Dyn.
+241, 863–878 (2012).
+- {{cite key="r3" doi="10.1063/1.5038337" pmid="31069321" label="3." text="3."}}  (2018). Kamm R. D., et al. , Perspective: The promise of multi-cellular engineered living systems. APL Bioeng
+2, 040901 (2018).
+- {{cite key="r4" doi="10.1126/science.aad6253" pmid="27013737" label="4." text="4."}}  (2016). Hutchison C. A., III, et al. , Design and synthesis of a minimal bacterial genome. Science
+351, aad6253 (2016).
+- {{cite key="r5" doi="10.1242/dev.079590" pmid="23093423" label="5." text="5."}}  (2012). Sasai Y., Eiraku M., Suga H., In vitro organogenesis in three dimensions: Self-organising stem cells. Development
+139, 4111–4121 (2012).
+- {{cite key="r6" doi="10.1126/science.aaf4292" pmid="27387948" label="6." text="6."}}  (2016). Park S. J., et al. , Phototactic guidance of a tissue-engineered soft-robotic ray. Science
+353, 158–162 (2016).
+- {{cite key="r7" doi="10.1073/pnas.1324214111" pmid="25114234" label="7." text="7."}}  (2014). Tang-Schomer M. D., et al. , Bioengineered functional brain-like cortical tissue. Proc. Natl. Acad. Sci. U.S.A.
+111, 13811–13816 (2014).
+- {{cite key="r8" doi="10.1038/nbt.2269" pmid="22820316" label="8." text="8."}}  (2012). Nawroth J. C., et al. , A tissue-engineered jellyfish with biomimetic propulsion. Nat. Biotechnol.
+30, 792–797 (2012).
+- {{cite key="r9" label="9." text="9."}}  (1994). Sims K., Evolving 3D morphology and behavior by competition. Artif. Life
+1, 353–372 (1994).
+- {{cite key="r10" doi="10.1098/rsif.2017.0937" pmid="29899155" label="10." text="10."}}  (2018). Cheney N., Bongard J., SunSpiral V., Lipson H., Scalable co-optimization of morphology and control in embodied machines. J. R. Soc. Interface
+15, 20170937 (2018).
+- {{cite key="r11" doi="10.1038/35023115" pmid="10984047" label="11." text="11."}}  (2000). Lipson H., Pollack J. B., Automatic design and manufacture of robotic lifeforms. Nature
+406, 974–978 (2000).
+- {{cite key="r12" doi="10.1126/science.1133687" pmid="17110570" label="12." text="12."}}  (2006). Bongard J., Zykov V., Lipson H., Resilient machines through continuous self-modeling. Science
+314, 1118–1121 (2006).
+- {{cite key="r13" label="13." text="13."}}  (1964). Cellucci D., MacCurdy R., Lipson H., Risi S., 1D printing of recyclable robots. IEEE Robot. Autom. Lett.
+2, 1964–1971 (2017).
+- {{cite key="r14" label="14." text="14."}}  (2015). Munk D. J., Vio G. A., Steven G. P., Topology and shape optimization methods using evolutionary algorithms: A review. Struct. Multidiscipl. Optim.
+52, 613–631 (2015).
+- {{cite key="r15" label="15." text="15."}}  (2015). Devi R. V., Sathya S. S., Coumar M. S., Evolutionary algorithms for de novo drug design–A survey. Appl. Soft Comput.
+27, 543–552 (2015).
+- {{cite key="r16" doi="10.1021/nl5040573" pmid="25380062" label="16." text="16."}}  (2014). Huntington M. D., Lauhon L. J., Odom T. W., Subwavelength lattice optics by evolutionary design. Nano Lett.
+14, 7195–7200 (2014).
+- {{cite key="r17" label="17." text="17."}}  (2015). Mueller C. T., Ochsendorf J. A., Combining structural performance and designer preferences in evolutionary design space exploration. Autom. Constr.
+52, 70–82 (2015).
+- {{cite key="r18" label="18." text="18."}}  (1997). Jakobi N., Evolutionary robotics and the radical envelope-of-noise hypothesis. Adapt. Behav.
+6, 325–368 (1997).
+- {{cite key="r19" label="19." text="Schmidt et al., 2011"}} Schmidt M. (2011). Schmidt M., Lipson H., “Age-fitness pareto optimization” in Genetic Programming Theory and Practice VIII (Springer, 2011), pp. 129–146.
+- {{cite key="r20" doi="10.1242/dev.126.21.4715" pmid="10518489" label="20." text="20."}}  (1999). Deblandre G. A., Wettstein D. A., Koyano-Nakagawa N., Kintner C., A two-step mechanism generates the spacing pattern of the ciliated cells in the skin of Xenopus embryos. Development
+126, 4715–4728 (1999).
+- {{cite key="r21" doi="10.1126/science.1245842" pmid="24531967" label="21." text="21."}}  (2014). Werfel J., Petersen K., Nagpal R., Designing collective behavior in a termite-inspired robot construction team. Science
+343, 754–758 (2014).
+- {{cite key="r22" label="22." text="22."}}  (2014). Hiller J., Lipson H., Dynamic simulation of soft multimaterial 3d-printed objects. Soft Robot.
+1, 88–101 (2014).
+- {{cite key="r23" doi="10.1038/290775a0" pmid="7219562" label="23." text="23."}}  (1981). Cooke J., Scale of body pattern adjusts to available cell number in amphibian embryos. Nature
+290, 775–778 (1981).
+- {{cite key="r24" label="24." text="24."}}  (2019). Kriegman S., Walker S., Shah D., Levin M., Kramer-Bottiglio R., Bongard J., Automated shapeshifting for function recovery in damaged robots. Proc. Rob. Sci. Syst. (2019).
+- {{cite key="r25" label="25." text="25."}}  (2013). Koos S., Mouret J. B., Doncieux S., The transferability approach: Crossing the reality gap in evolutionary robotics. IEEE Trans. Evol. Comput.
+17, 122–145 (2013).
+- {{cite key="r26" label="26." text="Zeiler et al., 2014"}} Zeiler M. D. (2014). Zeiler M. D., Fergus R., “Visualizing and understanding convolutional networks” in Proceedings of the European Conference on Computer Vision, Fleet D., Pajdla T., Schiele B., Tuytelaars T., Eds. (Springer, 2014), pp. 818–833.
+- {{cite key="r27" doi="10.1126/science.aat0271" pmid="29853554" label="27." text="27."}}  (2018). Toda S., Blauch L. R., Tang S. K. Y., Morsut L., Lim W. A., Programming self-organizing multicellular structures with synthetic cell-cell signaling. Science
+361, 156–162 (2018).
+- {{cite key="r28" doi="10.1039/c2nr32600k" pmid="23166050" label="28." text="28."}}  (2013). Patra D., et al. , Intelligent, self-powered, drug delivery systems. Nanoscale
+5, 1273–1283 (2013).
+- {{cite key="r29" doi="10.1126/scirobotics.aam6431" pmid="31552379" label="29." text="29."}}  (2017). Li J., Esteban-Fernández de Ávila B., Gao W., Zhang L., Wang J., Micro/nanorobots for biomedicine: Delivery, surgery, sensing, and detoxification. Sci. Rob.
+2, eaam6431 (2017).
+- {{cite key="r30" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="30." text="30."}}  (2016). Baluška F., Levin M., On having no head: Cognition throughout biological systems. Front. Psychol.
+7, 902 (2016).
+- {{cite key="r31" doi="10.3389/fphys.2018.00959" pmid="30072919" label="31." text="31."}}  (2018). Piquereau J., Ventura-Clapier R., Maturation of cardiac energy metabolism during perinatal development. Front. Physiol.
+9, 959 (2018).
+- {{cite key="r32" label="32." text="32."}}  (1956). Nieuwkoop P. D., Faber J., Normal Table of Xenopus laevis (Daudin) (North Holland Publishing Co., Amsterdam, 1956).
+- {{cite key="r33" label="33." text="33."}}  (2000). Sive H. L., Grainger R. M., Harland R. M., Early Development of Xenopus laevis (CSHL Press, 2000).
+- {{cite key="r34" doi="10.1186/1471-213X-9-37" pmid="19549299" label="34." text="34."}}  (2009). Waldner C., Roose M., Ryffel G. U., Red fluorescent Xenopus laevis: A new tool for grafting analysis. BMC Dev. Biol.
+9, 37 (2009).
+- {{cite key="r35" doi="10.1242/dev.126.8.1611" pmid="10079224" label="35." text="35."}}  (1999). Beck C. W., Slack J. M., A developmental pathway controlling outgrowth of the Xenopus tail bud. Development
+126, 1611–1620 (1999).
+- {{cite key="r36" doi="10.1073/pnas.1910837117" pmid="31932426" label="36." text="36."}}  (2019). Kriegman S., Blackiston D., Levin M., Bongard J., Data from “A scalable pipeline for designing reconfigurable organisms.” GitHub. https://github.com/skriegman/reconfigurable_organisms. Deposited 2 October 2019.

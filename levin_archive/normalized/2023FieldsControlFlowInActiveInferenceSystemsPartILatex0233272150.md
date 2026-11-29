@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2023FieldsControlFlowInActiveInferenceSystems
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Control flow in active inference systems Part I: Classical and quantum formulations of active inference
 
 ## Abstract
@@ -147,7 +146,6 @@ where $x_0$ is the initial state and $p( x(t) | x_0)$ is the conditional probabi
 
 We show in {{cite key="fgm:22a" text="fgm:22a"}} that any sequential measurement of any sector $X$ of $$ induces a TQFT on $X$, considered as a projection of the $N$-dimensional boundary Hilbert space $_q_i$ associated with $$. In particular, measurement sequences of the form of Diagram can be mapped to cobordisms, i.e., to manifolds of maps between two designated boundaries, of the form:
 
-[every tqft/.append style=transform shape]
  (0,0) ellipse (2.5cm and 1 cm);
  at (0,1.7) $$;
  at (-0.4,0) $S$;
@@ -178,7 +176,6 @@ We show in {{cite key="fgm:22a" text="fgm:22a"}} that any sequential measurement
 
 while sequences of the form of Diagram can be mapped to cobordisms of the form:
 
-[every tqft/.append style=transform shape]
  (0,0) ellipse (2.5cm and 1 cm);
  at (0,1.7) $$;
  at (-0.5,1.1) $P$;
@@ -221,7 +218,6 @@ referring to {{cite key="fgm:22a" text="fgm:22a"}} for the proof.
 
 Theorem applies to any sequential measurement; therefore, it applies to measurements of a sector $X$ followed by measurements of the associated memory sector $Y$, or vice versa. Assuming for convenience $dim(X) = dim(Y)$, we can consider a composite operation $Q = (, )$, where $ = Q_X Q_Y$ and $ = Q_Y Q_X$, is then a pair of QRF sequences that can be identified with TQFTs that measure and record an outcome, mapping $_X _Y$, and dually use an outcome read from memory to prepare a state, mapping $_Y _X$, respectively as in Diagram :
 
-[every tqft/.append style=transform shape]
  (0,0) ellipse (2.8cm and 1 cm);
  at (0,1.7) $$;
  [thick] (-0.2,1.6) arc [radius=1.6, start angle=90, end angle= 270];
@@ -240,7 +236,6 @@ This composite operator $Q$ is, by Theorem , a TQFT {{cite key="fgm:23" text="fg
 
 Identifying QRFs as ``internal'' TQFTs allows a general analysis of information exchange between multiple QRFs deployed by a single system, e.g., $A$. Because all QRFs act on $$, information exchange between QRFs requires a channel that traverses $B$. Any such channel is itself a QRF, one deployed by $B$. Considering $A$ to comprise two observers, one deploying $Q_1$ and the other deploying $Q_2$, that interact via a local operations, classical communication (LOCC {{cite key="chitambar:14" text="chitambar:14"}}) protocol provides an example:
 
-[every tqft/.append style=transform shape]
  (0,0) ellipse (2.8cm and 1 cm);
  at (0,1.9) $$;
  [thick] (-0.2,1.9) arc [radius=1, start angle=90, end angle= 270];

@@ -91,9 +91,3 @@ Conflict of interest : none declared.
 - Robinson PN, Webber C. Phenotype Ontologies and Cross-Species Analysis for Translational Research. PLoS Genet. 2014;10:e1004268. doi: 10.1371/journal.pgen.1004268. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 Articles from Bioinformatics are provided here courtesy of Oxford University Press
-
-## Bibliography
-
-- {{cite key="Brockes_and_Kumar_2008" text="Brockes and Kumar, 2008"}}
-- {{cite key="Nacu_and_Tanaka_2011" text="Nacu and Tanaka, 2011"}}
-- {{cite key="Robinson_and_Webber_2014" text="Robinson and Webber, 2014"}}

@@ -134,44 +134,34 @@ If locations of central cells and of the corresponding tissues are modified, the
 
 ## Bibliography
 
-- {{cite key="R4" doi="10.1016/j.cell.2008.01.040" pmid="18295584" text="Birnbaum et al., 2008"}}
-- {{cite key="R10" doi="10.1002/dvdy.10227" pmid="12557204" text="Holstein et al., 2003"}}
-- {{cite key="R15" doi="10.1016/j.ydbio.2009.02.004" pmid="19217898" text="Lengfeld et al., 2009"}}
-- {{cite key="R1" doi="10.1186/1741-7007-10-88" pmid="23136835" text="Alvarado, 2012"}}
-- {{cite key="R2" doi="10.1002/bdrc.21006" pmid="22457174" text="Baddour et al., 2012"}}
-- {{cite key="R30" doi="10.1016/B978-0-12-391498-9.00008-5" pmid="24512711" text="Sousounis et al., 2014"}}
-- {{cite key="R20" doi="10.1002/bdrc.21000" pmid="22457177" text="Li, 2012"}}
-- {{cite key="R22" doi="10.1016/j.trsl.2014.01.005" pmid="24495569" text="Mao et al., 2014"}}
-- {{cite key="R11" doi="10.1016/s0022-3468(74)80220-4" pmid="4473530" text="Illingworth, 1974"}}
-- {{cite key="R16" doi="10.2217/rme.11.69" pmid="22050517" text="Levin, 2011"}}
-- {{cite key="R17" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" text="Levin, 2012"}}
-- {{cite key="R21" doi="10.1098/rsif.2013.0918" pmid="24402915" text="Lobo et al., 2014"}}
-- {{cite key="R25" text="Mustard et al., 2014"}}
-- {{cite key="R18" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" text="Levin et al., 2012"}}
-- {{cite key="R19" doi="10.1113/jphysiol.2014.271940" pmid="24882814" text="Levin, 2014"}}
-- {{cite key="R14" doi="10.1038/nature08152" pmid="19571878" text="Kragl et al., 2009"}}
-- {{cite key="R3" doi="10.1371/journal.pone.0118091" pmid="25695252" text="Bessonov et al., 2015"}}
-- {{cite key="R5" pmid="11291854" text="Bouwmeester, 2001"}}
-- {{cite key="R13" doi="10.1002/dvg.20716" pmid="21309065" text="Kish et al., 2011"}}
-- {{cite key="R27" pmid="3891078" text="Rubin, 1985"}}
-- {{cite key="R31" doi="10.1242/dev.041798" pmid="20215347" text="Vandenberg et al., 2010"}}
-- {{cite key="R28" text="Steinberg et al., 1964"}}
-- {{cite key="R29" text="Steinberg et al., 1982"}}
-- {{cite key="R26" doi="10.1073/pnas.58.3.974" pmid="16578682" text="Roth et al., 1967"}}
-- {{cite key="R23" text="Morozova et al., 2012"}}
-- {{cite key="R24" text="Morozova et al., 2015"}}
-- {{cite key="R6" text="Doursat et al., 2013"}}
-- {{cite key="R7" text="Doursat et al., 2014"}}
-- {{cite key="R12" doi="10.1007/s10439-013-0902-7" pmid="24006130" text="Kamm et al., 2014"}}
-- {{cite key="R8" text="Farinella-Ferruzza, 1956"}}
-- {{cite key="R9" pmid="7217873" text="French, 1980"}}
-- {{cite key="R1" doi="10.1186/1741-7007-10-88" pmid="23136835" text="Alvarado et al., 2012"}}
-- {{cite key="R5" pmid="11291854" text="Bouwmeester et al., 2001"}}
-- {{cite key="R8" text="Farinella-Ferruzza et al., 1956"}}
-- {{cite key="R9" pmid="7217873" text="French et al., 1980"}}
-- {{cite key="R11" doi="10.1016/s0022-3468(74)80220-4" pmid="4473530" text="Illingworth et al., 1974"}}
-- {{cite key="R16" doi="10.2217/rme.11.69" pmid="22050517" text="Levin et al., 2011"}}
-- {{cite key="R17" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" text="Levin et al., 2012"}}
-- {{cite key="R19" doi="10.1113/jphysiol.2014.271940" pmid="24882814" text="Levin et al., 2014"}}
-- {{cite key="R20" doi="10.1002/bdrc.21000" pmid="22457177" text="Li et al., 2012"}}
-- {{cite key="R27" pmid="3891078" text="Rubin et al., 1985"}}
+- {{cite key="R1" doi="10.1186/1741-7007-10-88" pmid="23136835" text="Alvarado et al., 2012"}} Alvarado (2012). Q&A: what is regeneration, and why look to planarians for answers? BMC Biol
+- {{cite key="R2" doi="10.1002/bdrc.21006" pmid="22457174" text="Baddour et al., 2012"}} Baddour, Sousounis, Tsonis (2012). Organ repair and regeneration: an overview Birth Defects Res C Embryo Today
+- {{cite key="R3" doi="10.1371/journal.pone.0118091" pmid="25695252" text="Bessonov et al., 2015"}} Bessonov, Levin, Morozova et al. (2015). On a model of pattern regeneration based on cell memory Plos One
+- {{cite key="R4" doi="10.1016/j.cell.2008.01.040" pmid="18295584" text="Birnbaum et al., 2008"}} Birnbaum, Alvarado (2008). Slicing across kingdoms: regeneration in plants and animals Cell
+- {{cite key="R5" pmid="11291854" text="Bouwmeester et al., 2001"}} Bouwmeester (2001). The Spemann-Mangold organizer: the control of fate specification and morphogenetic rearrangements during gastrulation in Xenopus Int J Dev Biol
+- {{cite key="R6" text="Doursat et al., 2013"}} Doursat, Sayama, Michel (2013). A review of morphogenetic engineering Nat Comput
+- {{cite key="R7" text="Doursat et al., 2014"}} Doursat, Sanchez (2014). Growing fine-grained multicellular robots Soft Robotics
+- {{cite key="R8" text="Farinella-Ferruzza et al., 1956"}} Farinella-Ferruzza (1956). The transformation of a tail into a limb after xenoplastic transformation Experientia
+- {{cite key="R9" pmid="7217873" text="French et al., 1980"}} French (1980). Positional information around the segments of the cockroach leg Journal of embryology and experimental morphology
+- {{cite key="R10" doi="10.1002/dvdy.10227" pmid="12557204" text="Holstein et al., 2003"}} Holstein, Hobmayer, Technau (2003). Cnidarians: an evolutionarily conserved model system for regeneration? Dev Dyn
+- {{cite key="R11" doi="10.1016/s0022-3468(74)80220-4" pmid="4473530" text="Illingworth et al., 1974"}} Illingworth (1974). Trapped fingers and amputated finger tips in children J Pediatr Surg
+- {{cite key="R12" doi="10.1007/s10439-013-0902-7" pmid="24006130" text="Kamm et al., 2014"}} Kamm, Bashir (2014). Creating living cellular machines Ann. Biomed. Eng
+- {{cite key="R13" doi="10.1002/dvg.20716" pmid="21309065" text="Kish et al., 2011"}} Kish, Bohnsack, Gallina et al. (2011). The eye as an organizer of craniofacial development Genesis
+- {{cite key="R14" doi="10.1038/nature08152" pmid="19571878" text="Kragl et al., 2009"}} Kragl, Knapp, Nacu et al. (2009). Cells keep a memory of their tissue origin during axolotl limb regeneration Nature
+- {{cite key="R15" doi="10.1016/j.ydbio.2009.02.004" pmid="19217898" text="Lengfeld et al., 2009"}} Lengfeld, Watanabe, Simakov et al. (2009). Multiple Wnts are involved in Hydra organizer formation and regeneration Dev Biol
+- {{cite key="R16" doi="10.2217/rme.11.69" pmid="22050517" text="Levin et al., 2011"}} Levin (2011). The wisdom of the body: future techniques and approaches to morphogenetic fields in regenerative medicine, developmental biology and cancer Regenerative medicine
+- {{cite key="R17" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" text="Levin et al., 2012"}} Levin (2012). Morphogenetic fields in embryogenesis, regeneration, and cancer: non-local control of complex patterning Bio Systems
+- {{cite key="R18" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" text="Levin et al., 2012"}} Levin, Stevenson (2012). Regulation of Cell Behavior and Tissue Patterning by Bioelectrical Signals: challenges and opportunities for biomedical engineering Annual Reviews in Biomedical Engineering
+- {{cite key="R19" doi="10.1113/jphysiol.2014.271940" pmid="24882814" text="Levin et al., 2014"}} Levin (2014). Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration The Journal of Physiology
+- {{cite key="R20" doi="10.1002/bdrc.21000" pmid="22457177" text="Li et al., 2012"}} Li (2012). Deer antler regeneration: A stem cell-based epimorphic process Birth defects research. Part C, Embryo today : reviews
+- {{cite key="R21" doi="10.1098/rsif.2013.0918" pmid="24402915" text="Lobo et al., 2014"}} Lobo, Solano, Bubenik et al. (2014). A linear-encoding model explains the variability of the target morphology in regeneration Journal of the Royal Society, Interface / the Royal Society
+- {{cite key="R22" doi="10.1016/j.trsl.2014.01.005" pmid="24495569" text="Mao et al., 2014"}} Mao, Glorioso, Nyberg (2014). Liver regeneration Transl Res
+- {{cite key="R23" text="Morozova et al., 2012"}} Morozova, Shubin (2012). The Geometry of Morphogenesis and the Morphogenetic Field Concept Pattern Formation in Morphogenesis - Problems and Mathematical Issues. Springer Proceedings in Mathematics
+- {{cite key="R24" text="Morozova et al., 2015"}} Morozova, Penner, Mondaini (2015). Geometry of Morphogenesis BIOMAT 2014, World Scientific Proceedings of the International Symposium on Mathematical and Computational Biology
+- {{cite key="R25" text="Mustard et al., 2014"}} Mustard, Levin (2014). Bioelectrical Mechanisms for Programming Growth and Form: Taming Physiological Networks for Soft Body Robotics Soft Robotics 1
+- {{cite key="R26" doi="10.1073/pnas.58.3.974" pmid="16578682" text="Roth et al., 1967"}} Roth, Weston (1967). The Measurement of Intercellular Adhesion Proc. Natl. Acad. Sci. USA 58
+- {{cite key="R27" pmid="3891078" text="Rubin et al., 1985"}} Rubin (1985). Cancer as a dynamic developmental disorder Cancer Res 45
+- {{cite key="R28" text="Steinberg et al., 1964"}} Steinberg, Locke (1964). The Problem of Adhesive Selectivity in cellular interactions Cellular Membranes in Development
+- {{cite key="R29" text="Steinberg et al., 1982"}} Steinberg, Poole, Subtelny et al. (1982). Cellular Adhesive Differentials ad Determinants of Morphogenetic Movements and Organ Segregation Developmental Order : Its Orgigin and Regulation
+- {{cite key="R30" doi="10.1016/B978-0-12-391498-9.00008-5" pmid="24512711" text="Sousounis et al., 2014"}} Sousounis, Baddour, Tsonis (2014). Aging and regeneration in vertebrates Current topics in developmental biology 108
+- {{cite key="R31" doi="10.1242/dev.041798" pmid="20215347" text="Vandenberg et al., 2010"}} Vandenberg, Levin (2010). Consistent left-right asymmetry cannot be established by late organizers in Xenopus unless the late organizer is a conjoined twin Development 137

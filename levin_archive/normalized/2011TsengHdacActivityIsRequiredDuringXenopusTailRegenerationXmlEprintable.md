@@ -114,58 +114,56 @@ Click here for additional data file.
 
 ## Bibliography
 
-- {{cite key="pone.0026382-Mochii1" doi="10.1111/j.1440-169X.2007.00912.x" pmid="17335436" label="1" text="Mochii et al., 2007"}}
-- {{cite key="pone.0026382-Beck1" doi="10.1002/dvdy.21890" pmid="19280606" label="2" text="Beck et al., 2009"}}
-- {{cite key="pone.0026382-Slack1" doi="10.1098/rstb.2004.1463" pmid="15293801" label="3" text="Slack et al., 2004"}}
-- {{cite key="pone.0026382-Tseng1" doi="10.1177/154405910808700909" pmid="18719206" label="4" text="Tseng et al., 2008"}}
-- {{cite key="pone.0026382-Ho1" doi="10.1016/j.ydbio.2007.12.031" pmid="18234181" label="5" text="Ho et al., 2008"}}
-- {{cite key="pone.0026382-Reid1" doi="10.1016/j.ydbio.2009.08.028" pmid="19733557" label="6" text="Reid et al., 2009"}}
-- {{cite key="pone.0026382-Adams1" doi="10.1242/dev.02812" pmid="17329365" label="7" text="Adams et al., 2007"}}
-- {{cite key="pone.0026382-Tseng2" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="8" text="Tseng et al., 2010"}}
-- {{cite key="pone.0026382-Contreras1" doi="10.1242/dev.035501" pmid="19666825" label="9" text="Contreras et al., 2009"}}
-- {{cite key="pone.0026382-Fukazawa1" doi="10.1242/dev.033985" pmid="19515697" label="10" text="Fukazawa et al., 2009"}}
-- {{cite key="pone.0026382-Sugiura1" doi="10.1016/j.mod.2008.10.002" pmid="18977433" label="11" text="Sugiura et al., 2009"}}
-- {{cite key="pone.0026382-Beck2" doi="10.1016/j.mod.2006.07.001" pmid="16938438" label="12" text="Beck et al., 2006"}}
-- {{cite key="pone.0026382-Beck3" doi="10.1016/s1534-5807(03)00233-8" pmid="12967562" label="13" text="Beck et al., 2003"}}
-- {{cite key="pone.0026382-Beck4" doi="10.1242/dev.126.8.1611" pmid="10079224" label="14" text="Beck et al., 1999"}}
-- {{cite key="pone.0026382-Shaw1" doi="10.1038/embor.2009.102" pmid="19575012" label="15" text="Shaw et al., 2009"}}
-- {{cite key="pone.0026382-Riau1" doi="10.1371/journal.pone.0014687" pmid="21359202" label="16" text="Riau et al., 2011"}}
-- {{cite key="pone.0026382-Xiong1" doi="10.1074/jbc.M110.204800" pmid="21335548" label="17" text="Xiong et al., 2011"}}
-- {{cite key="pone.0026382-Sterner1" doi="10.1128/mmbr.64.2.435-459.2000" pmid="10839822" label="18" text="Sterner et al., 2000"}}
-- {{cite key="pone.0026382-Nowak1" doi="10.1016/j.tig.2004.02.007" pmid="15041176" label="19" text="Nowak et al., 2004"}}
-- {{cite key="pone.0026382-Wolffe1" doi="10.1093/nar/27.3.711" pmid="9889264" label="20" text="Wolffe et al., 1999"}}
-- {{cite key="pone.0026382-Nightingale1" doi="10.1074/jbc.M606773200" pmid="17166833" label="21" text="Nightingale et al., 2007"}}
-- {{cite key="pone.0026382-Haberland1" doi="10.1038/nrg2485" pmid="19065135" label="22" text="Haberland et al., 2009"}}
-- {{cite key="pone.0026382-Dekker1" doi="10.1016/j.drudis.2009.06.008" pmid="19577000" label="23" text="Dekker et al., 2009"}}
-- {{cite key="pone.0026382-Eberharter1" doi="10.1093/embo-reports/kvf053" pmid="11882541" label="24" text="Eberharter et al., 2002"}}
-- {{cite key="pone.0026382-Leipe1" doi="10.1093/nar/25.18.3693" pmid="9278492" label="25" text="Leipe et al., 1997"}}
-- {{cite key="pone.0026382-Dovey1" doi="10.1073/pnas.1000478107" pmid="20404188" label="26" text="Dovey et al., 2010"}}
-- {{cite key="pone.0026382-Montgomery1" doi="10.1101/gad.1563807" pmid="17639084" label="27" text="Montgomery et al., 2007"}}
-- {{cite key="pone.0026382-Haberland2" doi="10.1101/gad.1809209" pmid="19605684" label="28" text="Haberland et al., 2009"}}
-- {{cite key="pone.0026382-Heinzel1" doi="10.1038/387043a0" pmid="9139820" label="29" text="Heinzel et al., 1997"}}
-- {{cite key="pone.0026382-Laherty1" doi="10.1016/s0092-8674(00)80215-9" pmid="9150134" label="30" text="Laherty et al., 1997"}}
-- {{cite key="pone.0026382-Ayer1" doi="10.1016/0092-8674(93)90661-9" pmid="8425218" label="31" text="Ayer et al., 1993"}}
-- {{cite key="pone.0026382-Yakushiji1" doi="10.1016/j.ydbio.2007.09.022" pmid="17961537" label="32" text="Yakushiji et al., 2007"}}
-- {{cite key="pone.0026382-Stewart1" doi="10.1073/pnas.0904132106" pmid="19897725" label="33" text="Stewart et al., 2009"}}
-- {{cite key="pone.0026382-Damjanovski1" pmid="11128570" label="34" text="Damjanovski et al., 2000"}}
-- {{cite key="pone.0026382-Hageman1" doi="10.1016/j.molcel.2010.01.001" pmid="20159555" label="35" text="35"}}
-- {{cite key="pone.0026382-Bowes1" doi="10.1093/nar/gkp953" pmid="19884130" label="36" text="Bowes et al., 2009"}}
-- {{cite key="pone.0026382-Yoshida1" pmid="2211619" label="37" text="Yoshida et al., 1990"}}
-- {{cite key="pone.0026382-Phiel1" doi="10.1074/jbc.M101287200" pmid="11473107" label="38" text="Phiel et al., 2001"}}
-- {{cite key="pone.0026382-Carneiro1" doi="10.1186/1471-213X-11-29" pmid="21599922" label="39" text="Carneiro et al., 2011"}}
-- {{cite key="pone.0026382-Hurlin1" doi="10.1101/gad.11.1.44" pmid="9000049" label="40" text="Hurlin et al., 1997"}}
-- {{cite key="pone.0026382-Shahbazian1" doi="10.1146/annurev.biochem.76.052705.162114" pmid="17362198" label="41" text="Shahbazian et al., 2007"}}
-- {{cite key="pone.0026382-Li1" pmid="19140318" label="42" text="Li et al., 2008"}}
-- {{cite key="pone.0026382-Adler1" doi="10.1016/j.surg.2008.08.027" pmid="19041003" label="43" text="Adler et al., 2008"}}
-- {{cite key="pone.0026382-Glozak1" doi="10.1038/sj.onc.1210610" pmid="17694083" label="44" text="Glozak et al., 2007"}}
-- {{cite key="pone.0026382-Marks1" doi="10.1002/jcb.22185" pmid="19459166" label="45" text="Marks et al., 2009"}}
-- {{cite key="pone.0026382-Xiao1" doi="10.1158/1535-7163.MCT-08-0585" pmid="19190121" label="46" text="Xiao et al., 2009"}}
-- {{cite key="pone.0026382-Mitsiades1" doi="10.1073/pnas.2536759100" pmid="14695887" label="47" text="Mitsiades et al., 2004"}}
-- {{cite key="pone.0026382-Nieukoop1" label="48" text="Nieukoop et al., 1967"}}
-- {{cite key="pone.0026382-Sive1" label="49" text="Sive et al., 2000"}}
-- {{cite key="pone.0026382-Harland1" doi="10.1016/s0091-679x(08)60307-6" pmid="1811161" label="50" text="Harland, 1991"}}
-- {{cite key="pone.0026382-Coffman1" doi="10.1126/science.2402639" pmid="2402639" label="51" text="Coffman et al., 1990"}}
-- {{cite key="pone.0026382-Feledy1" doi="10.1006/dbio.1999.9374" pmid="10433834" label="52" text="Feledy et al., 1999"}}
-- {{cite key="pone.0026382-SiveHL1" label="53" text="Sive HL et al., 2000"}}
-- {{cite key="pone.0026382-Harland1" doi="10.1016/s0091-679x(08)60307-6" pmid="1811161" label="50" text="Harland et al., 1991"}}
-- {{cite key="pone.0026382-SiveHL1" label="53" text="Sive et al., 2000"}}
+- {{cite key="pone.0026382-Mochii1" doi="10.1111/j.1440-169X.2007.00912.x" pmid="17335436" label="1" text="Mochii et al., 2007"}} Mochii, Taniguchi, Shikata (2007). Tail regeneration in the Xenopus tadpole. Dev Growth Differ
+- {{cite key="pone.0026382-Beck1" doi="10.1002/dvdy.21890" pmid="19280606" label="2" text="Beck et al., 2009"}} Beck, Izpisua Belmonte, Christen (2009). Beyond early development: Xenopus as an emerging model for the study of regenerative mechanisms. Dev Dyn
+- {{cite key="pone.0026382-Slack1" doi="10.1098/rstb.2004.1463" pmid="15293801" label="3" text="Slack et al., 2004"}} Slack, Beck, Gargioli et al. (2004). Cellular and molecular mechanisms of regeneration in Xenopus. Philos Trans R Soc Lond B Biol Sci
+- {{cite key="pone.0026382-Tseng1" doi="10.1177/154405910808700909" pmid="18719206" label="4" text="Tseng et al., 2008"}} Tseng, Levin (2008). Tail regeneration in Xenopus laevis as a model for understanding tissue repair. J Dent Res
+- {{cite key="pone.0026382-Ho1" doi="10.1016/j.ydbio.2007.12.031" pmid="18234181" label="5" text="Ho et al., 2008"}} Ho, Whitman (2008). TGF-beta signaling is required for multiple processes during Xenopus tail regeneration. Dev Biol
+- {{cite key="pone.0026382-Reid1" doi="10.1016/j.ydbio.2009.08.028" pmid="19733557" label="6" text="Reid et al., 2009"}} Reid, Song, Zhao (2009). Electric currents in Xenopus tadpole tail regeneration. Dev Biol
+- {{cite key="pone.0026382-Adams1" doi="10.1242/dev.02812" pmid="17329365" label="7" text="Adams et al., 2007"}} Adams, Masi, Levin (2007). H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development
+- {{cite key="pone.0026382-Tseng2" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="8" text="Tseng et al., 2010"}} Tseng, Beane, Lemire et al. (2010). Induction of vertebrate regeneration by a transient sodium current. J Neurosci
+- {{cite key="pone.0026382-Contreras1" doi="10.1242/dev.035501" pmid="19666825" label="9" text="Contreras et al., 2009"}} Contreras, Gaete, Sanchez et al. (2009). Early requirement of Hyaluronan for tail regeneration in Xenopus tadpoles. Development
+- {{cite key="pone.0026382-Fukazawa1" doi="10.1242/dev.033985" pmid="19515697" label="10" text="Fukazawa et al., 2009"}} Fukazawa, Naora, Kunieda et al. (2009). Suppression of the immune response potentiates tadpole tail regeneration during the refractory period. Development
+- {{cite key="pone.0026382-Sugiura1" doi="10.1016/j.mod.2008.10.002" pmid="18977433" label="11" text="Sugiura et al., 2009"}} Sugiura, Tazaki, Ueno et al. (2009). Xenopus Wnt-5a induces an ectopic larval tail at injured site, suggesting a crucial role for noncanonical Wnt signal in tail regeneration. Mech Dev
+- {{cite key="pone.0026382-Beck2" doi="10.1016/j.mod.2006.07.001" pmid="16938438" label="12" text="Beck et al., 2006"}} Beck, Christen, Barker et al. (2006). Temporal requirement for bone morphogenetic proteins in regeneration of the tail and limb of Xenopus tadpoles. Mech Dev
+- {{cite key="pone.0026382-Beck3" doi="10.1016/s1534-5807(03)00233-8" pmid="12967562" label="13" text="Beck et al., 2003"}} Beck, Christen, Slack (2003). Molecular pathways needed for regeneration of spinal cord and muscle in a vertebrate. Dev Cell
+- {{cite key="pone.0026382-Beck4" doi="10.1242/dev.126.8.1611" pmid="10079224" label="14" text="Beck et al., 1999"}} Beck, Slack (1999). A developmental pathway controlling outgrowth of the Xenopus tail bud. Development
+- {{cite key="pone.0026382-Shaw1" doi="10.1038/embor.2009.102" pmid="19575012" label="15" text="Shaw et al., 2009"}} Shaw, Martin (2009). Epigenetic reprogramming during wound healing: loss of polycomb-mediated silencing may enable upregulation of repair genes. EMBO Rep
+- {{cite key="pone.0026382-Riau1" doi="10.1371/journal.pone.0014687" pmid="21359202" label="16" text="Riau et al., 2011"}} Riau, Wong, Finger et al. (2011). Aberrant DNA Methylation of Matrix Remodeling and Cell Adhesion Related Genes in Pterygium. PLoS One
+- {{cite key="pone.0026382-Xiong1" doi="10.1074/jbc.M110.204800" pmid="21335548" label="17" text="Xiong et al., 2011"}} Xiong, Darwanto, Sharma et al. (2011). Mass Spectrometric Studies on Epigenetic Interaction Networks in Cell Differentiation. J Biol Chem
+- {{cite key="pone.0026382-Sterner1" doi="10.1128/mmbr.64.2.435-459.2000" pmid="10839822" label="18" text="Sterner et al., 2000"}} Sterner, Berger (2000). Acetylation of histones and transcription-related factors. Microbiol Mol Biol Rev
+- {{cite key="pone.0026382-Nowak1" doi="10.1016/j.tig.2004.02.007" pmid="15041176" label="19" text="Nowak et al., 2004"}} Nowak, Corces (2004). Phosphorylation of histone H3: a balancing act between chromosome condensation and transcriptional activation. Trends Genet
+- {{cite key="pone.0026382-Wolffe1" doi="10.1093/nar/27.3.711" pmid="9889264" label="20" text="Wolffe et al., 1999"}} Wolffe, Hayes (1999). Chromatin disruption and modification. Nucleic Acids Res
+- {{cite key="pone.0026382-Nightingale1" doi="10.1074/jbc.M606773200" pmid="17166833" label="21" text="Nightingale et al., 2007"}} Nightingale, Gendreizig, White et al. (2007). Cross-talk between histone modifications in response to histone deacetylase inhibitors: MLL4 links histone H3 acetylation and histone H3K4 methylation. J Biol Chem
+- {{cite key="pone.0026382-Haberland1" doi="10.1038/nrg2485" pmid="19065135" label="22" text="Haberland et al., 2009"}} Haberland, Montgomery, Olson (2009). The many roles of histone deacetylases in development and physiology: implications for disease and therapy. Nat Rev Genet
+- {{cite key="pone.0026382-Dekker1" doi="10.1016/j.drudis.2009.06.008" pmid="19577000" label="23" text="Dekker et al., 2009"}} Dekker, Haisma (2009). Histone acetyl transferases as emerging drug targets. Drug Discov Today
+- {{cite key="pone.0026382-Eberharter1" doi="10.1093/embo-reports/kvf053" pmid="11882541" label="24" text="Eberharter et al., 2002"}} Eberharter, Becker (2002). Histone acetylation: a switch between repressive and permissive chromatin. Second in review series on chromatin dynamics. EMBO Rep
+- {{cite key="pone.0026382-Leipe1" doi="10.1093/nar/25.18.3693" pmid="9278492" label="25" text="Leipe et al., 1997"}} Leipe, Landsman (1997). Histone deacetylases, acetoin utilization proteins and acetylpolyamine amidohydrolases are members of an ancient protein superfamily. Nucleic Acids Res
+- {{cite key="pone.0026382-Dovey1" doi="10.1073/pnas.1000478107" pmid="20404188" label="26" text="Dovey et al., 2010"}} Dovey, Foster, Cowley (2010). Histone deacetylase 1 (HDAC1), but not HDAC2, controls embryonic stem cell differentiation. Proc Natl Acad Sci U S A
+- {{cite key="pone.0026382-Montgomery1" doi="10.1101/gad.1563807" pmid="17639084" label="27" text="Montgomery et al., 2007"}} Montgomery, Davis, Potthoff et al. (2007). Histone deacetylases 1 and 2 redundantly regulate cardiac morphogenesis, growth, and contractility. Genes Dev
+- {{cite key="pone.0026382-Haberland2" doi="10.1101/gad.1809209" pmid="19605684" label="28" text="Haberland et al., 2009"}} Haberland, Mokalled, Montgomery et al. (2009). Epigenetic control of skull morphogenesis by histone deacetylase 8. Genes Dev
+- {{cite key="pone.0026382-Heinzel1" doi="10.1038/387043a0" pmid="9139820" label="29" text="Heinzel et al., 1997"}} Heinzel, Lavinsky, Mullen et al. (1997). A complex containing N-CoR, mSin3 and histone deacetylase mediates transcriptional repression. Nature
+- {{cite key="pone.0026382-Laherty1" doi="10.1016/s0092-8674(00)80215-9" pmid="9150134" label="30" text="Laherty et al., 1997"}} Laherty, Yang, Sun et al. (1997). Histone deacetylases associated with the mSin3 corepressor mediate mad transcriptional repression. Cell
+- {{cite key="pone.0026382-Ayer1" doi="10.1016/0092-8674(93)90661-9" pmid="8425218" label="31" text="Ayer et al., 1993"}} Ayer, Kretzner, Eisenman (1993). Mad: a heterodimeric partner for Max that antagonizes Myc transcriptional activity. Cell
+- {{cite key="pone.0026382-Yakushiji1" doi="10.1016/j.ydbio.2007.09.022" pmid="17961537" label="32" text="Yakushiji et al., 2007"}} Yakushiji, Suzuki, Satoh et al. (2007). Correlation between Shh expression and DNA methylation status of the limb-specific Shh enhancer region during limb regeneration in amphibians. Dev Biol
+- {{cite key="pone.0026382-Stewart1" doi="10.1073/pnas.0904132106" pmid="19897725" label="33" text="Stewart et al., 2009"}} Stewart, Tsun, Izpisua Belmonte (2009). A histone demethylase is necessary for regeneration in zebrafish. Proc Natl Acad Sci U S A
+- {{cite key="pone.0026382-Damjanovski1" pmid="11128570" label="34" text="Damjanovski et al., 2000"}} Damjanovski, Sachs, Shi (2000). Multiple stage-dependent roles for histone deacetylases during amphibian embryogenesis: implications for the involvement of extracellular matrix remodeling. Int J Dev Biol
+- {{cite key="pone.0026382-Hageman1" doi="10.1016/j.molcel.2010.01.001" pmid="20159555" label="35" text="35"}} Hageman, Rujano, van Waarde et al. (). A DNAJB chaperone subfamily with HDAC-dependent activities suppresses toxic protein aggregation. Mol Cell
+- {{cite key="pone.0026382-Bowes1" doi="10.1093/nar/gkp953" pmid="19884130" label="36" text="Bowes et al., 2009"}} Bowes, Snyder, Segerdell et al. (2009). Xenbase: gene expression and improved integration. Nucleic Acids Res
+- {{cite key="pone.0026382-Yoshida1" pmid="2211619" label="37" text="Yoshida et al., 1990"}} Yoshida, Kijima, Akita et al. (1990). Potent and specific inhibition of mammalian histone deacetylase both in vivo and in vitro by trichostatin A. J Biol Chem
+- {{cite key="pone.0026382-Phiel1" doi="10.1074/jbc.M101287200" pmid="11473107" label="38" text="Phiel et al., 2001"}} Phiel, Zhang, Huang et al. (2001). Histone deacetylase is a direct target of valproic acid, a potent anticonvulsant, mood stabilizer, and teratogen. J Biol Chem
+- {{cite key="pone.0026382-Carneiro1" doi="10.1186/1471-213X-11-29" pmid="21599922" label="39" text="Carneiro et al., 2011"}} Carneiro, Donnet, Rejtar et al. (2011). Histone deacetylase activity is necessary for left-right patterning during vertebrate development. BMC Dev Biol
+- {{cite key="pone.0026382-Hurlin1" doi="10.1101/gad.11.1.44" pmid="9000049" label="40" text="Hurlin et al., 1997"}} Hurlin, Queva, Eisenman (1997). Mnt, a novel Max-interacting protein is coexpressed with Myc in proliferating cells and mediates repression at Myc binding sites. Genes Dev
+- {{cite key="pone.0026382-Shahbazian1" doi="10.1146/annurev.biochem.76.052705.162114" pmid="17362198" label="41" text="Shahbazian et al., 2007"}} Shahbazian, Grunstein (2007). Functions of site-specific histone acetylation and deacetylation. Annu Rev Biochem
+- {{cite key="pone.0026382-Li1" pmid="19140318" label="42" text="Li et al., 2008"}} Li, Bai (2008). [NF-kappaB modulates activation of the BMP-2 gene by trichostatin A]. Mol Biol (Mosk)
+- {{cite key="pone.0026382-Adler1" doi="10.1016/j.surg.2008.08.027" pmid="19041003" label="43" text="Adler et al., 2008"}} Adler, Hottinger, Kunnimalaiyaan et al. (2008). Histone deacetylase inhibitors upregulate Notch-1 and inhibit growth in pheochromocytoma cells. Surgery
+- {{cite key="pone.0026382-Glozak1" doi="10.1038/sj.onc.1210610" pmid="17694083" label="44" text="Glozak et al., 2007"}} Glozak, Seto (2007). Histone deacetylases and cancer. Oncogene
+- {{cite key="pone.0026382-Marks1" doi="10.1002/jcb.22185" pmid="19459166" label="45" text="Marks et al., 2009"}} Marks, Xu (2009). Histone deacetylase inhibitors: Potential in cancer therapy. J Cell Biochem
+- {{cite key="pone.0026382-Xiao1" doi="10.1158/1535-7163.MCT-08-0585" pmid="19190121" label="46" text="Xiao et al., 2009"}} Xiao, Ning, Chen (2009). Notch1 mediates growth suppression of papillary and follicular thyroid cancer cells by histone deacetylase inhibitors. Mol Cancer Ther
+- {{cite key="pone.0026382-Mitsiades1" doi="10.1073/pnas.2536759100" pmid="14695887" label="47" text="Mitsiades et al., 2004"}} Mitsiades, Mitsiades, McMullan et al. (2004). Transcriptional signature of histone deacetylase inhibition in multiple myeloma: biological and clinical implications. Proc Natl Acad Sci U S A
+- {{cite key="pone.0026382-Nieukoop1" label="48" text="Nieukoop et al., 1967"}} Nieukoop, Faber (1967). Normal Table of Xenopus laevis.
+- {{cite key="pone.0026382-Sive1" label="49" text="Sive et al., 2000"}} Sive, Grainger, Harland (2000). Early Development of Xenopus Laevis.
+- {{cite key="pone.0026382-Harland1" doi="10.1016/s0091-679x(08)60307-6" pmid="1811161" label="50" text="Harland et al., 1991"}} Harland (1991). In situ hybridization: an improved whole-mount method for Xenopus embryos. Methods Cell Biol
+- {{cite key="pone.0026382-Coffman1" doi="10.1126/science.2402639" pmid="2402639" label="51" text="Coffman et al., 1990"}} Coffman, Harris, Kintner (1990). Xotch, the Xenopus homolog of Drosophila notch. Science
+- {{cite key="pone.0026382-Feledy1" doi="10.1006/dbio.1999.9374" pmid="10433834" label="52" text="Feledy et al., 1999"}} Feledy, Beanan, Sandoval et al. (1999). Inhibitory patterning of the anterior neural plate in Xenopus by homeodomain factors Dlx3 and Msx1. Dev Biol
+- {{cite key="pone.0026382-SiveHL1" label="53" text="Sive et al., 2000"}} Sive HL, Harland (2000). Early Development of Xenopus Laevis: A Laboratory Manual.

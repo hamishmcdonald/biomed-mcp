@@ -12,8 +12,17 @@ venv/
 
 # Logs and OS junk
 *.log
+*.tmp
+*.tmp[0-9]
+*.tmp[0-9][0-9]
 .DS_Store
 Thumbs.db
+
+# Node build artifacts
+node_modules/
+dist/
+apps/**/dist/
+services/**/dist/
 
 # Raw scrape dumps (not part of the curated archive)
 external_content/

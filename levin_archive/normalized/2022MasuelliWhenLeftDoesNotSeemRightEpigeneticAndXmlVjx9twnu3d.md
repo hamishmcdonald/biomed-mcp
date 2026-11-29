@@ -127,11 +127,10 @@ In addition, we incubated the cells with Fluo3 together with the L/R extracts an
 To further explore this, we advanced with membrane potential analyzes.
 
 ## In-vitro L/R \documentclass[12pt]{minimal}
-
  \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
  \usepackage{amsbsy}
  \usepackage{mathrsfs}
  \usepackage{upgreek}
@@ -140,9 +139,9 @@ To further explore this, we advanced with membrane potential analyzes.
 
 The voltage-sensitive dye specific for plasma membrane potential (\documentclass[12pt]{minimal}
  \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
  \usepackage{amsbsy}
  \usepackage{mathrsfs}
  \usepackage{upgreek}
@@ -153,9 +152,9 @@ The L/R extracts of three female donors (W2, W3, W4) were used to perform treatm
 
 Our following aim was to establish the magnitude of the L/R \documentclass[12pt]{minimal}
  \usepackage{amsmath}
- \usepackage{wasysym}
- \usepackage{amsfonts}
- \usepackage{amssymb}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
  \usepackage{amsbsy}
  \usepackage{mathrsfs}
  \usepackage{upgreek}
@@ -202,98 +201,88 @@ If further studies establish that general tumors on bilateral organs differ in t
 
 ## Bibliography
 
-- {{cite key="CR50" doi="10.1387/ijdb.180047ml" pmid="29616741" text="Monsoro-Burq et al., 2018"}}
-- {{cite key="CR78" doi="10.1002/dvdy.22450" pmid="21031419" text="Vandenberg et al., 2010"}}
-- {{cite key="CR35" doi="10.1098/rstb.2015.0399" pmid="27821529" text="Levin et al., 2016"}}
-- {{cite key="CR38" doi="10.1002/ajmg.a.36188" pmid="24254848" text="Ma, 2013"}}
-- {{cite key="CR73" doi="10.1002/ajmg.c.30228" pmid="19876930" text="Sutherland et al., 2009"}}
-- {{cite key="CR45" doi="10.1098/rstb.2015.0409" pmid="27821521" text="McDowell et al., 2016"}}
-- {{cite key="CR70" doi="10.1016/j.amjms.2021.05.020" pmid="34052215" text="Soofi et al., 2021"}}
-- {{cite key="CR65" doi="10.1038/onc.2014.149" pmid="24909172" text="Robichaux et al., 2014"}}
-- {{cite key="CR79" doi="10.1080/14737140.2018.1442217" pmid="29458272" text="Yang et al., 2018"}}
-- {{cite key="CR11" doi="10.1371/journal.pone.0157416" pmid="27383829" text="Campoy et al., 2016"}}
-- {{cite key="CR1" doi="10.21873/anticanres.13344" pmid="31092419" text="Atiya et al., 2019"}}
-- {{cite key="CR80" doi="10.3389/fonc.2021.685515" pmid="34211853" text="Yi et al., 2021"}}
-- {{cite key="CR24" doi="10.1016/j.cell.2011.02.013" pmid="21376230" text="Hanahan et al., 2011"}}
-- {{cite key="CR16" doi="10.1126/science.aam7304" pmid="28302822" text="Dawson, 2017"}}
-- {{cite key="CR74" doi="10.1016/j.mam.2012.07.018" pmid="22906839" text="Tammen et al., 2013"}}
-- {{cite key="CR55" doi="10.1053/j.gastro.2015.07.011" pmid="26216839" text="Okugawa et al., 2015"}}
-- {{cite key="CR18" doi="10.1016/j.ctrv.2019.101933" pmid="31785412" text="D'Errico et al., 2020"}}
-- {{cite key="CR69" doi="10.3389/fcell.2019.00182" pmid="31608277" text="Singh et al., 2019"}}
-- {{cite key="CR17" doi="10.1186/s12885-019-5403-0" pmid="30866861" text="De Almeida et al., 2019"}}
-- {{cite key="CR40" doi="10.1016/j.mcp.2010.05.002" pmid="20561583" text="Marzese et al., 2010"}}
-- {{cite key="CR42" doi="10.1016/j.jmoldx.2012.07.001" pmid="22925694" text="Marzese et al., 2012"}}
-- {{cite key="CR8" doi="10.1038/oncsis.2012.17" pmid="23552734" text="Branham et al., 2012"}}
-- {{cite key="CR77" doi="10.1007/s10585-015-9695-4" pmid="25628026" text="Urrutia et al., 2015"}}
-- {{cite key="CR43" doi="10.1093/neuonc/nou107" pmid="24968695" text="Marzese et al., 2014"}}
-- {{cite key="CR41" doi="10.1186/1752-1947-5-516" pmid="22011321" text="Marzese et al., 2011"}}
-- {{cite key="CR14" doi="10.1016/j.ijdevneu.2013.04.003" pmid="23665156" text="Cortés-Mendoza et al., 2013"}}
-- {{cite key="CR76" doi="10.1002/ar.22495" pmid="22933452" text="Tseng et al., 2012"}}
-- {{cite key="CR60" doi="10.3389/fncel.2018.00158" pmid="29930500" text="Penas et al., 2018"}}
-- {{cite key="CR37" doi="10.1016/j.isci.2019.11.023" pmid="31837520" text="Levin et al., 2019"}}
-- {{cite key="CR33" doi="10.1016/j.cell.2021.02.034" pmid="33826908" text="Levin, 2021"}}
-- {{cite key="CR6" doi="10.4161/cc.8.21.9888" pmid="19823012" text="Blackiston et al., 2009"}}
-- {{cite key="CR56" doi="10.1039/c6an00200e" pmid="27004603" text="Onjiko et al., 2016"}}
-- {{cite key="CR49" doi="10.1111/j.1469-1809.2007.00402.x" pmid="18021289" text="Mittwoch, 2008"}}
-- {{cite key="CR34" doi="10.1016/s0092-8674(02)00939-x" pmid="12372302" text="Levin et al., 2002"}}
-- {{cite key="CR57" doi="10.1155/2012/353491" pmid="23346115" text="Pai et al., 2012"}}
-- {{cite key="CR29" doi="10.1023/B:JOMG.0000037158.91940.1c" pmid="15300009" text="Kenney et al., 2004"}}
-- {{cite key="CR22" pmid="13826569" text="Garfinkel et al., 1959"}}
-- {{cite key="CR2" doi="10.14740/gr1062w" pmid="30116425" text="Baran et al., 2018"}}
-- {{cite key="CR71" doi="10.1007/s00384-021-03907-9" pmid="33712904" text="Sponholz et al., 2021"}}
-- {{cite key="CR52" doi="10.3389/fonc.2021.659706" pmid="33981609" text="Ni et al., 2021"}}
-- {{cite key="CR23" doi="10.1002/cam4.2484" pmid="31407495" text="Guo et al., 2019"}}
-- {{cite key="CR62" doi="10.3171/2020.9.JNS202036" pmid="33799298" text="Połczyńska et al., 2021"}}
-- {{cite key="CR26" doi="10.1007/s00404-020-05864-0" pmid="33427916" text="He et al., 2021"}}
-- {{cite key="CR27" doi="10.2147/OPTH.S298209" pmid="33707938" text="Hussain, 2021"}}
-- {{cite key="CR10" doi="10.1038/bjc.1947.31" pmid="18906311" text="Busk et al., 1947"}}
-- {{cite key="CR67" doi="10.1007/s10552-005-0615-9" pmid="16633912" text="Roychoudhuri et al., 2006"}}
-- {{cite key="CR30" doi="10.1007/s10552-020-01338-5" pmid="32844256" text="Klann et al., 2020"}}
-- {{cite key="CR48" doi="10.1038/nrm3877" pmid="25237825" text="Mishra et al., 2014"}}
-- {{cite key="CR46" doi="10.1038/nbt.1630" pmid="20436461" text="McLean et al., 2010"}}
-- {{cite key="CR19" doi="10.18632/oncotarget.23654" pmid="29492189" text="Emran et al., 2017"}}
-- {{cite key="CR53" doi="10.1093/nar/gni127" pmid="16106041" text="Nygren et al., 2005"}}
-- {{cite key="CR54" doi="10.1016/s0960-9776(03)00106-1" pmid="14659147" text="Ogston et al., 2003"}}
-- {{cite key="CR68" doi="10.1016/j.ajpath.2015.07.004" pmid="26343330" text="Russell et al., 2015"}}
-- {{cite key="CR3" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="Bates, 2015"}}
-- {{cite key="CR25" doi="10.1242/dev.180794" pmid="33999994" text="Harris, 2021"}}
-- {{cite key="CR36" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" text="Levin et al., 2017"}}
-- {{cite key="CR7" doi="10.1242/bio.048553" pmid="31852666" text="Bonzanni et al., 2020"}}
-- {{cite key="CR47" doi="10.1126/scisignal.aaf5642" pmid="27555660" text="Meadows et al., 2016"}}
-- {{cite key="CR44" doi="10.3390/jcm8020159" pmid="30717113" text="Maugeri et al., 2019"}}
-- {{cite key="CR75" doi="10.1038/labinvest.2010.197" pmid="21242958" text="Tolg et al., 2011"}}
-- {{cite key="CR81" doi="10.1038/s41588-018-0073-4" pmid="29610480" text="Zhou et al., 2018"}}
-- {{cite key="CR28" doi="10.1146/annurev.genet.40.110405.090431" pmid="17094738" text="Inzé et al., 2006"}}
-- {{cite key="CR66" doi="10.1016/j.ceca.2020.102258" pmid="32736154" text="Rosendo-Pineda et al., 2020"}}
-- {{cite key="CR20" doi="10.1152/physiol.00027.2019" pmid="31799909" text="Fields et al., 2020"}}
-- {{cite key="CR39" doi="10.1098/rstb.2018.0382" pmid="31006362" text="Martinez-Corral et al., 2019"}}
-- {{cite key="CR58" doi="10.1242/dev.073759" pmid="22159581" text="CR58"}}
-- {{cite key="CR59" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" text="Pai et al., 2015"}}
-- {{cite key="CR5" doi="10.1016/j.ydbio.2018.02.012" pmid="29571612" text="Belus et al., 2018"}}
-- {{cite key="CR61" doi="10.1371/journal.pgen.1004080" pmid="24453984" text="Perathoner et al., 2014"}}
-- {{cite key="CR31" doi="10.1016/j.ydbio.2019.08.016" pmid="31472116" text="Lanni et al., 2019"}}
-- {{cite key="CR15" doi="10.1242/dev.078592" pmid="22949619" text="Dahal et al., 2012"}}
-- {{cite key="CR12" doi="10.4172/2324-9110.S1-002" pmid="25525610" text="Chernet et al., 2013"}}
-- {{cite key="CR72" doi="10.1089/bioe.2019.0034" pmid="34476377" text="Srivastava et al., 2021"}}
-- {{cite key="CR63" doi="10.1152/physrev.00044.2016" pmid="29412049" text="Prevarskaya et al., 2018"}}
-- {{cite key="CR4" doi="10.1152/ajpcell.00047.2011" pmid="21430288" text="Becchetti, 2011"}}
-- {{cite key="CR64" doi="10.3390/cancers7020813" pmid="26010603" text="Rao et al., 2015"}}
-- {{cite key="CR21" doi="10.1098/rstb.2013.0105" pmid="24493753" text="Fraser et al., 2014"}}
-- {{cite key="CR9" pmid="21433788" text="Burr et al., 1938"}}
-- {{cite key="CR51" text="Moore et al., 2017"}}
-- {{cite key="CR13" doi="10.18632/oncotarget.1935" pmid="24830454" text="Chernet et al., 2014"}}
-- {{cite key="CR200" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="CR200"}}
-- {{cite key="CR201" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" text="CR201"}}
-- {{cite key="CR32" doi="10.3389/fpsyg.2019.02688" pmid="31920779" text="Levin, 2019"}}
-- {{cite key="CR3" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="Bates et al., 2015"}}
-- {{cite key="CR4" doi="10.1152/ajpcell.00047.2011" pmid="21430288" text="Becchetti et al., 2011"}}
-- {{cite key="CR100" doi="10.1158/2159-8290.CD-12-0095" pmid="22588877" text="CR100"}}
-- {{cite key="CR16" doi="10.1126/science.aam7304" pmid="28302822" text="Dawson et al., 2017"}}
-- {{cite key="CR17" doi="10.1186/s12885-019-5403-0" pmid="30866861" text="De et al., 2019"}}
-- {{cite key="CR101" doi="10.1126/scisignal.2004088" pmid="23550210" text="CR101"}}
-- {{cite key="CR25" doi="10.1242/dev.180794" pmid="33999994" text="Harris et al., 2021"}}
-- {{cite key="CR27" doi="10.2147/OPTH.S298209" pmid="33707938" text="Hussain et al., 2021"}}
-- {{cite key="CR32" doi="10.3389/fpsyg.2019.02688" pmid="31920779" text="Levin et al., 2019"}}
-- {{cite key="CR33" doi="10.1016/j.cell.2021.02.034" pmid="33826908" text="Levin et al., 2021"}}
-- {{cite key="CR38" doi="10.1002/ajmg.a.36188" pmid="24254848" text="Ma et al., 2013"}}
-- {{cite key="CR49" doi="10.1111/j.1469-1809.2007.00402.x" pmid="18021289" text="Mittwoch et al., 2008"}}
+- {{cite key="CR1" doi="10.21873/anticanres.13344" pmid="31092419" text="Atiya et al., 2019"}} Atiya, Dvorkin-Gheva, Hassell (2019). Intraductal adaptation of the 4T1 mouse model of breast cancer reveals effects of the epithelial microenvironment on tumor progression and metastasis Anticancer Res
+- {{cite key="CR2" doi="10.14740/gr1062w" pmid="30116425" text="Baran et al., 2018"}} Baran, Mert Ozupek, Yerli Tetik et al. (2018). Difference between left-sided and right-sided colorectal cancer: a focused review of literature Gastroenterol Res
+- {{cite key="CR3" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="Bates et al., 2015"}} Bates (2015). Ion channels in development and cancer Annu Rev Cell Dev Biol
+- {{cite key="CR4" doi="10.1152/ajpcell.00047.2011" pmid="21430288" text="Becchetti et al., 2011"}} Becchetti (2011). Ion channels and transporters in cancer. 1. Ion channels and cell proliferation in cancer Am J Physiol Cell Physiol
+- {{cite key="CR5" doi="10.1016/j.ydbio.2018.02.012" pmid="29571612" text="Belus et al., 2018"}} Belus, Rogers, Elzubeir (2018). Kir2.1 is important for efficient BMP signaling in mammalian face development Dev Biol
+- {{cite key="CR6" doi="10.4161/cc.8.21.9888" pmid="19823012" text="Blackiston et al., 2009"}} Blackiston, McLaughlin, Levin (2009). Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle Cell Cycle
+- {{cite key="CR7" doi="10.1242/bio.048553" pmid="31852666" text="Bonzanni et al., 2020"}} Bonzanni, Payne, Adelfio et al. (2020). Defined extracellular ionic solutions to study and manipulate the cellular resting membrane potential Biol Open
+- {{cite key="CR8" doi="10.1038/oncsis.2012.17" pmid="23552734" text="Branham et al., 2012"}} Branham, Marzese, Laurito et al. (2012). Methylation profile of triple-negative breast carcinomas Oncogenesis
+- {{cite key="CR9" pmid="21433788" text="Burr et al., 1938"}} Burr, Strong, Smith (1938). Bio-electric correlates of methylcolanthrene-induced tumors in mice Yale J Biol Med
+- {{cite key="CR10" doi="10.1038/bjc.1947.31" pmid="18906311" text="Busk et al., 1947"}} Busk, Clemmensen (1947). The frequencies of left- and right-sided breast cancer Br J Cancer
+- {{cite key="CR11" doi="10.1371/journal.pone.0157416" pmid="27383829" text="Campoy et al., 2016"}} Campoy, Laurito, Branham (2016). Asymmetric cancer hallmarks in breast tumors on different sides of the body PLoS ONE
+- {{cite key="CR100" doi="10.1158/2159-8290.CD-12-0095" pmid="22588877" text="CR100"}}  ().
+- {{cite key="CR12" doi="10.4172/2324-9110.S1-002" pmid="25525610" text="Chernet et al., 2013"}} Chernet, Levin (2013). Endogenous voltage potentials and the microenvironment: bioelectric signals that reveal, induce and normalize cancer J Clin Exp Oncol
+- {{cite key="CR13" doi="10.18632/oncotarget.1935" pmid="24830454" text="Chernet et al., 2014"}} Chernet, Levin (2014). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range Oncotarget
+- {{cite key="CR14" doi="10.1016/j.ijdevneu.2013.04.003" pmid="23665156" text="Cortés-Mendoza et al., 2013"}} Cortés-Mendoza, Díaz de León-Guerrero, Pedraza-Alva et al. (2013). Shaping synaptic plasticity: the role of activity-mediated epigenetic regulation on gene transcription Int J Dev Neurosci
+- {{cite key="CR15" doi="10.1242/dev.078592" pmid="22949619" text="Dahal et al., 2012"}} Dahal, Rawson, Gassaway (2012). An inwardly rectifying K+ channel is required for patterning Development
+- {{cite key="CR16" doi="10.1126/science.aam7304" pmid="28302822" text="Dawson et al., 2017"}} Dawson (2017). The cancer epigenome: concepts, challenges, and therapeutic opportunities Science
+- {{cite key="CR17" doi="10.1186/s12885-019-5403-0" pmid="30866861" text="De et al., 2019"}} De Almeida, Apolónio, Binnie et al. (2019). Roadmap of DNA methylation in breast cancer identifies novel prognostic biomarkers BMC Cancer
+- {{cite key="CR18" doi="10.1016/j.ctrv.2019.101933" pmid="31785412" text="D'Errico et al., 2020"}} D'Errico, Alwers, Zhang et al. (2020). Identification of prognostic DNA methylation biomarkers in patients with gastrointestinal adenocarcinomas: a systematic review of epigenome-wide studies Cancer Treat Rev
+- {{cite key="CR19" doi="10.18632/oncotarget.23654" pmid="29492189" text="Emran et al., 2017"}} Emran, Marzese, Menon (2017). Distinct histone modifications denote early stress-induced drug tolerance in cancer Oncotarget
+- {{cite key="CR20" doi="10.1152/physiol.00027.2019" pmid="31799909" text="Fields et al., 2020"}} Fields, Bischof, Levin (2020). Morphological coordination: a common ancestral function unifying neural and non-neural signaling Physiology (Bethesda)
+- {{cite key="CR21" doi="10.1098/rstb.2013.0105" pmid="24493753" text="Fraser et al., 2014"}} Fraser, Ozerlat-Gunduz, Brackenbury (2014). Regulation of voltage-gated sodium channel expression in cancer: hormones, growth factors and auto-regulation Philos Trans R Soc Lond B
+- {{cite key="CR101" doi="10.1126/scisignal.2004088" pmid="23550210" text="CR101"}}  ().
+- {{cite key="CR22" pmid="13826569" text="Garfinkel et al., 1959"}} Garfinkel, Craig, Seidman (1959). An appraisal of left and right breast cancer J Natl Cancer Inst
+- {{cite key="CR23" doi="10.1002/cam4.2484" pmid="31407495" text="Guo et al., 2019"}} Guo, Yao, He (2019). Prognostic significance of laterality in renal cell carcinoma: a population-based study from the Surveillance, Epidemiology, and End Results (SEER) database Cancer Med
+- {{cite key="CR24" doi="10.1016/j.cell.2011.02.013" pmid="21376230" text="Hanahan et al., 2011"}} Hanahan, Weinberg (2011). Hallmarks of cancer: the next generation Cell
+- {{cite key="CR25" doi="10.1242/dev.180794" pmid="33999994" text="Harris et al., 2021"}} Harris (2021). Bioelectric signaling as a unique regulator of development and regeneration Development
+- {{cite key="CR26" doi="10.1007/s00404-020-05864-0" pmid="33427916" text="He et al., 2021"}} He, Zhao, Wang (2021). Distinctive pattern of left-right asymmetry of ovarian benign teratomas in Chinese population: a 12-year-long cross-sectional study Arch Gynecol Obstet
+- {{cite key="CR27" doi="10.2147/OPTH.S298209" pmid="33707938" text="Hussain et al., 2021"}} Hussain (2021). Impact of laterality on cumulative survival in patients diagnosed with retinoblastoma: a retrospective cohort analysis of 1925 cases in the Surveillance, Epidemiology, and End Results (SEER) program Clin Ophthalmol
+- {{cite key="CR28" doi="10.1146/annurev.genet.40.110405.090431" pmid="17094738" text="Inzé et al., 2006"}} Inzé, De Veylder (2006). Cell cycle regulation in plant development Annu Rev Genet
+- {{cite key="CR29" doi="10.1023/B:JOMG.0000037158.91940.1c" pmid="15300009" text="Kenney et al., 2004"}} Kenney, Adkins, Sanicola (2004). Nodal and Cripto-1: embryonic pattern formation genes involved in mammary gland development and tumorigenesis J Mammary Gland Biol Neoplasia
+- {{cite key="CR30" doi="10.1007/s10552-020-01338-5" pmid="32844256" text="Klann et al., 2020"}} Klann, Williamson, Tagliamonte (2020). Microbiota composition in bilateral healthy breast tissue and breast tumors Cancer Causes Control
+- {{cite key="CR31" doi="10.1016/j.ydbio.2019.08.016" pmid="31472116" text="Lanni et al., 2019"}} Lanni, Peal, Ekstrom (2019). Integrated K+ channel and K+Cl− cotransporter functions are required for the coordination of size and proportion during development Dev Biol
+- {{cite key="CR201" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" text="CR201"}}  ().
+- {{cite key="CR32" doi="10.3389/fpsyg.2019.02688" pmid="31920779" text="Levin et al., 2019"}} Levin (2019). The computational boundary of a "Self": developmental bioelectricity drives multicellularity and scale-free cognition Front Psychol
+- {{cite key="CR33" doi="10.1016/j.cell.2021.02.034" pmid="33826908" text="Levin et al., 2021"}} Levin (2021). Bioelectric signaling: reprogrammable circuits underlying embryogenesis, regeneration, and cancer Cell
+- {{cite key="CR34" doi="10.1016/s0092-8674(02)00939-x" pmid="12372302" text="Levin et al., 2002"}} Levin, Thorlin, Robinson et al. (2002). Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning Cell
+- {{cite key="CR35" doi="10.1098/rstb.2015.0399" pmid="27821529" text="Levin et al., 2016"}} Levin, Klar, Ramsdell (2016). Introduction to provocative questions in left–right asymmetry Philos Trans R Soc B
+- {{cite key="CR36" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" text="Levin et al., 2017"}} Levin, Pezzulo, Finkelstein (2017). Endogenous bioelectric signaling networks: exploiting voltage gradients for control of growth and form Annu Rev Biomed Eng
+- {{cite key="CR37" doi="10.1016/j.isci.2019.11.023" pmid="31837520" text="Levin et al., 2019"}} Levin, Selberg, Rolandi (2019). Endogenous bioelectrics in development, cancer, and regeneration: drugs and bioelectronic devices as electroceuticals for regenerative medicine iScience
+- {{cite key="CR38" doi="10.1002/ajmg.a.36188" pmid="24254848" text="Ma et al., 2013"}} Ma (2013). Embryonic left-right separation mechanism allows confinement of mutation-induced phenotypes to one lateral body half of bilaterians Am J Med Genet A
+- {{cite key="CR39" doi="10.1098/rstb.2018.0382" pmid="31006362" text="Martinez-Corral et al., 2019"}} Martinez-Corral, Liu, Prindle et al. (2019). Metabolic basis of brain-like electrical signalling in bacterial communities Philos Trans R Soc Lond B
+- {{cite key="CR40" doi="10.1016/j.mcp.2010.05.002" pmid="20561583" text="Marzese et al., 2010"}} Marzese, Gago, Vargas-Roig et al. (2010). Simultaneous analysis of the methylation profile of 26 cancer related regions in invasive breast carcinomas by MS-MLPA and drMS-MLPA Mol Cell Probes
+- {{cite key="CR41" doi="10.1186/1752-1947-5-516" pmid="22011321" text="Marzese et al., 2011"}} Marzese, Gago, Orozco et al. (2011). Aberrant DNA methylation of cancer-related genes in giant breast fibroadenoma: a case report J Med Case Rep
+- {{cite key="CR42" doi="10.1016/j.jmoldx.2012.07.001" pmid="22925694" text="Marzese et al., 2012"}} Marzese, Hoon, Chong (2012). DNA methylation index and methylation profile of invasive ductal breast tumors J Mol Diagn
+- {{cite key="CR43" doi="10.1093/neuonc/nou107" pmid="24968695" text="Marzese et al., 2014"}} Marzese, Scolyer, Roqué et al. (2014). DNA methylation and gene deletion analysis of brain metastases in melanoma patients identifies mutually exclusive molecular alterations Neuro-Oncology
+- {{cite key="CR44" doi="10.3390/jcm8020159" pmid="30717113" text="Maugeri et al., 2019"}} Maugeri, Barchitta, Fallico et al. (2019). Characterization of SIRT1/DNMTs functions and LINE-1 methylation in patients with age-related macular degeneration J Clin Med
+- {{cite key="CR45" doi="10.1098/rstb.2015.0409" pmid="27821521" text="McDowell et al., 2016"}} McDowell, Rajadurai, Levin (2016). From cytoskeletal dynamics to organ asymmetry: a nonlinear, regulative pathway underlies left-right patterning Philos Trans R Soc Lond B
+- {{cite key="CR46" doi="10.1038/nbt.1630" pmid="20436461" text="McLean et al., 2010"}} McLean, Bristor, Hiller (2010). GREAT improves functional interpretation of cis-regulatory regions Nat Biotechnol
+- {{cite key="CR47" doi="10.1126/scisignal.aaf5642" pmid="27555660" text="Meadows et al., 2016"}} Meadows, Guzman-Karlsson, Phillips (2016). Dynamic DNA methylation regulates neuronal intrinsic membrane excitability Sci Signal
+- {{cite key="CR48" doi="10.1038/nrm3877" pmid="25237825" text="Mishra et al., 2014"}} Mishra, Chan (2014). Mitochondrial dynamics and inheritance during cell division, development and disease Nat Rev Mol Cell Biol
+- {{cite key="CR49" doi="10.1111/j.1469-1809.2007.00402.x" pmid="18021289" text="Mittwoch et al., 2008"}} Mittwoch (2008). Different gene expressions on the left and the right: a genotype/phenotype mismatch in need of attention Ann Hum Genet
+- {{cite key="CR50" doi="10.1387/ijdb.180047ml" pmid="29616741" text="Monsoro-Burq et al., 2018"}} Monsoro-Burq, Levin (2018). Avian models and the study of invariant asymmetry: how the chicken and the egg taught us to tell right from left Int J Dev Biol
+- {{cite key="CR51" text="Moore et al., 2017"}} Moore, Walker, Levin (2017). Cancer as a disorder of patterning information: computational and biophysical perspectives on the cancer problem Converg Sci Phys Oncol
+- {{cite key="CR52" doi="10.3389/fonc.2021.659706" pmid="33981609" text="Ni et al., 2021"}} Ni, Cui, Wang et al. (2021). Case report: bilateral renal cell carcinoma with different histological and morphological features, clear cell and cystic thyroid-like follicular subtype Front Oncol
+- {{cite key="CR53" doi="10.1093/nar/gni127" pmid="16106041" text="Nygren et al., 2005"}} Nygren, Ameziane, Duarte et al. (2005). Methylation-specific MLPA (MS-MLPA): simultaneous detection of CpG methylation and copy number changes of up to 40 sequences Nucleic Acids Res
+- {{cite key="CR54" doi="10.1016/s0960-9776(03)00106-1" pmid="14659147" text="Ogston et al., 2003"}} Ogston, Miller, Payne et al. (2003). A new histological grading system to assess response of breast cancers to primary chemotherapy: prognostic significance and survival Breast
+- {{cite key="CR55" doi="10.1053/j.gastro.2015.07.011" pmid="26216839" text="Okugawa et al., 2015"}} Okugawa, Grady, Goel (2015). Epigenetic alterations in colorectal cancer: emerging biomarkers Gastroenterology
+- {{cite key="CR56" doi="10.1039/c6an00200e" pmid="27004603" text="Onjiko et al., 2016"}} Onjiko, Morris, Moody et al. (2016). Single-cell mass spectrometry with multi-solvent extraction identifies metabolic differences between left and right blastomeres in the 8-cell frog (Xenopus) embryo Analyst
+- {{cite key="CR57" doi="10.1155/2012/353491" pmid="23346115" text="Pai et al., 2012"}} Pai, Vandenberg, Blackiston et al. (2012). Neurally derived tissues in Xenopus laevis embryos exhibit a consistent bioelectrical left-right asymmetry Stem Cells Int
+- {{cite key="CR58" doi="10.1242/dev.073759" pmid="22159581" text="CR58"}}  ().
+- {{cite key="CR59" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" text="Pai et al., 2015"}} Pai, Lemire, Paré et al. (2015). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation J Neurosci
+- {{cite key="CR60" doi="10.3389/fncel.2018.00158" pmid="29930500" text="Penas et al., 2018"}} Penas, Navarro (2018). Epigenetic modifications associated to neuroinflammation and neuropathic pain after neural trauma Front Cell Neurosci
+- {{cite key="CR61" doi="10.1371/journal.pgen.1004080" pmid="24453984" text="Perathoner et al., 2014"}} Perathoner, Daane, Henrion (2014). Bioelectric signaling regulates size in zebrafish fins PLoS Genet
+- {{cite key="CR62" doi="10.3171/2020.9.JNS202036" pmid="33799298" text="Połczyńska et al., 2021"}} Połczyńska, Beck, Kuhn (2021). Tumor location and reduction in functional MRI estimates of language laterality J Neurosurg
+- {{cite key="CR63" doi="10.1152/physrev.00044.2016" pmid="29412049" text="Prevarskaya et al., 2018"}} Prevarskaya, Skryma, Shuba (2018). Ion channels in cancer: are cancer hallmarks oncochannelopathies? Physiol Rev
+- {{cite key="CR64" doi="10.3390/cancers7020813" pmid="26010603" text="Rao et al., 2015"}} Rao, Perez-Neut, Kaja et al. (2015). Voltage-gated ion channels in cancer cell proliferation Cancers (Basel)
+- {{cite key="CR65" doi="10.1038/onc.2014.149" pmid="24909172" text="Robichaux et al., 2014"}} Robichaux, Hallett, Fuseler et al. (2014). Mammary glands exhibit molecular laterality and undergo left-right asymmetric ductal epithelial growth in MMTV-cNeu mice Oncogene
+- {{cite key="CR66" doi="10.1016/j.ceca.2020.102258" pmid="32736154" text="Rosendo-Pineda et al., 2020"}} Rosendo-Pineda, Moreno, Vaca (2020). Role of ion channels during cell division Cell Calcium
+- {{cite key="CR67" doi="10.1007/s10552-005-0615-9" pmid="16633912" text="Roychoudhuri et al., 2006"}} Roychoudhuri, Putcha, Møller (2006). Cancer and laterality: a study of the five major paired organs (UK) Cancer Causes Control
+- {{cite key="CR68" doi="10.1016/j.ajpath.2015.07.004" pmid="26343330" text="Russell et al., 2015"}} Russell, Jindal, Agunbiade (2015). Myoepithelial cell differentiation markers in ductal carcinoma in situ progression Am J Pathol
+- {{cite key="CR69" doi="10.3389/fcell.2019.00182" pmid="31608277" text="Singh et al., 2019"}} Singh, Gupta, Sachan (2019). Epigenetic biomarkers in the management of ovarian cancer: current prospectives Front Cell Dev Biol
+- {{cite key="CR70" doi="10.1016/j.amjms.2021.05.020" pmid="34052215" text="Soofi et al., 2021"}} Soofi, Alpert, Barbadora et al. (2021). Human laterality disorders: pathogenesis, clinical manifestations, diagnosis, and management Am J Med Sci
+- {{cite key="CR71" doi="10.1007/s00384-021-03907-9" pmid="33712904" text="Sponholz et al., 2021"}} Sponholz, Oguzhan, Mese et al. (2021). The impact of primary tumor location on prognosis after colorectal lung metastasectomy Int J Colorectal Dis
+- {{cite key="CR72" doi="10.1089/bioe.2019.0034" pmid="34476377" text="Srivastava et al., 2021"}} Srivastava, Kane, Harrison et al. (2021). A meta-analysis of bioelectric data in cancer, embryogenesis, and regeneration Bioelectricity
+- {{cite key="CR200" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="CR200"}}  ().
+- {{cite key="CR73" doi="10.1002/ajmg.c.30228" pmid="19876930" text="Sutherland et al., 2009"}} Sutherland, Ware (2009). Disorders of left-right asymmetry: heterotaxy and situs inversus Am J Med Genet C
+- {{cite key="CR74" doi="10.1016/j.mam.2012.07.018" pmid="22906839" text="Tammen et al., 2013"}} Tammen, Friso, Choi (2013). Epigenetics: the link between nature and nurture Mol Aspects Med
+- {{cite key="CR75" doi="10.1038/labinvest.2010.197" pmid="21242958" text="Tolg et al., 2011"}} Tolg, Sabha, Cortese (2011). Uropathogenic E. coli infection provokes epigenetic downregulation of CDKN2A (p16INK4A) in uroepithelial cells Lab Invest
+- {{cite key="CR76" doi="10.1002/ar.22495" pmid="22933452" text="Tseng et al., 2012"}} Tseng, Levin (2012). Transducing bioelectric signals into epigenetic pathways during tadpole tail regeneration Anat Rec (Hoboken)
+- {{cite key="CR77" doi="10.1007/s10585-015-9695-4" pmid="25628026" text="Urrutia et al., 2015"}} Urrutia, Laurito, Marzese et al. (2015). Epigenetic variations in breast cancer progression to lymph node metastasis Clin Exp Metastasis
+- {{cite key="CR78" doi="10.1002/dvdy.22450" pmid="21031419" text="Vandenberg et al., 2010"}} Vandenberg, Levin (2010). Far from solved: a perspective on what we know about early mechanisms of left-right asymmetry Dev Dyn
+- {{cite key="CR79" doi="10.1080/14737140.2018.1442217" pmid="29458272" text="Yang et al., 2018"}} Yang, Cho, Kim (2018). Difference between right-sided and left-sided colorectal cancers: from embryology to molecular subtype Expert Rev Anticancer Ther
+- {{cite key="CR80" doi="10.3389/fonc.2021.685515" pmid="34211853" text="Yi et al., 2021"}} Yi, Zhang, Ng (2021). Regulatory network analysis of mutated genes based on multi-omics data reveals the exclusive features in tumor immune microenvironment between left-sided and right-sided colon cancer Front Oncol
+- {{cite key="CR81" doi="10.1038/s41588-018-0073-4" pmid="29610480" text="Zhou et al., 2018"}} Zhou, Dinh, Ramjan (2018). DNA methylation loss in late-replicating domains is linked to mitotic cell division Nat Genet

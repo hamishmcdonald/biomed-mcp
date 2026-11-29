@@ -42,7 +42,7 @@ Improved the null hypothesis significance testing and added more analyses to acc
 
 ## Funder Information Declared
 
-## Supplementary Material
+Supplementary Material
 
 Thank you for your interest in spreading the word about bioRxiv.
 

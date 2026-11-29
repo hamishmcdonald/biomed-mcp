@@ -387,8 +387,3 @@ Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in p
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 Data available on request.
-
-## Bibliography
-
-- {{cite key="August_2022" text="August, 2022"}}
-- {{cite key="July_2022" text="July, 2022"}}

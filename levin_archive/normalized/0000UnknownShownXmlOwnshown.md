@@ -118,60 +118,53 @@ Click here for additional data file.
 
 ## Bibliography
 
-- {{cite key="pone.0024953-Sugiura1" doi="10.1016/j.mod.2008.10.002" pmid="18977433" label="1" text="Sugiura et al., 2009"}}
-- {{cite key="pone.0024953-Beck1" doi="10.1002/dvdy.21890" pmid="19280606" label="2" text="Beck et al., 2009"}}
-- {{cite key="pone.0024953-Tseng1" doi="10.1177/154405910808700909" pmid="18719206" label="3" text="Tseng et al., 2008"}}
-- {{cite key="pone.0024953-Taniguchi1" doi="10.1111/j.1440-169X.2007.00981.x" pmid="18211586" label="4" text="Taniguchi et al., 2008"}}
-- {{cite key="pone.0024953-Slack1" doi="10.1007/s00018-007-7431-1" pmid="18030419" label="5" text="Slack et al., 2008"}}
-- {{cite key="pone.0024953-Pearl1" doi="10.1186/1471-213X-8-66" pmid="18570684" label="6" text="Pearl et al., 2008"}}
-- {{cite key="pone.0024953-Mochii1" doi="10.1111/j.1440-169X.2007.00912.x" pmid="17335436" label="7" text="Mochii et al., 2007"}}
-- {{cite key="pone.0024953-Slack2" doi="10.1098/rstb.2004.1463" pmid="15293801" label="8" text="Slack et al., 2004"}}
-- {{cite key="pone.0024953-Adams1" doi="10.1242/dev.02812" pmid="17329365" label="9" text="Adams et al., 2007"}}
-- {{cite key="pone.0024953-Morokuma1" doi="10.1073/pnas.0808328105" pmid="18931301" label="10" text="Morokuma et al., 2008"}}
-- {{cite key="pone.0024953-Blackiston1" label="11" text="Blackiston et al., 2010"}}
-- {{cite key="pone.0024953-Ozkucur1" doi="10.1002/dvdy.22323" pmid="20549718" label="12" text="Ozkucur et al., 2010"}}
-- {{cite key="pone.0024953-Ho1" doi="10.1016/j.ydbio.2007.12.031" pmid="18234181" label="13" text="Ho et al., 2008"}}
-- {{cite key="pone.0024953-Lin1" doi="10.1186/1471-213X-7-56" pmid="17521450" label="14" text="Lin et al., 2007"}}
-- {{cite key="pone.0024953-Tseng2" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="15" text="Tseng et al., 2010"}}
-- {{cite key="pone.0024953-Tseng3" doi="10.1016/j.ydbio.2006.10.048" pmid="17150209" label="16" text="Tseng et al., 2007"}}
-- {{cite key="pone.0024953-Hauser1" doi="10.1007/BF00649890" pmid="28304778" label="17" text="Hauser, 1972"}}
-- {{cite key="pone.0024953-Konieczna1" pmid="14365864" label="18" text="Konieczna et al., 1954"}}
-- {{cite key="pone.0024953-Jurand1" pmid="13210513" label="19" text="Jurand et al., 1954"}}
-- {{cite key="pone.0024953-Roguski1" pmid="14365862" label="20" text="Roguski, 1954"}}
-- {{cite key="pone.0024953-Chung1" doi="10.1002/jbio.200910053" pmid="19606444" label="21" text="Chung et al., 2009"}}
-- {{cite key="pone.0024953-Thayil1" doi="10.1111/j.1365-2818.2008.02107.x" pmid="19017235" label="22" text="Thayil et al., 2008"}}
-- {{cite key="pone.0024953-Supatto1" doi="10.1529/biophysj.108.137786" pmid="18556762" label="23" text="Supatto et al., 2008"}}
-- {{cite key="pone.0024953-Supatto2" doi="10.1073/pnas.0405316102" pmid="15657140" label="24" text="Supatto et al., 2005"}}
-- {{cite key="pone.0024953-Kuetemeyer1" doi="10.1117/1.3463012" pmid="20799808" label="25" text="Kuetemeyer et al., 2010"}}
-- {{cite key="pone.0024953-Yalcin1" doi="10.1152/ajpheart.00495.2010" pmid="20709864" label="26" text="Yalcin et al., 2010"}}
-- {{cite key="pone.0024953-Gabel1" doi="10.1242/dev.013995" pmid="18296652" label="27" text="Gabel et al., 2008"}}
-- {{cite key="pone.0024953-Anderson1" doi="10.1126/science.6836297" pmid="6836297" label="28" text="Anderson et al., 1983"}}
-- {{cite key="pone.0024953-Klingenberg1" doi="10.1111/j.1755-0998.2010.02924.x" pmid="21429143" label="29" text="Klingenberg, 2010"}}
-- {{cite key="pone.0024953-Sive1" label="30" text="Sive et al., 2000"}}
-- {{cite key="pone.0024953-Mondia1" doi="10.1364/BOE.2.002383" pmid="21833375" label="31" text="Mondia et al., 2011"}}
-- {{cite key="pone.0024953-Rasband1" label="32" text="Rasband, 1997–2009"}}
-- {{cite key="pone.0024953-Albertson1" doi="10.1002/jez.1020" pmid="11351326" label="33" text="Albertson et al., 2001"}}
-- {{cite key="pone.0024953-Kimmel1" doi="10.1371/journal.pone.0009475" pmid="20221441" label="34" text="Kimmel et al., 2010"}}
-- {{cite key="pone.0024953-Kolahi1" doi="10.1016/j.ydbio.2009.04.028" pmid="19409378" label="35" text="Kolahi et al., 2009"}}
-- {{cite key="pone.0024953-Larson1" doi="10.1002/jmor.1095" pmid="11921041" label="36" text="Larson, 2002"}}
-- {{cite key="pone.0024953-Lin2" doi="10.1016/j.ydbio.2008.01.032" pmid="18329638" label="37" text="Lin et al., 2008"}}
-- {{cite key="pone.0024953-Gargioli1" doi="10.1242/dev.01155" pmid="15148301" label="38" text="Gargioli et al., 2004"}}
-- {{cite key="pone.0024953-Contreras1" doi="10.1242/dev.035501" pmid="19666825" label="39" text="Contreras et al., 2009"}}
-- {{cite key="pone.0024953-Lepilina1" doi="10.1016/j.cell.2006.08.052" pmid="17081981" label="40" text="Lepilina et al., 2006"}}
-- {{cite key="pone.0024953-Oviedo1" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" label="41" text="Oviedo et al., 2010"}}
-- {{cite key="pone.0024953-Fukazawa1" doi="10.1242/dev.033985" pmid="19515697" label="42" text="Fukazawa et al., 2009"}}
-- {{cite key="pone.0024953-Taban1" pmid="2901034" label="43" text="Taban et al., 1988"}}
-- {{cite key="pone.0024953-Beck2" doi="10.1016/s1534-5807(03)00233-8" pmid="12967562" label="44" text="Beck et al., 2003"}}
-- {{cite key="pone.0024953-Lin3" doi="10.1186/1471-213X-7-56" pmid="17521450" label="45" text="Lin et al., 2007"}}
-- {{cite key="pone.0024953-Adams2" doi="10.1242/dev.110.1.115" pmid="2081454" label="46" text="Adams et al., 1990"}}
-- {{cite key="pone.0024953-Reid1" doi="10.1016/j.ydbio.2009.08.028" pmid="19733557" label="47" text="Reid et al., 2009"}}
-- {{cite key="pone.0024953-Thornton1" doi="10.1093/icb/10.2.113" pmid="5426253" label="48" text="Thornton, 1970"}}
-- {{cite key="pone.0024953-Yntema1" doi="10.1002/jez.1401420119" pmid="13787331" label="49" text="Yntema, 1959"}}
-- {{cite key="pone.0024953-Singer1" doi="10.1002/jez.1401660110" pmid="6076915" label="50" text="Singer et al., 1967"}}
-- {{cite key="pone.0024953-Hauser1" doi="10.1007/BF00649890" pmid="28304778" label="17" text="Hauser et al., 1972"}}
-- {{cite key="pone.0024953-Roguski1" pmid="14365862" label="20" text="Roguski et al., 1954"}}
-- {{cite key="pone.0024953-Klingenberg1" doi="10.1111/j.1755-0998.2010.02924.x" pmid="21429143" label="29" text="Klingenberg et al., 2010"}}
-- {{cite key="pone.0024953-Rasband1" label="32" text="Rasband et al., 1997–2009"}}
-- {{cite key="pone.0024953-Larson1" doi="10.1002/jmor.1095" pmid="11921041" label="36" text="Larson et al., 2002"}}
-- {{cite key="pone.0024953-Thornton1" doi="10.1093/icb/10.2.113" pmid="5426253" label="48" text="Thornton et al., 1970"}}
-- {{cite key="pone.0024953-Yntema1" doi="10.1002/jez.1401420119" pmid="13787331" label="49" text="Yntema et al., 1959"}}
+- {{cite key="pone.0024953-Sugiura1" doi="10.1016/j.mod.2008.10.002" pmid="18977433" label="1" text="Sugiura et al., 2009"}} Sugiura, Tazaki, Ueno et al. (2009). Xenopus Wnt-5a induces an ectopic larval tail at injured site, suggesting a crucial role for noncanonical Wnt signal in tail regeneration. Mechanisms of Development
+- {{cite key="pone.0024953-Beck1" doi="10.1002/dvdy.21890" pmid="19280606" label="2" text="Beck et al., 2009"}} Beck, Izpisúa Belmonte, Christen (2009). Beyond early development: Xenopus as an emerging model for the study of regenerative mechanisms. Dev Dyn
+- {{cite key="pone.0024953-Tseng1" doi="10.1177/154405910808700909" pmid="18719206" label="3" text="Tseng et al., 2008"}} Tseng, Levin (2008). Tail regeneration in Xenopus laevis as a model for understanding tissue repair. J Dent Res
+- {{cite key="pone.0024953-Taniguchi1" doi="10.1111/j.1440-169X.2007.00981.x" pmid="18211586" label="4" text="Taniguchi et al., 2008"}} Taniguchi, Sugiura, Tazaki et al. (2008). Spinal cord is required for proper regeneration of the tail in Xenopus tadpoles. Dev Growth Differ
+- {{cite key="pone.0024953-Slack1" doi="10.1007/s00018-007-7431-1" pmid="18030419" label="5" text="Slack et al., 2008"}} Slack, Lin, Chen (2008). The Xenopus tadpole: a new model for regeneration research. Cell Mol Life Sci
+- {{cite key="pone.0024953-Pearl1" doi="10.1186/1471-213X-8-66" pmid="18570684" label="6" text="Pearl et al., 2008"}} Pearl, Barker, Day et al. (2008). Identification of genes associated with regenerative success of Xenopus laevis hindlimbs. BMC Dev Biol
+- {{cite key="pone.0024953-Mochii1" doi="10.1111/j.1440-169X.2007.00912.x" pmid="17335436" label="7" text="Mochii et al., 2007"}} Mochii, Taniguchi, Shikata (2007). Tail regeneration in the Xenopus tadpole. Dev Growth Differ
+- {{cite key="pone.0024953-Slack2" doi="10.1098/rstb.2004.1463" pmid="15293801" label="8" text="Slack et al., 2004"}} Slack, Beck, Gargioli et al. (2004). Cellular and molecular mechanisms of regeneration in Xenopus. Philos Trans R Soc Lond B Biol Sci
+- {{cite key="pone.0024953-Adams1" doi="10.1242/dev.02812" pmid="17329365" label="9" text="Adams et al., 2007"}} Adams, Masi, Levin (2007). H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development
+- {{cite key="pone.0024953-Morokuma1" doi="10.1073/pnas.0808328105" pmid="18931301" label="10" text="Morokuma et al., 2008"}} Morokuma, Blackiston, Adams et al. (2008). Modulation of potassium channel function confers a hyperproliferative invasive phenotype on embryonic stem cells. Proc Natl Acad Sci U S A
+- {{cite key="pone.0024953-Blackiston1" label="11" text="Blackiston et al., 2010"}} Blackiston, Adams, Lemire et al. (2010). Transmembrane voltage gradient in GlyCl-expressing cell population controls behavior of neural crest derivatives in vivo. Disease Models and Mechanisms
+- {{cite key="pone.0024953-Ozkucur1" doi="10.1002/dvdy.22323" pmid="20549718" label="12" text="Ozkucur et al., 2010"}} Ozkucur, Epperlein, Funk (2010). Ion imaging during axolotl tail regeneration in vivo. Dev Dyn
+- {{cite key="pone.0024953-Ho1" doi="10.1016/j.ydbio.2007.12.031" pmid="18234181" label="13" text="Ho et al., 2008"}} Ho, Whitman (2008). TGF-beta signaling is required for multiple processes during Xenopus tail regeneration. Developmental Biology
+- {{cite key="pone.0024953-Lin1" doi="10.1186/1471-213X-7-56" pmid="17521450" label="14" text="Lin et al., 2007"}} Lin, Chen, Slack (2007). Regeneration of neural crest derivatives in the Xenopus tadpole tail. BMC Dev Biol
+- {{cite key="pone.0024953-Tseng2" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="15" text="Tseng et al., 2010"}} Tseng, Beane, Lemire et al. (2010). Induction of vertebrate regeneration by a transient sodium current. J Neurosci
+- {{cite key="pone.0024953-Tseng3" doi="10.1016/j.ydbio.2006.10.048" pmid="17150209" label="16" text="Tseng et al., 2007"}} Tseng, Adams, Qiu et al. (2007). Apoptosis is required during early stages of tail regeneration in Xenopus laevis. Developmental Biology
+- {{cite key="pone.0024953-Hauser1" doi="10.1007/BF00649890" pmid="28304778" label="17" text="Hauser et al., 1972"}} Hauser (1972). Morphogenetic Action of the Subcommissural Organ on Tail Regeneration in Xenopuslarvae. Wilhelm Roux' Archiv
+- {{cite key="pone.0024953-Konieczna1" pmid="14365864" label="18" text="Konieczna et al., 1954"}} Konieczna, Pietrzyk, Skowron (1954). [Effect of separation of the telencephalon from the rest of the brain on regeneration of the tail in tadpole Xenopus laevis.]. Folia Biol (Krakow)
+- {{cite key="pone.0024953-Jurand1" pmid="13210513" label="19" text="Jurand et al., 1954"}} Jurand, Maron, Olekiewicz et al. (1954). [Effect of excision of the telencephalon on regeneration rate in the tail in Xenopus laevis tadpoles.]. Folia Biol (Krakow)
+- {{cite key="pone.0024953-Roguski1" pmid="14365862" label="20" text="Roguski et al., 1954"}} Roguski (1954). [Effect of the spinal cord on regeneration of the tail in tadpole Xenopus laevis.]. Folia Biol (Krakow)
+- {{cite key="pone.0024953-Chung1" doi="10.1002/jbio.200910053" pmid="19606444" label="21" text="Chung et al., 2009"}} Chung, Mazur (2009). Surgical applications of femtosecond lasers. Journal of Biophotonics
+- {{cite key="pone.0024953-Thayil1" doi="10.1111/j.1365-2818.2008.02107.x" pmid="19017235" label="22" text="Thayil et al., 2008"}} Thayil, Pereira, Mathew et al. (2008). Decrease in laser ablation threshold for epithelial tissue microsurgery in a living Drosophila embryo during dorsal closure. J Microsc
+- {{cite key="pone.0024953-Supatto1" doi="10.1529/biophysj.108.137786" pmid="18556762" label="23" text="Supatto et al., 2008"}} Supatto, Fraser, Vermot (2008). An all-optical approach for probing microscopic flows in living embryos. Biophys J
+- {{cite key="pone.0024953-Supatto2" doi="10.1073/pnas.0405316102" pmid="15657140" label="24" text="Supatto et al., 2005"}} Supatto, Debarre, Moulia et al. (2005). In vivo modulation of morphogenetic movements in Drosophila embryos with femtosecond laser pulses. Proc Natl Acad Sci U S A
+- {{cite key="pone.0024953-Kuetemeyer1" doi="10.1117/1.3463012" pmid="20799808" label="25" text="Kuetemeyer et al., 2010"}} Kuetemeyer, Lucas-Hahn, Petersen et al. (2010). Combined multiphoton imaging and automated functional enucleation of porcine oocytes using femtosecond laser pulses. J Biomed Opt
+- {{cite key="pone.0024953-Yalcin1" doi="10.1152/ajpheart.00495.2010" pmid="20709864" label="26" text="Yalcin et al., 2010"}} Yalcin, Shekhar, Nishimura et al. (2010). Two-photon microscopy-guided femtosecond-laser photoablation of avian cardiogenesis: noninvasive creation of localized heart defects. Am J Physiol Heart Circ Physiol
+- {{cite key="pone.0024953-Gabel1" doi="10.1242/dev.013995" pmid="18296652" label="27" text="Gabel et al., 2008"}} Gabel, Antoine, Chuang et al. (2008). Distinct cellular and molecular mechanisms mediate initial axon development and adult-stage axon regeneration in C. elegans. Development
+- {{cite key="pone.0024953-Anderson1" doi="10.1126/science.6836297" pmid="6836297" label="28" text="Anderson et al., 1983"}} Anderson, Parrish (1983). Selective photothermolysis: precise microsurgery by selective absorption of pulsed radiation. Science
+- {{cite key="pone.0024953-Klingenberg1" doi="10.1111/j.1755-0998.2010.02924.x" pmid="21429143" label="29" text="Klingenberg et al., 2010"}} Klingenberg (2010). MorphoJ: an integrated software package for geometric morphometrics. Molecular Ecology Resources
+- {{cite key="pone.0024953-Sive1" label="30" text="Sive et al., 2000"}} Sive, Grainger, Harland (2000).  Early Development of Xenopus laevis
+- {{cite key="pone.0024953-Mondia1" doi="10.1364/BOE.2.002383" pmid="21833375" label="31" text="Mondia et al., 2011"}} Mondia, Adams, Orendorff et al. (2011). Patterned femtosecond-laser ablation of Xenopus laevis melanocytes for studies of cell migration, wound repair, and developmental processes. Biomedical Optics Express
+- {{cite key="pone.0024953-Rasband1" label="32" text="Rasband et al., 1997–2009"}} Rasband (1997–2009). ImageJ. U S National Institutes of Health, Bethesda, Maryland, USA.
+- {{cite key="pone.0024953-Albertson1" doi="10.1002/jez.1020" pmid="11351326" label="33" text="Albertson et al., 2001"}} Albertson, Kocher (2001). Assessing morphological differences in an adaptive trait: a landmark-based morphometric approach. Journal of Experimental Zoology
+- {{cite key="pone.0024953-Kimmel1" doi="10.1371/journal.pone.0009475" pmid="20221441" label="34" text="Kimmel et al., 2010"}} Kimmel, Delaurier, Ullmann et al. (2010). Modes of developmental outgrowth and shaping of a craniofacial bone in zebrafish. PLoS ONE
+- {{cite key="pone.0024953-Kolahi1" doi="10.1016/j.ydbio.2009.04.028" pmid="19409378" label="35" text="Kolahi et al., 2009"}} Kolahi, White, Shreter et al. (2009). Quantitative analysis of epithelial morphogenesis in Drosophila oogenesis: New insights based on morphometric analysis and mechanical modeling. Developmental Biology
+- {{cite key="pone.0024953-Larson1" doi="10.1002/jmor.1095" pmid="11921041" label="36" text="Larson et al., 2002"}} Larson (2002). Chondrocranial development in larval Rana sylvatica (Anura: Ranidae): morphometric analysis of cranial allometry and ontogenetic shape change. Journal of Morphology
+- {{cite key="pone.0024953-Lin2" doi="10.1016/j.ydbio.2008.01.032" pmid="18329638" label="37" text="Lin et al., 2008"}} Lin, Slack (2008). Requirement for Wnt and FGF signaling in Xenopus tadpole tail regeneration. Developmental Biology
+- {{cite key="pone.0024953-Gargioli1" doi="10.1242/dev.01155" pmid="15148301" label="38" text="Gargioli et al., 2004"}} Gargioli, Slack (2004). Cell lineage tracing during Xenopus tail regeneration. Development
+- {{cite key="pone.0024953-Contreras1" doi="10.1242/dev.035501" pmid="19666825" label="39" text="Contreras et al., 2009"}} Contreras, Gaete, Sanchez et al. (2009). Early requirement of Hyaluronan for tail regeneration in Xenopus tadpoles. Development
+- {{cite key="pone.0024953-Lepilina1" doi="10.1016/j.cell.2006.08.052" pmid="17081981" label="40" text="Lepilina et al., 2006"}} Lepilina, Coon, Kikuchi et al. (2006). A dynamic epicardial injury response supports progenitor cell activity during zebrafish heart regeneration. Cell
+- {{cite key="pone.0024953-Oviedo1" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" label="41" text="Oviedo et al., 2010"}} Oviedo, Morokuma, Walentek et al. (2010). Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Developmental Biology
+- {{cite key="pone.0024953-Fukazawa1" doi="10.1242/dev.033985" pmid="19515697" label="42" text="Fukazawa et al., 2009"}} Fukazawa, Naora, Kunieda et al. (2009). Suppression of the immune response potentiates tadpole tail regeneration during the refractory period. Development
+- {{cite key="pone.0024953-Taban1" pmid="2901034" label="43" text="Taban et al., 1988"}} Taban, Cathieni (1988). Nervous and immune system cooperation during newt limb regeneration. A new look on old problems. Monographs in developmental biology
+- {{cite key="pone.0024953-Beck2" doi="10.1016/s1534-5807(03)00233-8" pmid="12967562" label="44" text="Beck et al., 2003"}} Beck, Christen, Slack (2003). Molecular pathways needed for regeneration of spinal cord and muscle in a vertebrate. Dev Cell
+- {{cite key="pone.0024953-Lin3" doi="10.1186/1471-213X-7-56" pmid="17521450" label="45" text="Lin et al., 2007"}} Lin, Chen, Slack (2007). Regeneration of neural crest derivatives in the Xenopus tadpole tail. BMC Dev Biol
+- {{cite key="pone.0024953-Adams2" doi="10.1242/dev.110.1.115" pmid="2081454" label="46" text="Adams et al., 1990"}} Adams, Keller, Koehl (1990). The mechanics of notochord elongation, straightening and stiffening in the embryo of Xenopus laevis. Development
+- {{cite key="pone.0024953-Reid1" doi="10.1016/j.ydbio.2009.08.028" pmid="19733557" label="47" text="Reid et al., 2009"}} Reid, Song, Zhao (2009). Electric currents in Xenopus tadpole tail regeneration. Dev Biol
+- {{cite key="pone.0024953-Thornton1" doi="10.1093/icb/10.2.113" pmid="5426253" label="48" text="Thornton et al., 1970"}} Thornton (1970). Amphibian Limb Regeneration and Its Relation to Nerves. American Zoologist
+- {{cite key="pone.0024953-Yntema1" doi="10.1002/jez.1401420119" pmid="13787331" label="49" text="Yntema et al., 1959"}} Yntema (1959). Blastema Formation in Sparsely Innervated and Aneurogenic Forelimbs of Amblystoma Larvae. Journal of Experimental Zoology
+- {{cite key="pone.0024953-Singer1" doi="10.1002/jez.1401660110" pmid="6076915" label="50" text="Singer et al., 1967"}} Singer, Rzehak, Maier (1967). Relation between Caliber of Axon and Trophic Activity of Nerves in Limb Regeneration. Journal of Experimental Zoology

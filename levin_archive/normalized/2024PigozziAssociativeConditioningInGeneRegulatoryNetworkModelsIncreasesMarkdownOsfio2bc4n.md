@@ -581,15 +581,3 @@ This section collects any data citations, data availability statements, or suppl
 The biological gene regulatory networks employed in this study are freely available as part of the BioModels project 70 .
 
 We released all the code necessary to reproduce and replicate the experiments of this paper at https://github.com/pigozzif/IntegratedInformationGeneRegulation .
-
-## Bibliography
-
-- {{cite key="Springer_2009" text="Springer, 2009"}}
-- {{cite key="ASME_2012" text="ASME, 2012"}}
-- {{cite key="Springer_2012" text="Springer, 2012"}}
-- {{cite key="Press_1976" text="Press, 1976"}}
-- {{cite key="Press_2017" text="Press, 2017"}}
-- {{cite key="Press_2002" text="Press, 2002"}}
-- {{cite key="Press_1993" text="Press, 1993"}}
-- {{cite key="Springer_1997" text="Springer, 1997"}}
-- {{cite key="Blackwell_2014" text="Blackwell, 2014"}}

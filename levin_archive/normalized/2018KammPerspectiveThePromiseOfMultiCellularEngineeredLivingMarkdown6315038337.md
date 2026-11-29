@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2018KammPerspectiveThePromiseOfMultiCellularE
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Perspective: The promise of multi-cellular engineered living systems
 
 Author to whom correspondence should be addressed: rdkamm@mit.edu
@@ -166,7 +165,7 @@ Medical applications of M-CELS, particularly in connection with the creation of 
 
 The asserted goal of work in M-CELS is to support the greater good of society, identifying constructive, efficient, new pathways for solving functional, real-world needs. As research in M-CELS advances, acknowledging both “precautionary” and “proactionary” risk management approaches/principles will be essential. The precautionary principle advises that when there is a potential that harm may occur, researchers should use extreme caution, stopping research until the potential for harm can be assessed. 154 The proactionary principle, on the other hand, views research as positive for society and assumes that research is beneficial unless there is evidence to the contrary. 155 An intermediate ethical position may provide a reasonable commitment to both accountability and responsibility. Collaboration between researchers would provide a system for checks and balances, with sharing of information between labs, while acknowledging the tension such sharing would have with pathways for preserving research/publication rights. M-CELS researchers, in close consultation with bioethicists, should develop a shared ethics framework and consider creation of a shared governance structure.
 
-It is unclear to what degree researchers and trainees who work on M-CELS are considering or fostering discussion of these questions surrounding “creating” or “re-creating life” or controlling emergent behavior in their daily work. Those involved in research may benefit from an intentional structure for identifying underlying, competing values and ethical principles in their work and providing a forum for discussion, especially for trainees, about how scientific values and personal values or beliefs coincide. The development of such a frame work and an ethics code of conduct for M-CELS research is an imperative task for the research community to develop. Being able to articulate the ethics underlying one's work is so important in communicating within the scientific community, with funders and policy makers and with the public at large.
+It is unclear to what degree researchers and trainees who work on M-CELS are considering or fostering discussion of these questions surrounding “creating” or “re-creating life” or controlling emergent behavior in their daily work. Those involved in research may benefit from an intentional structure for identifying underlying, competing values and ethical principles in their work and providing a forum for discussion, especially for trainees, about how scientific values and personal values or beliefs coincide. The development of such a framework and an ethics code of conduct for M-CELS research is an imperative task for the research community to develop. Being able to articulate the ethics underlying one's work is so important in communicating within the scientific community, with funders and policy makers and with the public at large.
 
 ## XI. CONCLUSIONS AND OUTLOOK
 
@@ -684,7 +683,6 @@ Reconstituting organ-level lung functions on a chip,” Science
 
 - 95. Mori N.,
 Morimoto Y., and
-Takeuchi S., “
 Skin integrated with perfusable vascular channels on a chip,” Biomaterials
 116, 48–56 2017. 10.1016/j.biomaterials.2016.11.031 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -692,7 +690,6 @@ Skin integrated with perfusable vascular channels on a chip,” Biomaterials
 Sato K.,
 Kato-Negishi M.,
 Teshima T., and
-Takeuchi S., “
 Fluid shear triggers microvilli formation via mechanosensitive activation of TRPV6,” Nat. Commun.
 6, 8871 2015. 10.1038/ncomms9871 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -734,7 +731,6 @@ Microfluidic device for the formation of optically excitable, three-dimensional,
 - 103. Morimoto Y.,
 Kato-Negishi M.,
 Onoe H., and
-Takeuchi S., “
 Three-dimensional neuron-muscle constructs with neuromuscular junctions,” Biomaterials
 34, 9413–9419 2013. 10.1016/j.biomaterials.2013.08.062 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -998,7 +994,6 @@ Directed assembly of cell-laden microgels for fabrication of 3D tissue construct
 
 - 150. Morimoto Y.,
 Hsiao A. Y., and
-Takeuchi S., “
 Point-, line-, and plane-shaped cellular constructs for 3D tissue assembly,” Adv. Drug Delivery Rev.
 95, 29–39 2015. 10.1016/j.addr.2015.09.003 [ DOI ] [ PubMed ] [ Google Scholar ]
 

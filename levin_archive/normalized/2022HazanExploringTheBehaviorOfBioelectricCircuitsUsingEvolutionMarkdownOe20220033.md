@@ -42,7 +42,7 @@ Large supplemental materials files are now stored in Tufts repository. The url f
 
 https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/U1QRS8
 
-## Supplementary Material
+Supplementary Material
 
 Thank you for your interest in spreading the word about bioRxiv.
 

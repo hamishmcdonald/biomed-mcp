@@ -437,7 +437,3 @@ We thank Kenji Matsuno for Drosophila myosin (Myo31DF and Myo61F) cDNAs, Douglas
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 ### Supplementary Materials
-
-## Bibliography
-
-- {{cite key="Lobikin_et_al__2012" text="Lobikin et al., 2012"}}

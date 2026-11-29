@@ -233,8 +233,3 @@ Publisher's Disclaimer: This is a PDF file of an unedited manuscript that has be
 - Turner NJ, Yates AJ, Jr, Weber DJ, Qureshi IR, Stolz DB, Gilbert TW, Badylak SF. Xenogeneic extracellular matrix as an inductive niche for regeneration of functional skeletal muscle. PNAS. doi: 10.1089/ten.TEA.2010.0169. Submitted, {{cite key="August_2009" text="August, 2009"}} [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Vorotnikova E, McIntosh D, Dewilde A, Zhang J, Reing JE, Zhang L, Cordero K, Bedelbaeva K, Gourevitch D, Heber-Katz E, Badylak SF, Braunhut SJ. MRL cell matrix-derived products modulate endothelial and progenitor cell migration and proliferation in vitro and stimulate regenerative healing in vivo. Wound Healing and Tissue Regeneration. doi: 10.1016/j.matbio.2010.08.007. Submitted, {{cite key="September_2008" text="September, 2008"}} [ DOI ] [ PubMed ] [ Google Scholar ]
-
-## Bibliography
-
-- {{cite key="August_2009" text="August, 2009"}}
-- {{cite key="September_2008" text="September, 2008"}}

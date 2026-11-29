@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2023EtcheverryAiDrivenAutomatedDiscoveryTools
 quality: "ok"
 quality_reasons: ""
 ---
-
 # AI-driven automated discovery tools reveal diverse behavioral competencies of biological networks
 
 #### Roles
@@ -287,16 +286,12 @@ Aleksandra M Walczak, École Normale Supérieure - PSL, France.
 This paper was supported by the following grants:
 
 - Poietis Company
- to Mayalen Etcheverry.
 
 Poietis Company
- to Mayalen Etcheverry.
 
 - French National Association of Research and Technology
- to Mayalen Etcheverry.
 
 French National Association of Research and Technology
- to Mayalen Etcheverry.
 
 - French National Research Agency
 

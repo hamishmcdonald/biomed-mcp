@@ -267,284 +267,284 @@ Work done within a research project financed by the Italian Ministry of Educatio
 ## References
 
 - 1. Turing AM.
-
+1952. 
 The chemical basis of morphogenesis. Phil. Trans. R. Soc. B
 237, 37–72. 10.1098/rstb.1952.0012 [ DOI ] [ Google Scholar ]
 
 - 2. Wolpert L.
-
+1969. 
 Positional information and the spatial pattern of cellular differentiation. J. Theor. Biol.
 25, 1–47. ( 10.1016/S0022-5193(69)80016-0) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 3. McCaig CD, Rajnicek AM, Song B, Zhao M.
-
+- 3. McCaig CD, Rajnicek AM, Song B, Zhao M. 
+2005. 
 Controlling cell behavior electrically: current views and future potential. Physiol. Rev.
 85, 943–978. 10.1152/physrev.00020.2004 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 4. Bates E.
-
+2015. 
 Ion channels in development and cancer. Annu. Rev. Cell Dev. Biol.
 31, 231–247. ( 10.1146/annurev-cellbio-100814-125338) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 5. Cervera J, Alcaraz A, Mafe S.
-
+- 5. Cervera J, Alcaraz A, Mafe S. 
+2016. 
 Bioelectrical signals and ion channels in the modeling of multicellular patterns and cancer biophysics. Sci. Rep.
 6, 20403 10.1038/srep20403 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 6. Levin M, Pezzulo G, Finkelstein JM.
-
+- 6. Levin M, Pezzulo G, Finkelstein JM. 
+2017. 
 Endogenous bioelectric signaling networks: exploiting voltage gradients for control of growth and form. Annu. Rev. Biomed. Eng.
 19, 353–387. ( 10.1146/annurev-bioeng-071114-040647) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 7. Pietak A, Levin M.
-
+- 7. Pietak A, Levin M. 
+2016. 
 Exploring instructive physiological signaling with the bioelectric tissue simulation engine. Front. Bioeng. Biotechnol.
 4, 55 10.3389/fbioe.2016.00055 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 8. Pietak A, Levin M.
-
+- 8. Pietak A, Levin M. 
+2017. 
 Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation. J. R. Soc. Interface
 14, 20170425 10.1098/rsif.2017.0425 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 9. Pai VP, Pietak A, Willocq V, Ye B, Shi N -Q, Levin M.
+- 9. Pai VP, Pietak A, Willocq V, Ye B, Shi N -Q, Levin M. 
 2018, HCN2 rescues brain defects by enforcing endogenous voltage pre-patterns. Nat. Commun.
 9, 998 ( 10.1038/s41467-018-03334-5) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 10. Huang H, Kwon RY, Jacobs C.
-
+- 10. Huang H, Kwon RY, Jacobs C. 
+2012. 
 Introduction to cell mechanics and mechanobiology. New York, NY: Garland Science. [ Google Scholar ]
 
-- 11. Mammoto T, Ingber DE.
-
+- 11. Mammoto T, Ingber DE. 
+2010. 
 Mechanical control of tissue and organ development. Development
 137, 1407–1420. ( 10.1242/dev.024166) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 12. Howard J, Grill SW, Bois JS.
-
+- 12. Howard J, Grill SW, Bois JS. 
+2011. 
 Turing’s next steps: the mechanochemical basis of morphogenesis. Nat. Rev. Mol. Cell Biol.
 12, 392–398. ( 10.1038/nrm3120) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 13. Nelson CM, Gleghorn JP.
-
+- 13. Nelson CM, Gleghorn JP. 
+2012. 
 Sculpting organs: mechanical regulation of tissue development. Annu. Rev. Biomed. Eng.
 14, 129–154. ( 10.1146/annurev-bioeng-071811-150043) [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 14. Davidson LA.
-
+2012. 
 Epithelial machines that shape the embryo. Trends Cell Biol.
 22, 82–87. 10.1016/j.tcb.2011.10.005 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 15. Miller CJ, Davidson LA.
-
+- 15. Miller CJ, Davidson LA. 
+2013. 
 The interplay between cell signalling and mechanics in developmental processes. Nat. Rev. Genet.
 14, 733–744. ( 10.1038/nrg3513) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 16. Kim Y, Hazar M, Vijayraghavan DS, Song J, Jackson TR, Joshi SD, Messner WC, Davidson LA, LeDuc PR.
-
+- 16. Kim Y, Hazar M, Vijayraghavan DS, Song J, Jackson TR, Joshi SD, Messner WC, Davidson LA, LeDuc PR. 
+2014. 
 Mechanochemical actuators of embryonic epithelial contractility. Proc. Natl Acad. Sci. USA
 111, 14 366–14 371. 10.1073/pnas.1405209111 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 17. Hong W, Zhao X, Suo Z.
-
+- 17. Hong W, Zhao X, Suo Z. 
+2010. 
 Large deformation and electrochemistry of polyelectrolyte gels. J. Mech. Phys. Solids
 58, 558–577. 10.1016/j.jmps.2010.01.005 [ DOI ] [ Google Scholar ]
 
-- 18. Cha Y, Porfiri M.
-
+- 18. Cha Y, Porfiri M. 
+2014. 
 Mechanics and electrochemistry of ionic polymer metal composites. J. Mech. Phys. Solids
 71, 156–178. 10.1016/j.jmps.2014.07.006 [ DOI ] [ Google Scholar ]
 
-- 19. Trivedi D, Rahn CD, Kier WM, Walker ID.
-
+- 19. Trivedi D, Rahn CD, Kier WM, Walker ID. 
+2008. 
 Soft robotics: biological inspiration, state of the art, and future research. Appl. Bionics Biomech.
 5, 99–117. 10.1155/2008/520417 [ DOI ] [ Google Scholar ]
 
-- 20. Kim S, Laschi C, Trimmer B.
-
+- 20. Kim S, Laschi C, Trimmer B. 
+2013. 
 Soft robotics: a bioinspired evolution in robotics. Trends Biotechnol.
 31, 287–294. 10.1016/j.tibtech.2013.03.002 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 21. Rus D, Tolley MT.
-
+- 21. Rus D, Tolley MT. 
+2015. 
 Design, fabrication and control of soft robots. Nature
 521, 467–475. ( 10.1038/nature14543) [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 22. Ingber DE.
-
+2006. 
 Cellular mechanotransduction: putting all the pieces together again. FASEB J.
 20, 811–827. ( 10.1096/fj.05-5424rev) [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 23. Martinac B.
-
+2004. 
 Mechanosensitive ion channels: molecules of mechanotransduction. J. Cell Sci.
 117, 2449–2460. ( 10.1242/jcs.01232) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 24. Wiggins P, Phillips R.
-
+- 24. Wiggins P, Phillips R. 
+2004. 
 Analytic models for mechanotransduction: gating a mechanosensitive channel. Proc. Natl Acad. Sci. USA
 101, 4071–4076. ( 10.1073/pnas.0307804101) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 25. Chernet B, Levin M.
-
+- 25. Chernet B, Levin M. 
+2013. 
 Endogenous voltage potentials and the microenvironment: bioelectric signals that reveal, induce and normalize cancer. J. Clin. Exp. Oncol.
 S1 ( 10.4172/2324-9110.S1-002) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 26. Mathews J, Levin M.
-
+- 26. Mathews J, Levin M. 
+2018. 
 The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering. Curr. Opin. Biotech.
 52, 134–144. 10.1016/j.copbio.2018.03.008 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 27. Kamm RD. et al. 2018.
+- 27. Kamm RD. et al. 2018. 
 Perspective: the promise of multi-cellular engineered living systems. APL Bioeng.
 2, 040901 ( 10.1063/1.5038337) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 28. Gurtin ME, Fried E, Anand L.
-
+- 28. Gurtin ME, Fried E, Anand L. 
+2010. 
 The mechanics and thermodynamics of continua. Cambridge, UK: Cambridge University Press. [ Google Scholar ]
 
-- 29. Dorfmann L, Ogden RW.
-
+- 29. Dorfmann L, Ogden RW. 
+2017. 
 Nonlinear electroelasticity: material properties, continuum theory and applications. Proc. Math. Phys. Eng. Sci.
 473, 20170311 10.1098/rspa.2017.0311 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 30. Agre P.
-
+2006. 
 The aquaporin water channels. Proc. Am. Thorac. Soc.
 3, 5–13. 10.1513/pats.200510-109JH [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 31. Coste B, Mathur J, Schmidt M, Earley TJ, Ranade S, Petrus MJ, Dubin AE, Patapoutian A.
-
+- 31. Coste B, Mathur J, Schmidt M, Earley TJ, Ranade S, Petrus MJ, Dubin AE, Patapoutian A. 
+2010. 
 Piezo1 and Piezo2 are essential components of distinct mechanically activated cation channels. Science
 330, 55–60. 10.1126/science.1193270 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 32. Peyronnet R, Tran D, Girault T, Frachisse J-M.
-
+- 32. Peyronnet R, Tran D, Girault T, Frachisse J-M. 
+2014. 
 Mechanosensitive channels: feeling tension in a world under pressure. Front. Plant Sci.
 5, 558 10.3389/fpls.2014.00558 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 33. Haswell ES, Phillips R, Rees DC.
-
+- 33. Haswell ES, Phillips R, Rees DC. 
+2011. 
 Mechanosensitive channels: what can they do and how do they do it?
 Structure
 19, 1356–1369. 10.1016/j.str.2011.09.005 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 34. Hoffmann EK, Lambert IH, Pedersen SF.
-
+- 34. Hoffmann EK, Lambert IH, Pedersen SF. 
+2009. 
 Physiology of cell volume regulation in vertebrates. Physiol. Rev.
 89, 193–277. 10.1152/physrev.00037.2007 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 35. Hamilton ES, Schlegel AM, Haswell ES.
-
+- 35. Hamilton ES, Schlegel AM, Haswell ES. 
+2015. 
 United in diversity: mechanosensitive ion channels in plants. Annu. Rev. Plant Biol.
 66, 113–137. ( 10.1146/annurev-arplant-043014-114700) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 36. Guz N, Dokukin M, Kalaparthi V, Sokolov I.
-
+- 36. Guz N, Dokukin M, Kalaparthi V, Sokolov I. 
+2014. 
 If cell mechanics can be described by elastic modulus: study of different models and probes used in indentation experiments. Biophys. J.
 107, 564–575. 10.1016/j.bpj.2014.06.033 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 37. Gramse G, Dols-Pérez A, Edwards M, Fumagalli L, Gomila G.
-
+- 37. Gramse G, Dols-Pérez A, Edwards M, Fumagalli L, Gomila G. 
+2013. 
 Nanoscale measurement of the dielectric constant of supported lipid bilayers in aqueous solutions with electrostatic force microscopy. Biophys. J.
 104, 1257–1262. 10.1016/j.bpj.2013.02.011 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 38. Lanir Y.
-
+2009. 
 Mechanisms of residual stress in soft tissues. J. Biomech. Eng.
 131, 044506 ( 10.1115/1.3049863) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 39. Phillips R, Theriot J, Kondev J, Garcia H.
-
+- 39. Phillips R, Theriot J, Kondev J, Garcia H. 
+2012. 
 Physical biology of the cell. New York, NY: Garland Science. [ Google Scholar ]
 
-- 40. Chernet BT, Levin M.
-
+- 40. Chernet BT, Levin M. 
+2013. 
 Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a xenopus model. Dis. Model. Mech.
 6, 595–607. ( 10.1242/dmm.010835) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 41. Yang M, Brackenbury WJ.
-
+- 41. Yang M, Brackenbury WJ. 
+2013. 
 Membrane potential and cancer progression. Front. Physiol.
 4, 185 10.3389/fphys.2013.00185 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 42. Djamgoz M.
-
+2014. 
 Biophysics of cancer: cellular excitability (‘celex’) hypothesis of metastasis. J. Clin. Exp. Oncol.
 S1, 005 ( 10.4172/2324-9110.S1-005) [ DOI ] [ Google Scholar ]
 
 - 43. Lekka M.
-
+2016. 
 Discrimination between normal and cancerous cells using AFM. BioNanoScience
 6, 65–80. ( 10.1007/s12668-016-0191-3) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 44. Stroka KM, Jiang H, Chen S -H, Tong Z, Wirtz D, Sun SX, Konstantopoulos K.
-
+- 44. Stroka KM, Jiang H, Chen S -H, Tong Z, Wirtz D, Sun SX, Konstantopoulos K. 
+2014. 
 Water permeation drives tumor cell migration in confined microenvironments. Cell
 157, 611–623. 10.1016/j.cell.2014.02.052 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 45. Hui T. et al. 2019.
+- 45. Hui T. et al. 2019. 
 An electro-osmotic microfluidic system to characterize cancer cell migration under confinement. J. R. Soc. Interface
 16, 20190062 10.1098/rsif.2019.0062 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 46. Levin M.
-
+2014. 
 Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo . Mol. Biol. Cell
 25, 3835–3850. ( 10.1091/mbc.e13-12-0708) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 47. Vandenberg LN, Levin M.
-
+- 47. Vandenberg LN, Levin M. 
+2013. 
 A unified model for left–right asymmetry? Comparison and synthesis of molecular models of embryonic laterality. Dev. Biol.
 379, 1–15. 10.1016/j.ydbio.2013.03.021 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 48. Chernet BT, Levin M.
-
+- 48. Chernet BT, Levin M. 
+2014. 
 Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. Oncotarget
 5, 3287–3306. 10.18632/oncotarget.1935 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 49. Pai VP, Lemire JM, Chen Y, Lin G, Levin M.
-
+- 49. Pai VP, Lemire JM, Chen Y, Lin G, Levin M. 
+2015. 
 Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS. Int. J. Dev. Biol.
 59, 327–340. ( 10.1387/ijdb.150197ml) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 50. Levin M, Pietak AM, Bischof J.
-
+- 50. Levin M, Pietak AM, Bischof J. 
+2019. 
 Planarian regeneration as a model of anatomical homeostasis: recent progress in biophysical and computational approaches. Semin. Cell Dev. Biol.
 87, 125–144. 10.1016/j.semcdb.2018.04.003. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 51. Pfeifer R, Bongard J.
-
+- 51. Pfeifer R, Bongard J. 
+2006. 
 How the body shapes the way we think: a new view of intelligence. Cambridge, MA: MIT Press. [ Google Scholar ]
 
-- 52. Cheney N, Clune J, Lipson H.
-
+- 52. Cheney N, Clune J, Lipson H. 
+2014. 
 Evolved electrophysiological soft robots. In 14th Int. Conf. on Synthesis and Simulation of Living Systems , pp. 222–229. Cambridge, MA: MIT Press ( 10.7551/978-0-262-32621-6-ch037) [ DOI ]
 
-- 53. Ambrosi D, Ben Amar M, Cyron CJ, DeSimone A, Goriely A, Humphrey JD, Kuhl E.
-
+- 53. Ambrosi D, Ben Amar M, Cyron CJ, DeSimone A, Goriely A, Humphrey JD, Kuhl E. 
+2019. 
 Growth and remodelling of living tissues: perspectives, challenges and opportunities. J. R. Soc. Interface
 16, 20190233 10.1098/rsif.2019.0233 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 54. Pezzulo G, Levin M.
-
+- 54. Pezzulo G, Levin M. 
+2016. 
 Top-down models in biology: explanation and control of complex living systems above the molecular level. J. R. Soc. Interface
 13, 20160555 10.1098/rsif.2016.0555 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 55. De Tommasi D, Puglisi G, Saccomandi G.
-
+- 55. De Tommasi D, Puglisi G, Saccomandi G. 
+2015. 
 Multiscale mechanics of macromolecular materials with unfolding domains. J. Mech. Phys. Solids
 78, 154–172. 10.1016/j.jmps.2015.02.002 [ DOI ] [ Google Scholar ]
 
-- 56. Fraldi M, Palumbo S, Carotenuto AR, Cutolo A, Deseri L, Pugno N.
-
+- 56. Fraldi M, Palumbo S, Carotenuto AR, Cutolo A, Deseri L, Pugno N. 
+2019. 
 Buckling soft tensegrities: fickle elasticity and configurational switching in living cells. J. Mech. Phys. Solids
 124, 299–324. 10.1016/j.jmps.2018.10.017 [ DOI ] [ Google Scholar ]
 
 - 57. Coussy O.
-
+2004. 
 Poromechanics. Hoboken, NJ: John Wiley & Sons. [ Google Scholar ]
 
-- 58. Dallos P, Fakler B.
-
+- 58. Dallos P, Fakler B. 
+2002. 
 Prestin, a new type of motor protein. Nat. Rev. Mol. Cell Biol.
 3, 104–111. ( 10.1038/nrm730) [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -553,7 +553,3 @@ Prestin, a new type of motor protein. Nat. Rev. Mol. Cell Biol.
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 The code mecBETSE developed within this investigation is freely available at https://gitlab.com/betse/mecbetse .
-
-## Bibliography
-
-- {{cite key="10.6084/m9.figshare.c.4977707" doi="10.6084/m9.figshare.c.4977707" text="10.6084/m9.figshare.c.4977707"}}

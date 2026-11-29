@@ -4,8 +4,8 @@ year: "2025"
 doi: "10.1101/2025.04.14.648732"
 source_format: "markdown"
 source_path: "levin_archive\papers\2025FotowatSelfOrganizingNeuralNetworksInNovelMovingBodies.md"
-quality: "fail"
-quality_reasons: "stub_or_too_short"
+quality: "ok"
+quality_reasons: ""
 ---
 
 # Self-Organizing Neural Networks in Novel Moving Bodies: Anatomical, Behavioral, and Transcriptional Characterization of a Living Construct with a Nervous System
@@ -30,7 +30,7 @@ A great deal is known about the formation and architecture of biological neural 
 
 The authors have declared no competing interest.
 
-## Supplementary Material
+Supplementary Material
 
 Thank you for your interest in spreading the word about bioRxiv.
 

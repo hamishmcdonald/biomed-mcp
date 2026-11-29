@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2020HerreraRinconAnInVivoBrainBacteriaInterfa
 quality: "ok"
 quality_reasons: ""
 ---
-
 # An in vivo brain-bacteria interface: the developing brain as a key regulator of innate immunity , npj Regenerative Medicine , 5:2
 
 ## Abstract
@@ -152,7 +151,7 @@ The number of XL2- or CC3-positive cells was quantified and normalized to the ta
 
 Following infection and surgeries at st. 25 (brain removal, spinal cut, or tail amputation), embryos were grown for 3 h at 21 °C, then their anterior parts, including brain (to ensure that differences in RNA-Seq signature among samples were not coming from the brain tissue itself), were amputated and flash-frozen in groups of 20. RNA-Seq analyses were performed by The MIT BioMicro Center (Boston, MA). Samples were quality controlled on a Fragment Analyzer (Advanced Analytical) to determine DV200 scores. The mRNA from 1 μg of total RNA was isolated using Illumina human/mouse/rat RiboZero Gold and prepared into Illumina libraries using the Kapa RNA HyperPrep kit and 10 cycles of amplification. Final libraries were pooled, and quality controlled using qPCR (Roche LC480II) as well as the Fragment Analyzer and sequenced on HiSeq2000.
 
-Alignments were conducted by Genotypic Technology (India). Eight samples were aligned to the reference transcriptome Xenopus_laevis_v2, downloaded from NCBI [ https://www.ncbi.nlm.nih.gov/genome/?term=xenopus+laevis ]. There were two biological replicates per treatment (brain intact, not infected or Ctrl NI; brain intact infected or Ctrl UTI; brainless, not infected or BR – NI; brainless, infected or BR – UTI). The raw data from Illumina were checked for quality using FastQC1 and pre-processed, which included removing the adapter sequences and removing the low-quality bases (<q30). Pre-processing of data was done with Cutadapt2. Mapping was performed with HISAT2 to align the high-quality data to the reference genome with the default parameters. Reads are classified into aligned reads (which align to the reference genome) and unaligned reads. HISAT2 is a fast and sensitive alignment program for mapping next-generation sequencing reads (both DNA and RNA) to a single reference genome). Based on an extension of BWT for graphs, 89 a graph FM index (GFM) was implemented. HISAT2 uses a large set of small GFM indexes that collectively cover the whole genome. These small indexes (called local indexes), combined with several alignment strategies, enable rapid and accurate alignment of sequencing reads. This new indexing scheme is called a Hierarchical Graph FM index (HGFM).
+Alignments were conducted by Genotypic Technology (India). Eight samples were aligned to the reference transcriptome Xenopus_laevis_v2, ss, not infected or BR – NI; brainless, infected or BR – UTI). The raw data from Illumina were checked for quality using FastQC1 and pre-processed, which included removing the adapter sequences and removing the low-quality bases (<q30). Pre-processing of data was done with Cutadapt2. Mapping was performed with HISAT2 to align the high-quality data to the reference genome with the default parameters. Reads are classified into aligned reads (which align to the reference genome) and unaligned reads. HISAT2 is a fast and sensitive alignment program for mapping next-generation sequencing reads (both DNA and RNA) to a single reference genome). Based on an extension of BWT for graphs, 89 a graph FM index (GFM) was implemented. HISAT2 uses a large set of small GFM indexes that collectively cover the whole genome. These small indexes (called local indexes), combined with several alignment strategies, enable rapid and accurate alignment of sequencing reads. This new indexing scheme is called a Hierarchical Graph FM index (HGFM).
 
 Cufflinks was used to calculate transcript abundance. It results in normalized read count in the form of FPKM values. FPKM is a unit of measuring gene/transcript expression. Four comparisons were conducted (1) Ctrl NI vs. Ctrl UTI, (2) BR – NI vs. BR – UTI, (3) Ctrl NI vs. BR – NI, and (4) Ctrl UTI vs. BR – UTI. Cufflinks includes a script called “Cuffmerge” that can be used to merge several Cufflinks assemblies together. The main purpose of this script is to develop an assembly GTF file suitable for use with Cuffdiff. Merged GTF files produced by Cuffmerge were used as input in Cuffdiff. Cuffdiff was used to calculate the differentially expressed transcripts and generated p -values, FDR corrected p -values ( q value) and the log 2 fold change values. RNA-Seq unprocessed and processed data have been deposited in the National Center for Biotechnology Information (NCBI) Gene Expression Omnibus (GEO) and is accessible through GEO Series accession number GSE119729. Supplementary Data 1 contains all processed transcript data, including fold change, p -value, and q -value.
 
@@ -176,19 +175,13 @@ The authors declare that all data supporting the findings of this study are avai
 
 Robert, J. & Ohta, Y. Comparative and developmental study of the immune system in Xenopus. Dev. Dyn. 238 , 1249–1270 2009.
 
-CAS PubMed PubMed Central Google Scholar
-
 - Kim, M. S. et al. Rapid linkage of innate immunological signals to adaptive immunity by the brain-fat axis. Nat. Immunol. 16 , 525–533 2015. CAS PubMed PubMed Central Google Scholar
 
 Kim, M. S. et al. Rapid linkage of innate immunological signals to adaptive immunity by the brain-fat axis. Nat. Immunol. 16 , 525–533 2015.
 
-CAS PubMed PubMed Central Google Scholar
-
 - Agricola, Z. N. et al. Identification of genes expressed in the migrating primitive myeloid lineage of Xenopus laevis. Dev. Dyn. 245 , 47–55 2016. CAS PubMed Google Scholar
 
 Agricola, Z. N. et al. Identification of genes expressed in the migrating primitive myeloid lineage of Xenopus laevis. Dev. Dyn. 245 , 47–55 2016.
-
-CAS PubMed Google Scholar
 
 - Du Pasquier, L., Schwager, J. & Flajnik, M. F. The immune system of Xenopus. Annu. Rev. Immunol. 7 , 251–275 1989. PubMed Google Scholar
 
@@ -200,13 +193,9 @@ PubMed Google Scholar
 
 Paredes, R., Ishibashi, S., Borrill, R., Robert, J. & Amaya, E. Xenopus: an in vivo model for imaging the inflammatory response following injury and bacterial infection. Dev. Biol. 408 , 213–228 2015.
 
-CAS PubMed PubMed Central Google Scholar
-
 - Robert, J., Gantress, J., Cohen, N. & Maniero, G. D. Xenopus as an experimental model for studying evolution of hsp-immune system interactions. Methods 32 , 42–53 2004. CAS PubMed Google Scholar
 
 Robert, J., Gantress, J., Cohen, N. & Maniero, G. D. Xenopus as an experimental model for studying evolution of hsp-immune system interactions. Methods 32 , 42–53 2004.
-
-CAS PubMed Google Scholar
 
 - Ciau-Uitz, A. & Liu, F. & Patient, R. Genetic control of hematopoietic development in Xenopus and zebrafish. Int J. Dev. Biol. 54 , 1139–1149 2010. PubMed Google Scholar
 
@@ -218,121 +207,81 @@ PubMed Google Scholar
 
 Miyanaga, Y., Shiurba, R., Nagata, S., Pfeiffer, C. J. & Asashima, M. Induction of blood cells in Xenopus embryo explants. Dev. Genes Evolution 207 , 417–426 1998.
 
-CAS Google Scholar
-
 - Pare, J. F., Martyniuk, C. J. & Levin, M. Bioelectric regulation of innate immune system function in regenerating and intact Xenopus laevis. NPJ Regenerative Med. 2 , 15 2017. Google Scholar
 
 Pare, J. F., Martyniuk, C. J. & Levin, M. Bioelectric regulation of innate immune system function in regenerating and intact Xenopus laevis. NPJ Regenerative Med. 2 , 15 2017.
-
-Google Scholar
 
 - Costa, R. M., Soto, X., Chen, Y., Zorn, A. M. & Amaya, E. spib is required for primitive myeloid development in Xenopus. Blood 112 , 2287–2296 2008. CAS PubMed PubMed Central Google Scholar
 
 Costa, R. M., Soto, X., Chen, Y., Zorn, A. M. & Amaya, E. spib is required for primitive myeloid development in Xenopus. Blood 112 , 2287–2296 2008.
 
-CAS PubMed PubMed Central Google Scholar
-
 - Tomlinson, M. L., Garcia-Morales, C., Abu-Elmagd, M. & Wheeler, G. N. Three matrix metalloproteinases are required in vivo for macrophage migration during embryonic development. Mechanisms Dev. 125 , 1059–1070 2008. CAS PubMed Google Scholar
 
 Tomlinson, M. L., Garcia-Morales, C., Abu-Elmagd, M. & Wheeler, G. N. Three matrix metalloproteinases are required in vivo for macrophage migration during embryonic development. Mechanisms Dev. 125 , 1059–1070 2008.
-
-CAS PubMed Google Scholar
 
 - Filiano, A. J., Gadani, S. P. & Kipnis, J. Interactions of innate and adaptive immunity in brain development and function. Brain Res. 1617 , 18–27 2015. CAS PubMed Google Scholar
 
 Filiano, A. J., Gadani, S. P. & Kipnis, J. Interactions of innate and adaptive immunity in brain development and function. Brain Res. 1617 , 18–27 2015.
 
-CAS PubMed Google Scholar
-
 - Filiano, A. J., Gadani, S. P. & Kipnis, J. How and why do T cells and their derived cytokines affect the injured and healthy brain? Nat. Rev. Neurosci. 18 , 375–384 2017. CAS PubMed PubMed Central Google Scholar
 
 Filiano, A. J., Gadani, S. P. & Kipnis, J. How and why do T cells and their derived cytokines affect the injured and healthy brain? Nat. Rev. Neurosci. 18 , 375–384 2017.
-
-CAS PubMed PubMed Central Google Scholar
 
 - Rosenberg, M. D. Baby brains reflect maternal inflammation. Nat. Neurosci. 21 , 651–653 2018. CAS PubMed Google Scholar
 
 Rosenberg, M. D. Baby brains reflect maternal inflammation. Nat. Neurosci. 21 , 651–653 2018.
 
-CAS PubMed Google Scholar
-
 - Filiano, A. J. et al. Unexpected role of interferon-gamma in regulating neuronal connectivity and social behaviour. Nature 535 , 425–429 2016. CAS PubMed PubMed Central Google Scholar
 
 Filiano, A. J. et al. Unexpected role of interferon-gamma in regulating neuronal connectivity and social behaviour. Nature 535 , 425–429 2016.
-
-CAS PubMed PubMed Central Google Scholar
 
 - Kipnis, J., Gadani, S. & Derecki, N. C. Pro-cognitive properties of T cells. Nat. Rev. Immunol. 12 , 663–669 2012. CAS PubMed PubMed Central Google Scholar
 
 Kipnis, J., Gadani, S. & Derecki, N. C. Pro-cognitive properties of T cells. Nat. Rev. Immunol. 12 , 663–669 2012.
 
-CAS PubMed PubMed Central Google Scholar
-
 - Louveau, A. et al. Structural and functional features of central nervous system lymphatic vessels. Nature 523 , 337–341 2015. CAS PubMed PubMed Central Google Scholar
 
 Louveau, A. et al. Structural and functional features of central nervous system lymphatic vessels. Nature 523 , 337–341 2015.
-
-CAS PubMed PubMed Central Google Scholar
 
 - Kipnis, J. & Filiano, A. J. Neuroimmunology in 2017: the central nervous system: privileged by immune connections. Nat. Rev. Immunol. 18 , 83–84 2018. CAS PubMed Google Scholar
 
 Kipnis, J. & Filiano, A. J. Neuroimmunology in 2017: the central nervous system: privileged by immune connections. Nat. Rev. Immunol. 18 , 83–84 2018.
 
-CAS PubMed Google Scholar
-
 - Louveau, A., Harris, T. H. & Kipnis, J. Revisiting the mechanisms of CNS immune privilege. Trends Immunol. 36 , 569–577 2015. CAS PubMed PubMed Central Google Scholar
 
 Louveau, A., Harris, T. H. & Kipnis, J. Revisiting the mechanisms of CNS immune privilege. Trends Immunol. 36 , 569–577 2015.
-
-CAS PubMed PubMed Central Google Scholar
 
 - Elenkov, I. J., Wilder, R. L., Chrousos, G. P. & Vizi, E. S. The sympathetic nerve—an integrative interface between two supersystems: the brain and the immune system. Pharmacol. Rev. 52 , 595–638 2000. CAS PubMed Google Scholar
 
 Elenkov, I. J., Wilder, R. L., Chrousos, G. P. & Vizi, E. S. The sympathetic nerve—an integrative interface between two supersystems: the brain and the immune system. Pharmacol. Rev. 52 , 595–638 2000.
 
-CAS PubMed Google Scholar
-
 - Vasamsetti, S. B. et al. Sympathetic neuronal activation triggers myeloid progenitor proliferation and differentiation. Immunity 49 , 93–106.e107 2018. CAS PubMed PubMed Central Google Scholar
 
 Vasamsetti, S. B. et al. Sympathetic neuronal activation triggers myeloid progenitor proliferation and differentiation. Immunity 49 , 93–106.e107 2018.
-
-CAS PubMed PubMed Central Google Scholar
 
 - Kipnis, J. Immune system: the “seventh sense”. J. Exp. Med. 215 , 397–398 2018. CAS PubMed PubMed Central Google Scholar
 
 Kipnis, J. Immune system: the “seventh sense”. J. Exp. Med. 215 , 397–398 2018.
 
-CAS PubMed PubMed Central Google Scholar
-
 - Styer, K. L. et al. Innate immunity in Caenorhabditis elegans is regulated by neurons expressing NPR-1/GPCR. Science 322 , 460–464 2008. CAS PubMed PubMed Central Google Scholar
 
 Styer, K. L. et al. Innate immunity in Caenorhabditis elegans is regulated by neurons expressing NPR-1/GPCR. Science 322 , 460–464 2008.
-
-CAS PubMed PubMed Central Google Scholar
 
 - Ewbank, J. J. & Pujol, N. Local and long-range activation of innate immunity by infection and damage in C. elegans . Curr. Opin. Immunol. 38 , 1–7 2016. CAS PubMed Google Scholar
 
 Ewbank, J. J. & Pujol, N. Local and long-range activation of innate immunity by infection and damage in C. elegans . Curr. Opin. Immunol. 38 , 1–7 2016.
 
-CAS PubMed Google Scholar
-
 - Meisel, J. D., Panda, O., Mahanti, P., Schroeder, F. C. & Kim, D. H. Chemosensation of bacterial secondary metabolites modulates neuroendocrine signaling and behavior of C. elegans . Cell 159 , 267–280 2014. CAS PubMed PubMed Central Google Scholar
 
 Meisel, J. D., Panda, O., Mahanti, P., Schroeder, F. C. & Kim, D. H. Chemosensation of bacterial secondary metabolites modulates neuroendocrine signaling and behavior of C. elegans . Cell 159 , 267–280 2014.
-
-CAS PubMed PubMed Central Google Scholar
 
 - Gadani, S. P. & Kipnis, J. Brainless immunity no more. Nat. Immunol. 16 , 440–441 2015. CAS PubMed Google Scholar
 
 Gadani, S. P. & Kipnis, J. Brainless immunity no more. Nat. Immunol. 16 , 440–441 2015.
 
-CAS PubMed Google Scholar
-
 - Tandon, P., Conlon, F., Furlow, J. D. & Horb, M. E. Expanding the genetic toolkit in Xenopus: Approaches and opportunities for human disease modeling. Dev. Biol. 426 , 325–335 2017. CAS PubMed Google Scholar
 
 Tandon, P., Conlon, F., Furlow, J. D. & Horb, M. E. Expanding the genetic toolkit in Xenopus: Approaches and opportunities for human disease modeling. Dev. Biol. 426 , 325–335 2017.
-
-CAS PubMed Google Scholar
 
 - Maia, L. A., Velloso, I. & Abreu, J. G. Advances in the use of Xenopus for successful drug screening. Expert Opin. Drug Discov. 1–7. {{cite key="10.1080/17460441.2017.1367281" doi="10.1080/17460441.2017.1367281" text="10.1080/17460441.2017.1367281"}} 2017.
 
@@ -348,25 +297,17 @@ Article PubMed Google Scholar
 
 Dubey, A. & Saint-Jeannet, J. P. Modeling human craniofacial disorders in Xenopus. Curr. Pathobiol. Rep. 5 , 79–92 2017.
 
-PubMed PubMed Central Google Scholar
-
 - Banach, M. & Robert, J. Tumor immunology viewed from alternative animal models-the Xenopus story. Curr. Pathobiol. Rep. 5 , 49–56 2017. PubMed PubMed Central Google Scholar
 
 Banach, M. & Robert, J. Tumor immunology viewed from alternative animal models-the Xenopus story. Curr. Pathobiol. Rep. 5 , 49–56 2017.
-
-PubMed PubMed Central Google Scholar
 
 - Duncan, A. R. & Khokha, M. K. Xenopus as a model organism for birth defects-Congenital heart disease and heterotaxy. Semin Cell Dev. Biol. 51 , 73–79 2016. CAS PubMed PubMed Central Google Scholar
 
 Duncan, A. R. & Khokha, M. K. Xenopus as a model organism for birth defects-Congenital heart disease and heterotaxy. Semin Cell Dev. Biol. 51 , 73–79 2016.
 
-CAS PubMed PubMed Central Google Scholar
-
 - Hardwick, L. J. & Philpott, A. An oncologists friend: how Xenopus contributes to cancer research. Dev. Biol. 408 , 180–187 2015. CAS PubMed PubMed Central Google Scholar
 
 Hardwick, L. J. & Philpott, A. An oncologists friend: how Xenopus contributes to cancer research. Dev. Biol. 408 , 180–187 2015.
-
-CAS PubMed PubMed Central Google Scholar
 
 - Schmitt, S. M., Gull, M. & Brandli, A. W. Engineering Xenopus embryos for phenotypic drug discovery screening. Adv. Drug Deliv. Rev. 69 – 70 , 225–246 2014. PubMed Google Scholar
 
@@ -378,55 +319,37 @@ PubMed Google Scholar
 
 Herrera-Rincon, C. & Levin, M. Booting up the organism during development: Pre-behavioral functions of the vertebrate brain in guiding body morphogenesis. Commun. Integr. Biol. 11 , e1433440 2018.
 
-PubMed PubMed Central Google Scholar
-
 - Herrera-Rincon, C., Pai, V. P., Moran, K. M., Lemire, J. M. & Levin, M. The brain is required for normal muscle and nerve patterning during early Xenopus development. Nat. Commun. 8 , 587 2017. PubMed PubMed Central Google Scholar
 
 Herrera-Rincon, C., Pai, V. P., Moran, K. M., Lemire, J. M. & Levin, M. The brain is required for normal muscle and nerve patterning during early Xenopus development. Nat. Commun. 8 , 587 2017.
-
-PubMed PubMed Central Google Scholar
 
 - Huang, C. & Niethammer, P. Tissue damage signaling is a prerequisite for protective neutrophil recruitment to microbial infection in zebrafish. Immunity 48 , 1006–1013.e1006 2018. CAS PubMed PubMed Central Google Scholar
 
 Huang, C. & Niethammer, P. Tissue damage signaling is a prerequisite for protective neutrophil recruitment to microbial infection in zebrafish. Immunity 48 , 1006–1013.e1006 2018.
 
-CAS PubMed PubMed Central Google Scholar
-
 - Thompson, P. D., Clarkson, P. & Karas, R. H. Statin-associated myopathy. Jama 289 , 1681–1690 2003. CAS PubMed Google Scholar
 
 Thompson, P. D., Clarkson, P. & Karas, R. H. Statin-associated myopathy. Jama 289 , 1681–1690 2003.
-
-CAS PubMed Google Scholar
 
 - Campos, L. M. et al. Alterations in zebrafish development induced by simvastatin: comprehensive morphological and physiological study, focusing on muscle. Exp. Biol. Med. 241 , 1950–1960 2016. CAS Google Scholar
 
 Campos, L. M. et al. Alterations in zebrafish development induced by simvastatin: comprehensive morphological and physiological study, focusing on muscle. Exp. Biol. Med. 241 , 1950–1960 2016.
 
-CAS Google Scholar
-
 - Campos, L. M. et al. Structural analysis of alterations in zebrafish muscle differentiation induced by simvastatin and their recovery with cholesterol. J. Histochem. Cytochem. 63 , 427–437 2015. CAS PubMed PubMed Central Google Scholar
 
 Campos, L. M. et al. Structural analysis of alterations in zebrafish muscle differentiation induced by simvastatin and their recovery with cholesterol. J. Histochem. Cytochem. 63 , 427–437 2015.
-
-CAS PubMed PubMed Central Google Scholar
 
 - Ayres, J. S. & Schneider, D. S. Tolerance of infections. Annu. Rev. Immunol. 30 , 271–294 2012. CAS PubMed Google Scholar
 
 Ayres, J. S. & Schneider, D. S. Tolerance of infections. Annu. Rev. Immunol. 30 , 271–294 2012.
 
-CAS PubMed Google Scholar
-
 - Soares, M. P., Teixeira, L. & Moita, L. F. Disease tolerance and immunity in host protection against infection. Nat. Rev. Immunol. 17 , 83–96 2017. CAS PubMed Google Scholar
 
 Soares, M. P., Teixeira, L. & Moita, L. F. Disease tolerance and immunity in host protection against infection. Nat. Rev. Immunol. 17 , 83–96 2017.
 
-CAS PubMed Google Scholar
-
 - Tseng, A.-S., Adams, D. S., Qiu, D., Koustubhan, P. & Levin, M. Apoptosis is required during early stages of tail regeneration in Xenopus laevis. Developmental Biol. 301 , 62–69 2007. CAS Google Scholar
 
 Tseng, A.-S., Adams, D. S., Qiu, D., Koustubhan, P. & Levin, M. Apoptosis is required during early stages of tail regeneration in Xenopus laevis. Developmental Biol. 301 , 62–69 2007.
-
-CAS Google Scholar
 
 - Makino, S. et al. Heat-shock protein 60 is required for blastema formation and maintenance during regeneration. Proc. Natl. Acad. Sci. USA 102 , 14599–14604 2005.
 
@@ -440,43 +363,29 @@ Crowley, L. C. & Waterhouse, N. J. Detecting cleaved caspase-3 in apoptotic cell
 
 Lichanska, A. M. et al. Differentiation of the mononuclear phagocyte system during mouse embryogenesis: the role of transcription factor PU.1. Blood 94 , 127–138 1999.
 
-CAS PubMed Google Scholar
-
 - Su, G. H. et al. Defective B cell receptor-mediated responses in mice lacking the Ets protein, Spi-B. EMBO J. 16 , 7118–7129 1997. CAS PubMed PubMed Central Google Scholar
 
 Su, G. H. et al. Defective B cell receptor-mediated responses in mice lacking the Ets protein, Spi-B. EMBO J. 16 , 7118–7129 1997.
-
-CAS PubMed PubMed Central Google Scholar
 
 - Harrison, M. et al. Matrix metalloproteinase genes in Xenopus development. Dev. Dyn. 231 , 214–220 2004. CAS PubMed Google Scholar
 
 Harrison, M. et al. Matrix metalloproteinase genes in Xenopus development. Dev. Dyn. 231 , 214–220 2004.
 
-CAS PubMed Google Scholar
-
 - Grayfer, L. & Robert, J. Amphibian macrophage development and antiviral defenses. Developmental Comp. Immunol. 58 , 60–67 2016. CAS Google Scholar
 
 Grayfer, L. & Robert, J. Amphibian macrophage development and antiviral defenses. Developmental Comp. Immunol. 58 , 60–67 2016.
-
-CAS Google Scholar
 
 - Hansen, J. D. & Zapata, A. G. Lymphocyte development in fish and amphibians. Immunological Rev. 166 , 199–220 1998. CAS Google Scholar
 
 Hansen, J. D. & Zapata, A. G. Lymphocyte development in fish and amphibians. Immunological Rev. 166 , 199–220 1998.
 
-CAS Google Scholar
-
 - Imai, Y. et al. Multiple origins of embryonic and tadpole myeloid cells in Xenopus laevis. Cell Tissue Res. 369 , 341–352 2017. CAS PubMed Google Scholar
 
 Imai, Y. et al. Multiple origins of embryonic and tadpole myeloid cells in Xenopus laevis. Cell Tissue Res. 369 , 341–352 2017.
 
-CAS PubMed Google Scholar
-
 - Smith, S. J., Kotecha, S., Towers, N., Latinkic, B. V. & Mohun, T. J. XPOX2-peroxidase expression and the XLURP-1 promoter reveal the site of embryonic myeloid cell development in Xenopus. Mechanisms Dev. 117 , 173–186 2002. CAS PubMed Google Scholar
 
 Smith, S. J., Kotecha, S., Towers, N., Latinkic, B. V. & Mohun, T. J. XPOX2-peroxidase expression and the XLURP-1 promoter reveal the site of embryonic myeloid cell development in Xenopus. Mechanisms Dev. 117 , 173–186 2002.
-
-CAS PubMed Google Scholar
 
 - Chang, J., Baker, J. & Wills, A. Transcriptional dynamics of tail regeneration in Xenopus tropicalis. Genesis 55 . {{cite key="10.1002/dvg.23015" doi="10.1002/dvg.23015" text="10.1002/dvg.23015"}} 2017.
 
@@ -486,37 +395,25 @@ Chang, J., Baker, J. & Wills, A. Transcriptional dynamics of tail regeneration i
 
 Hutchins, E. D. et al. Transcriptomic analysis of tail regeneration in the lizard Anolis carolinensis reveals activation of conserved vertebrate developmental and repair mechanisms. PLoS ONE 9 , e105004 2014.
 
-PubMed PubMed Central Google Scholar
-
 - McLaughlin, K. A. & Levin, M. Bioelectric signaling in regeneration: Mechanisms of ionic controls of growth and form. Dev. Biol. 433 , 177–189 2018. CAS PubMed Google Scholar
 
 McLaughlin, K. A. & Levin, M. Bioelectric signaling in regeneration: Mechanisms of ionic controls of growth and form. Dev. Biol. 433 , 177–189 2018.
-
-CAS PubMed Google Scholar
 
 - Mathews, J. & Levin, M. The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering. Curr. Opin. Biotechnol. 52 , 134–144 2018. CAS PubMed Google Scholar
 
 Mathews, J. & Levin, M. The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering. Curr. Opin. Biotechnol. 52 , 134–144 2018.
 
-CAS PubMed Google Scholar
-
 - Kipnis, J. et al. Dopamine, through the extracellular signal-regulated kinase pathway, downregulates CD4+CD25+ regulatory T-cell activity: implications for neurodegeneration. J. Neurosci. 24 , 6133–6143 2004. CAS PubMed PubMed Central Google Scholar
 
 Kipnis, J. et al. Dopamine, through the extracellular signal-regulated kinase pathway, downregulates CD4+CD25+ regulatory T-cell activity: implications for neurodegeneration. J. Neurosci. 24 , 6133–6143 2004.
-
-CAS PubMed PubMed Central Google Scholar
 
 - Levite, M. Dopamine and T cells: dopamine receptors and potent effects on T cells, dopamine production in T cells, and abnormalities in the dopaminergic system in T cells in autoimmune, neurological and psychiatric diseases. Acta Physiologica 216 , 42–89 2016. CAS PubMed Google Scholar
 
 Levite, M. Dopamine and T cells: dopamine receptors and potent effects on T cells, dopamine production in T cells, and abnormalities in the dopaminergic system in T cells in autoimmune, neurological and psychiatric diseases. Acta Physiologica 216 , 42–89 2016.
 
-CAS PubMed Google Scholar
-
 - Jia, J.-M., Zhao, J., Hu, Z., Lindberg, D. & Li, Z. Age-dependent regulation of synaptic connections by dopamine D2 receptors. Nat. Neurosci. 16 , 1627 2013. CAS PubMed PubMed Central Google Scholar
 
 Jia, J.-M., Zhao, J., Hu, Z., Lindberg, D. & Li, Z. Age-dependent regulation of synaptic connections by dopamine D2 receptors. Nat. Neurosci. 16 , 1627 2013.
-
-CAS PubMed PubMed Central Google Scholar
 
 - Prado, C. et al. Stimulation of dopamine receptor D5 expressed on dendritic cells potentiates Th17-mediated immunity. J. Immunol . 188 , 3062–3070 2012.
 
@@ -526,31 +423,21 @@ Prado, C. et al. Stimulation of dopamine receptor D5 expressed on dendritic cell
 
 Mori, T. et al. D1-like dopamine receptors antagonist inhibits cutaneous immune reactions mediated by Th2 and mast cells. J. Dermatological Sci. 71 , 37–44 2013.
 
-CAS Google Scholar
-
 - Picton, L. D. & Sillar, K. T. Mechanisms underlying the endogenous dopaminergic inhibition of spinal locomotor circuit function in Xenopus tadpoles. Sci. Rep. 6 , 35749 2016. CAS PubMed PubMed Central Google Scholar
 
 Picton, L. D. & Sillar, K. T. Mechanisms underlying the endogenous dopaminergic inhibition of spinal locomotor circuit function in Xenopus tadpoles. Sci. Rep. 6 , 35749 2016.
-
-CAS PubMed PubMed Central Google Scholar
 
 - Pavlov, V. A., Chavan, S. S. & Tracey, K. J. Molecular and functional neuroscience in immunity. Annu. Rev. Immunol. 36 , 783–812 2018. CAS PubMed PubMed Central Google Scholar
 
 Pavlov, V. A., Chavan, S. S. & Tracey, K. J. Molecular and functional neuroscience in immunity. Annu. Rev. Immunol. 36 , 783–812 2018.
 
-CAS PubMed PubMed Central Google Scholar
-
 - Kipnis, J. Multifaceted interactions between adaptive immunity and the central nervous system. Science 353 , 766–771 2016. CAS PubMed PubMed Central Google Scholar
 
 Kipnis, J. Multifaceted interactions between adaptive immunity and the central nervous system. Science 353 , 766–771 2016.
 
-CAS PubMed PubMed Central Google Scholar
-
 - Fukazawa, T., Naora, Y., Kunieda, T. & Kubo, T. Suppression of the immune response potentiates tadpole tail regeneration during the refractory period. Development 136 , 2323–2327 2009. CAS PubMed Google Scholar
 
 Fukazawa, T., Naora, Y., Kunieda, T. & Kubo, T. Suppression of the immune response potentiates tadpole tail regeneration during the refractory period. Development 136 , 2323–2327 2009.
-
-CAS PubMed Google Scholar
 
 - Smith, S. N., Hagan, E. C., Lane, M. C. & Mobley, H. L. T. Dissemination and systemic colonization of uropathogenic Escherichia coli in a murine model of bacteremia. MBio 1 , e00262-10 2010.
 
@@ -560,43 +447,29 @@ Smith, S. N., Hagan, E. C., Lane, M. C. & Mobley, H. L. T. Dissemination and sys
 
 Wang, M.-l et al. A rabbit model of right-sided Staphylococcus aureus endocarditis created with echocardiographic guidance. Cardiovasc. Ultrasound 11 , 3–3 2013.
 
-PubMed PubMed Central Google Scholar
-
 - Cantral, D. E. et al. Quantitative culture of bronchoalveolar lavage fluid for the diagnosis of bacterial pneumonia. Am. J. Med. 95 , 601–607 1993. CAS PubMed Google Scholar
 
 Cantral, D. E. et al. Quantitative culture of bronchoalveolar lavage fluid for the diagnosis of bacterial pneumonia. Am. J. Med. 95 , 601–607 1993.
-
-CAS PubMed Google Scholar
 
 - Bradley, J. M. & Little, P. J. Quantitative urine cultures. Br. Med. J. 2 , 361–363 1963. CAS PubMed PubMed Central Google Scholar
 
 Bradley, J. M. & Little, P. J. Quantitative urine cultures. Br. Med. J. 2 , 361–363 1963.
 
-CAS PubMed PubMed Central Google Scholar
-
 - Yaparla, A., Wendel, E. S. & Grayfer, L. The unique myelopoiesis strategy of the amphibian Xenopus laevis. Developmental Comp. Immunol. 63 , 136–143 2016. CAS Google Scholar
 
 Yaparla, A., Wendel, E. S. & Grayfer, L. The unique myelopoiesis strategy of the amphibian Xenopus laevis. Developmental Comp. Immunol. 63 , 136–143 2016.
-
-CAS Google Scholar
 
 - Micheau, O. & Tschopp, J. Induction of TNF receptor I-mediated apoptosis via two sequential signaling complexes. Cell 114 , 181–190 2003. CAS PubMed Google Scholar
 
 Micheau, O. & Tschopp, J. Induction of TNF receptor I-mediated apoptosis via two sequential signaling complexes. Cell 114 , 181–190 2003.
 
-CAS PubMed Google Scholar
-
 - Nish, S. & Medzhitov, R. Host defense pathways: role of redundancy and compensation in infectious disease phenotypes. Immunity 34 , 629–636 2011. CAS PubMed PubMed Central Google Scholar
 
 Nish, S. & Medzhitov, R. Host defense pathways: role of redundancy and compensation in infectious disease phenotypes. Immunity 34 , 629–636 2011.
 
-CAS PubMed PubMed Central Google Scholar
-
 - Zhang, X., Liu, Q., Liao, Q. & Zhao, Y. Potential roles of peripheral dopamine in tumor immunity. J. Cancer 8 , 2966–2973 2017. CAS PubMed PubMed Central Google Scholar
 
 Zhang, X., Liu, Q., Liao, Q. & Zhao, Y. Potential roles of peripheral dopamine in tumor immunity. J. Cancer 8 , 2966–2973 2017.
-
-CAS PubMed PubMed Central Google Scholar
 
 - Talhada, D., Rabenstein, M. & Ruscher, K. The role of dopaminergic immune cell signalling in poststroke inflammation. Ther. Adv. Neurol. Diso. 11 , 1756286418774225 2018.
 
@@ -606,8 +479,6 @@ Talhada, D., Rabenstein, M. & Ruscher, K. The role of dopaminergic immune cell s
 
 Jiang, Y., Woronicz, J. D., Liu, W. & Goeddel, D. V. Prevention of constitutive TNF receptor 1 signaling by silencer of death domains. Science 283 , 543–546 1999.
 
-CAS PubMed Google Scholar
-
 - Sive, H. L., Grainger, R. M. & Harland, R. M. Early Development of Xenopus Laevis: A Laboratory Manual Cold Spring Harbor Laboratory {{cite key="Press_2000" text="Press, 2000"}}.
 
 Sive, H. L., Grainger, R. M. & Harland, R. M. Early Development of Xenopus Laevis: A Laboratory Manual Cold Spring Harbor Laboratory {{cite key="Press_2000" text="Press, 2000"}}.
@@ -615,8 +486,6 @@ Sive, H. L., Grainger, R. M. & Harland, R. M. Early Development of Xenopus Laevi
 - Pearl, E. J., Grainger, R. M., Guille, M. & Horb, M. E. Development of Xenopus resource centers: the National Xenopus Resource and the European Xenopus Resource Center. Genesis 50 , 155–163 2012. CAS PubMed PubMed Central Google Scholar
 
 Pearl, E. J., Grainger, R. M., Guille, M. & Horb, M. E. Development of Xenopus resource centers: the National Xenopus Resource and the European Xenopus Resource Center. Genesis 50 , 155–163 2012.
-
-CAS PubMed PubMed Central Google Scholar
 
 - Nieuwkoop, P. D. & Faber, J. Normal Table of Xenopus Laevis (Daudin): A Systematical and Chronological Survey of the Development from the Fertilized Egg Till the End of Metamorphosis . Garland Pub., 1994.
 
@@ -626,67 +495,45 @@ Nieuwkoop, P. D. & Faber, J. Normal Table of Xenopus Laevis (Daudin): A Systemat
 
 Wiles, T. J., Bower, J. M., Redd, M. J. & Mulvey, M. A. Use of zebrafish to probe the divergent virulence potentials and toxin requirements of extraintestinal pathogenic Escherichia coli . PLoS Pathog. 5 , e1000697 2009.
 
-PubMed PubMed Central Google Scholar
-
 - Lee, Y. H. & Saint-Jeannet, J. P. Cardiac neural crest is dispensable for outflow tract septation in Xenopus. Development 138 , 2025–2034 2011. CAS PubMed PubMed Central Google Scholar
 
 Lee, Y. H. & Saint-Jeannet, J. P. Cardiac neural crest is dispensable for outflow tract septation in Xenopus. Development 138 , 2025–2034 2011.
-
-CAS PubMed PubMed Central Google Scholar
 
 - Dontje, W. et al. Delta-like1-induced Notch1 signaling regulates the human plasmacytoid dendritic cell versus T-cell lineage decision through control of GATA-3 and Spi-B. Blood 107 , 2446–2452 2006. CAS PubMed Google Scholar
 
 Dontje, W. et al. Delta-like1-induced Notch1 signaling regulates the human plasmacytoid dendritic cell versus T-cell lineage decision through control of GATA-3 and Spi-B. Blood 107 , 2446–2452 2006.
 
-CAS PubMed Google Scholar
-
 - Li, Q., Park, P. W., Wilson, C. L. & Parks, W. C. Matrilysin shedding of syndecan-1 regulates chemokine mobilization and transepithelial efflux of neutrophils in acute lung injury. Cell 111 , 635–646 2002. CAS PubMed Google Scholar
 
 Li, Q., Park, P. W., Wilson, C. L. & Parks, W. C. Matrilysin shedding of syndecan-1 regulates chemokine mobilization and transepithelial efflux of neutrophils in acute lung injury. Cell 111 , 635–646 2002.
-
-CAS PubMed Google Scholar
 
 - Chernet, B. T. & Levin, M. Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model. Dis. Model Mech. 6 , 595–607 2013. CAS PubMed PubMed Central Google Scholar
 
 Chernet, B. T. & Levin, M. Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model. Dis. Model Mech. 6 , 595–607 2013.
 
-CAS PubMed PubMed Central Google Scholar
-
 - Chu, D. T. & Klymkowsky, M. W. The appearance of acetylated alpha-tubulin during early development and cellular differentiation in Xenopus. Dev. Biol. 136 , 104–117 1989. CAS PubMed Google Scholar
 
 Chu, D. T. & Klymkowsky, M. W. The appearance of acetylated alpha-tubulin during early development and cellular differentiation in Xenopus. Dev. Biol. 136 , 104–117 1989.
-
-CAS PubMed Google Scholar
 
 - Slaughter, T., Wang, J. & Black, M. M. Microtubule transport from the cell body into the axons of growing neurons. J. Neurosci. 17 , 5807–5819 1997. CAS PubMed PubMed Central Google Scholar
 
 Slaughter, T., Wang, J. & Black, M. M. Microtubule transport from the cell body into the axons of growing neurons. J. Neurosci. 17 , 5807–5819 1997.
 
-CAS PubMed PubMed Central Google Scholar
-
 - Seyed Jafari, S. M. & Hunger, R. E. IHC optical density score: a new practical method for quantitative immunohistochemistry image analysis. Appl. Immunohisto. Mol. Morphol. 25 , e12–e13 2017. Google Scholar
 
 Seyed Jafari, S. M. & Hunger, R. E. IHC optical density score: a new practical method for quantitative immunohistochemistry image analysis. Appl. Immunohisto. Mol. Morphol. 25 , e12–e13 2017.
-
-Google Scholar
 
 - Seyed Jafari, S. M. et al. Correlation of Vascular Endothelial Growth Factor subtypes and their receptors with melanoma progression: a next-generation Tissue Microarray (ngTMA) automated analysis. PLoS ONE 13 , e0207019 2018. PubMed PubMed Central Google Scholar
 
 Seyed Jafari, S. M. et al. Correlation of Vascular Endothelial Growth Factor subtypes and their receptors with melanoma progression: a next-generation Tissue Microarray (ngTMA) automated analysis. PLoS ONE 13 , e0207019 2018.
 
-PubMed PubMed Central Google Scholar
-
 - Rizzardi, A. E. et al. Quantitative comparison of immunohistochemical staining measured by digital image analysis versus pathologist visual scoring. Diagnostic Pathol. 7 , 42 2012. Google Scholar
 
 Rizzardi, A. E. et al. Quantitative comparison of immunohistochemical staining measured by digital image analysis versus pathologist visual scoring. Diagnostic Pathol. 7 , 42 2012.
 
-Google Scholar
-
 - Sir, J. et al. Indexing graphs for path queries with applications in genome research. IEEE/ACM Trans. Comput. Biol. Bioinforma. 11 , 375–388 2014. Google Scholar
 
 Sir, J. et al. Indexing graphs for path queries with applications in genome research. IEEE/ACM Trans. Comput. Biol. Bioinforma. 11 , 375–388 2014.
-
-Google Scholar
 
 Download references
 
@@ -716,43 +563,23 @@ Alexandre Dinis, Vishal Keshari, Richard Novak & Michael Levin
 
 - Celia Herrera-Rincon View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Jean-Francois Paré View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 - Christopher J. Martyniuk View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Sophia K. Jannetty View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 - Christina Harrison View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Alina Fischer View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 - Alexandre Dinis View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Vishal Keshari View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 - Richard Novak View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Michael Levin View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 C.H.-R. and J.-F.P. performed experiments. C.J.M. analyzed RNA-seq data and prepared several figures and tables. M.L., C.H.-R. and J.-F.P. designed the experiments and interpreted data. S.K.J., C.H., and A.F. assisted with the immunofluorescence experiments and cell counting. V.K. and A.D. performed bacterial injection and analysis. C.H.-R., C.-J.M., J.-F.P. and M.L. wrote the paper together.
 
@@ -807,3 +634,12 @@ Anyone you share the following link with will be able to read this content:
 Sorry, a shareable link is not currently available for this article.
 
 Provided by the Springer Nature SharedIt content-sharing initiative
+
+## Bibliography
+
+- {{cite key="10.1080/17460441.2017.1367281" doi="10.1080/17460441.2017.1367281" text="10.1080/17460441.2017.1367281"}}
+- {{cite key="10.1007/s00441-017-2611-2" doi="10.1007/s00441-017-2611-2" text="10.1007/s00441-017-2611-2"}}
+- {{cite key="10.1101/pdb.prot087312" doi="10.1101/pdb.prot087312" text="10.1101/pdb.prot087312"}}
+- {{cite key="10.1002/dvg.23015" doi="10.1002/dvg.23015" text="10.1002/dvg.23015"}}
+- {{cite key="Press_2000" text="Press, 2000"}}
+- {{cite key="10.1038/s41536-020-0087-2" doi="10.1038/s41536-020-0087-2" text="10.1038/s41536-020-0087-2"}}

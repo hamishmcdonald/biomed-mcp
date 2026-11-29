@@ -166,7 +166,7 @@ Competing interests statement
 
 The authors declare no competing financial interests.
 
-## Supplementary Material
+Supplementary material
 
 Supplementary material available online at http://dev.biologists.org/lookup/suppl/doi:10.1242/dev.086900/-/DC1
 
@@ -279,57 +279,3 @@ Supplementary material available online at http://dev.biologists.org/lookup/supp
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 Articles from Development (Cambridge, England) are provided here courtesy of Company of Biologists
-
-## Bibliography
-
-- {{cite key="Nowotschin_and_Hadjantonakis_2010" text="Nowotschin and Hadjantonakis, 2010"}}
-- {{cite key="Pastor_Pareja_et_al__2004" text="Pastor-Pareja et al., 2004"}}
-- {{cite key="Egeblad_et_al__2010" text="Egeblad et al., 2010"}}
-- {{cite key="Huang_et_al__2008" text="Huang et al., 2008"}}
-- {{cite key="Rydell_Tormanen_et_al__2012" text="Rydell-Tormanen et al., 2012"}}
-- {{cite key="Gosman_et_al__2011" text="Gosman et al., 2011"}}
-- {{cite key="Newmark_and_Alvarado_2001" text="Newmark and Alvarado, 2001"}}
-- {{cite key="Wagner_et_al__2011" text="Wagner et al., 2011"}}
-- {{cite key="Wagner_et_al__2012" text="Wagner et al., 2012"}}
-- {{cite key="Petersen_and_Reddien_2009" text="Petersen and Reddien, 2009"}}
-- {{cite key="Wenemoser_et_al__2012" text="Wenemoser et al., 2012"}}
-- {{cite key="Wenemoser_and_Reddien_2010" text="Wenemoser and Reddien, 2010"}}
-- {{cite key="Reddien_2011" text="Reddien, 2011"}}
-- {{cite key="Eisenhoffer_et_al__2008" text="Eisenhoffer et al., 2008"}}
-- {{cite key="Oviedo_et_al__2003" text="Oviedo et al., 2003"}}
-- {{cite key="Morgan_1901" text="Morgan, 1901"}}
-- {{cite key="Fuchs_and_Steller_2011" text="Fuchs and Steller, 2011"}}
-- {{cite key="Tseng_et_al__2007" text="Tseng et al., 2007"}}
-- {{cite key="Chera_et_al__2009" text="Chera et al., 2009"}}
-- {{cite key="Beane_et_al__2011" text="Beane et al., 2011"}}
-- {{cite key="Robb_et_al__2008" text="Robb et al., 2008"}}
-- {{cite key="Corpet_1988" text="Corpet, 1988"}}
-- {{cite key="Cebria_and_Newmark_2005" text="Cebria and Newmark, 2005"}}
-- {{cite key="Oviedo_et_al__2008" text="Oviedo et al., 2008"}}
-- {{cite key="Pearson_et_al__2009" text="Pearson et al., 2009"}}
-- {{cite key="Oviedo_and_Levin_2007" text="Oviedo and Levin, 2007"}}
-- {{cite key="Petersen_and_Reddien_2008" text="Petersen and Reddien, 2008"}}
-- {{cite key="Beane_et_al__2012" text="Beane et al., 2012"}}
-- {{cite key="Stevenson_and_Beane_2010" text="Stevenson and Beane, 2010"}}
-- {{cite key="Hicks_et_al__2006" text="Hicks et al., 2006"}}
-- {{cite key="Blackiston_et_al__2010" text="Blackiston et al., 2010"}}
-- {{cite key="Forsthoefel_et_al__2011" text="Forsthoefel et al., 2011"}}
-- {{cite key="Gonzalez_Estevez_et_al__2007" text="Gonzalez-Estevez et al., 2007"}}
-- {{cite key="Nishimura_et_al__2007" text="Nishimura et al., 2007"}}
-- {{cite key="Lapan_and_Reddien_2011" text="Lapan and Reddien, 2011"}}
-- {{cite key="Alvarado_2008" text="Alvarado, 2008"}}
-- {{cite key="Aboobaker_2011" text="Aboobaker, 2011"}}
-- {{cite key="Alvarado_2007" text="Alvarado, 2007"}}
-- {{cite key="Gonzalez_Estevez_and_Salo_2010" text="Gonzalez-Estevez and Salo, 2010"}}
-- {{cite key="Pellettieri_et_al__2010" text="Pellettieri et al., 2010"}}
-- {{cite key="Bender_et_al__2012" text="Bender et al., 2012"}}
-- {{cite key="Hwang_et_al__2004" text="Hwang et al., 2004"}}
-- {{cite key="Tsuda_et_al__2001" text="Tsuda et al., 2001"}}
-- {{cite key="Agata_et_al__2007" text="Agata et al., 2007"}}
-- {{cite key="Guedelhoefer_and_Alvarado_2012" text="Guedelhoefer and Alvarado, 2012"}}
-- {{cite key="Snigdha_et_al__2012" text="Snigdha et al., 2012"}}
-- {{cite key="Levin_2012" text="Levin, 2012"}}
-- {{cite key="Moment_1949" text="Moment, 1949"}}
-- {{cite key="Shi_and_Borgens_1995" text="Shi and Borgens, 1995"}}
-- {{cite key="Burr_and_Northrop_1935" text="Burr and Northrop, 1935"}}
-- {{cite key="Vandenberg_et_al__2011" text="Vandenberg et al., 2011"}}

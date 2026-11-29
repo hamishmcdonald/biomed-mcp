@@ -358,284 +358,284 @@ M.L. gratefully acknowledges support via grant 62212 from the John Templeton Fou
 
 ## References
 
-- 1. Baluška F, Levin M. 2016.
+- 1. Baluška F, Levin M. 2016. 
 On having no head: cognition throughout biological systems. Front. Psychol.
 7, 902. 10.3389/fpsyg.2016.00902 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 2. Lyon P. 2006.
+- 2. Lyon P. 2006. 
 The biogenic approach to cognition. Cogn. Process.
 7, 11–29. ( 10.1007/s10339-005-0016-8) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 3. Lyon P. 2015.
+- 3. Lyon P. 2015. 
 The cognitive cell: bacterial behavior reconsidered. Front. Microbiol.
 6, 264. 10.3389/fmicb.2015.00264 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 4. Jennings HS. 1931.
+- 4. Jennings HS. 1931. 
 Behavior of the lower organisms. New York, NY: Columbia University Press. [ Google Scholar ]
 
-- 5. Losick RM. 2020.
+- 5. Losick RM. 2020. 
 Bacillus subtilis: a bacterium for all seasons. Curr. Biol.
 30, R1146–R1150. 10.1016/j.cub.2020.06.083 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 6. Thiery S, Kaimer C. 2020.
+- 6. Thiery S, Kaimer C. 2020. 
 The predation strategy of Myxococcus xanthus. Front. Microbiol.
 11, 2. 10.3389/fmicb.2020.00002 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 7. Wolf DM, Fontaine-Bodin L, Bischofs I, Price G, Keasling J, Arkin AP. 2008.
+- 7. Wolf DM, Fontaine-Bodin L, Bischofs I, Price G, Keasling J, Arkin AP. 2008. 
 Memory in microbes: quantifying history-dependent behavior in a bacterium. PLoS One
 3, e1700. ( 10.1371/journal.pone.0001700) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 8. Tagkopoulos I, Liu YC, Tavazoie S. 2008.
+- 8. Tagkopoulos I, Liu YC, Tavazoie S. 2008. 
 Predictive behavior within microbial genetic networks. Science
 320, 1313–1317. ( 10.1126/science.1154456) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 9. Murugan NJ, et al. 2021.
+- 9. Murugan NJ, et al. 2021. 
 Mechanosensation mediates long-range spatial decision-making in an aneural organism. Adv. Mater. Weinheim
 33, e2008161. 10.1002/adma.202008161 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 10. Shirakawa T, Gunji YP, Miyake Y. 2011.
+- 10. Shirakawa T, Gunji YP, Miyake Y. 2011. 
 An associative learning experiment using the plasmodium of Physarum polycephalum. Nano Commun. Netw.
 2, 99–105. 10.1016/j.nancom.2011.05.002 [ DOI ] [ Google Scholar ]
 
-- 11. Allan C, Morris RJ, Meisrimler CN. 2022.
+- 11. Allan C, Morris RJ, Meisrimler CN. 2022. 
 Encoding, transmission, decoding, and specificity of calcium signals in plants. J. Exp. Bot.
 73, 3372–3385. ( 10.1093/jxb/erac105) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 12. Baluška F, Mancuso S. 2021.
+- 12. Baluška F, Mancuso S. 2021. 
 Individuality, self and sociality of vascular plants. Phil. Trans. R. Soc. B
 376, 20190760. 10.1098/rstb.2019.0760 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 13. Beilby MJ. 2007.
+- 13. Beilby MJ. 2007. 
 Action potential in charophytes. Int. Rev. Cytol.
 257, 43–82. ( 10.1016/S0074-7696(07)57002-6) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 14. Appel HM, Cocroft RB. 2014.
+- 14. Appel HM, Cocroft RB. 2014. 
 Plants respond to leaf vibrations caused by insect herbivore chewing. Oecologia
 175, 1257–1266. ( 10.1007/s00442-014-2995-6) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 15. Wang H, Tao Y, Li Y, Wu S, Li D, Liu X, Han Y, Manickam S, Show PL. 2021.
+- 15. Wang H, Tao Y, Li Y, Wu S, Li D, Liu X, Han Y, Manickam S, Show PL. 2021. 
 Application of ultrasonication at different microbial growth stages during apple juice fermentation by Lactobacillus plantarum: investigation on the metabolic response. Ultrason. Sonochemistry
 73, 105486. 10.1016/j.ultsonch.2021.105486 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 16. Godfrey-Smith P. 2020.
+- 16. Godfrey-Smith P. 2020. 
 Metazoa: animal life and the birth of the mind. New York, NY: Farrar, Straus and Giroux. [ Google Scholar ]
 
-- 17. Deacon TW. 2011.
+- 17. Deacon TW. 2011. 
 Incomplete nature: how mind emerged from matter. New York, NY: WW Norton & Company. [ Google Scholar ]
 
-- 18. Drescher K, Goldstein RE, Tuval I. 2010.
+- 18. Drescher K, Goldstein RE, Tuval I. 2010. 
 Fidelity of adaptive phototaxis. Proc. Natl Acad. Sci. USA
 107, 11171–11176. ( 10.1073/pnas.1000901107) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 19. Mitchell A, Wei P, Lim WA. 2015.
+- 19. Mitchell A, Wei P, Lim WA. 2015. 
 Oscillatory stress stimulation uncovers an Achilles’ heel of the yeast MAPK signaling network. Science
 350, 1379–1383. ( 10.1126/science.aab0892) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 20. Bugaj LJ, O’Donoghue GP, Lim WA. 2017.
+- 20. Bugaj LJ, O’Donoghue GP, Lim WA. 2017. 
 Interrogating cellular perception and decision making with optogenetic tools. J. Cell Biol.
 216, 25–28. 10.1083/jcb.201612094 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 21. Toettcher JE, Weiner OD, Lim WA. 2013.
+- 21. Toettcher JE, Weiner OD, Lim WA. 2013. 
 Using optogenetics to interrogate the dynamic control of signal transmission by the Ras/Erk module. Cell
 155, 1422–1434. 10.1016/j.cell.2013.11.004 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 22. Wilson MZ, Ravindran PT, Lim WA, Toettcher JE. 2017.
+- 22. Wilson MZ, Ravindran PT, Lim WA, Toettcher JE. 2017. 
 Tracing information flow from Erk to target gene induction reveals mechanisms of dynamic and combinatorial control. Mol. Cell
 67, 757–769. 10.1016/j.molcel.2017.07.016 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 23. Kuchling F, Friston K, Georgiev G, Levin M. 2019.
+- 23. Kuchling F, Friston K, Georgiev G, Levin M. 2019. 
 Morphogenesis as Bayesian inference: a variational approach to pattern formation and control in complex biological systems. Phys. Life Rev.
 33, 88–108. 10.1016/j.plrev.2019.06.001 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 24. Pezzulo G, Cartoni E, Rigoli F, Pio-Lopez L, Friston K. 2016.
+- 24. Pezzulo G, Cartoni E, Rigoli F, Pio-Lopez L, Friston K. 2016. 
 Active Inference, epistemic value, and vicarious trial and error. Learn. Mem.
 23, 322–338. ( 10.1101/lm.041780.116) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 25. Friston K. 2013.
+- 25. Friston K. 2013. 
 Life as we know it. J. R. Soc. Interface
 10, 20130475. 10.1098/rsif.2013.0475 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 26. Pezzulo G, Parr T, Friston K. 2022.
+- 26. Pezzulo G, Parr T, Friston K. 2022. 
 The evolution of brain architectures for predictive coding and active inference. Phil. Trans. R. Soc. B
 377, 20200531. 10.1098/rstb.2020.0531 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 27. Friston K, Levin M, Sengupta B, Pezzulo G. 2015.
+- 27. Friston K, Levin M, Sengupta B, Pezzulo G. 2015. 
 Knowing one’s place: a free-energy approach to pattern regulation. J. R. Soc. Interface
 12, 20141383. 10.1098/rsif.2014.1383 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 28. Chater N, Oaksford M, Hahn U, Heit E. 2010.
+- 28. Chater N, Oaksford M, Hahn U, Heit E. 2010. 
 Bayesian models of cognition. WIRES Cognitive Science
 1, 811–823. ( 10.1002/wcs.79) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 29. Colas F, Diard J, Bessière P. 2010.
+- 29. Colas F, Diard J, Bessière P. 2010. 
 Common Bayesian models for common cognitive issues. Acta Biotheor.
 58, 191–216. ( 10.1007/s10441-010-9101-1) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 30. Kuchling F, Fields C, Levin M. 2022.
+- 30. Kuchling F, Fields C, Levin M. 2022. 
 Metacognition as a consequence of competing evolutionary time scales. Entropy (Basel)
 24, 601. ( 10.3390/e24050601) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 31. Lyon P, Kuchling F. 2021.
+- 31. Lyon P, Kuchling F. 2021. 
 Valuing what happens: a biogenic approach to valence and (potentially) affect. Phil. Trans. R. Soc. B
 376, 20190752. 10.1098/rstb.2019.0752 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 32. Karl F. 2012.
+- 32. Karl F. 2012. 
 A free energy principle for biological systems. Entropy (Basel)
 14, 2100–2121. ( 10.3390/e14112100) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 33. Kirchhoff M, Parr T, Palacios E, Friston K, Kiverstein J. 2018.
+- 33. Kirchhoff M, Parr T, Palacios E, Friston K, Kiverstein J. 2018. 
 The Markov blankets of life: autonomy, active inference and the free energy principle. J. R. Soc. Interface
 15, 20170792. 10.1098/rsif.2017.0792 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 34. Campbell JO. 2016.
+- 34. Campbell JO. 2016. 
 Universal Darwinism as a process of Bayesian inference. Front. Syst. Neurosci.
 10, 49. 10.3389/fnsys.2016.00049 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 35. Keijzer F, van Duijn M, Lyon P. 2013.
+- 35. Keijzer F, van Duijn M, Lyon P. 2013. 
 What nervous systems do: early evolution, input–output, and the skin brain thesis. Adapt. Behav.
 21, 67–85. ( 10.1177/1059712312465330) [ DOI ] [ Google Scholar ]
 
-- 36. Fields C, Bischof J, Levin M. 2020.
+- 36. Fields C, Bischof J, Levin M. 2020. 
 Morphological coordination: a common ancestral function unifying neural and non-neural signaling. Physiology
 35, 16–30. 10.1152/physiol.00027.2019 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 37. Jiménez-Marín B, Rakijas JB, Tyagi A, Pandey A, Hanschen ER, Anderson J, Heffel MG, Platt TG, Olson BJSC. 2023.
+- 37. Jiménez-Marín B, Rakijas JB, Tyagi A, Pandey A, Hanschen ER, Anderson J, Heffel MG, Platt TG, Olson BJSC. 2023. 
 Gene loss during a transition to multicellularity. Sci. Rep.
 13. ( 10.1038/s41598-023-29742-2) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 38. Frank TD. 2012.
+- 38. Frank TD. 2012. 
 Multistable pattern formation systems: candidates for physical intelligence?
 Ecol. Psychol.
 24, 220–240. 10.1080/10407413.2012.702626 [ DOI ] [ Google Scholar ]
 
-- 39. Stasenko S, Telnykh A, Shemagina O, Nuidel I, Kovalchuk A, Yakhno V. 2022.
+- 39. Stasenko S, Telnykh A, Shemagina O, Nuidel I, Kovalchuk A, Yakhno V. 2022. 
 Biomorphic artificial intelligence system for pattern recognition problems with adaptive error correction. In 2022 4th Int. Conf. Neurotechnologies and Neurointerfaces (CNN), Kaliningrad, Russian Federation, pp. 185–189. IEEE. 10.1109/CNN56452.2022.9912537 [ DOI ] [ Google Scholar ]
 
-- 40. Herron MD. 2016.
+- 40. Herron MD. 2016. 
 Origins of multicellular complexity: Volvox and the volvocine algae. Mol. Ecol.
 25, 1213–1223. ( 10.1111/mec.13551) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 41. Solari CA, Drescher K, Ganguly S, Kessler JO, Michod RE, Goldstein RE. 2011.
+- 41. Solari CA, Drescher K, Ganguly S, Kessler JO, Michod RE, Goldstein RE. 2011. 
 Flagellar phenotypic plasticity in volvocalean algae correlates with Péclet number. J. R. Soc. Interface
 8, 1409–1417. 10.1098/rsif.2011.0023 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 42. Hata K, Araki O, Yokoi O, Kusakabe T, Yamamoto Y, Ito S, Nikuni T. 2020.
+- 42. Hata K, Araki O, Yokoi O, Kusakabe T, Yamamoto Y, Ito S, Nikuni T. 2020. 
 Multicoding in neural information transfer suggested by mathematical analysis of the frequency-dependent synaptic plasticity in vivo. Sci. Rep.
 10, 13974. ( 10.1038/s41598-020-70876-4) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 43. Shouval HZ, Wang SS, Wittenberg GM. 2010.
+- 43. Shouval HZ, Wang SS, Wittenberg GM. 2010. 
 Spike timing dependent plasticity: a consequence of more fundamental learning rules. Front. Comput. Neurosci.
 4, 19. 10.3389/fncom.2010.00019 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 44. Amarasingham A, Chen TL, Geman S, Harrison MT, Sheinberg DL. 2006.
+- 44. Amarasingham A, Chen TL, Geman S, Harrison MT, Sheinberg DL. 2006. 
 Spike count reliability and the Poisson hypothesis. J. Neurosci.
 26, 801–809. 10.1523/JNEUROSCI.2948-05.2006 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 45. Wiener MC, Richmond BJ. 2003.
+- 45. Wiener MC, Richmond BJ. 2003. 
 Decoding spike trains instant by instant using order statistics and the mixture-of-Poissons model. J. Neurosci.
 23, 2394–2406. 10.1523/JNEUROSCI.23-06-02394.2003 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 46. Leptos KC, Chioccioli M, Furlan S, Pesci AI, Goldstein RE. 2023.
+- 46. Leptos KC, Chioccioli M, Furlan S, Pesci AI, Goldstein RE. 2023. 
 Phototaxis of Chlamydomonas arises from a tuned adaptive photoresponse shared with multicellular Volvocine green algae. Phys. Rev. E
 107, 014404. ( 10.1103/PhysRevE.107.014404) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 47. de Maleprade H, Moisy F, Ishikawa T, Goldstein RE. 2020.
+- 47. de Maleprade H, Moisy F, Ishikawa T, Goldstein RE. 2020. 
 Motility and phototaxis of Gonium, the simplest differentiated colonial alga. Phys. Rev. E
 101. ( 10.1103/PhysRevE.101.022416) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 48. Braun FJ, Hegemann P. 1999.
+- 48. Braun FJ, Hegemann P. 1999. 
 Two light-activated conductances in the eye of the green alga Volvox carteri. Biophys. J.
 76, 1668–1678. ( 10.1016/S0006-3495(99)77326-1) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 49. Nelson MT, Worley JF. 1989.
+- 49. Nelson MT, Worley JF. 1989. 
 Dihydropyridine inhibition of single calcium channels and contraction in rabbit mesenteric artery depends on voltage. J. Physiol.
 412, 65–91. 10.1113/jphysiol.1989.sp017604 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 50. Akaike N, Kostyuk PG, Osipchuk YV. 1989.
+- 50. Akaike N, Kostyuk PG, Osipchuk YV. 1989. 
 Dihydropyridine-sensitive low-threshold calcium channels in isolated rat hypothalamic neurones. J. Physiol
 412, 181–195. 10.1113/jphysiol.1989.sp017610 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 51. Hegemann P, Neumeier K, Hegemann U, Kuehnle E. 1990.
+- 51. Hegemann P, Neumeier K, Hegemann U, Kuehnle E. 1990. 
 The role of calcium in Chlamydomonas photomovement responses as analysed by calcium channel inhibitors. Photochem. Photobiol.
 52, 575–583. 10.1111/j.1751-1097.1990.tb01802.x [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 52. Supple JA, Varennes-Phillit L, Gajjar-Reid D, Cerkvenik U, Belušič G, Krapp HG. 2022.
+- 52. Supple JA, Varennes-Phillit L, Gajjar-Reid D, Cerkvenik U, Belušič G, Krapp HG. 2022. 
 Generating spatiotemporal patterns of linearly polarised light at high frame rates for insect vision research. J. Exp. Biol.
 225. ( 10.1242/jeb.244087) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 53. de Berker AO, Rutledge RB, Mathys C, Marshall L, Cross GF, Dolan RJ, Bestmann S. 2016.
+- 53. de Berker AO, Rutledge RB, Mathys C, Marshall L, Cross GF, Dolan RJ, Bestmann S. 2016. 
 Computations of uncertainty mediate acute stress responses in humans. Nat. Commun.
 7, 10996. ( 10.1038/ncomms10996) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 54. Calabresi P, Mercuri NB, Stefani A, Bernardi G. 1990.
+- 54. Calabresi P, Mercuri NB, Stefani A, Bernardi G. 1990. 
 Synaptic and intrinsic control of membrane excitability of neostriatal neurons. I. An in vivo analysis. J. Neurophysiol.
 63, 651–662. 10.1152/jn.1990.63.4.651 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 55. Karakoç A, Türker F. 2014.
+- 55. Karakoç A, Türker F. 2014. 
 Effects of white noise and holding on pain perception in newborns. Pain Manag. Nurs.
 15, 864–870. 10.1016/j.pmn.2014.01.002 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 56. Awada M, Becerik-Gerber B, Lucas G, Roll S. 2022.
+- 56. Awada M, Becerik-Gerber B, Lucas G, Roll S. 2022. 
 Cognitive performance, creativity and stress levels of neurotypical young adults under different white noise levels. Sci. Rep.
 12, 14566. ( 10.1038/s41598-022-18862-w) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 57. Davies J, Levin M. 2023.
+- 57. Davies J, Levin M. 2023. 
 Synthetic morphology with agential materials. Nat. Rev. Bioeng
 1, 46–59. ( 10.31219/osf.io/xrv8h) [ DOI ] [ Google Scholar ]
 
-- 58. Pezzulo G, Levin M. 2015.
+- 58. Pezzulo G, Levin M. 2015. 
 Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Integr. Biol. (Camb)
 7, 1487–1517. ( 10.1039/c5ib00221d) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 59. Levasseur W, Perré P, Pozzobon V. 2023.
+- 59. Levasseur W, Perré P, Pozzobon V. 2023. 
 Chlorella vulgaris acclimated cultivation under flashing light: an in-depth investigation under iso-actinic conditions. Algal Res.
 70, 102976. 10.1016/j.algal.2023.102976 [ DOI ] [ Google Scholar ]
 
-- 60. Kohn A. 2007.
+- 60. Kohn A. 2007. 
 Visual adaptation: physiology, mechanisms, and functional benefits. J. Neurophysiol.
 97, 3155–3164. 10.1152/jn.00086.2007 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 61. Chance FS, Nelson SB, Abbott LF. 1998.
+- 61. Chance FS, Nelson SB, Abbott LF. 1998. 
 Synaptic depression and the temporal response characteristics of V1 cells. J. Neurosci.
 18, 4785–4799. 10.1523/JNEUROSCI.18-12-04785.1998 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 62. Mast SO. 1926.
+- 62. Mast SO. 1926. 
 Reactions to light in Volvox, with special reference to the process of orientation. Z. f. Vergl. Physiologie
 4, 637–658. ( 10.1007/BF00342378) [ DOI ] [ Google Scholar ]
 
-- 63. Lagasse E, Levin M. 2023.
+- 63. Lagasse E, Levin M. 2023. 
 Future medicine: from molecular pathways to the collective intelligence of the body. Trends Mol. Med.
 29, 687–710. 10.1016/j.molmed.2023.06.007 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 64. Katz Y, Fontana W. 2022.
+- 64. Katz Y, Fontana W. 2022. 
 Probabilistic inference with polymerizing biochemical circuits. Entropy (Basel)
 24, 629. ( 10.3390/e24050629) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 65. Katz Y, Springer M, Fontana W. 2018.
+- 65. Katz Y, Springer M, Fontana W. 2018. 
 Embodying probabilistic inference in biochemical circuits. arXiv. ( 10.48550/arXiv.1806.10161) [ DOI ] [ PMC free article ] [ PubMed ]
 
-- 66. Katz Y, Goodman ND, Kersting K, Kemp C, Tenenbaum JB. 2008.
+- 66. Katz Y, Goodman ND, Kersting K, Kemp C, Tenenbaum JB. 2008. 
 Modeling semantic cognition as logical dimensionality reduction. In Proc. of 30th Annual Conf. of the Cognitive Science Society. Austin, TX: Cognitive Science Society. [ Google Scholar ]
 
-- 67. Katz Y, Springer M. 2016.
+- 67. Katz Y, Springer M. 2016. 
 Probabilistic adaptation in changing microbial environments. PeerJ
 4, e2716. ( 10.7717/peerj.2716) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 68. Biswas S, Clawson W, Levin M. 2022.
+- 68. Biswas S, Clawson W, Levin M. 2022. 
 Learning in transcriptional network models: computational discovery of pathway-level memory and effective interventions. Int. J. Mol. Sci.
 24. ( 10.3390/ijms24010285) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 69. Biswas S, Manicka S, Hoel E, Levin M. 2021.
+- 69. Biswas S, Manicka S, Hoel E, Levin M. 2021. 
 Gene regulatory networks exhibit several kinds of memory: quantification of memory in biological and random transcriptional networks. iScience
 24, 102131. 10.1016/j.isci.2021.102131 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 70. Marr D. 2010.
+- 70. Marr D. 2010. 
 Vision: a computational investigation into the human representation and processing of visual information. Cambridge, MA: MIT Press. [ Google Scholar ]
 
-- 71. Kuchling F. 2025.
+- 71. Kuchling F. 2025. 
 Data from: Uncertainty Minimization and Pattern Recognition in V. Carteri and V. Aureus. Zenodo. ( 10.5281/zenodo.14656457) [ DOI ] [ PubMed ]
 
-- 72. Kuchling F, Singh I, Daga M, Zec S, Kunen A, Levin M. 2025.
+- 72. Kuchling F, Singh I, Daga M, Zec S, Kunen A, Levin M. 2025. 
 Supplementary material from: Uncertainty Minimization and Pattern Recognition in V. carteri and V. aureus. Figshare. ( 10.6084/m9.figshare.c.7681862) [ DOI ] [ PubMed ]
 
 ## Associated Data
@@ -645,7 +645,3 @@ This section collects any data citations, data availability statements, or suppl
 We have attached a zip file (as electronic supplementary material), which contains data from our research for this paper. We have also attached, as electronic supplementary material, a data description file containing descriptive titles and descriptions for each of the files in that zip file. The code and data that fully generates the graphs from the figures can be found at Zenodo [ 71 ].
 
 Supplementary material is available online [ 72 ].
-
-## Bibliography
-
-- {{cite key="10.6084/m9.figshare.c.7681862" doi="10.6084/m9.figshare.c.7681862" text="10.6084/m9.figshare.c.7681862"}}

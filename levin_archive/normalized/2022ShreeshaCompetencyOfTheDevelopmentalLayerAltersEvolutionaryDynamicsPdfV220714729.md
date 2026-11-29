@@ -190,7 +190,7 @@ References Cited
 
 132. Sole, R.; Amor, D.R.; Duran-Nebreda, S.; Conde-Pueyo, N.; Carbonell-Ballestero, M.; Montanez, R. Synthetic collective intelligence. Biosystems 2016, 148, 47-61, doi:{{cite key="10.1016/j.biosystems.2016.01.002" doi="10.1016/j.biosystems.2016.01.002" text="10.1016/j.biosystems.2016.01.002"}} 133. Pezzulo, G.; Levin, M. Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Integr Biol (Camb) 2015, 7, 1487-1517, doi:{{cite key="10.1039/c5ib00221d" doi="10.1039/c5ib00221d" text="10.1039/c5ib00221d"}}
 
-## Bibliography
+## Extracted citation anchors
 
 - {{cite key="10.1162/artl_a_00263" doi="10.1162/artl_a_00263" text="10.1162/artl_a_00263"}}
 - {{cite key="10.1109/Cec.2009.4983289" doi="10.1109/Cec.2009.4983289" text="10.1109/Cec.2009.4983289"}}

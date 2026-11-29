@@ -539,9 +539,7 @@ Data availability: All data needed to evaluate the
 conclusions in the paper are present in the paper and/or
 the Supplementary Materials. Additional data related to
 this paper may be requested from the authors.
-
-## References
-
+References
 [1] S. Kinoshita, Structural Colors in the Realm of Nature, vol. 368,
 Singapore, Hackensack, NJ, World Scientific, 2010.
 [2] R. T. Hanlon and J. B. Messenger, Cephalopod Behaviour, 2nd ed.
@@ -677,7 +675,7 @@ pp. 361–366, 2018.
 [43] B. D. Lawrence, M. Cronin-Golomb, I. Georgakoudi, D. L. Kaplan,
 and F. G. Omenetto, “Bioactive silk protein biomaterial systems
 for optical devices,” Biomacromolecules, vol. 9, pp. 1214–1220,
-
+2008.
 [44] M. A. Serban and D. L. Kaplan, “PH-sensitive ionomeric particles
 obtained via chemical conjugation of silk with poly(amino acid)
 s,” Biomacromolecules, vol. 11, pp. 3406–3412, 2010.
@@ -692,8 +690,3 @@ world,” Endeavour, vol. 28, pp. 92–98, 1969.
 Supplementary Material: The online version of this article offers
 supplementary material ({{cite key="10.1515/nanoph-2021-0102" doi="10.1515/nanoph-2021-0102" text="10.1515/nanoph-2021-0102"}}).
 2450 G. Guidetti et al.: Multispectral mapping of O. bimaculoides’ chromatic elements
-
-## Bibliography
-
-- {{cite key="10.1515/nanoph-2021-0102" doi="10.1515/nanoph-2021-0102" text="10.1515/nanoph-2021-0102"}}
-- {{cite key="10.1098/rsif.2013.0942" doi="10.1098/rsif.2013.0942" text="10.1098/rsif.2013.0942"}}

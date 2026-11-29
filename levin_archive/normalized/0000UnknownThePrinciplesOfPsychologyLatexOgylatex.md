@@ -10,6 +10,7 @@ quality_reasons: ""
 
 # Applying Quantum Principles to Psychology
 
+
 ## Abstract
 
 This article starts out with a detailed example illustrating the utility
@@ -20,7 +21,7 @@ psychological concepts (such as stimulus, response, information processing).
 For state preparation, we consider both pure states and densities
 with mixtures. For measurement, we consider projective measurements
 and positive operator valued measurements. The advantages and disadvantages
-of each method with respect to applications in psychology are discussed.
+of each method with respect to applications in psychology are discussed. 
 
 ## Why apply quantum theory to psychology?
 
@@ -296,7 +297,7 @@ a complete measurement and requires a 21 dimensional space. If the
 experimenter uses a 5 level scale, then this represents a coarse measurement
 defined within a higher 21 dimensional space (e.g., levels 70 to 100
 could be mapped into category 5). In reality, we do not know how fine
-is the internal scale of the human decision maker.
+is the internal scale of the human decision maker. 
 
 Next consider the tensor product space issue. Often in psychology
 experiments, the participant is asked more than one question. Consider
@@ -370,7 +371,7 @@ A repreated eigenvalue like this is called a degenerate eigenvalue
 which share the same $(+1)$ eigenvalue is also an eigenvector of
 $C$ with the same $(+1)$ eigenvalue. A degenerate eigenvalue implies
 that the observation of that value is a coarse measurement because
-there is more than one basis vector associated with that value.
+there is more than one basis vector associated with that value. 
 
 There is, however, an infinite number of choices for the basis. Different
 questions might require a different choice of basis to represent the
@@ -409,7 +410,7 @@ observable only depends on the question and it does not depend on
 the stimulus. We should point out, however, that the separation between
 state preparation and selection of the observable is not always clear
 cut, and one could argue that they can't be separated, so there are
-alternative viewpoints on this issue that we discuss later.
+alternative viewpoints on this issue that we discuss later. 
 
 ### Preparing states
 
@@ -454,7 +455,7 @@ the question) does not depend on the question that is asked later.
 of answers will vary across questions for the same state. Once again
 we should point out that this separation between state preparation
 and selection of the observable is debatable, and later we consider
-are alternative viewpoints on this issue.
+are alternative viewpoints on this issue. 
 
 There are two different ways to prepare the state in quantum physics.
 One is by a measurement that projects the state to a subspace followed
@@ -601,12 +602,12 @@ to define a complete set of positive operator valued measurements
 sequences of events when there is order dependence. A more general
 way to model conjunctions of events in psychology using a POVM formulation
 was recently proposed by {{cite key="Miyadera2012" text="Miyadera2012"}}. Applications of POVMs to the problems
-of decision making in the framework of theory of open quantum systems were considered
-in {{cite key="Asano" text="Asano"}}. General discussion on a possibility to describe cognitive phenomena
-solely by using only observables represented by Hermitian
-operators can found in {{cite key="Khrennikov2009" text="Khrennikov2009"}}. Here it was shown that some statistical
+of decision making in the framework of theory of open quantum systems were considered 
+in {{cite key="Asano" text="Asano"}}. General discussion on a possibility to describe cognitive phenomena 
+solely by using only observables represented by Hermitian 
+operators can found in {{cite key="Khrennikov2009" text="Khrennikov2009"}}. Here it was shown that some statistical 
 data from cognitive psychology cannot be represented with the aid of Hermitian operators;
-one has to use POVMs and even their generalizations.
+one has to use POVMs and even their generalizations. 
 
 ### Constructing mixed states
 
@@ -730,7 +731,7 @@ this an insect'' is represented by another observable $M_I$. Likewise,
 the stimulus-response system would form the observable $M(s,P)$ from
 the combination of the stimulus (spider) and question (is this a pet?).
 
-### Comparison
+### Comparison 
 
 Let's see how these systems work with a different example. (This section
 is related to issues recently brought up by {{cite key="DzhafAtman2014" text="DzhafAtman2014"}}.)
@@ -769,7 +770,7 @@ but now from the Gore perspective.
 Now we show that the predictions from the quantum cognition system
 agree with those from the stimulus - rsponse system for this example.
 The stimulus-response system expresses the probability as (see Appendix
-for more details)
+for more details) 
 
 p(Cy,Gy) & = & (U_GIM_yU_GI^)(U_CIM_yU_CI^)|_I ^2 & = & M_yU_GC^M_yU_CI^|_I ^2 & = & (U_GCM_yU_GC^)M_y(U_CI^|_I ) ^2 & = & (U_GC^M_yU_GC^)M_y|_C ^2,
 
@@ -808,7 +809,7 @@ trustworthy used in the stimulus - response system.
 Define $U_CN=_k|C_k N_k|$
 as the unitary operator used to change from the neutral to the Clinton
 basis; $U_GN=_k|G_k N_k|$
-changs from the neutral to the Gore basis, and it follows that
+changs from the neutral to the Gore basis, and it follows that 
 $$
 U_GC=U_GNU_CN^
 $$
@@ -821,16 +822,16 @@ $$
 $$
 =_k|G_k C_k|
 $$
-changes to from the Gore to the Clinton basis.
+changes to from the Gore to the Clinton basis. 
 
 When expressed in terms of either the neutral or Clinton basis, the
 $N N$ matrix for $U_CN$ equals $V_CN=,$
-(transition to row $j$ from column $i$), with
+(transition to row $j$ from column $i$), with 
 $$
  N_j|C_i = N_j|_k|C_k N_k||N_i
 $$
 $$
-= C_j|_k|C_k N_k||C_i
+= C_j|_k|C_k N_k||C_i 
 $$
 $$
 = N_j|C_i.
@@ -841,7 +842,7 @@ basis, the $N N$ matrix for $U_GN$ equals $V_GN=$,
 and $V_GN^= G_j|N_i .$ When
 expressed in terms of the either the Clinton or Gore basis, the $N N$
 matrix for $U_GC$ equals $V_GC=V_CN^V_GN=,$
-and note that the matrix for $U_GC^$ equals $V_GC^=V_GN^V_CN=.$
+and note that the matrix for $U_GC^$ equals $V_GC^=V_GN^V_CN=.$ 
 
 Define the initial state, at the trial beginning and before any stimulus
 is presented, as $|_0 =$$_i|N_i N_i|_0 $
@@ -853,24 +854,24 @@ of coordinates equals $V_N(0)=$,
 when expressed in terms of the Clinton basis, the $N1$ matrix
 of coordinates equals $V_C(0)=$,
 and when expressed in terms of the Gore basis, the $N1$ matrix
-of coordinates equals $V_G(0)=$.
+of coordinates equals $V_G(0)=$. 
 
 Finally, we define the projector for the answer ``yes'' to the question
 ``is the person honest and trustworthy'' for any person. This is
 defined in terms of the neutral basis as $M_y=_j yes|N_j N_j|.$
 When expressed in terms of the neutral basis, this equals an $N N$
 indicator matrix $W_y=$, $w_ji= N_j|M_y|N_i $
-with ones on the diagonal corresponding to yes, and zero otherwise.
+with ones on the diagonal corresponding to yes, and zero otherwise. 
 
 We start by analyzing the first the Clinton question $(U_CNM_yU_CN^)|_0 $.
 First, we obtain $$
-U_CN^|_0
-$$
+U_CN^|_0 
+$$ 
 $$=
-_k|N_k C_k|_j|N_j N_j|_0
+_k|N_k C_k|_j|N_j N_j|_0 
 $$
 $$
-=_k|N_k _j C_k|N_j N_j|_0.
+=_k|N_k _j C_k|N_j N_j|_0. 
 $$
 This corresponds to the matrix product $V_CN^ V_N$.
 Second, we apply the measurement to obtain $$
@@ -878,10 +879,10 @@ M_yU_CN^|_0 =
 $$
 $$
 _k yes|N_k N_k|
-_j|N_j _i C_j|N_i N_i|_0
+_j|N_j _i C_j|N_i N_i|_0 
 $$
 $$
-=_k yes|N_k _j C_k|N_j N_j|_0
+=_k yes|N_k _j C_k|N_j N_j|_0 
 $$,
 which corresponds to the matrix $W_y V_CN^ V_N(0).$
 Third, we apply the last unitary operator to obtain the projection
@@ -911,7 +912,7 @@ $|_2 =(U_GNM_yU_GN^)|_1 $$=_k|G_k N_k|_j yes|N_j G_j|_1 $
 $=_k yes|G_k G_k|_1 .$
 This corresponds to the matrix product $V_G(2)=(V_GN W_y V_GN^)(V_CN W_y V_CN^) V_N(0).$
 The final probability of yes to the first and then the second question
-equals the squared length of the second projection $ |_2 ^2=V_G^(2)V_G(2) |_1 ^2=V_C^(1)V_C(1)1.$
+equals the squared length of the second projection $ |_2 ^2=V_G^(2)V_G(2) |_1 ^2=V_C^(1)V_C(1)1.$ 
 
 In sum, using the convenient matrix representation, we find that the
 answer from the stimulus response system equals $$
@@ -929,8 +930,9 @@ is taken using the general measurement matrix $W_y$ that does not
 depend on any stimulus. Third the state is changed again by the unitary
 matrix $V_GC^$ that depends on the second stimulus. Finally,
 the second measurement is taken using the same general measurement
-matrix.
+matrix. 
 
+10
  Khrennikov A (2010) Ubiquitous quantum structure:
 From psychology to finance. *Springer*.
 
@@ -1037,9 +1039,9 @@ Miyadera, T., Phillips, T. (2012) Reformulating
 a Quantum Probability-theoretic account of human judgment errors:
 an axiomatic approach. Proceedings of the Cognitive Science Society.
 
- Asano, M., Basieva, I., Khrennikov, A., Ohya, M., Yamato, I. (2013)
-Non-Kolmogorovian approach to the context-dependent systems
-breaking the classical probability law. Foundations of physics. 43. 895-911.
+ Asano, M., Basieva, I., Khrennikov, A., Ohya, M., Yamato, I. (2013) 
+Non-Kolmogorovian approach to the context-dependent systems 
+breaking the classical probability law. Foundations of physics. 43. 895-911. 
 
  Khrennikov , A. (2009) A model of quantum-like decision-making with applications to psychology and cognitive science.
 Biosystems, 95, 179-187.
@@ -1059,35 +1061,35 @@ Quantum states and observables in psychological measurements. arXiv:1405.5389v1
 
 ## Bibliography
 
-- {{cite key="AertsAerts1994" text="AertsAerts1994"}}
-- {{cite key="Atmanspsacher2002" text="Atmanspsacher2002"}}
-- {{cite key="Bordely1998" text="Bordely1998"}}
-- {{cite key="Khrennikov1999" text="Khrennikov1999"}}
-- {{cite key="Khrennikov2010" text="Khrennikov2010"}}
-- {{cite key="BusemeyerBruza2012" text="BusemeyerBruza2012"}}
-- {{cite key="PothosBusemeyer2013" text="PothosBusemeyer2013"}}
-- {{cite key="Wangetal2013" text="Wangetal2013"}}
-- {{cite key="PothosBusemeyer2009" text="PothosBusemeyer2009"}}
-- {{cite key="BusemeyerPothosFrancoTrueblood2011" text="BusemeyerPothosFrancoTrueblood2011"}}
-- {{cite key="Aerts2009" text="Aerts2009"}}
-- {{cite key="GaboraAerts2002" text="GaboraAerts2002"}}
-- {{cite key="BlutnerBruzaPothos2013" text="BlutnerBruzaPothos2013"}}
-- {{cite key="TruebloodBusemeyer2011" text="TruebloodBusemeyer2011"}}
-- {{cite key="TruebloodBusemeyer2012" text="TruebloodBusemeyer2012"}}
-- {{cite key="Busemeyer2009" text="Busemeyer2009"}}
-- {{cite key="WangBusemeyer2013" text="WangBusemeyer2013"}}
-- {{cite key="Conte2009" text="Conte2009"}}
-- {{cite key="LambertMogiliansky2009" text="LambertMogiliansky2009"}}
-- {{cite key="LaMura2009" text="LaMura2009"}}
-- {{cite key="YukalovSornette2011" text="YukalovSornette2011"}}
-- {{cite key="Townsend2000" text="Townsend2000"}}
-- {{cite key="BusemeyerWangTownsend2006" text="BusemeyerWangTownsend2006"}}
-- {{cite key="WangInPress" text="WangInPress"}}
-- {{cite key="Peres1998" text="Peres1998"}}
-- {{cite key="Khrennikov2014" text="Khrennikov2014"}}
-- {{cite key="Miyadera2012" text="Miyadera2012"}}
-- {{cite key="Asano" text="Asano"}}
-- {{cite key="Khrennikov2009" text="Khrennikov2009"}}
-- {{cite key="Camparo2013" text="Camparo2013"}}
-- {{cite key="AertsGabora2005" text="AertsGabora2005"}}
-- {{cite key="DzhafAtman2014" text="DzhafAtman2014"}}
+- {{cite key="AertsAerts1994" text="AertsAerts1994"}}  ().
+- {{cite key="Atmanspsacher2002" text="Atmanspsacher2002"}}  ().
+- {{cite key="Bordely1998" text="Bordely1998"}}  ().
+- {{cite key="Khrennikov1999" text="Khrennikov1999"}}  ().
+- {{cite key="Khrennikov2010" text="Khrennikov2010"}}  ().
+- {{cite key="BusemeyerBruza2012" text="BusemeyerBruza2012"}}  ().
+- {{cite key="PothosBusemeyer2013" text="PothosBusemeyer2013"}}  ().
+- {{cite key="Wangetal2013" text="Wangetal2013"}}  ().
+- {{cite key="PothosBusemeyer2009" text="PothosBusemeyer2009"}}  ().
+- {{cite key="BusemeyerPothosFrancoTrueblood2011" text="BusemeyerPothosFrancoTrueblood2011"}}  ().
+- {{cite key="Aerts2009" text="Aerts2009"}}  ().
+- {{cite key="GaboraAerts2002" text="GaboraAerts2002"}}  ().
+- {{cite key="BlutnerBruzaPothos2013" text="BlutnerBruzaPothos2013"}}  ().
+- {{cite key="TruebloodBusemeyer2011" text="TruebloodBusemeyer2011"}}  ().
+- {{cite key="TruebloodBusemeyer2012" text="TruebloodBusemeyer2012"}}  ().
+- {{cite key="Busemeyer2009" text="Busemeyer2009"}}  ().
+- {{cite key="WangBusemeyer2013" text="WangBusemeyer2013"}}  ().
+- {{cite key="Conte2009" text="Conte2009"}}  ().
+- {{cite key="LambertMogiliansky2009" text="LambertMogiliansky2009"}}  ().
+- {{cite key="LaMura2009" text="LaMura2009"}}  ().
+- {{cite key="YukalovSornette2011" text="YukalovSornette2011"}}  ().
+- {{cite key="Townsend2000" text="Townsend2000"}}  ().
+- {{cite key="BusemeyerWangTownsend2006" text="BusemeyerWangTownsend2006"}}  ().
+- {{cite key="WangInPress" text="WangInPress"}}  ().
+- {{cite key="Peres1998" text="Peres1998"}}  ().
+- {{cite key="Khrennikov2014" text="Khrennikov2014"}}  ().
+- {{cite key="Miyadera2012" text="Miyadera2012"}}  ().
+- {{cite key="Asano" text="Asano"}}  ().
+- {{cite key="Khrennikov2009" text="Khrennikov2009"}}  ().
+- {{cite key="Camparo2013" text="Camparo2013"}}  ().
+- {{cite key="DzhafAtman2014" text="DzhafAtman2014"}}  ().
+- {{cite key="AertsGabora2005" text="AertsGabora2005"}}  ().

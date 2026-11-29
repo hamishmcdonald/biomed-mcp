@@ -136,50 +136,94 @@ Front. Physiol.Cold Spring Harb. Protoc.Cold Spring Harb. Protoc.Cell Tissue Res
 
 ## Bibliography
 
-- {{cite key="BIO048553C19" text="BIO048553C19"}}
-- {{cite key="BIO048553C4" doi="10.1007/s00441-012-1329-4" pmid="22350846" text="BIO048553C4"}}
-- {{cite key="BIO048553C24" doi="10.1091/mbc.e13-12-0708" pmid="25425556" text="BIO048553C24"}}
-- {{cite key="BIO048553C28" doi="10.1016/j.ydbio.2017.08.032" pmid="29291972" text="BIO048553C28"}}
-- {{cite key="BIO048553C27" doi="10.1016/j.copbio.2018.03.008" pmid="29684787" text="BIO048553C27"}}
-- {{cite key="BIO048553C1" doi="10.3389/fphys.2018.01661" pmid="30519193" text="BIO048553C1"}}
-- {{cite key="BIO048553C37" doi="10.1016/0014-4827(74)90350-4" pmid="4856272" text="BIO048553C37"}}
-- {{cite key="BIO048553C46" doi="10.3389/fphys.2013.00185" pmid="23882223" text="BIO048553C46"}}
-- {{cite key="BIO048553C26" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" text="BIO048553C26"}}
-- {{cite key="BIO048553C29" doi="10.1016/j.cbpa.2016.06.003" pmid="27318561" text="BIO048553C29"}}
-- {{cite key="BIO048553C38" doi="10.1371/journal.pone.0003737" pmid="19011685" text="BIO048553C38"}}
-- {{cite key="BIO048553C36" doi="10.1016/j.biocel.2006.12.007" pmid="17307016" text="BIO048553C36"}}
-- {{cite key="BIO048553C2" doi="10.1101/pdb.top067710" pmid="22474653" text="BIO048553C2"}}
-- {{cite key="BIO048553C32" doi="10.1101/pdb.prot5055" pmid="21356693" text="BIO048553C32"}}
-- {{cite key="BIO048553C44" doi="10.1371/journal.pone.0074589" pmid="24116006" text="BIO048553C44"}}
-- {{cite key="BIO048553C6" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="BIO048553C6"}}
-- {{cite key="BIO048553C25" doi="10.1016/j.biosystems.2017.08.009" pmid="28855098" text="BIO048553C25"}}
-- {{cite key="BIO048553C47" doi="10.1016/j.semcdb.2008.12.009" pmid="19146969" text="BIO048553C47"}}
-- {{cite key="BIO048553C11" doi="10.1242/dmm.010835" pmid="23471912" text="BIO048553C11"}}
-- {{cite key="BIO048553C31" doi="10.1016/j.ejphar.2009.08.040" pmid="19835862" text="BIO048553C31"}}
-- {{cite key="BIO048553C35" doi="10.1089/bioe.2019.0013" pmid="32292893" text="BIO048553C35"}}
-- {{cite key="BIO048553C39" doi="10.1152/jn.00604.2017" pmid="29357465" text="BIO048553C39"}}
-- {{cite key="BIO048553C10" doi="10.1152/ajpgi.00026.2004" pmid="15534373" text="BIO048553C10"}}
-- {{cite key="BIO048553C22" doi="10.1172/JCI110894" pmid="6853720" text="BIO048553C22"}}
-- {{cite key="BIO048553C43" doi="10.1085/jgp.44.4.689" pmid="13784943" text="BIO048553C43"}}
-- {{cite key="BIO048553C15" doi="10.1113/jphysiol.2012.228387" pmid="22495585" text="BIO048553C15"}}
-- {{cite key="BIO048553C3" doi="10.1101/pdb.prot067702" pmid="22474652" text="BIO048553C3"}}
-- {{cite key="BIO048553C45" doi="10.1254/jjp.86.342" pmid="11488436" text="BIO048553C45"}}
-- {{cite key="BIO048553C21" doi="10.1002/cyto.a.20735" pmid="19504578" text="BIO048553C21"}}
-- {{cite key="BIO048553C14" doi="10.1016/j.bpj.2019.01.029" pmid="30799071" text="BIO048553C14"}}
-- {{cite key="BIO048553C5" doi="10.1113/JP271930" pmid="26864374" text="BIO048553C5"}}
-- {{cite key="BIO048553C40" doi="10.1002/dvdy.22685" pmid="21761475" text="BIO048553C40"}}
-- {{cite key="BIO048553C7" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="BIO048553C7"}}
-- {{cite key="BIO048553C33" doi="10.1242/dev.073759" pmid="22159581" text="BIO048553C33"}}
-- {{cite key="BIO048553C34" doi="10.1002/reg2.48" pmid="27499876" text="BIO048553C34"}}
-- {{cite key="BIO048553C41" doi="10.1085/jgp.200810139" pmid="19332619" text="BIO048553C41"}}
-- {{cite key="BIO048553C18" doi="10.1073/pnas.1701379114" pmid="28442564" text="BIO048553C18"}}
-- {{cite key="BIO048553C23" doi="10.1124/pr.57.4.11" pmid="16382105" text="BIO048553C23"}}
-- {{cite key="BIO048553C16" doi="10.1124/pr.57.4.12" pmid="16382106" text="BIO048553C16"}}
-- {{cite key="BIO048553C17" doi="10.1124/pr.57.4.10" pmid="16382104" text="BIO048553C17"}}
-- {{cite key="BIO048553C42" doi="10.1124/pr.57.4.9" pmid="16382103" text="BIO048553C42"}}
-- {{cite key="BIO048553C12" doi="10.1124/pr.57.4.7" pmid="16382101" text="BIO048553C12"}}
-- {{cite key="BIO048553C13" doi="10.1124/pr.57.4.6" pmid="16382100" text="BIO048553C13"}}
-- {{cite key="BIO048553C20" doi="10.1124/pr.57.4.8" pmid="16382102" text="BIO048553C20"}}
-- {{cite key="BIO048553C8" doi="10.1124/pr.57.4.4" pmid="16382098" text="BIO048553C8"}}
-- {{cite key="BIO048553C9" doi="10.1124/pr.57.4.5" pmid="16382099" text="BIO048553C9"}}
-- {{cite key="BIO048553C30" doi="10.1016/0076-6879(92)07008-C" pmid="1528115" text="BIO048553C30"}}
+- {{cite key="BIO048553C1" doi="10.3389/fphys.2018.01661" pmid="30519193" text="BIO048553C1"}}  (2018). Abdul Kadir L., Stacey M. and Barrett-Jolley R. (2018). Emerging roles of the membrane potential: action beyond the action potential. Front. Physiol.
+9, 1661
+10.3389/fphys.2018.01661
+- {{cite key="BIO048553C2" doi="10.1101/pdb.top067710" pmid="22474653" text="BIO048553C2"}}  (2012). Adams D. S. and Levin M. (2012a). General principles for measuring resting membrane potential and ion concentration using fluorescent bioelectricity reporters. Cold Spring Harb. Protoc.
+2012, 385-397. 10.1101/pdb.top067710
+- {{cite key="BIO048553C3" doi="10.1101/pdb.prot067702" pmid="22474652" text="BIO048553C3"}}  (2012). Adams D. S. and Levin M. (2012b). Measuring resting membrane potential using the fluorescent voltage reporters DiBAC4(3) and CC2-DMPE. Cold Spring Harb. Protoc.
+2012, 459-464. 10.1101/pdb.prot067702
+- {{cite key="BIO048553C4" doi="10.1007/s00441-012-1329-4" pmid="22350846" text="BIO048553C4"}}  (2013). Adams D. S. and Levin M. (2013). Endogenous voltage gradients as mediators of cell-cell communication: strategies for investigating bioelectrical signals during pattern formation. Cell Tissue Res.
+352, 95-122. 10.1007/s00441-012-1329-4
+- {{cite key="BIO048553C5" doi="10.1113/JP271930" pmid="26864374" text="BIO048553C5"}}  (2016). Adams D. S., Uzel S. G. M., Akagi J., Wlodkowic D., Andreeva V., Yelick P. C., Devitt-Lee A., Pare J.-F. and Levin M. (2016). Bioelectric signalling via potassium channels: a mechanism for craniofacial dysmorphogenesis in KCNJ2-associated A
+- {{cite key="BIO048553C6" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="BIO048553C6"}}  (2015). Bates E. (2015). Ion channels in development and cancer. Annu. Rev. Cell Dev. Biol.
+31, 231-247. 10.1146/annurev-cellbio-100814-125338
+- {{cite key="BIO048553C7" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="BIO048553C7"}}  (2011). Beane W. S., Morokuma J., Adams D. S. and Levin M. (2011). A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chem. Biol.
+18, 77-89. 10.1016/j.chembiol.2010.11.012
+- {{cite key="BIO048553C8" doi="10.1124/pr.57.4.4" pmid="16382098" text="BIO048553C8"}}  (). Catterall W. A., Goldin A. L. and Waxman S. G. (2005a). International union of pharmacology. XLVII. nomenclature and structure-function relationships of voltage-gated sodium channels. Pharmacol. Rev.
+57, 397-409. 10.1124/pr.57.4.4
+- {{cite key="BIO048553C9" doi="10.1124/pr.57.4.5" pmid="16382099" text="BIO048553C9"}}  (). Catterall W. A., Perez-Reyes E., Snutch T. P. and Striessnig J. (2005b). International union of pharmacology. XLVIII. nomenclature and structure-function relationships of voltage-gated calcium channels. Pharmacol. Rev.
+57, 411-425. 10.1124/
+- {{cite key="BIO048553C10" doi="10.1152/ajpgi.00026.2004" pmid="15534373" text="BIO048553C10"}}  (2004). Chen B., Nicol G. and Cho W. K. (2004). Electrophysiological characterization of volume-activated chloride currents in mouse cholangiocyte cell line. Am. J. Physiol. Gastrointest. Liver Physiol.
+287, G1158-G1167. 10.1152/ajpgi.00026.2004
+- {{cite key="BIO048553C11" doi="10.1242/dmm.010835" pmid="23471912" text="BIO048553C11"}}  (2013). Chernet B. T. and Levin M. (2013). Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model. Dis. Model. Mech.
+6, 595-607. 10.1242/dmm.010835
+- {{cite key="BIO048553C12" doi="10.1124/pr.57.4.7" pmid="16382101" text="BIO048553C12"}}  (2005). Clapham D. E. and Garbers D. L. (2005). International union of pharmacology. L. nomenclature and structure-function relationships of CatSper and two-pore channels. Pharmacol. Rev.
+57, 451-454. 10.1124/pr.57.4.7
+- {{cite key="BIO048553C13" doi="10.1124/pr.57.4.6" pmid="16382100" text="BIO048553C13"}}  (2005). Clapham D. E., Julius D., Montell C. and Schultz G. (2005). International union of pharmacology. XLIX. nomenclature and structure-function relationships of transient receptor potential channels. Pharmacol. Rev.
+57, 427-450. 10.1124/pr.57.4.
+- {{cite key="BIO048553C14" doi="10.1016/j.bpj.2019.01.029" pmid="30799071" text="BIO048553C14"}}  (2019). Durant F., Bischof J., Fields C., Morokuma J., LaPalme J., Hoi A. and Levin M. (2019). The role of early bioelectric signals in the regeneration of planarian anterior/posterior polarity. Biophys. J.
+116, 948-961. 10.1016/j.bpj.2019.01.029
+- {{cite key="BIO048553C15" doi="10.1113/jphysiol.2012.228387" pmid="22495585" text="BIO048553C15"}}  (2012). Gerencser A. A., Chinopoulos C., Birket M. J., Jastroch M., Vitelli C., Nicholls D. G. and Brand M. D. (2012). Quantitative measurement of mitochondrial membrane potential in cultured cells: calcium-induced de- and hyperpolarization of neur
+- {{cite key="BIO048553C16" doi="10.1124/pr.57.4.12" pmid="16382106" text="BIO048553C16"}}  (2005). Goldstein S. A. N., Bayliss D. A., Kim D., Lesage F., Plant L. D. and Rajan S. (2005). International union of pharmacology. LV. nomenclature and molecular relationships of two-P potassium channels. Pharmacol. Rev.
+57, 527-540. 10.1124/pr.57
+- {{cite key="BIO048553C17" doi="10.1124/pr.57.4.10" pmid="16382104" text="BIO048553C17"}}  (2005). Gutman G. A., Chandy K. G., Grissmer S., Lazdunski M., McKinnon D., Pardo L. A., Robertson G. A., Rudy B., Sanguinetti M. C., Stühmer W. et al. (2005). International union of pharmacology. LIII. nomenclature and molecular relationships of v
+- {{cite key="BIO048553C18" doi="10.1073/pnas.1701379114" pmid="28442564" text="BIO048553C18"}}  (2017). Harkat M., Peverini L., Cerdan A. H., Dunning K., Beudez J., Martz A., Calimet N., Specht A., Cecchini M., Chataigneau T. et al. (2017). On the permeation of large organic cations through the pore of ATP-gated P2X receptors. Proc. Natl. Aca
+- {{cite key="BIO048553C19" text="BIO048553C19"}}  (2001). Hille B. (2001). Ion Channels of Excitable Membranes, 3rd edn.
+Sunderland, MA: Sinauer.
+- {{cite key="BIO048553C20" doi="10.1124/pr.57.4.8" pmid="16382102" text="BIO048553C20"}}  (2005). Hofmann F., Biel M. and Kaupp U. B. (2005). International union of pharmacology. LI. nomenclature and structure-function relationships of cyclic nucleotide-regulated channels. Pharmacol. Rev.
+57, 455-462. 10.1124/pr.57.4.8
+- {{cite key="BIO048553C21" doi="10.1002/cyto.a.20735" pmid="19504578" text="BIO048553C21"}}  (2009). Klapperstück T., Glanz D., Klapperstück M. and Wohlrab J. (2009). Methodological aspects of measuring absolute values of membrane potential in human cells by flow cytometry. Cytometry A
+75A, 593-608. 10.1002/cyto.a.20735
+- {{cite key="BIO048553C22" doi="10.1172/JCI110894" pmid="6853720" text="BIO048553C22"}}  (1983). Knowles M., Gatzy J. and Boucher R. (1983). Relative ion permeability of normal and cystic fibrosis nasal epithelium. J. Clin. Invest.
+71, 1410-1417. 10.1172/JCI110894
+- {{cite key="BIO048553C23" doi="10.1124/pr.57.4.11" pmid="16382105" text="BIO048553C23"}}  (2005). Kubo Y., Adelman J. P., Clapham D. E., Jan L. Y., Karschin A., Kurachi Y., Lazdunski M., Nichols C. G., Seino S. and Vandenberg C. A. (2005). International union of pharmacology. LIV. nomenclature and molecular relationships of inwardly rec
+- {{cite key="BIO048553C24" doi="10.1091/mbc.e13-12-0708" pmid="25425556" text="BIO048553C24"}}  (2014). Levin M. (2014). Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo. Mol. Biol. Cell
+25, 3835-3985. 10.1091/mbc.e13-12-0708
+- {{cite key="BIO048553C25" doi="10.1016/j.biosystems.2017.08.009" pmid="28855098" text="BIO048553C25"}}  (2018). Levin M. and Martyniuk C. J. (2018). The bioelectric code: an ancient computational medium for dynamic control of growth and form. Biosystems
+164, 76-93. 10.1016/j.biosystems.2017.08.009
+- {{cite key="BIO048553C26" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" text="BIO048553C26"}}  (2017). Levin M., Pezzulo G. and Finkelstein J. M. (2017). Endogenous bioelectric signaling networks: exploiting voltage gradients for control of growth and form. Annu. Rev. Biomed. Eng.
+19, 353-387. 10.1146/annurev-bioeng-071114-040647
+- {{cite key="BIO048553C27" doi="10.1016/j.copbio.2018.03.008" pmid="29684787" text="BIO048553C27"}}  (2018). Mathews J. and Levin M. (2018). The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering. Curr. Opin. Biotechnol.
+52, 134-144. 10.1016/j.copbio.2018.03.008
+- {{cite key="BIO048553C28" doi="10.1016/j.ydbio.2017.08.032" pmid="29291972" text="BIO048553C28"}}  (2018). McLaughlin K. A. and Levin M. (2018). Bioelectric signaling in regeneration: mechanisms of ionic controls of growth and form. Dev. Biol.
+433, 177-189. 10.1016/j.ydbio.2017.08.032
+- {{cite key="BIO048553C29" doi="10.1016/j.cbpa.2016.06.003" pmid="27318561" text="BIO048553C29"}}  (2016). Miller E. W. (2016). Small molecule fluorescent voltage indicators for studying membrane potential. Curr. Opin. Chem. Biol.
+33, 74-80. 10.1016/j.cbpa.2016.06.003
+- {{cite key="BIO048553C30" doi="10.1016/0076-6879(92)07008-C" pmid="1528115" text="BIO048553C30"}}  (1992). Neher E. (1992). Correction for liquid junction potentials in patch clamp experiments. Methods Enzymol.
+207, 123-131. 10.1016/0076-6879(92)07008-C
+- {{cite key="BIO048553C31" doi="10.1016/j.ejphar.2009.08.040" pmid="19835862" text="BIO048553C31"}}  (2009). Onkal R. and Djamgoz M. B. A. (2009). Molecular pharmacology of voltage-gated sodium channel expression in metastatic disease: clinical potential of neonatal Nav1.5 in breast cancer. Eur. J. Pharmacol.
+625, 206-219. 10.1016/j.ejphar.2009.08
+- {{cite key="BIO048553C32" doi="10.1101/pdb.prot5055" pmid="21356693" text="BIO048553C32"}}  (2008). Oviedo N. J., Nicolas C. L., Adams D. S. and Levin M. (2008). Live imaging of planarian membrane potential using DiBAC4(3). CSH Protoc.
+2008, pdb.prot5055
+10.1101/pdb.prot5055
+- {{cite key="BIO048553C33" doi="10.1242/dev.073759" pmid="22159581" text="BIO048553C33"}}  (2012). Pai V. P., Aw S., Shomrat T., Lemire J. M. and Levin M. (2012). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development
+139, 313-323. 10.1242/dev.073759
+- {{cite key="BIO048553C34" doi="10.1002/reg2.48" pmid="27499876" text="BIO048553C34"}}  (2016). Pai V. P., Martyniuk C. J., Echeverri K., Sundelacruz S., Kaplan D. L. and Levin M. (2016). Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, an
+- {{cite key="BIO048553C35" doi="10.1089/bioe.2019.0013" pmid="32292893" text="BIO048553C35"}}  (2019). Payne S. L., Levin M. and Oudin M. J. (2019). Bioelectric control of metastasis in solid tumors. Bioelectricity
+1, 114-130. 10.1089/bioe.2019.0013
+- {{cite key="BIO048553C36" doi="10.1016/j.biocel.2006.12.007" pmid="17307016" text="BIO048553C36"}}  (2007). Roger S., Rollin J., Barascu A., Besson P., Raynal P.-I., Iochmann S., Lei M., Bougnoux P., Gruel Y. and Le Guennec J.-Y. (2007). Voltage-gated sodium channels potentiate the invasive capacities of human non-small-cell lung cancer cell line
+- {{cite key="BIO048553C37" doi="10.1016/0014-4827(74)90350-4" pmid="4856272" text="BIO048553C37"}}  (1974). Sachs H. G., Stambrook P. J. and Ebert J. D. (1974). Changes in membrane potential during the cell cycle. Exp. Cell Res.
+83, 362-366. 10.1016/0014-4827(74)90350-4
+- {{cite key="BIO048553C38" doi="10.1371/journal.pone.0003737" pmid="19011685" text="BIO048553C38"}}  (2008). Sundelacruz S., Levin M. and Kaplan D. L. (2008). Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells. PLoS ONE
+3, e3737
+10.1371/journal.pone.0003737
+- {{cite key="BIO048553C39" doi="10.1152/jn.00604.2017" pmid="29357465" text="BIO048553C39"}}  (2018). Tebaykin D., Tripathy S. J., Binnion N., Li B., Gerkin R. C. and Pavlidis P. (2018). Modeling sources of interlaboratory variability in electrophysiological properties of mammalian neurons. J. Neurophysiol.
+119, 1329-1339. 10.1152/jn.00604.
+- {{cite key="BIO048553C40" doi="10.1002/dvdy.22685" pmid="21761475" text="BIO048553C40"}}  (2011). Vandenberg L. N., Morrie R. D. and Adams D. S. (2011). V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev. Dyn.
+240, 1889-1904. 10.1002/dvdy.22685
+- {{cite key="BIO048553C41" doi="10.1085/jgp.200810139" pmid="19332619" text="BIO048553C41"}}  (2009). Wang Z., Wong N. C., Cheng Y., Kehl S. J. and Fedida D. (2009). Control of voltage-gated K+ channel permeability to NMDG+ by a residue at the outer pore. J. Gen. Physiol.
+133, 361-374. 10.1085/jgp.200810139
+- {{cite key="BIO048553C42" doi="10.1124/pr.57.4.9" pmid="16382103" text="BIO048553C42"}}  (2005). Wei A. D., Gutman G. A., Aldrich R., Chandy K. G., Grissmer S. and Wulff H. (2005). International union of pharmacology. LII. nomenclature and molecular relationships of calcium-activated potassium channels. Pharmacol. Rev.
+57, 463-472. 10.
+- {{cite key="BIO048553C43" doi="10.1085/jgp.44.4.689" pmid="13784943" text="BIO048553C43"}}  (1961). Whittembury G., Sugino N. and Solomon A. K. (1961). Ionic permeability and electrical potential differences in Necturus kidney cells. J. Gen. Physiol.
+44, 689-712. 10.1085/jgp.44.4.689
+- {{cite key="BIO048553C44" doi="10.1371/journal.pone.0074589" pmid="24116006" text="BIO048553C44"}}  (2013). Williams S., Bateman A. and O'Kelly I. (2013). Altered expression of two-pore domain potassium (K2P) channels in cancer. PLoS ONE
+8, e74589
+10.1371/journal.pone.0074589
+- {{cite key="BIO048553C45" doi="10.1254/jjp.86.342" pmid="11488436" text="BIO048553C45"}}  (2001). Yamada A., Gaja N., Ohya S., Muraki K., Narita H., Ohwada T. and Imaizumi Y. (2001). Usefulness and limitation of DiBAC4(3), a voltage-sensitive fluorescent dye, for the measurement of membrane potentials regulated by recombinant large cond
+- {{cite key="BIO048553C46" doi="10.3389/fphys.2013.00185" pmid="23882223" text="BIO048553C46"}}  (2013). Yang M. and Brackenbury W. J. (2013). Membrane potential and cancer progression. Front. Physiol.
+4, 185
+10.3389/fphys.2013.00185
+- {{cite key="BIO048553C47" doi="10.1016/j.semcdb.2008.12.009" pmid="19146969" text="BIO048553C47"}}  (2009). Zhao M. (2009). Electrical fields in wound healing—an overriding signal that directs cell migration. Semin. Cell Dev. Biol.
+20, 674-682. 10.1016/j.semcdb.2008.12.009

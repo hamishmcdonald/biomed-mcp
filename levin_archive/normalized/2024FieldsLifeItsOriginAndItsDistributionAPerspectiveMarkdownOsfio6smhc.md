@@ -118,10 +118,10 @@ No new data were generated in this work.
 
 ## References
 
-- [1]. Walker SI, Packard N, Cody GD..
+- [1]. Walker SI, Packard N, Cody GD.. 
 Re-conceptualizing the origins of life. Phil Trans R Soc A. 2017;375(2109):20160337. doi: 10.1098/rsta.2016.0337 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- [2]. Cornish-Bowden A, Cárdenas ML..
+- [2]. Cornish-Bowden A, Cárdenas ML.. 
 Life before LUCA. J Theor Biol. 2017, 2017;434:68–12. doi: 10.1016/j.jtbi.2017.05.023 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - [3]. Jia TZ, Caudan M, Mamjanov I. Origin of species before origin of life: The role of speciation in chemical evolution. Life. 2021;11(2):154. doi: 10.3390/life11020154 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
@@ -325,7 +325,3 @@ Proc R Soc A. 2014;470(2169):20140182. doi: 10.1098/rspa.2014.0182 [ DOI ] [ PMC
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 No new data were generated in this work.
-
-## Bibliography
-
-- {{cite key="Focus_2022" text="Focus, 2022"}}

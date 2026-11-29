@@ -59,81 +59,73 @@ The finding that the brain instructs morphogenesis during its self-assembly has 
 
 ## Bibliography
 
-- {{cite key="cit0001" doi="10.1038/s41467-017-00597-2" pmid="28943634" label="[1]" text="Herrera-Rincon et al., 2017"}}
-- {{cite key="cit0002" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="[2]" text="Pai et al., 2015"}}
-- {{cite key="cit0003" doi="10.1387/ijdb.150197ml" pmid="26198142" label="[3]" text="Pai et al., 2015"}}
-- {{cite key="cit0004" doi="10.1016/j.brainres.2008.05.001" pmid="18550035" label="[4]" text="Duncan et al., 2008"}}
-- {{cite key="cit0005" doi="10.1016/j.neuropharm.2016.04.027" pmid="27108935" label="[5]" text="Lochner et al., 2016"}}
-- {{cite key="cit0006" doi="10.1146/annurev.physiol.65.092101.142734" pmid="12471170" label="[6]" text="Robinson et al., 2003"}}
-- {{cite key="cit0007" doi="10.1007/s40139-017-0128-8" pmid="28255527" label="[7]" text="Dubey et al., 2017"}}
-- {{cite key="cit0010" doi="10.1016/j.dci.2011.01.014" pmid="21277325" label="[10]" text="Robert et al., 2011"}}
-- {{cite key="cit0011" doi="10.1242/dmm.012138" pmid="23929939" label="[11]" text="Pratt et al., 2013"}}
-- {{cite key="cit0012" doi="10.1016/j.neulet.2016.09.054" pmid="27693567" label="[12]" text="Lee-Liu et al., 2017"}}
-- {{cite key="cit0013" doi="10.1002/ar.22443" pmid="22933418" label="[13]" text="King et al., 2012"}}
-- {{cite key="cit0014" doi="10.1177/154405910808700909" pmid="18719206" label="[14]" text="Tseng et al., 2008"}}
-- {{cite key="cit0015" doi="10.1242/dmm.002022" pmid="19892884" label="[15]" text="Cross et al., 2009"}}
-- {{cite key="cit0016" doi="10.3389/fphys.2014.00519" pmid="25646081" label="[16]" text="Chernet et al., 2015"}}
-- {{cite key="cit0017" doi="10.18632/oncotarget.1935" pmid="24830454" label="[17]" text="Chernet et al., 2014"}}
-- {{cite key="cit0018" doi="10.1038/192818a0" pmid="14491725" label="[18]" text="Reynolds, 1961"}}
-- {{cite key="cit0019" doi="10.1002/1097-4695(20001105)45:2<75::aid-neu2>3.0.co;2-5" pmid="11018769" label="[19]" text="Straus et al., 2000"}}
-- {{cite key="cit0020" doi="10.1002/dvdy.21233" pmid="17615576" label="[20]" text="Smith et al., 2007"}}
-- {{cite key="cit0021" doi="10.4137/JCD.S18368" pmid="25374461" label="[21]" text="Jewhurst et al., 2014"}}
-- {{cite key="cit0022" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" label="[22]" text="Levin et al., 2017"}}
-- {{cite key="cit0023" doi="10.1113/jphysiol.2014.271940" pmid="24882814" label="[23]" text="Levin, 2014"}}
-- {{cite key="cit0024" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="[24]" text="Baluska et al., 2016"}}
-- {{cite key="cit0028" doi="10.1111/j.1469-7580.2008.00896.x" pmid="18510501" label="[28]" text="Davies, 2008"}}
-- {{cite key="cit0031" doi="10.1242/dmm.010256" pmid="22899856" label="[31]" text="Vandenberg et al., 2012"}}
-- {{cite key="cit0034" doi="10.1056/NEJMoa1312828" pmid="24941178" label="[34]" text="Huybrechts et al., 2014"}}
-- {{cite key="cit0038" doi="10.1038/230053b0" pmid="4930967" label="[38]" text="Huttunen, 1971"}}
-- {{cite key="cit0039" doi="10.3109/10253890.2012.686541" pmid="22512268" label="[39]" text="Rakers et al., 2013"}}
-- {{cite key="cit0040" doi="10.1038/468034a" label="[40]" text="Sargent, 2010"}}
-- {{cite key="cit0043" doi="10.1530/REP-13-0258" pmid="23901130" label="[43]" text="Brunton, 2013"}}
-- {{cite key="cit0044" doi="10.1101/cshperspect.a021303" pmid="26330520" label="[44]" text="Lucassen et al., 2015"}}
-- {{cite key="cit0045" doi="10.1113/jphysiol.2003.056911" pmid="15034122" label="[45]" text="Igosheva et al., 2004"}}
-- {{cite key="cit0046" doi="10.1210/endo.142.6.8191" pmid="11356713" label="[46]" text="Nilsson et al., 2001"}}
-- {{cite key="cit0047" doi="10.4168/aair.2017.9.3.200" pmid="28293926" label="[47]" text="Suh et al., 2017"}}
-- {{cite key="cit0048" doi="10.1111/j.1749-6632.1986.tb28003.x" pmid="3555213" label="[48]" text="Herrenkohl, 1986"}}
-- {{cite key="cit0041" doi="10.1073/pnas.97.20.11032" pmid="11005874" label="[41]" text="Lemaire et al., 2000"}}
-- {{cite key="cit0049" doi="10.1098/rspb.2015.2564" pmid="26817780" label="[49]" text="DePasquale et al., 2016"}}
-- {{cite key="cit0050" doi="10.1242/dev.094938" pmid="23861062" label="[50]" text="McCarthy et al., 2013"}}
-- {{cite key="cit0051" doi="10.1016/S0140-6736(73)91092-1" pmid="4127281" label="[51]" text="Jones et al., 1973"}}
-- {{cite key="cit0052" doi="10.1098/rspb.2016.2382" pmid="28003457" label="[52]" text="Vogel et al., 2016"}}
-- {{cite key="cit0059" label="[59]" text="DeMarse et al., 2005"}}
-- {{cite key="cit0063" doi="10.1080/19420889.2015.1073424" pmid="27066165" label="[63]" text="Blackiston et al., 2015"}}
-- {{cite key="cit0064" doi="10.1016/j.copbio.2015.02.011" pmid="25765672" label="[64]" text="Katz, 2015"}}
-- {{cite key="cit0070" doi="10.1159/000091915" pmid="16679764" label="[70]" text="Levin et al., 2006"}}
-- {{cite key="cit0008" doi="10.1016/j.semcdb.2016.02.001" pmid="26851628" label="[8]" text="Womble et al., 2016"}}
-- {{cite key="cit0009" doi="10.1016/j.semcdb.2016.02.022" pmid="26910255" label="[9]" text="Duncan et al., 2016"}}
-- {{cite key="cit0018" doi="10.1038/192818a0" pmid="14491725" label="[18]" text="Reynolds et al., 1961"}}
-- {{cite key="cit0023" doi="10.1113/jphysiol.2014.271940" pmid="24882814" label="[23]" text="Levin et al., 2014"}}
-- {{cite key="cit0025" doi="10.1039/C5IB00221D" pmid="26571046" label="[25]" text="Pezzulo et al., 2015"}}
-- {{cite key="cit0026" doi="10.1162/ARTL_a_00219" pmid="28140632" label="[26]" text="Muller et al., 2017"}}
-- {{cite key="cit0027" doi="10.1007/978-3-642-00616-6_5" label="[27]" text="Pfeifer et al., 2009"}}
-- {{cite key="cit0028" doi="10.1111/j.1469-7580.2008.00896.x" pmid="18510501" label="[28]" text="Davies et al., 2008"}}
-- {{cite key="cit0029" doi="10.1007/s10439-013-0902-7" pmid="24006130" label="[29]" text="Kamm et al., 2014"}}
-- {{cite key="cit0030" label="[30]" text="Doursat et al., 2012"}}
-- {{cite key="cit0032" doi="10.1016/j.cub.2005.03.044" pmid="15886096" label="[32]" text="Fukumoto et al., 2005"}}
-- {{cite key="cit0033" doi="10.1159/000088451" pmid="16280633" label="[33]" text="Fukumoto et al., 2005"}}
-- {{cite key="cit0035" doi="10.1016/j.reprotox.2014.04.008" pmid="24815983" label="[35]" text="Hernandez-Diaz et al., 2014"}}
-- {{cite key="cit0036" doi="10.1007/s10654-015-0065-y" pmid="26148560" label="[36]" text="Wemakor et al., 2015"}}
-- {{cite key="cit0037" doi="10.1371/journal.pone.0165122" pmid="27906972" label="[37]" text="Jordan et al., 2016"}}
-- {{cite key="cit0038" doi="10.1038/230053b0" pmid="4930967" label="[38]" text="Huttunen et al., 1971"}}
-- {{cite key="cit0040" doi="10.1038/468034a" label="[40]" text="Sargent et al., 2010"}}
-- {{cite key="cit0042" doi="10.1523/JNEUROSCI.3447-10.2011" pmid="21832180" label="[42]" text="Tamura et al., 2011"}}
-- {{cite key="cit0043" doi="10.1530/REP-13-0258" pmid="23901130" label="[43]" text="Brunton et al., 2013"}}
-- {{cite key="cit0048" doi="10.1111/j.1749-6632.1986.tb28003.x" pmid="3555213" label="[48]" text="Herrenkohl et al., 1986"}}
-- {{cite key="cit0053" doi="10.1098/rspb.2016.0446" pmid="27122563" label="[53]" text="Boisseau et al., 2016"}}
-- {{cite key="cit0054" doi="10.1016/j.procs.2011.09.058" label="[54]" text="Hanczyc et al., 2011"}}
-- {{cite key="cit0055" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="[55]" text="Lyon et al., 2006"}}
-- {{cite key="cit0056" doi="10.1098/rsif.2016.0108" pmid="27053655" label="[56]" text="Duran-Nebreda et al., 2016"}}
-- {{cite key="cit0057" doi="10.1016/j.biosystems.2016.01.002" pmid="26868302" label="[57]" text="Sole et al., 2016"}}
-- {{cite key="cit0058" doi="10.1098/rsif.2017.0158" pmid="28404872" label="[58]" text="Macia et al., 2017"}}
-- {{cite key="cit0060" doi="10.1038/s41536-017-0012-5" pmid="29302344" label="[60]" text="Blackiston et al., 2017"}}
-- {{cite key="cit0061" doi="10.1242/jeb.074963" pmid="23447666" label="[61]" text="Blackiston et al., 2013"}}
-- {{cite key="cit0062" doi="10.1111/j.1600-0404.1967.tb05747.x" pmid="5583047" label="[62]" text="Bach-y-Rita et al., 1967"}}
-- {{cite key="cit0064" doi="10.1016/j.copbio.2015.02.011" pmid="25765672" label="[64]" text="Katz et al., 2015"}}
-- {{cite key="cit0065" doi="10.1162/artl.2008.14.2.203" pmid="18331191" label="[65]" text="Bull et al., 2008"}}
-- {{cite key="cit0066" doi="10.3389/fmicb.2015.00720" pmid="26236301" label="[66]" text="Ricigliano et al., 2015"}}
-- {{cite key="cit0067" doi="10.1098/rsta.2014.0216" pmid="26078344" label="[67]" text="Adamatzky et al., 2015"}}
-- {{cite key="cit0068" doi="10.1016/j.biosystems.2014.03.003" pmid="24695059" label="[68]" text="Whiting et al., 2014"}}
-- {{cite key="cit0069" doi="10.1016/j.biosystems.2014.06.006" pmid="24928068" label="[69]" text="Adamatzky et al., 2014"}}
+- {{cite key="cit0001" doi="10.1038/s41467-017-00597-2" pmid="28943634" label="[1]" text="Herrera-Rincon et al., 2017"}} Herrera-Rincon, Pai, Moran et al. (2017). The brain is required for normal muscle and nerve patterning during early Xenopus development Nat Commun
+- {{cite key="cit0002" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="[2]" text="Pai et al., 2015"}} Pai, Lemire, Pare et al. (2015). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation J Neurosci
+- {{cite key="cit0003" doi="10.1387/ijdb.150197ml" pmid="26198142" label="[3]" text="Pai et al., 2015"}} Pai, Lemire, Chen et al. (2015). Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS The International journal of developmental biology.
+- {{cite key="cit0004" doi="10.1016/j.brainres.2008.05.001" pmid="18550035" label="[4]" text="Duncan et al., 2008"}} Duncan, Inada, Farrington et al. (2008). Seizure responses and induction of Fos by the NMDA agonist (tetrazol-5-yl)glycine in a genetic model of NMDA receptor hypofunction Brain Res.
+- {{cite key="cit0005" doi="10.1016/j.neuropharm.2016.04.027" pmid="27108935" label="[5]" text="Lochner et al., 2016"}} Lochner, Thompson (2016). The muscarinic antagonists scopolamine and atropine are competitive antagonists at 5-HT receptors Neuropharmacology.
+- {{cite key="cit0006" doi="10.1146/annurev.physiol.65.092101.142734" pmid="12471170" label="[6]" text="Robinson et al., 2003"}} Robinson, Siegelbaum (2003). Hyperpolarization-activated cation currents: from molecules to physiological function Annu Rev Physiol
+- {{cite key="cit0007" doi="10.1007/s40139-017-0128-8" pmid="28255527" label="[7]" text="Dubey et al., 2017"}} Dubey, Saint-Jeannet (2017). Modeling human craniofacial disorders in Xenopus Curr Pathobiol Rep.
+- {{cite key="cit0008" doi="10.1016/j.semcdb.2016.02.001" pmid="26851628" label="[8]" text="Womble et al., 2016"}} Womble, Pickett, Nascone-Yoder (2016). Frogs as integrative models for understanding digestive organ development and evolution Semin Cell Dev Biol.
+- {{cite key="cit0009" doi="10.1016/j.semcdb.2016.02.022" pmid="26910255" label="[9]" text="Duncan et al., 2016"}} Duncan, Khokha (2016). Xenopus as a model organism for birth defects-Congenital heart disease and heterotaxy Semin Cell Dev Biol.
+- {{cite key="cit0010" doi="10.1016/j.dci.2011.01.014" pmid="21277325" label="[10]" text="Robert et al., 2011"}} Robert, Cohen (2011). The genus Xenopus as a multispecies model for evolutionary and comparative immunobiology of the 21st century Dev Comp Immunol.
+- {{cite key="cit0011" doi="10.1242/dmm.012138" pmid="23929939" label="[11]" text="Pratt et al., 2013"}} Pratt, Khakhalin (2013). Modeling human neurodevelopmental disorders in the Xenopus tadpole: from mechanisms to therapeutic targets Dis Model Mech
+- {{cite key="cit0012" doi="10.1016/j.neulet.2016.09.054" pmid="27693567" label="[12]" text="Lee-Liu et al., 2017"}} Lee-Liu, Mendez-Olivos, Munoz et al. (2017). The African clawed frog Xenopus laevis: a model organism to study regeneration of the Central Nervous System
+- {{cite key="cit0013" doi="10.1002/ar.22443" pmid="22933418" label="[13]" text="King et al., 2012"}} King, Neff, Mescher (2012). The developing xenopus limb as a model for studies on the balance between inflammation and regeneration Anat Rec
+- {{cite key="cit0014" doi="10.1177/154405910808700909" pmid="18719206" label="[14]" text="Tseng et al., 2008"}} Tseng, Levin (2008). Tail regeneration in Xenopus laevis as a model for understanding tissue repair J Dent Res
+- {{cite key="cit0015" doi="10.1242/dmm.002022" pmid="19892884" label="[15]" text="Cross et al., 2009"}} Cross, Powers (2009). Learning about cancer from frogs: analysis of mitotic spindles in Xenopus egg extracts Dis Models Mech
+- {{cite key="cit0016" doi="10.3389/fphys.2014.00519" pmid="25646081" label="[16]" text="Chernet et al., 2015"}} Chernet, Fields, Levin (2015). Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos Front Physiol.
+- {{cite key="cit0017" doi="10.18632/oncotarget.1935" pmid="24830454" label="[17]" text="Chernet et al., 2014"}} Chernet, Levin (2014). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range Oncotarget.
+- {{cite key="cit0018" doi="10.1038/192818a0" pmid="14491725" label="[18]" text="Reynolds et al., 1961"}} Reynolds (1961). Sensory deprivation and foetal circulatory homeostasis Nature.
+- {{cite key="cit0019" doi="10.1002/1097-4695(20001105)45:2<75::aid-neu2>3.0.co;2-5" pmid="11018769" label="[19]" text="Straus et al., 2000"}} Straus, Wilson, Remmers (2000). Developmental disinhibition: turning off inhibition turns on breathing in vertebrates J Neurosci.
+- {{cite key="cit0020" doi="10.1002/dvdy.21233" pmid="17615576" label="[20]" text="Smith et al., 2007"}} Smith, Kotecha, Towers et al. (2007). Targeted cell-ablation in Xenopus embryos using the conditional, toxic viral protein M2(H37A) Dev Dyn.
+- {{cite key="cit0021" doi="10.4137/JCD.S18368" pmid="25374461" label="[21]" text="Jewhurst et al., 2014"}} Jewhurst, Levin, McLaughlin (2014). Optogenetic control of apoptosis in targeted tissues of xenopus laevis embryos J Cell Death.
+- {{cite key="cit0022" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" label="[22]" text="Levin et al., 2017"}} Levin, Pezzulo, Finkelstein (2017). Endogenous bioelectric signaling networks: Exploiting voltage gradients for control of growth and form Annu Rev Biomed Eng.
+- {{cite key="cit0023" doi="10.1113/jphysiol.2014.271940" pmid="24882814" label="[23]" text="Levin et al., 2014"}} Levin (2014). Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration J Physiol.
+- {{cite key="cit0024" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="[24]" text="Baluska et al., 2016"}} Baluska, Levin (2016). On having no head: Cognition throughout Biological Systems Front Psychol.
+- {{cite key="cit0025" doi="10.1039/C5IB00221D" pmid="26571046" label="[25]" text="Pezzulo et al., 2015"}} Pezzulo, Levin (2015). Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs Integr Biol (Camb).
+- {{cite key="cit0026" doi="10.1162/ARTL_a_00219" pmid="28140632" label="[26]" text="Muller et al., 2017"}} Muller, Hoffmann (2017). What is morphological computation? On how the body contributes to cognition and control Artif Life.
+- {{cite key="cit0027" doi="10.1007/978-3-642-00616-6_5" label="[27]" text="Pfeifer et al., 2009"}} Pfeifer, Gomez (2009). Morphological computation – connecting brain, body, and environment Creating Brain-Like Intelligence: From Basic Principles to Complex Intelligent Systems.
+- {{cite key="cit0028" doi="10.1111/j.1469-7580.2008.00896.x" pmid="18510501" label="[28]" text="Davies et al., 2008"}} Davies (2008). Synthetic morphology: prospects for engineered, self-constructing anatomies J Anat.
+- {{cite key="cit0029" doi="10.1007/s10439-013-0902-7" pmid="24006130" label="[29]" text="Kamm et al., 2014"}} Kamm, Bashir (2014). Creating living cellular machines Ann Biomed Eng.
+- {{cite key="cit0030" label="[30]" text="Doursat et al., 2012"}} Doursat, Sayama, Michel (2012). Morphogenetic Engineering: reconciling Self-Organization and architecture Morphogenetic Engineering: Toward Programmable Complex Systems.
+- {{cite key="cit0031" doi="10.1242/dmm.010256" pmid="22899856" label="[31]" text="Vandenberg et al., 2012"}} Vandenberg, Lemire, Levin (2012). Serotonin has early, cilia-independent roles in Xenopus left-right patterning Dis Models Mech.
+- {{cite key="cit0032" doi="10.1016/j.cub.2005.03.044" pmid="15886096" label="[32]" text="Fukumoto et al., 2005"}} Fukumoto, Kema, Levin (2005). Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos Curr Biol.
+- {{cite key="cit0033" doi="10.1159/000088451" pmid="16280633" label="[33]" text="Fukumoto et al., 2005"}} Fukumoto, Blakely, Levin (2005). Serotonin transporter function is an early step in left-right patterning in chick and frog embryos Dev Neurosci.
+- {{cite key="cit0034" doi="10.1056/NEJMoa1312828" pmid="24941178" label="[34]" text="Huybrechts et al., 2014"}} Huybrechts, Palmsten, Avorn et al. (2014). Antidepressant use in pregnancy and the risk of cardiac defects N Engl J Med.
+- {{cite key="cit0035" doi="10.1016/j.reprotox.2014.04.008" pmid="24815983" label="[35]" text="Hernandez-Diaz et al., 2014"}} Hernandez-Diaz, Levin (2014). Alteration of bioelectrically-controlled processes in the embryo: a teratogenic mechanism for anticonvulsants Reprod Toxicol.
+- {{cite key="cit0036" doi="10.1007/s10654-015-0065-y" pmid="26148560" label="[36]" text="Wemakor et al., 2015"}} Wemakor, Casson, Garne et al. (2015). Selective serotonin reuptake inhibitor antidepressant use in first trimester pregnancy and risk of specific congenital anomalies: a European register-based study Eur J Epidemiol.
+- {{cite key="cit0037" doi="10.1371/journal.pone.0165122" pmid="27906972" label="[37]" text="Jordan et al., 2016"}} Jordan, Morris, Davies et al. (2016). Selective Serotonin Reuptake Inhibitor (SSRI) antidepressants in pregnancy and congenital anomalies: analysis of linked databases in Wales, Norway and Funen, Denmark PLoS One.
+- {{cite key="cit0038" doi="10.1038/230053b0" pmid="4930967" label="[38]" text="Huttunen et al., 1971"}} Huttunen (1971). Persistent alteration of turnover of brain noradrenaline in the offspring of rats subjected to stress during pregnancy Nature.
+- {{cite key="cit0039" doi="10.3109/10253890.2012.686541" pmid="22512268" label="[39]" text="Rakers et al., 2013"}} Rakers, Frauendorf, Rupprecht et al. (2013). Effects of early- and late-gestational maternal stress and synthetic glucocorticoid on development of the fetal hypothalamus-pituitary-adrenal axis in sheep Stress (Amsterdam, Netherlands).
+- {{cite key="cit0040" doi="10.1038/468034a" label="[40]" text="Sargent et al., 2010"}} Sargent (2010). Developmental biology: The whole nine months Nature.
+- {{cite key="cit0041" doi="10.1073/pnas.97.20.11032" pmid="11005874" label="[41]" text="Lemaire et al., 2000"}} Lemaire, Koehl, Le Moal et al. (2000). Prenatal stress produces learning deficits associated with an inhibition of neurogenesis in the hippocampus Proc Natl Acad Sci U S A.
+- {{cite key="cit0042" doi="10.1523/JNEUROSCI.3447-10.2011" pmid="21832180" label="[42]" text="Tamura et al., 2011"}} Tamura, Sajo, Kakita et al. (2011). Prenatal stress inhibits neuronal maturation through downregulation of mineralocorticoid receptors J Neurosci.
+- {{cite key="cit0043" doi="10.1530/REP-13-0258" pmid="23901130" label="[43]" text="Brunton et al., 2013"}} Brunton (2013). Effects of maternal exposure to social stress during pregnancy: consequences for mother and offspring Reproduction (Cambridge, England).
+- {{cite key="cit0044" doi="10.1101/cshperspect.a021303" pmid="26330520" label="[44]" text="Lucassen et al., 2015"}} Lucassen, Oomen, Naninck et al. (2015). Regulation of adult neurogenesis and plasticity by (early) stress, glucocorticoids, and inflammation Cold Spring Harb Perspect Biol.
+- {{cite key="cit0045" doi="10.1113/jphysiol.2003.056911" pmid="15034122" label="[45]" text="Igosheva et al., 2004"}} Igosheva, Klimova, Anishchenko et al. (2004). Prenatal stress alters cardiovascular responses in adult rats J Physiol.
+- {{cite key="cit0046" doi="10.1210/endo.142.6.8191" pmid="11356713" label="[46]" text="Nilsson et al., 2001"}} Nilsson, Larsson, Jennische et al. (2001). Maternal endotoxemia results in obesity and insulin resistance in adult male offspring Endocrinology.
+- {{cite key="cit0047" doi="10.4168/aair.2017.9.3.200" pmid="28293926" label="[47]" text="Suh et al., 2017"}} Suh, Chang, Lee et al. (2017). Prenatal maternal distress and allergic diseases in offspring: review of evidence and possible pathways Allergy Asthma Immunol Res
+- {{cite key="cit0048" doi="10.1111/j.1749-6632.1986.tb28003.x" pmid="3555213" label="[48]" text="Herrenkohl et al., 1986"}} Herrenkohl (1986). Prenatal stress disrupts reproductive behavior and physiology in offspring Ann N Y Acad Sci.
+- {{cite key="cit0049" doi="10.1098/rspb.2015.2564" pmid="26817780" label="[49]" text="DePasquale et al., 2016"}} DePasquale, Neuberger, Hirrlinger et al. (2016). The influence of complex and threatening environments in early life on brain size and behaviour Proc Biol Sci
+- {{cite key="cit0050" doi="10.1242/dev.094938" pmid="23861062" label="[50]" text="McCarthy et al., 2013"}} McCarthy, Wetherill, Lovely et al. (2013). Pdgfra protects against ethanol-induced craniofacial defects in a zebrafish model of FASD Development.
+- {{cite key="cit0051" doi="10.1016/S0140-6736(73)91092-1" pmid="4127281" label="[51]" text="Jones et al., 1973"}} Jones, Smith (1973). Recognition of the fetal alcohol syndrome in early infancy Lancet (London, England).
+- {{cite key="cit0052" doi="10.1098/rspb.2016.2382" pmid="28003457" label="[52]" text="Vogel et al., 2016"}} Vogel, Dussutour (2016). Direct transfer of learned behaviour via cell fusion in non-neural organisms Proc Biol Sci.
+- {{cite key="cit0053" doi="10.1098/rspb.2016.0446" pmid="27122563" label="[53]" text="Boisseau et al., 2016"}} Boisseau, Vogel, Dussutour (2016). Habituation in non-neural organisms: evidence from slime moulds Proc Biol Sci.
+- {{cite key="cit0054" doi="10.1016/j.procs.2011.09.058" label="[54]" text="Hanczyc et al., 2011"}} Hanczyc, Caschera, Rasmussen (2011). Models of minimal physical intelligence Procedia Comput Sci.
+- {{cite key="cit0055" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="[55]" text="Lyon et al., 2006"}} Lyon (2006). The biogenic approach to cognition Cogn Process.
+- {{cite key="cit0056" doi="10.1098/rsif.2016.0108" pmid="27053655" label="[56]" text="Duran-Nebreda et al., 2016"}} Duran-Nebreda, Bonforti, Montanez (2016). Emergence of proto-organisms from bistable stochastic differentiation and adhesion J R Soc Interface.
+- {{cite key="cit0057" doi="10.1016/j.biosystems.2016.01.002" pmid="26868302" label="[57]" text="Sole et al., 2016"}} Sole, Amor, Duran-Nebreda et al. (2016). Synthetic collective intelligence Biosystems.
+- {{cite key="cit0058" doi="10.1098/rsif.2017.0158" pmid="28404872" label="[58]" text="Macia et al., 2017"}} Macia, Vidiella, Sole (2017). Synthetic associative learning in engineered multicellular consortia J R Soc Interface.
+- {{cite key="cit0059" label="[59]" text="DeMarse et al., 2005"}} DeMarse, Dockendorf (2005). Adaptive flight control with living neuronal networks on microelectrode arrays IEEE International Joint Conference on Neural Networks
+- {{cite key="cit0060" doi="10.1038/s41536-017-0012-5" pmid="29302344" label="[60]" text="Blackiston et al., 2017"}} Blackiston, Vien, Levin (2017). Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a vertebrate model of induced sensory plasticity npj Regenerative Medicine.
+- {{cite key="cit0061" doi="10.1242/jeb.074963" pmid="23447666" label="[61]" text="Blackiston et al., 2013"}} Blackiston, Levin (2013). Ectopic eyes outside the head in Xenopus tadpoles provide sensory data for light-mediated learning J Exp Biol
+- {{cite key="cit0062" doi="10.1111/j.1600-0404.1967.tb05747.x" pmid="5583047" label="[62]" text="Bach-y-Rita et al., 1967"}} Bach-y-Rita (1967). Sensory plasticity. Applications to a vision substitution system Acta Neurol Scand.
+- {{cite key="cit0063" doi="10.1080/19420889.2015.1073424" pmid="27066165" label="[63]" text="Blackiston et al., 2015"}} Blackiston, Shomrat, Levin (2015). The stability of memories during brain remodeling: a perspective Commun Integr Biol.
+- {{cite key="cit0064" doi="10.1016/j.copbio.2015.02.011" pmid="25765672" label="[64]" text="Katz et al., 2015"}} Katz (2015). Biocomputing – tools, aims, perspectives Curr Opin Biotechnol.
+- {{cite key="cit0065" doi="10.1162/artl.2008.14.2.203" pmid="18331191" label="[65]" text="Bull et al., 2008"}} Bull, Budd, Stone et al. (2008). Towards unconventional computing through simulated evolution: control of nonlinear media by a learning classifier system Artif Life.
+- {{cite key="cit0066" doi="10.3389/fmicb.2015.00720" pmid="26236301" label="[66]" text="Ricigliano et al., 2015"}} Ricigliano, Chitaman, Tong et al. (2015). Plant hairy root cultures as plasmodium modulators of the slime mold emergent computing substrate Physarum polycephalum Front Microbiol.
+- {{cite key="cit0067" doi="10.1098/rsta.2014.0216" pmid="26078344" label="[67]" text="Adamatzky et al., 2015"}} Adamatzky (2015). Slime mould processors, logic gates and sensors Philos Trans A Math Phys Eng Sci.
+- {{cite key="cit0068" doi="10.1016/j.biosystems.2014.03.003" pmid="24695059" label="[68]" text="Whiting et al., 2014"}} Whiting, de Lacy Costello, Adamatzky (2014). Sensory fusion in Physarum polycephalum and implementing multi-sensory functional computation Biosystems.
+- {{cite key="cit0069" doi="10.1016/j.biosystems.2014.06.006" pmid="24928068" label="[69]" text="Adamatzky et al., 2014"}} Adamatzky (2014). Towards plant wires Bio Systems.
+- {{cite key="cit0070" doi="10.1159/000091915" pmid="16679764" label="[70]" text="Levin et al., 2006"}} Levin, Buznikov, Lauder (2006). Of minds and embryos: left-right asymmetry and the serotonergic controls of pre-neural morphogenesis Dev Neurosci.

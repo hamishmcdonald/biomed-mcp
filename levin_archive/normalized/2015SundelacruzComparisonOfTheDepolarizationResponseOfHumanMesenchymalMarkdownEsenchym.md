@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2015SundelacruzComparisonOfTheDepolarizationR
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Comparison of the depolarization response of human mesenchymal stem cells from different donors , Scientific Reports , 5: 18279
 
 ## Abstract
@@ -132,8 +131,6 @@ How to cite this article : Sundelacruz, S. et al. Comparison of the depolarizati
 
 Friedenstein, A. J., Petrakova, K. V., Kurolesova, A. I. & Frolova, G. P. Heterotopic of bone marrow. Analysis of precursor cells for osteogenic and hematopoietic tissues. Transplantation 6, 230–247 1968.
 
-Article CAS PubMed Google Scholar
-
 - Friedenstein, A. J., Piatetzky, S., II & Petrakova, K. V. Osteogenesis in transplants of bone marrow cells. J Embryol Exp Morphol 16, 381–390 1966. CAS PubMed Google Scholar
 
 Friedenstein, A. J., Piatetzky, S., II & Petrakova, K. V. Osteogenesis in transplants of bone marrow cells. J Embryol Exp Morphol 16, 381–390 1966.
@@ -143,8 +140,6 @@ CAS PubMed Google Scholar
 - Boregowda, S. V. & Phinney, D. G. Therapeutic applications of mesenchymal stem cells: current outlook. BioDrugs 26, 201–208, 10.2165/11632790-000000000-00000 2012. Article CAS PubMed Google Scholar
 
 Boregowda, S. V. & Phinney, D. G. Therapeutic applications of mesenchymal stem cells: current outlook. BioDrugs 26, 201–208, 10.2165/11632790-000000000-00000 2012.
-
-Article CAS PubMed Google Scholar
 
 - Pacini, S. Deterministic and stochastic approaches in the clinical application of mesenchymal stromal cells (MSCs). Front Cell Dev Biol 2, 50, 10.3389/fcell.2014.00050 2014. Article PubMed PubMed Central Google Scholar
 
@@ -156,151 +151,101 @@ Article PubMed PubMed Central Google Scholar
 
 Phinney, D. G. Functional heterogeneity of mesenchymal stem cells: implications for cell therapy. J Cell Biochem 113, 2806–2812, 10.1002/jcb.24166 2012.
 
-Article CAS PubMed Google Scholar
-
 - Das, R., Jahr, H., van Osch, G. J. & Farrell, E. The role of hypoxia in bone marrow-derived mesenchymal stem cells: considerations for regenerative medicine approaches. Tissue Eng Part B Rev 16, 159–168, 10.1089/ten.TEB.2009.0296 2010. Article CAS PubMed Google Scholar
 
 Das, R., Jahr, H., van Osch, G. J. & Farrell, E. The role of hypoxia in bone marrow-derived mesenchymal stem cells: considerations for regenerative medicine approaches. Tissue Eng Part B Rev 16, 159–168, 10.1089/ten.TEB.2009.0296 2010.
-
-Article CAS PubMed Google Scholar
 
 - Guilak, F. et al. Control of stem cell fate by physical interactions with the extracellular matrix. Cell Stem Cell 5, 17–26, 10.1016/j.stem.2009.06.016 2009. Article CAS PubMed PubMed Central Google Scholar
 
 Guilak, F. et al. Control of stem cell fate by physical interactions with the extracellular matrix. Cell Stem Cell 5, 17–26, 10.1016/j.stem.2009.06.016 2009.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Hronik-Tupaj, M. & Kaplan, D. L. A review of the responses of two- and three-dimensional engineered tissues to electric fields. Tissue Eng Part B Rev 18, 167–180, 10.1089/ten.TEB.2011.0244 2012. Article CAS PubMed PubMed Central Google Scholar
 
 Hronik-Tupaj, M. & Kaplan, D. L. A review of the responses of two- and three-dimensional engineered tissues to electric fields. Tissue Eng Part B Rev 18, 167–180, 10.1089/ten.TEB.2011.0244 2012.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Kolf, C. M., Cho, E. & Tuan, R. S. Mesenchymal stromal cells. Biology of adult mesenchymal stem cells: regulation of niche, self-renewal and differentiation. Arthritis Res Ther 9, 204, 10.1186/ar2116 2007. Article CAS PubMed PubMed Central Google Scholar
 
 Kolf, C. M., Cho, E. & Tuan, R. S. Mesenchymal stromal cells. Biology of adult mesenchymal stem cells: regulation of niche, self-renewal and differentiation. Arthritis Res Ther 9, 204, 10.1186/ar2116 2007.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Rehfeldt, F., Engler, A. J., Eckhardt, A., Ahmed, F. & Discher, D. E. Cell responses to the mechanochemical microenvironment–implications for regenerative medicine and drug delivery. Adv Drug Deliv Rev 59, 1329–1339, 10.1016/j.addr.2007.08.007 2007. Article CAS PubMed PubMed Central Google Scholar
 
 Rehfeldt, F., Engler, A. J., Eckhardt, A., Ahmed, F. & Discher, D. E. Cell responses to the mechanochemical microenvironment–implications for regenerative medicine and drug delivery. Adv Drug Deliv Rev 59, 1329–1339, 10.1016/j.addr.2007.08.007 2007.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Brooke, G. et al. Therapeutic applications of mesenchymal stromal cells. Semin Cell Dev Biol 18, 846–858, 10.1016/j.semcdb.2007.09.012 2007. Article CAS PubMed Google Scholar
 
 Brooke, G. et al. Therapeutic applications of mesenchymal stromal cells. Semin Cell Dev Biol 18, 846–858, 10.1016/j.semcdb.2007.09.012 2007.
 
-Article CAS PubMed Google Scholar
-
 - Le Blanc, K. & Ringden, O. Immunomodulation by mesenchymal stem cells and clinical experience. J Intern Med 262, 509–525, 10.1111/j.1365-2796.2007.01844.x 2007. Article CAS PubMed Google Scholar
 
 Le Blanc, K. & Ringden, O. Immunomodulation by mesenchymal stem cells and clinical experience. J Intern Med 262, 509–525, 10.1111/j.1365-2796.2007.01844.x 2007.
-
-Article CAS PubMed Google Scholar
 
 - Salem, H. K. & Thiemermann, C. Mesenchymal stromal cells: current understanding and clinical status. Stem Cells 28, 585–596, 10.1002/stem.269 2010. Article CAS PubMed Google Scholar
 
 Salem, H. K. & Thiemermann, C. Mesenchymal stromal cells: current understanding and clinical status. Stem Cells 28, 585–596, 10.1002/stem.269 2010.
 
-Article CAS PubMed Google Scholar
-
 - Sato, K., Ozaki, K., Mori, M., Muroi, K. & Ozawa, K. Mesenchymal stromal cells for graft-versus-host disease: basic aspects and clinical outcomes. J Clin Exp Hematop 50, 79–89 2010. Article PubMed Google Scholar
 
 Sato, K., Ozaki, K., Mori, M., Muroi, K. & Ozawa, K. Mesenchymal stromal cells for graft-versus-host disease: basic aspects and clinical outcomes. J Clin Exp Hematop 50, 79–89 2010.
-
-Article PubMed Google Scholar
 
 - Bianco, P. et al. The meaning, the sense and the significance: translating the science of mesenchymal stem cells into medicine. Nat Med 19, 35–42, 10.1038/nm.3028 2013. Article CAS PubMed PubMed Central Google Scholar
 
 Bianco, P. et al. The meaning, the sense and the significance: translating the science of mesenchymal stem cells into medicine. Nat Med 19, 35–42, 10.1038/nm.3028 2013.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Phinney, D. G. Building a consensus regarding the nature and origin of mesenchymal stem cells. J Cell Biochem Suppl 38, 7–12 2002. Article PubMed Google Scholar
 
 Phinney, D. G. Building a consensus regarding the nature and origin of mesenchymal stem cells. J Cell Biochem Suppl 38, 7–12 2002.
-
-Article PubMed Google Scholar
 
 - Phinney, D. G. et al. Donor variation in the growth properties and osteogenic potential of human marrow stromal cells. J Cell Biochem 75, 424–436 1999. Article CAS PubMed Google Scholar
 
 Phinney, D. G. et al. Donor variation in the growth properties and osteogenic potential of human marrow stromal cells. J Cell Biochem 75, 424–436 1999.
 
-Article CAS PubMed Google Scholar
-
 - Siddappa, R., Licht, R., van Blitterswijk, C. & de Boer, J. Donor variation and loss of multipotency during in vitro expansion of human mesenchymal stem cells for bone tissue engineering. J Orthop Res 25, 1029–1041, 10.1002/jor.20402 2007. Article CAS PubMed Google Scholar
 
 Siddappa, R., Licht, R., van Blitterswijk, C. & de Boer, J. Donor variation and loss of multipotency during in vitro expansion of human mesenchymal stem cells for bone tissue engineering. J Orthop Res 25, 1029–1041, 10.1002/jor.20402 2007.
-
-Article CAS PubMed Google Scholar
 
 - Kuznetsov, S. A. et al. Single-colony derived strains of human marrow stromal fibroblasts form bone after transplantation in vivo . J Bone Miner Res 12, 1335–1347, 10.1359/jbmr.1997.12.9.1335 1997. Article CAS PubMed Google Scholar
 
 Kuznetsov, S. A. et al. Single-colony derived strains of human marrow stromal fibroblasts form bone after transplantation in vivo . J Bone Miner Res 12, 1335–1347, 10.1359/jbmr.1997.12.9.1335 1997.
 
-Article CAS PubMed Google Scholar
-
 - Lo Surdo, J. & Bauer, S. R. Quantitative approaches to detect donor and passage differences in adipogenic potential and clonogenicity in human bone marrow-derived mesenchymal stem cells. Tissue Eng Part C Methods 18, 877–889, 10.1089/ten.TEC.2011.0736 2012. Article CAS PubMed PubMed Central Google Scholar
 
 Lo Surdo, J. & Bauer, S. R. Quantitative approaches to detect donor and passage differences in adipogenic potential and clonogenicity in human bone marrow-derived mesenchymal stem cells. Tissue Eng Part C Methods 18, 877–889, 10.1089/ten.TEC.2011.0736 2012.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Siegel, G. et al. Phenotype, donor age and gender affect function of human bone marrow-derived mesenchymal stromal cells. BMC Med 11, 146, 10.1186/1741-7015-11-146 2013. Article CAS PubMed PubMed Central Google Scholar
 
 Siegel, G. et al. Phenotype, donor age and gender affect function of human bone marrow-derived mesenchymal stromal cells. BMC Med 11, 146, 10.1186/1741-7015-11-146 2013.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Mindaye, S. T., Ra, M., Lo Surdo, J. L., Bauer, S. R. & Alterman, M. A. Global proteomic signature of undifferentiated human bone marrow stromal cells: evidence for donor-to-donor proteome heterogeneity. Stem Cell Res 11, 793–805, 10.1016/j.scr.2013.05.006 2013. Article CAS PubMed Google Scholar
 
 Mindaye, S. T., Ra, M., Lo Surdo, J. L., Bauer, S. R. & Alterman, M. A. Global proteomic signature of undifferentiated human bone marrow stromal cells: evidence for donor-to-donor proteome heterogeneity. Stem Cell Res 11, 793–805, 10.1016/j.scr.2013.05.006 2013.
-
-Article CAS PubMed Google Scholar
 
 - Portalska, K. J. et al. The effect of donor variation and senescence on endothelial differentiation of human mesenchymal stromal cells. Tissue Eng Part A 19, 2318–2329, 10.1089/ten.TEA.2012.0646 2013. Article CAS PubMed Google Scholar
 
 Portalska, K. J. et al. The effect of donor variation and senescence on endothelial differentiation of human mesenchymal stromal cells. Tissue Eng Part A 19, 2318–2329, 10.1089/ten.TEA.2012.0646 2013.
 
-Article CAS PubMed Google Scholar
-
 - Kretlow, J. D. et al. Donor age and cell passage affects differentiation potential of murine bone marrow-derived stem cells. BMC Cell Biol 9, 60, 10.1186/1471-2121-9-60 2008. Article CAS PubMed PubMed Central Google Scholar
 
 Kretlow, J. D. et al. Donor age and cell passage affects differentiation potential of murine bone marrow-derived stem cells. BMC Cell Biol 9, 60, 10.1186/1471-2121-9-60 2008.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Blackiston, D. J., McLaughlin, K. A. & Levin, M. Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle. Cell Cycle 8, 3527–3536 2009. Article CAS PubMed Google Scholar
 
 Blackiston, D. J., McLaughlin, K. A. & Levin, M. Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle. Cell Cycle 8, 3527–3536 2009.
 
-Article CAS PubMed Google Scholar
-
 - Levin, M. Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo . Mol Biol Cell 25, 3835–3850, 10.1091/mbc.E13-12-0708 2014. Article CAS PubMed PubMed Central Google Scholar
 
 Levin, M. Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo . Mol Biol Cell 25, 3835–3850, 10.1091/mbc.E13-12-0708 2014.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Levin, M. Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration. J Physiol 592, 2295–2305, 10.1113/jphysiol.2014.271940 2014. Article CAS PubMed PubMed Central Google Scholar
 
 Levin, M. Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration. J Physiol 592, 2295–2305, 10.1113/jphysiol.2014.271940 2014.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Levin, M. & Stevenson, C. G. Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering. Annu Rev Biomed Eng 14, 295–323, 10.1146/annurev-bioeng-071811-150114 2012. Article CAS PubMed Google Scholar
 
 Levin, M. & Stevenson, C. G. Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering. Annu Rev Biomed Eng 14, 295–323, 10.1146/annurev-bioeng-071811-150114 2012.
 
-Article CAS PubMed Google Scholar
-
 - Pillozzi, S. & Becchetti, A. Ion channels in hematopoietic and mesenchymal stem cells. Stem Cells Int 2012, 217910, 10.1155/2012/217910 2012. Article CAS PubMed PubMed Central Google Scholar
 
 Pillozzi, S. & Becchetti, A. Ion channels in hematopoietic and mesenchymal stem cells. Stem Cells Int 2012, 217910, 10.1155/2012/217910 2012.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Sundelacruz, S., Levin, M. & Kaplan, D. L. Role of membrane potential in the regulation of cell proliferation and differentiation. Stem Cell Rev 5, 231–246, 10.1007/s12015-009-9080-2 2009. Article Google Scholar
 
@@ -312,25 +257,17 @@ Article Google Scholar
 
 Tai, G., Reid, B., Cao, L. & Zhao, M. Electrotaxis and wound healing: experimental methods to study electric fields as a directional signal for cell migration. Methods Mol Biol 571, 77–97, 10.1007/978-1-60761-198-1_5 2009.
 
-Article CAS PubMed Google Scholar
-
 - Levin, M. Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo . Mol Biol Cell 25, 3835–3850, 10.1091/mbc.E13-12-0708 2014. Article CAS PubMed PubMed Central Google Scholar
 
 Levin, M. Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo . Mol Biol Cell 25, 3835–3850, 10.1091/mbc.E13-12-0708 2014.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Heubach, J. F. et al. Electrophysiological properties of human mesenchymal stem cells. J Physiol 554, 659–672 2004. Article CAS PubMed Google Scholar
 
 Heubach, J. F. et al. Electrophysiological properties of human mesenchymal stem cells. J Physiol 554, 659–672 2004.
 
-Article CAS PubMed Google Scholar
-
 - Li, G. R., Sun, H., Deng, X. & Lau, C. P. Characterization of ionic currents in human mesenchymal stem cells from bone marrow. Stem Cells 23, 371–382 2005. Article CAS PubMed Google Scholar
 
 Li, G. R., Sun, H., Deng, X. & Lau, C. P. Characterization of ionic currents in human mesenchymal stem cells from bone marrow. Stem Cells 23, 371–382 2005.
-
-Article CAS PubMed Google Scholar
 
 - Sundelacruz, S., Levin, M. & Kaplan, D. L. Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells. PLoS ONE 3, e3737 2008. Article ADS PubMed PubMed Central Google Scholar
 
@@ -341,8 +278,6 @@ Article ADS PubMed PubMed Central Google Scholar
 - Sundelacruz, S., Levin, M. & Kaplan, D. L. Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells. Tissue Eng Part A 19, 1889–1908, 10.1089/ten.tea.2012.0425.rev 2013. Article CAS PubMed PubMed Central Google Scholar
 
 Sundelacruz, S., Levin, M. & Kaplan, D. L. Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells. Tissue Eng Part A 19, 1889–1908, 10.1089/ten.tea.2012.0425.rev 2013.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Mustard, J. & Levin, M. Bioelectrical Mechanisms for Programming Growth and Form: Taming Physiological Networks for Soft Body Robotics. Soft Robotics 1, 169–191, 10.1089/soro.2014.0011 2014. Article Google Scholar
 
@@ -360,19 +295,13 @@ Article Google Scholar
 
 Levin, M. Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities. Wiley Interdiscip Rev Syst Biol Med 5, 657–676, 10.1002/wsbm.1236 2013.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Funk, R. H., Monsees, T. & Ozkucur, N. Electromagnetic effects - From cell biology to medicine. Prog Histochem Cytochem 43, 177–264 2009. Article PubMed Google Scholar
 
 Funk, R. H., Monsees, T. & Ozkucur, N. Electromagnetic effects - From cell biology to medicine. Prog Histochem Cytochem 43, 177–264 2009.
 
-Article PubMed Google Scholar
-
 - Zhao, M. et al. Electrical signaling in control of ocular cell behaviors. Prog Retin Eye Res 31, 65–88, 10.1016/j.preteyeres.2011.10.001 2012. Article PubMed Google Scholar
 
 Zhao, M. et al. Electrical signaling in control of ocular cell behaviors. Prog Retin Eye Res 31, 65–88, 10.1016/j.preteyeres.2011.10.001 2012.
-
-Article PubMed Google Scholar
 
 - Wang, E. T. & Zhao, M. Regulation of tissue repair and regeneration by electric fields. Chin J Traumatol 13, 55–61 2010. PubMed Google Scholar
 
@@ -383,8 +312,6 @@ PubMed Google Scholar
 - Wang, K. et al. Electrophysiological properties of pluripotent human and mouse embryonic stem cells. Stem Cells 23, 1526–1534 2005. Article CAS PubMed Google Scholar
 
 Wang, K. et al. Electrophysiological properties of pluripotent human and mouse embryonic stem cells. Stem Cells 23, 1526–1534 2005.
-
-Article CAS PubMed Google Scholar
 
 - Ng, S. Y. et al. Role of voltage-gated potassium channels in the fate determination of embryonic stem cells. J Cell Physiol 224, 165–177 2010. CAS PubMed Google Scholar
 
@@ -402,19 +329,13 @@ Article ADS CAS PubMed Google Scholar
 
 Walker, T. L. et al. Latent stem and progenitor cells in the hippocampus are activated by neural excitation. J Neurosci 28, 5240–5247 2008.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Pai, V. P., Aw, S., Shomrat, T., Lemire, J. M. & Levin, M. Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development 139, 313–323, 10.1242/dev.073759 2012. Article CAS PubMed PubMed Central Google Scholar
 
 Pai, V. P., Aw, S., Shomrat, T., Lemire, J. M. & Levin, M. Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development 139, 313–323, 10.1242/dev.073759 2012.
 
-Article CAS PubMed PubMed Central Google Scholar
-
 - Beane, W. S., Morokuma, J., Adams, D. S. & Levin, M. A Chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chem Biol 18, 77–89 2011. Article CAS PubMed PubMed Central Google Scholar
 
 Beane, W. S., Morokuma, J., Adams, D. S. & Levin, M. A Chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chem Biol 18, 77–89 2011.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 - Muraglia, A., Cancedda, R. & Quarto, R. Clonal mesenchymal progenitors from human bone marrow differentiate in vitro according to a hierarchical model. J Cell Sci 113(Pt 7), 1161–1166 2000. CAS PubMed Google Scholar
 
@@ -426,19 +347,13 @@ CAS PubMed Google Scholar
 
 Russell, K. C. et al. In vitro high-capacity assay to quantify the clonal heterogeneity in trilineage potential of mesenchymal stem cells reveals a complex hierarchy of lineage commitment. Stem Cells 28, 788–798, 10.1002/stem.312 2010.
 
-Article CAS PubMed Google Scholar
-
 - Graf, T. & Stadtfeld, M. Heterogeneity of Embryonic and Adult Stem Cells. Cell Stem Cell 3, 480–483 2008. Article CAS PubMed Google Scholar
 
 Graf, T. & Stadtfeld, M. Heterogeneity of Embryonic and Adult Stem Cells. Cell Stem Cell 3, 480–483 2008.
 
-Article CAS PubMed Google Scholar
-
 - Odorico, J. S., Kaufman, D. S. & Thomson, J. A. Multilineage differentiation from human embryonic stem cell lines. Stem Cells 19, 193–204 2001. Article CAS PubMed Google Scholar
 
 Odorico, J. S., Kaufman, D. S. & Thomson, J. A. Multilineage differentiation from human embryonic stem cell lines. Stem Cells 19, 193–204 2001.
-
-Article CAS PubMed Google Scholar
 
 - Schuldiner, M., Yanuka, O., Itskovitz-Eldor, J., Melton, D. A. & Benvenisty, N. Effects of eight growth factors on the differentiation of cells derived from human embryonic stem cells. Proc Natl Acad Sci USA 97, 11307–11312 2000. Article ADS CAS PubMed PubMed Central Google Scholar
 
@@ -456,25 +371,17 @@ Article ADS CAS PubMed Google Scholar
 
 Biagiotti, T. et al. Cell renewing in neuroblastoma: electrophysiological and immunocytochemical characterization of stem cells and derivatives. Stem Cells 24, 443–453, 10.1634/stemcells.2004-0264 2006.
 
-Article PubMed Google Scholar
-
 - Baksh, D., Yao, R. & Tuan, R. S. Comparison of proliferative and multilineage differentiation potential of human mesenchymal stem cells derived from umbilical cord and bone marrow. Stem Cells 25, 1384–1392 2007. Article CAS PubMed Google Scholar
 
 Baksh, D., Yao, R. & Tuan, R. S. Comparison of proliferative and multilineage differentiation potential of human mesenchymal stem cells derived from umbilical cord and bone marrow. Stem Cells 25, 1384–1392 2007.
-
-Article CAS PubMed Google Scholar
 
 - Barlow, S. et al. Comparison of human placenta- and bone marrow-derived multipotent mesenchymal stem cells. Stem Cells Dev 17, 1095–1107 2008. Article CAS PubMed Google Scholar
 
 Barlow, S. et al. Comparison of human placenta- and bone marrow-derived multipotent mesenchymal stem cells. Stem Cells Dev 17, 1095–1107 2008.
 
-Article CAS PubMed Google Scholar
-
 - Kern, S., Eichler, H., Stoeve, J., Klüter, H. & Bieback, K. Comparative analysis of mesenchymal stem cells from bone marrow, umbilical cord blood, or adipose tissue. Stem Cells 24, 1294–1301 2006. Article CAS PubMed Google Scholar
 
 Kern, S., Eichler, H., Stoeve, J., Klüter, H. & Bieback, K. Comparative analysis of mesenchymal stem cells from bone marrow, umbilical cord blood, or adipose tissue. Stem Cells 24, 1294–1301 2006.
-
-Article CAS PubMed Google Scholar
 
 - Chang, H. Y. et al. Diversity, topographic differentiation and positional memory in human fibroblasts. Proc Natl Acad Sci USA 99, 12877–12882, 10.1073/pnas.162488599 2002. Article ADS CAS PubMed PubMed Central Google Scholar
 
@@ -485,8 +392,6 @@ Article ADS CAS PubMed PubMed Central Google Scholar
 - Sundelacruz, S., Li, C., Choi, Y. J., Levin, M. & Kaplan, D. L. Bioelectric modulation of wound healing in a 3D in vitro model of tissue-engineered bone. Biomaterials 34, 6695–6705, 10.1016/j.biomaterials.2013.05.040 2013. Article CAS PubMed PubMed Central Google Scholar
 
 Sundelacruz, S., Li, C., Choi, Y. J., Levin, M. & Kaplan, D. L. Bioelectric modulation of wound healing in a 3D in vitro model of tissue-engineered bone. Biomaterials 34, 6695–6705, 10.1016/j.biomaterials.2013.05.040 2013.
-
-Article CAS PubMed PubMed Central Google Scholar
 
 Download references
 

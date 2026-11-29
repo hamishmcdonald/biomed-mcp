@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2023LevinBioelectricNetworksTheCognitiveGlueE
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Bioelectric networks: the cognitive glue enabling evolutionary scaling from physiology to mind
 
 Received 2022 Nov 28; Revised 2023 Apr 12; Accepted 2023 Apr 24; Issue date 2023.
@@ -148,21 +147,15 @@ I thank Chris Fields, Kevin Mitchell, Karl Friston, Mark Solms, and many of the 
 
 ## Author contributions
 
-Not applicable.
-
 ## Funding
 
 I gratefully acknowledge funding via the John Templeton Foundation Grant 62212 and Astonishing Labs.
 
 ## Availability of data and materials
 
-Not applicable.
-
 ## Declarations
 
 M.L. declares that he is a co-founder of a company, Morphoceuticals, which works in the space of bioelectric signals for regenerative medicine.
-
-Not applicable.
 
 ## Footnotes
 
@@ -573,8 +566,6 @@ dorotocephala flatworms. Int J Mol Sci. 2015;16(11):27865–27896. doi: 10.3390/
 ## Associated Data
 
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
-
-Not applicable.
 
 ## Bibliography
 

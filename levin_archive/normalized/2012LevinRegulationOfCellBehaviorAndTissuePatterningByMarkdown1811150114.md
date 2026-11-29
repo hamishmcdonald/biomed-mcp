@@ -341,11 +341,11 @@ The authors are not aware of any affiliations, memberships, funding, or financia
 - 47. Schwab A, Hanley P, Fabian A, Stock C. 2008. Potassium channels keep mobile cells on the go. Physiology
 23:212–20 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 48. Gupta PB, Onder TT, Jiang G, Tao K, Kuperwasser C, et al.
+- 48. Gupta PB, Onder TT, Jiang G, Tao K, Kuperwasser C, et al. 
 2009. Identification of selective inhibitors of cancer stem cells by high-throughput screening. Cell
 138:645–59 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 49. Simons M, Gault WJ, Gotthardt D, Rohatgi R, Klein TJ, et al.
+- 49. Simons M, Gault WJ, Gotthardt D, Rohatgi R, Klein TJ, et al. 
 2009. Electrochemical cues regulate assembly of the Frizzled/Dishevelled complex at the plasma membrane during planar epithelial polarization. Nat. Cell Biol
 11:286–94 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -361,7 +361,7 @@ Development
 - 53. Adams DS, Levin M. 2006. Inverse drug screens: a rapid and inexpensive method for implicating molecular targets. Genesis
 44:530–40 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 54. Adams DS, Robinson KR, Fukumoto T, Yuan S, Albertson RC, et al.
+- 54. Adams DS, Robinson KR, Fukumoto T, Yuan S, Albertson RC, et al. 
 2006. Early, H + -V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates. Development
 133:1657–71 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -404,13 +404,13 @@ Development
 - 68. Tsutsui H, Karasawa S, Okamura Y, Miyawaki A. 2008. Improving membrane voltage measurements using FRET with new fluorescent proteins. Nat. Methods
 5:683–85 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 69. Baker BJ, Mutoh H, Dimitrov D, Akemann W, Perron A, et al.
+- 69. Baker BJ, Mutoh H, Dimitrov D, Akemann W, Perron A, et al. 
 2008. Genetically encoded fluorescent sensors of membrane potential. Brain Cell Biol. 36:53–67 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 70. Mutoh H, Perron A, Akemann W, Iwamoto Y, Knopfel T. 2011. Optogenetic monitoring of membrane potentials. Exp. Physiol
 96:13–18 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 71. Shen B, Xiang Z, Miller B, Louie G, Wang W, et al.
+- 71. Shen B, Xiang Z, Miller B, Louie G, Wang W, et al. 
 2011. Genetically encoding unnatural amino acids in neural stem cells and optically reporting voltage-sensitive domain changes in differentiated neurons. Stem Cells
 29:1231–40 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -426,7 +426,7 @@ Development
 - 75. Akemann W, Mutoh H, Perron A, Rossier J, Knopfel T. 2010. Imaging brain electric signals with genetically targeted voltage-sensitive fluorescent proteins. Nat. Methods
 7:643–49 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 76. Perron A, Mutoh H, Akemann W, Gautam SG, Dimitrov D, et al.
+- 76. Perron A, Mutoh H, Akemann W, Gautam SG, Dimitrov D, et al. 
 2009. Second and third generation voltage-sensitive fluorescent proteins for monitoring membrane potential. Front. Mol. Neurosci
 2:5. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -436,11 +436,11 @@ Development
 - 78. Lundby A, Mutoh H, Dimitrov D, Akemann W, Knopfel T.2008. Engineering of a genetically encodable fluorescent voltage sensor exploiting fast Ci-VSP voltage-sensing movements. PLoS ONE
 3:e2514. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 79. Mutoh H, Perron A, Dimitrov D, Iwamoto Y, Akemann W, et al.
+- 79. Mutoh H, Perron A, Dimitrov D, Iwamoto Y, Akemann W, et al. 
 2009. Spectrally-resolved response properties of the three most advanced FRET based fluorescent protein voltage probes. PLoS ONE
 4:e4555. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 80. Stroh A, Tsai HC, Ping Wang L, Zhang F, Kressel J, et al.
+- 80. Stroh A, Tsai HC, Ping Wang L, Zhang F, Kressel J, et al. 
 2010. Tracking stem cell differentiation in the setting of automated optogenetic stimulation. Stem Cells
 29:78–88 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -458,7 +458,7 @@ Development
 - 85. Hernandez AI, Le Rolle V, Defontaine A, Carrault G. 2009. A multiformalism and multiresolution modelling environment: application to the cardiovascular system and its regulation. Philos. Trans. R. Soc. Lond. Ser. A
 367:4923–40 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 86. Garny A, Nickerson DP, Cooper J, Weber dos Santos R, Miller AK, et al.
+- 86. Garny A, Nickerson DP, Cooper J, Weber dos Santos R, Miller AK, et al. 
 2008. CellML and associated tools and techniques. Philos. Trans. R. Soc. Lond. Ser. A
 366:3017–43 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -474,7 +474,7 @@ Development
 - 90. Hinard V, Belin D, Konig S, Bader CR, Bernheim L. 2008. Initiation of human myoblast differentiation via dephosphorylation of Kir2.1 K + channels at tyrosine 242. Development
 135:859–67 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 91. Konig S, Hinard V, Arnaudeau S, Holzer N, Potter G, et al.
+- 91. Konig S, Hinard V, Arnaudeau S, Holzer N, Potter G, et al. 
 2004. Membrane hyperpolarization triggers myogenin and myocyte enhancer factor-2 expression during human myoblast differentiation. J. Biol. Chem
 279:28187–96 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -508,17 +508,17 @@ Development
 - 101. Okamura Y, Dixon JE. 2011. Voltage-sensing phosphatase: its molecular relationship with PTEN. Physiology
 26:6–13 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 102. Lacroix J, Halaszovich CR, Schreiber DN, Leitner MG, Bezanilla F, et al.
+- 102. Lacroix J, Halaszovich CR, Schreiber DN, Leitner MG, Bezanilla F, et al. 
 2011. Controlling the activity of a phosphatase and tensin homolog (PTEN) by membrane potential. J. Biol. Chem
 286:17945–53 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 103. Gupta N, Martin PM, Prasad PD, Ganapathy V. 2006. SLC5A8 (SMCT1)-mediated transport of butyrate forms the basis for the tumor suppressive function of the transporter. Life Sci. 78:2419–25 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 104. He XB, Yi SH, Rhee YH, Kim H, Han YM, et al.
+- 104. He XB, Yi SH, Rhee YH, Kim H, Han YM, et al. 
 2011. Prolonged membrane depolarization enhances midbrain dopamine neuron differentiation via epigenetic histone modifications. Stem Cells
 29:1861–73 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 105. Carneiro K, Donnet C, Rejtar T, Karger BL, Barisone GA, et al.
+- 105. Carneiro K, Donnet C, Rejtar T, Karger BL, Barisone GA, et al. 
 2011. Histone deacetylase activity is necessary for left-right patterning during vertebrate development. BMC Dev. Biol
 11:29. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -559,11 +559,11 @@ Dev. Neurobiol
 - 117. Pullar CE, Isseroff RR. 2005. Cyclic AMP mediates keratinocyte directional migration in an electric field. J. Cell Sci
 118:2023–34 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 118. Yan X, Han J, Zhang Z, Wang J, Cheng Q, et al.
+- 118. Yan X, Han J, Zhang Z, Wang J, Cheng Q, et al. 
 2009. Lung cancer A549 cells migrate directionally in DC electric fields with polarized and activated EGFRs. Bioelectromagnetics
 30:29–35 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 119. Fraser SP, Diss JK, Chioni AM, Mycielska ME, Pan H, et al.
+- 119. Fraser SP, Diss JK, Chioni AM, Mycielska ME, Pan H, et al. 
 2005. Voltage-gated sodium channel expression and potentiation of human breast cancer metastasis. Clin. Cancer Res
 11:5381–89 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -571,7 +571,7 @@ Dev. Neurobiol
 2001. Function and spatial distribution of ion channels and transporters in cell migration. Am. J. Physiol. Ren. Physiol
 280:F739–47 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 121. Schwab A, Gabriel K, Finsterwalder F, Folprecht G, Greger R, et al.
+- 121. Schwab A, Gabriel K, Finsterwalder F, Folprecht G, Greger R, et al. 
 1995. Polarized ion transport during migration of transformed Madin-Darby canine kidney cells. Pflugers Arch. 430:802–7 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 122. Barth LG, Barth LJ. 1974. Ionic regulation of embryonic induction and cell differentiation in Rana pipiens . Dev. Biol
@@ -580,22 +580,22 @@ Dev. Neurobiol
 - 123. Barth LJ, Barth LG. 1974. Effect of the potassium ion on induction of notochord from gastrula ectoderm of Rana pipiens . Biol. Bull
 146:313–25 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 124. Flanagan LA, Lu J, Wang L, Marchenko SA, Jeon NL, et al.
+- 124. Flanagan LA, Lu J, Wang L, Marchenko SA, Jeon NL, et al. 
 2008. Unique dielectric properties distinguish stem cells and their differentiated progeny. Stem Cells
 26:656–65 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 125. Balana B, Nicoletti C, Zahanich I, Graf EM, Christ T, et al.
+- 125. Balana B, Nicoletti C, Zahanich I, Graf EM, Christ T, et al. 
 2006. 5-azacytidine induces changes in electrophysiological properties of human mesenchymal stem cells. Cell Res. 16:949–60 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 126. Wenisch S, Trinkaus K, Hild A, Hose D, Heiss C, et al.
+- 126. Wenisch S, Trinkaus K, Hild A, Hose D, Heiss C, et al. 
 2006. Immunochemical, ultrastructural and electrophysiological investigations of bone-derived stem cells in the course of neuronal differentiation. Bone
 38:911–21 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 127. Biagiotti T, D’Amico M,Marzi I, Di Gennaro P, Arcangeli A, et al.
+- 127. Biagiotti T, D’Amico M,Marzi I, Di Gennaro P, Arcangeli A, et al. 
 2006. Cell renewing in neuroblastoma: electrophysiological and immunocytochemical characterization of stem cells and derivatives. Stem Cells
 24:443–53 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 128. Wang K, Xue T, Tsang SY, Van Huizen R, Wong CW, et al.
+- 128. Wang K, Xue T, Tsang SY, Van Huizen R, Wong CW, et al. 
 2005. Electrophysiological properties of pluripotent human and mouse embryonic stem cells. Stem Cells
 23:1526–34 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -625,11 +625,11 @@ Dev. Neurobiol
 - 137. Arcangeli A, Carla M, Bene M, Becchetti A,Wanke E, Olivotto M. 1993. Polar/apolar compounds induce leukemia cell differentiation by modulating cell-surface potential. Proc. Natl. Acad. Sci. USA
 90:5858–62 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 138. Liebau S, Propper C, Bockers T, Lehmann-Horn F, Storch A, et al.
+- 138. Liebau S, Propper C, Bockers T, Lehmann-Horn F, Storch A, et al. 
 2006. Selective blockage of Kv1.3 and Kv3.1 channels increases neural progenitor cell proliferation. J. Neurochem
 99:426–37 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 139. Jang SS, Park J, Hur SW, Hong YH, Hur J, et al.
+- 139. Jang SS, Park J, Hur SW, Hong YH, Hur J, et al. 
 2011. Endothelial progenitor cells functionally express inward rectifier potassium channels. Am. J. Physiol. Cell Physiol
 301:C150–61 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -639,7 +639,7 @@ Dev. Neurobiol
 - 141. Bordey A, Lyons SA, Hablitz JJ, Sontheimer H. 2001. Electrophysiological characteristics of reactive astrocytes in experimental cortical dysplasia. J. Neurophysiol
 85:1719–31 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 142. Valenzuela SM, Mazzanti M, Tonini R, Qiu MR, Warton K, et al.
+- 142. Valenzuela SM, Mazzanti M, Tonini R, Qiu MR, Warton K, et al. 
 2000. The nuclear chloride ion channel NCC27 is involved in regulation of the cell cycle. J. Physiol
 529(Pt. 3):541–52 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -661,21 +661,21 @@ Dev. Neurobiol
 - 148. Feijo JA, Michard E, Dias P. 2008. Tobacco pollen tubes as cellular models for ion dynamics: improved spatial and temporal resolution of extracellular flux and free cytosolic concentration of calcium and protons using pHluorin and YC3.1 CaMeleon. Sex. Plant Reprod
 21:169–81 [ Google Scholar ]
 
-- 149. Certal AC, Almeida RB, Carvalho LM, Wong E, Moreno N, et al.
+- 149. Certal AC, Almeida RB, Carvalho LM, Wong E, Moreno N, et al. 
 2008. Exclusion of a proton ATPase from the apical membrane is associated with cell polarity and tip growth in Nicotiana tabacum pollen tubes. Plant Cell
 20:614–34 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 150. Yasuda T, Adams DJ. 2010. Physiological roles of ion channels in adult neural stem cells and their progeny. J. Neurochem
 114:946–59 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 151. Ng SY, Chin CH, Lau YT, Luo J, Wong CK, et al.
+- 151. Ng SY, Chin CH, Lau YT, Luo J, Wong CK, et al. 
 2010. Role of voltage-gated potassium channels in the fate determination of embryonic stem cells. J. Cell. Physiol
 224:165–77 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 152. vanVliet P, de Boer TP, van der Heyden MA, El Tamer MK, Sluijter JP, et al.
+- 152. vanVliet P, de Boer TP, van der Heyden MA, El Tamer MK, Sluijter JP, et al. 
 2010. Hyperpolarization induces differentiation in human cardiomyocyte progenitor cells. Stem Cell Rev. 6:178–85 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 153. Jiang P, Rushing S, Kong CW, Fu J, Lieu DK, et al.
+- 153. Jiang P, Rushing S, Kong CW, Fu J, Lieu DK, et al. 
 2009. Electrophysiological properties of human induced pluripotent stem cells. Am. J. Physiol. Cell Physiol
 298:C486–95 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -690,14 +690,14 @@ Dev. Neurobiol
 - 157. Wang L, Zhou P, Craig RW, Lu L. 1999. Protection from cell death by mcl-1 is mediated by membrane hyperpolarization induced by K + channel activation. J. Membr. Biol
 172:113–20 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 158. Lang F, Foller M, Lang KS, Lang PA, Ritter M, et al.
+- 158. Lang F, Foller M, Lang KS, Lang PA, Ritter M, et al. 
 2005. Ion channels in cell proliferation and apoptotic cell death. J. Membr. Biol
 205:147–57 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 159. Miki T, Iwanaga T, Nagashima K, Ihara Y, Seino S. 2001. Roles of ATP-sensitive K + channels in cell survival and differentiation in the endocrine pancreas. Diabetes
 50(Suppl. 1):S48–51 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 160. Lauritzen I, Zanzouri M, Honore E, Duprat F, Ehrengruber MU, et al.
+- 160. Lauritzen I, Zanzouri M, Honore E, Duprat F, Ehrengruber MU, et al. 
 2003. K + -dependent cerebellar granule neuron apoptosis. Role of task leak K + channels. J. Biol. Chem
 278:32068–76 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -720,11 +720,11 @@ Dev. Neurobiol
 - 166. Russo RE, Reali C, Radmilovich M, Fernandez A, Trujillo-Cenoz O. 2008. Connexin 43 delimits functional domains of neurogenic precursors in the spinal cord. J. Neurosci
 28:3298–309 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 167. Trinh NT, Prive A, Kheir L, Bourret JC, Hijazi T, et al.
+- 167. Trinh NT, Prive A, Kheir L, Bourret JC, Hijazi T, et al. 
 2007. Involvement of KATP and KvLQT1 K + channels in EGF-stimulated alveolar epithelial cell repair processes. Am. J. Physiol. Lung Cell. Mol. Physiol
 293:L870–82 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 168. Zhao M, Song B, Pu J, Wada T, Reid B, et al.
+- 168. Zhao M, Song B, Pu J, Wada T, Reid B, et al. 
 2006. Electrical signals control wound healing through phosphatidylinositol-3-OH kinase-γ and PTEN. Nature
 442:457–60 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -742,7 +742,7 @@ Dev. Neurobiol
 - 173. Chifflet S, Hernandez JA, Grasso S, Cirillo A. 2003.Nonspecific depolarization of the plasma membrane potential induces cytoskeletal modifications of bovine corneal endothelial cells in culture. Exp. Cell Res
 282:1–13 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 174. Borgens RB, Toombs JP, Breur G, Widmer WR, Waters D, et al.
+- 174. Borgens RB, Toombs JP, Breur G, Widmer WR, Waters D, et al. 
 1999. An imposed oscillating electrical field improves the recovery of function in neurologically complete paraplegic dogs. J. Neurotrauma
 16:639–57 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -752,7 +752,7 @@ Dev. Neurobiol
 - 176. Borgens RB, Roederer E, Cohen MJ. 1981. Enhanced spinal cord regeneration in lamprey by applied electric fields. Science
 213:611–17 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 177. Shapiro S, Borgens R, Pascuzzi R, Roos K, Groff M, et al.
+- 177. Shapiro S, Borgens R, Pascuzzi R, Roos K, Groff M, et al. 
 2005. Oscillating field stimulation for complete spinal cord injury in humans: a phase 1 trial. J. Neurosurg. Spine
 2:3–10 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -829,7 +829,7 @@ Dev. Neurobiol
 - 202. Levin M, Palmer AR. 2007. Left-right patterning from the inside out: widespread evidence for intracellular control. BioEssays
 29:271–87 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 203. Ouwerkerk R, Jacobs MA, Macura KJ, Wolff AC, Stearns V, et al.
+- 203. Ouwerkerk R, Jacobs MA, Macura KJ, Wolff AC, Stearns V, et al. 
 2007. Elevated tissue sodium concentration in malignant breast lesions detected with non-invasive 23 Na MRI. Breast Cancer Res. Treat
 106:151–60 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -853,7 +853,7 @@ Calcif. Tissue Int
 - 210. Stern C, MacKenzie D. 1983. Sodium transport and the control of epiblast polarity in the early chick embryo. J. Embryol. Exp. Morphol
 77:73–98 [ PubMed ] [ Google Scholar ]
 
-- 211. Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB, et al.
+- 211. Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB, et al. 
 2010. Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev. Biol
 339:188–99 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -872,7 +872,7 @@ Calcif. Tissue Int
 - 216. Arrenberg AB, Stainier DY, Baier H, Huisken J. 2010. Optogenetic control of cardiac function. Science
 330:971–74 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 217. Wyart C, Del Bene F, Warp E, Scott EK, Trauner D,et al.
+- 217. Wyart C, Del Bene F, Warp E, Scott EK, Trauner D,et al. 
 2009. Optogenetic dissection of a behavioural module in the vertebrate spinal cord. Nature
 461:407–10 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -882,18 +882,18 @@ Calcif. Tissue Int
 - 219. Arrenberg AB, Del Bene F, Baier H. 2009. Optical control of zebrafish behavior with halorhodopsin. Proc. Natl. Acad. Sci. USA
 106:17968–73 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 220. Tomita H, Sugano E, Fukazawa Y, Isago H, Sugiyama Y, et al.
+- 220. Tomita H, Sugano E, Fukazawa Y, Isago H, Sugiyama Y, et al. 
 2009. Visual properties of transgenic rats harboring the channelrhodopsin-2 gene regulated by the Thy-1.2 promoter. PLoS ONE
 4:e7679. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 221. Grossman N, Poher V, Grubb MS, Kennedy GT, Nikolic K, et al.
+- 221. Grossman N, Poher V, Grubb MS, Kennedy GT, Nikolic K, et al. 
 2010. Multi-site optical excitation using ChR2 and micro-LED array. J. Neural Eng
 7:16004. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 222. Fortin DL, Dunn TW, Kramer RH. 2011. Engineering light-regulated ion channels. Cold Spring Harb. Protoc
 2011:579–85 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 223. Fortin DL, Banghart MR, Dunn TW, Borges K, Wagenaar DA, et al.
+- 223. Fortin DL, Banghart MR, Dunn TW, Borges K, Wagenaar DA, et al. 
 2008. Photochemical control of endogenous ion channels and cellular excitability. Nat. Methods
 5:331–38 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -936,14 +936,14 @@ Eisenia foetida. Physiol. Zool
 - 235. Rock JR, Futtner CR, Harfe BD. 2008. The transmembrane protein TMEM16A is required for normal development of the murine trachea. Dev. Biol
 321:141–49 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 236. Iwashita M, Watanabe M, Ishii M, Chen T, Johnson SL, et al.
+- 236. Iwashita M, Watanabe M, Ishii M, Chen T, Johnson SL, et al. 
 2006. Pigment pattern in jaguar/obelix zebrafish is caused by a Kir7.1 mutation: implications for the regulation of melanosome movement. PLoS Genet. 2:e197. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 237. Teng GQ, Zhao X, Lees-Miller JP, Quinn FR, Li P, et al.
+- 237. Teng GQ, Zhao X, Lees-Miller JP, Quinn FR, Li P, et al. 
 2008. Homozygous missense N629D hERG (KCNH2) potassium channel mutation causes developmental defects in the right ventricle and its outflow tract and embryonic lethality. Circ. Res
 103:1483–91 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 238. Watanabe M, Iwashita M, Ishii M, Kurachi Y, Kawakami A, et al.
+- 238. Watanabe M, Iwashita M, Ishii M, Kurachi Y, Kawakami A, et al. 
 2006. Spot pattern of leopard Danio is caused by mutation in the zebrafish connexin41.8 gene. EMBO Rep. 7:893–97 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 239. Hoptak-Solga AD, Nielsen S, Jain I, Thummel R, Hyde DR, Iovine MK. 2008. Connexin43 ( GJA1 ) is required in the population of dividing cells during fin regeneration. Dev. Biol

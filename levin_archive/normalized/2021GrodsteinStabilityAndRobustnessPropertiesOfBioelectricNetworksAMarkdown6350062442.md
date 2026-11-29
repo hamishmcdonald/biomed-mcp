@@ -278,1906 +278,1906 @@ The data that support the findings of this study are openly available in Gitlab 
 
 ## References
 
-- 1. Adams,
+- 1. Adams, 
 D. S.
-,
-Robinson,
+, 
+Robinson, 
 K. R.
-,
-Fukumoto,
+, 
+Fukumoto, 
 T.
-,
-Yuan,
+, 
+Yuan, 
 S.
-,
-Albertson,
+, 
+Albertson, 
 R. C.
-,
-Yelick,
+, 
+Yelick, 
 P.
-,
-Kuo,
+, 
+Kuo, 
 L.
-,
-McSweeney,
+, 
+McSweeney, 
 M.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Early, H + -V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates,” Development
 133, 1657–1671 2006. 10.1242/dev.02341 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 2. Adams,
+- 2. Adams, 
 D. S.
-,
-Masi,
+, 
+Masi, 
 A.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 H + pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration,” Development
 134, 1323–1335 2007. 10.1242/dev.02812 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 3. Adams,
+- 3. Adams, 
 D. S.
-,
-Uzel,
+, 
+Uzel, 
 S. G.
-,
-Akagi,
+, 
+Akagi, 
 J.
-,
-Wlodkowic,
+, 
+Wlodkowic, 
 D.
-,
-Andreeva,
+, 
+Andreeva, 
 V.
-,
-Yelick,
+, 
+Yelick, 
 P. C.
-,
-Devitt-Lee,
+, 
+Devitt-Lee, 
 A.
-,
-Pare,
+, 
+Pare, 
 J. F.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Bioelectric signalling via potassium channels: A mechanism for craniofacial dysmorphogenesis in KCNJ2-associated Andersen–Tawil syndrome,” J. Physiol.
 594, 3245–3270 2016. 10.1113/JP271930 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 4. Alon,
+- 4. Alon, 
 U.
-, An Introduction to Systems Biology: Design Principles of Biological Circuits , 2nd ed. CRC Press,
+, An Introduction to Systems Biology: Design Principles of Biological Circuits , 2nd ed. CRC Press, 
 Boca Raton, {{cite key="FL_2019" text="FL, 2019"}}. [ Google Scholar ]
 
-- 5. Barkai,
+- 5. Barkai, 
 N.
-, and
-Leibler,
+, and 
+Leibler, 
 S.
 , “
 Robustness in simple biochemical networks,” Nature
 387, 913–917 1997. 10.1038/43199 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 6. Bates,
+- 6. Bates, 
 E.
 , “
 Ion channels in development and cancer,” Annu. Rev. Cell Dev. Biol.
 31, 231–247 2015. 10.1146/annurev-cellbio-100814-125338 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 7. Beane,
+- 7. Beane, 
 W. S.
-,
-Morokuma,
+, 
+Morokuma, 
 J.
-,
-Adams,
+, 
+Adams, 
 D. S.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration,” Chem. Biol.
 18, 77–89 2011. 10.1016/j.chembiol.2010.11.012 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 8. Beane,
+- 8. Beane, 
 W. S.
-,
-Morokuma,
+, 
+Morokuma, 
 J.
-,
-Lemire,
+, 
+Lemire, 
 J. M.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Bioelectric signaling regulates head and organ size during planarian regeneration,” Development
 140, 313–322 2013. 10.1242/dev.086900 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 9. Belus,
+- 9. Belus, 
 M. T.
-,
-Rogers,
+, 
+Rogers, 
 M. A.
-,
-Elzubeir,
+, 
+Elzubeir, 
 A.
-,
-Josey,
+, 
+Josey, 
 M.
-,
-Rose,
+, 
+Rose, 
 S.
-,
-Andreeva,
+, 
+Andreeva, 
 V.
-,
-Yelick,
+, 
+Yelick, 
 P. C.
-, and
-Bates,
+, and 
+Bates, 
 E. A.
 , “
 Kir2.1 is important for efficient BMP signaling in mammalian face development,” Dev. Biol.
 444(Suppl 1), S297–S307 2018. 10.1016/j.ydbio.2018.02.012 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 10. Bely,
+- 10. Bely, 
 A. E.
-, and
-Nyberg,
+, and 
+Nyberg, 
 K. G.
 , “
 Evolution of animal regeneration: Re-emergence of a field,” Trends Ecol. Evol.
 25, 161–170 2010. 10.1016/j.tree.2009.08.005 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 11. Blackiston,
+- 11. Blackiston, 
 D. J.
-,
-Anderson,
+, 
+Anderson, 
 G. M.
-,
-Rahman,
+, 
+Rahman, 
 N.
-,
-Bieck,
+, 
+Bieck, 
 C.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 A novel method for inducing nerve growth via modulation of host resting potential: Gap junction-mediated and serotonergic signaling mechanisms,” Neurotherapeutics
 12, 170–184 2015. 10.1007/s13311-014-0317-7 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 12. Brodsky,
+- 12. Brodsky, 
 M.
 , “
 Turing-like patterns can arise from purely bioelectric mechanisms,” bioRxiv:336461 2018.
 
-- 13. Brodsky,
+- 13. Brodsky, 
 M.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
-From physics to pattern: uncovering pattern formation in tissue electrophysiology,” in Alife 2018 , edited by Ikegami,
+From physics to pattern: uncovering pattern formation in tissue electrophysiology,” in Alife 2018 , edited by Ikegami, 
 T.
-,
-Virgo,
+, 
+Virgo, 
 N.
-,
-Witkowski,
+, 
+Witkowski, 
 O.
-,
-Oka,
+, 
+Oka, 
 M.
-,
-Suzuki,
+, 
+Suzuki, 
 R.
-, and
-Iizuka,
+, and 
+Iizuka, 
 H.
- MIT Press,
+ MIT Press, 
 {{cite key="Tokyo_2018" text="Tokyo, 2018"}}, pp. 351–358. [ Google Scholar ]
 
-- 14. Cervera,
+- 14. Cervera, 
 J.
-,
-Meseguer,
+, 
+Meseguer, 
 S.
-, and
-Mafe,
+, and 
+Mafe, 
 S.
 , “
 intercellular connectivity and multicellular bioelectric oscillations in nonexcitable cells: A biophysical model,” ACS Omega
 3, 13567–13575 2018a. 10.1021/acsomega.8b01514 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 15. Cervera,
+- 15. Cervera, 
 J.
-,
-Pietak,
+, 
+Pietak, 
 A.
-,
-Levin,
+, 
+Levin, 
 M.
-, and
-Mafe,
+, and 
+Mafe, 
 S.
 , “
 Bioelectrical coupling in multicellular domains regulated by gap junctions: A conceptual approach,” Bioelectrochemistry
 123, 45–61 2018b. 10.1016/j.bioelechem.2018.04.013 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 16. Cervera,
+- 16. Cervera, 
 J.
-,
-Manzanares,
+, 
+Manzanares, 
 J. A.
-,
-Mafe,
+, 
+Mafe, 
 S.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Synchronization of bioelectric oscillations in networks of nonexcitable cells: From single-cell to multicellular states,” J. Phys. Chem. B
 123, 3924–3934 2019a. 10.1021/acs.jpcb.9b01717 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 17. Cervera,
+- 17. Cervera, 
 J.
-,
-Pai,
+, 
+Pai, 
 V. P.
-,
-Levin,
+, 
+Levin, 
 M.
-, and
-Mafe,
+, and 
+Mafe, 
 S.
 , “
 From non-excitable single-cell to multicellular bioelectrical states supported by ion channels and gap junction proteins: Electrical potentials as distributed controllers,” Prog. Biophys. Mol. Biol.
 149, 39–53 2019b. 10.1016/j.pbiomolbio.2019.06.004 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 18. Cervera,
+- 18. Cervera, 
 J.
-,
-Levin,
+, 
+Levin, 
 M.
-, and
-Mafe,
+, and 
+Mafe, 
 S.
 , “
 Bioelectrical coupling of single-cell states in multicellular systems,” J. Phys. Chem. Lett.
 11, 3234–3241 2020a. 10.1021/acs.jpclett.0c00641 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 19. Cervera,
+- 19. Cervera, 
 J.
-,
-Meseguer,
+, 
+Meseguer, 
 S.
-,
-Levin,
+, 
+Levin, 
 M.
-, and
-Mafe,
+, and 
+Mafe, 
 S.
 , “
 Bioelectrical model of head-tail patterning based on cell ion channels and intercellular gap junctions,” Bioelectrochemistry
 132, 107410 2020b. 10.1016/j.bioelechem.2019.107410 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 20. Cheney,
+- 20. Cheney, 
 N.
-,
-Clune,
+, 
+Clune, 
 J.
-, and
-Lipson,
+, and 
+Lipson, 
 H.
 , “
-Evolved electrophysiological soft robots,” in Alife 2014: The Fourteenth International Conference on the Synthesis and Simulation of Living Systems MIT {{cite key="Press_2014" text="Press, 2014"}}, Vol.
+Evolved electrophysiological soft robots,” in Alife 2014: The Fourteenth International Conference on the Synthesis and Simulation of Living Systems MIT {{cite key="Press_2014" text="Press, 2014"}}, Vol. 
 14, pp. 222–229. [ Google Scholar ]
 
-- 21. Chernet,
+- 21. Chernet, 
 B. T.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model,” Dis. Models Mech.
 6, 595–607 2013. 10.1242/dmm.010835 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 22. Chernet,
+- 22. Chernet, 
 B. T.
-,
-Fields,
+, 
+Fields, 
 C.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos,” Front. Physiol.
 5, 519 2015. 10.3389/fphys.2014.00519 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 23. Chernet,
+- 23. Chernet, 
 B. T.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range,” Oncotarget
 5, 3287–3306 2014. 10.18632/oncotarget.1935 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 24. Chernet,
+- 24. Chernet, 
 B. T.
-,
-Adams,
+, 
+Adams, 
 D. S.
-,
-Lobikin,
+, 
+Lobikin, 
 M.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Use of genetically encoded, light-gated ion translocators to control tumorigenesis,” Oncotarget
 7, 19575–19588 2016. 10.18632/oncotarget.8036 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 25. Daane,
+- 25. Daane, 
 J. M.
-,
-Lanni,
+, 
+Lanni, 
 J.
-,
-Rothenberg,
+, 
+Rothenberg, 
 I.
-,
-Seebohm,
+, 
+Seebohm, 
 G.
-,
-Higdon,
+, 
+Higdon, 
 C. W.
-,
-Johnson,
+, 
+Johnson, 
 S. L.
-, and
-Harris,
+, and 
+Harris, 
 M. P.
 , “
 Bioelectric-calcineurin signaling module regulates allometric growth and size of the zebrafish fin,” Sci. Rep.
 8, 10391 2018. 10.1038/s41598-018-28450-6 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 26. Dahal,
+- 26. Dahal, 
 G. R.
-,
-Pradhan,
+, 
+Pradhan, 
 S. J.
-, and
-Bates,
+, and 
+Bates, 
 E. A.
 , “
 Inwardly rectifying potassium channels influence Drosophila wing morphogenesis by regulating Dpp release,” Development
 144, 2771–2783 2017. 10.1242/dev.146647 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 27. De,
+- 27. De, 
 A.
-,
-Chakravarthy,
+, 
+Chakravarthy, 
 V. S.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 A computational model of planarian regeneration,” Int. J. Parallel, Emergent Distrib. Syst.
 32, 331–347 2016. 10.1080/17445760.2016.1185521 [ DOI ] [ Google Scholar ]
 
-- 28. Durant,
+- 28. Durant, 
 F.
-,
-Morokuma,
+, 
+Morokuma, 
 J.
-,
-Fields,
+, 
+Fields, 
 C.
-,
-Williams,
+, 
+Williams, 
 K.
-,
-Adams,
+, 
+Adams, 
 D. S.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Long-term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients,” Biophys. J.
 112, 2231–2243 2017. 10.1016/j.bpj.2017.04.011 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 29. Durant,
+- 29. Durant, 
 F.
-,
-Bischof,
+, 
+Bischof, 
 J.
-,
-Fields,
+, 
+Fields, 
 C.
-,
-Morokuma,
+, 
+Morokuma, 
 J.
-,
-LaPalme,
+, 
+LaPalme, 
 J.
-,
-Hoi,
+, 
+Hoi, 
 A.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 The role of early bioelectric signals in the regeneration of planarian anterior/posterior polarity,” Biophys. J.
 116, 948–961 2019. 10.1016/j.bpj.2019.01.029 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 30. Eldar,
+- 30. Eldar, 
 A.
-,
-Dorfman,
+, 
+Dorfman, 
 R.
-,
-Weiss,
+, 
+Weiss, 
 D.
-,
-Ashe,
+, 
+Ashe, 
 H.
-,
-Shilo,
+, 
+Shilo, 
 B. Z.
-, and
-Barkai,
+, and 
+Barkai, 
 N.
 , “
 Robustness of the BMP morphogen gradient in Drosophila embryonic patterning,” Nature
 419, 304–308 2002. 10.1038/nature01061 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 31. Emmons-Bell,
+- 31. Emmons-Bell, 
 M.
-,
-Durant,
+, 
+Durant, 
 F.
-,
-Tung,
+, 
+Tung, 
 A.
-,
-Pietak,
+, 
+Pietak, 
 A.
-,
-Miller,
+, 
+Miller, 
 K.
-,
-Kane,
+, 
+Kane, 
 A.
-,
-Martyniuk,
+, 
+Martyniuk, 
 C. J.
-,
-Davidian,
+, 
+Davidian, 
 D.
-,
-Morokuma,
+, 
+Morokuma, 
 J.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Regenerative adaptation to electrochemical perturbation in planaria: A molecular analysis of physiological plasticity,” iScience
 22, 147–165 2019. 10.1016/j.isci.2019.11.014 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 32. Esser,
+- 32. Esser, 
 A. T.
-,
-Smith,
+, 
+Smith, 
 K. C.
-,
-Weaver,
+, 
+Weaver, 
 J. C.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Mathematical model of morphogen electrophoresis through gap junctions,” Dev. Dyn.
 235, 2144–2159 2006. 10.1002/dvdy.20870 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 33. Falk,
+- 33. Falk, 
 M. M.
-,
-Kells,
+, 
+Kells, 
 R. M.
-, and
-Berthoud,
+, and 
+Berthoud, 
 V. M.
 , “
 Degradation of connexins and gap junctions,” FEBS Lett.
 588, 1221–1229 2014. 10.1016/j.febslet.2014.01.031 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 34. Fincher,
+- 34. Fincher, 
 C. T.
-,
-Wurtzel,
+, 
+Wurtzel, 
 O.
-,
-de Hoog,
+, 
+de Hoog, 
 T.
-,
-Kravarik,
+, 
+Kravarik, 
 K. M.
-, and
-Reddien,
+, and 
+Reddien, 
 P. W.
 , “
 Cell type transcriptome atlas for the planarian Schmidtea mediterranea,” Science
 360, eaaq1736 2018. 10.1126/science.aaq1736 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 35. Forrester,
+- 35. Forrester, 
 J. V.
-,
-Lois,
+, 
+Lois, 
 N.
-,
-Zhao,
+, 
+Zhao, 
 M.
-, and
-McCaig,
+, and 
+McCaig, 
 C.
 , “
 The spark of life: The role of electric fields in regulating cell behaviour using the eye as a model system,” Ophthalmic Res.
 39, 4–16 2007. 10.1159/000097901 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 36. Fukumoto,
+- 36. Fukumoto, 
 T.
-,
-Kema,
+, 
+Kema, 
 I. P.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos,” Curr. Biol.
 15, 794–803 2005. 10.1016/j.cub.2005.03.044 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 37. Grodstein,
+- 37. Grodstein, 
 J.
  2018. “
 New worm fitness with mostly-continuous derivatives; better comments for gating,” gitlab. https://gitlab.com/grodstein/bitsey .
 
-- 38. George,
+- 38. George, 
 L. F.
-,
-Pradhan,
+, 
+Pradhan, 
 S. J.
-,
-Mitchell,
+, 
+Mitchell, 
 D.
-,
-Josey,
+, 
+Josey, 
 M.
-,
-Casey,
+, 
+Casey, 
 J.
-,
-Belus,
+, 
+Belus, 
 M. T.
-,
-Fedder,
+, 
+Fedder, 
 K. N.
-,
-Dahal,
+, 
+Dahal, 
 G. R.
-, and
-Bates,
+, and 
+Bates, 
 E. A.
 , “
 Ion channel contributions to wing development in Drosophila melanogaster,” G3 (Bethesda)
 9, 999–1008 2019. 10.1534/g3.119.400028 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 39. Harks,
+- 39. Harks, 
 E. G.
-,
-Torres,
+, 
+Torres, 
 J. J.
-,
-Cornelisse,
+, 
+Cornelisse, 
 L. N.
-,
-Ypey,
+, 
+Ypey, 
 D. L.
-, and
-Theuvenet,
+, and 
+Theuvenet, 
 A. P.
 , “
 Ionic basis for excitability of normal rat kidney (NRK) fibroblasts,” J. Cell. Physiol.
 196, 493–503 2003. 10.1002/jcp.10346 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 40. Harris,
+- 40. Harris, 
 A. K.
 , “
 The need for a concept of shape homeostasis,” Biosystems
 173, 65–72 2018. 10.1016/j.biosystems.2018.09.012 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 41. Harris,
+- 41. Harris, 
 A. L.
 , “
 Connexin channel permeability to cytoplasmic molecules,” Prog. Biophys. Mol. Biol.
 94, 120–143 2007. 10.1016/j.pbiomolbio.2007.03.011 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 42. Harris,
+- 42. Harris, 
 M. P.
 , “
 Bioelectric signaling as a unique regulator of development and regeneration,” Development
 148, dev180794 2021. 10.1242/dev.180794 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 43. Hinard,
+- 43. Hinard, 
 V.
-,
-Belin,
+, 
+Belin, 
 D.
-,
-Konig,
+, 
+Konig, 
 S.
-,
-Bader,
+, 
+Bader, 
 C. R.
-, and
-Bernheim,
+, and 
+Bernheim, 
 L.
 , “
 Initiation of human myoblast differentiation via dephosphorylation of Kir2.1 K+ channels at tyrosine 242,” Development
 135, 859–867 2008. 10.1242/dev.011387 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 44. Jiang,
+- 44. Jiang, 
 T. X.
-,
-Li,
+, 
+Li, 
 A.
-,
-Lin,
+, 
+Lin, 
 C. M.
-,
-Chiu,
+, 
+Chiu, 
 C.
-,
-Cho,
+, 
+Cho, 
 J. H.
-,
-Reid,
+, 
+Reid, 
 B.
-,
-Zhao,
+, 
+Zhao, 
 M.
-,
-Chow,
+, 
+Chow, 
 R. H.
-,
-Widelitz,
+, 
+Widelitz, 
 R. B.
-, and
-Chuong,
+, and 
+Chuong, 
 C. M.
 , “
 Global feather orientations changed by electric current,” iScience
 24, 102671 2021. 10.1016/j.isci.2021.102671 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 45. Keener,
+- 45. Keener, 
 J. P.
-, and
-Sneyd,
+, and 
+Sneyd, 
 J.
-, Mathematical Physiology , 2nd ed. Springer,
+, Mathematical Physiology , 2nd ed. Springer, 
 New {{cite key="York_2009" text="York, 2009"}}. [ Google Scholar ]
 
-- 46. Kondo,
+- 46. Kondo, 
 S.
-, and
-Miura,
+, and 
+Miura, 
 T.
 , “
 Reaction-diffusion model as a framework for understanding biological pattern formation,” Science
 329, 1616–1620 2010. 10.1126/science.1179047 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 47. Konig,
+- 47. Konig, 
 S.
-,
-Hinard,
+, 
+Hinard, 
 V.
-,
-Arnaudeau,
+, 
+Arnaudeau, 
 S.
-,
-Holzer,
+, 
+Holzer, 
 N.
-,
-Potter,
+, 
+Potter, 
 G.
-,
-Bader,
+, 
+Bader, 
 C. R.
-, and
-Bernheim,
+, and 
+Bernheim, 
 L.
 , “
 Membrane hyperpolarization triggers myogenin and myocyte enhancer factor-2 expression during human myoblast differentiation,” J. Biol. Chem.
 279, 28187–28196 2004. 10.1074/jbc.M313932200 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 48. Konig,
+- 48. Konig, 
 S.
-,
-Beguet,
+, 
+Beguet, 
 A.
-,
-Bader,
+, 
+Bader, 
 C. R.
-, and
-Bernheim,
+, and 
+Bernheim, 
 L.
 , “
 The calcineurin pathway links hyperpolarization (Kir2.1)-induced Ca2+ signals to human myoblast differentiation and fusion,” Development
 133, 3107–3114 2006. 10.1242/dev.02479 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 49. Kriegman,
+- 49. Kriegman, 
 S.
-,
-Blackiston,
+, 
+Blackiston, 
 D.
-,
-Levin,
+, 
+Levin, 
 M.
-, and
-Bongard,
+, and 
+Bongard, 
 J.
 , “
 A scalable pipeline for designing reconfigurable organisms,” Proc. Natl. Acad. Sci. U. S. A.
 117, 1853–1859 2020. 10.1073/pnas.1910837117 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 50. Krysko,
+- 50. Krysko, 
 D. V.
-,
-Leybaert,
+, 
+Leybaert, 
 L.
-,
-Vandenabeele,
+, 
+Vandenabeele, 
 P.
-, and
-D'Herde,
+, and 
+D'Herde, 
 K.
 , “
 Gap junctions and the propagation of cell survival and cell death signals,” Apoptosis
 10, 459–469 2005. 10.1007/s10495-005-1875-2 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 51. Lan,
+- 51. Lan, 
 J. Y.
-,
-Williams,
+, 
+Williams, 
 C.
-,
-Levin,
+, 
+Levin, 
 M.
-, and
-Black,
+, and 
+Black, 
 L. D.
 3rd
 , “
 Depolarization of cellular resting membrane potential promotes neonatal cardiomyocyte proliferation in vitro ,” Cell Mol. Bioeng.
 7, 432–445 2014. 10.1007/s12195-014-0346-7 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 52. Landge,
+- 52. Landge, 
 A. N.
-,
-Jordan,
+, 
+Jordan, 
 B. M.
-,
-Diego,
+, 
+Diego, 
 X.
-, and
-Muller,
+, and 
+Muller, 
 P.
 , “
 Pattern formation mechanisms of self-organizing reaction-diffusion systems,” Dev. Biol.
 460, 2–11 2020. 10.1016/j.ydbio.2019.10.031 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 53. Lang,
+- 53. Lang, 
 F.
-, and
-Stournaras,
+, and 
+Stournaras, 
 C.
 , “
 Ion channels in cancer: Future perspectives and clinical potential,” Philos. Trans. R. Soc. London, Ser. B
 369, 20130108 2014. 10.1098/rstb.2013.0108 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 54. Lanni,
+- 54. Lanni, 
 J. S.
-,
-Peal,
+, 
+Peal, 
 D.
-,
-Ekstrom,
+, 
+Ekstrom, 
 L.
-,
-Chen,
+, 
+Chen, 
 H.
-,
-Stanclift,
+, 
+Stanclift, 
 C.
-,
-Bowen,
+, 
+Bowen, 
 M. E.
-,
-Mercado,
+, 
+Mercado, 
 A.
-,
-Gamba,
+, 
+Gamba, 
 G.
-,
-Kahle,
+, 
+Kahle, 
 K. T.
-, and
-Harris,
+, and 
+Harris, 
 M. P.
 , “
 Integrated K + channel and K + Cl - cotransporter functions are required for the coordination of size and proportion during development,” Dev. Biol.
 456, 164–178 2019. 10.1016/j.ydbio.2019.08.016 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 55. Law,
+- 55. Law, 
 R.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Bioelectric memory: Modeling resting potential bistability in amphibian embryos and mammalian cells,” Theor. Biol. Med. Modell.
 12, 22 2015. 10.1186/s12976-015-0019-9 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 56. Levin,
+- 56. Levin, 
 M.
-,
-Thorlin,
+, 
+Thorlin, 
 T.
-,
-Robinson,
+, 
+Robinson, 
 K. R.
-,
-Nogi,
+, 
+Nogi, 
 T.
-, and
-Mercola,
+, and 
+Mercola, 
 M.
 , “
 Asymmetries in H + /K + -ATPase and cell membrane potentials comprise a very early step in left-right patterning,” Cell
 111, 77–89 2002. 10.1016/S0092-8674(02)00939-X [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 57. Levin,
+- 57. Levin, 
 M.
-,
-Pezzulo,
+, 
+Pezzulo, 
 G.
-, and
-Finkelstein,
+, and 
+Finkelstein, 
 J. M.
 , “
 Endogenous bioelectric signaling networks: exploiting voltage gradients for control of growth and form,” Annu. Rev. Biomed. Eng.
 19, 353–387 2017. 10.1146/annurev-bioeng-071114-040647 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 58. Levin,
+- 58. Levin, 
 M.
-, and
-Martyniuk,
+, and 
+Martyniuk, 
 C. J.
 , “
 The bioelectric code: An ancient computational medium for dynamic control of growth and form,” Biosystems
 164, 76–93 2018. 10.1016/j.biosystems.2017.08.009 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 59. Levin,
+- 59. Levin, 
 M.
-, and
-Martinez Arias,
+, and 
+Martinez Arias, 
 A.
 , “
 Reverse-engineering growth and form in Heidelberg,” Development
 146, dev177261 2019. 10.1242/dev.177261 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 60. Levin,
+- 60. Levin, 
 M.
-,
-Pietak,
+, 
+Pietak, 
 A. M.
-, and
-Bischof,
+, and 
+Bischof, 
 J.
 , “
 Planarian regeneration as a model of anatomical homeostasis: Recent progress in biophysical and computational approaches,” Semin. Cell Dev. Biol.
 87, 125–144 2019. 10.1016/j.semcdb.2018.04.003 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 61. Levin,
+- 61. Levin, 
 M.
 , “
 Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer,” Cell
 184, 1971–1989 2021. 10.1016/j.cell.2021.02.034 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 62. Levin,
+- 62. Levin, 
 M.
 , “
 Bioelectrical approaches to cancer as a problem of the scaling of the cellular self,” Prog. Biophys. Mol. Biol. (in press) 2021c. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 63. Lobikin,
+- 63. Lobikin, 
 M.
-,
-Pare,
+, 
+Pare, 
 J. F.
-,
-Kaplan,
+, 
+Kaplan, 
 D. L.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Selective depolarization of transmembrane potential alters muscle patterning and muscle cell localization in Xenopus laevis embryos,” Int. J. Dev. Biol.
 59, 303–311 2015. 10.1387/ijdb.150198ml [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 64. Lobo,
+- 64. Lobo, 
 D.
-,
-Beane,
+, 
+Beane, 
 W. S.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Modeling planarian regeneration: A primer for reverse-engineering the worm,” PLoS Comput. Biol.
 8, e1002481 2012. 10.1371/journal.pcbi.1002481 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 65. Maden,
+- 65. Maden, 
 M.
 , “
 The evolution of regeneration—where does that leave mammals?,” Int. J. Dev. Biol.
 62, 369–372 2018. 10.1387/ijdb.180031mm [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 66. Manicka,
+- 66. Manicka, 
 S.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Modeling somatic computation with non-neural bioelectric networks,” Sci. Rep.
 9, 18612 2019. 10.1038/s41598-019-54859-8 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 67. Martinez-Corral,
+- 67. Martinez-Corral, 
 R.
-,
-Liu,
+, 
+Liu, 
 J.
-,
-Prindle,
+, 
+Prindle, 
 A.
-,
-Suel,
+, 
+Suel, 
 G. M.
-, and
-Garcia-Ojalvo,
+, and 
+Garcia-Ojalvo, 
 J.
 , “
 Metabolic basis of brain-like electrical signalling in bacterial communities,” Philos. Trans. R. Soc. London, Ser. B
 374, 20180382 2019. 10.1098/rstb.2018.0382 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 68. McAdams,
+- 68. McAdams, 
 H. H.
-, and
-Arkin,
+, and 
+Arkin, 
 A.
 , “
 It's a noisy business! Genetic regulation at the nanomolar scale,” Trends Genet.
 15, 65–69 1999. 10.1016/S0168-9525(98)01659-X [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 69. McNamara,
+- 69. McNamara, 
 H. M.
-,
-Zhang,
+, 
+Zhang, 
 H. K.
-,
-Werley,
+, 
+Werley, 
 C. A.
-, and
-Cohen,
+, and 
+Cohen, 
 A. E.
 , “
 Optically controlled oscillators in an engineered bioelectric tissue,” Phys. Rev. X
 6, 031001 2016. 10.1103/PhysRevX.6.031001 [ DOI ] [ Google Scholar ]
 
-- 70. McNamara,
+- 70. McNamara, 
 H. M.
-,
-Dodson,
+, 
+Dodson, 
 S.
-,
-Huang,
+, 
+Huang, 
 Y. L.
-,
-Miller,
+, 
+Miller, 
 E. W.
-,
-Sandstede,
+, 
+Sandstede, 
 B.
-, and
-Cohen,
+, and 
+Cohen, 
 A. E.
 , “
 Geometry-dependent arrhythmias in electrically excitable tissues,” Cell Syst.
 7, 359–370 2018. 10.1016/j.cels.2018.08.013 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 71. McNamara,
+- 71. McNamara, 
 H. M.
-,
-Salegame,
+, 
+Salegame, 
 R.
-,
-Tanoury,
+, 
+Tanoury, 
 Z. A.
-,
-Xu,
+, 
+Xu, 
 H.
-,
-Begum,
+, 
+Begum, 
 S.
-,
-Ortiz,
+, 
+Ortiz, 
 G.
-,
-Pourquie,
+, 
+Pourquie, 
 O.
-, and
-Cohen,
+, and 
+Cohen, 
 A. E.
 , “
 Bioelectrical signaling via domain wall migration,” bioRxiv:570440 2019.
 
-- 72. McNamara,
+- 72. McNamara, 
 H. M.
-,
-Salegame,
+, 
+Salegame, 
 R.
-,
-Al Tanoury,
+, 
+Al Tanoury, 
 Z.
-,
-Xu,
+, 
+Xu, 
 H.
-,
-Begum,
+, 
+Begum, 
 S.
-,
-Ortiz,
+, 
+Ortiz, 
 G.
-,
-Pourquie,
+, 
+Pourquie, 
 O.
-, and
-Cohen,
+, and 
+Cohen, 
 A. E.
 , “
 Bioelectrical domain walls in homogeneous tissues,” Nat. Phys.
 16, 357–364 2020. 10.1038/s41567-019-0765-4 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 73. Nelson,
+- 73. Nelson, 
 P. C.
-,
-Radosavljević,
+, 
+Radosavljević, 
 M.
-, and
-Bromberg,
+, and 
+Bromberg, 
 S.
-, Biological Physics: Energy , Information , Life W. H. Freeman and Co.,
+, Biological Physics: Energy , Information , Life W. H. Freeman and Co., 
 New {{cite key="York_2004" text="York, 2004"}}. [ Google Scholar ]
 
-- 74. Nilsson,
+- 74. Nilsson, 
 J. W.
-, and
-Riedel,
+, and 
+Riedel, 
 S. A.
-, Electric Circuits , 11th ed. Pearson,
+, Electric Circuits , 11th ed. Pearson, 
 New {{cite key="York_2019" text="York, 2019"}}. [ Google Scholar ]
 
-- 75. Nogi,
+- 75. Nogi, 
 T.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Characterization of innexin gene expression and functional roles of gap-junctional communication in planarian regeneration,” Dev. Biol.
 287, 314–335 2005. 10.1016/j.ydbio.2005.09.002 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 76. Oviedo,
+- 76. Oviedo, 
 N. J.
-,
-Newmark,
+, 
+Newmark, 
 P. A.
-, and
-Sanchez Alvarado,
+, and 
+Sanchez Alvarado, 
 A.
 , “
 Allometric scaling and proportion regulation in the freshwater planarian Schmidtea mediterranea,” Dev. Dyn.
 226, 326–333 2003. 10.1002/dvdy.10228 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 77. Oviedo,
+- 77. Oviedo, 
 N. J.
-,
-Morokuma,
+, 
+Morokuma, 
 J.
-,
-Walentek,
+, 
+Walentek, 
 P.
-,
-Kema,
+, 
+Kema, 
 I. P.
-,
-Gu,
+, 
+Gu, 
 M. B.
-,
-Ahn,
+, 
+Ahn, 
 J. M.
-,
-Hwang,
+, 
+Hwang, 
 J. S.
-,
-Gojobori,
+, 
+Gojobori, 
 T.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration,” Dev. Biol.
 339, 188–199 2010. 10.1016/j.ydbio.2009.12.012 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 78. Owlarn,
+- 78. Owlarn, 
 S.
-, and
-Bartscherer,
+, and 
+Bartscherer, 
 K.
 , “
 Go ahead, grow a head! A planarian's guide to anterior regeneration,” Regeneration (Oxf)
 3, 139–155 2016. 10.1002/reg2.56 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 79. Pai,
+- 79. Pai, 
 V. P.
-,
-Aw,
+, 
+Aw, 
 S.
-,
-Shomrat,
+, 
+Shomrat, 
 T.
-,
-Lemire,
+, 
+Lemire, 
 J. M.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis,” Development
 139, 313–323 2012. 10.1242/dev.073759 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 80. Pai,
+- 80. Pai, 
 V. P.
-,
-Lemire,
+, 
+Lemire, 
 J. M.
-,
-Chen,
+, 
+Chen, 
 Y.
-,
-Lin,
+, 
+Lin, 
 G.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS,” Int. J. Dev. Biol.
 59, 327–340 2015a. 10.1387/ijdb.150197ml [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 81. Pai,
+- 81. Pai, 
 V. P.
-,
-Lemire,
+, 
+Lemire, 
 J. M.
-,
-Pare,
+, 
+Pare, 
 J. F.
-,
-Lin,
+, 
+Lin, 
 G.
-,
-Chen,
+, 
+Chen, 
 Y.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation,” J. Neurosci.
 35, 4366–4385 2015b. 10.1523/JNEUROSCI.1877-14.2015 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 82. Pai,
+- 82. Pai, 
 V. P.
-,
-Martyniuk,
+, 
+Martyniuk, 
 C. J.
-,
-Echeverri,
+, 
+Echeverri, 
 K.
-,
-Sundelacruz,
+, 
+Sundelacruz, 
 S.
-,
-Kaplan,
+, 
+Kaplan, 
 D. L.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation,” Regeneration (Oxf)
 3, 3–25 2016. 10.1002/reg2.48 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 83. Pai,
+- 83. Pai, 
 V. P.
-,
-Pietak,
+, 
+Pietak, 
 A.
-,
-Willocq,
+, 
+Willocq, 
 V.
-,
-Ye,
+, 
+Ye, 
 B.
-,
-Shi,
+, 
+Shi, 
 N. Q.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 HCN2 rescues brain defects by enforcing endogenous voltage pre-patterns,” Nat. Commun.
 9, 998 2018. 10.1038/s41467-018-03334-5 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 84. Pai,
+- 84. Pai, 
 V. P.
-,
-Cervera,
+, 
+Cervera, 
 J.
-,
-Mafe,
+, 
+Mafe, 
 S.
-,
-Willocq,
+, 
+Willocq, 
 V.
-,
-Lederer,
+, 
+Lederer, 
 E. K.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 HCN2 channel-induced rescue of brain teratogenesis via local and long-range bioelectric repair,” Front. Cell. Neurosci.
 14, 136 2020. 10.3389/fncel.2020.00136 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 85. Pellettieri,
+- 85. Pellettieri, 
 J.
 , “
 Regenerative tissue remodeling in planarians—The mysteries of morphallaxis,” Semin. Cell Dev. Biol.
 87, 13–21 2019. 10.1016/j.semcdb.2018.04.004 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 86. Perathoner,
+- 86. Perathoner, 
 S.
-,
-Daane,
+, 
+Daane, 
 J. M.
-,
-Henrion,
+, 
+Henrion, 
 U.
-,
-Seebohm,
+, 
+Seebohm, 
 G.
-,
-Higdon,
+, 
+Higdon, 
 C. W.
-,
-Johnson,
+, 
+Johnson, 
 S. L.
-,
-Nusslein-Volhard,
+, 
+Nusslein-Volhard, 
 C.
-, and
-Harris,
+, and 
+Harris, 
 M. P.
 , “
 Bioelectric signaling regulates size in zebrafish fins,” PLoS Genet.
 10, e1004080 2014. 10.1371/journal.pgen.1004080 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 87. Pezzulo,
+- 87. Pezzulo, 
 G.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Top-down models in biology: Explanation and control of complex living systems above the molecular level,” J. R. Soc. Interface
 13, 20160555 2016. 10.1098/rsif.2016.0555 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 88. Pietak,
+- 88. Pietak, 
 A.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Exploring instructive physiological signaling with the bioelectric tissue simulation engine,” Front. Bioeng. Biotechnol.
 4, 55 2016. 10.3389/fbioe.2016.00055 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 89. Pietak,
+- 89. Pietak, 
 A.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Bioelectric gene and reaction networks: Computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation,” J. R. Soc. Interface
 14, 20170425 2017. 10.1098/rsif.2017.0425 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 90. Pietak,
+- 90. Pietak, 
 A.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Bioelectrical control of positional information in development and regeneration: A review of conceptual and computational advances,” Prog. Biophys. Mol. Biol.
 137, 52–68 2018. 10.1016/j.pbiomolbio.2018.03.008 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 91. Pietak,
+- 91. Pietak, 
 A.
-,
-Bischof,
+, 
+Bischof, 
 J.
-,
-LaPalme,
+, 
+LaPalme, 
 J.
-,
-Morokuma,
+, 
+Morokuma, 
 J.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Neural control of body-plan axis in regenerating planaria,” PLoS Comput. Biol.
 15, e1006904 2019. 10.1371/journal.pcbi.1006904 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 92. Pinet,
+- 92. Pinet, 
 K.
-,
-Deolankar,
+, 
+Deolankar, 
 M.
-,
-Leung,
+, 
+Leung, 
 B.
-, and
-McLaughlin,
+, and 
+McLaughlin, 
 K. A.
 , “
 Adaptive correction of craniofacial defects in pre-metamorphic Xenopus laevis tadpoles involves thyroid hormone-independent tissue remodeling,” Development
 146, dev175893 2019. 10.1242/dev.175893 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 93. Pinet,
+- 93. Pinet, 
 K.
-, and
-McLaughlin,
+, and 
+McLaughlin, 
 K. A.
 , “
 Mechanisms of physiological tissue remodeling in animals: Manipulating tissue, organ, and organism morphology,” Dev. Biol.
 451, 134–145 2019. 10.1016/j.ydbio.2019.04.001 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 94. Prevarskaya,
+- 94. Prevarskaya, 
 N.
-,
-Skryma,
+, 
+Skryma, 
 R.
-, and
-Shuba,
+, and 
+Shuba, 
 Y.
 , “
 Ion channels in cancer: Are cancer hallmarks oncochannelopathies?,” Physiol. Rev.
 98, 559–621 2018. 10.1152/physrev.00044.2016 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 95. Prindle,
+- 95. Prindle, 
 A.
-,
-Liu,
+, 
+Liu, 
 J.
-,
-Asally,
+, 
+Asally, 
 M.
-,
-Ly,
+, 
+Ly, 
 S.
-,
-Garcia-Ojalvo,
+, 
+Garcia-Ojalvo, 
 J.
-, and
-Suel,
+, and 
+Suel, 
 G. M.
 , “
 Ion channels enable electrical communication in bacterial communities,” Nature
 527, 59–63 2015. 10.1038/nature15709 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 96. Raspopovic,
+- 96. Raspopovic, 
 J.
-,
-Marcon,
+, 
+Marcon, 
 L.
-,
-Russo,
+, 
+Russo, 
 L.
-, and
-Sharpe,
+, and 
+Sharpe, 
 J.
 , “
 Modeling digits. Digit patterning is controlled by a Bmp-Sox9-Wnt Turing network modulated by morphogen gradients,” Science
 345, 566–570 2014. 10.1126/science.1252960 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 97. Reddien,
+- 97. Reddien, 
 P. W.
 , “
 The cellular and molecular basis for planarian regeneration,” Cell
 175, 327–345 2018. 10.1016/j.cell.2018.09.021 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 98. Saló,
+- 98. Saló, 
 E.
-,
-Abril,
+, 
+Abril, 
 J. F.
-,
-Adell,
+, 
+Adell, 
 T.
-,
-Cebrià,
+, 
+Cebrià, 
 F.
-,
-Eckelt,
+, 
+Eckelt, 
 K.
-,
-Fernandez-Taboada,
+, 
+Fernandez-Taboada, 
 E.
-,
-Handberg-Thorsager,
+, 
+Handberg-Thorsager, 
 M.
-,
-Iglesias,
+, 
+Iglesias, 
 M.
-,
-Molina,
+, 
+Molina, 
 M. D.
-, and
-Rodriguez-Esteban,
+, and 
+Rodriguez-Esteban, 
 G.
 , “
 Planarian regeneration: Achievements and future directions after 20 years of research,” Int. J. Dev. Biol.
 53, 1317–1327 2009. 10.1387/ijdb.072414es [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 99. Schmidt-Nielsen,
+- 99. Schmidt-Nielsen, 
 K.
-, Scaling , Why is Animal Size so Important? Cambridge University Press,
+, Scaling , Why is Animal Size so Important? Cambridge University Press, 
 Cambridge, {{cite key="NY_1984" text="NY, 1984"}}. [ Google Scholar ]
 
-- 100. Schumacher,
+- 100. Schumacher, 
 J. A.
-,
-Hsieh,
+, 
+Hsieh, 
 Y. W.
-,
-Chen,
+, 
+Chen, 
 S.
-,
-Pirri,
+, 
+Pirri, 
 J. K.
-,
-Alkema,
+, 
+Alkema, 
 M. J.
-,
-Li,
+, 
+Li, 
 W. H.
-,
-Chang,
+, 
+Chang, 
 C.
-, and
-Chuang,
+, and 
+Chuang, 
 C. F.
 , “
 Intercellular calcium signaling in a gap junction-coupled cell network establishes asymmetric neuronal fates in C. elegans ,” Development
 139, 4191–4201 2012. 10.1242/dev.083428 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 101. Sheiman,
+- 101. Sheiman, 
 I. M.
-, and
-Kreshchenko,
+, and 
+Kreshchenko, 
 I. D.
 , “
 Regeneration of planarians: Experimental object,” Ontogenez
 46, 1–9 2015. 10.1134/S1062360415010075 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 102. Srivastava,
+- 102. Srivastava, 
 P.
-,
-Kane,
+, 
+Kane, 
 A.
-,
-Harrison,
+, 
+Harrison, 
 C.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 A meta-analysis of bioelectric data in cancer, embryogenesis, and regeneration,” Bioelectricity
 3, 42–67 2021. 10.1089/bioe.2019.0034 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 103. Stern,
+- 103. Stern, 
 C. D.
 , “
 Experimental reversal of polarity in chick embryo epiblast sheets in vitro ,” Exp. Cell Res.
 140, 468–471 1982. 10.1016/0014-4827(82)90143-4 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 104. Stocum,
+- 104. Stocum, 
 D. L.
-, and
-Cameron,
+, and 
+Cameron, 
 J. A.
 , “
 Looking proximally and distally: 100 years of limb regeneration and beyond,” Dev. Dyn.
 240, 943–968 2011. 10.1002/dvdy.22553 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 105. Stuckemann,
+- 105. Stuckemann, 
 T.
-,
-Cleland,
+, 
+Cleland, 
 J. P.
-,
-Werner,
+, 
+Werner, 
 S.
-,
-Thi-Kim Vu,
+, 
+Thi-Kim Vu, 
 H.
-,
-Bayersdorf,
+, 
+Bayersdorf, 
 R.
-,
-Liu,
+, 
+Liu, 
 S. Y.
-,
-Friedrich,
+, 
+Friedrich, 
 B.
-,
-Julicher,
+, 
+Julicher, 
 F.
-, and
-Rink,
+, and 
+Rink, 
 J. C.
 , “
 Antagonistic self-organizing patterning systems control maintenance and regeneration of the anteroposterior axis in planarians,” Dev. Cell
 40, 248–263 2017. 10.1016/j.devcel.2016.12.024 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 106. Sullivan,
+- 106. Sullivan, 
 K. G.
-,
-Emmons-Bell,
+, 
+Emmons-Bell, 
 M.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Physiological inputs regulate species-specific anatomy during embryogenesis and regeneration,” Commun. Integr. Biol.
 9, e1192733 2016. 10.1080/19420889.2016.1192733 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 107. Sundelacruz,
+- 107. Sundelacruz, 
 S.
-,
-Levin,
+, 
+Levin, 
 M.
-, and
-Kaplan,
+, and 
+Kaplan, 
 D. L.
 , “
 Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells,” PLoS One
 3, e3737 2008. 10.1371/journal.pone.0003737 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 108. Sundelacruz,
+- 108. Sundelacruz, 
 S.
-,
-Levin,
+, 
+Levin, 
 M.
-, and
-Kaplan,
+, and 
+Kaplan, 
 D. L.
 , “
 Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells,” Tissue Eng., Part A
 19, 1889–1908 2013. 10.1089/ten.tea.2012.0425.rev [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 109. Sundelacruz,
+- 109. Sundelacruz, 
 S.
-,
-Levin,
+, 
+Levin, 
 M.
-, and
-Kaplan,
+, and 
+Kaplan, 
 D. L.
 , “
 Comparison of the depolarization response of human mesenchymal stem cells from different donors,” Sci. Rep.
 5, 18279 2015. 10.1038/srep18279 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 110. Sundelacruz,
+- 110. Sundelacruz, 
 S.
-,
-Moody,
+, 
+Moody, 
 A. T.
-,
-Levin,
+, 
+Levin, 
 M.
-, and
-Kaplan,
+, and 
+Kaplan, 
 D. L.
 , “
 Membrane potential depolarization alters calcium flux and phosphate signaling during osteogenic differentiation of human mesenchymal stem cells,” Bioelectricity
 1, 56–66 2019. 10.1089/bioe.2018.0005 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 111. Thommen,
+- 111. Thommen, 
 A.
-,
-Werner,
+, 
+Werner, 
 S.
-,
-Frank,
+, 
+Frank, 
 O.
-,
-Philipp,
+, 
+Philipp, 
 J.
-,
-Knittelfelder,
+, 
+Knittelfelder, 
 O.
-,
-Quek,
+, 
+Quek, 
 Y.
-,
-Fahmy,
+, 
+Fahmy, 
 K.
-,
-Shevchenko,
+, 
+Shevchenko, 
 A.
-,
-Friedrich,
+, 
+Friedrich, 
 B. M.
-,
-Julicher,
+, 
+Julicher, 
 F.
-, and
-Rink,
+, and 
+Rink, 
 J. C.
 , “
 Body size-dependent energy storage causes Kleiber's law scaling of the metabolic rate in planarians,” Elife
 8, e38187 2019. 10.7554/eLife.38187 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 112. Thompson,
+- 112. Thompson, 
 B. J.
 , “
 From genes to shape during metamorphosis: A history,” Curr. Opin. Insect Sci.
 43, 1–10 2021. 10.1016/j.cois.2020.08.008 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 113. Tseng,
+- 113. Tseng, 
 A. S.
-,
-Beane,
+, 
+Beane, 
 W. S.
-,
-Lemire,
+, 
+Lemire, 
 J. M.
-,
-Masi,
+, 
+Masi, 
 A.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Induction of vertebrate regeneration by a transient sodium current,” J. Neurosci.
 30, 13192–13200 2010. 10.1523/JNEUROSCI.3315-10.2010 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 114. Turing,
+- 114. Turing, 
 A. M.
 , “
 The chemical basis of morphogenesis,” Philos. Trans. R. Soc. B
 237, 37–72 1952. [ Google Scholar ]
 
-- 115. Turing,
+- 115. Turing, 
 A. M.
 , “
 The chemical basis of morphogenesis,” Philos. Trans. R. Soc. B
 237, 5–72 1953. [ Google Scholar ]
 
-- 116. Vandenberg,
+- 116. Vandenberg, 
 L. N.
-,
-Morrie,
+, 
+Morrie, 
 R. D.
-, and
-Adams,
+, and 
+Adams, 
 D. S.
 , “
 V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis,” Dev. Dyn.
 240, 1889–1904 2011. 10.1002/dvdy.22685 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 117. Vandenberg,
+- 117. Vandenberg, 
 L. N.
-,
-Adams,
+, 
+Adams, 
 D. S.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology,” Dev. Dyn.
 241, 863–878 2012. 10.1002/dvdy.23770 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 118. Werner,
+- 118. Werner, 
 S.
-,
-Stuckemann,
+, 
+Stuckemann, 
 T.
-,
-Beiran,
+, 
+Beiran, 
 A. M.
-,
-Rink,
+, 
+Rink, 
 J. C.
-,
-Julicher,
+, 
+Julicher, 
 F.
-, and
-Friedrich,
+, and 
+Friedrich, 
 B. M.
 , “
 Scaling and regeneration of self-organized patterns,” Phys. Rev. Lett.
 114, 138101 2015. 10.1103/PhysRevLett.114.138101 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 119. Wu,
+- 119. Wu, 
 Z. S.
-,
-Cheng,
+, 
+Cheng, 
 H.
-,
-Jiang,
+, 
+Jiang, 
 Y.
-,
-Melcher,
+, 
+Melcher, 
 K.
-, and
-Xu,
+, and 
+Xu, 
 H. E.
 , “
 Ion channels gated by acetylcholine and serotonin: Structures, biology, and drug discovery,” Acta Pharmacol. Sin.
 36, 895–907 2015. 10.1038/aps.2015.66 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 120. Yang,
+- 120. Yang, 
 C. Y.
-,
-Bialecka-Fornal,
+, 
+Bialecka-Fornal, 
 M.
-,
-Weatherwax,
+, 
+Weatherwax, 
 C.
-,
-Larkin,
+, 
+Larkin, 
 J. W.
-,
-Prindle,
+, 
+Prindle, 
 A.
-,
-Liu,
+, 
+Liu, 
 J.
-,
-Garcia-Ojalvo,
+, 
+Garcia-Ojalvo, 
 J.
-, and
-Suel,
+, and 
+Suel, 
 G. M.
 , “
 Encoding membrane-potential-based memory within a microbial community,” Cell Syst.
 10, 417–423 2020. 10.1016/j.cels.2020.04.002 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 121. Zhang,
+- 121. Zhang, 
 Y.
-, and
-Levin,
+, and 
+Levin, 
 M.
 , “
 Particle tracking model of electrophoretic morphogen movement reveals stochastic dynamics of embryonic gradient,” Dev. Dyn.
 238, 1923–1935 2009. 10.1002/dvdy.22016 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 122. Zhao,
+- 122. Zhao, 
 M.
-,
-Song,
+, 
+Song, 
 B.
-,
-Pu,
+, 
+Pu, 
 J.
-,
-Wada,
+, 
+Wada, 
 T.
-,
-Reid,
+, 
+Reid, 
 B.
-,
-Tai,
+, 
+Tai, 
 G.
-,
-Wang,
+, 
+Wang, 
 F.
-,
-Guo,
+, 
+Guo, 
 A.
-,
-Walczysko,
+, 
+Walczysko, 
 P.
-,
-Gu,
+, 
+Gu, 
 Y.
-,
-Sasaki,
+, 
+Sasaki, 
 T.
-,
-Suzuki,
+, 
+Suzuki, 
 A.
-,
-Forrester,
+, 
+Forrester, 
 J. V.
-,
-Bourne,
+, 
+Bourne, 
 H. R.
-,
-Devreotes,
+, 
+Devreotes, 
 P. N.
-,
-McCaig,
+, 
+McCaig, 
 C. D.
-, and
-Penninger,
+, and 
+Penninger, 
 J. M.
 , “
 Electrical signals control wound healing through phosphatidylinositol-3-OH kinase-gamma and PTEN,” Nature
 442, 457–460 2006. 10.1038/nature04925 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 123. Zhao,
+- 123. Zhao, 
 M.
-,
-Chalmers,
+, 
+Chalmers, 
 L.
-,
-Cao,
+, 
+Cao, 
 L.
-,
-Vieira,
+, 
+Vieira, 
 A. C.
-,
-Mannis,
+, 
+Mannis, 
 M.
-, and
-Reid,
+, and 
+Reid, 
 B.
 , “
 Electrical signaling in control of ocular cell behaviors,” Prog. Retinal Eye Res.
 31, 65–88 2012. 10.1016/j.preteyeres.2011.10.001 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 124. Zhao,
+- 124. Zhao, 
 S.
-,
-Mehta,
+, 
+Mehta, 
 A. S.
-, and
-Zhao,
+, and 
+Zhao, 
 M.
 , “
 Biomedical applications of electrical stimulation,” Cell Mol. Life Sci.
@@ -2188,54 +2188,3 @@ Biomedical applications of electrical stimulation,” Cell Mol. Life Sci.
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 The data that support the findings of this study are openly available in Gitlab at https://gitlab.com/grodstein/bitsey Grodstein , 2018.
-
-## Bibliography
-
-- {{cite key="Bely_and_Nyberg_2010" text="Bely and Nyberg, 2010"}}
-- {{cite key="Maden_2018" text="Maden, 2018"}}
-- {{cite key="Stocum_and_Cameron_2011" text="Stocum and Cameron, 2011"}}
-- {{cite key="Harris_2018" text="Harris, 2018"}}
-- {{cite key="Pezzulo_and_Levin_2016" text="Pezzulo and Levin, 2016"}}
-- {{cite key="Pinet_and_McLaughlin_2019" text="Pinet and McLaughlin, 2019"}}
-- {{cite key="Thompson_2021" text="Thompson, 2021"}}
-- {{cite key="Bates_2015" text="Bates, 2015"}}
-- {{cite key="Harris_2021" text="Harris, 2021"}}
-- {{cite key="Levin_2021" text="Levin, 2021"}}
-- {{cite key="Levin_and_Martyniuk_2018" text="Levin and Martyniuk, 2018"}}
-- {{cite key="Law_and_Levin_2015" text="Law and Levin, 2015"}}
-- {{cite key="Manicka_and_Levin_2019" text="Manicka and Levin, 2019"}}
-- {{cite key="Pietak_and_Levin_2016" text="Pietak and Levin, 2016"}}
-- {{cite key="Stern_1982" text="Stern, 1982"}}
-- {{cite key="Chernet_and_Levin_2013" text="Chernet and Levin, 2013"}}
-- {{cite key="Lang_and_Stournaras_2014" text="Lang and Stournaras, 2014"}}
-- {{cite key="Levin_2021c" text="Levin, 2021c"}}
-- {{cite key="Chernet_and_Levin_2014" text="Chernet and Levin, 2014"}}
-- {{cite key="Kondo_and_Miura_2010" text="Kondo and Miura, 2010"}}
-- {{cite key="Brodsky_2018" text="Brodsky, 2018"}}
-- {{cite key="Brodsky_and_Levin_2018" text="Brodsky and Levin, 2018"}}
-- {{cite key="Sheiman_and_Kreshchenko_2015" text="Sheiman and Kreshchenko, 2015"}}
-- {{cite key="Owlarn_and_Bartscherer_2016" text="Owlarn and Bartscherer, 2016"}}
-- {{cite key="Pellettieri_2019" text="Pellettieri, 2019"}}
-- {{cite key="Nogi_and_Levin_2005" text="Nogi and Levin, 2005"}}
-- {{cite key="Pietak_and_Levin_2017" text="Pietak and Levin, 2017"}}
-- {{cite key="Turing_1952" text="Turing, 1952"}}
-- {{cite key="Pietak_and_Levin_2018" text="Pietak and Levin, 2018"}}
-- {{cite key="Raspopovic_et_al__2014" text="Raspopovic et al., 2014"}}
-- {{cite key="McAdams_and_Arkin_1999" text="McAdams and Arkin, 1999"}}
-- {{cite key="Alon_2019" text="Alon, 2019"}}
-- {{cite key="Barkai_and_Leibler_1997" text="Barkai and Leibler, 1997"}}
-- {{cite key="Nilsson_and_Riedel_2019" text="Nilsson and Riedel, 2019"}}
-- {{cite key="Harris_2007" text="Harris, 2007"}}
-- {{cite key="Zhang_and_Levin_2009" text="Zhang and Levin, 2009"}}
-- {{cite key="Schmidt_Nielsen_1984" text="Schmidt-Nielsen, 1984"}}
-- {{cite key="Keener_and_Sneyd_2009" text="Keener and Sneyd, 2009"}}
-- {{cite key="Arias_2019" text="Arias, 2019"}}
-- {{cite key="Turing_1953" text="Turing, 1953"}}
-- {{cite key="Reddien_2018" text="Reddien, 2018"}}
-- {{cite key="FL_2019" text="FL, 2019"}}
-- {{cite key="Tokyo_2018" text="Tokyo, 2018"}}
-- {{cite key="Press_2014" text="Press, 2014"}}
-- {{cite key="York_2009" text="York, 2009"}}
-- {{cite key="York_2004" text="York, 2004"}}
-- {{cite key="York_2019" text="York, 2019"}}
-- {{cite key="NY_1984" text="NY, 1984"}}

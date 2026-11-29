@@ -185,7 +185,7 @@ The authors declare no conflicts or competing interests.
 - Aboobaker AA. 2011. Planarian stem cells: A simple paradigm for regeneration. Trends Cell Biol
 21:304–311. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Adams DS, Robinson KR, Fukumoto T, Yuan S, Albertson RC, Yelick P, Kuo L, et al.
+- Adams DS, Robinson KR, Fukumoto T, Yuan S, Albertson RC, Yelick P, Kuo L, et al. 
 2006. Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates. Development
 133:1657–1671. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -204,14 +204,14 @@ The authors declare no conflicts or competing interests.
 - Alqadah A, Hsieh YW, Chuang CF. 2013. microRNA function in left-right neuronal asymmetry: Perspectives from C. elegans. Front Cell Neurosci
 7:158. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Antanaviciute I, Rysevaite K, Liutkevicius V, Marandykina A, Rimkute L, Sveikatiene R, Uloza V, et al.
+- Antanaviciute I, Rysevaite K, Liutkevicius V, Marandykina A, Rimkute L, Sveikatiene R, Uloza V, et al. 
 2014. Long-distance communication between laryngeal carcinoma cells. PloS One
 9:e99196. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Araya R, Eckardt D, Riquelme MA, Willecke K, Saez JC. 2003. Presence and importance of connexin43 during myogenesis. Cell Commun Adhes
 10:451–456. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Araya R, Eckardt D, Maxeiner S, Kruger O, Theis M, Willecke K, et al.
+- Araya R, Eckardt D, Maxeiner S, Kruger O, Theis M, Willecke K, et al. 
 2005. Expression of connexins during differentiation and regeneration of skeletal muscle: Functional relevance of connexin43. J Cell Sci
 118:27–37. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -233,7 +233,7 @@ The authors declare no conflicts or competing interests.
 - Baker MW, Macagno ER. 2014. Control of neuronal morphology and connectivity: Emerging developmental roles for gap junctional proteins. FEBS Lett
 588:1470–1479. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Bakirtzis G, Jamieson S, Aasen T, Bryson S, Forrow S, Tetley L, Finbow M, et al.
+- Bakirtzis G, Jamieson S, Aasen T, Bryson S, Forrow S, Tetley L, Finbow M, et al. 
 2003. The effects of a mutant connexin 26 on epidermal differentiation. Cell Commun Adhes
 10:359–364. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -275,7 +275,7 @@ The authors declare no conflicts or competing interests.
 - Bauer R, Lehmann C, Martini J, Eckardt F, Hoch M. 2004. Gap junction channel protein innexin 2 is essential for epithelial morphogenesis in the Drosophila embryo. Mol Biol Cell
 15:2992–3004. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Beahm DL, Oshima A, Gaietta GM, Hand GM, Smock AE, Zucker SN, Toloue MM, et al.
+- Beahm DL, Oshima A, Gaietta GM, Hand GM, Smock AE, Zucker SN, Toloue MM, et al. 
 2006. Mutation of a conserved threonine in the third transmembrane helix of alpha- and beta-connexins creates a dominant-negative closed gap junction channel. J Biol Chem
 281:7994–8009. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -363,7 +363,7 @@ Suppl
 - Cannell MB, Jacobs MD, Donaldson PJ, Soeller C. 2004. Probing microscopic diffusion by 2-photon flash photolysis: Measurement of isotropic and anisotropic diffusion in lens fiber cells. Microsc Res Tech
 63:50–57. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Carneiro K, Donnet C, Rejtar T, Karger BL, Barisone GA, Diaz E, Kortagere S, et al.
+- Carneiro K, Donnet C, Rejtar T, Karger BL, Barisone GA, Diaz E, Kortagere S, et al. 
 2011. Histone deacetylase activity is necessary for left-right patterning during vertebrate development. BMC Dev Biol
 11:29. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -382,7 +382,7 @@ Suppl
 - Chaturvedi R, Reddig K, Li HS. 2014. Long-distance mechanism of neurotransmitter recycling mediated by glial network facilitates visual function in Drosophila. Proc Natl Acad Sci U S A
 111:2812–2817. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Chen Q, Boire A, Jin X, Valiente M, Er EE, Lopez-Soto A, Jacob S, et al.
+- Chen Q, Boire A, Jin X, Valiente M, Er EE, Lopez-Soto A, Jacob S, et al. 
 2016. Carcinoma–astrocyte gap junctions promote brain metastasis by cGAMP transfer. Nature
 533:493–498. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -416,7 +416,7 @@ Suppl
 - Coelho CN, Kosher RA. 1991. A gradient of gap junctional communication along the anterior-posterior axis of the developing chick limb bud. Dev Biol
 148:529–535. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Cogliati B, Mennecier G, Willebrords J, Da Silva TC, Maes M, Pereira IV, Crespo Yanguas S, et al.
+- Cogliati B, Mennecier G, Willebrords J, Da Silva TC, Maes M, Pereira IV, Crespo Yanguas S, et al. 
 2016. Connexins, pannexins, and their channels in fibroproliferative diseases. J Membr Biol
 249:199–213. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -461,7 +461,7 @@ Suppl
 - Di WL, Gu Y, Common JE, Aasen T, O’Toole EA, Kelsell DP, Zicha D. 2005. Connexin interaction patterns in keratinocytes revealed morphologically and by FRET analysis. J Cell Sci
 118:1505–1514. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Dobrowolski R, Hertig G, Lechner H, Worsdorfer P, Wulf V, Dicke N, Eckert D, et al.
+- Dobrowolski R, Hertig G, Lechner H, Worsdorfer P, Wulf V, Dicke N, Eckert D, et al. 
 2009. Loss of connexin43-mediated gap junctional coupling in the mesenchyme of limb buds leads to altered expression of morphogens in mice. Hum Mol Genet
 18:2899–2911. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -486,28 +486,28 @@ Suppl
 - El-Saghir JA, El-Habre ET, El-Sabban ME, Talhouk RS. 2011. Connexins: A junctional crossroad to breast cancer. Int J Dev Biol
 55:773–780. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Elfgang C, Eckert R, Lichtenberg-Frate H, Butterweck A, Traub O, Klein R, Hulser D, et al.
+- Elfgang C, Eckert R, Lichtenberg-Frate H, Butterweck A, Traub O, Klein R, Hulser D, et al. 
 1995. Specific permeability and selective formation of gap junction channels in connexin-transfected HeLa cells. J Cell Biol
 129:805–817. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Elias L, Kriegstein AR. 2008. Gap junctions: Multifaceted regulators of embryonic cortical development. Trends Neurosci
 31:243–250. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Emmons-Bell M, Durant F, Hammelman J, Bessonov N, Volpert V, Morokuma J, Pinet K, et al.
+- Emmons-Bell M, Durant F, Hammelman J, Bessonov N, Volpert V, Morokuma J, Pinet K, et al. 
 2015. Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-type girardia dorotocephala flatworms. Int J Mol Sci
 16:27865–27896. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Esser AT, Smith KC, Weaver JC, Levin M. 2006. Mathematical model of morphogen electrophoresis through gap junctions. Dev Dyn
 235:2144–2159. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Ewart JL, Cohen MF, Meyer RA, Huang GY, Wessels A, Gourdie RG, Chin AJ, et al.
+- Ewart JL, Cohen MF, Meyer RA, Huang GY, Wessels A, Gourdie RG, Chin AJ, et al. 
 1997. Heart and neural tube defects in transgenic mice overexpressing the Cx43 gap junction gene. Development
 124:1281–1292. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Fan RJ, Marin-Burgin A, French KA, Otto Friesen W. 2005. A dye mixture (Neurobiotin and Alexa 488) reveals extensive dye-coupling among neurons in leeches; physiology confirms the connections. J Comp Physiol a Neuroethol Sens Neural Behav Physiol
 191:1157–1171. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Fiorini C, Mograbi B, Cronier L, Bourget I, Decrouy X, Nebout M, Ferrua B, et al.
+- Fiorini C, Mograbi B, Cronier L, Bourget I, Decrouy X, Nebout M, Ferrua B, et al. 
 2004. Dominant negative effect of connexin33 on gap junctional communication is mediated by connexin43 sequestration. J Cell Sci
 117:4665–4672. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -620,7 +620,7 @@ Nat Rev Neurosci
 - Hirschi KK, Burt JM, Hirschi KD, Dai C. 2003. Gap junction communication mediates transforming growth factor-beta activation and endothelial-induced mural cell differentiation. Circ Res
 93:429–437. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Hitomi M, Deleyrolle LP, Mulkearns-Hubert EE, Jarrar A, Li M, Sinyuk M, Otvos B, et al.
+- Hitomi M, Deleyrolle LP, Mulkearns-Hubert EE, Jarrar A, Li M, Sinyuk M, Otvos B, et al. 
 2015. Differential connexin function enhances self-renewal in glioblastoma. Cell Rep
 11:1031–1042. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -660,11 +660,11 @@ Nat Rev Neurosci
 - Iovine KM, Higgins EP, Hindes A, Coblitz B, Johnson SL. 2005. Mutations in connexin43 (GJA1) perturb bone growth in zebrafish fins. Dev Biol
 278:208–219. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Irion U, Frohnhöfer H, Krauss J, Champollion T, Maischein HM, Geiger-Rudolph S, Weiler C, et al.
+- Irion U, Frohnhöfer H, Krauss J, Champollion T, Maischein HM, Geiger-Rudolph S, Weiler C, et al. 
 2014. Gap junctions composed of connexins 41.8 and 39.4 are essential for colour pattern formation in zebrafish. eLife
 3:e05125. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Iwashita M, Watanabe M, Ishii M, Chen T, Johnson SL, Kurachi Y, Okada N, et al.
+- Iwashita M, Watanabe M, Ishii M, Chen T, Johnson SL, Kurachi Y, Okada N, et al. 
 2006. Pigment pattern in jaguar/obelix zebrafish is caused by a Kir7.1 mutation: Implications for the regulation of melanosome movement. PLoS Genet
 2:e197. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -698,7 +698,7 @@ Nat Rev Neurosci
 - Katakowski M, Buller B, Wang X, Rogers T, Chopp M. 2010. Functional microRNA is transferred between glioma cells. Cancer Res
 70:8259–8263. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Kim JY, Cho SW, Lee MJ, Hwang HJ, Lee JM, Lee SI, Muramatsu T, et al.
+- Kim JY, Cho SW, Lee MJ, Hwang HJ, Lee JM, Lee SI, Muramatsu T, et al. 
 2005. Inhibition of connexin 43 alters Shh and Bmp-2 expression patterns in embryonic mouse tongue. Cell Tissue Res
 320:409–415. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -732,14 +732,14 @@ Nat Rev Neurosci
 - Lecanda F, Warlow PM, Sheikh S, Furlan F, Steinberg TH, Civitelli R. 2000. Connexin43 deficiency causes delayed ossification, craniofacial abnormalities, and osteoblast dysfunction. J Cell Biol
 151:931–944. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Lehmann C, Lechner H, Loer B, Knieps M, Herrmann S, Famulok M, Bauer R, et al.
+- Lehmann C, Lechner H, Loer B, Knieps M, Herrmann S, Famulok M, Bauer R, et al. 
 2006. Heteromerization of innexin gap junction proteins regulates epithelial tissue organization in drosophila. Mol Biol Cell
 17:1676–1685. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Leithe E, Sirnes S, Omori Y, Rivedal E. 2006. Downregulation of gap junctions in cancer cells. Crit Rev Oncog
 12:225–256. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Leppik LP, Froemel D, Slavici A, Ovadia ZN, Hudak L, Henrich D, Marzi I, et al.
+- Leppik LP, Froemel D, Slavici A, Ovadia ZN, Hudak L, Henrich D, Marzi I, et al. 
 2015. Effects of electrical stimulation on rat limb regeneration, a new look at an old model. Sci Rep
 5:18353. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -799,14 +799,14 @@ Nat Rev Neurosci
 - Levin M, Thorlin T, Robinson KR, Nogi T, Mercola M. 2002. Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell
 111:77–89. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Li WE, Waldo K, Linask KL, Chen T, Wessels A, Parmacek MS, Kirby ML, et al.
+- Li WE, Waldo K, Linask KL, Chen T, Wessels A, Parmacek MS, Kirby ML, et al. 
 2002. An essential role for connexin43 gap junctions in mouse coronary artery development. Development
 129:2031–2042. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Li S, He H, Zhang G, Wang F, Zhang P, Tan Y. 2015. Connexin43-containing gap junctions potentiate extracellular Ca-induced odontoblastic differentiation of human dental pulp stem cells via Erk1/2. Exp Cell Res
 338:1–9. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Lim PK, Bliss SA, Patel SA, Taborga M, Dave MA, Gregory LA, Greco SJ, Bryan M, et al.
+- Lim PK, Bliss SA, Patel SA, Taborga M, Dave MA, Gregory LA, Greco SJ, Bryan M, et al. 
 2011. Gap junction-mediated import of microRNA from bone marrow stromal cells can elicit cell cycle quiescence in breast cancer cells. Cancer Res
 71:1550–1560. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -819,7 +819,7 @@ Nat Rev Neurosci
 - Lo CW, Waldo KL, Kirby ML. 1999. Gap junction communication and the modulation of cardiac neural crest cells. Trends Cardiovasc Med
 9:63–69. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Lo CW, Cohen MF, Huang GY, Lazatin BO, Patel N, Sullivan R, Pauken C, et al.
+- Lo CW, Cohen MF, Huang GY, Lazatin BO, Patel N, Sullivan R, Pauken C, et al. 
 1997. Cx43 gap junction gene expression and gap junctional communication in mouse neural crest cells. Dev Gen
 20:119–132. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -878,7 +878,7 @@ Nat Rev Neurosci
 - Melloy PG, Kusnierczyk MK, Meyer RA, Lo CW, Desmond ME. 2005. Overexpression of connexin43 alters the mutant phenotype of midgestational wnt-1 null mice resulting in recovery of the midbrain and cerebellum. Anat Rec a Discov Mol Cell Evol Biol
 283:224–238. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Mendoza-Naranjo A, Saez PJ, Johansson CC, Ramirez M, Mandakovic D, Pereda C, Lopez MN, et al.
+- Mendoza-Naranjo A, Saez PJ, Johansson CC, Ramirez M, Mandakovic D, Pereda C, Lopez MN, et al. 
 2007. Functional gap junctions facilitate melanoma antigen transfer and cross-presentation between human dendritic cells. J Immunol
 178:6949–6957. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -929,7 +929,7 @@ Nat Rev Cancer
 2014. The ever-changing electrical synapse. Curr Opin Neurobiol
 29:64–72. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Oh SK, Shin JO, Baek JI, Lee J, Bae JW, Ankamerddy H, Kim MJ, et al.
+- Oh SK, Shin JO, Baek JI, Lee J, Bae JW, Ankamerddy H, Kim MJ, et al. 
 2015. Pannexin 3 is required for normal progression of skeletal development in vertebrates. FASEB J
 29:4473–4484. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -948,11 +948,11 @@ Nat Rev Cancer
 - Oviedo NJ, Levin M. 2007. smedinx-11 is a planarian stem cell gap junction gene required for regeneration and homeostasis. Development
 134:3121–3131. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB, Ahn JM, Hwang JS, et al.
+- Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB, Ahn JM, Hwang JS, et al. 
 2010. Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev Biol
 339:188–199. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Paemeleire K, Martin PE, Coleman SL, Fogarty KE, Carrington WA, Leybaert L, Tuft RA, et al.
+- Paemeleire K, Martin PE, Coleman SL, Fogarty KE, Carrington WA, Leybaert L, Tuft RA, et al. 
 2000. Intercellular calcium waves in HeLa cells expressing GFP-labeled connexin 43, 32, or 26. Mol Biol Cell
 11:1815–1827. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -978,7 +978,7 @@ Nat Rev Cancer
 - Paraguassu-Braga FH, Borojevic R, Bouzas LF, Barcinski MA, Bonomo A. 2003. Bone marrow stroma inhibits proliferation and apoptosis in leukemic cells through gap junction-mediated cell communication. Cell Death Differ
 10:1101–1108. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Parak WJ, Domke J, George M, Kardinal A, Radmacher M, Gaub HE, de Roos ADG, et al.
+- Parak WJ, Domke J, George M, Kardinal A, Radmacher M, Gaub HE, de Roos ADG, et al. 
 1999. Electrically excitable normal rat kidney fibroblasts: A new model system for cell-semiconductor hybrids. Biophys J
 76:1659–1667. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -996,7 +996,7 @@ Nat Rev Cancer
 Pflugers Arch
 399:152–154. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Perathoner S, Daane JM, Henrion U, Seebohm G, Higdon CW, Johnson SL, Nusslein-Volhard C, et al.
+- Perathoner S, Daane JM, Henrion U, Seebohm G, Higdon CW, Johnson SL, Nusslein-Volhard C, et al. 
 2014. Bioelectric signaling regulates size in zebrafish fins. PLoS Genet
 10:e1004080. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -1018,7 +1018,7 @@ Pflugers Arch
 - Pezzulo G, Rigoli F, Friston K. 2015. Active Inference, homeostatic regulation and adaptive behavioural control. Prog Neurobiol
 134:17–35. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Pfeiffer T, Kraushaar U, Düfer M, Schönecker S, Haspel D, Günther E, Drews G, et al.
+- Pfeiffer T, Kraushaar U, Düfer M, Schönecker S, Haspel D, Günther E, Drews G, et al. 
 2011. Rapid functional evaluation of beta-cells by extracellular recording of membrane potential oscillations with microelectrode arrays. Pflügers Arch-Eur J Physiol
 462:835–840. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -1050,7 +1050,7 @@ Pflugers Arch
 - Ramsdell AF, Yost HJ. 1998. Molecular mechanisms of vertebrate left-right development. Trends Genet
 14:459–465. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Reaume AG, De Sousa PA, Kilkarni S, Langille BL, Zhu D, Davies TC, Juneja SC, et al.
+- Reaume AG, De Sousa PA, Kilkarni S, Langille BL, Zhu D, Davies TC, Juneja SC, et al. 
 1995. Cardiac malformation in neonatal mice lacking connexin43. Science
 267:1831–1834. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -1085,7 +1085,7 @@ Pflugers Arch
 1985. Cancer as a dynamic developmental disorder. Cancer Res
 45:2935–2942. [ PubMed ] [ Google Scholar ]
 
-- Salo E, Abril JF, Adell T, Cebria F, Eckelt K, Fernandez-Taboada E, Handberg-Thorsager M, et al.
+- Salo E, Abril JF, Adell T, Cebria F, Eckelt K, Fernandez-Taboada E, Handberg-Thorsager M, et al. 
 2009. Planarian regeneration: Achievements and future directions after 20 years of research. Int J Dev Biol
 53:1317–1327. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -1114,7 +1114,7 @@ Pflugers Arch
 2008. The Turing-Child energy field as a driver of early mammalian development. Prog Biophys Mol Biol
 98:107–117. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Schönecker S, Kraushaar U, Düfer M, Sahr A, Härdtner C, Guenther E, Walther R, et al.
+- Schönecker S, Kraushaar U, Düfer M, Sahr A, Härdtner C, Guenther E, Walther R, et al. 
 2014. Long-term culture and functionality of pancreatic islets monitored using microelectrode arrays. Integr Biol
 6:540–544. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -1183,7 +1183,7 @@ Mol Biol Cell
 - Starich TA, Miller A, Nguyen RL, Hall DH, Shaw JE. 2003. The caenorhabditis elegans innexin INX-3 is localized to gap junctions and is essential for embryonic development. Dev Biol
 256:403–417. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Stehberg J, Moraga-Amaro R, Salazar C, Becerra A, Echeverria C, Orellana JA, Bultynck G, et al.
+- Stehberg J, Moraga-Amaro R, Salazar C, Becerra A, Echeverria C, Orellana JA, Bultynck G, et al. 
 2012. Release of gliotransmitters through astroglial connexin 43 hemichannels is necessary for fear memory consolidation in the basolateral amygdala. Faseb J
 26:3649–3657. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -1193,7 +1193,7 @@ Mol Biol Cell
 - Steyn-Ross ML, Steyn-Ross DA, Wilson MT, Sleigh JW. 2007. Gap junctions mediate large-scale Turing structures in a mean-field cortex driven by subcortical noise. Phys Rev E
 76:011916. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Stoletov K, Strnadel J, Zardouzian E, Momiyama M, Park FD, Kelber JA, Pizzo DP, et al.
+- Stoletov K, Strnadel J, Zardouzian E, Momiyama M, Park FD, Kelber JA, Pizzo DP, et al. 
 2013. Role of connexins in metastatic breast cancer and melanoma brain colonization. J Cell Sci
 126:904–913. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -1231,6 +1231,7 @@ Mol Biol Cell
 273:1519–1528. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Trosko JE. 2005. The role of stem cells and gap junctions as targets for cancer chemoprevention and chemotherapy. Biomed Pharmacother
+59
 Suppl 2:S326–S331. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Trosko JE. 2007. Gap junctional intercellular communication as a biological “Rosetta stone” in understanding, in a systems biological manner, stem cell behavior, mechanisms of epigenetic toxicology, chemoprevention and chemotherapy. J Membr Biol
@@ -1258,7 +1259,7 @@ Calcif Tissue Int
 - Urschel S, Höher T, Schubert T, Alev C, Söhl G. 2006. Protein kinase A-mediated phosphorylation of connexin36 in mouse retina results in decreased gap junctional communication between AII amacrine cells. J Biol Chem
 281:33163–33171. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Valiunas V, Polosina YY, Miller H, Potapova IA, Valiuniene L, Doronin S, Mathias RT, et al.
+- Valiunas V, Polosina YY, Miller H, Potapova IA, Valiuniene L, Doronin S, Mathias RT, et al. 
 2005. Connexin-specific cell-to-cell transfer of short interfering RNA by gap junctions. J Physiol
 568:459–468. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -1308,6 +1309,7 @@ Calcif Tissue Int
 107:17194–17199. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Warner AE. 1985. The role of gap junctions in amphibian development. J Embryol Exp Morphol
+89
 Suppl:365–380. [ PubMed ] [ Google Scholar ]
 
 - Warner A
@@ -1358,7 +1360,7 @@ J Neurosci
 - Xin D, Bloomfield S. 1997. Tracer coupling pattern of amacrine and ganglion cells in the rabbit retina. J Compar Neurol
 383:512–528. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Xu X, Li WE, Huang GY, Meyer R, Chen T, Luo Y, Thomas MP, et al.
+- Xu X, Li WE, Huang GY, Meyer R, Chen T, Luo Y, Thomas MP, et al. 
 2001. N-cadherin and Cx43alpha1 gap junctions modulates mouse neural crest cell motility via distinct pathways. Cell Commun Adhes
 8:321–324. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -1393,140 +1395,3 @@ J Interv Cardiac Electrophysiol
 
 - Zsiros V, Maccaferri G. 2008. Noradrenergic modulation of electrical coupling in GABAergic networks of the hippocampus. J Neurosci
 28:1804–1815. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
-
-## Bibliography
-
-- {{cite key="Phelan_2005" text="Phelan, 2005"}}
-- {{cite key="Scemes_et_al__2007" text="Scemes et al., 2007"}}
-- {{cite key="Sohl_and_Willecke_2004" text="Sohl and Willecke, 2004"}}
-- {{cite key="Steyn_Ross_et_al__2007" text="Steyn-Ross et al., 2007"}}
-- {{cite key="Pereda_et_al__2013" text="Pereda et al., 2013"}}
-- {{cite key="Baker_and_Macagno_2014" text="Baker and Macagno, 2014"}}
-- {{cite key="Trosko_2007" text="Trosko, 2007"}}
-- {{cite key="Dang_et_al__2003" text="Dang et al., 2003"}}
-- {{cite key="Vinken_et_al__2012" text="Vinken et al., 2012"}}
-- {{cite key="Clasadonte_and_Haydon_2014" text="Clasadonte and Haydon, 2014"}}
-- {{cite key="Ben_Zvi_et_al__2011" text="Ben-Zvi et al., 2011"}}
-- {{cite key="Rogers_and_Schier_2011" text="Rogers and Schier, 2011"}}
-- {{cite key="Hironaka_and_Morishita_2012" text="Hironaka and Morishita, 2012"}}
-- {{cite key="Solan_and_Lampe_2014" text="Solan and Lampe, 2014"}}
-- {{cite key="Peracchia_2004" text="Peracchia, 2004"}}
-- {{cite key="Goldberg_et_al__2004" text="Goldberg et al., 2004"}}
-- {{cite key="Chuang_Tseng_et_al__1982" text="Chuang-Tseng et al., 1982"}}
-- {{cite key="Weir_and_Lo_1982" text="Weir and Lo, 1982"}}
-- {{cite key="Warner_1985" text="Warner, 1985"}}
-- {{cite key="Guthrie_and_Gilula_1989" text="Guthrie and Gilula, 1989"}}
-- {{cite key="Lo_1996" text="Lo, 1996"}}
-- {{cite key="Sutor_and_Hagerty_2005" text="Sutor and Hagerty, 2005"}}
-- {{cite key="Elias_and_Kriegstein_2008" text="Elias and Kriegstein, 2008"}}
-- {{cite key="Ahir_and_Pratten_2014" text="Ahir and Pratten, 2014"}}
-- {{cite key="Irion_et_al__2014" text="Irion et al., 2014"}}
-- {{cite key="Merrifield_and_Laird_2015" text="Merrifield and Laird, 2015"}}
-- {{cite key="Aslanidi_et_al__1991" text="Aslanidi et al., 1991"}}
-- {{cite key="Larre_et_al__2006" text="Larre et al., 2006"}}
-- {{cite key="Rela_and_Szczupak_2004" text="Rela and Szczupak, 2004"}}
-- {{cite key="Bennett_1997" text="Bennett, 1997"}}
-- {{cite key="Lo_and_Gilula_1979" text="Lo and Gilula, 1979"}}
-- {{cite key="Blennerhassett_and_Caveney_1984" text="Blennerhassett and Caveney, 1984"}}
-- {{cite key="Pitts_et_al__1988" text="Pitts et al., 1988"}}
-- {{cite key="Bozhkova_1998" text="Bozhkova, 1998"}}
-- {{cite key="Weir_and_Lo_1984" text="Weir and Lo, 1984"}}
-- {{cite key="Laat_et_al__1980" text="Laat et al., 1980"}}
-- {{cite key="Coelho_and_Kosher_1991" text="Coelho and Kosher, 1991"}}
-- {{cite key="Allen_et_al__1990" text="Allen et al., 1990"}}
-- {{cite key="Vink_et_al__2004" text="Vink et al., 2004"}}
-- {{cite key="Elfgang_et_al__1995" text="Elfgang et al., 1995"}}
-- {{cite key="Bevans_et_al__1998" text="Bevans et al., 1998"}}
-- {{cite key="White_2002" text="White, 2002"}}
-- {{cite key="Robinson_et_al__1993" text="Robinson et al., 1993"}}
-- {{cite key="Bruzzone_and_Giaume_1999" text="Bruzzone and Giaume, 1999"}}
-- {{cite key="Zhang_et_al__2003" text="Zhang et al., 2003"}}
-- {{cite key="Fan_et_al__2005" text="Fan et al., 2005"}}
-- {{cite key="Palacios_Prado_et_al__2014" text="Palacios-Prado et al., 2014"}}
-- {{cite key="Xin_and_Bloomfield_1997" text="Xin and Bloomfield, 1997"}}
-- {{cite key="Oviedo_and_Levin_2007" text="Oviedo and Levin, 2007"}}
-- {{cite key="Wong_et_al__2008" text="Wong et al., 2008"}}
-- {{cite key="Dyce_et_al__2014" text="Dyce et al., 2014"}}
-- {{cite key="Bani_Yaghoub_et_al__1999" text="Bani-Yaghoub et al., 1999"}}
-- {{cite key="Zhang_et_al__2002" text="Zhang et al., 2002"}}
-- {{cite key="Araya_et_al__2003" text="Araya et al., 2003"}}
-- {{cite key="Gu_et_al__2003b" text="Gu et al., 2003b"}}
-- {{cite key="Hirschi_et_al__2003" text="Hirschi et al., 2003"}}
-- {{cite key="Araya_et_al__2005" text="Araya et al., 2005"}}
-- {{cite key="Li_et_al__2015" text="Li et al., 2015"}}
-- {{cite key="Hitomi_et_al__2015" text="Hitomi et al., 2015"}}
-- {{cite key="Paraguassu_Braga_et_al__2003" text="Paraguassu-Braga et al., 2003"}}
-- {{cite key="Pearson_et_al__2005" text="Pearson et al., 2005"}}
-- {{cite key="Starich_et_al__2014" text="Starich et al., 2014"}}
-- {{cite key="Huang_et_al__1998a" text="Huang et al., 1998a"}}
-- {{cite key="Xu_et_al__2001" text="Xu et al., 2001"}}
-- {{cite key="Zahler_et_al__2003" text="Zahler et al., 2003"}}
-- {{cite key="Marins_et_al__2009" text="Marins et al., 2009"}}
-- {{cite key="Kotini_and_Mayor_2015" text="Kotini and Mayor, 2015"}}
-- {{cite key="Cai_et_al__2004" text="Cai et al., 2004"}}
-- {{cite key="Gilboa_et_al__2003" text="Gilboa et al., 2003"}}
-- {{cite key="Burnside_and_Collas_2002" text="Burnside and Collas, 2002"}}
-- {{cite key="Smendziuk_et_al__2015" text="Smendziuk et al., 2015"}}
-- {{cite key="Turing_1953" text="Turing, 1953"}}
-- {{cite key="Schiffmann_2005" text="Schiffmann, 2005"}}
-- {{cite key="Kondo_and_Asai_1995" text="Kondo and Asai, 1995"}}
-- {{cite key="Asai_et_al__1999" text="Asai et al., 1999"}}
-- {{cite key="Kondo_2002" text="Kondo, 2002"}}
-- {{cite key="Iwashita_et_al__2006" text="Iwashita et al., 2006"}}
-- {{cite key="Watanabe_et_al__2006" text="Watanabe et al., 2006"}}
-- {{cite key="Yamaguchi_et_al__2007" text="Yamaguchi et al., 2007"}}
-- {{cite key="Watanabe_and_Kondo_2014" text="Watanabe and Kondo, 2014"}}
-- {{cite key="Inaba_et_al__2012" text="Inaba et al., 2012"}}
-- {{cite key="Hamada_et_al__2014" text="Hamada et al., 2014"}}
-- {{cite key="Bullara_and_Decker_2015" text="Bullara and Decker, 2015"}}
-- {{cite key="Takagi_and_Kaneko_2005" text="Takagi and Kaneko, 2005"}}
-- {{cite key="Schiffmann_1991" text="Schiffmann, 1991"}}
-- {{cite key="Blackiston_et_al__2015" text="Blackiston et al., 2015"}}
-- {{cite key="Fukumoto_et_al__2005b" text="Fukumoto et al., 2005b"}}
-- {{cite key="Gairhe_et_al__2012" text="Gairhe et al., 2012"}}
-- {{cite key="Maximino_et_al__2013" text="Maximino et al., 2013"}}
-- {{cite key="Stewart_et_al__2013" text="Stewart et al., 2013"}}
-- {{cite key="Maeda_and_Tsukihara_2011" text="Maeda and Tsukihara, 2011"}}
-- {{cite key="Umino_and_Saito_2002" text="Umino and Saito, 2002"}}
-- {{cite key="Hoptak_Solga_et_al__2008" text="Hoptak-Solga et al., 2008"}}
-- {{cite key="Vandenberg_et_al__2014" text="Vandenberg et al., 2014"}}
-- {{cite key="Omori_et_al__1998" text="Omori et al., 1998"}}
-- {{cite key="Mesnil_et_al__2005" text="Mesnil et al., 2005"}}
-- {{cite key="Trosko_2005" text="Trosko, 2005"}}
-- {{cite key="Defamie_et_al__2014" text="Defamie et al., 2014"}}
-- {{cite key="Rubin_1985" text="Rubin, 1985"}}
-- {{cite key="Maffini_et_al__2005" text="Maffini et al., 2005"}}
-- {{cite key="Soto_and_Sonnenschein_2011" text="Soto and Sonnenschein, 2011"}}
-- {{cite key="Tarin_2012" text="Tarin, 2012"}}
-- {{cite key="Chernet_and_Levin_2013a" text="Chernet and Levin, 2013a"}}
-- {{cite key="Loch_Caruso_and_Trosko_1985" text="Loch-Caruso and Trosko, 1985"}}
-- {{cite key="Potter_1980" text="Potter, 1980"}}
-- {{cite key="Yamasaki_et_al__1984" text="Yamasaki et al., 1984"}}
-- {{cite key="Omori_and_Yamasaki_1998" text="Omori and Yamasaki, 1998"}}
-- {{cite key="Mehta_et_al__1991" text="Mehta et al., 1991"}}
-- {{cite key="Rose_et_al__1993" text="Rose et al., 1993"}}
-- {{cite key="Hellmann_et_al__1999" text="Hellmann et al., 1999"}}
-- {{cite key="Temme_et_al__1997" text="Temme et al., 1997"}}
-- {{cite key="Yano_et_al__2006" text="Yano et al., 2006"}}
-- {{cite key="Loewenstein_and_Kanno_1966" text="Loewenstein and Kanno, 1966"}}
-- {{cite key="Loewenstein_1969" text="Loewenstein, 1969"}}
-- {{cite key="Yamasaki_et_al__1995" text="Yamasaki et al., 1995"}}
-- {{cite key="Leithe_et_al__2006" text="Leithe et al., 2006"}}
-- {{cite key="Stoletov_et_al__2013" text="Stoletov et al., 2013"}}
-- {{cite key="Chen_et_al__2016" text="Chen et al., 2016"}}
-- {{cite key="El_Saghir_et_al__2011" text="El-Saghir et al., 2011"}}
-- {{cite key="Sin_et_al__2012" text="Sin et al., 2012"}}
-- {{cite key="Mendoza_Naranjo_et_al__2007" text="Mendoza-Naranjo et al., 2007"}}
-- {{cite key="Lim_et_al__2011" text="Lim et al., 2011"}}
-- {{cite key="Kandouz_and_Batist_2010" text="Kandouz and Batist, 2010"}}
-- {{cite key="Grek_et_al__2014" text="Grek et al., 2014"}}
-- {{cite key="Cogliati_et_al__2016" text="Cogliati et al., 2016"}}
-- {{cite key="Chernet_and_Levin_2013b" text="Chernet and Levin, 2013b"}}
-- {{cite key="Chernet_and_Levin_2014" text="Chernet and Levin, 2014"}}
-- {{cite key="Blackiston_et_al__2011" text="Blackiston et al., 2011"}}
-- {{cite key="Lobikin_et_al__2012" text="Lobikin et al., 2012"}}
-- {{cite key="Chernet_et_al__2015" text="Chernet et al., 2015"}}
-- {{cite key="Moreno_2008" text="Moreno, 2008"}}
-- {{cite key="Levin_and_Mercola_1998b" text="Levin and Mercola, 1998b"}}
-- {{cite key="Levin_and_Mercola_1999" text="Levin and Mercola, 1999"}}
-- {{cite key="Warner_1999" text="Warner, 1999"}}

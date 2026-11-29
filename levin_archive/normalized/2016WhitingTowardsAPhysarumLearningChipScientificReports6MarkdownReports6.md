@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2016WhitingTowardsAPhysarumLearningChipScient
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Towards a physarum learning chip , Scientific Reports , 6: 19948
 
 ## Abstract
@@ -198,8 +197,6 @@ How to cite this article : Whiting, J. G. H. et al . Towards a Physarum learning
 
 Alvarez, L., Friedrich, B. M., Gompper, G. & Kaupp, U. B. The computational sperm cell. Trends in cell biology 24, 198–207 2014.
 
-CAS PubMed Google Scholar
-
 - Zhu, L., Aono, M., Kim, S.-J. & Hara, M. Amoeba-based computing for traveling salesman problem: long-term correlations between spatially separated individual cells of Physarum polycephalum. Bio Systems 112, 1–10 2013. ADS PubMed Google Scholar
 
 Zhu, L., Aono, M., Kim, S.-J. & Hara, M. Amoeba-based computing for traveling salesman problem: long-term correlations between spatially separated individual cells of Physarum polycephalum. Bio Systems 112, 1–10 2013.
@@ -210,8 +207,6 @@ ADS PubMed Google Scholar
 
 Caudron, F. & Barral, Y. A super-assembly of Whi3 encodes memory of deceptive encounters by single cells during yeast courtship. Cell 155, 1244–57 2013.
 
-CAS PubMed Google Scholar
-
 - Gagliano, M., Renton, M., Depczynski, M. & Mancuso, S. Experience teaches plants to learn faster and forget slower in environments where it matters. Oecologia 175, 63–72 2014. ADS PubMed Google Scholar
 
 Gagliano, M., Renton, M., Depczynski, M. & Mancuso, S. Experience teaches plants to learn faster and forget slower in environments where it matters. Oecologia 175, 63–72 2014.
@@ -221,8 +216,6 @@ ADS PubMed Google Scholar
 - Grémiaux, A., Yokawa, K., Mancuso, S. & Baluška, F. Plant anesthesia supports similarities between animals and plants: Claude Bernard’s forgotten studies. 9, e27886 2014. Google Scholar
 
 Grémiaux, A., Yokawa, K., Mancuso, S. & Baluška, F. Plant anesthesia supports similarities between animals and plants: Claude Bernard’s forgotten studies. 9, e27886 2014.
-
-Google Scholar
 
 - Scialdone, A. et al. Arabidopsis plants perform arithmetic division to prevent starvation at night. eLife 2, e00669 2013. PubMed PubMed Central Google Scholar
 
@@ -252,8 +245,6 @@ ADS CAS MATH Google Scholar
 
 Masi, E. et al. Spatiotemporal dynamics of the electrical network activity in the root apex. Proceedings of the National Academy of Sciences of the United States of America 106, 4048–53 2009.
 
-ADS CAS PubMed PubMed Central Google Scholar
-
 - Sahu, S., Ghosh, S., Hirata, K., Fujita, D. & Bandyopadhyay, A. Multi-level memory-switching properties of a single brain microtubule. Applied Physics Letters 102, 123701 2013. ADS Google Scholar
 
 Sahu, S., Ghosh, S., Hirata, K., Fujita, D. & Bandyopadhyay, A. Multi-level memory-switching properties of a single brain microtubule. Applied Physics Letters 102, 123701 2013.
@@ -264,37 +255,25 @@ ADS Google Scholar
 
 Volkov, A. G., Carrell, H., Adesina, T., Markin, V. S. & Jovanov, E. Plant electrical memory. Plant Signaling & Behavior 3, 490–492 2008.
 
-Google Scholar
-
 - Inoue, J.-i. A simple Hopfield-like cellular network model of plant intelligence. Progress in brain research 168, 169–74 2008. PubMed Google Scholar
 
 Inoue, J.-i. A simple Hopfield-like cellular network model of plant intelligence. Progress in brain research 168, 169–74 2008.
-
-PubMed Google Scholar
 
 - Koch, C. & Segev, I. The role of single neurons in information processing. Nature neuroscience 3 Suppl, 1171–7 2000. CAS PubMed Google Scholar
 
 Koch, C. & Segev, I. The role of single neurons in information processing. Nature neuroscience 3 Suppl, 1171–7 2000.
 
-CAS PubMed Google Scholar
-
 - Cohen, I. R. The cognitive paradigm and the immunological homunculus. Immunology today 13, 490–4 1992. CAS PubMed Google Scholar
 
 Cohen, I. R. The cognitive paradigm and the immunological homunculus. Immunology today 13, 490–4 1992.
-
-CAS PubMed Google Scholar
 
 - Cohen, I. R. The cognitive principle challenges clonal selection. Immunology today 13, 441–4 1992. CAS PubMed Google Scholar
 
 Cohen, I. R. The cognitive principle challenges clonal selection. Immunology today 13, 441–4 1992.
 
-CAS PubMed Google Scholar
-
 - Turner, C. H., Robling, A. G., Duncan, R. L. & Burr, D. B. Do bone cells behave like a neuronal network? Calcified tissue international 70, 435–42 2002. CAS PubMed Google Scholar
 
 Turner, C. H., Robling, A. G., Duncan, R. L. & Burr, D. B. Do bone cells behave like a neuronal network? Calcified tissue international 70, 435–42 2002.
-
-CAS PubMed Google Scholar
 
 - Spencer, G. J. & Genever, P. G. Long-term potentiation in bone-a role for glutamate in strain-induced cellular memory? BMC cell biology 4, 9 2003. PubMed PubMed Central Google Scholar
 
@@ -306,8 +285,6 @@ PubMed PubMed Central Google Scholar
 
 Zoghi, M. Cardiac memory: do the heart and the brain remember the same? Journal of interventional cardiac electrophysiology 11, 177–82 2004.
 
-PubMed Google Scholar
-
 - Chakravarthy, S. V. & Ghosh, J. On Hebbian-like adaptation in heart muscle: a proposal for ‘cardiac memory’. Biological cybernetics 76, 207–15 1997. CAS PubMed MATH Google Scholar
 
 Chakravarthy, S. V. & Ghosh, J. On Hebbian-like adaptation in heart muscle: a proposal for ‘cardiac memory’. Biological cybernetics 76, 207–15 1997.
@@ -317,8 +294,6 @@ CAS PubMed MATH Google Scholar
 - Goel, P. & Mehta, A. Learning theories reveal loss of pancreatic electrical connectivity in diabetes as an adaptive response. PloS one 8, e70366 2013. ADS CAS PubMed PubMed Central Google Scholar
 
 Goel, P. & Mehta, A. Learning theories reveal loss of pancreatic electrical connectivity in diabetes as an adaptive response. PloS one 8, e70366 2013.
-
-ADS CAS PubMed PubMed Central Google Scholar
 
 - Levin, M. & Pezzulo, G. Re-Membering the Body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Annual Review of Biomedical Engineering 17 2015. doi: 10.1146/annurev-bioeng-071114-040647.
 
@@ -332,19 +307,13 @@ Stephenson, S. & Stempen, H. Myxomycetes: A handbook of slime moulds Timber {{ci
 
 Kamiya, N. Physical and chemical basis of cyptoplasmic streaming. Annual Review of Plant Physiology 32, 205–236 1981.
 
-CAS Google Scholar
-
 - Durham, A. C. H. & Ridgway, E. Control of chemotaxis in Physarum polycephalum. The Journal of Cell Biology 69, 218–223 1976. CAS PubMed Google Scholar
 
 Durham, A. C. H. & Ridgway, E. Control of chemotaxis in Physarum polycephalum. The Journal of Cell Biology 69, 218–223 1976.
 
-CAS PubMed Google Scholar
-
 - Aono, M. & Gunji, Y.-P. Beyond input-output computings: error-driven emergence with parallel non-distributed slime mold computer. Biosystems 71, 257–287 2003. PubMed Google Scholar
 
 Aono, M. & Gunji, Y.-P. Beyond input-output computings: error-driven emergence with parallel non-distributed slime mold computer. Biosystems 71, 257–287 2003.
-
-PubMed Google Scholar
 
 - Adamatzky, A. Physarum Machines: Computers from Slime Mould World Scientific Publishing Co. Pte. Ltd., {{cite key="London_2010" text="London, 2010"}}.
 
@@ -354,25 +323,17 @@ Adamatzky, A. Physarum Machines: Computers from Slime Mould World Scientific Pub
 
 Whiting, J., de Lacy Costello, B. & Adamatzky, A. Sensory fusion in Physarum polycephalum and implementing multi-sensory functional computation. Biosystems 119, 45–52 2014.
 
-PubMed Google Scholar
-
 - Nakagaki, T., Yamada, H. & Tóth, A. Path finding by tube morphogenesis in an amoeboid organism. Biophysical chemistry 92, 47–52 2001. CAS PubMed Google Scholar
 
 Nakagaki, T., Yamada, H. & Tóth, A. Path finding by tube morphogenesis in an amoeboid organism. Biophysical chemistry 92, 47–52 2001.
-
-CAS PubMed Google Scholar
 
 - Nakagaki, T., Yamada, H. & Hara, M. Smart network solutions in an amoeboid organism. Biophysical chemistry 107, 1–5 2004. CAS PubMed Google Scholar
 
 Nakagaki, T., Yamada, H. & Hara, M. Smart network solutions in an amoeboid organism. Biophysical chemistry 107, 1–5 2004.
 
-CAS PubMed Google Scholar
-
 - Shirakawa, T. & Gunji, Y.-P. Emergence of morphological order in the network formation of Physarum polycephalum. Biophysical chemistry 128, 253–60 2007. CAS PubMed Google Scholar
 
 Shirakawa, T. & Gunji, Y.-P. Emergence of morphological order in the network formation of Physarum polycephalum. Biophysical chemistry 128, 253–60 2007.
-
-CAS PubMed Google Scholar
 
 - Adamatzky, A. & Jones, J. Road planning with slime mould: if Physarum built motorways it would route M6/M74 through Newcastle. International Journal of Bifurcation and Chaos 20, 3065–3084 2010. ADS MathSciNet Google Scholar
 
@@ -384,31 +345,21 @@ ADS MathSciNet Google Scholar
 
 Adamatzky, A. I. Route 20, autobahn 7 and slime mold: approximating the longest roads in usa and germany with slime mold on 3-d terrains. Cybernetics, IEEE Transactions on 44, 126–136 2014.
 
-Google Scholar
-
 - Tsuda, S., Aono, M. & Gunji, Y.-P. Robust and emergent Physarum logical-computing. Biosystems 73, 45–55 2004. PubMed Google Scholar
 
 Tsuda, S., Aono, M. & Gunji, Y.-P. Robust and emergent Physarum logical-computing. Biosystems 73, 45–55 2004.
-
-PubMed Google Scholar
 
 - Jones, J. & Adamatzky, A. Towards Physarum binary adders. Bio Systems 101, 51–8 2010. PubMed Google Scholar
 
 Jones, J. & Adamatzky, A. Towards Physarum binary adders. Bio Systems 101, 51–8 2010.
 
-PubMed Google Scholar
-
 - Adamatzky, A. & Schubert, T. Slime mold microfluidic logical gates. Materials Today 17, 86–91 2014. Google Scholar
 
 Adamatzky, A. & Schubert, T. Slime mold microfluidic logical gates. Materials Today 17, 86–91 2014.
 
-Google Scholar
-
 - Whiting, J., de Lacy Costello, B. & Adamatzky, A. Slime Mould Logic Gates Based on Frequency Changes of Electrical Potential Oscillation. Biosystems 124, 21–25 2014. PubMed Google Scholar
 
 Whiting, J., de Lacy Costello, B. & Adamatzky, A. Slime Mould Logic Gates Based on Frequency Changes of Electrical Potential Oscillation. Biosystems 124, 21–25 2014.
-
-PubMed Google Scholar
 
 - Mayne, R. & Adamatzky, A. Slime mould foraging behaviour as optically-coupled logical operations. International Journal of General Systems 44, 305–313 2015. ADS MathSciNet MATH Google Scholar
 
@@ -420,13 +371,9 @@ ADS MathSciNet MATH Google Scholar
 
 Jones, J., Whiting, J. & Adamatzky, A. Quantitative Transformation for Implementation of Adder Circuits in Physical Systems. Biosystems 134, 16–23 2015.
 
-PubMed Google Scholar
-
 - Whiting, J., de Lacy Costello, B. & Adamatzky, A. Towards slime mould chemical sensor: Mapping chemical inputs onto electrical potential dynamics of Physarum Polycephalum. Sensors and Actuators B: Chemical 191, 844–853 2014. CAS Google Scholar
 
 Whiting, J., de Lacy Costello, B. & Adamatzky, A. Towards slime mould chemical sensor: Mapping chemical inputs onto electrical potential dynamics of Physarum Polycephalum. Sensors and Actuators B: Chemical 191, 844–853 2014.
-
-CAS Google Scholar
 
 - Whiting, J., de Lacy Costello, B. & Adamatzky, A. Development and Initial Testing of a Novel Slime Mould Biosensor. In Annual International Conference of the IEEE Engineering in Medicine and Biology Society . 4042–4045 2014.
 
@@ -435,8 +382,6 @@ Whiting, J., de Lacy Costello, B. & Adamatzky, A. Development and Initial Testin
 - Adamatzky, A. Slime mould tactile sensor. Sensors and Actuators B: Chemical 188, 38–44 2013. CAS Google Scholar
 
 Adamatzky, A. Slime mould tactile sensor. Sensors and Actuators B: Chemical 188, 38–44 2013.
-
-CAS Google Scholar
 
 - Adamatzky, A. Tactile Bristle Sensors Made With Slime Mold. IEEE Sensors Journal 14, 324–332 2014. ADS Google Scholar
 
@@ -448,13 +393,9 @@ ADS Google Scholar
 
 Adamatzky, A. Towards slime mould colour sensor: Recognition of colours by Physarum polycephalum. Organic Electronics 14, 3147–3500 2013.
 
-Google Scholar
-
 - Whiting, J., de Lacy Costello, B. & Adamatzky, A. Transfer function of protoplasmic tubes of Physarum polycephalum. Biosystems 128, 48–51 2015. CAS PubMed Google Scholar
 
 Whiting, J., de Lacy Costello, B. & Adamatzky, A. Transfer function of protoplasmic tubes of Physarum polycephalum. Biosystems 128, 48–51 2015.
-
-CAS PubMed Google Scholar
 
 - Whiting, J., de Lacy Costello, B. & Adamatzky, A. In UCNC: Unconventional Computation in Europe Workshop , 3. URL http://conferences.csd.uwo.ca/ucnc2014/files/Whiting_Phychip2.docx . Accessed: 10-3-2015.
 
@@ -464,13 +405,9 @@ Whiting, J., de Lacy Costello, B. & Adamatzky, A. In UCNC: Unconventional Comput
 
 Mayne, R., Tsompanas, M.-A., Sirakoulis, G. & Adamatzky, A. Towards a slime Mould-FPGA interface. Biomedical Engineering Letters 5, 51–57 2015.
 
-Google Scholar
-
 - Mayne, R., Patton, D., Costello, B. D. L., Adamatzky, A. & Patton, R. On the Internalisation, Intraplasmodial Carriage and Excretion of Metallic Nanoparticles in the Slime Mould, Physarum Polycephalum. International Journal of Nanotechnology and Molecular Computation 3, 1–14 2013. Google Scholar
 
 Mayne, R., Patton, D., Costello, B. D. L., Adamatzky, A. & Patton, R. On the Internalisation, Intraplasmodial Carriage and Excretion of Metallic Nanoparticles in the Slime Mould, Physarum Polycephalum. International Journal of Nanotechnology and Molecular Computation 3, 1–14 2013.
-
-Google Scholar
 
 - de Lacy Costello, B., Mayne, R. & Adamatzky, A. Conducting polymer-coated Physarum polycephalum towards the synthesis of bio-hybrid electronic devices. International Journal of General Systems 44, 409–420 2015. ADS MATH Google Scholar
 
@@ -488,8 +425,6 @@ CAS PubMed PubMed Central Google Scholar
 
 Jones, J. The emergence and dynamical evolution of complex transport networks from simple low-level behaviours. International Journal of Unconventional Computing 6, 125–144 2010.
 
-Google Scholar
-
 - Jones, J. Mechanisms inducing parallel computation in a model of Physarum polycephalum transport networks. Parallel Processing Letters 25, 1540004 2015. MathSciNet MATH Google Scholar
 
 Jones, J. Mechanisms inducing parallel computation in a model of Physarum polycephalum transport networks. Parallel Processing Letters 25, 1540004 2015.
@@ -499,8 +434,6 @@ MathSciNet MATH Google Scholar
 - Tsuda, S. & Jones, J. The emergence of synchronization behavior in Physarum polycephalum and its particle approximation. Biosystems 103, 331–341 2010. PubMed Google Scholar
 
 Tsuda, S. & Jones, J. The emergence of synchronization behavior in Physarum polycephalum and its particle approximation. Biosystems 103, 331–341 2010.
-
-PubMed Google Scholar
 
 - Jones, J. & Adamatzky, A. Emergence of self-organized amoeboid movement in a multi-agent approximation of Physarum polycephalum . Bioinspiration and Biomimetics 7, 016009 2012.
 
@@ -516,8 +449,6 @@ ADS Google Scholar
 
 Adamatzky., A. & Jones, J. On electrical correlates of Physarum polycephalum spatial activity: Can we see Physarum machine in the dark? Biophysical Reviews and Letters 6, 29–57 2011.
 
-Google Scholar
-
 - Jones, J. From Pattern Formation to Material Computation: Multi-agent Modelling of Physarum polycephalum {{cite key="Springer_2015" text="Springer, 2015"}}.
 
 Jones, J. From Pattern Formation to Material Computation: Multi-agent Modelling of Physarum polycephalum {{cite key="Springer_2015" text="Springer, 2015"}}.
@@ -526,31 +457,21 @@ Jones, J. From Pattern Formation to Material Computation: Multi-agent Modelling 
 
 Jones, J. Characteristics of pattern formation and evolution in approximations of Physarum transport networks. Artificial Life 16, 127–153 2010.
 
-PubMed Google Scholar
-
 - Reid, C. R., Latty, T., Dussutour, A. & Beekman, M. Slime mold uses an externalized spatial “memory” to navigate in complex environments. Proceedings of the National Academy of Sciences of the United States of America 109, 17490–4 2012. ADS CAS PubMed PubMed Central Google Scholar
 
 Reid, C. R., Latty, T., Dussutour, A. & Beekman, M. Slime mold uses an externalized spatial “memory” to navigate in complex environments. Proceedings of the National Academy of Sciences of the United States of America 109, 17490–4 2012.
-
-ADS CAS PubMed PubMed Central Google Scholar
 
 - Palacios-Prado, N. & Bukauskas, F. F. Heterotypic gap junction channels as voltage-sensitive valves for intercellular signaling. Proceedings of the National Academy of Sciences of the United States of America 106, 14855–60 2009. ADS CAS PubMed PubMed Central Google Scholar
 
 Palacios-Prado, N. & Bukauskas, F. F. Heterotypic gap junction channels as voltage-sensitive valves for intercellular signaling. Proceedings of the National Academy of Sciences of the United States of America 106, 14855–60 2009.
 
-ADS CAS PubMed PubMed Central Google Scholar
-
 - Palacios-Prado, N. & Bukauskas, F. F. Modulation of metabolic communication through gap junction channels by transjunctional voltage; synergistic and antagonistic effects of gating and ionophoresis. Biochimica et biophysica acta 1818, 1884–94 2012. CAS PubMed Google Scholar
 
 Palacios-Prado, N. & Bukauskas, F. F. Modulation of metabolic communication through gap junction channels by transjunctional voltage; synergistic and antagonistic effects of gating and ionophoresis. Biochimica et biophysica acta 1818, 1884–94 2012.
 
-CAS PubMed Google Scholar
-
 - Allen, K., Fuchs, E. C., Jaschonek, H., Bannerman, D. M. & Monyer, H. Gap junctions between interneurons are required for normal spatial coding in the hippocampus and short-term spatial memory. The Journal of neuroscience: the official journal of the Society for Neuroscience 31, 6542–52 2011. CAS Google Scholar
 
 Allen, K., Fuchs, E. C., Jaschonek, H., Bannerman, D. M. & Monyer, H. Gap junctions between interneurons are required for normal spatial coding in the hippocampus and short-term spatial memory. The Journal of neuroscience: the official journal of the Society for Neuroscience 31, 6542–52 2011.
-
-CAS Google Scholar
 
 - Bissiere, S. et al. Electrical synapses control hippocampal contributions to fear learning and memory. Science (New York, N.Y.) 331, 87–91 2011. ADS CAS Google Scholar
 
@@ -566,8 +487,6 @@ DeMarse, T. & Dockendorf, K. Adaptive flight control with living neuronal networ
 
 Baruchi, I. & Ben-Jacob, E. Towards neuro-memory-chip: imprinting multiple memories in cultured neural networks. Physical review. E, Statistical, nonlinear and soft matter physics 75, 050901 2007.
 
-Google Scholar
-
 - Le Feber, J., Stegenga, J. & Rutten, W. L. C. The effect of slow electrical stimuli to achieve learning in cultured networks of rat cortical neurons. PloS one 5, e8871 2010. ADS PubMed PubMed Central Google Scholar
 
 Le Feber, J., Stegenga, J. & Rutten, W. L. C. The effect of slow electrical stimuli to achieve learning in cultured networks of rat cortical neurons. PloS one 5, e8871 2010.
@@ -578,13 +497,9 @@ ADS PubMed PubMed Central Google Scholar
 
 Jimbo, Y., Tateno, T. & Robinson, H. Simultaneous induction of pathway-specific potentiation and depression in networks of cortical neurons. Biophysical Journal 76, 670–678 1999.
 
-ADS CAS PubMed PubMed Central Google Scholar
-
 - Ruaro, M. E., Bonifazi, P. & Torre, V. Toward the neurocomputer: image processing and pattern recognition with neuronal cultures. Biomedical Engineering, IEEE Transactions on 52, 371–383 2005. Google Scholar
 
 Ruaro, M. E., Bonifazi, P. & Torre, V. Toward the neurocomputer: image processing and pattern recognition with neuronal cultures. Biomedical Engineering, IEEE Transactions on 52, 371–383 2005.
-
-Google Scholar
 
 - Bull, L. et al. Towards unconventional computing through simulated evolution: control of nonlinear media by a learning classifier system. Artificial life 14, 203–22 2008. ADS PubMed Google Scholar
 
@@ -612,23 +527,13 @@ Tufts Center for Regenerative and Developmental Biology, Tufts University, Medfo
 
 - James G. H. Whiting View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Jeff Jones View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 - Larry Bull View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Michael Levin View author publications Search author on: PubMed Google Scholar
 
-Search author on: PubMed Google Scholar
-
 - Andrew Adamatzky View author publications Search author on: PubMed Google Scholar
-
-Search author on: PubMed Google Scholar
 
 J.G.H.W. Performed experiments, analysed results and wrote the manuscript; J.J. Performed simulation, intellectual contribution and edited manuscript; L.B. intellectual contribution and edited manuscript; M.L. intellectual contribution and edited manuscript; A.A. intellectual contribution and edited manuscript.
 

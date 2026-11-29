@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\2023GrodsteinClosingTheLoopOnMorphogenesisAMa
 quality: "ok"
 quality_reasons: ""
 ---
-
 # Closing the loop on morphogenesis: a mathematical model of morphogenesis by closed-loop reaction-diffusion
 
 - J G Joel Grodstein 1
@@ -398,19 +397,11 @@ All claims expressed in this article are solely those of the authors and do not 
 
 Alon U. ( 2019 ). An introduction to systems biology: Design principles of biological circuits . Second edition . Boca Raton, Fla : CRC Press . pages cm .
 
-- Google Scholar
-
-- View reference in article
-
 - 2 Anderson G. A. Gelens L. Baker J. C. Ferrell J. E. ( 2017 ). Desynchronizing embryonic cell division waves reveals the robustness of Xenopus laevis development . Cell. Rep. 21 ( 1 ), 37 – 46 . 10.1016/j.celrep.2017.09.017 CrossRef Google Scholar View reference in article
 
 Anderson G. A. Gelens L. Baker J. C. Ferrell J. E. ( 2017 ). Desynchronizing embryonic cell division waves reveals the robustness of Xenopus laevis development . Cell. Rep. 21 ( 1 ), 37 – 46 . 10.1016/j.celrep.2017.09.017
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 3 Aoki K. Kondo Y. Naoki H. Hiratsuka T. Itoh R. E. Matsuda M. ( 2017 ). Propagating wave of ERK activation orients collective cell migration . Dev. Cell. 43 ( 3 ), 305 – 317 . 10.1016/j.devcel.2017.10.016 CrossRef Google Scholar View reference in article
 
@@ -418,19 +409,11 @@ Aoki K. Kondo Y. Naoki H. Hiratsuka T. Itoh R. E. Matsuda M. ( 2017 ). Propagati
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 4 Bard J. Lauder I. ( 1974 ). How well does Turing's theory of morphogenesis work? J. Theor. Biol. 45 ( 2 ), 501 – 531 . 10.1016/0022-5193(74)90128-3 CrossRef Google Scholar View reference in article
 
 Bard J. Lauder I. ( 1974 ). How well does Turing's theory of morphogenesis work? J. Theor. Biol. 45 ( 2 ), 501 – 531 . 10.1016/0022-5193(74)90128-3
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 5 Ben-Zvi D. Barkai N. ( 2010 ). Scaling of morphogen gradients by an expansion-repression integral feedback control . Proc. Natl. Acad. Sci. U. S. A. 107 ( 15 ), 6924 – 6929 . 10.1073/pnas.0912734107 CrossRef Google Scholar View reference in article
 
@@ -438,19 +421,11 @@ Ben-Zvi D. Barkai N. ( 2010 ). Scaling of morphogen gradients by an expansion-re
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 6 Ben-Zvi D. Pyrowolakis G. Barkai N. Shilo B. Z. ( 2011 ). Expansion-repression mechanism for scaling the Dpp activation gradient in Drosophila wing imaginal discs . Curr. Biol. 21 ( 16 ), 1391 – 1396 . 10.1016/j.cub.2011.07.015 CrossRef Google Scholar View reference in article
 
 Ben-Zvi D. Pyrowolakis G. Barkai N. Shilo B. Z. ( 2011 ). Expansion-repression mechanism for scaling the Dpp activation gradient in Drosophila wing imaginal discs . Curr. Biol. 21 ( 16 ), 1391 – 1396 . 10.1016/j.cub.2011.07.015
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 7 Bianconi E. Piovesan A. Facchin F. Beraudi A. Casadei R. Frabetti F. et al ( 2013 ). An estimation of the number of cells in the human body . Ann. Hum. Biol. 40 ( 6 ), 463 – 471 . 10.3109/03014460.2013.807878 CrossRef Google Scholar View reference in article
 
@@ -458,19 +433,11 @@ Bianconi E. Piovesan A. Facchin F. Beraudi A. Casadei R. Frabetti F. et al ( 201
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 8 Bischof J. Day M. E. Miller K. A. LaPalme J. V. Levin M. ( 2020 ). Nervous system and tissue polarity dynamically adapt to new morphologies in planaria . Dev. Biol. 467 ( 1-2 ), 51 – 65 . 10.1016/j.ydbio.2020.08.009 CrossRef Google Scholar View reference in article
 
 Bischof J. Day M. E. Miller K. A. LaPalme J. V. Levin M. ( 2020 ). Nervous system and tissue polarity dynamically adapt to new morphologies in planaria . Dev. Biol. 467 ( 1-2 ), 51 – 65 . 10.1016/j.ydbio.2020.08.009
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 9 Brown N. A. Wolpert L. ( 1990 ). The development of handedness in left/right asymmetry . Development 109 ( 1 ), 1 – 9 . 10.1242/dev.109.1.1 CrossRef Google Scholar View reference in article
 
@@ -478,19 +445,11 @@ Brown N. A. Wolpert L. ( 1990 ). The development of handedness in left/right asy
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 10 Busa W. B. Nuccitelli R. ( 1985 ). An elevated free cytosolic Ca2+ wave follows fertilization in eggs of the frog, Xenopus laevis . J. Cell. Biol. 100 ( 4 ), 1325 – 1329 . 10.1083/jcb.100.4.1325 CrossRef Google Scholar View reference in article
 
 Busa W. B. Nuccitelli R. ( 1985 ). An elevated free cytosolic Ca2+ wave follows fertilization in eggs of the frog, Xenopus laevis . J. Cell. Biol. 100 ( 4 ), 1325 – 1329 . 10.1083/jcb.100.4.1325
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 11 Cebrià F. Adell T. Saló E. ( 2018 ). Rebuilding a planarian: from early signaling to final shape . Int. J. Dev. Biol. 62 ( 6-7-8 ), 537 – 550 . 10.1387/ijdb.180042es CrossRef Google Scholar View reference in article
 
@@ -498,19 +457,11 @@ Cebrià F. Adell T. Saló E. ( 2018 ). Rebuilding a planarian: from early signal
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 12 Chang J. B. Ferrell J. E. Jr ( 2013 ). Mitotic trigger waves and the spatial coordination of the Xenopus cell cycle . Nature 500 ( 7464 ), 603 – 607 . 10.1038/nature12321 CrossRef Google Scholar View reference in article
 
 Chang J. B. Ferrell J. E. Jr ( 2013 ). Mitotic trigger waves and the spatial coordination of the Xenopus cell cycle . Nature 500 ( 7464 ), 603 – 607 . 10.1038/nature12321
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 13 Cheng X. Ferrell J. E. Jr. ( 2018 ). Apoptosis propagates through the cytoplasm as trigger waves . Science 361 ( 6402 ), 607 – 612 . 10.1126/science.aah4065 CrossRef Google Scholar View reference in article
 
@@ -518,17 +469,11 @@ Cheng X. Ferrell J. E. Jr. ( 2018 ). Apoptosis propagates through the cytoplasm 
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 14 Chhabra S. Liu L. Goh R. Kong X. Warmflash A. ( 2019 ). Dissecting the dynamics of signaling events in the BMP, WNT, and NODAL cascade during self-organized fate patterning in human gastruloids . PLoS Biol. 17 ( 10 ), e3000498 . 10.1371/journal.pbio.3000498 CrossRef Google Scholar
 
 Chhabra S. Liu L. Goh R. Kong X. Warmflash A. ( 2019 ). Dissecting the dynamics of signaling events in the BMP, WNT, and NODAL cascade during self-organized fate patterning in human gastruloids . PLoS Biol. 17 ( 10 ), e3000498 . 10.1371/journal.pbio.3000498
 
 - CrossRef
-
-- Google Scholar
 
 - 15 Chou K. T. Lee D. Y. D. Chiou J. G. Galera-Laporta L. Ly S. Garcia-Ojalvo J. et al ( 2022 ). A segmentation clock patterns cellular differentiation in a bacterial biofilm . Cell. 185 ( 1 ), 145 – 157.e13 . 10.1016/j.cell.2021.12.001 CrossRef Google Scholar
 
@@ -536,17 +481,11 @@ Chou K. T. Lee D. Y. D. Chiou J. G. Galera-Laporta L. Ly S. Garcia-Ojalvo J. et 
 
 - CrossRef
 
-- Google Scholar
-
 - 16 Cooke J. ( 1979 ). Cell number in relation to primary pattern formation in the embryo of Xenopus laevis: I. The cell cycle during new pattern formation in response to implanted organizers . J. Embryology Exp. Morphol. 51 , 165 – 182 . 10.1242/dev.51.1.165 CrossRef Google Scholar View reference in article
 
 Cooke J. ( 1979 ). Cell number in relation to primary pattern formation in the embryo of Xenopus laevis: I. The cell cycle during new pattern formation in response to implanted organizers . J. Embryology Exp. Morphol. 51 , 165 – 182 . 10.1242/dev.51.1.165
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 17 Cooke J. ( 1981 ). Scale of body pattern adjusts to available cell number in amphibian embryos . Nature 290 ( 5809 ), 775 – 778 . 10.1038/290775a0 CrossRef Google Scholar View reference in article
 
@@ -554,19 +493,11 @@ Cooke J. ( 1981 ). Scale of body pattern adjusts to available cell number in amp
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 18 Cooke J. Zeeman E. C. ( 1976 ). A clock and wavefront model for control of the number of repeated structures during animal morphogenesis . J. Theor. Biol. 58 ( 2 ), 455 – 476 . 10.1016/s0022-5193(76)80131-2 CrossRef Google Scholar View reference in article
 
 Cooke J. Zeeman E. C. ( 1976 ). A clock and wavefront model for control of the number of repeated structures during animal morphogenesis . J. Theor. Biol. 58 ( 2 ), 455 – 476 . 10.1016/s0022-5193(76)80131-2
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 19 Cotterell J. Robert-Moreno A. Sharpe J. ( 2015 ). A local, self-organizing reaction-diffusion model can explain somite patterning in embryos . Cell. Syst. 1 ( 4 ), 257 – 269 . 10.1016/j.cels.2015.10.002 CrossRef Google Scholar View reference in article
 
@@ -574,35 +505,19 @@ Cotterell J. Robert-Moreno A. Sharpe J. ( 2015 ). A local, self-organizing react
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 20 Davies J. A. Glykofrydis F. ( 2020 ). Engineering pattern formation and morphogenesis . Biochem. Soc. Trans. 48 ( 3 ), 1177 – 1185 . 10.1042/BST20200013 CrossRef Google Scholar View reference in article
 
 Davies J. A. Glykofrydis F. ( 2020 ). Engineering pattern formation and morphogenesis . Biochem. Soc. Trans. 48 ( 3 ), 1177 – 1185 . 10.1042/BST20200013
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 21 Davies J. Levin M. ( 2022 ). Synthetic morphology via active and agential matter . Nat. Bioeng . Google Scholar View reference in article
 
 Davies J. Levin M. ( 2022 ). Synthetic morphology via active and agential matter . Nat. Bioeng .
 
-- Google Scholar
-
-- View reference in article
-
 - 22 de Garis H. ( 1993 ). “ EVOLVABLE HARDWARE genetic programming of a Darwin machine ,” in Artificial neural nets and genetic algorithms . Editors Albrecht R. F. Reeves C. R. Steele N. C. ( Vienna : Springer ). Google Scholar View reference in article
 
 de Garis H. ( 1993 ). “ EVOLVABLE HARDWARE genetic programming of a Darwin machine ,” in Artificial neural nets and genetic algorithms . Editors Albrecht R. F. Reeves C. R. Steele N. C. ( Vienna : Springer ).
-
-- Google Scholar
-
-- View reference in article
 
 - 23 Deneke V. E. Di Talia S. ( 2018 ). Chemical waves in cell and developmental biology . J. Cell. Biol. 217 ( 4 ), 1193 – 1204 . 10.1083/jcb.201701158 CrossRef Google Scholar View reference in article
 
@@ -610,19 +525,11 @@ Deneke V. E. Di Talia S. ( 2018 ). Chemical waves in cell and developmental biol
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 24 Doursat R. Sanchez C. ( 2014 ). Growing fine-grained multicellular robots . Soft Robot. 1 ( 2 ), 110 – 121 . 10.1089/soro.2014.0014 CrossRef Google Scholar View reference in article
 
 Doursat R. Sanchez C. ( 2014 ). Growing fine-grained multicellular robots . Soft Robot. 1 ( 2 ), 110 – 121 . 10.1089/soro.2014.0014
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 25 Doursat R. Sayama H. Michel O. ( 2013 ). A review of morphogenetic engineering . Nat. Comput. 12 ( 4 ), 517 – 535 . 10.1007/s11047-013-9398-1 CrossRef Google Scholar View reference in article
 
@@ -630,19 +537,11 @@ Doursat R. Sayama H. Michel O. ( 2013 ). A review of morphogenetic engineering .
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 26 Durston A. J. Peres J. Cohen M. H. ( 2018 ). Spiral waves and vertebrate embryonic handedness . J. Biosci. 43 ( 2 ), 375 – 390 . 10.1007/s12038-018-9756-3 CrossRef Google Scholar View reference in article
 
 Durston A. J. Peres J. Cohen M. H. ( 2018 ). Spiral waves and vertebrate embryonic handedness . J. Biosci. 43 ( 2 ), 375 – 390 . 10.1007/s12038-018-9756-3
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 27 Fankhauser G. ( 1945a ). Maintenance of normal structure in heteroploid salamander larvae, through compensation of changes in cell size by adjustment of cell number and cell shape . J. Exp. Zoology 100 ( 3 ), 445 – 455 . 10.1002/jez.1401000310 CrossRef Google Scholar View reference in article
 
@@ -650,17 +549,9 @@ Fankhauser G. ( 1945a ). Maintenance of normal structure in heteroploid salamand
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 28 Fankhauser G. ( 1945b ). The effects of changes in chromosome number on Amphibian development . Q. Rev. Biol. 20 ( 1 ), 20 – 78 . Google Scholar View reference in article
 
 Fankhauser G. ( 1945b ). The effects of changes in chromosome number on Amphibian development . Q. Rev. Biol. 20 ( 1 ), 20 – 78 .
-
-- Google Scholar
-
-- View reference in article
 
 - 29 Fates N. ( 2013 ). Stochastic cellular automata solutions to the density classification problem: when randomness helps computing . Theory Comput. Syst. 53 ( 2 ), 223 – 242 . 10.1007/s00224-012-9386-3 CrossRef Google Scholar View reference in article
 
@@ -668,19 +559,11 @@ Fates N. ( 2013 ). Stochastic cellular automata solutions to the density classif
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 30 Fields C. Levin M. ( 2022 ). Competency in navigating arbitrary spaces as an invariant for analyzing cognition in diverse embodiments . Entropy (Basel) 24 ( 6 ), 819 . 10.3390/e24060819 CrossRef Google Scholar View reference in article
 
 Fields C. Levin M. ( 2022 ). Competency in navigating arbitrary spaces as an invariant for analyzing cognition in diverse embodiments . Entropy (Basel) 24 ( 6 ), 819 . 10.3390/e24060819
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 31 Ford H. Z. Manhart A. Chubb J. R. ( 2023 ). Controlling periodic long-range signalling to drive a morphogenetic transition . eLife 12 , e83796 . 10.7554/eLife.83796 CrossRef Google Scholar View reference in article
 
@@ -688,19 +571,11 @@ Ford H. Z. Manhart A. Chubb J. R. ( 2023 ). Controlling periodic long-range sign
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 32 Friston K. J. ( 2019 ). Waves of prediction . PLoS Biol. 17 ( 10 ), e3000426 . 10.1371/journal.pbio.3000426 CrossRef Google Scholar View reference in article
 
 Friston K. J. ( 2019 ). Waves of prediction . PLoS Biol. 17 ( 10 ), e3000426 . 10.1371/journal.pbio.3000426
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 33 Friston K. Levin M. Sengupta B. Pezzulo G. ( 2015 ). Knowing one's place: a free-energy approach to pattern regulation . J. R. Soc. Interface 12 ( 105 ), 20141383 . 10.1098/rsif.2014.1383 CrossRef Google Scholar View reference in article
 
@@ -708,27 +583,15 @@ Friston K. Levin M. Sengupta B. Pezzulo G. ( 2015 ). Knowing one's place: a free
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 34 Fujimori T. Nakajima A. Shimada N. Sawai S. ( 2019 ). Tissue self-organization based on collective cell migration by contact activation of locomotion and chemotaxis . Proc. Natl. Acad. Sci. 116 ( 10 ), 4291 – 4296 . 10.1073/pnas.1815063116 CrossRef Google Scholar View reference in article
 
 Fujimori T. Nakajima A. Shimada N. Sawai S. ( 2019 ). Tissue self-organization based on collective cell migration by contact activation of locomotion and chemotaxis . Proc. Natl. Acad. Sci. 116 ( 10 ), 4291 – 4296 . 10.1073/pnas.1815063116
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 35 Gács P. K. Levin L. A. ( 1978 ). One dimensional uniform arrays that wash out finite islands . Probl. Peredachi Inf. 14 , 92 – 98 . Google Scholar View reference in article
 
 Gács P. K. Levin L. A. ( 1978 ). One dimensional uniform arrays that wash out finite islands . Probl. Peredachi Inf. 14 , 92 – 98 .
-
-- Google Scholar
-
-- View reference in article
 
 - 36 Gierer A. Meinhardt H. ( 1972 ). A theory of biological pattern formation . Kybernetik 12 ( 1 ), 30 – 39 . 10.1007/BF00289234 CrossRef Google Scholar
 
@@ -736,17 +599,11 @@ Gierer A. Meinhardt H. ( 1972 ). A theory of biological pattern formation . Kybe
 
 - CrossRef
 
-- Google Scholar
-
 - 37 Glykofrydis F. Cachat E. Berzanskyte I. Dzierzak E. Davies J. A. ( 2021 ). Bioengineering self-organizing signaling centers to control embryoid body pattern elaboration . ACS Synth. Biol. 10 ( 6 ), 1465 – 1480 . 10.1021/acssynbio.1c00060 CrossRef Google Scholar View reference in article
 
 Glykofrydis F. Cachat E. Berzanskyte I. Dzierzak E. Davies J. A. ( 2021 ). Bioengineering self-organizing signaling centers to control embryoid body pattern elaboration . ACS Synth. Biol. 10 ( 6 ), 1465 – 1480 . 10.1021/acssynbio.1c00060
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 38 Gordon R. Gordon N. K. ( 2019 ). The differentiation code . Biosystems 184 , 104013 . 10.1016/j.biosystems.2019.104013 CrossRef Google Scholar View reference in article
 
@@ -754,19 +611,11 @@ Gordon R. Gordon N. K. ( 2019 ). The differentiation code . Biosystems 184 , 104
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 39 Gordon R. Stone R. ( 2021 ). A short tutorial on the Janus-faced logic of differentiation waves and differentiation trees and their evolution . Biosystems 205 , 104414 . 10.1016/j.biosystems.2021.104414 CrossRef Google Scholar View reference in article
 
 Gordon R. Stone R. ( 2021 ). A short tutorial on the Janus-faced logic of differentiation waves and differentiation trees and their evolution . Biosystems 205 , 104414 . 10.1016/j.biosystems.2021.104414
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 40 Green J. B. Sharpe J. ( 2015 ). Positional information and reaction-diffusion: two big ideas in developmental biology combine . Development 142 ( 7 ), 1203 – 1211 . 10.1242/dev.114991 CrossRef Google Scholar View reference in article
 
@@ -774,17 +623,11 @@ Green J. B. Sharpe J. ( 2015 ). Positional information and reaction-diffusion: t
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 41 Harris A. K. ( 2018 ). The need for a concept of shape homeostasis . Biosystems 173 , 65 – 72 . 10.1016/j.biosystems.2018.09.012 CrossRef Google Scholar
 
 Harris A. K. ( 2018 ). The need for a concept of shape homeostasis . Biosystems 173 , 65 – 72 . 10.1016/j.biosystems.2018.09.012
 
 - CrossRef
-
-- Google Scholar
 
 - 42 Hino N. Rossetti L. Marín-Llauradó A. Aoki K. Trepat X. Matsuda M. et al ( 2020 ). ERK-mediated mechanochemical waves direct collective cell polarization . Dev. Cell. 53 ( 6 ), 646 – 660 . 10.1016/j.devcel.2020.05.011 CrossRef Google Scholar View reference in article
 
@@ -792,17 +635,9 @@ Hino N. Rossetti L. Marín-Llauradó A. Aoki K. Trepat X. Matsuda M. et al ( 202
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 43 Holdsworth B. Woods R. C. ( 2002 ). Digital logic design . 4th ed . Oxford ; Boston : Newnes. xi , 519 . Google Scholar View reference in article
 
 Holdsworth B. Woods R. C. ( 2002 ). Digital logic design . 4th ed . Oxford ; Boston : Newnes. xi , 519 .
-
-- Google Scholar
-
-- View reference in article
 
 - 44 Hubaud A. Regev I. Mahadevan L. Pourquié O. ( 2017 ). Excitable dynamics and yap-dependent mechanical cues drive the segmentation clock . Cell. 171 ( 3 ), 668 – 682 . 10.1016/j.cell.2017.08.043 CrossRef Google Scholar View reference in article
 
@@ -810,19 +645,11 @@ Hubaud A. Regev I. Mahadevan L. Pourquié O. ( 2017 ). Excitable dynamics and ya
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 45 Iovine M. K. Higgins E. P. Hindes A. Coblitz B. Johnson S. L. ( 2005 ). Mutations in connexin43 (GJA1) perturb bone growth in zebrafish fins . Dev. Biol. 278 ( 1 ), 208 – 219 . 10.1016/j.ydbio.2004.11.005 CrossRef Google Scholar View reference in article
 
 Iovine M. K. Higgins E. P. Hindes A. Coblitz B. Johnson S. L. ( 2005 ). Mutations in connexin43 (GJA1) perturb bone growth in zebrafish fins . Dev. Biol. 278 ( 1 ), 208 – 219 . 10.1016/j.ydbio.2004.11.005
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 46 Jen W. C. Gawantka V. Pollet N. Niehrs C. Kintner C. ( 1999 ). Periodic repression of Notch pathway genes governs the segmentation of Xenopus embryos . Genes. Dev. 13 ( 11 ), 1486 – 1499 . 10.1101/gad.13.11.1486 CrossRef Google Scholar View reference in article
 
@@ -830,19 +657,11 @@ Jen W. C. Gawantka V. Pollet N. Niehrs C. Kintner C. ( 1999 ). Periodic repressi
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 47 Kamm R. D. Bashir R. Arora N. Dar R. D. Gillette M. U. Griffith L. G. et al ( 2018 ). Perspective: the promise of multi-cellular engineered living systems . Apl. Bioeng. 2 ( 4 ), 040901 . 10.1063/1.5038337 CrossRef Google Scholar View reference in article
 
 Kamm R. D. Bashir R. Arora N. Dar R. D. Gillette M. U. Griffith L. G. et al ( 2018 ). Perspective: the promise of multi-cellular engineered living systems . Apl. Bioeng. 2 ( 4 ), 040901 . 10.1063/1.5038337
 
 - CrossRef
-
-- Google Scholar
-
-- View reference in article
 
 - 48 Kamm R. D. Bashir R. ( 2014 ). Creating living cellular machines . Ann. Biomed. Eng. 42 ( 2 ), 445 – 459 . 10.1007/s10439-013-0902-7 CrossRef Google Scholar View reference in article
 
@@ -850,23 +669,15 @@ Kamm R. D. Bashir R. ( 2014 ). Creating living cellular machines . Ann. Biomed. 
 
 - CrossRef
 
-- Google Scholar
-
-- View reference in article
-
 - 49 Kaul H. Werschler N. Jones R. D. Siu M. M. Tewary M. Hagner A. et al ( 2023 ). Virtual cells in a virtual microenvironment recapitulate early development-like patterns in human pluripotent stem cell colonies . Stem Cell. Rep. 18 ( 1 ), 377 – 393 . 10.1016/j.stemcr.2022.10.004 CrossRef Google Scholar
 
 Kaul H. Werschler N. Jones R. D. Siu M. M. Tewary M. Hagner A. et al ( 2023 ). Virtual cells in a virtual microenvironment recapitulate early development-like patterns in human pluripotent stem cell colonies . Stem Cell. Rep. 18 ( 1 ), 377 – 393 . 10.1016/j.stemcr.2022.10.004
 
 - CrossRef
 
-- Google Scholar
-
 - 50 Keener J. P. Sneyd J. ( 2009 ). “ Mathematical physiology ,” in Interdisciplinary applied mathematics . 2nd ed. ( New York, NY : Springer ). Google Scholar
 
 Keener J. P. Sneyd J. ( 2009 ). “ Mathematical physiology ,” in Interdisciplinary applied mathematics . 2nd ed. ( New York, NY : Springer ).
-
-- Google Scholar
 
 - 51 Kleber A. G. Jin Q. ( 2021 ). Coupling between cardiac cells-An important determinant of electrical impulse propagation and arrhythmogenesis . Biophys. Rev. 2 ( 3 ), 031301 . 10.1063/5.0050192 CrossRef Google Scholar
 
@@ -874,15 +685,11 @@ Kleber A. G. Jin Q. ( 2021 ). Coupling between cardiac cells-An important determ
 
 - CrossRef
 
-- Google Scholar
-
 - 52 Kondo S. Miura T. ( 2010 ). Reaction-diffusion model as a framework for understanding biological pattern formation . Science 329 ( 5999 ), 1616 – 1620 . 10.1126/science.1179047 CrossRef Google Scholar
 
 Kondo S. Miura T. ( 2010 ). Reaction-diffusion model as a framework for understanding biological pattern formation . Science 329 ( 5999 ), 1616 – 1620 . 10.1126/science.1179047
 
 - CrossRef
-
-- Google Scholar
 
 - 53 Lander A. D. ( 2007 ). Morpheus unbound: reimagining the morphogen gradient . Cell. 128 ( 2 ), 245 – 256 . 10.1016/j.cell.2007.01.004 CrossRef Google Scholar
 
@@ -890,15 +697,11 @@ Lander A. D. ( 2007 ). Morpheus unbound: reimagining the morphogen gradient . Ce
 
 - CrossRef
 
-- Google Scholar
-
 - 54 Landge A. N. Jordan B. M. Diego X. Müller P. ( 2020 ). Pattern formation mechanisms of self-organizing reaction-diffusion systems . Dev. Biol. 460 ( 1 ), 2 – 11 . 10.1016/j.ydbio.2019.10.031 CrossRef Google Scholar
 
 Landge A. N. Jordan B. M. Diego X. Müller P. ( 2020 ). Pattern formation mechanisms of self-organizing reaction-diffusion systems . Dev. Biol. 460 ( 1 ), 2 – 11 . 10.1016/j.ydbio.2019.10.031
 
 - CrossRef
-
-- Google Scholar
 
 - 55 Lauschke V. M. Tsiairis C. D. François P. Aulehla A. ( 2013 ). Scaling of embryonic patterning based on phase-gradient encoding . Nature 493 ( 7430 ), 101 – 105 . 10.1038/nature11804 CrossRef Google Scholar
 
@@ -906,21 +709,15 @@ Lauschke V. M. Tsiairis C. D. François P. Aulehla A. ( 2013 ). Scaling of embry
 
 - CrossRef
 
-- Google Scholar
-
 - 56 Letort G. Montagud A. Stoll G. Heiland R. Barillot E. Macklin P. et al ( 2019 ). PhysiBoSS: a multi-scale agent-based modelling framework integrating physical dimension and cell signalling . Bioinformatics 35 ( 7 ), 1188 – 1196 . 10.1093/bioinformatics/bty766 CrossRef Google Scholar
 
 Letort G. Montagud A. Stoll G. Heiland R. Barillot E. Macklin P. et al ( 2019 ). PhysiBoSS: a multi-scale agent-based modelling framework integrating physical dimension and cell signalling . Bioinformatics 35 ( 7 ), 1188 – 1196 . 10.1093/bioinformatics/bty766
 
 - CrossRef
 
-- Google Scholar
-
 - 57 Levin M. ( 2023 ). “ Collective intelligence of morphogenesis as a teleonomic process ,” in Evolution “on purpose”: Teleonomy in living systems . Editors Corning P. A. Kauffman S. A. Noble D. Shapiro J. A. Vane-Wright R. I. Pross A. ( Cambridge : MIT Press ), 175 – 198 . Google Scholar
 
 Levin M. ( 2023 ). “ Collective intelligence of morphogenesis as a teleonomic process ,” in Evolution “on purpose”: Teleonomy in living systems . Editors Corning P. A. Kauffman S. A. Noble D. Shapiro J. A. Vane-Wright R. I. Pross A. ( Cambridge : MIT Press ), 175 – 198 .
-
-- Google Scholar
 
 - 58 Levin M. ( 2022 ). Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds . Front. Syst. Neurosci. 16 , 768201 . 10.3389/fnsys.2022.768201 CrossRef Google Scholar
 
@@ -928,15 +725,11 @@ Levin M. ( 2022 ). Technological approach to mind everywhere: an experimentally-
 
 - CrossRef
 
-- Google Scholar
-
 - 59 Levin M. ( 2019 ). The computational Boundary of a “self”: developmental bioelectricity drives Multicellularity and scale-free cognition . Front. Psychol. 10 ( 2688 ), 2688 . 10.3389/fpsyg.2019.02688 CrossRef Google Scholar
 
 Levin M. ( 2019 ). The computational Boundary of a “self”: developmental bioelectricity drives Multicellularity and scale-free cognition . Front. Psychol. 10 ( 2688 ), 2688 . 10.3389/fpsyg.2019.02688
 
 - CrossRef
-
-- Google Scholar
 
 - 60 Lyon P. ( 2006 ). The biogenic approach to cognition . Cogn. Process 7 ( 1 ), 11 – 29 . 10.1007/s10339-005-0016-8 CrossRef Google Scholar
 
@@ -944,15 +737,11 @@ Lyon P. ( 2006 ). The biogenic approach to cognition . Cogn. Process 7 ( 1 ), 11
 
 - CrossRef
 
-- Google Scholar
-
 - 61 Lyon P. ( 2015 ). The cognitive cell: bacterial behavior reconsidered . Front. Microbiol. 6 , 264 . 10.3389/fmicb.2015.00264 CrossRef Google Scholar
 
 Lyon P. ( 2015 ). The cognitive cell: bacterial behavior reconsidered . Front. Microbiol. 6 , 264 . 10.3389/fmicb.2015.00264
 
 - CrossRef
-
-- Google Scholar
 
 - 62 Macia J. Vidiella B. Sole R. V. ( 2017 ). Synthetic associative learning in engineered multicellular consortia . J. R. Soc. Interface 14 ( 129 ), 20170158 . 10.1098/rsif.2017.0158 CrossRef Google Scholar
 
@@ -960,15 +749,11 @@ Macia J. Vidiella B. Sole R. V. ( 2017 ). Synthetic associative learning in engi
 
 - CrossRef
 
-- Google Scholar
-
 - 63 Mara A. Schroeder J. Chalouni C. Holley S. A. ( 2007 ). Priming, initiation and synchronization of the segmentation clock by deltaD and deltaC . Nat. Cell. Biol. 9 ( 5 ), 523 – 530 . 10.1038/ncb1578 CrossRef Google Scholar
 
 Mara A. Schroeder J. Chalouni C. Holley S. A. ( 2007 ). Priming, initiation and synchronization of the segmentation clock by deltaD and deltaC . Nat. Cell. Biol. 9 ( 5 ), 523 – 530 . 10.1038/ncb1578
 
 - CrossRef
-
-- Google Scholar
 
 - 64 Marcon L. Diego X. Sharpe J. Müller P. ( 2016 ). High-throughput mathematical analysis identifies Turing networks for patterning with equally diffusing signals . Elife 5 , e14022 . 10.7554/eLife.14022 CrossRef Google Scholar
 
@@ -976,15 +761,11 @@ Marcon L. Diego X. Sharpe J. Müller P. ( 2016 ). High-throughput mathematical a
 
 - CrossRef
 
-- Google Scholar
-
 - 65 Marcon L. Sharpe J. ( 2012 ). Turing patterns in development: what about the horse part? Curr. Opin. Genet. Dev. 22 ( 6 ), 578 – 584 . 10.1016/j.gde.2012.11.013 CrossRef Google Scholar
 
 Marcon L. Sharpe J. ( 2012 ). Turing patterns in development: what about the horse part? Curr. Opin. Genet. Dev. 22 ( 6 ), 578 – 584 . 10.1016/j.gde.2012.11.013
 
 - CrossRef
-
-- Google Scholar
 
 - 66 McAdams H. H. Arkin A. ( 1999 ). It's a noisy business! Genetic regulation at the nanomolar scale . Trends Genet. 15 ( 2 ), 65 – 69 . 10.1016/s0168-9525(98)01659-x CrossRef Google Scholar
 
@@ -992,21 +773,15 @@ McAdams H. H. Arkin A. ( 1999 ). It's a noisy business! Genetic regulation at th
 
 - CrossRef
 
-- Google Scholar
-
 - 67 Meinhardt H. ( 2012 ). Turing's theory of morphogenesis of 1952 and the subsequent discovery of the crucial role of local self-enhancement and long-range inhibition . Interface Focus 2 ( 4 ), 407 – 416 . 10.1098/rsfs.2011.0097 CrossRef Google Scholar
 
 Meinhardt H. ( 2012 ). Turing's theory of morphogenesis of 1952 and the subsequent discovery of the crucial role of local self-enhancement and long-range inhibition . Interface Focus 2 ( 4 ), 407 – 416 . 10.1098/rsfs.2011.0097
 
 - CrossRef
 
-- Google Scholar
-
 - 68 Mordvintsev A. R. Niklasson E. Levin M. ( 2020 ). Growing neural cellular automata . Distill . Google Scholar
 
 Mordvintsev A. R. Niklasson E. Levin M. ( 2020 ). Growing neural cellular automata . Distill .
-
-- Google Scholar
 
 - 69 Naganathan S. R. Middelkoop T. C. Fürthauer S. Grill S. W. ( 2016 ). Actomyosin-driven left-right asymmetry: from molecular torques to chiral self organization . Curr. Opin. Cell. Biol. 38 , 24 – 30 . 10.1016/j.ceb.2016.01.004 CrossRef Google Scholar
 
@@ -1014,15 +789,11 @@ Naganathan S. R. Middelkoop T. C. Fürthauer S. Grill S. W. ( 2016 ). Actomyosin
 
 - CrossRef
 
-- Google Scholar
-
 - 70 Painter K. J. Ptashnyk M. Headon D. J. ( 2021 ). Systems for intricate patterning of the vertebrate anatomy . Philos. Trans. A Math. Phys. Eng. Sci. 379 ( 2213 ), 20200270 . 10.1098/rsta.2020.0270 CrossRef Google Scholar
 
 Painter K. J. Ptashnyk M. Headon D. J. ( 2021 ). Systems for intricate patterning of the vertebrate anatomy . Philos. Trans. A Math. Phys. Eng. Sci. 379 ( 2213 ), 20200270 . 10.1098/rsta.2020.0270
 
 - CrossRef
-
-- Google Scholar
 
 - 71 Palmeirim I. Henrique D. Ish-Horowicz D. Pourquié O. ( 1997 ). Avian hairy gene expression identifies a molecular clock linked to vertebrate segmentation and somitogenesis . Cell. 91 ( 5 ), 639 – 648 . 10.1016/s0092-8674(00)80451-1 CrossRef Google Scholar
 
@@ -1030,15 +801,11 @@ Palmeirim I. Henrique D. Ish-Horowicz D. Pourquié O. ( 1997 ). Avian hairy gene
 
 - CrossRef
 
-- Google Scholar
-
 - 72 Petkova M. D. Tkačik G. Bialek W. Wieschaus E. F. Gregor T. ( 2019 ). Optimal decoding of cellular identities in a genetic network . Cell. 176 ( 4 ), 844 – 855 . 10.1016/j.cell.2019.01.007 CrossRef Google Scholar
 
 Petkova M. D. Tkačik G. Bialek W. Wieschaus E. F. Gregor T. ( 2019 ). Optimal decoding of cellular identities in a genetic network . Cell. 176 ( 4 ), 844 – 855 . 10.1016/j.cell.2019.01.007
 
 - CrossRef
-
-- Google Scholar
 
 - 73 Pezzulo G. Levin M. ( 2015 ). Re-Membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs . Integr. Biol. (Camb) 7 ( 12 ), 1487 – 1517 . 10.1039/c5ib00221d CrossRef Google Scholar
 
@@ -1046,15 +813,11 @@ Pezzulo G. Levin M. ( 2015 ). Re-Membering the body: applications of computation
 
 - CrossRef
 
-- Google Scholar
-
 - 74 Pezzulo G. Levin M. ( 2016 ). Top-down models in biology: explanation and control of complex living systems above the molecular level . J. R. Soc. Interface 13 ( 124 ), 20160555 . 10.1098/rsif.2016.0555 CrossRef Google Scholar
 
 Pezzulo G. Levin M. ( 2016 ). Top-down models in biology: explanation and control of complex living systems above the molecular level . J. R. Soc. Interface 13 ( 124 ), 20160555 . 10.1098/rsif.2016.0555
 
 - CrossRef
-
-- Google Scholar
 
 - 75 Pezzulo, G. ( 2020 ). Disorders of morphogenesis as disorders of inference: comment on "morphogenesis as bayesian inference: a variational approach to pattern formation and control in complex biological systems" by Michael Levin et al . Phys. Life Rev. 33 , 112 – 114 . 10.1016/j.plrev.2020.06.006 CrossRef Google Scholar
 
@@ -1062,15 +825,11 @@ Pezzulo, G. ( 2020 ). Disorders of morphogenesis as disorders of inference: comm
 
 - CrossRef
 
-- Google Scholar
-
 - 76 Pietak A. Levin M. ( 2017 ). Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation . J. R. Soc. Interface 14 ( 134 ), 20170425 . 10.1098/rsif.2017.0425 CrossRef Google Scholar
 
 Pietak A. Levin M. ( 2017 ). Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation . J. R. Soc. Interface 14 ( 134 ), 20170425 . 10.1098/rsif.2017.0425
 
 - CrossRef
-
-- Google Scholar
 
 - 77 Pietak A. Levin M. ( 2016 ). Exploring instructive physiological signaling with the bioelectric tissue simulation engine . Front. Bioeng. Biotechnol. 4 , 55 . 10.3389/fbioe.2016.00055 CrossRef Google Scholar
 
@@ -1078,15 +837,11 @@ Pietak A. Levin M. ( 2016 ). Exploring instructive physiological signaling with 
 
 - CrossRef
 
-- Google Scholar
-
 - 78 Pourquie O. ( 2022 ). A brief history of the segmentation clock . Dev. Biol. 485 , 24 – 36 . 10.1016/j.ydbio.2022.02.011 CrossRef Google Scholar
 
 Pourquie O. ( 2022 ). A brief history of the segmentation clock . Dev. Biol. 485 , 24 – 36 . 10.1016/j.ydbio.2022.02.011
 
 - CrossRef
-
-- Google Scholar
 
 - 79 Prindle A. Liu J. Asally M. Ly S. Garcia-Ojalvo J. Süel G. M. ( 2015 ). Ion channels enable electrical communication in bacterial communities . Nature 527 ( 7576 ), 59 – 63 . 10.1038/nature15709 CrossRef Google Scholar
 
@@ -1094,15 +849,11 @@ Prindle A. Liu J. Asally M. Ly S. Garcia-Ojalvo J. Süel G. M. ( 2015 ). Ion cha
 
 - CrossRef
 
-- Google Scholar
-
 - 80 Raspopovic J. Marcon L. Russo L. Sharpe J. ( 2014 ). Modeling digits. Digit patterning is controlled by a Bmp-Sox9-Wnt Turing network modulated by morphogen gradients . Science 345 ( 6196 ), 566 – 570 . 10.1126/science.1252960 CrossRef Google Scholar
 
 Raspopovic J. Marcon L. Russo L. Sharpe J. ( 2014 ). Modeling digits. Digit patterning is controlled by a Bmp-Sox9-Wnt Turing network modulated by morphogen gradients . Science 345 ( 6196 ), 566 – 570 . 10.1126/science.1252960
 
 - CrossRef
-
-- Google Scholar
 
 - 81 Reddien P. W. ( 2021 ). Positional information and stem cells combine to result in planarian regeneration . Cold Spring Harb. Perspect. Biol. 14 , a040717 . 10.1101/cshperspect.a040717 CrossRef Google Scholar
 
@@ -1110,15 +861,11 @@ Reddien P. W. ( 2021 ). Positional information and stem cells combine to result 
 
 - CrossRef
 
-- Google Scholar
-
 - 82 Reddien P. W. ( 2018 ). The cellular and molecular basis for planarian regeneration . Cell. 175 ( 2 ), 327 – 345 . 10.1016/j.cell.2018.09.021 CrossRef Google Scholar
 
 Reddien P. W. ( 2018 ). The cellular and molecular basis for planarian regeneration . Cell. 175 ( 2 ), 327 – 345 . 10.1016/j.cell.2018.09.021
 
 - CrossRef
-
-- Google Scholar
 
 - 83 Santorelli M. Lam C. Morsut L. ( 2019 ). Synthetic development: building mammalian multicellular structures with artificial genetic programs . Curr. Opin. Biotechnol. 59 , 130 – 140 . 10.1016/j.copbio.2019.03.016 CrossRef Google Scholar
 
@@ -1126,15 +873,11 @@ Santorelli M. Lam C. Morsut L. ( 2019 ). Synthetic development: building mammali
 
 - CrossRef
 
-- Google Scholar
-
 - 84 Sheth R. Marcon L. Bastida M. F. Junco M. Quintana L. Dahn R. et al ( 2012 ). Hox genes regulate digit patterning by controlling the wavelength of a Turing-type mechanism . Science 338 ( 6113 ), 1476 – 1480 . 10.1126/science.1226804 CrossRef Google Scholar
 
 Sheth R. Marcon L. Bastida M. F. Junco M. Quintana L. Dahn R. et al ( 2012 ). Hox genes regulate digit patterning by controlling the wavelength of a Turing-type mechanism . Science 338 ( 6113 ), 1476 – 1480 . 10.1126/science.1226804
 
 - CrossRef
-
-- Google Scholar
 
 - 85 Silva-Dias L. Lopez-Castillo A. ( 2022 ). Morphogenesis in synthetic chemical cells . J. Phys. Chem. Lett. 13 ( 1 ), 296 – 301 . 10.1021/acs.jpclett.1c03573 CrossRef Google Scholar
 
@@ -1142,15 +885,11 @@ Silva-Dias L. Lopez-Castillo A. ( 2022 ). Morphogenesis in synthetic chemical ce
 
 - CrossRef
 
-- Google Scholar
-
 - 86 Simsek M. F. Ozbudak E. M. ( 2022 ). Patterning principles of morphogen gradients . Open Biol. 12 ( 10 ), 220224 . 10.1098/rsob.220224 CrossRef Google Scholar
 
 Simsek M. F. Ozbudak E. M. ( 2022 ). Patterning principles of morphogen gradients . Open Biol. 12 ( 10 ), 220224 . 10.1098/rsob.220224
 
 - CrossRef
-
-- Google Scholar
 
 - 87 Singer G. Araki T. Weijer C. J. ( 2019 ). Oscillatory cAMP cell-cell signalling persists during multicellular Dictyostelium development . Commun. Biol. 2 ( 1 ), 139 . 10.1038/s42003-019-0371-0 CrossRef Google Scholar
 
@@ -1158,15 +897,11 @@ Singer G. Araki T. Weijer C. J. ( 2019 ). Oscillatory cAMP cell-cell signalling 
 
 - CrossRef
 
-- Google Scholar
-
 - 88 Sole R. Amor D. R. Duran-Nebreda S. Conde-Pueyo N. Carbonell-Ballestero M. Montañez R. ( 2016 ). Synthetic collective intelligence . Biosystems 148 , 47 – 61 . 10.1016/j.biosystems.2016.01.002 CrossRef Google Scholar
 
 Sole R. Amor D. R. Duran-Nebreda S. Conde-Pueyo N. Carbonell-Ballestero M. Montañez R. ( 2016 ). Synthetic collective intelligence . Biosystems 148 , 47 – 61 . 10.1016/j.biosystems.2016.01.002
 
 - CrossRef
-
-- Google Scholar
 
 - 89 Soroldoni D. Jörg D. J. Morelli L. G. Richmond D. L. Schindelin J. Jülicher F. et al ( 2014 ). Genetic oscillations. A Doppler effect in embryonic pattern formation . Science 345 ( 6193 ), 222 – 225 . 10.1126/science.1253089 CrossRef Google Scholar
 
@@ -1174,15 +909,11 @@ Soroldoni D. Jörg D. J. Morelli L. G. Richmond D. L. Schindelin J. Jülicher F.
 
 - CrossRef
 
-- Google Scholar
-
 - 90 Swat M. H. Thomas G. L. Belmonte J. M. Shirinifard A. Hmeljak D. Glazier J. A. ( 2012 ). Multi-scale modeling of tissues using CompuCell3D . Methods Cell. Biol. 110 , 325 – 366 . 10.1016/B978-0-12-388403-9.00013-8 CrossRef Google Scholar
 
 Swat M. H. Thomas G. L. Belmonte J. M. Shirinifard A. Hmeljak D. Glazier J. A. ( 2012 ). Multi-scale modeling of tissues using CompuCell3D . Methods Cell. Biol. 110 , 325 – 366 . 10.1016/B978-0-12-388403-9.00013-8
 
 - CrossRef
-
-- Google Scholar
 
 - 91 Tabin C. J. Johnson R. L. ( 2001 ). Developmental biology: clocks and hox . Nature 412 ( 6849 ), 780 – 781 . 10.1038/35090677 CrossRef Google Scholar
 
@@ -1190,15 +921,11 @@ Tabin C. J. Johnson R. L. ( 2001 ). Developmental biology: clocks and hox . Natu
 
 - CrossRef
 
-- Google Scholar
-
 - 92 Tewary M. Ostblom J. Prochazka L. Zulueta-Coarasa T. Shakiba N. Fernandez-Gonzalez R. et al ( 2017 ). A stepwise model of reaction-diffusion and positional information governs self-organized human peri-gastrulation-like patterning . Development 144 ( 23 ), 4298 – 4312 . 10.1242/dev.149658 CrossRef Google Scholar
 
 Tewary M. Ostblom J. Prochazka L. Zulueta-Coarasa T. Shakiba N. Fernandez-Gonzalez R. et al ( 2017 ). A stepwise model of reaction-diffusion and positional information governs self-organized human peri-gastrulation-like patterning . Development 144 ( 23 ), 4298 – 4312 . 10.1242/dev.149658
 
 - CrossRef
-
-- Google Scholar
 
 - 93 Tiwary C. S. Kishore S. Sarkar S. Mahapatra D. R. Ajayan P. M. Chattopadhyay K. ( 2015 ). Morphogenesis and mechanostabilization of complex natural and 3D printed shapes . Sci. Adv. 1 ( 4 ), e1400052 . 10.1126/sciadv.1400052 CrossRef Google Scholar
 
@@ -1206,13 +933,9 @@ Tiwary C. S. Kishore S. Sarkar S. Mahapatra D. R. Ajayan P. M. Chattopadhyay K. 
 
 - CrossRef
 
-- Google Scholar
-
 - 94 Tripathi O. ( 2021 ). Heart rate and rhythm: molecular basis, pharmacological modulation and clinical implications O 2011 . Berlin : Springer Verlag . Google Scholar
 
 Tripathi O. ( 2021 ). Heart rate and rhythm: molecular basis, pharmacological modulation and clinical implications O 2011 . Berlin : Springer Verlag .
-
-- Google Scholar
 
 - 95 Tsiairis C. D. Aulehla A. ( 2016 ). Self-Organization of embryonic genetic oscillators into spatiotemporal wave patterns . Cell. 164 ( 4 ), 656 – 667 . 10.1016/j.cell.2016.01.028 CrossRef Google Scholar
 
@@ -1220,13 +943,9 @@ Tsiairis C. D. Aulehla A. ( 2016 ). Self-Organization of embryonic genetic oscil
 
 - CrossRef
 
-- Google Scholar
-
 - 96 Turing A. M. ( 1953 ). The chemical basis of morphogenesis . Philosophical Trans. R. Soc. B 237 ( 641 ), 5 – 72 . Google Scholar
 
 Turing A. M. ( 1953 ). The chemical basis of morphogenesis . Philosophical Trans. R. Soc. B 237 ( 641 ), 5 – 72 .
-
-- Google Scholar
 
 - 97 Urrios A. Macia J. Manzoni R. Conde N. Bonforti A. de Nadal E. et al ( 2016 ). A synthetic multicellular memory device . ACS Synth. Biol. 5 ( 8 ), 862 – 873 . 10.1021/acssynbio.5b00252 CrossRef Google Scholar
 
@@ -1234,15 +953,11 @@ Urrios A. Macia J. Manzoni R. Conde N. Bonforti A. de Nadal E. et al ( 2016 ). A
 
 - CrossRef
 
-- Google Scholar
-
 - 98 Vandenberg L. N. Adams D. S. Levin M. ( 2012 ). Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology . Dev. Dyn. 241 ( 5 ), 863 – 878 . 10.1002/dvdy.23770 CrossRef Google Scholar
 
 Vandenberg L. N. Adams D. S. Levin M. ( 2012 ). Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology . Dev. Dyn. 241 ( 5 ), 863 – 878 . 10.1002/dvdy.23770
 
 - CrossRef
-
-- Google Scholar
 
 - 99 Vandenberg L. N. Levin M. ( 2010 ). Far from solved: a perspective on what we know about early mechanisms of left-right asymmetry . Dev. Dyn. 239 ( 12 ), 3131 – 3146 . 10.1002/dvdy.22450 CrossRef Google Scholar
 
@@ -1250,15 +965,11 @@ Vandenberg L. N. Levin M. ( 2010 ). Far from solved: a perspective on what we kn
 
 - CrossRef
 
-- Google Scholar
-
 - 100 Vandenberg L. N. Levin M. ( 2009 ). Perspectives and open problems in the early phases of left-right patterning . Semin. Cell. Dev. Biol. 20 ( 4 ), 456 – 463 . 10.1016/j.semcdb.2008.11.010 CrossRef Google Scholar
 
 Vandenberg L. N. Levin M. ( 2009 ). Perspectives and open problems in the early phases of left-right patterning . Semin. Cell. Dev. Biol. 20 ( 4 ), 456 – 463 . 10.1016/j.semcdb.2008.11.010
 
 - CrossRef
-
-- Google Scholar
 
 - 101 Vandenberg L. N. Morrie R. D. Adams D. S. ( 2011 ). V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis . Dev. Dyn. 240 ( 8 ), 1889 – 1904 . 10.1002/dvdy.22685 CrossRef Google Scholar
 
@@ -1266,15 +977,11 @@ Vandenberg L. N. Morrie R. D. Adams D. S. ( 2011 ). V-ATPase-dependent ectoderma
 
 - CrossRef
 
-- Google Scholar
-
 - 102 Velazquez J. J. Su E. Cahan P. Ebrahimkhani M. R. ( 2018 ). Programming morphogenesis through systems and synthetic biology . Trends Biotechnol. 36 ( 4 ), 415 – 429 . 10.1016/j.tibtech.2017.11.003 CrossRef Google Scholar
 
 Velazquez J. J. Su E. Cahan P. Ebrahimkhani M. R. ( 2018 ). Programming morphogenesis through systems and synthetic biology . Trends Biotechnol. 36 ( 4 ), 415 – 429 . 10.1016/j.tibtech.2017.11.003
 
 - CrossRef
-
-- Google Scholar
 
 - 103 Warmflash A. Sorre B. Etoc F. Siggia E. D. Brivanlou A. H. ( 2014 ). A method to recapitulate early embryonic spatial patterning in human embryonic stem cells . Nat. Methods 11 ( 8 ), 847 – 854 . 10.1038/nmeth.3016 CrossRef Google Scholar
 
@@ -1282,15 +989,11 @@ Warmflash A. Sorre B. Etoc F. Siggia E. D. Brivanlou A. H. ( 2014 ). A method to
 
 - CrossRef
 
-- Google Scholar
-
 - 104 Watanabe M. Iwashita M. Ishii M. Kurachi Y. Kawakami A. Kondo S. et al ( 2006 ). Spot pattern of leopard Danio is caused by mutation in the zebrafish connexin41.8 gene . EMBO Rep. 7 ( 9 ), 893 – 897 . 10.1038/sj.embor.7400757 CrossRef Google Scholar
 
 Watanabe M. Iwashita M. Ishii M. Kurachi Y. Kawakami A. Kondo S. et al ( 2006 ). Spot pattern of leopard Danio is caused by mutation in the zebrafish connexin41.8 gene . EMBO Rep. 7 ( 9 ), 893 – 897 . 10.1038/sj.embor.7400757
 
 - CrossRef
-
-- Google Scholar
 
 - 105 Watanabe M. Kondo S. ( 2012 ). Changing clothes easily: connexin41.8 regulates skin pattern variation . Pigment. Cell. Melanoma Res. 25 ( 3 ), 326 – 330 . 10.1111/j.1755-148X.2012.00984.x CrossRef Google Scholar
 
@@ -1298,15 +1001,11 @@ Watanabe M. Kondo S. ( 2012 ). Changing clothes easily: connexin41.8 regulates s
 
 - CrossRef
 
-- Google Scholar
-
 - 106 Werner S. Stückemann T. Beirán Amigo M. Rink J. C. Jülicher F. Friedrich B. M. ( 2015 ). Scaling and regeneration of self-organized patterns . Phys. Rev. Lett. 114 ( 13 ), 138101 . 10.1103/PhysRevLett.114.138101 CrossRef Google Scholar
 
 Werner S. Stückemann T. Beirán Amigo M. Rink J. C. Jülicher F. Friedrich B. M. ( 2015 ). Scaling and regeneration of self-organized patterns . Phys. Rev. Lett. 114 ( 13 ), 138101 . 10.1103/PhysRevLett.114.138101
 
 - CrossRef
-
-- Google Scholar
 
 - 107 Wolpert L. ( 1969 ). Positional information and the spatial pattern of cellular differentiation . J. Theor. Biol. 25 ( 1 ), 1 – 47 . 10.1016/s0022-5193(69)80016-0 CrossRef Google Scholar
 
@@ -1314,15 +1013,11 @@ Wolpert L. ( 1969 ). Positional information and the spatial pattern of cellular 
 
 - CrossRef
 
-- Google Scholar
-
 - 108 Zhang L. Kendrick C. Jülich D. Holley S. A. ( 2008 ). Cell cycle progression is required for zebrafish somite morphogenesis but not segmentation clock function . Dev. Camb. Engl. 135 ( 12 ), 2065 – 2070 . 10.1242/dev.022673 CrossRef Google Scholar
 
 Zhang L. Kendrick C. Jülich D. Holley S. A. ( 2008 ). Cell cycle progression is required for zebrafish somite morphogenesis but not segmentation clock function . Dev. Camb. Engl. 135 ( 12 ), 2065 – 2070 . 10.1242/dev.022673
 
 - CrossRef
-
-- Google Scholar
 
 ## Summary
 

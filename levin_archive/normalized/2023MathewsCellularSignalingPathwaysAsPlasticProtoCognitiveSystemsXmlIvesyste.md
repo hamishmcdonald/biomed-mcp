@@ -112,310 +112,265 @@ The non-neural bioelectricity framework,{{cite key="bib47" doi="10.1098/rstb.201
 
 ## Bibliography
 
-- {{cite key="bib1" doi="10.3389/fcell.2014.00038" pmid="25364745" label="1" text="Emmert-Streib et al., 2014"}}
-- {{cite key="bib2" doi="10.1002/bies.201900135" pmid="32484248" label="2" text="Brash, 2020"}}
-- {{cite key="bib3" doi="10.1098/Rsfs.2011.0067" pmid="23386960" label="3" text="Noble, 2012"}}
-- {{cite key="bib4" doi="10.1038/s41580-019-0127-1" pmid="30962573" label="4" text="Bizzarri et al., 2019"}}
-- {{cite key="bib5" doi="10.1007/978-1-4939-7456-6_7" pmid="29119504" label="5" text="Simeoni et al., 2018"}}
-- {{cite key="bib6" doi="10.1016/j.pbiomolbio.2013.03.019" pmid="23562476" label="6" text="Bizzarri et al., 2013"}}
-- {{cite key="bib7" doi="10.1002/jcp.24791" pmid="25196387" label="7" text="Das et al., 2015"}}
-- {{cite key="bib8" doi="10.1093/bib/bbz122" pmid="31774113" label="8" text="Paananen et al., 2020"}}
-- {{cite key="bib9" doi="10.1007/978-1-61779-921-1_1" pmid="22735943" label="9" text="Dimitrov, 2012"}}
-- {{cite key="bib10" doi="10.1038/nrd2155" pmid="17159925" label="10" text="Kamb et al., 2007"}}
-- {{cite key="bib11" doi="10.1098/rsif.2013.0918" pmid="24402915" label="11" text="Lobo et al., 2014"}}
-- {{cite key="bib12" doi="10.1371/journal.pone.0147215" pmid="26863229" label="12" text="Scannell et al., 2016"}}
-- {{cite key="bib13" doi="10.1038/s41573-022-00552-x" pmid="36195754" label="13" text="Scannell et al., 2022"}}
-- {{cite key="bib14" doi="10.1186/s41231-019-0050-7" label="14" text="Seyhan, 2019"}}
-- {{cite key="bib15" label="15" text="Akl, 2017"}}
-- {{cite key="bib16" doi="10.1006/jtbi.1994.1211" label="16" text="Hopfield, 1994"}}
-- {{cite key="bib17" doi="10.1007/s10701-019-00307-6" label="17" text="Ellis et al., 2019"}}
-- {{cite key="bib18" doi="10.1159/000493535" pmid="30976284" label="18" text="Rachwalski et al., 2019"}}
-- {{cite key="bib19" doi="10.1177/0963689717714102" pmid="28933211" label="19" text="Galgano et al., 2017"}}
-- {{cite key="bib20" pmid="26045648" label="20" text="LeClerc et al., 2015"}}
-- {{cite key="bib21" doi="10.1177/1179299X19860815" pmid="31308780" label="21" text="Pokhriyal et al., 2019"}}
-- {{cite key="bib22" doi="10.1016/S2215-0366(14)70275-5" pmid="26360579" label="22" text="Friston et al., 2014"}}
-- {{cite key="bib23" doi="10.1016/S2215-0366(14)70298-6" pmid="26361002" label="23" text="Corlett et al., 2014"}}
-- {{cite key="bib24" doi="10.1016/j.tics.2011.11.018" pmid="22177032" label="24" text="Montague et al., 2012"}}
-- {{cite key="bib25" doi="10.48550/arXiv.2205.11543" pmid="37213925" label="25" text="Ramstead et al., 2022"}}
-- {{cite key="bib26" doi="10.48550/arXiv.1906.10184" label="26" text="Friston, 2019"}}
-- {{cite key="bib27" doi="10.1111/j.1749-6632.1998.tb09546.x" pmid="9629234" label="27" text="McEwen, 1998"}}
-- {{cite key="bib28" doi="10.1103/PhysRevResearch.2.023083" label="28" text="Matsushita et al., 2020"}}
-- {{cite key="bib29" doi="10.1038/s44222-022-00001-9" label="29" text="Davies et al., 2023"}}
-- {{cite key="bib30" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="30" text="Levin, 2022"}}
-- {{cite key="bib31" doi="10.1098/rsif.2016.0555" pmid="27807271" label="31" text="Pezzulo et al., 2016"}}
-- {{cite key="bib32" doi="10.1039/c5ib00221d" pmid="26571046" label="32" text="Pezzulo et al., 2015"}}
-- {{cite key="bib33" label="33" text="Marr, 1982"}}
-- {{cite key="bib34" doi="10.1136/jnnp-2015-310737" pmid="26157034" label="34" text="Adams et al., 2016"}}
-- {{cite key="bib35" doi="10.1016/j.neuron.2014.10.018" pmid="25442941" label="35" text="Wang et al., 2014"}}
-- {{cite key="bib36" doi="10.1152/physiol.00027.2019" pmid="31799909" label="36" text="Fields et al., 2020"}}
-- {{cite key="bib37" doi="10.3390/e24060819" pmid="35741540" label="37" text="Fields et al., 2022"}}
-- {{cite key="bib38" doi="10.1016/j.tibs.2019.12.005" pmid="32008897" label="38" text="Csermely et al., 2020"}}
-- {{cite key="bib39" doi="10.1074/jbc.M104391200" pmid="11395518" label="39" text="Vohradský, 2001"}}
-- {{cite key="bib40" doi="10.1096/fj.00-0361com" pmid="11259403" label="40" text="Vohradský, 2001"}}
-- {{cite key="bib41" label="41" text="Watson et al., 2010"}}
-- {{cite key="bib42" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="42" text="Baluška et al., 2016"}}
-- {{cite key="bib43" doi="10.1177/1059712312465330" label="43" text="Keijzer et al., 2013"}}
-- {{cite key="bib44" doi="10.1038/nature15709" pmid="26503040" label="44" text="Prindle et al., 2015"}}
-- {{cite key="bib45" doi="10.1098/rstb.2018.0369" pmid="31006373" label="45" text="Manicka et al., 2019"}}
-- {{cite key="bib46" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="46" text="Lyon, 2006"}}
-- {{cite key="bib47" doi="10.1098/rstb.2019.0765" pmid="33550952" label="47" text="Pezzulo et al., 2021"}}
-- {{cite key="bib48" pmid="11224198" label="48" text="Stewart et al., 1993"}}
-- {{cite key="bib49" doi="10.1111/j.1528-1167.2006.00607.x" pmid="16922870" label="49" text="Löscher et al., 2006"}}
-- {{cite key="bib50" doi="10.1038/nature03864" pmid="16094367" label="50" text="Scholz et al., 2005"}}
-- {{cite key="bib51" doi="10.1016/bs.irn.2017.08.003" pmid="29056153" label="51" text="Penderson et al., 2017"}}
-- {{cite key="bib52" doi="10.15585/mmwr.mm6939a6" pmid="33001874" label="52" text="Esser et al., 2020"}}
-- {{cite key="bib53" doi="10.15585/mmwr.mm7006a4" pmid="33571180" label="53" text="Mattson et al., 2021"}}
-- {{cite key="bib54" doi="10.1124/pr.109.001933" pmid="21490129" label="54" text="Steketee et al., 2011"}}
-- {{cite key="bib55" doi="10.1037/amp0000059" pmid="27977239" label="55" text="Berridge et al., 2016"}}
-- {{cite key="bib56" doi="10.1007/s11064-021-03300-6" pmid="33786719" label="56" text="Silva-Cardoso et al., 2021"}}
-- {{cite key="bib57" doi="10.1016/s0091-3057(01)00731-6" pmid="11900776" label="57" text="White et al., 2002"}}
-- {{cite key="bib58" doi="10.3758/bf03330140" label="58" text="Siegel et al., 2013"}}
-- {{cite key="bib59" doi="10.1208/s12248-008-9056-1" pmid="18989788" label="59" text="Dumas et al., 2008"}}
-- {{cite key="bib60" doi="10.1155/2017/4680732" pmid="28163821" label="60" text="García-Suástegui et al., 2017"}}
-- {{cite key="bib61" doi="10.1007/s00204-020-02936-7" pmid="33111191" label="61" text="Hakkola et al., 2020"}}
-- {{cite key="bib62" pmid="4045724" label="62" text="Okamoto et al., 1985"}}
-- {{cite key="bib63" doi="10.1124/jpet.301.1.7" pmid="11907151" label="63" text="Löscher et al., 2002"}}
-- {{cite key="bib64" doi="10.3389/fneur.2017.00301" pmid="28729850" label="64" text="Tang et al., 2017"}}
-- {{cite key="bib65" doi="10.3390/molecules22030365" pmid="28264441" label="65" text="Grewal et al., 2017"}}
-- {{cite key="bib66" doi="10.1093/brain/awf002" pmid="11834590" label="66" text="Sisodiya et al., 2002"}}
-- {{cite key="bib67" doi="10.1074/jbc.M113.470807" pmid="23935098" label="67" text="Chaumont et al., 2013"}}
-- {{cite key="bib68" doi="10.1146/annurev.pharmtox.48.113006.094742" pmid="18834313" label="68" text="Benowitz, 2009"}}
-- {{cite key="bib69" doi="10.1177/026988110201600205" pmid="12095073" label="69" text="Dawson et al., 2002"}}
-- {{cite key="bib70" doi="10.1176/ajp.2006.163.9.1542" pmid="16946178" label="70" text="McGrath et al., 2006"}}
-- {{cite key="bib71" doi="10.1093/eurheartj/13.suppl_g.28" pmid="1362543" label="71" text="Burnier et al., 1992"}}
-- {{cite key="bib72" doi="10.1016/s0009-9236(96)90170-8" pmid="8689815" label="72" text="Wakelkamp et al., 1996"}}
-- {{cite key="bib73" doi="10.1037/0097-7403.28.3.309" pmid="12136706" label="73" text="Sokolowska et al., 2002"}}
-- {{cite key="bib74" doi="10.1097/00000542-199505000-00018" pmid="7741298" label="74" text="Duttaroy et al., 1995"}}
-- {{cite key="bib75" doi="10.1177/1087054714548035" pmid="25253684" label="75" text="Ibrahim et al., 2015"}}
-- {{cite key="bib76" doi="10.1016/bs.acr.2018.02.003" pmid="29551130" label="76" text="Rosenzweig, 2018"}}
-- {{cite key="bib77" doi="10.1186/s12943-018-0788-y" pmid="29455667" label="77" text="Siveen et al., 2018"}}
-- {{cite key="bib78" doi="10.3390/cancers13194820" pmid="34638304" label="78" text="Alves et al., 2021"}}
-- {{cite key="bib79" doi="10.1182/asheducation-2005.1.183" pmid="16304378" label="79" text="Shah, 2005"}}
-- {{cite key="bib80" doi="10.1016/j.tips.2007.03.003" pmid="17412430" label="80" text="Michor, 2007"}}
-- {{cite key="bib81" doi="10.1158/1078-0432.CCR-04-2245" pmid="15930355" label="81" text="Antonescu et al., 2005"}}
-- {{cite key="bib82" doi="10.1007/978-1-4899-1648-8_8" pmid="1589599" label="82" text="Newlin, 1992"}}
-- {{cite key="bib83" doi="10.1007/BF00431101" pmid="6785789" label="83" text="Crowell et al., 1981"}}
-- {{cite key="bib84" doi="10.1016/0163-7258(83)90019-0" pmid="6371843" label="84" text="Cunningham et al., 1983"}}
-- {{cite key="bib85" doi="10.1007/BF00433743" pmid="6818599" label="85" text="Dafters et al., 1982"}}
-- {{cite key="bib86" doi="10.3109/16066350109141767" label="86" text="Siegel, 2001"}}
-- {{cite key="bib87" doi="10.1126/science.7200260" pmid="7200260" label="87" text="Siegel et al., 1982"}}
-- {{cite key="bib88" doi="10.1037//0735-7044.98.1.72" pmid="6696798" label="88" text="Krank et al., 1984"}}
-- {{cite key="bib89" doi="10.1037/0097-7403.12.1.25" pmid="3701257" label="89" text="Dyck et al., 1986"}}
-- {{cite key="bib90" doi="10.1016/s0163-1047(82)90665-3" pmid="7181818" label="90" text="Fanselow et al., 1982"}}
-- {{cite key="bib91" doi="10.1007/BF00652251" pmid="3081936" label="91" text="Siegel et al., 1986"}}
-- {{cite key="bib92" doi="10.1016/j.bbr.2014.08.053" pmid="25218870" label="92" text="Carey et al., 2014"}}
-- {{cite key="bib93" pmid="3136377" label="93" text="O'Brien et al., 1988"}}
-- {{cite key="bib94" doi="10.1016/j.neuroscience.2012.01.019" pmid="22300981" label="94" text="Ramoz et al., 2012"}}
-- {{cite key="bib95" doi="10.1016/j.drugalcdep.2011.04.001" pmid="21530106" label="95" text="Rawls et al., 2011"}}
-- {{cite key="bib96" pmid="1961695" label="96" text="Spyraki et al., 1991"}}
-- {{cite key="bib97" doi="10.1111/j.1360-0443.1987.tb01493.x" pmid="3555573" label="97" text="MacRae et al., 1987"}}
-- {{cite key="bib98" pmid="13067681" label="98" text="Pavlov, 1953"}}
-- {{cite key="bib99" doi="10.1097/FBP.0b013e328358590d" pmid="22903071" label="99" text="Sparkman et al., 2012"}}
-- {{cite key="bib100" doi="10.1073/pnas.0800374105" pmid="18523017" label="100" text="Cheng et al., 2008"}}
-- {{cite key="bib101" doi="10.3389/fnhum.2014.00323" pmid="24904363" label="101" text="Ewald et al., 2014"}}
-- {{cite key="bib102" doi="10.1016/0165-0173(93)90013-" pmid="8401595" label="102" text="Robinson et al., 1993"}}
-- {{cite key="bib103" doi="10.1037//0735-7044.110.1.154" pmid="8652064" label="103" text="Varlinskaya et al., 1996"}}
-- {{cite key="bib104" doi="10.1113/JP278702" pmid="32034761" label="104" text="Shaw et al., 2021"}}
-- {{cite key="bib105" doi="10.1196/annals.1415.012" pmid="17468234" label="105" text="Crow et al., 2007"}}
-- {{cite key="bib106" doi="10.1016/j.neulet.2007.07.013" pmid="17709188" label="106" text="Crow et al., 2007"}}
-- {{cite key="bib107" doi="10.1007/BF02688625" pmid="9322117" label="107" text="Dykman et al., 1997"}}
-- {{cite key="bib108" doi="10.1159/000449470" pmid="28183096" label="108" text="Tekampe et al., 2017"}}
-- {{cite key="bib109" doi="10.1016/bs.irn.2018.01.002" pmid="29681335" label="109" text="Tekampe et al., 2018"}}
-- {{cite key="bib110" doi="10.1016/j.yfrne.2018.12.005" pmid="30590067" label="110" text="Skvortsova et al., 2019"}}
-- {{cite key="bib111" doi="10.1186/s40814-018-0382-5" pmid="30680223" label="111" text="Tekampe et al., 2019"}}
-- {{cite key="bib112" label="112" text="Szabó et al., 2012"}}
-- {{cite key="bib113" doi="10.1007/s00223-001-1024-z" pmid="12149636" label="113" text="Turner et al., 2002"}}
-- {{cite key="bib114" doi="10.1371/journal.pone.0070366" pmid="23936417" label="114" text="Goel et al., 2013"}}
-- {{cite key="bib115" doi="10.15252/embj.201490649" pmid="25820261" label="115" text="Nashun et al., 2015"}}
-- {{cite key="bib116" doi="10.1016/j.coi.2014.02.006" pmid="24637148" label="116" text="Quintin et al., 2014"}}
-- {{cite key="bib117" doi="10.1371/journal.pone.0115574" pmid="25531401" label="117" text="Corre et al., 2014"}}
-- {{cite key="bib118" doi="10.1016/j.gde.2011.01.016" pmid="21330128" label="118" text="Zediak et al., 2011"}}
-- {{cite key="bib119" doi="10.1162/artl_a_00029" pmid="21554114" label="119" text="Watson et al., 2011"}}
-- {{cite key="bib120" label="120" text="120"}}
-- {{cite key="bib121" doi="10.1038/426392a" pmid="14647363" label="121" text="Sible, 2003"}}
-- {{cite key="bib122" doi="10.1038/nature02089" pmid="14647386" label="122" text="Xiong et al., 2003"}}
-- {{cite key="bib123" doi="10.1126/science.1239999" pmid="24311681" label="123" text="Levine et al., 2013"}}
-- {{cite key="bib124" doi="10.1021/acssynbio.5b00252" pmid="27439436" label="124" text="Urrios et al., 2016"}}
-- {{cite key="bib125" doi="10.1098/rsif.2017.0158" pmid="28404872" label="125" text="Macia et al., 2017"}}
-- {{cite key="bib126" doi="10.1016/j.cell.2014.03.001" pmid="24679534" label="126" text="Kandel et al., 2014"}}
-- {{cite key="bib127" doi="10.1126/science.aaa5542" pmid="26023136" label="127" text="Ryan et al., 2015"}}
-- {{cite key="bib128" doi="10.1371/journal.pcbi.1008425" pmid="33253184" label="128" text="Szilágyi et al., 2020"}}
-- {{cite key="bib129" doi="10.1016/j.isci.2021.102131" pmid="33748699" label="129" text="Biswas et al., 2021"}}
-- {{cite key="bib130" doi="10.3390/ijms24010285" pmid="36613729" label="130" text="Biswas et al., 2022"}}
-- {{cite key="bib131" doi="10.1098/rsif.2008.0344" pmid="18835803" label="131" text="Fernando et al., 2009"}}
-- {{cite key="bib132" doi="10.1016/j.semcancer.2013.06.005" pmid="23796463" label="132" text="Gyurkó et al., 2013"}}
-- {{cite key="bib133" doi="10.1016/j.pharmthera.2013.01.016" pmid="23384594" label="133" text="Csermely et al., 2013"}}
-- {{cite key="bib134" doi="10.1016/j.semcancer.2013.06.011" pmid="23831276" label="134" text="Csermely et al., 2013"}}
-- {{cite key="bib135" doi="10.1080/19420889.2021.2005863" pmid="34925687" label="135" text="Abramson et al., 2021"}}
-- {{cite key="bib136" doi="10.1089/cmb.2010.0224" pmid="21417939" label="136" text="Graudenzi et al., 2011"}}
-- {{cite key="bib137" doi="10.1049/iet-syb.2010.0039" pmid="21405202" label="137" text="Damiani et al., 2011"}}
-- {{cite key="bib138" doi="10.1016/j.jtbi.2010.04.012" pmid="20399217" label="138" text="Serra et al., 2010"}}
-- {{cite key="bib139" label="139" text="Damiani et al., 2010"}}
-- {{cite key="bib140" doi="10.1016/j.semcdb.2009.07.003" pmid="19595782" label="140" text="Huang et al., 2009"}}
-- {{cite key="bib141" label="141" text="James, 1890"}}
-- {{cite key="bib142" doi="10.1007/s40139-017-0128-8" pmid="28255527" label="142" text="Dubey et al., 2017"}}
-- {{cite key="bib143" doi="10.1002/dvdy.23770" pmid="22411736" label="143" text="Vandenberg et al., 2012"}}
-- {{cite key="bib144" doi="10.1016/j.copbio.2018.03.008" pmid="29684787" label="144" text="Mathews et al., 2018"}}
-- {{cite key="bib145" doi="10.2217/rme.11.69" pmid="22050517" label="145" text="Levin, 2011"}}
-- {{cite key="bib146" doi="10.1016/S0893-6080(02)00237-X" pmid="12628605" label="146" text="Stringer et al., 2003"}}
-- {{cite key="bib147" doi="10.1162/089976600300015484" pmid="10905806" label="147" text="Doboli et al., 2000"}}
-- {{cite key="bib148" doi="10.1016/j.isci.2019.11.014" pmid="31765995" label="148" text="Emmons-Bell et al., 2019"}}
-- {{cite key="bib152" doi="10.1002/dneu.22405" pmid="27265625" label="152" text="Mathews et al., 2017"}}
-- {{cite key="bib153" doi="10.1242/dev.078592" pmid="22949619" label="153" text="Dahal et al., 2012"}}
-- {{cite key="bib154" doi="10.1242/dev.146647" pmid="28684627" label="154" text="Dahal et al., 2017"}}
-- {{cite key="bib155" doi="10.1016/j.ydbio.2018.02.012" pmid="29571612" label="155" text="Belus et al., 2018"}}
-- {{cite key="bib156" doi="10.1113/JP271930" pmid="26864374" label="156" text="Adams et al., 2016"}}
-- {{cite key="bib157" doi="10.1002/dvdy.22685" pmid="21761475" label="157" text="Vandenberg et al., 2011"}}
-- {{cite key="bib158" doi="10.1242/dev.073759" pmid="22159581" label="158" text="Pai et al., 2012"}}
-- {{cite key="bib159" doi="10.1387/ijdb.150197ml" pmid="26198142" label="159" text="Pai et al., 2015"}}
-- {{cite key="bib160" doi="10.1111/wrr.13032" pmid="35662339" label="160" text="Pai et al., 2022"}}
-- {{cite key="bib161" doi="10.1242/bio.025957" pmid="28818840" label="161" text="Pai et al., 2017"}}
-- {{cite key="bib162" label="162" text="Pai et al., 2013"}}
-- {{cite key="bib163" doi="10.1155/2013/238635" pmid="23766766" label="163" text="Liebau et al., 2013"}}
-- {{cite key="bib164" doi="10.1242/dmm.005561" pmid="20959630" label="164" text="Blackiston et al., 2011"}}
-- {{cite key="bib165" doi="10.1073/pnas.0808328105" pmid="18931301" label="165" text="Morokuma et al., 2008"}}
-- {{cite key="bib166" doi="10.7554/eLife.60691" pmid="33830014" label="166" text="Yi et al., 2021"}}
-- {{cite key="bib167" doi="10.1016/j.ydbio.2019.08.016" pmid="31472116" label="167" text="Lanni et al., 2019"}}
-- {{cite key="bib168" doi="10.1038/s41598-018-28450-6" pmid="29991812" label="168" text="Daane et al., 2018"}}
-- {{cite key="bib149" doi="10.1038/s41467-018-03334-5" pmid="29519998" label="149" text="Pai et al., 2018"}}
-- {{cite key="bib150" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="150" text="Pai et al., 2015"}}
-- {{cite key="bib151" doi="10.3389/fbioe.2016.00055" pmid="27458581" label="151" text="Pietak et al., 2016"}}
-- {{cite key="bib169" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="169" text="Tseng et al., 2010"}}
-- {{cite key="bib170" doi="10.4161/cib.22595" pmid="23802040" label="170" text="Tseng et al., 2013"}}
-- {{cite key="bib171" doi="10.1242/dmm.010835" pmid="23471912" label="171" text="Chernet et al., 2013"}}
-- {{cite key="bib172" doi="10.3389/fphys.2014.00519" pmid="25646081" label="172" text="Chernet et al., 2014"}}
-- {{cite key="bib173" doi="10.18632/oncotarget.1935" pmid="24830454" label="173" text="Chernet et al., 2014"}}
-- {{cite key="bib174" doi="10.3390/cancers14061499" pmid="35326650" label="174" text="Mathews et al., 2022"}}
-- {{cite key="bib175" doi="10.3390/ijms161126065" pmid="26610482" label="175" text="Emmons-Bell et al., 2015"}}
-- {{cite key="bib176" doi="10.3389/fncel.2020.00136" pmid="32528251" label="176" text="Pai et al., 2020"}}
-- {{cite key="bib177" doi="10.4172/2324-9110.S1-002" pmid="25525610" label="177" text="Chernet et al., 2013"}}
-- {{cite key="bib178" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="178" text="Levin, 2021"}}
-- {{cite key="bib179" doi="10.3389/fcell.2021.739024" pmid="34621752" label="179" text="McMillen et al., 2021"}}
-- {{cite key="bib180" label="180" text="Sonnenschein et al., 1999"}}
-- {{cite key="bib181" doi="10.1007/s10555-013-9438-4" pmid="23625010" label="181" text="Tarin, 2013"}}
-- {{cite key="bib182" pmid="3891078" label="182" text="Rubin, 1985"}}
-- {{cite key="bib183" label="183" text="Moore et al., 2017"}}
-- {{cite key="bib184" doi="10.1242/dev.180794" pmid="33999994" label="184" text="Harris, 2021"}}
-- {{cite key="bib185" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="185" text="Bates, 2015"}}
-- {{cite key="bib186" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="186" text="Levin, 2021"}}
-- {{cite key="bib187" doi="10.1387/ijdb.140207ml" pmid="25896279" label="187" text="Spencer Adams et al., 2014"}}
-- {{cite key="bib188" doi="10.1242/bio.20133665" pmid="23519324" label="188" text="Adams et al., 2013"}}
-- {{cite key="bib189" doi="10.1126/sciadv.abj2164" pmid="35080969" label="189" text="Murugan et al., 2022"}}
-- {{cite key="bib190" doi="10.1007/s10879-015-9321-4" label="190" text="Piedimonte et al., 2016"}}
-- {{cite key="bib191" doi="10.1159/000490354" pmid="29895014" label="191" text="Evers et al., 2018"}}
-- {{cite key="bib192" doi="10.1016/j.pain.2010.09.021" pmid="20943318" label="192" text="Lui et al., 2010"}}
-- {{cite key="bib193" doi="10.1016/j.neuroscience.2007.02.020" pmid="17379417" label="193" text="Benedetti et al., 2007"}}
-- {{cite key="bib194" doi="10.1016/j.pain.2006.04.005" pmid="16701952" label="194" text="Colloca et al., 2006"}}
-- {{cite key="bib195" doi="10.1038/nrn1705" pmid="15995725" label="195" text="Colloca et al., 2005"}}
-- {{cite key="bib196" doi="10.1080/08037051.2019.1604066" pmid="31044621" label="196" text="Rimpela et al., 2019"}}
-- {{cite key="bib197" doi="10.1016/j.jad.2006.01.020" pmid="16503356" label="197" text="McKay et al., 2006"}}
-- {{cite key="bib198" doi="10.1176/appi.ps.201700114" pmid="28945182" label="198" text="Totura et al., 2018"}}
-- {{cite key="bib199" doi="10.1146/annurev.ps.29.020178.002105" pmid="341785" label="199" text="Miller, 1978"}}
-- {{cite key="bib200" doi="10.1007/BF02257795" pmid="7995157" label="200" text="Keck et al., 1994"}}
-- {{cite key="bib201" doi="10.3949/ccjm.77.s3.10" pmid="20622078" label="201" text="McKee et al., 2010"}}
-- {{cite key="bib202" doi="10.3949/ccjm.78.s1.03" pmid="21972325" label="202" text="Moravec et al., 2011"}}
-- {{cite key="bib203" doi="10.1109/Iembs.2003.1280959" label="203" text="Potter et al., 2003"}}
-- {{cite key="bib204" label="204" text="Aaser et al., 2017"}}
-- {{cite key="bib205" doi="10.3389/fncir.2012.00099" pmid="23248586" label="205" text="Tessadori et al., 2012"}}
-- {{cite key="bib206" doi="10.1016/j.neuron.2022.09.001" pmid="36228614" label="206" text="Kagan et al., 2022"}}
-- {{cite key="bib207" doi="10.1016/S1474-4422(04)00908-1" pmid="15488461" label="207" text="Colloca et al., 2004"}}
-- {{cite key="bib208" doi="10.1016/j.ebiom.2017.09.031" pmid="29033138" label="208" text="Faria et al., 2017"}}
-- {{cite key="bib209" doi="10.1016/j.pneurobio.2007.01.005" pmid="17349730" label="209" text="Beauregard, 2007"}}
-- {{cite key="bib210" doi="10.1353/pbm.2018.0045" pmid="30293971" label="210" text="Kaptchuk, 2018"}}
-- {{cite key="bib211" doi="10.1136/bmj.k3889" pmid="30279235" label="211" text="Kaptchuk et al., 2018"}}
-- {{cite key="bib212" doi="10.1136/bmj.m1668" pmid="32690477" label="212" text="Kaptchuk et al., 2020"}}
-- {{cite key="bib213" label="213" text="Levin et al., 2023"}}
-- {{cite key="bib214" doi="10.1037//1064-1297.8.3.276" pmid="10975617" label="214" text="Siegel et al., 2000"}}
-- {{cite key="bib215" doi="10.2466/pr0.1986.59.3.1244" pmid="3823323" label="215" text="Siegel, 1986"}}
-- {{cite key="bib216" doi="10.1037//0097-7403.4.2.188" pmid="670891" label="216" text="Siegel et al., 1978"}}
-- {{cite key="bib217" pmid="418352" label="217" text="Siegel, 1978"}}
-- {{cite key="bib218" doi="10.1126/science.935870" pmid="935870" label="218" text="Siegel, 1976"}}
-- {{cite key="bib219" doi="10.1016/j.plrev.2019.06.001" pmid="31320316" label="219" text="Kuchling et al., 2020"}}
-- {{cite key="bib220" doi="10.1098/rsif.2014.1383" pmid="25788538" label="220" text="Friston et al., 2015"}}
-- {{cite key="bib221" doi="10.3389/fncom.2022.988977" pmid="36507307" label="221" text="Pio-Lopez et al., 2022"}}
-- {{cite key="bib222" doi="10.1126/science.abf4062" pmid="35857483" label="222" text="Kramer et al., 2022"}}
-- {{cite key="bib223" doi="10.1098/rstb.2019.0750" pmid="33487107" label="223" text="Lyon et al., 2021"}}
-- {{cite key="bib224" doi="10.1098/rstb.2020.0458" pmid="33550950" label="224" text="Levin et al., 2021"}}
-- {{cite key="bib225" doi="10.1177/1059712319871360" label="225" text="Lyon, 2020"}}
-- {{cite key="bib226" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="226" text="Lyon, 2015"}}
-- {{cite key="bib227" doi="10.1101/2022.08.04.502707" pmid="38032125" label="227" text="Gumuskaya et al., 2022"}}
-- {{cite key="bib228" doi="10.1002/bies.201900228" pmid="32537770" label="228" text="Fields et al., 2020"}}
-- {{cite key="bib229" doi="10.1016/j.tree.2015.11.009" pmid="26705684" label="229" text="Watson et al., 2016"}}
-- {{cite key="bib230" doi="10.1007/s11692-015-9358-z" pmid="27932852" label="230" text="Watson et al., 2016"}}
-- {{cite key="bib231" doi="10.1093/icb/icw082" pmid="27444525" label="231" text="Holding et al., 2016"}}
-- {{cite key="bib232" doi="10.3389/fevo.2019.00332" label="232" text="Jackson et al., 2019"}}
-- {{cite key="bib233" doi="10.3389/fgene.2014.00168" pmid="24999350" label="233" text="Soen, 2014"}}
-- {{cite key="bib234" doi="10.1186/s13062-015-0097-y" pmid="26631109" label="234" text="Soen et al., 2015"}}
-- {{cite key="bib235" doi="10.1016/j.bbagrm.2014.08.004" pmid="25134463" label="235" text="Elgart et al., 2015"}}
-- {{cite key="bib236" doi="10.7554/eLife.31867" pmid="29620524" label="236" text="Freddolino et al., 2018"}}
-- {{cite key="bib237" doi="10.1146/annurev-cellbio-092910-154129" pmid="22559263" label="237" text="Freddolino et al., 2012"}}
-- {{cite key="bib238" doi="10.1176/ajp.140.8.1110b" pmid="6869614" label="238" text="Rogers et al., 1983"}}
-- {{cite key="bib239" doi="10.1097/00006842-197903000-00008" pmid="375277" label="239" text="Rogers et al., 1979"}}
-- {{cite key="bib240" doi="10.1097/00006842-197611000-00009" pmid="1005635" label="240" text="Rogers et al., 1976"}}
-- {{cite key="bib241" doi="10.1016/j.bbi.2022.04.003" pmid="35427760" label="241" text="Dutcher et al., 2022"}}
-- {{cite key="bib242" doi="10.1016/j.ajo.2020.10.012" pmid="33393484" label="242" text="Dada et al., 2021"}}
-- {{cite key="bib243" doi="10.3389/fpsyg.2020.01767" pmid="32849047" label="243" text="Venditti et al., 2020"}}
-- {{cite key="bib244" doi="10.1016/j.copsyc.2019.06.004" pmid="31352296" label="244" text="Black et al., 2019"}}
-- {{cite key="bib245" doi="10.1097/IJG.0000000000001088" pmid="30256277" label="245" text="Dada et al., 2018"}}
-- {{cite key="bib246" doi="10.3389/fimmu.2017.00670" pmid="28670311" label="246" text="Buric et al., 2017"}}
-- {{cite key="bib247" doi="10.1016/j.ajp.2012.10.002" pmid="23380323" label="247" text="Saatcioglu, 2013"}}
-- {{cite key="bib248" doi="10.1111/j.1365-2648.1994.tb01195.x" pmid="7930092" label="248" text="Bauer, 1994"}}
-- {{cite key="bib249" doi="10.1037/h0079226" pmid="2006675" label="249" text="Vollhardt, 1991"}}
-- {{cite key="bib250" doi="10.1097/00004650-199107000-00004" pmid="2061354" label="250" text="Houldin et al., 1991"}}
-- {{cite key="bib251" doi="10.1038/nn.3695" pmid="24728267" label="251" text="Gapp et al., 2014"}}
-- {{cite key="bib252" doi="10.1016/bs.pmbts.2018.03.003" pmid="30072057" label="252" text="Jawaid et al., 2018"}}
-- {{cite key="bib253" doi="10.1016/j.neubiorev.2021.10.042" pmid="34742726" label="253" text="Thumfart et al., 2022"}}
-- {{cite key="bib254" doi="10.1038/ncomms12594" pmid="27558292" label="254" text="Woldemichael et al., 2016"}}
-- {{cite key="bib255" doi="10.1136/bmj.2.4781.422" pmid="14944845" label="255" text="Mason, 1952"}}
-- {{cite key="bib256" doi="10.1016/j.tics.2018.01.009" pmid="29475638" label="256" text="Pezzulo et al., 2018"}}
-- {{cite key="bib257" doi="10.1098/rsif.2017.0792" pmid="29343629" label="257" text="Kirchhoff et al., 2018"}}
-- {{cite key="bib258" doi="10.1016/j.pneurobio.2015.09.001" pmid="26365173" label="258" text="Pezzulo et al., 2015"}}
-- {{cite key="bib259" doi="10.1037/0022-006X.74.1.130" pmid="16551150" label="259" text="Zuroff et al., 2006"}}
-- {{cite key="bib260" doi="10.1016/j.plrev.2020.06.006" pmid="32591312" label="260" text="Pezzulo, 2020"}}
-- {{cite key="bib261" doi="10.3390/e24111576" pmid="36359666" label="261" text="Dodig-Crnkovic, 2022"}}
-- {{cite key="bib262" doi="10.3390/e21040382" pmid="33267096" label="262" text="Abrego et al., 2019"}}
-- {{cite key="bib2" doi="10.1002/bies.201900135" pmid="32484248" label="2" text="Brash et al., 2020"}}
-- {{cite key="bib3" doi="10.1098/Rsfs.2011.0067" pmid="23386960" label="3" text="Noble et al., 2012"}}
-- {{cite key="bib9" doi="10.1007/978-1-61779-921-1_1" pmid="22735943" label="9" text="Dimitrov et al., 2012"}}
-- {{cite key="bib14" doi="10.1186/s41231-019-0050-7" label="14" text="Seyhan et al., 2019"}}
-- {{cite key="bib15" label="15" text="Akl et al., 2017"}}
-- {{cite key="bib16" doi="10.1006/jtbi.1994.1211" label="16" text="Hopfield et al., 1994"}}
-- {{cite key="bib26" doi="10.48550/arXiv.1906.10184" label="26" text="Friston et al., 2019"}}
-- {{cite key="bib27" doi="10.1111/j.1749-6632.1998.tb09546.x" pmid="9629234" label="27" text="McEwen et al., 1998"}}
-- {{cite key="bib30" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="30" text="Levin et al., 2022"}}
-- {{cite key="bib33" label="33" text="Marr et al., 1982"}}
-- {{cite key="bib39" doi="10.1074/jbc.M104391200" pmid="11395518" label="39" text="Vohradský et al., 2001"}}
-- {{cite key="bib40" doi="10.1096/fj.00-0361com" pmid="11259403" label="40" text="Vohradský et al., 2001"}}
-- {{cite key="bib46" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="46" text="Lyon et al., 2006"}}
-- {{cite key="bib68" doi="10.1146/annurev.pharmtox.48.113006.094742" pmid="18834313" label="68" text="Benowitz et al., 2009"}}
-- {{cite key="bib76" doi="10.1016/bs.acr.2018.02.003" pmid="29551130" label="76" text="Rosenzweig et al., 2018"}}
-- {{cite key="bib79" doi="10.1182/asheducation-2005.1.183" pmid="16304378" label="79" text="Shah et al., 2005"}}
-- {{cite key="bib80" doi="10.1016/j.tips.2007.03.003" pmid="17412430" label="80" text="Michor et al., 2007"}}
-- {{cite key="bib82" doi="10.1007/978-1-4899-1648-8_8" pmid="1589599" label="82" text="Newlin et al., 1992"}}
-- {{cite key="bib86" doi="10.3109/16066350109141767" label="86" text="Siegel et al., 2001"}}
-- {{cite key="bib98" pmid="13067681" label="98" text="Pavlov et al., 1953"}}
-- {{cite key="bib121" doi="10.1038/426392a" pmid="14647363" label="121" text="Sible et al., 2003"}}
-- {{cite key="bib141" label="141" text="James et al., 1890"}}
-- {{cite key="bib145" doi="10.2217/rme.11.69" pmid="22050517" label="145" text="Levin et al., 2011"}}
-- {{cite key="bib178" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="178" text="Levin et al., 2021"}}
-- {{cite key="bib181" doi="10.1007/s10555-013-9438-4" pmid="23625010" label="181" text="Tarin et al., 2013"}}
-- {{cite key="bib182" pmid="3891078" label="182" text="Rubin et al., 1985"}}
-- {{cite key="bib184" doi="10.1242/dev.180794" pmid="33999994" label="184" text="Harris et al., 2021"}}
-- {{cite key="bib185" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="185" text="Bates et al., 2015"}}
-- {{cite key="bib186" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="186" text="Levin et al., 2021"}}
-- {{cite key="bib187" doi="10.1387/ijdb.140207ml" pmid="25896279" label="187" text="Spencer et al., 2014"}}
-- {{cite key="bib199" doi="10.1146/annurev.ps.29.020178.002105" pmid="341785" label="199" text="Miller et al., 1978"}}
-- {{cite key="bib209" doi="10.1016/j.pneurobio.2007.01.005" pmid="17349730" label="209" text="Beauregard et al., 2007"}}
-- {{cite key="bib210" doi="10.1353/pbm.2018.0045" pmid="30293971" label="210" text="Kaptchuk et al., 2018"}}
-- {{cite key="bib215" doi="10.2466/pr0.1986.59.3.1244" pmid="3823323" label="215" text="Siegel et al., 1986"}}
-- {{cite key="bib217" pmid="418352" label="217" text="Siegel et al., 1978"}}
-- {{cite key="bib218" doi="10.1126/science.935870" pmid="935870" label="218" text="Siegel et al., 1976"}}
-- {{cite key="bib225" doi="10.1177/1059712319871360" label="225" text="Lyon et al., 2020"}}
-- {{cite key="bib226" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="226" text="Lyon et al., 2015"}}
-- {{cite key="bib233" doi="10.3389/fgene.2014.00168" pmid="24999350" label="233" text="Soen et al., 2014"}}
-- {{cite key="bib247" doi="10.1016/j.ajp.2012.10.002" pmid="23380323" label="247" text="Saatcioglu et al., 2013"}}
-- {{cite key="bib248" doi="10.1111/j.1365-2648.1994.tb01195.x" pmid="7930092" label="248" text="Bauer et al., 1994"}}
-- {{cite key="bib249" doi="10.1037/h0079226" pmid="2006675" label="249" text="Vollhardt et al., 1991"}}
-- {{cite key="bib255" doi="10.1136/bmj.2.4781.422" pmid="14944845" label="255" text="Mason et al., 1952"}}
-- {{cite key="bib260" doi="10.1016/j.plrev.2020.06.006" pmid="32591312" label="260" text="Pezzulo et al., 2020"}}
-- {{cite key="bib261" doi="10.3390/e24111576" pmid="36359666" label="261" text="Dodig-Crnkovic et al., 2022"}}
+- {{cite key="bib1" doi="10.3389/fcell.2014.00038" pmid="25364745" label="1" text="Emmert-Streib et al., 2014"}} Emmert-Streib, Dehmer, Haibe-Kains (2014). Gene regulatory networks and their applications: understanding biological and medical problems in terms of networks Front. Cell Dev. Biol.
+- {{cite key="bib2" doi="10.1002/bies.201900135" pmid="32484248" label="2" text="Brash et al., 2020"}} Brash (2020). Rethinking Causation for Data-intensive Biology: constraints, Cancellations, and Quantized Organisms: causality in complex organisms is sculpted by constraints rather than instigators, with outcomes perhaps better described by quantized patterns than rectilinear pathways Bioessays
+- {{cite key="bib3" doi="10.1098/Rsfs.2011.0067" pmid="23386960" label="3" text="Noble et al., 2012"}} Noble (2012). A theory of biological relativity: no privileged level of causation Interface Focus
+- {{cite key="bib4" doi="10.1038/s41580-019-0127-1" pmid="30962573" label="4" text="Bizzarri et al., 2019"}} Bizzarri, Brash, Briscoe et al. (2019). A call for a better understanding of causation in cell biology Nat. Rev. Mol. Cell Biol.
+- {{cite key="bib5" doi="10.1007/978-1-4939-7456-6_7" pmid="29119504" label="5" text="Simeoni et al., 2018"}} Simeoni, Dinicola, Cucina et al. (2018). Systems biology approach and mathematical modeling for analyzing phase-space switch during epithelial-mesenchymal transition Methods Mol. Biol.
+- {{cite key="bib6" doi="10.1016/j.pbiomolbio.2013.03.019" pmid="23562476" label="6" text="Bizzarri et al., 2013"}} Bizzarri, Palombo, Cucina (2013). Theoretical aspects of systems biology Prog. Biophys. Mol. Biol.
+- {{cite key="bib7" doi="10.1002/jcp.24791" pmid="25196387" label="7" text="Das et al., 2015"}} Das, Menezes, Bhatia et al. (2015). Gene therapies for cancer: strategies, challenges and successes J. Cell. Physiol.
+- {{cite key="bib8" doi="10.1093/bib/bbz122" pmid="31774113" label="8" text="Paananen et al., 2020"}} Paananen, Fortino (2020). An omics perspective on drug target discovery platforms Brief. Bioinform.
+- {{cite key="bib9" doi="10.1007/978-1-61779-921-1_1" pmid="22735943" label="9" text="Dimitrov et al., 2012"}} Dimitrov (2012). Therapeutic proteins Methods Mol. Biol.
+- {{cite key="bib10" doi="10.1038/nrd2155" pmid="17159925" label="10" text="Kamb et al., 2007"}} Kamb, Wee, Lengauer (2007). Why is cancer drug discovery so difficult? Nat. Rev. Drug Discov.
+- {{cite key="bib11" doi="10.1098/rsif.2013.0918" pmid="24402915" label="11" text="Lobo et al., 2014"}} Lobo, Solano, Bubenik et al. (2014). A linear-encoding model explains the variability of the target morphology in regeneration J. R. Soc. Interface
+- {{cite key="bib12" doi="10.1371/journal.pone.0147215" pmid="26863229" label="12" text="Scannell et al., 2016"}} Scannell, Bosley (2016). When quality beats quantity: decision theory, drug discovery, and the reproducibility crisis PLoS One
+- {{cite key="bib13" doi="10.1038/s41573-022-00552-x" pmid="36195754" label="13" text="Scannell et al., 2022"}} Scannell, Bosley, Hickman et al. (2022). Predictive validity in drug discovery: what it is, why it matters and how to improve it Nat. Rev. Drug Discov.
+- {{cite key="bib14" doi="10.1186/s41231-019-0050-7" label="14" text="Seyhan et al., 2019"}} Seyhan (2019). Lost in translation: the valley of death across preclinical and clinical divide – identification of problems and overcoming obstacles Transl. Med. Commun.
+- {{cite key="bib15" label="15" text="Akl et al., 2017"}} Akl (2017). Information and computation: the essence of it all Int. J. Unconv. Comput.
+- {{cite key="bib16" doi="10.1006/jtbi.1994.1211" label="16" text="Hopfield et al., 1994"}} Hopfield (1994). Physics, computation, and why biology looks so different J. Theor. Biol.
+- {{cite key="bib17" doi="10.1007/s10701-019-00307-6" label="17" text="Ellis et al., 2019"}} Ellis, Drossel (2019). How downwards causation occurs in digital computers Found. Phys.
+- {{cite key="bib18" doi="10.1159/000493535" pmid="30976284" label="18" text="Rachwalski et al., 2019"}} Rachwalski, Khonsari, Paternoster (2019). Current approaches in the development of molecular and pharmacological therapies in craniosynostosis utilizing animal models Mol. Syndromol.
+- {{cite key="bib19" doi="10.1177/0963689717714102" pmid="28933211" label="19" text="Galgano et al., 2017"}} Galgano, Toshkezi, Qiu et al. (2017). Traumatic brain injury: current treatment strategies and future endeavors Cell Transplant.
+- {{cite key="bib20" pmid="26045648" label="20" text="LeClerc et al., 2015"}} LeClerc, Easley (2015). Pharmacological therapies for autism spectrum disorder: a review Pharm. Therapeut.
+- {{cite key="bib21" doi="10.1177/1179299X19860815" pmid="31308780" label="21" text="Pokhriyal et al., 2019"}} Pokhriyal, Hariprasad, Kumar et al. (2019). Chemotherapy resistance in advanced ovarian cancer patients Biomark. Cancer
+- {{cite key="bib22" doi="10.1016/S2215-0366(14)70275-5" pmid="26360579" label="22" text="Friston et al., 2014"}} Friston, Stephan, Montague et al. (2014). Computational psychiatry: the brain as a phantastic organ Lancet Psychiatr.
+- {{cite key="bib23" doi="10.1016/S2215-0366(14)70298-6" pmid="26361002" label="23" text="Corlett et al., 2014"}} Corlett, Fletcher (2014). Computational psychiatry: a Rosetta Stone linking the brain to mental illness Lancet Psychiatr.
+- {{cite key="bib24" doi="10.1016/j.tics.2011.11.018" pmid="22177032" label="24" text="Montague et al., 2012"}} Montague, Dolan, Friston et al. (2012). Computational psychiatry Trends Cogn. Sci.
+- {{cite key="bib25" doi="10.48550/arXiv.2205.11543" pmid="37213925" label="25" text="Ramstead et al., 2022"}} Ramstead, Sakthivadivel, Heins et al. (2022). On Bayesian mechanics: a physics of and by beliefs arXiv
+- {{cite key="bib26" doi="10.48550/arXiv.1906.10184" label="26" text="Friston et al., 2019"}} Friston (2019). A free energy principle for a particular physics arXiv
+- {{cite key="bib27" doi="10.1111/j.1749-6632.1998.tb09546.x" pmid="9629234" label="27" text="McEwen et al., 1998"}} McEwen (1998). Stress, adaptation, and disease. Allostasis and allostatic load Ann. N. Y. Acad. Sci.
+- {{cite key="bib28" doi="10.1103/PhysRevResearch.2.023083" label="28" text="Matsushita et al., 2020"}} Matsushita, Kaneko (2020). Homeorhesis in Waddington's landscape by epigenetic feedback regulation Phys. Rev. Res.
+- {{cite key="bib29" doi="10.1038/s44222-022-00001-9" label="29" text="Davies et al., 2023"}} Davies, Levin (2023). Synthetic morphology with agential materials Nature Reviews Bioengineering
+- {{cite key="bib30" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="30" text="Levin et al., 2022"}} Levin (2022). Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds Front. Syst. Neurosci.
+- {{cite key="bib31" doi="10.1098/rsif.2016.0555" pmid="27807271" label="31" text="Pezzulo et al., 2016"}} Pezzulo, Levin (2016). Top-down models in biology: explanation and control of complex living systems above the molecular level J. R. Soc. Interface
+- {{cite key="bib32" doi="10.1039/c5ib00221d" pmid="26571046" label="32" text="Pezzulo et al., 2015"}} Pezzulo, Levin (2015). Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs Integr. Biol.
+- {{cite key="bib33" label="33" text="Marr et al., 1982"}} Marr (1982).
+- {{cite key="bib34" doi="10.1136/jnnp-2015-310737" pmid="26157034" label="34" text="Adams et al., 2016"}} Adams, Huys, Roiser (2016). Computational Psychiatry: towards a mathematically informed understanding of mental illness J. Neurol. Neurosurg. Psychiatry
+- {{cite key="bib35" doi="10.1016/j.neuron.2014.10.018" pmid="25442941" label="35" text="Wang et al., 2014"}} Wang, Krystal (2014). Computational psychiatry Neuron
+- {{cite key="bib36" doi="10.1152/physiol.00027.2019" pmid="31799909" label="36" text="Fields et al., 2020"}} Fields, Bischof, Levin (2020). Morphological coordination: a common ancestral function unifying neural and non-neural signaling Physiology
+- {{cite key="bib37" doi="10.3390/e24060819" pmid="35741540" label="37" text="Fields et al., 2022"}} Fields, Levin (2022). Competency in navigating arbitrary spaces as an invariant for analyzing cognition in diverse embodiments Entropy
+- {{cite key="bib38" doi="10.1016/j.tibs.2019.12.005" pmid="32008897" label="38" text="Csermely et al., 2020"}} Csermely, Kunsic, Mendik et al. (2020). Learning of signaling networks: molecular mechanisms Trends Biochem. Sci.
+- {{cite key="bib39" doi="10.1074/jbc.M104391200" pmid="11395518" label="39" text="Vohradský et al., 2001"}} Vohradský (2001). Neural model of the genetic network J. Biol. Chem.
+- {{cite key="bib40" doi="10.1096/fj.00-0361com" pmid="11259403" label="40" text="Vohradský et al., 2001"}} Vohradský (2001). Neural network model of gene expression FASEB J.
+- {{cite key="bib41" label="41" text="Watson et al., 2010"}} Watson, Buckley, Mills et al. (2010).
+- {{cite key="bib42" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="42" text="Baluška et al., 2016"}} Baluška, Levin (2016). On having No head: cognition throughout biological systems Front. Psychol.
+- {{cite key="bib43" doi="10.1177/1059712312465330" label="43" text="Keijzer et al., 2013"}} Keijzer, van Duijn, Lyon (2013). What nervous systems do: early evolution, input-output, and the skin brain thesis Adapt. Behav.
+- {{cite key="bib44" doi="10.1038/nature15709" pmid="26503040" label="44" text="Prindle et al., 2015"}} Prindle, Liu, Asally et al. (2015). Ion channels enable electrical communication in bacterial communities Nature
+- {{cite key="bib45" doi="10.1098/rstb.2018.0369" pmid="31006373" label="45" text="Manicka et al., 2019"}} Manicka, Levin (2019). The Cognitive Lens: a primer on conceptual tools for analysing information processing in developmental and regenerative morphogenesis Philos. Trans. R. Soc. Lond. B Biol. Sci.
+- {{cite key="bib46" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="46" text="Lyon et al., 2006"}} Lyon (2006). The biogenic approach to cognition Cogn. Process.
+- {{cite key="bib47" doi="10.1098/rstb.2019.0765" pmid="33550952" label="47" text="Pezzulo et al., 2021"}} Pezzulo, LaPalme, Durant et al. (2021). Bistability of somatic pattern memories: stochastic outcomes in bioelectric circuits underlying regeneration Philos. Trans. R. Soc. Lond. B Biol. Sci.
+- {{cite key="bib48" pmid="11224198" label="48" text="Stewart et al., 1993"}} Stewart, Badiani (1993). Tolerance and sensitization to the behavioral effects of drugs Behav. Pharmacol.
+- {{cite key="bib49" doi="10.1111/j.1528-1167.2006.00607.x" pmid="16922870" label="49" text="Löscher et al., 2006"}} Löscher, Schmidt (2006). Experimental and clinical evidence for loss of effect (tolerance) during prolonged treatment with antiepileptic drugs Epilepsia
+- {{cite key="bib50" doi="10.1038/nature03864" pmid="16094367" label="50" text="Scholz et al., 2005"}} Scholz, Franz, Heberlein (2005). The hangover gene defines a stress pathway required for ethanol tolerance development Nature
+- {{cite key="bib51" doi="10.1016/bs.irn.2017.08.003" pmid="29056153" label="51" text="Penderson et al., 2017"}} Penderson, T.T.E. (2017).  International Review of Neurobiology
+- {{cite key="bib52" doi="10.15585/mmwr.mm6939a6" pmid="33001874" label="52" text="Esser et al., 2020"}} Esser, Sherk, Liu et al. (2020). Deaths and years of potential life lost from excessive alcohol use - United States, 2011-2015 MMWR Morb. Mortal. Wkly. Rep.
+- {{cite key="bib53" doi="10.15585/mmwr.mm7006a4" pmid="33571180" label="53" text="Mattson et al., 2021"}} Mattson, Tanz, Quinn et al. (2021). Trends and geographic patterns in drug and synthetic opioid overdose deaths - United States, 2013-2019 MMWR Morb. Mortal. Wkly. Rep.
+- {{cite key="bib54" doi="10.1124/pr.109.001933" pmid="21490129" label="54" text="Steketee et al., 2011"}} Steketee, Kalivas (2011). Drug wanting: behavioral sensitization and relapse to drug-seeking behavior Pharmacol. Rev.
+- {{cite key="bib55" doi="10.1037/amp0000059" pmid="27977239" label="55" text="Berridge et al., 2016"}} Berridge, Robinson (2016). Liking, wanting, and the incentive-sensitization theory of addiction Am. Psychol.
+- {{cite key="bib56" doi="10.1007/s11064-021-03300-6" pmid="33786719" label="56" text="Silva-Cardoso et al., 2021"}} Silva-Cardoso, Nobre (2021). Context-specific tolerance and pharmacological changes in the infralimbic cortex-nucleus accumbens shell pathway evoked by ketamine Neurochem. Res.
+- {{cite key="bib57" doi="10.1016/s0091-3057(01)00731-6" pmid="11900776" label="57" text="White et al., 2002"}} White, Roberts, Best (2002). Context-specific tolerance to the ataxic effects of alcohol Pharmacol. Biochem. Behav.
+- {{cite key="bib58" doi="10.3758/bf03330140" label="58" text="Siegel et al., 2013"}} Siegel, Ellsworth (2013). Pavlovian conditioning and death from apparent overdose of medically prescribed morphine: a case report Bull. Psychon. Soc.
+- {{cite key="bib59" doi="10.1208/s12248-008-9056-1" pmid="18989788" label="59" text="Dumas et al., 2008"}} Dumas, Pollack (2008). Opioid tolerance development: a pharmacokinetic/pharmacodynamic perspective AAPS J.
+- {{cite key="bib60" doi="10.1155/2017/4680732" pmid="28163821" label="60" text="García-Suástegui et al., 2017"}} García-Suástegui, Ramos-Chávez, Rubio-Osornio et al. (2017). The role of CYP2E1 in the drug metabolism or bioactivation in the brain Oxid. Med. Cell. Longev.
+- {{cite key="bib61" doi="10.1007/s00204-020-02936-7" pmid="33111191" label="61" text="Hakkola et al., 2020"}} Hakkola, Hukkanen, Turpeinen et al. (2020). Inhibition and induction of CYP enzymes in humans: an update Arch. Toxicol.
+- {{cite key="bib62" pmid="4045724" label="62" text="Okamoto et al., 1985"}} Okamoto, Rao, Reyes et al. (1985). Recovery from dispositional and pharmacodynamic tolerance after chronic pentobarbital treatment J. Pharmacol. Exp. Ther.
+- {{cite key="bib63" doi="10.1124/jpet.301.1.7" pmid="11907151" label="63" text="Löscher et al., 2002"}} Löscher, Potschka (2002). Role of multidrug transporters in pharmacoresistance to antiepileptic drugs J. Pharmacol. Exp. Ther.
+- {{cite key="bib64" doi="10.3389/fneur.2017.00301" pmid="28729850" label="64" text="Tang et al., 2017"}} Tang, Hartz, Bauer (2017). Drug-resistant epilepsy: multiple hypotheses, few answers Front. Neurol.
+- {{cite key="bib65" doi="10.3390/molecules22030365" pmid="28264441" label="65" text="Grewal et al., 2017"}} Grewal, Kukal, Kanojia et al. (2017). Effect of oxidative stress on ABC transporters: contribution to epilepsy pharmacoresistance Molecules
+- {{cite key="bib66" doi="10.1093/brain/awf002" pmid="11834590" label="66" text="Sisodiya et al., 2002"}} Sisodiya, Lin, Harding et al. (2002). Drug resistance in epilepsy: expression of drug resistance proteins in common causes of refractory epilepsy Brain
+- {{cite key="bib67" doi="10.1074/jbc.M113.470807" pmid="23935098" label="67" text="Chaumont et al., 2013"}} Chaumont, André, Perrais et al. (2013). Agonist-dependent endocytosis of gamma-aminobutyric acid type A (GABAA) receptors revealed by a gamma2(R43Q) epilepsy mutation J. Biol. Chem.
+- {{cite key="bib68" doi="10.1146/annurev.pharmtox.48.113006.094742" pmid="18834313" label="68" text="Benowitz et al., 2009"}} Benowitz (2009). Pharmacology of nicotine: addiction, smoking-induced disease, and therapeutics Annu. Rev. Pharmacol. Toxicol.
+- {{cite key="bib69" doi="10.1177/026988110201600205" pmid="12095073" label="69" text="Dawson et al., 2002"}} Dawson, Nguyen, Smith et al. (2002). Effect of chronic fluoxetine and WAY-100635 treatment on serotonergic neurotransmission in the frontal cortex J. Psychopharmacol.
+- {{cite key="bib70" doi="10.1176/ajp.2006.163.9.1542" pmid="16946178" label="70" text="McGrath et al., 2006"}} McGrath, Stewart, Quitkin et al. (2006). Predictors of relapse in a prospective study of fluoxetine treatment of major depression Am. J. Psychiatry
+- {{cite key="bib71" doi="10.1093/eurheartj/13.suppl_g.28" pmid="1362543" label="71" text="Burnier et al., 1992"}} Burnier, Brunner (1992). Neurohormonal consequences of diuretics in different cardiovascular syndromes Eur. Heart J.
+- {{cite key="bib72" doi="10.1016/s0009-9236(96)90170-8" pmid="8689815" label="72" text="Wakelkamp et al., 1996"}} Wakelkamp, Alván, Gabrielsson et al. (1996). Pharmacodynamic modeling of furosemide tolerance after multiple intravenous administration Clin. Pharmacol. Ther.
+- {{cite key="bib73" doi="10.1037/0097-7403.28.3.309" pmid="12136706" label="73" text="Sokolowska et al., 2002"}} Sokolowska, Siegel, Kim (2002). Intraadministration associations: conditional hyperalgesia elicited by morphine onset cues J. Exp. Psychol. Anim. Behav. Process.
+- {{cite key="bib74" doi="10.1097/00000542-199505000-00018" pmid="7741298" label="74" text="Duttaroy et al., 1995"}} Duttaroy, Yoburn (1995). The effect of intrinsic efficacy on opioid tolerance Anesthesiology
+- {{cite key="bib75" doi="10.1177/1087054714548035" pmid="25253684" label="75" text="Ibrahim et al., 2015"}} Ibrahim, Donyai (2015). Drug holidays from ADHD medication: international experience over the past four decades J. Atten. Disord.
+- {{cite key="bib76" doi="10.1016/bs.acr.2018.02.003" pmid="29551130" label="76" text="Rosenzweig et al., 2018"}} Rosenzweig (2018). Acquired resistance to drugs targeting tyrosine kinases Adv. Cancer Res.
+- {{cite key="bib77" doi="10.1186/s12943-018-0788-y" pmid="29455667" label="77" text="Siveen et al., 2018"}} Siveen, Prabhu, Achkar et al. (2018). Role of non receptor tyrosine kinases in hematological malignances and its targeting by natural products Mol. Cancer
+- {{cite key="bib78" doi="10.3390/cancers13194820" pmid="34638304" label="78" text="Alves et al., 2021"}} Alves, Gonçalves, Rutella et al. (2021). Resistance to tyrosine kinase inhibitors in chronic myeloid leukemia-from molecular mechanisms to clinical relevance Cancers
+- {{cite key="bib79" doi="10.1182/asheducation-2005.1.183" pmid="16304378" label="79" text="Shah et al., 2005"}} Shah (2005). Loss of response to imatinib: mechanisms and management Hematology. Am. Soc. Hematol. Educ. Program
+- {{cite key="bib80" doi="10.1016/j.tips.2007.03.003" pmid="17412430" label="80" text="Michor et al., 2007"}} Michor (2007). Quantitative approaches to analyzing imatinib-treated chronic myeloid leukemia Trends Pharmacol. Sci.
+- {{cite key="bib81" doi="10.1158/1078-0432.CCR-04-2245" pmid="15930355" label="81" text="Antonescu et al., 2005"}} Antonescu, Besmer, Guo et al. (2005). Acquired resistance to imatinib in gastrointestinal stromal tumor occurs through secondary gene mutation Clin. Cancer Res.
+- {{cite key="bib82" doi="10.1007/978-1-4899-1648-8_8" pmid="1589599" label="82" text="Newlin et al., 1992"}} Newlin (1992). A comparison of drug conditioning and craving for alcohol and cocaine Recent Dev. Alcohol
+- {{cite key="bib83" doi="10.1007/BF00431101" pmid="6785789" label="83" text="Crowell et al., 1981"}} Crowell, Hinson, Siegel (1981). The role of conditional drug responses in tolerance to the hypothermic effects of ethanol Psychopharmacology (Berl)
+- {{cite key="bib84" doi="10.1016/0163-7258(83)90019-0" pmid="6371843" label="84" text="Cunningham et al., 1983"}} Cunningham, Crabbe, Rigter (1983). Pavlovian conditioning of drug-induced changes in body temperature Pharmacol. Ther.
+- {{cite key="bib85" doi="10.1007/BF00433743" pmid="6818599" label="85" text="Dafters et al., 1982"}} Dafters, Anderson (1982). Conditioned tolerance to the tachycardia effect of ethanol in humans Psychopharmacology (Berl)
+- {{cite key="bib86" doi="10.3109/16066350109141767" label="86" text="Siegel et al., 2001"}} Siegel (2001). Pavlovian conditioning and drug overdose: when tolerance fails Addiction Res. Theor.
+- {{cite key="bib87" doi="10.1126/science.7200260" pmid="7200260" label="87" text="Siegel et al., 1982"}} Siegel, Hinson, Krank et al. (1982). Heroin "overdose" death: contribution of drug-associated environmental cues Science
+- {{cite key="bib88" doi="10.1037//0735-7044.98.1.72" pmid="6696798" label="88" text="Krank et al., 1984"}} Krank, Hinson, Siegel (1984). Effect of partial reinforcement on tolerance to morphine-induced analgesia and weight loss in the rat Behav. Neurosci.
+- {{cite key="bib89" doi="10.1037/0097-7403.12.1.25" pmid="3701257" label="89" text="Dyck et al., 1986"}} Dyck, Greenberg, Osachuk (1986). Tolerance to drug-induced (poly I:C) natural killer cell activation: congruence with a Pavlovian conditioning model J. Exp. Psychol. Anim. Behav. Process.
+- {{cite key="bib90" doi="10.1016/s0163-1047(82)90665-3" pmid="7181818" label="90" text="Fanselow et al., 1982"}} Fanselow, German (1982). Explicitly unpaired delivery of morphine and the test situation: extinction and retardation of tolerance to the suppressing effects of morphine on locomotor activity Behav. Neural. Biol.
+- {{cite key="bib91" doi="10.1007/BF00652251" pmid="3081936" label="91" text="Siegel et al., 1986"}} Siegel, Sdao-Jarvie (1986). Attenuation of ethanol tolerance by a novel stimulus Psychopharmacology (Berl)
+- {{cite key="bib92" doi="10.1016/j.bbr.2014.08.053" pmid="25218870" label="92" text="Carey et al., 2014"}} Carey, Carrera, Damianopoulos (2014). A new proposal for drug conditioning with implications for drug addiction: the Pavlovian two-step from delay to trace conditioning Behav. Brain Res.
+- {{cite key="bib93" pmid="3136377" label="93" text="O'Brien et al., 1988"}} O'Brien, Childress, McLellan et al. (1988). Progress in understanding the conditioning aspects of drug dependence NIDA Res. Monogr.
+- {{cite key="bib94" doi="10.1016/j.neuroscience.2012.01.019" pmid="22300981" label="94" text="Ramoz et al., 2012"}} Ramoz, Lodi, Bhatt et al. (2012). Mephedrone ("bath salt") pharmacology: insights from invertebrates Neuroscience
+- {{cite key="bib95" doi="10.1016/j.drugalcdep.2011.04.001" pmid="21530106" label="95" text="Rawls et al., 2011"}} Rawls, Patil, Tallarida et al. (2011). Nicotine behavioral pharmacology: clues from planarians Drug Alcohol Depend.
+- {{cite key="bib96" pmid="1961695" label="96" text="Spyraki et al., 1991"}} Spyraki, Nomikos (1991). On the role of serotonin in drug reward: studies with the place conditioning procedure Pol. J. Pharmacol. Pharm.
+- {{cite key="bib97" doi="10.1111/j.1360-0443.1987.tb01493.x" pmid="3555573" label="97" text="MacRae et al., 1987"}} MacRae, Scoles, Siegel (1987). The contribution of Pavlovian conditioning to drug tolerance and dependence Br. J. Addict.
+- {{cite key="bib98" pmid="13067681" label="98" text="Pavlov et al., 1953"}} Pavlov (1953). Application of the results of our animal experiments to man Dtsch. Gesundheitsw.
+- {{cite key="bib99" doi="10.1097/FBP.0b013e328358590d" pmid="22903071" label="99" text="Sparkman et al., 2012"}} Sparkman, Li (2012). Drug-drug conditioning between citalopram and haloperidol or olanzapine in a conditioned avoidance response model: implications for polypharmacy in schizophrenia Behav. Pharmacol.
+- {{cite key="bib100" doi="10.1073/pnas.0800374105" pmid="18523017" label="100" text="Cheng et al., 2008"}} Cheng, Disterhoft, Power et al. (2008). Neural substrates underlying human delay and trace eyeblink conditioning Proc. Natl. Acad. Sci. USA
+- {{cite key="bib101" doi="10.3389/fnhum.2014.00323" pmid="24904363" label="101" text="Ewald et al., 2014"}} Ewald, Glotzbach-Schoon, Gerdes et al. (2014). Delay and trace fear conditioning in a complex virtual learning environment-neural substrates of extinction Front. Hum. Neurosci.
+- {{cite key="bib102" doi="10.1016/0165-0173(93)90013-" pmid="8401595" label="102" text="Robinson et al., 1993"}} Robinson, Berridge (1993). The neural basis of drug craving: an incentive-sensitization theory of addiction Brain Res. Brain Res. Rev.
+- {{cite key="bib103" doi="10.1037//0735-7044.110.1.154" pmid="8652064" label="103" text="Varlinskaya et al., 1996"}} Varlinskaya, Petrov, Smotherman (1996). Classical conditioning in the fetal rat: reinforcing properties of dynorphin A (1-13) Behav. Neurosci.
+- {{cite key="bib104" doi="10.1113/JP278702" pmid="32034761" label="104" text="Shaw et al., 2021"}} Shaw, Koleske (2021). Functional interactions of ion channels with the actin cytoskeleton: does coupling to dynamic actin regulate NMDA receptors? J. Physiol.
+- {{cite key="bib105" doi="10.1196/annals.1415.012" pmid="17468234" label="105" text="Crow et al., 2007"}} Crow, Xue-Bian (2007). One-trial in vitro conditioning of hermissenda regulates phosphorylation of ser-122 of csp24 Ann. N. Y. Acad. Sci.
+- {{cite key="bib106" doi="10.1016/j.neulet.2007.07.013" pmid="17709188" label="106" text="Crow et al., 2007"}} Crow, Xue-Bian, Neary (2007). 14-3-3 proteins interact with the beta-thymosin repeat protein Csp24 Neurosci. Lett.
+- {{cite key="bib107" doi="10.1007/BF02688625" pmid="9322117" label="107" text="Dykman et al., 1997"}} Dykman, Gantt (1997). Experimental psychogenic hypertension: blood pressure changes conditioned to painful stimuli (schizokinesis) Integr. Physiol. Behav. Sci.
+- {{cite key="bib108" doi="10.1159/000449470" pmid="28183096" label="108" text="Tekampe et al., 2017"}} Tekampe, van Middendorp, Meeuwis et al. (2017). Conditioning immune and endocrine parameters in humans: a systematic review Psychother. Psychosom.
+- {{cite key="bib109" doi="10.1016/bs.irn.2018.01.002" pmid="29681335" label="109" text="Tekampe et al., 2018"}} Tekampe, van Middendorp, Sweep et al. (2018). Human pharmacological conditioning of the immune and endocrine system: challenges and opportunities Int. Rev. Neurobiol.
+- {{cite key="bib110" doi="10.1016/j.yfrne.2018.12.005" pmid="30590067" label="110" text="Skvortsova et al., 2019"}} Skvortsova, Veldhuijzen, Kloosterman et al. (2019). Conditioned hormonal responses: a systematic review in animals and humans Front. Neuroendocrinol.
+- {{cite key="bib111" doi="10.1186/s40814-018-0382-5" pmid="30680223" label="111" text="Tekampe et al., 2019"}} Tekampe, van Middendorp, Sweep et al. (2019). Conditioning cortisol in humans: design and pilot study of a randomized controlled trial Pilot Feasibility Stud.
+- {{cite key="bib112" label="112" text="Szabó et al., 2012"}} Szabó, Vattay, Kondor (2012). A cell signaling model as a trainable neural nanonetwork Nano Commun. Netw.
+- {{cite key="bib113" doi="10.1007/s00223-001-1024-z" pmid="12149636" label="113" text="Turner et al., 2002"}} Turner, Robling, Duncan et al. (2002). Do bone cells behave like a neuronal network? Calcif. Tissue Int.
+- {{cite key="bib114" doi="10.1371/journal.pone.0070366" pmid="23936417" label="114" text="Goel et al., 2013"}} Goel, Mehta (2013). Learning theories reveal loss of pancreatic electrical connectivity in diabetes as an adaptive response PLoS One
+- {{cite key="bib115" doi="10.15252/embj.201490649" pmid="25820261" label="115" text="Nashun et al., 2015"}} Nashun, Hill, Hajkova (2015). Reprogramming of cell fate: epigenetic memory and the erasure of memories past EMBO J.
+- {{cite key="bib116" doi="10.1016/j.coi.2014.02.006" pmid="24637148" label="116" text="Quintin et al., 2014"}} Quintin, Cheng, van der Meer et al. (2014). Innate immune memory: towards a better understanding of host defense mechanisms Curr. Opin. Immunol.
+- {{cite key="bib117" doi="10.1371/journal.pone.0115574" pmid="25531401" label="117" text="Corre et al., 2014"}} Corre, Stockholm, Arnaud et al. (2014). Stochastic fluctuations and distributed control of gene expression impact cellular memory PLoS One
+- {{cite key="bib118" doi="10.1016/j.gde.2011.01.016" pmid="21330128" label="118" text="Zediak et al., 2011"}} Zediak, Wherry, Berger (2011). The contribution of epigenetic memory to immunologic memory Curr. Opin. Genet. Dev.
+- {{cite key="bib119" doi="10.1162/artl_a_00029" pmid="21554114" label="119" text="Watson et al., 2011"}} Watson, Mills, Buckley (2011). Global adaptation in networks of selfish components: emergent associative memory at the system scale Artif. Life
+- {{cite key="bib120" label="120" text="120"}}  (2003). Maturing from memory Sci. Signal.
+- {{cite key="bib121" doi="10.1038/426392a" pmid="14647363" label="121" text="Sible et al., 2003"}} Sible (2003). Thanks for the memory Nature
+- {{cite key="bib122" doi="10.1038/nature02089" pmid="14647386" label="122" text="Xiong et al., 2003"}} Xiong, Ferrell (2003). A positive-feedback-based bistable ‘memory module’that governs a cell fate decision Nature
+- {{cite key="bib123" doi="10.1126/science.1239999" pmid="24311681" label="123" text="Levine et al., 2013"}} Levine, Lin, Elowitz (2013). Functional roles of pulsing in genetic circuits Science
+- {{cite key="bib124" doi="10.1021/acssynbio.5b00252" pmid="27439436" label="124" text="Urrios et al., 2016"}} Urrios, Macia, Manzoni et al. (2016). A synthetic multicellular memory device ACS Synth. Biol.
+- {{cite key="bib125" doi="10.1098/rsif.2017.0158" pmid="28404872" label="125" text="Macia et al., 2017"}} Macia, Vidiella, Solé (2017). Synthetic associative learning in engineered multicellular consortia J. R. Soc. Interface
+- {{cite key="bib126" doi="10.1016/j.cell.2014.03.001" pmid="24679534" label="126" text="Kandel et al., 2014"}} Kandel, Dudai, Mayford (2014). The molecular and systems biology of memory Cell
+- {{cite key="bib127" doi="10.1126/science.aaa5542" pmid="26023136" label="127" text="Ryan et al., 2015"}} Ryan, Roy, Pignatelli et al. (2015). Engram cells retain memory under retrograde amnesia Science
+- {{cite key="bib128" doi="10.1371/journal.pcbi.1008425" pmid="33253184" label="128" text="Szilágyi et al., 2020"}} Szilágyi, Szabó, Santos et al. (2020). Phenotypes to remember: evolutionary developmental memory capacity and robustness PLoS Comput. Biol.
+- {{cite key="bib129" doi="10.1016/j.isci.2021.102131" pmid="33748699" label="129" text="Biswas et al., 2021"}} Biswas, Manicka, Hoel et al. (2021). Gene regulatory networks exhibit several kinds of memory: quantification of memory in biological and random transcriptional networks iScience
+- {{cite key="bib130" doi="10.3390/ijms24010285" pmid="36613729" label="130" text="Biswas et al., 2022"}} Biswas, Clawson, Levin (2022). Learning in transcriptional network models: computational discovery of pathway-level memory and effective interventions Int. J. Mol. Sci.
+- {{cite key="bib131" doi="10.1098/rsif.2008.0344" pmid="18835803" label="131" text="Fernando et al., 2009"}} Fernando, Liekens, Bingle et al. (2009). Molecular circuits for associative learning in single-celled organisms J. R. Soc. Interface
+- {{cite key="bib132" doi="10.1016/j.semcancer.2013.06.005" pmid="23796463" label="132" text="Gyurkó et al., 2013"}} Gyurkó, Veres, Módos et al. (2013). Adaptation and learning of molecular networks as a description of cancer development at the systems-level: potential use in anti-cancer therapies Semin. Cancer Biol.
+- {{cite key="bib133" doi="10.1016/j.pharmthera.2013.01.016" pmid="23384594" label="133" text="Csermely et al., 2013"}} Csermely, Korcsmáros, Kiss et al. (2013). Structure and dynamics of molecular networks: a novel paradigm of drug discovery: a comprehensive review Pharmacol. Ther.
+- {{cite key="bib134" doi="10.1016/j.semcancer.2013.06.011" pmid="23831276" label="134" text="Csermely et al., 2013"}} Csermely, Korcsmáros (2013). Cancer-related networks: a help to understand, predict and change malignant transformation Semin. Cancer Biol.
+- {{cite key="bib135" doi="10.1080/19420889.2021.2005863" pmid="34925687" label="135" text="Abramson et al., 2021"}} Abramson, Levin (2021). Behaviorist approaches to investigating memory and learning: a primer for synthetic biology and bioengineering Commun. Integr. Biol.
+- {{cite key="bib136" doi="10.1089/cmb.2010.0224" pmid="21417939" label="136" text="Graudenzi et al., 2011"}} Graudenzi, Serra, Villani et al. (2011). Robustness analysis of a Boolean model of gene regulatory network with memory J. Comput. Biol.
+- {{cite key="bib137" doi="10.1049/iet-syb.2010.0039" pmid="21405202" label="137" text="Damiani et al., 2011"}} Damiani, Serra, Villani et al. (2011). Cell-cell interaction and diversity of emergent behaviours IET Syst. Biol.
+- {{cite key="bib138" doi="10.1016/j.jtbi.2010.04.012" pmid="20399217" label="138" text="Serra et al., 2010"}} Serra, Villani, Barbieri et al. (2010). On the dynamics of random Boolean networks subject to noise: attractors, ergodic sets and cell types J. Theor. Biol.
+- {{cite key="bib139" label="139" text="Damiani et al., 2010"}} Damiani, Kauffman, Serra et al. (2010). Information transfer among coupled random boolean networks Cell. Automata
+- {{cite key="bib140" doi="10.1016/j.semcdb.2009.07.003" pmid="19595782" label="140" text="Huang et al., 2009"}} Huang, Ernberg, Kauffman (2009). Cancer attractors: a systems view of tumors from a gene network dynamics and developmental perspective Semin. Cell Dev. Biol.
+- {{cite key="bib141" label="141" text="James et al., 1890"}} James (1890).
+- {{cite key="bib142" doi="10.1007/s40139-017-0128-8" pmid="28255527" label="142" text="Dubey et al., 2017"}} Dubey, Saint-Jeannet (2017). Modeling human craniofacial disorders in Xenopus Curr. Pathobiol. Rep.
+- {{cite key="bib143" doi="10.1002/dvdy.23770" pmid="22411736" label="143" text="Vandenberg et al., 2012"}} Vandenberg, Adams, Levin (2012). Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology Dev. Dyn.
+- {{cite key="bib144" doi="10.1016/j.copbio.2018.03.008" pmid="29684787" label="144" text="Mathews et al., 2018"}} Mathews, Levin (2018). The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering Curr. Opin. Biotechnol.
+- {{cite key="bib145" doi="10.2217/rme.11.69" pmid="22050517" label="145" text="Levin et al., 2011"}} Levin (2011). The wisdom of the body: future techniques and approaches to morphogenetic fields in regenerative medicine, developmental biology and cancer Regen. Med.
+- {{cite key="bib146" doi="10.1016/S0893-6080(02)00237-X" pmid="12628605" label="146" text="Stringer et al., 2003"}} Stringer, Rolls, Trappenberg et al. (2003). Self-organizing continuous attractor networks and motor function Neural Netw.
+- {{cite key="bib147" doi="10.1162/089976600300015484" pmid="10905806" label="147" text="Doboli et al., 2000"}} Doboli, Minai, Best (2000). Latent attractors: a model for context-dependent place representations in the hippocampus Neural Comput.
+- {{cite key="bib148" doi="10.1016/j.isci.2019.11.014" pmid="31765995" label="148" text="Emmons-Bell et al., 2019"}} Emmons-Bell, Durant, Tung et al. (2019). Regenerative adaptation to electrochemical perturbation in planaria: a molecular analysis of physiological plasticity iScience
+- {{cite key="bib149" doi="10.1038/s41467-018-03334-5" pmid="29519998" label="149" text="Pai et al., 2018"}} Pai, Pietak, Willocq et al. (2018). HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns Nat. Commun.
+- {{cite key="bib150" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="150" text="Pai et al., 2015"}} Pai, Lemire, Paré et al. (2015). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation J. Neurosci.
+- {{cite key="bib151" doi="10.3389/fbioe.2016.00055" pmid="27458581" label="151" text="Pietak et al., 2016"}} Pietak, Levin (2016). Exploring instructive physiological signaling with the bioelectric tissue simulation engine (BETSE) Front. Bioeng. Biotechnol.
+- {{cite key="bib152" doi="10.1002/dneu.22405" pmid="27265625" label="152" text="Mathews et al., 2017"}} Mathews, Levin (2017). Gap junctional signaling in pattern regulation: physiological network connectivity instructs growth and form Dev. Neurobiol.
+- {{cite key="bib153" doi="10.1242/dev.078592" pmid="22949619" label="153" text="Dahal et al., 2012"}} Dahal, Rawson, Gassaway et al. (2012). An inwardly rectifying K+ channel is required for patterning Development
+- {{cite key="bib154" doi="10.1242/dev.146647" pmid="28684627" label="154" text="Dahal et al., 2017"}} Dahal, Pradhan, Bates (2017). Inwardly rectifying potassium channels influence Drosophila wing morphogenesis by regulating Dpp release Development
+- {{cite key="bib155" doi="10.1016/j.ydbio.2018.02.012" pmid="29571612" label="155" text="Belus et al., 2018"}} Belus, Rogers, Elzubeir et al. (2018). Kir2.1 is important for efficient BMP signaling in mammalian face development Dev. Biol.
+- {{cite key="bib156" doi="10.1113/JP271930" pmid="26864374" label="156" text="Adams et al., 2016"}} Adams, Uzel, Akagi et al. (2016). Bioelectric signalling via potassium channels: a mechanism for craniofacial dysmorphogenesis in KCNJ2-associated Andersen-Tawil Syndrome J. Physiol.
+- {{cite key="bib157" doi="10.1002/dvdy.22685" pmid="21761475" label="157" text="Vandenberg et al., 2011"}} Vandenberg, Morrie, Adams (2011). V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis Dev. Dyn.
+- {{cite key="bib158" doi="10.1242/dev.073759" pmid="22159581" label="158" text="Pai et al., 2012"}} Pai, Aw, Shomrat et al. (2012). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis Development
+- {{cite key="bib159" doi="10.1387/ijdb.150197ml" pmid="26198142" label="159" text="Pai et al., 2015"}} Pai, Lemire, Chen et al. (2015). Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS Int. J. Dev. Biol.
+- {{cite key="bib160" doi="10.1111/wrr.13032" pmid="35662339" label="160" text="Pai et al., 2022"}} Pai, Levin (2022). HCN2 channel-induced rescue of brain, eye, heart and gut teratogenesis caused by nicotine, ethanol and aberrant notch signalling Wound Repair Regen.
+- {{cite key="bib161" doi="10.1242/bio.025957" pmid="28818840" label="161" text="Pai et al., 2017"}} Pai, Willocq, Pitcairn et al. (2017). HCN4 ion channel function is required for early events that regulate anatomical left-right patterning in a nodal and lefty asymmetric gene expression-independent manner Biol. Open
+- {{cite key="bib162" label="162" text="Pai et al., 2013"}} Pai, Levin, Calegari et al. (2013).  Stem Cells
+- {{cite key="bib163" doi="10.1155/2013/238635" pmid="23766766" label="163" text="Liebau et al., 2013"}} Liebau, Kleger, Levin et al. (2013). Stem cells and ion channels Stem Cells Int.
+- {{cite key="bib164" doi="10.1242/dmm.005561" pmid="20959630" label="164" text="Blackiston et al., 2011"}} Blackiston, Adams, Lemire et al. (2011). Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway Dis. Model. Mech.
+- {{cite key="bib165" doi="10.1073/pnas.0808328105" pmid="18931301" label="165" text="Morokuma et al., 2008"}} Morokuma, Blackiston, Adams et al. (2008). Modulation of potassium channel function confers a hyperproliferative invasive phenotype on embryonic stem cells Proc. Natl. Acad. Sci. USA
+- {{cite key="bib166" doi="10.7554/eLife.60691" pmid="33830014" label="166" text="Yi et al., 2021"}} Yi, Spitters, Al-Far et al. (2021). A calcineurin-mediated scaling mechanism that controls a K(+)-leak channel to regulate morphogen and growth factor transcription Elife
+- {{cite key="bib167" doi="10.1016/j.ydbio.2019.08.016" pmid="31472116" label="167" text="Lanni et al., 2019"}} Lanni, Peal, Ekstrom et al. (2019). Integrated K+ channel and K+Cl- cotransporter functions are required for the coordination of size and proportion during development Dev. Biol.
+- {{cite key="bib168" doi="10.1038/s41598-018-28450-6" pmid="29991812" label="168" text="Daane et al., 2018"}} Daane, Lanni, Rothenberg et al. (2018). Bioelectric-calcineurin signaling module regulates allometric growth and size of the zebrafish fin Sci. Rep.
+- {{cite key="bib169" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="169" text="Tseng et al., 2010"}} Tseng, Beane, Lemire et al. (2010). Induction of vertebrate regeneration by a transient sodium current J. Neurosci.
+- {{cite key="bib170" doi="10.4161/cib.22595" pmid="23802040" label="170" text="Tseng et al., 2013"}} Tseng, Levin (2013). Cracking the bioelectric code: probing endogenous ionic controls of pattern formation Commun. Integr. Biol.
+- {{cite key="bib171" doi="10.1242/dmm.010835" pmid="23471912" label="171" text="Chernet et al., 2013"}} Chernet, Levin (2013). Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model Dis. Model. Mech.
+- {{cite key="bib172" doi="10.3389/fphys.2014.00519" pmid="25646081" label="172" text="Chernet et al., 2014"}} Chernet, Fields, Levin (2014). Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos Front. Physiol.
+- {{cite key="bib173" doi="10.18632/oncotarget.1935" pmid="24830454" label="173" text="Chernet et al., 2014"}} Chernet, Levin (2014). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range Oncotarget
+- {{cite key="bib174" doi="10.3390/cancers14061499" pmid="35326650" label="174" text="Mathews et al., 2022"}} Mathews, Kuchling, Baez-Nieto et al. (2022). Ion Channel drugs suppress cancer phenotype in NG108-15 and U87 cells: toward novel electroceuticals for glioblastoma Cancers
+- {{cite key="bib175" doi="10.3390/ijms161126065" pmid="26610482" label="175" text="Emmons-Bell et al., 2015"}} Emmons-Bell, Durant, Hammelman et al. (2015). Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-type girardia dorotocephala flatworms Int. J. Mol. Sci.
+- {{cite key="bib176" doi="10.3389/fncel.2020.00136" pmid="32528251" label="176" text="Pai et al., 2020"}} Pai, Cervera, Mafe et al. (2020). HCN2 channel-induced rescue of brain teratogenesis via local and long-range bioelectric repair Front. Cell. Neurosci.
+- {{cite key="bib177" doi="10.4172/2324-9110.S1-002" pmid="25525610" label="177" text="Chernet et al., 2013"}} Chernet, Levin (2013). Endogenous voltage potentials and the microenvironment: bioelectric signals that reveal, induce and normalize cancer J. Clin. Exp. Oncol.
+- {{cite key="bib178" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="178" text="Levin et al., 2021"}} Levin (2021). Bioelectrical approaches to cancer as a problem of the scaling of the cellular self Prog. Biophys. Mol. Biol.
+- {{cite key="bib179" doi="10.3389/fcell.2021.739024" pmid="34621752" label="179" text="McMillen et al., 2021"}} McMillen, Oudin, Levin et al. (2021). Beyond neurons: long distance communication in development and cancer Front. Cell Dev. Biol.
+- {{cite key="bib180" label="180" text="Sonnenschein et al., 1999"}} Sonnenschein, Soto (1999).
+- {{cite key="bib181" doi="10.1007/s10555-013-9438-4" pmid="23625010" label="181" text="Tarin et al., 2013"}} Tarin (2013). Role of the host stroma in cancer and its therapeutic significance Cancer Metastasis Rev.
+- {{cite key="bib182" pmid="3891078" label="182" text="Rubin et al., 1985"}} Rubin (1985). Cancer as a dynamic developmental disorder Cancer Res.
+- {{cite key="bib183" label="183" text="Moore et al., 2017"}} Moore, Walker, Levin (2017). Cancer as a disorder of patterning information: computational and biophysical perspectives on the cancer problem Converg. Sci. Phys. Oncol.
+- {{cite key="bib184" doi="10.1242/dev.180794" pmid="33999994" label="184" text="Harris et al., 2021"}} Harris (2021). Bioelectric signaling as a unique regulator of development and regeneration Development
+- {{cite key="bib185" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" label="185" text="Bates et al., 2015"}} Bates (2015). Ion channels in development and cancer Annu. Rev. Cell Dev. Biol.
+- {{cite key="bib186" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="186" text="Levin et al., 2021"}} Levin (2021). Bioelectric signaling: reprogrammable circuits underlying embryogenesis, regeneration, and cancer Cell
+- {{cite key="bib187" doi="10.1387/ijdb.140207ml" pmid="25896279" label="187" text="Spencer et al., 2014"}} Spencer Adams, Lemire, Kramer et al. (2014). Optogenetics in Developmental Biology: using light to control ion flux-dependent signals in Xenopus embryos Int. J. Dev. Biol.
+- {{cite key="bib188" doi="10.1242/bio.20133665" pmid="23519324" label="188" text="Adams et al., 2013"}} Adams, Tseng, Levin (2013). Light-activation of the Archaerhodopsin H(+)-pump reverses age-dependent loss of vertebrate regeneration: sparking system-level controls in vivo Biol. Open
+- {{cite key="bib189" doi="10.1126/sciadv.abj2164" pmid="35080969" label="189" text="Murugan et al., 2022"}} Murugan, Vigran, Miller et al. (2022). Acute multidrug delivery via a wearable bioreactor facilitates long-term limb regeneration and functional recovery in adult Xenopus laevis Sci. Adv.
+- {{cite key="bib190" doi="10.1007/s10879-015-9321-4" label="190" text="Piedimonte et al., 2016"}} Piedimonte, Benedetti (2016). Words and drugs: same mechanisms of action? J. Contemp. Psychother.
+- {{cite key="bib191" doi="10.1159/000490354" pmid="29895014" label="191" text="Evers et al., 2018"}} Evers, Colloca, Blease et al. (2018). Implications of placebo and nocebo effects for clinical practice: expert consensus Psychother. Psychosom.
+- {{cite key="bib192" doi="10.1016/j.pain.2010.09.021" pmid="20943318" label="192" text="Lui et al., 2010"}} Lui, Colloca, Duzzi et al. (2010). Neural bases of conditioned placebo analgesia Pain
+- {{cite key="bib193" doi="10.1016/j.neuroscience.2007.02.020" pmid="17379417" label="193" text="Benedetti et al., 2007"}} Benedetti, Lanotte, Lopiano et al. (2007). When words are painful: unraveling the mechanisms of the nocebo effect Neuroscience
+- {{cite key="bib194" doi="10.1016/j.pain.2006.04.005" pmid="16701952" label="194" text="Colloca et al., 2006"}} Colloca, Benedetti (2006). How prior experience shapes placebo analgesia Pain
+- {{cite key="bib195" doi="10.1038/nrn1705" pmid="15995725" label="195" text="Colloca et al., 2005"}} Colloca, Benedetti (2005). Placebos and painkillers: is mind as real as matter? Nat. Rev. Neurosci.
+- {{cite key="bib196" doi="10.1080/08037051.2019.1604066" pmid="31044621" label="196" text="Rimpela et al., 2019"}} Rimpela, Niiranen, Jula et al. (2019). Genome-wide association study of white-coat effect in hypertensive patients Blood Pres.
+- {{cite key="bib197" doi="10.1016/j.jad.2006.01.020" pmid="16503356" label="197" text="McKay et al., 2006"}} McKay, Imel, Wampold (2006). Psychiatrist effects in the psychopharmacological treatment of depression J. Affect. Disord.
+- {{cite key="bib198" doi="10.1176/appi.ps.201700114" pmid="28945182" label="198" text="Totura et al., 2018"}} Totura, Fields, Karver (2018). The role of the therapeutic relationship in psychopharmacological treatment outcomes: a meta-analytic review Psychiatr. Serv.
+- {{cite key="bib199" doi="10.1146/annurev.ps.29.020178.002105" pmid="341785" label="199" text="Miller et al., 1978"}} Miller (1978). Biofeedback and visceral learning Annu. Rev. Psychol.
+- {{cite key="bib200" doi="10.1007/BF02257795" pmid="7995157" label="200" text="Keck et al., 1994"}} Keck, Staniunas, Coller et al. (1994). Biofeedback training is useful in fecal incontinence but disappointing in constipation Dis. Colon Rectum
+- {{cite key="bib201" doi="10.3949/ccjm.77.s3.10" pmid="20622078" label="201" text="McKee et al., 2010"}} McKee, Moravec (2010). Biofeedback in the treatment of heart failure Cleve. Clin. J. Med.
+- {{cite key="bib202" doi="10.3949/ccjm.78.s1.03" pmid="21972325" label="202" text="Moravec et al., 2011"}} Moravec, McKee (2011). Biofeedback in the treatment of heart disease Cleve. Clin. J. Med.
+- {{cite key="bib203" doi="10.1109/Iembs.2003.1280959" label="203" text="Potter et al., 2003"}} Potter, Wagenaar, Madhavan et al. (2003). Long-term bidirectional neuron interfaces for robotic control, and in vitro learning studies Proc. Ann. Int. IEEE Eng. Med. Biol. Soc.
+- {{cite key="bib204" label="204" text="Aaser et al., 2017"}} Aaser, Knudsen, Ramstad et al. (2017).  ECAL 2017: The 14th European Conference on Artificial Life
+- {{cite key="bib205" doi="10.3389/fncir.2012.00099" pmid="23248586" label="205" text="Tessadori et al., 2012"}} Tessadori, Bisio, Martinoia et al. (2012). Modular neuronal assemblies embodied in a closed-loop environment: toward future integration of brains and machines Front. Neural Circuits
+- {{cite key="bib206" doi="10.1016/j.neuron.2022.09.001" pmid="36228614" label="206" text="Kagan et al., 2022"}} Kagan, Kitchen, Tran et al. (2022). In vitro neurons learn and exhibit sentience when embodied in a simulated game-world Neuron
+- {{cite key="bib207" doi="10.1016/S1474-4422(04)00908-1" pmid="15488461" label="207" text="Colloca et al., 2004"}} Colloca, Lopiano, Lanotte et al. (2004). Overt versus covert treatment for pain, anxiety, and Parkinson's disease Lancet Neurol.
+- {{cite key="bib208" doi="10.1016/j.ebiom.2017.09.031" pmid="29033138" label="208" text="Faria et al., 2017"}} Faria, Gingnell, Hoppe et al. (2017). Do you believe it? Verbal suggestions influence the clinical and neural effects of escitalopram in social anxiety disorder: a randomized trial EBioMedicine
+- {{cite key="bib209" doi="10.1016/j.pneurobio.2007.01.005" pmid="17349730" label="209" text="Beauregard et al., 2007"}} Beauregard (2007). Mind does really matter: evidence from neuroimaging studies of emotional self-regulation, psychotherapy, and placebo effect Prog. Neurobiol.
+- {{cite key="bib210" doi="10.1353/pbm.2018.0045" pmid="30293971" label="210" text="Kaptchuk et al., 2018"}} Kaptchuk (2018). Open-label placebo: reflections on a research agenda Perspect. Biol. Med.
+- {{cite key="bib211" doi="10.1136/bmj.k3889" pmid="30279235" label="211" text="Kaptchuk et al., 2018"}} Kaptchuk, Miller (2018). Open label placebo: can honestly prescribed placebos evoke meaningful therapeutic benefits? Br. Med. J.
+- {{cite key="bib212" doi="10.1136/bmj.m1668" pmid="32690477" label="212" text="Kaptchuk et al., 2020"}} Kaptchuk, Hemond, Miller (2020). Placebos in chronic pain: evidence, theory, ethics, and use in clinical practice Br. Med. J.
+- {{cite key="bib213" label="213" text="Levin et al., 2023"}} Levin, Corning, Kauffman et al. (2023).  Evolution “on Purpose” : Teleonomy in Living Systems
+- {{cite key="bib214" doi="10.1037//1064-1297.8.3.276" pmid="10975617" label="214" text="Siegel et al., 2000"}} Siegel, Baptista, Kim et al. (2000). Pavlovian psychopharmacology: the associative basis of tolerance Exp. Clin. Psychopharmacol
+- {{cite key="bib215" doi="10.2466/pr0.1986.59.3.1244" pmid="3823323" label="215" text="Siegel et al., 1986"}} Siegel (1986). The compensatory conditioned response to brain stimulation-induced feeding a preliminary study Psychol. Rep.
+- {{cite key="bib216" doi="10.1037//0097-7403.4.2.188" pmid="670891" label="216" text="Siegel et al., 1978"}} Siegel, Hinson, Krank (1978). The role of predrug signals in morphine analgesic tolerance: support for a Pavlovian conditioning model of tolerance J. Exp. Psychol. Anim. Behav. Process.
+- {{cite key="bib217" pmid="418352" label="217" text="Siegel et al., 1978"}} Siegel (1978). Pavlovian conditioning analysis of morphine tolerance NIDA Res. Monogr.
+- {{cite key="bib218" doi="10.1126/science.935870" pmid="935870" label="218" text="Siegel et al., 1976"}} Siegel (1976). Morphine analgesic tolerance: its situation specificity supports a Pavlovian conditioning model Science
+- {{cite key="bib219" doi="10.1016/j.plrev.2019.06.001" pmid="31320316" label="219" text="Kuchling et al., 2020"}} Kuchling, Friston, Georgiev et al. (2020). Morphogenesis as Bayesian inference: a variational approach to pattern formation and control in complex biological systems Phys. Life Rev.
+- {{cite key="bib220" doi="10.1098/rsif.2014.1383" pmid="25788538" label="220" text="Friston et al., 2015"}} Friston, Levin, Sengupta et al. (2015). Knowing one's place: a free-energy approach to pattern regulation J. R. Soc. Interface
+- {{cite key="bib221" doi="10.3389/fncom.2022.988977" pmid="36507307" label="221" text="Pio-Lopez et al., 2022"}} Pio-Lopez, Kuchling, Tung et al. (2022). Active inference, morphogenesis, and computational psychiatry Front. Comput. Neurosci.
+- {{cite key="bib222" doi="10.1126/science.abf4062" pmid="35857483" label="222" text="Kramer et al., 2022"}} Kramer, Sarabia Del Castillo, Pelkmans (2022). Multimodal perception links cellular state to decision-making in single cells Science
+- {{cite key="bib223" doi="10.1098/rstb.2019.0750" pmid="33487107" label="223" text="Lyon et al., 2021"}} Lyon, Keijzer, Arendt et al. (2021). Reframing cognition: getting down to biological basics Philos. Trans. R. Soc. Lond. B Biol. Sci.
+- {{cite key="bib224" doi="10.1098/rstb.2020.0458" pmid="33550950" label="224" text="Levin et al., 2021"}} Levin, Keijzer, Lyon et al. (2021). Uncovering cognitive similarities and differences, conservation and innovation Philos. Trans. R. Soc. Lond. B Biol. Sci.
+- {{cite key="bib225" doi="10.1177/1059712319871360" label="225" text="Lyon et al., 2020"}} Lyon (2020). Of what is “minimal cognition” the half-baked version? Adapt. Behav.
+- {{cite key="bib226" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="226" text="Lyon et al., 2015"}} Lyon (2015). The cognitive cell: bacterial behavior reconsidered Front. Microbiol.
+- {{cite key="bib227" doi="10.1101/2022.08.04.502707" pmid="38032125" label="227" text="Gumuskaya et al., 2022"}} Gumuskaya, Srivastava, Cooper et al. (2022). Motile living biobots self-construct from adult human somatic progenitor seed cells bioRxiv
+- {{cite key="bib228" doi="10.1002/bies.201900228" pmid="32537770" label="228" text="Fields et al., 2020"}} Fields, Levin (2020). Scale-free biology: integrating evolutionary and developmental thinking Bioessays
+- {{cite key="bib229" doi="10.1016/j.tree.2015.11.009" pmid="26705684" label="229" text="Watson et al., 2016"}} Watson, Szathmáry (2016). How can evolution learn? Trends Ecol. Evol.
+- {{cite key="bib230" doi="10.1007/s11692-015-9358-z" pmid="27932852" label="230" text="Watson et al., 2016"}} Watson, Mills, Buckley et al. (2016). Evolutionary connectionism: algorithmic principles underlying the evolution of biological organisation in Evo-Devo, Evo-Eco and evolutionary transitions Evol. Biol.
+- {{cite key="bib231" doi="10.1093/icb/icw082" pmid="27444525" label="231" text="Holding et al., 2016"}} Holding, Drabeck, Jansa et al. (2016). Venom resistance as a model for understanding the molecular basis of complex coevolutionary adaptations Integr. Comp. Biol.
+- {{cite key="bib232" doi="10.3389/fevo.2019.00332" label="232" text="Jackson et al., 2019"}} Jackson, Jouanne, Vidal (2019). Snake venom in context: neglected clades and concepts Front. Ecol. Evol.
+- {{cite key="bib233" doi="10.3389/fgene.2014.00168" pmid="24999350" label="233" text="Soen et al., 2014"}} Soen (2014). Environmental disruption of host-microbe co-adaptation as a potential driving force in evolution Front. Genet.
+- {{cite key="bib234" doi="10.1186/s13062-015-0097-y" pmid="26631109" label="234" text="Soen et al., 2015"}} Soen, Knafo, Elgart (2015). A principle of organization which facilitates broad Lamarckian-like adaptations by improvisation Biol. Direct
+- {{cite key="bib235" doi="10.1016/j.bbagrm.2014.08.004" pmid="25134463" label="235" text="Elgart et al., 2015"}} Elgart, Snir, Soen (2015). Stress-mediated tuning of developmental robustness and plasticity in flies Biochim. Biophys. Acta
+- {{cite key="bib236" doi="10.7554/eLife.31867" pmid="29620524" label="236" text="Freddolino et al., 2018"}} Freddolino, Yang, Momen-Roknabadi et al. (2018). Stochastic tuning of gene expression enables cellular adaptation in the absence of pre-existing regulatory circuitry Elife
+- {{cite key="bib237" doi="10.1146/annurev-cellbio-092910-154129" pmid="22559263" label="237" text="Freddolino et al., 2012"}} Freddolino, Tavazoie (2012). Beyond homeostasis: a predictive-dynamic framework for understanding cellular behavior Annu. Rev. Cell Dev. Biol.
+- {{cite key="bib238" doi="10.1176/ajp.140.8.1110b" pmid="6869614" label="238" text="Rogers et al., 1983"}} Rogers, Peteet, Reich (1983). Conditioned immunosuppression? Am. J. Psychiatry
+- {{cite key="bib239" doi="10.1097/00006842-197903000-00008" pmid="375277" label="239" text="Rogers et al., 1979"}} Rogers, Dubey, Reich (1979). The influence of the psyche and the brain on immunity and disease susceptibility: a critical review Psychosom. Med.
+- {{cite key="bib240" doi="10.1097/00006842-197611000-00009" pmid="1005635" label="240" text="Rogers et al., 1976"}} Rogers, Reich, Strom et al. (1976). Behaviorally conditioned immunosuppression: replication of a recent study Psychosom. Med.
+- {{cite key="bib241" doi="10.1016/j.bbi.2022.04.003" pmid="35427760" label="241" text="Dutcher et al., 2022"}} Dutcher, Cole, Williams et al. (2022). Smartphone mindfulness meditation training reduces Pro-inflammatory gene expression in stressed adults: a randomized controlled trial Brain Behav. Immun.
+- {{cite key="bib242" doi="10.1016/j.ajo.2020.10.012" pmid="33393484" label="242" text="Dada et al., 2021"}} Dada, Bhai, Midha et al. (2021). Effect of mindfulness meditation on intraocular pressure and trabecular meshwork gene expression: a randomized controlled trial Am. J. Ophthalmol.
+- {{cite key="bib243" doi="10.3389/fpsyg.2020.01767" pmid="32849047" label="243" text="Venditti et al., 2020"}} Venditti, Verdone, Reale et al. (2020). Molecules of silence: effects of meditation on gene expression and epigenetics Front. Psychol.
+- {{cite key="bib244" doi="10.1016/j.copsyc.2019.06.004" pmid="31352296" label="244" text="Black et al., 2019"}} Black, Christodoulou, Cole (2019). Mindfulness meditation and gene expression: a hypothesis-generating framework Curr. Opin. Psychol.
+- {{cite key="bib245" doi="10.1097/IJG.0000000000001088" pmid="30256277" label="245" text="Dada et al., 2018"}} Dada, Mittal, Mohanty et al. (2018). Mindfulness meditation reduces intraocular pressure, lowers stress biomarkers and modulates gene expression in glaucoma: a randomized controlled trial J. Glaucoma
+- {{cite key="bib246" doi="10.3389/fimmu.2017.00670" pmid="28670311" label="246" text="Buric et al., 2017"}} Buric, Farias, Jong et al. (2017). What is the molecular signature of mind-body interventions? A systematic review of gene expression changes induced by meditation and related practices Front. Immunol.
+- {{cite key="bib247" doi="10.1016/j.ajp.2012.10.002" pmid="23380323" label="247" text="Saatcioglu et al., 2013"}} Saatcioglu (2013). Regulation of gene expression by yoga, meditation and related practices: a review of recent studies Asian J. Psychiatr.
+- {{cite key="bib248" doi="10.1111/j.1365-2648.1994.tb01195.x" pmid="7930092" label="248" text="Bauer et al., 1994"}} Bauer (1994). Psychoneuroimmunology and cancer: an integrated review J. Adv. Nurs.
+- {{cite key="bib249" doi="10.1037/h0079226" pmid="2006675" label="249" text="Vollhardt et al., 1991"}} Vollhardt (1991). Psychoneuroimmunology: a literature review Am. J. Orthopsychiatry
+- {{cite key="bib250" doi="10.1097/00004650-199107000-00004" pmid="2061354" label="250" text="Houldin et al., 1991"}} Houldin, Lev, Prystowsky et al. (1991). Psychoneuroimmunology: a review of literature Holist. Nurs. Pract.
+- {{cite key="bib251" doi="10.1038/nn.3695" pmid="24728267" label="251" text="Gapp et al., 2014"}} Gapp, Jawaid, Sarkies et al. (2014). Implication of sperm RNAs in transgenerational inheritance of the effects of early trauma in mice Nat. Neurosci.
+- {{cite key="bib252" doi="10.1016/bs.pmbts.2018.03.003" pmid="30072057" label="252" text="Jawaid et al., 2018"}} Jawaid, Roszkowski, Mansuy (2018). Transgenerational epigenetics of traumatic stress Prog. Mol. Biol. Transl. Sci.
+- {{cite key="bib253" doi="10.1016/j.neubiorev.2021.10.042" pmid="34742726" label="253" text="Thumfart et al., 2022"}} Thumfart, Jawaid, Bright et al. (2022). Epigenetics of childhood trauma: long term sequelae and potential for treatment Neurosci. Biobehav. Rev.
+- {{cite key="bib254" doi="10.1038/ncomms12594" pmid="27558292" label="254" text="Woldemichael et al., 2016"}} Woldemichael, Jawaid, Kremer et al. (2016). The microRNA cluster miR-183/96/182 contributes to long-term memory in a protein phosphatase 1-dependent manner Nat. Commun.
+- {{cite key="bib255" doi="10.1136/bmj.2.4781.422" pmid="14944845" label="255" text="Mason et al., 1952"}} Mason (1952). A case of congenital ichthyosiform erythrodermia of Brocq treated by hypnosis Br. Med. J.
+- {{cite key="bib256" doi="10.1016/j.tics.2018.01.009" pmid="29475638" label="256" text="Pezzulo et al., 2018"}} Pezzulo, Rigoli, Friston (2018). Hierarchical active inference: a theory of motivated control Trends Cogn. Sci.
+- {{cite key="bib257" doi="10.1098/rsif.2017.0792" pmid="29343629" label="257" text="Kirchhoff et al., 2018"}} Kirchhoff, Parr, Palacios et al. (2018). The Markov blankets of life: autonomy, active inference and the free energy principle J. R. Soc. Interface
+- {{cite key="bib258" doi="10.1016/j.pneurobio.2015.09.001" pmid="26365173" label="258" text="Pezzulo et al., 2015"}} Pezzulo, Rigoli, Friston (2015). Active Inference, homeostatic regulation and adaptive behavioural control Prog. Neurobiol.
+- {{cite key="bib259" doi="10.1037/0022-006X.74.1.130" pmid="16551150" label="259" text="Zuroff et al., 2006"}} Zuroff, Blatt (2006). The therapeutic relationship in the brief treatment of depression: contributions to clinical improvement and enhanced adaptive capacities J. Consult. Clin. Psychol.
+- {{cite key="bib260" doi="10.1016/j.plrev.2020.06.006" pmid="32591312" label="260" text="Pezzulo et al., 2020"}} Pezzulo (2020). Disorders of morphogenesis as disorders of inference: comment on "Morphogenesis as Bayesian inference: a variational approach to pattern formation and control in complex biological systems" by Michael Levin et al Phys. Life Rev.
+- {{cite key="bib261" doi="10.3390/e24111576" pmid="36359666" label="261" text="Dodig-Crnkovic et al., 2022"}} Dodig-Crnkovic (2022). Cognition as morphological/morphogenetic embodied computation in vivo Entropy
+- {{cite key="bib262" doi="10.3390/e21040382" pmid="33267096" label="262" text="Abrego et al., 2019"}} Abrego, Zaikin (2019). Integrated information as a measure of cognitive processes in coupled genetic repressilators Entropy

@@ -106,9 +106,6 @@ Regardless of the specific software products used, a researcher needs to put sys
 
 ## Bibliography
 
-- {{cite key="bib2" text="Altshuller, 1984"}}
-- {{cite key="bib1" text="Allen, 2015"}}
-- {{cite key="bib3" text="Menary, 2010"}}
-- {{cite key="bib1" text="Allen et al., 2015"}}
-- {{cite key="bib2" text="Altshuller et al., 1984"}}
-- {{cite key="bib3" text="Menary et al., 2010"}}
+- {{cite key="bib1" text="Allen et al., 2015"}} Allen (2015).
+- {{cite key="bib2" text="Altshuller et al., 1984"}} Altshuller (1984).
+- {{cite key="bib3" text="Menary et al., 2010"}} Menary (2010).

@@ -176,217 +176,153 @@ The concept of a Bodhisattva, given its infinite goals and infinite care, provid
 
 ## Bibliography
 
-- {{cite key="B1-entropy-24-00710" label="1." text="Tsuda et al., 2009"}}
-- {{cite key="B2-entropy-24-00710" doi="10.1016/j.isci.2021.102505" pmid="34041452" label="2." text="Ebrahimkhani et al., 2021"}}
-- {{cite key="B3-entropy-24-00710" doi="10.1002/adhm.201901023" pmid="31778037" label="3." text="Orive et al., 2020"}}
-- {{cite key="B4-entropy-24-00710" doi="10.1080/14636778.2021.2007064" label="4." text="Pio-Lopez, 2021"}}
-- {{cite key="B5-entropy-24-00710" doi="10.3389/fevo.2021.650726" label="5." text="Bongard et al., 2021"}}
-- {{cite key="B6-entropy-24-00710" label="6." text="Wilson-Mendenhall et al., 2020"}}
-- {{cite key="B7-entropy-24-00710" label="7." text="Bommarito, 2020"}}
-- {{cite key="B8-entropy-24-00710" label="8." text="Cowherds, 2016"}}
-- {{cite key="B9-entropy-24-00710" label="9." text="Edelglas et al., 2013"}}
-- {{cite key="B10-entropy-24-00710" label="10." text="Ganeri, 2017"}}
-- {{cite key="B11-entropy-24-00710" label="11." text="Garfield, 2021"}}
-- {{cite key="B12-entropy-24-00710" label="12." text="Todd, 2013"}}
-- {{cite key="B13-entropy-24-00710" label="13." text="Williams, 1998"}}
-- {{cite key="B14-entropy-24-00710" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="14." text="Lyon, 2015"}}
-- {{cite key="B15-entropy-24-00710" doi="10.1177/1059712312465330" label="15." text="Keijzer et al., 2013"}}
-- {{cite key="B16-entropy-24-00710" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="16." text="Lyon, 2006"}}
-- {{cite key="B17-entropy-24-00710" doi="10.1016/j.cell.2011.01.030" pmid="21414483" label="17." text="Balazsi et al., 2011"}}
-- {{cite key="B18-entropy-24-00710" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="18." text="Baluška et al., 2016"}}
-- {{cite key="B19-entropy-24-00710" doi="10.1007/s10539-012-9326-2" label="19." text="McShea, 2012"}}
-- {{cite key="B20-entropy-24-00710" doi="10.1086/286788" label="20." text="Rosenblueth et al., 1943"}}
-- {{cite key="B21-entropy-24-00710" doi="10.3390/e24060819" pmid="35741540" label="21." text="Fields et al., 2022"}}
-- {{cite key="B22-entropy-24-00710" doi="10.1002/cplx.20350" label="22." text="Gershenson, 2008"}}
-- {{cite key="B23-entropy-24-00710" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="23." text="Levin, 2019"}}
-- {{cite key="B24-entropy-24-00710" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="24." text="Levin, 2022"}}
-- {{cite key="B25-entropy-24-00710" label="25." text="Pfeifer et al., 2007"}}
-- {{cite key="B26-entropy-24-00710" label="26." text="26."}}
-- {{cite key="B27-entropy-24-00710" label="27." text="Śāntideva, 1997"}}
-- {{cite key="B28-entropy-24-00710" label="28." text="28."}}
-- {{cite key="B29-entropy-24-00710" doi="10.1098/rsfs.2011.0067" pmid="23386960" label="29." text="Noble, 2012"}}
-- {{cite key="B30-entropy-24-00710" label="30." text="Clawson et al., 2022"}}
-- {{cite key="B31-entropy-24-00710" doi="10.1038/s41592-020-01026-x" pmid="33408387" label="31." text="Vogt, 2021"}}
-- {{cite key="B32-entropy-24-00710" doi="10.1242/dev.143529" pmid="28292844" label="32." text="Simunovic et al., 2017"}}
-- {{cite key="B33-entropy-24-00710" doi="10.1002/advs.201700931" pmid="30356969" label="33." text="Mehrali et al., 2018"}}
-- {{cite key="B34-entropy-24-00710" doi="10.1016/j.chembiol.2018.03.003" pmid="29628434" label="34." text="Ding et al., 2018"}}
-- {{cite key="B35-entropy-24-00710" doi="10.1002/anie.201307495" pmid="24288270" label="35." text="Giselbrecht et al., 2013"}}
-- {{cite key="B36-entropy-24-00710" doi="10.1021/nn302915s" pmid="22850578" label="36." text="Cohen-Karni et al., 2012"}}
-- {{cite key="B37-entropy-24-00710" doi="10.1088/1748-3190/abbd81" pmid="33002883" label="37." text="Anderson et al., 2020"}}
-- {{cite key="B38-entropy-24-00710" doi="10.1038/s41928-020-00530-4" label="38." text="Li et al., 2021"}}
-- {{cite key="B39-entropy-24-00710" doi="10.1080/14626268.2019.1707231" label="39." text="Merritt et al., 2020"}}
-- {{cite key="B40-entropy-24-00710" doi="10.1126/scirobotics.aaq0495" pmid="33157905" label="40." text="Ricotti et al., 2017"}}
-- {{cite key="B41-entropy-24-00710" label="41." text="41."}}
-- {{cite key="B42-entropy-24-00710" doi="10.1016/j.biosx.2020.100050" label="42." text="Saha et al., 2020"}}
-- {{cite key="B43-entropy-24-00710" doi="10.1016/j.cois.2020.09.006" pmid="32992040" label="43." text="Ando et al., 2020"}}
-- {{cite key="B44-entropy-24-00710" doi="10.1126/scirobotics.abe3950" pmid="34193562" label="44." text="Dong et al., 2021"}}
-- {{cite key="B45-entropy-24-00710" doi="10.3389/neuro.12.005.2007" pmid="18958276" label="45." text="Bakkum et al., 2007"}}
-- {{cite key="B46-entropy-24-00710" doi="10.1109/Iembs.2003.1280959" label="46." text="46."}}
-- {{cite key="B47-entropy-24-00710" label="47." text="Warwick et al., 1998"}}
-- {{cite key="B48-entropy-24-00710" doi="10.1023/A:1012407611130" pmid="18584059" label="48." text="Demarse et al., 2001"}}
-- {{cite key="B49-entropy-24-00710" doi="10.1109/IEMBS.2007.4352959" pmid="18002625" label="49." text="49."}}
-- {{cite key="B50-entropy-24-00710" label="50." text="Langton, 1995"}}
-- {{cite key="B51-entropy-24-00710" doi="10.1162/1064546053278928" pmid="15811216" label="51." text="Bedau, 2005"}}
-- {{cite key="B52-entropy-24-00710" doi="10.1016/j.bbrc.2020.10.077" pmid="33162026" label="52." text="Levin, 2020"}}
-- {{cite key="B53-entropy-24-00710" doi="10.4236/jmp.2011.23021" label="53." text="Auletta, 2011"}}
-- {{cite key="B54-entropy-24-00710" doi="10.1098/rsfs.2011.0110" label="54." text="Ellis et al., 2012"}}
-- {{cite key="B55-entropy-24-00710" doi="10.1055/s-0031-1271703" pmid="21544748" label="55." text="Noble, 2011"}}
-- {{cite key="B56-entropy-24-00710" doi="10.1098/rsta.2009.0245" pmid="20123750" label="56." text="Noble, 2010"}}
-- {{cite key="B57-entropy-24-00710" label="57." text="Pittendrigh et al., 1958"}}
-- {{cite key="B58-entropy-24-00710" label="58." text="Nagel, 1979"}}
-- {{cite key="B59-entropy-24-00710" doi="10.2307/2709913" label="59." text="Mayr, 1992"}}
-- {{cite key="B60-entropy-24-00710" doi="10.1023/A:1005073307193" label="60." text="Schlosser, 1998"}}
-- {{cite key="B61-entropy-24-00710" doi="10.1111/j.1749-6632.2011.06422.x" pmid="22320231" label="61." text="Adami, 2012"}}
-- {{cite key="B62-entropy-24-00710" doi="10.1126/science.179.4077.964" pmid="17842154" label="62." text="Ghiselin, 1973"}}
-- {{cite key="B63-entropy-24-00710" doi="10.1038/nature15709" pmid="26503040" label="63." text="Prindle et al., 2015"}}
-- {{cite key="B64-entropy-24-00710" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="64." text="Levin, 2021"}}
-- {{cite key="B65-entropy-24-00710" doi="10.1152/physiol.00027.2019" pmid="31799909" label="65." text="Fields et al., 2020"}}
-- {{cite key="B66-entropy-24-00710" doi="10.1063/1.3643064" pmid="21974673" label="66." text="Krakauer, 2011"}}
-- {{cite key="B67-entropy-24-00710" label="67." text="Pruden, 1991"}}
-- {{cite key="B68-entropy-24-00710" label="68." text="68."}}
-- {{cite key="B69-entropy-24-00710" doi="10.1007/s11229-014-0594-z" label="69." text="Mossio et al., 2017"}}
-- {{cite key="B70-entropy-24-00710" label="70." text="Whitehead, 1978"}}
-- {{cite key="B71-entropy-24-00710" doi="10.1016/S0140-1750(78)80001-3" label="71." text="Goodwin, 1978"}}
-- {{cite key="B72-entropy-24-00710" label="72." text="Horner, 1963"}}
-- {{cite key="B73-entropy-24-00710" doi="10.1080/09608788.2021.1881881" label="73." text="Huang et al., 2020"}}
-- {{cite key="B74-entropy-24-00710" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="74." text="Levin, 2021"}}
-- {{cite key="B75-entropy-24-00710" label="75." text="Pattee, 1982"}}
-- {{cite key="B76-entropy-24-00710" doi="10.1016/j.concog.2019.02.002" pmid="30822650" label="76." text="Prentner, 2019"}}
-- {{cite key="B77-entropy-24-00710" doi="10.1021/acs.nanolett.9b02512" pmid="31347851" label="77." text="Li et al., 2019"}}
-- {{cite key="B78-entropy-24-00710" doi="10.3390/s21134293" pmid="34201788" label="78." text="Belwafi et al., 2021"}}
-- {{cite key="B79-entropy-24-00710" doi="10.1142/S0219635205000914" pmid="16385646" label="79." text="Danilov et al., 2005"}}
-- {{cite key="B80-entropy-24-00710" doi="10.1093/brain/awh380" pmid="15634727" label="80." text="Ptito et al., 2005"}}
-- {{cite key="B81-entropy-24-00710" doi="10.1088/1741-2560/2/4/R02" pmid="16317228" label="81." text="Nagel et al., 2005"}}
-- {{cite key="B82-entropy-24-00710" doi="10.1007/s00441-002-0666-0" pmid="12596045" label="82." text="Buznikov et al., 2003"}}
-- {{cite key="B83-entropy-24-00710" doi="10.1242/jeb.110270" pmid="25696815" label="83." text="Moran et al., 2015"}}
-- {{cite key="B84-entropy-24-00710" doi="10.3389/neuro.12.006.2007" pmid="18958277" label="84." text="Oudeyer et al., 2007"}}
-- {{cite key="B85-entropy-24-00710" label="85." text="85."}}
-- {{cite key="B86-entropy-24-00710" doi="10.1073/pnas.2112672118" pmid="34845026" label="86." text="Kriegman et al., 2021"}}
-- {{cite key="B87-entropy-24-00710" doi="10.1073/pnas.1910837117" pmid="31932426" label="87." text="Kriegman et al., 2020"}}
-- {{cite key="B88-entropy-24-00710" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="88." text="Blackiston et al., 2021"}}
-- {{cite key="B89-entropy-24-00710" doi="10.1016/j.tree.2015.11.009" pmid="26705684" label="89." text="Watson et al., 2016"}}
-- {{cite key="B90-entropy-24-00710" doi="10.1073/pnas.1421398112" pmid="25838283" label="90." text="Szathmary, 2015"}}
-- {{cite key="B91-entropy-24-00710" label="91." text="Wallace, 2004"}}
-- {{cite key="B92-entropy-24-00710" doi="10.1109/MSP.2008.4431873" pmid="20871742" label="92." text="Davidson et al., 2008"}}
-- {{cite key="B93-entropy-24-00710" label="93." text="Lutz et al., 2007"}}
-- {{cite key="B94-entropy-24-00710" label="94." text="Varela et al., 1992"}}
-- {{cite key="B95-entropy-24-00710" label="95." text="Thompson, 2007"}}
-- {{cite key="B96-entropy-24-00710" label="96." text="Thompson, 2005"}}
-- {{cite key="B97-entropy-24-00710" doi="10.1007/s11097-005-9002-y" label="97." text="Di Paolo, 2005"}}
-- {{cite key="B98-entropy-24-00710" doi="10.1007/s11245-015-9335-2" label="98." text="Colombetti, 2017"}}
-- {{cite key="B99-entropy-24-00710" doi="10.1016/S1364-6613(99)01417-5" pmid="10637618" label="99." text="Gallagher, 2000"}}
-- {{cite key="B100-entropy-24-00710" doi="10.1017/S0140525X19001213" pmid="31142395" label="100." text="Veissiere et al., 2019"}}
-- {{cite key="B101-entropy-24-00710" label="101." text="101."}}
-- {{cite key="B102-entropy-24-00710" doi="10.1023/A:1020368120174" label="102." text="Weber et al., 2000"}}
-- {{cite key="B103-entropy-24-00710" doi="10.3389/fnhum.2013.00443" pmid="23914173" label="103." text="Gallagher, 2013"}}
-- {{cite key="B104-entropy-24-00710" label="104." text="Zahavi, 2017"}}
-- {{cite key="B105-entropy-24-00710" label="105." text="Colombetti, 2013"}}
-- {{cite key="B106-entropy-24-00710" doi="10.1007/s11097-007-9076-9" label="106." text="De Jaegher et al., 2007"}}
-- {{cite key="B107-entropy-24-00710" label="107." text="De Jaegher et al., 2008"}}
-- {{cite key="B108-entropy-24-00710" doi="10.3389/fpsyg.2014.00986" pmid="25309471" label="108." text="Kyselo, 2014"}}
-- {{cite key="B109-entropy-24-00710" doi="10.1016/j.tics.2010.06.009" pmid="20674467" label="109." text="De Jaegher et al., 2010"}}
-- {{cite key="B110-entropy-24-00710" doi="10.1177/1059712308093868" label="110." text="Barandiaran et al., 2008"}}
-- {{cite key="B111-entropy-24-00710" doi="10.1093/bjps/axp036" label="111." text="Mossio et al., 2009"}}
-- {{cite key="B112-entropy-24-00710" label="112." text="Albahari, 2006"}}
-- {{cite key="B113-entropy-24-00710" label="113." text="Henry et al., 2011"}}
-- {{cite key="B114-entropy-24-00710" doi="10.1007/s11245-018-9573-1" label="114." text="Hutto et al., 2020"}}
-- {{cite key="B115-entropy-24-00710" doi="10.1007/s11097-009-9132-8" label="115." text="Mackenzie, 2010"}}
-- {{cite key="B116-entropy-24-00710" label="116." text="Zahavi, 2015"}}
-- {{cite key="B117-entropy-24-00710" label="117." text="Asaṅga et al., 2016"}}
-- {{cite key="B118-entropy-24-00710" label="118." text="Wangchuk, 2007"}}
-- {{cite key="B119-entropy-24-00710" label="119." text="Stenzel, 2018"}}
-- {{cite key="B120-entropy-24-00710" label="120." text="120."}}
-- {{cite key="B121-entropy-24-00710" label="121." text="121."}}
-- {{cite key="B122-entropy-24-00710" doi="10.2307/2053052" label="122." text="Boyd, 1971"}}
-- {{cite key="B123-entropy-24-00710" label="123." text="Peliti et al., 1988"}}
-- {{cite key="B124-entropy-24-00710" label="124." text="Lloyd, 2001"}}
-- {{cite key="B125-entropy-24-00710" doi="10.1016/S0375-9601(97)00855-4" label="125." text="Feldman et al., 1998"}}
-- {{cite key="B126-entropy-24-00710" label="126." text="Arora et al., 2009"}}
-- {{cite key="B127-entropy-24-00710" label="127." text="Sloman et al., 1984"}}
-- {{cite key="B128-entropy-24-00710" doi="10.1080/01621459.1949.10483310" pmid="18139350" label="128." text="Metropolis et al., 1949"}}
-- {{cite key="B129-entropy-24-00710" doi="10.1145/321941.321944" label="129." text="Brent, 1976"}}
-- {{cite key="B130-entropy-24-00710" doi="10.1038/scientificamerican0308-62" pmid="18357822" label="130." text="Aaronson, 2008"}}
-- {{cite key="B131-entropy-24-00710" doi="10.1109/4235.728210" label="131." text="Macready et al., 1998"}}
-- {{cite key="B132-entropy-24-00710" label="132." text="Oppenheim et al., 1991"}}
-- {{cite key="B133-entropy-24-00710" doi="10.1007/s10539-006-9028-8" label="133." text="Cravel et al., 2007"}}
-- {{cite key="B134-entropy-24-00710" doi="10.1038/nature09205" pmid="20740005" label="134." text="Nowak et al., 2010"}}
-- {{cite key="B135-entropy-24-00710" doi="10.1086/522809" pmid="18217526" label="135." text="Wilson et al., 2007"}}
-- {{cite key="B136-entropy-24-00710" doi="10.1038/374227a0" pmid="7885442" label="136." text="Szathmary et al., 1995"}}
-- {{cite key="B137-entropy-24-00710" doi="10.1111/j.1420-9101.2006.01258.x" pmid="17305808" label="137." text="West et al., 2007"}}
-- {{cite key="B138-entropy-24-00710" doi="10.1073/pnas.1421402112" pmid="25964342" label="138." text="West et al., 2015"}}
-- {{cite key="B139-entropy-24-00710" doi="10.1098/rsta.2016.0338" pmid="29133440" label="139." text="Flack, 2017"}}
-- {{cite key="B140-entropy-24-00710" doi="10.1098/rsif.2008.0018" pmid="18319208" label="140." text="Auletta et al., 2008"}}
-- {{cite key="B141-entropy-24-00710" doi="10.3390/e19050188" label="141." text="Hoel, 2017"}}
-- {{cite key="B142-entropy-24-00710" doi="10.3390/a15050152" label="142." text="Sanjaya et al., 2022"}}
-- {{cite key="B143-entropy-24-00710" doi="10.3389/fnins.2016.00312" pmid="27462202" label="143." text="Wright et al., 2016"}}
-- {{cite key="B144-entropy-24-00710" pmid="26583178" label="144." text="Turner et al., 2016"}}
-- {{cite key="B145-entropy-24-00710" doi="10.1615/CritRevBiomedEng.2016017198" pmid="27652455" label="145." text="Adewole et al., 2016"}}
-- {{cite key="B146-entropy-24-00710" doi="10.1016/j.rehab.2015.04.003" pmid="26100230" label="146." text="van den Brand et al., 2015"}}
-- {{cite key="B147-entropy-24-00710" doi="10.1016/B978-0-444-53815-4.00018-2" pmid="21867793" label="147." text="Lebedev et al., 2011"}}
-- {{cite key="B148-entropy-24-00710" doi="10.3389/fneng.2010.00112" pmid="21060801" label="148." text="Rothschild, 2010"}}
-- {{cite key="B149-entropy-24-00710" label="149." text="Maynard Smith et al., 1995"}}
-- {{cite key="B150-entropy-24-00710" doi="10.1016/j.jtbi.2005.08.038" pmid="16236324" label="150." text="Jablonka et al., 2006"}}
-- {{cite key="B4-entropy-24-00710" doi="10.1080/14636778.2021.2007064" label="4." text="Pio-Lopez et al., 2021"}}
-- {{cite key="B7-entropy-24-00710" label="7." text="Bommarito et al., 2020"}}
-- {{cite key="B8-entropy-24-00710" label="8." text="Cowherds et al., 2016"}}
-- {{cite key="B10-entropy-24-00710" label="10." text="Ganeri et al., 2017"}}
-- {{cite key="B11-entropy-24-00710" label="11." text="Garfield et al., 2021"}}
-- {{cite key="B12-entropy-24-00710" label="12." text="Todd et al., 2013"}}
-- {{cite key="B13-entropy-24-00710" label="13." text="Williams et al., 1998"}}
-- {{cite key="B14-entropy-24-00710" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="14." text="Lyon et al., 2015"}}
-- {{cite key="B16-entropy-24-00710" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="16." text="Lyon et al., 2006"}}
-- {{cite key="B19-entropy-24-00710" doi="10.1007/s10539-012-9326-2" label="19." text="McShea et al., 2012"}}
-- {{cite key="B22-entropy-24-00710" doi="10.1002/cplx.20350" label="22." text="Gershenson et al., 2008"}}
-- {{cite key="B23-entropy-24-00710" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="23." text="Levin et al., 2019"}}
-- {{cite key="B24-entropy-24-00710" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="24." text="Levin et al., 2022"}}
-- {{cite key="B27-entropy-24-00710" label="27." text="Śāntideva et al., 1997"}}
-- {{cite key="B29-entropy-24-00710" doi="10.1098/rsfs.2011.0067" pmid="23386960" label="29." text="Noble et al., 2012"}}
-- {{cite key="B31-entropy-24-00710" doi="10.1038/s41592-020-01026-x" pmid="33408387" label="31." text="Vogt et al., 2021"}}
-- {{cite key="B50-entropy-24-00710" label="50." text="Langton et al., 1995"}}
-- {{cite key="B51-entropy-24-00710" doi="10.1162/1064546053278928" pmid="15811216" label="51." text="Bedau et al., 2005"}}
-- {{cite key="B52-entropy-24-00710" doi="10.1016/j.bbrc.2020.10.077" pmid="33162026" label="52." text="Levin et al., 2020"}}
-- {{cite key="B53-entropy-24-00710" doi="10.4236/jmp.2011.23021" label="53." text="Auletta et al., 2011"}}
-- {{cite key="B55-entropy-24-00710" doi="10.1055/s-0031-1271703" pmid="21544748" label="55." text="Noble et al., 2011"}}
-- {{cite key="B56-entropy-24-00710" doi="10.1098/rsta.2009.0245" pmid="20123750" label="56." text="Noble et al., 2010"}}
-- {{cite key="B58-entropy-24-00710" label="58." text="Nagel et al., 1979"}}
-- {{cite key="B59-entropy-24-00710" doi="10.2307/2709913" label="59." text="Mayr et al., 1992"}}
-- {{cite key="B60-entropy-24-00710" doi="10.1023/A:1005073307193" label="60." text="Schlosser et al., 1998"}}
-- {{cite key="B61-entropy-24-00710" doi="10.1111/j.1749-6632.2011.06422.x" pmid="22320231" label="61." text="Adami et al., 2012"}}
-- {{cite key="B62-entropy-24-00710" doi="10.1126/science.179.4077.964" pmid="17842154" label="62." text="Ghiselin et al., 1973"}}
-- {{cite key="B64-entropy-24-00710" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="64." text="Levin et al., 2021"}}
-- {{cite key="B66-entropy-24-00710" doi="10.1063/1.3643064" pmid="21974673" label="66." text="Krakauer et al., 2011"}}
-- {{cite key="B67-entropy-24-00710" label="67." text="Pruden et al., 1991"}}
-- {{cite key="B70-entropy-24-00710" label="70." text="Whitehead et al., 1978"}}
-- {{cite key="B71-entropy-24-00710" doi="10.1016/S0140-1750(78)80001-3" label="71." text="Goodwin et al., 1978"}}
-- {{cite key="B72-entropy-24-00710" label="72." text="Horner et al., 1963"}}
-- {{cite key="B74-entropy-24-00710" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="74." text="Levin et al., 2021"}}
-- {{cite key="B75-entropy-24-00710" label="75." text="Pattee et al., 1982"}}
-- {{cite key="B76-entropy-24-00710" doi="10.1016/j.concog.2019.02.002" pmid="30822650" label="76." text="Prentner et al., 2019"}}
-- {{cite key="B90-entropy-24-00710" doi="10.1073/pnas.1421398112" pmid="25838283" label="90." text="Szathmary et al., 2015"}}
-- {{cite key="B91-entropy-24-00710" label="91." text="Wallace et al., 2004"}}
-- {{cite key="B95-entropy-24-00710" label="95." text="Thompson et al., 2007"}}
-- {{cite key="B96-entropy-24-00710" label="96." text="Thompson et al., 2005"}}
-- {{cite key="B97-entropy-24-00710" doi="10.1007/s11097-005-9002-y" label="97." text="Di et al., 2005"}}
-- {{cite key="B98-entropy-24-00710" doi="10.1007/s11245-015-9335-2" label="98." text="Colombetti et al., 2017"}}
-- {{cite key="B99-entropy-24-00710" doi="10.1016/S1364-6613(99)01417-5" pmid="10637618" label="99." text="Gallagher et al., 2000"}}
-- {{cite key="B103-entropy-24-00710" doi="10.3389/fnhum.2013.00443" pmid="23914173" label="103." text="Gallagher et al., 2013"}}
-- {{cite key="B104-entropy-24-00710" label="104." text="Zahavi et al., 2017"}}
-- {{cite key="B105-entropy-24-00710" label="105." text="Colombetti et al., 2013"}}
-- {{cite key="B106-entropy-24-00710" doi="10.1007/s11097-007-9076-9" label="106." text="De et al., 2007"}}
-- {{cite key="B107-entropy-24-00710" label="107." text="De et al., 2008"}}
-- {{cite key="B108-entropy-24-00710" doi="10.3389/fpsyg.2014.00986" pmid="25309471" label="108." text="Kyselo et al., 2014"}}
-- {{cite key="B109-entropy-24-00710" doi="10.1016/j.tics.2010.06.009" pmid="20674467" label="109." text="De et al., 2010"}}
-- {{cite key="B112-entropy-24-00710" label="112." text="Albahari et al., 2006"}}
-- {{cite key="B115-entropy-24-00710" doi="10.1007/s11097-009-9132-8" label="115." text="Mackenzie et al., 2010"}}
-- {{cite key="B116-entropy-24-00710" label="116." text="Zahavi et al., 2015"}}
-- {{cite key="B118-entropy-24-00710" label="118." text="Wangchuk et al., 2007"}}
-- {{cite key="B119-entropy-24-00710" label="119." text="Stenzel et al., 2018"}}
-- {{cite key="B122-entropy-24-00710" doi="10.2307/2053052" label="122." text="Boyd et al., 1971"}}
-- {{cite key="B124-entropy-24-00710" label="124." text="Lloyd et al., 2001"}}
-- {{cite key="B129-entropy-24-00710" doi="10.1145/321941.321944" label="129." text="Brent et al., 1976"}}
-- {{cite key="B130-entropy-24-00710" doi="10.1038/scientificamerican0308-62" pmid="18357822" label="130." text="Aaronson et al., 2008"}}
-- {{cite key="B139-entropy-24-00710" doi="10.1098/rsta.2016.0338" pmid="29133440" label="139." text="Flack et al., 2017"}}
-- {{cite key="B141-entropy-24-00710" doi="10.3390/e19050188" label="141." text="Hoel et al., 2017"}}
-- {{cite key="B146-entropy-24-00710" doi="10.1016/j.rehab.2015.04.003" pmid="26100230" label="146." text="van et al., 2015"}}
-- {{cite key="B148-entropy-24-00710" doi="10.3389/fneng.2010.00112" pmid="21060801" label="148." text="Rothschild et al., 2010"}}
-- {{cite key="B149-entropy-24-00710" label="149." text="Maynard et al., 1995"}}
+- {{cite key="B1-entropy-24-00710" label="1." text="Tsuda et al., 2009"}} Tsuda, Artmann, Zauner et al. (2009). The Phi-Bot: A Robot Controlled by a Slime Mould Artificial Life Models in Hardware
+- {{cite key="B2-entropy-24-00710" doi="10.1016/j.isci.2021.102505" pmid="34041452" label="2." text="Ebrahimkhani et al., 2021"}} Ebrahimkhani, Levin (2021). Synthetic living machines: A new window on life iScience
+- {{cite key="B3-entropy-24-00710" doi="10.1002/adhm.201901023" pmid="31778037" label="3." text="Orive et al., 2020"}} Orive, Taebnia, Dolatshahi-Pirouz (2020). A New Era for Cyborg Science Is Emerging: The Promise of Cyborganic Beings Adv. Healthc. Mater.
+- {{cite key="B4-entropy-24-00710" doi="10.1080/14636778.2021.2007064" label="4." text="Pio-Lopez et al., 2021"}} Pio-Lopez (2021). The rise of the biocyborg: Synthetic biology, artificial chimerism and human enhancement New Genet. Soc.
+- {{cite key="B5-entropy-24-00710" doi="10.3389/fevo.2021.650726" label="5." text="Bongard et al., 2021"}} Bongard, Levin (2021). Living things are not (20th Century) machines: Updating mechanism metaphors in light of the modern science of machine behavior Front. Ecol. Evol.
+- {{cite key="B6-entropy-24-00710" label="6." text="Wilson-Mendenhall et al., 2020"}} Wilson-Mendenhall, Dunne, Condon et al. (2020). Achieving Deep Integration Across Disciplines: A Process Lens on Investigating Human Flourishing Self, Motivation, and Virtue: New Findings from Philosophy and Psychology
+- {{cite key="B7-entropy-24-00710" label="7." text="Bommarito et al., 2020"}} Bommarito (2020).  Seeing Clearly: A Buddhist Guide to Life
+- {{cite key="B8-entropy-24-00710" label="8." text="Cowherds et al., 2016"}} Cowherds (2016).  Moonpaths: Ethics and Emptiness
+- {{cite key="B9-entropy-24-00710" label="9." text="Edelglas et al., 2013"}} Edelglas, Emmanuel (2013). Buddhist Ethics and Western Moral Philosophy A Companion to Buddhist Philosophy
+- {{cite key="B10-entropy-24-00710" label="10." text="Ganeri et al., 2017"}} Ganeri (2017).  Attention, Not Self
+- {{cite key="B11-entropy-24-00710" label="11." text="Garfield et al., 2021"}} Garfield (2021).  Buddhist Ethics: A Philosophical Exploration
+- {{cite key="B12-entropy-24-00710" label="12." text="Todd et al., 2013"}} Todd (2013).  The Ethics of Śaṅkara and Śāntideva: A Selfless Response to an Illusory World
+- {{cite key="B13-entropy-24-00710" label="13." text="Williams et al., 1998"}} Williams (1998).  Altruism and Reality: Studies in the Philosophy of the Bodhicaryāvatāra
+- {{cite key="B14-entropy-24-00710" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="14." text="Lyon et al., 2015"}} Lyon (2015). The cognitive cell: Bacterial behavior reconsidered Front. Microbiol.
+- {{cite key="B15-entropy-24-00710" doi="10.1177/1059712312465330" label="15." text="Keijzer et al., 2013"}} Keijzer, van Duijn, Lyon (2013). What nervous systems do: Early evolution, input-output, and the skin brain thesis Adapt. Behav.
+- {{cite key="B16-entropy-24-00710" doi="10.1007/s10339-005-0016-8" pmid="16628463" label="16." text="Lyon et al., 2006"}} Lyon (2006). The biogenic approach to cognition Cogn. Process.
+- {{cite key="B17-entropy-24-00710" doi="10.1016/j.cell.2011.01.030" pmid="21414483" label="17." text="Balazsi et al., 2011"}} Balazsi, van Oudenaarden, Collins (2011). Cellular decision making and biological noise: From microbes to mammals Cell
+- {{cite key="B18-entropy-24-00710" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="18." text="Baluška et al., 2016"}} Baluška, Levin (2016). On Having No Head: Cognition throughout Biological Systems Front. Psychol.
+- {{cite key="B19-entropy-24-00710" doi="10.1007/s10539-012-9326-2" label="19." text="McShea et al., 2012"}} McShea (2012). Upper-directed systems: A new approach to teleology in biology Biol. Philos.
+- {{cite key="B20-entropy-24-00710" doi="10.1086/286788" label="20." text="Rosenblueth et al., 1943"}} Rosenblueth, Wiener, Bigelow (1943). Behavior, purpose, and teleology Philos. Sci.
+- {{cite key="B21-entropy-24-00710" doi="10.3390/e24060819" pmid="35741540" label="21." text="Fields et al., 2022"}} Fields, Levin (2022). Competency in Navigating Arbitrary Spaces: Intelligence as an Invariant for Analyzing Cognition in Diverse Embodiments Entropy
+- {{cite key="B22-entropy-24-00710" doi="10.1002/cplx.20350" label="22." text="Gershenson et al., 2008"}} Gershenson (2008). The Sigma Profile: A Formal Tool to Study Organization and its Evolution at Multiple Scales ArXiv
+- {{cite key="B23-entropy-24-00710" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="23." text="Levin et al., 2019"}} Levin (2019). The Computational Boundary of a “Self”: Developmental Bioelectricity Drives Multicellularity and Scale-Free Cognition Front. Psychol.
+- {{cite key="B24-entropy-24-00710" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="24." text="Levin et al., 2022"}} Levin (2022). TAME: Technological Approach to Mind Everywhere Front. Syst. Neurosci.
+- {{cite key="B25-entropy-24-00710" label="25." text="Pfeifer et al., 2007"}} Pfeifer, Bongard, Grand (2007).  How the Body Shapes the Way We Think: A New View of Intelligence
+- {{cite key="B26-entropy-24-00710" label="26." text="26."}}  (2014).  Ornament of the Great Vehicle Sūtras: Maitreya’s Mahāyānasūtrālaṃkāra
+- {{cite key="B27-entropy-24-00710" label="27." text="Śāntideva et al., 1997"}} Śāntideva (1997).  The Way of the Bodhisattva: A Translation of the Bodhicharyāvatāra
+- {{cite key="B28-entropy-24-00710" label="28." text="28."}} Legg, Hutter (). A Collection of Definitions of Intelligence Proceedings of the AGI
+- {{cite key="B29-entropy-24-00710" doi="10.1098/rsfs.2011.0067" pmid="23386960" label="29." text="Noble et al., 2012"}} Noble (2012). A theory of biological relativity: No privileged level of causation Interface Focus
+- {{cite key="B30-entropy-24-00710" label="30." text="Clawson et al., 2022"}} Clawson, Levin (2022). Endless Forms Most Beautiful: Teleonomy and the Bioengineering of Chimeric and Synthetic Organisms
+- {{cite key="B31-entropy-24-00710" doi="10.1038/s41592-020-01026-x" pmid="33408387" label="31." text="Vogt et al., 2021"}} Vogt (2021). Assembloids Nat. Methods
+- {{cite key="B32-entropy-24-00710" doi="10.1242/dev.143529" pmid="28292844" label="32." text="Simunovic et al., 2017"}} Simunovic, Brivanlou (2017). Embryoids, organoids and gastruloids: New approaches to understanding embryogenesis Development
+- {{cite key="B33-entropy-24-00710" doi="10.1002/advs.201700931" pmid="30356969" label="33." text="Mehrali et al., 2018"}} Mehrali, Bagherifard, Akbari et al. (2018). Blending Electronics with the Human Body: A Pathway toward a Cybernetic Future Adv. Sci.
+- {{cite key="B34-entropy-24-00710" doi="10.1016/j.chembiol.2018.03.003" pmid="29628434" label="34." text="Ding et al., 2018"}} Ding, O’Banion, Welfare et al. (2018). Cellular Cyborgs: On the Precipice of a Drug Delivery Revolution Cell Chem. Biol.
+- {{cite key="B35-entropy-24-00710" doi="10.1002/anie.201307495" pmid="24288270" label="35." text="Giselbrecht et al., 2013"}} Giselbrecht, Rapp, Niemeyer (2013). The chemistry of cyborgs--interfacing technical devices with organisms Angew. Chem. Int. Ed. Engl.
+- {{cite key="B36-entropy-24-00710" doi="10.1021/nn302915s" pmid="22850578" label="36." text="Cohen-Karni et al., 2012"}} Cohen-Karni, Langer, Kohane (2012). The smartest materials: The future of nanoelectronics in medicine ACS Nano
+- {{cite key="B37-entropy-24-00710" doi="10.1088/1748-3190/abbd81" pmid="33002883" label="37." text="Anderson et al., 2020"}} Anderson, Sullivan, Horiuchi et al. (2020). A bio-hybrid odor-guided autonomous palm-sized air vehicle Bioinspiration Biomim.
+- {{cite key="B38-entropy-24-00710" doi="10.1038/s41928-020-00530-4" label="38." text="Li et al., 2021"}} Li, Matsuhisa, Liu et al. (2021). An on-demand plant-based actuator created using conformable electrodes Nat. Electron.
+- {{cite key="B39-entropy-24-00710" doi="10.1080/14626268.2019.1707231" label="39." text="Merritt et al., 2020"}} Merritt, Hamidi, Alistar et al. (2020). Living media interfaces: A multi-perspective analysis of biological materials for interaction Digit. Creat.
+- {{cite key="B40-entropy-24-00710" doi="10.1126/scirobotics.aaq0495" pmid="33157905" label="40." text="Ricotti et al., 2017"}} Ricotti, Trimmer, Feinberg et al. (2017). Biohybrid actuators for robotics: A review of devices actuated by living cells Sci. Robot.
+- {{cite key="B41-entropy-24-00710" label="41." text="41."}} Aaser, Knudsen, Huse Ramstad et al. (). Towards making a cyborg: A closed-loop reservoir-neuro system Proceedings of the ECAL 2017: The 14th European Conference on Artificial Life
+- {{cite key="B42-entropy-24-00710" doi="10.1016/j.biosx.2020.100050" label="42." text="Saha et al., 2020"}} Saha, Mehta, Altan et al. (2020). Explosive sensing with insect-based biorobots Biosens. Bioelectron. X
+- {{cite key="B43-entropy-24-00710" doi="10.1016/j.cois.2020.09.006" pmid="32992040" label="43." text="Ando et al., 2020"}} Ando, Kanzaki (2020). Insect-machine hybrid robot Curr. Opin. Insect. Sci.
+- {{cite key="B44-entropy-24-00710" doi="10.1126/scirobotics.abe3950" pmid="34193562" label="44." text="Dong et al., 2021"}} Dong, Kheiri, Lu et al. (2021). Toward a living soft microrobot through optogenetic locomotion control of Caenorhabditis elegans Sci. Robot.
+- {{cite key="B45-entropy-24-00710" doi="10.3389/neuro.12.005.2007" pmid="18958276" label="45." text="Bakkum et al., 2007"}} Bakkum, Gamblen, Ben-Ary et al. (2007). MEART: The Semi-Living Artist Front. Neurorobot
+- {{cite key="B46-entropy-24-00710" doi="10.1109/Iembs.2003.1280959" label="46." text="46."}} Potter, Wagenaar, Madhavan et al. (). Long-term bidirectional neuron interfaces for robotic control, and in vitro learning studies Proceedings of the 25th Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- {{cite key="B47-entropy-24-00710" label="47." text="Warwick et al., 1998"}} Warwick, Nasuto, Becerra et al. (1998). Experiments with an In-Vitro Robot Brain Computing with Instinct
+- {{cite key="B48-entropy-24-00710" doi="10.1023/A:1012407611130" pmid="18584059" label="48." text="Demarse et al., 2001"}} Demarse, Wagenaar, Blau et al. (2001). The Neurally Controlled Animat: Biological Brains Acting with Simulated Bodies Auton. Robot.
+- {{cite key="B49-entropy-24-00710" doi="10.1109/IEMBS.2007.4352959" pmid="18002625" label="49." text="49."}} Bakkum, Chao, Gamblen et al. (). Embodying cultured networks with a robotic drawing arm Proceedings of the 29th Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- {{cite key="B50-entropy-24-00710" label="50." text="Langton et al., 1995"}} Langton (1995).  Artificial Life: An Overview
+- {{cite key="B51-entropy-24-00710" doi="10.1162/1064546053278928" pmid="15811216" label="51." text="Bedau et al., 2005"}} Bedau (2005). Artificial life: More than just building and studying computational systems Artif. Life
+- {{cite key="B52-entropy-24-00710" doi="10.1016/j.bbrc.2020.10.077" pmid="33162026" label="52." text="Levin et al., 2020"}} Levin (2020). Life, death, and self: Fundamental questions of primitive cognition viewed through the lens of body plasticity and synthetic organisms Biochem. Biophys. Res. Commun.
+- {{cite key="B53-entropy-24-00710" doi="10.4236/jmp.2011.23021" label="53." text="Auletta et al., 2011"}} Auletta (2011). Teleonomy: The Feedback Circuit involving Information and Thermodynamic Processes J. Mod. Phys.
+- {{cite key="B54-entropy-24-00710" doi="10.1098/rsfs.2011.0110" label="54." text="Ellis et al., 2012"}} Ellis, Noble, O’Connor (2012). Top-down causation: An integrating theme within and across the sciences? Interface Focus
+- {{cite key="B55-entropy-24-00710" doi="10.1055/s-0031-1271703" pmid="21544748" label="55." text="Noble et al., 2011"}} Noble (2011). The aims of systems biology: Between molecules and organisms Pharmacopsychiatry
+- {{cite key="B56-entropy-24-00710" doi="10.1098/rsta.2009.0245" pmid="20123750" label="56." text="Noble et al., 2010"}} Noble (2010). Biophysics and systems biology Philos. Trans. R. Soc. London. Ser. A Math. Phys. Eng. Sci.
+- {{cite key="B57-entropy-24-00710" label="57." text="Pittendrigh et al., 1958"}} Pittendrigh, Roe, Simpson (1958). Adaptation, Natural Selection, and Behavior Behavior and Evolution
+- {{cite key="B58-entropy-24-00710" label="58." text="Nagel et al., 1979"}} Nagel (1979).  Teleology Revisited and Other Essays in the Philosophy and History of Science
+- {{cite key="B59-entropy-24-00710" doi="10.2307/2709913" label="59." text="Mayr et al., 1992"}} Mayr (1992). The Idea of Teleology J. Hist. Ideas
+- {{cite key="B60-entropy-24-00710" doi="10.1023/A:1005073307193" label="60." text="Schlosser et al., 1998"}} Schlosser (1998). Self-re-production and functionality—A systems-theoretical approach to teleological explanation Synthese
+- {{cite key="B61-entropy-24-00710" doi="10.1111/j.1749-6632.2011.06422.x" pmid="22320231" label="61." text="Adami et al., 2012"}} Adami (2012). The use of information theory in evolutionary biology Ann. N.Y. Acad. Sci.
+- {{cite key="B62-entropy-24-00710" doi="10.1126/science.179.4077.964" pmid="17842154" label="62." text="Ghiselin et al., 1973"}} Ghiselin (1973). Darwin and Evolutionary Psychology: Darwin initiated a radically new way of studying behavior Science
+- {{cite key="B63-entropy-24-00710" doi="10.1038/nature15709" pmid="26503040" label="63." text="Prindle et al., 2015"}} Prindle, Liu, Asally et al. (2015). Ion channels enable electrical communication in bacterial communities Nature
+- {{cite key="B64-entropy-24-00710" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="64." text="Levin et al., 2021"}} Levin (2021). Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer Cell
+- {{cite key="B65-entropy-24-00710" doi="10.1152/physiol.00027.2019" pmid="31799909" label="65." text="Fields et al., 2020"}} Fields, Bischof, Levin (2020). Morphological Coordination: A Common Ancestral Function Unifying Neural and Non-Neural Signaling Physiology
+- {{cite key="B66-entropy-24-00710" doi="10.1063/1.3643064" pmid="21974673" label="66." text="Krakauer et al., 2011"}} Krakauer (2011). Darwinian demons, evolutionary complexity, and information maximization Chaos Interdiscip. J. Nonlinear Sci.
+- {{cite key="B67-entropy-24-00710" label="67." text="Pruden et al., 1991"}} Pruden (1991).  Abhidharmakośabhāṣyam of Vasubandhu
+- {{cite key="B68-entropy-24-00710" label="68." text="68."}} Kapstein (). Self, Non-Self, and Personal Identity
+- {{cite key="B69-entropy-24-00710" doi="10.1007/s11229-014-0594-z" label="69." text="Mossio et al., 2017"}} Mossio, Bich (2017). What makes biological organisation teleological? Synthese
+- {{cite key="B70-entropy-24-00710" label="70." text="Whitehead et al., 1978"}} Whitehead (1978).  Process and Reality: An Essay in Cosmology
+- {{cite key="B71-entropy-24-00710" doi="10.1016/S0140-1750(78)80001-3" label="71." text="Goodwin et al., 1978"}} Goodwin (1978). A cognitive view of biological process J. Social Biol. Struct.
+- {{cite key="B72-entropy-24-00710" label="72." text="Horner et al., 1963"}} Horner (1963).  Milinda’s Questions
+- {{cite key="B73-entropy-24-00710" doi="10.1080/09608788.2021.1881881" label="73." text="Huang et al., 2020"}} Huang, Ganeri (2020). Is this me?A story about personal identity from the Mahāprajñāpāramitopadeśa/Dà zhìdù lùn Br. J. Hist. Philos.
+- {{cite key="B74-entropy-24-00710" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="74." text="Levin et al., 2021"}} Levin (2021). Bioelectrical approaches to cancer as a problem of the scaling of the cellular self Prog. Biophys. Mol. Biol.
+- {{cite key="B75-entropy-24-00710" label="75." text="Pattee et al., 1982"}} Pattee (1982). Cell Psychology: An Evolutionary Approach to the Symbol-Matter Problem Cogn. Brain Theory
+- {{cite key="B76-entropy-24-00710" doi="10.1016/j.concog.2019.02.002" pmid="30822650" label="76." text="Prentner et al., 2019"}} Prentner (2019). Consciousness and topologically structured phenomenal spaces Conscious. Cogn.
+- {{cite key="B77-entropy-24-00710" doi="10.1021/acs.nanolett.9b02512" pmid="31347851" label="77." text="Li et al., 2019"}} Li, Nan, Le Floch et al. (2019). Cyborg Organoids: Implantation of Nanoelectronics via Organogenesis for Tissue-Wide Electrophysiology Nano Lett.
+- {{cite key="B78-entropy-24-00710" doi="10.3390/s21134293" pmid="34201788" label="78." text="Belwafi et al., 2021"}} Belwafi, Gannouni, Aboalsamh (2021). Embedded Brain Computer Interface: State-of-the-Art in Research Sensors
+- {{cite key="B79-entropy-24-00710" doi="10.1142/S0219635205000914" pmid="16385646" label="79." text="Danilov et al., 2005"}} Danilov, Tyler (2005). Brainport: An alternative input to the brain J. Integr. Neurosci.
+- {{cite key="B80-entropy-24-00710" doi="10.1093/brain/awh380" pmid="15634727" label="80." text="Ptito et al., 2005"}} Ptito, Moesgaard, Gjedde et al. (2005). Cross-modal plasticity revealed by electrotactile stimulation of the tongue in the congenitally blind Brain A J. Neurol.
+- {{cite key="B81-entropy-24-00710" doi="10.1088/1741-2560/2/4/R02" pmid="16317228" label="81." text="Nagel et al., 2005"}} Nagel, Carl, Kringe et al. (2005). Beyond sensory substitution—Learning the sixth sense J. Neural Eng.
+- {{cite key="B82-entropy-24-00710" doi="10.1007/s00441-002-0666-0" pmid="12596045" label="82." text="Buznikov et al., 2003"}} Buznikov, Nikitina, Voronezhskaya et al. (2003). Localization of serotonin and its possible role in early embryos of Tritonia diomedea (Mollusca: Nudibranchia) Cell Tissue Res.
+- {{cite key="B83-entropy-24-00710" doi="10.1242/jeb.110270" pmid="25696815" label="83." text="Moran et al., 2015"}} Moran, Barzilai, Liebeskind et al. (2015). Evolution of voltage-gated ion channels at the emergence of Metazoa J. Exp. Biol.
+- {{cite key="B84-entropy-24-00710" doi="10.3389/neuro.12.006.2007" pmid="18958277" label="84." text="Oudeyer et al., 2007"}} Oudeyer, Kaplan (2007). What is Intrinsic Motivation? A Typology of Computational Approaches Front. Neurorobot.
+- {{cite key="B85-entropy-24-00710" label="85." text="85."}} Oudeyer, Kaplan (). How can we define intrinsic motivation? Proceedings of the 8th International Conference on Epigenetic Robotics: Modeling Cognitive Development in Robotic Systems
+- {{cite key="B86-entropy-24-00710" doi="10.1073/pnas.2112672118" pmid="34845026" label="86." text="Kriegman et al., 2021"}} Kriegman, Blackiston, Levin et al. (2021). Kinematic self-replication in reconfigurable organisms Proc. Natl. Acad. Sci. USA
+- {{cite key="B87-entropy-24-00710" doi="10.1073/pnas.1910837117" pmid="31932426" label="87." text="Kriegman et al., 2020"}} Kriegman, Blackiston, Levin et al. (2020). A scalable pipeline for designing reconfigurable organisms Proc. Natl. Acad. Sci. USA
+- {{cite key="B88-entropy-24-00710" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="88." text="Blackiston et al., 2021"}} Blackiston, Lederer, Kriegman et al. (2021). A cellular platform for the development of synthetic living machines Sci. Robot.
+- {{cite key="B89-entropy-24-00710" doi="10.1016/j.tree.2015.11.009" pmid="26705684" label="89." text="Watson et al., 2016"}} Watson, Szathmary (2016). How Can Evolution Learn? Trends Ecol. Evol.
+- {{cite key="B90-entropy-24-00710" doi="10.1073/pnas.1421398112" pmid="25838283" label="90." text="Szathmary et al., 2015"}} Szathmary (2015). Toward major evolutionary transitions theory 2.0 Proc. Natl. Acad. Sci. USA
+- {{cite key="B91-entropy-24-00710" label="91." text="Wallace et al., 2004"}} Wallace (2004).  Buddhism & Science: Breaking New Ground
+- {{cite key="B92-entropy-24-00710" doi="10.1109/MSP.2008.4431873" pmid="20871742" label="92." text="Davidson et al., 2008"}} Davidson, Lutz (2008). Buddha’s brain: Neuroplasticity and meditation in the spotlight IEEE Signal Processing Mag.
+- {{cite key="B93-entropy-24-00710" label="93." text="Lutz et al., 2007"}} Lutz, Dunne, Davidson et al. (2007). Meditation and the neuroscience of consciousness: An introduction The Cambridge Handbook of Consciousness
+- {{cite key="B94-entropy-24-00710" label="94." text="Varela et al., 1992"}} Varela, Thompson, Rosch (1992).  The Embodied Mind: Cognitive Science and Human Experience
+- {{cite key="B95-entropy-24-00710" label="95." text="Thompson et al., 2007"}} Thompson (2007).  Mind in Life: Phenomenology and the Sciences of the Mind
+- {{cite key="B96-entropy-24-00710" label="96." text="Thompson et al., 2005"}} Thompson (2005). Neurophenomenology: An Introduction for Neurophilosophers Evan Thompson, Antoine Lutz, and Diego Cosmelli Cogn. Brain Philos. Neurosci. Mov.
+- {{cite key="B97-entropy-24-00710" doi="10.1007/s11097-005-9002-y" label="97." text="Di et al., 2005"}} Di Paolo (2005). Autopoiesis, adaptivity, teleology, agency Phenomenol. Cogn. Sci.
+- {{cite key="B98-entropy-24-00710" doi="10.1007/s11245-015-9335-2" label="98." text="Colombetti et al., 2017"}} Colombetti (2017). Enactive affectivity, extended Topoi
+- {{cite key="B99-entropy-24-00710" doi="10.1016/S1364-6613(99)01417-5" pmid="10637618" label="99." text="Gallagher et al., 2000"}} Gallagher (2000). Philosophical conceptions of the self: Implications for cognitive science Trends Cogn. Sci.
+- {{cite key="B100-entropy-24-00710" doi="10.1017/S0140525X19001213" pmid="31142395" label="100." text="Veissiere et al., 2019"}} Veissiere, Constant, Ramstead et al. (2019). Thinking through other minds: A variational approach to cognition and culture Behav. Brain Sci.
+- {{cite key="B101-entropy-24-00710" label="101." text="101."}} Antonova (). Varela’s legacy for ALIFE: From Enactive to Enlightened AI Proceedings of the ALIFE
+- {{cite key="B102-entropy-24-00710" doi="10.1023/A:1020368120174" label="102." text="Weber et al., 2000"}} Weber, Varela (2000). Life after Kant: Natural Purposes and the Autopoietic Foundations of Biological Individuality Phenomenol. Cogn. Sci.
+- {{cite key="B103-entropy-24-00710" doi="10.3389/fnhum.2013.00443" pmid="23914173" label="103." text="Gallagher et al., 2013"}} Gallagher (2013). A pattern theory of self Front. Hum. Neurosci.
+- {{cite key="B104-entropy-24-00710" label="104." text="Zahavi et al., 2017"}} Zahavi (2017). Consciousness and (minimal) selfhood: Getting clearer on for-me-ness and mineness The Oxford Handbook of the Philosophy of Consciousness, Kriegel, U., Ed.
+- {{cite key="B105-entropy-24-00710" label="105." text="Colombetti et al., 2013"}} Colombetti (2013).  The Feeling Body: Affective Science Meets the Enactive Mind
+- {{cite key="B106-entropy-24-00710" doi="10.1007/s11097-007-9076-9" label="106." text="De et al., 2007"}} De Jaegher, Di Paolo (2007). Participatory sense-making Phenomenol. Cogn. Sci.
+- {{cite key="B107-entropy-24-00710" label="107." text="De et al., 2008"}} De Jaegher, Di Paolo (2008). Making sense in participation: An enactive approach to social cognition Emerg. Commun.
+- {{cite key="B108-entropy-24-00710" doi="10.3389/fpsyg.2014.00986" pmid="25309471" label="108." text="Kyselo et al., 2014"}} Kyselo (2014). The body social: An enactive approach to the self Front. Psychol.
+- {{cite key="B109-entropy-24-00710" doi="10.1016/j.tics.2010.06.009" pmid="20674467" label="109." text="De et al., 2010"}} De Jaegher, Di Paolo, Gallagher (2010). Can social interaction constitute social cognition? Trends Cogn. Sci.
+- {{cite key="B110-entropy-24-00710" doi="10.1177/1059712308093868" label="110." text="Barandiaran et al., 2008"}} Barandiaran, Moreno (2008). Adaptivity: From metabolism to behaviour Adapt. Behav.
+- {{cite key="B111-entropy-24-00710" doi="10.1093/bjps/axp036" label="111." text="Mossio et al., 2009"}} Mossio, Saborido, Moreno (2009). An organizational account of biological functions Br. J. Philos. Sci.
+- {{cite key="B112-entropy-24-00710" label="112." text="Albahari et al., 2006"}} Albahari (2006).  Analytical Buddhism: The Two-Tiered Illusion of Self
+- {{cite key="B113-entropy-24-00710" label="113." text="Henry et al., 2011"}} Henry, Thompson, Gallagher (2011). Wintessing from Here: Self-Awareness from a Bodily versus Embodied Perspective The Oxford Handbook of the Self
+- {{cite key="B114-entropy-24-00710" doi="10.1007/s11245-018-9573-1" label="114." text="Hutto et al., 2020"}} Hutto, Ilundain-Agurruza (2020). Selfless Activity and Experience: Radicalizing Minimal Self-Awareness Topoi
+- {{cite key="B115-entropy-24-00710" doi="10.1007/s11097-009-9132-8" label="115." text="Mackenzie et al., 2010"}} Mackenzie (2010). Enacting the self: Buddhist and enactivist approaches to the emergence of the self Phenomenol. Cogn. Sci.
+- {{cite key="B116-entropy-24-00710" label="116." text="Zahavi et al., 2015"}} Zahavi (2015). You, me, and we: The sharing of emotional experiences J. Conscious. Stud.
+- {{cite key="B117-entropy-24-00710" label="117." text="Asaṅga et al., 2016"}} Asaṅga, Engle (2016).  The Bodhisattva Path to Unsurpassed Enlightenment: A Complete Translation of the Bodhisattvabhūmi
+- {{cite key="B118-entropy-24-00710" label="118." text="Wangchuk et al., 2007"}} Wangchuk (2007).  The Resolve to Become a Buddha: A Study of the Bodhicitta Concept in Indo-Tibetan Buddhism
+- {{cite key="B119-entropy-24-00710" label="119." text="Stenzel et al., 2018"}} Stenzel (2018). The Buddhist Roots of Secular Compassion Trainig: A Comparative Study of Indian and Tibetan Mahāyāna Sources wtih the Contemporary Program of Compassion Cultivation Training (CCT) Ph.D. Thesis
+- {{cite key="B120-entropy-24-00710" label="120." text="120."}}  (2021).  The Noble Application of Mindfulness of the Sacred Dharma (Toh 287)
+- {{cite key="B121-entropy-24-00710" label="121." text="121."}}  (2021).  The Gold Sūtra (Toh 125)
+- {{cite key="B122-entropy-24-00710" doi="10.2307/2053052" label="122." text="Boyd et al., 1971"}} Boyd (1971). Symbols of Evil in Buddhism J. Asian Stud.
+- {{cite key="B123-entropy-24-00710" label="123." text="Peliti et al., 1988"}} Peliti, Vulpiani (1988).  Measures of Complexity
+- {{cite key="B124-entropy-24-00710" label="124." text="Lloyd et al., 2001"}} Lloyd (2001). Measures of complexity: A nonexhaustive list IEEE Control. Syst. Mag.
+- {{cite key="B125-entropy-24-00710" doi="10.1016/S0375-9601(97)00855-4" label="125." text="Feldman et al., 1998"}} Feldman, Crutchfield (1998). Measures of statistical complexity: Why? Phys. Lett. A
+- {{cite key="B126-entropy-24-00710" label="126." text="Arora et al., 2009"}} Arora, Barak (2009).  Computational Complexity: A Modern Approach
+- {{cite key="B127-entropy-24-00710" label="127." text="Sloman et al., 1984"}} Sloman, Torrance, Horwood (1984). The structure of the space of possible minds The Mind and the Machine: Philosophical Aspects of Artificial Intelligence
+- {{cite key="B128-entropy-24-00710" doi="10.1080/01621459.1949.10483310" pmid="18139350" label="128." text="Metropolis et al., 1949"}} Metropolis, Ulam (1949). The monte carlo method J. Am. Stat. Assoc.
+- {{cite key="B129-entropy-24-00710" doi="10.1145/321941.321944" label="129." text="Brent et al., 1976"}} Brent (1976). Fast multiple-precision evaluation of elementary functions J. ACM (JACM)
+- {{cite key="B130-entropy-24-00710" doi="10.1038/scientificamerican0308-62" pmid="18357822" label="130." text="Aaronson et al., 2008"}} Aaronson (2008). The limits of quantum computers Sci. Am.
+- {{cite key="B131-entropy-24-00710" doi="10.1109/4235.728210" label="131." text="Macready et al., 1998"}} Macready, Wolpert (1998). Bandit problems and the exploration/exploitation tradeoff IEEE Trans. Evolitionary Comput.
+- {{cite key="B132-entropy-24-00710" label="132." text="Oppenheim et al., 1991"}} Oppenheim, Putnam (1991). Unity of science as a working hypothesis Philosophy of Science
+- {{cite key="B133-entropy-24-00710" doi="10.1007/s10539-006-9028-8" label="133." text="Cravel et al., 2007"}} Cravel, Bechtel (2007). Top-down causation without top-down causes Biol. Philos.
+- {{cite key="B134-entropy-24-00710" doi="10.1038/nature09205" pmid="20740005" label="134." text="Nowak et al., 2010"}} Nowak, Tarnita, Wilson (2010). The evolution of eusociality Nature
+- {{cite key="B135-entropy-24-00710" doi="10.1086/522809" pmid="18217526" label="135." text="Wilson et al., 2007"}} Wilson, Wilson (2007). Rethinking the theoretical foundation of sociobiology Q. Rev. Biol.
+- {{cite key="B136-entropy-24-00710" doi="10.1038/374227a0" pmid="7885442" label="136." text="Szathmary et al., 1995"}} Szathmary, Smith (1995). The major evolutionary transitions Nature
+- {{cite key="B137-entropy-24-00710" doi="10.1111/j.1420-9101.2006.01258.x" pmid="17305808" label="137." text="West et al., 2007"}} West, Griffin, Gardner (2007). Social semantics: Altruism, cooperation, mutualism, strong reciprocity and group selection J. Evol. Biol.
+- {{cite key="B138-entropy-24-00710" doi="10.1073/pnas.1421402112" pmid="25964342" label="138." text="West et al., 2015"}} West, Fisher, Gardner et al. (2015). Major evolutionary transitions in individuality Proc. Natl. Acad. Sci. USA
+- {{cite key="B139-entropy-24-00710" doi="10.1098/rsta.2016.0338" pmid="29133440" label="139." text="Flack et al., 2017"}} Flack (2017). Coarse-graining as a downward causation mechanism Philos. Trans. A Math. Phys. Eng. Sci.
+- {{cite key="B140-entropy-24-00710" doi="10.1098/rsif.2008.0018" pmid="18319208" label="140." text="Auletta et al., 2008"}} Auletta, Ellis, Jaeger (2008). Top-down causation by information control: From a philosophical problem to a scientific research programme J. R. Soc. Interface/R. Soc.
+- {{cite key="B141-entropy-24-00710" doi="10.3390/e19050188" label="141." text="Hoel et al., 2017"}} Hoel (2017). When the Map Is Better Than the Territory Entropy
+- {{cite key="B142-entropy-24-00710" doi="10.3390/a15050152" label="142." text="Sanjaya et al., 2022"}} Sanjaya, Wang, Yang (2022). Measuring the non-transitivity in chess Algorithms
+- {{cite key="B143-entropy-24-00710" doi="10.3389/fnins.2016.00312" pmid="27462202" label="143." text="Wright et al., 2016"}} Wright, Macefield, van Schaik et al. (2016). A Review of Control Strategies in Closed-Loop Neuroprosthetic Systems Front. Neurosci.
+- {{cite key="B144-entropy-24-00710" pmid="26583178" label="144." text="Turner et al., 2016"}} Turner, Laskowitz, Grant (2016). Enhanced Functional Outcome from Traumatic Brain Injury with Brain-Machine Interface Neuromodulation: Neuroprosthetic Scaling in Relation to Injury Severity Translational Research in Traumatic Brain Injury
+- {{cite key="B145-entropy-24-00710" doi="10.1615/CritRevBiomedEng.2016017198" pmid="27652455" label="145." text="Adewole et al., 2016"}} Adewole, Serruya, Harris et al. (2016). The Evolution of Neuroprosthetic Interfaces Crit. Rev. Biomed. Eng.
+- {{cite key="B146-entropy-24-00710" doi="10.1016/j.rehab.2015.04.003" pmid="26100230" label="146." text="van et al., 2015"}} van den Brand, Mignardot, von Zitzewitz et al. (2015). Neuroprosthetic technologies to augment the impact of neurorehabilitation after spinal cord injury Ann. Phys. Rehabil. Med.
+- {{cite key="B147-entropy-24-00710" doi="10.1016/B978-0-444-53815-4.00018-2" pmid="21867793" label="147." text="Lebedev et al., 2011"}} Lebedev, Nicolelis (2011). Toward a whole-body neuroprosthetic Prog. Brain Res.
+- {{cite key="B148-entropy-24-00710" doi="10.3389/fneng.2010.00112" pmid="21060801" label="148." text="Rothschild et al., 2010"}} Rothschild (2010). Neuroengineering tools/applications for bidirectional interfaces, brain-computer interfaces, and neuroprosthetic implants—A review of recent progress Front. Neuroeng.
+- {{cite key="B149-entropy-24-00710" label="149." text="Maynard et al., 1995"}} Maynard Smith, Szathmáry (1995).  The Major Transitions in Evolution
+- {{cite key="B150-entropy-24-00710" doi="10.1016/j.jtbi.2005.08.038" pmid="16236324" label="150." text="Jablonka et al., 2006"}} Jablonka, Lamb (2006). The evolution of information in the major transitions J. Theor. Biol.

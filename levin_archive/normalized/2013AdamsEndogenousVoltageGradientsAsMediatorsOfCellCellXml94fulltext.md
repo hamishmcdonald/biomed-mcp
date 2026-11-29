@@ -168,353 +168,312 @@ The widely conserved, multi-scale, instructive capacity of bioelectric events ma
 
 ## Bibliography
 
-- {{cite key="R170" doi="10.1152/physrev.00020.2004" pmid="15987799" text="McCaig et al., 2005"}}
-- {{cite key="R230" text="Robinson et al., 1989"}}
-- {{cite key="R225" doi="10.1016/j.ydbio.2007.09.051" pmid="17976566" text="Rajnicek et al., 2007"}}
-- {{cite key="R308" doi="10.1016/j.semcdb.2008.12.009" pmid="19146969" text="Zhao, 2009"}}
-- {{cite key="R38" doi="10.1371/journal.pone.0014370" pmid="21179424" text="Blackiston et al., 2010"}}
-- {{cite key="R171" doi="10.1242/jcs.023564" pmid="19923270" text="McCaig et al., 2009"}}
-- {{cite key="R229" doi="10.1096/fj.04-2325com" pmid="15746181" text="Reid et al., 2005"}}
-- {{cite key="R264" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="Sundelacruz et al., 2009"}}
-- {{cite key="R300" doi="10.1089/ten.TEB.2010.0561" pmid="21275787" text="Yao et al., 2011"}}
-- {{cite key="R252" doi="10.1038/nprot.2007.205" pmid="17545984" text="Song et al., 2007"}}
-- {{cite key="R196" doi="10.1016/s0070-2153(03)58001-2" pmid="14711011" text="Nuccitelli, 2003"}}
-- {{cite key="R206" doi="10.1186/1471-2121-12-4" pmid="21255452" text="Ozkucur et al., 2011"}}
-- {{cite key="R209" doi="10.1016/j.expneurol.2009.12.002" pmid="20005224" text="Pan et al., 2010"}}
-- {{cite key="R231" text="Robinson et al., 1996"}}
-- {{cite key="R121" doi="10.1002/(SICI)1521-1878(199908)21:8<657::AID-BIES5>3.0.CO;2-K" pmid="10440862" text="Jaffe, 1999"}}
-- {{cite key="R250" doi="10.1016/j.ydbio.2007.04.043" pmid="17531967" text="Slusarski et al., 2007"}}
-- {{cite key="R47" text="Borgens et al., 1989"}}
-- {{cite key="R122" doi="10.1146/annurev.bb.06.060177.002305" pmid="326151" text="Jaffe et al., 1977"}}
-- {{cite key="R195" text="Nuccitelli et al., 1995"}}
-- {{cite key="R197" doi="10.1002/bies.950050616" pmid="2436612" text="Nuccitelli et al., 1986"}}
-- {{cite key="R232" doi="10.1002/bies.10307" pmid="12879446" text="Robinson et al., 2003"}}
-- {{cite key="R83" doi="10.1242/dev.02246" pmid="16407396" text="Fitzharris et al., 2006"}}
-- {{cite key="R103" doi="10.1523/JNEUROSCI.14-03-01477.1994" pmid="8126549" text="Guthrie et al., 1994"}}
-- {{cite key="R143" doi="10.1016/j.pbiomolbio.2007.03.005" pmid="17481700" text="Levin, 2007a"}}
-- {{cite key="R188" doi="10.1242/jcs.00821" pmid="14576341" text="Nicholson, 2003"}}
-- {{cite key="R71" doi="10.1016/s0022-5193(84)80200-3" pmid="6151021" text="Cooper, 1984"}}
-- {{cite key="R237" doi="10.1523/JNEUROSCI.5736-07.2008" pmid="18367597" text="Russo et al., 2008"}}
-- {{cite key="R61" text="Child, 1941"}}
-- {{cite key="R7" doi="10.1242/dev.02812" pmid="17329365" text="Adams et al., 2007"}}
-- {{cite key="R28" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="Beane et al., 2011"}}
-- {{cite key="R39" doi="10.1242/dmm.005561" pmid="20959630" text="Blackiston et al., 2011"}}
-- {{cite key="R207" doi="10.1242/dev.073759" pmid="22159581" text="Pai et al., 2012"}}
-- {{cite key="R280" doi="10.1002/dvdy.22685" pmid="21761475" text="Vandenberg et al., 2011"}}
-- {{cite key="R12" doi="10.1002/dvdy.1158" pmid="11500976" text="Altizer et al., 2001"}}
-- {{cite key="R42" doi="10.1016/s0074-7696(08)61793-3" pmid="6749746" text="Borgens, 1982"}}
-- {{cite key="R44" doi="10.1002/aja.1002030408" pmid="7496037" text="Borgens et al., 1995"}}
-- {{cite key="R51" pmid="21434154" text="Burr, 1944"}}
-- {{cite key="R53" text="Burr et al., 1935"}}
-- {{cite key="R111" doi="10.1242/dev.114.4.985" pmid="1618158" text="Hotary et al., 1992"}}
-- {{cite key="R112" doi="10.1006/dbio.1994.1357" pmid="7813796" text="Hotary et al., 1994"}}
-- {{cite key="R119" doi="10.1098/rstb.1981.0160" pmid="6117911" text="Jaffe, 1981"}}
-- {{cite key="R120" text="Jaffe et al., 1982"}}
-- {{cite key="R123" doi="10.1006/dbio.1996.0216" pmid="8812127" text="Jenkins et al., 1996"}}
-- {{cite key="R164" pmid="20342775" text="Marsh et al., 1947"}}
-- {{cite key="R165" text="Marsh et al., 1949"}}
-- {{cite key="R167" doi="10.1002/jcp.1030390203" pmid="14946235" text="Marsh et al., 1952"}}
-- {{cite key="R193" text="Nuccitelli, 1980"}}
-- {{cite key="R194" doi="10.1002/bem.2250130714" pmid="1285710" text="Nuccitelli, 1992"}}
-- {{cite key="R293" doi="10.1038/286084a0" pmid="7393329" text="Woodruff et al., 1980"}}
-- {{cite key="R1" doi="10.1089/ten.tea.2008.0080" pmid="18601591" text="Adams, 2008"}}
-- {{cite key="R145" doi="10.1016/j.semcdb.2009.04.013" pmid="19406249" text="Levin, 2009a"}}
-- {{cite key="R147" doi="10.1002/bies.201100136" pmid="22237730" text="Levin, 2011a"}}
-- {{cite key="R101" doi="10.1016/j.cell.2009.06.034" pmid="19682730" text="Gupta et al., 2009"}}
-- {{cite key="R50" doi="10.1038/nrg2556" pmid="19337290" text="Brock et al., 2009"}}
-- {{cite key="R114" doi="10.1016/j.semcdb.2009.07.003" pmid="19595782" text="Huang et al., 2009"}}
-- {{cite key="R89" doi="10.1016/j.cub.2005.03.044" pmid="15886096" text="Fukumoto et al., 2005b"}}
-- {{cite key="R80" doi="10.1002/dvdy.20870" pmid="16786594" text="Esser et al., 2006"}}
-- {{cite key="R288" doi="10.1073/pnas.1006785107" pmid="20855598" text="Wang et al., 2010"}}
-- {{cite key="R20" doi="10.1242/dev.015974" pmid="19141667" text="Aw et al., 2009"}}
-- {{cite key="R59" doi="10.1105/tpc.106.047423" pmid="18364468" text="Certal et al., 2008"}}
-- {{cite key="R175" doi="10.1387/ijdb.072296em" pmid="19247955" text="Michard et al., 2009"}}
-- {{cite key="R248" doi="10.1002/aja.1002020202" pmid="7734729" text="Shi et al., 1995"}}
-- {{cite key="R271" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" text="Tseng et al., 2010"}}
-- {{cite key="R146" doi="10.1016/j.semcdb.2009.04.011" pmid="19398032" text="Levin, 2009b"}}
-- {{cite key="R148" doi="10.2217/rme.11.69" pmid="22050517" text="Levin, 2011b"}}
-- {{cite key="R11" pmid="1682029" text="Albert et al., 1991"}}
-- {{cite key="R246" doi="10.3171/spi.2005.2.1.0003" pmid="15658119" text="Shapiro et al., 2005"}}
-- {{cite key="R284" doi="10.1016/j.pmrj.2010.10.014" pmid="21172690" text="Walters, 2010"}}
-- {{cite key="R301" doi="10.1111/j.1749-6632.1974.tb26812.x" pmid="4531275" text="Yasuda, 1974"}}
-- {{cite key="R302" pmid="598093" text="Yasuda, 1977"}}
-- {{cite key="R92" doi="10.1016/j.biosystems.2010.05.007" pmid="20566338" text="Gallaher et al., 2010"}}
-- {{cite key="R238" doi="10.1007/s00422-009-0352-3" pmid="20012545" text="Sachdeva et al., 2010"}}
-- {{cite key="R306" doi="10.1152/ajprenal.00156.2002" pmid="12372765" text="Zhang et al., 2002"}}
-- {{cite key="R125" doi="10.1113/jphysiol.2007.142646" pmid="17932147" text="Jouhou et al., 2007"}}
-- {{cite key="R126" text="Kauffman, 1993"}}
-- {{cite key="R24" doi="10.1126/science.1200815" pmid="21310963" text="Bansagi et al., 2011"}}
-- {{cite key="R303" doi="10.1002/adma.200904075" pmid="20503208" text="Yoshida, 2010"}}
-- {{cite key="R274" text="Turing, 1952"}}
-- {{cite key="R8" doi="10.1098/rspb.1993.0092" pmid="8397413" text="Agladze et al., 1993"}}
-- {{cite key="R240" doi="10.1103/PhysRevLett.85.2212" pmid="10970500" text="Sawai et al., 2000"}}
-- {{cite key="R242" doi="10.1016/j.pbiomolbio.2010.12.007" pmid="21187110" text="Schiffmann, 2011"}}
-- {{cite key="R241" doi="10.1016/0079-6107(91)90015-k" pmid="1658848" text="Schiffmann, 1991"}}
-- {{cite key="R129" doi="10.1046/j.1365-2443.2002.00543.x" pmid="12059958" text="Kondo, 2002"}}
-- {{cite key="R130" doi="10.1387/ijdb.072502sk" pmid="19557690" text="Kondo et al., 2009"}}
-- {{cite key="R172" doi="10.1016/s0764-4469(00)00104-9" pmid="10742908" text="Meinhardt, 2000"}}
-- {{cite key="R173" pmid="11291845" text="Meinhardt, 2001"}}
-- {{cite key="R186" doi="10.1073/pnas.0808622106" pmid="19433782" text="Nakamasu et al., 2009"}}
-- {{cite key="R41" doi="10.1073/pnas.0810311106" pmid="19351900" text="Boettiger et al., 2009"}}
-- {{cite key="R40" doi="10.4161/cib.2.6.9260" pmid="20195452" text="Boettiger et al., 2009"}}
-- {{cite key="R202" text="Oster, 1988"}}
-- {{cite key="R142" doi="10.1002/bdrc.20078" pmid="17061264" text="Levin, 2006"}}
-- {{cite key="R152" doi="10.1002/bies.20545" pmid="17295291" text="Levin et al., 2007"}}
-- {{cite key="R304" pmid="12537354" text="Yu et al., 2002"}}
-- {{cite key="R154" doi="10.1159/000091915" pmid="16679764" text="Levin et al., 2006"}}
-- {{cite key="R153" doi="10.1016/s0092-8674(02)00939-x" pmid="12372302" text="Levin et al., 2002"}}
-- {{cite key="R6" doi="10.1242/dev.02341" pmid="16554361" text="Adams et al., 2006"}}
-- {{cite key="R21" doi="10.1016/j.mod.2007.10.011" pmid="18160269" text="Aw et al., 2008"}}
-- {{cite key="R22" doi="10.1016/j.ydbio.2010.07.011" pmid="20643119" text="Aw et al., 2010"}}
-- {{cite key="R181" doi="10.1159/000129628" pmid="18453744" text="Morokuma et al., 2008b"}}
-- {{cite key="R88" doi="10.1159/000088451" pmid="16280633" text="Fukumoto et al., 2005a"}}
-- {{cite key="R307" doi="10.1002/dvdy.22016" pmid="19618466" text="Zhang et al., 2009"}}
-- {{cite key="R58" doi="10.1186/1471-213X-11-29" pmid="21599922" text="Carneiro et al., 2011"}}
-- {{cite key="R2" doi="10.1002/dvg.20246" pmid="17078061" text="Adams et al., 2006a"}}
-- {{cite key="R3" text="Adams et al., 2006b"}}
-- {{cite key="R189" doi="10.1016/j.ydbio.2005.09.002" pmid="16243308" text="Nogi et al., 2005"}}
-- {{cite key="R139" doi="10.1089/scd.2010.0484" pmid="21126173" text="Lange et al., 2011"}}
-- {{cite key="R263" doi="10.1371/journal.pone.0003737" pmid="19011685" text="Sundelacruz et al., 2008"}}
-- {{cite key="R228" doi="10.1038/nprot.2007.91" pmid="17406628" text="Reid et al., 2007"}}
-- {{cite key="R251" pmid="21204387" text="Smith et al., 2007"}}
-- {{cite key="R18" doi="10.1016/j.bios.2010.06.068" pmid="20656468" text="Aryasomayajula et al., 2010"}}
-- {{cite key="R267" doi="10.1021/ja202902d" pmid="21631110" text="Tantama et al., 2011"}}
-- {{cite key="R203" doi="10.1101/pdb.prot5055" pmid="21356693" text="Oviedo et al., 2008"}}
-- {{cite key="R205" doi="10.1002/dvdy.22323" pmid="20549718" text="Ozkucur et al., 2010"}}
-- {{cite key="R23" doi="10.1007/s11068-008-9026-7" pmid="18679801" text="Baker et al., 2008"}}
-- {{cite key="R184" doi="10.1113/expphysiol.2010.053942" pmid="20851856" text="Mutoh et al., 2011"}}
-- {{cite key="R247" doi="10.1002/stem.679" pmid="21681861" text="Shen et al., 2011"}}
-- {{cite key="R272" doi="10.1038/nmeth.1235" pmid="18622396" text="Tsutsui et al., 2008a"}}
-- {{cite key="R276" doi="10.1529/biophysj.106.092452" pmid="17513359" text="Tyner et al., 2007"}}
-- {{cite key="R254" doi="10.1073/pnas.0700783104" pmid="17517624" text="Steinberg et al., 2007"}}
-- {{cite key="R305" doi="10.1016/j.ab.2007.02.031" pmid="17400169" text="Yun et al., 2007"}}
-- {{cite key="R37" doi="10.1002/cne.20253" pmid="15305364" text="Bittman et al., 2004"}}
-- {{cite key="R63" doi="10.1016/0012-1606(91)90477-k" pmid="1995401" text="Coelho et al., 1991a"}}
-- {{cite key="R64" doi="10.1016/0012-1606(91)90271-4" pmid="1743400" text="Coelho et al., 1991b"}}
-- {{cite key="R151" doi="10.1006/dbio.1998.9024" pmid="9806775" text="Levin et al., 1998"}}
-- {{cite key="R185" text="Nagajski et al., 1989"}}
-- {{cite key="R30" doi="10.1016/s0014-4827(03)00323-9" pmid="14597405" text="Bedner et al., 2003"}}
-- {{cite key="R49" doi="10.1016/s0143-4160(02)00180-x" pmid="12526886" text="Braet et al., 2003"}}
-- {{cite key="R99" doi="10.1038/nmeth.1238" pmid="19160519" text="Guo et al., 2008"}}
-- {{cite key="R298" doi="10.1038/nprot.2008.219" pmid="19131961" text="Yang et al., 2009"}}
-- {{cite key="R10" doi="10.1038/nmeth.1479" pmid="20622860" text="Akemann et al., 2010"}}
-- {{cite key="R213" doi="10.3389/neuro.02.005.2009" pmid="19623246" text="Perron et al., 2009a"}}
-- {{cite key="R9" doi="10.1016/j.bpj.2009.02.046" pmid="19450468" text="Akemann et al., 2009"}}
-- {{cite key="R94" doi="10.3389/neuro.16.014.2009" pmid="19862342" text="Gautam et al., 2009"}}
-- {{cite key="R214" doi="10.1016/j.chembiol.2009.11.014" pmid="20064437" text="Perron et al., 2009b"}}
-- {{cite key="R161" doi="10.1371/journal.pone.0002514" pmid="18575613" text="Lundby et al., 2008"}}
-- {{cite key="R182" doi="10.1038/nature03650" pmid="15902207" text="Murata et al., 2005"}}
-- {{cite key="R183" doi="10.1371/journal.pone.0004555" pmid="19234605" text="Mutoh et al., 2009"}}
-- {{cite key="R261" doi="10.1002/stem.558" pmid="21280159" text="Stroh et al., 2010"}}
-- {{cite key="R117" doi="10.1186/1471-230X-10-4" pmid="20074376" text="Ishiguro et al., 2010"}}
-- {{cite key="R52" pmid="21433741" text="Burr et al., 1937"}}
-- {{cite key="R54" text="Burr et al., 1944"}}
-- {{cite key="R160" text="Lund, 1947"}}
-- {{cite key="R4" doi="10.1101/pdb.top067710" pmid="22474653" text="Adams et al., 2012a"}}
-- {{cite key="R291" doi="10.1177/1087057103257806" pmid="14567780" text="Wolff et al., 2003"}}
-- {{cite key="R162" doi="10.1007/s00249-010-0620-0" pmid="20686764" text="Lundby et al., 2010"}}
-- {{cite key="R273" doi="10.1038/nmeth.1235" pmid="18622396" text="Tsutsui et al., 2008b"}}
-- {{cite key="R96" doi="10.1016/s1074-5521(97)90070-3" pmid="9195864" text="Gonzalez et al., 1997"}}
-- {{cite key="R174" doi="10.1523/JNEUROSCI.5607-09.2010" pmid="20181584" text="Mennerick et al., 2010"}}
-- {{cite key="R179" doi="10.1124/mol.106.031146" pmid="17209121" text="Morimoto et al., 2007"}}
-- {{cite key="R108" doi="10.1242/dev.011387" pmid="18216177" text="Hinard et al., 2008"}}
-- {{cite key="R131" doi="10.1074/jbc.M313932200" pmid="15084602" text="Konig et al., 2004"}}
-- {{cite key="R286" pmid="20109370" text="Wang et al., 2010"}}
-- {{cite key="R180" doi="10.1073/pnas.0808328105" pmid="18931301" text="Morokuma et al., 2008a"}}
-- {{cite key="R227" doi="10.1097/ICO.0b013e3181f7f2de" pmid="21099404" text="Reid et al., 2011"}}
-- {{cite key="R97" doi="10.1016/j.cell.2010.02.037" pmid="20303157" text="Gradinaru et al., 2010"}}
-- {{cite key="R128" doi="10.1523/JNEUROSCI.4190-10.2010" pmid="21068304" text="Knopfel et al., 2010"}}
-- {{cite key="R159" doi="10.1016/j.cell.2010.03.019" pmid="20371341" text="Liu et al., 2010"}}
-- {{cite key="R211" doi="10.1242/dev.02710" pmid="17164420" text="Paul et al., 2007"}}
-- {{cite key="R285" doi="10.1113/jphysiol.2008.161562" pmid="19047208" text="Walters et al., 2009"}}
-- {{cite key="R137" doi="10.1007/s004240050729" pmid="9799413" text="Lalli et al., 1998"}}
-- {{cite key="R35" doi="10.1152/ajpheart.00054.2004" pmid="15044189" text="van et al., 2004"}}
-- {{cite key="R29" doi="10.1261/rna.963908" pmid="18456841" text="Beaudoin et al., 2008"}}
-- {{cite key="R60" doi="10.1134/s0006297908080026" pmid="18774931" text="Chen et al., 2008"}}
-- {{cite key="R134" doi="10.1021/bi801064j" pmid="19053274" text="Kumar et al., 2008"}}
-- {{cite key="R208" doi="10.1038/291258a0" pmid="6972008" text="Paine et al., 1981"}}
-- {{cite key="R144" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" text="Levin, 2007b"}}
-- {{cite key="R93" doi="10.1208/s12248-008-9022-y" pmid="18446519" text="Ganapathy et al., 2008"}}
-- {{cite key="R100" doi="10.1016/j.lfs.2005.10.028" pmid="16375929" text="Gupta et al., 2006"}}
-- {{cite key="R155" doi="10.1073/pnas.1430846100" pmid="12829793" text="Li et al., 2003"}}
-- {{cite key="R14" pmid="16050271" text="Arcangeli, 2005"}}
-- {{cite key="R106" doi="10.1002/bem.20411" pmid="18381594" text="Hart, 2008"}}
-- {{cite key="R200" doi="10.1002/bies.950180612" pmid="8787537" text="Olivotto et al., 1996"}}
-- {{cite key="R109" doi="10.1523/JNEUROSCI.17-23-08964.1997" pmid="9364044" text="Holmes et al., 1997"}}
-- {{cite key="R187" doi="10.1113/jphysiol.2006.113340" pmid="16793900" text="Nakanishi et al., 2006"}}
-- {{cite key="R72" doi="10.1016/0012-1606(89)90216-9" pmid="2917693" text="Cooper et al., 1989"}}
-- {{cite key="R215" doi="10.1038/265602a0" pmid="859559" text="Poo et al., 1977"}}
-- {{cite key="R216" doi="10.1083/jcb.76.2.483" pmid="10605452" text="Poo et al., 1978"}}
-- {{cite key="R136" doi="10.1074/jbc.M110.201749" pmid="21454672" text="Lacroix et al., 2011"}}
-- {{cite key="R199" doi="10.1152/physiol.00035.2010" pmid="21357898" text="Okamura et al., 2011"}}
-- {{cite key="R48" doi="10.1113/jphysiol.2006.106906" pmid="16543264" text="Brackenbury et al., 2006"}}
-- {{cite key="R107" doi="10.1002/stem.739" pmid="21922608" text="He et al., 2011"}}
-- {{cite key="R5" doi="10.1101/pdb.prot067702" pmid="22474652" text="Adams et al., 2012b"}}
-- {{cite key="R127" doi="10.1083/jcb.97.6.1753" pmid="6643577" text="Kline et al., 1983"}}
-- {{cite key="R198" doi="10.1242/jcs.02348" pmid="15855232" text="O'Connell et al., 2005"}}
-- {{cite key="R249" doi="10.1016/s0143-4160(96)90105-0" pmid="8889207" text="Silver, 1996"}}
-- {{cite key="R73" doi="10.1523/JNEUROSCI.2764-06.2006" pmid="16928863" text="Davies et al., 2006"}}
-- {{cite key="R168" doi="10.1016/j.tips.2003.11.007" pmid="14723974" text="Martens et al., 2004"}}
-- {{cite key="R283" doi="10.1016/j.biosystems.2006.02.012" pmid="16650927" text="Wallace, 2007"}}
-- {{cite key="R55" doi="10.1007/BF00232638" pmid="7529321" text="Bustamante, 1994"}}
-- {{cite key="R56" doi="10.3109/09687689409162232" pmid="7538009" text="Bustamante et al., 1994"}}
-- {{cite key="R169" doi="10.1152/physrev.2001.81.1.1" pmid="11152752" text="Mazzanti et al., 2001"}}
-- {{cite key="R296" doi="10.1016/j.bbrc.2011.02.004" pmid="21296053" text="Yamashita, 2011"}}
-- {{cite key="R17" doi="10.1126/science.1195929" pmid="21071670" text="Arrenberg et al., 2010"}}
-- {{cite key="R243" doi="10.1371/journal.pone.0018766" pmid="21533086" text="Schultheis et al., 2011"}}
-- {{cite key="R295" doi="10.1038/nature08323" pmid="19759620" text="Wyart et al., 2009"}}
-- {{cite key="R157" doi="10.1113/expphysiol.2009.051961" pmid="20621963" text="Lin, 2011"}}
-- {{cite key="R16" doi="10.1073/pnas.0906252106" pmid="19805086" text="Arrenberg et al., 2009"}}
-- {{cite key="R270" doi="10.1371/journal.pone.0007679" pmid="19893752" text="Tomita et al., 2009"}}
-- {{cite key="R98" doi="10.1088/1741-2560/7/1/016004" pmid="20075504" text="Grossman et al., 2010"}}
-- {{cite key="R85" doi="10.1038/nmeth.1187" pmid="18311146" text="Fortin et al., 2008"}}
-- {{cite key="R86" doi="10.1101/pdb.top112" pmid="21632787" text="Fortin et al., 2011"}}
-- {{cite key="R33" doi="10.1016/j.bioelechem.2003.08.006" pmid="15039024" text="Bennekou et al., 2004"}}
-- {{cite key="R253" doi="10.1126/science.6779379" pmid="6779379" text="Spray et al., 1981"}}
-- {{cite key="R133" doi="10.1016/j.mbs.2007.05.014" pmid="18316101" text="Krishnan et al., 2008"}}
-- {{cite key="R275" doi="10.1007/s00223-001-1024-z" pmid="12149636" text="Turner et al., 2002"}}
-- {{cite key="R258" pmid="6317786" text="Stern et al., 1983"}}
-- {{cite key="R256" text="Stern et al., 1987"}}
-- {{cite key="R257" text="Stern et al., 1991"}}
-- {{cite key="R204" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" text="Oviedo et al., 2010"}}
-- {{cite key="R27" doi="10.1146/annurev.biophys.050708.133652" pmid="20192780" text="Bashor et al., 2010"}}
-- {{cite key="R224" doi="10.1038/nrm2698" pmid="19461664" text="Purnick et al., 2009"}}
-- {{cite key="R75" doi="10.1111/j.1469-7580.2008.00896.x" pmid="18510501" text="Davies, 2008"}}
-- {{cite key="R74" doi="10.1111/j.1469-8137.2003.01018.x" pmid="33873717" text="Davies, 2004"}}
-- {{cite key="R265" doi="10.1105/tpc.109.069302" pmid="20639446" text="Szechynska-Hebda et al., 2010"}}
-- {{cite key="R1" doi="10.1089/ten.tea.2008.0080" pmid="18601591" text="Adams et al., 2008"}}
-- {{cite key="R13" doi="10.1085/jgp.35.1.1" pmid="14873916" text="Anderson et al., 1951"}}
-- {{cite key="R14" pmid="16050271" text="Arcangeli et al., 2005"}}
-- {{cite key="R15" doi="10.1073/pnas.90.12.5858" pmid="8516337" text="Arcangeli et al., 1993"}}
-- {{cite key="R19" doi="10.1002/bem.2250120403" pmid="1930306" text="Asashima et al., 1991"}}
-- {{cite key="R25" doi="10.1016/s0012-1606(74)80004-7" pmid="4545813" text="Barth et al., 1974a"}}
-- {{cite key="R26" doi="10.2307/1540407" pmid="4546790" text="Barth et al., 1974b"}}
-- {{cite key="R31" doi="10.1002/(sici)1521-186x(1997)18:5<341::aid-bem1>3.0.co;2-2" pmid="9209715" text="Beech et al., 1997"}}
-- {{cite key="R32" doi="10.1074/jbc.M310278200" pmid="14522976" text="Bendahhou et al., 2003"}}
-- {{cite key="R34" text="Bentrup et al., 1967"}}
-- {{cite key="R36" doi="10.1016/s0022-5193(86)80209-0" pmid="2443763" text="Binggeli et al., 1986"}}
-- {{cite key="R42" doi="10.1016/s0074-7696(08)61793-3" pmid="6749746" text="Borgens et al., 1982"}}
-- {{cite key="R43" pmid="3960913" text="Borgens et al., 1986"}}
-- {{cite key="R45" doi="10.1002/cne.902960409" pmid="2358555" text="Borgens et al., 1990"}}
-- {{cite key="R46" doi="10.1002/cne.902500203" pmid="3745509" text="Borgens et al., 1986"}}
-- {{cite key="R51" pmid="21434154" text="Burr et al., 1944"}}
-- {{cite key="R55" doi="10.1007/BF00232638" pmid="7529321" text="Bustamante et al., 1994"}}
-- {{cite key="R57" doi="10.1007/BF00233944" pmid="8568839" text="Bustamante et al., 1995"}}
-- {{cite key="R61" text="Child et al., 1941"}}
-- {{cite key="R62" doi="10.1016/j.pbiomolbio.2010.07.003" pmid="20674588" text="Cifra et al., 2011"}}
-- {{cite key="R65" doi="10.1159/000224545" pmid="5495918" text="Cone et al., 1970"}}
-- {{cite key="R66" doi="10.1016/0022-5193(71)90042-7" pmid="5555269" text="Cone et al., 1971"}}
-- {{cite key="R67" doi="10.1111/j.1749-6632.1974.tb26808.x" pmid="4613241" text="Cone et al., 1974"}}
-- {{cite key="R68" doi="10.1126/science.56781" pmid="56781" text="Cone et al., 1976"}}
-- {{cite key="R69" doi="10.1159/000224567" pmid="5148061" text="Cone et al., 1971"}}
-- {{cite key="R70" doi="10.1002/jcp.1040820307" pmid="4590237" text="Cone et al., 1973"}}
-- {{cite key="R71" doi="10.1016/s0022-5193(84)80200-3" pmid="6151021" text="Cooper et al., 1984"}}
-- {{cite key="R74" doi="10.1111/j.1469-8137.2003.01018.x" pmid="33873717" text="Davies et al., 2004"}}
-- {{cite key="R75" doi="10.1111/j.1469-7580.2008.00896.x" pmid="18510501" text="Davies et al., 2008"}}
-- {{cite key="R76" doi="10.1002/bem.20068" pmid="15768429" text="De et al., 2005"}}
-- {{cite key="R77" text="Dubrov et al., 1978"}}
-- {{cite key="R78" doi="10.1016/j.pbiomolbio.2006.07.001" pmid="17011027" text="Elson et al., 2006"}}
-- {{cite key="R79" doi="10.3109/15368370903114297" pmid="20001704" text="Elson et al., 2009"}}
-- {{cite key="R81" doi="10.1016/j.bioelechem.2007.03.001" pmid="17428745" text="Farhadi et al., 2007"}}
-- {{cite key="R82" doi="10.1371/journal.pone.0005086" pmid="19340303" text="Fels et al., 2009"}}
-- {{cite key="R84" doi="10.1159/000097901" pmid="17164572" text="Forrester et al., 2007"}}
-- {{cite key="R87" doi="10.1158/1078-0432.CCR-05-0327" pmid="16061851" text="Fraser et al., 2005"}}
-- {{cite key="R90" doi="10.1016/j.proghi.2008.07.001" pmid="19167986" text="Funk et al., 2009"}}
-- {{cite key="R91" doi="10.1159/000093061" pmid="16804297" text="Funk et al., 2006"}}
-- {{cite key="R95" doi="10.1002/bem.10173" pmid="14735558" text="Gmitrov et al., 2004"}}
-- {{cite key="R102" doi="10.1007/BF01953301" pmid="3294029" text="Gurwitsch et al., 1988"}}
-- {{cite key="R104" doi="10.1016/0014-4827(73)90423-0" pmid="4118777" text="Harrington et al., 1973"}}
-- {{cite key="R105" text="Harrison et al., 1964"}}
-- {{cite key="R106" doi="10.1002/bem.20411" pmid="18381594" text="Hart et al., 2008"}}
-- {{cite key="R110" doi="10.1016/j.ydbio.2008.02.051" pmid="18406403" text="Hoptak-Solga et al., 2008"}}
-- {{cite key="R113" doi="10.1158/0008-5472.CAN-10-1169" pmid="20651255" text="House et al., 2010"}}
-- {{cite key="R115" text="Hyman et al., 1922"}}
-- {{cite key="R116" doi="10.1016/j.ydbio.2004.11.005" pmid="15649473" text="Iovine et al., 2005"}}
-- {{cite key="R118" doi="10.1371/journal.pgen.0020197" pmid="17121467" text="Iwashita et al., 2006"}}
-- {{cite key="R119" doi="10.1098/rstb.1981.0160" pmid="6117911" text="Jaffe et al., 1981"}}
-- {{cite key="R121" doi="10.1002/(SICI)1521-1878(199908)21:8<657::AID-BIES5>3.0.CO;2-K" pmid="10440862" text="Jaffe et al., 1999"}}
-- {{cite key="R124" doi="10.1002/(SICI)1521-186X(1996)17:6<467::AID-BEM6>3.0.CO;2-1" pmid="8986364" text="Jenrow et al., 1996"}}
-- {{cite key="R126" text="Kauffman et al., 1993"}}
-- {{cite key="R129" doi="10.1046/j.1365-2443.2002.00543.x" pmid="12059958" text="Kondo et al., 2002"}}
-- {{cite key="R132" doi="10.1242/dev.02479" pmid="16831831" text="Konig et al., 2006"}}
-- {{cite key="R135" text="Kurtz et al., 1955"}}
-- {{cite key="R138" doi="10.1007/s00232-005-0780-5" pmid="16362503" text="Lang et al., 2005"}}
-- {{cite key="R140" doi="10.1074/jbc.M302631200" pmid="12783883" text="Lauritzen et al., 2003"}}
-- {{cite key="R141" text="Levin et al., 2003"}}
-- {{cite key="R142" doi="10.1002/bdrc.20078" pmid="17061264" text="Levin et al., 2006"}}
-- {{cite key="R143" doi="10.1016/j.pbiomolbio.2007.03.005" pmid="17481700" text="Levin et al., 2007a"}}
-- {{cite key="R144" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" text="Levin et al., 2007b"}}
-- {{cite key="R145" doi="10.1016/j.semcdb.2009.04.013" pmid="19406249" text="Levin et al., 2009a"}}
-- {{cite key="R146" doi="10.1016/j.semcdb.2009.04.011" pmid="19398032" text="Levin et al., 2009b"}}
-- {{cite key="R147" doi="10.1002/bies.201100136" pmid="22237730" text="Levin et al., 2011a"}}
-- {{cite key="R148" doi="10.2217/rme.11.69" pmid="22050517" text="Levin et al., 2011b"}}
-- {{cite key="R149" doi="10.1002/bem.2250160405" pmid="7488256" text="Levin et al., 1995"}}
-- {{cite key="R150" doi="10.1002/(sici)1521-186x(1997)18:3<255::aid-bem9>3.0.co;2-1" pmid="9096844" text="Levin et al., 1997"}}
-- {{cite key="R156" doi="10.1111/j.1471-4159.2006.03967.x" pmid="17029597" text="Liebau et al., 2006"}}
-- {{cite key="R157" doi="10.1113/expphysiol.2009.051961" pmid="20621963" text="Lin et al., 2011"}}
-- {{cite key="R158" doi="10.1002/bem.2250150203" pmid="8024603" text="Litovitz et al., 1994"}}
-- {{cite key="R160" text="Lund et al., 1947"}}
-- {{cite key="R163" doi="10.1002/(sici)1098-1136(200003)30:1<39::aid-glia5>3.0.co;2-s" pmid="10696143" text="MacFarlane et al., 2000"}}
-- {{cite key="R166" text="Marsh et al., 1950"}}
-- {{cite key="R172" doi="10.1016/s0764-4469(00)00104-9" pmid="10742908" text="Meinhardt et al., 2000"}}
-- {{cite key="R173" pmid="11291845" text="Meinhardt et al., 2001"}}
-- {{cite key="R176" doi="10.2337/diabetes.50.2007.s48" pmid="11272201" text="Miki et al., 2001"}}
-- {{cite key="R177" doi="10.1016/j.cub.2010.02.047" pmid="20362451" text="Minc et al., 2010"}}
-- {{cite key="R178" doi="10.1002/bem.2250140703" pmid="8357346" text="Misakian et al., 1993"}}
-- {{cite key="R188" doi="10.1242/jcs.00821" pmid="14576341" text="Nicholson et al., 2003"}}
-- {{cite key="R190" doi="10.1007/BF00384111" pmid="24473856" text="Novak et al., 1972"}}
-- {{cite key="R191" text="Novak et al., 1975"}}
-- {{cite key="R192" doi="10.1002/bem.20407" pmid="18288681" text="Novikov et al., 2008"}}
-- {{cite key="R193" text="Nuccitelli et al., 1980"}}
-- {{cite key="R194" doi="10.1002/bem.2250130714" pmid="1285710" text="Nuccitelli et al., 1992"}}
-- {{cite key="R196" doi="10.1016/s0070-2153(03)58001-2" pmid="14711011" text="Nuccitelli et al., 2003"}}
-- {{cite key="R201" doi="10.1016/j.ejphar.2009.08.040" pmid="19835862" text="Onkal et al., 2009"}}
-- {{cite key="R202" text="Oster et al., 1988"}}
-- {{cite key="R210" doi="10.1093/emboj/18.20.5540" pmid="10523298" text="Pardo et al., 1999"}}
-- {{cite key="R212" doi="10.1073/pnas.1232448100" pmid="12782791" text="Pei et al., 2003"}}
-- {{cite key="R217" text="Popp et al., 1992"}}
-- {{cite key="R218" doi="10.1152/ajpcell.1996.270.5.C1532" pmid="8967456" text="Prat et al., 1996"}}
-- {{cite key="R219" doi="10.1002/bem.20056" pmid="15672364" text="Prato et al., 2005"}}
-- {{cite key="R220" doi="10.1242/jcs.002774" pmid="17881501" text="Pu et al., 2007"}}
-- {{cite key="R221" doi="10.1242/jcs.02330" pmid="15840650" text="Pullar et al., 2005"}}
-- {{cite key="R222" doi="10.1074/jbc.M601007200" pmid="16714291" text="Pullar et al., 2006"}}
-- {{cite key="R223" doi="10.1002/jcp.20934" pmid="17226783" text="Pullar et al., 2007"}}
-- {{cite key="R226" doi="10.1016/0014-4827(74)90482-0" pmid="4606541" text="Redmann et al., 1974"}}
-- {{cite key="R233" doi="10.1016/j.ydbio.2008.06.009" pmid="18585372" text="Rock et al., 2008"}}
-- {{cite key="R234" doi="10.1371/journal.pone.0011451" pmid="20625512" text="Roepke et al., 2010"}}
-- {{cite key="R235" doi="10.1016/j.semcancer.2011.04.003" pmid="21569849" text="Rossi et al., 2011"}}
-- {{cite key="R236" doi="10.1007/BF00374395" pmid="8321622" text="Rouzaire-Dubois et al., 1993"}}
-- {{cite key="R239" doi="10.1038/sj.onc.1202092" pmid="9796696" text="Saito et al., 1998"}}
-- {{cite key="R241" doi="10.1016/0079-6107(91)90015-k" pmid="1658848" text="Schiffmann et al., 1991"}}
-- {{cite key="R242" doi="10.1016/j.pbiomolbio.2010.12.007" pmid="21187110" text="Schiffmann et al., 2011"}}
-- {{cite key="R244" doi="10.1152/ajprenal.2001.280.5.F739" pmid="11292615" text="Schwab et al., 2001"}}
-- {{cite key="R245" doi="10.1007/BF00386179" pmid="7478936" text="Schwab et al., 1995"}}
-- {{cite key="R249" doi="10.1016/s0143-4160(96)90105-0" pmid="8889207" text="Silver et al., 1996"}}
-- {{cite key="R255" doi="10.1016/0014-4827(82)90143-4" pmid="6288421" text="Stern et al., 1982"}}
-- {{cite key="R259" doi="10.1038/newbio246110a0" pmid="4518935" text="Stillwell et al., 1973"}}
-- {{cite key="R260" doi="10.1016/j.cub.2010.09.061" pmid="20970336" text="Strilic et al., 2010"}}
-- {{cite key="R262" doi="10.1083/jcb.97.4.1226" pmid="6619192" text="Stump et al., 1983"}}
-- {{cite key="R266" doi="10.1007/978-1-60761-198-1_5" pmid="19763960" text="Tai et al., 2009"}}
-- {{cite key="R268" doi="10.1161/CIRCRESAHA.108.177055" pmid="18948620" text="Teng et al., 2008"}}
-- {{cite key="R269" doi="10.1002/bem.69" pmid="11536283" text="Tofani et al., 2001"}}
-- {{cite key="R274" text="Turing et al., 1952"}}
-- {{cite key="R277" doi="10.1002/bem.2250150503" pmid="7802707" text="Ubeda et al., 1994"}}
-- {{cite key="R278" doi="10.1006/dbio.1997.8782" pmid="9466884" text="Uzman et al., 1998"}}
-- {{cite key="R279" doi="10.1111/j.1469-7793.2000.00541.x" pmid="11195932" text="Valenzuela et al., 2000"}}
-- {{cite key="R281" doi="10.1002/bem.20094" pmid="15832332" text="Vaughan et al., 2005"}}
-- {{cite key="R282" doi="10.1353/pbm.1998.0023" pmid="9729891" text="Wainwright et al., 1998"}}
-- {{cite key="R283" doi="10.1016/j.biosystems.2006.02.012" pmid="16650927" text="Wallace et al., 2007"}}
-- {{cite key="R284" doi="10.1016/j.pmrj.2010.10.014" pmid="21172690" text="Walters et al., 2010"}}
-- {{cite key="R287" doi="10.1007/s002329900589" pmid="10556359" text="Wang et al., 1999"}}
-- {{cite key="R289" doi="10.1038/sj.embor.7400757" pmid="16845369" text="Watanabe et al., 2006"}}
-- {{cite key="R290" doi="10.1158/0008-5472.CAN-05-2718" pmid="16357162" text="Weihua et al., 2005"}}
-- {{cite key="R292" doi="10.1007/s002329900135" pmid="8929284" text="Wonderlin et al., 1996"}}
-- {{cite key="R294" doi="10.1016/j.jinsphys.2005.03.013" pmid="15935371" text="Woodruff et al., 2005"}}
-- {{cite key="R296" doi="10.1016/j.bbrc.2011.02.004" pmid="21296053" text="Yamashita et al., 2011"}}
-- {{cite key="R297" doi="10.1002/bem.20436" pmid="18618607" text="Yan et al., 2009"}}
-- {{cite key="R299" doi="10.1002/jcp.21431" pmid="18393356" text="Yao et al., 2008"}}
-- {{cite key="R301" doi="10.1111/j.1749-6632.1974.tb26812.x" pmid="4531275" text="Yasuda et al., 1974"}}
-- {{cite key="R302" pmid="598093" text="Yasuda et al., 1977"}}
-- {{cite key="R303" doi="10.1002/adma.200904075" pmid="20503208" text="Yoshida et al., 2010"}}
-- {{cite key="R308" doi="10.1016/j.semcdb.2008.12.009" pmid="19146969" text="Zhao et al., 2009"}}
-- {{cite key="R309" doi="10.1076/ceyr.16.10.973.9014" pmid="9330848" text="Zhao et al., 1997"}}
+- {{cite key="R1" doi="10.1089/ten.tea.2008.0080" pmid="18601591" text="Adams et al., 2008"}} Adams (2008). A new tool for tissue engineers: ions as regulators of morphogenesis during development and regeneration Tissue Eng
+- {{cite key="R2" doi="10.1002/dvg.20246" pmid="17078061" text="Adams et al., 2006a"}} Adams, Levin (2006a). Inverse drug screens: a rapid and inexpensive method for implicating molecular targets Genesis
+- {{cite key="R3" text="Adams et al., 2006b"}} Adams, Levin, Whitman et al. (2006b). Strategies and techniques for investigation of biophysical signals in patterning Analysis of growth factor signaling in embryos
+- {{cite key="R4" doi="10.1101/pdb.top067710" pmid="22474653" text="Adams et al., 2012a"}} Adams, Levin (2012a). General principles for measuring resting membrane potential and ion concentration using fluorescent bioelectricity reporters Cold Spring Harbor Protoc
+- {{cite key="R5" doi="10.1101/pdb.prot067702" pmid="22474652" text="Adams et al., 2012b"}} Adams, Levin (2012b). Measuring resting membrane potential using the fluorescent voltage reporters DiBAC4(3) and CC2-DMPE Cold Spring Harbor Protoc
+- {{cite key="R6" doi="10.1242/dev.02341" pmid="16554361" text="Adams et al., 2006"}} Adams, Robinson, Fukumoto et al. (2006). Early, H+−V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates Development
+- {{cite key="R7" doi="10.1242/dev.02812" pmid="17329365" text="Adams et al., 2007"}} Adams, Masi, Levin (2007). H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration Development
+- {{cite key="R8" doi="10.1098/rspb.1993.0092" pmid="8397413" text="Agladze et al., 1993"}} Agladze, Budriene, Ivanitsky et al. (1993). Wave mechanisms of pattern formation in microbial populations Proc Biol Sci
+- {{cite key="R9" doi="10.1016/j.bpj.2009.02.046" pmid="19450468" text="Akemann et al., 2009"}} Akemann, Lundby, Mutoh et al. (2009). Effect of voltage sensitive fluorescent proteins on neuronal excitability Biophys J
+- {{cite key="R10" doi="10.1038/nmeth.1479" pmid="20622860" text="Akemann et al., 2010"}} Akemann, Mutoh, Perron et al. (2010). Imaging brain electric signals with genetically targeted voltage-sensitive fluorescent proteins Nat Methods
+- {{cite key="R11" pmid="1682029" text="Albert et al., 1991"}} Albert, Wong (1991). Electrical stimulation of bone repair Clin Podiatr Med Surg
+- {{cite key="R12" doi="10.1002/dvdy.1158" pmid="11500976" text="Altizer et al., 2001"}} Altizer, Moriarty, Bell et al. (2001). Endogenous electric current is associated with normal development of the vertebrate limb Dev Dyn
+- {{cite key="R13" doi="10.1085/jgp.35.1.1" pmid="14873916" text="Anderson et al., 1951"}} Anderson (1951). Galvanotaxis of slime mold J Gen Physiol
+- {{cite key="R14" pmid="16050271" text="Arcangeli et al., 2005"}} Arcangeli (2005). Expression and role of hERG channels in cancer cells Novartis Found Symp
+- {{cite key="R15" doi="10.1073/pnas.90.12.5858" pmid="8516337" text="Arcangeli et al., 1993"}} Arcangeli, Carla, Bene et al. (1993). Polar/apolar compounds induce leukemia cell differentiation by modulating cell-surface potential Proc Natl Acad Sci USA
+- {{cite key="R16" doi="10.1073/pnas.0906252106" pmid="19805086" text="Arrenberg et al., 2009"}} Arrenberg, Del Bene, Baier (2009). Optical control of zebrafish behavior with halorhodopsin Proc Natl Acad Sci USA
+- {{cite key="R17" doi="10.1126/science.1195929" pmid="21071670" text="Arrenberg et al., 2010"}} Arrenberg, Stainier, Baier et al. (2010). Optogenetic control of cardiac function Science
+- {{cite key="R18" doi="10.1016/j.bios.2010.06.068" pmid="20656468" text="Aryasomayajula et al., 2010"}} Aryasomayajula, Derix, Perike et al. (2010). DC microelectrode array for investigating the intracellular ion changes Biosens Bioelectron
+- {{cite key="R19" doi="10.1002/bem.2250120403" pmid="1930306" text="Asashima et al., 1991"}} Asashima, Shimada, Pfeiffer (1991). Magnetic shielding induces early developmental abnormalities in the newt, Cynops pyrrhogaster Bioelectromagnetics
+- {{cite key="R20" doi="10.1242/dev.015974" pmid="19141667" text="Aw et al., 2009"}} Aw, Levin (2009). Is left-right asymmetry a form of planar cell polarity? Development
+- {{cite key="R21" doi="10.1016/j.mod.2007.10.011" pmid="18160269" text="Aw et al., 2008"}} Aw, Adams, Qiu et al. (2008). H, K-ATPase protein localization and Kir4.1 function reveal concordance of three axes during early determination of left-right asymmetry Mech Dev
+- {{cite key="R22" doi="10.1016/j.ydbio.2010.07.011" pmid="20643119" text="Aw et al., 2010"}} Aw, Koster, Pearson et al. (2010). The ATP-sensitive K(+)-channel (K(ATP)) controls early left-right patterning in Xenopus and chick embryos Dev Biol
+- {{cite key="R23" doi="10.1007/s11068-008-9026-7" pmid="18679801" text="Baker et al., 2008"}} Baker, Mutoh, Dimitrov et al. (2008). Genetically encoded fluorescent sensors of membrane potential Brain Cell Biol
+- {{cite key="R24" doi="10.1126/science.1200815" pmid="21310963" text="Bansagi et al., 2011"}} Bansagi, Vanag, Epstein (2011). Tomography of reaction–diffusion microemulsions reveals three-dimensional Turing patterns Science
+- {{cite key="R25" doi="10.1016/s0012-1606(74)80004-7" pmid="4545813" text="Barth et al., 1974a"}} Barth, Barth (1974a). Ionic regulation of embryonic induction and cell differentiation in Rana pipiens Dev Biol
+- {{cite key="R26" doi="10.2307/1540407" pmid="4546790" text="Barth et al., 1974b"}} Barth, Barth (1974b). Effect of the potassium ion on induction of notochord from gastrula ectoderm of Rana pipiens Biol Bull
+- {{cite key="R27" doi="10.1146/annurev.biophys.050708.133652" pmid="20192780" text="Bashor et al., 2010"}} Bashor, Horwitz, Peisajovich et al. (2010). Rewiring cells: synthetic biology as a tool to interrogate the organizational principles of living systems Annu Rev Biophys
+- {{cite key="R28" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="Beane et al., 2011"}} Beane, Morokuma, Adams et al. (2011). A chemical genetics approach reveals H, K-ATPase-mediated membrane voltage is required for planarian head regeneration Chem Biol
+- {{cite key="R29" doi="10.1261/rna.963908" pmid="18456841" text="Beaudoin et al., 2008"}} Beaudoin, Perreault (2008). Potassium ions modulate a G-quadruplex-ribozyme's activity RNA
+- {{cite key="R30" doi="10.1016/s0014-4827(03)00323-9" pmid="14597405" text="Bedner et al., 2003"}} Bedner, Niessen, Odermatt et al. (2003). A method to determine the relative cAMP permeability of connexin channels Exp Cell Res
+- {{cite key="R31" doi="10.1002/(sici)1521-186x(1997)18:5<341::aid-bem1>3.0.co;2-2" pmid="9209715" text="Beech et al., 1997"}} Beech (1997). Bioelectric potential gradients may initiate cell cycling: ELF and zeta potential gradients may mimic this effect Bioelectromagnetics
+- {{cite key="R32" doi="10.1074/jbc.M310278200" pmid="14522976" text="Bendahhou et al., 2003"}} Bendahhou, Donaldson, Plaster et al. (2003). Defective potassium channel Kir2.1 trafficking underlies Andersen-Tawil syndrome J Biol Chem
+- {{cite key="R33" doi="10.1016/j.bioelechem.2003.08.006" pmid="15039024" text="Bennekou et al., 2004"}} Bennekou, Barksmann, Jensen et al. (2004). Voltage activation and hysteresis of the non-selective voltage-dependent channel in the intact human red cell Bioelectro-chemistry
+- {{cite key="R34" text="Bentrup et al., 1967"}} Bentrup, Sandan, Jaffe (1967). Induction of polarity in Fucus eggs by potassium ion gradients Protoplasma
+- {{cite key="R35" doi="10.1152/ajpheart.00054.2004" pmid="15044189" text="van et al., 2004"}} van, Poitry, Faure et al. (2004). Pore loop-mutated rat KIR6.1 and KIR6.2 suppress KATP current in rat cardiomyocytes Am J Physiol Heart Circ Physiol
+- {{cite key="R36" doi="10.1016/s0022-5193(86)80209-0" pmid="2443763" text="Binggeli et al., 1986"}} Binggeli, Weinstein (1986). Membrane potentials and sodium channels: hypotheses for growth regulation and cancer formation based on changes in sodium channels and gap junctions J Theor Biol
+- {{cite key="R37" doi="10.1002/cne.20253" pmid="15305364" text="Bittman et al., 2004"}} Bittman, Panzer, Balice-Gordon (2004). Patterns of cell-cell coupling in embryonic spinal cord studied via ballistic delivery of gap-junction-permeable dyes J Comp Neurol
+- {{cite key="R38" doi="10.1371/journal.pone.0014370" pmid="21179424" text="Blackiston et al., 2010"}} Blackiston, Shomrat, Nicolas et al. (2010). A second-generation device for automated training and quantitative behavior analyses of molecularly-tractable model organisms PLoS One
+- {{cite key="R39" doi="10.1242/dmm.005561" pmid="20959630" text="Blackiston et al., 2011"}} Blackiston, Adams, Lemire et al. (2011). Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway Dis Model Mech
+- {{cite key="R40" doi="10.4161/cib.2.6.9260" pmid="20195452" text="Boettiger et al., 2009"}} Boettiger, Oster (2009). Emergent complexity in simple neural systems Commun Integr Biol
+- {{cite key="R41" doi="10.1073/pnas.0810311106" pmid="19351900" text="Boettiger et al., 2009"}} Boettiger, Ermentrout, Oster (2009). The neural origins of shell structure and pattern in aquatic mollusks Proc National Acad Sci USA
+- {{cite key="R42" doi="10.1016/s0074-7696(08)61793-3" pmid="6749746" text="Borgens et al., 1982"}} Borgens (1982). What is the role of naturally produced electric current in vertebrate regeneration and healing Int Rev Cytol
+- {{cite key="R43" pmid="3960913" text="Borgens et al., 1986"}} Borgens (1986). The role of natural and applied electric fields in neuronal regeneration and development Prog Clin Biol Res
+- {{cite key="R44" doi="10.1002/aja.1002030408" pmid="7496037" text="Borgens et al., 1995"}} Borgens, Shi (1995). Uncoupling histogenesis from morphogenesis in the vertebrate embryo by collapse of the transneural tube potential Dev Dyn
+- {{cite key="R45" doi="10.1002/cne.902960409" pmid="2358555" text="Borgens et al., 1990"}} Borgens, Blight, McGinnis (1990). Functional recovery after spinal cord hemisection in guinea pigs: the effects of applied electric fields J Comp Neurol
+- {{cite key="R46" doi="10.1002/cne.902500203" pmid="3745509" text="Borgens et al., 1986"}} Borgens, Blight, Murphy (1986). Axonal regeneration in spinal cord injury: a perspective and new technique J Comp Neurol
+- {{cite key="R47" text="Borgens et al., 1989"}} Borgens, Robinson, Vanable et al. (1989).  Electric fields in vertebrate repair
+- {{cite key="R48" doi="10.1113/jphysiol.2006.106906" pmid="16543264" text="Brackenbury et al., 2006"}} Brackenbury, Djamgoz (2006). Activity-dependent regulation of voltage-gated Na+ channel expression in Mat-LyLu rat prostate cancer cell line J Physiol (Lond)
+- {{cite key="R49" doi="10.1016/s0143-4160(02)00180-x" pmid="12526886" text="Braet et al., 2003"}} Braet, Vandamme, Martin et al. (2003). Photoliberating inositol-1,4,5-trisphosphate triggers ATP release that is blocked by the connexin mimetic peptide gap 26 Cell Calcium
+- {{cite key="R50" doi="10.1038/nrg2556" pmid="19337290" text="Brock et al., 2009"}} Brock, Chang, Huang (2009). Non-genetic heterogeneity−a mutation-independent driving force for the somatic evolution of tumours Nat Rev Genet
+- {{cite key="R51" pmid="21434154" text="Burr et al., 1944"}} Burr (1944). The meaning of bioelectric potentials Yale J Biol Med
+- {{cite key="R52" pmid="21433741" text="Burr et al., 1937"}} Burr, Hovland (1937). Bio-electric correlates of development in Amblystoma Yale J Biol Med
+- {{cite key="R53" text="Burr et al., 1935"}} Burr, Northrop (1935). The electrodynamic theory of life Q Rev Biol
+- {{cite key="R54" text="Burr et al., 1944"}} Burr, Sinnott (1944). Electrical correlates of form in cucurbit fruits Am J Botany
+- {{cite key="R55" doi="10.1007/BF00232638" pmid="7529321" text="Bustamante et al., 1994"}} Bustamante (1994). Nuclear electrophysiology J Membr Biol
+- {{cite key="R56" doi="10.3109/09687689409162232" pmid="7538009" text="Bustamante et al., 1994"}} Bustamante, Liepins, Hanover (1994). Nuclear pore complex ion channels (review) Mol Membr Biol
+- {{cite key="R57" doi="10.1007/BF00233944" pmid="8568839" text="Bustamante et al., 1995"}} Bustamante, Hanover, Liepins (1995). The ion channel behavior of the nuclear pore complex J Membr Biol
+- {{cite key="R58" doi="10.1186/1471-213X-11-29" pmid="21599922" text="Carneiro et al., 2011"}} Carneiro, Donnet, Rejtar et al. (2011). Histone deacetylase activity is necessary for left-right patterning during vertebrate development BMC Dev Biol
+- {{cite key="R59" doi="10.1105/tpc.106.047423" pmid="18364468" text="Certal et al., 2008"}} Certal, Almeida, Carvalho et al. (2008). Exclusion of a proton ATPase from the apical membrane is associated with cell polarity and tip growth in Nicotiana tabacum pollen tubes Plant Cell
+- {{cite key="R60" doi="10.1134/s0006297908080026" pmid="18774931" text="Chen et al., 2008"}} Chen, Liang, Tian et al. (2008). G-quadruplex structure: a target for anticancer therapy and a probe for detection of potassium Biochemistry (Mosc)
+- {{cite key="R61" text="Child et al., 1941"}} Child (1941).  Patterns and problems of development
+- {{cite key="R62" doi="10.1016/j.pbiomolbio.2010.07.003" pmid="20674588" text="Cifra et al., 2011"}} Cifra, Fields, Farhadi (2011). Electromagnetic cellular interactions Prog Biophys Mol Biol
+- {{cite key="R63" doi="10.1016/0012-1606(91)90477-k" pmid="1995401" text="Coelho et al., 1991a"}} Coelho, Kosher (1991a). Gap junctional communication during limb cartilage differentiation Dev Biol
+- {{cite key="R64" doi="10.1016/0012-1606(91)90271-4" pmid="1743400" text="Coelho et al., 1991b"}} Coelho, Kosher (1991b). A gradient of gap junctional communication along the anterior-posterior axis of the developing chick limb bud Dev Biol
+- {{cite key="R65" doi="10.1159/000224545" pmid="5495918" text="Cone et al., 1970"}} Cone (1970). Variation of the transmembrane potential level as a basic mechanism of mitosis control Oncology
+- {{cite key="R66" doi="10.1016/0022-5193(71)90042-7" pmid="5555269" text="Cone et al., 1971"}} Cone (1971). Unified theory on the basic mechanism of normal mitotic control and oncogenesis J Theor Biol
+- {{cite key="R67" doi="10.1111/j.1749-6632.1974.tb26808.x" pmid="4613241" text="Cone et al., 1974"}} Cone (1974). The role of the surface electrical transmembrane potential in normal and malignant mitogenesis Ann NY Acad Sci
+- {{cite key="R68" doi="10.1126/science.56781" pmid="56781" text="Cone et al., 1976"}} Cone, Cone (1976). Induction of mitosis in mature neurons in central nervous system by sustained depolarization Science
+- {{cite key="R69" doi="10.1159/000224567" pmid="5148061" text="Cone et al., 1971"}} Cone, Tongier (1971). Control of somatic cell mitosis by simulated changes in the transmembrane potential level Oncology
+- {{cite key="R70" doi="10.1002/jcp.1040820307" pmid="4590237" text="Cone et al., 1973"}} Cone, Tongier (1973). Contact inhibition of division: involvement of the electrical transmembrane potential J Cell Physiol
+- {{cite key="R71" doi="10.1016/s0022-5193(84)80200-3" pmid="6151021" text="Cooper et al., 1984"}} Cooper (1984). Gap junctions increase the sensitivity of tissue cells to exogenous electric fields J Theor Biol
+- {{cite key="R72" doi="10.1016/0012-1606(89)90216-9" pmid="2917693" text="Cooper et al., 1989"}} Cooper, Miller, Fraser (1989). Electrophoretic repatterning of charged cytoplasmic molecules within tissues coupled by gap junctions by externally applied electric fields Dev Biol
+- {{cite key="R73" doi="10.1523/JNEUROSCI.2764-06.2006" pmid="16928863" text="Davies et al., 2006"}} Davies, Douglas, Hendrich et al. (2006). The calcium channel alpha2delta-2 subunit partitions with CaV2.1 into lipid rafts in cerebellum: implications for localization and function J Neurosci
+- {{cite key="R74" doi="10.1111/j.1469-8137.2003.01018.x" pmid="33873717" text="Davies et al., 2004"}} Davies (2004). New functions for electrical signals in plants New Phytol
+- {{cite key="R75" doi="10.1111/j.1469-7580.2008.00896.x" pmid="18510501" text="Davies et al., 2008"}} Davies (2008). Synthetic morphology: prospects for engineered, self-constructing anatomies J Anat
+- {{cite key="R76" doi="10.1002/bem.20068" pmid="15768429" text="De et al., 2005"}} De Mattei, Gagliano, Moscheni et al. (2005). Changes in polyamines, c-myc and c-fos gene expression in osteoblast-like cells exposed to pulsed electromagnetic fields Bioelectromagnetics
+- {{cite key="R77" text="Dubrov et al., 1978"}} Dubrov (1978).  The geomagnetic field and life
+- {{cite key="R78" doi="10.1016/j.pbiomolbio.2006.07.001" pmid="17011027" text="Elson et al., 2006"}} Elson (2006). Developmental control in animals and a biological role for DNA charge transfer Prog Biophys Mol Biol
+- {{cite key="R79" doi="10.3109/15368370903114297" pmid="20001704" text="Elson et al., 2009"}} Elson (2009). II. Model building: an electrical theory of control of growth and development in animals, prompted by studies of exogenous magnetic field effects (paper I), and evidence of DNA current conduction, in vitro Electromagnetic Biol Med
+- {{cite key="R80" doi="10.1002/dvdy.20870" pmid="16786594" text="Esser et al., 2006"}} Esser, Smith, Weaver et al. (2006). Mathematical model of morphogen electrophoresis through gap junctions Dev Dyn
+- {{cite key="R81" doi="10.1016/j.bioelechem.2007.03.001" pmid="17428745" text="Farhadi et al., 2007"}} Farhadi, Forsyth, Banan et al. (2007). Evidence for non-chemical, nonelectrical intercellular signaling in intestinal epithelial cells Bio-electrochemistry
+- {{cite key="R82" doi="10.1371/journal.pone.0005086" pmid="19340303" text="Fels et al., 2009"}} Fels (2009). Cellular communication through light PLoS One
+- {{cite key="R83" doi="10.1242/dev.02246" pmid="16407396" text="Fitzharris et al., 2006"}} Fitzharris, Baltz (2006). Granulosa cells regulate intracellular pH of the murine growing oocyte via gap junctions: development of independent homeostasis during oocyte growth Development
+- {{cite key="R84" doi="10.1159/000097901" pmid="17164572" text="Forrester et al., 2007"}} Forrester, Lois, Zhao et al. (2007). The spark of life: the role of electric fields in regulating cell behaviour using the eye as a model system Ophthalmic Res
+- {{cite key="R85" doi="10.1038/nmeth.1187" pmid="18311146" text="Fortin et al., 2008"}} Fortin, Banghart, Dunn et al. (2008). Photochemical control of endogenous ion channels and cellular excitability Nat Methods
+- {{cite key="R86" doi="10.1101/pdb.top112" pmid="21632787" text="Fortin et al., 2011"}} Fortin, Dunn, Kramer (2011). Engineering light-regulated ion channels Cold Spring Harb Protoc
+- {{cite key="R87" doi="10.1158/1078-0432.CCR-05-0327" pmid="16061851" text="Fraser et al., 2005"}} Fraser, Diss, Chioni et al. (2005). Voltage-gated sodium channel expression and potentiation of human breast cancer metastasis Clin Cancer Res
+- {{cite key="R88" doi="10.1159/000088451" pmid="16280633" text="Fukumoto et al., 2005a"}} Fukumoto, Blakely, Levin (2005a). Serotonin transporter function is an early step in left-right patterning in chick and frog embryos Dev Neurosci
+- {{cite key="R89" doi="10.1016/j.cub.2005.03.044" pmid="15886096" text="Fukumoto et al., 2005b"}} Fukumoto, Kema, Levin (2005b). Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos Curr Biol
+- {{cite key="R90" doi="10.1016/j.proghi.2008.07.001" pmid="19167986" text="Funk et al., 2009"}} Funk, Monsees, Ozkucur (2009). Electromagnetic effects− from cell biology to medicine Prog Histochem Cytochem
+- {{cite key="R91" doi="10.1159/000093061" pmid="16804297" text="Funk et al., 2006"}} Funk, Monsees (2006). Effects of electromagnetic fields on cells: physiological and therapeutical approaches and molecular mechanisms of interaction. A review Cells Tissues Organs
+- {{cite key="R92" doi="10.1016/j.biosystems.2010.05.007" pmid="20566338" text="Gallaher et al., 2010"}} Gallaher, Bier, van (2010). First order phase transition and hysteresis in a cell's maintenance of the membrane potential−an essential role for the inward potassium rectifiers Biosystems
+- {{cite key="R93" doi="10.1208/s12248-008-9022-y" pmid="18446519" text="Ganapathy et al., 2008"}} Ganapathy, Thangaraju, Gopal et al. (2008). Sodium-coupled monocarboxylate transporters in normal tissues and in cancer AAPS J
+- {{cite key="R94" doi="10.3389/neuro.16.014.2009" pmid="19862342" text="Gautam et al., 2009"}} Gautam, Perron, Mutoh et al. (2009). Exploration of fluorescent protein voltage probes based on circularly permuted fluorescent proteins Front Neuroeng
+- {{cite key="R95" doi="10.1002/bem.10173" pmid="14735558" text="Gmitrov et al., 2004"}} Gmitrov, Gmitrova (2004). Geomagnetic field effect on cardiovascular regulation Bioelectromagnetics
+- {{cite key="R96" doi="10.1016/s1074-5521(97)90070-3" pmid="9195864" text="Gonzalez et al., 1997"}} Gonzalez, Tsien (1997). Improved indicators of cell membrane potential that use fluorescence resonance energy transfer Chem Biol
+- {{cite key="R97" doi="10.1016/j.cell.2010.02.037" pmid="20303157" text="Gradinaru et al., 2010"}} Gradinaru, Zhang, Ramakrishnan et al. (2010). Molecular and cellular approaches for diversifying and extending optogenetics Cell
+- {{cite key="R98" doi="10.1088/1741-2560/7/1/016004" pmid="20075504" text="Grossman et al., 2010"}} Grossman, Poher, Grubb et al. (2010). Multi-site optical excitation using ChR2 and micro-LED array J Neural Eng
+- {{cite key="R99" doi="10.1038/nmeth.1238" pmid="19160519" text="Guo et al., 2008"}} Guo, Chen, Shetty et al. (2008). Imaging dynamic cell-cell junctional coupling in vivo using Trojan-LAMP Nat Methods
+- {{cite key="R100" doi="10.1016/j.lfs.2005.10.028" pmid="16375929" text="Gupta et al., 2006"}} Gupta, Martin, Prasad et al. (2006). SLC5A8 (SMCT1)-mediated transport of butyrate forms the basis for the tumor suppressive function of the transporter Life Sci
+- {{cite key="R101" doi="10.1016/j.cell.2009.06.034" pmid="19682730" text="Gupta et al., 2009"}} Gupta, Onder, Jiang et al. (2009). Identification of selective inhibitors of cancer stem cells by high-throughput screening Cell
+- {{cite key="R102" doi="10.1007/BF01953301" pmid="3294029" text="Gurwitsch et al., 1988"}} Gurwitsch (1988). A historical review of the problem of mitogenetic radiation Experientia
+- {{cite key="R103" doi="10.1523/JNEUROSCI.14-03-01477.1994" pmid="8126549" text="Guthrie et al., 1994"}} Guthrie, Lee, Rehder et al. (1994). Self-recognition: a constraint on the formation of electrical coupling in neurons J Neurosci
+- {{cite key="R104" doi="10.1016/0014-4827(73)90423-0" pmid="4118777" text="Harrington et al., 1973"}} Harrington, Becker (1973). Electrical stimulation of RNA and protein synthesis in the frog erythrocyte Exp Cell Res
+- {{cite key="R105" text="Harrison et al., 1964"}} Harrison, Funnel (1964). Relationship of paleomagnetic reversals and micropaleontology in two late Caenozoic cores from the Pacific Ocean Nature
+- {{cite key="R106" doi="10.1002/bem.20411" pmid="18381594" text="Hart et al., 2008"}} Hart (2008). The mechanical transduction of physiological strength electric fields Bioelectromagnetics
+- {{cite key="R107" doi="10.1002/stem.739" pmid="21922608" text="He et al., 2011"}} He, Yi, Rhee et al. (2011). Prolonged membrane depolarization enhances midbrain dopamine neuron differentiation via epigenetic histone modifications Stem Cells
+- {{cite key="R108" doi="10.1242/dev.011387" pmid="18216177" text="Hinard et al., 2008"}} Hinard, Belin, Konig et al. (2008). Initiation of human myoblast differentiation via dephosphorylation of Kir2.1 K+ channels at tyrosine 242 Development
+- {{cite key="R109" doi="10.1523/JNEUROSCI.17-23-08964.1997" pmid="9364044" text="Holmes et al., 1997"}} Holmes, Berman, Swartz et al. (1997). Expression of voltage-gated potassium channels decreases cellular protein tyrosine phosphorylation J Neurosci
+- {{cite key="R110" doi="10.1016/j.ydbio.2008.02.051" pmid="18406403" text="Hoptak-Solga et al., 2008"}} Hoptak-Solga, Nielsen, Jain et al. (2008). Connexin43 (GJA1) is required in the population of dividing cells during fin regeneration Dev Biol
+- {{cite key="R111" doi="10.1242/dev.114.4.985" pmid="1618158" text="Hotary et al., 1992"}} Hotary, Robinson (1992). Evidence of a role for endogenous electrical fields in chick embryo development Development
+- {{cite key="R112" doi="10.1006/dbio.1994.1357" pmid="7813796" text="Hotary et al., 1994"}} Hotary, Robinson (1994). Endogenous electrical currents and voltage gradients in Xenopus embryos and the consequences of their disruption Dev Biol
+- {{cite key="R113" doi="10.1158/0008-5472.CAN-10-1169" pmid="20651255" text="House et al., 2010"}} House, Vaske, Schwartz et al. (2010). Voltage-gated Na+ channel SCN5A is a key regulator of a gene transcriptional network that controls colon cancer invasion Cancer Res
+- {{cite key="R114" doi="10.1016/j.semcdb.2009.07.003" pmid="19595782" text="Huang et al., 2009"}} Huang, Ernberg, Kauffman (2009). Cancer attractors: a systems view of tumors from a gene network dynamics and developmental perspective Semin Cell Dev Biol
+- {{cite key="R115" text="Hyman et al., 1922"}} Hyman, Bellamy (1922). Studies on the correlation between metabolic gradients, electrical gradients, and galvanotaxis I Biol Bull
+- {{cite key="R116" doi="10.1016/j.ydbio.2004.11.005" pmid="15649473" text="Iovine et al., 2005"}} Iovine, Higgins, Hindes et al. (2005). Mutations in connexin43 (GJA1) perturb bone growth in zebra-fish fins Dev Biol
+- {{cite key="R117" doi="10.1186/1471-230X-10-4" pmid="20074376" text="Ishiguro et al., 2010"}} Ishiguro, Ando, Watanabe et al. (2010). Novel application of low pH-dependent fluorescent dyes to examine colitis BMC Gastroenterol
+- {{cite key="R118" doi="10.1371/journal.pgen.0020197" pmid="17121467" text="Iwashita et al., 2006"}} Iwashita, Watanabe, Ishii et al. (2006). Pigment pattern in jaguar/obelix zebra-fish is caused by a Kir7.1 mutation: implications for the regulation of melanosome movement PLoS Genet
+- {{cite key="R119" doi="10.1098/rstb.1981.0160" pmid="6117911" text="Jaffe et al., 1981"}} Jaffe (1981). The role of ionic currents in establishing developmental pattern Philos Trans R Soc Lond Biol
+- {{cite key="R120" text="Jaffe et al., 1982"}} Jaffe, Subtelny (1982). Developmental currents, voltages, and gradients Developmental order: its origin and regulation
+- {{cite key="R121" doi="10.1002/(SICI)1521-1878(199908)21:8<657::AID-BIES5>3.0.CO;2-K" pmid="10440862" text="Jaffe et al., 1999"}} Jaffe (1999). Organization of early development by calcium patterns Bioessays
+- {{cite key="R122" doi="10.1146/annurev.bb.06.060177.002305" pmid="326151" text="Jaffe et al., 1977"}} Jaffe, Nuccitelli (1977). Electrical controls of development Annu Rev Biophys Bioeng
+- {{cite key="R123" doi="10.1006/dbio.1996.0216" pmid="8812127" text="Jenkins et al., 1996"}} Jenkins, Duerstock, Borgens (1996). Reduction of the current of injury leaving the amputation inhibits limb regeneration in the red spotted newt Dev Biol
+- {{cite key="R124" doi="10.1002/(SICI)1521-186X(1996)17:6<467::AID-BEM6>3.0.CO;2-1" pmid="8986364" text="Jenrow et al., 1996"}} Jenrow, Smith, Liboff (1996). Weak extremely-low-frequency magnetic field-induced regeneration anomalies in the planarian Dugesia tigrina Bioelectromagnetics
+- {{cite key="R125" doi="10.1113/jphysiol.2007.142646" pmid="17932147" text="Jouhou et al., 2007"}} Jouhou, Yamamoto, Homma et al. (2007). Depolarization of isolated horizontal cells of fish acidifies their immediate surrounding by activating V-ATPase J Physiol (Lond)
+- {{cite key="R126" text="Kauffman et al., 1993"}} Kauffman (1993).  The origins of order: self-organization and selection in evolution
+- {{cite key="R127" doi="10.1083/jcb.97.6.1753" pmid="6643577" text="Kline et al., 1983"}} Kline, Robinson, Nuccitelli (1983). Ion currents and membrane domains in the cleaving Xenopus egg J Cell Biol
+- {{cite key="R128" doi="10.1523/JNEUROSCI.4190-10.2010" pmid="21068304" text="Knopfel et al., 2010"}} Knopfel, Lin, Levskaya et al. (2010). Toward the second generation of optogenetic tools J Neurosci
+- {{cite key="R129" doi="10.1046/j.1365-2443.2002.00543.x" pmid="12059958" text="Kondo et al., 2002"}} Kondo (2002). The reaction–diffusion system: a mechanism for autonomous pattern formation in the animal skin Genes Cells
+- {{cite key="R130" doi="10.1387/ijdb.072502sk" pmid="19557690" text="Kondo et al., 2009"}} Kondo, Iwashita, Yamaguchi (2009). How animals get their skin patterns: fish pigment pattern as a live Turing wave Int J Dev Biol
+- {{cite key="R131" doi="10.1074/jbc.M313932200" pmid="15084602" text="Konig et al., 2004"}} Konig, Hinard, Arnaudeau et al. (2004). Membrane hyperpolarization triggers myogenin and myocyte enhancer factor-2 expression during human myoblast differentiation J Biol Chem
+- {{cite key="R132" doi="10.1242/dev.02479" pmid="16831831" text="Konig et al., 2006"}} Konig, Beguet, Bader et al. (2006). The calcineurin pathway links hyperpolarization (Kir2.1)-induced Ca2+ signals to human myoblast differentiation and fusion Development
+- {{cite key="R133" doi="10.1016/j.mbs.2007.05.014" pmid="18316101" text="Krishnan et al., 2008"}} Krishnan, Sachdeva, Chakravarthy et al. (2008). Interpreting voltage-sensitivity of gap junctions as a mechanism of cardiac memory Math Biosci
+- {{cite key="R134" doi="10.1021/bi801064j" pmid="19053274" text="Kumar et al., 2008"}} Kumar, Patowary, Sivasubbu et al. (2008). Silencing c-MYC expression by targeting quadruplex in P1 promoter using locked nucleic acid trap Biochemistry
+- {{cite key="R135" text="Kurtz et al., 1955"}} Kurtz, Schrank (1955). Bioelectrical properties of intact and regenerating earthworms Eisenia foetida Physiol Zool
+- {{cite key="R136" doi="10.1074/jbc.M110.201749" pmid="21454672" text="Lacroix et al., 2011"}} Lacroix, Halaszovich, Schreiber et al. (2011). Controlling the activity of a phosphatase and tensin homolog (PTEN) by membrane potential J Biol Chem
+- {{cite key="R137" doi="10.1007/s004240050729" pmid="9799413" text="Lalli et al., 1998"}} Lalli, Johns, Janecki et al. (1998). Suppression of KATP currents by gene transfer of a dominant negative Kir6.2 construct Pflugers Archiv
+- {{cite key="R138" doi="10.1007/s00232-005-0780-5" pmid="16362503" text="Lang et al., 2005"}} Lang, Foller, Lang et al. (2005). Ion channels in cell proliferation and apoptotic cell death J Membr Biol
+- {{cite key="R139" doi="10.1089/scd.2010.0484" pmid="21126173" text="Lange et al., 2011"}} Lange, Prenninger, Knuckles et al. (2011). The H(+) vacuolar ATPase maintains neural stem cells in the developing mouse cortex Stem Cells Dev
+- {{cite key="R140" doi="10.1074/jbc.M302631200" pmid="12783883" text="Lauritzen et al., 2003"}} Lauritzen, Zanzouri, Honore et al. (2003). K+−dependent cerebellar granule neuron apoptosis. Role of task leak K+ channels J Biol Chem
+- {{cite key="R141" text="Levin et al., 2003"}} Levin (2003). Bioelectromagnetic patterning fields: roles in embryonic development, regeneration, and neoplasm Bioelectromagnetics
+- {{cite key="R142" doi="10.1002/bdrc.20078" pmid="17061264" text="Levin et al., 2006"}} Levin (2006). Is the early left-right axis like a plant, a kidney, or a neuron? The integration of physiological signals in embryonic asymmetry Birth Defects Res C Embryo Today
+- {{cite key="R143" doi="10.1016/j.pbiomolbio.2007.03.005" pmid="17481700" text="Levin et al., 2007a"}} Levin (2007a). Gap junctional communication in morphogenesis Prog Biophys Mol Biol
+- {{cite key="R144" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" text="Levin et al., 2007b"}} Levin (2007b). Large-scale biophysics: ion flows and regeneration Trends Cell Biol
+- {{cite key="R145" doi="10.1016/j.semcdb.2009.04.013" pmid="19406249" text="Levin et al., 2009a"}} Levin (2009a). Bioelectric mechanisms in regeneration: unique aspects and future perspectives Semin Cell Dev Biol
+- {{cite key="R146" doi="10.1016/j.semcdb.2009.04.011" pmid="19398032" text="Levin et al., 2009b"}} Levin (2009b). Regeneration: recent advances, major puzzles, and biomedical opportunities Semin Cell Dev Biol
+- {{cite key="R147" doi="10.1002/bies.201100136" pmid="22237730" text="Levin et al., 2011a"}} Levin (2011a). Molecular bioelectricity in developmental biology: new tools and recent discoveries Bioessays (in press
+- {{cite key="R148" doi="10.2217/rme.11.69" pmid="22050517" text="Levin et al., 2011b"}} Levin (2011b). The wisdom of the body: future techniques and approaches to morphogenetic fields in regenerative medicine, developmental biology and cancer Regen Med
+- {{cite key="R149" doi="10.1002/bem.2250160405" pmid="7488256" text="Levin et al., 1995"}} Levin, Ernst (1995). Applied AC and DC magnetic fields cause alterations in the mitotic cycle of early sea urchin embryos Bio-electromagnetics
+- {{cite key="R150" doi="10.1002/(sici)1521-186x(1997)18:3<255::aid-bem9>3.0.co;2-1" pmid="9096844" text="Levin et al., 1997"}} Levin, Ernst (1997). Applied DC magnetic fields cause alterations in the time of cell divisions and developmental abnormalities in early sea urchin embryos Bioelectromagnetics
+- {{cite key="R151" doi="10.1006/dbio.1998.9024" pmid="9806775" text="Levin et al., 1998"}} Levin, Mercola (1998). Gap junctions are involved in the early generation of left-right asymmetry Dev Biol
+- {{cite key="R152" doi="10.1002/bies.20545" pmid="17295291" text="Levin et al., 2007"}} Levin, Palmer (2007). Left-right patterning from the inside out: widespread evidence for intracellular control Bioessays
+- {{cite key="R153" doi="10.1016/s0092-8674(02)00939-x" pmid="12372302" text="Levin et al., 2002"}} Levin, Thorlin, Robinson et al. (2002). Asymmetries in H+/K+−ATPase and cell membrane potentials comprise a very early step in left-right patterning Cell
+- {{cite key="R154" doi="10.1159/000091915" pmid="16679764" text="Levin et al., 2006"}} Levin, Buznikov, Lauder (2006). Of minds and embryos: left-right asymmetry and the serotonergic controls of pre-neural morphogenesis Dev Neurosci
+- {{cite key="R155" doi="10.1073/pnas.1430846100" pmid="12829793" text="Li et al., 2003"}} Li, Myeroff, Smiraglia et al. (2003). SLC5A8, a sodium transporter, is a tumor suppressor gene silenced by methylation in human colon aberrant crypt foci and cancers Proc Natl Acad Sci USA
+- {{cite key="R156" doi="10.1111/j.1471-4159.2006.03967.x" pmid="17029597" text="Liebau et al., 2006"}} Liebau, Propper, Bockers et al. (2006). Selective blockage of Kv1.3 and Kv3.1 channels increases neural progenitor cell proliferation J Neuro-chem
+- {{cite key="R157" doi="10.1113/expphysiol.2009.051961" pmid="20621963" text="Lin et al., 2011"}} Lin (2011). A user’s guide to channelrhodopsin variants: features, limitations and future developments Exp Physiol
+- {{cite key="R158" doi="10.1002/bem.2250150203" pmid="8024603" text="Litovitz et al., 1994"}} Litovitz, Montrose, Doinov et al. (1994). Superimposing spatially coherent electromagnetic noise inhibits field-induced abnormalities in developing chick embryos Bioelectromagnetics
+- {{cite key="R159" doi="10.1016/j.cell.2010.03.019" pmid="20371341" text="Liu et al., 2010"}} Liu, Tonegawa (2010). Optogenetics 3.0 Cell
+- {{cite key="R160" text="Lund et al., 1947"}} Lund (1947).  Bioelectric fields and growth
+- {{cite key="R161" doi="10.1371/journal.pone.0002514" pmid="18575613" text="Lundby et al., 2008"}} Lundby, Mutoh, Dimitrov et al. (2008). Engineering of a genetically encodable fluorescent voltage sensor exploiting fast Ci-VSP voltage-sensing movements PLoS One
+- {{cite key="R162" doi="10.1007/s00249-010-0620-0" pmid="20686764" text="Lundby et al., 2010"}} Lundby, Akemann, Knöpfel (2010). Biophysical characterization of the fluorescent protein voltage probe VSFP2.3 based on the voltage-sensing domain of Ci-VSP Eur Biophys J
+- {{cite key="R163" doi="10.1002/(sici)1098-1136(200003)30:1<39::aid-glia5>3.0.co;2-s" pmid="10696143" text="MacFarlane et al., 2000"}} MacFarlane, Sontheimer (2000). Changes in ion channel expression accompany cell cycle progression of spinal cord astrocytes Glia
+- {{cite key="R164" pmid="20342775" text="Marsh et al., 1947"}} Marsh, Beams (1947). Electrical control of growth polarity in regenerating Dugesia tigrina Fed Proc
+- {{cite key="R165" text="Marsh et al., 1949"}} Marsh, Beams (1949). Electrical control of axial polarity in a regenerating annelid Anat Rec
+- {{cite key="R166" text="Marsh et al., 1950"}} Marsh, Beams (1950). Electrical control of growth axis in a regenerating annelid Anat Rec
+- {{cite key="R167" doi="10.1002/jcp.1030390203" pmid="14946235" text="Marsh et al., 1952"}} Marsh, Beams (1952). Electrical control of morphogenesis in regenerating Dugesia tigrina. I. Relation of axial polarity to field strength J Cell Comp Physiol
+- {{cite key="R168" doi="10.1016/j.tips.2003.11.007" pmid="14723974" text="Martens et al., 2004"}} Martens, O'Connell, Tamkun (2004). Targeting of ion channels to membrane microdomains: localization of KV channels to lipid rafts Trends Pharmacol Sci
+- {{cite key="R169" doi="10.1152/physrev.2001.81.1.1" pmid="11152752" text="Mazzanti et al., 2001"}} Mazzanti, Bustamante, Oberleithner (2001). Electrical dimension of the nuclear envelope Physiol Rev
+- {{cite key="R170" doi="10.1152/physrev.00020.2004" pmid="15987799" text="McCaig et al., 2005"}} McCaig, Rajnicek, Song et al. (2005). Controlling cell behavior electrically: current views and future potential Physiol Rev
+- {{cite key="R171" doi="10.1242/jcs.023564" pmid="19923270" text="McCaig et al., 2009"}} McCaig, Song, Rajnicek (2009). Electrical dimensions in cell science J Cell Sci
+- {{cite key="R172" doi="10.1016/s0764-4469(00)00104-9" pmid="10742908" text="Meinhardt et al., 2000"}} Meinhardt (2000). Models for organizer and notochord formation C R Acad Sci III
+- {{cite key="R173" pmid="11291845" text="Meinhardt et al., 2001"}} Meinhardt (2001). Organizer and axes formation as a self-organizing process Int J Dev Biol
+- {{cite key="R174" doi="10.1523/JNEUROSCI.5607-09.2010" pmid="20181584" text="Mennerick et al., 2010"}} Mennerick, Chisari, Shu et al. (2010). Diverse voltage-sensitive dyes modulate GABAAReceptor function J Neurosci
+- {{cite key="R175" doi="10.1387/ijdb.072296em" pmid="19247955" text="Michard et al., 2009"}} Michard, Alves, Feijo (2009). The role of ion fluxes in polarized cell growth and morphogenesis: the pollen tube as an experimental paradigm Int J Dev Biol
+- {{cite key="R176" doi="10.2337/diabetes.50.2007.s48" pmid="11272201" text="Miki et al., 2001"}} Miki, Iwanaga, Nagashima et al. (2001). Roles of ATP-sensitive K+ channels in cell survival and differentiation in the endocrine pancreas Diabetes
+- {{cite key="R177" doi="10.1016/j.cub.2010.02.047" pmid="20362451" text="Minc et al., 2010"}} Minc, Chang (2010). Electrical control of cell polarization in the fission yeast Schizosaccharomyces pombe Curr Biol
+- {{cite key="R178" doi="10.1002/bem.2250140703" pmid="8357346" text="Misakian et al., 1993"}} Misakian, Sheppard, Krause et al. (1993). Biological, physical, and electrical parameters for in vitro studies with ELF magnetic and electric fields: a primer Bioelectromagnetics Suppl
+- {{cite key="R179" doi="10.1124/mol.106.031146" pmid="17209121" text="Morimoto et al., 2007"}} Morimoto, Sakamoto, Sade et al. (2007). Voltage-sensitive oxonol dyes are novel large-conductance Ca2+−activated K+ channel activators selective for beta1 and beta4 but not for beta2 subunits Mol Pharmacol
+- {{cite key="R180" doi="10.1073/pnas.0808328105" pmid="18931301" text="Morokuma et al., 2008a"}} Morokuma, Blackiston, Adams et al. (2008a). Modulation of potassium channel function confers a hyperproliferative invasive phenotype on embryonic stem cells Proc Natl Acad Sci USA
+- {{cite key="R181" doi="10.1159/000129628" pmid="18453744" text="Morokuma et al., 2008b"}} Morokuma, Blackiston, Levin (2008b). KCNQ1 and KCNE1 K+ channel components are involved in early left-right patterning in Xenopus laevis embryos Cell Physiol Biochem
+- {{cite key="R182" doi="10.1038/nature03650" pmid="15902207" text="Murata et al., 2005"}} Murata, Iwasaki, Sasaki et al. (2005). Phosphoinositide phosphatase activity coupled to an intrinsic voltage sensor Nature
+- {{cite key="R183" doi="10.1371/journal.pone.0004555" pmid="19234605" text="Mutoh et al., 2009"}} Mutoh, Perron, Dimitrov et al. (2009). Spectrally-resolved response properties of the three most advanced FRET based fluorescent protein voltage probes PLoS One
+- {{cite key="R184" doi="10.1113/expphysiol.2010.053942" pmid="20851856" text="Mutoh et al., 2011"}} Mutoh, Perron, Akemann et al. (2011). Optogenetic monitoring of membrane potentials Exp Physiol
+- {{cite key="R185" text="Nagajski et al., 1989"}} Nagajski, Guthrie, Ford et al. (1989). The correlation between patterns of dye transfer through gap junctions and future developmental fate in Xenopus Development
+- {{cite key="R186" doi="10.1073/pnas.0808622106" pmid="19433782" text="Nakamasu et al., 2009"}} Nakamasu, Takahashi, Kanbe et al. (2009). Interactions between zebrafish pigment cells responsible for the generation of Turing patterns Proc Natl Acad Sci USA
+- {{cite key="R187" doi="10.1113/jphysiol.2006.113340" pmid="16793900" text="Nakanishi et al., 2006"}} Nakanishi, Okazawa (2006). Membrane potential-regulated Ca2+ signalling in development and maturation of mammalian cerebellar granule cells J Physiol (Lond)
+- {{cite key="R188" doi="10.1242/jcs.00821" pmid="14576341" text="Nicholson et al., 2003"}} Nicholson (2003). Gap junctions−from cell to molecule J Cell Sci
+- {{cite key="R189" doi="10.1016/j.ydbio.2005.09.002" pmid="16243308" text="Nogi et al., 2005"}} Nogi, Levin (2005). Characterization of innexin gene expression and functional roles of gap-junctional communication in planarian regeneration Dev Biol
+- {{cite key="R190" doi="10.1007/BF00384111" pmid="24473856" text="Novak et al., 1972"}} Novak, Bentrup (1972). An electrophysiological study of regeneration in Acetabularia mediterranea Planta
+- {{cite key="R191" text="Novak et al., 1975"}} Novak, Sirnoval (1975). Inhibition of regeneration of Acetabularia mediterranea enucleated posterior stalk segments by electrical isolation Plant Sci Lett
+- {{cite key="R192" doi="10.1002/bem.20407" pmid="18288681" text="Novikov et al., 2008"}} Novikov, Sheiman, Fesenko (2008). Effect of weak static and low-frequency alternating magnetic fields on the fission and regeneration of the planarian Dugesia (Girardia) tigrina Bioelectromagnetics
+- {{cite key="R193" text="Nuccitelli et al., 1980"}} Nuccitelli (1980). Vibrating probe−high spatial-resolution extracellular current measurement Fed Proc
+- {{cite key="R194" doi="10.1002/bem.2250130714" pmid="1285710" text="Nuccitelli et al., 1992"}} Nuccitelli (1992). Endogenous ionic currents and DC electric-fields in multicellular animal-tissues Bioelectromagnetics Suppl
+- {{cite key="R195" text="Nuccitelli et al., 1995"}} Nuccitelli, Blank (1995). Endogenous electric fields measured in developing embryos Electromagnetic fields. Biological interactions and mechanisms. Advances in chemistry
+- {{cite key="R196" doi="10.1016/s0070-2153(03)58001-2" pmid="14711011" text="Nuccitelli et al., 2003"}} Nuccitelli (2003). A role for endogenous electric fields in wound healing Curr Top Dev Biol
+- {{cite key="R197" doi="10.1002/bies.950050616" pmid="2436612" text="Nuccitelli et al., 1986"}} Nuccitelli, Robinson, Jaffe (1986). On electrical currents in development Bioessays
+- {{cite key="R198" doi="10.1242/jcs.02348" pmid="15855232" text="O'Connell et al., 2005"}} O'Connell, Tamkun (2005). Targeting of voltage-gated potassium channel isoforms to distinct cell surface microdomains J Cell Sci
+- {{cite key="R199" doi="10.1152/physiol.00035.2010" pmid="21357898" text="Okamura et al., 2011"}} Okamura, Dixon (2011). Voltage-sensing phosphatase: its molecular relationship with PTEN Physiology (Bethesda)
+- {{cite key="R200" doi="10.1002/bies.950180612" pmid="8787537" text="Olivotto et al., 1996"}} Olivotto, Arcangeli, Carla et al. (1996). Electric fields at the plasma membrane level: a neglected element in the mechanisms of cell signalling Bioessays
+- {{cite key="R201" doi="10.1016/j.ejphar.2009.08.040" pmid="19835862" text="Onkal et al., 2009"}} Onkal, Djamgoz (2009). Molecular pharmacology of voltage-gated sodium channel expression in metastatic disease: clinical potential of neonatal Nav1.5 in breast cancer Eur J Pharmacol
+- {{cite key="R202" text="Oster et al., 1988"}} Oster (1988). Lateral inhibition models of developmental processes Math Biosci
+- {{cite key="R203" doi="10.1101/pdb.prot5055" pmid="21356693" text="Oviedo et al., 2008"}} Oviedo, Nicolas, Adams et al. (2008). Live imaging of planarian membrane potential using DiBAC4(3) Cold Spring Harb Protoc
+- {{cite key="R204" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" text="Oviedo et al., 2010"}} Oviedo, Morokuma, Walentek et al. (2010). Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration Dev Biol
+- {{cite key="R205" doi="10.1002/dvdy.22323" pmid="20549718" text="Ozkucur et al., 2010"}} Ozkucur, Epperlein, Funk (2010). Ion imaging during axolotl tail regeneration in vivo Dev Dyn
+- {{cite key="R206" doi="10.1186/1471-2121-12-4" pmid="21255452" text="Ozkucur et al., 2011"}} Ozkucur, Perike, Sharma et al. (2011). Persistent directional cell migration requires ion transport proteins as direction sensors and membrane potential differences in order to maintain directedness BMC Cell Biol
+- {{cite key="R207" doi="10.1242/dev.073759" pmid="22159581" text="Pai et al., 2012"}} Pai, Aw, Shomrat et al. (2012). Transmembrane voltage potential conrols embryonic eye patterning in Xenopus laevis Development
+- {{cite key="R208" doi="10.1038/291258a0" pmid="6972008" text="Paine et al., 1981"}} Paine, Pearson, Tluczek et al. (1981). Nuclear sodium and potassium Nature
+- {{cite key="R209" doi="10.1016/j.expneurol.2009.12.002" pmid="20005224" text="Pan et al., 2010"}} Pan, Borgens (2010). Perpendicular organization of sympathetic neurons within a required physiological voltage Exp Neurol
+- {{cite key="R210" doi="10.1093/emboj/18.20.5540" pmid="10523298" text="Pardo et al., 1999"}} Pardo, Camino, Sanchez et al. (1999). Oncogenic potential of EAG K(+) channels EMBO J
+- {{cite key="R211" doi="10.1242/dev.02710" pmid="17164420" text="Paul et al., 2007"}} Paul, Palladino, Beitel (2007). A pump-independent function of the Na, K-ATPase is required for epithelial junction function and tracheal tube-size control Development
+- {{cite key="R212" doi="10.1073/pnas.1232448100" pmid="12782791" text="Pei et al., 2003"}} Pei, Wiser, Slavin et al. (2003). Oncogenic potential of TASK3 (Kcnk9) depends on K+ channel function Proc Natl Acad Sci USA
+- {{cite key="R213" doi="10.3389/neuro.02.005.2009" pmid="19623246" text="Perron et al., 2009a"}} Perron, Mutoh, Akemann et al. (2009a). Second and third generation voltage-sensitive fluorescent proteins for monitoring membrane potential Front Mol Neurosci
+- {{cite key="R214" doi="10.1016/j.chembiol.2009.11.014" pmid="20064437" text="Perron et al., 2009b"}} Perron, Mutoh, Launey et al. (2009b). Red-shifted voltage-sensitive fluorescent proteins Chem Biol
+- {{cite key="R215" doi="10.1038/265602a0" pmid="859559" text="Poo et al., 1977"}} Poo, Robinson (1977). Electrophoresis of concanavalin A receptors along embryonic muscle cell membrane Nature
+- {{cite key="R216" doi="10.1083/jcb.76.2.483" pmid="10605452" text="Poo et al., 1978"}} Poo, Poo, Lam (1978). Lateral electrophoresis and diffusion of Concanavalin A receptors in the membrane of embryonic muscle cell J Cell Biol
+- {{cite key="R217" text="Popp et al., 1992"}} Popp, Li, Gu (1992).  Recent advances in biophoton research and its applications
+- {{cite key="R218" doi="10.1152/ajpcell.1996.270.5.C1532" pmid="8967456" text="Prat et al., 1996"}} Prat, Cantiello (1996). Nuclear ion channel activity is regulated by actin filaments Am J Physiol
+- {{cite key="R219" doi="10.1002/bem.20056" pmid="15672364" text="Prato et al., 2005"}} Prato, Robertson, Desjardins et al. (2005). Daily repeated magnetic field shielding induces analgesia in CD-1 mice Bioelectromagnetics
+- {{cite key="R220" doi="10.1242/jcs.002774" pmid="17881501" text="Pu et al., 2007"}} Pu, McCaig, Cao et al. (2007). EGF receptor signalling is essential for electric-field-directed migration of breast cancer cells J Cell Sci
+- {{cite key="R221" doi="10.1242/jcs.02330" pmid="15840650" text="Pullar et al., 2005"}} Pullar, Isseroff (2005). Cyclic AMP mediates keratinocyte directional migration in an electric field J Cell Sci
+- {{cite key="R222" doi="10.1074/jbc.M601007200" pmid="16714291" text="Pullar et al., 2006"}} Pullar, Rizzo, Isseroff (2006). Beta-adrenergic receptor antagonists accelerate skin wound healing: evidence for a cate-cholamine synthesis network in the epidermis J Biol Chem
+- {{cite key="R223" doi="10.1002/jcp.20934" pmid="17226783" text="Pullar et al., 2007"}} Pullar, Zhao, Song et al. (2007). Beta-adrenergic receptor agonists delay while antagonists accelerate epithelial wound healing: evidence of an endogenous adrenergic network within the corneal epithelium J Cell Physiol
+- {{cite key="R224" doi="10.1038/nrm2698" pmid="19461664" text="Purnick et al., 2009"}} Purnick, Weiss (2009). The second wave of synthetic biology: from modules to systems Nat Rev Mol Cell Biol
+- {{cite key="R225" doi="10.1016/j.ydbio.2007.09.051" pmid="17976566" text="Rajnicek et al., 2007"}} Rajnicek, Foubister, McCaig (2007). Prioritising guidance cues: directional migration induced by substratum contours and electrical gradients is controlled by a rho/cdc42 switch Dev Biol
+- {{cite key="R226" doi="10.1016/0014-4827(74)90482-0" pmid="4606541" text="Redmann et al., 1974"}} Redmann, Jenssen, Kohler (1974). Experimental and functional changes in transmembrane potential and zeta potential of single cultured cells Exp Cell Res
+- {{cite key="R227" doi="10.1097/ICO.0b013e3181f7f2de" pmid="21099404" text="Reid et al., 2011"}} Reid, Graue-Hernandez, Mannis et al. (2011). Modulating endogenous electric currents in human corneal wounds−a novel approach of bioelectric stimulation without electrodes Cornea
+- {{cite key="R228" doi="10.1038/nprot.2007.91" pmid="17406628" text="Reid et al., 2007"}} Reid, Nuccitelli, Zhao (2007). Non-invasive measurement of bioelectric currents with a vibrating probe Nat Protoc
+- {{cite key="R229" doi="10.1096/fj.04-2325com" pmid="15746181" text="Reid et al., 2005"}} Reid, Song, McCaig et al. (2005). Wound healing in rat cornea: the role of electric currents FASEB J
+- {{cite key="R230" text="Robinson et al., 1989"}} Robinson, Borgens, Robinson et al. (1989). Endogenous and applied electrical currents: their measurement and application Electric fields in vertebrate repair
+- {{cite key="R231" text="Robinson et al., 1996"}} Robinson, Messerli, McCaig (1996). Electric embryos: the embryonic epithelium as a generator of developmental information Nerve growth and guidance
+- {{cite key="R232" doi="10.1002/bies.10307" pmid="12879446" text="Robinson et al., 2003"}} Robinson, Messerli (2003). Left/right, up/down: the role of endogenous electrical fields as directional signals in development, repair and invasion Bioessays
+- {{cite key="R233" doi="10.1016/j.ydbio.2008.06.009" pmid="18585372" text="Rock et al., 2008"}} Rock, Futtner, Harfe (2008). The transmembrane protein TMEM16A is required for normal development of the murine trachea Dev Biol
+- {{cite key="R234" doi="10.1371/journal.pone.0011451" pmid="20625512" text="Roepke et al., 2010"}} Roepke, Purtell, King et al. (2010). Targeted deletion of Kcne2 causes gastritis cystica profunda and gastric neoplasia PLoS One
+- {{cite key="R235" doi="10.1016/j.semcancer.2011.04.003" pmid="21569849" text="Rossi et al., 2011"}} Rossi, Foletti, Magnani et al. (2011). New perspectives in cell communication: bioelectromagnetic interactions Semin Cancer Biol
+- {{cite key="R236" doi="10.1007/BF00374395" pmid="8321622" text="Rouzaire-Dubois et al., 1993"}} Rouzaire-Dubois, Gerard, Dubois (1993). Involvement of K+ channels in the quercetin-induced inhibition of neuroblastoma cell growth Pflugers Arch
+- {{cite key="R237" doi="10.1523/JNEUROSCI.5736-07.2008" pmid="18367597" text="Russo et al., 2008"}} Russo, Reali, Radmilovich et al. (2008). Connexin 43 delimits functional domains of neurogenic precursors in the spinal cord J Neurosci
+- {{cite key="R238" doi="10.1007/s00422-009-0352-3" pmid="20012545" text="Sachdeva et al., 2010"}} Sachdeva, Kalyanasundaram, Krishnan et al. (2010). Bistable dynamics of cardiac cell models coupled by dynamic gap junctions linked to cardiac memory Biol Cybern
+- {{cite key="R239" doi="10.1038/sj.onc.1202092" pmid="9796696" text="Saito et al., 1998"}} Saito, Schlegel, Andresson et al. (1998). Induction of cell transformation by mutated 16 K vacuolar H+−ATPase (ductin) is accompanied by down-regulation of gap junctional intercellular communication and translocation of connexin 43 in NIH3T3 cells Oncogene
+- {{cite key="R240" doi="10.1103/PhysRevLett.85.2212" pmid="10970500" text="Sawai et al., 2000"}} Sawai, Maeda, Sawada (2000). Spontaneous symmetry breaking Turing-type pattern formation in a confined Dictyostelium cell mass Phys Rev Lett
+- {{cite key="R241" doi="10.1016/0079-6107(91)90015-k" pmid="1658848" text="Schiffmann et al., 1991"}} Schiffmann (1991). An hypothesis: phosphorylation fields as the source of positional information and cell differentiation−(cAMP, ATP) as the universal morphogenetic Turing couple Prog Bio-phys Mol Biol
+- {{cite key="R242" doi="10.1016/j.pbiomolbio.2010.12.007" pmid="21187110" text="Schiffmann et al., 2011"}} Schiffmann (2011). Turing-Child field underlies spatial periodicity in Drosophila and planarians Prog Biophys Mol Biol
+- {{cite key="R243" doi="10.1371/journal.pone.0018766" pmid="21533086" text="Schultheis et al., 2011"}} Schultheis, Liewald, Bamberg et al. (2011). Optogenetic long-term manipulation of behavior and animal development PLoS One
+- {{cite key="R244" doi="10.1152/ajprenal.2001.280.5.F739" pmid="11292615" text="Schwab et al., 2001"}} Schwab (2001). Function and spatial distribution of ion channels and transporters in cell migration Am J Physiol Renal Physiol
+- {{cite key="R245" doi="10.1007/BF00386179" pmid="7478936" text="Schwab et al., 1995"}} Schwab, Gabriel, Finsterwalder et al. (1995). Polarized ion transport during migration of transformed Madin-Darby canine kidney cells Pflugers Arch
+- {{cite key="R246" doi="10.3171/spi.2005.2.1.0003" pmid="15658119" text="Shapiro et al., 2005"}} Shapiro, Borgens, Pascuzzi et al. (2005). Oscillating field stimulation for complete spinal cord injury in humans: a phase 1 trial J Neurosurg Spine
+- {{cite key="R247" doi="10.1002/stem.679" pmid="21681861" text="Shen et al., 2011"}} Shen, Xiang, Miller et al. (2011). Genetically encoding unnatural amino acids in neural stem cells and optically reporting voltage-sensitive domain changes in differentiated neurons Stem Cells
+- {{cite key="R248" doi="10.1002/aja.1002020202" pmid="7734729" text="Shi et al., 1995"}} Shi, Borgens (1995). Three-dimensional gradients of voltage during development of the nervous system as invisible coordinates for the establishment of embryonic pattern Dev Dyn
+- {{cite key="R249" doi="10.1016/s0143-4160(96)90105-0" pmid="8889207" text="Silver et al., 1996"}} Silver (1996). Calcium, BOBs, QEDs, microdomains and a cellular decision: control of mitotic cell division in sand dollar blastomeres Cell Calcium
+- {{cite key="R250" doi="10.1016/j.ydbio.2007.04.043" pmid="17531967" text="Slusarski et al., 2007"}} Slusarski, Pelegri (2007). Calcium signaling in vertebrate embryonic patterning and morphogenesis Dev Biol
+- {{cite key="R251" pmid="21204387" text="Smith et al., 2007"}} Smith, Sanger, Messerli et al. (2007). Principles, development and applications of self-referencing electrochemical microelectrodes to the determination of fluxes at cell membranes Methods and new frontiers in neuroscience
+- {{cite key="R252" doi="10.1038/nprot.2007.205" pmid="17545984" text="Song et al., 2007"}} Song, Gu, Pu et al. (2007). Application of direct current electric fields to cells and tissues in vitro and modulation of wound electric field in vivo Nat Protoc
+- {{cite key="R253" doi="10.1126/science.6779379" pmid="6779379" text="Spray et al., 1981"}} Spray, Harris, Bennett (1981). Gap junctional conductance is a simple and sensitive function of intracellular pH Science
+- {{cite key="R254" doi="10.1073/pnas.0700783104" pmid="17517624" text="Steinberg et al., 2007"}} Steinberg, Touret, Vargas-Caballero et al. (2007). In situ measurement of the electrical potential across the phagosomal membrane using FRET and its contribution to the proton-motive force Proc Natl Acad Sci USA
+- {{cite key="R255" doi="10.1016/0014-4827(82)90143-4" pmid="6288421" text="Stern et al., 1982"}} Stern (1982). Experimental reversal of polarity in chick embryo epiblast sheets in vitro Exp Cell Res
+- {{cite key="R256" text="Stern et al., 1987"}} Stern, Wolff, Berry (1987). Control of epithelial polarity and induction in the early chick embryo Mesenchymal-epithelial interactions in neural development
+- {{cite key="R257" text="Stern et al., 1991"}} Stern, Tullett (1991). The subembryonic fluid of the egg of the domestic fowl and its relationship to the early development of the embryo Avian incubation
+- {{cite key="R258" pmid="6317786" text="Stern et al., 1983"}} Stern, MacKenzie (1983). Sodium transport and the control of epiblast polarity in the early chick embryo J Embryol Exp Morphol
+- {{cite key="R259" doi="10.1038/newbio246110a0" pmid="4518935" text="Stillwell et al., 1973"}} Stillwell, Cone, Cone (1973). Stimulation of DNA synthesis in CNS neurones by sustained depolarisation Nat New Biol
+- {{cite key="R260" doi="10.1016/j.cub.2010.09.061" pmid="20970336" text="Strilic et al., 2010"}} Strilic, Eglinger, Krieg et al. (2010). Electrostatic cell-surface repulsion initiates lumen formation in developing blood vessels Curr Biol
+- {{cite key="R261" doi="10.1002/stem.558" pmid="21280159" text="Stroh et al., 2010"}} Stroh, Tsai, Ping et al. (2010). Tracking stem cell differentiation in the setting of automated optogenetic stimulation Stem Cells
+- {{cite key="R262" doi="10.1083/jcb.97.4.1226" pmid="6619192" text="Stump et al., 1983"}} Stump, Robinson (1983). Xenopus neural crest cell migration in an applied electrical field J Cell Biol
+- {{cite key="R263" doi="10.1371/journal.pone.0003737" pmid="19011685" text="Sundelacruz et al., 2008"}} Sundelacruz, Levin, Kaplan (2008). Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells PLoS One
+- {{cite key="R264" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="Sundelacruz et al., 2009"}} Sundelacruz, Levin, Kaplan (2009). Role of membrane potential in the regulation of cell proliferation and differentiation Stem Cell Rev Rep
+- {{cite key="R265" doi="10.1105/tpc.109.069302" pmid="20639446" text="Szechynska-Hebda et al., 2010"}} Szechynska-Hebda, Kruk, Gorecka et al. (2010). Evidence for light wavelength-specific photoelectrophysiological signaling and memory of excess light episodes in Arabidopsis Plant Cell
+- {{cite key="R266" doi="10.1007/978-1-60761-198-1_5" pmid="19763960" text="Tai et al., 2009"}} Tai, Reid, Cao et al. (2009). Electrotaxis and wound healing: experimental methods to study electric fields as a directional signal for cell migration Methods Mol Biol
+- {{cite key="R267" doi="10.1021/ja202902d" pmid="21631110" text="Tantama et al., 2011"}} Tantama, Hung, Yellen (2011). Imaging intracellular pH in live cells with a genetically encoded red fluorescent protein sensor J Am Chem Soc
+- {{cite key="R268" doi="10.1161/CIRCRESAHA.108.177055" pmid="18948620" text="Teng et al., 2008"}} Teng, Zhao, Lees-Miller et al. (2008). Homozygous missense N629D hERG (KCNH2) potassium channel mutation causes developmental defects in the right ventricle and its outflow tract and embryonic lethality Circ Res
+- {{cite key="R269" doi="10.1002/bem.69" pmid="11536283" text="Tofani et al., 2001"}} Tofani, Barone, Cintorino et al. (2001). Static and ELF magnetic fields induce tumor growth inhibition and apoptosis Bioelectromagnetics
+- {{cite key="R270" doi="10.1371/journal.pone.0007679" pmid="19893752" text="Tomita et al., 2009"}} Tomita, Sugano, Fukazawa et al. (2009). Visual properties of transgenic rats harboring the channelrhodopsin-2 gene regulated by the thy-1.2 promoter PLoS One
+- {{cite key="R271" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" text="Tseng et al., 2010"}} Tseng, Beane, Lemire et al. (2010). Induction of vertebrate regeneration by a transient sodium current J Neuro-sci
+- {{cite key="R272" doi="10.1038/nmeth.1235" pmid="18622396" text="Tsutsui et al., 2008a"}} Tsutsui, Karasawa, Okamura et al. (2008a). Improving membrane voltage measurements using FRET with new fluorescent proteins Nat Methods
+- {{cite key="R273" doi="10.1038/nmeth.1235" pmid="18622396" text="Tsutsui et al., 2008b"}} Tsutsui, Karasawa, Okamura et al. (2008b). Improving membrane voltage measurements using FRET with new fluorescent proteins Nat Meth
+- {{cite key="R274" text="Turing et al., 1952"}} Turing (1952). The chemical basis of morphogenesis Philos Trans R Soc Lond Biol
+- {{cite key="R275" doi="10.1007/s00223-001-1024-z" pmid="12149636" text="Turner et al., 2002"}} Turner, Robling, Duncan et al. (2002). Do bone cells behave like a neuronal network? Calcif Tissue Int
+- {{cite key="R276" doi="10.1529/biophysj.106.092452" pmid="17513359" text="Tyner et al., 2007"}} Tyner, Kopelman, Philbert (2007). "Nanosized voltmeter" enables cellular-wide electric field mapping Biophys J
+- {{cite key="R277" doi="10.1002/bem.2250150503" pmid="7802707" text="Ubeda et al., 1994"}} Ubeda, Trillo, Chacon et al. (1994). Chick embryo development can be irreversibly altered by early exposure to weak extremely-low-frequency magnetic fields Bioelectromagnetics
+- {{cite key="R278" doi="10.1006/dbio.1997.8782" pmid="9466884" text="Uzman et al., 1998"}} Uzman, Patil, Uzgare et al. (1998). The role of intracellular alkalinization in the establishment of anterior neural fate in Xenopus Dev Biol
+- {{cite key="R279" doi="10.1111/j.1469-7793.2000.00541.x" pmid="11195932" text="Valenzuela et al., 2000"}} Valenzuela, Mazzanti, Tonini et al. (2000). The nuclear chloride ion channel NCC27 is involved in regulation of the cell cycle J Physiol (Lond)
+- {{cite key="R280" doi="10.1002/dvdy.22685" pmid="21761475" text="Vandenberg et al., 2011"}} Vandenberg, Morrie, Adams (2011). V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis Dev Dyn
+- {{cite key="R281" doi="10.1002/bem.20094" pmid="15832332" text="Vaughan et al., 2005"}} Vaughan, Weaver (2005). Molecular change signal-to-noise criteria for interpreting experiments involving exposure of biological systems to weakly interacting electromagnetic fields Bioelectromagnetics
+- {{cite key="R282" doi="10.1353/pbm.1998.0023" pmid="9729891" text="Wainwright et al., 1998"}} Wainwright (1998). Historical and recent evidence for the existence of mitogenetic radiation Perspect Biol Med
+- {{cite key="R283" doi="10.1016/j.biosystems.2006.02.012" pmid="16650927" text="Wallace et al., 2007"}} Wallace (2007). Neural membrane microdomains as computational systems: toward molecular modeling in the study of neural disease Biosystems
+- {{cite key="R284" doi="10.1016/j.pmrj.2010.10.014" pmid="21172690" text="Walters et al., 2010"}} Walters (2010). Oscillating field stimulation in the treatment of spinal cord injury PM R
+- {{cite key="R285" doi="10.1113/jphysiol.2008.161562" pmid="19047208" text="Walters et al., 2009"}} Walters, Haworth, Latinkic (2009). NKCC1 (SLC12a2) induces a secondary axis in Xenopus laevis embryos independently of its co-transporter function J Physiol (Lond)
+- {{cite key="R286" pmid="20109370" text="Wang et al., 2010"}} Wang, Zhao (2010). Regulation of tissue repair and regeneration by electric fields Chin J Traumatol
+- {{cite key="R287" doi="10.1007/s002329900589" pmid="10556359" text="Wang et al., 1999"}} Wang, Zhou, Craig et al. (1999). Protection from cell death by mcl-1 is mediated by membrane hyperpolarization induced by K (+) channel activation J Membr Biol
+- {{cite key="R288" doi="10.1073/pnas.1006785107" pmid="20855598" text="Wang et al., 2010"}} Wang, Veruki, Bukoreshtliev et al. (2010). Animal cells connected by nanotubes can be electrically coupled through interposed gap-junction channels Proc Natl Acad Sci USA
+- {{cite key="R289" doi="10.1038/sj.embor.7400757" pmid="16845369" text="Watanabe et al., 2006"}} Watanabe, Iwashita, Ishii et al. (2006). Spot pattern of leopard Danio is caused by mutation in the zebrafish connexin41.8 gene EMBO Rep
+- {{cite key="R290" doi="10.1158/0008-5472.CAN-05-2718" pmid="16357162" text="Weihua et al., 2005"}} Weihua, Tsan, Schroit et al. (2005). Apoptotic cells initiate endothelial cell sprouting via electrostatic signaling Cancer Res
+- {{cite key="R291" doi="10.1177/1087057103257806" pmid="14567780" text="Wolff et al., 2003"}} Wolff, Fuks, Chatelain (2003). Comparative study of membrane potential-sensitive fluorescent probes and their use in ion channel screening assays J Biomol Screening
+- {{cite key="R292" doi="10.1007/s002329900135" pmid="8929284" text="Wonderlin et al., 1996"}} Wonderlin, Strobl (1996). Potassium channels, proliferation and G1 progression J Membr Biol
+- {{cite key="R293" doi="10.1038/286084a0" pmid="7393329" text="Woodruff et al., 1980"}} Woodruff, Telfer (1980). Electrophoresis of proteins in intercellular bridges Nature
+- {{cite key="R294" doi="10.1016/j.jinsphys.2005.03.013" pmid="15935371" text="Woodruff et al., 2005"}} Woodruff (2005). Calmodulin transit via gap junctions is reduced in the absence of an electric field J Insect Physiol
+- {{cite key="R295" doi="10.1038/nature08323" pmid="19759620" text="Wyart et al., 2009"}} Wyart, Del Bene, Warp et al. (2009). Optogenetic dissection of a behavioural module in the vertebrate spinal cord Nature
+- {{cite key="R296" doi="10.1016/j.bbrc.2011.02.004" pmid="21296053" text="Yamashita et al., 2011"}} Yamashita (2011). Fluctuations in nuclear envelope's potential mediate synchronization of early neural activity Biochem Biophys Res Commun
+- {{cite key="R297" doi="10.1002/bem.20436" pmid="18618607" text="Yan et al., 2009"}} Yan, Han, Zhang et al. (2009). Lung cancer A549 cells migrate directionally in DC electric fields with polarized and activated EGFRs Bioelectromagnetics
+- {{cite key="R298" doi="10.1038/nprot.2008.219" pmid="19131961" text="Yang et al., 2009"}} Yang, Li (2009). Assaying dynamic cell-cell junctional communication using noninvasive and quantitative fluorescence imaging techniques: LAMP and infrared-LAMP Nat Protoc
+- {{cite key="R299" doi="10.1002/jcp.21431" pmid="18393356" text="Yao et al., 2008"}} Yao, Shanley, McCaig et al. (2008). Small applied electric fields guide migration of hippocampal neurons J Cell Physiol
+- {{cite key="R300" doi="10.1089/ten.TEB.2010.0561" pmid="21275787" text="Yao et al., 2011"}} Yao, Pandit, Yao et al. (2011). Electric field-guided neuron migration: a novel approach in neurogenesis Tissue Eng Part B Rev
+- {{cite key="R301" doi="10.1111/j.1749-6632.1974.tb26812.x" pmid="4531275" text="Yasuda et al., 1974"}} Yasuda (1974). Mechanical and electrical callus Ann N Y Acad Sci
+- {{cite key="R302" pmid="598093" text="Yasuda et al., 1977"}} Yasuda (1977). Electrical callus and callus formation by electret Clin Orthop Relat Res
+- {{cite key="R303" doi="10.1002/adma.200904075" pmid="20503208" text="Yoshida et al., 2010"}} Yoshida (2010). Self-oscillating gels driven by the Belousov-Zhabotinsky reaction as novel smart materials Adv Mater
+- {{cite key="R304" pmid="12537354" text="Yu et al., 2002"}} Yu, Ruan, Ge (2002). Three electrophysiological phenotypes of cultured human umbilical vein endothelial cells Gen Physiol Biophys
+- {{cite key="R305" doi="10.1016/j.ab.2007.02.031" pmid="17400169" text="Yun et al., 2007"}} Yun, Zhengtao, Jiachang et al. (2007). Using cadmium telluride quantum dots as a proton flux sensor and applying to detect H9 avian influenza virus Anal Biochem
+- {{cite key="R306" doi="10.1152/ajprenal.00156.2002" pmid="12372765" text="Zhang et al., 2002"}} Zhang, Kone (2002). NF-kappaB inhibits transcription of the H (+)-K(+)-ATPase alpha(2)-subunit gene: role of histone deacetylases Am J Physiol Renal Physiol
+- {{cite key="R307" doi="10.1002/dvdy.22016" pmid="19618466" text="Zhang et al., 2009"}} Zhang, Levin (2009). Particle tracking model of electrophoretic morphogen movement reveals stochastic dynamics of embryonic gradient Dev Dyn
+- {{cite key="R308" doi="10.1016/j.semcdb.2008.12.009" pmid="19146969" text="Zhao et al., 2009"}} Zhao (2009). Electrical fields in wound healing−an overriding signal that directs cell migration Semin Cell Dev Biol
+- {{cite key="R309" doi="10.1076/ceyr.16.10.973.9014" pmid="9330848" text="Zhao et al., 1997"}} Zhao, McCaig, Agius-Fernandez et al. (1997). Human corneal epithelial cells reorient and migrate cathodally in a small applied electric field Curr Eye Res

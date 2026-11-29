@@ -188,7 +188,7 @@ Competing interests statement
 
 The authors declare no competing financial interests.
 
-## Supplementary Material
+Supplementary material
 
 Supplementary material for this article is available at http://dev.biologists.org/lookup/suppl/doi:10.1242/dev.041798/-/DC1
 
@@ -377,94 +377,3 @@ Supplementary material for this article is available at http://dev.biologists.or
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 Articles from Development (Cambridge, England) are provided here courtesy of Company of Biologists
-
-## Bibliography
-
-- {{cite key="Casey_1998" text="Casey, 1998"}}
-- {{cite key="Casey_and_Hackett_2000" text="Casey and Hackett, 2000"}}
-- {{cite key="Peeters_and_Devriendt_2006" text="Peeters and Devriendt, 2006"}}
-- {{cite key="Ramsdell_2005" text="Ramsdell, 2005"}}
-- {{cite key="Levin_et_al__1995" text="Levin et al., 1995"}}
-- {{cite key="Speder_et_al__2007" text="Speder et al., 2007"}}
-- {{cite key="Levin_and_Palmer_2007" text="Levin and Palmer, 2007"}}
-- {{cite key="Tabin_2005" text="Tabin, 2005"}}
-- {{cite key="McGrath_and_Brueckner_2003" text="McGrath and Brueckner, 2003"}}
-- {{cite key="Tabin_and_Vogan_2003" text="Tabin and Vogan, 2003"}}
-- {{cite key="Wagner_and_Yost_2000" text="Wagner and Yost, 2000"}}
-- {{cite key="Kramer_Zucker_et_al__2005" text="Kramer-Zucker et al., 2005"}}
-- {{cite key="Nonaka_et_al__2002" text="Nonaka et al., 2002"}}
-- {{cite key="Otto_et_al__2003" text="Otto et al., 2003"}}
-- {{cite key="Levin_2006" text="Levin, 2006"}}
-- {{cite key="Okumura_et_al__2008" text="Okumura et al., 2008"}}
-- {{cite key="Schlueter_and_Brand_2007" text="Schlueter and Brand, 2007"}}
-- {{cite key="Adams_et_al__2006" text="Adams et al., 2006"}}
-- {{cite key="Levin_et_al__2002" text="Levin et al., 2002"}}
-- {{cite key="Morokuma_et_al__2008" text="Morokuma et al., 2008"}}
-- {{cite key="Chen_and_Levin_2004" text="Chen and Levin, 2004"}}
-- {{cite key="Aw_et_al__2008" text="Aw et al., 2008"}}
-- {{cite key="Danilchik_et_al__2006" text="Danilchik et al., 2006"}}
-- {{cite key="Levin_et_al__2006" text="Levin et al., 2006"}}
-- {{cite key="Raya_and_Belmonte_2006" text="Raya and Belmonte, 2006"}}
-- {{cite key="Aw_and_Levin_2009" text="Aw and Levin, 2009"}}
-- {{cite key="Levin_and_Nascone_1997" text="Levin and Nascone, 1997"}}
-- {{cite key="Aw_and_Levin_2008" text="Aw and Levin, 2008"}}
-- {{cite key="Gardner_2001" text="Gardner, 2001"}}
-- {{cite key="Plusa_et_al__2002" text="Plusa et al., 2002"}}
-- {{cite key="Schweickert_et_al__2007" text="Schweickert et al., 2007"}}
-- {{cite key="Nascone_and_Mercola_1997" text="Nascone and Mercola, 1997"}}
-- {{cite key="Houliston_1994" text="Houliston, 1994"}}
-- {{cite key="Scharf_and_Gerhart_1983" text="Scharf and Gerhart, 1983"}}
-- {{cite key="Brannon_and_Kimelman_1996" text="Brannon and Kimelman, 1996"}}
-- {{cite key="Medina_et_al__1997" text="Medina et al., 1997"}}
-- {{cite key="Bouwmeester_et_al__1996" text="Bouwmeester et al., 1996"}}
-- {{cite key="Cooke_and_Smith_1987" text="Cooke and Smith, 1987"}}
-- {{cite key="Scharf_and_Gerhart_1980" text="Scharf and Gerhart, 1980"}}
-- {{cite key="Fan_and_Sokol_1997" text="Fan and Sokol, 1997"}}
-- {{cite key="Kao_and_Elinson_1998" text="Kao and Elinson, 1998"}}
-- {{cite key="Kao_and_Elinson_1989" text="Kao and Elinson, 1989"}}
-- {{cite key="Sive_et_al__2000" text="Sive et al., 2000"}}
-- {{cite key="Nieuwkoop_and_Faber_1967" text="Nieuwkoop and Faber, 1967"}}
-- {{cite key="Levin_and_Mercola_1998b" text="Levin and Mercola, 1998b"}}
-- {{cite key="Danos_and_Yost_1995" text="Danos and Yost, 1995"}}
-- {{cite key="Harland_1991" text="Harland, 1991"}}
-- {{cite key="Sampath_et_al__1997" text="Sampath et al., 1997"}}
-- {{cite key="Sasai_et_al__1994" text="Sasai et al., 1994"}}
-- {{cite key="Klein_1987" text="Klein, 1987"}}
-- {{cite key="Vincent_et_al__1986" text="Vincent et al., 1986"}}
-- {{cite key="Vincent_et_al__1987" text="Vincent et al., 1987"}}
-- {{cite key="Levin_et_al__1996" text="Levin et al., 1996"}}
-- {{cite key="Hair_et_al__1998" text="Hair et al., 1998"}}
-- {{cite key="Nonaka_et_al__1998" text="Nonaka et al., 1998"}}
-- {{cite key="Bonnafe_et_al__2004" text="Bonnafe et al., 2004"}}
-- {{cite key="Vierkotten_et_al__2007" text="Vierkotten et al., 2007"}}
-- {{cite key="Zhao_and_Malicki_2007" text="Zhao and Malicki, 2007"}}
-- {{cite key="Essner_et_al__2005" text="Essner et al., 2005"}}
-- {{cite key="Ermakov_et_al__2009" text="Ermakov et al., 2009"}}
-- {{cite key="Kishimoto_et_al__2008" text="Kishimoto et al., 2008"}}
-- {{cite key="Yang_et_al__2002" text="Yang et al., 2002"}}
-- {{cite key="Harvey_and_Melton_1988" text="Harvey and Melton, 1988"}}
-- {{cite key="Helbling_et_al__2000" text="Helbling et al., 2000"}}
-- {{cite key="Martin_and_Harland_2006" text="Martin and Harland, 2006"}}
-- {{cite key="Ristoratore_et_al__1999" text="Ristoratore et al., 1999"}}
-- {{cite key="Warner_et_al__1984" text="Warner et al., 1984"}}
-- {{cite key="Qiu_et_al__2005" text="Qiu et al., 2005"}}
-- {{cite key="Kessler_1997" text="Kessler, 1997"}}
-- {{cite key="Hyatt_and_Yost_1998" text="Hyatt and Yost, 1998"}}
-- {{cite key="Chang_et_al__1996" text="Chang et al., 1996"}}
-- {{cite key="Nagano_et_al__2000" text="Nagano et al., 2000"}}
-- {{cite key="Elinson_and_Rowning_1988" text="Elinson and Rowning, 1988"}}
-- {{cite key="Sato_and_Sargent_1990" text="Sato and Sargent, 1990"}}
-- {{cite key="Bouwmeester_2001" text="Bouwmeester, 2001"}}
-- {{cite key="Branford_et_al__2000" text="Branford et al., 2000"}}
-- {{cite key="Sive_1993" text="Sive, 1993"}}
-- {{cite key="Thitamadee_et_al__2002" text="Thitamadee et al., 2002"}}
-- {{cite key="Levin_and_Mercola_1998a" text="Levin and Mercola, 1998a"}}
-- {{cite key="Yost_1991" text="Yost, 1991"}}
-- {{cite key="Xu_et_al__2007" text="Xu et al., 2007"}}
-- {{cite key="Kaufman_2004" text="Kaufman, 2004"}}
-- {{cite key="Levin_1999" text="Levin, 1999"}}
-- {{cite key="Manning_2008" text="Manning, 2008"}}
-- {{cite key="Supp_et_al__1997" text="Supp et al., 1997"}}
-- {{cite key="Fukumoto_et_al__2005a" text="Fukumoto et al., 2005a"}}
-- {{cite key="Fukumoto_et_al__2005b" text="Fukumoto et al., 2005b"}}
-- {{cite key="Levin_and_Mercola_1999" text="Levin and Mercola, 1999"}}

@@ -335,7 +335,7 @@ All claims expressed in this article are solely those of the authors and do not 
 - Barkai N., Shilo B.-Z. 2009. Robust generation and decoding of morphogen gradients. Cold Spring Harb. Perspect. Biol.
 1:a001990. 10.1101/cshperspect.a001990 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Baron-Cohen S. 2000. Theory of mind and autism: a review. Int. Rev. Res. Ment. Retard.
+- Baron-Cohen S. 2000. Theory of mind and autism: a review. Int. Rev. Res. Ment. Retard. 
 23, 169–184. 10.1016/S0074-7750(00)80010-5 [ DOI ] [ Google Scholar ]
 
 - Bates E. 2015. Ion channels in development and cancer. Annu. Rev. Cell Dev. Biol.
@@ -480,7 +480,7 @@ PLoS ONE
 - Levin M., Pietak A. M., Bischof J. 2019. Planarian regeneration as a model of anatomical homeostasis: recent progress in biophysical and computational approaches. Semin. Cell Dev. Biol.
 87, 125–144. 10.1016/j.semcdb.2018.04.003 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Limongi R., Bohaterewicz B., Nowicka M., Plewka A., Friston K. J. 2018. Knowing when to stop: aberrant precision and evidence accumulation in schizophrenia. Schizophr. Res.
+- Limongi R., Bohaterewicz B., Nowicka M., Plewka A., Friston K. J. 2018. Knowing when to stop: aberrant precision and evidence accumulation in schizophrenia. Schizophr. Res. 
 197, 386–391. 10.1016/j.schres.2017.12.018 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Lobo D., Solano M., Bubenik G. A., Levin M. 2014. A linear-encoding model explains the variability of the target morphology in regeneration. J. R. Soc. Interface
@@ -535,13 +535,13 @@ PLoS ONE
 - Seeman P., Kapur S. 2000. Schizophrenia: more dopamine, more D2 receptors. Proc. Nat. Acad. Sci. U.S.A.
 97, 7673–7675. 10.1073/pnas.97.14.7673 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- Shergill S. S., Samson G., Bays P. M., Frith C. D., Wolpert D. M. 2005. Evidence for sensory prediction deficits in schizophrenia. Am. J. Psychiatry
+- Shergill S. S., Samson G., Bays P. M., Frith C. D., Wolpert D. M. 2005. Evidence for sensory prediction deficits in schizophrenia. Am. J. Psychiatry 
 162, 2384–2386. 10.1176/appi.ajp.162.12.2384 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Shergill S. S., White T. P., Joyce D. W., Bays P. M., Wolpert D. M., Frith C. D. 2014. Functional magnetic resonance imaging of impaired sensory prediction in schizophrenia. JAMA Psychiatry
 71, 28–35. 10.1001/jamapsychiatry.2013.2974 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- Sonnen K. F., Merten C. A. 2019. Microfluidics as an emerging precision tool in developmental biology. Dev. Cell
+- Sonnen K. F., Merten C. A. 2019. Microfluidics as an emerging precision tool in developmental biology. Dev. Cell 
 48, 293–311. 10.1016/j.devcel.2019.01.015 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Stepnicki P., Kondej M., Kaczor A. A. 2018. Current concepts and treatments of schizophrenia. Molecules
@@ -575,85 +575,3 @@ PLoS ONE
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 The original contributions presented in the study are included in the article/supplementary materials, further inquiries can be directed to the corresponding author.
-
-## Bibliography
-
-- {{cite key="Pezzulo_and_Levin_2016" text="Pezzulo and Levin, 2016"}}
-- {{cite key="Vandenberg_et_al__2012" text="Vandenberg et al., 2012"}}
-- {{cite key="Voskoboynik_et_al__2007" text="Voskoboynik et al., 2007"}}
-- {{cite key="Levin_2019" text="Levin, 2019"}}
-- {{cite key="Levin_2022a" text="Levin, 2022a"}}
-- {{cite key="Buznikov_and_Shmukler_1981" text="Buznikov and Shmukler, 1981"}}
-- {{cite key="Fields_et_al__2020" text="Fields et al., 2020"}}
-- {{cite key="Fields_and_Levin_2022" text="Fields and Levin, 2022"}}
-- {{cite key="Levin_and_Martyniuk_2018" text="Levin and Martyniuk, 2018"}}
-- {{cite key="Bates_2015" text="Bates, 2015"}}
-- {{cite key="Harris_2021" text="Harris, 2021"}}
-- {{cite key="Levin_2021a" text="Levin, 2021a"}}
-- {{cite key="Pezzulo_and_Levin_2015" text="Pezzulo and Levin, 2015"}}
-- {{cite key="Friston_et_al__2006" text="Friston et al., 2006"}}
-- {{cite key="Friston_2010" text="Friston, 2010"}}
-- {{cite key="Friston_et_al__2010" text="Friston et al., 2010"}}
-- {{cite key="Walsh_et_al__2020" text="Walsh et al., 2020"}}
-- {{cite key="Friston_et_al__2015" text="Friston et al., 2015"}}
-- {{cite key="Kuchling_et_al__2020" text="Kuchling et al., 2020"}}
-- {{cite key="Millikan_1987" text="Millikan, 1987"}}
-- {{cite key="Fields_and_Levin_2019" text="Fields and Levin, 2019"}}
-- {{cite key="Montague_et_al__2012" text="Montague et al., 2012"}}
-- {{cite key="Friston_et_al__2014" text="Friston et al., 2014"}}
-- {{cite key="Barkai_and_Shilo_2009" text="Barkai and Shilo, 2009"}}
-- {{cite key="Abouchar_et_al__2014" text="Abouchar et al., 2014"}}
-- {{cite key="Cervera_et_al__2019" text="Cervera et al., 2019"}}
-- {{cite key="Brown_et_al__2013" text="Brown et al., 2013"}}
-- {{cite key="Arthur_et_al__2021" text="Arthur et al., 2021"}}
-- {{cite key="Fletcher_and_Frith_2009" text="Fletcher and Frith, 2009"}}
-- {{cite key="Pellicano_and_Burr_2012" text="Pellicano and Burr, 2012"}}
-- {{cite key="Paulus_et_al__2019" text="Paulus et al., 2019"}}
-- {{cite key="Bergh_et_al__2021" text="Bergh et al., 2021"}}
-- {{cite key="Angela_and_Dayan_2005" text="Angela and Dayan, 2005"}}
-- {{cite key="Iglesias_et_al__2013" text="Iglesias et al., 2013"}}
-- {{cite key="Clark_2013" text="Clark, 2013"}}
-- {{cite key="Moran_et_al__2013" text="Moran et al., 2013"}}
-- {{cite key="Feldman_and_Friston_2010" text="Feldman and Friston, 2010"}}
-- {{cite key="Adams_et_al__2013" text="Adams et al., 2013"}}
-- {{cite key="Limongi_et_al__2018" text="Limongi et al., 2018"}}
-- {{cite key="Powers_et_al__2017" text="Powers et al., 2017"}}
-- {{cite key="Adams_et_al__2012" text="Adams et al., 2012"}}
-- {{cite key="Shergill_et_al__2005" text="Shergill et al., 2005"}}
-- {{cite key="Ciaunica_et_al__2022" text="Ciaunica et al., 2022"}}
-- {{cite key="Lawson_et_al__2014" text="Lawson et al., 2014"}}
-- {{cite key="Frith_and_Frith_1999" text="Frith and Frith, 1999"}}
-- {{cite key="Baron_Cohen_2000" text="Baron-Cohen, 2000"}}
-- {{cite key="Paton_et_al__2012" text="Paton et al., 2012"}}
-- {{cite key="Levin_2016" text="Levin, 2016"}}
-- {{cite key="Rosen_2012" text="Rosen, 2012"}}
-- {{cite key="Yuan_et_al__2014" text="Yuan et al., 2014"}}
-- {{cite key="Buckley_et_al__2017" text="Buckley et al., 2017"}}
-- {{cite key="Pezzulo_and_Cisek_2016" text="Pezzulo and Cisek, 2016"}}
-- {{cite key="Kirchhoff_et_al__2018" text="Kirchhoff et al., 2018"}}
-- {{cite key="Durant_et_al__2016" text="Durant et al., 2016"}}
-- {{cite key="Levin_et_al__2019" text="Levin et al., 2019"}}
-- {{cite key="Friston_et_al__2009" text="Friston et al., 2009"}}
-- {{cite key="Bolande_1974" text="Bolande, 1974"}}
-- {{cite key="Lawson_et_al__2017" text="Lawson et al., 2017"}}
-- {{cite key="Idei_et_al__2021" text="Idei et al., 2021"}}
-- {{cite key="Seeman_and_Kapur_2000" text="Seeman and Kapur, 2000"}}
-- {{cite key="Friston_et_al__2012" text="Friston et al., 2012"}}
-- {{cite key="Vossel_et_al__2014" text="Vossel et al., 2014"}}
-- {{cite key="Fenton_et_al__2007" text="Fenton et al., 2007"}}
-- {{cite key="Bugaj_et_al__2017" text="Bugaj et al., 2017"}}
-- {{cite key="Sonnen_and_Merten_2019" text="Sonnen and Merten, 2019"}}
-- {{cite key="Sullivan_and_Levin_2016" text="Sullivan and Levin, 2016"}}
-- {{cite key="Fukumoto_et_al__2005" text="Fukumoto et al., 2005"}}
-- {{cite key="Levin_et_al__2006" text="Levin et al., 2006"}}
-- {{cite key="Yang_et_al__2014" text="Yang et al., 2014"}}
-- {{cite key="Stepnicki_et_al__2018" text="Stepnicki et al., 2018"}}
-- {{cite key="Lobo_et_al__2014" text="Lobo et al., 2014"}}
-- {{cite key="Mathews_and_Levin_2018" text="Mathews and Levin, 2018"}}
-- {{cite key="Pezzulo_et_al__2018" text="Pezzulo et al., 2018"}}
-- {{cite key="Parr_et_al__2022" text="Parr et al., 2022"}}
-- {{cite key="Friston_2013" text="Friston, 2013"}}
-- {{cite key="Fields_and_Levin_2020" text="Fields and Levin, 2020"}}
-- {{cite key="Fields_et_al__2021" text="Fields et al., 2021"}}
-- {{cite key="Schwartenbeck_and_Friston_2016" text="Schwartenbeck and Friston, 2016"}}
-- {{cite key="Levin_2021b" text="Levin, 2021b"}}

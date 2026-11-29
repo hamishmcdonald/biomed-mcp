@@ -7,7 +7,6 @@ source_path: "levin_archive\papers\0000UnknownTechniquesLatex"
 quality: "ok"
 quality_reasons: ""
 ---
-
 # techniques
 
 Institito de F 'sica,
@@ -637,7 +636,6 @@ I. Frank, I. Tamm, C. R. Acad. Sci. URSS 14 ,(1937) ,109.
 H.-W. Siebert et al.,
  Nucl. Instr. and Meth. A343 ,(1994) ,60.
 
-J. Engelfried et al.,
 A high-statistics experiment on the U(3100) and on charmed-strange baryons.
  Letter of Intent CERN/SPSC/87-8, SPSC/I165 ,(1987).
 
@@ -665,18 +663,15 @@ Strange Particle Production in Sulphur-Sulphur Interactions at
 $200 ,c$ per Nucleon.
  Nucl. Phys. A256 ,(1994) ,499c-502c.
 
-WA89 Collaboration, M.I. Adamovich et al.,
 Measurement of the polarization of , , ,
 and produced in a beam of $330 ,c$.
  Z. Phys. A350 ,(1995) ,379-386.
 
-WA89 Collaboration, M.I. Adamovich et al.,
 Measurement of the $_c^0$ lifetime.
  Phys. Lett. B358 ,(1995) ,151-161.
 
 hep-ex/9507004.
 
-WA89 Collaboration, M.I. Adamovich et al.,
  production by , and neutrons in the
 hyperon beam experiment at CERN.
  Z. Phys. C76 ,(1997) ,35-44.
@@ -686,32 +681,27 @@ Charged Particle Production in $S$--$S$ Collisions at $200 ,$c per
 Nucleon.
  Phys. Lett. B412 ,(1997) ,148.
 
-WA89 Collaboration, M.I. Adamovich et al.,
 First observation of the decay mode of the
 hyperon.
  Eur. Phys. J. C5 ,(1998) ,621-624.
 
 hep-ex/9710024.
 
-WA89 Collaboration, M.I. Adamovich et al.,
 Charge asymmetries for $D$, $D_s$ and $_c$ production in
 --nucleus interactions at $340 ,c$.
  Eur. Phys. J. C8 ,(1999) ,593-601.
  hep-ex/9803021.
 
-WA89 Collaboration, M.I. Adamovich et al.,
 First Observation of --$e^-$ elastic scattering in the
 hyperon beam experiment WA89 at CERN.
  Eur. Phys. J. C8 ,(1999) ,59-66.
 
-WA89 Collaboration, M.I. Adamovich et al.,
 Production of resonances in induced reactions at
 $345 ,c$.
 Accepted in Eur. Phys. J. C.
 
 hep-ex/9907021.
 
-WA89 Collaboration, M.I. Adamovich et al.,
 Determination of the Total $c$ Production Cross Section in
 $340 ,$c --Nucleus Interactions.
 Submitted to Eur. Phys. J. C.
@@ -730,15 +720,12 @@ V.A. Dorofeev et al.,
 A. Kozhevnikov et al.,
  Nucl. Instr. and Meth. A433 ,(1999) ,164.
 
- J. Engelfried et al.,
  Nucl. Instr. and Meth. A409 ,(1998) ,439.
 
-J. Engelfried et al.,
  Nucl. Instr. and Meth. A431 ,(1999) ,53-69.
 
 hep-ex/9811001.
 
-J. Engelfried et al.,
  Nucl. Instr. and Meth. A433 ,(1998) ,149.
 
 R. Richardson and R. Schmitt,

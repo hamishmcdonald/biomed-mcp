@@ -194,15 +194,23 @@ File (abf1571_sm.pdf) Download, PDF (413.44 KB)
 
 ## REFERENCES AND NOTES
 
+1
+
 J. Yu, B. Wang, X. Du, Q. Wang, L. Zhang, Ultra-extensible ribbon-like magnetic microswarm. Nat. Commun. 9, 3260 2018.
 
 A. Servant, F. Qiu, M. Mazza, K. Kostarelos, B. J. Nelson, Controlled in vivo swimming of a swarm of bacteria-like microrobotic flagella. Adv. Mater. 27, 2981–2988 2015.
 
+3
+
 H. Xie, M. Sun, X. Fan, Z. Lin, W. Chen, L. Wang, L. Dong, Q. He, Reconfigurable magnetic microrobot swarm: Multimode transformation, locomotion, and manipulation. Sci. Robot. 4, eaav8006 2019.
+
+4
 
 G. Adam, S. Chowdhury, M. Guix, B. V. Johnson, C. Bi, D. Cappelleri, Towards functional mobile microrobotic systems. Robotics 8, 69 2019.
 
 M. Soreni-Harari, R. St. Pierre, C. McCue, K. Moreno, S. Bergbreiter, Multimaterial 3D printing for microrobotic mechanisms. Soft Robot. 7, 59–67 2020.
+
+6
 
 C. C. J. Alcãntara, S. Kim, S. Lee, B. Jang, P. Thakolkaran, J.-Y. Kim, H. Choi, B. J. Nelson, S. Pané, 3D fabrication of fully iron magnetic microrobots. Small 15, e1805006 2019.
 
@@ -218,15 +226,25 @@ S. Kriegman, D. Blackiston, M. Levin, J. Bongard, A scalable pipeline for design
 
 C. Anderson, C. D. Stern, Organizers in development. Curr. Top. Dev. Biol. 117, 435–454 2016.
 
+13
+
 A. Bongso, M. Richards, History and perspective of stem cell research. Best Pract. Res. Clin. Obstet. Gynaecol. 18, 827–842 2004.
+
+14
 
 C. B. Kimmel, R. M. Warga, T. F. Schilling, Origin and organization of the zebrafish fate map. Development 108, 581–594 1990.
 
 L. Dale, J. M. Slack, Fate map for the 32-cell stage of Xenopus laevis. Development 99, 527–551 1987.
 
+16
+
 Y. Hatada, C. D. Stern, A fate map of the epiblast of the early chick embryo. Development 120, 2879–2889 1994.
 
+17
+
 A. Redkar, M. Montgomery, J. Litvin, Fate map of early avian cardiac progenitor cells. Development 128, 2269–2279 2001.
+
+18
 
 R. Falk, N. Orevi, B. Menzl, A fate map of larval organs of Drosophila and preblastoderm determination. Nat. New Biol. 246, 19–20 1973.
 
@@ -240,6 +258,8 @@ J. H. Sung, Y. I. Wang, N. N. Sriram, M. Jackson, C. Long, J. J. Hickman, M. L. 
 
 J. Mustard, M. Levin, Bioelectrical mechanisms for programming growth and form: Taming physiological networks for soft body robotics. Soft Robot. 1, 169–191 2014.
 
+24
+
 S.-J. Park, M. Gazzola, K. S. Park, S. Park, V. Di Santo, E. L. Blevins, J. U. Lind, P. H. Campbell, S. Dauth, A. K. Capulli, F. S. Pasqualini, S. Ahn, A. Cho, H. Yuan, B. M. Maoz, R. Vijaykumar, J.-W. Choi, K. Deisseroth, G. V. Lauder, L. Mahadevan, K. K. Parker, Phototactic guidance of a tissue-engineered soft-robotic ray. Science 353, 158–162 2016.
 
 C. Cvetkovic, R. Raman, V. Chan, B. J. Williams, M. Tolish, P. Bajaj, M. S. Sakar, H. H. Asada, M. T. A. Saif, R. Bashir, Three-dimensionally printed biological machines powered by skeletal muscle. Proc. Natl. Acad. Sci. U.S.A. 111, 10125–10130 2014.
@@ -250,69 +270,133 @@ V. Webster-Wood, F. Young, J. M. Patel, G. N. Scariano, O. Akkus, U. A. Gurkan, 
 
 B. C. Gallagher, A. M. Hainski, S. A. Moody, Autonomous differentiation of dorsal axial structures from an animal cap cleavage stage blastomere in Xenopus. Development 112, 1103–1114 1991.
 
+29
+
 J. Green, The animal cap assay. Methods Mol. Biol. 127, 1–13 1999.
 
+30
+
 S. Sokol, D. A. Melton, Pre-existent pattern in Xenopus animal pole cells revealed by induction with activin. Nature 351, 409–411 1991.
+
+31
 
 H. L. Sive, R. M. Grainger, R. M. Harland, Animal cap isolation from Xenopus laevis. Cold Spring Harb Protoc 2007, pdb.prot4744 2007.
 
 Google Scholar
 
+32
+
 F. Keijzer, M. van Duijn, P. Lyon, What nervous systems do: Early evolution, input-output, and the skin brain thesis. Adapt. Behav. 21, 67–85 2013.
+
+33
 
 F. Baluška, M. Levin, On having no head: Cognition throughout biological systems. Front. Psychol. 7, 902 2016.
 
+34
+
 E. M. Eisenstein, Advances in behavioral biology v. 13, in Aneural Organisms in Neurobiology Plenum {{cite key="Press_1975" text="Press, 1975"}}, p. vii, 145 p.
+
+35
 
 E. Silva, E. Betleja, E. John, P. Spear, J. J. Moresco, S. Zhang, J. R. Yates III, B. J. Mitchell, M. R. Mahjoub, Ccdc11 is a novel centriolar satellite protein essential for ciliogenesis and establishment of left-right asymmetry. Mol. Biol. Cell 27, 48–63 2016.
 
+36
+
 M. E. Werner, B. J. Mitchell, Using Xenopus skin to study cilia development and function. Methods Enzymol. 525, 191 2013.
+
+37
 
 B. Mitchell, J. L. Stubbs, F. Huisman, P. Taborek, C. Yu, C. Kintner, The PCP pathway instructs the planar orientation of ciliated cells in the Xenopus larval skin. Curr. Biol. 19, 924–929 2009.
 
+38
+
 L. N. Vandenberg, D. S. Adams, M. Levin, Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology. Dev. Dyn. 241, 863–878 2012.
+
+39
 
 J. Wiedenmann, S. Ivanchenko, F. Oswald, F. Schmitt, C. Rocker, A. Salih, K.-D. Spindler, G. U. Nienhaus, EosFP, a fluorescent marker protein with UV-inducible green-to-red fluorescence conversion. Proc. Natl. Acad. Sci. U.S.A. 101, 15905–15910 2004.
 
+40
+
 S. Liu, D. Matthews, S. Kriegman, J. Bongard, Voxcraft-sim, a GPU-accelerated voxel-based physics engine 2020; 10.5281/zenodo.3835152, https://github.com/voxcraft/voxcraft-sim.
+
+41
 
 R. A. Bilodeau, R. K. Kramer, Self-healing and damage resilience for soft robotics: A review. Front. Robot. AI 4, 48 2017.
 
+42
+
 A. Urrios, J. Macia, R. Manzoni, N. Conde, A. Bonforti, E. de Nadal, F. Posas, R. Solé, A synthetic multicellular memory device. ACS Synth. Biol. 5, 862–873 2016.
+
+43
 
 R. Solé, D. R. Amor, S. Duran-Nebreda, N. Conde-Pueyo, M. Carbonell-Ballestero, R. Montañez, Synthetic collective intelligence. Biosystems 148, 47–61 2016.
 
+44
+
 S. Manicka, M. Levin, The cognitive lens: A primer on conceptual tools for analysing information processing in developmental and regenerative morphogenesis. Philos. Trans. R. Soc. Lond. Ser. B Biol. Sci. 374, 20180369 2019.
+
+45
 
 S. Manicka, M. Levin, Modeling somatic computation with non-neural bioelectric networks. Sci. Rep. 9, 18612 2019.
 
+46
+
 S. Toda, L. R. Blauch, S. K. Y. Tang, L. Morsut, W. A. Lim, Programming self-organizing multicellular structures with synthetic cell-cell signaling. Science 361, 156–162 2018.
+
+47
 
 T. Ariizumi, S. Takahashi, T.-c. Chan, Y. Ito, T. Michiue, M. Asashima, Isolation and differentiation of Xenopus animal cap cells. Curr. Protoc. Stem Cell Biol. Chapter 1, Unit 1D 5 2009.
 
+48
+
 D. A. Wettstein, D. L. Turner, C. Kintner, The Xenopus homolog of Drosophila suppressor of hairless mediates Notch signaling during primary neurogenesis. Development 124, 693–702 1997.
+
+49
 
 J. L. Stubbs, L. Davidson, R. Keller, C. Kintner, Radial intercalation of ciliated cells during Xenopus skin development. Development 133, 2507–2515 2006.
 
+50
+
 D. Blackiston, L. N. Vandenberg, M. Levin, High-throughput Xenopus laevis immunohistochemistry using agarose sections. Cold Spring Harb Protoc 2010, pdb.prot5532 2010.
+
+51
 
 S. Garnier, trackR: Simple video tracking software 2020; https://swarm-lab.github.io/trackR/.
 
+52
+
 B. Panić, J. Klemenc, M. Nagode, Improved initialization of the EM algorithm for mixture model parameter estimation. Sci China Ser A Math 373, 2020.
+
+53
 
 J. Tabor, P. Spurek, Cross-entropy clustering. Pattern Recogn. 47, 3046–3059 2014.
 
+54
+
 K. Kamieniecki, P. Spurek, CEC: Cross-entropy clustering; https://CRAN.R-project.org/package=CEC.
+
+55
 
 D. Blackiston, E. Lederer, S. Kriegman, S. Garnier, J. Bongard, M. Levin, Support material for "A New Cellular Platform for the Development of Synthetic Living Machines,” Github 2021; {{cite key="10.5281/zenodo.4435617" doi="10.5281/zenodo.4435617" text="10.5281/zenodo.4435617"}}
 
+56
+
 J. Hiller, H. Lipson, Dynamic simulation of soft multimaterial 3d-printed objects. Soft Robot. 1, 88–101 2014.
+
+57
 
 J. Hiller, H. Lipson, Automatic design and manufacture of soft robots. IEEE Trans. Robot. 28, 457–466 2011.
 
+58
+
 K. O. Stanley, Compositional pattern producing networks: A novel abstraction of development. Genet. Program Evolvable Mach. 8, 131–162 2007.
 
+59
+
 N. Cheney, R. MacCurdy, J. Clune, H. Lipson, in Proceedings of the 15th Annual Conference on Genetic and Evolutionary Computation 2013, pp. 167–174.
+
+60
 
 M. Schmidt, H. Lipson, in Genetic Programming Theory and Practice VIII {{cite key="Springer_2011" text="Springer, 2011"}}, pp. 129–146.
 
@@ -321,11 +405,3 @@ M. Schmidt, H. Lipson, in Genetic Programming Theory and Practice VIII {{cite ke
 eLetters is a forum for ongoing peer review. eLetters are not edited, proofread, or indexed, but they are screened. eLetters should provide substantive and scholarly commentary on the article. Neither embedded figures nor equations with special characters can be submitted, and we discourage the use of figures and equations within eLetters in general. If a figure or equation is essential, please include within the text of the eLetter a link to the figure, equation, or full text with special characters at a public repository with versioning, such as Zenodo. Please read our Terms of Service before submitting an eLetter.
 
 No eLetters have been published for this article yet.
-
-## Bibliography
-
-- {{cite key="US_2021" text="US, 2021"}}
-- {{cite key="Springer_2017" text="Springer, 2017"}}
-- {{cite key="Press_1975" text="Press, 1975"}}
-- {{cite key="10.5281/zenodo.4435617" doi="10.5281/zenodo.4435617" text="10.5281/zenodo.4435617"}}
-- {{cite key="Springer_2011" text="Springer, 2011"}}

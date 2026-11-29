@@ -560,7 +560,7 @@ Alexis Pietak, Email: alexis.pietak@gmail.com.
 
 - 15. Jhamb D., Rao N., Milner D.J., Song F., Cameron J.A., Stocum D.L., Palakal M.J. Network based transcription factor analysis of regenerating axolotl limbs. BMC Bioinf. 2011;12:80. doi: 10.1186/1471-2105-12-80. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 16. Boi L. Plasticity and Complexity in Biology: Topological Organization, Regulatory Protein Networks, and Mechanisms of Genetic Expression. 2011. https://
+- 16. Boi L. Plasticity and Complexity in Biology: Topological Organization, Regulatory Protein Networks, and Mechanisms of Genetic Expression. 2011. https://direct.mit.edu/books/edited-volume/3780/chapter/124419/Plasticity-and-Complexity-in-Biology-Topological
 
 - 17. Karlebach G., Shamir R. Modelling and analysis of gene regulatory networks. Nat. Rev. Mol. Cell Biol. 2008;9:770–780. doi: 10.1038/nrm2503. [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -773,7 +773,3 @@ Code: The software code developed to create RNM frameworks is available for use 
 - • Any additional information required to reanalyze the data reported in this paper is available from the lead contact upon request.
 
 Any additional information required to reanalyze the data reported in this paper is available from the lead contact upon request.
-
-## Bibliography
-
-- {{cite key="10.1016/j.isci.2025.112536" doi="10.1016/j.isci.2025.112536" text="10.1016/j.isci.2025.112536"}}

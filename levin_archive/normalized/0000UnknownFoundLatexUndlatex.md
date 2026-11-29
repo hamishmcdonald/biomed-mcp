@@ -10,6 +10,7 @@ quality_reasons: ""
 
 # found
 
+
 ## Abstract
 
 Aim of this paper is to confute two views, the first about Schr "oder's presumptive *foundationalism*, according to he founded mathematics on the calculus of relatives; the second one mantaining that Schr "oder only in his last years (from 1890 onwards) focused on an universal and symbolic language (by him called pasigraphy). We will argue that, on the one hand Schr "oder considered the problem of founding mathematics already solved by Dedekind, limiting himself in a mere translation of the Chain Theory in the language of the relatives. On the other hand, we will show that Schr "oder's pasigraphy was connaturate to himself and that it roots in his very childhood and in his love for foreign languages.
@@ -24,7 +25,7 @@ Schr "oder had the possibility to focus on one matter in place of another. If th
 
 ## To found: that is the question
 
-Elsewhere I asserted that Ernst Schr "oder was to be considered a mathematician and not a logician, being his knowledge in issue very meager, and because he was engaged all life long in mathematical questions (as in the algebraic Solution Problem).See {{cite key="algebra" text="algebra"}} and {{cite key="gruppi" text="gruppi"}}. Of the same opinion was Randall R. Dipert, asserting:
+Elsewhere I asserted that Ernst Schr "oder was to be considered a mathematician and not a logician, being his knowledge in issue very meager, and because he was engaged all life long in mathematical questions (as in the algebraic Solution Problem).See {{cite key="algebra" text="algebra"}} and {{cite key="gruppi" text="gruppi"}}. Of the same opinion was Randall R. Dipert, asserting: 
 Schr "oder was a **practicing** mathematician after all, and his influence on philosophical discussion, other than indirectly through later mathematical logic, seems to have been very small . Schr "oder had a structural view of mathematics, according to, any concept has a meaning only in virtue of the place it takes inside the theory. In other words, the mathematical concepts are context-dependent, being this context a relational lattice. Well, if a mathematical theory is only a set of relations, what does Schr "oder mean with relation? This question lays at the core of Schr "oder's work, because mathematical formulas are only strings of symbols without interpretation. For Schr "oder, a formula means something only inside the theory in which is formulated, and such theory is a structured set of relations.This explain Schr "oder interest in what we call today Group Theory. He analyzed various form of structured sets in his {{cite key="schr74" text="schr74"}}, pervening to the definitions of group, semi-group and loop. More on this topic in my {{cite key="algebra" text="algebra"}} and {{cite key="gruppi" text="gruppi"}}. For this ground, reaching a satisfiying definition of relation is of fundamental importance, because on the concept of relational structured theory all Schr "oder's mathematical work revolves. With this goal in sight, Schr "oder devoted the third volume of his Vorlesungen "uber die Algebra der Logik {{cite key="vorl3" text="vorl3"}} to an analysis of the concept of relation. Because of some ambiguity on the side of Schr "oder, these investigations culminate at the same time in a language by signs [Zeichensprache] or *Pasigraphy*, able to express the main concepts of the exact sciences, and to free mathematics from the chains of the natural speech.See or . Here Schr "oder speaks of a language which turns out to be more a language by signs than a language by words. Schr "oder was not alone in envisaging an universal language in the 19th century. This search was typical of the period. After Latin ceased to be the lingua franca for scientists and humanists, the need of a substitute was urgent in order to facilitate the dialogue between people speaking different languages. This is not a trivial matter of human comunication (and understanding). I think to the language of music. Thanks to its universality is understandable by anyone. The same score can be performed by a German, by a Russian, by an Inuit (Eskimo), and this way the performers can interchange their interpretations.It is my opinion that Joyce wrote his Finnegangs Wake in order that it could be approached the same way by people from different mother langues. Unfortunately, things are a little more involved in natural languages, than in music. We cannot presuppose the knowledge of any language by a mathematician to make mathematics. Such requirement would get rid of those scholar without linguistic abilities. Today, the lingua franca of mathematics (and of many other disciplines as well) is English, but not in Schr "oder's time. In the second half of the 19th century, many languages could pretend to be the new lingua franca; but preferring one language to another would caused that any nation supported own language with a sort of nationalism. But a discipline, as mathematics, which is famous for its universality could not accept the rule of one language over another. This was surely the ground backing up the search of a new lingua franca. I am obliged to stress again Schr "oder's formalism. It would make no sense expressing formulas spoiled of any meaning whatever, by a natural language with all its references to an interpreted world. It is best forging a new language from scratch. Schr "oder' supposed lingua franca was called by him PasigraphyFrom the ancient Greek: pan/pas- = to all + graphein = writing. According to wikipedia, a pasigraphy is a writing which must be understood by people from different linguistic areas. See http://de.wikipedia.org/wiki/Pasigrafie. Last visit the 2nd October 2013. The word 'pasigraphy' was coined, by Joseph de Maimieux (1753--1820) in his 1797 book, entitled Pasigraphie ou premieres 'el 'ements du novel art-science d'ecrire et d'imprimer en une langue de mani `ere `a ^etre lu et entendu dans toute autre langue sans traduction {{cite key="vola3" text="vola3"}}. de Maimieux introduced a purely symbolic language, translatig any word belonging to natural language in a particular artificial sign. Schr "oder made no reference at all for his pasigraphy, mentioning only the Volap "uk , an artificial language created by the German priest Johann Martin Schleyer (1831--1912) in 1879--1880 ca. Schleyer called his language Volap "uk, which means international language , being composed by vol- (= world, universe ) and -p "uk (= language, speech, tongue, dialect ). I don't know from whom Schr "oder borrowed the name 'pasigraphy'. What I may tell is that a certain Karl Obermair in 1864 founded a pasigraphical association (unfortunately I found no notices on him). Moses Pei 'c, the same year, distinguished between a pasi graphy (writing) and a pasi logy (spoken language) in his System einer Universalsprache sowohl durch die Schrift (Pasigrafie), als auch durch die Laute (Pasilogie), published in Wien the 1864 {{cite key="vola2" text="vola2"}}. Pei 'c's pasigraphy is simply a vocabulary of numbers. To any word of natural language is assigned a number. This way, a discourse is a collection of different numbers. Personally, I consider de Maimieux' and Pei 'c's efforts a little too exotic. Perhaps, Schr "oder knew these or similar work. I don't believe that he created the name of 'pasigraphy', from the ancient Greek, by himself. There are too many striking coincidences. and was no other than the Calculus of Relatives considered as *language*. Once laid down the fundamental laws governing this language (the so called Fundamental Statements [Festsetzungen]), and exposed the main problem of the calculus (i.e. the Solution Problem), Schr "oder shows that his language is capable to express all mathematics. Really, he is conted in showing that Arithmetics can be expressed in the calculus of relations (or Pasigraphy), following Richard Dedekind, who in his masterwork Was sind und was sollen die Zahlen? stated:
 
 () it appears as something self-evident and not new that every theorem of algebra and higher analysis, no matter how remote, can be expressed as a theorem about natural numbers -- a declaration I have heard repeatedly from the lips of Dirichlet..
@@ -88,7 +89,7 @@ But it is not all. Brady, referring to the Lecture in which Schr "oder faces the
 
 It seems likely that the purpose of this lecture was to show that the most delicate piece of foundations work thus far in the history of mathematics could be carried out neatly in the calculus of relatives..
 
-What Brady fails to appreciate is that the calculus of relatives for Schr "oder was not only a theory but also a language. Schr "oder was engaged in finding a symbolic and universal language for mathematics.
+What Brady fails to appreciate is that the calculus of relatives for Schr "oder was not only a theory but also a language. Schr "oder was engaged in finding a symbolic and universal language for mathematics. 
 
 ### Not to found: that is the question
 
@@ -140,6 +141,7 @@ All this discourse aimed to confute a pretese foundationalism in Schr "oder. The
  Ernst Schr "oder (short autobiography) (1901) {{cite key="barton" text="barton"}}.
 
 We must not neclegt {{cite key="lovett" text="lovett"}} who describes Schr "oder's talk at the International Congress of Philosophy, held in Paris in 1900. According to Lovett, that occasion Schr "oder spoke of relations and well-ordening. Then, if we erase from the above listing the first and the last item, we may appreciate in what the last Schr "oder was engaged: set theory and pasigraphy. No hint to a foundationalism is present.
+ 
 
 ## Appendix A
 
@@ -181,7 +183,7 @@ a_0;b b a_00;b..
 
 Finally, from and it follows:
 
-a_0;b c.
+a_0;b c. 
 
 ### Commentary
 
@@ -189,7 +191,7 @@ This proof is highly interesting for many reasons. Let us see why. First of all,
 
 a;a a..
 
-This is the condition which a relative $a$ must satisfy in order to be transitive. If we take in account of this fact, it will be manifest that in the calculus of relatives we don't need the concept of chain. It is sufficient to require that the relative $a$ be transitive. In other words, this proof gets rid of the concept of set, of similar mapping and of chain. The major part of Dedekind's work is useless in the calculus of relations. As a matter of fact, to prove the principle of induction, which leads us to the concept of set of natural numbers, in the calculus of relatives is sufficient that the relation under which a relative is closed be transitive, and furthermore that we can express a chain by its generators plus the iteration of the mapping in question. That $a_0;b$ is equivalent to is shown already at page 326 of {{cite key="vorl3" text="vorl3"}}, just before Schr "oder's investigations on transitivity. Taking in account that both the transitivity and the shortcut for are in the **eight** lecture and not in the ninth (devoted to the chain theory), our proof is saying that Schr "oder did not need to translate Dedekind's chain theory in his one to found mathematics. It could accomplish this task, before introducing the chain theory. Ergo, we obtained a further rationale to deny the foundational goals in Schr "oder. If he would found mathematics, he could do it already in the eight lecture, but he did not. As a matter of fact, Schr "oder aimed not to found mathematics, but to cast light on the power of his calculus, which is another question. Finally, all the stuff we employed in order to prove the principle of induction is part of a work on the *Solution Problem*. Is all this not sufficient to persuade my opponents form whom I am *not a serious scholar*, that Schr "oder had a mathematical point of view in analyzing the calculus of relations?
+This is the condition which a relative $a$ must satisfy in order to be transitive. If we take in account of this fact, it will be manifest that in the calculus of relatives we don't need the concept of chain. It is sufficient to require that the relative $a$ be transitive. In other words, this proof gets rid of the concept of set, of similar mapping and of chain. The major part of Dedekind's work is useless in the calculus of relations. As a matter of fact, to prove the principle of induction, which leads us to the concept of set of natural numbers, in the calculus of relatives is sufficient that the relation under which a relative is closed be transitive, and furthermore that we can express a chain by its generators plus the iteration of the mapping in question. That $a_0;b$ is equivalent to is shown already at page 326 of {{cite key="vorl3" text="vorl3"}}, just before Schr "oder's investigations on transitivity. Taking in account that both the transitivity and the shortcut for are in the **eight** lecture and not in the ninth (devoted to the chain theory), our proof is saying that Schr "oder did not need to translate Dedekind's chain theory in his one to found mathematics. It could accomplish this task, before introducing the chain theory. Ergo, we obtained a further rationale to deny the foundational goals in Schr "oder. If he would found mathematics, he could do it already in the eight lecture, but he did not. As a matter of fact, Schr "oder aimed not to found mathematics, but to cast light on the power of his calculus, which is another question. Finally, all the stuff we employed in order to prove the principle of induction is part of a work on the *Solution Problem*. Is all this not sufficient to persuade my opponents form whom I am *not a serious scholar*, that Schr "oder had a mathematical point of view in analyzing the calculus of relations? 
 
 ## Appendix B
 
@@ -197,27 +199,27 @@ In the following a list of the symbols employed by Schr "oder is provided. For t
 
 ## Bibliography
 
-- {{cite key="schr01" text="schr01"}}
-- {{cite key="algebra" text="algebra"}}
-- {{cite key="gruppi" text="gruppi"}}
-- {{cite key="schr74" text="schr74"}}
-- {{cite key="vorl3" text="vorl3"}}
-- {{cite key="vola3" text="vola3"}}
-- {{cite key="vola2" text="vola2"}}
-- {{cite key="barton" text="barton"}}
-- {{cite key="brady" text="brady"}}
-- {{cite key="low" text="low"}}
-- {{cite key="tarski2" text="tarski2"}}
-- {{cite key="revlegris" text="revlegris"}}
-- {{cite key="schr90" text="schr90"}}
-- {{cite key="schr98" text="schr98"}}
-- {{cite key="schr95" text="schr95"}}
-- {{cite key="schrcan2" text="schrcan2"}}
-- {{cite key="schrcan1" text="schrcan1"}}
-- {{cite key="schr99" text="schr99"}}
-- {{cite key="schr1901a" text="schr1901a"}}
-- {{cite key="lovett" text="lovett"}}
-- {{cite key="schr88" text="schr88"}}
-- {{cite key="LL1" text="LL1"}}
-- {{cite key="LL2" text="LL2"}}
-- {{cite key="coocke" text="coocke"}}
+- {{cite key="schr01" text="schr01"}}  ().
+- {{cite key="schr88" text="schr88"}}  ().
+- {{cite key="algebra" text="algebra"}}  ().
+- {{cite key="gruppi" text="gruppi"}}  ().
+- {{cite key="LL1" text="LL1"}}  ().
+- {{cite key="LL2" text="LL2"}}  ().
+- {{cite key="schr74" text="schr74"}}  ().
+- {{cite key="vorl3" text="vorl3"}}  ().
+- {{cite key="vola3" text="vola3"}}  ().
+- {{cite key="vola2" text="vola2"}}  ().
+- {{cite key="barton" text="barton"}}  ().
+- {{cite key="brady" text="brady"}}  ().
+- {{cite key="low" text="low"}}  ().
+- {{cite key="tarski2" text="tarski2"}}  ().
+- {{cite key="revlegris" text="revlegris"}}  ().
+- {{cite key="coocke" text="coocke"}}  ().
+- {{cite key="schr90" text="schr90"}}  ().
+- {{cite key="schr98" text="schr98"}}  ().
+- {{cite key="schr95" text="schr95"}}  ().
+- {{cite key="schrcan2" text="schrcan2"}}  ().
+- {{cite key="schrcan1" text="schrcan1"}}  ().
+- {{cite key="schr99" text="schr99"}}  ().
+- {{cite key="schr1901a" text="schr1901a"}}  ().
+- {{cite key="lovett" text="lovett"}}  ().

@@ -1,5 +1,5 @@
 ---
-title: "\\\"Morphogenesis as Bayesian Inference: a Variational Approach to Pattern Formation and Control in Complex Biological Systems\\\", Physics of Life Reviews , 33: 88-108"
+title: "\\\\\"Morphogenesis as Bayesian Inference: a Variational Approach to Pattern Formation and Control in Complex Biological Systems\\\\\", Physics of Life Reviews , 33: 88-108"
 year: "2019"
 doi: ""
 source_format: "pdf"
@@ -10,7 +10,7 @@ quality: "ok"
 quality_reasons: ""
 ---
 
-# \"Morphogenesis as Bayesian Inference: a Variational Approach to Pattern Formation and Control in Complex Biological Systems\", Physics of Life Reviews , 33: 88-108
+# \\"Morphogenesis as Bayesian Inference: a Variational Approach to Pattern Formation and Control in Complex Biological Systems\\", Physics of Life Reviews , 33: 88-108
 
 Morphogenesis as Bayesian Inference: A Variational Approach to Pattern Formation and Control in Complex Biological Systems Franz Kuchling1, Karl Friston2, Georgi Georgiev3, Michael Levin1* 1 Biology Department, Allen Discovery Center at Tufts University, Medford, MA, USA 2 The Wellcome Trust Centre for Neuroimaging, Institute of Neurology, Queen Square, London, UK 3 Assumption College, Department of Physics, 500 Salisbury St., Worcester, MA, USA * Michael.Levin@tufts.edu
 

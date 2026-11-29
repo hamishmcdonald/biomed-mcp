@@ -1,5 +1,5 @@
 ---
-title: "\\\"Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis \\\", Development , 139(2): 313-323 [F1000 rating \\\"Exceptional\\\"]"
+title: "\\\\\"Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis \\\\\", Development , 139(2): 313-323 [F1000 rating \\\\\"Exceptional\\\\\"]"
 year: "2012"
 doi: ""
 source_format: "markdown"
@@ -8,7 +8,7 @@ quality: "ok"
 quality_reasons: ""
 ---
 
-# \"Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis \", Development , 139(2): 313-323 [F1000 rating \"Exceptional\"]
+# \\"Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis \\", Development , 139(2): 313-323 [F1000 rating \\"Exceptional\\"]
 
 These authors contributed equally to this work
 

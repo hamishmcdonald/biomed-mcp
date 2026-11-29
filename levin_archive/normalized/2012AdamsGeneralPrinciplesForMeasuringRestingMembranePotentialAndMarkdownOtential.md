@@ -207,18 +207,3 @@ www.teflabs.com
 - Tyner KM, Kopelman R, Philbert MA. "Nanosized voltmeter" enables cellular-wide electric field mapping. Biophys J. 2007;93(4):1163–1174. doi: 10.1529/biophysj.106.092452. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Vandenberg LN, Morrie RD, Adams DS. V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev Dyn. 2011a;240:1889–1904. doi: 10.1002/dvdy.22685. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
-
-## Bibliography
-
-- {{cite key="Adams_and_Levin_2012" text="Adams and Levin, 2012"}}
-- {{cite key="Mennerick_et_al__2010" text="Mennerick et al., 2010"}}
-- {{cite key="Morimoto_et_al__2007" text="Morimoto et al., 2007"}}
-- {{cite key="Tsutsui_et_al__2008" text="Tsutsui et al., 2008"}}
-- {{cite key="DiFranco_et_al__2007" text="DiFranco et al., 2007"}}
-- {{cite key="Mazzanti_et_al__2001" text="Mazzanti et al., 2001"}}
-- {{cite key="Tyner_et_al__2007" text="Tyner et al., 2007"}}
-- {{cite key="Beane_et_al__2011" text="Beane et al., 2011"}}
-- {{cite key="Blackiston_et_al__2011" text="Blackiston et al., 2011"}}
-- {{cite key="Vandenberg_et_al__2011b" text="Vandenberg et al., 2011b"}}
-- {{cite key="Vandenberg_et_al__2011a" text="Vandenberg et al., 2011a"}}
-- {{cite key="Maher_et_al__2007" text="Maher et al., 2007"}}

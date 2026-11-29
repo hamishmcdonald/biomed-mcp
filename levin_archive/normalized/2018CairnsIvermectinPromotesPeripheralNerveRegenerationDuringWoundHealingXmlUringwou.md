@@ -1,5 +1,5 @@
 ---
-title: "\\"Ivermectin Promotes Peripheral Nerve Regeneration"
+title: "\\\\"Ivermectin Promotes Peripheral Nerve Regeneration"
 year: "2018"
 doi: ""
 source_format: "xml"
@@ -8,7 +8,7 @@ quality: "ok"
 quality_reasons: ""
 ---
 
-# \"Ivermectin Promotes Peripheral Nerve Regeneration
+# \\"Ivermectin Promotes Peripheral Nerve Regeneration
 
 during Wound Healing
 
