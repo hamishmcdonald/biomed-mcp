@@ -77,5 +77,3 @@ Extracted citation anchors
 - {{cite key="Dandekar_1992" text="Dandekar, 1992"}}
 - {{cite key="Wells_1989" text="Wells, 1989"}}
 - {{cite key="Eldredge_1985" text="Eldredge, 1985"}}
-- {{cite key="Dandekar_1992" text="Dandekar,
-1992"}}

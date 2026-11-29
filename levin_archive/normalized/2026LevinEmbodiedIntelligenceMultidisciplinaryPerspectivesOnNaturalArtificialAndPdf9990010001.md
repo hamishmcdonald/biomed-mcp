@@ -1157,7 +1157,6 @@ Extracted citation anchors
 - {{cite key="Ryle_1949" text="Ryle, 1949"}}
 - {{cite key="Chomsky_1959" text="Chomsky, 1959"}}
 - {{cite key="Friston_et_al_2006" text="Friston et al., 2006"}}
-- {{cite key="Friston_et_al_2024" text="Friston et al., 2024"}}
 - {{cite key="Barfield_2019" text="Barfield, 2019"}}
 - {{cite key="Bell_2023" text="Bell, 2023"}}
 - {{cite key="Lin_et_al_2024" text="Lin et al., 2024"}}
@@ -1168,7 +1167,6 @@ Extracted citation anchors
 - {{cite key="Friston_2019" text="Friston, 2019"}}
 - {{cite key="Gordon_et_al_2023" text="Gordon et al., 2023"}}
 - {{cite key="Zahra_et_al_2022" text="Zahra et al., 2022"}}
-- {{cite key="Gupta_et_al_2021" text="Gupta et al., 2021"}}
 - {{cite key="Mead_1989" text="Mead, 1989"}}
 - {{cite key="Nicolelis_2001" text="Nicolelis, 2001"}}
 - {{cite key="Hassabis_et_al_2017" text="Hassabis et al., 2017"}}
@@ -1231,7 +1229,6 @@ Extracted citation anchors
 - {{cite key="Parr_et_al_2023" text="Parr et al., 2023"}}
 - {{cite key="Kato_et_al_2015" text="Kato et al., 2015"}}
 - {{cite key="Livneh_et_al_2017" text="Livneh et al., 2017"}}
-- {{cite key="Pezzulo_et_al_2022" text="Pezzulo et al., 2022"}}
 - {{cite key="Tomasello_2014" text="Tomasello, 2014"}}
 - {{cite key="Graziano_2016" text="Graziano, 2016"}}
 - {{cite key="Redgrave_et_al_1999" text="Redgrave et al., 1999"}}

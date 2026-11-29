@@ -1,0 +1,98 @@
+\renewcommand{\arraystretch}{1.1}
+
+\begin{table*}[!h]
+\centering
+\small
+\caption{The selected data distribution (RefinedWeb) over source domains of different data selection baselines. The top-15 domains are listed for comparison and the density are counted based on character percentage.}
+\label{tab:selected_data_distribution}
+\resizebox{0.98\textwidth}{!}{
+\begin{tabular}{p{0.12\textwidth}|p{0.88\textwidth}}
+\toprule
+\textbf{Method} & \makecell[c]{\textbf{Top-15 Domains (Percentage Density)}}\\
+\midrule
+% Random & en.wikipedia.org (0.36), issuu.com (0.15), ufdc.ufl.edu (0.13), www.theguardian.com (0.12), www.fanfiction.net (0.12), www.nifty.org (0.11), www.beeradvocate.com (0.10), openjurist.org (0.09), www.nytimes.com (0.08), bleacherreport.com (0.08), www.barnesandnoble.com (0.06), www.washingtonpost.com (0.06), www.huffingtonpost.com (0.06), www.literotica.com (0.06), www.nbcnews.com (0.06) \\
+% \midrule
+% FineWeb-Edu & en.wikipedia.org (0.85), en.wikisource.org (0.12), www.reference.com (0.10), www.mdpi.com (0.09), www.britannica.com (0.09), en.m.wikipedia.org (0.08), phys.org (0.08), www.enotes.com (0.08), www.ncbi.nlm.nih.gov (0.07), www.sacred-texts.com (0.07), www.slideshare.net (0.07), ebooks.adelaide.edu.au (0.07), sacred-texts.com (0.07), www.ukessays.com (0.06), www.wisegeek.com (0.06) \\
+% \midrule
+% PPL Correlation (DD) & www.theguardian.com (1.12),
+% issuu.com (1.11),
+% www.nifty.org (0.90),
+% www.fanfiction.net (0.83),
+% openjurist.org (0.68),
+% www.beeradvocate.com (0.68),
+% www.nytimes.com (0.65),
+% www.literotica.com (0.58),
+% www.washingtonpost.com (0.54),
+% www.slideshare.net (0.54),
+% www.mdpi.com (0.48),
+% archive.org (0.45),
+% www.businessinsider.com (0.43),
+% www.barnesandnoble.com (0.43),
+% www.forbes.com (0.43)\\
+% \midrule
+% PPL Correlation (DP) & (www.fanfiction.net, 0.36),
+%  (www.opentable.com, 0.32),
+%  (www.ncbi.nlm.nih.gov, 0.30),
+%  (www.alldiscountbooks.net, 0.29),
+%  (www.hindawi.com, 0.26),
+%  (pubmedcentralcanada.ca, 0.26),
+%  (www.rockpapershotgun.com, 0.23),
+%  (www.literotica.com, 0.22),
+%  (link.springer.com, 0.20),
+%  (politicalticker.blogs.cnn.com, 0.20),
+%  (sixstat.com, 0.19),
+%  (openjurist.org, 0.19),
+%  (www.homeaway.com, 0.17),
+%  (www.nifty.org, 0.17),
+%  (clinicaltrials.gov, 0.16)\\
+%  \midrule
+% DCLM & www.physicsforums.com (0.59), math.stackexchange.com (0.56), www.reddit.com (0.53), slashdot.org (0.47), stackoverflow.com (0.46), physics.stackexchange.com (0.46), en.wikipedia.org (0.44), tvtropes.org (0.35), news.ycombinator.com (0.31), quizlet.com (0.27), everything2.com (0.27), programmers.stackexchange.com (0.24), www.scribd.com (0.23), www.reference.com (0.23), www.freezingblue.com (0.23) \\
+% \midrule
+% \MethodName{} & en.wikipedia.org (3.12), www.fanfiction.net (0.74), www.nifty.org (0.69), www.literotica.com (0.45), stackoverflow.com (0.38), en.m.wikipedia.org (0.35), tvtropes.org (0.27), www.sexstories.com (0.25), slashdot.org (0.21), en.wikisource.org (0.21), archiveofourown.org (0.20), sacred-texts.com (0.20), www.sacred-texts.com (0.19), chowhound.chow.com (0.17), lists.w3.org (0.16) \\
+
+Random & en.wikipedia.org (0.36), issuu.com (0.15), ufdc.ufl.edu (0.13), www.theguardian.com (0.12), www.fanfiction.net (0.12), www.nifty.org (0.11), www.beeradvocate.com (0.10), openjurist.org (0.09), www.nytimes.com (0.08), bleacherreport.com (0.08), www.barnesandnoble.com (0.06), www.washingtonpost.com (0.06), www.huffingtonpost.com (0.06), www.literotica.com (0.06), www.nbcnews.com (0.06) \\
+\midrule
+FineWeb-Edu & en.wikipedia.org (0.85), en.wikisource.org (0.12), www.reference.com (0.10), www.mdpi.com (0.09), www.britannica.com (0.09), en.m.wikipedia.org (0.08), phys.org (0.08), www.enotes.com (0.08), www.ncbi.nlm.nih.gov (0.07), www.sacred-texts.com (0.07), www.slideshare.net (0.07), ebooks.adelaide.edu.au (0.07), sacred-texts.com (0.07), www.ukessays.com (0.06), www.wisegeek.com (0.06) \\
+\midrule
+PPL Correlation (DD) & www.theguardian.com (1.12),
+issuu.com (1.11),
+www.nifty.org (0.90),
+www.fanfiction.net (0.83),
+openjurist.org (0.68),
+www.beeradvocate.com (0.68),
+www.nytimes.com (0.65),
+www.literotica.com (0.58),
+www.washingtonpost.com (0.54),
+www.slideshare.net (0.54),
+www.mdpi.com (0.48),
+archive.org (0.45),
+www.businessinsider.com (0.43),
+www.barnesandnoble.com (0.43),
+www.forbes.com (0.43)\\
+\midrule
+PPL Correlation (DP) & (www.fanfiction.net, 0.36),
+ (www.opentable.com, 0.32),
+ (www.ncbi.nlm.nih.gov, 0.30),
+ (www.alldiscountbooks.net, 0.29),
+ (www.hindawi.com, 0.26),
+ (pubmedcentralcanada.ca, 0.26),
+ (www.rockpapershotgun.com, 0.23),
+ (www.literotica.com, 0.22),
+ (link.springer.com, 0.20),
+ (politicalticker.blogs.cnn.com, 0.20),
+ (sixstat.com, 0.19),
+ (openjurist.org, 0.19),
+ (www.homeaway.com, 0.17),
+ (www.nifty.org, 0.17),
+ (clinicaltrials.gov, 0.16)\\
+ \midrule
+DCLM & www.physicsforums.com (0.59), math.stackexchange.com (0.56), www.reddit.com (0.53), slashdot.org (0.47), stackoverflow.com (0.46), physics.stackexchange.com (0.46), en.wikipedia.org (0.44), tvtropes.org (0.35), news.ycombinator.com (0.31), quizlet.com (0.27), everything2.com (0.27), programmers.stackexchange.com (0.24), www.scribd.com (0.23), www.reference.com (0.23), www.freezingblue.com (0.23) \\
+\midrule
+\MethodName{} & en.wikipedia.org (3.12), www.fanfiction.net (0.74), www.nifty.org (0.69), www.literotica.com (0.45), stackoverflow.com (0.38), en.m.wikipedia.org (0.35), tvtropes.org (0.27), www.sexstories.com (0.25), slashdot.org (0.21), en.wikisource.org (0.21), archiveofourown.org (0.20), sacred-texts.com (0.20), www.sacred-texts.com (0.19), chowhound.chow.com (0.17), lists.w3.org (0.16) \\
+
+\bottomrule
+\end{tabular}
+}
+
+\vspace{-1 em}
+\end{table*}

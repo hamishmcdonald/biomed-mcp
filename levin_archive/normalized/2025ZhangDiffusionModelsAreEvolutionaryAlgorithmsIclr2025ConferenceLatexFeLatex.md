@@ -294,7 +294,6 @@ Following is the pseudocode for Latent Space Diffusion Evolution algorithm. The 
 - {{cite key="King&Jukes" doi="10.1126/science.164.3881.788" text="King et al., 1969"}}
 - {{cite key="johnson1984extensions" text="Johnson et al., 1984"}}
 - {{cite key="ao2005laws" text="Ao et al., 2005"}}
-- {{cite key="szathmary2015toward" text="Szathm{\'a}ry et al., 2015"}}
 - {{cite key="fields2020does" text="Fields et al., 2020"}}
 - {{cite key="ping2014equivalent" text="Ping et al., 2014"}}
 - {{cite key="hartl2024evolutionary" text="Hartl et al., 2024"}}

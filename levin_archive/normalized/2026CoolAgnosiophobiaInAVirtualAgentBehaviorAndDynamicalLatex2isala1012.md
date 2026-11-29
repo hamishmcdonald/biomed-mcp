@@ -210,7 +210,4 @@ The agnosiophobia documented in this paper is not designed or evolved for. This 
 - {{cite key="Kaygisiz2025" doi="10.1002/syst.202400075" text="Kaygisiz et al."}}
 - {{cite key="Reber2021" doi="10.1016/j.bbrc.2020.08.115" pmid="32950231" text="Reber et al."}}
 - {{cite key="Lyon2006" doi="10.1007/s10339-005-0016-8" pmid="16628463" text="Lyon et al."}}
-- {{cite key="Küppers1990" text="K{\'u}ppers et al."}}
-- {{cite key="Baluška2016" doi="10.3389/fpsyg.2016.00902" text="Balu{\v s}ka et al."}}
-- {{cite key="Hudcová2026" doi="10.48550/arXiv.2601.01932" text="Hudcov{\'a} et al."}}
 - {{cite key="Srivastava2014" text="Srivastava et al."}}

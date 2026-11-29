@@ -1,20 +1,794 @@
 {
-  "count": 468,
+  "count": 885,
   "by_quality": {
-    "ok": 439,
-    "warn": 2,
-    "fail": 27
+    "ok": 698,
+    "fail": 186,
+    "warn": 1
   },
-  "fail_count": 23,
+  "fail_count": 172,
   "fail": [
+    {
+      "title": "2009VandenbergPerspectivesAndOpenProblemsInTheEarlyPhasesMarkdownB200811010",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2009VandenbergPerspectivesAndOpenProblemsInTheEarlyPhasesMarkdownB200811010.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2009VandenbergPerspectivesAndOpenProblemsInTheEarlyPhasesMarkdownB200811010.md",
+      "bytes": null
+    },
+    {
+      "title": "2009ZhangLeftRightAsymmetryInTheChickEmbryoRequiresMarkdown02dvg20551",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2009ZhangLeftRightAsymmetryInTheChickEmbryoRequiresMarkdown02dvg20551.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2009ZhangLeftRightAsymmetryInTheChickEmbryoRequiresMarkdown02dvg20551.md",
+      "bytes": null
+    },
+    {
+      "title": "2009ZhangParticleTrackingModelOfElectrophoreticMorphogenMovementRevealsMarkdown2dvdy22016",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2009ZhangParticleTrackingModelOfElectrophoreticMorphogenMovementRevealsMarkdown2dvdy22016.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2009ZhangParticleTrackingModelOfElectrophoreticMorphogenMovementRevealsMarkdown2dvdy22016.md",
+      "bytes": null
+    },
+    {
+      "title": "2010BlackistonASecondGenerationDeviceForAutomatedTrainingAndMarkdownOne0014370",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2010BlackistonASecondGenerationDeviceForAutomatedTrainingAndMarkdownOne0014370.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2010BlackistonASecondGenerationDeviceForAutomatedTrainingAndMarkdownOne0014370.md",
+      "bytes": null
+    },
+    {
+      "title": "2012LobikinRestingPotentialOncogeneInducedTumorigenesisAndMetastasisTheXml065002meta",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2012LobikinRestingPotentialOncogeneInducedTumorigenesisAndMetastasisTheXml065002meta.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2012LobikinRestingPotentialOncogeneInducedTumorigenesisAndMetastasisTheXml065002meta.md",
+      "bytes": null
+    },
+    {
+      "title": "2012LoboModelingPlanarianRegenerationAPrimerForReverseEngineeringMarkdownCbi1002481",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2012LoboModelingPlanarianRegenerationAPrimerForReverseEngineeringMarkdownCbi1002481.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2012LoboModelingPlanarianRegenerationAPrimerForReverseEngineeringMarkdownCbi1002481.md",
+      "bytes": null
+    },
+    {
+      "title": "2012TsengTransducingBioelectricalSignalsIntoEpigeneticPathwaysDuringTadpoleMarkdown95abstract",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2012TsengTransducingBioelectricalSignalsIntoEpigeneticPathwaysDuringTadpoleMarkdown95abstract.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2012TsengTransducingBioelectricalSignalsIntoEpigeneticPathwaysDuringTadpoleMarkdown95abstract.md",
+      "bytes": null
+    },
+    {
+      "title": "2012VandenbergLowFrequencyVibrationsInduceMalformationsInTwoAquaticMarkdownOne0051473",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2012VandenbergLowFrequencyVibrationsInduceMalformationsInTwoAquaticMarkdownOne0051473.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2012VandenbergLowFrequencyVibrationsInduceMalformationsInTwoAquaticMarkdownOne0051473.md",
+      "bytes": null
+    },
+    {
+      "title": "2012VandenbergNormalizedShapeAndLocationOfPerturbedCraniofacialStructuresMarkdown2dvdy23770",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2012VandenbergNormalizedShapeAndLocationOfPerturbedCraniofacialStructuresMarkdown2dvdy23770.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2012VandenbergNormalizedShapeAndLocationOfPerturbedCraniofacialStructuresMarkdown2dvdy23770.md",
+      "bytes": null
+    },
+    {
+      "title": "2012VandenbergPolarityProteinsAreRequiredForLeftRightAxisXml25abstract",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2012VandenbergPolarityProteinsAreRequiredForLeftRightAxisXml25abstract.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2012VandenbergPolarityProteinsAreRequiredForLeftRightAxisXml25abstract.md",
+      "bytes": null
+    },
+    {
+      "title": "2013TsengCrackingTheBioelectricCodeProbingEndogenousIonicControlsXml61cib22595",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2013TsengCrackingTheBioelectricCodeProbingEndogenousIonicControlsXml61cib22595.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2013TsengCrackingTheBioelectricCodeProbingEndogenousIonicControlsXml61cib22595.md",
+      "bytes": null
+    },
+    {
+      "title": "2013VandenbergAUnifiedModelForLeftRightAsymmetryComparisonMarkdownMparison",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2013VandenbergAUnifiedModelForLeftRightAsymmetryComparisonMarkdownMparison.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2013VandenbergAUnifiedModelForLeftRightAsymmetryComparisonMarkdownMparison.md",
+      "bytes": null
+    },
+    {
+      "title": "2013VandenbergItSNeverTooEarlyToGetItXml61cib27155",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2013VandenbergItSNeverTooEarlyToGetItXml61cib27155.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2013VandenbergItSNeverTooEarlyToGetItXml61cib27155.md",
+      "bytes": null
+    },
+    {
+      "title": "2014ZhuFishingOnChipsUpAndComingTechnologicalAdvancesXml71abstract",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2014ZhuFishingOnChipsUpAndComingTechnologicalAdvancesXml71abstract.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2014ZhuFishingOnChipsUpAndComingTechnologicalAdvancesXml71abstract.md",
+      "bytes": null
+    },
+    {
+      "title": "2015BessonovOnAModelOfPatternRecognitionBasedOnMarkdownOne0118091",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2015BessonovOnAModelOfPatternRecognitionBasedOnMarkdownOne0118091.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2015BessonovOnAModelOfPatternRecognitionBasedOnMarkdownOne0118091.md",
+      "bytes": null
+    },
+    {
+      "title": "2015BlackistonANovelMethodForInducingNerveGrowthViaXml1101403177",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2015BlackistonANovelMethodForInducingNerveGrowthViaXml1101403177.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2015BlackistonANovelMethodForInducingNerveGrowthViaXml1101403177.md",
+      "bytes": null
+    },
+    {
+      "title": "2015BlackistonTheStabilityOfMemoriesDuringBrainRemodelingAXml0151073424",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2015BlackistonTheStabilityOfMemoriesDuringBrainRemodelingAXml0151073424.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2015BlackistonTheStabilityOfMemoriesDuringBrainRemodelingAXml0151073424.md",
+      "bytes": null
+    },
+    {
+      "title": "2016DurantPhysiologicalControlsOfLargeScalePatterningInPlanarianXml54abstract",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2016DurantPhysiologicalControlsOfLargeScalePatterningInPlanarianXml54abstract.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2016DurantPhysiologicalControlsOfLargeScalePatterningInPlanarianXml54abstract.md",
+      "bytes": null
+    },
+    {
+      "title": "2016LiBioelectricModulationOfMacrophagePolarizationScientificReports6MarkdownIentific",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2016LiBioelectricModulationOfMacrophagePolarizationScientificReports6MarkdownIentific.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2016LiBioelectricModulationOfMacrophagePolarizationScientificReports6MarkdownIentific.md",
+      "bytes": null
+    },
+    {
+      "title": "2017FerreiraInvestigatingTheEffectsOfNoiseOnACellPdf62isala029",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2017FerreiraInvestigatingTheEffectsOfNoiseOnACellPdf62isala029.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2017FerreiraInvestigatingTheEffectsOfNoiseOnACellPdf62isala029.md",
+      "bytes": null
+    },
+    {
+      "title": "2017PietakBioelectricGeneAndReactionNetworksComputationalModelingOfMarkdownIf20170425",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2017PietakBioelectricGeneAndReactionNetworksComputationalModelingOfMarkdownIf20170425.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2017PietakBioelectricGeneAndReactionNetworksComputationalModelingOfMarkdownIf20170425.md",
+      "bytes": null
+    },
+    {
+      "title": "2017PitcairnCoordinatingHeartMorphogenesisANovelRoleForHyperpolarizationXml0171309488",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2017PitcairnCoordinatingHeartMorphogenesisANovelRoleForHyperpolarizationXml0171309488.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2017PitcairnCoordinatingHeartMorphogenesisANovelRoleForHyperpolarizationXml0171309488.md",
+      "bytes": null
+    },
+    {
+      "title": "2018BrodskyFromPhysicsToPatternUncoveringPatternFormationInPdfIsala00066",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2018BrodskyFromPhysicsToPatternUncoveringPatternFormationInPdfIsala00066.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2018BrodskyFromPhysicsToPatternUncoveringPatternFormationInPdfIsala00066.md",
+      "bytes": null
+    },
+    {
+      "title": "2018BusseCrossLimbCommunicationDuringXenopusHindLimbRegenerativeMarkdownGenerati",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2018BusseCrossLimbCommunicationDuringXenopusHindLimbRegenerativeMarkdownGenerati.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2018BusseCrossLimbCommunicationDuringXenopusHindLimbRegenerativeMarkdownGenerati.md",
+      "bytes": null
+    },
+    {
+      "title": "2019BonzanniOnTheGeneralizationOfHabituationHowDiscreteBiologicalPdfS201900028",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2019BonzanniOnTheGeneralizationOfHabituationHowDiscreteBiologicalPdfS201900028.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2019BonzanniOnTheGeneralizationOfHabituationHowDiscreteBiologicalPdfS201900028.md",
+      "bytes": null
+    },
+    {
+      "title": "2019CerveraSynchronizationOfBioelectricOscillationsInNetworksOfNonexcitablePdfPcb9b01717",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2019CerveraSynchronizationOfBioelectricOscillationsInNetworksOfNonexcitablePdfPcb9b01717.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2019CerveraSynchronizationOfBioelectricOscillationsInNetworksOfNonexcitablePdfPcb9b01717.md",
+      "bytes": null
+    },
+    {
+      "title": "2019PietakNeuralControlOfBodyPlanAxisInRegeneratingMarkdownCbi1006904",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2019PietakNeuralControlOfBodyPlanAxisInRegeneratingMarkdownCbi1006904.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2019PietakNeuralControlOfBodyPlanAxisInRegeneratingMarkdownCbi1006904.md",
+      "bytes": null
+    },
+    {
+      "title": "2020BonzanniDefinedExtracellularIonicSolutionsToStudyAndManipulateXmlAnipulat",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2020BonzanniDefinedExtracellularIonicSolutionsToStudyAndManipulateXmlAnipulat.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2020BonzanniDefinedExtracellularIonicSolutionsToStudyAndManipulateXmlAnipulat.md",
+      "bytes": null
+    },
+    {
+      "title": "2020BonzanniOptogeneticallyInducedCellularHabituationInNonNeuronalCellsMarkdownOne0227230",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2020BonzanniOptogeneticallyInducedCellularHabituationInNonNeuronalCellsMarkdownOne0227230.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2020BonzanniOptogeneticallyInducedCellularHabituationInNonNeuronalCellsMarkdownOne0227230.md",
+      "bytes": null
+    },
+    {
+      "title": "2020FieldsDoesRegenerationRecapitulatePhylogenyCommunicativeIntegrativeBiology13Xml0201729601",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2020FieldsDoesRegenerationRecapitulatePhylogenyCommunicativeIntegrativeBiology13Xml0201729601.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2020FieldsDoesRegenerationRecapitulatePhylogenyCommunicativeIntegrativeBiology13Xml0201729601.md",
+      "bytes": null
+    },
+    {
+      "title": "2020SelbergMachineLearningDrivenBioelectronicsForClosedLoopControlMarkdownY202000140",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2020SelbergMachineLearningDrivenBioelectronicsForClosedLoopControlMarkdownY202000140.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2020SelbergMachineLearningDrivenBioelectronicsForClosedLoopControlMarkdownY202000140.md",
+      "bytes": null
+    },
+    {
+      "title": "2021LevinUncoveringCognitiveSimilaritiesAndDifferencesConservationAndInnovationMarkdownTb20200458",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2021LevinUncoveringCognitiveSimilaritiesAndDifferencesConservationAndInnovationMarkdownTb20200458.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2021LevinUncoveringCognitiveSimilaritiesAndDifferencesConservationAndInnovationMarkdownTb20200458.md",
+      "bytes": null
+    },
+    {
+      "title": "2021LyonReframingCognitionGettingDownToBiologicalBasicsPhilosophicalMarkdownTb20190750",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2021LyonReframingCognitionGettingDownToBiologicalBasicsPhilosophicalMarkdownTb20190750.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2021LyonReframingCognitionGettingDownToBiologicalBasicsPhilosophicalMarkdownTb20190750.md",
+      "bytes": null
+    },
+    {
+      "title": "2021McmillenBeyondNeuronsLongDistanceCommunicationInDevelopmentAndMarkdown2021739024",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2021McmillenBeyondNeuronsLongDistanceCommunicationInDevelopmentAndMarkdown2021739024.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2021McmillenBeyondNeuronsLongDistanceCommunicationInDevelopmentAndMarkdown2021739024.md",
+      "bytes": null
+    },
+    {
+      "title": "2021PezzuloBistabilityOfSomaticPatternMemoriesStochasticOutcomesInMarkdownTb20190765",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2021PezzuloBistabilityOfSomaticPatternMemoriesStochasticOutcomesInMarkdownTb20190765.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2021PezzuloBistabilityOfSomaticPatternMemoriesStochasticOutcomesInMarkdownTb20190765.md",
+      "bytes": null
+    },
+    {
+      "title": "2022LevinTechnologicalApproachToMindEverywhereAnExperimentallyGroundedMarkdown768201full",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2022LevinTechnologicalApproachToMindEverywhereAnExperimentallyGroundedMarkdown768201full.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2022LevinTechnologicalApproachToMindEverywhereAnExperimentallyGroundedMarkdown768201full.md",
+      "bytes": null
+    },
+    {
+      "title": "2022ManickaMinimalDevelopmentalComputationACausalNetworkApproachToXmlApproach",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2022ManickaMinimalDevelopmentalComputationACausalNetworkApproachToXmlApproach.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2022ManickaMinimalDevelopmentalComputationACausalNetworkApproachToXmlApproach.md",
+      "bytes": null
+    },
+    {
+      "title": "2022MasuelliWhenLeftDoesNotSeemRightEpigeneticAndXmlVjx9twnu3d",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2022MasuelliWhenLeftDoesNotSeemRightEpigeneticAndXmlVjx9twnu3d.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2022MasuelliWhenLeftDoesNotSeemRightEpigeneticAndXmlVjx9twnu3d.md",
+      "bytes": null
+    },
+    {
+      "title": "2022WatsonDesignForAnIndividualConnectionistApproachesToTheMarkdown823588full",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2022WatsonDesignForAnIndividualConnectionistApproachesToTheMarkdown823588full.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2022WatsonDesignForAnIndividualConnectionistApproachesToTheMarkdown823588full.md",
+      "bytes": null
+    },
+    {
+      "title": "2023BlackistonBiologicalRobotsPerspectivesOnAnEmergingInterdisciplinaryFieldXmlRo20220142",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2023BlackistonBiologicalRobotsPerspectivesOnAnEmergingInterdisciplinaryFieldXmlRo20220142.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2023BlackistonBiologicalRobotsPerspectivesOnAnEmergingInterdisciplinaryFieldXmlRo20220142.md",
+      "bytes": null
+    },
+    {
+      "title": "2023BongardThereSPlentyOfRoomRightHereBiologicalXmlOlogical",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2023BongardThereSPlentyOfRoomRightHereBiologicalXmlOlogical.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2023BongardThereSPlentyOfRoomRightHereBiologicalXmlOlogical.md",
+      "bytes": null
+    },
+    {
+      "title": "2023FieldsControlFlowInActiveInferenceSystemsPartIiLatex0233272158",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2023FieldsControlFlowInActiveInferenceSystemsPartIiLatex0233272158.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2023FieldsControlFlowInActiveInferenceSystemsPartIiLatex0233272158.md",
+      "bytes": null
+    },
+    {
+      "title": "2023LevinDarwinSAgentialMaterialsEvolutionaryImplicationsOfMultiscaleMarkdown802304790z",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2023LevinDarwinSAgentialMaterialsEvolutionaryImplicationsOfMultiscaleMarkdown802304790z.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2023LevinDarwinSAgentialMaterialsEvolutionaryImplicationsOfMultiscaleMarkdown802304790z.md",
+      "bytes": null
+    },
+    {
+      "title": "2024BalasubramanianChargingAheadExaminingTheFutureTherapeuticPotentialOfMarkdownP202300344",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2024BalasubramanianChargingAheadExaminingTheFutureTherapeuticPotentialOfMarkdownP202300344.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2024BalasubramanianChargingAheadExaminingTheFutureTherapeuticPotentialOfMarkdownP202300344.md",
+      "bytes": null
+    },
+    {
+      "title": "2024BuckleyNaturalInductionSpontaneousAdaptiveOrganisationWithoutNaturalSelectionXml0e26090765",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2024BuckleyNaturalInductionSpontaneousAdaptiveOrganisationWithoutNaturalSelectionXml0e26090765.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2024BuckleyNaturalInductionSpontaneousAdaptiveOrganisationWithoutNaturalSelectionXml0e26090765.md",
+      "bytes": null
+    },
+    {
+      "title": "2024CerveraMulticellularAdaptationToElectrophysiologicalPerturbationsAnalyzedByDeterministicXml8024790877",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2024CerveraMulticellularAdaptationToElectrophysiologicalPerturbationsAnalyzedByDeterministicXml8024790877.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2024CerveraMulticellularAdaptationToElectrophysiologicalPerturbationsAnalyzedByDeterministicXml8024790877.md",
+      "bytes": null
+    },
+    {
+      "title": "2024CerveraOscillatoryPhenomenaInElectrophysiologicalNetworksTheCouplingBetweenPdf2024108964",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2024CerveraOscillatoryPhenomenaInElectrophysiologicalNetworksTheCouplingBetweenPdf2024108964.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2024CerveraOscillatoryPhenomenaInElectrophysiologicalNetworksTheCouplingBetweenPdf2024108964.md",
+      "bytes": null
+    },
+    {
+      "title": "2024DjamgozPotentialShortcomingsOfGenomicDatabaseTheCaseOfMarkdownOe20240033",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2024DjamgozPotentialShortcomingsOfGenomicDatabaseTheCaseOfMarkdownOe20240033.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2024DjamgozPotentialShortcomingsOfGenomicDatabaseTheCaseOfMarkdownOe20240033.md",
+      "bytes": null
+    },
+    {
+      "title": "2024EtcheverryAiDrivenAutomatedDiscoveryToolsRevealDiverseBehavioralXmlEhaviora",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2024EtcheverryAiDrivenAutomatedDiscoveryToolsRevealDiverseBehavioralXmlEhaviora.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2024EtcheverryAiDrivenAutomatedDiscoveryToolsRevealDiverseBehavioralXmlEhaviora.md",
+      "bytes": null
+    },
+    {
+      "title": "2024FieldsSnakesAndLaddersInTheEvolutionOfLanguagePdfV202404007",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2024FieldsSnakesAndLaddersInTheEvolutionOfLanguagePdfV202404007.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2024FieldsSnakesAndLaddersInTheEvolutionOfLanguagePdfV202404007.md",
+      "bytes": null
+    },
+    {
+      "title": "2024HartlEvolutionaryImplicationsOfSelfAssemblingCyberneticMaterialsWithXml0e26070532",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2024HartlEvolutionaryImplicationsOfSelfAssemblingCyberneticMaterialsWithXml0e26070532.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2024HartlEvolutionaryImplicationsOfSelfAssemblingCyberneticMaterialsWithXml0e26070532.md",
+      "bytes": null
+    },
+    {
+      "title": "2024RouleauDiscussionsOfMachineVersusLivingIntelligenceNeedMorePdfOsfiogz3km",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2024RouleauDiscussionsOfMachineVersusLivingIntelligenceNeedMorePdfOsfiogz3km.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2024RouleauDiscussionsOfMachineVersusLivingIntelligenceNeedMorePdfOsfiogz3km.md",
+      "bytes": null
+    },
+    {
+      "title": "2024ShreeshaStressSharingAsCognitiveGlueForCollectiveIntelligencesXml2024150396",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2024ShreeshaStressSharingAsCognitiveGlueForCollectiveIntelligencesXml2024150396.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2024ShreeshaStressSharingAsCognitiveGlueForCollectiveIntelligencesXml2024150396.md",
+      "bytes": null
+    },
+    {
+      "title": "2025FieldsLifeItsOriginAndItsDistributionAPerspectiveXml0252466017",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2025FieldsLifeItsOriginAndItsDistributionAPerspectiveXml0252466017.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2025FieldsLifeItsOriginAndItsDistributionAPerspectiveXml0252466017.md",
+      "bytes": null
+    },
+    {
+      "title": "2025GumuskayaTheMorphologicalBehavioralAndTranscriptomicLifecycleOfAnthrobotsXmlS202409330",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2025GumuskayaTheMorphologicalBehavioralAndTranscriptomicLifecycleOfAnthrobotsXmlS202409330.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2025GumuskayaTheMorphologicalBehavioralAndTranscriptomicLifecycleOfAnthrobotsXmlS202409330.md",
+      "bytes": null
+    },
+    {
+      "title": "2025HansaliTheRoleOfBioelectricalPatternsInRegulativeMorphogenesisPdf0253575233",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2025HansaliTheRoleOfBioelectricalPatternsInRegulativeMorphogenesisPdf0253575233.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2025HansaliTheRoleOfBioelectricalPatternsInRegulativeMorphogenesisPdf0253575233.md",
+      "bytes": null
+    },
+    {
+      "title": "2025HartlNeuroevolutionOfDecentralizedDecisionMakingInNBeadLatex5025021015",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2025HartlNeuroevolutionOfDecentralizedDecisionMakingInNBeadLatex5025021015.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2025HartlNeuroevolutionOfDecentralizedDecisionMakingInNBeadLatex5025021015.md",
+      "bytes": null
+    },
+    {
+      "title": "2025HartlWhatDoesEvolutionMakeLearningInLivingLineagesPdfG202504002",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2025HartlWhatDoesEvolutionMakeLearningInLivingLineagesPdfG202504002.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2025HartlWhatDoesEvolutionMakeLearningInLivingLineagesPdfG202504002.md",
+      "bytes": null
+    },
+    {
+      "title": "2025KapsetakiTheBioelectricsOfImmortalityAndMortalityInColdMarkdownOe20250002",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2025KapsetakiTheBioelectricsOfImmortalityAndMortalityInColdMarkdownOe20250002.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2025KapsetakiTheBioelectricsOfImmortalityAndMortalityInColdMarkdownOe20250002.md",
+      "bytes": null
+    },
+    {
+      "title": "2025KofmanCasesOfUnconventionalInformationFlowAcrossTheMindPdf65mm202513",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2025KofmanCasesOfUnconventionalInformationFlowAcrossTheMindPdf65mm202513.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2025KofmanCasesOfUnconventionalInformationFlowAcrossTheMindPdf65mm202513.md",
+      "bytes": null
+    },
+    {
+      "title": "2025KuchlingUncertaintyMinimizationAndPatternRecognitionInVolvoxCarteriMarkdownIf20240645",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2025KuchlingUncertaintyMinimizationAndPatternRecognitionInVolvoxCarteriMarkdownIf20240645.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2025KuchlingUncertaintyMinimizationAndPatternRecognitionInVolvoxCarteriMarkdownIf20240645.md",
+      "bytes": null
+    },
+    {
+      "title": "2025LeGivingSimulatedCellsAVoiceEvolvingPromptToLatex2553736398",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2025LeGivingSimulatedCellsAVoiceEvolvingPromptToLatex2553736398.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2025LeGivingSimulatedCellsAVoiceEvolvingPromptToLatex2553736398.md",
+      "bytes": null
+    },
+    {
+      "title": "2025TolchinskyTemporalDepthInACoherentSelfAndInMarkdown0251585315",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2025TolchinskyTemporalDepthInACoherentSelfAndInMarkdown0251585315.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2025TolchinskyTemporalDepthInACoherentSelfAndInMarkdown0251585315.md",
+      "bytes": null
+    },
+    {
+      "title": "2025VarleyIdentificationOfBrainLikeComplexInformationArchitecturesInMarkdown0252568307",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2025VarleyIdentificationOfBrainLikeComplexInformationArchitecturesInMarkdown0252568307.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2025VarleyIdentificationOfBrainLikeComplexInformationArchitecturesInMarkdown0252568307.md",
+      "bytes": null
+    },
+    {
+      "title": "2025WatsonEvolutionByNaturalInductionIiFurtherInteractionsWithPdfFs20250036",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2025WatsonEvolutionByNaturalInductionIiFurtherInteractionsWithPdfFs20250036.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2025WatsonEvolutionByNaturalInductionIiFurtherInteractionsWithPdfFs20250036.md",
+      "bytes": null
+    },
+    {
+      "title": "2025WatsonEvolutionByNaturalInductionPdfFs20250025",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2025WatsonEvolutionByNaturalInductionPdfFs20250025.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2025WatsonEvolutionByNaturalInductionPdfFs20250025.md",
+      "bytes": null
+    },
+    {
+      "title": "2025ZhangBioelectricityIsAUniversalMultifacedSignalingCueInXmlV202501008",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2025ZhangBioelectricityIsAUniversalMultifacedSignalingCueInXmlV202501008.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2025ZhangBioelectricityIsAUniversalMultifacedSignalingCueInXmlV202501008.md",
+      "bytes": null
+    },
+    {
+      "title": "2025ZhangExploringTheRoleOfLargeLanguageModelsInMarkdown7025000195",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2025ZhangExploringTheRoleOfLargeLanguageModelsInMarkdown7025000195.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2025ZhangExploringTheRoleOfLargeLanguageModelsInMarkdown7025000195.md",
+      "bytes": null
+    },
+    {
+      "title": "2026CerveraTopDownPerspectivesOnCellMembranePotentialAndXml8025316966",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2026CerveraTopDownPerspectivesOnCellMembranePotentialAndXml8025316966.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2026CerveraTopDownPerspectivesOnCellMembranePotentialAndXml8025316966.md",
+      "bytes": null
+    },
+    {
+      "title": "2026CoolAgnosiophobiaInAVirtualAgentBehaviorAndDynamicalLatex2isala1012",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2026CoolAgnosiophobiaInAVirtualAgentBehaviorAndDynamicalLatex2isala1012.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2026CoolAgnosiophobiaInAVirtualAgentBehaviorAndDynamicalLatex2isala1012.md",
+      "bytes": null
+    },
+    {
+      "title": "2026CvjetkoTheArtificialExperimentalistDiscoveryAndControlOfSelfLatex62isala971",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2026CvjetkoTheArtificialExperimentalistDiscoveryAndControlOfSelfLatex62isala971.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2026CvjetkoTheArtificialExperimentalistDiscoveryAndControlOfSelfLatex62isala971.md",
+      "bytes": null
+    },
+    {
+      "title": "2026FotowatEngineeredLivingSystemsWithSelfOrganizingNeuralNetworksXmlS202508967",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2026FotowatEngineeredLivingSystemsWithSelfOrganizingNeuralNetworksXmlS202508967.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2026FotowatEngineeredLivingSystemsWithSelfOrganizingNeuralNetworksXmlS202508967.md",
+      "bytes": null
+    },
+    {
+      "title": "2026HartlHeuristicallyAdaptiveDiffusionModelEvolutionaryStrategyLatexS202511537",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2026HartlHeuristicallyAdaptiveDiffusionModelEvolutionaryStrategyLatexS202511537.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2026HartlHeuristicallyAdaptiveDiffusionModelEvolutionaryStrategyLatexS202511537.md",
+      "bytes": null
+    },
+    {
+      "title": "2026HartlNeuralCellularAutomataApplicationsToBiologyAndBeyondPdfV202511010",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2026HartlNeuralCellularAutomataApplicationsToBiologyAndBeyondPdfV202511010.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2026HartlNeuralCellularAutomataApplicationsToBiologyAndBeyondPdfV202511010.md",
+      "bytes": null
+    },
+    {
+      "title": "2026LevinMachinesAllTheWayUpAndCognitionAllPdf2026103668",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2026LevinMachinesAllTheWayUpAndCognitionAllPdf2026103668.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2026LevinMachinesAllTheWayUpAndCognitionAllPdf2026103668.md",
+      "bytes": null
+    },
+    {
+      "title": "2026LevinMindEverywhereAFrameworkForConceptualizingGoalDirectednessMarkdown2025005236",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2026LevinMindEverywhereAFrameworkForConceptualizingGoalDirectednessMarkdown2025005236.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2026LevinMindEverywhereAFrameworkForConceptualizingGoalDirectednessMarkdown2025005236.md",
+      "bytes": null
+    },
+    {
+      "title": "2026LevinMindEverywhereAFrameworkForConceptualizingGoalDirectednessXml2025005245",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2026LevinMindEverywhereAFrameworkForConceptualizingGoalDirectednessXml2025005245.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2026LevinMindEverywhereAFrameworkForConceptualizingGoalDirectednessXml2025005245.md",
+      "bytes": null
+    },
+    {
+      "title": "2026McmillenLifetimeImagingRevealsLongDistanceNonNeuralBioelectricPdfO202608001",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2026McmillenLifetimeImagingRevealsLongDistanceNonNeuralBioelectricPdfO202608001.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2026McmillenLifetimeImagingRevealsLongDistanceNonNeuralBioelectricPdfO202608001.md",
+      "bytes": null
+    },
+    {
+      "title": "2026PigozziTheInformationallyIntegratedAlignmentHypothesisIntegratedInformationAlignsPdf2isala1048",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2026PigozziTheInformationallyIntegratedAlignmentHypothesisIntegratedInformationAlignsPdf2isala1048.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2026PigozziTheInformationallyIntegratedAlignmentHypothesisIntegratedInformationAlignsPdf2isala1048.md",
+      "bytes": null
+    },
+    {
+      "title": "2026PioLopezBraincaBrainInspiredNeuralCellularAutomataAndApplicationsLatex2isala1033",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2026PioLopezBraincaBrainInspiredNeuralCellularAutomataAndApplicationsLatex2isala1033.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2026PioLopezBraincaBrainInspiredNeuralCellularAutomataAndApplicationsLatex2isala1033.md",
+      "bytes": null
+    },
+    {
+      "title": "2026RouleauBrainsAndWhereElseMappingTheoriesOfConsciousnessPdfTa20250082",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2026RouleauBrainsAndWhereElseMappingTheoriesOfConsciousnessPdfTa20250082.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2026RouleauBrainsAndWhereElseMappingTheoriesOfConsciousnessPdfTa20250082.md",
+      "bytes": null
+    },
+    {
+      "title": "2026SaccoTopologicalConstraintsOnSelfOrganizationInLocallyInteractingLatexTa20250011",
+      "reason": "polish_error:[Errno 22] Invalid argument: 'C:\\\\Users\\\\hamis\\\\OneDrive\\\\Credentials\\\\Desktop\\\\Projects\\\\scraping\\\\levin_archive\\\\normalized\\\\2026SaccoTopologicalConstraintsOnSelfOrganizationInLocallyInteractingLatexTa20250011.md'",
+      "format": null,
+      "year": null,
+      "doi": null,
+      "file": "2026SaccoTopologicalConstraintsOnSelfOrganizationInLocallyInteractingLatexTa20250011.md",
+      "bytes": null
+    },
+    {
+      "title": "A Conversation with Michael Levin",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownAConversationWithMichaelLevinMarkdownAellevin.md",
+      "bytes": 264
+    },
+    {
+      "title": "A Manual of Psychological Experimentation on Planaria",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownAManualOfPsychologicalExperimentationOnPlanariaPdfPlanaria.md",
+      "bytes": 352
+    },
+    {
+      "title": "A molecular pathway determining left-right asymmetry in chick embryogenesis",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "1995",
+      "doi": "",
+      "file": "1995LevinAMolecularPathwayDeterminingLeftRightAsymmetryInPdfMmetryin.md",
+      "bytes": 398
+    },
     {
       "title": "A pro-reparative bioelectronic device for controlled delivery of ions and biomolecules , Wound Rep Reg , 1-11",
       "reason": "Normalized body too short (stub/abstract-only source)",
       "format": "markdown",
       "year": "2024",
       "doi": "10.1111/wrr.13191",
-      "file": "2024_Asefifeyzabadi_A_pro_reparative_bioelectronic_device_for_controlled_delivery_markdown_11wrr13191.md",
-      "bytes": 477
+      "file": "2024AsefifeyzabadiAProReparativeBioelectronicDeviceForControlledDeliveryMarkdown11wrr13191.md",
+      "bytes": 468
+    },
+    {
+      "title": "Additional Affiliations",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownAdditionalAffiliationsMarkdownLiations.md",
+      "bytes": 1920
     },
     {
       "title": "Adversarial Reprogramming of Neural Cellular Automata: a robustness investigation",
@@ -22,8 +796,17 @@
       "format": "markdown",
       "year": "2021",
       "doi": "10.23915/distill.00027.004",
-      "file": "2021_Randazzo_Adversarial_Reprogramming_of_Neural_Cellular_Automata_a_robustness_markdown_ll00027004.md",
-      "bytes": 424
+      "file": "2021RandazzoAdversarialReprogrammingOfNeuralCellularAutomataARobustnessMarkdownLl00027004.md",
+      "bytes": 415
+    },
+    {
+      "title": "Applied AC and DC Magnetic Fields Cause Alterations in the Mitotic Cycle of Early Sea Urchin Embryos",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "1995",
+      "doi": "",
+      "file": "1995LevinAppliedAcAndDcMagneticFieldsCauseAlterationsPdfErations.md",
+      "bytes": 444
     },
     {
       "title": "Artificial Intelligences: A Bridge Toward Diverse Intelligence and Humanity's Future , Advanced Intelligent Systems",
@@ -31,8 +814,8 @@
       "format": "markdown",
       "year": "2025",
       "doi": "10.1002/aisy.202401034",
-      "file": "2025_Levin_Artificial_Intelligences_A_Bridge_Toward_Diverse_Intelligence_and_markdown_y202401034.md",
-      "bytes": 485
+      "file": "2025LevinArtificialIntelligencesABridgeTowardDiverseIntelligenceAndMarkdownY202401034.md",
+      "bytes": 477
     },
     {
       "title": "Asymmetry of Body and Brain: Embryological and Twin Studies",
@@ -40,17 +823,35 @@
       "format": "pdf",
       "year": "2001",
       "doi": "",
-      "file": "2001_Levin_Asymmetry_of_Body_and_Brain_Embryological_and_Twin_pdf_and_Twin.md",
-      "bytes": 34698
+      "file": "2001LevinAsymmetryOfBodyAndBrainEmbryologicalAndTwinPdfAndTwin.md",
+      "bytes": 34695
     },
     {
-      "title": "Automated Shapeshifting for Function Recovery in Damaged Robots",
+      "title": "Automated shapeshifting for function recovery in damaged robots",
       "reason": "Normalized body too short (stub/abstract-only source)",
       "format": "latex",
       "year": "2019",
       "doi": "",
-      "file": "2019_Kriegman_Automated_Shapeshifting_for_Function_Recovery_in_Damaged_Robots_latex_ob_latex.md",
-      "bytes": 375
+      "file": "2019KriegmanAutomatedShapeshiftingForFunctionRecoveryInDamagedRobotsLatexRoblatex.md",
+      "bytes": 365
+    },
+    {
+      "title": "Behavioral, Physiological, and Transcriptional Mechanisms of Memory in a Synthetic Living Construct",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2026",
+      "doi": "10.64898/2026.03.17.712168",
+      "file": "2026PaiBehavioralPhysiologicalAndTranscriptionalMechanismsOfMemoryInMarkdown0317712168.md",
+      "bytes": 3343
+    },
+    {
+      "title": "Beta-Gal Staining of Xenopus",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownBetaGalStainingOfXenopusPdfFxenopus.md",
+      "bytes": 1640
     },
     {
       "title": "Bioelectrical Interfaces Beyond Excitable Cells: Cancer, Aging, and Gene Expression Modulation",
@@ -58,8 +859,17 @@
       "format": "markdown",
       "year": "2026",
       "doi": "10.1002/admi.202500999",
-      "file": "2026_Cadinu_Bioelectrical_Interfaces_Beyond_Excitable_Cells_Cancer_Aging_and_markdown_i202500999.md",
-      "bytes": 444
+      "file": "2026CadinuBioelectricalInterfacesBeyondExcitableCellsCancerAgingAndMarkdownI202500999.md",
+      "bytes": 436
+    },
+    {
+      "title": "Bioelectrical signaling has rich history",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2013",
+      "doi": "10.1063/PT.3.2100",
+      "file": "2013LevinBioelectricalSignalingHasRichHistoryMarkdown063pt32100.md",
+      "bytes": 2564
     },
     {
       "title": "Biological underpinnings for lifelong learning machines",
@@ -67,8 +877,26 @@
       "format": "markdown",
       "year": "2022",
       "doi": "",
-      "file": "2022_Kudithipudi_Biological_underpinnings_for_lifelong_learning_machines_Nature_Machine_markdown_nes_Natu.md",
-      "bytes": 1401
+      "file": "2022KudithipudiBiologicalUnderpinningsForLifelongLearningMachinesNatureMachineMarkdownNesNatu.md",
+      "bytes": 1393
+    },
+    {
+      "title": "Cellular Migration May Exhibit Intrinsic Left-Right Asymmetries: A meta-analysis",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2018",
+      "doi": "10.1101/052191",
+      "file": "2018SullivanCellularMigrationMayExhibitIntrinsicLeftRightAsymmetriesMarkdown1101052191.md",
+      "bytes": 3106
+    },
+    {
+      "title": "Cognition all the way down",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2020",
+      "doi": "",
+      "file": "2020LevinCognitionAllTheWayDownMarkdownAnismsas.md",
+      "bytes": 264
     },
     {
       "title": "Cognition all the way down 2.0: neuroscience beyond neurons in the diverse intelligence era",
@@ -76,8 +904,98 @@
       "format": "markdown",
       "year": "2025",
       "doi": "10.1007/s11229-025-05319-6",
-      "file": "2025_Chis-Ciure_Cognition_all_the_way_down_2_0_neuroscience_markdown_9025053196.md",
-      "bytes": 429
+      "file": "2025ChisCiureCognitionAllTheWayDown20NeuroscienceMarkdown9025053196.md",
+      "bytes": 419
+    },
+    {
+      "title": "Collecting frog embryo stages",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownCollectingFrogEmbryoStagesPdfYostages.md",
+      "bytes": 3001
+    },
+    {
+      "title": "Concentrating chick virus",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownConcentratingChickVirusPdfIckvirus.md",
+      "bytes": 1724
+    },
+    {
+      "title": "Conferences and Symposia",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownConferencesAndSymposiaMarkdownSymposia.md",
+      "bytes": 1215
+    },
+    {
+      "title": "Conversations and Guests",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownConversationsAndGuestsMarkdownNdguests.md",
+      "bytes": 2939
+    },
+    {
+      "title": "Creating graphics with mathematical functions",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "1985",
+      "doi": "",
+      "file": "1985LevinCreatingGraphicsWithMathematicalFunctionsPdfEcprofes.md",
+      "bytes": 342
+    },
+    {
+      "title": "Dializing Na-azide from antibody",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownDializingNaAzideFromAntibodyPdfAntibody.md",
+      "bytes": 866
+    },
+    {
+      "title": "Discontinuous and alternate q-system fractals",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "1994",
+      "doi": "",
+      "file": "1994LevinDiscontinuousAndAlternateQSystemFractalsPdfUtersand.md",
+      "bytes": 342
+    },
+    {
+      "title": "Diverse intelligence: An essential field for questions of AI and consciousness",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2025",
+      "doi": "10.31234/osf.io/st4vk_v1",
+      "file": "2025LevinDiverseIntelligenceAnEssentialFieldForQuestionsOfMarkdownFiost4vkv1.md",
+      "bytes": 855
+    },
+    {
+      "title": "Diverse intelligence: An essential field for questions of AI and consciousness",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2026",
+      "doi": "10.1017/S0140525X25103828",
+      "file": "2026LevinDiverseIntelligenceAnEssentialFieldForQuestionsOfMarkdown5x25103828.md",
+      "bytes": 856
+    },
+    {
+      "title": "Does Evolution Have a Target Morphology?",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2020",
+      "doi": "",
+      "file": "2020FieldsDoesEvolutionHaveATargetMorphologyMarkdownRganisms.md",
+      "bytes": 2700
     },
     {
       "title": "Dynamic structure discovery and repair for 3D cell assemblages",
@@ -85,8 +1003,143 @@
       "format": "pdf",
       "year": "2016",
       "doi": "",
-      "file": "2016_Ferreira_Dynamic_structure_discovery_and_repair_for_3D_cell_pdf__3D_cell.md",
-      "bytes": 33695
+      "file": "2016FerreiraDynamicStructureDiscoveryAndRepairFor3dCellPdf3dCell.md",
+      "bytes": 33735
+    },
+    {
+      "title": "Editorial , Bioelectricity , 3(1): 2",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2021",
+      "doi": "10.1089/bioe.2021.0004",
+      "file": "2021DjamgozEditorialBioelectricity312MarkdownOe20210004.md",
+      "bytes": 2635
+    },
+    {
+      "title": "Editorial: Inaugural Issue , Bioelectricity , 2(1): 1",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2020",
+      "doi": "10.1089/bioe.2020.0005",
+      "file": "2020DjamgozEditorialInauguralIssueBioelectricity211MarkdownOe20200005.md",
+      "bytes": 2862
+    },
+    {
+      "title": "Editorials",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownEditorialsMarkdownItorials.md",
+      "bytes": 3069
+    },
+    {
+      "title": "Educational Materials",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownEducationalMaterialsMarkdownAterials.md",
+      "bytes": 3230
+    },
+    {
+      "title": "Effects of Ivermectin exposure on regeneration of D. dorotocephala planaria",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2017",
+      "doi": "10.1101/186650",
+      "file": "2017FerencEffectsOfIvermectinExposureOnRegenerationOfDMarkdown1101186650.md",
+      "bytes": 2627
+    },
+    {
+      "title": "Effects of ivermectin exposure on regeneration of D. dorotocephala planaria: exploiting human-approved ion channel drugs",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2019",
+      "doi": "10.1002/mabi.201800237",
+      "file": "2019FerencEffectsOfIvermectinExposureOnRegenerationOfDMarkdownI201800237.md",
+      "bytes": 2763
+    },
+    {
+      "title": "Enhancers of host immune tolerance to bacterial infection discovered using linked computational and experimental approac",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2021",
+      "doi": "10.1101/2021.09.30.462576",
+      "file": "2021SperryEnhancersOfHostImmuneToleranceToBacterialInfectionMarkdown0930462576.md",
+      "bytes": 3392
+    },
+    {
+      "title": "Epigenetic immune-modulation by Histone Deacetylase Activity (HDAC) of tissue and organ regeneration in Xenopsu laevis",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2020",
+      "doi": "10.1101/2020.02.05.936294",
+      "file": "2020PentagnaEpigeneticImmuneModulationByHistoneDeacetylaseActivityHdacMarkdown0205936294.md",
+      "bytes": 3214
+    },
+    {
+      "title": "Epigenetic immune-modulation by Histone Deacetylase Activity (HDAC) of tissue and organ regeneration in Xenopus laevis",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2021",
+      "doi": "",
+      "file": "2021PentagnaEpigeneticControlOfMyeloidCellsBehaviorByHistoneMarkdownYhistone.md",
+      "bytes": 3279
+    },
+    {
+      "title": "Evolution leads to emergence: An analysis of protein interactomes across the tree of life",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2020",
+      "doi": "10.1101/2020.05.03.074419",
+      "file": "2020HoelEvolutionLeadsToEmergenceAnAnalysisOfProteinMarkdown0503074419.md",
+      "bytes": 3270
+    },
+    {
+      "title": "Eye regeneration assay reveals an invariant functional left-right asymmetry in the early bilaterian, Dugesia japonica",
+      "reason": "Extracted text does not match expected title (wrong/bad file); Few section headings for file size",
+      "format": "pdf",
+      "year": "2005",
+      "doi": "",
+      "file": "2005NogiEyeRegenerationAssayRevealsAnInvariantFunctionalLeftPdfOnalleft.md",
+      "bytes": 33540
+    },
+    {
+      "title": "Formation and Spontaneous Long-Term Repatterning of Headless Planarian Flatworms",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2021",
+      "doi": "10.1101/2021.01.15.426822",
+      "file": "2021BischofFormationAndSpontaneousLongTermRepatterningOfHeadlessMarkdown0115426822.md",
+      "bytes": 3007
+    },
+    {
+      "title": "Formation and Spontaneous Long-Term Repatterning of Headless Planarian Flatworms",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2021",
+      "doi": "10.1101/2021.01.15.426822v1",
+      "file": "2021BischofFormationAndSpontaneousLongTermRepatterningOfHeadlessMarkdown15426822v1.md",
+      "bytes": 3009
+    },
+    {
+      "title": "Getting Xenopus eggs to inject",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownGettingXenopusEggsToInjectPdfToinject.md",
+      "bytes": 2404
+    },
+    {
+      "title": "Homeostatic feedback model of energy metabolism with adaptive enzyme levels exhibits problem solving behavior",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2026",
+      "doi": "10.64898/2026.05.07.721661",
+      "file": "2026DeHomeostaticFeedbackModelOfEnergyMetabolismWithAdaptiveMarkdown0507721661.md",
+      "bytes": 3261
     },
     {
       "title": "How Groups of Cells Cooperate to Build Organs and Organisms",
@@ -94,8 +1147,17 @@
       "format": "markdown",
       "year": "2020",
       "doi": "",
-      "file": "2020_Levin_How_Groups_of_Cells_Cooperate_to_Build_Organs_markdown_d_Organs.md",
-      "bytes": 336
+      "file": "2020LevinHowGroupsOfCellsCooperateToBuildOrgansMarkdownLdorgans.md",
+      "bytes": 327
+    },
+    {
+      "title": "How Xenobots reshape our understanding of genetics",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownHowXenobotsReshapeOurUnderstandingOfGeneticsMarkdownGenetics.md",
+      "bytes": 313
     },
     {
       "title": "How to understand cells, tissues and organisms as agents with agendas",
@@ -103,8 +1165,8 @@
       "format": "markdown",
       "year": "2020",
       "doi": "",
-      "file": "2020_Levin_How_to_understand_cells_tissues_and_organisms_as_markdown_nisms_as.md",
-      "bytes": 359
+      "file": "2020LevinHowToUnderstandCellsTissuesAndOrganismsAsMarkdownNismsAs.md",
+      "bytes": 350
     },
     {
       "title": "Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments",
@@ -112,8 +1174,71 @@
       "format": "markdown",
       "year": "2026",
       "doi": "10.3390/philosophies11050161",
-      "file": "2026_Levin_Ingressing_Minds_Causal_Non_Physical_Patterns_In_Form_markdown_es11050161.md",
-      "bytes": 450
+      "file": "2026LevinIngressingMindsCausalNonPhysicalPatternsInFormMarkdownEs11050161.md",
+      "bytes": 441
+    },
+    {
+      "title": "Ingressing Patterns of Life , Orbital Studies , May 6 URL | Alexander, V",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2026",
+      "doi": "",
+      "file": "2026CrachilovaIngressingPatternsOfLifeOrbitalStudiesMay6MarkdownDiesmay6.md",
+      "bytes": 362
+    },
+    {
+      "title": "Interdisciplinary Approach Needed to Crack Morphogenesis",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2019",
+      "doi": "",
+      "file": "2019FinkelsteinInterdisciplinaryApproachNeededToCrackMorphogenesisMarkdownHescient.md",
+      "bytes": 349
+    },
+    {
+      "title": "Is DNA Hardware or Software?",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownIsDnaHardwareOrSoftwareMarkdownSoftware.md",
+      "bytes": 248
+    },
+    {
+      "title": "Lab Members",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "latex",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownLabMembersLatexErslatex.md",
+      "bytes": 2493
+    },
+    {
+      "title": "Living multicellular systems induce decodable spatial patterns in bacterial collectives",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2026",
+      "doi": "10.64898/2026.09.02.748853",
+      "file": "2026SergeevaLivingMulticellularSystemsInduceDecodableSpatialPatternsInMarkdown0902748853.md",
+      "bytes": 3334
+    },
+    {
+      "title": "Making ER-retention-based dominant negative",
+      "reason": "Extracted text does not match expected title (wrong/bad file); Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownMakingErRetentionBasedDominantNegativePdfNegative.md",
+      "bytes": 1107
+    },
+    {
+      "title": "Membrane voltage and connexin expression work together to enhance tumor growth and metastasis in cancer",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2026",
+      "doi": "10.64898/2026.09.02.748840",
+      "file": "2026GrodsteinMembraneVoltageAndConnexinExpressionWorkTogetherToMarkdown0902748840.md",
+      "bytes": 3529
     },
     {
       "title": "Microfluidic Platform to Study Intercellular Connectivity Through on-Chip Electrical Impedance Measurement",
@@ -121,8 +1246,8 @@
       "format": "markdown",
       "year": "2017",
       "doi": "",
-      "file": "2017_Dungan_Microfluidic_Platform_to_Study_Intercellular_Connectivity_Through_on_markdown_ivity_Th.md",
-      "bytes": 446
+      "file": "2017DunganMicrofluidicPlatformToStudyIntercellularConnectivityThroughOnMarkdownTivityth.md",
+      "bytes": 438
     },
     {
       "title": "Modular cognition",
@@ -130,8 +1255,35 @@
       "format": "markdown",
       "year": "2022",
       "doi": "",
-      "file": "2022_Levin_Modular_cognition_markdown_ys_cover.md",
-      "bytes": 242
+      "file": "2022LevinModularCognitionMarkdownYsCover.md",
+      "bytes": 236
+    },
+    {
+      "title": "Motile Living Biobots Self-Construct from Adult Human Somatic Progenitor Seed Cells",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2022",
+      "doi": "10.1101/2022.08.04.502707",
+      "file": "2022GumuskayaMotileLivingBiobotsSelfConstructFromAdultHumanMarkdown0804502707.md",
+      "bytes": 3078
+    },
+    {
+      "title": "Nervous System and Tissue Polarity Dynamically Adapt to New Morphologies in Planaria",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2019",
+      "doi": "10.1101/815688",
+      "file": "2019BischofNervousSystemAndTissuePolarityDynamicallyAdaptToMarkdown1101815688.md",
+      "bytes": 2674
+    },
+    {
+      "title": "Nervous System and Tissue Polarity Dynamically Adapt to New Morphologies in Planaria",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2020",
+      "doi": "",
+      "file": "2020BischofNervousSystemAndTissuePolarityDynamicallyAdaptToMarkdownYadaptto.md",
+      "bytes": 2660
     },
     {
       "title": "Nested Selves: Self-Organization and Shared Markov Blankets in Prenatal Development in Humans , Topics in Cognitive Scie",
@@ -139,8 +1291,71 @@
       "format": "markdown",
       "year": "2023",
       "doi": "10.1111/tops.12717",
-      "file": "2023_Ciaunica_Nested_Selves_Self_Organization_and_Shared_Markov_Blankets_markdown_1tops12717.md",
-      "bytes": 498
+      "file": "2023CiaunicaNestedSelvesSelfOrganizationAndSharedMarkovBlanketsMarkdown1tops12717.md",
+      "bytes": 489
+    },
+    {
+      "title": "New Directions in Levin Lab Research",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownLabSNewDirectionsMarkdownRections.md",
+      "bytes": 2564
+    },
+    {
+      "title": "Paralytic agents other than ion channel blockers",
+      "reason": "Extracted text does not match expected title (wrong/bad file); Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownParalyticAgentsOtherThanIonChannelBlockersPdfBlockers.md",
+      "bytes": 1159
+    },
+    {
+      "title": "Paralyzing embryos with curare",
+      "reason": "Extracted text does not match expected title (wrong/bad file); Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownParalyzingEmbryosWithCurarePdfThcurare.md",
+      "bytes": 556
+    },
+    {
+      "title": "Physarum polycephalum: Establishing an Assay for Testing Decision-making Under Shifting Somatic Boundaries",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2021",
+      "doi": "10.1101/2021.10.17.464734",
+      "file": "2021LevinPhysarumPolycephalumEstablishingAnAssayForTestingDecisionMarkdown1017464734.md",
+      "bytes": 2957
+    },
+    {
+      "title": "Planarian care",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownPlanarianCarePdfRiancare.md",
+      "bytes": 2229
+    },
+    {
+      "title": "Potassium channel-driven bioelectric signaling regulates metastasis in triple-negative breast cancer",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2021",
+      "doi": "10.1101/2021.04.06.438714",
+      "file": "2021PaynePotassiumChannelDrivenBioelectricSignalingRegulatesMetastasisInMarkdown0406438714.md",
+      "bytes": 2943
+    },
+    {
+      "title": "Print Interviews",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownPrintInterviewsMarkdownTerviews.md",
+      "bytes": 1850
     },
     {
       "title": "Reservoir Computing for Pattern Recognition and Time-Series Prediction Based on Nanofluidic Negative Differential Resist",
@@ -148,8 +1363,8 @@
       "format": "markdown",
       "year": "2026",
       "doi": "10.1155/int/4602147",
-      "file": "2026_Portillo_Reservoir_Computing_for_Pattern_Recognition_and_Time_Series_markdown_int4602147.md",
-      "bytes": 502
+      "file": "2026PortilloReservoirComputingForPatternRecognitionAndTimeSeriesMarkdownInt4602147.md",
+      "bytes": 493
     },
     {
       "title": "Scalable sim-to-real transfer of soft robot designs",
@@ -157,8 +1372,8 @@
       "format": "latex",
       "year": "2020",
       "doi": "",
-      "file": "2020KriegmanScalableSimToRealTransferOfSoftRobotLatex_ot_latex.md",
-      "bytes": 334
+      "file": "2020KriegmanScalableSimToRealTransferOfSoftRobotLatexOtLatex.md",
+      "bytes": 324
     },
     {
       "title": "Scale invariant robot behavior with fractals",
@@ -166,8 +1381,17 @@
       "format": "latex",
       "year": "2021",
       "doi": "10.15607/RSS.2021.XVII.059",
-      "file": "2021_Kriegman_Scale_invariant_robot_behavior_with_fractals_Robotics_Science_latex_021xvii059.md",
-      "bytes": 505
+      "file": "2021KriegmanScaleInvariantRobotBehaviorWithFractalsRoboticsScienceLatex021xvii059.md",
+      "bytes": 495
+    },
+    {
+      "title": "Scientist uses 'electrical messages' to induce creation of multi-headed planarian [Portuguese]",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownScientistUsesElectricalMessagesToInduceCreationOfMarkdownEationof.md",
+      "bytes": 406
     },
     {
       "title": "Self-classifying MNIST Digits Achieving Distributed Coordination with Neural Cellular Automata",
@@ -175,8 +1399,8 @@
       "format": "markdown",
       "year": "2020",
       "doi": "10.23915/distill.00027.002",
-      "file": "2020_Randazzo_Self_classifying_MNIST_Digits_Achieving_Distributed_Coordination_with_markdown_ll00027002.md",
-      "bytes": 450
+      "file": "2020RandazzoSelfClassifyingMnistDigitsAchievingDistributedCoordinationWithMarkdownLl00027002.md",
+      "bytes": 442
     },
     {
       "title": "Self-organising Textures: Neural Cellular Automata Model of Pattern Formation",
@@ -184,8 +1408,44 @@
       "format": "pdf",
       "year": "2021",
       "doi": "10.23915/distill.00027.003",
-      "file": "2021_Niklasson_Self_organising_Textures_Neural_Cellular_Automata_Model_of_pdf_ll00027003.md",
-      "bytes": 57509
+      "file": "2021NiklassonSelfOrganisingTexturesNeuralCellularAutomataModelOfPdfLl00027003.md",
+      "bytes": 59354
+    },
+    {
+      "title": "Slime trail visualization",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownSlimeTrailVisualizationPdfLization.md",
+      "bytes": 1053
+    },
+    {
+      "title": "Standard neural stain",
+      "reason": "Extracted text does not match expected title (wrong/bad file)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownStandardNeuralStainPdfRalstain.md",
+      "bytes": 6235
+    },
+    {
+      "title": "Studying Protista WBR and Repair Using Physarum polycephalum",
+      "reason": "Extracted text does not match expected title (wrong/bad file)",
+      "format": "pdf",
+      "year": "2022",
+      "doi": "10.1007/978-1-0716-2172-1",
+      "file": "2022SperryStudyingProtistaWbrAndRepairUsingPhysarumPolycephalumPdf1071621721.md",
+      "bytes": 1554263
+    },
+    {
+      "title": "Synthetic Morphology via Active and Agential Matter , OSF Preprints",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2022",
+      "doi": "10.31219/osf.io/xrv8h",
+      "file": "2022DaviesSyntheticMorphologyViaActiveAndAgentialMatterOsfMarkdownOsfioxrv8h.md",
+      "bytes": 2989
     },
     {
       "title": "Synthetic morphology with agential materials",
@@ -193,8 +1453,53 @@
       "format": "markdown",
       "year": "2023",
       "doi": "",
-      "file": "2023_Davies_Synthetic_morphology_with_agential_materials_Nature_Reviews_Bioengineering_markdown__Reviews.md",
-      "bytes": 2935
+      "file": "2023DaviesSyntheticMorphologyWithAgentialMaterialsNatureReviewsBioengineeringMarkdownReviews.md",
+      "bytes": 2927
+    },
+    {
+      "title": "The Nervous Mechanism of Plants",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownTheNervousMechanismOfPlantsPdfOfplants.md",
+      "bytes": 288
+    },
+    {
+      "title": "The nonlinearity of regulation in biological networks",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2022",
+      "doi": "10.1101/2021.12.22.473903",
+      "file": "2022ManickaTheNonlinearityOfRegulationInBiologicalNetworksBiorxivMarkdown1222473903.md",
+      "bytes": 3180
+    },
+    {
+      "title": "To see lateral line in Xenopus",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownToSeeLateralLineInXenopusPdfNxenopus.md",
+      "bytes": 1050
+    },
+    {
+      "title": "Tools and Software",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownToolsAndSoftwareMarkdownSoftware.md",
+      "bytes": 1173
+    },
+    {
+      "title": "Tracking transmembrane voltage using DiBAC4(3) fluorescent dye",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownTrackingTransmembraneVoltageUsingDibac43FluorescentDyePdfScentdye.md",
+      "bytes": 2948
     },
     {
       "title": "What Lives? A meta-analysis of diverse opinions on the definition of life",
@@ -202,8 +1507,44 @@
       "format": "markdown",
       "year": "2026",
       "doi": "10.1007/s13752-026-00544-9",
-      "file": "2026_Bender_What_Lives_A_meta_analysis_of_diverse_opinions_markdown_2026005449.md",
-      "bytes": 392
+      "file": "2026BenderWhatLivesAMetaAnalysisOfDiverseOpinionsMarkdown2026005449.md",
+      "bytes": 383
+    },
+    {
+      "title": "Xenopus Immunohistochemistry",
+      "reason": "Extracted text does not match expected title (wrong/bad file)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownXenopusImmunohistochemistryPdfHemistry.md",
+      "bytes": 6097
+    },
+    {
+      "title": "Xenopus microinjection",
+      "reason": "Extracted text does not match expected title (wrong/bad file)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownXenopusMicroinjectionPdfNjection.md",
+      "bytes": 4186
+    },
+    {
+      "title": "\\\"H,K-ATPase protein localization and Kir4.1 function reveal concordance of three axes during early determination of lef",
+      "reason": "Normalized body too short (stub/abstract-only source)",
+      "format": "markdown",
+      "year": "2008",
+      "doi": "",
+      "file": "2008AwHKAtpaseProteinLocalizationAndKir41MarkdownAndkir41.md",
+      "bytes": 3646
+    },
+    {
+      "title": "contrast",
+      "reason": "Extracted text does not match expected title (wrong/bad file)",
+      "format": "pdf",
+      "year": "",
+      "doi": "",
+      "file": "0000UnknownContrastPdfContrast.md",
+      "bytes": 33074
     },
     {
       "title": "von Willebrand Factor D and EGF Domains is an evolutionarily conserved and required feature of blastemas capable of mult",
@@ -211,22 +1552,16 @@
       "format": "markdown",
       "year": "2020",
       "doi": "10.1111/ede.12332",
-      "file": "2020_Leigh_von_Willebrand_factor_D_and_EGF_domains_is_markdown_11ede12332.md",
-      "bytes": 3650
+      "file": "2020LeighVonWillebrandFactorDAndEgfDomainsIsMarkdown11ede12332.md",
+      "bytes": 3176
     }
   ],
   "warn": [
     {
-      "title": "Left-right asymmetry in vertebrate embryogenesis",
+      "title": "Isolation and community: A review of the role of gap-junctional communication in embryonic patterning",
       "reason": "Few section headings for file size",
       "format": "pdf",
-      "file": "1997_Levin_Left_right_asymmetry_in_vertebrate_embryogenesis_BioEssays_19_pdf_Essays_1.md"
-    },
-    {
-      "title": "Twinning and embryonic left-right asymmetry",
-      "reason": "Few section headings for file size",
-      "format": "pdf",
-      "file": "1999_Levin_Twinning_and_embryonic_left_right_asymmetry_Laterality_4_pdf_rality_4.md"
+      "file": "2002LevinIsolationAndCommunityAReviewOfTheRolePdfFtherole.md"
     }
   ]
 }

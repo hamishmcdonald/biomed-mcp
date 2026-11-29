@@ -352,6 +352,8 @@ Beane W. S. Morokuma J. Lemire J. M. Levin M. ( 2013 ). Bioelectric signaling re
 
 - 10 Belus M. T. Rogers M. A. Elzubeir A. Josey M. Rose S. Andreeva V. et al . ( 2018 ). Kir2.1 is important for efficient BMP signaling in mammalian face development . Dev. Biol. 444 , S297 – S307 . 10.1016/j.ydbio.2018.02.012 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+10
+
 Belus M. T. Rogers M. A. Elzubeir A. Josey M. Rose S. Andreeva V. et al . ( 2018 ). Kir2.1 is important for efficient BMP signaling in mammalian face development . Dev. Biol. 444 , S297 – S307 . 10.1016/j.ydbio.2018.02.012
 
 - Pubmed Abstract
@@ -363,6 +365,8 @@ Belus M. T. Rogers M. A. Elzubeir A. Josey M. Rose S. Andreeva V. et al . ( 2018
 - View reference in article
 
 - 11 Benarroch E. E. ( 2013 ). HCN channels: function and clinical implications . Neurology 80 , 304 – 310 . 10.1212/wnl.0b013e31827dec42 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+11
 
 Benarroch E. E. ( 2013 ). HCN channels: function and clinical implications . Neurology 80 , 304 – 310 . 10.1212/wnl.0b013e31827dec42
 
@@ -376,6 +380,8 @@ Benarroch E. E. ( 2013 ). HCN channels: function and clinical implications . Neu
 
 - 12 Biel M. Wahl-Schott C. Michalakis S. Zong X. ( 2009 ). Hyperpolarization-activated cation channels: from genes to function . Physiol. Rev. 89 , 847 – 885 . 10.1152/physrev.00029.2008 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+12
+
 Biel M. Wahl-Schott C. Michalakis S. Zong X. ( 2009 ). Hyperpolarization-activated cation channels: from genes to function . Physiol. Rev. 89 , 847 – 885 . 10.1152/physrev.00029.2008
 
 - Pubmed Abstract
@@ -387,6 +393,8 @@ Biel M. Wahl-Schott C. Michalakis S. Zong X. ( 2009 ). Hyperpolarization-activat
 - View reference in article
 
 - 13 Blackiston D. Shomrat T. Nicolas C. L. Granata C. Levin M. ( 2010a ). A second-generation device for automated training and quantitative behavior analyses of molecularly-tractable model organisms . PLoS One 5 : e14370 . 10.1371/journal.pone.0014370 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+13
 
 Blackiston D. Shomrat T. Nicolas C. L. Granata C. Levin M. ( 2010a ). A second-generation device for automated training and quantitative behavior analyses of molecularly-tractable model organisms . PLoS One 5 : e14370 . 10.1371/journal.pone.0014370
 
@@ -400,6 +408,8 @@ Blackiston D. Shomrat T. Nicolas C. L. Granata C. Levin M. ( 2010a ). A second-g
 
 - 14 Blackiston D. Vandenberg L. N. Levin M. ( 2010b ). High-throughput Xenopus laevis immunohistochemistry using agarose sections . Cold Spring Harb. Protoc. 2010 : pdb.prot5532 . 10.1101/pdb.prot5532 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+14
+
 Blackiston D. Vandenberg L. N. Levin M. ( 2010b ). High-throughput Xenopus laevis immunohistochemistry using agarose sections . Cold Spring Harb. Protoc. 2010 : pdb.prot5532 . 10.1101/pdb.prot5532
 
 - Pubmed Abstract
@@ -411,6 +421,8 @@ Blackiston D. Vandenberg L. N. Levin M. ( 2010b ). High-throughput Xenopus laevi
 - View reference in article
 
 - 15 Blackiston D. J. Levin M. ( 2012 ). Aversive training methods in Xenopus laevis : general principles . Cold Spring Harb. Protoc. 2012 : pdb.top068338 . 10.1101/pdb.top068338 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+15
 
 Blackiston D. J. Levin M. ( 2012 ). Aversive training methods in Xenopus laevis : general principles . Cold Spring Harb. Protoc. 2012 : pdb.top068338 . 10.1101/pdb.top068338
 
@@ -424,6 +436,8 @@ Blackiston D. J. Levin M. ( 2012 ). Aversive training methods in Xenopus laevis 
 
 - 16 Blackiston D. J. Levin M. ( 2013a ). Ectopic eyes outside the head in Xenopus tadpoles provide sensory data for light-mediated learning . J. Exp. Biol. 216 , 1031 – 1040 . 10.1242/jeb.074963 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+16
+
 Blackiston D. J. Levin M. ( 2013a ). Ectopic eyes outside the head in Xenopus tadpoles provide sensory data for light-mediated learning . J. Exp. Biol. 216 , 1031 – 1040 . 10.1242/jeb.074963
 
 - Pubmed Abstract
@@ -436,6 +450,8 @@ Blackiston D. J. Levin M. ( 2013a ). Ectopic eyes outside the head in Xenopus ta
 
 - 17 Blackiston D. J. Levin M. ( 2013b ). Inversion of left-right asymmetry alters performance of Xenopus tadpoles in nonlateralized cognitive tasks . Anim. Behav. 86 , 459 – 466 . 10.1016/j.anbehav.2013.05.043 Pubmed Abstract CrossRef Google Scholar
 
+17
+
 Blackiston D. J. Levin M. ( 2013b ). Inversion of left-right asymmetry alters performance of Xenopus tadpoles in nonlateralized cognitive tasks . Anim. Behav. 86 , 459 – 466 . 10.1016/j.anbehav.2013.05.043
 
 - Pubmed Abstract
@@ -445,6 +461,8 @@ Blackiston D. J. Levin M. ( 2013b ). Inversion of left-right asymmetry alters pe
 - Google Scholar
 
 - 18 Blackiston D. Vien K. Levin M. ( 2017 ). Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a vertebrate model of induced sensory plasticity . NPJ Regen. Med. 2 : 8 . 10.1038/s41536-017-0012-5 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+18
 
 Blackiston D. Vien K. Levin M. ( 2017 ). Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a vertebrate model of induced sensory plasticity . NPJ Regen. Med. 2 : 8 . 10.1038/s41536-017-0012-5
 
@@ -458,6 +476,8 @@ Blackiston D. Vien K. Levin M. ( 2017 ). Serotonergic stimulation induces nerve 
 
 - 19 Bourguignon C. Li J. Papalopulu N. ( 1998 ). XBF-1, a winged helix transcription factor with dual activity, has a role in positioning neurogenesis in Xenopus competent ectoderm . Development 125 , 4889 – 4900 . Pubmed Abstract Google Scholar View reference in article
 
+19
+
 Bourguignon C. Li J. Papalopulu N. ( 1998 ). XBF-1, a winged helix transcription factor with dual activity, has a role in positioning neurogenesis in Xenopus competent ectoderm . Development 125 , 4889 – 4900 .
 
 - Pubmed Abstract
@@ -467,6 +487,8 @@ Bourguignon C. Li J. Papalopulu N. ( 1998 ). XBF-1, a winged helix transcription
 - View reference in article
 
 - 20 Brennan G. P. Baram T. Z. Poolos N. P. ( 2016 ). Hyperpolarization-activated cyclic nucleotide-gated (HCN) channels in epilepsy . Cold Spring Harb. Perspect. Med. 6 : a022384 . 10.1101/cshperspect.a022384 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+20
 
 Brennan G. P. Baram T. Z. Poolos N. P. ( 2016 ). Hyperpolarization-activated cyclic nucleotide-gated (HCN) channels in epilepsy . Cold Spring Harb. Perspect. Med. 6 : a022384 . 10.1101/cshperspect.a022384
 
@@ -480,6 +502,8 @@ Brennan G. P. Baram T. Z. Poolos N. P. ( 2016 ). Hyperpolarization-activated cyc
 
 - 21 Brodsky M. Levin M. ( 2018 ). “ From physics to pattern: uncovering pattern formation in tissue electrophysiology ,” in ALIFE 2018 , ed. Ikegami T. Virgo N. Witkowski O. Oka M. Suzuki R. Iizuka H. ( Tokyo : MIT Press ), 351 – 358 . Google Scholar View reference in article
 
+21
+
 Brodsky M. Levin M. ( 2018 ). “ From physics to pattern: uncovering pattern formation in tissue electrophysiology ,” in ALIFE 2018 , ed. Ikegami T. Virgo N. Witkowski O. Oka M. Suzuki R. Iizuka H. ( Tokyo : MIT Press ), 351 – 358 .
 
 - Google Scholar
@@ -487,6 +511,8 @@ Brodsky M. Levin M. ( 2018 ). “ From physics to pattern: uncovering pattern fo
 - View reference in article
 
 - 22 Busse S. M. McMillen P. T. Levin M. ( 2018 ). Cross-limb communication during Xenopus hindlimb regenerative response: non-local bioelectric injury signals . Development 145 : dev164210 . 10.1242/dev.164210 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+22
 
 Busse S. M. McMillen P. T. Levin M. ( 2018 ). Cross-limb communication during Xenopus hindlimb regenerative response: non-local bioelectric injury signals . Development 145 : dev164210 . 10.1242/dev.164210
 
@@ -500,6 +526,8 @@ Busse S. M. McMillen P. T. Levin M. ( 2018 ). Cross-limb communication during Xe
 
 - 23 Cervera J. Alcaraz A. Mafe S. ( 2016a ). Bioelectrical signals and ion channels in the modeling of multicellular patterns and cancer biophysics . Sci. Rep. 6 : 20403 . 10.1038/srep20403 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+23
+
 Cervera J. Alcaraz A. Mafe S. ( 2016a ). Bioelectrical signals and ion channels in the modeling of multicellular patterns and cancer biophysics . Sci. Rep. 6 : 20403 . 10.1038/srep20403
 
 - Pubmed Abstract
@@ -511,6 +539,8 @@ Cervera J. Alcaraz A. Mafe S. ( 2016a ). Bioelectrical signals and ion channels 
 - View reference in article
 
 - 24 Cervera J. Meseguer S. Mafe S. ( 2016b ). The interplay between genetic and bioelectrical signaling permits a spatial regionalisation of membrane potentials in model multicellular ensembles . Sci. Rep. 6 : 35201 . 10.1038/srep35201 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+24
 
 Cervera J. Meseguer S. Mafe S. ( 2016b ). The interplay between genetic and bioelectrical signaling permits a spatial regionalisation of membrane potentials in model multicellular ensembles . Sci. Rep. 6 : 35201 . 10.1038/srep35201
 
@@ -524,6 +554,8 @@ Cervera J. Meseguer S. Mafe S. ( 2016b ). The interplay between genetic and bioe
 
 - 25 Cervera J. Manzanares J. A. Mafe S. ( 2015 ). Electrical coupling in ensembles of nonexcitable cells: modeling the spatial map of single cell potentials . J. Phys. Chem. B 119 , 2968 – 2978 . 10.1021/jp512900x Pubmed Abstract CrossRef Google Scholar View reference in article
 
+25
+
 Cervera J. Manzanares J. A. Mafe S. ( 2015 ). Electrical coupling in ensembles of nonexcitable cells: modeling the spatial map of single cell potentials . J. Phys. Chem. B 119 , 2968 – 2978 . 10.1021/jp512900x
 
 - Pubmed Abstract
@@ -535,6 +567,8 @@ Cervera J. Manzanares J. A. Mafe S. ( 2015 ). Electrical coupling in ensembles o
 - View reference in article
 
 - 26 Cervera J. Pai V. P. Levin M. Mafe S. ( 2019 ). From non-excitable single-cell to multicellular bioelectrical states supported by ion channels and gap junction proteins: electrical potentials as distributed controllers . Prog. Biophys. Mol. Biol. 149 , 39 – 53 . 10.1016/j.pbiomolbio.2019.06.004 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+26
 
 Cervera J. Pai V. P. Levin M. Mafe S. ( 2019 ). From non-excitable single-cell to multicellular bioelectrical states supported by ion channels and gap junction proteins: electrical potentials as distributed controllers . Prog. Biophys. Mol. Biol. 149 , 39 – 53 . 10.1016/j.pbiomolbio.2019.06.004
 
@@ -548,6 +582,8 @@ Cervera J. Pai V. P. Levin M. Mafe S. ( 2019 ). From non-excitable single-cell t
 
 - 27 Cervera J. Pietak A. Levin M. Mafe S. ( 2018 ). Bioelectrical coupling in multicellular domains regulated by gap junctions: a conceptual approach . Bioelectrochemistry 123 , 45 – 61 . 10.1016/j.bioelechem.2018.04.013 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+27
+
 Cervera J. Pietak A. Levin M. Mafe S. ( 2018 ). Bioelectrical coupling in multicellular domains regulated by gap junctions: a conceptual approach . Bioelectrochemistry 123 , 45 – 61 . 10.1016/j.bioelechem.2018.04.013
 
 - Pubmed Abstract
@@ -559,6 +595,8 @@ Cervera J. Pietak A. Levin M. Mafe S. ( 2018 ). Bioelectrical coupling in multic
 - View reference in article
 
 - 28 Chernet B. T. Fields C. Levin M. ( 2015 ). Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos . Front. Physiol. 5 : 519 . 10.3389/fphys.2014.00519 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+28
 
 Chernet B. T. Fields C. Levin M. ( 2015 ). Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos . Front. Physiol. 5 : 519 . 10.3389/fphys.2014.00519
 
@@ -572,6 +610,8 @@ Chernet B. T. Fields C. Levin M. ( 2015 ). Long-range gap junctional signaling c
 
 - 29 Chernet B. T. Levin M. ( 2014 ). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range . Oncotarget 5 , 3287 – 3306 . 10.18632/oncotarget.1935 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+29
+
 Chernet B. T. Levin M. ( 2014 ). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range . Oncotarget 5 , 3287 – 3306 . 10.18632/oncotarget.1935
 
 - Pubmed Abstract
@@ -583,6 +623,8 @@ Chernet B. T. Levin M. ( 2014 ). Transmembrane voltage potential of somatic cell
 - View reference in article
 
 - 30 Churchill C. D. M. Winter P. Tuszynski J. A. Levin M. ( 2019 ). EDEn-electroceutical design environment: an ion channel database with small molecule modulators and tissue expression information . iScience 11 , 42 – 56 . 10.1016/j.isci.2018.12.003 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+30
 
 Churchill C. D. M. Winter P. Tuszynski J. A. Levin M. ( 2019 ). EDEn-electroceutical design environment: an ion channel database with small molecule modulators and tissue expression information . iScience 11 , 42 – 56 . 10.1016/j.isci.2018.12.003
 
@@ -596,6 +638,8 @@ Churchill C. D. M. Winter P. Tuszynski J. A. Levin M. ( 2019 ). EDEn-electroceut
 
 - 31 Danilchik M. Tumarkin T. ( 2017 ). Exosomal trafficking in Xenopus development . Genesis 55 : e23011 . 10.1002/dvg.23011 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+31
+
 Danilchik M. Tumarkin T. ( 2017 ). Exosomal trafficking in Xenopus development . Genesis 55 : e23011 . 10.1002/dvg.23011
 
 - Pubmed Abstract
@@ -607,6 +651,8 @@ Danilchik M. Tumarkin T. ( 2017 ). Exosomal trafficking in Xenopus development .
 - View reference in article
 
 - 32 Danilchik M. Williams M. Brown E. ( 2013 ). Blastocoel-spanning filopodia in cleavage-stage Xenopus laevis : potential roles in morphogen distribution and detection . Dev. Biol. 382 , 70 – 81 . 10.1016/j.ydbio.2013.07.024 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+32
 
 Danilchik M. Williams M. Brown E. ( 2013 ). Blastocoel-spanning filopodia in cleavage-stage Xenopus laevis : potential roles in morphogen distribution and detection . Dev. Biol. 382 , 70 – 81 . 10.1016/j.ydbio.2013.07.024
 
@@ -620,6 +666,8 @@ Danilchik M. Williams M. Brown E. ( 2013 ). Blastocoel-spanning filopodia in cle
 
 - 33 De Robertis E. M. Kuroda H. ( 2004 ). Dorsal-ventral patterning and neural induction in Xenopus embryos . Annu. Rev. Cell Dev. Biol. 20 , 285 – 308 . 10.1146/annurev.cellbio.20.011403.154124 Pubmed Abstract CrossRef Google Scholar
 
+33
+
 De Robertis E. M. Kuroda H. ( 2004 ). Dorsal-ventral patterning and neural induction in Xenopus embryos . Annu. Rev. Cell Dev. Biol. 20 , 285 – 308 . 10.1146/annurev.cellbio.20.011403.154124
 
 - Pubmed Abstract
@@ -629,6 +677,8 @@ De Robertis E. M. Kuroda H. ( 2004 ). Dorsal-ventral patterning and neural induc
 - Google Scholar
 
 - 34 Dolk H. Wang H. Loane M. Morris J. Garne E. Addor M. C. et al . ( 2016 ). Lamotrigine use in pregnancy and risk of orofacial cleft and other congenital anomalies . Neurology 86 , 1716 – 1725 . 10.1212/WNL.0000000000002540 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+34
 
 Dolk H. Wang H. Loane M. Morris J. Garne E. Addor M. C. et al . ( 2016 ). Lamotrigine use in pregnancy and risk of orofacial cleft and other congenital anomalies . Neurology 86 , 1716 – 1725 . 10.1212/WNL.0000000000002540
 
@@ -642,6 +692,8 @@ Dolk H. Wang H. Loane M. Morris J. Garne E. Addor M. C. et al . ( 2016 ). Lamotr
 
 - 35 Eagleson G. W. Theisen S. ( 2008 ). Stage-specific effects of retinoic acid on gene expression during forebrain development . Brain Res. Bull. 75 , 281 – 288 . 10.1016/j.brainresbull.2007.11.014 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+35
+
 Eagleson G. W. Theisen S. ( 2008 ). Stage-specific effects of retinoic acid on gene expression during forebrain development . Brain Res. Bull. 75 , 281 – 288 . 10.1016/j.brainresbull.2007.11.014
 
 - Pubmed Abstract
@@ -653,6 +705,8 @@ Eagleson G. W. Theisen S. ( 2008 ). Stage-specific effects of retinoic acid on g
 - View reference in article
 
 - 36 Eroglu C. Allen N. J. Susman M. W. O’Rourke N. A. Park C. Y. Ozkan E. et al . ( 2009 ). Gabapentin receptor α2δ-1 is a neuronal thrombospondin receptor responsible for excitatory CNS synaptogenesis . Cell 139 , 380 – 392 . 10.1016/j.cell.2009.09.025 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+36
 
 Eroglu C. Allen N. J. Susman M. W. O’Rourke N. A. Park C. Y. Ozkan E. et al . ( 2009 ). Gabapentin receptor α2δ-1 is a neuronal thrombospondin receptor responsible for excitatory CNS synaptogenesis . Cell 139 , 380 – 392 . 10.1016/j.cell.2009.09.025
 
@@ -666,6 +720,8 @@ Eroglu C. Allen N. J. Susman M. W. O’Rourke N. A. Park C. Y. Ozkan E. et al . 
 
 - 37 Gillespie J. I. ( 1983 ). The distribution of small ions during the early development of Xenopus laevis and Ambystoma mexicanum embryos . J. Physiol. 344 , 359 – 377 . 10.1113/jphysiol.1983.sp014945 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+37
+
 Gillespie J. I. ( 1983 ). The distribution of small ions during the early development of Xenopus laevis and Ambystoma mexicanum embryos . J. Physiol. 344 , 359 – 377 . 10.1113/jphysiol.1983.sp014945
 
 - Pubmed Abstract
@@ -677,6 +733,8 @@ Gillespie J. I. ( 1983 ). The distribution of small ions during the early develo
 - View reference in article
 
 - 38 Goldsmith D. R. Wagstaff A. J. Ibbotson T. Perry C. M. ( 2003 ). Lamotrigine: a review of its use in bipolar disorder . Drugs 63 , 2029 – 2050 . 10.2165/00003495-200363190-00009 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+38
 
 Goldsmith D. R. Wagstaff A. J. Ibbotson T. Perry C. M. ( 2003 ). Lamotrigine: a review of its use in bipolar disorder . Drugs 63 , 2029 – 2050 . 10.2165/00003495-200363190-00009
 
@@ -690,6 +748,8 @@ Goldsmith D. R. Wagstaff A. J. Ibbotson T. Perry C. M. ( 2003 ). Lamotrigine: a 
 
 - 39 Herrera-Rincon C. Pai V. P. Moran K. M. Lemire J. M. Levin M. ( 2017 ). The brain is required for normal muscle and nerve patterning during early Xenopus development . Nat. Commun. 8 : 587 . 10.1038/s41467-017-00597-2 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+39
+
 Herrera-Rincon C. Pai V. P. Moran K. M. Lemire J. M. Levin M. ( 2017 ). The brain is required for normal muscle and nerve patterning during early Xenopus development . Nat. Commun. 8 : 587 . 10.1038/s41467-017-00597-2
 
 - Pubmed Abstract
@@ -701,6 +761,8 @@ Herrera-Rincon C. Pai V. P. Moran K. M. Lemire J. M. Levin M. ( 2017 ). The brai
 - View reference in article
 
 - 40 Huizink A. C. Mulder E. J. ( 2006 ). Maternal smoking, drinking or cannabis use during pregnancy and neurobehavioral and cognitive functioning in human offspring . Neurosci. Biobehav. Rev. 30 , 24 – 41 . 10.1016/j.neubiorev.2005.04.005 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+40
 
 Huizink A. C. Mulder E. J. ( 2006 ). Maternal smoking, drinking or cannabis use during pregnancy and neurobehavioral and cognitive functioning in human offspring . Neurosci. Biobehav. Rev. 30 , 24 – 41 . 10.1016/j.neubiorev.2005.04.005
 
@@ -714,6 +776,8 @@ Huizink A. C. Mulder E. J. ( 2006 ). Maternal smoking, drinking or cannabis use 
 
 - 41 Humphries J. Xiong L. Liu J. Prindle A. Yuan F. Arjes H. A. et al . ( 2017 ). Species-independent attraction to biofilms through electrical signaling . Cell 168 , 200.e12 – 209.e12 . 10.1016/j.cell.2016.12.014 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+41
+
 Humphries J. Xiong L. Liu J. Prindle A. Yuan F. Arjes H. A. et al . ( 2017 ). Species-independent attraction to biofilms through electrical signaling . Cell 168 , 200.e12 – 209.e12 . 10.1016/j.cell.2016.12.014
 
 - Pubmed Abstract
@@ -725,6 +789,8 @@ Humphries J. Xiong L. Liu J. Prindle A. Yuan F. Arjes H. A. et al . ( 2017 ). Sp
 - View reference in article
 
 - 42 Joseph B. Hermanson O. ( 2010 ). Molecular control of brain size: regulators of neural stem cell life, death and beyond . Exp. Cell Res. 316 , 1415 – 1421 . 10.1016/j.yexcr.2010.03.012 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+42
 
 Joseph B. Hermanson O. ( 2010 ). Molecular control of brain size: regulators of neural stem cell life, death and beyond . Exp. Cell Res. 316 , 1415 – 1421 . 10.1016/j.yexcr.2010.03.012
 
@@ -738,6 +804,8 @@ Joseph B. Hermanson O. ( 2010 ). Molecular control of brain size: regulators of 
 
 - 43 Klingenberg C. P. ( 2011 ). MorphoJ: an integrated software package for geometric morphometrics . Mol. Ecol. Resour. 11 , 353 – 357 . 10.1111/j.1755-0998.2010.02924.x Pubmed Abstract CrossRef Google Scholar View reference in article
 
+43
+
 Klingenberg C. P. ( 2011 ). MorphoJ: an integrated software package for geometric morphometrics . Mol. Ecol. Resour. 11 , 353 – 357 . 10.1111/j.1755-0998.2010.02924.x
 
 - Pubmed Abstract
@@ -750,6 +818,8 @@ Klingenberg C. P. ( 2011 ). MorphoJ: an integrated software package for geometri
 
 - 44 Kornberg T. B. Roy S. ( 2014 ). Cytonemes as specialized signaling filopodia . Development 141 , 729 – 736 . 10.1242/dev.086223 Pubmed Abstract CrossRef Google Scholar
 
+44
+
 Kornberg T. B. Roy S. ( 2014 ). Cytonemes as specialized signaling filopodia . Development 141 , 729 – 736 . 10.1242/dev.086223
 
 - Pubmed Abstract
@@ -759,6 +829,8 @@ Kornberg T. B. Roy S. ( 2014 ). Cytonemes as specialized signaling filopodia . D
 - Google Scholar
 
 - 45 Lange C. Prenninger S. Knuckles P. Taylor V. Levin M. Calegari F. ( 2011 ). The H + vacuolar atpase maintains neural stem cells in the developing mouse cortex . Stem Cells Dev. 20 , 843 – 850 . 10.1089/scd.2010.0484 Pubmed Abstract CrossRef Google Scholar
+
+45
 
 Lange C. Prenninger S. Knuckles P. Taylor V. Levin M. Calegari F. ( 2011 ). The H + vacuolar atpase maintains neural stem cells in the developing mouse cortex . Stem Cells Dev. 20 , 843 – 850 . 10.1089/scd.2010.0484
 
@@ -770,6 +842,8 @@ Lange C. Prenninger S. Knuckles P. Taylor V. Levin M. Calegari F. ( 2011 ). The 
 
 - 46 Levin M. Martyniuk C. J. ( 2018 ). The bioelectric code: an ancient computational medium for dynamic control of growth and form . Biosystems 164 , 76 – 93 . 10.1016/j.biosystems.2017.08.009 Pubmed Abstract CrossRef Google Scholar
 
+46
+
 Levin M. Martyniuk C. J. ( 2018 ). The bioelectric code: an ancient computational medium for dynamic control of growth and form . Biosystems 164 , 76 – 93 . 10.1016/j.biosystems.2017.08.009
 
 - Pubmed Abstract
@@ -779,6 +853,8 @@ Levin M. Martyniuk C. J. ( 2018 ). The bioelectric code: an ancient computationa
 - Google Scholar
 
 - 47 Levin M. Thorlin T. Robinson K. R. Nogi T. Mercola M. ( 2002 ). Asymmetries in H + /K + -ATPase and cell membrane potentials comprise a very early step in left-right patterning . Cell 111 , 77 – 89 . 10.1016/s0092-8674(02)00939-x Pubmed Abstract CrossRef Google Scholar
+
+47
 
 Levin M. Thorlin T. Robinson K. R. Nogi T. Mercola M. ( 2002 ). Asymmetries in H + /K + -ATPase and cell membrane potentials comprise a very early step in left-right patterning . Cell 111 , 77 – 89 . 10.1016/s0092-8674(02)00939-x
 
@@ -790,6 +866,8 @@ Levin M. Thorlin T. Robinson K. R. Nogi T. Mercola M. ( 2002 ). Asymmetries in H
 
 - 48 Lobikin M. Pare J. F. Kaplan D. L. Levin M. ( 2015 ). Selective depolarization of transmembrane potential alters muscle patterning and muscle cell localization in Xenopus laevis embryos . Int. J. Dev. Biol. 59 , 303 – 311 . 10.1387/ijdb.150198ml Pubmed Abstract CrossRef Google Scholar
 
+48
+
 Lobikin M. Pare J. F. Kaplan D. L. Levin M. ( 2015 ). Selective depolarization of transmembrane potential alters muscle patterning and muscle cell localization in Xenopus laevis embryos . Int. J. Dev. Biol. 59 , 303 – 311 . 10.1387/ijdb.150198ml
 
 - Pubmed Abstract
@@ -799,6 +877,8 @@ Lobikin M. Pare J. F. Kaplan D. L. Levin M. ( 2015 ). Selective depolarization o
 - Google Scholar
 
 - 49 Mathews J. Levin M. ( 2017 ). Gap junctional signaling in pattern regulation: physiological network connectivity instructs growth and form . Dev. Neurobiol. 77 , 643 – 673 . 10.1002/dneu.22405 Pubmed Abstract CrossRef Google Scholar
+
+49
 
 Mathews J. Levin M. ( 2017 ). Gap junctional signaling in pattern regulation: physiological network connectivity instructs growth and form . Dev. Neurobiol. 77 , 643 – 673 . 10.1002/dneu.22405
 
@@ -810,6 +890,8 @@ Mathews J. Levin M. ( 2017 ). Gap junctional signaling in pattern regulation: ph
 
 - 50 Mathews J. Levin M. ( 2018 ). The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering . Curr. Opin. Biotechnol. 52 , 134 – 144 . 10.1016/j.copbio.2018.03.008 Pubmed Abstract CrossRef Google Scholar
 
+50
+
 Mathews J. Levin M. ( 2018 ). The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering . Curr. Opin. Biotechnol. 52 , 134 – 144 . 10.1016/j.copbio.2018.03.008
 
 - Pubmed Abstract
@@ -819,6 +901,8 @@ Mathews J. Levin M. ( 2018 ). The body electric 2.0: recent advances in developm
 - Google Scholar
 
 - 51 McLaughlin K. A. Levin M. ( 2018 ). Bioelectric signaling in regeneration: mechanisms of ionic controls of growth and form . Dev. Biol. 433 , 177 – 189 . 10.1016/j.ydbio.2017.08.032 Pubmed Abstract CrossRef Google Scholar
+
+51
 
 McLaughlin K. A. Levin M. ( 2018 ). Bioelectric signaling in regeneration: mechanisms of ionic controls of growth and form . Dev. Biol. 433 , 177 – 189 . 10.1016/j.ydbio.2017.08.032
 
@@ -830,6 +914,8 @@ McLaughlin K. A. Levin M. ( 2018 ). Bioelectric signaling in regeneration: mecha
 
 - 52 McNamara H. M. Dodson S. Huang Y. L. Miller E. W. Sandstede B. Cohen A. E. ( 2018 ). Geometry-dependent arrhythmias in electrically excitable tissues . Cell Syst. 7 , 359.e6 – 370.e6 . 10.1016/j.cels.2018.08.013 Pubmed Abstract CrossRef Google Scholar
 
+52
+
 McNamara H. M. Dodson S. Huang Y. L. Miller E. W. Sandstede B. Cohen A. E. ( 2018 ). Geometry-dependent arrhythmias in electrically excitable tissues . Cell Syst. 7 , 359.e6 – 370.e6 . 10.1016/j.cels.2018.08.013
 
 - Pubmed Abstract
@@ -840,6 +926,8 @@ McNamara H. M. Dodson S. Huang Y. L. Miller E. W. Sandstede B. Cohen A. E. ( 201
 
 - 53 McNamara H. M. Salegame R. Tanoury Z. A. Haitan X. Begum S. Ortiz G. et al . ( 2020 ). Bioelectrical domain walls in homogeneous tissues . Nautre Physics 16 , 357 – 364 . 10.1038/s41567-019-0765-4 CrossRef Google Scholar
 
+53
+
 McNamara H. M. Salegame R. Tanoury Z. A. Haitan X. Begum S. Ortiz G. et al . ( 2020 ). Bioelectrical domain walls in homogeneous tissues . Nautre Physics 16 , 357 – 364 . 10.1038/s41567-019-0765-4
 
 - CrossRef
@@ -848,6 +936,8 @@ McNamara H. M. Salegame R. Tanoury Z. A. Haitan X. Begum S. Ortiz G. et al . ( 2
 
 - 54 McNamara H. M. Zhang H. Werley C. A. Cohen A. E. ( 2016 ). Optically controlled oscillators in an engineered bioelectric tissue . Phys. Rev. 6 : 031001 . 10.1103/physrevx.6.031001 CrossRef Google Scholar
 
+54
+
 McNamara H. M. Zhang H. Werley C. A. Cohen A. E. ( 2016 ). Optically controlled oscillators in an engineered bioelectric tissue . Phys. Rev. 6 : 031001 . 10.1103/physrevx.6.031001
 
 - CrossRef
@@ -855,6 +945,8 @@ McNamara H. M. Zhang H. Werley C. A. Cohen A. E. ( 2016 ). Optically controlled 
 - Google Scholar
 
 - 55 Moody S. A. ( 2018 ). Cleavage blastomere deletion and transplantation to test cell fate commitment in Xenopus . Cold Spring Harb. Protoc. 2019 : 1 . 10.1101/pdb.prot097311 Pubmed Abstract CrossRef Google Scholar
+
+55
 
 Moody S. A. ( 2018 ). Cleavage blastomere deletion and transplantation to test cell fate commitment in Xenopus . Cold Spring Harb. Protoc. 2019 : 1 . 10.1101/pdb.prot097311
 
@@ -866,6 +958,8 @@ Moody S. A. ( 2018 ). Cleavage blastomere deletion and transplantation to test c
 
 - 56 Nieuwkoop P. D. Faber J. ( 1958 ). Normal table of Xenopus laevis (Daudin) . Copeia 1958 : 65 . 10.2307/1439568 CrossRef Google Scholar
 
+56
+
 Nieuwkoop P. D. Faber J. ( 1958 ). Normal table of Xenopus laevis (Daudin) . Copeia 1958 : 65 . 10.2307/1439568
 
 - CrossRef
@@ -873,6 +967,8 @@ Nieuwkoop P. D. Faber J. ( 1958 ). Normal table of Xenopus laevis (Daudin) . Cop
 - Google Scholar
 
 - 57 Nuccitelli R. ( 2003 ). Endogenous electric fields in embryos during development, regeneration and wound healing . Radiat. Prot. Dosimetry 106 , 375 – 383 . 10.1093/oxfordjournals.rpd.a006375 Pubmed Abstract CrossRef Google Scholar
+
+57
 
 Nuccitelli R. ( 2003 ). Endogenous electric fields in embryos during development, regeneration and wound healing . Radiat. Prot. Dosimetry 106 , 375 – 383 . 10.1093/oxfordjournals.rpd.a006375
 
@@ -884,6 +980,8 @@ Nuccitelli R. ( 2003 ). Endogenous electric fields in embryos during development
 
 - 58 Pai V. P. Aw S. Shomrat T. Lemire J. M. Levin M. ( 2012a ). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis . Development 139 , 313 – 323 . 10.1242/dev.073759 Pubmed Abstract CrossRef Google Scholar
 
+58
+
 Pai V. P. Aw S. Shomrat T. Lemire J. M. Levin M. ( 2012a ). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis . Development 139 , 313 – 323 . 10.1242/dev.073759
 
 - Pubmed Abstract
@@ -893,6 +991,8 @@ Pai V. P. Aw S. Shomrat T. Lemire J. M. Levin M. ( 2012a ). Transmembrane voltag
 - Google Scholar
 
 - 59 Pai V. P. Vandenberg L. N. Blackiston D. Levin M. ( 2012b ). Neurally derived tissues in Xenopus laevis embryos exhibit a consistent bioelectrical left-right asymmetry . Stem Cells Int. 2012 : 353491 . 10.1155/2012/353491 Pubmed Abstract CrossRef Google Scholar
+
+59
 
 Pai V. P. Vandenberg L. N. Blackiston D. Levin M. ( 2012b ). Neurally derived tissues in Xenopus laevis embryos exhibit a consistent bioelectrical left-right asymmetry . Stem Cells Int. 2012 : 353491 . 10.1155/2012/353491
 
@@ -904,6 +1004,8 @@ Pai V. P. Vandenberg L. N. Blackiston D. Levin M. ( 2012b ). Neurally derived ti
 
 - 60 Pai V. P. Lemire J. M. Chen Y. Lin G. Levin M. ( 2015a ). Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS . Int. J. Dev. Biol. 59 , 327 – 340 . 10.1387/ijdb.150197ml Pubmed Abstract CrossRef Google Scholar
 
+60
+
 Pai V. P. Lemire J. M. Chen Y. Lin G. Levin M. ( 2015a ). Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS . Int. J. Dev. Biol. 59 , 327 – 340 . 10.1387/ijdb.150197ml
 
 - Pubmed Abstract
@@ -913,6 +1015,8 @@ Pai V. P. Lemire J. M. Chen Y. Lin G. Levin M. ( 2015a ). Local and long-range e
 - Google Scholar
 
 - 61 Pai V. P. Lemire J. M. Pare J. F. Lin G. Chen Y. Levin M. ( 2015b ). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation . J. Neurosci. 35 , 4366 – 4385 . 10.1523/JNEUROSCI.1877-14.2015 Pubmed Abstract CrossRef Google Scholar
+
+61
 
 Pai V. P. Lemire J. M. Pare J. F. Lin G. Chen Y. Levin M. ( 2015b ). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation . J. Neurosci. 35 , 4366 – 4385 . 10.1523/JNEUROSCI.1877-14.2015
 
@@ -924,6 +1028,8 @@ Pai V. P. Lemire J. M. Pare J. F. Lin G. Chen Y. Levin M. ( 2015b ). Endogenous 
 
 - 62 Pai V. P. Pietak A. Willocq V. Ye B. Shi N. Q. Levin M. ( 2018 ). HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns . Nat. Commun. 9 : 998 . 10.1038/s41467-018-03334-5 Pubmed Abstract CrossRef Google Scholar
 
+62
+
 Pai V. P. Pietak A. Willocq V. Ye B. Shi N. Q. Levin M. ( 2018 ). HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns . Nat. Commun. 9 : 998 . 10.1038/s41467-018-03334-5
 
 - Pubmed Abstract
@@ -933,6 +1039,8 @@ Pai V. P. Pietak A. Willocq V. Ye B. Shi N. Q. Levin M. ( 2018 ). HCN2 Rescues b
 - Google Scholar
 
 - 63 Pai V. P. Willocq V. Pitcairn E. J. Lemire J. M. Pare J. F. Shi N. Q. et al . ( 2017 ). HCN4 ion channel function is required for early events that regulate anatomical left-right patterning in a Nodal- and Lefty asymmetric gene expression-independent manner . Biol. Open 6 , 1445 – 1457 . 10.1242/bio.025957 Pubmed Abstract CrossRef Google Scholar
+
+63
 
 Pai V. P. Willocq V. Pitcairn E. J. Lemire J. M. Pare J. F. Shi N. Q. et al . ( 2017 ). HCN4 ion channel function is required for early events that regulate anatomical left-right patterning in a Nodal- and Lefty asymmetric gene expression-independent manner . Biol. Open 6 , 1445 – 1457 . 10.1242/bio.025957
 
@@ -944,6 +1052,8 @@ Pai V. P. Willocq V. Pitcairn E. J. Lemire J. M. Pare J. F. Shi N. Q. et al . ( 
 
 - 64 Pannese M. Polo C. Andreazzoli M. Vignali R. Kablar B. Barsacchi G. et al . ( 1995 ). The Xenopus homologue of Otx2 is a maternal homeobox gene that demarcates and specifies anterior body regions . Development 121 , 707 – 720 . Pubmed Abstract Google Scholar
 
+64
+
 Pannese M. Polo C. Andreazzoli M. Vignali R. Kablar B. Barsacchi G. et al . ( 1995 ). The Xenopus homologue of Otx2 is a maternal homeobox gene that demarcates and specifies anterior body regions . Development 121 , 707 – 720 .
 
 - Pubmed Abstract
@@ -951,6 +1061,8 @@ Pannese M. Polo C. Andreazzoli M. Vignali R. Kablar B. Barsacchi G. et al . ( 19
 - Google Scholar
 
 - 65 Perathoner S. Daane J. M. Henrion U. Seebohm G. Higdon C. W. Johnson S. L. et al . ( 2014 ). Bioelectric signaling regulates size in zebrafish fins . PLoS Genet. 10 : e1004080 . 10.1371/journal.pgen.1004080 Pubmed Abstract CrossRef Google Scholar
+
+65
 
 Perathoner S. Daane J. M. Henrion U. Seebohm G. Higdon C. W. Johnson S. L. et al . ( 2014 ). Bioelectric signaling regulates size in zebrafish fins . PLoS Genet. 10 : e1004080 . 10.1371/journal.pgen.1004080
 
@@ -962,6 +1074,8 @@ Perathoner S. Daane J. M. Henrion U. Seebohm G. Higdon C. W. Johnson S. L. et al
 
 - 66 Pietak A. Levin M. ( 2016 ). Exploring instructive physiological signaling with the bioelectric tissue simulation engine (BETSE) . Front. Bioeng. Biotechnol. 4 : 55 . 10.3389/fbioe.2016.00055 Pubmed Abstract CrossRef Google Scholar
 
+66
+
 Pietak A. Levin M. ( 2016 ). Exploring instructive physiological signaling with the bioelectric tissue simulation engine (BETSE) . Front. Bioeng. Biotechnol. 4 : 55 . 10.3389/fbioe.2016.00055
 
 - Pubmed Abstract
@@ -971,6 +1085,8 @@ Pietak A. Levin M. ( 2016 ). Exploring instructive physiological signaling with 
 - Google Scholar
 
 - 67 Pietak A. Levin M. ( 2017 ). Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation . J. R. Soc. Interface 14 : 20170425 . 10.1098/rsif.2017.0425 Pubmed Abstract CrossRef Google Scholar
+
+67
 
 Pietak A. Levin M. ( 2017 ). Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation . J. R. Soc. Interface 14 : 20170425 . 10.1098/rsif.2017.0425
 
@@ -982,6 +1098,8 @@ Pietak A. Levin M. ( 2017 ). Bioelectric gene and reaction networks: computation
 
 - 68 Pietak A. Levin M. ( 2018 ). Bioelectrical control of positional information in development and regeneration: a review of conceptual and computational advances . Prog. Biophys. Mol. Biol. 137 , 52 – 68 . 10.1016/j.pbiomolbio.2018.03.008 Pubmed Abstract CrossRef Google Scholar
 
+68
+
 Pietak A. Levin M. ( 2018 ). Bioelectrical control of positional information in development and regeneration: a review of conceptual and computational advances . Prog. Biophys. Mol. Biol. 137 , 52 – 68 . 10.1016/j.pbiomolbio.2018.03.008
 
 - Pubmed Abstract
@@ -991,6 +1109,8 @@ Pietak A. Levin M. ( 2018 ). Bioelectrical control of positional information in 
 - Google Scholar
 
 - 69 Pitcairn E. Harris H. Epiney J. Pai V. P. Lemire J. M. Ye B. et al . ( 2017 ). Coordinating heart morphogenesis: a novel role for hyperpolarization-activated cycleic neucleotide-gated (HCN) channels during cardiogenesis in Xenopus laevis . Commun. Integr. Biol. 10 : e1309488 . 10.1080/19420889.2017.1309488 Pubmed Abstract CrossRef Google Scholar
+
+69
 
 Pitcairn E. Harris H. Epiney J. Pai V. P. Lemire J. M. Ye B. et al . ( 2017 ). Coordinating heart morphogenesis: a novel role for hyperpolarization-activated cycleic neucleotide-gated (HCN) channels during cardiogenesis in Xenopus laevis . Commun. Integr. Biol. 10 : e1309488 . 10.1080/19420889.2017.1309488
 
@@ -1002,6 +1122,8 @@ Pitcairn E. Harris H. Epiney J. Pai V. P. Lemire J. M. Ye B. et al . ( 2017 ). C
 
 - 70 Poolos N. P. Migliore M. Johnston D. ( 2002 ). Pharmacological upregulation of h-channels reduces the excitability of pyramidal neuron dendrites . Nat. Neurosci. 5 , 767 – 774 . 10.1038/nn891 Pubmed Abstract CrossRef Google Scholar
 
+70
+
 Poolos N. P. Migliore M. Johnston D. ( 2002 ). Pharmacological upregulation of h-channels reduces the excitability of pyramidal neuron dendrites . Nat. Neurosci. 5 , 767 – 774 . 10.1038/nn891
 
 - Pubmed Abstract
@@ -1011,6 +1133,8 @@ Poolos N. P. Migliore M. Johnston D. ( 2002 ). Pharmacological upregulation of h
 - Google Scholar
 
 - 71 Postea O. Biel M. ( 2011 ). Exploring HCN channels as novel drug targets . Nat. Rev. Drug Discov. 10 , 903 – 914 . 10.1038/nrd3576 Pubmed Abstract CrossRef Google Scholar
+
+71
 
 Postea O. Biel M. ( 2011 ). Exploring HCN channels as novel drug targets . Nat. Rev. Drug Discov. 10 , 903 – 914 . 10.1038/nrd3576
 
@@ -1022,6 +1146,8 @@ Postea O. Biel M. ( 2011 ). Exploring HCN channels as novel drug targets . Nat. 
 
 - 72 Pratt K. G. Khakhalin A. S. ( 2013 ). Modeling human neurodevelopmental disorders in the Xenopus tadpole: from mechanisms to therapeutic targets . Dis. Model. Mech. 6 , 1057 – 1065 . 10.1242/dmm.012138 Pubmed Abstract CrossRef Google Scholar
 
+72
+
 Pratt K. G. Khakhalin A. S. ( 2013 ). Modeling human neurodevelopmental disorders in the Xenopus tadpole: from mechanisms to therapeutic targets . Dis. Model. Mech. 6 , 1057 – 1065 . 10.1242/dmm.012138
 
 - Pubmed Abstract
@@ -1031,6 +1157,8 @@ Pratt K. G. Khakhalin A. S. ( 2013 ). Modeling human neurodevelopmental disorder
 - Google Scholar
 
 - 73 Qu Y. Whitaker G. M. Hove-Madsen L. Tibbits G. F. Accili E. A. ( 2008 ). Hyperpolarization-activated cyclic nucleotide-modulated ‘HCN’ channels confer regular and faster rhythmicity to beating mouse embryonic stem cells . J. Physiol. 586 , 701 – 716 . 10.1113/jphysiol.2007.144329 Pubmed Abstract CrossRef Google Scholar
+
+73
 
 Qu Y. Whitaker G. M. Hove-Madsen L. Tibbits G. F. Accili E. A. ( 2008 ). Hyperpolarization-activated cyclic nucleotide-modulated ‘HCN’ channels confer regular and faster rhythmicity to beating mouse embryonic stem cells . J. Physiol. 586 , 701 – 716 . 10.1113/jphysiol.2007.144329
 
@@ -1042,6 +1170,8 @@ Qu Y. Whitaker G. M. Hove-Madsen L. Tibbits G. F. Accili E. A. ( 2008 ). Hyperpo
 
 - 74 Ribera A. B. ( 1999 ). Potassium currents in developing neurons . Ann. N Y Acad. Sci. 868 , 399 – 405 . 10.1111/j.1749-6632.1999.tb11301.x Pubmed Abstract CrossRef Google Scholar
 
+74
+
 Ribera A. B. ( 1999 ). Potassium currents in developing neurons . Ann. N Y Acad. Sci. 868 , 399 – 405 . 10.1111/j.1749-6632.1999.tb11301.x
 
 - Pubmed Abstract
@@ -1051,6 +1181,8 @@ Ribera A. B. ( 1999 ). Potassium currents in developing neurons . Ann. N Y Acad.
 - Google Scholar
 
 - 75 Schneider C. A. Rasband W. S. Eliceiri K. W. ( 2012 ). NIH Image to ImageJ: 25 years of image analysis . Nat. Methods 9 , 671 – 675 . 10.1038/nmeth.2089 Pubmed Abstract CrossRef Google Scholar
+
+75
 
 Schneider C. A. Rasband W. S. Eliceiri K. W. ( 2012 ). NIH Image to ImageJ: 25 years of image analysis . Nat. Methods 9 , 671 – 675 . 10.1038/nmeth.2089
 
@@ -1062,6 +1194,8 @@ Schneider C. A. Rasband W. S. Eliceiri K. W. ( 2012 ). NIH Image to ImageJ: 25 y
 
 - 76 Sequerra E. B. Goyal R. Castro P. A. Levin J. B. Borodinsky L. N. ( 2018 ). NMDA receptor signaling is important for neural tube formation and for preventing antiepileptic drug-induced neural tube defects . J. Neurosci. 38 , 4762 – 4773 . 10.1523/JNEUROSCI.2634-17.2018 Pubmed Abstract CrossRef Google Scholar
 
+76
+
 Sequerra E. B. Goyal R. Castro P. A. Levin J. B. Borodinsky L. N. ( 2018 ). NMDA receptor signaling is important for neural tube formation and for preventing antiepileptic drug-induced neural tube defects . J. Neurosci. 38 , 4762 – 4773 . 10.1523/JNEUROSCI.2634-17.2018
 
 - Pubmed Abstract
@@ -1071,6 +1205,8 @@ Sequerra E. B. Goyal R. Castro P. A. Levin J. B. Borodinsky L. N. ( 2018 ). NMDA
 - Google Scholar
 
 - 77 Session A. M. Uno Y. Kwon T. Chapman J. A. Toyoda A. Takahashi S. et al . ( 2016 ). Genome evolution in the allotetraploid frog Xenopus laevis . Nature 538 , 336 – 343 . 10.1038/nature19840 Pubmed Abstract CrossRef Google Scholar
+
+77
 
 Session A. M. Uno Y. Kwon T. Chapman J. A. Toyoda A. Takahashi S. et al . ( 2016 ). Genome evolution in the allotetraploid frog Xenopus laevis . Nature 538 , 336 – 343 . 10.1038/nature19840
 
@@ -1082,11 +1218,15 @@ Session A. M. Uno Y. Kwon T. Chapman J. A. Toyoda A. Takahashi S. et al . ( 2016
 
 - 78 Sive H. Grainger R. M. Harland R. ( 2000 ). Early Development of Xenopus laevis. New York, NY : Cold Spring Harbor Laboratory Press . Google Scholar
 
+78
+
 Sive H. Grainger R. M. Harland R. ( 2000 ). Early Development of Xenopus laevis. New York, NY : Cold Spring Harbor Laboratory Press .
 
 - Google Scholar
 
 - 79 Slotkin T. A. ( 2008 ). If nicotine is a developmental neurotoxicant in animal studies, dare we recommend nicotine replacement therapy in pregnant women and adolescents? Neurotoxicol. Teratol. 30 , 1 – 19 . 10.1016/j.ntt.2007.09.002 Pubmed Abstract CrossRef Google Scholar
+
+79
 
 Slotkin T. A. ( 2008 ). If nicotine is a developmental neurotoxicant in animal studies, dare we recommend nicotine replacement therapy in pregnant women and adolescents? Neurotoxicol. Teratol. 30 , 1 – 19 . 10.1016/j.ntt.2007.09.002
 
@@ -1098,6 +1238,8 @@ Slotkin T. A. ( 2008 ). If nicotine is a developmental neurotoxicant in animal s
 
 - 80 Slotkin T. A. Seidler F. J. Qiao D. Aldridge J. E. Tate C. A. Cousins M. M. et al . ( 2005 ). Effects of prenatal nicotine exposure on primate brain development and attempted amelioration with supplemental choline or vitamin C: neurotransmitter receptors, cell signaling and cell development biomarkers in fetal brain regions of rhesus monkeys . Neuropsychopharmacology 30 , 129 – 144 . 10.1038/sj.npp.1300544 Pubmed Abstract CrossRef Google Scholar
 
+80
+
 Slotkin T. A. Seidler F. J. Qiao D. Aldridge J. E. Tate C. A. Cousins M. M. et al . ( 2005 ). Effects of prenatal nicotine exposure on primate brain development and attempted amelioration with supplemental choline or vitamin C: neurotransmitter receptors, cell signaling and cell development biomarkers in fetal brain regions of rhesus monkeys . Neuropsychopharmacology 30 , 129 – 144 . 10.1038/sj.npp.1300544
 
 - Pubmed Abstract
@@ -1107,6 +1249,8 @@ Slotkin T. A. Seidler F. J. Qiao D. Aldridge J. E. Tate C. A. Cousins M. M. et a
 - Google Scholar
 
 - 81 Smith R. S. Kenny C. J. Ganesh V. Jang A. Borges-Monroy R. Partlow J. N. et al . ( 2018 ). Sodium channel SCN3A (Na V 1.3) regulation of human cerebral cortical folding and oral motor development . Neuron 99 , 905.e7 – 913.e7 . 10.1016/j.neuron.2018.07.052 Pubmed Abstract CrossRef Google Scholar
+
+81
 
 Smith R. S. Kenny C. J. Ganesh V. Jang A. Borges-Monroy R. Partlow J. N. et al . ( 2018 ). Sodium channel SCN3A (Na V 1.3) regulation of human cerebral cortical folding and oral motor development . Neuron 99 , 905.e7 – 913.e7 . 10.1016/j.neuron.2018.07.052
 
@@ -1118,6 +1262,8 @@ Smith R. S. Kenny C. J. Ganesh V. Jang A. Borges-Monroy R. Partlow J. N. et al .
 
 - 82 Spater D. Abramczuk M. K. Buac K. Zangi L. Stachel M. W. Clarke J. et al . ( 2013 ). A HCN4+ cardiomyogenic progenitor derived from the first heart field and human pluripotent stem cells . Nat. Cell Biol. 15 , 1098 – 1106 . 10.1038/ncb2824 Pubmed Abstract CrossRef Google Scholar
 
+82
+
 Spater D. Abramczuk M. K. Buac K. Zangi L. Stachel M. W. Clarke J. et al . ( 2013 ). A HCN4+ cardiomyogenic progenitor derived from the first heart field and human pluripotent stem cells . Nat. Cell Biol. 15 , 1098 – 1106 . 10.1038/ncb2824
 
 - Pubmed Abstract
@@ -1127,6 +1273,8 @@ Spater D. Abramczuk M. K. Buac K. Zangi L. Stachel M. W. Clarke J. et al . ( 201
 - Google Scholar
 
 - 83 Spray D. C. Harris A. L. Bennett M. V. ( 1981 ). Equilibrium properties of a voltage-dependent junctional conductance . J. Gen. Physiol. 77 , 77 – 93 . 10.1085/jgp.77.1.77 Pubmed Abstract CrossRef Google Scholar
+
+83
 
 Spray D. C. Harris A. L. Bennett M. V. ( 1981 ). Equilibrium properties of a voltage-dependent junctional conductance . J. Gen. Physiol. 77 , 77 – 93 . 10.1085/jgp.77.1.77
 
@@ -1138,6 +1286,8 @@ Spray D. C. Harris A. L. Bennett M. V. ( 1981 ). Equilibrium properties of a vol
 
 - 84 Stanger B. Z. ( 2008 ). Organ size determination and the limits of regulation . Cell Cycle 7 , 318 – 324 . 10.4161/cc.7.3.5348 Pubmed Abstract CrossRef Google Scholar
 
+84
+
 Stanger B. Z. ( 2008 ). Organ size determination and the limits of regulation . Cell Cycle 7 , 318 – 324 . 10.4161/cc.7.3.5348
 
 - Pubmed Abstract
@@ -1147,6 +1297,8 @@ Stanger B. Z. ( 2008 ). Organ size determination and the limits of regulation . 
 - Google Scholar
 
 - 85 Stern C. D. ( 2005 ). Neural induction: old problem, new findings, yet more questions . Development 132 , 2007 – 2021 . 10.1242/dev.01794 Pubmed Abstract CrossRef Google Scholar
+
+85
 
 Stern C. D. ( 2005 ). Neural induction: old problem, new findings, yet more questions . Development 132 , 2007 – 2021 . 10.1242/dev.01794
 
@@ -1158,6 +1310,8 @@ Stern C. D. ( 2005 ). Neural induction: old problem, new findings, yet more ques
 
 - 86 Surges R. Freiman T. M. Feuerstein T. J. ( 2003 ). Gabapentin increases the hyperpolarization-activated cation current Ih in rat CA1 pyramidal cells . Epilepsia 44 , 150 – 156 . 10.1046/j.1528-1157.2003.36802.x Pubmed Abstract CrossRef Google Scholar
 
+86
+
 Surges R. Freiman T. M. Feuerstein T. J. ( 2003 ). Gabapentin increases the hyperpolarization-activated cation current Ih in rat CA1 pyramidal cells . Epilepsia 44 , 150 – 156 . 10.1046/j.1528-1157.2003.36802.x
 
 - Pubmed Abstract
@@ -1168,11 +1322,15 @@ Surges R. Freiman T. M. Feuerstein T. J. ( 2003 ). Gabapentin increases the hype
 
 - 87 Thompson D. ( 1942 ). On Growith and Form. Cambridge, England : Cambridge University Press . Google Scholar
 
+87
+
 Thompson D. ( 1942 ). On Growith and Form. Cambridge, England : Cambridge University Press .
 
 - Google Scholar
 
 - 88 Tseng A. S. Levin M. ( 2012 ). Transducing bioelectric signals into epigenetic pathways during tadpole tail regeneration . Anat. Rec. 295 , 1541 – 1551 . 10.1002/ar.22495 Pubmed Abstract CrossRef Google Scholar
+
+88
 
 Tseng A. S. Levin M. ( 2012 ). Transducing bioelectric signals into epigenetic pathways during tadpole tail regeneration . Anat. Rec. 295 , 1541 – 1551 . 10.1002/ar.22495
 
@@ -1184,6 +1342,8 @@ Tseng A. S. Levin M. ( 2012 ). Transducing bioelectric signals into epigenetic p
 
 - 89 Velazquez-Ulloa N. A. ( 2017 ). A Drosophila model for developmental nicotine exposure . PLoS One 12 : e0177710 . 10.1371/journal.pone.0177710 Pubmed Abstract CrossRef Google Scholar
 
+89
+
 Velazquez-Ulloa N. A. ( 2017 ). A Drosophila model for developmental nicotine exposure . PLoS One 12 : e0177710 . 10.1371/journal.pone.0177710
 
 - Pubmed Abstract
@@ -1193,6 +1353,8 @@ Velazquez-Ulloa N. A. ( 2017 ). A Drosophila model for developmental nicotine ex
 - Google Scholar
 
 - 90 Vicente-Steijn R. Passier R. Wisse L. J. Schalij M. J. Poelmann R. E. Gittenberger-De Groot A. C. et al . ( 2011 ). Funny current channel HCN4 delineates the developing cardiac conduction system in chicken heart . Heart Rhythm 8 , 1254 – 1263 . 10.1016/j.hrthm.2011.03.043 Pubmed Abstract CrossRef Google Scholar
+
+90
 
 Vicente-Steijn R. Passier R. Wisse L. J. Schalij M. J. Poelmann R. E. Gittenberger-De Groot A. C. et al . ( 2011 ). Funny current channel HCN4 delineates the developing cardiac conduction system in chicken heart . Heart Rhythm 8 , 1254 – 1263 . 10.1016/j.hrthm.2011.03.043
 
@@ -1204,6 +1366,8 @@ Vicente-Steijn R. Passier R. Wisse L. J. Schalij M. J. Poelmann R. E. Gittenberg
 
 - 91 Viczian A. S. Zuber M. E. ( 2010 ). Tissue determination using the animal cap transplant (ACT) assay in Xenopus laevis . J. Vis. Exp. 39 : e1932 . 10.3791/1932 Pubmed Abstract CrossRef Google Scholar
 
+91
+
 Viczian A. S. Zuber M. E. ( 2010 ). Tissue determination using the animal cap transplant (ACT) assay in Xenopus laevis . J. Vis. Exp. 39 : e1932 . 10.3791/1932
 
 - Pubmed Abstract
@@ -1213,6 +1377,8 @@ Viczian A. S. Zuber M. E. ( 2010 ). Tissue determination using the animal cap tr
 - Google Scholar
 
 - 92 Wahl-Schott C. Biel M. ( 2009 ). HCN channels: structure, cellular regulation and physiological function . Cell. Mol. Life Sci. 66 , 470 – 494 . 10.1007/s00018-008-8525-0 Pubmed Abstract CrossRef Google Scholar
+
+92
 
 Wahl-Schott C. Biel M. ( 2009 ). HCN channels: structure, cellular regulation and physiological function . Cell. Mol. Life Sci. 66 , 470 – 494 . 10.1007/s00018-008-8525-0
 
@@ -1224,6 +1390,8 @@ Wahl-Schott C. Biel M. ( 2009 ). HCN channels: structure, cellular regulation an
 
 - 93 Wang X. Veruki M. L. Bukoreshtliev N. V. Hartveit E. Gerdes H. H. ( 2010 ). Animal cells connected by nanotubes can be electrically coupled through interposed gap-junction channels . Proc. Natl. Acad. Sci. U S A 107 , 17194 – 17199 . 10.1073/pnas.1006785107 Pubmed Abstract CrossRef Google Scholar
 
+93
+
 Wang X. Veruki M. L. Bukoreshtliev N. V. Hartveit E. Gerdes H. H. ( 2010 ). Animal cells connected by nanotubes can be electrically coupled through interposed gap-junction channels . Proc. Natl. Acad. Sci. U S A 107 , 17194 – 17199 . 10.1073/pnas.1006785107
 
 - Pubmed Abstract
@@ -1234,6 +1402,8 @@ Wang X. Veruki M. L. Bukoreshtliev N. V. Hartveit E. Gerdes H. H. ( 2010 ). Anim
 
 - 94 Warner A. E. ( 1985 ). The role of gap junctions in amphibian development . J. Embryol. Exp. Morphol. 89 , 365 – 380 . Pubmed Abstract Google Scholar
 
+94
+
 Warner A. E. ( 1985 ). The role of gap junctions in amphibian development . J. Embryol. Exp. Morphol. 89 , 365 – 380 .
 
 - Pubmed Abstract
@@ -1242,11 +1412,15 @@ Warner A. E. ( 1985 ). The role of gap junctions in amphibian development . J. E
 
 - 95 Webster M. Sheets H. D. ( 2010 ). A practical introduction to larmark-based geometric morphometrics . Quantitative Methods Paleobiology vol. 16 , eds Alroy J. Hunt G. ( Boulder, CO : The Paleontological Society ), 163 – 188 . Google Scholar
 
+95
+
 Webster M. Sheets H. D. ( 2010 ). A practical introduction to larmark-based geometric morphometrics . Quantitative Methods Paleobiology vol. 16 , eds Alroy J. Hunt G. ( Boulder, CO : The Paleontological Society ), 163 – 188 .
 
 - Google Scholar
 
 - 96 Wiffen P. J. Derry S. Bell R. F. Rice A. S. Tölle T. R. Phillips T. et al . ( 2017 ). Gabapentin for chronic neuropathic pain in adults . Cochrane Database Syst. Rev. 6 : CD007938 . 10.1002/14651858 Pubmed Abstract CrossRef Google Scholar
+
+96
 
 Wiffen P. J. Derry S. Bell R. F. Rice A. S. Tölle T. R. Phillips T. et al . ( 2017 ). Gabapentin for chronic neuropathic pain in adults . Cochrane Database Syst. Rev. 6 : CD007938 . 10.1002/14651858
 
@@ -1258,6 +1432,8 @@ Wiffen P. J. Derry S. Bell R. F. Rice A. S. Tölle T. R. Phillips T. et al . ( 2
 
 - 97 Yasui K. Liu W. Opthof T. Kada K. Lee J. K. Kamiya K. et al . ( 2001 ). I f current and spontaneous activity in mouse embryonic ventricular myocytes . Circ. Res. 88 , 536 – 542 . 10.1161/01.res.88.5.536 Pubmed Abstract CrossRef Google Scholar
 
+97
+
 Yasui K. Liu W. Opthof T. Kada K. Lee J. K. Kamiya K. et al . ( 2001 ). I f current and spontaneous activity in mouse embryonic ventricular myocytes . Circ. Res. 88 , 536 – 542 . 10.1161/01.res.88.5.536
 
 - Pubmed Abstract
@@ -1267,6 +1443,8 @@ Yasui K. Liu W. Opthof T. Kada K. Lee J. K. Kamiya K. et al . ( 2001 ). I f curr
 - Google Scholar
 
 - 98 Zhao B. Tumaneng K. Guan K. L. ( 2011 ). The Hippo pathway in organ size control, tissue regeneration and stem cell self-renewal . Nat. Cell Biol. 13 , 877 – 883 . 10.1038/ncb2303 Pubmed Abstract CrossRef Google Scholar
+
+98
 
 Zhao B. Tumaneng K. Guan K. L. ( 2011 ). The Hippo pathway in organ size control, tissue regeneration and stem cell self-renewal . Nat. Cell Biol. 13 , 877 – 883 . 10.1038/ncb2303
 
@@ -1357,94 +1535,3 @@ Share on WeChat
 Scan with WeChat to share this article
 
 ## Article metrics
-
-## Bibliography
-
-- {{cite key="Stanger_2008" text="Stanger, 2008"}}
-- {{cite key="Joseph_and_Hermanson_2010" text="Joseph and Hermanson, 2010"}}
-- {{cite key="Robertis_and_Kuroda_2004" text="Robertis and Kuroda, 2004"}}
-- {{cite key="Stern_2005" text="Stern, 2005"}}
-- {{cite key="Thompson_1942" text="Thompson, 1942"}}
-- {{cite key="Zhao_et_al__2011" text="Zhao et al., 2011"}}
-- {{cite key="Pai_et_al__2015a" text="Pai et al., 2015a"}}
-- {{cite key="Smith_et_al__2018" text="Smith et al., 2018"}}
-- {{cite key="Nuccitelli_2003" text="Nuccitelli, 2003"}}
-- {{cite key="Bates_2015" text="Bates, 2015"}}
-- {{cite key="Humphries_et_al__2017" text="Humphries et al., 2017"}}
-- {{cite key="Levin_and_Martyniuk_2018" text="Levin and Martyniuk, 2018"}}
-- {{cite key="Tseng_and_Levin_2012" text="Tseng and Levin, 2012"}}
-- {{cite key="Beane_et_al__2013" text="Beane et al., 2013"}}
-- {{cite key="Perathoner_et_al__2014" text="Perathoner et al., 2014"}}
-- {{cite key="Levin_et_al__2002" text="Levin et al., 2002"}}
-- {{cite key="Aw_et_al__2010" text="Aw et al., 2010"}}
-- {{cite key="Pai_et_al__2017" text="Pai et al., 2017"}}
-- {{cite key="Adams_et_al__2016" text="Adams et al., 2016"}}
-- {{cite key="Belus_et_al__2018" text="Belus et al., 2018"}}
-- {{cite key="Lobikin_et_al__2015" text="Lobikin et al., 2015"}}
-- {{cite key="Pitcairn_et_al__2017" text="Pitcairn et al., 2017"}}
-- {{cite key="Ribera_1999" text="Ribera, 1999"}}
-- {{cite key="Lange_et_al__2011" text="Lange et al., 2011"}}
-- {{cite key="Aprea_and_Calegari_2012" text="Aprea and Calegari, 2012"}}
-- {{cite key="Pai_et_al__2012a" text="Pai et al., 2012a"}}
-- {{cite key="Avila_et_al__2013" text="Avila et al., 2013"}}
-- {{cite key="Sequerra_et_al__2018" text="Sequerra et al., 2018"}}
-- {{cite key="Pai_et_al__2015b" text="Pai et al., 2015b"}}
-- {{cite key="Herrera_Rincon_et_al__2017" text="Herrera-Rincon et al., 2017"}}
-- {{cite key="Biel_et_al__2009" text="Biel et al., 2009"}}
-- {{cite key="Wahl_Schott_and_Biel_2009" text="Wahl-Schott and Biel, 2009"}}
-- {{cite key="Benarroch_2013" text="Benarroch, 2013"}}
-- {{cite key="Yasui_et_al__2001" text="Yasui et al., 2001"}}
-- {{cite key="Qu_et_al__2008" text="Qu et al., 2008"}}
-- {{cite key="Vicente_Steijn_et_al__2011" text="Vicente-Steijn et al., 2011"}}
-- {{cite key="Spater_et_al__2013" text="Spater et al., 2013"}}
-- {{cite key="Session_et_al__2016" text="Session et al., 2016"}}
-- {{cite key="Postea_and_Biel_2011" text="Postea and Biel, 2011"}}
-- {{cite key="Pai_et_al__2018" text="Pai et al., 2018"}}
-- {{cite key="Slotkin_et_al__2005" text="Slotkin et al., 2005"}}
-- {{cite key="Huizink_and_Mulder_2006" text="Huizink and Mulder, 2006"}}
-- {{cite key="Slotkin_2008" text="Slotkin, 2008"}}
-- {{cite key="Velazquez_Ulloa_2017" text="Velazquez-Ulloa, 2017"}}
-- {{cite key="Mathews_and_Levin_2018" text="Mathews and Levin, 2018"}}
-- {{cite key="McLaughlin_and_Levin_2018" text="McLaughlin and Levin, 2018"}}
-- {{cite key="Sive_et_al__2000" text="Sive et al., 2000"}}
-- {{cite key="Schneider_et_al__2012" text="Schneider et al., 2012"}}
-- {{cite key="Klingenberg_2011" text="Klingenberg, 2011"}}
-- {{cite key="Blackiston_et_al__2010a" text="Blackiston et al., 2010a"}}
-- {{cite key="Blackiston_and_Levin_2012" text="Blackiston and Levin, 2012"}}
-- {{cite key="Pannese_et_al__1995" text="Pannese et al., 1995"}}
-- {{cite key="Eagleson_and_Theisen_2008" text="Eagleson and Theisen, 2008"}}
-- {{cite key="Adams_and_Levin_2013" text="Adams and Levin, 2013"}}
-- {{cite key="Viczian_and_Zuber_2010" text="Viczian and Zuber, 2010"}}
-- {{cite key="Blackiston_et_al__2010b" text="Blackiston et al., 2010b"}}
-- {{cite key="Moody_2018" text="Moody, 2018"}}
-- {{cite key="Pratt_and_Khakhalin_2013" text="Pratt and Khakhalin, 2013"}}
-- {{cite key="Webster_and_Sheets_2010" text="Webster and Sheets, 2010"}}
-- {{cite key="Acampora_et_al__1995" text="Acampora et al., 1995"}}
-- {{cite key="Bourguignon_et_al__1998" text="Bourguignon et al., 1998"}}
-- {{cite key="Adams_and_Levin_2012" text="Adams and Levin, 2012"}}
-- {{cite key="Cervera_et_al__2015" text="Cervera et al., 2015"}}
-- {{cite key="Pietak_and_Levin_2016" text="Pietak and Levin, 2016"}}
-- {{cite key="Brodsky_and_Levin_2018" text="Brodsky and Levin, 2018"}}
-- {{cite key="Cervera_et_al__2016b" text="Cervera et al., 2016b"}}
-- {{cite key="Spray_et_al__1981" text="Spray et al., 1981"}}
-- {{cite key="Warner_1985" text="Warner, 1985"}}
-- {{cite key="Mathews_and_Levin_2017" text="Mathews and Levin, 2017"}}
-- {{cite key="Gillespie_1983" text="Gillespie, 1983"}}
-- {{cite key="Poolos_et_al__2002" text="Poolos et al., 2002"}}
-- {{cite key="Surges_et_al__2003" text="Surges et al., 2003"}}
-- {{cite key="Brennan_et_al__2016" text="Brennan et al., 2016"}}
-- {{cite key="Blackiston_and_Levin_2013a" text="Blackiston and Levin, 2013a"}}
-- {{cite key="Blackiston_et_al__2017" text="Blackiston et al., 2017"}}
-- {{cite key="Cervera_et_al__2018" text="Cervera et al., 2018"}}
-- {{cite key="Pietak_and_Levin_2018" text="Pietak and Levin, 2018"}}
-- {{cite key="Danilchik_and_Tumarkin_2017" text="Danilchik and Tumarkin, 2017"}}
-- {{cite key="Wang_et_al__2010" text="Wang et al., 2010"}}
-- {{cite key="Danilchik_et_al__2013" text="Danilchik et al., 2013"}}
-- {{cite key="Kornberg_and_Roy_2014" text="Kornberg and Roy, 2014"}}
-- {{cite key="Busse_et_al__2018" text="Busse et al., 2018"}}
-- {{cite key="Chernet_and_Levin_2014" text="Chernet and Levin, 2014"}}
-- {{cite key="Chernet_et_al__2015" text="Chernet et al., 2015"}}
-- {{cite key="McNamara_et_al__2016" text="McNamara et al., 2016"}}
-- {{cite key="McNamara_et_al__2018" text="McNamara et al., 2018"}}
-- {{cite key="Goldsmith_et_al__2003" text="Goldsmith et al., 2003"}}
-- {{cite key="Wiffen_et_al__2017" text="Wiffen et al., 2017"}}

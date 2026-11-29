@@ -653,4 +653,3 @@ Thus, the vector-valued conditions for given ANN parameters $_i$ comprises .
 - {{cite key="levine_gene_2005" doi="10.1073/pnas.0408031102" text="Levine et al."}}
 - {{cite key="kauffman_metabolic_1969" doi="10.1016/0022-5193(69)90015-0" text="Kauffman et al."}}
 - {{cite key="Rumelhart1986a" text="Rumelhart et al., 1986"}}
-- {{cite key="szathmary2015toward" text="Szathm{\'a}ry et al., 2015"}}

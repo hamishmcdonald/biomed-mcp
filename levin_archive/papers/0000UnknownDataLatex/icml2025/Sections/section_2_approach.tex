@@ -1,0 +1,62 @@
+\section{Data Selection with Predictive Strength}
+\label{section-approach}
+\subsection{Preliminaries -- Relationship Between Compression and Intelligence}
+\label{section-approach-subsection-preliminary}
+% \jh{this small subsection should briefly describe Yuzhen's paper as a background, this will help us present our method next}
+% \jh{please refer to the introduction how we motivate our method step by step from the compression paper. Section 2.1 and 2.2 here needs more logical flows, it is just like an extended version of the intro, currently it is like you are blandly talk about what you do, and there is no explanation or motivation why you do this. We need a story}
+
+Language modeling can be considered a form of lossless compression~\citep{deletang2024language}.
+From this regard, given a sequence of text tokens $\{x_i\}_{i=1}^n$ that contain $T$ characters, the average language model loss per character $\sum_{i=1}^n -\log_2 p_{model}(x_i|x_{1:i-1}) / T$ represents the minimal number of bits required to encode one character on average.
+Therefore, the normalized language loss on given text $x$ represents how efficiently a model can compress $x$ in a lossless manner.
+Recently,~\citet{huang2024compression} empirically verified that the average downstream task scores across various diverse models strongly correlate with their normalized losses on certain raw text data, even though these models are pretrained on distinct data with different tokenizers. 
+For example, they found that normalized losses on Common Crawl correlated strongly with the models' performance on knowledge-intensive tasks. A similar level of correlation was also observed between losses on GitHub code files and performance on code generation tasks. However, such strong correlations are not universally present -- for instance, the losses on Common Crawl show a weak correlation with tasks that do not rely on factual knowledge.
+
+% \jhc{Specifically, in large language model, bits per character ($\mathbb{E}_{x \sim p_{data}} \left[ \sum_{i=1}^n -\log_2 p_{model}(x_i|x_{1:i-1})\right]$) which is equal to the expected number of bits on compressing text from $p_{model}$ in a lossless manner is used to measure model's compression efficiency while averaged downstream tasks score is used to measure model's intelligence. And recent advancements have brought empirical evidence to this discussion, demonstrating a near-linear correlation between a model's ability to compress text and its performance on downstream tasks that aligns with text domain. For example, they observe that the bits per character(bpc) of models on raw GitHub code can linearly reflect model's performance on various coding tasks.}{}
+
+This insight underscores that not all data are equally reflective of models' abilities through the losses on them.
+Inspired by this observation, we hypothesize that data on which compression or losses more effectively represent models' ability is better suited for learning that respective ability. This perspective forms the foundation of our proposed approach, which we introduce next.
+
+\subsection{Data's Predictive Strength}
+\label{section-approach-subsection-task-formulation}
+Here, we aim to quantify how effectively the losses on a given dataset represent the model's capabilities. While~\citet{huang2024compression} use the Pearson correlation coefficient to measure the relationship between losses and the model's downstream performance, we take a simplified approach by examining how well the rankings of the models based on losses align with their rankings on downstream benchmark scores.
+Specifically, assume we have a series of $N$ open-weight pre-trained language models $\{ \mathit{M}_{1},\mathit{M}_{2},...,\mathit{M}_{N}  \}$ alongside their averaged benchmark score $\{ \mathit{S}_{1} < \mathit{S}_{2} < ... < \mathit{S}_{N}  \}$. Given any document in the pre-training corpus $d \in D$, we can compute each model's normalized losses per character on $d$, 
+% measure by bits per character (BPC)~\citep{huang2024compression}, 
+and obtain $\{ \mathit{C}_{1},\mathit{C}_{2},...,\mathit{C}_{N}  \}$. We adopt a simple matching score as the correlation between the ranks of normalized losses and ranks of benchmark scores:
+\begin{equation}
+    \mathbf{S} = \sum_{1 \leq i < N} \sum_{i < j \leq N} \mathbb{I}\{C_i > C_j \} / Z,
+\label{eq:matching_score}
+\end{equation}    
+where $Z=\frac{N^2 -N}{2}$ is the normalization factor to ensure $S\in[0,1]$. Intuitively, Eq.~\ref{eq:matching_score} evaluates whether the ranking of losses for each pair of models is inversely aligned with their task score rankings (since lower values are better for losses). The score $\mathbf{S}$ increases when the rankings are inversely aligned, indicating that the losses on this dataset effectively reflect the models' rankings on downstream scores. A score of 1 implies that the losses on the document can perfectly predict the models' downstream performance rankings. Accordingly, we refer to the score in Eq.~\ref{eq:matching_score} as the document's \emph{predictive strength}. 
+% \jh{After introducing our method and here, you can compare with some previous works to note our advantage. For example, we are not rule-based, not relying on strong human heuristics and you can mention fineweb edu and dclm stuff}
+
+Beyond considerations of simplicity, we argue that this ranking-based correlation is more robust to noise compared to the Pearson correlation used by~\citet{huang2024compression} in document-level calculation. As in prior, Perplexity Correlation~\citep{thrush2024improvingpretrainingdatausing} has explored ranking-based metric to estimate correlation coefficient in domain-level.
+Loss computation on a single document can be sensitive to noisy or anomalous text, especially when the document is short. In such cases, numerical correlation estimation such as Pearson correlation, which reacts sharply to minor variations in loss values, may not be a suitable metric. This instability can, to some extent, be mitigated by grouping documents first and selecting based on these groups. However, such a grouping step introduces additional human heuristics into the process that we think may be suboptimal, as we will verify empirically in \textsection\ref{section-experimental-results}.
+
+We propose to select documents with high predictive strength scores, hypothesizing that the data that can be used to predict the model's ability is also the data that contributes to learning it. Different from selection strategies based on pre-defined rules such as FineWeb-Edu~\citep{penedo2024finewebdatasetsdecantingweb} which prioritizes education-related documents, or DCLM~\citep{li2024dclm} which selects referring to supervised-finetuning data, our method is more principled and bypasses strong human heuristics.
+
+\subsection{The Overall Framework}
+\label{section-approach-subsection-framework}
+% \jh{in this section somewhere we should call back what we wrote in the intro, to emphasize we are operating at a document level and mention the stanford paper to emphasize the difference}
+Our core hypothesis is that the data on which the losses can help predict the performance well is the data that can contribute to training effectively, thus the documents' predictive strength scores as defined in Eq.~\ref{eq:matching_score} are our metric to select data.
+However, computing Eq.~\ref{eq:matching_score} for every document is expensive since it requires computing losses of several models on all the data, thus we follow~\citet{li2024dclm} and only select a small seed set of documents that are later used to train a fastText classifier~\citep{joulin2017bag}. As shown in Figure~\ref{fig:framework}, we first randomly sample a small subset of data from the pre-training corpus, which is kept separate from the data used for later training, to compute the normalized losses. Specifically, we pick the 3,000 most frequent domains (e.g., wikipedia.org) in the corpus and randomly sample 300 examples for each domain for a wide coverage over the pre-training corpora, thus obtaining 900K samples in total. Then we choose the models from the Llama 1 and 2 series ~\citep{touvron2023llamaopenefficientfoundation,touvron2023llama2openfoundation} ranging from 7B to 65B parameters -- in total 6 models are used to compute the predictive strength for the data. We do not choose various models from different families to compute the predictive strength on purpose -- in our preliminary experiments, we found that models from various families introduce significant evaluation noises, for example, they are sensitive to prompts and the prompt that is good for one model may not be suitable for another. This issue is particularly salient given that we are evaluating base models that are generally more sensitive to prompts than instruction-tuned models. Such noises would dramatically affect the computation of predictive strength, and thus we found that data selected this way could not outperform a random data selection baseline in our initial trials. This design differs from~\citet{thrush2024improvingpretrainingdatausing} which employs diverse models to estimate perplexity correlation. Such distinction probably explains why perplexity correlation fails to improve random data selection baselines significantly on a high-quality, pre-filtered data pool, as shown in the concurrent version of their paper. We run inference of these models on the 900K documents to obtain the loss ranks of these models on each document respectively. Next, we obtain the downstream score ranks by directly using the averaged scores on a diverse set of 12 benchmarks from~\citet{huang2024compression}. We also explored how performance change when choosing one specific task (e.g. HellaSwag) as the target that elicits a different ranking to averaged score in Appendix~\ref{target_specific_downstream_task}.
+
+Once we compute the predictive strength scores for all the documents, we identify the positive and negative samples from them to train a fastText classifier. Concretely, we select the documents with the highest predictive strength scores as the positive examples, and those with the lowest predictive strength scores as the negative ones. We select around 200K positive and 200K negative examples to train a fastText scorer. 
+Notably, our approach requires only the fastText scorer at deployment, making it highly accessible and scalable to select data from a large corpus.
+We refer to our data selection method as \MethodName{}, short for \emph{predictive data selection}.
+
+
+
+% TODO add ref
+% By operating at the document level, 
+% \MethodName{} achieves a much finer granularity compared to methods that target at the level of grouped data domains~\citep{thrush2024improvingpretrainingd
+% atausing}. This document-level granularity 
+% \MethodName{} allows for precise assessment for each data example, 
+% overcoming the limitations of domain-level approaches that may inadvertently include low-quality data from selected domains while overlooking high-quality data from unselected ones. In \textsection~\ref{section-analysis-subsection-granularity}, we will examine how this level of granularity can result in substantial differences in the selected data and achieve superior results.
+
+
+% ~\citep{joulin2017bag}. 
+% \jhc{The data selection process then can be transformed into a binary classification task where the predicted probability of the positive category can be used as the score to indicate data quality.}{}
+% \jhc{Finally we set 10\% as the percentile threshold to filter data in order to make a fair comparison with other data selection baselines. For fasttext training, We adapt default hyper-parameters except \textit{epoch} is set to 5 and \textit{wordNgrams} is set to 2 for better convergence.}{}
+% \jh{fasttext training details don't need to be mentioned, for the 10\% selection that can go to the experiment setting}
+
+% \jh{After introducing our method and here, you can compare with some previous works to note our advantage}

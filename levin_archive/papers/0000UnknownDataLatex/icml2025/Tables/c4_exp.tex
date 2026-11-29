@@ -1,0 +1,36 @@
+\renewcommand{\arraystretch}{1.0}
+
+\begin{table*}[t]
+\centering
+\caption{The zero-shot performance comparison between data selection baselines and \MethodName{} on C4 with Pythia model architecture. All reference results of baselines are obtained directly from~\cite{yu2024mates}. \textbf{Bold} denotes the best. }
+\label{tab:c4_exp}
+% \vspace{1 em}
+\resizebox{0.98\textwidth}{!}{
+\begin{tabular}{lccccccccc}
+\toprule
+\textbf{Method} & \textbf{SciQ} & \textbf{ARC-E} & \textbf{ARC-C} & \textbf{LogiQA} & \textbf{OBQA} & \textbf{HellaSwag} & \textbf{PIQA} & \textbf{WinoGrande} & \textbf{Average} \\
+\midrule
+\multicolumn{10}{c}{410M Model trained with 25B tokens} \\
+\midrule
+Random         & 64.1 & 40.2 & 25.6 & 24.7 & 29.4 & 39.7 & 67.1 & 50.6 & 42.7 \\
+DSIR           & 63.1 & 39.9 & 23.8 & \textbf{27.0} & 28.4 & 39.6 & 66.8 & 51.5 & 42.5 \\
+DsDm           & 65.4 & 41.7 & 24.7 & 27.5 & 29.0 & 40.3 & 68.1 & 50.1 & 43.4 \\
+QuRating      & 64.8 & 42.0 & 25.4 & 25.3 & 30.2 & 40.7 & 67.5 & 52.1 & 43.5 \\
+MATES          & 66.0 & 41.8 & 25.0 & 25.7 & 30.8 & \textbf{41.0} & \textbf{68.7} & 52.7 & 44.0 \\
+\rowcolor{bpccolor}{\MethodName}(ours) & \textbf{67.9} & \textbf{47.0} & \textbf{26.2} &  26.4 & \textbf{31.0} & 40.5 & 67.3 & \textbf{52.9} & \textbf{44.9} \\
+\midrule
+\multicolumn{10}{c}{1B Model trained with 25B tokens} \\
+\midrule
+Random         & 65.8 & 43.7 & 25.6 & 27.5 & 31.8 & 43.8 & 68.9 & 50.7 & 44.7 \\
+DSIR           & 65.8 & 42.6 & 24.7 & 28.7 & 29.2 & 44.2 & 68.3 & \textbf{53.2} & 44.6 \\
+DsDm           & 68.2 & 45.0 & 26.5 & 26.6 & 29.4 & 44.8 & 68.9 & 51.9 & 45.2 \\
+QuRating      & 67.1 & 45.5 & 25.6 & 26.9 & 29.8 & 45.2 & \textbf{70.2} & 51.6 & 45.2 \\
+MATES          & 67.3 & 44.9 & 25.9 & 28.7 & 32.2 & \textbf{45.3} & 69.5 & 52.4 & 45.8 \\
+\rowcolor{bpccolor}{\MethodName}(ours) & \textbf{69.5} &\textbf{50.4} & \textbf{27.4} & \textbf{28.9} & \textbf{32.4} & 44.8 & 68.7 &  52.6 & \textbf{46.8} \\
+
+\bottomrule
+\vspace{-2 em}
+
+\end{tabular}
+}
+\end{table*}

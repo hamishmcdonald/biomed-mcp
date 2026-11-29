@@ -281,7 +281,6 @@ We gratefully acknowledge support for this work provided through a sponsored res
 - {{cite key="Levin2021Cancer" doi="10.1016/j.cell.2021.02.034" text="Levin et al., 2021"}}
 - {{cite key="PioLopez2025" doi="10.1002/advs.202509872" text="Pio‐Lopez et al., 2025"}}
 - {{cite key="daviesSyntheticMorphologyAgential2023" doi="10.1038/s44222-022-00001-9" text="Davies et al."}}
-- {{cite key="hudcovaVisualizingStructureLenia2025" text="Hudcov{\'a} et al."}}
 - {{cite key="Fields2025ThoughtsAndThinkers" doi="10.1016/j.plrev.2025.01.008" text="Fields et al., 2025"}}
 - {{cite key="Mitchell2025" doi="10.1016/j.tig.2025.01.008" text="Mitchell et al., 2025"}}
 - {{cite key="Hartl2025" doi="10.1016/j.tig.2025.04.002" text="Hartl et al., 2025"}}

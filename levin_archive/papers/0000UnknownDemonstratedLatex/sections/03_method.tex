@@ -1,0 +1,97 @@
+\vspace{-0.12in}
+\section{\framework}
+\vspace{-0.05in}
+\label{sec:method}
+While prior work uses thousands of comparisons to align LLMs, \framework instead uses only a handful of expert demonstrations to alter a model's behavior. This type of cheap, rapid adaptation is enabled by our core insight: that online comparison data can be easily obtained from demonstrations. \looseness=-1
+\vspace{-0.10in}
+\subsection{Notation and Background}
+\vspace{-0.07in}
+A language model can be viewed as policy $\pi(y|x)$ that produces a distribution over completions $y$ to a prompt $x$. In RLHF, our objective is to train an LLM to maximize a reward function $r(x,y)$ that measures the quality of a prompt-completion pair $(x, y)$. Typically, a KL-divergence constraint is added to prevent the updated model from straying too far from a base LM~\citep{ziegler2019fine}, which we denote as $\piref$. Altogether, RLHF methods optimize the following objective,
+\begin{equation}
+\label{eq:obj}
+\costkl(\pi) = \E_{y\sim \pi(\cdot|x), x \sim p}\left[r(x,y) - \alpha \log \frac{\pi(y|x)}{\piref(y|x)}\right]
+\end{equation}
+which maximizes the expected reward over the prompt distribution $p$ subject to a KL-constraint modulated by $\alpha$. Usually, this objective is optimized using a comparison dataset of the form $\{(x, y^w, y^l)\}$, where the ``win'' completion $y^w$ is preferred to the ``loss'' completion $y^l$, which we write as $y^w \succeq y^l$.  \looseness=-1
+
+While this objective is ubiquitous in prior work \citep{ouyang2022training, rafailov2023direct}, it is typically applied in the context of population-based reward functions learned from large comparison datasets collected via a multitude of annotators. In contrast, we consider $r(x,y)$ to be the objective of a single individual. In this regime, collecting thousands of comparisons from one user is infeasible. Instead, we assume access to a small dataset of expert demonstrations, denoted $\mathcal{D}_E$. We assume these demonstrations to be generated from the expert policy $\pi_E = \argmax_\pi \E_{y\sim \pi(\cdot|x), x \sim p}[r(x,y)]$, which maximizes reward in expectation. While demonstrations are typically used for SFT, such approaches typically struggle in data-limited settings. On the other hand, it can be difficult to prompt a model to ``overcome'' the priors induced by its RLHF training. \framework, as described in the next section, addresses these problems by directly generating comparison data using LM outputs and expert demonstrations. This means that unlike synthetic data generation paradigms \citep{lee2023rlaif}, \framework does not require a model that performs well at the given task a priori. \looseness=-1
+
+\begin{wrapfigure}[14]{R}{0.5\textwidth}
+\vspace{-1em}
+\begin{algorithm}[H]
+\caption{\framework} \label{alg:main_algo}
+\SetKwInOut{Input}{Input}
+\SetKwInOut{Init}{Init}
+\Input{LM $\piref$, demos $\mathcal{D}_E = \{(x_i, y^{E}_i)\}_{i \in N}$, sample size $M$, sample frequency $K$}
+\Init {$\pi_0 \leftarrow \textrm{\textbf{SFT}}(\piref, \mathcal{D}_E)$, $t =0$}
+\While{not converged}{
+$\mathcal{D}_t \leftarrow \cup_{i=1}^N \{(x_i, y_j \sim \pi_t(\cdot | x_i)\}_{j=1}^M$ \\
+    \For{$k = 1, 2, 3, ..., K$}{
+        Sample batch $B = \{(x, y^w, y^l)\}$ of comparisons from induced ranking: \\
+        $\quad \quad \mathcal{D}_E \succeq \mathcal{D}_t \succeq \mathcal{D}_{t-1} \succeq ... \succeq \mathcal{D}_0$ \\
+    $\pi_t \leftarrow \text{DPO}(\pi_t, B)$ \# Update policy 
+    }
+$ t \leftarrow t + 1$
+}
+\end{algorithm}
+\end{wrapfigure}
+\vspace{-0.11in}
+\subsection{\framework}
+\vspace{-0.07in}
+\label{subsec:framework}
+
+The key insight of \framework is that the LM itself, along with the expert demonstrations, can generate comparison datasets for alignment, removing the need to collect a large number of pairwise preferences. This results in a contrastive-like objective, where the expert demonstrations are positives. Here we provide an intuitive explanation of \framework; later we provide a more theoretical derivation in \S\ref{sec:online_imit}. \looseness=-1
+\vspace{-0.11in}
+\paragraph{Generating Comparisons.}
+Consider a completion sampled from the expert policy, $y^E \sim \pi_E(\cdot|x)$. By virtue of being ``expert'', $y^E$ is likely to have \emph{high} reward, as $\pi_E$ is definitionally the reward maximizer in expectation. Consequently, we would expect samples from \emph{any} other policy $\pi$ to have rewards less than or equal to those of $\pi_E$, \textit{i.e.}, $\forall \pi, \E_{\pi_E}[r(x,y)] \geq \E_{\pi}[r(x,y)]$. Using this observation, we can construct comparisons $(x, y^E, y^\pi )$ where $y^E \succeq y^\pi$ by simply sampling completions $y^\pi \sim \pi(\cdot|x)$ for every demonstration-prompt pair in $\mathcal{D}_E$. Though such comparisons are derived from policies instead of individual examples, they have proven effective in prior work \citep{brown2020better}. 
+A na\"ive approach for \framework would then optimize \cref{eq:obj} using this dataset and an off-the-shelf RLHF algorithm. Doing so would increase the probability of the expert responses while decreasing the probability of the current model samples, unlike standard finetuning which only does the former. Crucially, using samples from $\pi$ allows us to construct an unbounded preference dataset given only a few demonstrations. However, we can do better by considering the temporal aspect of the learning process. \looseness=-1
+\vspace{-0.1in}
+\paragraph{From Comparisons to Rankings.} 
+Using comparisons only between the expert and single policy $\pi$ may be insufficient for obtaining good performance. Doing so decreases likelihoods only at that specific $\pi$,  leading to the overfitting problems that plague SFT in low-data regimes. Analogous to replay in RL \citep{mnih2015human}, we can consider data generated from \emph{all} policies learned over time. 
+
+At the first iteration, let the initial policy be $\pi_0$. We can sample from this policy to assemble a dataset $\mathcal{D}_0 = \{(x, y^{\pi_0})\}$. Then, we can generate comparison data for RLHF as $y^E \succeq y^{\pi_0}$, which we denote as $\mathcal{D}_E \succeq \mathcal{D}_0$ for brevity. Using these induced comparisons, we update $\pi_0$ to obtain a new policy $\pi_1$. By definition, $\E_{\pi_E}[r(x,y)] \geq \E_{\pi_1}[r(x,y)]$ as well. It follows that we can also generate comparisons using $\pi_1$ as $\mathcal{D}_E \succeq \mathcal{D}_1$. Continuing this procedure, we generate a progressively more diverse comparison dataset using all prior policies. We refer to these as ``replay'' comparisons.
+
+While this approach is theoretically consistent, it decreases the likelihood of the LM everywhere except at expert demonstrations. Though permissible in data rich scenarios, this may also lead to overfitting with a small $\mathcal{D}_E$. However, if we assume that the policy improves at each iteration, i.e. $\E_{\pi_{t+1}}[r(x,y)] \geq \E_{\pi_t}[r(x,y)]$, then we can also consider comparisons between policies during the course of learning. Unlike comparisons with the expert, we do not guarantee that this holds; in practice, however, we found that models tended to improve with each iteration, perhaps owing to the convexity of both reward modeling and \cref{eq:obj}. This lets us sample comparisons between the complete ranking of policies:
+\begin{equation}
+\label{eq:rank}
+    \mathcal{D}_E \succeq \mathcal{D}_t \succeq \mathcal{D}_{t-1} \succeq ... \succeq \mathcal{D}_1 \succeq \mathcal{D}_0.
+\end{equation}
+The effect of adding these ``intermodel'' and ``replay'' comparisons is that the likelihoods of earlier samples (e.g., those in $\mathcal{D}_1$) are pushed down more than those of later samples (e.g., those in $\mathcal{D}_t$), smoothing the implicit reward landscape. Our practical implementation aggregates a handful of these intermodel comparisons in addition to comparisons with the expert. 
+
+\paragraph{A Practical Algorithm.} 
+In practice, the \framework algorithm is an iterative procedure comprised of \emph{three} simple components as outlined in \cref{alg:main_algo}. \emph{First}, we begin by running supervised fine-tuning on the set of expert demonstrations for a limited number of gradient steps. We set this to be the initial policy $\pi_0$.
+\emph{Second}, we sample comparisons: at most $K$ times during the training process, we construct a new dataset $\mathcal{D}_t$ by sampling $M$ completions from $\pi_t$ for each of the $N$ demonstrations in $\mathcal{D}_E$ and add it to the ranking over policies \cref{eq:rank}. When sampling comparisons from \cref{eq:rank} each batch $B$ is comprised of 70\%``online'' comparisons $\mathcal{D}_E \succeq \mathcal{D}_t$, 20\%  ``replay'' comparisons of the form $\mathcal{D}_E \succeq \mathcal{D}_{i<t}$, and 10\% ``intermodel comparisons'' of the form $\mathcal{D}_{i\leq t} \succeq \mathcal{D}_{j <i}$. 
+\emph{Finally}, we update the policy using RLHF. Specifically, using batches sampled via the aforementioned procedure, we update the policy $\pi_t$ to obtain $\pi_{t+1}$ using the DPO \citep{rafailov2023direct} loss function 
+\begin{equation*}
+    \mathcal{L}_\text{DPO}(\pi, \mathcal{D}) = -\E_{(x, y^w, y^l) \sim \mathcal{D}}\left[\log \sigma \left(\alpha \log \tfrac{\pi(y^w|x)}{\piref(y^w|x)} - \alpha \log \tfrac{\pi(y^l|x)}{\piref(y^l|x)}\right)\right].
+\end{equation*}
+where $\sigma$ is the logistic function from the Bradley-Terry preference model. During each update, we do not update the reference model $\piref$ from the SFT policy to avoid straying too far from initialization. DITTO can support any direct preference optimization method as part of the final step (e.g. KTO~\cite{ethayarajh2024kto} or SimPO~\cite{meng2024simpo}). In practice, we found that the exact choice of the preference optimization algorithm had limited downstream effect, so we defaulted to DPO for all experiments. \looseness=-1
+\vspace{-0.10in}
+\subsection{Deriving \framework as Online Imitation Learning}
+\label{sec:online_imit}
+\vspace{-0.07in}
+\framework can be derived through an \textit{online imitation learning} perspective, where expert demonstrations are used in conjunction with online data to simultaneously learn a reward function and policy. Specifically, the policy player maximizes expected reward $\max_\pi \mathcal{J}(\pi, r)$, as the reward player minimizes its loss $\min_r \mathcal{L}(\mathcal{D}^\pi, r)$ over an online dataset $\mathcal{D}^\pi$. Concretely, we instantiate this optimization problem using the policy objective in \cref{eq:obj} and the standard reward modeling loss \looseness=-1
+\begin{equation}
+\label{eq:imit}
+    \min_r \left\{-\E_{(x,y^w, y^l) \sim \mathcal{D}_\pi}\left[\log \sigmoid(r(x,y^w) - r(x,y^l))\right] \text{ s.t. } \pi = \arg\max_\pi \costkl(\pi, r) \right\}.
+\end{equation}
+As done in prior work \citep{sikchi2022a}, we take $\mathcal{D}^\pi$ to be a dataset of comparisons such that $y^\pi \succeq y^{\pi'}$ if  $\E_\pi[r(x,y)] \geq \E_{\pi'}[r(x,y)]$. The $\pi$ superscript indicates that $\mathcal{D}^\pi$ contains \emph{online} comparisons between $\pi$ and the expert $\pi_E$. By using different choices of regularizers and comparison data, one can arrive at different inverse RL (IRL) objectives \citep{ho2016generative}. 
+
+\paragraph{Deriving \framework.}
+The first step in simplifying \cref{eq:imit} is addressing the inner policy maximization. Fortunately, from \citet{ziebart2010modeling} we know that the policy objective $\costkl$ has a closed form solution of the form $\pi^\star(y|x) = \piref(y|x)e^{r(x,y)/\alpha}/ Z(x)$ where $Z(x)$ is the partition function normalizing the distribution. Notably, this establishes a bijection between policies and reward functions which we can use to eliminate the inner optimization. By rearranging this solution, we can write the reward function $r$ as 
+\begin{equation*}
+    r(x,y) = \alpha \log \tfrac{\pi^\star(y|x))}{\piref(y|x)} - \alpha \log Z(x).
+\end{equation*}
+Furthermore, prior work \citep{rafailov2024r} shows that this reparameterization can express any reward function. Thus, we can perform a change of variables from $r$ to $\pi$ by substitution into \cref{eq:imit}, giving us the \framework objective 
+\begin{equation*}
+\min_\pi -\E_{\mathcal{D}^\pi}\left[\log \sigmoid\left( \alpha \log \tfrac{\pi(y^w|x)}{\piref(y^w|x)} - \alpha \log \tfrac{\pi(y^l|x)}{\piref(y^l|x)} \right)\right].
+\end{equation*}
+Note that like DPO, we implicitly estimate the reward function. Unlike DPO, \framework depends on an \emph{online} dataset of preferences $\mathcal{D}^\pi$. At a minimum, the online preference dataset ought to contain comparisons $\pi_E \succeq \pi, \forall \pi$. However, any preferences consistent with the ground-truth reward function can additionally be used. We leave this exploration to future work. 
+
+\paragraph{Why does \framework work better than SFT alone?}
+
+One reason for \framework's relatively high performance is that it uses far more data than SFT by generating comparisons. Another is that online imitation learning methods can, in some circumstances, perform \textit{better} than the demonstrator while SFT only mimics the demonstrations. While this is known in the IRL community, we show the following result in Appendix \ref{app:theory} to relate  \framework's ability to extrapolate beyond the demonstrator to two divergence measures. \looseness=-1
+
+\begin{lemma} (Adapted from \citet{brown2020better})
+Let $\pi^\star$ be the optimal policy for \cref{eq:obj} and $\hat{\pi}$ be the policy estimated by \framework using expert demonstrations $\mathcal{D}_E$. Extrapolation beyond the demonstrator, i.e. $\E_{\hat{\pi}}[r(x,y)] > \E_{\mathcal{D}_E}[r(x,y)]$ is guaranteed if $\costkl(\pi^\star) - \E_{\mathcal{D}_E}[r(x,y)] > \alpha \kl{\hat{\pi}}{\pi^\star} - \alpha \kl{\hat{\pi}}{\piref}$.
+\end{lemma}
+

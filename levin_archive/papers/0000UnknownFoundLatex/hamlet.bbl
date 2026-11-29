@@ -1,0 +1,213 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{DSAR12}
+
+\bibitem[AA.02]{diener}
+AA.VV., \emph{Diener 10053}, manuscript, property of the author, 1876--1902.
+
+\bibitem[Ale94]{alex}
+Daniel~S. Alexander, \emph{{A History of Complex Dynamics, from Schr\"oder to
+  Fatour and Julia}}, Friedrich Vieweg {\&} Sohn Verlagsgesellschaft mbH,
+  Braunschweig--Wiesbaden, 1994.
+
+\bibitem[Bon07]{bondoni}
+Davide Bondoni, \emph{{La teoria delle relazioni nell'algebra della logica
+  schr\"oderiana}}, LED edizioni, Milano, 2007.
+
+\bibitem[Bon11]{LL1}
+\bysame, \emph{{Structural Features in Ernst Schr\"oder's Work: Part 1}}, Logic
+  and Logical Philosophy \textbf{20} (2011), no.~4, 327--359.
+
+\bibitem[Bon12a]{algebra}
+\bysame, \emph{{Algebra, What else?}}, {in \cite[pp.~ix--xli]{schr74}} (2012).
+
+\bibitem[Bon12b]{LL2}
+\bysame, \emph{{Structural Features in Ernst Schr\"oder's Work: Part 2}}, Logic
+  and Logical Philosophy \textbf{21} (2012), no.~3, 271--315.
+
+\bibitem[Bon13]{revlegris}
+\bysame, \emph{{Review of \cite{legris}}}, Zentralblatt MATH (2013), zbl
+  06208358.
+
+\bibitem[Bon14]{gruppi}
+\bysame, \emph{{Schr\"oder e la teoria dei gruppi}}, Lettera Matematica Pristem
+  (2014), next to be published.
+
+\bibitem[Bra00]{brady}
+Geraldine Brady, \emph{{From Peirce to Skolem, A Neglected Chapter in the
+  History of Logic}}, Elsevier, Amsterdam, 2000.
+
+\bibitem[Coe09]{coocke}
+Bob Coecke, \emph{{Quantum Picturalism}}, arXiv:0908.1787v1 (2009), 31 pages.
+
+\bibitem[Coe12]{coocke2}
+\bysame, \emph{{Graphical and Automated Reasoning for Quantum Algorithms and
+  Protocols}}, {http://www.cs.ox.ac.uk/qisw2012/program.html} (2012), 92 pages,
+  downloaded October the 12th 2013.
+
+\bibitem[Ded05]{dedekind}
+Richard Dedekind, \emph{{Was sind und was sollen die Zahlen?}}, {From Kant to
+  Hilbert, A Source Book in the Foundations of Mathematics} (Oxford) (William
+  Ewald, ed.), vol.~2, Oxford University Press, 2005, second edition. English
+  translation of 1888 Dedekind's book, pp.~787--833.
+
+\bibitem[Dip91a]{dipert}
+Randall~R. Dipert, \emph{{Individual and Extensional Logic in Schr\"oder's
+  "Vorlesungen \"uber die Algebra der Logik"}}, Modern Logic \textbf{1}
+  (1990--1991), no.~{2/3}, 140--159.
+
+\bibitem[Dip91b]{dipert2}
+\bysame, \emph{{The Life and Work of Ernst Schr\"oder}}, Modern Logic
+  \textbf{1} (1990--1991), no.~{2/3}, 119--139.
+
+\bibitem[dM97]{vola3}
+Joseph de~Maimieux, \emph{{Pasigraphie, premiers \'el\'emens du nouvel
+  art-science d'\'ecrire et d'imprimer en une langue de mani\'ere a \^{e}tre lu
+  et entendu dans toute autre langue sans traduction; invent\'es et r\'edig\'es
+  par J.*** de M.***, ancien major d'infanterie allemande}}, Bureau de la
+  Pasigraphie, Paris, 1797.
+
+\bibitem[DSAR12]{alex2}
+{Felice Iavarnaro,} Daniel S.~Alexander and Alessandro Rosa, \emph{{Early Days
+  in Complex Dynamics. A History of Complex Dynamics in One Variable During
+  1906--1942}}, American Mathematical Society, Providence, Rhode Island, 2012.
+
+\bibitem[Leg11]{legris}
+Javier Legris, \emph{{Deux approches des relations logique-math\`ematiques:
+  Frege et Schr\"oder}}, {Justifier en math\`ematiques} (Paris) (Dominique
+  Flament and Philippe Nabonnand, eds.), {\`Editions de la Maison des sciences
+  de l'homme}, 2011, pp.~215--254.
+
+\bibitem[Lot88]{vola1}
+Julius Lott, \emph{{Die Kunst der "Volap\"uk" schell zu lernen}},
+  A.~Kartleben's Verlag, Wien--Pest--Leipzig, 1888.
+
+\bibitem[Lov01]{lovett}
+E.O. Lovett, \emph{{Mathematics at the International Congress of Philosophy,
+  Paris, 1900}}, Bulletin of the American Mathematical Society \textbf{7}
+  (1901), no.~4, 157--183.
+
+\bibitem[L{\"o}w40]{low}
+Leopold L{\"o}wenheim, \emph{{Einkleidung der Mathematik in Schr\"oderschen
+  Relativkalkul}}, Journal of Symbolic Logic \textbf{5} (1940), 1--15.
+
+\bibitem[Pai59]{vola2}
+Moses Pai{\'c}, \emph{{Pasigraphie mittels arabischer Zahlzeichen. Ein
+  Versuch}}, Buckdruckerei von I.C.~Soppron, Semlin, 1859.
+
+\bibitem[Pec91]{peck1}
+Volker Peckhaus, \emph{{Ernst Schr\"oder und die pasigraphischen Systeme von
+  Peano und Peirce}}, Modern Logic \textbf{1} (1990/1991), no.~34/35, 174--205.
+
+\bibitem[Pec93]{peck4}
+\bysame, \emph{{Ernst Schr\"oder und der Logizismus}}, {Philosophie und Logik:
+  Frege-Kolloquien Jena 1989/1991} (Berlin--New York) (Werner Stelzner, ed.),
+  Walter de Gruyter, 1993, pp.~108--119.
+
+\bibitem[Pec97]{peck3}
+\bysame, \emph{{Logik, Mathesis universalis und allgemeine Wissenschaft.
+  Leibniz und die Wiederentdeckung der formalen Logik im 19. Jahrhundert}},
+  Akademie Verlag GmbH, Berlin, 1997, {in particular see the sixth chapter
+  therein, entitled {\it Ernst Schr\"oder: "Absolute Algebra" und
+  Leibnizprogramm}, pp.~233--296}.
+
+\bibitem[Pec04]{peck2}
+\bysame, \emph{{Schr\"oders Logic}}, {The Rise of Modern Logic: Handbook of the
+  History and Philosophy of Logic} (Amsterdam) (D.M. Gabbay and J.~Woods,
+  eds.), vol.~3, Elsevier BV, 2004, pp.~557--610.
+
+\bibitem[Pei33]{peirce}
+Charles~Sanders Peirce, \emph{{Existential Graphs}}, {Collected Papers by
+  C.S.~Peirce} (Cambridge) (C.~Hartshorne and P.~Weiss, eds.), vol.~4,
+  Cambridge University Press, 1933.
+
+\bibitem[Sch69]{schr69}
+Ernst Schr{\"o}der, \emph{{Ueber unendlich viele Algorithmen zur Aufl\"osung
+  der Gleichungen}}, Mathematische Annalen \textbf{2} (1869), 317--365.
+
+\bibitem[Sch73]{schr73}
+\bysame, \emph{{Lehrbuch der Arithmetik und Algebra f\"ur Lehrer und
+  Studierende}}, Druck und Verlag von B.G.~Teubner, Leipzig, 1873.
+
+\bibitem[Sch88]{schr88}
+\bysame, \emph{{Veredelung von Pflanzen}}, Verhandlungen des
+  naturwissenschaftlichen Vereins in Karlsruhe \textbf{10} (1888), 19--20.
+
+\bibitem[Sch90]{schr90}
+\bysame, \emph{{\"Uber das Zeichen: Festrede bei dem Direktoratswechsel an der
+  Technischen Hochschule zu Karlsruhe am 22. novemeber 1890}}, Braun,
+  Karlsruhe, 1890.
+
+\bibitem[Sch95]{schr95}
+\bysame, \emph{{Note \"uber die Algebra der bin\"aren Relative}}, Mathematische
+  Annalen \textbf{46} (1895), 144--158.
+
+\bibitem[Sch98a]{schrcan1}
+\bysame, \emph{{Die selbst\"andige Definition der M\"achtigkeiten $0,1,2,3$ und
+  die explizite Gleichzahligkeitsbedingung}}, Nova Acta Academiae Caesareae
+  Leopoldino--Carolinae Germanicae Naturae Curiosorum \textbf{71} (1898),
+  363--376.
+
+\bibitem[Sch98b]{schr98}
+\bysame, \emph{{\"Uber Pasigraphie, ihren gegenw\"artigen Stand und die
+  pasigraphische Bewegung in Italien}}, {Verhandlungen des Ersten
+  Internationalen Mathematiker-Kongresses in Z\"urich vom 9. bis 11. August
+  1897} (Leipzig) (Ferdinand Rudio, ed.), Druck und Verlag von B.G.~Teubner,
+  1898, pp.~147--162.
+
+\bibitem[Sch98c]{schrcan2}
+\bysame, \emph{{Ueber zwei Definitionen der Endlichkeit und G.~Cantor'sche
+  S\"atze}}, Nova Acta Academiae Caesareae Leopoldino--Carolinae Germanicae
+  Naturae Curiosorum \textbf{71} (1898), 301--362.
+
+\bibitem[Sch99]{schr99}
+\bysame, \emph{{On Pasigraphy. Its Present State and the Pasigraphic Mouvement
+  in Italy}}, The Monist \textbf{9} (1899), 44--62, {corrigenda p.~320. This is
+  the English translation of \cite{schr98} performed by the author himself.
+  Please, notice that there are important differences between the original
+  German version and the English one}.
+
+\bibitem[Sch01a]{schr01}
+\bysame, \emph{{Sur une extension de l'id\'ee d'ordre}}, {Biblioth\'eque du
+  congr\'es international de philosophie} (Paris), vol.~3, Librairie Armand
+  Collin, 1901, {III. volume, Logique et Histoire des Sciences}, pp.~235--240.
+
+\bibitem[Sch01b]{schr1901a}
+\bysame, \emph{{\"Uber G.~Cantorsche S\"atze}}, Jahresbericht der Deutschen
+  Mathematiker--Vereinigung \textbf{5} (1901), 81--82.
+
+\bibitem[Sch66]{vorl3}
+\bysame, \emph{{Vorlesungen {\"u}ber die Algebra der Logik}}, vol.~3, Chelsea
+  Publishing Company, Bronx -- New York, 1966, reprint of the 1895 edition.
+
+\bibitem[Sch12]{schr74}
+\bysame, \emph{{On the Formal Elements of the Absolute Algebra}}, Led edizioni,
+  Milano, 2012, {(D.~Bondoni, ed.). English translation}.
+
+\bibitem[TG87]{tarski2}
+Alfred Tarski and Steven Givant, \emph{{A Formalization of Set Theory without
+  Variables}}, American Mathematical Society, Providence--Rhode Island, 1987.
+
+\bibitem[Unk01]{barton}
+Unknown, \emph{{Ernst Schr\"oder}}, {Geistiges Deutschland. Deutsche
+  Zeitgenossen auf dem Gebiete der Literatur, Wissenschaften und Musik}
+  (Berlin-Charlottenburg) (Karl Barton, ed.), Adolf Eckstein Verlag, 1901,
+  {English translation in \cite[pp.~73--79]{schr74}. The two original 1901
+  leaves concerning Schr\"oder are property of the author}.
+
+\bibitem[Vil02]{vilkko}
+Risto Vilkko, \emph{{A Hundred Years of Logical Investigations. Reform Efforts
+  of Logic in Germany, 1871--1879}}, Mentis Verlag GmbH, Padeborn, 2002, {see
+  especially pp.~101--118}.
+
+\bibitem[Woo89]{vola4}
+M.W. Wood, \emph{{Dictionary of Volap\"uk.
+  Volap\"uk-English/English-Volap\"uk}}, Charles E.~Sprague, The Office
+  Publishing Company, New york, 1889.
+
+\end{thebibliography}

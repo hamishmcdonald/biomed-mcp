@@ -724,7 +724,7 @@ The data that support the findings of this study are available from the correspo
 
 ## References
 
-de Magalhães J. P., in An Introduction to Gerontology, (Ed.: Stuart‐Hamilton I.), Cambridge University Press, Cambridge:
+de Magalhães J. P., in An Introduction to Gerontology, (Ed.: Stuart‐Hamilton I.), Cambridge University Press, Cambridge: 
 2011, p. 2147.2.Partridge L., Deelen J., Slagboom P. E., Nature
 2018, 561, 45.3.Hayflick L., Ann. N. Y. Acad. Sci.
 2007, 1100, 1.4.Kirkwood T. B., Melov S., Curr. Biol.
@@ -750,7 +750,7 @@ de Magalhães J. P., in An Introduction to Gerontology, (Ed.: Stuart‐Hamilton 
 2023, 80, 142.24.Lobo D., Solano M., Bubenik G. A., Levin M., J. R. Soc., Interface
 2014, 11, 20130918.25.Mitchell K. J., Cheney N., Trends Genet.
 2025, 41, 462.26.Fields C., Levin M., Entropy
-2022, 24, 819.27.Levin M., in Evolution “On Purpose”: Teleonomy in Living Systems, The MIT Press, Cambridge:
+2022, 24, 819.27.Levin M., in Evolution “On Purpose”: Teleonomy in Living Systems, The MIT Press, Cambridge: 
 McMillen P., Levin M., Commun. Biol.
 2024, 7, 378.29.Lagasse E., Levin M., Trends Mol. Med.
 2023, 29, 687.30.Levin M., Front. Psychol.
@@ -766,16 +766,16 @@ McMillen P., Levin M., Commun. Biol.
 2023, 28, 103585.40.Levin M., Regener. Med.
 2011, 6, 667.41.Sharpe J., Development
 2017, 144, 4214.42.Pastor‐Escuredo D., del Álamo J. C., Front. Phys.
-2020, 8, 31.43.Stillman N. R., Mayor R., in Seminars in Cell & Developmental Biology, vol. 147, Elsevier, Amsterdam:
+2020, 8, 31.43.Stillman N. R., Mayor R., in Seminars in Cell & Developmental Biology, vol. 147, Elsevier, Amsterdam: 
 2023, pp. 83–90.44.Mordvintsev A., Randazzo E., Niklasson E., Levin M., Distill
 2020, 5, 2.45.Pio‐Lopez L., Bischof J., LaPalme J. V., Levin M., Interface Focus
 2023, 13, 20220072.46.Hartl B., Risi S., Levin M., Entropy
-2024, 26, 7.47.Grasso C., Bongard J. C., in GECCO '22: Genetic and Evolutionary Computation Conference, Companion Volume, Boston, Massachusetts, USA, July 9‐13, 2022, (Eds: Fieldsend J. E., Wagner M.), ACM, New York:
+2024, 26, 7.47.Grasso C., Bongard J. C., in GECCO '22: Genetic and Evolutionary Computation Conference, Companion Volume, Boston, Massachusetts, USA, July 9‐13, 2022, (Eds: Fieldsend J. E., Wagner M.), ACM, New York: 
 2022, pp. 108–111.48.From Cells to Societies: Collective Learning across Scales49.Mordvintsev A., Randazzo E., Fouts C., in Artificial Life Conference Proceedings 34, vol. 2022, MIT Press One Rogers Street, Cambridge, MA, 2022, p. 65.50.McAuley M. T., Kenny R. A., Kirkwood T. B., Wilkinson D. J., Jones J. J., Miller V. M., BMC Neurosci
 2009, 10, 1.51.Viktorov A., Kholodnov V., Gladkikh V., Alekhnovich A., Adv Gerontol
 2013, 3, 255.52.Xue H., Xian B., Dong D., Xia K., Zhu S., Zhang Z., Hou L., Zhang Q., Zhang Y., Han J.‐D. J., Mol. Syst. Biol.
 2007, 3, 147.53.Mc Auley M. T., Mooney K. M., Interdiscip Top Gerontol
-2015, 40, 35.54.Cavuoti L., Sacco F., Randazzo E., Levin M., in ALIFE 2022: The 2022 Conference on Artificial Life, Artificial Life Conference Proceedings, MIT Press, Cambridge:
+2015, 40, 35.54.Cavuoti L., Sacco F., Randazzo E., Levin M., in ALIFE 2022: The 2022 Conference on Artificial Life, Artificial Life Conference Proceedings, MIT Press, Cambridge: 
 2022, p. 38.55.Randazzo E., Mordvintsev A., Niklasson E., Levin M., Distill
 2021, 6, e00027.56.From Cells to Societies: Collective Learning across Scales57.Gawne R., McKenna K. Z., Levin M., BioEssays
 2020, 42, 1900245.58.Noble D., Philos. Trans. R. Soc., A
@@ -785,9 +785,9 @@ McMillen P., Levin M., Commun. Biol.
 2012, 2, 20.63.Okasha S., Interface focus
 2012, 2, 49.64.Hall D. G., Cognit. Psychol.
 1998, 37, 28.978706165.Mathews J., Chang A. J., Devlin L., Levin M., Patterns
-2023, 4, 5.66.Langton C. G., Artificial Life: An Overview, Mit Press, Cambridge:
+2023, 4, 5.66.Langton C. G., Artificial Life: An Overview, Mit Press, Cambridge: 
 Von Neumann J., Burks A. W., IEEE Trans. Neural Networks
-1966, 5, 3.68.Wolfram S., A New Kind of Science, Wolfram Media, Illinois, USA:
+1966, 5, 3.68.Wolfram S., A New Kind of Science, Wolfram Media, Illinois, USA: 
 Cook M., Complex Syst.
 2004, 15, 140.70.Chan B. W.‐C., Complex Syst.
 2019, 28, 251286.71.Gardner M., Sci. Am.
@@ -795,7 +795,7 @@ Cook M., Complex Syst.
 2002, 16, 323.73.Hartl B., Levin M., Zöttl A., Commun. Phys.
 2025, 8, 1.74.McMillen P., Levin M., Commun. Biol.
 2024, 7, 378.75.Katz Y., Fontana W., Entropy
-2022, 24, 629.76.Gyurkó D. M., Veres D. V., Módos D., Lenti K., Korcsmáros T., Csermely P., in Seminars in Cancer Biology, vol. 23, Elsevier, Amsterdam:
+2022, 24, 629.76.Gyurkó D. M., Veres D. V., Módos D., Lenti K., Korcsmáros T., Csermely P., in Seminars in Cancer Biology, vol. 23, Elsevier, Amsterdam: 
 2013, pp. 262–269.77.Csermely P., Kunsic N., Mendik P., Kerestély M., Faragó T., Veres D. V., Tompa P., Trends Biochem. Sci.
 2020, 45, 284.78.Herrera‐Delgado E., Perez‐Carrasco R., Briscoe J., Sollich P., PLoS Comput. Biol.
 2018, 14, e1006003.79.Gabalda‐Sagarra M., Carey L. B., Garcia‐Ojalvo J., Chaos: An Interdiscipl. J. Nonlin. Sci.
@@ -803,10 +803,10 @@ Cook M., Complex Syst.
 2001, 9, 159.81.Lizier J. T., Prokopenko M., Zomaya A. Y., Inf. Sci.
 2012, 208, 39.82.Schreiber T., Phys. Rev. Lett.
 2000, 85, 461.83.Vandenberg L. N., Morrie R. D., Adams D. S., Dev. Dyn.
-2011, 240, 1889.84.Sutton R. S., Barto A. G., Reinforcement Learning: An Introduction, The MIT Press, Cambridge:
-Tang Y., Ha D., in Advances in Neural Information Processing Systems 34: Annual Conference on Neural Information Processing Systems 2021, NeurIPS 2021, December 6‐14, 2021, virtual (Eds: Ranzato M., Beygelzimer A., Dauphin Y. N., Liang P., Vaughan J. W.), Curran Associates, Inc, Red Hook, NY, USA:
+2011, 240, 1889.84.Sutton R. S., Barto A. G., Reinforcement Learning: An Introduction, The MIT Press, Cambridge: 
+Tang Y., Ha D., in Advances in Neural Information Processing Systems 34: Annual Conference on Neural Information Processing Systems 2021, NeurIPS 2021, December 6‐14, 2021, virtual (Eds: Ranzato M., Beygelzimer A., Dauphin Y. N., Liang P., Vaughan J. W.), Curran Associates, Inc, Red Hook, NY, USA: 
 2021, pp. 22574–22587.86.Rumelhart D. E., Hinton G. E., Williams R. J., Learning internal representations by error propagation, MIT Press, Cambridge, MA, USA, 1986, p. 318362.87.Hiscock T. W., BMC Bioinformatics
-2019, 20, 214.88.MacKay D. J., Information theory, inference and learning algorithms, Cambridge university press, Cambridge:
+2019, 20, 214.88.MacKay D. J., Information theory, inference and learning algorithms, Cambridge university press, Cambridge: 
 Vandenberg L. N., Morrie R. D., Adams D. S., Dev. Dyn.
 2011, 240, 1889.90.Mitchell A., Lim W., BioEssays
 2016, 38, 845.91.Aasen T., Hodgins M. B., Edward M., Graham S. V., Oncogene
@@ -819,7 +819,7 @@ Vandenberg L. N., Morrie R. D., Adams D. S., Dev. Dyn.
 2010, 29, 543.98.Maden M., Axolotl/newt, Humana Press, Totowa, NJ, 1999, pp. 415–428.99.Reddien P. W., Alvarado A. S., Annu. Rev. Cell Dev. Biol.
 2004, 20, 725.100.Owlarn S., Bartscherer K., Regeneration
 2016, 3, 139.101.Levin M., Wiley Interdiscip. Rev. Syst. Biol. Med.
-2013, 5, 657.102.Haluza Y., Zoller J. A., Lu A. T., Walters H. E., Lachnit M., Lowe R., Haghani A., Brooke R. T., Park N., Yun M. H., Horvath S.,
+2013, 5, 657.102.Haluza Y., Zoller J. A., Lu A. T., Walters H. E., Lachnit M., Lowe R., Haghani A., Brooke R. T., Park N., Yun M. H., Horvath S., 
 BioRxiv
 
 2024, 2024–09.103.Mašek J., Andersson E. R., Development
@@ -830,18 +830,18 @@ BioRxiv
 2019, 22, 519.108.Whited J. L., Levin M., Curr. Opin. Genet. Dev.
 2019, 57, 61.109.Lu Y., Brommer B., Tian X., Krishnan A., Meer M., Wang C., Vera D. L., Zeng Q., Yu D., Bonkowski M. S., Yang J.‐H., Zhou S., Hoffmann E. M., Karg M. M., Schultz M. B., Kane A. E., Davidsohn N., Korobkina E., Chwalek K., Rajman L. A., Church G. M., Hochedlinger K., Gladyshev V. N., Horvath S., Levine M. E., Gregory‐Ksander M. S., Ksander B. R., He Z., Sinclair D. A., Nature
 2020, 588, 124.110.Deng X., Terunuma H., Immun. Ageing
-2024, 21, 43.111.Sediqi H., Levin M.,
+2024, 21, 43.111.Sediqi H., Levin M., 
 iScience
 
 2025, 28.112.Munné‐Bosch S., Trends Plant Sci.
 2018, 23, 985.113.Sheehy M., Bannister R., Wickins J., Shelton P., Can. J. Fish. Aquat.Sci.
-1999, 56, 1904.114.Sahu S., Dattani A., Aboobaker A. A., In Semin. Cell Dev. Biol, vol. 70, Elsevier, Amsterdam:
+1999, 56, 1904.114.Sahu S., Dattani A., Aboobaker A. A., In Semin. Cell Dev. Biol, vol. 70, Elsevier, Amsterdam: 
 2017, pp. 108–121.115.Edwards J. E., Hiltz E., Broell F., Bushnell P. G., Campana S. E., Christiansen J. S., Devine B. M., Gallant J. J., Hedges K. J., MacNeil M. A., McMeans B. C., Nielsen J., Præbel K., Skomal G. B., Steffensen J. F., Walter R. P., Watanabe Y. Y., VanderZwaag D. L., Husse N. E., Front. Mar. Sci.
 2019, 6, 87.116.Osiewacz H. D., Ageing Res. Rev.
 2002, 1, 425.117.Kirkwood T. B., Nature
 1977, 270, 301.118.Williams G. C., Sci. Aging Knowl. Environ.
 2001, 2001, cp13.119.Sulak M., Fong L., Mika K., Chigurupati S., Yon L., Mongan N. P., Emes R. D., Lynch V. J., elife
-2016, 5, e11994.120.Oviedo N. J., Beane W. S., in Semin. Cell Dev. Biol, vol. 20, Elsevier, Amsterdam:
+2016, 5, e11994.120.Oviedo N. J., Beane W. S., in Semin. Cell Dev. Biol, vol. 20, Elsevier, Amsterdam: 
 2009, pp. 557–564.121.Power D. A., Watson R. A., Szathmáry E., Mills R., Powers S. T., Doncaster C. P., Czapp B., Biol. Direct
 2015, 10, 69.122.Weismann A., Essays upon Heredity and Kindred Biological Problems, Clarendon Press, Oxford, 1891.123.Goldsmith T. C., J. Theor. Biol.
 2008, 252, 764.124.Szilágyi A., Czárán T., Santos M., Szathmáry E., BMC Biology
@@ -864,136 +864,266 @@ The data that support the findings of this study are available from the correspo
 
 ## Bibliography
 
-- {{cite key="advs71983-bib-0001" label="1." text="1."}}
-- {{cite key="advs71983-bib-0002" doi="10.1038/s41586-018-0457-8" pmid="30185958" label="2." text="2."}}
-- {{cite key="advs71983-bib-0003" doi="10.1196/annals.1395.001" pmid="17460161" label="3." text="3."}}
-- {{cite key="advs71983-bib-0004" doi="10.1016/j.cub.2011.07.020" pmid="21959160" label="4." text="4."}}
-- {{cite key="advs71983-bib-0005" label="5." text="5."}}
-- {{cite key="advs71983-bib-0006" doi="10.1016/j.cell.2022.11.001" pmid="36599349" label="6." text="6."}}
-- {{cite key="advs71983-bib-0007" doi="10.1038/s43587-021-00150-3" pmid="36846190" label="7." text="7."}}
-- {{cite key="advs71983-bib-0008" doi="10.1016/j.cell.2014.10.039" pmid="25417146" label="8." text="8."}}
-- {{cite key="advs71983-bib-0009" doi="10.3389/fcell.2021.671208" pmid="35047490" label="9." text="9."}}
-- {{cite key="advs71983-bib-0010" label="10." text="10."}}
-- {{cite key="advs71983-bib-0011" doi="10.1016/j.arr.2021.101557" pmid="34990845" label="11." text="11."}}
-- {{cite key="advs71983-bib-0012" doi="10.1134/S0006297914100010" pmid="25519058" label="12." text="12."}}
-- {{cite key="advs71983-bib-0013" doi="10.1016/j.arr.2024.102527" pmid="39374830" label="13." text="13."}}
-- {{cite key="advs71983-bib-0014" doi="10.1007/s00221-017-4922-7" pmid="28352947" label="14." text="14."}}
-- {{cite key="advs71983-bib-0015" doi="10.18632/aging.100525" pmid="23425777" label="15." text="15."}}
-- {{cite key="advs71983-bib-0016" doi="10.18632/oncoscience.545" pmid="34549076" label="16." text="16."}}
-- {{cite key="advs71983-bib-0017" doi="10.1093/emph/eoy033" pmid="30524730" label="17." text="17."}}
-- {{cite key="advs71983-bib-0018" label="18." text="18."}}
-- {{cite key="advs71983-bib-0019" doi="10.1098/rsif.2016.0555" pmid="27807271" label="19." text="19."}}
-- {{cite key="advs71983-bib-0021" doi="10.1016/j.tig.2025.04.002" pmid="40500652" label="21." text="21."}}
-- {{cite key="advs71983-bib-0023" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="23." text="23."}}
-- {{cite key="advs71983-bib-0024" doi="10.1098/rsif.2013.0918" pmid="24402915" label="24." text="24."}}
-- {{cite key="advs71983-bib-0025" doi="10.1016/j.tig.2025.01.008" pmid="39934051" label="25." text="25."}}
-- {{cite key="advs71983-bib-0026" doi="10.3390/e24060819" pmid="35741540" label="26." text="26."}}
-- {{cite key="advs71983-bib-0027" label="27." text="27."}}
-- {{cite key="advs71983-bib-0028" doi="10.1038/s42003-024-06037-4" pmid="38548821" label="28." text="28."}}
-- {{cite key="advs71983-bib-0029" doi="10.1016/j.molmed.2023.06.007" pmid="37481382" label="29." text="29."}}
-- {{cite key="advs71983-bib-0030" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="30." text="30."}}
-- {{cite key="advs71983-bib-0031" doi="10.1016/j.arr.2024.102310" pmid="38636560" label="31." text="31."}}
-- {{cite key="advs71983-bib-0032" doi="10.1016/j.cell.2022.12.027" pmid="36638792" label="32." text="32."}}
-- {{cite key="advs71983-bib-0033" doi="10.3389/fncom.2022.988977" pmid="36507307" label="33." text="33."}}
-- {{cite key="advs71983-bib-0034" doi="10.1016/j.tics.2011.11.018" pmid="22177032" label="34." text="34."}}
-- {{cite key="advs71983-bib-0035" doi="10.1039/c5ib00221d" pmid="26571046" label="35." text="35."}}
-- {{cite key="advs71983-bib-0036" doi="10.1016/j.tem.2022.01.007" pmid="35183431" label="36." text="36."}}
-- {{cite key="advs71983-bib-0037" doi="10.1038/nature08980" pmid="20336132" label="37." text="37."}}
-- {{cite key="advs71983-bib-0038" doi="10.1038/s41556-018-0206-0" pmid="30602763" label="38." text="38."}}
-- {{cite key="advs71983-bib-0039" doi="10.1016/j.drudis.2023.103585" pmid="37059328" label="39." text="39."}}
-- {{cite key="advs71983-bib-0040" doi="10.2217/rme.11.69" pmid="22050517" label="40." text="40."}}
-- {{cite key="advs71983-bib-0041" doi="10.1242/dev.151274" pmid="29183935" label="41." text="41."}}
-- {{cite key="advs71983-bib-0042" label="42." text="42."}}
-- {{cite key="advs71983-bib-0043" doi="10.1016/j.semcdb.2023.02.001" pmid="36754751" label="43." text="43."}}
-- {{cite key="advs71983-bib-0044" label="44." text="44."}}
-- {{cite key="advs71983-bib-0045" doi="10.1098/rsfs.2022.0072" pmid="37065270" label="45." text="45."}}
-- {{cite key="advs71983-bib-0046" doi="10.3390/e26070532" pmid="39056895" label="46." text="46."}}
-- {{cite key="advs71983-bib-0047" label="47." text="47."}}
-- {{cite key="advs71983-bib-0048" label="48." text="48."}}
-- {{cite key="advs71983-bib-0049" label="49." text="49."}}
-- {{cite key="advs71983-bib-0050" doi="10.1186/1471-2202-10-26" pmid="19320982" label="50." text="50."}}
-- {{cite key="advs71983-bib-0051" pmid="24003728" label="51." text="51."}}
-- {{cite key="advs71983-bib-0052" doi="10.1038/msb4100189" pmid="18059442" label="52." text="52."}}
-- {{cite key="advs71983-bib-0053" doi="10.1159/000364928" pmid="25341511" label="53." text="53."}}
-- {{cite key="advs71983-bib-0054" label="54." text="54."}}
-- {{cite key="advs71983-bib-0055" label="55." text="55."}}
-- {{cite key="advs71983-bib-0022" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="22." text="22."}}
-- {{cite key="advs71983-bib-0056" label="56." text="56."}}
-- {{cite key="advs71983-bib-0057" doi="10.1002/bies.201900245" pmid="32608061" label="57." text="57."}}
-- {{cite key="advs71983-bib-0058" doi="10.1098/rsta.2008.0086" pmid="18559318" label="58." text="58."}}
-- {{cite key="advs71983-bib-0059" label="59." text="59."}}
-- {{cite key="advs71983-bib-0060" doi="10.1098/rsif.2008.0018" pmid="18319208" label="60." text="60."}}
-- {{cite key="advs71983-bib-0061" label="61." text="61."}}
-- {{cite key="advs71983-bib-0062" doi="10.1098/rsfs.2011.0061" pmid="23386957" label="62." text="62."}}
-- {{cite key="advs71983-bib-0063" doi="10.1098/rsfs.2011.0046" pmid="23386959" label="63." text="63."}}
-- {{cite key="advs71983-bib-0064" label="64." text="64."}}
-- {{cite key="advs71983-bib-0065" doi="10.1016/j.patter.2023.100737" pmid="37223267" label="65." text="65."}}
-- {{cite key="advs71983-bib-0066" label="66." text="66."}}
-- {{cite key="advs71983-bib-0067" label="67." text="67."}}
-- {{cite key="advs71983-bib-0068" label="68." text="68."}}
-- {{cite key="advs71983-bib-0069" label="69." text="69."}}
-- {{cite key="advs71983-bib-0070" label="70." text="70."}}
-- {{cite key="advs71983-bib-0071" label="71." text="71."}}
-- {{cite key="advs71983-bib-0072" label="72." text="72."}}
-- {{cite key="advs71983-bib-0073" label="73." text="73."}}
-- {{cite key="advs71983-bib-0074" doi="10.1038/s42003-024-06037-4" pmid="38548821" label="74." text="74."}}
-- {{cite key="advs71983-bib-0075" doi="10.3390/e24050629" pmid="35626513" label="75." text="75."}}
-- {{cite key="advs71983-bib-0076" doi="10.1016/j.semcancer.2013.06.005" pmid="23796463" label="76." text="76."}}
-- {{cite key="advs71983-bib-0077" doi="10.1016/j.tibs.2019.12.005" pmid="32008897" label="77." text="77."}}
-- {{cite key="advs71983-bib-0078" doi="10.1371/journal.pcbi.1006003" pmid="29470492" label="78." text="78."}}
-- {{cite key="advs71983-bib-0079" doi="10.1063/1.5039861" pmid="30384649" label="79." text="79."}}
-- {{cite key="advs71983-bib-0080" doi="10.1162/106365601750190398" pmid="11382355" label="80." text="80."}}
-- {{cite key="advs71983-bib-0081" label="81." text="81."}}
-- {{cite key="advs71983-bib-0082" doi="10.1103/PhysRevLett.85.461" pmid="10991308" label="82." text="82."}}
-- {{cite key="advs71983-bib-0084" label="84." text="84."}}
-- {{cite key="advs71983-bib-0085" label="85." text="85."}}
-- {{cite key="advs71983-bib-0086" label="86." text="86."}}
-- {{cite key="advs71983-bib-0087" doi="10.1186/s12859-019-2788-3" pmid="31029103" label="87." text="87."}}
-- {{cite key="advs71983-bib-0088" label="88." text="88."}}
-- {{cite key="advs71983-bib-0089" doi="10.1002/dvdy.22685" pmid="21761475" label="89." text="89."}}
-- {{cite key="advs71983-bib-0090" doi="10.1002/bies.201600090" pmid="27461864" label="90." text="90."}}
-- {{cite key="advs71983-bib-0091" doi="10.1038/sj.onc.1206709" pmid="12970745" label="91." text="91."}}
-- {{cite key="advs71983-bib-0092" doi="10.1615/critrevoncog.v12.i3-4.30" pmid="17425504" label="92." text="92."}}
-- {{cite key="advs71983-bib-0093" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="93." text="93."}}
-- {{cite key="advs71983-bib-0094" doi="10.7554/eLife.62659" pmid="33300870" label="94." text="94."}}
-- {{cite key="advs71983-bib-0095" doi="10.1098/rstb.2009.0125" pmid="19833651" label="95." text="95."}}
-- {{cite key="advs71983-bib-0096" doi="10.1126/science.276.5309.81" pmid="9082990" label="96." text="96."}}
-- {{cite key="advs71983-bib-0097" doi="10.1016/j.preteyeres.2010.07.002" pmid="20638484" label="97." text="97."}}
-- {{cite key="advs71983-bib-0098" doi="10.1385/1-59259-270-8:415" pmid="10443382" label="98." text="98."}}
-- {{cite key="advs71983-bib-0099" doi="10.1146/annurev.cellbio.20.010403.095114" pmid="15473858" label="99." text="99."}}
-- {{cite key="advs71983-bib-0100" doi="10.1002/reg2.56" pmid="27606065" label="100." text="100."}}
-- {{cite key="advs71983-bib-0101" doi="10.1002/wsbm.1236" pmid="23897652" label="101." text="101."}}
-- {{cite key="advs71983-bib-0102" label="102." text="102."}}
-- {{cite key="advs71983-bib-0103" doi="10.1242/dev.148007" pmid="28512196" label="103." text="103."}}
-- {{cite key="advs71983-bib-0104" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="104." text="104."}}
-- {{cite key="advs71983-bib-0105" doi="10.3389/fncel.2020.00136" pmid="32528251" label="105." text="105."}}
-- {{cite key="advs71983-bib-0106" doi="10.1111/wrr.13032" pmid="35662339" label="106." text="106."}}
-- {{cite key="advs71983-bib-0107" doi="10.1016/j.isci.2019.11.023" pmid="31837520" label="107." text="107."}}
-- {{cite key="advs71983-bib-0108" doi="10.1016/j.gde.2019.06.014" pmid="31442749" label="108." text="108."}}
-- {{cite key="advs71983-bib-0109" doi="10.1038/s41586-020-2975-4" pmid="33268865" label="109." text="109."}}
-- {{cite key="advs71983-bib-0110" doi="10.1186/s12979-024-00451-2" pmid="38926847" label="110." text="110."}}
-- {{cite key="advs71983-bib-0111" doi="10.1016/j.isci.2025.113275" pmid="41054538" label="111." text="111."}}
-- {{cite key="advs71983-bib-0112" doi="10.1016/j.tplants.2018.08.001" pmid="30166058" label="112." text="112."}}
-- {{cite key="advs71983-bib-0113" label="113." text="113."}}
-- {{cite key="advs71983-bib-0114" doi="10.1016/j.semcdb.2017.08.028" pmid="28818620" label="114." text="114."}}
-- {{cite key="advs71983-bib-0115" label="115." text="115."}}
-- {{cite key="advs71983-bib-0116" doi="10.1016/s1568-1637(02)00010-7" pmid="12067596" label="116." text="116."}}
-- {{cite key="advs71983-bib-0117" doi="10.1038/270301a0" pmid="593350" label="117." text="117."}}
-- {{cite key="advs71983-bib-0118" label="118." text="118."}}
-- {{cite key="advs71983-bib-0119" doi="10.7554/eLife.11994" pmid="27642012" label="119." text="119."}}
-- {{cite key="advs71983-bib-0120" doi="10.1016/j.semcdb.2009.04.005" pmid="19427247" label="120." text="120."}}
-- {{cite key="advs71983-bib-0121" doi="10.1186/s13062-015-0094-1" pmid="26643685" label="121." text="121."}}
-- {{cite key="advs71983-bib-0122" label="122." text="122."}}
-- {{cite key="advs71983-bib-0123" doi="10.1016/j.jtbi.2008.02.035" pmid="18396295" label="123." text="123."}}
-- {{cite key="advs71983-bib-0124" doi="10.1186/s12915-023-01716-w" pmid="37867189" label="124." text="124."}}
-- {{cite key="advs71983-bib-0125" doi="10.7554/eLife.92914" pmid="39485277" label="125." text="125."}}
-- {{cite key="advs71983-bib-0126" doi="10.1007/s10522-025-10224-z" pmid="40186042" label="126." text="126."}}
-- {{cite key="advs71983-bib-0127" doi="10.4103/1673-5374.243698" pmid="30531067" label="127." text="127."}}
-- {{cite key="advs71983-bib-0128" doi="10.1016/j.neubiorev.2017.04.030" pmid="28476525" label="128." text="128."}}
-- {{cite key="advs71983-bib-0129" doi="10.1016/S1474-4422(04)00767-7" pmid="15157849" label="129." text="129."}}
-- {{cite key="advs71983-bib-0130" doi="10.1016/j.cub.2019.10.009" pmid="31794762" label="130." text="130."}}
-- {{cite key="advs71983-bib-0131" doi="10.1016/j.ydbio.2007.03.021" pmid="17449026" label="131." text="131."}}
-- {{cite key="advs71983-bib-0132" doi="10.1038/s41467-023-44522-2" pmid="38233424" label="132." text="132."}}
-- {{cite key="advs71983-bib-0133" label="133." text="133."}}
-- {{cite key="advs71983-bib-0020" doi="10.1016/j.bbrc.2020.10.077" pmid="33162026" label="20." text="20."}}
-- {{cite key="advs71983-bib-0083" doi="10.1002/dvdy.22685" pmid="21761475" label="83." text="83."}}
+- {{cite key="advs71983-bib-0001" label="1." text="1."}}  (2011). de Magalhães J. P., in An Introduction to Gerontology, (Ed.: Stuart‐Hamilton I.), Cambridge University Press, Cambridge: 
+2011, p. 2147.
+- {{cite key="advs71983-bib-0002" doi="10.1038/s41586-018-0457-8" pmid="30185958" label="2." text="2."}}  (2018). Partridge L., Deelen J., Slagboom P. E., Nature
+2018, 561, 45.
+- {{cite key="advs71983-bib-0003" doi="10.1196/annals.1395.001" pmid="17460161" label="3." text="3."}}  (2007). Hayflick L., Ann. N. Y. Acad. Sci.
+2007, 1100, 1.
+- {{cite key="advs71983-bib-0004" doi="10.1016/j.cub.2011.07.020" pmid="21959160" label="4." text="4."}}  (2011). Kirkwood T. B., Melov S., Curr. Biol.
+2011, 21, R701.
+- {{cite key="advs71983-bib-0005" label="5." text="5."}}  (2023). de Magalh aes J. P., Genome Biol.
+2023, 24, 1.36609515
+- {{cite key="advs71983-bib-0006" doi="10.1016/j.cell.2022.11.001" pmid="36599349" label="6." text="6."}}  (2023). López‐Otín C., Blasco M. A., Partridge L., Serrano M., Kroemer G., Cell
+2023, 186, 243.
+- {{cite key="advs71983-bib-0007" doi="10.1038/s43587-021-00150-3" pmid="36846190" label="7." text="7."}}  (2021). Gladyshev V. N., Kritchevsky S. B., Clarke S. G., Cuervo A. M., Fiehn O., de Magalh aes J. P., Mau T., Maes M., Moritz R. L., Niedernhofer L. J., Van Schaftingen E., Tranah G. J., Walsh K., Yura Y., Zhang B., Cummings S. R., Nat. Aging
+2021
+- {{cite key="advs71983-bib-0008" doi="10.1016/j.cell.2014.10.039" pmid="25417146" label="8." text="8."}}  (2014). Kennedy B. K., Berger S. L., Brunet A., Campisi J., Cuervo A. M., Epel E. S., Franceschi C., Lithgow G. J., Morimoto R. I., Pessin J. E., Rando T. A., Richardson A., Schadt E. E., Wyss‐Coray T., Sierra F., Cell
+2014, 159, 709.
+- {{cite key="advs71983-bib-0009" doi="10.3389/fcell.2021.671208" pmid="35047490" label="9." text="9."}}  (2022). Wensink M. J., Cohen A. A., Front. Cell Dev. Biol.
+2022, 9, 671208.
+- {{cite key="advs71983-bib-0010" label="10." text="10."}}  (2005). de Magalh aes J. P., Church G. M., Physiology
+2005, 20, 252.16024513
+- {{cite key="advs71983-bib-0011" doi="10.1016/j.arr.2021.101557" pmid="34990845" label="11." text="11."}}  (2022). Gems D., Ageing Res. Rev.
+2022, 74, 101557.
+- {{cite key="advs71983-bib-0012" doi="10.1134/S0006297914100010" pmid="25519058" label="12." text="12."}}  (2014). Skulachev M., Skulachev V., Biochemistry (Moscow)
+2014, 79, 977.
+- {{cite key="advs71983-bib-0013" doi="10.1016/j.arr.2024.102527" pmid="39374830" label="13." text="13."}}  (2024). Gems D., Kern C. C., Ageing Res. Rev.
+2024, 101, 102527.
+- {{cite key="advs71983-bib-0014" doi="10.1007/s00221-017-4922-7" pmid="28352947" label="14." text="14."}}  (2018). Raffaelli Q., Mills C., Christoff K., Exp. Brain Res.
+2018, 236, 2451.
+- {{cite key="advs71983-bib-0015" doi="10.18632/aging.100525" pmid="23425777" label="15." text="15."}}  (2012). Blagosklonny M. V., Aging (Albany NY)
+2012, 4, 861.
+- {{cite key="advs71983-bib-0016" doi="10.18632/oncoscience.545" pmid="34549076" label="16." text="16."}}  (2021). Blagosklonny M. V., Oncoscience
+2021, 8, 103.
+- {{cite key="advs71983-bib-0017" doi="10.1093/emph/eoy033" pmid="30524730" label="17." text="17."}}  (2018). Austad S. N., Hoffman J. M., Evol Med Public Health
+2018, 2018, 287.
+- {{cite key="advs71983-bib-0018" label="18." text="18."}}  (2018). Harris A. K., Biosystems
+2018, 173, 65.30268925
+- {{cite key="advs71983-bib-0019" doi="10.1098/rsif.2016.0555" pmid="27807271" label="19." text="19."}}  (2016). Pezzulo G., Levin M., J. R. Soc., Interface
+2016, 13, 20160555.
+- {{cite key="advs71983-bib-0020" doi="10.1016/j.bbrc.2020.10.077" pmid="33162026" label="20." text="20."}}  (2021). Levin M., Biochem. Biophys. Res. Commun.
+2021, 564, 114.
+- {{cite key="advs71983-bib-0021" doi="10.1016/j.tig.2025.04.002" pmid="40500652" label="21." text="21."}}  (2025). Hartl B., Levin M., Trends Genet.
+2025, 41, 480.
+- {{cite key="advs71983-bib-0022" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="22." text="22."}}  (2022). Levin M., Front. Syst. Neurosci.
+2022, 16, 768201.
+- {{cite key="advs71983-bib-0023" doi="10.1007/s00018-023-04790-z" pmid="37156924" label="23." text="23."}}  (2023). Levin M., Cell. Mol. Life Sci.
+2023, 80, 142.
+- {{cite key="advs71983-bib-0024" doi="10.1098/rsif.2013.0918" pmid="24402915" label="24." text="24."}}  (2014). Lobo D., Solano M., Bubenik G. A., Levin M., J. R. Soc., Interface
+2014, 11, 20130918.
+- {{cite key="advs71983-bib-0025" doi="10.1016/j.tig.2025.01.008" pmid="39934051" label="25." text="25."}}  (2025). Mitchell K. J., Cheney N., Trends Genet.
+2025, 41, 462.
+- {{cite key="advs71983-bib-0026" doi="10.3390/e24060819" pmid="35741540" label="26." text="26."}}  (2022). Fields C., Levin M., Entropy
+2022, 24, 819.
+- {{cite key="advs71983-bib-0027" label="27." text="27."}}  (2023). Levin M., in Evolution “On Purpose”: Teleonomy in Living Systems, The MIT Press, Cambridge: 
+2023.
+- {{cite key="advs71983-bib-0028" doi="10.1038/s42003-024-06037-4" pmid="38548821" label="28." text="28."}}  (2024). McMillen P., Levin M., Commun. Biol.
+2024, 7, 378.
+- {{cite key="advs71983-bib-0029" doi="10.1016/j.molmed.2023.06.007" pmid="37481382" label="29." text="29."}}  (2023). Lagasse E., Levin M., Trends Mol. Med.
+2023, 29, 687.
+- {{cite key="advs71983-bib-0030" doi="10.3389/fpsyg.2019.02688" pmid="31920779" label="30." text="30."}}  (2019). Levin M., Front. Psychol.
+2019, 10, 2688.
+- {{cite key="advs71983-bib-0031" doi="10.1016/j.arr.2024.102310" pmid="38636560" label="31." text="31."}}  (2024). Pio‐Lopez L., Levin M., Ageing Res. Rev.
+2024, 97, 102310.
+- {{cite key="advs71983-bib-0032" doi="10.1016/j.cell.2022.12.027" pmid="36638792" label="32." text="32."}}  (2023). Yang J.‐H., Hayano M., Griffin P. T., Amorim J. A., Bonkowski M. S., Apostolides J. K., Salfati E. L., Blanchette M., Munding E. M., Bhakta M., Chew Y. C., Guo W., Yang X., Maybury‐Lewis S., Tian X., Ross J. M., Coppotelli G., Meer M. V., R
+- {{cite key="advs71983-bib-0033" doi="10.3389/fncom.2022.988977" pmid="36507307" label="33." text="33."}}  (2022). Pio‐Lopez L., Kuchling F., Tung A., Pezzulo G., Levin M., Front. Comput. Neurosci.
+2022, 16, 988977.
+- {{cite key="advs71983-bib-0034" doi="10.1016/j.tics.2011.11.018" pmid="22177032" label="34." text="34."}}  (2012). Montague P. R., Dolan R. J., Friston K. J., Dayan P., Trends Cogn. Sci.
+2012, 16, 72.
+- {{cite key="advs71983-bib-0035" doi="10.1039/c5ib00221d" pmid="26571046" label="35." text="35."}}  (2015). Pezzulo G., Levin M., Integr. Biol.
+2015, 7, 1487.
+- {{cite key="advs71983-bib-0036" doi="10.1016/j.tem.2022.01.007" pmid="35183431" label="36." text="36."}}  (2022). Moskalev A., Guvatova Z., Lopes I. D. A., Beckett C. W., Kennedy B. K., De Magalhaes J. P., Makarov A. A., Trends Endocrinol. Metab.
+2022, 33, 266.
+- {{cite key="advs71983-bib-0037" doi="10.1038/nature08980" pmid="20336132" label="37." text="37."}}  (2010). Kenyon C. J., Nature
+2010, 464, 504.
+- {{cite key="advs71983-bib-0038" doi="10.1038/s41556-018-0206-0" pmid="30602763" label="38." text="38."}}  (2019). Mahmoudi S., Xu L., Brunet A., Nat. Cell Biol.
+2019, 21, 32.
+- {{cite key="advs71983-bib-0039" doi="10.1016/j.drudis.2023.103585" pmid="37059328" label="39." text="39."}}  (2023). Pio‐Lopez L., Levin M., Drug Discovery Today
+2023, 28, 103585.
+- {{cite key="advs71983-bib-0040" doi="10.2217/rme.11.69" pmid="22050517" label="40." text="40."}}  (2011). Levin M., Regener. Med.
+2011, 6, 667.
+- {{cite key="advs71983-bib-0041" doi="10.1242/dev.151274" pmid="29183935" label="41." text="41."}}  (2017). Sharpe J., Development
+2017, 144, 4214.
+- {{cite key="advs71983-bib-0042" label="42." text="42."}}  (2020). Pastor‐Escuredo D., del Álamo J. C., Front. Phys.
+2020, 8, 31.
+- {{cite key="advs71983-bib-0043" doi="10.1016/j.semcdb.2023.02.001" pmid="36754751" label="43." text="43."}}  (2023). Stillman N. R., Mayor R., in Seminars in Cell & Developmental Biology, vol. 147, Elsevier, Amsterdam: 
+2023, pp. 83–90.
+- {{cite key="advs71983-bib-0044" label="44." text="44."}}  (2020). Mordvintsev A., Randazzo E., Niklasson E., Levin M., Distill
+2020, 5, 2.
+- {{cite key="advs71983-bib-0045" doi="10.1098/rsfs.2022.0072" pmid="37065270" label="45." text="45."}}  (2023). Pio‐Lopez L., Bischof J., LaPalme J. V., Levin M., Interface Focus
+2023, 13, 20220072.
+- {{cite key="advs71983-bib-0046" doi="10.3390/e26070532" pmid="39056895" label="46." text="46."}}  (2024). Hartl B., Risi S., Levin M., Entropy
+2024, 26, 7.
+- {{cite key="advs71983-bib-0047" label="47." text="47."}}  (2022). Grasso C., Bongard J. C., in GECCO '22: Genetic and Evolutionary Computation Conference, Companion Volume, Boston, Massachusetts, USA, July 9‐13, 2022, (Eds: Fieldsend J. E., Wagner M.), ACM, New York: 
+2022, pp. 108–111.
+- {{cite key="advs71983-bib-0048" label="48." text="48."}}  (2022). Najarro E., Sudhakaran S., Glanois C., Risi S., in 
+From Cells to Societies: Collective Learning across Scales, ICLR 2022 Workshop
+2022.
+- {{cite key="advs71983-bib-0049" label="49." text="49."}}  (2022). Mordvintsev A., Randazzo E., Fouts C., in Artificial Life Conference Proceedings 34, vol. 2022, MIT Press One Rogers Street, Cambridge, MA, 2022, p. 65.
+- {{cite key="advs71983-bib-0050" doi="10.1186/1471-2202-10-26" pmid="19320982" label="50." text="50."}}  (2009). McAuley M. T., Kenny R. A., Kirkwood T. B., Wilkinson D. J., Jones J. J., Miller V. M., BMC Neurosci
+2009, 10, 1.
+- {{cite key="advs71983-bib-0051" pmid="24003728" label="51." text="51."}}  (2013). Viktorov A., Kholodnov V., Gladkikh V., Alekhnovich A., Adv Gerontol
+2013, 3, 255.
+- {{cite key="advs71983-bib-0052" doi="10.1038/msb4100189" pmid="18059442" label="52." text="52."}}  (2007). Xue H., Xian B., Dong D., Xia K., Zhu S., Zhang Z., Hou L., Zhang Q., Zhang Y., Han J.‐D. J., Mol. Syst. Biol.
+2007, 3, 147.
+- {{cite key="advs71983-bib-0053" doi="10.1159/000364928" pmid="25341511" label="53." text="53."}}  (2015). Mc Auley M. T., Mooney K. M., Interdiscip Top Gerontol
+2015, 40, 35.
+- {{cite key="advs71983-bib-0054" label="54." text="54."}}  (2022). Cavuoti L., Sacco F., Randazzo E., Levin M., in ALIFE 2022: The 2022 Conference on Artificial Life, Artificial Life Conference Proceedings, MIT Press, Cambridge: 
+2022, p. 38.
+- {{cite key="advs71983-bib-0055" label="55." text="55."}}  (2021). Randazzo E., Mordvintsev A., Niklasson E., Levin M., Distill
+2021, 6, e00027.
+- {{cite key="advs71983-bib-0056" label="56." text="56."}}  (2022). Pontes‐Filho S., Walker K., Najarro E., Nichele S., Risi S., in 
+From Cells to Societies: Collective Learning across Scales, ICLR 2022 Workshop
+2022.
+- {{cite key="advs71983-bib-0057" doi="10.1002/bies.201900245" pmid="32608061" label="57." text="57."}}  (2020). Gawne R., McKenna K. Z., Levin M., BioEssays
+2020, 42, 1900245.
+- {{cite key="advs71983-bib-0058" doi="10.1098/rsta.2008.0086" pmid="18559318" label="58." text="58."}}  (2008). Noble D., Philos. Trans. R. Soc., A
+2008, 366, 3001.
+- {{cite key="advs71983-bib-0059" label="59." text="59."}}  (2008). Ellis G. F., Trans. Royal Soc. South Africa
+2008, 63, 69.
+- {{cite key="advs71983-bib-0060" doi="10.1098/rsif.2008.0018" pmid="18319208" label="60." text="60."}}  (2008). Auletta G., Ellis G. F., Jaeger L., J. R. Soc., Interface
+2008, 5, 1159.
+- {{cite key="advs71983-bib-0061" label="61." text="61."}}  (2012). Walker S. I., Cisneros L., Davies P. C., in ALIFE 2012: The Thirteenth International Conference on the Synthesis and Simulation of Living Systems, Artificial Life Conference Proceedings, MIT Press, East Lansing, MI, USA, 2012, pp. 283–290.
+- {{cite key="advs71983-bib-0062" doi="10.1098/rsfs.2011.0061" pmid="23386957" label="62." text="62."}}  (2012). Scerri E. R., Interface Focus
+2012, 2, 20.
+- {{cite key="advs71983-bib-0063" doi="10.1098/rsfs.2011.0046" pmid="23386959" label="63." text="63."}}  (2012). Okasha S., Interface focus
+2012, 2, 49.
+- {{cite key="advs71983-bib-0064" label="64." text="64."}}  (1998). Hall D. G., Cognit. Psychol.
+1998, 37, 28.9787061
+- {{cite key="advs71983-bib-0065" doi="10.1016/j.patter.2023.100737" pmid="37223267" label="65." text="65."}}  (2023). Mathews J., Chang A. J., Devlin L., Levin M., Patterns
+2023, 4, 5.
+- {{cite key="advs71983-bib-0066" label="66." text="66."}}  (1997). Langton C. G., Artificial Life: An Overview, Mit Press, Cambridge: 
+1997.
+- {{cite key="advs71983-bib-0067" label="67." text="67."}}  (1966). Von Neumann J., Burks A. W., IEEE Trans. Neural Networks
+1966, 5, 3.
+- {{cite key="advs71983-bib-0068" label="68." text="68."}}  (2002). Wolfram S., A New Kind of Science, Wolfram Media, Illinois, USA: 
+2002.
+- {{cite key="advs71983-bib-0069" label="69." text="69."}}  (2004). Cook M., Complex Syst.
+2004, 15, 140.
+- {{cite key="advs71983-bib-0070" label="70." text="70."}}  (2019). Chan B. W.‐C., Complex Syst.
+2019, 28, 251286.
+- {{cite key="advs71983-bib-0071" label="71." text="71."}}  (1970). Gardner M., Sci. Am.
+1970, 223, 120.
+- {{cite key="advs71983-bib-0072" label="72." text="72."}}  (2002). Li X., Yeh A. G.‐O., Int. J. Geogr. Inf. Sci.
+2002, 16, 323.
+- {{cite key="advs71983-bib-0073" label="73." text="73."}}  (2025). Hartl B., Levin M., Zöttl A., Commun. Phys.
+2025, 8, 1.
+- {{cite key="advs71983-bib-0074" doi="10.1038/s42003-024-06037-4" pmid="38548821" label="74." text="74."}}  (2024). McMillen P., Levin M., Commun. Biol.
+2024, 7, 378.
+- {{cite key="advs71983-bib-0075" doi="10.3390/e24050629" pmid="35626513" label="75." text="75."}}  (2022). Katz Y., Fontana W., Entropy
+2022, 24, 629.
+- {{cite key="advs71983-bib-0076" doi="10.1016/j.semcancer.2013.06.005" pmid="23796463" label="76." text="76."}}  (2013). Gyurkó D. M., Veres D. V., Módos D., Lenti K., Korcsmáros T., Csermely P., in Seminars in Cancer Biology, vol. 23, Elsevier, Amsterdam: 
+2013, pp. 262–269.
+- {{cite key="advs71983-bib-0077" doi="10.1016/j.tibs.2019.12.005" pmid="32008897" label="77." text="77."}}  (2020). Csermely P., Kunsic N., Mendik P., Kerestély M., Faragó T., Veres D. V., Tompa P., Trends Biochem. Sci.
+2020, 45, 284.
+- {{cite key="advs71983-bib-0078" doi="10.1371/journal.pcbi.1006003" pmid="29470492" label="78." text="78."}}  (2018). Herrera‐Delgado E., Perez‐Carrasco R., Briscoe J., Sollich P., PLoS Comput. Biol.
+2018, 14, e1006003.
+- {{cite key="advs71983-bib-0079" doi="10.1063/1.5039861" pmid="30384649" label="79." text="79."}}  (2018). Gabalda‐Sagarra M., Carey L. B., Garcia‐Ojalvo J., Chaos: An Interdiscipl. J. Nonlin. Sci.
+2018, 28, 106313.
+- {{cite key="advs71983-bib-0080" doi="10.1162/106365601750190398" pmid="11382355" label="80." text="80."}}  (2001). Hansen N., Ostermeier A., Evol. Comput.
+2001, 9, 159.
+- {{cite key="advs71983-bib-0081" label="81." text="81."}}  (2012). Lizier J. T., Prokopenko M., Zomaya A. Y., Inf. Sci.
+2012, 208, 39.
+- {{cite key="advs71983-bib-0082" doi="10.1103/PhysRevLett.85.461" pmid="10991308" label="82." text="82."}}  (2000). Schreiber T., Phys. Rev. Lett.
+2000, 85, 461.
+- {{cite key="advs71983-bib-0083" doi="10.1002/dvdy.22685" pmid="21761475" label="83." text="83."}}  (2011). Vandenberg L. N., Morrie R. D., Adams D. S., Dev. Dyn.
+2011, 240, 1889.
+- {{cite key="advs71983-bib-0084" label="84." text="84."}}  (2018). Sutton R. S., Barto A. G., Reinforcement Learning: An Introduction, The MIT Press, Cambridge: 
+2018.
+- {{cite key="advs71983-bib-0085" label="85." text="85."}}  (2021). Tang Y., Ha D., in Advances in Neural Information Processing Systems 34: Annual Conference on Neural Information Processing Systems 2021, NeurIPS 2021, December 6‐14, 2021, virtual (Eds: Ranzato M., Beygelzimer A., Dauphin Y. N., Liang P.,
+- {{cite key="advs71983-bib-0086" label="86." text="86."}}  (1986). Rumelhart D. E., Hinton G. E., Williams R. J., Learning internal representations by error propagation, MIT Press, Cambridge, MA, USA, 1986, p. 318362.
+- {{cite key="advs71983-bib-0087" doi="10.1186/s12859-019-2788-3" pmid="31029103" label="87." text="87."}}  (2019). Hiscock T. W., BMC Bioinformatics
+2019, 20, 214.
+- {{cite key="advs71983-bib-0088" label="88." text="88."}}  (2003). MacKay D. J., Information theory, inference and learning algorithms, Cambridge university press, Cambridge: 
+2003.
+- {{cite key="advs71983-bib-0089" doi="10.1002/dvdy.22685" pmid="21761475" label="89." text="89."}}  (2011). Vandenberg L. N., Morrie R. D., Adams D. S., Dev. Dyn.
+2011, 240, 1889.
+- {{cite key="advs71983-bib-0090" doi="10.1002/bies.201600090" pmid="27461864" label="90." text="90."}}  (2016). Mitchell A., Lim W., BioEssays
+2016, 38, 845.
+- {{cite key="advs71983-bib-0091" doi="10.1038/sj.onc.1206709" pmid="12970745" label="91." text="91."}}  (2003). Aasen T., Hodgins M. B., Edward M., Graham S. V., Oncogene
+2003, 22, 7969.
+- {{cite key="advs71983-bib-0092" doi="10.1615/critrevoncog.v12.i3-4.30" pmid="17425504" label="92." text="92."}}  (2006). Leithe E., Sirnes S., Omori Y., Rivedal E., Crit. Rev. Oncog.
+2006, 12, 225.
+- {{cite key="advs71983-bib-0093" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" label="93." text="93."}}  (2021). Levin M., Prog. Biophys. Mol. Biol.
+2021, 165, 102.
+- {{cite key="advs71983-bib-0094" doi="10.7554/eLife.62659" pmid="33300870" label="94." text="94."}}  (2020). Miller H. A., Dean E. S., Pletcher S. D., Leiser S. F., Elife
+2020, 9, e62659.
+- {{cite key="advs71983-bib-0095" doi="10.1098/rstb.2009.0125" pmid="19833651" label="95." text="95."}}  (2009). Turner B. M., Philos. Trans. Royal Soc. B: Biol. Sci.
+2009, 364, 3403.
+- {{cite key="advs71983-bib-0096" doi="10.1126/science.276.5309.81" pmid="9082990" label="96." text="96."}}  (1997). Brockes J. P., Science
+1997, 276, 81.
+- {{cite key="advs71983-bib-0097" doi="10.1016/j.preteyeres.2010.07.002" pmid="20638484" label="97." text="97."}}  (2010). Henry J. J., Tsonis P. A., Prog. Retin. Eye Res.
+2010, 29, 543.
+- {{cite key="advs71983-bib-0098" doi="10.1385/1-59259-270-8:415" pmid="10443382" label="98." text="98."}}  (1999). Maden M., Axolotl/newt, Humana Press, Totowa, NJ, 1999, pp. 415–428.
+- {{cite key="advs71983-bib-0099" doi="10.1146/annurev.cellbio.20.010403.095114" pmid="15473858" label="99." text="99."}}  (2004). Reddien P. W., Alvarado A. S., Annu. Rev. Cell Dev. Biol.
+2004, 20, 725.
+- {{cite key="advs71983-bib-0100" doi="10.1002/reg2.56" pmid="27606065" label="100." text="100."}}  (2016). Owlarn S., Bartscherer K., Regeneration
+2016, 3, 139.
+- {{cite key="advs71983-bib-0101" doi="10.1002/wsbm.1236" pmid="23897652" label="101." text="101."}}  (2013). Levin M., Wiley Interdiscip. Rev. Syst. Biol. Med.
+2013, 5, 657.
+- {{cite key="advs71983-bib-0102" label="102." text="102."}}  (2024). Haluza Y., Zoller J. A., Lu A. T., Walters H. E., Lachnit M., Lowe R., Haghani A., Brooke R. T., Park N., Yun M. H., Horvath S., 
+BioRxiv
+
+2024, 2024–09.
+- {{cite key="advs71983-bib-0103" doi="10.1242/dev.148007" pmid="28512196" label="103." text="103."}}  (2017). Mašek J., Andersson E. R., Development
+2017, 144, 1743.
+- {{cite key="advs71983-bib-0104" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="104." text="104."}}  (2015). Pai V. P., Lemire J. M., Paré J.‐F., Lin G., Chen Y., Levin M., J. Neurosci.
+2015, 35, 4366.
+- {{cite key="advs71983-bib-0105" doi="10.3389/fncel.2020.00136" pmid="32528251" label="105." text="105."}}  (2020). Pai V. P., Cervera J., Mafe S., Willocq V., Lederer E. K., Levin M., Front. Cell. Neurosci.
+2020, 14, 136.
+- {{cite key="advs71983-bib-0106" doi="10.1111/wrr.13032" pmid="35662339" label="106." text="106."}}  (2022). Pai V. P., Levin M., Wound Repair Regener.
+2022, 30, 681.
+- {{cite key="advs71983-bib-0107" doi="10.1016/j.isci.2019.11.023" pmid="31837520" label="107." text="107."}}  (2019). Levin M., Selberg J., Rolandi M., Iscience
+2019, 22, 519.
+- {{cite key="advs71983-bib-0108" doi="10.1016/j.gde.2019.06.014" pmid="31442749" label="108." text="108."}}  (2019). Whited J. L., Levin M., Curr. Opin. Genet. Dev.
+2019, 57, 61.
+- {{cite key="advs71983-bib-0109" doi="10.1038/s41586-020-2975-4" pmid="33268865" label="109." text="109."}}  (2020). Lu Y., Brommer B., Tian X., Krishnan A., Meer M., Wang C., Vera D. L., Zeng Q., Yu D., Bonkowski M. S., Yang J.‐H., Zhou S., Hoffmann E. M., Karg M. M., Schultz M. B., Kane A. E., Davidsohn N., Korobkina E., Chwalek K., Rajman L. A., Church
+- {{cite key="advs71983-bib-0110" doi="10.1186/s12979-024-00451-2" pmid="38926847" label="110." text="110."}}  (2024). Deng X., Terunuma H., Immun. Ageing
+2024, 21, 43.
+- {{cite key="advs71983-bib-0111" doi="10.1016/j.isci.2025.113275" pmid="41054538" label="111." text="111."}}  (2025). Sediqi H., Levin M., 
+iScience
+
+2025, 28.
+- {{cite key="advs71983-bib-0112" doi="10.1016/j.tplants.2018.08.001" pmid="30166058" label="112." text="112."}}  (2018). Munné‐Bosch S., Trends Plant Sci.
+2018, 23, 985.
+- {{cite key="advs71983-bib-0113" label="113." text="113."}}  (1999). Sheehy M., Bannister R., Wickins J., Shelton P., Can. J. Fish. Aquat.Sci.
+1999, 56, 1904.
+- {{cite key="advs71983-bib-0114" doi="10.1016/j.semcdb.2017.08.028" pmid="28818620" label="114." text="114."}}  (2017). Sahu S., Dattani A., Aboobaker A. A., In Semin. Cell Dev. Biol, vol. 70, Elsevier, Amsterdam: 
+2017, pp. 108–121.
+- {{cite key="advs71983-bib-0115" label="115." text="115."}}  (2019). Edwards J. E., Hiltz E., Broell F., Bushnell P. G., Campana S. E., Christiansen J. S., Devine B. M., Gallant J. J., Hedges K. J., MacNeil M. A., McMeans B. C., Nielsen J., Præbel K., Skomal G. B., Steffensen J. F., Walter R. P., Watanabe Y.
+- {{cite key="advs71983-bib-0116" doi="10.1016/s1568-1637(02)00010-7" pmid="12067596" label="116." text="116."}}  (2002). Osiewacz H. D., Ageing Res. Rev.
+2002, 1, 425.
+- {{cite key="advs71983-bib-0117" doi="10.1038/270301a0" pmid="593350" label="117." text="117."}}  (1977). Kirkwood T. B., Nature
+1977, 270, 301.
+- {{cite key="advs71983-bib-0118" label="118." text="118."}}  (2001). Williams G. C., Sci. Aging Knowl. Environ.
+2001, 2001, cp13.
+- {{cite key="advs71983-bib-0119" doi="10.7554/eLife.11994" pmid="27642012" label="119." text="119."}}  (2016). Sulak M., Fong L., Mika K., Chigurupati S., Yon L., Mongan N. P., Emes R. D., Lynch V. J., elife
+2016, 5, e11994.
+- {{cite key="advs71983-bib-0120" doi="10.1016/j.semcdb.2009.04.005" pmid="19427247" label="120." text="120."}}  (2009). Oviedo N. J., Beane W. S., in Semin. Cell Dev. Biol, vol. 20, Elsevier, Amsterdam: 
+2009, pp. 557–564.
+- {{cite key="advs71983-bib-0121" doi="10.1186/s13062-015-0094-1" pmid="26643685" label="121." text="121."}}  (2015). Power D. A., Watson R. A., Szathmáry E., Mills R., Powers S. T., Doncaster C. P., Czapp B., Biol. Direct
+2015, 10, 69.
+- {{cite key="advs71983-bib-0122" label="122." text="122."}}  (). Weismann A., Essays upon Heredity and Kindred Biological Problems, Clarendon Press, Oxford, 1891.
+- {{cite key="advs71983-bib-0123" doi="10.1016/j.jtbi.2008.02.035" pmid="18396295" label="123." text="123."}}  (2008). Goldsmith T. C., J. Theor. Biol.
+2008, 252, 764.
+- {{cite key="advs71983-bib-0124" doi="10.1186/s12915-023-01716-w" pmid="37867189" label="124." text="124."}}  (2023). Szilágyi A., Czárán T., Santos M., Szathmáry E., BMC Biology
+2023, 21, 230.
+- {{cite key="advs71983-bib-0125" doi="10.7554/eLife.92914" pmid="39485277" label="125." text="125."}}  (2024). Roget T., MacMurray C., Jolivet P., Méléard S., Rera M., eLife
+2024, 13, RP92914.
+- {{cite key="advs71983-bib-0126" doi="10.1007/s10522-025-10224-z" pmid="40186042" label="126." text="126."}}  (2025). Fontana A., Kyriazis M., Biogerontology
+2025, 26, 87.
+- {{cite key="advs71983-bib-0127" doi="10.4103/1673-5374.243698" pmid="30531067" label="127." text="127."}}  (2019). Dause T. J., Kirby E. D., Neural Regener. Res.
+2019, 14, 39.
+- {{cite key="advs71983-bib-0128" doi="10.1016/j.neubiorev.2017.04.030" pmid="28476525" label="128." text="128."}}  (2017). Bettio L. E., Rajendran L., Gil‐Mohapel J., Neurosci. Biobehav. Rev.
+2017, 79, 66.
+- {{cite key="advs71983-bib-0129" doi="10.1016/S1474-4422(04)00767-7" pmid="15157849" label="129." text="129."}}  (2004). Fratiglioni L., Paillard‐Borg S., Winblad B., Lancet Neurol.
+2004, 3, 343.
+- {{cite key="advs71983-bib-0130" doi="10.1016/j.cub.2019.10.009" pmid="31794762" label="130." text="130."}}  (2019). Truman J. W., Curr. Biol.
+2019, 29, R1252.
+- {{cite key="advs71983-bib-0131" doi="10.1016/j.ydbio.2007.03.021" pmid="17449026" label="131." text="131."}}  (2007). Brown D. D., Cai L., Dev. Biol.
+2007, 306, 20.
+- {{cite key="advs71983-bib-0132" doi="10.1038/s41467-023-44522-2" pmid="38233424" label="132." text="132."}}  (2024). Tung A., Sperry M. M., Clawson W., Pavuluri A., Bulatao S., Yue M., Flores R. M., Pai V. P., McMillen P., Kuchling F., Levin M., Nat. Commun.
+2024, 15, 535.
+- {{cite key="advs71983-bib-0133" label="133." text="133."}}  (2024). Chen L., Zaharia M., Zou J., Harvard Data Sci. Rev.
+2024, 6, 2.

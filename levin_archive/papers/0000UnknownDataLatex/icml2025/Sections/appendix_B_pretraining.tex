@@ -1,0 +1,35 @@
+\section{Pretraining Details}
+\label{appendix-section-pretraining}
+For pretrianing, mainly we have two settings, one for our main experiments (Refinedweb~\citep{refinedweb}) and another one follows MATES~\citep{yu2024mates} which use Pythia~\citep{biderman2023pythia} architecture with C4~\citep{c4} as the training corpora. And we will separately discuss their details in the following subsections.
+
+\subsection{Pretraining Infra}
+\label{appendix-section-pretraining-subsection-infra}
+
+\paragraph{Framework} For our main experiments on RefinedWeb, we follow MAP-NEO~\citep{zhang2024mapneo} and adapted a Megatron-based~\citep{shoeybi2020megatronlmtrainingmultibillionparameter} training framework which allows us to efficient training models with different sizes under single-node or multi-node. Since the largest model size is 3B, so we do not have to use any tensor parallelism or pipeline parallelism. While for the experiments under C4, following MATES, we use litgpt~\citep{litgpt-2023}, which is the training framework used by TinyLlama~\citep{zhang2024tinyllama}.
+
+\paragraph{Resource} For our pre-training, we mainly use 8 H800 (1 node) for training 1B models. While for some relatively large experiments such as 3B models, we use 4 nodes $\times$8 H800 distributed training.
+
+
+\subsection{Pretraining Corpus}
+\label{appendix-section-pretraining-subsection-corpus}
+Given the different size of corpus and different source of corpus across our whole experiments, we list our pretrianing corpus setting for each part of experiments alongside their selection ratio, number of tokens etc. in Table~\ref{tab:appendix_corpus_details}.
+
+
+\input{icml2025/Tables/appendix_corpus_details}
+
+For RefinedWeb, we use a version\footnote{https://data.commoncrawl.org/contrib/datacomp/DCLM-refinedweb/index.html} that after heuristic filtering and deduplication following DCLM and randomly sampled a subset of needed number of tokens. We evenly sampled from each global index and local index. For C4, we use the whole dataset, which is about 198B tokens.
+
+\subsection{Model Architecture}
+\label{appendix-section-pretraining-subsection-model-architecture}
+
+Since we train the models from scratch, we list our model architectures in Table~\ref{tab:appendix_model_architecture}. For fair comparison, different data selection baselines we compared at the same scale (e.g. 1B) use the same model architecture.
+
+\input{icml2025/Tables/appendix_model_architecture_details}
+
+
+\subsection{Pretraining Hyperparameters}
+\label{appendix-section-pretraining-subsection-pretraining-hyperparameters}
+For pretraining hyperparameters, consistent with many open-sourced models, we consistently use a batch size 1,048,576 tokens, which is 4096 context length $\times$ 256 global batch size. Also widely used AdamW optimizer and cosine decay learning rate schedular are used. For Pythia models, we try the best to keep the same training setting with MATES~\citep{yu2024mates}.The detailed training hyperprameters are listed in Table~\ref{tab:appendix_pretraining_hyperparameters} below. 
+\input{icml2025/Tables/appendix_training_hyperparameters}
+
+\clearpage

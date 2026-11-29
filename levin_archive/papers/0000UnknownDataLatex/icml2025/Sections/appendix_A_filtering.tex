@@ -1,0 +1,196 @@
+% TODO: TOP-50 Feature Visualization and compare with DCLM
+\section{Filtering Details}
+\label{appendix-section-filtering}
+This section serves as an extension of \textsection~\ref{section-approach}, which introduce the detail implementation of our compression-based data selection and fastText classifier training, and pretrianing data filtering.
+
+\subsection{Identified Positive/Negative Data}
+\label{appendix-section-filtering-subsection-identified-pos-neg-data}
+
+We first sampled a small subset of data which also from pretraining corpus data distribution but is not from the data pool for later model training. We counted the 3,000 most frequent domains in the pretraining corpus (e.g. \textit{wikipedia.org}) and randomly sampled 300 documents for each domain which result in 900,000 documents in total. We then choose a series open-sourced models to compute compression efficiency. Here we choose Llama-1-7B, Llama-1-13B, Llama-1-30B, Llama-1-65B, Llama-2-7B, Llama-2-13B which cover a wide range in terms of model size. From~\citet{huang2024compression}, we already know that the following order holds in terms of averaged downstream performance:
+$$
+\text{Llama-1-65B} > \text{Llama-1-30B} > \text{Llama-2-13B} > \text{Llama-1-13B} > \text{Llama-2-7B} > \text{Llama-1-7B}
+$$
+So next step, \textbf{for each data}, we calculate the compression efficiency \textbf{for each model}. This means each data document has corresponding 6 compression efficiency. We than score each document according to the matching between compression efficiency and downstream task performance by Eq.~\ref{eq:matching_score}. The score distribution is shown in Figure~\ref{fig:matching_score_distribution} below.
+
+\begin{figure*}[h]
+    \centering
+    \includegraphics[width=0.6\textwidth]{icml2025/Figures/matching_score_distribution.pdf}
+    % \vspace{1 em}
+    \caption{The matching score distribution on RefinedWeb subset where reflect the alignment between compression efficiency and averaged downstream performance. The higher the better.}
+    \label{fig:matching_score_distribution}
+
+    % \vspace{-1 em}
+\end{figure*}
+
+We then select examples with score = 1 as the positive(good) data and select negative(bad) data gradually from score = 0 as dicussed in \textsection~\ref{section-approach-subsection-framework}.
+We have already give discussion about what kind of data are these positive and negative data in \textsection~\ref{section-analysis-subsection-pos-neg-data-analysis}, here we list more domains (e.g. top-10 domains) these positive/negative documents from in Figure~\ref{fig:positive_data_domain_top30} and Figure~\ref{fig:negative_data_domain_top30} respectively.
+
+
+
+
+\begin{figure*}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{icml2025/Figures/positive_data_domain_top10.pdf}
+    % \vspace{1 em}
+    \caption{The Top-10 domains where the identified positive documents from, measured by percentage of positive documents inside that domain.}
+    \label{fig:positive_data_domain_top30}
+
+    % \vspace{-2 em}
+\end{figure*}
+
+\begin{figure*}[!h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{icml2025/Figures/negative_data_domain_top10.pdf}
+    % \vspace{1 em}
+    \caption{The Top-10 domains where the identified negative documents from, measured by percentage of negative documents inside that domain.}
+    \label{fig:negative_data_domain_top30}
+
+    % \vspace{-1 em}
+\end{figure*}
+
+\clearpage
+
+\subsection{FastText Training Details}
+\label{appendix-section-filtering-subsection-fasttext-trianing-details}
+
+We use the official fastText python library\footnote{https://github.com/facebookresearch/fastText} for training the classifier, some important hyper-parameters are listed in Table~\ref{tab:fasttext_hyperparameter} below. Basically we follow the default setting of fastText training, however, since both our positive examples and negative examples are from pretraining data distribution which tend to be diverse, so we increase the epoch number to 5 for better trianing convergence.
+
+\input{icml2025/Tables/appendix_fasttext_hyperparameter}
+
+
+Specifically we found that fastText will internally add <\textbackslash s> as an end of sentence token at the end of each documents, which will be learned as a uni-gram feature as well. However, this token/uni-gram feature generally does not exist in the data we want to score (e.g. the pretraining corpus). Given every documents will be affected by this uni-gram feature with weight 1, we found this would potentially bring length bias towards data selection. If <\textbackslash s> was learned as a negative feature, than short data will be influenced more according the mechanism of fastText scoring calculation, which lead to a general low score of short data. Similarly, if <\textbackslash s> was learned as a positive feature, short data will also be influenced more, which lead to a high score of short data. To bypass such bias towards length, we manually set 0 weight to this uni-gram feature.
+
+\subsection{Learned FastText Feature}
+\label{appendix-section-filtering-subsection-learned-fasttext-feature}
+\subsubsection{Preliminary - FastText Feature Visualization}
+According to the fastText classifier model architecture~\citep{joulin2017bag}, there are basically two components - Input Matrix and Output Matrix, where input matrix maps all uni-gram feature to hidden dim (e.g. 100) and output matrix maps hidden dim to final classification dimension, in our case, is 2. Finally, a softmax layer is applied to obtain the classification score for positive label and negative label. 
+
+Thus we can calculate the importance of each feature (uni-gram). Specifically, we define the input with $N$ n-grams features $x_1,x_2,...x_N$, which represent the occurrence of each individual n-gram feature. We then define input matrix to be $A \in \mathbb{R}^{100 \times N}$ for simplicity where 100 is the hidden dimension size and output matrix to be $B \in \mathbb{R}^{2 \times 100}$. Thus the final layer is 
+\begin{equation}
+    BA\begin{bmatrix} x_1\\x_2\\...\\x_N \end{bmatrix} = \begin{bmatrix} y_1 \\ y_2 \end{bmatrix}
+\end{equation}
+where $y_1$ is the value before softmax for positive label and $y_2$ is the value before softmax for negative label. Thus, for each individual feature $x_i$, we can calculate its contribution to $y_1$ and $y_2$ given our trained $A$ and $B$. Specifically, for each feature $x_i$ we can calculate $BA\begin{bmatrix} 0\\...\\x_i\\...\\0 \end{bmatrix} = \begin{bmatrix} y_{i1} \\ y_{i2} \end{bmatrix}$ where $x_i = 1$. And $(y_{i1} - y_{i2})$ is used as the feature importance where a positive value represents a positive feature.
+
+Another problem for such importance visualization is that we train the fastText classifier with \textit{Ngram} equals 2 where bi-gram features are hashed into buckets which prevent us from tracking the importance of specific uni-gram or bi-gram features.  However, we found for a fastText classifier trained with uni-gram + bi-gram features, if we only give its uni-gram and make the final score prediction, that does not have a huge difference to using all features (with < 0.02 score difference out of 1.0). Then we explore the feature importance for uni-gram only.
+
+
+
+
+\subsubsection{FastText Feature Influence Score}
+\label{appendix-section-filtering-subsection-learned-fasttext-feature-subsubsection-fasttext-feature-influence-score}
+
+We briefly discussed the learned features with their influence scores in \textsection~\ref{section-analysis-subsection-fasttext-feature-contribution}, and we list the top-50 positive/negative features alongside the influence scores in Table~\ref{tab:full_fasttext_feature} below.
+
+\input{icml2025/Tables/appendix_fasttext_feature}
+
+
+
+
+
+
+
+
+
+
+
+
+
+\subsection{Extend to Pretraining Corpora}
+We use DataTrove~\citep{penedo2024datatrove} which is a library for processing data at very large scale. The final filtering process on pretraining corpora does not need any GPU resrouces and the filtering process is done on the machine with 4 AMD EPYC 9654 96-Core Processor.
+
+
+
+\subsection{Selected Pretraining Data Details}
+\label{appendix-section-filtering-subsection-selected-pretrianing-data-details}
+As an extension of Table~\ref{tab:selected_data_distribution}, we plot the selected data distribution in Figure~\ref{fig:selected_data_distribution} where we use the same y-axis scale for all four sub-plots which means the magnitudes of the bars are directly comparable. And we further include the selected pretrianing data distribution of perplexity correlation~\citep{thrush2024improvingpretrainingdatausing} which uses domain-level correlation and then selects domains in Figure~\ref{fig:domain_selected_data_distribution} below. 
+
+% Here 
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=1.0\textwidth]{icml2025/Figures/selected_data_distribution.pdf}
+    \caption{The selected data distribution (RefinedWeb) over source domains of different data selection baselines in descending order. The top-20 domains are listed for comparison and the density are counted based on character percentage. The y-axis scale are same across four subplots.}
+    \label{fig:selected_data_distribution}
+
+    \vspace{-1 em}
+\end{figure*}
+
+\begin{figure*}[!h]
+    \centering
+    \includegraphics[width=1.0\textwidth]{icml2025/Figures/domain_selected_data_distribution.pdf}
+    % \vspace{1 em}
+    \caption{The selected data distribution(RefinedWeb) over source domains of Perplexity Correlation in descending order. The Top-50 domains are listed for comparison and the density are counted based on character percentage. The y-asis scale are same as Figure~\ref{fig:selected_data_distribution}.}
+    \label{fig:domain_selected_data_distribution}
+
+    % \vspace{-1 em}
+\end{figure*}
+
+
+
+
+
+
+
+
+\subsection{Filtering Computation Overhead}
+\label{section-analysis-subsection-computation-overhead}
+% \jh{I don't think this section is needed given that we have made it clear before that our method is very lightweight, and obviously it is lightweight. The ProX paper specifically discusses overhead because they need to train and deploy deep models that will raise concerns, our approach will not raise such concerns.}
+Similar to many model-based methods such as MATES, DsDm~\citep{yu2024mates,dsdm}, \MethodName{} involves pre-computing the compression efficiency on a small set of data. As we show in \textsection~\ref{section-approach-subsection-framework}, we compute compression on around 0.6B tokens by Llama models ranges from 7B to 65B only once for all experiments. Accoding to \citet{kaplan2020scalinglawsneurallanguage}, the inference FLOPs is $C_{\text{infer}} \approx 2 \cdot N(D) = 1.8 \times 10^{20}$ FLOPs, equivalent to 25 H100 hours, which is small, acceptable even negligible when training a large model.
+
+\clearpage
+
+
+\subsection{Additional Analysis on Filtering}
+\label{appendix-section-filtering-subsection-additional-analysis-on-filtering}
+
+% % from 4.4 to appendix here
+% \subsubsection{Length Distribution of Selected Data}
+% \label{section-analysis-subsection-mitigation-potential-length-bias}
+% The data preference difference is also reflected in the length distribution of different methods as shown in Figure~\ref{fig:length_bias}. The random-sampled data, marked in red, shows a reference distribution of the whole corpus with an average character number of around 3500. While both DCLM and FineWeb-Edu show a significant skew toward short data and long data, with an average length of 2500 and 5100 characters respectively, 
+% The length bias towards shorter data will lead to a performance decrease on tasks that require longer dependency such as Wikitext~\citep{merity2017pointer}. On the contrary, {\MethodName} selects a broader range of data with an average length of 4000, mitigating the risk of bias towards specific document lengths.
+
+% \begin{figure}[h]
+%     \centering
+%     % \vspace*{1 em}
+
+%     \includegraphics[width=0.5\columnwidth]{icml2025/Figures/length_bias.pdf}
+%     % \vspace{-1 em}
+
+%     \caption{Length distribution of different data selection baselines on RefinedWeb measured by the number of characters. The length annotations are averaged characters.}
+%     \label{fig:length_bias}
+%     % \vspace*{-1 em}
+
+% \end{figure}
+
+
+
+\subsubsection{Comparison with ScalingFilter}
+\label{comparison_with_scalingfilter}
+ScalingFilter~\citep{li-etal-2024-scalingfilter} uses the perplexity difference between a large model and a small model as a metric to select data, which can be viewed as a method only contrasts losses between two model scales. To show these intermediate level models actually help, we compare with ScalingFilter under our setting, using llama-65B and llama-7B to select data under ScalingFilter while removing the mid-size models to compute the Quality factor. Results of training 1B model on 30B tokens with our data pool (Table \ref{tab:main_exp} setting) are shown in Table~\ref{tab:scalingfilter_compare_performance} below.
+
+\begin{table}[htbp]
+\centering
+\caption{The averaged performance comparison between ScalingFilter and \MethodName{}.}
+\label{tab:scalingfilter_compare_performance}
+\begin{tabular}{l|c}
+\toprule
+\textbf{Method} & \textbf{Average Benchmark Performance} \\ 
+Random          & 37.2                         \\ 
+ScalingFilter   & 37.6                         \\ 
+\MethodName{}       & \textbf{40.3}                \\ 
+\bottomrule
+\end{tabular}
+\end{table}
+
+From Table~\ref{tab:scalingfilter_compare_performance}, we see that after removing the 4 mid-size models, the results drop by 2.7 points on average. Take a further step, we observe that data with a significant perplexity difference is skewed toward shorter texts, with an average character length of 2300, compared to the original corpus distribution's average of 3500 characters. We further see that the top domains where these data with significant perplexity difference from contains (\textit{regator.com}, \textit{msbusiness.com}, \textit{www.yourobserver.com}, \textit{www.qacollections.com}, \textit{www.stylebistro.com}, \textit{libn.com}, \textit{www.businessmanagementdaily.com}) where none of typical high-quality domains exist. These evidence suggests that using the perplexity difference between a large model and a small model tends to select easy and short data. 
+
+In addition, a large loss difference between the largest model and the smallest model does not necessarily imply a rank preservation among a series of models. On the other hand, a rank matching between losses and downstream performance of a series of models does not necessarily imply a large losses difference between the largest model and the smallest model. For example, we calculate the spearman correlation between the ScalingFilter perplexity ratios and our \MethodName{} predictive strength, which is 0.0533. And they also have a Pearson correlation of -0.079 which indicate a low correlation between these two metrics (measured based on the actual predictive strength score where we calculate based on the sampled subset), indicating the effectiveness of intermediate level models.
+
+\subsubsection{Targeting Specific Downstream Task}
+\label{target_specific_downstream_task}
+Since our setting is pre-training, we didn’t intend to choose a specific task as the target. However, in our initial experiments, we did explore such differences. For example, when choosing HellaSwag to represent intelligence that led to a different model ranking from using the average. This results in a performance improvement on knowledge-intensive tasks, indicated by 5\% lower losses on wiki-related raw texts while having much higher (worse) losses on other domains such as 8\% on math and 16\% on code, at a 400M model and 8B token training scale. Afterwards, we consistently choose the average performance to represent intelligence under pre-training setting, but We think this is evidence that our method actually predicts ``downstream abilities'' beyond only pre-training scale.
+
+\subsubsection{Mitigating Sensitive Contents}
+In our observation, literature and knowledge related contents are more reflective of downstream tasks (generally have a better rank alignment) which includes essays and some adult contents. We believe filtering adult content is an orthogonal direction that could be done separately, which is not the focus of this work. For example, we think a rule-based pre-processing step to filter adult contents out could greatly mitigate this issue.
+
+\clearpage

@@ -1,0 +1,196 @@
+
+\documentclass{article} % For LaTeX2e
+\usepackage{iclr2025_conference,times}
+
+% Optional math commands from https://github.com/goodfeli/dlbook_notation.
+\input{math_commands.tex}
+
+\usepackage{xcolor,colortbl}
+\usepackage{times}
+\usepackage{wrapfig}
+\usepackage{latexsym}
+\usepackage{multirow}
+\usepackage[ruled,noend,noline]{algorithm2e}
+
+\newcommand{\omar}[1]{{\color{cyan}{[omar: #1]}}}
+
+%% A bunch of adjustments for alg
+\setlength{\algomargin}{0pt} %@Werner Solution for left margin
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd{\@algocf@start}{-1.5em}{0em}{}{} % For // to right margin
+\makeatother
+%% end alg adjustments
+
+% \usepackage{algpseudocode}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{amsthm}
+\usepackage[many]{tcolorbox}
+\usepackage{booktabs}
+
+\definecolor{CB_gray}{gray}{0.5}
+\tcbset{prompt/.style={
+    enhanced,
+    size=fbox,
+    boxrule=3pt,
+    arc=2mm,
+    auto outer arc,
+    left=10pt,
+    right=10pt,
+    top=10pt,
+    bottom=10pt,
+    fontupper=\fontfamily{cmtt}\selectfont, 
+    colback=CB_gray!10,
+    colframe=CB_gray!25,
+    coltitle=CB_gray!100, 
+}}
+
+% to compile a preprint version, e.g., for submission to arXiv, add add the
+% [preprint] option:
+%     \usepackage[preprint]{neurips_2024}
+
+
+% to compile a camera-ready version, add the [final] option, e.g.:
+%     \usepackage[final]{neurips_2024}
+
+
+% to avoid loading the natbib package, add option nonatbib:
+%    \usepackage[nonatbib]{neurips_2024}
+
+
+\usepackage[utf8]{inputenc} % allow utf-8 input
+\usepackage[T1]{fontenc}    % use 8-bit T1 fonts
+\usepackage{hyperref}       % hyperlinks
+\usepackage{url}            % simple URL typesetting
+\usepackage{booktabs}       % professional-quality tables
+\usepackage{amsfonts}       % blackboard math symbols
+\usepackage{nicefrac}       % compact symbols for 1/2, etc.
+\usepackage{microtype}      % microtypography
+\usepackage{xcolor}         % colors
+
+\usepackage[utf8]{inputenc} % allow utf-8 input
+\usepackage[T1]{fontenc}    % use 8-bit T1 fonts
+\usepackage{hyperref}       % hyperlinks
+\usepackage{url}            % simple URL typesetting
+\usepackage{booktabs}       % professional-quality tables
+\usepackage{amsfonts}       % blackboard math symbols
+\usepackage{nicefrac}       % compact symbols for 1/2, etc.
+\usepackage{microtype}      % microtypography
+\usepackage{xcolor}         % colors
+\usepackage[capitalize]{cleveref}
+
+% Math Commands
+\newcommand{\indicator}[1]{1\{#1\}}
+\newcommand{\D}[0]{\mathcal{D}}
+\newcommand{\stdv}[1]{$\pm$~#1}
+
+% Alias for faster writing
+\newcommand{\pit}[0]{\pi_\theta}
+\newcommand{\piref}[0]{\pi_\textrm{ref}}
+\newcommand{\kl}[2]{D_\text{\tiny{KL}}\left(#1 || #2 \right)}
+\newcommand{\costkl}[0]{\mathcal{J}_{\text{\tiny{KL}}}}
+\newcommand{\cost}[0]{\mathcal{J}}
+\newcommand{\dataset}[0]{\mathcal{D}}
+
+% Functions
+\newcommand{\logistic}[0]{\textrm{logistic}}
+\newcommand{\regret}[0]{\textrm{regret}}
+
+% Writing commands
+
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Assumption}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\usepackage{xspace}
+
+\newcommand{\framework}{DITTO\xspace}
+% \newcommand{\rev}[1]{\textcolor{blue}{#1}}
+
+
+% \usepackage{ulem} % For strikethrough
+% \newcommand{\del}[1]{\sout{#1}} % Define \del to strikethrough text
+
+\title{Aligning Language Models with \\ Demonstrated Feedback}
+
+% Authors must not appear in the submitted version. They should be hidden
+% as long as the \iclrfinalcopy macro remains commented out below.
+% Non-anonymous submissions will be rejected without review.
+
+\author{Omar Shaikh\thanks{Equal Contribution}\\
+Stanford University \\
+\small{\texttt{oshaikh@stanford.edu}} \\
+\And 
+Michelle S. Lam\footnotemark[1]\\
+Stanford University \\
+\small{\texttt{mlam4@cs.stanford.edu}} \\
+\And
+Joey Hejna\footnotemark[1]\\
+Stanford University \\
+\small{\texttt{jhejna@cs.stanford.edu}} \\
+\AND
+Yijia Shao \\
+Stanford University \\
+\And
+Hyundong Cho \\
+USC \\
+\And
+Michael S. Bernstein \\
+Stanford University \\
+\And
+Diyi Yang \\
+Stanford University \\
+}
+
+% The \author macro works with any number of authors. There are two commands
+% used to separate the names and addresses of multiple authors: \And and \AND.
+%
+% Using \And between authors leaves it to \LaTeX{} to determine where to break
+% the lines. Using \AND forces a linebreak at that point. So, if \LaTeX{}
+% puts 3 of 4 authors names on the first line, and the last on the second
+% line, try using \AND instead of \And before the third author name.
+
+\newcommand{\fix}{\marginpar{FIX}}
+\newcommand{\new}{\marginpar{NEW}}
+
+\iclrfinalcopy % Uncomment for camera-ready version, but NOT for submission.
+\begin{document}
+
+
+\maketitle
+
+\begin{abstract}
+Language models are aligned to emulate the collective voice of many, resulting in outputs that align with no one in particular. Steering LLMs away from generic output is possible through supervised finetuning or RLHF, but requires prohibitively large datasets for new ad-hoc tasks. We argue that it is instead possible to align an LLM to a specific setting by leveraging a very small number ($<10$) of demonstrations as feedback. Our method, Demonstration ITerated Task Optimization (DITTO), directly aligns language model outputs to a user's demonstrated behaviors. Derived using ideas from online imitation learning, \framework cheaply generates online comparison data by treating users' demonstrations as preferred over output from the LLM and its intermediate checkpoints. Concretely, DITTO operates by having an LLM generate examples that are presumed to be inferior to expert demonstrations. The method iteratively constructs pairwise preference relationships between these LLM-generated samples and expert demonstrations, potentially including comparisons between different training checkpoints. These constructed preference pairs are then used to train the model using a preference optimization algorithm (e.g. DPO). We evaluate \framework's ability to learn fine-grained style and task alignment across domains such as news articles, emails, and blog posts. Additionally, we conduct a user study soliciting a range of demonstrations from participants ($N=16$). Across our benchmarks and user study, we find that win-rates for \framework outperform few-shot prompting, supervised fine-tuning, and other self-play methods by an avg. of 19\% points. By using demonstrations as feedback directly, \framework offers a novel method for effective customization of LLMs.\footnote{\small Code: \href{https://github.com/SALT-NLP/demonstrated-feedback}{https://github.com/SALT-NLP/demonstrated-feedback}}
+\end{abstract}
+
+\input{sections/01_introduction}
+
+\input{sections/02_related_work}
+
+\input{sections/03_method}
+
+\input{sections/05_experiments}
+
+\input{sections/06_disc_conclusion}
+
+
+\bibliography{iclr2025_conference}
+\bibliographystyle{iclr2025_conference}
+
+\appendix
+\section{Appendix}
+\input{sections/appendix}
+
+
+\end{document}
+

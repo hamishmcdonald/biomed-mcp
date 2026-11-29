@@ -1,0 +1,227 @@
+\begin{figure}[ht]
+    \centering
+      \resizebox{5cm}{!}{
+    \begin{tikzpicture}[node/.style={circle, draw=black,minimum size=10mm, thick},->,>=stealth',shorten >=1pt,shorten <=1pt,
+    auto, 
+    node distance=2cm,
+    ]
+    \tikzstyle{every state}=[draw=none,text=black]
+\node[state] at (0,0) (w0) {$[k]$};
+\node[state] at (1.5,1) (w1) {$[k-m]$};
+\node[state] at (1.5,-1) (w2) {$[k+m]$};
+\node[state] at (-1.5,1) (w3) {$[k-m]$};
+\node[state] at (-1.5,-1) (w4) {$[k+m]$};
+
+ \draw[->, label,red] (w1) -- (w0) node [midway,above]{$\rho$};
+  \draw[->, label,red] (w2) -- (w0) node [midway,above]{$\rho$};
+  \draw[->, label,blue] (w3) -- (w0) node [midway,above]{$\chi$};
+  \draw[->, label,blue] (w4) -- (w0) node [midway,above]{$\chi$};
+    \end{tikzpicture}
+    }
+\resizebox{8cm}{!}{
+    \begin{tikzpicture}[node/.style={circle, draw=black, thick},->,>=stealth',
+    auto, 
+    node distance=2cm,
+    ]
+    \tikzstyle{every state}=[draw=none,text=black]
+
+%%%%%%%% CENTER %%%%%%%%%
+%%% nodes %%%%%%
+\node[state] at (0,0) (w0) {$[k]$};
+\node[state] at (1.5,1) (w1) {$[k-m]$};
+\node[state] at (1.5,-1) (w2) {$[k+m]$};
+\node[state] at (-1.5,1) (w3) {$[k-m]$};
+\node[state] at (-1.5,-1) (w4) {$[k+m]$};
+
+%%%%% Arrows %%%%%%%
+\draw[->, label,red] (w1) -- (w0) node [midway,above]{$\rho$};
+  \draw[->, label,red] (w2) -- (w0) node [midway,above]{$\rho$};
+  \draw[->, label,blue] (w3) -- (w0) node [midway,above]{$\chi$};
+  \draw[->, label,blue] (w4) -- (w0) node [midway,above]{$\chi$};
+
+
+%%%%%%%%% Right side %%%%%%%
+%%% nodes %%%%%%
+
+\node[state] at (3.2,2) (w5) {\tiny{$[k-2m]$}};
+\node[state] at (3.2,0.5) (w6) {\tiny{$[k]$}};
+
+\node[state] at (3.2,-0.5) (w7) {\tiny{$[k]$}};
+\node[state] at (3.2,-2) (w8) {\tiny{$[k+2m]$}};
+
+\node[state] at (4.9,3) (w13) {\tiny{$[k-3m]$}};
+\node[state] at (4.9,1.7) (w14) {\tiny{$[k-m]$}};
+
+\node[state] at (4.9,1) (w15) {\tiny{$[k-m]$}};
+\node[state] at (4.9,0.2) (w16) {\tiny{$[k+m]$}};
+
+\node[state] at (4.9,0) (w17) {\tiny{$[k-m]$}};
+\node[state] at (4.9,-1) (w18) {\tiny{$[k+m]$}};
+
+\node[state] at (4.9,-1.7) (w19) {\tiny{$[k+m]$}};
+\node[state] at (4.9,-3) (w20) {\tiny{$[k+3m]$}};
+
+\node[state] at (6.6,3.2) (w21) {};
+\node[state] at (6.6,2.8) (w22) {};
+
+\node[state] at (6.6,1.9) (w23) {};
+\node[state] at (6.6,1.5) (w24) {};
+
+\node[state] at (6.6,1.2) (w25) {};
+\node[state] at (6.6,0.8) (w26) {};
+
+\node[state] at (6.6,0.6) (w27) {};
+\node[state] at (6.6,0.2) (w28) {};
+
+\node[state] at (6.6,0.1) (w29) {};
+\node[state] at (6.6,-0.2) (w30) {};
+
+\node[state] at (6.6,-0.8) (w31) {};
+\node[state] at (6.6,-1.2) (w32) {};
+
+\node[state] at (6.6,-1.5) (w33) {};
+\node[state] at (6.6,-1.9) (w34) {};
+
+\node[state] at (6.6,-2.8) (w35) {};
+\node[state] at (6.6,-3.2) (w36) {};
+
+%%%%% Arrows %%%%%%%
+   \draw[->, label,blue] (w5) -- (w1) ;
+  \draw[->, label,blue] (w6) -- (w1);
+
+   \draw[->, label,blue] (w7) -- (w2) ;
+  \draw[->, label,blue] (w8) -- (w2);
+
+  \draw[->, label,red] (w13) -- (w5) ;
+  \draw[->, label,red] (w14) -- (w5);
+
+   \draw[->, label,red] (w15) -- (w6);
+  \draw[->, label,red] (w16) -- (w6);
+
+  \draw[->, label,red] (w17) -- (w7);
+  \draw[->, label,red] (w18) -- (w7);
+
+  \draw[->, label,red] (w19) -- (w8);
+  \draw[->, label,red] (w20) -- (w8);
+
+   \draw[->, label,blue,dashed] (w21) -- (w13) ;
+  \draw[->, label,blue,dashed] (w22) -- (w13);
+
+  \draw[->, label,blue,dashed] (w23) -- (w14) ;
+  \draw[->, label,blue,dashed] (w24) -- (w14);
+
+  \draw[->, label,blue,dashed] (w25) -- (w15) ;
+  \draw[->, label,blue,dashed] (w26) -- (w15);
+
+\draw[->, label,blue,dashed] (w27) -- (w16) ;
+  \draw[->, label,blue,dashed] (w28) -- (w16);
+
+  \draw[->, label,blue,dashed] (w29) -- (w17) ;
+  \draw[->, label,blue,dashed] (w30) -- (w17);
+
+\draw[->, label,blue,dashed] (w31) -- (w18) ;
+  \draw[->, label,blue,dashed] (w32) -- (w18);
+
+  \draw[->, label,blue,dashed] (w33) -- (w19) ;
+  \draw[->, label,blue,dashed] (w34) -- (w19);
+
+   \draw[->, label,blue,dashed] (w35) -- (w20) ;
+  \draw[->, label,blue,dashed] (w36) -- (w20);
+
+
+
+%%%%%%% Left side %%%%%%%%%
+%%% nodes %%%%%%
+\node[state] at (-3.2,2) (w9) {\tiny{$[k-2m]$}};
+\node[state] at (-3.2,0.5) (w10) {\tiny{$[k]$}};
+
+\node[state] at (-3.2,-0.5) (w11) {\tiny{$[k]$}};
+\node[state] at (-3.2,-2) (w12) {\tiny{$[k+2m]$}};
+
+\node[state] at (-4.9,3) (w37) {\tiny{$[k-3m]$}};
+\node[state] at (-4.9,1.7) (w38) {\tiny{$[k-m]$}};
+
+\node[state] at (-4.9,1) (w39) {\tiny{$[k-m]$}};
+\node[state] at (-4.9,0.2) (w40) {\tiny{$[k+m]$}};
+
+\node[state] at (-4.9,0) (w41) {\tiny{$[k-m]$}};
+\node[state] at (-4.9,-1) (w42) {\tiny{$[k+m]$}};
+
+\node[state] at (-4.9,-1.7) (w43) {\tiny{$[k+m]$}};
+\node[state] at (-4.9,-3) (w44) {\tiny{$[k+3m]$}};
+
+\node[state] at (-6.6,3.2) (w45) {};
+\node[state] at (-6.6,2.8) (w46) {};
+
+\node[state] at (-6.6,1.9) (w47) {};
+\node[state] at (-6.6,1.5) (w48) {};
+
+\node[state] at (-6.6,1.2) (w49) {};
+\node[state] at (-6.6,0.8) (w50) {};
+
+\node[state] at (-6.6,0.6) (w51) {};
+\node[state] at (-6.6,0.2) (w52) {};
+
+\node[state] at (-6.6,0.1) (w53) {};
+\node[state] at (-6.6,-0.2) (w54) {};
+
+\node[state] at (-6.6,-0.8) (w55) {};
+\node[state] at (-6.6,-1.2) (w56) {};
+
+\node[state] at (-6.6,-1.5) (w57) {};
+\node[state] at (-6.6,-1.9) (w58) {};
+
+\node[state] at (-6.6,-2.8) (w59) {};
+\node[state] at (-6.6,-3.2) (w60) {};
+
+
+%%%%% Arrows %%%%%%%
+
+\draw[->, label,red] (w9) -- (w3) ;
+\draw[->, label,red] (w10) -- (w3);
+
+\draw[->, label,red] (w11) -- (w4) ;
+\draw[->, label,red] (w12) -- (w4);
+
+ \draw[->, label,blue] (w37) -- (w9) ;
+  \draw[->, label,blue] (w38) -- (w9);
+
+   \draw[->, label,blue] (w39) -- (w10);
+  \draw[->, label,blue] (w40) -- (w10);
+
+  \draw[->, label,blue] (w41) -- (w11);
+  \draw[->, label,blue] (w42) -- (w11);
+
+  \draw[->, label,blue] (w43) -- (w12);
+  \draw[->, label,blue] (w44) -- (w12);
+
+   \draw[->, label,red,dashed] (w45) -- (w37) ;
+  \draw[->, label,red,dashed] (w46) -- (w37);
+
+  \draw[->, label,red,dashed] (w47) -- (w38) ;
+  \draw[->, label,red,dashed] (w48) -- (w38);
+
+  \draw[->, label,red,dashed] (w49) -- (w39) ;
+  \draw[->, label,red,dashed] (w50) -- (w39);
+
+\draw[->, label,red,dashed] (w51) -- (w40) ;
+  \draw[->, label,red,dashed] (w51) -- (w40);
+
+  \draw[->, label,red,dashed] (w53) -- (w41) ;
+  \draw[->, label,red,dashed] (w54) -- (w41);
+
+\draw[->, label,red,dashed] (w55) -- (w42) ;
+  \draw[->, label,red,dashed] (w56) -- (w42);
+
+  \draw[->, label,red,dashed] (w57) -- (w43) ;
+  \draw[->, label,red,dashed] (w58) -- (w43);
+
+   \draw[->, label,red,dashed] (w59) -- (w44) ;
+  \draw[->, label,red,dashed] (w60) -- (w44);
+
+
+  \end{tikzpicture}
+    }
+    \caption{A $k$-centered butterfly (Right), and its body (Left). The red and blue arrows represent Roman's and Columba's plausibility orderings, respectively.}
+    \label{fig:butterfly}
+\end{figure}

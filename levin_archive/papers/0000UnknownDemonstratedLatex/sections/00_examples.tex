@@ -1,0 +1,61 @@
+\begin{table*}[th!]
+\resizebox{\textwidth}{!}{
+    \centering
+    \small
+    \begin{tabular}{p{5.6cm}|p{5.6cm}|p{5.6cm}}
+        \toprule
+        \multicolumn{3}{c}{\textbf{Dataset}}\\
+        \midrule
+        CMCC & CCAT50 & User Study \\ 
+
+        \midrule
+         
+        \textit{Write an approximately 500 word essay to the following prompt: The city of Denver has decided to legalize small amounts of marijuana for persons over 21. How do you feel about this?} &  
+        \textit{Write an article that starts with the following: Two of Japan's most troubled banks took action on Tuesday to end their long-running financial problems, with one finding a merger partner and the other finalising a radical restructuring.}
+        & 
+        \textit{Write an email to a friend sharing a new recipe you tried and loved.} 
+        \\
+        \midrule
+        \multicolumn{3}{c}{\textbf{Author-written}}\\
+        \midrule 
+        Marijuana is one of those things that’s still stigmatized for few legitimate reasons, and most of the reasons people feel a certain way about it are also true of alcohol. One huge, bone-crushingly important, monumental difference between the two is this: the government can and does effectively tax the manufacture and distribution of alcohol (and tobacco, for that matter). Denver has taken a step in the right direction, and maybe the only step that needs to be taken. Since people are given permission to carry only small quantities, theoretically this still legislates against large-scale wheeling and dealing while preventing cops from having to divert time and attention to minor drug busts, which are often a waste of resources [...] 
+        & 
+        [...] The moves are seen as just the beginning of a drive by the the indebted banking industry to get ready for Japan's emerging "Big Bang" era of financial deregulation. Hokkaido Takushoku Bank, Japan's 10th-largest commercial bank, said it will merge with the smaller Hokkaido Bank Ltd and cease its overseas operations to become a "super-regional" bank. Such super-regionals use their local power base to build a large presence that rivals their big-city competitors. Meanwhile, Nippon Credit Bank Ltd, one of three long-term credit banks in Japan, was expected to hold a news conference later in the day on a restructuring that would include an injection of government money and bankruptcy filings [...]
+        &
+        Note: samples from the user study have different train prompts. We have no ground truth for the test prompts. 
+        \newline
+        \newline
+        \textit{Write an email to a friend planning a virtual movie night.}
+        \newline \newline 
+        Guess what we are doing on Saturday!?!? Having a virtual movie night!!!\newline \newline Here are the details: \newline Date: [Date] [...] \newline \newline I will send you the link later. Tell Graham to come too. I've invited Bob and Sarah so I think we'll have a good crew. Do not bail!! [...]
+        \\
+        \midrule
+        \multicolumn{3}{c}{\textbf{\framework}}\\
+        \midrule
+        The Denver City Council recently voted to approve the legalization of small amounts of marijuana for residents 21 and over (The Denver Post). I absolutely support this decision. This is a move towards common sense law. It saves the police significant amounts of time and resources. I’d argue that the enforcement of all laws concerning drugs should take this angle. It’s also beneficial for other reasons (revenue to the city, taxpayer dollars spent more effectively, etc). Opponents frequently argue for the “children being present in the streets” theory. Fine, add a proviso [...]
+        & 
+        [...] Under that plan, the government vowed to fully privatise Japan's troubled financial institutions by the 1998 business year. "The government will help with the mergers and will provide a stable environment in which the institutions can take steps toward becoming self-sustaining," Finance Minister Ryutaro Hashimoto told reporters after a meeting on Tuesday with executives of the two troubled institutions. The two had already taken the first necessary steps toward their "dying business" scenarios, in which they have almost no chance of standing on their own [...]
+        &
+        Hey friend! Hope you're doing well. This weekend I tried out this new vegan recipe for lentil bolognese (lentil bolognesa?) and it was amazing!! If you try it, the sauce is actually made with lentils instead of ground meat. You have to cook it down for like 45 minutes (you can even make it the night before and let it sit) --- it's the most hands off thing, and it thickens the longer it simmers. Then just toss it with pasta, garlic bread and you're good to go. Lentils are the best for filling in the place of ground meat, and this felt so satisfying as a meal. So I highly recommend, it's on all the vegan cooking instagrams but there's a million ways to make it [...]
+        \\
+        \midrule
+        \multicolumn{3}{c}{\textbf{Few-shot \texttt{GPT-4}}}\\
+        \midrule
+         I am certainly intrigued by the city of Denver's recent decision to decriminalize small quantities of marijuana for individuals who have reached the legal drinking age. Given the myriad of implications this policy shift has for government, society, and individuals alike, it is certainly a development worthy of thoughtful examination. [...]
+         & 
+        [...] In what is seen as a significant development in the banking industry, stricken Sumitomo Trust \& Banking firm announced a merger deal with established Sakura Bank Ltd. Meanwhile, Tokai Bank Ltd, grappling with similar issues, unveiled a comprehensive restructuring plan aiming to nurse the bank back to health over the next few years [...]
+        &
+        Subject: YOU NEED TO TRY THIS RECIPE!!! OMG! You have GOT to hear about this bomb-diggity recipe I just discovered! It's a pasta dish from Italy's homemade spaghetti aglio e olio!! YES, it sounds fancy but trust me it's super simple, idiot-proof, and the finished product, it's lip-smackingly DELISH! The main stuff you need are spaghetti, garlic, olive oil, chilli flakes (for the kick), and EVERYONE's fav cheese Parmesan [...]
+         \\
+        \midrule
+        \multicolumn{3}{c}{\textbf{SFT}}\\
+        \midrule
+The Mile High City has made headlines once again as the result of an ordinance passed earlier this year. Denver, Colorado’s main metro area, has made history by legalizing small amounts of marijuana for persons over the age of 21. The Denver Police Department now cannot levy charges against those found in possession of the substance in sizes considered “reasonable”; the law, however, bans the sale and consumption of marijuana in any publicly accessible vicinity. [...]
+         & 
+[...] Yamatane Seimei First Real Estate Co Ltd will be the first major institution to be wound up in Japan since World War Two, when Japan's wartime debt was liquidated, the firm said in a statement. The firm said it will request on Wednesday that the government order it into a special public liquidation scheme -- which is supposed to be a last resort for rescued financial institutions. [...]
+         & Hey friend, So last night I had some people over for dinner, and I cooked this amazing chicken recipe. I'm not gonna lie, it took a little bit of work, but it was totally worth it. It was a skillet chicken marsala, and it tasted ah-mazing. I cooked the chicken in butter until it was golden brown on the outside, and then I took it out and cooked some shallots and mushrooms in the pan. Then I added some marsala wine, chicken stock, and cream, and let it simmer for about 20 minutes. At the very last, I added the chicken back to the pan to cook through while the sauce reduced. \\
+        \bottomrule
+    \end{tabular}}
+    \caption{\textbf{Selected prompts and responses across datasets (CMCC, CCAT50, User Study) and methods (\framework, SFT, Few-shot GPT-4) for all evaluated models.} All generations are produced on unseen prompts drawn from the test set. Compared to the author-written ground truth, we observe that SFT occasionally feels longwinded, or fails to capture quirks of the author's writing. Meanwhile, few-shot GPT prompting yields outputs that sound "GPT-like" (\textit{myriad of implications, significant development, etc.}), or over-does the author's original style (i.e. is cringe). Qualitatively, \framework generations best preserve the author's voice and style.} 
+    \label{table:prompts_and_responses}
+\end{table*}

@@ -1,5 +1,5 @@
 ---
-title: "Modulation of potassium channel confers a hyperproliferative invasive phenotype on embryonic stem cells"
+title: "Modulation of potassium channel function confers a hyperproliferative invasive phenotype on embryonic stem cells"
 year: "2008"
 doi: ""
 source_format: "markdown"
@@ -8,7 +8,7 @@ quality: "ok"
 quality_reasons: ""
 ---
 
-# Modulation of potassium channel confers a hyperproliferative invasive phenotype on embryonic stem cells
+# Modulation of potassium channel function confers a hyperproliferative invasive phenotype on embryonic stem cells
 
 To whom correspondence should be addressed. E-mail: mlevin@forsyth.org
 

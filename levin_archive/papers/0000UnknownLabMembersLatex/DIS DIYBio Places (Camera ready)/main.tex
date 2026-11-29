@@ -1,0 +1,304 @@
+
+\documentclass[sigconf]{acmart}
+
+%%% for comments
+\newcommand{\authorcomment}[1]{#1}
+% get rid of the #1 ^ to turn off all comments eg check pg length
+\newcommand {\kd}[1]{\authorcomment{\textcolor{teal}{\bf{KD: #1}}\normalfont}}
+\newcommand {\orlando}[1]{\authorcomment{\textcolor{purple}{\bf{ODL: #1}}\normalfont}}
+\newcommand {\np}[1]{\authorcomment{\textcolor{magenta}{\bf{NP: #1}}\normalfont}}
+\newcommand {\jasper}[1]{\authorcomment{\textcolor{orange}{\bf{JTO: #1}}\normalfont}}
+\newcommand {\changes}[1]{\textcolor{black}{#1}\normalfont}
+\usepackage{xspace}
+\usepackage{array}
+
+
+% participant and lab macros
+%% anonymized participant names for review
+% \newcommand{\Kellen}{\textsc{P1}\xspace}
+% \newcommand{\Wendy}{\textsc{P2}\xspace}
+% \newcommand{\David}{\textsc{P3}\xspace}
+% \newcommand{\Garima}{\textsc{P4}\xspace}
+% \newcommand{\Lisa}{\textsc{P5}\xspace}
+% \newcommand{\Andy}{\textsc{P6}\xspace}
+% \newcommand{\Yann}{\textsc{P7}\xspace}
+% \newcommand{\Abigail}{\textsc{P8}\xspace}
+% \newcommand{\James}{\textsc{P9}\xspace}
+% \newcommand{\Tim}{\textsc{P10}\xspace}
+% \newcommand{\Prince}{\textsc{P11}\xspace}
+% \newcommand{\Scott}{\textsc{P12}\xspace}
+% \newcommand{\Ibrahim}{\textsc{P13}\xspace}
+% \newcommand{\Angela}{\textsc{P14}\xspace}
+% \newcommand{\Tom}{\textsc{P15}\xspace}
+% \newcommand{\Chris}{\textsc{P16}\xspace}
+% \newcommand{\Elliot}{\textsc{P17}\xspace}
+
+%% participant names for publication
+\newcommand{\Kellen}{\textsc{Kellen}\xspace}
+\newcommand{\Wendy}{\textsc{Wendy}\xspace}
+\newcommand{\David}{\textsc{Anonymous}\xspace}
+\newcommand{\Garima}{\textsc{Garima}\xspace}
+\newcommand{\Lisa}{\textsc{Lisa}\xspace}
+\newcommand{\Andy}{\textsc{Anonymous}\xspace}
+\newcommand{\Yann}{\textsc{Yann}\xspace}
+\newcommand{\Abigail}{\textsc{Anonymous}\xspace}
+\newcommand{\James}{\textsc{James}\xspace}
+\newcommand{\Tim}{\textsc{Tim}\xspace}
+\newcommand{\Prince}{\textsc{Prince}\xspace}
+\newcommand{\Scott}{\textsc{Scott}\xspace}
+\newcommand{\Ibrahim}{\textsc{Ibrahim}\xspace}
+\newcommand{\Angela}{\textsc{Anonymous}\xspace}
+\newcommand{\Tom}{\textsc{Tom}\xspace}
+\newcommand{\Chris}{\textsc{Chris}\xspace}
+\newcommand{\Elliot}{\textsc{Elliot}\xspace}
+
+%% anonymized lab names for review
+% \newcommand{\BWB}{\textsc{Lab 1}\xspace}
+% \newcommand{\Boslab}{\textsc{Lab 2}\xspace}
+% \newcommand{\BUGSS}{\textsc{Lab 3}\xspace}
+% \newcommand{\Cambridge}{\textsc{Lab 4}\xspace}
+% \newcommand{\CCL}{\textsc{Lab 5}\xspace}
+% \newcommand{\HiveBiolab}{\textsc{Lab 6}\xspace}
+% \newcommand{\London}{\textsc{Lab 7}\xspace}
+% \newcommand{\OSN}{\textsc{Lab 8}\xspace}
+% \newcommand{\ReaGent}{\textsc{Lab 9}\xspace}
+% \newcommand{\SoundBio}{\textsc{Lab 10}\xspace}
+% \newcommand{\TriDIYBio}{\textsc{Lab 11}\xspace}
+% \newcommand{\Spira}{\textsc{Lab 12}\xspace}
+
+%% lab names for publication
+\newcommand{\BosLab}{\textsc{BosLab}\xspace}
+\newcommand{\BUGSS}{\textsc{BUGSS}\xspace}
+\newcommand{\Cambridge}{\textsc{Cambridge Biomakespace}\xspace}
+\newcommand{\CCL}{\textsc{Counter Culture Labs}\xspace}
+\newcommand{\London}{\textsc{London Biohackspace}\xspace}
+\newcommand{\SoundBio}{\textsc{SoundBio Lab}\xspace}
+\newcommand{\HiveBiolab}{\textsc{Hive Biolab}\xspace}
+\newcommand{\OSN}{\textsc{Open Science Network}\xspace}
+\newcommand{\BWB}{\textsc{Biotech Without Borders}\xspace}
+\newcommand{\ReaGent}{\textsc{ReaGent}\xspace}
+\newcommand{\TriDIYBio}{\textsc{TriDiyBio}\xspace}
+\newcommand{\Spira}{\textsc{Spira}\xspace}
+
+
+%% Fonts used in the template cannot be substituted; margin 
+%% adjustments are not allowed.
+%%
+%% \BibTeX command to typeset BibTeX logo in the docs
+\AtBeginDocument{%
+  \providecommand\BibTeX{{%
+    \normalfont B\kern-0.5em{\scshape i\kern-0.25em b}\kern-0.8em\TeX}}}
+
+
+
+
+%% Rights management information.  This information is sent to you
+%% when you complete the rights form.  These commands have SAMPLE
+%% values in them; it is your responsibility as an author to replace
+%% the commands and values with those provided to you when you
+%% complete the rights form.
+\setcopyright{iw3c2w3}
+\copyrightyear{2022}
+\acmYear{2022}
+\acmDOI{10.1145/1122445.1122456}
+
+
+%% These commands are for a PROCEEDINGS abstract or paper.
+\acmConference[DIS '22]{Designing Interactive Systems 2022}{June 03--05, 2022}{Virtual}
+\acmBooktitle{Designing Interactive Systems 2022}
+\acmPrice{15.00}
+\acmISBN{978-1-4503-XXXX-X/18/06}
+
+
+
+
+%%
+%% Submission ID.
+%% Use this when submitting an article to a sponsored event. You'll
+%% receive a unique submission ID from the organizers
+%% of the event, and this ID should be used as the parameter to this command.
+%%\acmSubmissionID{123-A56-BU3}
+
+%%
+%% The majority of ACM publications use numbered citations and
+%% references.  The command \citestyle{authoryear} switches to the
+%% "author year" style.
+%%
+%% If you are preparing content for an event
+%% sponsored by ACM SIGGRAPH, you must use the "author year" style of
+%% citations and references.
+%% Uncommenting
+%% the next command will enable that style.
+%%\citestyle{acmauthoryear}
+
+%%
+%% end of the preamble, start of the body of the document source.
+\begin{document}
+
+%%
+%% The "title" command has an optional parameter,
+%% allowing the author to define a "short title" to be used in page headers.
+\title[``Short on time and big on ideas'': Perspectives from Lab Members on DIYBio Work]{``Short on time and big on ideas'': Perspectives from Lab Members on DIYBio Work in Community Biolabs}
+
+%``Short on time and big on ideas'': Members' Perspectives on DIYbio Work at Community Biolabs
+
+%``Short on time and big on ideas'': Community Biolab Members' Perspectives on DIYbio Work 
+
+
+%``Short on time and big on ideas'': Perspectives from Members on DIYBio Work in Community Biolabs
+
+
+
+
+%%
+%% The "author" command and its associated commands are used to define
+%% the authors and their affiliations.
+%% Of note is the shared affiliation of the first two authors, and the
+%% "authornote" and "authornotemark" commands
+%% used to denote shared contribution to the research.
+
+\author{Orlando de Lange}
+\affiliation{%
+  \institution{University of Washington}
+  \city{Seattle, WA}
+  \country{USA}}
+\email{odl@uw.edu}
+
+\author{Kellie Dunn}
+\affiliation{%
+  \institution{University of Washington}
+  \city{Seattle, WA}
+  \country{USA}}
+  \email{kelliead@uw.edu}
+
+
+\author{Nadya Peek}
+\affiliation{%
+  \institution{University of Washington}
+  \city{Seattle, WA}
+  \country{USA}}
+\email{nadya@uw.edu}
+
+%%
+%% By default, the full list of authors will be used in the page
+%% headers. Often, this list is too long, and will overlap
+%% other information printed in the page headers. This command allows
+%% the author to define a more concise list
+%% of authors' names for this purpose.
+%new\renewcommand{\shortauthors}{de Lange et al.}
+
+%%
+%% The abstract is a short summary of the work to be presented in the
+%% article.
+\begin{abstract}
+%DIYbio is an informal movement challenging the status quo of biology and biotechnology. It encompasses a wide range of laboratory biology practices that are set apart by their context more than their content, specifically that they are pursued outside of traditional institutions or are directed by those without professional training. Contributing to the growing interest in DIYbio within HCI we explore the particular context of community biolabs, public laboratories for DIYbio practice. We interviewed 11 community biolab managers and users about their practices and motivations, as well as the constraints and opportunities afforded by the community biolab.  We found that labs offer access to high-end equipment and professional expertise, allowing members to pursue technically challenging project work. However, space, funding and above all time are significant constraints. Building on these findings we discuss opportunities for interactive systems design in the specific context of the community biolab. 
+%ALTERNATIVE (first two sentences combined):
+%DIYbio challenges the status quo of biology and biotechnology by positioning laboratory biology work outside of traditional institutions. HCI has increasingly explored the DIYbio movement, but we lack crucial knowledge about the contemporary realities of practice. We explore community biolabs as communal spaces for DIYbio practice. We interviewed sixteen community biolab managers and users, from eleven labs, representing half of extant organizations in scope worldwide, we believe. Participants were asked about practices and motivations and the constraints and opportunities afforded by the community biolab. We found that lab members had access to high-end equipment, largely donated, as well as professional expertise, supporting technically challenging project work. In addition to space and funding we found time to be a significant constraint, particularly for cooperative work, exacerbated by the unique nature of biowork. Building on these findings, we discuss design implications for building systems for community biolabs, non-traditional settings for scientific practice.
+
+DIYbio challenges the status quo by positioning laboratory biology work outside of traditional institutions. 
+HCI has increasingly explored the DIYbio movement, but we lack insight into sites of practice such as community biolabs.
+Therefore, we gathered data on eleven community biolabs by interviewing sixteen lab managers and members.
+These labs represent half of identified organizations in scope worldwide. 
+Participants detailed their practices and motivations, outlining the constraints and opportunities of their community biolabs. 
+We found that lab members conducted technically challenging project work with access to high-end equipment and professional expertise. 
+We found that the unique nature of biowork exacerbated challenges for cooperative work, partially due to the particular time sensitivities of work with living organisms.
+Building on our findings, we discuss how community biolab members are creating new approaches to laboratory biology and how this has design implications for systems that support non-traditional settings for scientific practice.
+
+
+\end{abstract}
+
+
+%DIYbio is a movement challenging the status quo of biology and biotechnology by pursuing, facilitating and celebrating laboratory biology work outside of traditional institutions. Contributing to the growing interest in DIYbio within HCI, we explore the particular context of community biolabs, public laboratories for DIYbio practice. We interviewed 11 community biolab managers and users about their practices and motivations, as well as the constraints and opportunities afforded by the community biolab. We provide detail on lab equipment, lab work and methods of collaboration.  We found that labs offer access to high-end equipment and professional expertise, allowing members to pursue technically challenging project work. However, space, funding and above all time are significant constraints. Building on these findings, we discuss opportunities and design implications for systems research in the specific context of the community biolab. 
+
+%%
+%% The code below is generated by the tool at http://dl.acm.org/ccs.cfm.
+%% Please copy and paste the code instead of the example below.
+%%
+\begin{CCSXML}
+<ccs2012>
+   <concept>
+       <concept_id>10003120.10003121</concept_id>
+       <concept_desc>Human-centered computing~Human computer interaction (HCI)</concept_desc>
+       <concept_significance>500</concept_significance>
+       </concept>
+ </ccs2012>
+\end{CCSXML}
+
+\ccsdesc[500]{Human-centered computing~Human computer interaction (HCI)}
+
+%%
+%% Keywords. The author(s) should pick words that accurately describe
+%% the work being presented. Separate the keywords with commas.
+\keywords{DIYbio, community biolab, laboratory science, DIY, community labs, citizen science}
+
+%% A "teaser" image appears between the author and affiliation
+%% information and the body of the document, and typically spans the
+%% page.
+\begin{teaserfigure}
+  \includegraphics[width=\textwidth]{images/CBLS_teaser.jpg}
+  \caption{Biosafety cabinet, pipette, and materials for a DIYbio project in a community biolab.}
+  \Description[A person stands next to a biosafety cabinet in a community biolab.]{The biosafety cabinet is wide and has a glass front. Inside of the cabinet is a pipette tool and containers of biological materials. Next to the cabinet, a person wearing blue disposable gloves is holding a spray bottle.}
+  \label{fig:teaser}
+\end{teaserfigure}
+
+
+%%
+%% This command processes the author and affiliation and title
+%% information and builds the first part of the formatted document.
+\maketitle
+
+\section{Introduction}
+\input{sections/01_intro}
+
+\section{Background: Community Biolabs in context}
+\input{sections/02_relatedwork}
+
+\section{Methods}
+\input{sections/03_methods}
+\section{Findings}
+\input{sections/04_findings}
+\section{Discussion}
+\input{sections/05_discussion}
+\section{Conclusion}
+\input{sections/06_conclusion}
+
+
+
+
+%%
+%% The acknowledgments section is defined using the "acks" environment
+%% (and NOT an unnumbered section). This ensures the proper
+%% identification of the section in the article metadata, and the
+%% consistent spelling of the heading.
+\begin{acks}
+We would like to thank all participants in this study both for generously offering their time to participate and for the work they do to imagine and build new systems of biotechnoscience framed around access and altruism. 
+We especially thank community biolabs who participated: Biotech Without Borders (\href{https://biotechwithoutborders.org/}{biotechwithoutborders.org}), 
+Boslab (\href{https://www.boslab.org/}{boslab.org}), 
+BUGSS (\href{https://bugssonline.org/}{bugssonline.org}), 
+Cambridge Biomakespace (\href{https://biomake.space/home}{biomake.space}), 
+Counter Culture Labs (\href{https://www.counterculturelabs.org/}{counterculturelabs.org}), 
+Hive Biolabs (\href{https://kumasihive.com/hive-biolab/}{kumasihive.com/hive-biolab}), 
+London Biohackspace (\href{https://biohackspace.org/}{biohackspace.org}), 
+Open Science Network (\href{https://www.opensciencenet.org/}{opensciencenet.org}), 
+ReaGent (\href{https://reagentlab.org/en/}{reagentlab.org}), 
+SoundBio (\href{https://www.sound.bio/}{sound.bio}), 
+Spira, Inc. (\href{https://www.spirainc.com/}{spirainc.com}), 
+TriDIYBio (\href{http://www.tridiybio.org/}{tridiybio.org}).
+Cartoon graphics used in figures were created using BioRender.com. 
+We thank the Gordon and Betty Moore Foundation for supporting this research.
+\end{acks}
+
+%%
+%% The next two lines define the bibliography style to be used, and
+%% the bibliography file.
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{DIYbioReferences}
+
+%%
+%% If your work has an appendix, this is the place to put it.
+
+
+\end{document}
+\endinput
+%%
+%% End of file `sample-authordraft.tex'.

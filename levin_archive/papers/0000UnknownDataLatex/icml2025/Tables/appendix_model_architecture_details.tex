@@ -1,0 +1,36 @@
+
+
+\begin{table*}[!h]
+\centering
+\normalsize
+\caption{The pretraining model architecture details. For more configuration, please refer to our code repo.}
+\vspace{1 em}
+\label{tab:appendix_model_architecture}
+\begin{tabular}{l|c|c|c|c|c|c}
+\toprule
+
+\textbf{Model Size} & \textbf{\# Heads} & \textbf{\# Layers} & \textbf{Context Length} & \textbf{Vocabulary Size} & \textbf{Hidden Size} & \textbf{FFN Hidden Size} \\
+\midrule
+\multicolumn{7}{c}{NEO Architecture} \\
+\midrule
+400M & 8 & 12 & 4,096 & 64,005 & 1,024 & 8,192 \\
+1B & 8 & 12 & 4,096 & 64,005 & 1,536 & 12,288 \\
+3B & 8 & 24 & 4,096 & 64,005 & 2,048 & 16,384 \\
+\midrule
+\multicolumn{7}{c}{Pythia Architecture} \\
+\midrule
+
+410M & 16 & 24 & 1,024 & 50,304 & 1024 & 4096 \\
+1B & 8 & 16 & 1024 & 50,304 & 2048 & 8192 \\
+
+
+\bottomrule
+
+\end{tabular}
+
+% \vskip -1 em
+\end{table*}
+
+
+
+

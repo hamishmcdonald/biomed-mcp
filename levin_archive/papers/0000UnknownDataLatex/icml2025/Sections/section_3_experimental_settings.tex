@@ -1,0 +1,50 @@
+
+\section{Experiments}
+% \subsection{Settings}
+\label{section-experimental-settings}
+% \jh{typically results and settings are in the same section, you may need to change this paragraph a bit to include results}
+In this section, we first introduce our pre-training corpus (\S\ref{section-experimental-settings-subsection-pretraining-corpus}). Then various pre-training data selection baselines we compared (\S\ref{section-experimental-settings-subsection-baselines}) and evaluation settings (\S\ref{section-experimental-settings-subsection-evaluation-settings}) are presented. In the last part, we will demonstrate our experimental results. Full implementation details and evaluation details are illustrated in Appendix~\ref{appendix-section-pretraining} and Appendix~\ref{appendix-section-evaluation-details}.
+
+
+
+\subsection{Pre-training Corpus and Models}
+\label{section-experimental-settings-subsection-pretraining-corpus}
+% \jh{aren't we following DCLM to select the training pools? or I remember we directly download their training pools? If so, plz clarify we follow them and use their training pool and you can introduce their training pool.}
+
+% For a fair comparison and ease of processing, we utilized DCLM-RefinedWeb~\citep{li2024dclm} as the training pool, which is solely filtered from Common Crawl. This version undergoes processing through \textit{resiliparse} text extraction~\citep{bevendorff:2018}, RefinedWeb's heuristic filtering~\citep{refinedweb} and deduplication using bloom filters~\citep{soldaini-etal-2024-dolma}, without applying any model-based filtering.
+
+For a fair comparison and ease of processing, we follow and directly use the large data pool created in~\citet{li2024dclm}. Concretely, this data pool utilized a version of RefinedWeb that undergoes processing through \textit{resiliparse} text extraction~\citep{bevendorff:2018}, RefinedWeb's heuristic filtering~\citep{refinedweb} and deduplication using bloom filters~\citep{soldaini-etal-2024-dolma}, solely filtered from Common Crawl. This large data pool has over 20 trillion tokens in total, which will serve as the source for us to sample smaller data pools to conduct data selection experiments in various scales. We refer to the pool as RefinedWeb in the following sections.
+
+
+% DCLM-processed RefinedWeb~\citep{refinedweb} which used various heuristic filters and data cleaning steps, solely filtered from Common Crawl as the training pool to select data, as RefinedWeb is considered to have the highest quality~\citep{li2024dclm} compared with other pre-training copora such as C4~\citep{c4}, Dolma~\citep{soldaini-etal-2024-dolma} and Redpajama~\citep{weber2024redpajama}. 
+
+
+
+Following the suggested setting in~\citet{li2024dclm}, we randomly sample 80 billion, 300 billion, and 1 trillion tokens as the data selection pool for 400M, 1B, and 3B model training respectively and select 10\% of the data for training unless otherwise specified, which corresponds to the Chinchilla optimal training data size~\citep{computingoptimallm}. 
+% a 10\% threshold can provide near-optimal results according to Chinchilla scaling laws~\citep{computingoptimallm}. 
+For the models, we use a Llama architecture~\citep{touvron2023llamaopenefficientfoundation} unless otherwise specified.
+We also apply {\MethodName} on the C4 dataset to show the effectiveness of our method on different corpora and to compare with more data selection baselines.
+
+
+
+
+% TODO: 最后看看这里是不是需要加一个model介绍（1B ，400M) + pythia， 还是全放appendix
+\subsection{Baselines}
+\label{section-experimental-settings-subsection-baselines}
+To make a fair comparison, we keep the data pool and training setting of baselines the same as {\MethodName}, such as model architecture and training hyper-parameters, while only the data selection part is different. We consider the following baselines: (1) \emph{Random}, which randomly selects the documents; (2) \emph{PPL filtering}, which keeps low-perplexity documents following CCNet~\citep{wenzek-etal-2020-ccnet}; (3) \emph{FineWeb-Edu}~\citep{penedo2024finewebdatasetsdecantingweb}, which scores the education level of documents with an LLM and then train a small scorer to identify and select educational contents~\citep{penedo2024finewebdatasetsdecantingweb}; (4) \emph{PPL Correlation (DD)}~\citep{thrush2024improvingpretrainingdatausing}, which utilizes domain-level correlation estimation and performs domain-level selection. (5) \emph{PPL Correlation (DP)~\citep{thrush2024improvingpretrainingdatausing}, which utilizes domain-level correlation estimation and trains a fasttext based on domain-level positive/negative samples to perform page-level selection}. As discussed before in \textsection\ref{section-introduction}, these two baselines are the most relevant to \MethodName{} while our approach does not rely on human heuristics to group documents and operates at the document level directly; and (6) \emph{DCLM}~\citep{li2024dclm}, which is the state-of-the-art pretraining data selection method that trains the fastText scorer using supervised fine-tuning (SFT) data as the positive data. For FineWeb-Edu and DCLM, we directly use their released BERT and fastText scorer to select documents in our pool. Due to the high cost of running all the baselines across all settings, we mainly include all of them in our setting of 1B model training for 30B tokens. (7) \emph{ScalingFilter}~\citep{li-etal-2024-scalingfilter}, which uses the perplexity difference between a large model and a small model as the metric to select data, which we compared and discussed how intermediate level models actually help in Appendix~\ref{comparison_with_scalingfilter}. In other experiment scales, we only compare to DCLM which is superior to other baselines. 
+% random selection as well as widely used perplexity-based filtering which keeps low perplexity sequence following CCNet~\citep{wenzek-etal-2020-ccnet}, FineWeb-Edu classifier which identifies educational contents~\citep{penedo2024finewebdatasetsdecantingweb}, perplexity correlation which calculates  domain-level correlation and select domains~\citep{thrush2024improvingpretrainingdatausing} and the state-of-the-art pre-training data selection method DCLM which looks for data similar to supervised fine-tuning (SFT) data in the pre-training corpora~\citep{li2024dclm}. 
+We provide more details about the model architecture and training hyper-parameters in Appendix~\ref{appendix-section-pretraining-subsection-model-architecture} and Appendix~\ref{appendix-section-pretraining-subsection-pretraining-hyperparameters} respectively.
+
+In an ablation experiment to validate our approach on the C4 data pool, we also compare with more baselines such as DSIR~\citep{xie2023dsir} which selects data by importance resampling, DsDm~\citep{dsdm} which uses datamodels to approximate the relationship between data subset and benchmark, QuRating~\citep{wettig2024qurating} which aims to capture human intuitions and MATES~\citep{yu2024mates} which selects data dynamically based on data influence model. These baseline numbers are directly taken from~\citet{yu2024mates}.
+There are other widely used methods aimed at improving data quality such as data refinement~\citep{zhou2024programming}. We do not include comparison with such methods as data refinement is orthogonal to data selection.
+
+\input{icml2025/Tables/main_exp}
+
+
+\subsection{Evaluation Settings}
+\label{section-experimental-settings-subsection-evaluation-settings}
+
+
+We evaluate the pre-trained base models on 17 tasks across different general domains which include: MMLU~\citep{Hendrycks2020MeasuringMM}, Arc-Easy, Arc-Challenge~\citep{Clark2018ThinkYHS}, HellaSwag~\citep{Zellers2019HellaSwagCA}, PIQA~\citep{Bisk2020PIQAAI}, SIQA~\citep{Sap2019SocialIQASI}, SciQ~\citep{Welbl2017CrowdsourcingMC}, RTE~\citep{Dagan2005ThePR}, BBH~\citep{Suzgun2022ChallengingBE}, LAMBADA~\citep{Paperno2016TheL}, OpenBookQA~\citep{Mihaylov2018CanAS}, RACE-Middle, RACE-High~\citep{Lai2017RACELR}, MultiRC~\citep{Khashabi2018LookingBM}, WinoGrande~\citep{Sakaguchi2021WinoGrandeAA}. We also aim to evaluate the Math and Code domains, however, we found that our models of these scales can only yield negligible performance on widely used problem-solving benchmarks such as GSM8K~\citep{Cobbe2021TrainingVT} and HumanEval~\citep{Chen2021EvaluatingLL}. Therefore, we follow the advice of~\citet{huang2024compression} and report the bits per character (BPC) on Math-related and GitHub raw texts, where we directly use their released Math and Code evaluation corpora.
+% For (5) Math domain and (6) Code domain, since small models such as 400M/1B/3B have negligible performance on widely used GSM8K~\citep{Cobbe2021TrainingVT}, MATH~\citep{Hendrycks2021MeasuringMC}, HumanEval~\citep{Chen2021EvaluatingLL}, MBPP~\citep{austin2021programsynthesislargelanguage} etc., we report their bits per character(BPC) on Math-related and GitHub raw texts following ~\citet{huang2024compression} instead. 
+For experiments under C4 corpus, we follow MATES's setting and evaluate the zero-shot performance on Arc-Easy, Arc-Challenge, SciQ, LogiQA~\citep{liu2020logiqa}, OpenBookQA, HellaSwag, PIQA and WinoGrande The full evaluation details are illustrated in Appendix~\ref{appendix-section-evaluation-details}.

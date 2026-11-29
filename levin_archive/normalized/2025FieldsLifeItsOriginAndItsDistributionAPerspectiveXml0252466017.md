@@ -88,127 +88,100 @@ The OOL problem has been framed against a background of classical physics operat
 
 ## Bibliography
 
-- {{cite key="cit0001" doi="10.1098/rsta.2016.0337" pmid="29133439" label="[1]" text="Walker et al., 2017"}}
-- {{cite key="cit0002" doi="10.1016/j.jtbi.2017.05.023" pmid="28536033" label="[2]" text="Cornish-Bowden et al., 2017"}}
-- {{cite key="cit0005" label="[5]" text="Langton, 1995"}}
-- {{cite key="cit0006" doi="10.1016/j.cub.2019.05.044" pmid="31287972" label="[6]" text="Bayne et al., 2019"}}
-- {{cite key="cit0007" doi="10.1007/s10701-006-9068-6" label="[7]" text="Conway et al., 2006"}}
-- {{cite key="cit0008" label="[8]" text="Conway et al., 2009"}}
-- {{cite key="cit0009" doi="10.1038/nrn2787" pmid="20068583" label="[9]" text="Friston, 2010"}}
-- {{cite key="cit0010" doi="10.1098/rsif.2013.0475" pmid="23825119" label="[10]" text="Friston, 2013"}}
-- {{cite key="cit0011" label="[11]" text="Friston, 2019"}}
-- {{cite key="cit0017" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="[17]" text="Lyon, 2015"}}
-- {{cite key="cit0022" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="[22]" text="Levin, 2023"}}
-- {{cite key="cit0025" label="[25]" text="Maturana et al., 1980"}}
-- {{cite key="cit0029" doi="10.1016/j.bbrc.2020.10.077" pmid="33162026" label="[29]" text="Levin, 2021"}}
-- {{cite key="cit0032" doi="10.1512/iumj.1968.17.17004" label="[32]" text="Kochen et al., 1967"}}
-- {{cite key="cit0033" doi="10.1038/299802a0" label="[33]" text="Wootters et al., 1982"}}
-- {{cite key="cit0034" label="[34]" text="Wheeler et al., 1989"}}
-- {{cite key="cit0035" label="[35]" text="Fuchs, 2010"}}
-- {{cite key="cit0036" doi="10.12743/quanta.v11i1.206" label="[36]" text="Fields et al., 2022"}}
-- {{cite key="cit0037" label="[37]" text="Von Foerster, 1976"}}
-- {{cite key="cit0040" label="[40]" text="Feynman, 1972"}}
-- {{cite key="cit0015" doi="10.1016/j.pbiomolbio.2022.05.006" pmid="35618044" label="[15]" text="Fields et al., 2022"}}
-- {{cite key="cit0016" doi="10.1109/TMBMC.2023.3272150" label="[16]" text="Fields et al., 2023"}}
-- {{cite key="cit0041" label="[41]" text="Schlosser, 2019"}}
-- {{cite key="cit0042" label="[42]" text="Walsh et al., 2018"}}
-- {{cite key="cit0043" label="[43]" text="Pearl, 1988"}}
-- {{cite key="cit0044" doi="10.3390/e26080622" pmid="39202092" label="[44]" text="Fields et al., 2024"}}
-- {{cite key="cit0045" doi="10.1162/NECO_a_00912" pmid="27870614" label="[45]" text="Friston et al., 2017"}}
-- {{cite key="cit0048" label="[48]" text="Bateson, 1972"}}
-- {{cite key="cit0049" doi="10.3390/philosophies5040036" label="[49]" text="Fields et al., 2020"}}
-- {{cite key="cit0050" doi="10.1093/nc/niab013" pmid="34345441" label="[50]" text="Fields et al., 2021"}}
-- {{cite key="cit0051" doi="10.1080/19420889.2021.2005863" pmid="34925687" label="[51]" text="Abramson et al., 2021"}}
-- {{cite key="cit0052" label="[52]" text="Strawson, 2006"}}
-- {{cite key="cit0053" label="[53]" text="Goff, 2019"}}
-- {{cite key="cit0054" label="[54]" text="Mathews et al., 2020"}}
-- {{cite key="cit0026" label="[26]" text="Pattee, 1982"}}
-- {{cite key="cit0055" doi="10.3390/life10040042" pmid="32316364" label="[55]" text="Bartlett et al., 2020"}}
-- {{cite key="cit0056" doi="10.1007/s11229-018-1852-2" label="[56]" text="Mariscal et al., 2020"}}
-- {{cite key="cit0057" doi="10.1039/C5IB00221D" pmid="26571046" label="[57]" text="Pezzulo et al., 2015"}}
-- {{cite key="cit0013" doi="10.1016/j.plrev.2023.08.016" pmid="37703703" label="[13]" text="Friston et al., 2023"}}
-- {{cite key="cit0062" doi="10.1080/19420889.2019.1643666" pmid="31413788" label="[62]" text="Fields et al., 2019"}}
-- {{cite key="cit0063" doi="10.1088/2634-4386/aca7de" label="[63]" text="Fields et al., 2022"}}
-- {{cite key="cit0014" doi="10.3389/fnetp.2025.1521963" pmid="40607319" label="[14]" text="[14]"}}
-- {{cite key="cit0064" doi="10.1098/rsif.2017.0792" pmid="29343629" label="[64]" text="Kirchhoff et al., 2018"}}
-- {{cite key="cit0067" doi="10.1016/j.plrev.2019.06.001" pmid="31320316" label="[67]" text="Kuchling et al., 2020"}}
-- {{cite key="cit0031" doi="10.1038/s42256-024-00955-y" label="[31]" text="Rouleau et al., 2024"}}
-- {{cite key="cit0071" doi="10.1016/j.plrev.2025.01.008" pmid="39874620" label="[71]" text="Fields et al., 2025"}}
-- {{cite key="cit0072" label="[72]" text="Hart, 1975"}}
-- {{cite key="cit0073" label="[73]" text="Webb, 2015"}}
-- {{cite key="cit0074" doi="10.1089/ast.2014.1247" pmid="25719510" label="[74]" text="Gray, 2015"}}
-- {{cite key="cit0075" doi="10.1017/S1473550424000089" label="[75]" text="Shkurko, 2024"}}
-- {{cite key="cit0066" doi="10.1016/j.bbrc.2024.150070" pmid="38896995" label="[66]" text="Fields, 2024"}}
-- {{cite key="cit0023" doi="10.1093/biolinnean/blac073" label="[23]" text="Clawson et al., 2023"}}
-- {{cite key="cit0076" doi="10.1016/j.cbpa.2019.04.006" pmid="31102790" label="[76]" text="Ebrahimkhani et al., 2019"}}
-- {{cite key="cit0077" doi="10.1002/bies.201900228" pmid="32537770" label="[77]" text="Fields et al., 2020"}}
-- {{cite key="cit0078" label="[78]" text="Fields et al., 2020"}}
-- {{cite key="cit0004" doi="10.1038/s41559-024-02461-1" pmid="38997462" label="[4]" text="Moody et al., 2024"}}
-- {{cite key="cit0079" doi="10.1038/nmicrobiol.2016.48" pmid="27572647" label="[79]" text="Hug et al., 2016"}}
-- {{cite key="cit0080" doi="10.3402/tellusa.v26i1-2.9731" label="[80]" text="Lovelock et al., 1974"}}
-- {{cite key="cit0081" doi="10.1017/S147355042100029X" label="[81]" text="Frank et al., 2022"}}
-- {{cite key="cit0082" doi="10.1098/rsif.2020.0503" pmid="33234063" label="[82]" text="Rubin et al., 2020"}}
-- {{cite key="cit0030" doi="10.3390/e24060819" pmid="35741540" label="[30]" text="Fields et al., 2022"}}
-- {{cite key="cit0083" doi="10.1098/rspa.2014.0182" pmid="25197245" label="[83]" text="Horsman et al., 2014"}}
-- {{cite key="cit0084" doi="10.3390/biomimetics8010110" pmid="36975340" label="[84]" text="Bongard et al., 2023"}}
-- {{cite key="cit0085" doi="10.3390/e19050188" label="[85]" text="Hoel, 2017"}}
-- {{cite key="cit0086" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="[86]" text="Levin, 2021"}}
-- {{cite key="cit0087" doi="10.1007/s10071-023-01780-3" pmid="37204591" label="[87]" text="Levin, 2023"}}
-- {{cite key="cit0088" doi="10.1017/S1473550424000041" label="[88]" text="Rakić, 2024"}}
-- {{cite key="cit0089" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="[89]" text="Blackiston et al., 2021"}}
-- {{cite key="cit0068" doi="10.3389/fnbeh.2021.647732" pmid="34248515" label="[68]" text="Friedman et al., 2021"}}
-- {{cite key="cit0092" doi="10.1002/qua.560090854" label="[92]" text="Prigogine, 1975"}}
-- {{cite key="cit0093" doi="10.3390/e26060481" pmid="38920491" label="[93]" text="Levin, 2024"}}
-- {{cite key="cit0094" label="[94]" text="[94]"}}
-- {{cite key="cit0095" doi="10.1073/pnas.1523233113" pmid="27382156" label="[95]" text="Scharf et al., 2016"}}
-- {{cite key="cit0096" doi="10.1051/0004-6361/201321529" label="[96]" text="Collaboration et al., 2013"}}
-- {{cite key="cit0003" doi="10.3390/life11020154" pmid="33671365" label="[3]" text="Jia et al., 2021"}}
-- {{cite key="cit0005" label="[5]" text="Langton et al., 1995"}}
-- {{cite key="cit0009" doi="10.1038/nrn2787" pmid="20068583" label="[9]" text="Friston et al., 2010"}}
-- {{cite key="cit0010" doi="10.1098/rsif.2013.0475" pmid="23825119" label="[10]" text="Friston et al., 2013"}}
-- {{cite key="cit0011" label="[11]" text="Friston et al., 2019"}}
-- {{cite key="cit0012" doi="10.1098/rsfs.2022.0029" pmid="37213925" label="[12]" text="Ramstead et al., 2022"}}
-- {{cite key="cit0017" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="[17]" text="Lyon et al., 2015"}}
-- {{cite key="cit0018" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="[18]" text="Baluška et al., 2016"}}
-- {{cite key="cit0019" label="[19]" text="Baluška et al., 2018"}}
-- {{cite key="cit0020" doi="10.1002/bies.201800229" pmid="30714631" label="[20]" text="Baluška et al., 2019"}}
-- {{cite key="cit0021" doi="10.1177/1059712319871360" label="[21]" text="Lyon et al., 2020"}}
-- {{cite key="cit0022" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="[22]" text="Levin et al., 2023"}}
-- {{cite key="cit0024" doi="10.1016/j.biosystems.2023.104927" pmid="37211257" label="[24]" text="Fields et al., 2023"}}
-- {{cite key="cit0026" label="[26]" text="Pattee et al., 1982"}}
-- {{cite key="cit0027" doi="10.1016/0376-6357(95)00046-1" pmid="24896041" label="[27]" text="Stewart et al., 1996"}}
-- {{cite key="cit0028" label="[28]" text="di et al., 2000"}}
-- {{cite key="cit0029" doi="10.1016/j.bbrc.2020.10.077" pmid="33162026" label="[29]" text="Levin et al., 2021"}}
-- {{cite key="cit0035" label="[35]" text="Fuchs et al., 2010"}}
-- {{cite key="cit0037" label="[37]" text="Von et al., 1976"}}
-- {{cite key="cit0038" label="[38]" text="Kampis et al., 1996"}}
-- {{cite key="cit0039" doi="10.1016/S0303-2647(01)00104-6" pmid="11325500" label="[39]" text="Pattee et al., 2001"}}
-- {{cite key="cit0040" label="[40]" text="Feynman et al., 1972"}}
-- {{cite key="cit0041" label="[41]" text="Schlosser et al., 2019"}}
-- {{cite key="cit0043" label="[43]" text="Pearl et al., 1988"}}
-- {{cite key="cit0046" doi="10.1016/j.plrev.2017.09.001" pmid="29029962" label="[46]" text="Ramstead et al., 2018"}}
-- {{cite key="cit0047" doi="10.1016/j.plrev.2018.12.002" pmid="30655223" label="[47]" text="Ramstead et al., 2019"}}
-- {{cite key="cit0048" label="[48]" text="Bateson et al., 1972"}}
-- {{cite key="cit0052" label="[52]" text="Strawson et al., 2006"}}
-- {{cite key="cit0053" label="[53]" text="Goff et al., 2019"}}
-- {{cite key="cit0058" doi="10.1038/s44222-022-00001-9" label="[58]" text="Davies et al., 2023"}}
-- {{cite key="cit0059" doi="10.1016/j.molmed.2023.06.007" pmid="37481382" label="[59]" text="Lagasse et al., 2023"}}
-- {{cite key="cit0060" doi="10.1002/bies.202400196" pmid="39623868" label="[60]" text="Levin et al., 2024"}}
-- {{cite key="cit0061" doi="10.1038/s42003-024-06037-4" pmid="38548821" label="[61]" text="McMillen et al., 2024"}}
-- {{cite key="cit0065" doi="10.3390/e24050601" pmid="35626486" label="[65]" text="Kuchling et al., 2022"}}
-- {{cite key="cit0066" doi="10.1016/j.bbrc.2024.150070" pmid="38896995" label="[66]" text="Fields et al., 2024"}}
-- {{cite key="cit0069" doi="10.3390/e25070964" pmid="37509911" label="[69]" text="Friston et al., 2023"}}
-- {{cite key="cit0070" doi="10.1016/j.neubiorev.2023.105500" pmid="38056542" label="[70]" text="Friston et al., 2024"}}
-- {{cite key="cit0072" label="[72]" text="Hart et al., 1975"}}
-- {{cite key="cit0073" label="[73]" text="Webb et al., 2015"}}
-- {{cite key="cit0074" doi="10.1089/ast.2014.1247" pmid="25719510" label="[74]" text="Gray et al., 2015"}}
-- {{cite key="cit0075" doi="10.1017/S1473550424000089" label="[75]" text="Shkurko et al., 2024"}}
-- {{cite key="cit0085" doi="10.3390/e19050188" label="[85]" text="Hoel et al., 2017"}}
-- {{cite key="cit0086" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="[86]" text="Levin et al., 2021"}}
-- {{cite key="cit0087" doi="10.1007/s10071-023-01780-3" pmid="37204591" label="[87]" text="Levin et al., 2023"}}
-- {{cite key="cit0088" doi="10.1017/S1473550424000041" label="[88]" text="Rakić et al., 2024"}}
-- {{cite key="cit0090" doi="10.1073/pnas.2112672118" pmid="34845026" label="[90]" text="Kriegman et al., 2021"}}
-- {{cite key="cit0091" doi="10.1002/advs.202303575" pmid="38032125" label="[91]" text="Gumuskaya et al., 2024"}}
-- {{cite key="cit0092" doi="10.1002/qua.560090854" label="[92]" text="Prigogine et al., 1975"}}
-- {{cite key="cit0093" doi="10.3390/e26060481" pmid="38920491" label="[93]" text="Levin et al., 2024"}}
-- {{cite key="cit0097" doi="10.1080/19420889.2025.2466017" pmid="39967856" label="[97]" text="Fields et al., 2024"}}
+- {{cite key="cit0001" doi="10.1098/rsta.2016.0337" pmid="29133439" label="[1]" text="Walker et al., 2017"}} Walker, Packard, Cody (2017). Re-conceptualizing the origins of life Phil Trans R Soc A
+- {{cite key="cit0002" doi="10.1016/j.jtbi.2017.05.023" pmid="28536033" label="[2]" text="Cornish-Bowden et al., 2017"}} Cornish-Bowden, Cárdenas (2017). Life before LUCA J Theor Biol
+- {{cite key="cit0003" doi="10.3390/life11020154" pmid="33671365" label="[3]" text="Jia et al., 2021"}} Jia, Caudan, Mamjanov (2021). Origin of species before origin of life: The role of speciation in chemical evolution Life
+- {{cite key="cit0004" doi="10.1038/s41559-024-02461-1" pmid="38997462" label="[4]" text="Moody et al., 2024"}} Moody, Álvarez-Carretaro, Mahendrarajah (2024). The nature of the last universal common ancestor and its impact on the early Earth system Nat Ecol Evol
+- {{cite key="cit0005" label="[5]" text="Langton et al., 1995"}} Langton (1995).  Artificial Life: an Overview
+- {{cite key="cit0006" doi="10.1016/j.cub.2019.05.044" pmid="31287972" label="[6]" text="Bayne et al., 2019"}} Bayne, Brainard, Bryne (2019). What is cognition? Curr Biol
+- {{cite key="cit0007" doi="10.1007/s10701-006-9068-6" label="[7]" text="Conway et al., 2006"}} Conway, Kochen (2006). The free will theorem Found Phys
+- {{cite key="cit0008" label="[8]" text="Conway et al., 2009"}} Conway, Kochen (2009). The strong free will theorem Not Am Math Soc
+- {{cite key="cit0009" doi="10.1038/nrn2787" pmid="20068583" label="[9]" text="Friston et al., 2010"}} Friston (2010). The free-energy principle: A unified brain theory? Nat Rev Neurosci
+- {{cite key="cit0010" doi="10.1098/rsif.2013.0475" pmid="23825119" label="[10]" text="Friston et al., 2013"}} Friston (2013). Life as we know it J R Soc Interface
+- {{cite key="cit0011" label="[11]" text="Friston et al., 2019"}} Friston (2019). A free energy principle for a particular physics
+- {{cite key="cit0012" doi="10.1098/rsfs.2022.0029" pmid="37213925" label="[12]" text="Ramstead et al., 2022"}} Ramstead, Sakthivadivel, Heins (2022). On Bayesian mechanics: A physics of and by beliefs Interface Focus
+- {{cite key="cit0013" doi="10.1016/j.plrev.2023.08.016" pmid="37703703" label="[13]" text="Friston et al., 2023"}} Friston, Da Costa, Sakthivadivel (2023). Path integrals, particular kinds, and strange things Phys Life Rev
+- {{cite key="cit0014" doi="10.3389/fnetp.2025.1521963" pmid="40607319" label="[14]" text="[14]"}} Friston, Heins, Verbelen (). From pixels to planning: Scale-free active inference
+- {{cite key="cit0015" doi="10.1016/j.pbiomolbio.2022.05.006" pmid="35618044" label="[15]" text="Fields et al., 2022"}} Fields, Friston, Glazebrook (2022). A free energy principle for generic quantum systems Prog Biophys Mol Biol
+- {{cite key="cit0016" doi="10.1109/TMBMC.2023.3272150" label="[16]" text="Fields et al., 2023"}} Fields, Fabrocini, Friston (2023). Control flow in active inference systems—part i: classical and quantum formulations of active inference IEEE Trans Mol Biol Multi-Scale Comm
+- {{cite key="cit0017" doi="10.3389/fmicb.2015.00264" pmid="25926819" label="[17]" text="Lyon et al., 2015"}} Lyon (2015). The cognitive cell: Bacterial behavior reconsidered Front Microbiol
+- {{cite key="cit0018" doi="10.3389/fpsyg.2016.00902" pmid="27445884" label="[18]" text="Baluška et al., 2016"}} Baluška, Levin (2016). On having no head: Cognition throughout biological systems Front Psychol
+- {{cite key="cit0019" label="[19]" text="Baluška et al., 2018"}} Baluška, Gagliano, Wizany (2018).  Memory and Learning in Plants
+- {{cite key="cit0020" doi="10.1002/bies.201800229" pmid="30714631" label="[20]" text="Baluška et al., 2019"}} Baluška, Reber (2019). Sentience and consciousness in single cells: How the first minds emerged in unicellular species Bioessays
+- {{cite key="cit0021" doi="10.1177/1059712319871360" label="[21]" text="Lyon et al., 2020"}} Lyon (2020). Of what is “minimal cognition” the half-baked version? Adapt Behav
+- {{cite key="cit0022" doi="10.3389/fnsys.2022.768201" pmid="35401131" label="[22]" text="Levin et al., 2023"}} Levin (2023). Technological approach to mind everywhere: An experimentally-grounded framework for understanding diverse bodies and minds Front Syst Neurosci
+- {{cite key="cit0023" doi="10.1093/biolinnean/blac073" label="[23]" text="Clawson et al., 2023"}} Clawson, Levin (2023). Endless forms most beautiful 2.0: Teleonomy and the bio-engineering of chimaeric and synthetic organisms Biol J Linn Soc
+- {{cite key="cit0024" doi="10.1016/j.biosystems.2023.104927" pmid="37211257" label="[24]" text="Fields et al., 2023"}} Fields, Levin (2023). Regulative development as a model for origin of life and artificial life studies Biosystems
+- {{cite key="cit0025" label="[25]" text="Maturana et al., 1980"}} Maturana, Varela (1980).  Autopoesis and Cognition: the Realization of the Living
+- {{cite key="cit0026" label="[26]" text="Pattee et al., 1982"}} Pattee (1982). Cell psychology Cognit Brain Theory
+- {{cite key="cit0027" doi="10.1016/0376-6357(95)00046-1" pmid="24896041" label="[27]" text="Stewart et al., 1996"}} Stewart (1996). Cognition =$ = $ Life: implications for higher-level cognition Behav Process
+- {{cite key="cit0028" label="[28]" text="di et al., 2000"}} di Primio, Müller, Lengeler et al. (2000).  From Animals to Animats
+- {{cite key="cit0029" doi="10.1016/j.bbrc.2020.10.077" pmid="33162026" label="[29]" text="Levin et al., 2021"}} Levin (2021). Life, death, and self: Fundamental questions of primitive cognition viewed through the lens of body plasticity and synthetic organisms Biochem Biophys Res Commun
+- {{cite key="cit0030" doi="10.3390/e24060819" pmid="35741540" label="[30]" text="Fields et al., 2022"}} Fields, Levin (2022). Competency in navigating arbitrary spaces as an invariant for analzing cognition in diverse embodiments Entropy
+- {{cite key="cit0031" doi="10.1038/s42256-024-00955-y" label="[31]" text="Rouleau et al., 2024"}} Rouleau, Levin (2024). Discussions of machine versus living intelligence need more clarity Nat Mach Intell
+- {{cite key="cit0032" doi="10.1512/iumj.1968.17.17004" label="[32]" text="Kochen et al., 1967"}} Kochen, Specker (1967). The problem of hidden variables in quantum mechanics J Math Mech
+- {{cite key="cit0033" doi="10.1038/299802a0" label="[33]" text="Wootters et al., 1982"}} Wootters, Zurek (1982). A single quantum cannot be cloned Nature
+- {{cite key="cit0034" label="[34]" text="Wheeler et al., 1989"}} Wheeler, Zurek (1989).  Complexity, Entropy, and the Physics of Information
+- {{cite key="cit0035" label="[35]" text="Fuchs et al., 2010"}} Fuchs (2010). Qbism: The perimeter of quantum Bayesianism
+- {{cite key="cit0036" doi="10.12743/quanta.v11i1.206" label="[36]" text="Fields et al., 2022"}} Fields, Glazebrook, Marcianò (2022). The physical meaning of the holographic principle Quanta
+- {{cite key="cit0037" label="[37]" text="Von et al., 1976"}} Von Foerster (1976). Objects: Tokens for (eigen-) behaviors ASC Cybern Forum
+- {{cite key="cit0038" label="[38]" text="Kampis et al., 1996"}} Kampis (1996). Explicit epistemology Revue Pensee d’Aujourd’hui
+- {{cite key="cit0039" doi="10.1016/S0303-2647(01)00104-6" pmid="11325500" label="[39]" text="Pattee et al., 2001"}} Pattee (2001). The physics of symbols: Bridging the epistemic cut Biosystems
+- {{cite key="cit0040" label="[40]" text="Feynman et al., 1972"}} Feynman (1972).  Statistical Mechanics
+- {{cite key="cit0041" label="[41]" text="Schlosser et al., 2019"}} Schlosser (2019). Agency Stanford Encyclopedia of Philosophy
+- {{cite key="cit0042" label="[42]" text="Walsh et al., 2018"}} Walsh, Nicholson, Dupré (2018).  Everything Flows: towards a Processual Philosophy of Biology
+- {{cite key="cit0043" label="[43]" text="Pearl et al., 1988"}} Pearl (1988).  Probabilistic Reasoning in Intelligent Systems: networks of Plausible Inference
+- {{cite key="cit0044" doi="10.3390/e26080622" pmid="39202092" label="[44]" text="Fields et al., 2024"}} Fields, Goldstein, Sandved-Smith (2024). Making the thermodynamic cost of active inference explicit Entropy
+- {{cite key="cit0045" doi="10.1162/NECO_a_00912" pmid="27870614" label="[45]" text="Friston et al., 2017"}} Friston, FitzGerald, Rigoli (2017). Active inference: A process theory Neural Comput
+- {{cite key="cit0046" doi="10.1016/j.plrev.2017.09.001" pmid="29029962" label="[46]" text="Ramstead et al., 2018"}} Ramstead, Badcock, Friston (2018). Answering Schrödinger’s question: A free-energy formulation Phys Life Rev
+- {{cite key="cit0047" doi="10.1016/j.plrev.2018.12.002" pmid="30655223" label="[47]" text="Ramstead et al., 2019"}} Ramstead, Constant, Badcock (2019). Variational ecology and the physics of sentient systems Phys Life Rev
+- {{cite key="cit0048" label="[48]" text="Bateson et al., 1972"}} Bateson (1972).  Steps to an Ecology of Mind: collected Essays in Anthropology, Psychiatry, Evolution, and Epistemology
+- {{cite key="cit0049" doi="10.3390/philosophies5040036" label="[49]" text="Fields et al., 2020"}} Fields, Levin (2020). How do living systems creat meaning? Philosophies
+- {{cite key="cit0050" doi="10.1093/nc/niab013" pmid="34345441" label="[50]" text="Fields et al., 2021"}} Fields, Glazebrook, Levin (2021). Minimal physicalism as a scale-free sub- strate for cognition and consciousness Neurosci Cons
+- {{cite key="cit0051" doi="10.1080/19420889.2021.2005863" pmid="34925687" label="[51]" text="Abramson et al., 2021"}} Abramson, Levin (2021). Behaviorist approaches to investigating memory and learning: A primer for synthetic biology and bioengineering Commun Integr Biol
+- {{cite key="cit0052" label="[52]" text="Strawson et al., 2006"}} Strawson (2006).  Consciousness and its Place in Nature
+- {{cite key="cit0053" label="[53]" text="Goff et al., 2019"}} Goff (2019).  Galileo’s error: foundations for a New Science of Consciousness
+- {{cite key="cit0054" label="[54]" text="Mathews et al., 2020"}} Mathews, Seager (2020).  The Routledge Handbook of Panpsychism
+- {{cite key="cit0055" doi="10.3390/life10040042" pmid="32316364" label="[55]" text="Bartlett et al., 2020"}} Bartlett, Wong (2020). Defining lyfe in the universe: From three privileged functions to four pillars Life
+- {{cite key="cit0056" doi="10.1007/s11229-018-1852-2" label="[56]" text="Mariscal et al., 2020"}} Mariscal, Doolittle (2020). Life and life only: A radical alternative to life definitionism Synthese
+- {{cite key="cit0057" doi="10.1039/C5IB00221D" pmid="26571046" label="[57]" text="Pezzulo et al., 2015"}} Pezzulo, Levin (2015). Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs Integr Biol (Camb)
+- {{cite key="cit0058" doi="10.1038/s44222-022-00001-9" label="[58]" text="Davies et al., 2023"}} Davies, Levin (2023). Synthetic morphology with agential materials Nat Rev Bioeng
+- {{cite key="cit0059" doi="10.1016/j.molmed.2023.06.007" pmid="37481382" label="[59]" text="Lagasse et al., 2023"}} Lagasse, Levin (2023). Future medicine: from molecular pathways to the collective intelligence of the body Trends Molec Med
+- {{cite key="cit0060" doi="10.1002/bies.202400196" pmid="39623868" label="[60]" text="Levin et al., 2024"}} Levin (2024). The multiscale wisdom of the body: Collective intelligence as a tractable interface for next-generation biomedicine Bioessays
+- {{cite key="cit0061" doi="10.1038/s42003-024-06037-4" pmid="38548821" label="[61]" text="McMillen et al., 2024"}} McMillen, Levin (2024). Collective intelligence: A unifying concept for integrating biology across scales and substrates Commun Biol
+- {{cite key="cit0062" doi="10.1080/19420889.2019.1643666" pmid="31413788" label="[62]" text="Fields et al., 2019"}} Fields, Levin (2019). Somatic multicellularity as a satisficing solution to the prediction-error minimization problem Commun Integr Biol
+- {{cite key="cit0063" doi="10.1088/2634-4386/aca7de" label="[63]" text="Fields et al., 2022"}} Fields, Friston, Glazebrook (2022). The free energy principle induces neuromorphic development Neuromorph Comput Engin
+- {{cite key="cit0064" doi="10.1098/rsif.2017.0792" pmid="29343629" label="[64]" text="Kirchhoff et al., 2018"}} Kirchhoff, Parr, Palacios (2018). The markov blankets of life: autonomy, active inference and the free energy principle J R Soc Interface
+- {{cite key="cit0065" doi="10.3390/e24050601" pmid="35626486" label="[65]" text="Kuchling et al., 2022"}} Kuchling, Fields, Levin (2022). Metacognition as a consequence of competing evolutionary time scales Entropy
+- {{cite key="cit0066" doi="10.1016/j.bbrc.2024.150070" pmid="38896995" label="[66]" text="Fields et al., 2024"}} Fields (2024). The free energy principle induces intracellular compartmentalization Biochem Biophys Res Comm
+- {{cite key="cit0067" doi="10.1016/j.plrev.2019.06.001" pmid="31320316" label="[67]" text="Kuchling et al., 2020"}} Kuchling, Friston, Georgiev (2020). Morphogenesis as Bayesian inference: A variational approach to pattern formation and control in complex biological systems Phys Life Rev
+- {{cite key="cit0068" doi="10.3389/fnbeh.2021.647732" pmid="34248515" label="[68]" text="Friedman et al., 2021"}} Friedman, Tschantz, Ramstead (2021). Active infer-ants: An active inference framework for ant colony behavior Front Behav Neurosci
+- {{cite key="cit0069" doi="10.3390/e25070964" pmid="37509911" label="[69]" text="Friston et al., 2023"}} Friston, Friedman, Constant (2023). A variational synthesis of evolutionary and developmental dynamics Entropy
+- {{cite key="cit0070" doi="10.1016/j.neubiorev.2023.105500" pmid="38056542" label="[70]" text="Friston et al., 2024"}} Friston, Parr, Heins (2024). Federated inference and belief sharing Neurosci Biobehav Rev
+- {{cite key="cit0071" doi="10.1016/j.plrev.2025.01.008" pmid="39874620" label="[71]" text="Fields et al., 2025"}} Fields, Levin (2025). Thoughts and thinkers: On the complementarity between objects and processes Phys Life Rev
+- {{cite key="cit0072" label="[72]" text="Hart et al., 1975"}} Hart (1975). An explanation for the absence of extraterrestrials on earth Quart J R Astro Soc
+- {{cite key="cit0073" label="[73]" text="Webb et al., 2015"}} Webb (2015).  If the Universe is Teeming with Aliens … Where is Everybody?
+- {{cite key="cit0074" doi="10.1089/ast.2014.1247" pmid="25719510" label="[74]" text="Gray et al., 2015"}} Gray (2015). The fermi paradox is neither fermi’s nor a paradox Astrobiology
+- {{cite key="cit0075" doi="10.1017/S1473550424000089" label="[75]" text="Shkurko et al., 2024"}} Shkurko (2024). The social science perspective on the Fermi paradox Int J Astrobiol
+- {{cite key="cit0076" doi="10.1016/j.cbpa.2019.04.006" pmid="31102790" label="[76]" text="Ebrahimkhani et al., 2019"}} Ebrahimkhani, Ebisuya (2019). Synthetic developmental biology: build and control multicellular systems Curr Opin Chem Biol
+- {{cite key="cit0077" doi="10.1002/bies.201900228" pmid="32537770" label="[77]" text="Fields et al., 2020"}} Fields, Levin (2020). Scale-free biology: integrating evolutionary and developmental thinking Bioessays
+- {{cite key="cit0078" label="[78]" text="Fields et al., 2020"}} Fields, Levin (2020). Does evolution have a target morphology? Organisms
+- {{cite key="cit0079" doi="10.1038/nmicrobiol.2016.48" pmid="27572647" label="[79]" text="Hug et al., 2016"}} Hug, Baker, Anantharaman (2016). A new view of the tree of life Nat Microbiol
+- {{cite key="cit0080" doi="10.3402/tellusa.v26i1-2.9731" label="[80]" text="Lovelock et al., 1974"}} Lovelock, Margulis (1974). Atmospheric homeostasis by and for the biosphere: The gaia hypothesis Tellus
+- {{cite key="cit0081" doi="10.1017/S147355042100029X" label="[81]" text="Frank et al., 2022"}} Frank, Grinspoon, Walker (2022). Intelligence as a planetary scale process Int J Astrobiol
+- {{cite key="cit0082" doi="10.1098/rsif.2020.0503" pmid="33234063" label="[82]" text="Rubin et al., 2020"}} Rubin, Parr, Da Costa (2020). Future climates: Markov blankets and active inference in the biosphere J R Soc Interface
+- {{cite key="cit0083" doi="10.1098/rspa.2014.0182" pmid="25197245" label="[83]" text="Horsman et al., 2014"}} Horsman, Stepney, Wagner (2014). When does a physical system compute? Proc R Soc A
+- {{cite key="cit0084" doi="10.3390/biomimetics8010110" pmid="36975340" label="[84]" text="Bongard et al., 2023"}} Bongard, Levin (2023). There’s plenty of room right here: Biological systems as evolved, overloaded, multi-scale machines Biomimetics
+- {{cite key="cit0085" doi="10.3390/e19050188" label="[85]" text="Hoel et al., 2017"}} Hoel (2017). When the map is better than the territory Entropy
+- {{cite key="cit0086" doi="10.1016/j.cell.2021.02.034" pmid="33826908" label="[86]" text="Levin et al., 2021"}} Levin (2021). Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer Cell
+- {{cite key="cit0087" doi="10.1007/s10071-023-01780-3" pmid="37204591" label="[87]" text="Levin et al., 2023"}} Levin (2023). Bioelectric networks: The cognitive glue enabling evolutionary scaling from physiology to mind Anim Cogn
+- {{cite key="cit0088" doi="10.1017/S1473550424000041" label="[88]" text="Rakić et al., 2024"}} Rakić (2024). A non-anthropocentric solution to the Fermi paradox Int J Astrobiol
+- {{cite key="cit0089" doi="10.1126/scirobotics.abf1571" pmid="34043553" label="[89]" text="Blackiston et al., 2021"}} Blackiston, Lederer, Kriegman (2021). A cellular platform for the development of synthetic living machines Sci Robot
+- {{cite key="cit0090" doi="10.1073/pnas.2112672118" pmid="34845026" label="[90]" text="Kriegman et al., 2021"}} Kriegman, Blackiston, Levin (2021). Kinematic self-replication in reconfigurable organisms Proc Natl Acad Sci USA
+- {{cite key="cit0091" doi="10.1002/advs.202303575" pmid="38032125" label="[91]" text="Gumuskaya et al., 2024"}} Gumuskaya, Srivastava, Cooper (2024). Motile living biobots self-construct from adult human somatic progenitor seed cells Adv Sci (Weinh)
+- {{cite key="cit0092" doi="10.1002/qua.560090854" label="[92]" text="Prigogine et al., 1975"}} Prigogine (1975). Dissipative structures, dynamics and entropy Int J Quant Chem
+- {{cite key="cit0093" doi="10.3390/e26060481" pmid="38920491" label="[93]" text="Levin et al., 2024"}} Levin (2024). Self-Improvising Memory: A perspective on memories as agential, dynamically reinterpreting cognitive glue Entropy
+- {{cite key="cit0094" label="[94]" text="[94]"}} Gertz (). The Drake Equation at 60: Reconsidered and abandoned
+- {{cite key="cit0095" doi="10.1073/pnas.1523233113" pmid="27382156" label="[95]" text="Scharf et al., 2016"}} Scharf, Cronin (2016). Quantifying the origins of life on a planetary scale Proc Natl Acad Sci USA
+- {{cite key="cit0096" doi="10.1051/0004-6361/201321529" label="[96]" text="Collaboration et al., 2013"}} Collaboration, Aghanim, Alves (2013). Planck 2013 results. I. Overview of products and scientific results Astron Astrophys
+- {{cite key="cit0097" doi="10.1080/19420889.2025.2466017" pmid="39967856" label="[97]" text="Fields et al., 2024"}} Fields, Levin (2024). Life, its origin, and its distribution: A perspective from the conway-kochen theorem and the free energy principle

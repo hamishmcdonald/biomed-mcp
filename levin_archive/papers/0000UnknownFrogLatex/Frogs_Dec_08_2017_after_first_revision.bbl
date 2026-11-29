@@ -1,0 +1,177 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{aldouscover}
+David Aldous, \emph{Random walk covering of some special trees}, J. Math.
+  Anal. Appl. \textbf{157} (1991), no.~1, 271--283. \MR{1109456}
+
+\bibitem{covercon}
+\bysame, \emph{Threshold limits for cover times}, J. Theoret. Probab.
+  \textbf{4} (1991), no.~1, 197--211. \MR{1088401}
+
+\bibitem{aldous}
+David Aldous and Jim Fill, \emph{Reversible {M}arkov chains and random walks on
+  graphs}, 2002. Unfinished manuscript.
+
+
+\bibitem{alves2002phase}
+O.~S.~M. Alves, F.~P. Machado, and S.~Yu. Popov, \emph{Phase transition for the
+  frog model}, Electron. J. Probab. \textbf{7} (2002), no. 16, 21. \MR{1943889}
+
+\bibitem{alves2002shape}
+\bysame, \emph{The shape theorem for the frog model}, Ann. Appl. Probab.
+  \textbf{12} (2002), no.~2, 533--546. \MR{1910638}
+
+\bibitem{alves3}
+O.~S.~M. Alves, F.~P. Machado, S.~Yu. Popov, and K.~Ravishankar, \emph{The
+  shape theorem for the frog model with random initial configuration}, Markov
+  Process. Related Fields \textbf{7} (2001), no.~4, 525--539. \MR{1893139}
+
+\bibitem{basu}
+Riddhipratim Basu, Jonathan Hermon, and Yuval Peres, \emph{Characterization of
+  cutoff for reversible {M}arkov chains}, Ann. Probab. \textbf{45} (2017),
+  no.~3, 1448--1487. \MR{3650406}
+
+\bibitem{Benjaminipc}
+Itai Benjamini, \emph{Private communication}, 2012.
+
+\bibitem{frogs2}
+Itai Benjamini, Luiz~Renato Fontes, Jonathan Hermon, and Fabio~Prates Machado,
+  \emph{On an epidemic model on finite graphs}, arXiv preprint arXiv:1610.04301
+  (2016).
+
+\bibitem{SN}
+Itai Benjamini and Jonathan Hermon, \emph{Rapid social connectivity}, arXiv
+  preprint arXiv:1608.07621 (2016).
+
+\bibitem{PS}
+Lucas Boczkowski, Yuval Peres, and Perla Sousi, \emph{Sensitivity of mixing
+  times in {E}ulerian digraphs}, arXiv preprint arXiv:1603.05639 (2016).
+
+\bibitem{dobler2017recurrence}
+Christian D{\"o}bler, Nina Gantert, Thomas H{\"o}felsauer, Serguei Popov, and
+  Felizitas Weidner, \emph{Recurrence and transience of frogs with drift on
+  {$\Bbb Z^d$}}, arXiv priprint arXiv:1709.00038 (2017).
+
+\bibitem{dobler}
+Christian D\"obler and Lorenz Pfeifroth, \emph{Recurrence for the frog model
+  with drift on {$\Bbb Z^d$}}, Electron. Commun. Probab. \textbf{19} (2014),
+  no. 79, 13. \MR{3283610}
+
+\bibitem{feige}
+Uriel Feige, \emph{A tight lower bound on the cover time for random walks on
+  graphs}, Random Structures \& Algorithms \textbf{6} (1995), no.~4, 433--438.
+
+\bibitem{Fill}
+James~Allen Fill, \emph{The passage time distribution for a birth-and-death
+  chain: strong stationary duality gives a first stochastic proof}, J. Theoret.
+  Probab. \textbf{22} (2009), no.~3, 543--557. \MR{2530102}
+
+\bibitem{GS}
+N.~Gantert and P.~Schmidt, \emph{Recurrence for the frog model with drift on
+  {$\Bbb Z$}}, Markov Process. Related Fields \textbf{15} (2009), no.~1,
+  51--58. \MR{2509423}
+
+\bibitem{ghosh}
+Arka Ghosh, Steven Noren, and Alexander Roitershtein, \emph{On the range of the
+  transient frog model on {$\Bbb{Z}$}}, Adv. in Appl. Probab. \textbf{49}
+  (2017), no.~2, 327--343. \MR{3668379}
+
+\bibitem{spectral}
+Sharad Goel, Ravi Montenegro, and Prasad Tetali, \emph{Mixing time bounds via
+  the spectral profile}, Electron. J. Probab. \textbf{11} (2006), no. 1, 1--26.
+  \MR{2199053}
+
+\bibitem{SN2}
+Jonathan Hermon, Ben Morris, Chuan Qin, and Allan Sly, \emph{The social network
+  model on infinite graphs}, arXiv preprint arXiv:1610.04293 (2016).
+
+\bibitem{hoffman2}
+Christopher Hoffman, Tobias Johnson, and Matthew Junge, \emph{From transience
+  to recurrence with {P}oisson tree frogs}, Ann. Appl. Probab. \textbf{26}
+  (2016), no.~3, 1620--1635. \MR{3513600}
+
+\bibitem{hoffman3}
+\bysame, \emph{Infection spread for the frog model on trees}, arXiv preprint
+  arXiv:1710.05884 (2017).
+
+\bibitem{hoffman}
+\bysame, \emph{Recurrence and transience for the frog model on trees}, Ann.
+  Probab. \textbf{45} (2017), no.~5, 2826--2854. \MR{3706732}
+
+\bibitem{johnson}
+Tobias Johnson and Matthew Junge, \emph{The critical density for the frog model
+  is the degree of the tree}, Electron. Commun. Probab. \textbf{21} (2016),
+  Paper No. 82, 12. \MR{3580451}
+
+\bibitem{stochastic}
+\bysame, \emph{Stochastic orders and the frog model}, arXiv preprint
+  arXiv:1602.04411 (2016).
+
+\bibitem{kallenberg2002foundations}
+O.~Kallenberg, \emph{Foundations of modern probability}, springer, 2002.
+
+\bibitem{karlin}
+Samuel Karlin and James McGregor, \emph{Coincidence properties of birth and
+  death processes}, Pacific J. Math. \textbf{9} (1959), 1109--1140.
+  \MR{0114247}
+
+\bibitem{keilson}
+Julian Keilson, \emph{Markov chain models, rarity and exponentiality}, vol.~28,
+  Springer Science \& Business Media, 2012.
+
+\bibitem{kesten2005spread}
+Harry Kesten and Vladas Sidoravicius, \emph{The spread of a rumor or infection
+  in a moving population}, Ann. Probab. \textbf{33} (2005), no.~6, 2402--2462.
+  \MR{2184100}
+
+\bibitem{kesten2006}
+\bysame, \emph{A phase transition in a model for the spread of an infection},
+  Illinois J. Math. \textbf{50} (2006), no.~1-4, 547--634. \MR{2247840}
+
+\bibitem{kesten2008shape}
+\bysame, \emph{A shape theorem for the spread of an infection}, Ann. of Math.
+  \textbf{167} (2008), no.~3, 701--766. \MR{2415386}
+
+\bibitem{01}
+Elena Kosygina and Martin P.~W. Zerner, \emph{A zero-one law for recurrence and
+  transience of frog processes}, Probab. Theory Related Fields \textbf{168}
+  (2017), no.~1-2, 317--346. \MR{3651054}
+
+\bibitem{levin2009markov}
+David~Asher Levin and Yuval Peres, \emph{Markov chains
+  and mixing times}, American Mathematical Soc. (2017). With contributions by Elizabeth L.\ Wilmer and a chapter by James G.\ Propp and David B.\ Wilson. \href{http://www.ams.org/mathscinet-getitem?mr=MR3726904}{MR3726904}
+
+\bibitem{ram}
+Eyal Lubetzky and Yuval Peres, \emph{Cutoff on all {R}amanujan graphs}, Geom.
+  Funct. Anal. \textbf{26} (2016), no.~4, 1190--1216. \MR{3558308}
+
+\bibitem{miclo}
+Laurent Miclo, \emph{On absorption times and {D}irichlet eigenvalues}, ESAIM
+  Probab. Stat. \textbf{14} (2010), 117--150. \MR{2654550}
+
+\bibitem{popov2001frogs}
+S.~Yu. Popov, \emph{Frogs in random environment}, J. Statist. Phys.
+  \textbf{102} (2001), no.~1-2, 191--201. \MR{1819703}
+
+\bibitem{RS}
+A.~F. Ram\'irez and V.~Sidoravicius, \emph{Asymptotic behavior of a stochastic
+  combustion growth process}, J. Eur. Math. Soc. (JEMS) \textbf{6} (2004),
+  no.~3, 293--334. \MR{2060478}
+
+\bibitem{rosen}
+Joshua Rosenberg, \emph{The frog model with drift on {$\Bbb R$}}, Electron.
+  Commun. Probab. \textbf{22} (2017), Paper No. 30, 14. \MR{3663101}
+
+\bibitem{telcs1999branching}
+Andr\'as Telcs and Nicholas~C. Wormald, \emph{Branching and tree indexed random
+  walks on fractals}, J. Appl. Probab. \textbf{36} (1999), no.~4, 999--1011.
+  \MR{1742145}
+
+\end{thebibliography}

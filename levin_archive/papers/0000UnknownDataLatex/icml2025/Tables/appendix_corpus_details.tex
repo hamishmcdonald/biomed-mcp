@@ -1,0 +1,52 @@
+
+
+\begin{table*}[!h]
+\centering
+\small
+\caption{Pretraining corpus details for different experiments. *: which subset of the whole corpus is used in code. }
+\vspace{1 em}
+\label{tab:appendix_corpus_details}
+\resizebox{0.98\textwidth}{!}{
+\begin{tabular}{l|c|c|c|c|c|c|c}
+\toprule
+
+\textbf{Table} & \textbf{Corpus} & \textbf{Subset From}* & \textbf{Method} & \textbf{Model Size} & \textbf{Pool Size} & \textbf{Selection Ratio} & \textbf{Trained Tokens} \\
+\midrule
+
+\multirow{19}{*}{Table~\ref{tab:main_exp}} &  \multirow{18}{*}{RefinedWeb}  & \multirow{3}{*}{$k \in [0,10]$} & Random Selection & \multirow{3}{*}{400M} & \multirow{3}{*}{80B} & N/A &  \multirow{3}{*}{8B}\\
+  &  & & DCLM &  &  & 10\% &  \\
+ &  & & \MethodName{} &  &  & 10\% &  \\
+\cmidrule{3-8}
+ &  & \multirow{11}{*}{$k \in [0,40]$} & Random Selection & \multirow{12}{*}{1B} & \multirow{12}{*}{300B}  & N/A & 30B \\
+ &  & & Random Selection &  &  & N/A & 300B \\
+ &  & & Perplexity Filter &  &  & 10\% &  30B \\
+ &  & & FineWeb-Edu &  &  & 10\% & 30B \\
+ &  & & DCLM &  &  & 10\% & 30B \\
+ &  & & Perplexity Correlation(DD) &  &  & 10\%(domain-wise) &  30B\\
+ & & & Perplexity Correlation(DP) &  &  & 10\% & 30B \\
+ &  & & \MethodName{} &  &  & 10\% & 30B \\
+ \cmidrule{7-8}
+  &  & & DCLM&  &  & \multirow{2}{*}{30\%} & \multirow{2}{*}{90B}  \\
+ &  & & \MethodName{} &  &  &  &  \\
+  \cmidrule{7-8}
+ &  & & DCLM &  &  & \multirow{2}{*}{50\%} & \multirow{2}{*}{150B}  \\
+ &  & & \MethodName{} &  &  &  &  \\
+
+ \cmidrule{3-8}
+ &  & \multirow{3}{*}{$k \in [0,130] $} & Random Selection & \multirow{3}{*}{3B} & \multirow{3}{*}{1T} & N/A &  \multirow{3}{*}{100B}\\
+  &  & & DCLM &  &  & 10\% &  \\
+ &  & & \MethodName{} &  &  & 10\% &  \\
+\midrule
+\multirow{2}{*}{Table~\ref{tab:c4_exp}} & \multirow{2}{*}{C4} & \multirow{2}{*}{N/A} & \multirow{2}{*}{\MethodName} & 410M & \multirow{2}{*}{200B} & \multirow{2}{*}{top-25B} & \multirow{2}{*}{25B} \\
+\cmidrule{5-5}
+& & & & 1B & & &   \\
+
+
+
+\bottomrule
+
+\end{tabular}}
+
+% \vskip -1 em
+\end{table*}
+

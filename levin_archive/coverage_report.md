@@ -1,15 +1,17 @@
 # Levin archive coverage report
 
-Total entries: 540
-Obtained: 458
+Total entries: 1039
+Obtained: 705
 
 ## By status
-- latex: 20
-- markdown: 226
-- paywalled: 48
-- pdf: 95
-- pending: 34
-- xml: 117
+- failed: 7
+- latex: 44
+- markdown: 349
+- needs_transcript: 177
+- paywalled: 132
+- pdf: 174
+- unavailable_commercial: 18
+- xml: 138
 
 ## Gaps (paywalled / failed)
 - (2026) Bioelectrical regionalization of multicellular aggregates by microRNAs | doi=10.1063/5.0345058 | paywalled
@@ -17,10 +19,10 @@ Obtained: 458
 - (2025) Electrical Impedance Correlated to Flow Rate in Elastomeric Valves:An Analog Material Memory , ASC A | doi=10.1021/acsami.5c03769 | paywalled
 - (2025) A microfluidic sucrose gap device for electrical measurement of gap junction connectivity , Review o | doi=10.1063/5.0224298 | paywalled
 - (2023) Long Range Communication via Gap Junctions and Stress in Planarian Morphogenesis: A Computational St | doi=10.1089/bioe.2023.0032 | paywalled
-- (2023) Cancer’s unique bioelectric properties: from cells to body-wide networks, Comment on: “The distingui | doi=10.1016/j.plrev.2022.09.003 | paywalled
-- (2023) , Correcting instructive electric potential patterns in multicellular systems: External actions and  | doi=10.1016/j.bbagen.2023.130440 | paywalled
+- (2023) Cancer’s unique bioelectric properties: from cells to body-wide networks, Comment on: “The distingui | doi= | paywalled
+- (2023) , Correcting instructive electric potential patterns in multicellular systems: External actions and  | doi= | paywalled
 - (2023) Bioelectricity of non-excitable cells and multicellular pattern memories: Biophysical modeling , Phy | doi=10.1016/j.physrep.2022.12.003 | paywalled
-- (2023) , Transplantation of fragments from different planaria: a bioelectrical model for head regeneration  | doi=10.1016/j.jtbi.2022.111356 | paywalled
+- (2023) , Transplantation of fragments from different planaria: a bioelectrical model for head regeneration  | doi= | paywalled
 - (2022) , Competition for Finite Resources as Coordination Mechanism for Morphogenesis: an evolutionary algo | doi= | paywalled
 - (2022) , HCN2 Channel-induced Rescue of Brain, Eye, Heart, and Gut Teratogenesis Caused by Nicotine, Ethano | doi=10.1111/wrr.13032 | paywalled
 - (2022) , Multi-scale Chimerism: an experimental window on the algorithms of anatomical control , Cells and  | doi= | paywalled
@@ -44,7 +46,6 @@ Obtained: 458
 - (2017) , A Computational Model of Planarian Regeneration , International Journal of Parallel, Emergent, and | doi=10.1080/17445760.2016.1185521 | paywalled
 - (2016) , Telocytes in their context with other intercellular communication agents , Seminars in Cell and De | doi= | paywalled
 - (2016) , Artificial neural networks as models of robustness in development and regeneration: stability of m | doi=10.1007/978-3-319-28495-8_3 | paywalled
-- ()  | doi= | paywalled
 - (2015) , Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochast | doi=10.1126/scisignal.aac6609 | paywalled
 - (2014) , Bioelectrical mechanisms for programming growth and form: taming physiological networks for soft b | doi=10.1089/soro.2014.0011 | paywalled
 - (2014) , Endogenous bioelectric cues as morphogenetic signals in vivo , Chapter 15 in D | doi= | paywalled
@@ -60,3 +61,95 @@ Obtained: 458
 - (1999) , Gap Junction-Mediated Transfer of Left-Right Patterning Signals in the Early Chick Blastoderm is U | doi= | paywalled
 - (1996) , Laterality defects in conjoined twins , Nature , 384(6607): 321 | doi= | paywalled
 - (1994) , A Julia set model of field-directed morphogenesis: developmental biology and artificial life , Com | doi= | paywalled
+- (2026) World models, artificial general intelligence and the hard problems of life–mind continuity: toward  | doi=10.1098/rsta.2024.0533 | paywalled
+- (2024) Daniel C | doi=10.1126/science.adq5873 | paywalled
+- (2023) , Bioelectricity: A Multifaceted Discipline, and a Multifaceted Issue! , Bioelectricity , 5(2): 75 | doi=10.1089/bioe.2023.0022.editorial | paywalled
+- (2022) , Another Leap Forward for Bioelectricity , Bioelectricity , 4(4): 189-189 | doi=10.1089/bioe.2022.0035.editorial | paywalled
+- (2022) , Bioelectricity: An Update , Bioelectricity , 4(3): 135 | doi=10.1089/bioe.2022.0024 | paywalled
+- (2021) , Bioelectricity Is the Bridge Where Cancer Meets Neuroscience , Bioelectricity , 3(3): 159-160 | doi=10.1089/bioe.2021.0024 | paywalled
+- (2013) , Stem cells and ion channels , Stem Cells International , 2013: 238635 | doi= | paywalled
+- (2009) , Errors of Geometry: Regeneration in a broader perspective , Seminars in Cell & Developmental Biolo | doi= | paywalled
+- (2009) , Regeneration: Recent advances, major puzzles, and biomedical opportunities , Seminars in Cell & De | doi= | paywalled
+- (2026) , Ingressing Patterns of Life , Orbital Studies , May 6 URL |  Alexander, V | doi= | paywalled
+- (2025) , Animism , journal of posthumanism , 4(2), November 25 URL Levin, M. (2025), Living Things Are Not  | doi= | paywalled
+- (2024) , Patterns are alive, and we are living patterns , IAI News , August 15 URL Levin, M. (2024), The Sp | doi= | paywalled
+- (2026) Theories of Aging: From Damage and Programmed Theories to Goal-Directedness , Preprints | doi=10.20944/preprints202608.1219.v1 | paywalled
+- (2026) Cognitive Offloading Is a Cognitive Universal , Preprints | doi=10.20944/preprints202607.0507.v1 | paywalled
+- (2026) Alignment Is to a Virtual Governor: A Theory of Coordination in Diverse Intelligence , Preprints | doi=10.20944/preprints202607.0220.v1 | paywalled
+- (2026) From Cancer to AI Alignment: Tackling Externalities Through Homeostatic Principles , Preprints.org | doi=10.20944/preprints202604.0056.v1 | paywalled
+- (2026) Multi-Scale Longevity: Defeating Aging from Cells to Embodied Human Minds, and the Future of the Spe | doi=10.20944/preprints202602.1770.v1 | paywalled
+- (2025) Have you tried switching it off and on again? Mechanisms and therapeutic prospects of resetting home | doi=10.31234/osf.io/9krz8_v1 | paywalled
+- (2025) Selves as Perspectives: From Biological Life to Superintelligence and a Bodhisattva Project , PsyArX | doi=10.31234/osf.io/s56zu_v1 | paywalled
+- (2025) Delusions by design? How everyday AIs might be fuelling psychosis (and what can be done about it) ,  | doi=10.31234/osf.io/cmy7n_v6 | paywalled
+- (2025) Machines All the Way Up and Cognition All the Way Down: Updating the machine metaphor in biology , O | doi=10.31219/osf.io/jwhr7_v2 | paywalled
+- (2025) Targeting Ion Channel Dysregulation in Colorectal Cancer: Identification of Clofilium as a Potent In | doi=10.31219/osf.io/w5dq7_v1 | paywalled
+- (2025) Extending Iterated, Spatialized Prisoners’ Dilemma to Understand Multicellularity: game theory with  | doi=10.31219/osf.io/kpzju_v2 | paywalled
+- (2025) The neural crest as a bioelectric Rosetta Stone: translating the analog and digital bioelectric code | doi=10.31219/osf.io/ncx84_v1 | paywalled
+- (2025) Scale-free Niche Construction: expanding agent-microenvironment co-development to unconventional sub | doi=10.31219/osf.io/ytg35_v1 | paywalled
+- (2025) The Hijacker's Guide to Biological Systems: Manipulation by Self‐defecting or Foreign Agents , OSF P | doi=10.31219/osf.io/behxt_v2 | paywalled
+- (2025) Technological Approach to Mind Everywhere: A Framework for Conceptualizing Goal-Directedness in Biol | doi=10.31219/osf.io/gdvn8_v4 | paywalled
+- (2025) Ingressing Minds: Causal Patterns Beyond Genetics and Environment in Natural, Synthetic, and Hybrid  | doi=10.31234/osf.io/5g2xj_v4 | paywalled
+- (2024) Aging as a Loss of Goal-Directedness: An Evolutionary Simulation , Preprints.org | doi=10.20944/preprints202412.2354.v3 | paywalled
+- (2024) Robustness of the Mind-Body Interface: case studies of unconventional information flow in the multis | doi=10.31219/osf.io/fqm7r | paywalled
+- (2024) Bioelectric Characterization of Senescing Human Keratinocytes , OSF Preprints | doi=10.31219/osf.io/py86e_v2 | paywalled
+- (2024) AI: a Bridge toward Diverse Intelligence and Humanity’s Future , PsyArXiv | doi=10.31234/osf.io/ez263 | paywalled
+- (2022) Morphoceuticals: perspectives for discovery of drugs targeting anatomical control mechanisms in rege | doi=10.31219/osf.io/7hxnp | paywalled
+- (2022) Regulative development as a model for origin of life and artificial life studies , PsyArXiv | doi=10.31234/osf.io/rdt7f | paywalled
+- (2022) The Brain is not Mental! Coupling Neuronal and Immune Cellular Processing in Human Organisms , PsyAr | doi=10.31234/osf.io/fgcy5 | paywalled
+- (2022) Collective Intelligence of Morphogenesis as a Teleonomic Process , PsyArXiv | doi=10.31234/osf.io/hqc9b | paywalled
+- (2022) , Biology, Buddhism, and AI: Care as the Driver of Intelligence , MindRxiv , 10 Mar. 2022 URL | doi= | paywalled
+- (2020) , BindsNET – A Framework for Spiking Neuronal Simulation , Medium URL | doi= | paywalled
+- (2019) , Bistability of Somatic Pattern Memories: Stochastic Outcomes in Bioelectric Circuits Underlying Re | doi= | paywalled
+- (2026) Ingressing Patterns of Life | doi= | paywalled
+- (2022) , "Competition for Finite Resources as Coordination Mechanism for Morphogenesis: an evolutionary alg | doi= | paywalled
+- (2020) , "Regulation of axial and head patterning during planarian regeneration by a commensal bacterium,"  | doi= | paywalled
+- (2015) , "Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochas | doi= | paywalled
+- (2005) , "Localization and loss-of-function implicate ciliary proteins in early, cytoplasmic roles in left- | doi=10.1002/dvdy.20509 | paywalled
+- (2021) , "Rewiring Endogenous Bioelectric Circuits in the Xenopus laevis Embryo Model", Methods in Molecula | doi= | paywalled
+- (2020) , "Integrating Variational Approaches to Pattern Formation into a Deeper Physics: Reply to comments  | doi= | paywalled
+- (2019) , "Bistability of Somatic Pattern Memories: Stochastic Outcomes in Bioelectric Circuits Underlying R | doi= | paywalled
+- (2018) , "Inverse Drug Screening of Bioelectric Signaling and Neurotransmitter Roles: Illustrated Using a X | doi= | paywalled
+- (2015) , "Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochas | doi= | paywalled
+- (2015) , "Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochas | doi= | paywalled
+- (2014) , "Endogenous bioelectric cues as morphogenetic signals in vivo ", Chapter 15 in D | doi= | paywalled
+- () craniofacial structures | doi= | paywalled
+- () control cell-level behaviors such as migration, differentiation, and proliferation | doi= | paywalled
+- () master regulators of large-scale shap | doi= | paywalled
+- () long-range sources of patterning information | doi= | paywalled
+- () quite distant cells | doi= | paywalled
+- () cytoskeletal chirality | doi= | paywalled
+- () spreading LR information across a blastoderm | doi= | paywalled
+- () modeled this process quantitatively | doi= | paywalled
+- () linking an early biophysical process to transcriptional regulation via chromatin modification pathwa | doi= | paywalled
+- () formalization for morphogenetic processes | doi= | paywalled
+- () The Continuum of Mind: A Conversation with Professor Michael Levin on Cognition, Bioelectricity and  | doi= | failed
+- () Michael Levin on Bioelectricity in Development and Aging: This governs overall development in a way  | doi= | failed
+- () What the Heart Remembers - Is it possible for organ transplant recipients to take on traits of their | doi= | failed
+- () With Living Robots, Scientists Unlock Cells’ Power to Heal | doi= | failed
+- () The Biologist Blowing Our Minds | doi= | failed
+- () American Institute of Physics, Oral History Interview | doi= | failed
+- () Michael Levin's work explores how individual cells coordinate into multicellular shapes | doi= | failed
+- () About the Lab | doi= | paywalled
+- () Link between symmetries and conservation laws | doi= | paywalled
+- () Harold Saxton Burr | doi= | paywalled
+- () Field Theory in Biology | doi= | paywalled
+- () The Electrodynamic Theory of Life | doi= | paywalled
+- () The Science and Philosophy of the Organism | doi= | paywalled
+- () Ross G. Harrison | doi= | paywalled
+- () On relations of symmetry in transplanted limbs | doi=10.1002/jez.1400320102/ | paywalled
+- () Lionel Jaffe | doi= | paywalled
+- () Control of development by steady ionic currents | doi= | paywalled
+- () The role of ionic currents in establishing developmental pattern | doi= | paywalled
+- () William James | doi= | paywalled
+- () The Varieties of Religious Experience | doi= | paywalled
+- () A Pluralistic Universe | doi= | paywalled
+- () Essays in Radical Empiricism | doi= | paywalled
+- () James V. McConnell | doi= | paywalled
+- () Comparative Physiology: learning in invertebrates | doi=10.1146/annurev.ph.28.030166.000543 | paywalled
+- () Collected Works of Warren S. McCulloch | doi= | paywalled
+- () From logical neurons to poetic embodiments of mind: Warren S. McCulloch's project in neuroscience | doi= | paywalled
+- () Life, Information Theory, and Topology | doi=10.1007/BF02477860 | paywalled
+- () Topology and Life | doi=10.1007/BF02484495 | paywalled
+- () Jakob Johann von Uexküll | doi= | paywalled
+- () Principles of Development | doi= | paywalled
+- () The science of Life | doi= | paywalled

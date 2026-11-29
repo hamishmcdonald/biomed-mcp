@@ -230,6 +230,8 @@ Blackiston D. Adams D. S. Lemire J. M. Lobikin M. Levin M. ( 2011 ). Transmembra
 
 - 10 Burr H. S. ( 1941 ). Changes in the field properties of mice with transplanted tumors. Yale J. Biol. Med. 13 783 – 788 . Google Scholar View reference in article
 
+10
+
 Burr H. S. ( 1941 ). Changes in the field properties of mice with transplanted tumors. Yale J. Biol. Med. 13 783 – 788 .
 
 - Google Scholar
@@ -237,6 +239,8 @@ Burr H. S. ( 1941 ). Changes in the field properties of mice with transplanted t
 - View reference in article
 
 - 11 Busse S. M. McMillen P. T. Levin M. ( 2018 ). Cross-limb communication during Xenopus hindlimb regenerative response: non-local bioelectric injury signals. Development 145 : dev164210 . Google Scholar View reference in article
+
+11
 
 Busse S. M. McMillen P. T. Levin M. ( 2018 ). Cross-limb communication during Xenopus hindlimb regenerative response: non-local bioelectric injury signals. Development 145 : dev164210 .
 
@@ -246,6 +250,8 @@ Busse S. M. McMillen P. T. Levin M. ( 2018 ). Cross-limb communication during Xe
 
 - 12 Carter K. P. Hanna S. Genna A. Lewis D. Segall J. E. Cox D. ( 2019 ). Macrophages enhance 3D invasion in a breast cancer cell line by induction of tumor cell tunneling nanotubes. Cancer Rep. 2 : e1213 . Google Scholar View reference in article
 
+12
+
 Carter K. P. Hanna S. Genna A. Lewis D. Segall J. E. Cox D. ( 2019 ). Macrophages enhance 3D invasion in a breast cancer cell line by induction of tumor cell tunneling nanotubes. Cancer Rep. 2 : e1213 .
 
 - Google Scholar
@@ -253,6 +259,8 @@ Carter K. P. Hanna S. Genna A. Lewis D. Segall J. E. Cox D. ( 2019 ). Macrophage
 - View reference in article
 
 - 13 Cervera J. Meseguer S. Mafe S. ( 2017 ). MicroRNA intercellular transfer and bioelectrical regulation of model multicellular ensembles by the gap junction connectivity. J. Phys. Chem. B. 121 7602 – 7613 . 10.1021/acs.jpcb.7b04774 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+13
 
 Cervera J. Meseguer S. Mafe S. ( 2017 ). MicroRNA intercellular transfer and bioelectrical regulation of model multicellular ensembles by the gap junction connectivity. J. Phys. Chem. B. 121 7602 – 7613 . 10.1021/acs.jpcb.7b04774
 
@@ -266,11 +274,15 @@ Cervera J. Meseguer S. Mafe S. ( 2017 ). MicroRNA intercellular transfer and bio
 
 - 14 Cervera J. Pai V. P. Levin M. Mafe S. ( 2019 ). From non-excitable single-cell to multicellular bioelectrical states supported by ion channels and gap junction proteins: electrical potentials as distributed controllers. Prog. Biophys. Mol. Biol. 149 39 – 53 . Google Scholar
 
+14
+
 Cervera J. Pai V. P. Levin M. Mafe S. ( 2019 ). From non-excitable single-cell to multicellular bioelectrical states supported by ion channels and gap junction proteins: electrical potentials as distributed controllers. Prog. Biophys. Mol. Biol. 149 39 – 53 .
 
 - Google Scholar
 
 - 15 Cervera J. Pietak A. Levin M. Mafe S. ( 2018 ). Bioelectrical coupling in multicellular domains regulated by gap junctions: a conceptual approach. Bioelectrochemistry 123 45 – 61 . Google Scholar View reference in article
+
+15
 
 Cervera J. Pietak A. Levin M. Mafe S. ( 2018 ). Bioelectrical coupling in multicellular domains regulated by gap junctions: a conceptual approach. Bioelectrochemistry 123 45 – 61 .
 
@@ -280,6 +292,8 @@ Cervera J. Pietak A. Levin M. Mafe S. ( 2018 ). Bioelectrical coupling in multic
 
 - 16 Chernet B. T. Adams D. S. Lobikin M. Levin M. ( 2016 ). Use of genetically encoded, light-gated ion translocators to control tumorigenesis. Oncotarget 7 19575 – 19588 . Google Scholar View reference in article
 
+16
+
 Chernet B. T. Adams D. S. Lobikin M. Levin M. ( 2016 ). Use of genetically encoded, light-gated ion translocators to control tumorigenesis. Oncotarget 7 19575 – 19588 .
 
 - Google Scholar
@@ -288,11 +302,15 @@ Chernet B. T. Adams D. S. Lobikin M. Levin M. ( 2016 ). Use of genetically encod
 
 - 17 Chernet B. T. Levin M. ( 2014 ). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. Oncotarget 5 3287 – 3306 . Google Scholar
 
+17
+
 Chernet B. T. Levin M. ( 2014 ). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. Oncotarget 5 3287 – 3306 .
 
 - Google Scholar
 
 - 18 Chernet B. T. Fields C. Levin M. ( 2014 ). Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos. Front. Physiol. 5 : 519 . 10.3389/fphys.2014.00519 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+18
 
 Chernet B. T. Fields C. Levin M. ( 2014 ). Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos. Front. Physiol. 5 : 519 . 10.3389/fphys.2014.00519
 
@@ -306,6 +324,8 @@ Chernet B. T. Fields C. Levin M. ( 2014 ). Long-range gap junctional signaling c
 
 - 19 Chernet B. Levin M. ( 2013 ). Endogenous voltage potentials and the microenvironment: bioelectric signals that reveal, induce and normalize cancer. J. Clin. Exp. Oncol. Suppl. 1 : S1-002 , Google Scholar View reference in article
 
+19
+
 Chernet B. Levin M. ( 2013 ). Endogenous voltage potentials and the microenvironment: bioelectric signals that reveal, induce and normalize cancer. J. Clin. Exp. Oncol. Suppl. 1 : S1-002 ,
 
 - Google Scholar
@@ -313,6 +333,8 @@ Chernet B. Levin M. ( 2013 ). Endogenous voltage potentials and the microenviron
 - View reference in article
 
 - 20 Cordero Cervantes D. Zurzolo C. ( 2021 ). Peering into tunneling nanotubes—The path forward. EMBO J. 40 : e105789 . Google Scholar View reference in article
+
+20
 
 Cordero Cervantes D. Zurzolo C. ( 2021 ). Peering into tunneling nanotubes—The path forward. EMBO J. 40 : e105789 .
 
@@ -322,6 +344,8 @@ Cordero Cervantes D. Zurzolo C. ( 2021 ). Peering into tunneling nanotubes—The
 
 - 21 Costa-Silva B. Aiello N. M. Ocean A. J. Singh S. Zhang H. Thakur B. K. et al ( 2015 ). Pancreatic cancer exosomes initiate pre-metastatic niche formation in the liver. Nat. Cell Biol. 17 816 – 826 . Google Scholar View reference in article
 
+21
+
 Costa-Silva B. Aiello N. M. Ocean A. J. Singh S. Zhang H. Thakur B. K. et al ( 2015 ). Pancreatic cancer exosomes initiate pre-metastatic niche formation in the liver. Nat. Cell Biol. 17 816 – 826 .
 
 - Google Scholar
@@ -330,11 +354,15 @@ Costa-Silva B. Aiello N. M. Ocean A. J. Singh S. Zhang H. Thakur B. K. et al ( 2
 
 - 22 Coussens L. M. Tinkle C. L. Hanahan D. Werb Z. ( 2000 ). MMP-9 supplied. Cell 103 481 – 490 . Google Scholar
 
+22
+
 Coussens L. M. Tinkle C. L. Hanahan D. Werb Z. ( 2000 ). MMP-9 supplied. Cell 103 481 – 490 .
 
 - Google Scholar
 
 - 23 Daane J. M. Lanni J. Rothenberg I. Seebohm G. Higdon C. W. Johnson S. L. et al ( 2018 ). Bioelectric-calcineurin signaling module regulates allometric growth and size of the zebrafish fin. Sci. Rep. 8 : 10391 . 10.1038/s41598-018-28450-6 Pubmed Abstract CrossRef Google Scholar
+
+23
 
 Daane J. M. Lanni J. Rothenberg I. Seebohm G. Higdon C. W. Johnson S. L. et al ( 2018 ). Bioelectric-calcineurin signaling module regulates allometric growth and size of the zebrafish fin. Sci. Rep. 8 : 10391 . 10.1038/s41598-018-28450-6
 
@@ -346,6 +374,8 @@ Daane J. M. Lanni J. Rothenberg I. Seebohm G. Higdon C. W. Johnson S. L. et al (
 
 - 24 Danilchik M. Williams M. Brown E. ( 2013 ). Blastocoel-spanning filopodia in cleavage-stage Xenopus laevis : potential roles in morphogen distribution and detection. Dev. Biol. 382 70 – 81 . Google Scholar View reference in article
 
+24
+
 Danilchik M. Williams M. Brown E. ( 2013 ). Blastocoel-spanning filopodia in cleavage-stage Xenopus laevis : potential roles in morphogen distribution and detection. Dev. Biol. 382 70 – 81 .
 
 - Google Scholar
@@ -353,6 +383,8 @@ Danilchik M. Williams M. Brown E. ( 2013 ). Blastocoel-spanning filopodia in cle
 - View reference in article
 
 - 25 Defamie N. Chepied A. Mesnil M. ( 2014 ). Connexins, gap junctions and tissue invasion. FEBS Lett. 588 1331 – 1338 . Google Scholar View reference in article
+
+25
 
 Defamie N. Chepied A. Mesnil M. ( 2014 ). Connexins, gap junctions and tissue invasion. FEBS Lett. 588 1331 – 1338 .
 
@@ -362,6 +394,8 @@ Defamie N. Chepied A. Mesnil M. ( 2014 ). Connexins, gap junctions and tissue in
 
 - 26 Desir S. O’Hare P. Vogel R. I. Sperduto W. Sarkari A. Dickson E. L. et al ( 2018 ). Chemotherapy-induced tunneling nanotubes mediate intercellular drug efflux in pancreatic cancer. Sci. Rep. 8 : 9484 . Google Scholar View reference in article
 
+26
+
 Desir S. O’Hare P. Vogel R. I. Sperduto W. Sarkari A. Dickson E. L. et al ( 2018 ). Chemotherapy-induced tunneling nanotubes mediate intercellular drug efflux in pancreatic cancer. Sci. Rep. 8 : 9484 .
 
 - Google Scholar
@@ -369,6 +403,8 @@ Desir S. O’Hare P. Vogel R. I. Sperduto W. Sarkari A. Dickson E. L. et al ( 20
 - View reference in article
 
 - 27 Desir S. Wong P. Turbyville T. Chen D. Shetty M. Clark C. et al ( 2019 ). Intercellular transfer of oncogenic KRAS via tunneling nanotubes introduces intracellular mutational heterogeneity in colon cancer cells. Cancers 11 : 892 . Google Scholar View reference in article
+
+27
 
 Desir S. Wong P. Turbyville T. Chen D. Shetty M. Clark C. et al ( 2019 ). Intercellular transfer of oncogenic KRAS via tunneling nanotubes introduces intracellular mutational heterogeneity in colon cancer cells. Cancers 11 : 892 .
 
@@ -378,6 +414,8 @@ Desir S. Wong P. Turbyville T. Chen D. Shetty M. Clark C. et al ( 2019 ). Interc
 
 - 28 Diaz D. Delgadillo D. M. Hernández-Gallegos E. Ramírez-Domínguez M. E. Hinojosa L. M. Ortiz C. S. et al ( 2007 ). Functional expression of voltage-gated sodium channels in primary cultures of human cervical cancer. J. Cell. Physiol. 210 469 – 478 . Google Scholar View reference in article
 
+28
+
 Diaz D. Delgadillo D. M. Hernández-Gallegos E. Ramírez-Domínguez M. E. Hinojosa L. M. Ortiz C. S. et al ( 2007 ). Functional expression of voltage-gated sodium channels in primary cultures of human cervical cancer. J. Cell. Physiol. 210 469 – 478 .
 
 - Google Scholar
@@ -385,6 +423,8 @@ Diaz D. Delgadillo D. M. Hernández-Gallegos E. Ramírez-Domínguez M. E. Hinojo
 - View reference in article
 
 - 29 Djamgoz M. B. A. Fraser S. P. Brackenbury W. J. ( 2019 ). In vivo evidence for voltage-gated sodium channel expression in carcinomas and potentiation of metastasis. Cancers 11 : 1675 . Google Scholar View reference in article
+
+29
 
 Djamgoz M. B. A. Fraser S. P. Brackenbury W. J. ( 2019 ). In vivo evidence for voltage-gated sodium channel expression in carcinomas and potentiation of metastasis. Cancers 11 : 1675 .
 
@@ -394,6 +434,8 @@ Djamgoz M. B. A. Fraser S. P. Brackenbury W. J. ( 2019 ). In vivo evidence for v
 
 - 30 Egeblad M. Nakasone E. S. Werb Z. ( 2010 ). Tumors as organs: complex tissues that interface with the entire organism. Dev. cell 18 884 – 901 . Google Scholar View reference in article
 
+30
+
 Egeblad M. Nakasone E. S. Werb Z. ( 2010 ). Tumors as organs: complex tissues that interface with the entire organism. Dev. cell 18 884 – 901 .
 
 - Google Scholar
@@ -402,11 +444,15 @@ Egeblad M. Nakasone E. S. Werb Z. ( 2010 ). Tumors as organs: complex tissues th
 
 - 31 English K. Shepherd A. Uzor N. E. Trinh R. Kavelaars A. Heijnen C. J. ( 2020 ). Astrocytes rescue neuronal health after cisplatin treatment through mitochondrial transfer. Acta Neuropathol. Commun. 8 : 36 . Google Scholar View reference in article
 
+31
+
 - Google Scholar
 
 - View reference in article
 
 - 32 Eom D. S. Parichy D. M. ( 2017 ). A macrophage relay for long-distance signaling during postembryonic tissue remodeling. Science 355 1317 – 1320 . Google Scholar View reference in article
+
+32
 
 Eom D. S. Parichy D. M. ( 2017 ). A macrophage relay for long-distance signaling during postembryonic tissue remodeling. Science 355 1317 – 1320 .
 
@@ -416,6 +462,8 @@ Eom D. S. Parichy D. M. ( 2017 ). A macrophage relay for long-distance signaling
 
 - 33 Eom D. S. Bain E. J. Patterson L. B. Grout M. E. Parichy D. M. ( 2015 ). Long-distance communication by specialized cellular projections during pigment pattern development and evolution. eLife 4 : e12401 . Google Scholar View reference in article
 
+33
+
 Eom D. S. Bain E. J. Patterson L. B. Grout M. E. Parichy D. M. ( 2015 ). Long-distance communication by specialized cellular projections during pigment pattern development and evolution. eLife 4 : e12401 .
 
 - Google Scholar
@@ -424,6 +472,8 @@ Eom D. S. Bain E. J. Patterson L. B. Grout M. E. Parichy D. M. ( 2015 ). Long-di
 
 - 34 Fukumoto T. Kema I. P. Levin M. ( 2005 ). Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos. Curr. Biol. 15 794 – 803 . Google Scholar View reference in article
 
+34
+
 Fukumoto T. Kema I. P. Levin M. ( 2005 ). Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos. Curr. Biol. 15 794 – 803 .
 
 - Google Scholar
@@ -431,6 +481,8 @@ Fukumoto T. Kema I. P. Levin M. ( 2005 ). Serotonin signaling is a very early st
 - View reference in article
 
 - 35 Funk R. H. ( 2015 ). Endogenous electric fields as guiding cue for cell migration. Front. Physiol. 6 : 143 . 10.3389/fphys.2015.00143 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+35
 
 Funk R. H. ( 2015 ). Endogenous electric fields as guiding cue for cell migration. Front. Physiol. 6 : 143 . 10.3389/fphys.2015.00143
 
@@ -444,6 +496,8 @@ Funk R. H. ( 2015 ). Endogenous electric fields as guiding cue for cell migratio
 
 - 36 George L. F. Pradhan S. J. Mitchell D. Josey M. Casey J. Belus M. T. et al ( 2019 ). Ion channel contributions to wing development in Drosophila melanogaster . G3 (Bethesda) 9 999 – 1008 . Google Scholar View reference in article
 
+36
+
 George L. F. Pradhan S. J. Mitchell D. Josey M. Casey J. Belus M. T. et al ( 2019 ). Ion channel contributions to wing development in Drosophila melanogaster . G3 (Bethesda) 9 999 – 1008 .
 
 - Google Scholar
@@ -452,17 +506,23 @@ George L. F. Pradhan S. J. Mitchell D. Josey M. Casey J. Belus M. T. et al ( 201
 
 - 37 Gil-Bernabé A. M. Ferjancic S. Tlalka M. Zhao L. Allen P. D. Im J. H. et al ( 2012 ). Recruitment of monocytes/macrophages by tissue factor-mediated coagulation is essential for metastatic cell survival and premetastatic niche establishment in mice. Blood 119 3164 – 3175 . Google Scholar
 
+37
+
 Gil-Bernabé A. M. Ferjancic S. Tlalka M. Zhao L. Allen P. D. Im J. H. et al ( 2012 ). Recruitment of monocytes/macrophages by tissue factor-mediated coagulation is essential for metastatic cell survival and premetastatic niche establishment in mice. Blood 119 3164 – 3175 .
 
 - Google Scholar
 
 - 38 Godwin J. W. Pinto A. R. Rosenthal N. A. ( 2013 ). Macrophages are required for adult salamander limb regeneration. Proc. Natl. Acad. Sci. 110 9415 – 9420 . Google Scholar
 
+38
+
 Godwin J. W. Pinto A. R. Rosenthal N. A. ( 2013 ). Macrophages are required for adult salamander limb regeneration. Proc. Natl. Acad. Sci. 110 9415 – 9420 .
 
 - Google Scholar
 
 - 39 Guilliams M. ( 2017 ). Macrophage, a long-distance middleman. Science 355 1258 – 1259 . Google Scholar View reference in article
+
+39
 
 Guilliams M. ( 2017 ). Macrophage, a long-distance middleman. Science 355 1258 – 1259 .
 
@@ -471,6 +531,8 @@ Guilliams M. ( 2017 ). Macrophage, a long-distance middleman. Science 355 1258 �
 - View reference in article
 
 - 40 Hanna S. J. McCoy-Simandle K. Leung E. Genna A. Condeelis J. Cox D. ( 2019 ). Tunneling nanotubes, a novel mode of tumor cell-macrophage communication in tumor cell invasion. J. Cell Sci. 132 : jcs223321 . 10.1242/jcs.223321 Pubmed Abstract CrossRef Google Scholar
+
+40
 
 Hanna S. J. McCoy-Simandle K. Leung E. Genna A. Condeelis J. Cox D. ( 2019 ). Tunneling nanotubes, a novel mode of tumor cell-macrophage communication in tumor cell invasion. J. Cell Sci. 132 : jcs223321 . 10.1242/jcs.223321
 
@@ -482,6 +544,8 @@ Hanna S. J. McCoy-Simandle K. Leung E. Genna A. Condeelis J. Cox D. ( 2019 ). Tu
 
 - 41 Herrera-Rincon C. Paré J.-F. Martyniuk C. J. Jannetty S. K. Harrison C. Fischer A. et al ( 2020 ). An in vivo brain–bacteria interface: the developing brain as a key regulator of innate immunity. npj Regen. Med. 5 : 2 . 10.1038/s41536-020-0087-2 Pubmed Abstract CrossRef Google Scholar
 
+41
+
 Herrera-Rincon C. Paré J.-F. Martyniuk C. J. Jannetty S. K. Harrison C. Fischer A. et al ( 2020 ). An in vivo brain–bacteria interface: the developing brain as a key regulator of innate immunity. npj Regen. Med. 5 : 2 . 10.1038/s41536-020-0087-2
 
 - Pubmed Abstract
@@ -491,6 +555,8 @@ Herrera-Rincon C. Paré J.-F. Martyniuk C. J. Jannetty S. K. Harrison C. Fischer
 - Google Scholar
 
 - 42 Hiratsuka S. Watanabe A. Sakurai Y. Akashi-Takamura S. Ishibashi S. Miyake K. et al ( 2008 ). The S100A8-serum amyloid A3-TLR4 paracrine cascade establishes a pre-metastatic phase. Nat. Cell Biol. 10 1349 – 1355 . 10.1038/ncb1794 Pubmed Abstract CrossRef Google Scholar
+
+42
 
 Hiratsuka S. Watanabe A. Sakurai Y. Akashi-Takamura S. Ishibashi S. Miyake K. et al ( 2008 ). The S100A8-serum amyloid A3-TLR4 paracrine cascade establishes a pre-metastatic phase. Nat. Cell Biol. 10 1349 – 1355 . 10.1038/ncb1794
 
@@ -502,6 +568,8 @@ Hiratsuka S. Watanabe A. Sakurai Y. Akashi-Takamura S. Ishibashi S. Miyake K. et
 
 - 43 Huang H. Kornberg T. B. ( 2015 ). Myoblast cytonemes mediate Wg signaling from the wing imaginal disc and Delta-Notch signaling to the air sac primordium. eLife 4 : e06114 . 10.7554/eLife.06114 Pubmed Abstract CrossRef Google Scholar
 
+43
+
 Huang H. Kornberg T. B. ( 2015 ). Myoblast cytonemes mediate Wg signaling from the wing imaginal disc and Delta-Notch signaling to the air sac primordium. eLife 4 : e06114 . 10.7554/eLife.06114
 
 - Pubmed Abstract
@@ -511,6 +579,8 @@ Huang H. Kornberg T. B. ( 2015 ). Myoblast cytonemes mediate Wg signaling from t
 - Google Scholar
 
 - 44 Huang H. Liu S. Kornberg T. B. ( 2019 ). Glutamate signaling at cytoneme synapses. Science 363 948 – 955 . 10.1126/science.aat5053 Pubmed Abstract CrossRef Google Scholar
+
+44
 
 Huang H. Liu S. Kornberg T. B. ( 2019 ). Glutamate signaling at cytoneme synapses. Science 363 948 – 955 . 10.1126/science.aat5053
 
@@ -522,6 +592,8 @@ Huang H. Liu S. Kornberg T. B. ( 2019 ). Glutamate signaling at cytoneme synapse
 
 - 45 Humphries J. Xiong L. Liu J. Prindle A. Yuan F. Arjes H. A. et al ( 2017 ). Species-independent attraction to biofilms through electrical signaling. Cell 168 200 – 209.e12 . 10.1016/j.cell.2016.12.014 Pubmed Abstract CrossRef Google Scholar
 
+45
+
 Humphries J. Xiong L. Liu J. Prindle A. Yuan F. Arjes H. A. et al ( 2017 ). Species-independent attraction to biofilms through electrical signaling. Cell 168 200 – 209.e12 . 10.1016/j.cell.2016.12.014
 
 - Pubmed Abstract
@@ -531,6 +603,8 @@ Humphries J. Xiong L. Liu J. Prindle A. Yuan F. Arjes H. A. et al ( 2017 ). Spec
 - Google Scholar
 
 - 46 Inaba M. Yamanaka H. Kondo S. ( 2012 ). Pigment pattern formation by contact-dependent depolarization. Science 335 : 677 . 10.1126/science.1212821 Pubmed Abstract CrossRef Google Scholar
+
+46
 
 Inaba M. Yamanaka H. Kondo S. ( 2012 ). Pigment pattern formation by contact-dependent depolarization. Science 335 : 677 . 10.1126/science.1212821
 
@@ -542,6 +616,8 @@ Inaba M. Yamanaka H. Kondo S. ( 2012 ). Pigment pattern formation by contact-dep
 
 - 47 Irion U. Frohnhofer H. G. Krauss J. Colak Champollion T. Maischein H. M. Geiger-Rudolph S. et al ( 2014 ). Gap junctions composed of connexins 41.8 and 39.4 are essential for colour pattern formation in zebrafish. Elife 3 : e05125 . 10.7554/eLife.05125 Pubmed Abstract CrossRef Google Scholar
 
+47
+
 Irion U. Frohnhofer H. G. Krauss J. Colak Champollion T. Maischein H. M. Geiger-Rudolph S. et al ( 2014 ). Gap junctions composed of connexins 41.8 and 39.4 are essential for colour pattern formation in zebrafish. Elife 3 : e05125 . 10.7554/eLife.05125
 
 - Pubmed Abstract
@@ -551,6 +627,8 @@ Irion U. Frohnhofer H. G. Krauss J. Colak Champollion T. Maischein H. M. Geiger-
 - Google Scholar
 
 - 48 Iwashita M. Watanabe M. Ishii M. Chen T. Johnson S. L. Kurachi Y. et al ( 2006 ). Pigment pattern in jaguar/obelix zebrafish is caused by a Kir7.1 mutation: implications for the regulation of melanosome movement. PLoS Genet. 2 : e197 . 10.1371/journal.pgen.0020197 Pubmed Abstract CrossRef Google Scholar
+
+48
 
 Iwashita M. Watanabe M. Ishii M. Chen T. Johnson S. L. Kurachi Y. et al ( 2006 ). Pigment pattern in jaguar/obelix zebrafish is caused by a Kir7.1 mutation: implications for the regulation of melanosome movement. PLoS Genet. 2 : e197 . 10.1371/journal.pgen.0020197
 
@@ -562,6 +640,8 @@ Iwashita M. Watanabe M. Ishii M. Chen T. Johnson S. L. Kurachi Y. et al ( 2006 )
 
 - 49 Kandouz M. Batist G. ( 2010 ). Gap junctions and connexins as therapeutic targets in cancer. Expert Opin. Ther. Targets 14 681 – 692 . 10.1517/14728222.2010.487866 Pubmed Abstract CrossRef Google Scholar
 
+49
+
 Kandouz M. Batist G. ( 2010 ). Gap junctions and connexins as therapeutic targets in cancer. Expert Opin. Ther. Targets 14 681 – 692 . 10.1517/14728222.2010.487866
 
 - Pubmed Abstract
@@ -571,6 +651,8 @@ Kandouz M. Batist G. ( 2010 ). Gap junctions and connexins as therapeutic target
 - Google Scholar
 
 - 50 Karimi K. Fortriede J. D. Lotay V. S. Burns K. A. Wang D. Z. Fisher M. E. et al ( 2018 ). Xenbase: a genomic, epigenomic and transcriptomic model organism database. Nucleic Acids Res. 46 D861 – D868 . 10.1093/nar/gkx936 Pubmed Abstract CrossRef Google Scholar
+
+50
 
 Karimi K. Fortriede J. D. Lotay V. S. Burns K. A. Wang D. Z. Fisher M. E. et al ( 2018 ). Xenbase: a genomic, epigenomic and transcriptomic model organism database. Nucleic Acids Res. 46 D861 – D868 . 10.1093/nar/gkx936
 
@@ -582,6 +664,8 @@ Karimi K. Fortriede J. D. Lotay V. S. Burns K. A. Wang D. Z. Fisher M. E. et al 
 
 - 51 Kim H. Chung H. Kim J. Choi D. H. Shin Y. Kang Y. G. et al ( 2019 ). Macrophages-triggered sequential remodeling of endothelium-interstitial matrix to form pre-metastatic niche in microfluidic tumor microenvironment. Adv.Sci. 6 : 1900195 . 10.1002/advs.201900195 Pubmed Abstract CrossRef Google Scholar
 
+51
+
 Kim H. Chung H. Kim J. Choi D. H. Shin Y. Kang Y. G. et al ( 2019 ). Macrophages-triggered sequential remodeling of endothelium-interstitial matrix to form pre-metastatic niche in microfluidic tumor microenvironment. Adv.Sci. 6 : 1900195 . 10.1002/advs.201900195
 
 - Pubmed Abstract
@@ -591,6 +675,8 @@ Kim H. Chung H. Kim J. Choi D. H. Shin Y. Kang Y. G. et al ( 2019 ). Macrophages
 - Google Scholar
 
 - 52 Kim S. Takahashi H. Lin W. W. Descargues P. Grivennikov S. Kim Y. et al ( 2009 ). Carcinoma-produced factors activate myeloid cells through TLR2 to stimulate metastasis. Nature 457 102 – 106 . 10.1038/nature07623 Pubmed Abstract CrossRef Google Scholar
+
+52
 
 Kim S. Takahashi H. Lin W. W. Descargues P. Grivennikov S. Kim Y. et al ( 2009 ). Carcinoma-produced factors activate myeloid cells through TLR2 to stimulate metastasis. Nature 457 102 – 106 . 10.1038/nature07623
 
@@ -602,6 +688,8 @@ Kim S. Takahashi H. Lin W. W. Descargues P. Grivennikov S. Kim Y. et al ( 2009 )
 
 - 53 Kirson E. D. Dbalý V. Tovarys F. Vymazal J. Soustiel J. F. Itzhaki A. et al ( 2007 ). Alternating electric fields arrest cell proliferation in animal tumor models and human brain tumors. Proc. Natl. Acad. Sci. U.S.A. 104 10152 – 10157 . 10.1073/pnas.0702916104 Pubmed Abstract CrossRef Google Scholar
 
+53
+
 Kirson E. D. Dbalý V. Tovarys F. Vymazal J. Soustiel J. F. Itzhaki A. et al ( 2007 ). Alternating electric fields arrest cell proliferation in animal tumor models and human brain tumors. Proc. Natl. Acad. Sci. U.S.A. 104 10152 – 10157 . 10.1073/pnas.0702916104
 
 - Pubmed Abstract
@@ -611,6 +699,8 @@ Kirson E. D. Dbalý V. Tovarys F. Vymazal J. Soustiel J. F. Itzhaki A. et al ( 2
 - Google Scholar
 
 - 54 Larkin A. Marygold S. J. Antonazzo G. Attrill H. dos Santos G. Garapati P. V. et al ( 2020 ). FlyBase: updates to the Drosophila melanogaster knowledge base. Nucleic Acids Res. 49 D899 – D907 . 10.1093/nar/gkaa1026 Pubmed Abstract CrossRef Google Scholar
+
+54
 
 Larkin A. Marygold S. J. Antonazzo G. Attrill H. dos Santos G. Garapati P. V. et al ( 2020 ). FlyBase: updates to the Drosophila melanogaster knowledge base. Nucleic Acids Res. 49 D899 – D907 . 10.1093/nar/gkaa1026
 
@@ -622,6 +712,8 @@ Larkin A. Marygold S. J. Antonazzo G. Attrill H. dos Santos G. Garapati P. V. et
 
 - 55 Leithe E. Sirnes S. Omori Y. Rivedal E. ( 2006 ). Downregulation of gap junctions in cancer cells. Crit. Rev. Oncog. 12 225 – 256 . 10.1615/CritRevOncog.v12.i3-4.30 Pubmed Abstract CrossRef Google Scholar
 
+55
+
 Leithe E. Sirnes S. Omori Y. Rivedal E. ( 2006 ). Downregulation of gap junctions in cancer cells. Crit. Rev. Oncog. 12 225 – 256 . 10.1615/CritRevOncog.v12.i3-4.30
 
 - Pubmed Abstract
@@ -631,6 +723,8 @@ Leithe E. Sirnes S. Omori Y. Rivedal E. ( 2006 ). Downregulation of gap junction
 - Google Scholar
 
 - 56 Levin M. ( 2019 ). The computational boundary of a “Self”: developmental bioelectricity drives multicellularity and scale-free cognition. Front. Psychol. 10 : 2688 . 10.3389/fpsyg.2019.02688 Pubmed Abstract CrossRef Google Scholar
+
+56
 
 Levin M. ( 2019 ). The computational boundary of a “Self”: developmental bioelectricity drives multicellularity and scale-free cognition. Front. Psychol. 10 : 2688 . 10.3389/fpsyg.2019.02688
 
@@ -642,6 +736,8 @@ Levin M. ( 2019 ). The computational boundary of a “Self”: developmental bio
 
 - 57 Levin M. ( 2021 ). Bioelectric signaling: reprogrammable circuits underlying embryogenesis, regeneration, and cancer. Cell 184 1971 – 1989 . 10.1016/j.cell.2021.02.034 Pubmed Abstract CrossRef Google Scholar
 
+57
+
 Levin M. ( 2021 ). Bioelectric signaling: reprogrammable circuits underlying embryogenesis, regeneration, and cancer. Cell 184 1971 – 1989 . 10.1016/j.cell.2021.02.034
 
 - Pubmed Abstract
@@ -651,6 +747,8 @@ Levin M. ( 2021 ). Bioelectric signaling: reprogrammable circuits underlying emb
 - Google Scholar
 
 - 58 Levin M. Mercola M. ( 1998 ). Gap junctions are involved in the early generation of left-right asymmetry. Dev. Biol. 203 90 – 105 . 10.1006/dbio.1998.9024 Pubmed Abstract CrossRef Google Scholar
+
+58
 
 Levin M. Mercola M. ( 1998 ). Gap junctions are involved in the early generation of left-right asymmetry. Dev. Biol. 203 90 – 105 . 10.1006/dbio.1998.9024
 
@@ -662,6 +760,8 @@ Levin M. Mercola M. ( 1998 ). Gap junctions are involved in the early generation
 
 - 59 Levin M. Thorlin T. Robinson K. R. Nogi T. Mercola M. ( 2002 ). Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell 111 77 – 89 . 10.1016/S0092-8674(02)00939-X CrossRef Google Scholar
 
+59
+
 Levin M. Thorlin T. Robinson K. R. Nogi T. Mercola M. ( 2002 ). Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell 111 77 – 89 . 10.1016/S0092-8674(02)00939-X
 
 - CrossRef
@@ -669,6 +769,8 @@ Levin M. Thorlin T. Robinson K. R. Nogi T. Mercola M. ( 2002 ). Asymmetries in H
 - Google Scholar
 
 - 60 Lin Q. Balasubramanian K. Fan D. Kim S. J. Guo L. Wang H. et al ( 2010 ). Reactive astrocytes protect melanoma cells from chemotherapy by sequestering intracellular calcium through gap junction communication channels. Neoplasia 12 748 – 754 . 10.1593/neo.10602 Pubmed Abstract CrossRef Google Scholar
+
+60
 
 Lin Q. Balasubramanian K. Fan D. Kim S. J. Guo L. Wang H. et al ( 2010 ). Reactive astrocytes protect melanoma cells from chemotherapy by sequestering intracellular calcium through gap junction communication channels. Neoplasia 12 748 – 754 . 10.1593/neo.10602
 
@@ -680,6 +782,8 @@ Lin Q. Balasubramanian K. Fan D. Kim S. J. Guo L. Wang H. et al ( 2010 ). Reacti
 
 - 61 Lobikin M. Chernet B. Lobo D. Levin M. ( 2012 ). Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo. Phys. Biol. 9 : 065002 . 10.1088/1478-3975/9/6/065002 CrossRef Google Scholar
 
+61
+
 Lobikin M. Chernet B. Lobo D. Levin M. ( 2012 ). Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo. Phys. Biol. 9 : 065002 . 10.1088/1478-3975/9/6/065002
 
 - CrossRef
@@ -687,6 +791,8 @@ Lobikin M. Chernet B. Lobo D. Levin M. ( 2012 ). Resting potential, oncogene-ind
 - Google Scholar
 
 - 62 Lobikin M. Lobo D. Blackiston D. J. Martyniuk C. J. Tkachenko E. Levin M. ( 2015 ). Serotonergic regulation of melanocyte conversion: a bioelectrically regulated network for stochastic all-or-none hyperpigmentation. Sci. Signal. 8 : ra99 . 10.1126/scisignal.aac6609 Pubmed Abstract CrossRef Google Scholar
+
+62
 
 Lobikin M. Lobo D. Blackiston D. J. Martyniuk C. J. Tkachenko E. Levin M. ( 2015 ). Serotonergic regulation of melanocyte conversion: a bioelectrically regulated network for stochastic all-or-none hyperpigmentation. Sci. Signal. 8 : ra99 . 10.1126/scisignal.aac6609
 
@@ -698,6 +804,8 @@ Lobikin M. Lobo D. Blackiston D. J. Martyniuk C. J. Tkachenko E. Levin M. ( 2015
 
 - 63 Lobo D. Lobikin M. Levin M. ( 2017 ). Discovering novel phenotypes with automatically inferred dynamic models: a partial melanocyte conversion in Xenopus . Sci. Rep. 7 : 41339 . 10.1038/srep41339 Pubmed Abstract CrossRef Google Scholar
 
+63
+
 Lobo D. Lobikin M. Levin M. ( 2017 ). Discovering novel phenotypes with automatically inferred dynamic models: a partial melanocyte conversion in Xenopus . Sci. Rep. 7 : 41339 . 10.1038/srep41339
 
 - Pubmed Abstract
@@ -707,6 +815,8 @@ Lobo D. Lobikin M. Levin M. ( 2017 ). Discovering novel phenotypes with automati
 - Google Scholar
 
 - 64 Lock J. T. Parker I. Smith I. F. ( 2016 ). Communication of Ca(2+) signals via tunneling membrane nanotubes is mediated by transmission of inositol trisphosphate through gap junctions. Cell Calcium 60 266 – 272 . 10.1016/j.ceca.2016.06.004 Pubmed Abstract CrossRef Google Scholar
+
+64
 
 Lock J. T. Parker I. Smith I. F. ( 2016 ). Communication of Ca(2+) signals via tunneling membrane nanotubes is mediated by transmission of inositol trisphosphate through gap junctions. Cell Calcium 60 266 – 272 . 10.1016/j.ceca.2016.06.004
 
@@ -718,6 +828,8 @@ Lock J. T. Parker I. Smith I. F. ( 2016 ). Communication of Ca(2+) signals via t
 
 - 65 Loewenstein W. R. Kanno Y. ( 1966 ). Intercellular communication and the control of tissue growth: lack of communication between cancer cells. Nature 209 1248 – 1249 . 10.1038/2091248a0 Pubmed Abstract CrossRef Google Scholar
 
+65
+
 Loewenstein W. R. Kanno Y. ( 1966 ). Intercellular communication and the control of tissue growth: lack of communication between cancer cells. Nature 209 1248 – 1249 . 10.1038/2091248a0
 
 - Pubmed Abstract
@@ -727,6 +839,8 @@ Loewenstein W. R. Kanno Y. ( 1966 ). Intercellular communication and the control
 - Google Scholar
 
 - 66 Lu J. Zheng X. Li F. Yu Y. Chen Z. Liu Z. et al ( 2017 ). Tunneling nanotubes promote intercellular mitochondria transfer followed by increased invasiveness in bladder cancer cells. Oncotarget 8 15539 – 15552 . 10.18632/oncotarget.14695 Pubmed Abstract CrossRef Google Scholar
+
+66
 
 Lu J. Zheng X. Li F. Yu Y. Chen Z. Liu Z. et al ( 2017 ). Tunneling nanotubes promote intercellular mitochondria transfer followed by increased invasiveness in bladder cancer cells. Oncotarget 8 15539 – 15552 . 10.18632/oncotarget.14695
 
@@ -738,6 +852,8 @@ Lu J. Zheng X. Li F. Yu Y. Chen Z. Liu Z. et al ( 2017 ). Tunneling nanotubes pr
 
 - 67 Luz M. Spannl-Müller S. Özhan G. Kagermeier-Schenk B. Rhinn M. Weidinger G. et al ( 2014 ). Dynamic association with donor cell filopodia and lipid-modification are essential features of Wnt8a during patterning of the zebrafish neuroectoderm. PLoS One 9 : e84922 . 10.1371/journal.pone.0084922 Pubmed Abstract CrossRef Google Scholar
 
+67
+
 Luz M. Spannl-Müller S. Özhan G. Kagermeier-Schenk B. Rhinn M. Weidinger G. et al ( 2014 ). Dynamic association with donor cell filopodia and lipid-modification are essential features of Wnt8a during patterning of the zebrafish neuroectoderm. PLoS One 9 : e84922 . 10.1371/journal.pone.0084922
 
 - Pubmed Abstract
@@ -747,6 +863,8 @@ Luz M. Spannl-Müller S. Özhan G. Kagermeier-Schenk B. Rhinn M. Weidinger G. et
 - Google Scholar
 
 - 68 Mathews J. Levin M. ( 2017 ). Gap junctional signaling in pattern regulation: physiological network connectivity instructs growth and form. Dev. Neurobiol. 77 643 – 673 . 10.1002/dneu.22405 Pubmed Abstract CrossRef Google Scholar
+
+68
 
 Mathews J. Levin M. ( 2017 ). Gap junctional signaling in pattern regulation: physiological network connectivity instructs growth and form. Dev. Neurobiol. 77 643 – 673 . 10.1002/dneu.22405
 
@@ -758,6 +876,8 @@ Mathews J. Levin M. ( 2017 ). Gap junctional signaling in pattern regulation: ph
 
 - 69 McKinney M. C. Stark D. A. Teddy J. Kulesa P. M. ( 2011 ). Neural crest cell communication involves an exchange of cytoplasmic material through cellular bridges revealed by photoconversion of KikGR. Dev. Dyn. 240 1391 – 1401 . 10.1002/dvdy.22612 Pubmed Abstract CrossRef Google Scholar
 
+69
+
 McKinney M. C. Stark D. A. Teddy J. Kulesa P. M. ( 2011 ). Neural crest cell communication involves an exchange of cytoplasmic material through cellular bridges revealed by photoconversion of KikGR. Dev. Dyn. 240 1391 – 1401 . 10.1002/dvdy.22612
 
 - Pubmed Abstract
@@ -767,6 +887,8 @@ McKinney M. C. Stark D. A. Teddy J. Kulesa P. M. ( 2011 ). Neural crest cell com
 - Google Scholar
 
 - 70 McMillen P. Novak R. Levin M. ( 2020 ). Toward decoding bioelectric events in Xenopus embryogenesis: new methodology for tracking interplay between calcium and resting potentials in vivo. J. Mol. Biol. 432 605 – 620 . 10.1016/j.jmb.2019.10.029 Pubmed Abstract CrossRef Google Scholar
+
+70
 
 McMillen P. Novak R. Levin M. ( 2020 ). Toward decoding bioelectric events in Xenopus embryogenesis: new methodology for tracking interplay between calcium and resting potentials in vivo. J. Mol. Biol. 432 605 – 620 . 10.1016/j.jmb.2019.10.029
 
@@ -778,6 +900,8 @@ McMillen P. Novak R. Levin M. ( 2020 ). Toward decoding bioelectric events in Xe
 
 - 71 Mesnil M. Crespin S. Avanzo J. L. Zaidan-Dagli M. L. ( 2005 ). Defective gap junctional intercellular communication in the carcinogenic process. Biochim. Biophys. Acta 1719 125 – 145 . 10.1016/j.bbamem.2005.11.004 Pubmed Abstract CrossRef Google Scholar
 
+71
+
 Mesnil M. Crespin S. Avanzo J. L. Zaidan-Dagli M. L. ( 2005 ). Defective gap junctional intercellular communication in the carcinogenic process. Biochim. Biophys. Acta 1719 125 – 145 . 10.1016/j.bbamem.2005.11.004
 
 - Pubmed Abstract
@@ -788,6 +912,8 @@ Mesnil M. Crespin S. Avanzo J. L. Zaidan-Dagli M. L. ( 2005 ). Defective gap jun
 
 - 72 Moore D. Walker S. I. Levin M. ( 2017 ). Cancer as a disorder of patterning information: computational and biophysical perspectives on the cancer problem. Converg. Sci. Phys. Oncol. 3 : 043001 . 10.1088/2057-1739/aa8548 CrossRef Google Scholar
 
+72
+
 Moore D. Walker S. I. Levin M. ( 2017 ). Cancer as a disorder of patterning information: computational and biophysical perspectives on the cancer problem. Converg. Sci. Phys. Oncol. 3 : 043001 . 10.1088/2057-1739/aa8548
 
 - CrossRef
@@ -795,6 +921,8 @@ Moore D. Walker S. I. Levin M. ( 2017 ). Cancer as a disorder of patterning info
 - Google Scholar
 
 - 73 Mycielska M. E. Djamgoz M. B. ( 2004 ). Cellular mechanisms of direct-current electric field effects: galvanotaxis and metastatic disease. J. Cell Sci. 117 ( Pt 9 ), 1631 – 1639 . 10.1242/jcs.01125 Pubmed Abstract CrossRef Google Scholar
+
+73
 
 Mycielska M. E. Djamgoz M. B. ( 2004 ). Cellular mechanisms of direct-current electric field effects: galvanotaxis and metastatic disease. J. Cell Sci. 117 ( Pt 9 ), 1631 – 1639 . 10.1242/jcs.01125
 
@@ -806,6 +934,8 @@ Mycielska M. E. Djamgoz M. B. ( 2004 ). Cellular mechanisms of direct-current el
 
 - 74 Nakajima K. I. Zhu K. Sun Y. H. Hegyi B. Zeng Q. Murphy C. J. et al ( 2015 ). KCNJ15/Kir4.2 couples with polyamines to sense weak extracellular electric fields in galvanotaxis. Nat. Commun. 6 : 8532 . 10.1038/ncomms9532 Pubmed Abstract CrossRef Google Scholar
 
+74
+
 Nakajima K. I. Zhu K. Sun Y. H. Hegyi B. Zeng Q. Murphy C. J. et al ( 2015 ). KCNJ15/Kir4.2 couples with polyamines to sense weak extracellular electric fields in galvanotaxis. Nat. Commun. 6 : 8532 . 10.1038/ncomms9532
 
 - Pubmed Abstract
@@ -816,6 +946,8 @@ Nakajima K. I. Zhu K. Sun Y. H. Hegyi B. Zeng Q. Murphy C. J. et al ( 2015 ). KC
 
 - 75 Needham J. ( 1936 ). New advances in the chemistry and biology of organized growth: (section of pathology). Proc. R. Soc. Med. 29 1577 – 1626 . 10.1177/003591573602901209 CrossRef Google Scholar
 
+75
+
 Needham J. ( 1936 ). New advances in the chemistry and biology of organized growth: (section of pathology). Proc. R. Soc. Med. 29 1577 – 1626 . 10.1177/003591573602901209
 
 - CrossRef
@@ -823,6 +955,8 @@ Needham J. ( 1936 ). New advances in the chemistry and biology of organized grow
 - Google Scholar
 
 - 76 Nguyen D. X. Chiang A. C. Zhang X. H. Kim J. Y. Kris M. G. Ladanyi M. et al ( 2009 ). WNT/TCF signaling through LEF1 and HOXB9 mediates lung adenocarcinoma metastasis. Cell 138 51 – 62 . 10.1016/j.cell.2009.04.030 Pubmed Abstract CrossRef Google Scholar
+
+76
 
 Nguyen D. X. Chiang A. C. Zhang X. H. Kim J. Y. Kris M. G. Ladanyi M. et al ( 2009 ). WNT/TCF signaling through LEF1 and HOXB9 mediates lung adenocarcinoma metastasis. Cell 138 51 – 62 . 10.1016/j.cell.2009.04.030
 
@@ -834,6 +968,8 @@ Nguyen D. X. Chiang A. C. Zhang X. H. Kim J. Y. Kris M. G. Ladanyi M. et al ( 20
 
 - 77 Nuccitelli R. Erickson C. A. ( 1983 ). Embryonic cell motility can be guided by physiological electric fields. Exp. Cell Res. 147 195 – 201 . 10.1016/0014-4827(83)90284-7 CrossRef Google Scholar
 
+77
+
 Nuccitelli R. Erickson C. A. ( 1983 ). Embryonic cell motility can be guided by physiological electric fields. Exp. Cell Res. 147 195 – 201 . 10.1016/0014-4827(83)90284-7
 
 - CrossRef
@@ -841,6 +977,8 @@ Nuccitelli R. Erickson C. A. ( 1983 ). Embryonic cell motility can be guided by 
 - Google Scholar
 
 - 78 Nussenzveig H. M. ( 2019 ). Are cell membrane nanotubes the ancestors of the nervous system? Eur. Biophys. J. 48 593 – 598 . 10.1007/s00249-019-01388-x Pubmed Abstract CrossRef Google Scholar
+
+78
 
 Nussenzveig H. M. ( 2019 ). Are cell membrane nanotubes the ancestors of the nervous system? Eur. Biophys. J. 48 593 – 598 . 10.1007/s00249-019-01388-x
 
@@ -852,6 +990,8 @@ Nussenzveig H. M. ( 2019 ). Are cell membrane nanotubes the ancestors of the ner
 
 - 79 Ojalvo L. S. Whittaker C. A. Condeelis J. S. Pollard J. W. ( 1950 ). Gene expression analysis of macrophages that facilitate tumor invasion supports a role for Wnt-signaling in mediating their activity in primary mammary tumors. J. Immunol. 2010 702 – 712 . 10.4049/jimmunol.0902360 Pubmed Abstract CrossRef Google Scholar
 
+79
+
 Ojalvo L. S. Whittaker C. A. Condeelis J. S. Pollard J. W. ( 1950 ). Gene expression analysis of macrophages that facilitate tumor invasion supports a role for Wnt-signaling in mediating their activity in primary mammary tumors. J. Immunol. 2010 702 – 712 . 10.4049/jimmunol.0902360
 
 - Pubmed Abstract
@@ -861,6 +1001,8 @@ Ojalvo L. S. Whittaker C. A. Condeelis J. S. Pollard J. W. ( 1950 ). Gene expres
 - Google Scholar
 
 - 80 Osswald M. Jung E. Sahm F. Solecki G. Venkataramani V. Blaes J. et al ( 2015 ). Brain tumour cells interconnect to a functional and resistant network. Nature 528 93 – 98 . 10.1038/nature16071 Pubmed Abstract CrossRef Google Scholar
+
+80
 
 Osswald M. Jung E. Sahm F. Solecki G. Venkataramani V. Blaes J. et al ( 2015 ). Brain tumour cells interconnect to a functional and resistant network. Nature 528 93 – 98 . 10.1038/nature16071
 
@@ -872,6 +1014,8 @@ Osswald M. Jung E. Sahm F. Solecki G. Venkataramani V. Blaes J. et al ( 2015 ). 
 
 - 81 Osswald M. Solecki G. Wick W. Winkler F. ( 2016 ). A malignant cellular network in gliomas: potential clinical implications. Neuro Oncol. 18 479 – 485 . 10.1093/neuonc/now014 Pubmed Abstract CrossRef Google Scholar
 
+81
+
 Osswald M. Solecki G. Wick W. Winkler F. ( 2016 ). A malignant cellular network in gliomas: potential clinical implications. Neuro Oncol. 18 479 – 485 . 10.1093/neuonc/now014
 
 - Pubmed Abstract
@@ -881,6 +1025,8 @@ Osswald M. Solecki G. Wick W. Winkler F. ( 2016 ). A malignant cellular network 
 - Google Scholar
 
 - 82 Pai V. P. Cervera J. Mafe S. Willocq V. Lederer E. K. Levin M. ( 2020 ). HCN2 channel-induced rescue of brain teratogenesis via local and long-range bioelectric repair. Front. Cell Neurosci. 14 : 136 . 10.3389/fncel.2020.00136 Pubmed Abstract CrossRef Google Scholar
+
+82
 
 Pai V. P. Cervera J. Mafe S. Willocq V. Lederer E. K. Levin M. ( 2020 ). HCN2 channel-induced rescue of brain teratogenesis via local and long-range bioelectric repair. Front. Cell Neurosci. 14 : 136 . 10.3389/fncel.2020.00136
 
@@ -892,6 +1038,8 @@ Pai V. P. Cervera J. Mafe S. Willocq V. Lederer E. K. Levin M. ( 2020 ). HCN2 ch
 
 - 83 Pai V. P. Lemire J. M. Chen Y. Lin G. Levin M. ( 2015a ). Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS. Int. J. Dev. Biol. 59 327 – 340 . 10.1387/ijdb.150197ml Pubmed Abstract CrossRef Google Scholar
 
+83
+
 Pai V. P. Lemire J. M. Chen Y. Lin G. Levin M. ( 2015a ). Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS. Int. J. Dev. Biol. 59 327 – 340 . 10.1387/ijdb.150197ml
 
 - Pubmed Abstract
@@ -901,6 +1049,8 @@ Pai V. P. Lemire J. M. Chen Y. Lin G. Levin M. ( 2015a ). Local and long-range e
 - Google Scholar
 
 - 84 Pai V. P. Lemire J. M. Pare J. F. Lin G. Chen Y. Levin M. ( 2015b ). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation. J. Neurosci. 35 4366 – 4385 . 10.1523/JNEUROSCI.1877-14.2015 Pubmed Abstract CrossRef Google Scholar
+
+84
 
 Pai V. P. Lemire J. M. Pare J. F. Lin G. Chen Y. Levin M. ( 2015b ). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation. J. Neurosci. 35 4366 – 4385 . 10.1523/JNEUROSCI.1877-14.2015
 
@@ -912,6 +1062,8 @@ Pai V. P. Lemire J. M. Pare J. F. Lin G. Chen Y. Levin M. ( 2015b ). Endogenous 
 
 - 85 Pai V. P. Martyniuk C. J. Echeverri K. Sundelacruz S. Kaplan D. L. Levin M. ( 2016 ). Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation. Regeneration 3 3 – 25 . 10.1002/reg2.48 Pubmed Abstract CrossRef Google Scholar
 
+85
+
 Pai V. P. Martyniuk C. J. Echeverri K. Sundelacruz S. Kaplan D. L. Levin M. ( 2016 ). Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation. Regeneration 3 3 – 25 . 10.1002/reg2.48
 
 - Pubmed Abstract
@@ -921,6 +1073,8 @@ Pai V. P. Martyniuk C. J. Echeverri K. Sundelacruz S. Kaplan D. L. Levin M. ( 20
 - Google Scholar
 
 - 86 Pai V. P. Pietak A. Willocq V. Ye B. Shi N. Q. Levin M. ( 2018 ). HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns. Nat. Commun. 9 : 998 . 10.1038/s41467-018-03334-5 Pubmed Abstract CrossRef Google Scholar
+
+86
 
 Pai V. P. Pietak A. Willocq V. Ye B. Shi N. Q. Levin M. ( 2018 ). HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns. Nat. Commun. 9 : 998 . 10.1038/s41467-018-03334-5
 
@@ -932,6 +1086,8 @@ Pai V. P. Pietak A. Willocq V. Ye B. Shi N. Q. Levin M. ( 2018 ). HCN2 Rescues b
 
 - 87 Palacios-Prado N. Bukauskas F. F. ( 2009 ). Heterotypic gap junction channels as voltage-sensitive valves for intercellular signaling. Proc. Natl. Acad. Sci. U.S.A. 106 14855 – 14860 . 10.1073/pnas.0901923106 Pubmed Abstract CrossRef Google Scholar
 
+87
+
 Palacios-Prado N. Bukauskas F. F. ( 2009 ). Heterotypic gap junction channels as voltage-sensitive valves for intercellular signaling. Proc. Natl. Acad. Sci. U.S.A. 106 14855 – 14860 . 10.1073/pnas.0901923106
 
 - Pubmed Abstract
@@ -941,6 +1097,8 @@ Palacios-Prado N. Bukauskas F. F. ( 2009 ). Heterotypic gap junction channels as
 - Google Scholar
 
 - 88 Paolicelli R. C. Bolasco G. Pagani F. Maggi L. Scianni M. Panzanelli P. et al ( 2011 ). Synaptic pruning by microglia is necessary for normal brain development. Science 333 1456 – 1458 . 10.1126/science.1202529 Pubmed Abstract CrossRef Google Scholar
+
+88
 
 Paolicelli R. C. Bolasco G. Pagani F. Maggi L. Scianni M. Panzanelli P. et al ( 2011 ). Synaptic pruning by microglia is necessary for normal brain development. Science 333 1456 – 1458 . 10.1126/science.1202529
 
@@ -952,6 +1110,8 @@ Paolicelli R. C. Bolasco G. Pagani F. Maggi L. Scianni M. Panzanelli P. et al ( 
 
 - 89 Paré J.-F. Martyniuk C. J. Levin M. ( 2017 ). Bioelectric regulation of innate immune system function in regenerating and intact Xenopus laevis . npj Regen. Med. 2 : 15 . 10.1038/s41536-017-0019-y Pubmed Abstract CrossRef Google Scholar
 
+89
+
 Paré J.-F. Martyniuk C. J. Levin M. ( 2017 ). Bioelectric regulation of innate immune system function in regenerating and intact Xenopus laevis . npj Regen. Med. 2 : 15 . 10.1038/s41536-017-0019-y
 
 - Pubmed Abstract
@@ -961,6 +1121,8 @@ Paré J.-F. Martyniuk C. J. Levin M. ( 2017 ). Bioelectric regulation of innate 
 - Google Scholar
 
 - 90 Park S. L. Buzzai A. Rautela J. Hor J. L. Hochheiser K. Effern M. et al ( 2019 ). Tissue-resident memory CD8(+) T cells promote melanoma-immune equilibrium in skin. Nature 565 366 – 371 . 10.1038/s41586-018-0812-9 Pubmed Abstract CrossRef Google Scholar
+
+90
 
 Park S. L. Buzzai A. Rautela J. Hor J. L. Hochheiser K. Effern M. et al ( 2019 ). Tissue-resident memory CD8(+) T cells promote melanoma-immune equilibrium in skin. Nature 565 366 – 371 . 10.1038/s41586-018-0812-9
 
@@ -972,6 +1134,8 @@ Park S. L. Buzzai A. Rautela J. Hor J. L. Hochheiser K. Effern M. et al ( 2019 )
 
 - 91 Pathria P. Louis T. L. Varner J. A. ( 2019 ). Targeting tumor-associated macrophages in cancer. Trends Immunol. 40 310 – 327 . 10.1016/j.it.2019.02.003 Pubmed Abstract CrossRef Google Scholar
 
+91
+
 Pathria P. Louis T. L. Varner J. A. ( 2019 ). Targeting tumor-associated macrophages in cancer. Trends Immunol. 40 310 – 327 . 10.1016/j.it.2019.02.003
 
 - Pubmed Abstract
@@ -981,6 +1145,8 @@ Pathria P. Louis T. L. Varner J. A. ( 2019 ). Targeting tumor-associated macroph
 - Google Scholar
 
 - 92 Perathoner S. Daane J. M. Henrion U. Seebohm G. Higdon C. W. Johnson S. L. et al ( 2014 ). Bioelectric signaling regulates size in zebrafish fins. PLoS Genet. 10 : e1004080 . 10.1371/journal.pgen.1004080 Pubmed Abstract CrossRef Google Scholar
+
+92
 
 Perathoner S. Daane J. M. Henrion U. Seebohm G. Higdon C. W. Johnson S. L. et al ( 2014 ). Bioelectric signaling regulates size in zebrafish fins. PLoS Genet. 10 : e1004080 . 10.1371/journal.pgen.1004080
 
@@ -992,6 +1158,8 @@ Perathoner S. Daane J. M. Henrion U. Seebohm G. Higdon C. W. Johnson S. L. et al
 
 - 93 Pietak A. Levin M. ( 2017 ). Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation. J. R. Soc. Interface 14 : 20170425 . 10.1098/rsif.2017.0425 Pubmed Abstract CrossRef Google Scholar
 
+93
+
 Pietak A. Levin M. ( 2017 ). Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation. J. R. Soc. Interface 14 : 20170425 . 10.1098/rsif.2017.0425
 
 - Pubmed Abstract
@@ -1001,6 +1169,8 @@ Pietak A. Levin M. ( 2017 ). Bioelectric gene and reaction networks: computation
 - Google Scholar
 
 - 94 Prindle A. Liu J. Asally M. Ly S. Garcia-Ojalvo J. Süel G. M. ( 2015 ). Ion channels enable electrical communication in bacterial communities. Nature 527 59 – 63 . 10.1038/nature15709 Pubmed Abstract CrossRef Google Scholar
+
+94
 
 Prindle A. Liu J. Asally M. Ly S. Garcia-Ojalvo J. Süel G. M. ( 2015 ). Ion channels enable electrical communication in bacterial communities. Nature 527 59 – 63 . 10.1038/nature15709
 
@@ -1012,6 +1182,8 @@ Prindle A. Liu J. Asally M. Ly S. Garcia-Ojalvo J. Süel G. M. ( 2015 ). Ion cha
 
 - 95 Pu J. McCaig C. D. Cao L. Zhao Z. Segall J. E. Zhao M. ( 2007 ). EGF receptor. J. Cell Sci. 120 3395 – 3403 . 10.1242/jcs.002774 Pubmed Abstract CrossRef Google Scholar
 
+95
+
 Pu J. McCaig C. D. Cao L. Zhao Z. Segall J. E. Zhao M. ( 2007 ). EGF receptor. J. Cell Sci. 120 3395 – 3403 . 10.1242/jcs.002774
 
 - Pubmed Abstract
@@ -1021,6 +1193,8 @@ Pu J. McCaig C. D. Cao L. Zhao Z. Segall J. E. Zhao M. ( 2007 ). EGF receptor. J
 - Google Scholar
 
 - 96 Radisky D. Hagios C. Bissell M. J. ( 2001 ). Tumors are unique organs defined by abnormal signaling and context. Semin. Cancer Biol. 11 87 – 95 . 10.1006/scbi.2000.0360 Pubmed Abstract CrossRef Google Scholar
+
+96
 
 Radisky D. Hagios C. Bissell M. J. ( 2001 ). Tumors are unique organs defined by abnormal signaling and context. Semin. Cancer Biol. 11 87 – 95 . 10.1006/scbi.2000.0360
 
@@ -1032,6 +1206,8 @@ Radisky D. Hagios C. Bissell M. J. ( 2001 ). Tumors are unique organs defined by
 
 - 97 Ramírez-Weber F.-A. Kornberg T. B. ( 1999 ). Cytonemes: cellular processes that project to the principal signaling center in Drosophila imaginal discs. Cell 97 599 – 607 . 10.1016/S0092-8674(00)80771-0 CrossRef Google Scholar
 
+97
+
 Ramírez-Weber F.-A. Kornberg T. B. ( 1999 ). Cytonemes: cellular processes that project to the principal signaling center in Drosophila imaginal discs. Cell 97 599 – 607 . 10.1016/S0092-8674(00)80771-0
 
 - CrossRef
@@ -1039,6 +1215,8 @@ Ramírez-Weber F.-A. Kornberg T. B. ( 1999 ). Cytonemes: cellular processes that
 - Google Scholar
 
 - 98 Ratajczak M. Z. Bujko K. Mack A. Kucia M. Ratajczak J. ( 2018 ). Cancer from the perspective of stem cells and misappropriated tissue regeneration mechanisms. Leukemia 32 2519 – 2526 . 10.1038/s41375-018-0294-7 Pubmed Abstract CrossRef Google Scholar
+
+98
 
 Ratajczak M. Z. Bujko K. Mack A. Kucia M. Ratajczak J. ( 2018 ). Cancer from the perspective of stem cells and misappropriated tissue regeneration mechanisms. Leukemia 32 2519 – 2526 . 10.1038/s41375-018-0294-7
 
@@ -1050,6 +1228,8 @@ Ratajczak M. Z. Bujko K. Mack A. Kucia M. Ratajczak J. ( 2018 ). Cancer from the
 
 - 99 Ren X. Sun H. Liu J. Guo X. Huang J. Jiang X. et al ( 2019 ). Keratinocyte electrotaxis induced by physiological pulsed direct current electric fields. Bioelectrochemistry 127 113 – 124 . 10.1016/j.bioelechem.2019.02.001 Pubmed Abstract CrossRef Google Scholar
 
+99
+
 Ren X. Sun H. Liu J. Guo X. Huang J. Jiang X. et al ( 2019 ). Keratinocyte electrotaxis induced by physiological pulsed direct current electric fields. Bioelectrochemistry 127 113 – 124 . 10.1016/j.bioelechem.2019.02.001
 
 - Pubmed Abstract
@@ -1059,6 +1239,8 @@ Ren X. Sun H. Liu J. Guo X. Huang J. Jiang X. et al ( 2019 ). Keratinocyte elect
 - Google Scholar
 
 - 100 Ricci L. Srivastava M. ( 2018 ). Wound-induced cell proliferation during animal regeneration. Wiley Interdiscip. Rev. Dev. Biol. 7 : e321 . 10.1002/wdev.321 Pubmed Abstract CrossRef Google Scholar
+
+100
 
 Ricci L. Srivastava M. ( 2018 ). Wound-induced cell proliferation during animal regeneration. Wiley Interdiscip. Rev. Dev. Biol. 7 : e321 . 10.1002/wdev.321
 
@@ -1070,6 +1252,8 @@ Ricci L. Srivastava M. ( 2018 ). Wound-induced cell proliferation during animal 
 
 - 101 Richards D. M. Hettinger J. Feuerer M. ( 2013 ). Monocytes and macrophages in cancer: development and functions. Cancer Microenviron. 6 179 – 191 . 10.1007/s12307-012-0123-x Pubmed Abstract CrossRef Google Scholar
 
+101
+
 Richards D. M. Hettinger J. Feuerer M. ( 2013 ). Monocytes and macrophages in cancer: development and functions. Cancer Microenviron. 6 179 – 191 . 10.1007/s12307-012-0123-x
 
 - Pubmed Abstract
@@ -1079,6 +1263,8 @@ Richards D. M. Hettinger J. Feuerer M. ( 2013 ). Monocytes and macrophages in ca
 - Google Scholar
 
 - 102 Roger S. Besson P. Le Guennec J. Y. ( 2003 ). Involvement of a novel fast inward sodium current in the invasion capacity of a breast cancer cell line. Biochim. Biophys. Acta 1616 107 – 111 . 10.1016/j.bbamem.2003.07.001 Pubmed Abstract CrossRef Google Scholar
+
+102
 
 Roger S. Besson P. Le Guennec J. Y. ( 2003 ). Involvement of a novel fast inward sodium current in the invasion capacity of a breast cancer cell line. Biochim. Biophys. Acta 1616 107 – 111 . 10.1016/j.bbamem.2003.07.001
 
@@ -1090,6 +1276,8 @@ Roger S. Besson P. Le Guennec J. Y. ( 2003 ). Involvement of a novel fast inward
 
 - 103 Rojas-Ríos P. Guerrero I. González-Reyes A. ( 2012 ). Cytoneme-mediated delivery of hedgehog regulates the expression of bone morphogenetic proteins to maintain germline stem cells in Drosophila . PLoS Biol. 10 : e1001298 . 10.1371/journal.pbio.1001298 Pubmed Abstract CrossRef Google Scholar
 
+103
+
 Rojas-Ríos P. Guerrero I. González-Reyes A. ( 2012 ). Cytoneme-mediated delivery of hedgehog regulates the expression of bone morphogenetic proteins to maintain germline stem cells in Drosophila . PLoS Biol. 10 : e1001298 . 10.1371/journal.pbio.1001298
 
 - Pubmed Abstract
@@ -1099,6 +1287,8 @@ Rojas-Ríos P. Guerrero I. González-Reyes A. ( 2012 ). Cytoneme-mediated delive
 - Google Scholar
 
 - 104 Roy S. Hsiung F. Kornberg T. B. ( 2011 ). Specificity of Drosophila cytonemes for distinct signaling pathways. Science 332 354 – 358 . 10.1126/science.1198949 Pubmed Abstract CrossRef Google Scholar
+
+104
 
 Roy S. Hsiung F. Kornberg T. B. ( 2011 ). Specificity of Drosophila cytonemes for distinct signaling pathways. Science 332 354 – 358 . 10.1126/science.1198949
 
@@ -1110,6 +1300,8 @@ Roy S. Hsiung F. Kornberg T. B. ( 2011 ). Specificity of Drosophila cytonemes fo
 
 - 105 Roy S. Huang H. Liu S. Kornberg T. B. ( 2014 ). Cytoneme-mediated contact-dependent transport of the Drosophila decapentaplegic signaling protein. Science 343 1244624 . 10.1126/science.1244624 Pubmed Abstract CrossRef Google Scholar
 
+105
+
 Roy S. Huang H. Liu S. Kornberg T. B. ( 2014 ). Cytoneme-mediated contact-dependent transport of the Drosophila decapentaplegic signaling protein. Science 343 1244624 . 10.1126/science.1244624
 
 - Pubmed Abstract
@@ -1119,6 +1311,8 @@ Roy S. Huang H. Liu S. Kornberg T. B. ( 2014 ). Cytoneme-mediated contact-depend
 - Google Scholar
 
 - 106 Ruzicka L. Howe D. G. Ramachandran S. Toro S. Van Slyke C. E. Bradford Y. M. et al ( 2019 ). The zebrafish information network: new support for non-coding genes, richer gene ontology annotations and the alliance of genome resources. Nucleic Acids Res. 47 D867 – D873 . 10.1093/nar/gky1090 Pubmed Abstract CrossRef Google Scholar
+
+106
 
 Ruzicka L. Howe D. G. Ramachandran S. Toro S. Van Slyke C. E. Bradford Y. M. et al ( 2019 ). The zebrafish information network: new support for non-coding genes, richer gene ontology annotations and the alliance of genome resources. Nucleic Acids Res. 47 D867 – D873 . 10.1093/nar/gky1090
 
@@ -1130,6 +1324,8 @@ Ruzicka L. Howe D. G. Ramachandran S. Toro S. Van Slyke C. E. Bradford Y. M. et 
 
 - 107 Sanchez L. R. Borriello L. Entenberg D. Condeelis J. S. Oktay M. H. Karagiannis G. S. ( 2019 ). The emerging roles of macrophages in cancer metastasis and response to chemotherapy. J. Leukoc. Biol. 106 259 – 274 . 10.1002/JLB.MR0218-056RR Pubmed Abstract CrossRef Google Scholar
 
+107
+
 Sanchez L. R. Borriello L. Entenberg D. Condeelis J. S. Oktay M. H. Karagiannis G. S. ( 2019 ). The emerging roles of macrophages in cancer metastasis and response to chemotherapy. J. Leukoc. Biol. 106 259 – 274 . 10.1002/JLB.MR0218-056RR
 
 - Pubmed Abstract
@@ -1139,6 +1335,8 @@ Sanchez L. R. Borriello L. Entenberg D. Condeelis J. S. Oktay M. H. Karagiannis 
 - Google Scholar
 
 - 108 Sanhueza D. Montoya A. Sierralta J. Kukuljan M. ( 2009 ). Expression of voltage-activated calcium channels in the early zebrafish embryo. Zygote 17 131 – 135 . 10.1017/S0967199408005108 Pubmed Abstract CrossRef Google Scholar
+
+108
 
 Sanhueza D. Montoya A. Sierralta J. Kukuljan M. ( 2009 ). Expression of voltage-activated calcium channels in the early zebrafish embryo. Zygote 17 131 – 135 . 10.1017/S0967199408005108
 
@@ -1150,6 +1348,8 @@ Sanhueza D. Montoya A. Sierralta J. Kukuljan M. ( 2009 ). Expression of voltage-
 
 - 109 Shi R. Borgens R. B. ( 1995 ). Three-dimensional gradients of voltage during development of the nervous system as invisible coordinates for the establishment of embryonic pattern. Dev. Dyn. 202 101 – 114 . 10.1002/aja.1002020202 Pubmed Abstract CrossRef Google Scholar
 
+109
+
 Shi R. Borgens R. B. ( 1995 ). Three-dimensional gradients of voltage during development of the nervous system as invisible coordinates for the establishment of embryonic pattern. Dev. Dyn. 202 101 – 114 . 10.1002/aja.1002020202
 
 - Pubmed Abstract
@@ -1159,6 +1359,8 @@ Shi R. Borgens R. B. ( 1995 ). Three-dimensional gradients of voltage during dev
 - Google Scholar
 
 - 110 Sişman A. R. Sis B. Canda T. Onvural B. ( 2009 ). Electrolytes and trace elements in human breast cyst fluid. Biol. Trace Elem. Res. 128 18 – 30 . 10.1007/s12011-008-8253-1 Pubmed Abstract CrossRef Google Scholar
+
+110
 
 Sişman A. R. Sis B. Canda T. Onvural B. ( 2009 ). Electrolytes and trace elements in human breast cyst fluid. Biol. Trace Elem. Res. 128 18 – 30 . 10.1007/s12011-008-8253-1
 
@@ -1170,6 +1372,8 @@ Sişman A. R. Sis B. Canda T. Onvural B. ( 2009 ). Electrolytes and trace elemen
 
 - 111 Smith C. M. Hayamizu T. F. Finger J. H. Bello S. M. McCright I. J. Xu J. et al ( 2019 ). The mouse gene expression database (GXD): 2019 update. Nucleic Acids Res. 47 D774 – D779 . 10.1093/nar/gky922 Pubmed Abstract CrossRef Google Scholar
 
+111
+
 Smith C. M. Hayamizu T. F. Finger J. H. Bello S. M. McCright I. J. Xu J. et al ( 2019 ). The mouse gene expression database (GXD): 2019 update. Nucleic Acids Res. 47 D774 – D779 . 10.1093/nar/gky922
 
 - Pubmed Abstract
@@ -1179,6 +1383,8 @@ Smith C. M. Hayamizu T. F. Finger J. H. Bello S. M. McCright I. J. Xu J. et al (
 - Google Scholar
 
 - 112 Solinas G. Schiarea S. Liguori M. Fabbri M. Pesce S. Zammataro L. et al ( 1950 ). Tumor-conditioned macrophages secrete migration-stimulating factor: a new marker for M2-polarization, influencing tumor cell motility. J. Immunol. 2010 642 – 652 . 10.4049/jimmunol.1000413 Pubmed Abstract CrossRef Google Scholar
+
+112
 
 Solinas G. Schiarea S. Liguori M. Fabbri M. Pesce S. Zammataro L. et al ( 1950 ). Tumor-conditioned macrophages secrete migration-stimulating factor: a new marker for M2-polarization, influencing tumor cell motility. J. Immunol. 2010 642 – 652 . 10.4049/jimmunol.1000413
 
@@ -1190,6 +1396,8 @@ Solinas G. Schiarea S. Liguori M. Fabbri M. Pesce S. Zammataro L. et al ( 1950 )
 
 - 113 Stanganello E. Hagemann A. I. H. Mattes B. Sinner C. Meyen D. Weber S. et al ( 2015 ). Filopodia-based Wnt transport during vertebrate tissue patterning. Nat. Commun. 6 : 5846 . 10.1038/ncomms6846 Pubmed Abstract CrossRef Google Scholar
 
+113
+
 Stanganello E. Hagemann A. I. H. Mattes B. Sinner C. Meyen D. Weber S. et al ( 2015 ). Filopodia-based Wnt transport during vertebrate tissue patterning. Nat. Commun. 6 : 5846 . 10.1038/ncomms6846
 
 - Pubmed Abstract
@@ -1199,6 +1407,8 @@ Stanganello E. Hagemann A. I. H. Mattes B. Sinner C. Meyen D. Weber S. et al ( 2
 - Google Scholar
 
 - 114 Teddy J. M. Kulesa P. M. ( 2004 ). In vivo evidence for short- and long-range cell communication in cranial neural crest cells. Development 131 6141 – 6151 . 10.1242/dev.01534 Pubmed Abstract CrossRef Google Scholar
+
+114
 
 Teddy J. M. Kulesa P. M. ( 2004 ). In vivo evidence for short- and long-range cell communication in cranial neural crest cells. Development 131 6141 – 6151 . 10.1242/dev.01534
 
@@ -1210,6 +1420,8 @@ Teddy J. M. Kulesa P. M. ( 2004 ). In vivo evidence for short- and long-range ce
 
 - 115 Thomas F. Nesse R. M. Gatenby R. Gidoin C. Renaud F. Roche B. et al ( 2016 ). Evolutionary ecology of organs: a missing link in cancer development? Trends Cancer 2 409 – 415 . 10.1016/j.trecan.2016.06.009 Pubmed Abstract CrossRef Google Scholar
 
+115
+
 Thomas F. Nesse R. M. Gatenby R. Gidoin C. Renaud F. Roche B. et al ( 2016 ). Evolutionary ecology of organs: a missing link in cancer development? Trends Cancer 2 409 – 415 . 10.1016/j.trecan.2016.06.009
 
 - Pubmed Abstract
@@ -1220,6 +1432,8 @@ Thomas F. Nesse R. M. Gatenby R. Gidoin C. Renaud F. Roche B. et al ( 2016 ). Ev
 
 - 116 Trosko J. E. ( 2005 ). The role of stem cells and gap junctions as targets for cancer chemoprevention and chemotherapy. Biomed. Pharmacother. 59 ( Suppl. 2 ), S326 – S331 . 10.1016/S0753-3322(05)80065-4 CrossRef Google Scholar
 
+116
+
 Trosko J. E. ( 2005 ). The role of stem cells and gap junctions as targets for cancer chemoprevention and chemotherapy. Biomed. Pharmacother. 59 ( Suppl. 2 ), S326 – S331 . 10.1016/S0753-3322(05)80065-4
 
 - CrossRef
@@ -1227,6 +1441,8 @@ Trosko J. E. ( 2005 ). The role of stem cells and gap junctions as targets for c
 - Google Scholar
 
 - 117 Trosko J. E. ( 2007 ). Gap junctional intercellular communication as a biological “Rosetta stone” in understanding, in a systems biological manner, stem cell behavior, mechanisms of epigenetic toxicology, chemoprevention and chemotherapy. J. Membr. Biol. 218 93 – 100 . 10.1007/s00232-007-9072-6 Pubmed Abstract CrossRef Google Scholar
+
+117
 
 Trosko J. E. ( 2007 ). Gap junctional intercellular communication as a biological “Rosetta stone” in understanding, in a systems biological manner, stem cell behavior, mechanisms of epigenetic toxicology, chemoprevention and chemotherapy. J. Membr. Biol. 218 93 – 100 . 10.1007/s00232-007-9072-6
 
@@ -1238,6 +1454,8 @@ Trosko J. E. ( 2007 ). Gap junctional intercellular communication as a biologica
 
 - 118 Trosko J. E. Ruch R. J. ( 1998 ). Cell-cell communication in carcinogenesis. Front. Biosci. 3 d208 – d236 . 10.2741/a275 Pubmed Abstract CrossRef Google Scholar
 
+118
+
 Trosko J. E. Ruch R. J. ( 1998 ). Cell-cell communication in carcinogenesis. Front. Biosci. 3 d208 – d236 . 10.2741/a275
 
 - Pubmed Abstract
@@ -1247,6 +1465,8 @@ Trosko J. E. Ruch R. J. ( 1998 ). Cell-cell communication in carcinogenesis. Fro
 - Google Scholar
 
 - 119 Valdebenito S. Lou E. Baldoni J. Okafo G. Eugenin E. ( 2018 ). The novel roles of connexin channels and tunneling nanotubes in cancer pathogenesis. Int. J. Mol. Sci. 19 : 1270 . 10.3390/ijms19051270 Pubmed Abstract CrossRef Google Scholar
+
+119
 
 Valdebenito S. Lou E. Baldoni J. Okafo G. Eugenin E. ( 2018 ). The novel roles of connexin channels and tunneling nanotubes in cancer pathogenesis. Int. J. Mol. Sci. 19 : 1270 . 10.3390/ijms19051270
 
@@ -1258,6 +1478,8 @@ Valdebenito S. Lou E. Baldoni J. Okafo G. Eugenin E. ( 2018 ). The novel roles o
 
 - 120 Vandenberg L. N. Adams D. S. Levin M. ( 2012 ). Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology. Dev. Dyn. 241 863 – 878 . 10.1002/dvdy.23770 Pubmed Abstract CrossRef Google Scholar
 
+120
+
 Vandenberg L. N. Adams D. S. Levin M. ( 2012 ). Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology. Dev. Dyn. 241 863 – 878 . 10.1002/dvdy.23770
 
 - Pubmed Abstract
@@ -1267,6 +1489,8 @@ Vandenberg L. N. Adams D. S. Levin M. ( 2012 ). Normalized shape and location of
 - Google Scholar
 
 - 121 Vandenberg L. N. Morrie R. D. Adams D. S. V. - ( 2011 ). ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev. Dyn. 240 1889 – 1904 . 10.1002/dvdy.22685 Pubmed Abstract CrossRef Google Scholar
+
+121
 
 Vandenberg L. N. Morrie R. D. Adams D. S. V. - ( 2011 ). ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev. Dyn. 240 1889 – 1904 . 10.1002/dvdy.22685
 
@@ -1278,6 +1502,8 @@ Vandenberg L. N. Morrie R. D. Adams D. S. V. - ( 2011 ). ATPase-dependent ectode
 
 - 122 Waddington C. H. ( 1935 ). Cancer and the theory of organisers. Nature 135 606 – 608 . 10.1038/135606a0 CrossRef Google Scholar
 
+122
+
 Waddington C. H. ( 1935 ). Cancer and the theory of organisers. Nature 135 606 – 608 . 10.1038/135606a0
 
 - CrossRef
@@ -1285,6 +1511,8 @@ Waddington C. H. ( 1935 ). Cancer and the theory of organisers. Nature 135 606 �
 - Google Scholar
 
 - 123 Wang J. Lu Z. Wu C. Li Y. Kong Y. Zhou R. et al ( 2019 ). Evaluation of the anticancer and anti-metastasis effects of novel synthetic sodium channel blockers in prostate cancer cells in vitro and in vivo. Prostate 79 62 – 72 . 10.1002/pros.23711 Pubmed Abstract CrossRef Google Scholar
+
+123
 
 Wang J. Lu Z. Wu C. Li Y. Kong Y. Zhou R. et al ( 2019 ). Evaluation of the anticancer and anti-metastasis effects of novel synthetic sodium channel blockers in prostate cancer cells in vitro and in vivo. Prostate 79 62 – 72 . 10.1002/pros.23711
 
@@ -1296,6 +1524,8 @@ Wang J. Lu Z. Wu C. Li Y. Kong Y. Zhou R. et al ( 2019 ). Evaluation of the anti
 
 - 124 Wang X. Gerdes H.-H. ( 2012 ). Long-distance electrical coupling via tunneling nanotubes. Biochim. Biophys. Acta (BBA) Biomembr. 1818 2082 – 2086 . 10.1016/j.bbamem.2011.09.002 Pubmed Abstract CrossRef Google Scholar
 
+124
+
 Wang X. Gerdes H.-H. ( 2012 ). Long-distance electrical coupling via tunneling nanotubes. Biochim. Biophys. Acta (BBA) Biomembr. 1818 2082 – 2086 . 10.1016/j.bbamem.2011.09.002
 
 - Pubmed Abstract
@@ -1305,6 +1535,8 @@ Wang X. Gerdes H.-H. ( 2012 ). Long-distance electrical coupling via tunneling n
 - Google Scholar
 
 - 125 Wang X. Veruki M. L. Bukoreshtliev N. V. Hartveit E. Gerdes H. H. ( 2010 ). Animal cells connected by nanotubes can be electrically coupled through interposed gap-junction channels. Proc. Natl. Acad. Sci. U.S.A. 107 17194 – 17199 . 10.1073/pnas.1006785107 Pubmed Abstract CrossRef Google Scholar
+
+125
 
 Wang X. Veruki M. L. Bukoreshtliev N. V. Hartveit E. Gerdes H. H. ( 2010 ). Animal cells connected by nanotubes can be electrically coupled through interposed gap-junction channels. Proc. Natl. Acad. Sci. U.S.A. 107 17194 – 17199 . 10.1073/pnas.1006785107
 
@@ -1316,6 +1548,8 @@ Wang X. Veruki M. L. Bukoreshtliev N. V. Hartveit E. Gerdes H. H. ( 2010 ). Anim
 
 - 126 Wang Y. Cui J. Sun X. Zhang Y. ( 2011 ). Tunneling-nanotube development in astrocytes depends on p53 activation. Cell Death Differ. 18 732 – 742 . 10.1038/cdd.2010.147 Pubmed Abstract CrossRef Google Scholar
 
+126
+
 Wang Y. Cui J. Sun X. Zhang Y. ( 2011 ). Tunneling-nanotube development in astrocytes depends on p53 activation. Cell Death Differ. 18 732 – 742 . 10.1038/cdd.2010.147
 
 - Pubmed Abstract
@@ -1325,6 +1559,8 @@ Wang Y. Cui J. Sun X. Zhang Y. ( 2011 ). Tunneling-nanotube development in astro
 - Google Scholar
 
 - 127 Weil S. Osswald M. Solecki G. Grosch J. Jung E. Lemke D. et al ( 2017 ). Tumor microtubes convey resistance to surgical lesions and chemotherapy in gliomas. Neuro Oncol. 19 1316 – 1326 . 10.1093/neuonc/nox070 Pubmed Abstract CrossRef Google Scholar
+
+127
 
 Weil S. Osswald M. Solecki G. Grosch J. Jung E. Lemke D. et al ( 2017 ). Tumor microtubes convey resistance to surgical lesions and chemotherapy in gliomas. Neuro Oncol. 19 1316 – 1326 . 10.1093/neuonc/nox070
 
@@ -1336,6 +1572,8 @@ Weil S. Osswald M. Solecki G. Grosch J. Jung E. Lemke D. et al ( 2017 ). Tumor m
 
 - 128 Wright S. H. ( 2004 ). Generation of resting membrane potential. Adv. Physiol. Educ. 28 139 – 142 . 10.1152/advan.00029.2004 Pubmed Abstract CrossRef Google Scholar
 
+128
+
 Wright S. H. ( 2004 ). Generation of resting membrane potential. Adv. Physiol. Educ. 28 139 – 142 . 10.1152/advan.00029.2004
 
 - Pubmed Abstract
@@ -1345,6 +1583,8 @@ Wright S. H. ( 2004 ). Generation of resting membrane potential. Adv. Physiol. E
 - Google Scholar
 
 - 129 Wu D. Ma X. Lin F. ( 2013 ). DC electric fields direct breast cancer cell migration, induce EGFR polarization, and increase the intracellular level of calcium ions. Cell Biochem. Biophys. 67 1115 – 1125 . 10.1007/s12013-013-9615-7 Pubmed Abstract CrossRef Google Scholar
+
+129
 
 Wu D. Ma X. Lin F. ( 2013 ). DC electric fields direct breast cancer cell migration, induce EGFR polarization, and increase the intracellular level of calcium ions. Cell Biochem. Biophys. 67 1115 – 1125 . 10.1007/s12013-013-9615-7
 
@@ -1356,6 +1596,8 @@ Wu D. Ma X. Lin F. ( 2013 ). DC electric fields direct breast cancer cell migrat
 
 - 130 Wynn T. A. Chawla A. Pollard J. W. ( 2013 ). Macrophage biology in development, homeostasis and disease. Nature 496 445 – 455 . 10.1038/nature12034 Pubmed Abstract CrossRef Google Scholar
 
+130
+
 Wynn T. A. Chawla A. Pollard J. W. ( 2013 ). Macrophage biology in development, homeostasis and disease. Nature 496 445 – 455 . 10.1038/nature12034
 
 - Pubmed Abstract
@@ -1365,6 +1607,8 @@ Wynn T. A. Chawla A. Pollard J. W. ( 2013 ). Macrophage biology in development, 
 - Google Scholar
 
 - 131 Yamanaka H. Kondo S. ( 2014 ). In vitro analysis suggests that difference in cell movement during direct interaction can generate various pigment patterns in vivo. Proc. Natl. Acad. Sci. U.S.A. 111 1867 – 1872 . 10.1073/pnas.1315416111 Pubmed Abstract CrossRef Google Scholar
+
+131
 
 Yamanaka H. Kondo S. ( 2014 ). In vitro analysis suggests that difference in cell movement during direct interaction can generate various pigment patterns in vivo. Proc. Natl. Acad. Sci. U.S.A. 111 1867 – 1872 . 10.1073/pnas.1315416111
 
@@ -1376,11 +1620,15 @@ Yamanaka H. Kondo S. ( 2014 ). In vitro analysis suggests that difference in cel
 
 - 132 Yamasaki H. Hollstein M. Mesnil M. Martel N. Aguelon A. M. ( 1987 ). Selective lack of intercellular communication between transformed and nontransformed cells as a common property of chemical and oncogene transformation of BALB/c 3T3 cells. Cancer Res. 47 5658 – 5664 . Google Scholar
 
+132
+
 Yamasaki H. Hollstein M. Mesnil M. Martel N. Aguelon A. M. ( 1987 ). Selective lack of intercellular communication between transformed and nontransformed cells as a common property of chemical and oncogene transformation of BALB/c 3T3 cells. Cancer Res. 47 5658 – 5664 .
 
 - Google Scholar
 
 - 133 Yamashita Y. M. Inaba M. Buszczak M. ( 2018 ). Specialized intercellular communications via cytonemes and nanotubes. Annu. Rev. Cell Dev. Biol. 34 59 – 84 . 10.1146/annurev-cellbio-100617-062932 Pubmed Abstract CrossRef Google Scholar
+
+133
 
 Yamashita Y. M. Inaba M. Buszczak M. ( 2018 ). Specialized intercellular communications via cytonemes and nanotubes. Annu. Rev. Cell Dev. Biol. 34 59 – 84 . 10.1146/annurev-cellbio-100617-062932
 
@@ -1392,6 +1640,8 @@ Yamashita Y. M. Inaba M. Buszczak M. ( 2018 ). Specialized intercellular communi
 
 - 134 Yang C. Y. Bialecka-Fornal M. Weatherwax C. Larkin J. W. Prindle A. Liu J. et al ( 2020 ). Encoding membrane-potential-based memory within a microbial community. Cell syst. 10 417 – 423.e3 . 10.1016/j.cels.2020.04.002 Pubmed Abstract CrossRef Google Scholar
 
+134
+
 Yang C. Y. Bialecka-Fornal M. Weatherwax C. Larkin J. W. Prindle A. Liu J. et al ( 2020 ). Encoding membrane-potential-based memory within a microbial community. Cell syst. 10 417 – 423.e3 . 10.1016/j.cels.2020.04.002
 
 - Pubmed Abstract
@@ -1402,6 +1652,8 @@ Yang C. Y. Bialecka-Fornal M. Weatherwax C. Larkin J. W. Prindle A. Liu J. et al
 
 - 135 Yang L. Shi P. Zhao G. Xu J. Peng W. Zhang J. et al ( 2020 ). Targeting cancer stem cell pathways for cancer therapy. Signal Transduct. Target. Ther. 5 : 8 . 10.1038/s41392-020-0110-5 Pubmed Abstract CrossRef Google Scholar
 
+135
+
 Yang L. Shi P. Zhao G. Xu J. Peng W. Zhang J. et al ( 2020 ). Targeting cancer stem cell pathways for cancer therapy. Signal Transduct. Target. Ther. 5 : 8 . 10.1038/s41392-020-0110-5
 
 - Pubmed Abstract
@@ -1411,6 +1663,8 @@ Yang L. Shi P. Zhao G. Xu J. Peng W. Zhang J. et al ( 2020 ). Targeting cancer s
 - Google Scholar
 
 - 136 Zheng P. Chen L. Yuan X. Luo Q. Liu Y. Xie G. et al ( 2017 ). Exosomal transfer of tumor-associated macrophage-derived miR-21 confers cisplatin resistance in gastric cancer cells. J. Exp. Clin. Cancer Res. 36 : 53 . 10.1186/s13046-017-0528-y Pubmed Abstract CrossRef Google Scholar
+
+136
 
 Zheng P. Chen L. Yuan X. Luo Q. Liu Y. Xie G. et al ( 2017 ). Exosomal transfer of tumor-associated macrophage-derived miR-21 confers cisplatin resistance in gastric cancer cells. J. Exp. Clin. Cancer Res. 36 : 53 . 10.1186/s13046-017-0528-y
 
@@ -1503,102 +1757,3 @@ Share on WeChat
 Scan with WeChat to share this article
 
 ## Article metrics
-
-## Bibliography
-
-- {{cite key="Busse_et_al__2018" text="Busse et al., 2018"}}
-- {{cite key="Waddington_1935" text="Waddington, 1935"}}
-- {{cite key="Needham_1936" text="Needham, 1936"}}
-- {{cite key="Moore_et_al__2017" text="Moore et al., 2017"}}
-- {{cite key="Ratajczak_et_al__2018" text="Ratajczak et al., 2018"}}
-- {{cite key="Radisky_et_al__2001" text="Radisky et al., 2001"}}
-- {{cite key="Egeblad_et_al__2010" text="Egeblad et al., 2010"}}
-- {{cite key="Thomas_et_al__2016" text="Thomas et al., 2016"}}
-- {{cite key="Levin_2019" text="Levin, 2019"}}
-- {{cite key="Levin_2021" text="Levin, 2021"}}
-- {{cite key="Wright_2004" text="Wright, 2004"}}
-- {{cite key="Kirson_et_al__2007" text="Kirson et al., 2007"}}
-- {{cite key="Funk_2015" text="Funk, 2015"}}
-- {{cite key="Pai_et_al__2016" text="Pai et al., 2016"}}
-- {{cite key="Ricci_and_Srivastava_2018" text="Ricci and Srivastava, 2018"}}
-- {{cite key="Palacios_Prado_and_Bukauskas_2009" text="Palacios-Prado and Bukauskas, 2009"}}
-- {{cite key="Mathews_and_Levin_2017" text="Mathews and Levin, 2017"}}
-- {{cite key="Prindle_et_al__2015" text="Prindle et al., 2015"}}
-- {{cite key="Humphries_et_al__2017" text="Humphries et al., 2017"}}
-- {{cite key="Yamashita_et_al__2018" text="Yamashita et al., 2018"}}
-- {{cite key="Bates_2015" text="Bates, 2015"}}
-- {{cite key="Levin_and_Mercola_1998" text="Levin and Mercola, 1998"}}
-- {{cite key="Levin_et_al__2002" text="Levin et al., 2002"}}
-- {{cite key="Adams_et_al__2006" text="Adams et al., 2006"}}
-- {{cite key="Shi_and_Borgens_1995" text="Shi and Borgens, 1995"}}
-- {{cite key="Nuccitelli_and_Erickson_1983" text="Nuccitelli and Erickson, 1983"}}
-- {{cite key="Perathoner_et_al__2014" text="Perathoner et al., 2014"}}
-- {{cite key="Daane_et_al__2018" text="Daane et al., 2018"}}
-- {{cite key="Blackiston_et_al__2011" text="Blackiston et al., 2011"}}
-- {{cite key="Inaba_et_al__2012" text="Inaba et al., 2012"}}
-- {{cite key="Vandenberg_et_al__2012" text="Vandenberg et al., 2012"}}
-- {{cite key="Adams_et_al__2016" text="Adams et al., 2016"}}
-- {{cite key="McMillen_et_al__2020" text="McMillen et al., 2020"}}
-- {{cite key="Pai_et_al__2015b" text="Pai et al., 2015b"}}
-- {{cite key="Iwashita_et_al__2006" text="Iwashita et al., 2006"}}
-- {{cite key="George_et_al__2019" text="George et al., 2019"}}
-- {{cite key="Vandenberg_et_al__2011" text="Vandenberg et al., 2011"}}
-- {{cite key="Belus_et_al__2018" text="Belus et al., 2018"}}
-- {{cite key="Fukumoto_et_al__2005" text="Fukumoto et al., 2005"}}
-- {{cite key="Cervera_et_al__2017" text="Cervera et al., 2017"}}
-- {{cite key="Pietak_and_Levin_2017" text="Pietak and Levin, 2017"}}
-- {{cite key="Wang_et_al__2010" text="Wang et al., 2010"}}
-- {{cite key="McKinney_et_al__2011" text="McKinney et al., 2011"}}
-- {{cite key="Wang_and_Gerdes_2012" text="Wang and Gerdes, 2012"}}
-- {{cite key="Sanhueza_et_al__2009" text="Sanhueza et al., 2009"}}
-- {{cite key="Irion_et_al__2014" text="Irion et al., 2014"}}
-- {{cite key="Yamanaka_and_Kondo_2014" text="Yamanaka and Kondo, 2014"}}
-- {{cite key="Chernet_and_Levin_2014" text="Chernet and Levin, 2014"}}
-- {{cite key="Pai_et_al__2020" text="Pai et al., 2020"}}
-- {{cite key="Chernet_and_Levin_2013" text="Chernet and Levin, 2013"}}
-- {{cite key="Mesnil_et_al__2005" text="Mesnil et al., 2005"}}
-- {{cite key="Trosko_2005" text="Trosko, 2005"}}
-- {{cite key="Leithe_et_al__2006" text="Leithe et al., 2006"}}
-- {{cite key="Kandouz_and_Batist_2010" text="Kandouz and Batist, 2010"}}
-- {{cite key="Defamie_et_al__2014" text="Defamie et al., 2014"}}
-- {{cite key="Roger_et_al__2003" text="Roger et al., 2003"}}
-- {{cite key="Diaz_et_al__2007" text="Diaz et al., 2007"}}
-- {{cite key="Djamgoz_et_al__2019" text="Djamgoz et al., 2019"}}
-- {{cite key="Wang_et_al__2019" text="Wang et al., 2019"}}
-- {{cite key="Lobikin_et_al__2015" text="Lobikin et al., 2015"}}
-- {{cite key="Lobikin_et_al__2012" text="Lobikin et al., 2012"}}
-- {{cite key="Lobo_et_al__2017" text="Lobo et al., 2017"}}
-- {{cite key="Loewenstein_and_Kanno_1966" text="Loewenstein and Kanno, 1966"}}
-- {{cite key="Yamasaki_et_al__1987" text="Yamasaki et al., 1987"}}
-- {{cite key="Trosko_and_Ruch_1998" text="Trosko and Ruch, 1998"}}
-- {{cite key="Aasen_et_al__2017" text="Aasen et al., 2017"}}
-- {{cite key="Ariazi_et_al__2017" text="Ariazi et al., 2017"}}
-- {{cite key="Valdebenito_et_al__2018" text="Valdebenito et al., 2018"}}
-- {{cite key="Osswald_et_al__2015" text="Osswald et al., 2015"}}
-- {{cite key="Lock_et_al__2016" text="Lock et al., 2016"}}
-- {{cite key="Burr_1941" text="Burr, 1941"}}
-- {{cite key="Wu_et_al__2013" text="Wu et al., 2013"}}
-- {{cite key="Nakajima_et_al__2015" text="Nakajima et al., 2015"}}
-- {{cite key="Mycielska_and_Djamgoz_2004" text="Mycielska and Djamgoz, 2004"}}
-- {{cite key="Ren_et_al__2019" text="Ren et al., 2019"}}
-- {{cite key="Chernet_et_al__2016" text="Chernet et al., 2016"}}
-- {{cite key="Pu_et_al__2007" text="Pu et al., 2007"}}
-- {{cite key="Weber_and_Kornberg_1999" text="Weber and Kornberg, 1999"}}
-- {{cite key="Nussenzveig_2019" text="Nussenzveig, 2019"}}
-- {{cite key="Cervantes_and_Zurzolo_2021" text="Cervantes and Zurzolo, 2021"}}
-- {{cite key="Huang_et_al__2019" text="Huang et al., 2019"}}
-- {{cite key="Eom_et_al__2015" text="Eom et al., 2015"}}
-- {{cite key="Danilchik_et_al__2013" text="Danilchik et al., 2013"}}
-- {{cite key="Teddy_and_Kulesa_2004" text="Teddy and Kulesa, 2004"}}
-- {{cite key="Luz_et_al__2014" text="Luz et al., 2014"}}
-- {{cite key="Stanganello_et_al__2015" text="Stanganello et al., 2015"}}
-- {{cite key="Huang_and_Kornberg_2015" text="Huang and Kornberg, 2015"}}
-- {{cite key="Roy_et_al__2014" text="Roy et al., 2014"}}
-- {{cite key="Roy_et_al__2011" text="Roy et al., 2011"}}
-- {{cite key="Pai_et_al__2015a" text="Pai et al., 2015a"}}
-- {{cite key="Chernet_et_al__2014" text="Chernet et al., 2014"}}
-- {{cite key="Osswald_et_al__2016" text="Osswald et al., 2016"}}
-- {{cite key="Weil_et_al__2017" text="Weil et al., 2017"}}
-- {{cite key="Desir_et_al__2019" text="Desir et al., 2019"}}
-- {{cite key="Lu_et_al__2017" text="Lu et al., 2017"}}
-- {{cite key="Desir_et_al__2018" text="Desir et al., 2018"}}

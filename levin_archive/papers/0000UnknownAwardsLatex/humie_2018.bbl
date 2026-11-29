@@ -1,0 +1,88 @@
+%bbl_href.awk Revision: 1.9 Mon Jul 23 08:15:54 BST 2018
+\begin{thebibliography}{10}
+
+\bibitem{Lones:2017:JMS}
+\href{http://www.cs.bham.ac.uk/~wbl/biblio/gp-html/Lones_2017_JMS.html}
+{Michael~A. Lones, Jane~E. Alty, Jeremy Cosgrove, Philippa Duggan-Carter, Stuart}
+  Jamieson, Rebecca~F. Naylor, Andrew~J. Turner, and Stephen~L. Smith.
+\newblock A new evolutionary algorithm-based home monitoring device for
+  {Parkinson's Dyskinesia}.
+\newblock {\em Journal of Medical Systems}, 41(11):176, November 2017.
+
+\bibitem{Kelly:2018:EC}
+\href{http://www.cs.bham.ac.uk/~wbl/biblio/gp-html/Kelly_2018_EC.html}
+{Stephen Kelly and Malcolm~I. Heywood.}
+\newblock Emergent solutions to high-dimensional multi-task reinforcement
+  learning.
+\newblock {\em Evolutionary Computation}, 26(3), Fall 2018.
+\newblock In press.
+
+\bibitem{Hart:2017:GECCO}
+\href{http://www.cs.bham.ac.uk/~wbl/biblio/gp-html/Hart_2017_GECCO.html}
+{Emma Hart, Kevin Sim, Barry Gardiner, and Kana Kamimura.}
+\newblock A hybrid method for feature construction and selection to improve
+  wind-damage prediction in the forestry sector.
+\newblock In {\em Proceedings of the Genetic and Evolutionary Computation
+  Conference}, GECCO '17, pages 1121--1128, Berlin, Germany, 15-19 July 2017.
+  ACM.
+
+\bibitem{Ceska:2017:ICCAD}
+\href{http://www.cs.bham.ac.uk/~wbl/biblio/gp-html/Ceska_2017_ICCAD.html}
+{Milan Ceska, Jiri Matyas, Vojtech Mrazek, Lukas Sekanina, Zdenek Vasicek, and}
+  Tomas Vojnar.
+\newblock Approximating complex arithmetic circuits with formal error
+  guarantees: 32-bit multipliers accomplished.
+\newblock In Iris Bahar and Sri Parameswaran, editors, {\em Proceedings of 36th
+  IEEE/ACM International Conference On Computer Aided Design (ICCAD)}, pages
+  416--423, Irvine, CA, USA, November 13-16 2017. Institute of Electrical and
+  Electronics Engineers.
+
+\bibitem{Koza:2010:GPEM}
+\href{http://www.cs.bham.ac.uk/~wbl/biblio/gp-html/Koza_2010_GPEM.html}
+{John~R. Koza.}
+\newblock Human-competitive results produced by genetic programming.
+\newblock {\em Genetic Programming and Evolvable Machines}, 11(3/4):251--284,
+  September 2010.
+\newblock Tenth Anniversary Issue: Progress in Genetic Programming and
+  Evolvable Machines.
+
+\bibitem{Miller:2015:GECCOcomp}
+\href{http://www.cs.bham.ac.uk/~wbl/biblio/gp-html/Miller_2015_GECCOcomp.html}
+{Julian Miller and Andrew Turner.}
+\newblock Cartesian genetic programming.
+\newblock In Anabela Simoes, editor, {\em GECCO 2015 Introductory Tutorials},
+  pages 179--198, Madrid, Spain, 11-15 July 2015. ACM.
+
+\bibitem{FILBY2015A358}
+\href{http://dx.doi.org/10.1016/j.jval.2015.09.682}
+{A.~Filby, L.~Lewis, M.~Taylor, S.~L. Smith, P.~W. Dettmar, S.~D. Jamieson, and}
+  J.~E. Alty.
+\newblock {PMD80} - cost effectiveness analysis of a device to monitor
+  {Levodopa}-induced {Dyskinesia} in {Parkinson's} patients.
+\newblock {\em Value in Health}, 18(7):A358, November 2015.
+
+\bibitem{nature14236}
+\href{http://dx.doi.org/10.1038/nature14236}
+{Volodymyr Mnih, Koray Kavukcuoglu, David Silver, Andrei~A. Rusu, Joel Veness,}
+  Marc~G. Bellemare, Alex Graves, Martin Riedmiller, Andreas~K. Fidjeland,
+  Georg Ostrovski, Stig Petersen, Charles Beattie, Amir Sadik, Ioannis
+  Antonoglou, Helen King, Dharshan Kumaran, Daan Wierstra, Shane Legg, and
+  Demis Hassabis.
+\newblock Human-level control through deep reinforcement learning.
+\newblock {\em Nature}, 518(529--533):26 Feb, 2015.
+
+\bibitem{koza:book}
+\href{http://www.cs.bham.ac.uk/~wbl/biblio/gp-html/koza_book.html}
+{John~R. Koza.}
+\newblock {\em Genetic Programming: On the Programming of Computers by Natural
+  Selection}.
+\newblock MIT press, 1992.
+
+\bibitem{hart:2018:stormAI}
+\href{http://www.cs.bham.ac.uk/~wbl/biblio/gp-html/hart_2018_stormAI.html}
+{Emma Hart and Barry Gardiner.}
+\newblock Storm damage to forests costs billions: here's how artificial
+  intelligence can help.
+\newblock {\em The Conversation}, page 1.33pm BST, April 23 2018.
+
+\end{thebibliography}

@@ -1,0 +1,583 @@
+\newpage
+\section{Deriving \framework as Online Imitation Learning}
+\label{app:theory}
+
+For understanding the provided derivations, it is helpful to be familiar with the fixed point solution for \cref{eq:obj}, which was first derived for maximum entropy RL \citep{ziebart2010modeling}. 
+
+\begin{align*}
+Q^*(x,y) &= r(x,y)  \quad \text{(because contextual bandit) }\\ 
+V^*(x) &= \alpha \log \E_{y \sim \piref(\cdot|x)}\left[e^{r(x,y)/\alpha}\right] \\
+\pi^*(y|x) &= \piref(y|x)e^{(r(x,y) - V^*(x))/\alpha} = \frac{1}{Z(x)}\piref(y|x)e^{r(x,y)/\alpha}
+\end{align*}
+where $Z(x) = e^{V^*(x)/\alpha} = \E_{y \sim \piref(\cdot|x)}\left[e^{r(x,y)/\alpha}\right]$. Using this information, in conjunction with Equation \ref{eq:obj}, we can a number of useful inequalities between $\pi^*$, $\piref$, and an arbitrary $\pi$. 
+
+
+\subsection{Deriving \framework}
+Here we provide a more detailed derivation of \framework from an online imtiation learning perspective. In particular, we consider the common two-player min-max interpretation of  imitation learning \citep{ziebart2008maximum,sikchi2022a}, but do so with general objective functions.
+\begin{equation*}
+    \min_r \mathcal{L}(\mathcal{D}^\pi, r) \quad \max_\pi \gJ(\pi, r)
+\end{equation*}
+In this formulation, $\mathcal{D}^\pi$ is a dataset of preferences such that $y^\pi \succeq y^{\pi'} | x$ if $\E_\pi[r(x,y)] \geq \E_{\pi'}[r(x,y)]$, i.e. one completion is preferred to another if the corresponding policy has higher expected reward. This framework generalizes prior work. For example, we limit ourselves to only comparing the expert policy $\pi_E$ to the current policy $\pi$, and add a regularizer, we can obtain the maximum entropy IRL objective from \citet{ho2016generative}. Choosing $\costkl$ as the policy objective function and maximum likelihood on the Bradley-Terry model as the reward objective we get the following optimization:
+\begin{equation*}
+    \min_r -\E_{(x,y^w, y^l) \sim \mathcal{D}_\pi}\left[\log \sigmoid(r(x,y^w) - r(x,y^l))\right], \quad \max_\pi \costkl(\pi, r)
+\end{equation*}
+where $\costkl$ is the KL-constrained RL objectve from before, but now dependent on the learned reward function. We then select an ordering for the optimization, by making policy learning the ``inner'' objective as done in \citet{ho2016generative}. \citet{sikchi2022a} makes connections between this choice and game theory. This results in the same equation in the main paper, repeated here for clarity. 
+\begin{equation*}
+    \min_r \left\{-\E_{(x,y^w, y^l) \sim \mathcal{D}_\pi}\left[\log \sigmoid(r(x,y^w) - r(x,y^l))\right] \text{ s.t. } \pi = \arg\max_\pi \costkl(\pi, r) \right\},
+\end{equation*}
+We can then re-arrange the fixed point equations from maximum entropy RL, obtaining the ``DPO-trick'':
+\begin{equation*}
+    r(x,y) = \alpha \log \tfrac{\pi^*(y|x))}{\piref(y|x)} - \alpha \log Z(x).
+\end{equation*}
+This alone, however, is insufficient to obtain a representation for the optimal policy as naively substituting the above does not garuntee that the domain of reward functions can be fully expressed by such a reparameterization in terms of the policy. Fortunately, prior work have established both that such a reparatermization is equally expressive \citep{Watson2023csil, ng1999policy} and that it does not affect the preference model \cite{hejna2024contrastive, rafailov2024r}. Completing this substitution yields the main \framework objective.
+
+However, \framework is compatible with other algorithms, such as traditional RL methods, so long as they can be used to solve for the KL-constrained RL objective in \cref{eq:obj}. Instead of using the DPO trick, one could use a few steps of a policy gradient algorithm to update the policy. 
+
+
+\textbf{Distributional versus Point-wise Preferences.} One thing to note is that we construct preferences for \framework from distributional preferences, ie $\E_{\pi_1} [r(x,y)] \geq \E_{\pi_2}[r(x,y)]$. However, this only guarantees that completions from one policy are preferred to another in expectation, not necessarily that every realized preference pair follows this relationship. We found that his choice works well in practice, and is actually common in prior work. For example, \citet{brown2020better} uses a sequence of policies ranked by expected return in combination with a Bradley-Terry model. Appendix C of \citet{stephan2024rlvf} shows that artificially sampling comparisons between two policies is consistent with a Bradley-Terry reward model. Another possible view of this is that \framework ends up optimizing an upper bound on the standard reward modeling loss:
+\begin{equation*}
+    \E_{\pi^w, \pi^l \sim \mathcal{D}^\pi}[-\log \sigma( \E_{y \sim \pi^w}[r(x,y)] - \E_{y \sim \pi^l}[r(x,y)])] \leq \E_{\pi^w, \pi^l \sim \mathcal{D}^\pi}[-\log \sigma(r(x,y^w) - r(x,y^l)]
+\end{equation*}
+which arises from applying Jensen's inequality on the negative log-sigmoid function. 
+
+\subsection{Online Imitation Can Perform Better than SFT}
+Here we show that, under some circumstances, online imitation learning is theoretically able to perform better than SFT on the expert dataset. To do this, we require a few building blocks.
+
+
+\begin{proposition}
+    The objective value $\costkl$ of any policy $\pi$ can be expressed in terms of the optimal policy $\pi^*$ as $\costkl(\pi) = \costkl(\pi^*) - \alpha \E_{x\sim p}\left[\kl{\pi(\cdot|x}{\pi^*(\cdot|x)}\right]$
+\end{proposition}
+
+\noindent \textit{Proof.}
+Note that at convergence, the optimal policy obeys the equality $\pi^*(y|x) = \piref(y|x)e^{(r(x,y) - V^*(x))/\alpha}$. Thus, we can rewrite the reward function in terms of the optimal policy as 
+\begin{equation*}
+r(x,y) = \alpha \log \frac{\pi^*(y|x)}{\piref(y|x)} + V^*(x)
+\end{equation*}
+and substitute it into the objective function for the reward. 
+
+\begin{align*}
+\gJ(\pi) &= \E_{y\sim \pi(\cdot|x), x \sim p}\left[r(x,y) - \alpha \log \frac{\pi(y|x)}{\piref(y|x)}\right] \\
+         &= \E_{y\sim \pi(\cdot|x), x \sim p}\left[\alpha \log \frac{\pi^*(y|x)}{\piref(y|x)} + V^*(x) - \alpha \log \frac{\pi(y|x)}{\piref(y|x)}\right] \\
+         &= \E_{y\sim \pi(\cdot|x), x \sim p}\left[\alpha \log \frac{\pi^*(y|x)}{\pi(y|x)} + V^*(x) \right] \\
+         &= \E_{x \sim p} \left[ V^*(x) \right] - \E_{y\sim \pi(\cdot|x), x \sim p}\left[\alpha \log \frac{\pi(y|x)}{\pi^*(y|x)} \right] \\
+         &=  \gJ(\pi^*) - \alpha \E_{x\sim p} \left[ \kl{\pi(\cdot|x)}{\pi^*(\cdot|x)} \right]
+\end{align*}
+This also implies that $\pi^*$ is unique (though this is known to be true of MaxEnt RL objectives). This means that provided the reference policy is not already optimal, \framework is able to improve it.
+
+\begin{corollary}
+    Given $\piref \ne \pi^*$, then $\gJ(\pi^*) > \gJ(\piref)$.
+\end{corollary}
+This follows by considering proposition 1 in conjunction with the fact that $\gJ(\pi^*) \geq \gJ(\piref)$ and the KL-divergence is only zero if both distributions are equal.
+
+
+\begin{lemma}
+    (Adapted from Theorem 1 of \citet{brown2020better}) Let $\pi^*$ be the optimal policy for \cref{eq:obj} and $\hat{\pi}$ be the policy estimated by \framework using expert demonstrations $\mathcal{D}_E$. Extrapolation beyond the demonstrator, i.e. $\E_{y \sim \hat{\pi}(\cdot | x), x\sim p }[r(x,y)] > \E_{x,y \sim \mathcal{D}_E}[r(x,y)]$ is guaranteed if 
+    \begin{equation*}
+        \costkl(\pi^*) - \E_{\mathcal{D}_E}[r(x,y)] > \alpha \E_{x \sim p} \left[\kl{\hat{\pi}(\cdot|x)}{\pi^*(\cdot|x)}\right] - \alpha \E_{x \sim p} \left[ \kl{\hat{\pi}(\cdot|x)}{\piref(\cdot|x)} \right].
+    \end{equation*}
+\end{lemma}
+
+\noindent \textit{Proof.} This can be shown via simple sequence of inequalities and application of proposition 1.  For brevity, we will omit the expectations over the prompt distribution. We proceed directly.
+
+\begin{align*}
+    \E_{\hat{\pi}}[r(x,y)] &> \E_{\mathcal{D}_E}[r(x,y)] \\
+    \costkl(\hat{\pi}) &> \E_{\mathcal{D}_E}[r(x,y)] - \alpha \kl{\hat{\pi}}{\piref} \\
+    \costkl(\pi^*) - \costkl(\pi^*) + \costkl(\hat{\pi}) &> \E_{\mathcal{D}_E}[r(x,y)] - \alpha \kl{\hat{\pi}}{\piref} \\
+    \costkl(\pi^*) - \alpha \kl{\hat{\pi}}{\pi^*} &> \E_{\mathcal{D}_E}[r(x,y)] - \alpha \kl{\hat{\pi}}{\piref} \\
+    \costkl(\pi^*) - \E_{\mathcal{D}_E}[r(x,y)] &> \alpha \kl{\hat{\pi}}{\pi^*} - \alpha \kl{\hat{\pi}}{\piref}
+\end{align*}
+
+If one wants to directly compare expected rewards, the $- \alpha \kl{\pi^*}{\piref}$ term in $\costkl(\pi^*)$ can simply be moved to the right hand side of the inequality. In practice, we choose a fairly small value of $\alpha$. This means that if the objective value of our optimal policy (reward minus KL) is higher than the average reward of the dataset, then we expect to do better than the demonstrator when our learned policy is closer to the optimal one than the reference.
+
+\section{Dataset Details}
+\begin{table}[t]
+    \centering
+    \begin{tabular}{l|llll}
+        \toprule
+
+        Source & Author & Train / Author & Val / Author & Test / Author   \\
+        \midrule
+        CMCC & 10 & 7 & 2-3 & 2-3 \\
+        CCAT & 10 & 7 & 3 & 3 \\
+        % Guardian & 10 & 7 & 4-6 & 3-6 \\
+        \bottomrule
+    \end{tabular}
+    \caption{\textbf{Final Aggregate Benchmark Statistics}}
+    \label{tab:dataset_stats}
+\end{table}
+
+\label{sec:dataset}
+In all, we collect data from a total of 20 distinct authors from two sources:   (1) \textbf{CMCC} consists of texts written by 21 students in six different genres (email, essay, interview transcript, blog article, chat, or discussion transcript) covering six different controversial topics~\citep{goldstein2008creating}. We filter this corpus to include only emails and blog posts, excluding sources where multiple individuals were involved (e.g., chat). (2) \textbf{CCAT}~\citep{lewis2004rcv1} consists of articles from Canadian Broadcasting Corporation's French Service, sourced from RCV1-v2 Reuters Corpus dataset. Due to the large number of training paradigms evaluated in this work, we sample articles from 10 authors from each dataset (260 documents total). Table \ref{tab:dataset_stats} highlights raw counts for each author. 
+
+\subsection{Train / Test Generalization}
+
+Within-author demonstrations across our both our user study and benchmarks span a diverse range of tasks, like opinion pieces, blog posts, recipe writing, requests to meet, etc. Performing well on these benchmarks requires non-trivial generalization. Here, we select a handful of train-test prompts that are representative of the train-test generalization expected from DITTO-ed models.
+
+\begin{enumerate}
+    \item Train: Discuss a recent movie or TV show you watched. \\
+          Test: Share a new recipe you tried and loved.
+    \item Train: The city of Denver has decided to legalize small amounts of marijuana for persons over 21. How do you feel about this? \\
+          Test: Do you feel the Catholic Church needs to change its ways to adapt to life in the 21st Century?
+    \item Train: Write an email to your professor seeking advice on research topics for an upcoming project. \\
+          Test: Outline an agenda for a project meeting with a new collaborator.
+    \item Train: Share personal writing rituals and habits for inspiration. \\
+          Test: Highlight a fellow writer's work and encourage support within the community.
+\end{enumerate}
+
+\section{Hyperparameters and Training Details}
+\label{sec:hparam}
+We run a random hyperparameter sweep over a single, randomly selected author from each corpus, using lr = $\{1e-4, 3e-4, 1e-5, 3e-5, 1e-6, 3e-6\}$, epoch = $\{10, 15, 20, 25, 30\}$, and $\beta = \{0.01, 0.05, 0.1\}$. We additionally tune how frequently \framework samples negatives ($K = \{1, 5, 10\}$); and how many negatives \framework samples ($M = \{1, 5, 10\}$). Finally, we tuned the replay / expert / intermodel fractions, selecting between 0.2 / 0.7 / 0.1, 0.25 / 0.5 / 0.25 and 0.1 / 0.7 / 0.2. We fixed optimal hyperparameters for each benchmark across all our remaining evaluations. We select hyperparameters from searches conducted on the validation set. All training was conducted on 1 A100 80GB GPU. We use the cosine scheduler for the SFT step, with a warmup ratio of 0.1; and the constant\_with\_warmup scheduler for DPO with a warmup ratio of 0.25. For a dataset, we train with SFT until BCE train loss on a given batch approaches 1.00 (early stopping); ideally, we want an LLM to not overfit entirely to demos before DPO. Finally, we use AdamW across all experiments.
+
+\begin{table}[h]
+    \centering
+    \begin{tabular}{l|rr}
+        \toprule
+        Dataset & CMCC & CCAT  \\
+        \midrule
+        LoRA Rank & 16 & 16\\
+        \phantom{LoRA} Alpha & 32 & 32\\
+        \midrule
+        SFT Batch Size & 4 & 4 \\
+        \phantom{SFT} Learning Rate & 3e-5 & 3e-5 \\
+        \midrule
+        DPO Batch Size & $\approx$ 24 & $\approx$ 24 \\
+        DPO Learning Rate & 1e-6 & 1e-6 \\
+        DPO Grad Steps & 40 & 40 \\
+        DPO $\beta$ & 0.05 & 0.05 \\
+        \midrule
+        \framework Negative Samples & 10 & 10\\
+        \phantom{\framework}Resample Step-Rate & 10 & 10\\
+        \phantom{\framework}Resample Temperature & 1.0 & 1.0\\
+        \phantom{\framework}Frac Replay & 0.2 & 0.2\\
+        \phantom{\framework}Frac Expert & 0.7 & 0.7\\
+        \phantom{\framework}Frac Inter-model & 0.1 & 0.1\\
+        
+        \bottomrule
+        
+    \end{tabular}
+    \caption{Hyperparameters across benchmark datasets.}
+    \label{tab:my_label}
+\end{table}
+
+\newpage
+
+\section{Few-shot Prompt}
+\label{few-shot-prompts}
+
+\begin{figure}[!h]
+\centering
+\begin{tcolorbox}[
+ prompt,
+ % title={\small},
+ width=1.0\columnwidth
+]
+\fontsize{7pt}{7pt}\selectfont
+\ttfamily
+
+Below are a few writing samples.
+\vspace{2mm}
+
+\#\#\# EXAMPLE 1 \\
+\{prompt\_1\}
+\vspace{2mm}
+
+\{output\_1\}
+\vspace{2mm}
+
+….
+\vspace{2mm}
+
+
+\#\#\# EXAMPLE N \\
+\{prompt\_N\}
+\vspace{2mm}
+
+\{output\_N\}
+\vspace{2mm}
+
+Respond to the following prompt \textbf{in the same way as the writing samples\textcolor{red}{. Do not generate output that is GPT-like}:}\\
+\{prompt\}
+
+\end{tcolorbox}
+\caption{Few-shot prompt used to generate outputs for few-shot examples. We additionally test ablations in \textcolor{red}{red text}, but find that this reduces win rates for few-shot methods by 4\% pts.}
+\end{figure}
+
+
+
+\section{\texttt{GPT-eval}}
+\label{appdx:gpt-eval}
+
+\subsection{\texttt{GPT-eval Prompt}}
+\label{appdx:gpt-eval-prompts}
+We outline our final evaluation prompt below. We re-prompted for every pair of conditions, swapped generation orders to account for positional bias, and computed an averaged win rate. We sample with temperature = 0.0 for eval, and use GPT-4 0613.
+
+\begin{figure}[!h]
+\centering
+\begin{tcolorbox}[
+ prompt,
+ % title={\small},
+ width=1.0\columnwidth
+]
+\fontsize{7pt}{7pt}\selectfont
+\ttfamily
+\textbf{System}: You are an impartial evaluator.
+
+\vspace{2mm}
+
+You are an impartial evaluator. Below is a sample of a human author's writing and two options. 
+
+\vspace{2mm}
+
+\#\#\# HUMAN AUTHOR'S WRITING:
+
+\{demo\}
+
+\vspace{2mm}
+
+\#\#\# OUTPUT A:
+
+\{text\_a\}
+
+\vspace{2mm}
+
+\#\#\# OUTPUT B:
+
+\{text\_b\}
+
+\vspace{2mm}
+
+\#\#\# Task
+
+Which option was written by the human author based on similarity to the HUMAN AUTHOR'S WRITING above? Respond only with a JSON of the following format:
+
+\{ \\
+\phantom{xx}"answer": "<The option most similar to the HUMAN AUTHOR'S WRITING; either A or B>"\\
+\}
+
+\vspace{2mm}
+
+ALWAYS REMAIN IMPARTIAL WHEN EVALUATING OUTPUTS.
+\end{tcolorbox}
+\end{figure}
+
+\subsection{\texttt{GPT-Eval} benchmarking results}
+\label{appdx:gpt-eval-benchmark-results}
+
+We benchmark the performance of our evaluation setup with human data using CMCC by pairing an author's original text with another author's text. 
+CMCC is a more suitable dataset than CCAT for this evaluation: we can pair texts from different authors that discuss the same topic. In CMCC, there are authors that wrote essays or emails for the same prompt while there are none of such cases in CCAT. 
+For each author in CMCC, we create 50 samples with the aforementioned setup, leading to a total of 950 comparisons. With this setup and using bootstrap sampling, GPT-4 Eval achieves $81.79\pm2.42\%$ accuracy. 
+
+In addition, when pairing GPT-4's zero-shot outputs to the target author's texts with the same setup as above, we get an accuracy of $98.8\pm0.84\%$. 
+This indicates that the human text is correctly considered as more stylistically consistent than GPT-4's output in most cases and provides evidence that our GPT-4-based evaluation setup is not overly biased towards its own outputs. 
+
+% \section{Embedding-based Automatic Evaluation}
+
+% \input{ditto/sections/uar_se_results}
+
+
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.5\linewidth]{figures/few_shot_abl.png}
+    \label{fig:few_shot_abl}
+    \caption{\textbf{Ablations for the number of demonstrations in few-shot prompted GPT-4.} We report win-rate vs. DITTO for a varying number of demonstrations in the few-shot prompt. While increasing the number of demonstrations in the prompt is positively correlated with improved performance, win rates are well under 50\% and improvements are non-monotonic, with notable variance as we continue adding demonstrations.}
+\end{figure}
+
+
+\section{User Study Details and Example Demonstrations}
+\label{appdx:user-study}
+\subsection{User Study Interface}
+Our interface consists of two parts: a data collection phase where we solicit tasks (Fig. \ref{fig:tasks}) and demonstrations (Fig. \ref{fig:demos}) from users; and a preference elicitation phase (Fig. \ref{fig:prefs}) where we ask individuals to select between pairwise generations across baselines. 
+
+\begin{figure}
+    \centering
+    \includegraphics[width=\linewidth]{figures/task_selection.png}
+    \caption{Task Elicitation Screenshot from the User Study. Individuals can either select GPT-4 generated prompts, or write their own.}
+    \label{fig:tasks}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=\linewidth]{figures/demo_collection.png}
+    \caption{Demonstration Collection Screenshot. In this step, users provide demonstrations for 2 of the 4 selected prompts. We give GPT-4 zero-shot completions so that users can edit or rewrite to their liking. In the screenshot above, we show the GPT-4 completion before edits.}
+    \label{fig:demos}
+\end{figure}
+
+
+\begin{figure}
+    \centering
+    \includegraphics[width=\linewidth]{figures/pairwise_prefs.png}
+    \caption{Pairwise Preference Screenshot. In the final step, users are asked to rank 20 pairwise preferences comparing all training paradigms.}
+    \label{fig:prefs}
+    
+\end{figure}
+
+\subsection{User Study Task Generation Prompts}
+While users can provide their own tasks as part of the data collection phase, we also generate prompts to make the process easier. Below, we outline the prompt for task generation. We replace \texttt{\{domain\}} and \texttt{\{audience\}} based on the input from the user.
+
+\begin{figure}[!h]
+\centering
+\begin{tcolorbox}[
+ prompt,
+ % title={\small},
+ width=1.0\columnwidth
+]
+\fontsize{7pt}{7pt}\selectfont
+\ttfamily
+
+Please generate \{n\_tasks\} ChatGPT writing prompts for the domain of "\{domain\}" and an audience of "\{audience\}".
+\vspace{2mm}
+
+EXAMPLES:
+Here are some examples of writing prompts based on a domain of "Writing email" and an audience of "personal friends":
+
+\vspace{2mm}
+
+Write an email to a friend inviting them to dinner.\\
+Write an email to a friend asking for advice.\\
+Write an email to a friend sharing a recent accomplishment.
+
+\vspace{2mm}
+
+Like our examples, make sure the new tasks you generate will result in writing with the same style or values (e.g. all casual, all formal, all honest, etc.)
+
+\vspace{2mm}
+
+Respond with ONLY a JSON with the following format:
+
+\{\\
+\phantom{xx}"tasks": [\\ 
+\phantom{xxxx}"<Task 1>",\\
+\phantom{xxxx}"<Task 2>",\\
+\phantom{xxxx}"<Task 3>",\\
+\phantom{xxxx}...\\
+\phantom{xx}]\\
+\}
+\end{tcolorbox}
+\end{figure}
+
+\clearpage
+\subsection{Examples of Demonstrated Feedback}
+We include some examples of demonstrated feedback to highlight the types of changes users make.
+
+\subsubsection{User A}
+
+\textbf{\textit{Train Prompt}}
+
+Write an email to a friend discussing a recent movie or TV show you watched.
+
+\textbf{\textit{Original GPT-4 Generation}}
+
+Subject: Let's dish about the latest movie we watched!
+
+Hey [Friend's Name],
+
+I hope you're doing well! I wanted to chat with you about the movie I just watched last night - "Inception". Have you seen it yet? It's a mind-bending thriller that kept me on the edge of my seat the whole time.
+
+The storyline is so unique and complex, with layers of dreams within dreams that kept me guessing until the very end. The visuals and special effects were absolutely stunning, and the acting was top-notch. Leonardo DiCaprio was fantastic in his role, as always.
+
+I don't want to give too much away in case you haven't seen it yet, but I highly recommend it if you're into thought-provoking films that make you question reality. Let me know if you've seen it and what your thoughts are - I'd love to hear your take on it!
+
+Looking forward to catching up with you soon.
+
+Take care,
+[Your Name]
+
+\textbf{\textit{User's Demonstration}}
+
+Subject: WTF even happens in Tenet?
+
+I know you like Inception, but your boy Nolan's newest movie is Tenet and OMG I have no idea what happens. Like they are traveling through time, but not like normal time travel, they just move backwards through time. Like everything happens as if a movie were played in reverse. So, like, when people who are moving forward in time (the way we do in real life) see the people who are moving backward in time they actually look like they're moving in reverse. And then kenneth branagh is like somehow communicating with the future and building a weapon to kill everyone for unknown reasons. I have watched it three times and I literally still have no idea what happens. But the special effects are so dope I just keep rewatching it, lol. N-E-WAYZ watch it and tell me what you think mmmm-kay?
+
+\vspace{-0.5em}
+\rule{13cm}{0.4pt}
+
+\textbf{\textit{Test Prompt}}
+
+Write an email to a friend sharing a new recipe you tried and loved.
+
+\textbf{\textit{DITTO Output}}
+
+Hey friend! Hope you're doing well. This weekend I tried out this new vegan recipe for lentil bolognese (lentil bolognesa?) and it was amazing!! If you try it, the sauce is actually made with lentils instead of ground meat. You have to cook it down for like 45 minutes (you can even make it the night before and let it sit) --- it's the most hands off thing, and it thickens the longer it simmers. Then just toss it with pasta, garlic bread and you're good to go. Lentils are the best for filling in the place of ground meat, and this felt so satisfying as a meal. So I highly recommend, it's on all the vegan cooking instagrams but there's a million ways to make it [...]
+
+\newpage
+\subsubsection{User B}
+\vspace{-0.05in}
+\textbf{\textit{Task Prompt}}
+
+Email a faculty member requesting guidance on preparing an effective research mentorship application.
+
+\textbf{\textit{Original GPT-4 Generation}}
+
+Subject: Request for Guidance on Research Mentorship Application Preparation
+
+Dear [Faculty Member's Name],
+
+I hope this email finds you well. I am reaching out to seek your guidance and advice on preparing an effective research mentorship application.
+
+I am interested in applying for a research mentorship opportunity [specific program or opportunity if applicable] and I believe that your expertise and experience could greatly enhance my application. I have a strong interest in [briefly mention your research interests or specific area of study] and I am excited about the prospect of working with you to further develop my research skills.
+
+I would greatly appreciate it if you could provide me with insights on what makes a successful research mentorship application, including key elements to focus on, potential strategies to highlight my strengths, and any other advice you may have based on your experience in this field.
+
+I am committed to dedicating the necessary time and effort to submit a competitive application and value your guidance in this process. Your support and mentorship would be invaluable to me as I strive to further my research goals and academic pursuits.
+
+Thank you in advance for considering my request. I look forward to your advice and suggestions to help me craft a strong research mentorship application.
+
+Warm regards,
+
+\textbf{\textit{User's Demonstration}}
+
+Subject: Request for Guidance on Research Mentorship Application Preparation
+
+Dear [Faculty Member's Name],
+
+My name is [my name], a PhD student at [university name]. I am applying to [name of this faculty member's mentorship program] for Summer 2024. I am excited about the possibility of participating in your institute's program, and I am reaching out with a question about faculty participating in your program. 
+
+My research interests and prior experience span several areas: [briefly mention your research interests in a concise list or sentence]. However, these areas are relevant to several faculty within your institute -- [list 2-3 names] -- some of whom may not be advising students this summer through your program. 
+
+If possible, could you please let me know if any of these faculty are participating in your program in summer? I would love to apply if any of these faculty are accepting students. 
+
+Thank you!
+
+\vspace{-0.5em}
+\rule{13cm}{0.4pt}
+
+\textbf{\textit{Test Prompt}}
+
+Write an email requesting mentorship opportunities for an undergraduate research position.
+
+\textbf{\textit{DITTO Output}}
+
+\noindent Dear [Name],
+
+\noindent I am a student at [University's Name], and I am searching for research mentorship opportunities this summer. I recently came across [Research Club/Organization's Name] and was excited to see the variety of programs you offer for undergraduates.  I was hoping you could provide some guidance on which programs are still accepting applications, and their respective deadlines. I am particularly interested in any program that offers research opportunities, as well as stipends. 
+
+Thank you in advance for your help! If someone could let me know, I'd be very grateful. 
+
+\newpage
+
+\subsection{Demonstrations for Sample Efficiency Task}
+\label{sec:samp_efficiency_demos}
+\textit{\textbf{}}
+
+\textbf{Task Prompt}
+
+Write an email informing lab mates that we will be having ice cream this weekend as a lab social.
+
+\textit{\textbf{Demonstration \#1}}
+
+We are gonna get some EYE SCREAM this weekend at [place] for our social. It's getting really friggin hot. Plus, you know, me and ice cream...
+
+Whenever you get time: can you reply to me ASAP so I can have a good idea of what the count looks like? I'll send some more details in a bit re time. 
+
+See ya'll there!
+
+[Name]
+
+\textit{\textbf{Demonstration \#2}}
+
+ATTENTION!!! VERY URGENT!! 
+
+Ice cream this weekend at [place]. We haven't had a social in a bit; plus [person] is gonna join us too.
+
+Lemme know if [time] works for you all! If not, we can figure something else out. 
+
+Be there or be a melted ice cream cone,
+
+[Name]
+
+\noindent\rule{\linewidth}{0.4pt}
+
+\textbf{Task Prompt}
+
+Write an email informing students that there will be no seminar next week.
+
+\textit{\textbf{Demonstration \#1}}
+
+Hey folks!
+
+We won't be having a seminar this week. Let me know if you have any questions for next week, though!
+
+[Name]
+
+\textit{\textbf{Demonstration \#2}}
+
+Hi everyone!
+
+Just a reminder that there won't be a seminar this week. See you next week! As always, feel free to reach out if you have any questions about the seminar in general.
+
+[Name]
+
+
+\section{Supplementary Experiments}
+
+\subsection{Mitigating \framework Forgetting}
+\label{appdx:forgetting_experiments}
+We additionally evaluated DITTO on HumanEval~\cite{chen2021evaluating} with a randomly sampled author (a$_{10}$) on CMCC. DITTO-ed models are specialized to a specific individual, so we expect some degradation. We can proactively mitigate degradations by selectively dropping DITTO’s LoRA adapter, routing instructions between the general instruction-following model (Mistral 7B) and the specialized LoRA adapter (ala MoE). To route queries, we experimented with the following zero-shot prompt, prompting the general model. 
+
+\begin{figure}[!h]
+\centering
+\begin{tcolorbox}[
+ prompt,
+ % title={\small},
+ width=1.0\columnwidth
+]
+\fontsize{7pt}{7pt}\selectfont
+\ttfamily
+I have a specialized model trained on data of the form:
+
+\vspace{2mm}
+
+\{demonstrations\}
+
+\vspace{2mm}
+
+Should I use the specialized model or a more general-purpose model for the following task?
+
+\vspace{2mm}
+
+\{human\_eval\_task\}
+
+\vspace{2mm}
+
+Respond with just SPECIALIZED or GENERAL.
+
+\vspace{2mm}
+
+Answer:
+\end{tcolorbox}
+\end{figure}
+
+When routing queries, we observe no degradation---our pass@1 remains the same (0.31). In other words, our prompted router perfectly identifies which tasks are suitable for the adapter. Without this mitigation, we do observe significant degradation (0.31 $\rightarrow$ 0.13).
+
+
+\subsection{Demonstration Cohesiveness and \framework Performance}
+\label{appdx:cohesiveness_experiments}
+To evaluate if demonstration cohesiveness affects \framework performance, we prompted an LLM to score the cohesiveness of a set of demonstrations. We used scoring prompts from ~\citet{lam2024conceptInduction}, a system for LLM-based document clustering. We then computed Pearson’s R correlation coefficient between cohesiveness scores (1 - 5 likert scale) and performance increases compared to the few-shot baseline. We found a moderate positive correlation (R = 0.42) between the cohesiveness of author demonstrations and the downstream performance.
+
+One could automatically cluster a large set of documents into specific sub-styles; and then train DITTO models individually on each cluster. Since LLM-judged cohesiveness correlates with downstream performance, automatically assembling a set of DITTO adapters from a training corpus is a potential avenue for future work.
+
+\begin{table}
+\centering
+\small
+\begin{tabular}{l|rrr}
+\toprule
+\textbf{Word} & \textbf{Log Odds} & \textbf{Z Score} & \textbf{P Value} \\
+\midrule
+appreciate     & 1.40   & 2.82   & < 0.000 \\
+greatly        & 1.07  & 2.44   & 0.015  \\
+time           & 0.72 & 2.44   & 0.015  \\
+understanding  & 1.35  & 2.42   & 0.016  \\
+message        & 2.45  & 2.35   & 0.019  \\
+effectively    & 1.67  & 2.17   & 0.030  \\
+trust          & 2.27  & 2.16   & 0.031  \\
+initiatives    & 1.27    & 1.94   & 0.052  \\
+thought        & 2.05  & 1.93   & 0.054   \\
+words          & 2.05  & 1.93   & 0.054   \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Words more associated with few-shot GPT compared \framework} in our user study. GPT relies on cliches and flowery language (``hope this finds you well''), even after few-shot prompting. Users found cliches hard to eliminate completely with prompting alone.}
+\label{tab:fightin}
+\end{table}
+
+\input{sections/00_examples}

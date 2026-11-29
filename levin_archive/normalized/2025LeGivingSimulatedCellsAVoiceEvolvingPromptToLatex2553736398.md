@@ -295,4 +295,3 @@ Together, these directions will advance ZapGPT toward more expressive, generaliz
 - {{cite key="schranz2020swarm" text="Schranz et al., 2020"}}
 - {{cite key="trianni2003evolving" text="trianni2003evolving, 2003"}}
 - {{cite key="radford2021learning" text="Radford et al., 2021"}}
-- {{cite key="vik_2024" doi="10.57967/hf/3219" text="{vik}"}}

@@ -1,0 +1,361 @@
+\begin{thebibliography}{69}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Akrour et~al.(2012)Akrour, Schoenauer, and Sebag]{akrour2012april}
+Riad Akrour, Marc Schoenauer, and Mich{\`e}le Sebag.
+\newblock April: Active preference learning-based reinforcement learning.
+\newblock In \emph{Machine Learning and Knowledge Discovery in Databases: European Conference, ECML PKDD 2012, Bristol, UK, September 24-28, 2012. Proceedings, Part II 23}, pp.\  116--131. Springer, 2012.
+
+\bibitem[Andukuri et~al.(2024)Andukuri, Fr{\"a}nken, Gerstenberg, and Goodman]{andukuri2024star}
+Chinmaya Andukuri, Jan-Philipp Fr{\"a}nken, Tobias Gerstenberg, and Noah~D Goodman.
+\newblock Star-gate: Teaching language models to ask clarifying questions.
+\newblock \emph{arXiv preprint arXiv:2403.19154}, 2024.
+
+\bibitem[Azar et~al.(2023)Azar, Rowland, Piot, Guo, Calandriello, Valko, and Munos]{azar2023general}
+Mohammad~Gheshlaghi Azar, Mark Rowland, Bilal Piot, Daniel Guo, Daniele Calandriello, Michal Valko, and R{\'e}mi Munos.
+\newblock A general theoretical paradigm to understand learning from human preferences.
+\newblock \emph{arXiv preprint arXiv:2310.12036}, 2023.
+
+\bibitem[Bai et~al.(2022)Bai, Kadavath, Kundu, Askell, Kernion, Jones, Chen, Goldie, Mirhoseini, McKinnon, et~al.]{bai2022constitutional}
+Yuntao Bai, Saurav Kadavath, Sandipan Kundu, Amanda Askell, Jackson Kernion, Andy Jones, Anna Chen, Anna Goldie, Azalia Mirhoseini, Cameron McKinnon, et~al.
+\newblock Constitutional ai: Harmlessness from ai feedback.
+\newblock \emph{arXiv preprint arXiv:2212.08073}, 2022.
+
+\bibitem[Brown et~al.(2019)Brown, Goo, Nagarajan, and Niekum]{brown2019extrapolating}
+Daniel Brown, Wonjoon Goo, Prabhat Nagarajan, and Scott Niekum.
+\newblock Extrapolating beyond suboptimal demonstrations via inverse reinforcement learning from observations.
+\newblock In \emph{International conference on machine learning}, pp.\  783--792. PMLR, 2019.
+
+\bibitem[Brown et~al.(2020{\natexlab{a}})Brown, Goo, and Niekum]{brown2020better}
+Daniel~S Brown, Wonjoon Goo, and Scott Niekum.
+\newblock Better-than-demonstrator imitation learning via automatically-ranked demonstrations.
+\newblock In \emph{Conference on robot learning}, pp.\  330--359. PMLR, 2020{\natexlab{a}}.
+
+\bibitem[Brown et~al.(2020{\natexlab{b}})Brown, Mann, Ryder, Subbiah, Kaplan, Dhariwal, Neelakantan, Shyam, Sastry, Askell, et~al.]{brown2020language}
+Tom Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared~D Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, et~al.
+\newblock Language models are few-shot learners.
+\newblock \emph{Advances in neural information processing systems}, 33:\penalty0 1877--1901, 2020{\natexlab{b}}.
+
+\bibitem[Burns et~al.(2023)Burns, Izmailov, Kirchner, Baker, Gao, Aschenbrenner, Chen, Ecoffet, Joglekar, Leike, et~al.]{burns2023weak}
+Collin Burns, Pavel Izmailov, Jan~Hendrik Kirchner, Bowen Baker, Leo Gao, Leopold Aschenbrenner, Yining Chen, Adrien Ecoffet, Manas Joglekar, Jan Leike, et~al.
+\newblock Weak-to-strong generalization: Eliciting strong capabilities with weak supervision.
+\newblock \emph{arXiv preprint arXiv:2312.09390}, 2023.
+
+\bibitem[Chakrabarty et~al.(2023)Chakrabarty, Laban, Agarwal, Muresan, and Wu]{chakrabarty2023art}
+Tuhin Chakrabarty, Philippe Laban, Divyansh Agarwal, Smaranda Muresan, and Chien-Sheng Wu.
+\newblock Art or artifice? large language models and the false promise of creativity.
+\newblock \emph{arXiv preprint arXiv:2309.14556}, 2023.
+
+\bibitem[Chen et~al.(2021)Chen, Tworek, Jun, Yuan, Pinto, Kaplan, Edwards, Burda, Joseph, Brockman, et~al.]{chen2021evaluating}
+Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, Henrique Ponde De~Oliveira Pinto, Jared Kaplan, Harri Edwards, Yuri Burda, Nicholas Joseph, Greg Brockman, et~al.
+\newblock Evaluating large language models trained on code.
+\newblock \emph{arXiv preprint arXiv:2107.03374}, 2021.
+
+\bibitem[Chen et~al.(2024)Chen, Deng, Yuan, Ji, and Gu]{chen2024self}
+Zixiang Chen, Yihe Deng, Huizhuo Yuan, Kaixuan Ji, and Quanquan Gu.
+\newblock Self-play fine-tuning converts weak language models to strong language models.
+\newblock \emph{arXiv preprint arXiv:2401.01335}, 2024.
+
+\bibitem[Cheng et~al.(2023)Cheng, Durmus, and Jurafsky]{cheng2023marked}
+Myra Cheng, Esin Durmus, and Dan Jurafsky.
+\newblock Marked personas: Using natural language prompts to measure stereotypes in language models.
+\newblock \emph{arXiv preprint arXiv:2305.18189}, 2023.
+
+\bibitem[Chung et~al.(2022)Chung, Hou, Longpre, Zoph, Tay, Fedus, Li, Wang, Dehghani, Brahma, et~al.]{chung2022scaling}
+Hyung~Won Chung, Le~Hou, Shayne Longpre, Barret Zoph, Yi~Tay, William Fedus, Yunxuan Li, Xuezhi Wang, Mostafa Dehghani, Siddhartha Brahma, et~al.
+\newblock Scaling instruction-finetuned language models.
+\newblock \emph{arXiv preprint arXiv:2210.11416}, 2022.
+
+\bibitem[Cypher(1991)]{cypher1991eager}
+Allen Cypher.
+\newblock Eager: Programming repetitive tasks by example.
+\newblock In \emph{Proceedings of the SIGCHI conference on Human factors in computing systems}, pp.\  33--39, 1991.
+
+\bibitem[Cypher \& Halbert(1993)Cypher and Halbert]{cypher1993watch}
+Allen Cypher and Daniel~Conrad Halbert.
+\newblock \emph{Watch what I do: programming by demonstration}.
+\newblock MIT press, 1993.
+
+\bibitem[Ethayarajh et~al.(2024)Ethayarajh, Xu, Muennighoff, Jurafsky, and Kiela]{ethayarajh2024kto}
+Kawin Ethayarajh, Winnie Xu, Niklas Muennighoff, Dan Jurafsky, and Douwe Kiela.
+\newblock Kto: Model alignment as prospect theoretic optimization.
+\newblock \emph{arXiv preprint arXiv:2402.01306}, 2024.
+
+\bibitem[F{\"u}rnkranz et~al.(2012)F{\"u}rnkranz, H{\"u}llermeier, Cheng, and Park]{furnkranz2012preference}
+Johannes F{\"u}rnkranz, Eyke H{\"u}llermeier, Weiwei Cheng, and Sang-Hyeun Park.
+\newblock Preference-based reinforcement learning: a formal framework and a policy iteration algorithm.
+\newblock \emph{Machine learning}, 89:\penalty0 123--156, 2012.
+
+\bibitem[Gao et~al.(2024)Gao, Taymanov, Salinas, Mineiro, and Misra]{gao2024aligning}
+Ge~Gao, Alexey Taymanov, Eduardo Salinas, Paul Mineiro, and Dipendra Misra.
+\newblock Aligning llm agents by learning latent preference from user edits.
+\newblock \emph{arXiv preprint arXiv:2404.15269}, 2024.
+
+\bibitem[Goldstein et~al.(2008)Goldstein, Goodwin, Sabin, and Winder]{goldstein2008creating}
+Jade Goldstein, Kerri Goodwin, Roberta Sabin, and Ransom Winder.
+\newblock Creating and using a correlated corpora to glean communicative commonalities.
+\newblock In \emph{Proceedings of the Sixth International Conference on Language Resources and Evaluation (LREC'08)}, 2008.
+
+\bibitem[Gulcehre et~al.(2023)Gulcehre, Paine, Srinivasan, Konyushkova, Weerts, Sharma, Siddhant, Ahern, Wang, Gu, et~al.]{gulcehre2023reinforced}
+Caglar Gulcehre, Tom~Le Paine, Srivatsan Srinivasan, Ksenia Konyushkova, Lotte Weerts, Abhishek Sharma, Aditya Siddhant, Alex Ahern, Miaosen Wang, Chenjie Gu, et~al.
+\newblock Reinforced self-training (rest) for language modeling.
+\newblock \emph{arXiv preprint arXiv:2308.08998}, 2023.
+
+\bibitem[Hallinan et~al.(2023)Hallinan, Brahman, Lu, Jung, Welleck, and Choi]{hallinan-etal-2023-steer}
+Skyler Hallinan, Faeze Brahman, Ximing Lu, Jaehun Jung, Sean Welleck, and Yejin Choi.
+\newblock {STEER}: Unified style transfer with expert reinforcement.
+\newblock In Houda Bouamor, Juan Pino, and Kalika Bali (eds.), \emph{Findings of the Association for Computational Linguistics: EMNLP 2023}, pp.\  7546--7562, Singapore, December 2023. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2023.findings-emnlp.506}.
+\newblock URL \url{https://aclanthology.org/2023.findings-emnlp.506}.
+
+\bibitem[Hejna et~al.(2024)Hejna, Rafailov, Sikchi, Finn, Niekum, Knox, and Sadigh]{hejna2024contrastive}
+Joey Hejna, Rafael Rafailov, Harshit Sikchi, Chelsea Finn, Scott Niekum, W~Bradley Knox, and Dorsa Sadigh.
+\newblock Contrastive preference learning: Learning from human feedback without reinforcement learning.
+\newblock In \emph{The Twelfth International Conference on Learning Representations}, 2024.
+\newblock URL \url{https://openreview.net/forum?id=iX1RjVQODj}.
+
+\bibitem[Hewitt et~al.(2024)Hewitt, Chen, Xie, Adams, Liang, and Manning]{hewitt2024model}
+John Hewitt, Sarah Chen, Lanruo~Lora Xie, Edward Adams, Percy Liang, and Christopher~D Manning.
+\newblock Model editing with canonical examples.
+\newblock \emph{arXiv preprint arXiv:2402.06155}, 2024.
+
+\bibitem[Ho \& Ermon(2016)Ho and Ermon]{ho2016generative}
+Jonathan Ho and Stefano Ermon.
+\newblock Generative adversarial imitation learning.
+\newblock \emph{Advances in neural information processing systems}, 29, 2016.
+
+\bibitem[Hu et~al.(2021)Hu, Wallis, Allen-Zhu, Li, Wang, Wang, Chen, et~al.]{hu2021lora}
+Edward~J Hu, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu~Wang, Weizhu Chen, et~al.
+\newblock Lora: Low-rank adaptation of large language models.
+\newblock In \emph{International Conference on Learning Representations}, 2021.
+
+\bibitem[Jiang et~al.(2023)Jiang, Sablayrolles, Mensch, Bamford, Chaplot, Casas, Bressand, Lengyel, Lample, Saulnier, et~al.]{jiang2023mistral}
+Albert~Q Jiang, Alexandre Sablayrolles, Arthur Mensch, Chris Bamford, Devendra~Singh Chaplot, Diego de~las Casas, Florian Bressand, Gianna Lengyel, Guillaume Lample, Lucile Saulnier, et~al.
+\newblock Mistral 7b.
+\newblock \emph{arXiv preprint arXiv:2310.06825}, 2023.
+
+\bibitem[Kim et~al.(2023)Kim, Shin, Cho, Jang, Longpre, Lee, Yun, Shin, Kim, Thorne, et~al.]{kim2023prometheus}
+Seungone Kim, Jamin Shin, Yejin Cho, Joel Jang, Shayne Longpre, Hwaran Lee, Sangdoo Yun, Seongjin Shin, Sungdong Kim, James Thorne, et~al.
+\newblock Prometheus: Inducing fine-grained evaluation capability in language models.
+\newblock In \emph{The Twelfth International Conference on Learning Representations}, 2023.
+
+\bibitem[Kirk et~al.(2023)Kirk, Vidgen, R{\"o}ttger, and Hale]{kirk2023personalisation}
+Hannah~Rose Kirk, Bertie Vidgen, Paul R{\"o}ttger, and Scott~A Hale.
+\newblock Personalisation within bounds: A risk taxonomy and policy framework for the alignment of large language models with personalised feedback.
+\newblock \emph{arXiv preprint arXiv:2303.05453}, 2023.
+
+\bibitem[Krishna et~al.(2020)Krishna, Wieting, and Iyyer]{krishna-etal-2020-reformulating}
+Kalpesh Krishna, John Wieting, and Mohit Iyyer.
+\newblock Reformulating unsupervised style transfer as paraphrase generation.
+\newblock In Bonnie Webber, Trevor Cohn, Yulan He, and Yang Liu (eds.), \emph{Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)}, pp.\  737--762, Online, November 2020. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2020.emnlp-main.55}.
+\newblock URL \url{https://aclanthology.org/2020.emnlp-main.55}.
+
+\bibitem[Kwon et~al.(2023)Kwon, Li, Zhuang, Sheng, Zheng, Yu, Gonzalez, Zhang, and Stoica]{kwon2023efficient}
+Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody~Hao Yu, Joseph Gonzalez, Hao Zhang, and Ion Stoica.
+\newblock Efficient memory management for large language model serving with pagedattention.
+\newblock In \emph{Proceedings of the 29th Symposium on Operating Systems Principles}, pp.\  611--626, 2023.
+
+\bibitem[Lam et~al.(2024)Lam, Teoh, Landay, Heer, and Bernstein]{lam2024conceptInduction}
+Michelle~S. Lam, Janice Teoh, James Landay, Jeffrey Heer, and Michael~S. Bernstein.
+\newblock Concept induction: Analyzing unstructured text with high-level concepts using lloom.
+\newblock 2024.
+\newblock \doi{10.1145/3613904.3642830}.
+\newblock URL \url{https://doi.org/10.1145/3613904.3642830}.
+
+\bibitem[Lee et~al.(2023)Lee, Phatale, Mansoor, Lu, Mesnard, Bishop, Carbune, and Rastogi]{lee2023rlaif}
+Harrison Lee, Samrat Phatale, Hassan Mansoor, Kellie Lu, Thomas Mesnard, Colton Bishop, Victor Carbune, and Abhinav Rastogi.
+\newblock Rlaif: Scaling reinforcement learning from human feedback with ai feedback.
+\newblock \emph{arXiv preprint arXiv:2309.00267}, 2023.
+
+\bibitem[Lewis et~al.(2004)Lewis, Yang, Russell-Rose, and Li]{lewis2004rcv1}
+David~D Lewis, Yiming Yang, Tony Russell-Rose, and Fan Li.
+\newblock Rcv1: A new benchmark collection for text categorization research.
+\newblock \emph{Journal of machine learning research}, 5\penalty0 (Apr):\penalty0 361--397, 2004.
+
+\bibitem[Liu \& May(2024)Liu and May]{liu2024styletransfermultiiterationpreference}
+Shuai Liu and Jonathan May.
+\newblock Style transfer with multi-iteration preference optimization, 2024.
+\newblock URL \url{https://arxiv.org/abs/2406.11581}.
+
+\bibitem[Liu et~al.(2024)Liu, Agarwal, and May]{liu2024authorshipstyletransferpolicy}
+Shuai Liu, Shantanu Agarwal, and Jonathan May.
+\newblock Authorship style transfer with policy optimization, 2024.
+\newblock URL \url{https://arxiv.org/abs/2403.08043}.
+
+\bibitem[Meng et~al.(2024)Meng, Xia, and Chen]{meng2024simpo}
+Yu~Meng, Mengzhou Xia, and Danqi Chen.
+\newblock Simpo: Simple preference optimization with a reference-free reward.
+\newblock In \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 2024.
+
+\bibitem[Mishra et~al.(2022)Mishra, Khashabi, Baral, and Hajishirzi]{mishra2022cross}
+Swaroop Mishra, Daniel Khashabi, Chitta Baral, and Hannaneh Hajishirzi.
+\newblock Cross-task generalization via natural language crowdsourcing instructions.
+\newblock In \emph{Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)}, pp.\  3470--3487, 2022.
+
+\bibitem[Mnih et~al.(2015)Mnih, Kavukcuoglu, Silver, Rusu, Veness, Bellemare, Graves, Riedmiller, Fidjeland, Ostrovski, et~al.]{mnih2015human}
+Volodymyr Mnih, Koray Kavukcuoglu, David Silver, Andrei~A Rusu, Joel Veness, Marc~G Bellemare, Alex Graves, Martin Riedmiller, Andreas~K Fidjeland, Georg Ostrovski, et~al.
+\newblock Human-level control through deep reinforcement learning.
+\newblock \emph{nature}, 518\penalty0 (7540):\penalty0 529--533, 2015.
+
+\bibitem[Monroe et~al.(2008)Monroe, Colaresi, and Quinn]{monroe2008fightinwords}
+Burt~L. Monroe, Michael~P. Colaresi, and Kevin~M. Quinn.
+\newblock Fightin' words: Lexical feature selection and evaluation for identifying the content of political conflict.
+\newblock In \emph{Political Analysis}, volume~16, pp.\  372--403. Cambridge University Press, 2008.
+
+\bibitem[Nakano et~al.(2021)Nakano, Hilton, Balaji, Wu, Ouyang, Kim, Hesse, Jain, Kosaraju, Saunders, et~al.]{nakano2021webgpt}
+Reiichiro Nakano, Jacob Hilton, Suchir Balaji, Jeff Wu, Long Ouyang, Christina Kim, Christopher Hesse, Shantanu Jain, Vineet Kosaraju, William Saunders, et~al.
+\newblock Webgpt: Browser-assisted question-answering with human feedback.
+\newblock \emph{arXiv preprint arXiv:2112.09332}, 2021.
+
+\bibitem[Ng et~al.(1999)Ng, Harada, and Russell]{ng1999policy}
+Andrew~Y Ng, Daishi Harada, and Stuart Russell.
+\newblock Policy invariance under reward transformations: Theory and application to reward shaping.
+\newblock In \emph{Icml}, volume~99, pp.\  278--287, 1999.
+
+\bibitem[Ouyang et~al.(2022)Ouyang, Wu, Jiang, Almeida, Wainwright, Mishkin, Zhang, Agarwal, Slama, Ray, et~al.]{ouyang2022training}
+Long Ouyang, Jeffrey Wu, Xu~Jiang, Diogo Almeida, Carroll Wainwright, Pamela Mishkin, Chong Zhang, Sandhini Agarwal, Katarina Slama, Alex Ray, et~al.
+\newblock Training language models to follow instructions with human feedback.
+\newblock \emph{Advances in Neural Information Processing Systems}, 35:\penalty0 27730--27744, 2022.
+
+\bibitem[Panickssery et~al.(2024)Panickssery, Bowman, and Feng]{panickssery2024llm}
+Arjun Panickssery, Samuel~R Bowman, and Shi Feng.
+\newblock Llm evaluators recognize and favor their own generations.
+\newblock \emph{arXiv preprint arXiv:2404.13076}, 2024.
+
+\bibitem[Rafailov et~al.(2023)Rafailov, Sharma, Mitchell, Ermon, Manning, and Finn]{rafailov2023direct}
+Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher~D Manning, and Chelsea Finn.
+\newblock Direct preference optimization: Your language model is secretly a reward model.
+\newblock \emph{arXiv preprint arXiv:2305.18290}, 2023.
+
+\bibitem[Rafailov et~al.(2024)Rafailov, Hejna, Park, and Finn]{rafailov2024r}
+Rafael Rafailov, Joey Hejna, Ryan Park, and Chelsea Finn.
+\newblock From $r$ to $q^*$: Your language model is secretly a q-function.
+\newblock \emph{arXiv preprint arXiv:2404.12358}, 2024.
+
+\bibitem[Ryan et~al.(2024)Ryan, Held, and Yang]{ryan2024unintended}
+Michael~J Ryan, William Held, and Diyi Yang.
+\newblock Unintended impacts of llm alignment on global representation.
+\newblock \emph{arXiv preprint arXiv:2402.15018}, 2024.
+
+\bibitem[Santurkar et~al.(2023)Santurkar, Durmus, Ladhak, Lee, Liang, and Hashimoto]{santurkar2023whose}
+Shibani Santurkar, Esin Durmus, Faisal Ladhak, Cinoo Lee, Percy Liang, and Tatsunori Hashimoto.
+\newblock Whose opinions do language models reflect?
+\newblock \emph{arXiv preprint arXiv:2303.17548}, 2023.
+
+\bibitem[Schulman et~al.(2017)Schulman, Wolski, Dhariwal, Radford, and Klimov]{ppo}
+John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov.
+\newblock Proximal policy optimization algorithms.
+\newblock \emph{arXiv preprint arXiv:1707.06347}, 2017.
+
+\bibitem[Sikchi et~al.(2022)Sikchi, Saran, Goo, and Niekum]{sikchi2022a}
+Harshit Sikchi, Akanksha Saran, Wonjoon Goo, and Scott Niekum.
+\newblock A ranking game for imitation learning, 2022.
+\newblock URL \url{https://openreview.net/forum?id=I59qJ0sJ2nh}.
+
+\bibitem[Song et~al.(2024)Song, Yin, Yue, Huang, Li, and Lin]{song-etal-2024-trial}
+Yifan Song, Da~Yin, Xiang Yue, Jie Huang, Sujian Li, and Bill~Yuchen Lin.
+\newblock Trial and error: Exploration-based trajectory optimization of {LLM} agents.
+\newblock In Lun-Wei Ku, Andre Martins, and Vivek Srikumar (eds.), \emph{Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)}, pp.\  7584--7600, Bangkok, Thailand, August 2024. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2024.acl-long.409}.
+\newblock URL \url{https://aclanthology.org/2024.acl-long.409}.
+
+\bibitem[Stephan et~al.(2024)Stephan, Khazatsky, Mitchell, Chen, Hsu, Sharma, and Finn]{stephan2024rlvf}
+Moritz Stephan, Alexander Khazatsky, Eric Mitchell, Annie~S Chen, Sheryl Hsu, Archit Sharma, and Chelsea Finn.
+\newblock Rlvf: Learning from verbal feedback without overgeneralization.
+\newblock \emph{arXiv preprint arXiv:2402.10893}, 2024.
+
+\bibitem[Stiennon et~al.(2020)Stiennon, Ouyang, Wu, Ziegler, Lowe, Voss, Radford, Amodei, and Christiano]{stiennon2020learning}
+Nisan Stiennon, Long Ouyang, Jeff Wu, Daniel~M Ziegler, Ryan Lowe, Chelsea Voss, Alec Radford, Dario Amodei, and Paul Christiano.
+\newblock Learning to summarize from human feedback.
+\newblock \emph{arXiv preprint arXiv:2009.01325}, 2020.
+
+\bibitem[Thoppilan et~al.(2022)Thoppilan, De~Freitas, Hall, Shazeer, Kulshreshtha, Cheng, Jin, Bos, Baker, Du, et~al.]{thoppilan2022lamda}
+Romal Thoppilan, Daniel De~Freitas, Jamie Hall, Noam Shazeer, Apoorv Kulshreshtha, Heng-Tze Cheng, Alicia Jin, Taylor Bos, Leslie Baker, Yu~Du, et~al.
+\newblock Lamda: Language models for dialog applications.
+\newblock \emph{arXiv preprint arXiv:2201.08239}, 2022.
+
+\bibitem[Watson et~al.(2023)Watson, Huang, and Heess]{Watson2023csil}
+Joe Watson, Sandy~H. Huang, and Nicolas Heess.
+\newblock Coherent soft imitation learning.
+\newblock In \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 2023.
+
+\bibitem[Wei et~al.(2022)Wei, Wang, Schuurmans, Bosma, Xia, Chi, Le, Zhou, et~al.]{wei2022chain}
+Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Fei Xia, Ed~Chi, Quoc~V Le, Denny Zhou, et~al.
+\newblock Chain-of-thought prompting elicits reasoning in large language models.
+\newblock \emph{Advances in Neural Information Processing Systems}, 35:\penalty0 24824--24837, 2022.
+
+\bibitem[Williams(1992)]{williams1992simple}
+Ronald~J Williams.
+\newblock Simple statistical gradient-following algorithms for connectionist reinforcement learning.
+\newblock \emph{Machine learning}, 8:\penalty0 229--256, 1992.
+
+\bibitem[Wu \& Hu(2018)Wu and Hu]{wu2018learning}
+Yuxiang Wu and Baotian Hu.
+\newblock Learning to extract coherent summary via deep reinforcement learning.
+\newblock In \emph{Proceedings of the AAAI conference on artificial intelligence}, volume~32, 2018.
+
+\bibitem[Wu et~al.(2024)Wu, Hu, Shi, Dziri, Suhr, Ammanabrolu, Smith, Ostendorf, and Hajishirzi]{wu2024fine}
+Zeqiu Wu, Yushi Hu, Weijia Shi, Nouha Dziri, Alane Suhr, Prithviraj Ammanabrolu, Noah~A Smith, Mari Ostendorf, and Hannaneh Hajishirzi.
+\newblock Fine-grained human feedback gives better rewards for language model training.
+\newblock \emph{Advances in Neural Information Processing Systems}, 36, 2024.
+
+\bibitem[Yuan et~al.(2024)Yuan, Pang, Cho, Sukhbaatar, Xu, and Weston]{yuan2024self}
+Weizhe Yuan, Richard~Yuanzhe Pang, Kyunghyun Cho, Sainbayar Sukhbaatar, Jing Xu, and Jason Weston.
+\newblock Self-rewarding language models.
+\newblock \emph{arXiv preprint arXiv:2401.10020}, 2024.
+
+\bibitem[Zamfirescu-Pereira et~al.(2023)Zamfirescu-Pereira, Wong, Hartmann, and Yang]{zamfirescu2023johnny}
+JD~Zamfirescu-Pereira, Richmond~Y Wong, Bjoern Hartmann, and Qian Yang.
+\newblock Why johnny can’t prompt: how non-ai experts try (and fail) to design llm prompts.
+\newblock In \emph{Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems}, pp.\  1--21, 2023.
+
+\bibitem[Zelikman et~al.(2022)Zelikman, Wu, Mu, and Goodman]{zelikman2022star}
+Eric Zelikman, Yuhuai Wu, Jesse Mu, and Noah Goodman.
+\newblock Star: Bootstrapping reasoning with reasoning.
+\newblock \emph{Advances in Neural Information Processing Systems}, 35:\penalty0 15476--15488, 2022.
+
+\bibitem[Zelikman et~al.(2024)Zelikman, Harik, Shao, Jayasiri, Haber, and Goodman]{zelikman2024quietstar}
+Eric Zelikman, Georges Harik, Yijia Shao, Varuna Jayasiri, Nick Haber, and Noah~D. Goodman.
+\newblock Quiet-star: Language models can teach themselves to think before speaking, 2024.
+
+\bibitem[Zhao et~al.(2023)Zhao, Dang, and Grover]{zhao2023group}
+Siyan Zhao, John Dang, and Aditya Grover.
+\newblock Group preference optimization: Few-shot alignment of large language models.
+\newblock \emph{arXiv preprint arXiv:2310.11523}, 2023.
+
+\bibitem[Zheng et~al.(2024)Zheng, Chiang, Sheng, Zhuang, Wu, Zhuang, Lin, Li, Li, Xing, et~al.]{zheng2024judging}
+Lianmin Zheng, Wei-Lin Chiang, Ying Sheng, Siyuan Zhuang, Zhanghao Wu, Yonghao Zhuang, Zi~Lin, Zhuohan Li, Dacheng Li, Eric Xing, et~al.
+\newblock Judging llm-as-a-judge with mt-bench and chatbot arena.
+\newblock \emph{Advances in Neural Information Processing Systems}, 36, 2024.
+
+\bibitem[Zhou et~al.(2024)Zhou, Liu, Xu, Iyer, Sun, Mao, Ma, Efrat, Yu, Yu, et~al.]{zhou2024lima}
+Chunting Zhou, Pengfei Liu, Puxin Xu, Srinivasan Iyer, Jiao Sun, Yuning Mao, Xuezhe Ma, Avia Efrat, Ping Yu, Lili Yu, et~al.
+\newblock Lima: Less is more for alignment.
+\newblock \emph{Advances in Neural Information Processing Systems}, 36, 2024.
+
+\bibitem[Zhou et~al.(2022)Zhou, Muresanu, Han, Paster, Pitis, Chan, and Ba]{zhou2022large}
+Yongchao Zhou, Andrei~Ioan Muresanu, Ziwen Han, Keiran Paster, Silviu Pitis, Harris Chan, and Jimmy Ba.
+\newblock Large language models are human-level prompt engineers.
+\newblock \emph{arXiv preprint arXiv:2211.01910}, 2022.
+
+\bibitem[Ziebart(2010)]{ziebart2010modeling}
+Brian~D Ziebart.
+\newblock \emph{Modeling purposeful adaptive behavior with the principle of maximum causal entropy}.
+\newblock Carnegie Mellon University, 2010.
+
+\bibitem[Ziebart et~al.(2008)Ziebart, Maas, Bagnell, Dey, et~al.]{ziebart2008maximum}
+Brian~D Ziebart, Andrew~L Maas, J~Andrew Bagnell, Anind~K Dey, et~al.
+\newblock Maximum entropy inverse reinforcement learning.
+\newblock In \emph{Aaai}, volume~8, pp.\  1433--1438. Chicago, IL, USA, 2008.
+
+\bibitem[Ziegler et~al.(2019)Ziegler, Stiennon, Wu, Brown, Radford, Amodei, Christiano, and Irving]{ziegler2019fine}
+Daniel~M Ziegler, Nisan Stiennon, Jeffrey Wu, Tom~B Brown, Alec Radford, Dario Amodei, Paul Christiano, and Geoffrey Irving.
+\newblock Fine-tuning language models from human preferences.
+\newblock \emph{arXiv preprint arXiv:1909.08593}, 2019.
+
+\end{thebibliography}

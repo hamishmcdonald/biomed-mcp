@@ -390,5 +390,3 @@ Studying the phase transitions of glassy systems can be challenging even for rel
 - {{cite key="boldini2024stigmergy" text="Boldini et al., 2024"}}
 - {{cite key="amit1987statistical" text="Amit et al., 1987"}}
 - {{cite key="edwards1975theory" text="Edwards et al., 1975"}}
-- {{cite key="szabo2013cellular" text="Szab{\'o} et al., 2013"}}
-- {{cite key="mezard2017mean" text="M{\'e}zard et al., 2017"}}

@@ -1,0 +1,277 @@
+\begin{thebibliography}{51}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[AI(2023)]{litgpt-2023}
+AI, L.
+\newblock Litgpt.
+\newblock \url{https://github.com/Lightning-AI/litgpt}, 2023.
+
+\bibitem[Ankner et~al.(2024)Ankner, Blakeney, Sreenivasan, Marion, Leavitt, and Paul]{ankner2024perplexedperplexityperplexitybaseddata}
+Ankner, Z., Blakeney, C., Sreenivasan, K., Marion, M., Leavitt, M.~L., and Paul, M.
+\newblock Perplexed by perplexity: Perplexity-based data pruning with small reference models, 2024.
+\newblock URL \url{https://arxiv.org/abs/2405.20541}.
+
+\bibitem[Bevendorff et~al.(2018)Bevendorff, Stein, Hagen, and Potthast]{bevendorff:2018}
+Bevendorff, J., Stein, B., Hagen, M., and Potthast, M.
+\newblock {Elastic ChatNoir: Search Engine for the ClueWeb and the Common Crawl}.
+\newblock In Azzopardi, L., Hanbury, A., Pasi, G., and Piwowarski, B. (eds.), \emph{Advances in Information Retrieval. 40th European Conference on IR Research (ECIR 2018)}, Lecture Notes in Computer Science, Berlin Heidelberg New York, March 2018. Springer.
+
+\bibitem[Biderman et~al.(2023)Biderman, Schoelkopf, Anthony, Bradley, O’Brien, Hallahan, Khan, Purohit, Prashanth, Raff, et~al.]{biderman2023pythia}
+Biderman, S., Schoelkopf, H., Anthony, Q.~G., Bradley, H., O’Brien, K., Hallahan, E., Khan, M.~A., Purohit, S., Prashanth, U.~S., Raff, E., et~al.
+\newblock Pythia: A suite for analyzing large language models across training and scaling.
+\newblock In \emph{International Conference on Machine Learning}, pp.\  2397--2430. PMLR, 2023.
+
+\bibitem[Bisk et~al.(2020)Bisk, Zellers, Bras, Gao, and Choi]{Bisk2020PIQAAI}
+Bisk, Y., Zellers, R., Bras, R.~L., Gao, J., and Choi, Y.
+\newblock Piqa: Reasoning about physical commonsense in natural language.
+\newblock In \emph{AAAI}, 2020.
+
+\bibitem[Chen et~al.(2021)Chen, Tworek, Jun, Yuan, de~Oliveira~Pinto, Kaplan, Edwards, Burda, Joseph, Brockman, Ray, Puri, Krueger, Petrov, Khlaaf, Sastry, Mishkin, Chan, Gray, Ryder, Pavlov, Power, Kaiser, Bavarian, Winter, Tillet, Such, Cummings, Plappert, Chantzis, Barnes, Herbert-Voss, Guss, Nichol, Paino, Tezak, Tang, Babuschkin, Balaji, Jain, Saunders, Hesse, Carr, Leike, Achiam, Misra, Morikawa, Radford, Knight, Brundage, Murati, Mayer, Welinder, McGrew, Amodei, McCandlish, Sutskever, and Zaremba]{Chen2021EvaluatingLL}
+Chen, M., Tworek, J., Jun, H., Yuan, Q., de~Oliveira~Pinto, H.~P., Kaplan, J., Edwards, H., Burda, Y., Joseph, N., Brockman, G., Ray, A., Puri, R., Krueger, G., Petrov, M., Khlaaf, H., Sastry, G., Mishkin, P., Chan, B., Gray, S., Ryder, N., Pavlov, M., Power, A., Kaiser, L., Bavarian, M., Winter, C., Tillet, P., Such, F.~P., Cummings, D., Plappert, M., Chantzis, F., Barnes, E., Herbert-Voss, A., Guss, W.~H., Nichol, A., Paino, A., Tezak, N., Tang, J., Babuschkin, I., Balaji, S., Jain, S., Saunders, W., Hesse, C., Carr, A.~N., Leike, J., Achiam, J., Misra, V., Morikawa, E., Radford, A., Knight, M., Brundage, M., Murati, M., Mayer, K., Welinder, P., McGrew, B., Amodei, D., McCandlish, S., Sutskever, I., and Zaremba, W.
+\newblock Evaluating large language models trained on code.
+\newblock \emph{ArXiv}, 2021.
+
+\bibitem[Chowdhery et~al.(2023)Chowdhery, Narang, Devlin, Bosma, Mishra, Roberts, Barham, Chung, Sutton, Gehrmann, Schuh, Shi, Tsvyashchenko, Maynez, Rao, Barnes, Tay, Shazeer, Prabhakaran, Reif, Du, Hutchinson, Pope, Bradbury, Austin, Isard, Gur-Ari, Yin, Duke, Levskaya, Ghemawat, Dev, Michalewski, Garcia, Misra, Robinson, Fedus, Zhou, Ippolito, Luan, Lim, Zoph, Spiridonov, Sepassi, Dohan, Agrawal, Omernick, Dai, Pillai, Pellat, Lewkowycz, Moreira, Child, Polozov, Lee, Zhou, Wang, Saeta, Diaz, Firat, Catasta, Wei, Meier-Hellstern, Eck, Dean, Petrov, and Fiedel]{palm}
+Chowdhery, A., Narang, S., Devlin, J., Bosma, M., Mishra, G., Roberts, A., Barham, P., Chung, H.~W., Sutton, C., Gehrmann, S., Schuh, P., Shi, K., Tsvyashchenko, S., Maynez, J., Rao, A., Barnes, P., Tay, Y., Shazeer, N., Prabhakaran, V., Reif, E., Du, N., Hutchinson, B., Pope, R., Bradbury, J., Austin, J., Isard, M., Gur-Ari, G., Yin, P., Duke, T., Levskaya, A., Ghemawat, S., Dev, S., Michalewski, H., Garcia, X., Misra, V., Robinson, K., Fedus, L., Zhou, D., Ippolito, D., Luan, D., Lim, H., Zoph, B., Spiridonov, A., Sepassi, R., Dohan, D., Agrawal, S., Omernick, M., Dai, A.~M., Pillai, T.~S., Pellat, M., Lewkowycz, A., Moreira, E., Child, R., Polozov, O., Lee, K., Zhou, Z., Wang, X., Saeta, B., Diaz, M., Firat, O., Catasta, M., Wei, J., Meier-Hellstern, K., Eck, D., Dean, J., Petrov, S., and Fiedel, N.
+\newblock Palm: Scaling language modeling with pathways.
+\newblock \emph{Journal of Machine Learning Research}, 24\penalty0 (240):\penalty0 1--113, 2023.
+\newblock URL \url{http://jmlr.org/papers/v24/22-1144.html}.
+
+\bibitem[Clark et~al.(2018)Clark, Cowhey, Etzioni, Khot, Sabharwal, Schoenick, and Tafjord]{Clark2018ThinkYHS}
+Clark, P., Cowhey, I., Etzioni, O., Khot, T., Sabharwal, A., Schoenick, C., and Tafjord, O.
+\newblock Think you have solved question answering? try arc, the ai2 reasoning challenge.
+\newblock \emph{ArXiv}, abs/1803.05457, 2018.
+
+\bibitem[Cobbe et~al.(2021)Cobbe, Hilton, and Schulman]{Cobbe2021TrainingVT}
+Cobbe, K., Hilton, J., and Schulman, J.
+\newblock Training verifiers to solve math word problems.
+\newblock \emph{ArXiv}, abs/2110.14168, 2021.
+
+\bibitem[Contributors(2023)]{2023opencompass}
+Contributors, O.
+\newblock Opencompass: A universal evaluation platform for foundation models.
+\newblock \url{https://github.com/open-compass/opencompass}, 2023.
+
+\bibitem[Dagan et~al.(2005)Dagan, Glickman, and Magnini]{Dagan2005ThePR}
+Dagan, I., Glickman, O., and Magnini, B.
+\newblock The pascal recognising textual entailment challenge.
+\newblock In \emph{Machine Learning Challenges Workshop}, 2005.
+
+\bibitem[DeepSeek-AI(2024)]{deepseek-llm}
+DeepSeek-AI.
+\newblock Deepseek llm: Scaling open-source language models with longtermism.
+\newblock \emph{arXiv preprint arXiv:2401.02954}, 2024.
+\newblock URL \url{https://github.com/deepseek-ai/DeepSeek-LLM}.
+
+\bibitem[Deletang et~al.(2024)Deletang, Ruoss, Duquenne, Catt, Genewein, Mattern, Grau-Moya, Wenliang, Aitchison, Orseau, Hutter, and Veness]{deletang2024language}
+Deletang, G., Ruoss, A., Duquenne, P.-A., Catt, E., Genewein, T., Mattern, C., Grau-Moya, J., Wenliang, L.~K., Aitchison, M., Orseau, L., Hutter, M., and Veness, J.
+\newblock Language modeling is compression.
+\newblock In \emph{The Twelfth International Conference on Learning Representations}, 2024.
+\newblock URL \url{https://openreview.net/forum?id=jznbgiynus}.
+
+\bibitem[Engstrom et~al.(2024)Engstrom, Feldmann, and Madry]{dsdm}
+Engstrom, L., Feldmann, A., and Madry, A.
+\newblock Dsdm: Model-aware dataset selection with datamodels, 2024.
+\newblock URL \url{https://arxiv.org/abs/2401.12926}.
+
+\bibitem[Gao et~al.(2024)Gao, Tow, Abbasi, Biderman, Black, DiPofi, Foster, Golding, Hsu, Le~Noac'h, Li, McDonell, Muennighoff, Ociepa, Phang, Reynolds, Schoelkopf, Skowron, Sutawika, Tang, Thite, Wang, Wang, and Zou]{eval-harness}
+Gao, L., Tow, J., Abbasi, B., Biderman, S., Black, S., DiPofi, A., Foster, C., Golding, L., Hsu, J., Le~Noac'h, A., Li, H., McDonell, K., Muennighoff, N., Ociepa, C., Phang, J., Reynolds, L., Schoelkopf, H., Skowron, A., Sutawika, L., Tang, E., Thite, A., Wang, B., Wang, K., and Zou, A.
+\newblock A framework for few-shot language model evaluation, 07 2024.
+\newblock URL \url{https://zenodo.org/records/12608602}.
+
+\bibitem[Hendrycks et~al.(2020)Hendrycks, Basart, Mazeika, Zou, and Steinhardt]{Hendrycks2020MeasuringMM}
+Hendrycks, D., Basart, S., Mazeika, M., Zou, A., and Steinhardt, J.
+\newblock Measuring massive multitask language understanding.
+\newblock \emph{ArXiv}, abs/2009.03300, 2020.
+
+\bibitem[Hoffmann et~al.(2024)Hoffmann, Borgeaud, Mensch, Buchatskaya, Cai, Rutherford, de~Las~Casas, Hendricks, Welbl, Clark, Hennigan, Noland, Millican, van~den Driessche, Damoc, Guy, Osindero, Simonyan, Elsen, Vinyals, Rae, and Sifre]{computingoptimallm}
+Hoffmann, J., Borgeaud, S., Mensch, A., Buchatskaya, E., Cai, T., Rutherford, E., de~Las~Casas, D., Hendricks, L.~A., Welbl, J., Clark, A., Hennigan, T., Noland, E., Millican, K., van~den Driessche, G., Damoc, B., Guy, A., Osindero, S., Simonyan, K., Elsen, E., Vinyals, O., Rae, J.~W., and Sifre, L.
+\newblock Training compute-optimal large language models.
+\newblock In \emph{Proceedings of the 36th International Conference on Neural Information Processing Systems}, NIPS '22, Red Hook, NY, USA, 2024. Curran Associates Inc.
+\newblock ISBN 9781713871088.
+
+\bibitem[Huang et~al.(2024)Huang, Zhang, Shan, and He]{huang2024compression}
+Huang, Y., Zhang, J., Shan, Z., and He, J.
+\newblock Compression represents intelligence linearly.
+\newblock In \emph{First Conference on Language Modeling}, 2024.
+\newblock URL \url{https://openreview.net/forum?id=SHMj84U5SH}.
+
+\bibitem[Joulin et~al.(2017)Joulin, Grave, Bojanowski, and Mikolov]{joulin2017bag}
+Joulin, A., Grave, E., Bojanowski, P., and Mikolov, T.
+\newblock Bag of tricks for efficient text classification.
+\newblock In \emph{Proceedings of the 15th Conference of the European Chapter of the Association for Computational Linguistics: Volume 2, Short Papers}, pp.\  427--431. Association for Computational Linguistics, April 2017.
+
+\bibitem[Kaplan et~al.(2020)Kaplan, McCandlish, Henighan, Brown, Chess, Child, Gray, Radford, Wu, and Amodei]{kaplan2020scalinglawsneurallanguage}
+Kaplan, J., McCandlish, S., Henighan, T., Brown, T.~B., Chess, B., Child, R., Gray, S., Radford, A., Wu, J., and Amodei, D.
+\newblock Scaling laws for neural language models, 2020.
+\newblock URL \url{https://arxiv.org/abs/2001.08361}.
+
+\bibitem[Khashabi et~al.(2018)Khashabi, Chaturvedi, Roth, Upadhyay, and Roth]{Khashabi2018LookingBM}
+Khashabi, D., Chaturvedi, S., Roth, M., Upadhyay, S., and Roth, D.
+\newblock Looking beyond the surface: A challenge set for reading comprehension over multiple sentences.
+\newblock In \emph{NAACL}, 2018.
+
+\bibitem[Lai et~al.(2017)Lai, Xie, Liu, Yang, and Hovy]{Lai2017RACELR}
+Lai, G., Xie, Q., Liu, H., Yang, Y., and Hovy, E.~H.
+\newblock Race: Large-scale reading comprehension dataset from examinations.
+\newblock In \emph{EMNLP}, 2017.
+
+\bibitem[Li et~al.(2024{\natexlab{a}})Li, Fang, Smyrnis, Ivgi, Jordan, Gadre, Bansal, Guha, Keh, Arora, Garg, Xin, Muennighoff, Heckel, Mercat, Chen, Gururangan, Wortsman, Albalak, Bitton, Nezhurina, Abbas, Hsieh, Ghosh, Gardner, Kilian, Zhang, Shao, Pratt, Sanyal, Ilharco, Daras, Marathe, Gokaslan, Zhang, Chandu, Nguyen, Vasiljevic, Kakade, Song, Sanghavi, Faghri, Oh, Zettlemoyer, Lo, El-Nouby, Pouransari, Toshev, Wang, Groeneveld, Soldaini, Koh, Jitsev, Kollar, Dimakis, Carmon, Dave, Schmidt, and Shankar]{li2024dclm}
+Li, J., Fang, A., Smyrnis, G., Ivgi, M., Jordan, M., Gadre, S., Bansal, H., Guha, E., Keh, S., Arora, K., Garg, S., Xin, R., Muennighoff, N., Heckel, R., Mercat, J., Chen, M., Gururangan, S., Wortsman, M., Albalak, A., Bitton, Y., Nezhurina, M., Abbas, A., Hsieh, C.-Y., Ghosh, D., Gardner, J., Kilian, M., Zhang, H., Shao, R., Pratt, S., Sanyal, S., Ilharco, G., Daras, G., Marathe, K., Gokaslan, A., Zhang, J., Chandu, K., Nguyen, T., Vasiljevic, I., Kakade, S., Song, S., Sanghavi, S., Faghri, F., Oh, S., Zettlemoyer, L., Lo, K., El-Nouby, A., Pouransari, H., Toshev, A., Wang, S., Groeneveld, D., Soldaini, L., Koh, P.~W., Jitsev, J., Kollar, T., Dimakis, A.~G., Carmon, Y., Dave, A., Schmidt, L., and Shankar, V.
+\newblock Datacomp-lm: In search of the next generation of training sets for language models.
+\newblock \emph{arXiv preprint arXiv:2406.11794}, 2024{\natexlab{a}}.
+
+\bibitem[Li et~al.(2024{\natexlab{b}})Li, Wei, Zhang, Yu, Hu, and Peng]{li-etal-2024-scalingfilter}
+Li, R., Wei, Y., Zhang, M., Yu, N., Hu, H., and Peng, H.
+\newblock {S}caling{F}ilter: Assessing data quality through inverse utilization of scaling laws.
+\newblock In Al-Onaizan, Y., Bansal, M., and Chen, Y.-N. (eds.), \emph{Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing}, pp.\  3209--3222, Miami, Florida, USA, November 2024{\natexlab{b}}. Association for Computational Linguistics.
+\newblock URL \url{https://aclanthology.org/2024.emnlp-main.187}.
+
+\bibitem[Liu et~al.(2020)Liu, Cui, Liu, Huang, Wang, and Zhang]{liu2020logiqa}
+Liu, J., Cui, L., Liu, H., Huang, D., Wang, Y., and Zhang, Y.
+\newblock Logiqa: A challenge dataset for machine reading comprehension with logical reasoning, 2020.
+
+\bibitem[Marion et~al.(2023)Marion, Üstün, Pozzobon, Wang, Fadaee, and Hooker]{marion2023moreinvestigatingdatapruning}
+Marion, M., Üstün, A., Pozzobon, L., Wang, A., Fadaee, M., and Hooker, S.
+\newblock When less is more: Investigating data pruning for pretraining llms at scale, 2023.
+\newblock URL \url{https://arxiv.org/abs/2309.04564}.
+
+\bibitem[Mihaylov et~al.(2018)Mihaylov, Clark, Khot, and Sabharwal]{Mihaylov2018CanAS}
+Mihaylov, T., Clark, P., Khot, T., and Sabharwal, A.
+\newblock Can a suit of armor conduct electricity? a new dataset for open book question answering.
+\newblock In \emph{EMNLP}, 2018.
+
+\bibitem[Paperno et~al.(2016)Paperno, Kruszewski, Lazaridou, Pham, Bernardi, Pezzelle, Baroni, Boleda, and Fern{\'a}ndez]{Paperno2016TheL}
+Paperno, D., Kruszewski, G., Lazaridou, A., Pham, Q.~N., Bernardi, R., Pezzelle, S., Baroni, M., Boleda, G., and Fern{\'a}ndez, R.
+\newblock The lambada dataset: Word prediction requiring a broad discourse context.
+\newblock In \emph{ACL}, 2016.
+
+\bibitem[Penedo et~al.(2024{\natexlab{a}})Penedo, Kydl{\'\i}{\v{c}}ek, allal, Lozhkov, Mitchell, Raffel, Werra, and Wolf]{fineweb}
+Penedo, G., Kydl{\'\i}{\v{c}}ek, H., allal, L.~B., Lozhkov, A., Mitchell, M., Raffel, C., Werra, L.~V., and Wolf, T.
+\newblock The fineweb datasets: Decanting the web for the finest text data at scale.
+\newblock In \emph{The Thirty-eight Conference on Neural Information Processing Systems Datasets and Benchmarks Track}, 2024{\natexlab{a}}.
+\newblock URL \url{https://openreview.net/forum?id=n6SCkn2QaG}.
+
+\bibitem[Penedo et~al.(2024{\natexlab{b}})Penedo, Kydlíček, allal, Lozhkov, Mitchell, Raffel, Werra, and Wolf]{penedo2024finewebdatasetsdecantingweb}
+Penedo, G., Kydlíček, H., allal, L.~B., Lozhkov, A., Mitchell, M., Raffel, C., Werra, L.~V., and Wolf, T.
+\newblock The fineweb datasets: Decanting the web for the finest text data at scale, 2024{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2406.17557}.
+
+\bibitem[Penedo et~al.(2024{\natexlab{c}})Penedo, Kydlíček, Cappelli, Sasko, and Wolf]{penedo2024datatrove}
+Penedo, G., Kydlíček, H., Cappelli, A., Sasko, M., and Wolf, T.
+\newblock Datatrove: large scale data processing, 2024{\natexlab{c}}.
+\newblock URL \url{https://github.com/huggingface/datatrove}.
+
+\bibitem[Penedo et~al.(2024{\natexlab{d}})Penedo, Malartic, Hesslow, Cojocaru, Alobeidli, Cappelli, Pannier, Almazrouei, and Launay]{refinedweb}
+Penedo, G., Malartic, Q., Hesslow, D., Cojocaru, R., Alobeidli, H., Cappelli, A., Pannier, B., Almazrouei, E., and Launay, J.
+\newblock The refinedweb dataset for falcon llm: outperforming curated corpora with web data only.
+\newblock In \emph{Proceedings of the 37th International Conference on Neural Information Processing Systems}, NIPS '23, Red Hook, NY, USA, 2024{\natexlab{d}}. Curran Associates Inc.
+
+\bibitem[Rae et~al.(2021)Rae, Borgeaud, Cai, Millican, Hoffmann, Song, Aslanides, Henderson, Ring, Young, Rutherford, Hennigan, Menick, Cassirer, Powell, van~den Driessche, Hendricks, Rauh, Huang, Glaese, Welbl, Dathathri, Huang, Uesato, Mellor, Higgins, Creswell, McAleese, Wu, Elsen, Jayakumar, Buchatskaya, Budden, Sutherland, Simonyan, Paganini, Sifre, Martens, Li, Kuncoro, Nematzadeh, Gribovskaya, Donato, Lazaridou, Mensch, Lespiau, Tsimpoukelli, Grigorev, Fritz, Sottiaux, Pajarskas, Pohlen, Gong, Toyama, de~Masson~d'Autume, Li, Terzi, Mikulik, Babuschkin, Clark, de~Las~Casas, Guy, Jones, Bradbury, Johnson, Hechtman, Weidinger, Gabriel, Isaac, Lockhart, Osindero, Rimell, Dyer, Vinyals, Ayoub, Stanway, Bennett, Hassabis, Kavukcuoglu, and Irving]{Rae2021ScalingLM}
+Rae, J.~W., Borgeaud, S., Cai, T., Millican, K., Hoffmann, J., Song, F., Aslanides, J., Henderson, S., Ring, R., Young, S., Rutherford, E., Hennigan, T., Menick, J., Cassirer, A., Powell, R., van~den Driessche, G., Hendricks, L.~A., Rauh, M., Huang, P.-S., Glaese, A., Welbl, J., Dathathri, S., Huang, S., Uesato, J., Mellor, J. F.~J., Higgins, I., Creswell, A., McAleese, N., Wu, A., Elsen, E., Jayakumar, S.~M., Buchatskaya, E., Budden, D., Sutherland, E., Simonyan, K., Paganini, M., Sifre, L., Martens, L., Li, X.~L., Kuncoro, A., Nematzadeh, A., Gribovskaya, E., Donato, D., Lazaridou, A., Mensch, A., Lespiau, J.-B., Tsimpoukelli, M., Grigorev, N.~K., Fritz, D., Sottiaux, T., Pajarskas, M., Pohlen, T., Gong, Z., Toyama, D., de~Masson~d'Autume, C., Li, Y., Terzi, T., Mikulik, V., Babuschkin, I., Clark, A., de~Las~Casas, D., Guy, A., Jones, C., Bradbury, J., Johnson, M.~G., Hechtman, B.~A., Weidinger, L., Gabriel, I., Isaac, W.~S., Lockhart, E., Osindero, S., Rimell, L., Dyer, C., Vinyals, O., Ayoub, K.~W.,
+  Stanway, J., Bennett, L.~L., Hassabis, D., Kavukcuoglu, K., and Irving, G.
+\newblock Scaling language models: Methods, analysis \& insights from training gopher.
+\newblock \emph{ArXiv}, abs/2112.11446, 2021.
+\newblock URL \url{https://api.semanticscholar.org/CorpusID:245353475}.
+
+\bibitem[Raffel et~al.(2020)Raffel, Shazeer, Roberts, Lee, Narang, Matena, Zhou, Li, and Liu]{c4}
+Raffel, C., Shazeer, N., Roberts, A., Lee, K., Narang, S., Matena, M., Zhou, Y., Li, W., and Liu, P.~J.
+\newblock Exploring the limits of transfer learning with a unified text-to-text transformer.
+\newblock \emph{J. Mach. Learn. Res.}, 21\penalty0 (1), January 2020.
+\newblock ISSN 1532-4435.
+
+\bibitem[Sakaguchi et~al.(2021)Sakaguchi, Bras, Bhagavatula, and Choi]{Sakaguchi2021WinoGrandeAA}
+Sakaguchi, K., Bras, R.~L., Bhagavatula, C., and Choi, Y.
+\newblock Winogrande: An adversarial winograd schema challenge at scale.
+\newblock In \emph{AAAI}, 2021.
+
+\bibitem[Sap et~al.(2019)Sap, Rashkin, Chen, Bras, and Choi]{Sap2019SocialIQASI}
+Sap, M., Rashkin, H., Chen, D., Bras, R.~L., and Choi, Y.
+\newblock Socialiqa: Commonsense reasoning about social interactions.
+\newblock In \emph{EMNLP}, 2019.
+
+\bibitem[Shoeybi et~al.(2020)Shoeybi, Patwary, Puri, LeGresley, Casper, and Catanzaro]{shoeybi2020megatronlmtrainingmultibillionparameter}
+Shoeybi, M., Patwary, M., Puri, R., LeGresley, P., Casper, J., and Catanzaro, B.
+\newblock Megatron-lm: Training multi-billion parameter language models using model parallelism, 2020.
+\newblock URL \url{https://arxiv.org/abs/1909.08053}.
+
+\bibitem[Soldaini et~al.(2024)Soldaini, Kinney, Bhagia, Schwenk, Atkinson, Authur, Bogin, Chandu, Dumas, Elazar, Hofmann, Jha, Kumar, Lucy, Lyu, Lambert, Magnusson, Morrison, Muennighoff, Naik, Nam, Peters, Ravichander, Richardson, Shen, Strubell, Subramani, Tafjord, Walsh, Zettlemoyer, Smith, Hajishirzi, Beltagy, Groeneveld, Dodge, and Lo]{soldaini-etal-2024-dolma}
+Soldaini, L., Kinney, R., Bhagia, A., Schwenk, D., Atkinson, D., Authur, R., Bogin, B., Chandu, K., Dumas, J., Elazar, Y., Hofmann, V., Jha, A., Kumar, S., Lucy, L., Lyu, X., Lambert, N., Magnusson, I., Morrison, J., Muennighoff, N., Naik, A., Nam, C., Peters, M., Ravichander, A., Richardson, K., Shen, Z., Strubell, E., Subramani, N., Tafjord, O., Walsh, E., Zettlemoyer, L., Smith, N., Hajishirzi, H., Beltagy, I., Groeneveld, D., Dodge, J., and Lo, K.
+\newblock Dolma: an open corpus of three trillion tokens for language model pretraining research.
+\newblock In Ku, L.-W., Martins, A., and Srikumar, V. (eds.), \emph{Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)}, pp.\  15725--15788, Bangkok, Thailand, August 2024. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2024.acl-long.840}.
+\newblock URL \url{https://aclanthology.org/2024.acl-long.840/}.
+
+\bibitem[Suzgun et~al.(2022)Suzgun, Scales, Sch{\"a}rli, Tay, Gehrmann, Tran, Chen, Freitag, Chung, Fedus, Wang, Wei, Bommasani, Zhou, Liang, Le, and Chi]{Suzgun2022ChallengingBE}
+Suzgun, M., Scales, N., Sch{\"a}rli, N., Tay, Y., Gehrmann, S., Tran, V.~Q., Chen, X., Freitag, M., Chung, H.~W., Fedus, W., Wang, X., Wei, J., Bommasani, R., Zhou, D., Liang, P., Le, Q.~V., and Chi, E.~H.
+\newblock Challenging big-bench tasks and whether chain-of-thought can solve them.
+\newblock \emph{ArXiv}, abs/2210.09261, 2022.
+
+\bibitem[Thrush et~al.(2024)Thrush, Potts, and Hashimoto]{thrush2024improvingpretrainingdatausing}
+Thrush, T., Potts, C., and Hashimoto, T.
+\newblock Improving pretraining data using perplexity correlations, 2024.
+\newblock URL \url{https://arxiv.org/abs/2409.05816}.
+
+\bibitem[Touvron et~al.(2023{\natexlab{a}})Touvron, Lavril, Izacard, Martinet, Lachaux, Lacroix, Rozière, Goyal, Hambro, Azhar, Rodriguez, Joulin, Grave, and Lample]{touvron2023llamaopenefficientfoundation}
+Touvron, H., Lavril, T., Izacard, G., Martinet, X., Lachaux, M.-A., Lacroix, T., Rozière, B., Goyal, N., Hambro, E., Azhar, F., Rodriguez, A., Joulin, A., Grave, E., and Lample, G.
+\newblock Llama: Open and efficient foundation language models, 2023{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2302.13971}.
+
+\bibitem[Touvron et~al.(2023{\natexlab{b}})Touvron, Martin, Stone, Albert, Almahairi, Babaei, Bashlykov, Batra, Bhargava, Bhosale, Bikel, Blecher, Ferrer, Chen, Cucurull, Esiobu, Fernandes, Fu, Fu, Fuller, Gao, Goswami, Goyal, Hartshorn, Hosseini, Hou, Inan, Kardas, Kerkez, Khabsa, Kloumann, Korenev, Koura, Lachaux, Lavril, Lee, Liskovich, Lu, Mao, Martinet, Mihaylov, Mishra, Molybog, Nie, Poulton, Reizenstein, Rungta, Saladi, Schelten, Silva, Smith, Subramanian, Tan, Tang, Taylor, Williams, Kuan, Xu, Yan, Zarov, Zhang, Fan, Kambadur, Narang, Rodriguez, Stojnic, Edunov, and Scialom]{touvron2023llama2openfoundation}
+Touvron, H., Martin, L., Stone, K., Albert, P., Almahairi, A., Babaei, Y., Bashlykov, N., Batra, S., Bhargava, P., Bhosale, S., Bikel, D., Blecher, L., Ferrer, C.~C., Chen, M., Cucurull, G., Esiobu, D., Fernandes, J., Fu, J., Fu, W., Fuller, B., Gao, C., Goswami, V., Goyal, N., Hartshorn, A., Hosseini, S., Hou, R., Inan, H., Kardas, M., Kerkez, V., Khabsa, M., Kloumann, I., Korenev, A., Koura, P.~S., Lachaux, M.-A., Lavril, T., Lee, J., Liskovich, D., Lu, Y., Mao, Y., Martinet, X., Mihaylov, T., Mishra, P., Molybog, I., Nie, Y., Poulton, A., Reizenstein, J., Rungta, R., Saladi, K., Schelten, A., Silva, R., Smith, E.~M., Subramanian, R., Tan, X.~E., Tang, B., Taylor, R., Williams, A., Kuan, J.~X., Xu, P., Yan, Z., Zarov, I., Zhang, Y., Fan, A., Kambadur, M., Narang, S., Rodriguez, A., Stojnic, R., Edunov, S., and Scialom, T.
+\newblock Llama 2: Open foundation and fine-tuned chat models, 2023{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2307.09288}.
+
+\bibitem[Welbl et~al.(2017)Welbl, Liu, and Gardner]{Welbl2017CrowdsourcingMC}
+Welbl, J., Liu, N.~F., and Gardner, M.
+\newblock Crowdsourcing multiple choice science questions.
+\newblock In \emph{Workshop on Noisy User-generated Text}, 2017.
+
+\bibitem[Wenzek et~al.(2020)Wenzek, Lachaux, Conneau, Chaudhary, Guzm{\'a}n, Joulin, and Grave]{wenzek-etal-2020-ccnet}
+Wenzek, G., Lachaux, M.-A., Conneau, A., Chaudhary, V., Guzm{\'a}n, F., Joulin, A., and Grave, E.
+\newblock {CCN}et: Extracting high quality monolingual datasets from web crawl data.
+\newblock In Calzolari, N., B{\'e}chet, F., Blache, P., Choukri, K., Cieri, C., Declerck, T., Goggi, S., Isahara, H., Maegaard, B., Mariani, J., Mazo, H., Moreno, A., Odijk, J., and Piperidis, S. (eds.), \emph{Proceedings of the Twelfth Language Resources and Evaluation Conference}, pp.\  4003--4012, Marseille, France, May 2020. European Language Resources Association.
+\newblock ISBN 979-10-95546-34-4.
+\newblock URL \url{https://aclanthology.org/2020.lrec-1.494/}.
+
+\bibitem[Wettig et~al.(2024)Wettig, Gupta, Malik, and Chen]{wettig2024qurating}
+Wettig, A., Gupta, A., Malik, S., and Chen, D.
+\newblock {QuRating}: Selecting high-quality data for training language models.
+\newblock In \emph{International Conference on Machine Learning (ICML)}, 2024.
+
+\bibitem[Xie et~al.(2023)Xie, Santurkar, Ma, and Liang]{xie2023dsir}
+Xie, S.~M., Santurkar, S., Ma, T., and Liang, P.
+\newblock Data selection for language models via importance resampling.
+\newblock In \emph{Thirty-seventh Conference on Neural Information Processing Systems}, 2023.
+\newblock URL \url{https://openreview.net/forum?id=uPSQv0leAu}.
+
+\bibitem[Yu et~al.(2024)Yu, Das, and Xiong]{yu2024mates}
+Yu, Z., Das, S., and Xiong, C.
+\newblock {MATES}: Model-aware data selection for efficient pretraining with data influence models.
+\newblock In \emph{The Thirty-eighth Annual Conference on Neural Information Processing Systems}, 2024.
+\newblock URL \url{https://openreview.net/forum?id=6gzPSMUAz2}.
+
+\bibitem[Zellers et~al.(2019)Zellers, Holtzman, Bisk, Farhadi, and Choi]{Zellers2019HellaSwagCA}
+Zellers, R., Holtzman, A., Bisk, Y., Farhadi, A., and Choi, Y.
+\newblock Hellaswag: Can a machine really finish your sentence?
+\newblock In \emph{ACL}, 2019.
+
+\bibitem[Zhang et~al.(2024{\natexlab{a}})Zhang, Qu, Liu, Zhang, Lin, Yu, Pan, Cheng, Liu, Lin, Yuan, Zheng, Pang, Du, Liang, Ma, Li, Ma, Lin, Benetos, Yang, Zhou, Ma, Liu, Niu, Wang, Que, Liu, Liu, Guo, Gao, Zhou, Zhang, Zhou, Wang, Bai, Zhang, Zhang, Wang, Yang, Zhao, Zhang, Ouyang, Huang, and Chen]{zhang2024mapneo}
+Zhang, G., Qu, S., Liu, J., Zhang, C., Lin, C., Yu, C.~L., Pan, D., Cheng, E., Liu, J., Lin, Q., Yuan, R., Zheng, T., Pang, W., Du, X., Liang, Y., Ma, Y., Li, Y., Ma, Z., Lin, B., Benetos, E., Yang, H., Zhou, J., Ma, K., Liu, M., Niu, M., Wang, N., Que, Q., Liu, R., Liu, S., Guo, S., Gao, S., Zhou, W., Zhang, X., Zhou, Y., Wang, Y., Bai, Y., Zhang, Y., Zhang, Y., Wang, Z., Yang, Z., Zhao, Z., Zhang, J., Ouyang, W., Huang, W., and Chen, W.
+\newblock Map-neo: Highly capable and transparent bilingual large language model series.
+\newblock \emph{arXiv preprint arXiv: 2405.19327}, 2024{\natexlab{a}}.
+
+\bibitem[Zhang et~al.(2024{\natexlab{b}})Zhang, Zeng, Wang, and Lu]{zhang2024tinyllama}
+Zhang, P., Zeng, G., Wang, T., and Lu, W.
+\newblock Tinyllama: An open-source small language model, 2024{\natexlab{b}}.
+
+\bibitem[Zhou et~al.(2024)Zhou, Wang, Liu, Li, and Liu]{zhou2024programming}
+Zhou, F., Wang, Z., Liu, Q., Li, J., and Liu, P.
+\newblock Programming every example: Lifting pre-training data quality like experts at scale.
+\newblock \emph{arXiv preprint arXiv:2409.17115}, 2024.
+
+\end{thebibliography}

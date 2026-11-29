@@ -56,7 +56,3 @@ Extracted citation anchors
 - {{cite key="Levin_et_al_1996" text="Levin et al., 1996"}}
 - {{cite key="James_1983" text="James, 1983"}}
 - {{cite key="Arey_1965" text="Arey, 1965"}}
-- {{cite key="Logan_et_al_1998" text="Logan et
-al., 1998"}}
-- {{cite key="Levin_et_al_1996" text="Levin et al.,
-1996"}}

@@ -1,0 +1,26 @@
+\section{Related Work}
+\label{section-related-work}
+% \jh{this related work section only has two citations, which is not right, not sure whether this is on your todo, related work is typically used to cite a bunch of paper}
+% Given the growing available public sources such as 240 trillion tokens Common Crawl data released by~\cite{li2024dclm} which far exceeds the token budget feasible for training with current computational resources, data selection has emerged as a critical step to enhance data quality and optimize training efficiency nowadays.
+% Existing approaches can broadly be categorized into rule-based methods and model-based methods.
+% \subsection{Compression and Intelligence}
+% \jh{this subsection can be removed, the related work only needs to mention data selection methods}
+% The belief that ``compression represents intelligence'' has been held for a long time and language modelling can be considered as a form of lossless compression~\citep{deletang2024language}. As we discussed in \textsection~\ref{section-approach-subsection-preliminary}, previous work has brought empirical evidence that there is a near-linear correlation between a model's ability to compress text and its performance on downstream tasks that aligns with text domain. For example, they observe that the bits per character(bpc) of models on raw GitHub code can linearly reflect model's performance on various coding tasks. Such relationship reveals that not all data equally represents intelligence; the effectiveness of compression as an indicator varies by domain alignment. And motivated by this, we propose our method that leverages compression efficiency to guide pretraining data selection.
+
+
+% \subsection{Pretraining Data Selection}
+% Large language model pretrianing typically requires training on massive raw data (e.g. CommonCrawl) where exist much low-quality or useless data that can slow down model learning. 
+
+\paragraph{Rule-based Data Selection}
+\label{section-related-work-rule}
+Rule-based methods typically employ human-crafted heuristic filters to select data. For example, the C4 pipeline~\citep{c4} and Gopher rules~\citep{Rae2021ScalingLM} filtered documents by their document length, mean word length, and URL domains. More recently, RefinedWeb~\citep{refinedweb} and FineWeb~\citep{fineweb} brought more heuristic quality filters such as character repetition, the fraction of lines ending with punctuation, etc. While straightforward and computationally efficient, these approaches often fail to generalize across diverse domains and contain strong human bias.
+
+
+
+% Examples include filtering based on domain relevance (e.g., FineWeb-edu, which prioritizes educational content) or text perplexity thresholds (e.g., CCNet). 
+
+
+\paragraph{Model-based Data Selection}
+In contrast to rule-based approaches, model-based data selection leverages trained models to score the data. For instance, CC Net retained the text that is assigned a low perplexity by a language model trained on Wikipedia~\citep{wenzek-etal-2020-ccnet}, \citet{marion2023moreinvestigatingdatapruning} and \citet{ankner2024perplexedperplexityperplexitybaseddata} also use perplexity as a practical and effective metric for data pruning, FineWeb-Edu trained a BERT classifier to prioritize educational contents~\citep{penedo2024finewebdatasetsdecantingweb}, DsDm and MATES employed data influence models to assess the impact of specific data points on pretraining~\citep{dsdm,yu2024mates}.
+And recently, DCLM~\citep{li2024dclm} also uses a fastText-based scorer which selects referring to supervised-finetuning data. These methods offer stronger performance than rule-based methods, however, they either require heavy computation or still contain strong human heuristics. Different from them, \MethodName{} is more principled and lightweight, thus bypassing strong human heuristics and offering adaptability. 
+% Furthermore, by operating at the document level, our method outperforms domain-level selection methods, such as those used by~\citet{thrush2024improvingpretrainingdatausing}, in terms of granularity and effectiveness. 

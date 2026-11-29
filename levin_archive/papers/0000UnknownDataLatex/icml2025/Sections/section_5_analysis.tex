@@ -1,0 +1,99 @@
+% 记得先写为什么可以用one gram分析
+
+\section{Analysis}
+\label{section-analysis}
+In this section, we analyze the data selected by various data selection methods to gain insights into the characteristics of the selected data. 
+% Additionally, we examine the computational overhead of \MethodName{}.
+% In this section, we first examine the data directly selected as positive/negative data using {\MethodName} in \textsection\ref{section-analysis-subsection-pos-neg-data-analysis}. 
+% We then dive into the representative features contributed by these data through fasttext uni-gram feature visualization in \textsection~\ref{section-analysis-subsection-fasttext-feature-contribution}. 
+% We then extend our method to the entire corpora by comparing the distribution of pre-training data selected by various data selection baselines to demonstrate different impact of each method on data in \textsection\ref{section-analysis-subsection-distribution-of-selected-data} and  \textsection\ref{section-analysis-subsection-mitigation-potential-length-bias}. Finally, we compare how different granularity affect the selection and discuss the computation overhead of \MethodName{}  in \textsection\ref{section-analysis-subsection-granularity} and \textsection\ref{section-analysis-subsection-computation-overhead}.
+
+
+\subsection{Positive/Negative Data Analysis}
+\label{section-analysis-subsection-pos-neg-data-analysis}
+
+
+% \begin{figure*}[h]
+%     \centering
+%     \captionsetup[subfigure]{labelformat=empty}
+%     \subfloat[]
+%   {
+%     \label{fig:subfig2}\includegraphics[width=0.5\textwidth]{icml2025/Figures/positive_data_domain_top10.pdf}
+%   }
+%   \subfloat[]
+%   {
+%     \label{fig:subfig3}\includegraphics[width=0.5\textwidth]{icml2025/Figures/negative_data_domain_top10.pdf}
+%   }
+%     \vspace{-2 em}
+%     \caption{The Top-15 domains where the identified positive (left) and negative (right) documents from, measured by percentages of positive/negative documents inside that domain.}
+%     \label{fig:pos_neg_data_domain_top10}
+% \end{figure*}
+
+
+% \jh{this section is weird here, I also feel its purpose overlaps with Section 4.3, plz remove this section}
+As discussed in \textsection\ref{section-approach-subsection-framework}, {\MethodName} defines positive data as those with high predictive strength scores. What data are selected as positive data and negative data respectively? 
+% As shown in Figure~\ref{fig:pos_neg_data_domain_top10}, it is 
+We observed that literature-related domains contain a higher percentage of positive data such as \textit{literotica} and \textit{ukessays}, followed by knowledge related domains such as \textit{wikipedia}, \textit{stackexchange} and \textit{wikihow}. While for negative data, the top domains vary widely, encompassing reference materials, commerce sites, genealogy platforms, and others such as \textit{abbreviations.com}, \textit{onegreatfamily.com}, \textit{citysearch.com}... 
+
+% We also observed that there exist some sexual-related contents among the literature-related domains which 
+
+
+
+
+
+\subsection{FastText Feature Contribution}
+\label{section-analysis-subsection-fasttext-feature-contribution}
+% \jh{given that we have removed some figures, I think we should put the main table of this part to the main text, but with fewer top words (I saw in appendix you put top 50 having a big table, maybe top 10 or 15 is enough in the main body)}
+After selecting the small set of representative positive and negative data, \MethodName{} trains a fastText-based scorer so that the method can be adapted to the large corpus. Because of the simple architecture of fastText classifier which contains two linear transformations - input matrix and output matrix, where the input matrix maps all uni-gram features to the hidden dimension and the output matrix maps hidden dimension to final classification dimension, and in our case, is 2,  we are able to track the influence of individual uni-gram on final prediction score (the detailed calculation can be found in \textsection\ref{appendix-section-filtering-subsection-learned-fasttext-feature}). This helps understand what uni-gram patterns the fastText classifier looks for and potentially explains the word-level characteristic of good/bad data.
+
+As shown in Table~\ref{tab:partial_fasttext_feature}, for DCLM, the baseline that also uses a fastText classifier, the uni-gram features with high influence scores include \textit{(Why, 672)}, \textit{(Answer:, 620)}, \textit{(assistant., 567)}, \textit{(Question:, 448)}, \textit{(Describe, 368)}... It is clearly observed that most positive uni-gram features have supervised fine-tuning data patterns and if the data in the pretraining corpus has such uni-gram, they have a high probability to be selected. While for \MethodName{}, the uni-gram features with high influence scores include \textit{(\^{} , 338)}, \textit{(MIT, 241)}, \textit{(Math, 194)}, \textit{(answer, 188)}, which widely covers many features appeared in code, education, and question answering domains. For example, ``\^{}'' exists in many code snippets, ``MIT'' and ``Math'' exist in many education-related examples. These representative uni-gram features does not show in domain-level correlation estimation method, Perplexity Correlation (DP), where various diverse meaningless features are learned. We attribute this to the noise in the domain-level correlation calculation, where inadvertently include low-quality data from the high-correlation domains while overlooking high-quality data from unselected domains. The full learned positive and negative uni-grams alongside their influence score can be found in appendix~\ref{appendix-section-filtering-subsection-learned-fasttext-feature-subsubsection-fasttext-feature-influence-score} which provides more insights into what word patterns are preferred by different methods.
+
+
+\subsection{Distribution of Selected Data}
+\label{section-analysis-subsection-distribution-of-selected-data}
+After showing what kind of documents {\MethodName} tends to look for in the corpora, we would like to know (1) what data {\MethodName} actually select? and (2) How {\MethodName} selected data different from the data selected by other baselines? We begin by analyzing the data distribution according to the source domain of selected data. As shown in Table~\ref{tab:selected_data_distribution} , we list top-15 source domains with their percentage density in terms of character number in descending order. We list more domains in Appendix~\ref{appendix-section-filtering-subsection-selected-pretrianing-data-details}.
+
+For domain distribution of the original corpus where we just randomly sampled a subset, \textit{wikipedia.org} takes the highest percentage and followed by general utility domains such as news (\textit{theguardian}, \textit{nytimes}, \textit{washingtonpost}...) and literature/digital libraries (\textit{fanfiction}, \textit{ntify}, \textit{literotica}...), which spreads quite evenly.
+
+FineWeb-Edu aims to select education-related contents which prioritize many education-related domains such as \textit{wikisource.org}, \textit{britannica.com}, \textit{phys.org}, \textit{ncbi.nlm.nih.gov}, while down-sampled those general utility domains. This makes FineWeb-Edu achieve great performance on examination-related benchmarks such as ARC, hurting the performance on understanding such as LAMBADA. DCLM aims to select SFT-like data and is clearly reflected in the selected data, where a large number of question-answer related domains are up-sampled such as \textit{physicsforums.com}, \textit{stackexchange.com}, \textit{reddit.com}, \textit{stackoverflow.com}. These SFT-like data brings DCLM significant advantages over random-sampled baseline on many downstream tasks. 
+% \jhc{}{At the same time, DCLM may suffer from overfitting downstream benchmarks}
+Perplexity correlation (DD) selects domains based on domain-level correlation, from the highest correlation domains until filling up token budgets. This means it will discard all the remaining domains with relatively medium/low correlations once sufficient training tokens are obtained (e.g. only ~1500 domains are selected to fill up the required training tokens). As shown in Table~\ref{tab:selected_data_distribution} row 4, many high-quality domains such as \textit{wikipedia.org} may be dropped according to medium correlation and automatically upsampled each single selected domain, such as \textit{theguardian.com} weights from 0.12\% in original data distribution to 1.12\% in perplexity correlation (DD). This significantly hurt the data diversity and quality, even leading to a performance drop on HellaSwag, Arc-Challenge compared to random selection, as shown in Appendix Table~\ref{tab:full_evaluation_1B}. 
+
+Perplexity correlation (DP) utilizes domain-level correlation estimation and train a fasttext based on domain-level positive/negative samples to perform page-level selection. This mitigate the problems in Perplexity correlation (DD) to some extent, but it suffers from the noise inside each domains as we discussed in \textsection\ref{section-analysis-subsection-fasttext-feature-contribution}. This also reflected in final selected data where the learned features fail to upsample high-quality domains as shown in Table~\ref{tab:selected_data_distribution}.
+% \MethodName{} operates selection at the document level which enables precise assessment for individual data example, overcoming the above limitations of domain-level approaches and achieve superior results.
+
+
+Different from them, our method tends to select data that correlates with the downstream abilities while broadly containing previously mentioned domains such as \textit{wikipedia.com}, \textit{fanfiction.net}, \textit{stackoverflow.com}, and \textit{wikisource.org}. In addition,  our method operates at the document level, which allows for fine-grained filtering of content within each domain and may achieve higher diversity and better quality.
+% \jh{rephrased this part a bit so that it does not sound like overfitting downstream tasks, and be conservative to claim our method achieves higher diversity (because we do not have quantiative evidence)}
+
+\begin{figure}[t]
+    \centering
+    % \vspace*{1 em}
+
+    \includegraphics[width=1\columnwidth]{icml2025/Figures/length_bias.pdf}
+    % \vspace{-1 em}
+
+    \caption{Length distribution of different data selection baselines on RefinedWeb measured by the number of characters. The length annotations are averaged characters.}
+    \label{fig:length_bias}
+    \vspace*{-2 em}
+
+\end{figure}
+
+
+\subsection{Length Distribution of Selected Data}
+\label{section-analysis-subsection-mitigation-potential-length-bias}
+The data preference difference is also reflected in the length distribution of different methods as shown in Figure~\ref{fig:length_bias}. The random-sampled data, marked in red, shows a reference distribution of the whole corpus with an average character number of around 3500. While both DCLM and FineWeb-Edu show a significant skew toward short data and long data, with an average length of 2500 and 5100 characters respectively, 
+% The length bias towards shorter data will lead to a performance decrease on tasks that require longer dependency such as Wikitext~\citep{merity2017pointer}. 
+{\MethodName} selects a broader range of data with an average length of 4000, mitigating the risk of bias towards specific document lengths.
+
+
+% \subsection{Selection Granularity}
+% \label{section-analysis-subsection-granularity}
+% \jh{I think we should remove this section, we already emphasized this work a lot, maybe not emphasize it again with a separate section}
+% \jh{also, this section about the results can be merged into the main results where we are describing it. This section about the data distribution of PPL correlation should be discussed together in Table 3 and Section 4.2 right?}
+% As shown in Table~\ref{tab:main_exp}, Perplexity Correlation achieves relatively marginal improvements over random selection and is significantly underperform \MethodName. This is because by operating at the domain level, it may inadvertently include low-quality data from the high-correlation domains while overlooking high-quality data from unselected domains. Especially it will discard all the remaining domains with relatively medium/low correlations once sufficient training tokens are obtained (e.g. only ~1500 domains are selected to fill up the required training tokens). As shown in Figure~\ref{fig:domain_selected_data_distribution}, many high quality domains such as \textit{wikipedia.org} may be dropped according to medium correlation. This significantly hurt the data diversity and quality, even leading a performance drop on HellaSwag, WinoGrande compared to random selection, as shown in Appendix Table~\ref{tab:full_evaluation_1B}. \MethodName{} operates selection at the document level which enables precise assessment for individual data example, overcoming the above limitations of domain-level approaches and achieve superior results.
+
+
+% 
+
+

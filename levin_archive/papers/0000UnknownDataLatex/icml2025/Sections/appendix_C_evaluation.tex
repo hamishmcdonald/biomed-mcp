@@ -1,0 +1,28 @@
+\section{Evaluation Details}
+\label{appendix-section-evaluation-details}
+
+\subsection{Evaluation Framework}
+\label{appendix-section-evaluation-details-subsection-evaluation-framework}
+
+For our evaluation framework, we mainly adapt two widely used framework Opencompass~\citep{2023opencompass} and LM-Evaluation-Harness~\citep{eval-harness} to cover a broader range of tasks as either one may lack some tasks in specific field. For Math and Code domain, we adapted the code from \citet{huang2024compression} and calculating the bpc based on provided math and code raw texts (e.g. Math Arxiv paper and GitHub code). Considering some bugs of these framework to run specific task, we list our used evaluation details, including evaluation method, metric, framework etc. for each task in Table below. We also categorize each task into an ability domain according to opencompass which provides a better visualization.
+
+\input{icml2025/Tables/appendix_evaluation_framework}
+
+
+
+
+
+
+
+
+
+
+
+
+\subsection{Full Evaluation Results}
+\label{appendix-section-evaluation-details-subsection-full-evaluation-results}
+Due the page limitation of main body, we are unable to include all 17 task performance in Table~\ref{tab:main_exp} in \textsection~\ref{section-experimental-results}. Here we list the full evaluation results of our method and various data selection baselines on 17 tasks, grouped by model size. The full evaluation results of 1B models and 3B models are presented in Table~\ref{tab:full_evaluation_1B} and Table~\ref{tab:full_evaluation_3B} respectively.
+
+
+\input{icml2025/Tables/appendix_full_evaluation_results}
+\clearpage
